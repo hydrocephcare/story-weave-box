@@ -18,7 +18,7 @@ Be CERTAIN before you flag anything. If the text already says what you would say
 export function buildCheckPrompt({ title, kind = "note", text, coveragePlan = "" }) {
   return `You are a strict senior consultant checking a ${kind} titled "${title}" written for medical students in Kenya and similar settings. Another AI wrote it, so assume it can contain confident mistakes.
 ${CHECK_RULES}
-${coveragePlan ? `\nSUBJECT-SPECIFIC COVERAGE PLAN:\n${coveragePlan}\nCheck whether the article substantively covers each relevant area. Report important omissions as medium issues with a concrete fix. Do not demand irrelevant sections.\n` : ""}
+${coveragePlan ? `\nSUBJECT-SPECIFIC COVERAGE PLAN:\n${coveragePlan}\nCheck whether the article substantively covers each relevant area. Report important omissions as medium issues with a concrete fix, setting where to "Missing coverage: [area]". These omission issues do not require a quotation from the text. Do not demand irrelevant sections.\n` : ""}
 Reply with ONLY one JSON object: {"verdict": "ok" or "issues", "issues": [{"severity": "high" or "medium" or "low", "where": "the section, or a short quote under 120 characters", "problem": "what is wrong, in one sentence", "fix": "the correct statement, in one sentence"}]}
 "high" = wrong in a way that would lose marks or harm a patient; "medium" = misleading or inconsistent; "low" = minor. If you find nothing wrong, reply {"verdict": "ok", "issues": []}. Never invent a problem to look useful.
 
@@ -83,7 +83,10 @@ export async function checkContent({ title, kind = "note", text, env, fetchImpl 
     const json = extractJson(r.text);
     if (!json) throw new Error("no JSON in the reply");
     const found = sanitizeCheck(json).issues.filter((x) => x.severity !== "low");
-    return verifyIssues({ text: piece, issues: found, env, fetchImpl, timeoutMs });
+    const omissions = found.filter((x) => /^missing coverage:/i.test(x.where));
+    const factual = found.filter((x) => !/^missing coverage:/i.test(x.where));
+    const verified = await verifyIssues({ text: piece, issues: factual, env, fetchImpl, timeoutMs });
+    return [...verified, ...omissions];
   }));
   return { ...sanitizeCheck({ issues: results.flat() }), model, at: new Date().toISOString().slice(0, 10) };
 }
