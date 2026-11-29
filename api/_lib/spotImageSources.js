@@ -2,7 +2,13 @@ const MAX_ALT = 240;
 
 function safeImageUrl(value) {
   try {
-    const url = new URL(String(value || "").trim());
+    const raw = String(value || "").trim();
+    if (raw.startsWith("/") && !raw.startsWith("//")) {
+      const relative = new URL(raw, "https://ompathstudy.com");
+      if (!/^\/(?:papers-img|content-images|uploads|images)\//i.test(relative.pathname)) return "";
+      return relative.href;
+    }
+    const url = new URL(raw);
     if (url.protocol !== "https:" || !url.hostname || url.username || url.password) return "";
     const host = url.hostname.toLowerCase();
     if (host === "localhost" || host.endsWith(".local") || /^127\.|^10\.|^192\.168\.|^172\.(1[6-9]|2\d|3[01])\./.test(host)) return "";
@@ -54,13 +60,13 @@ export function extractArticleImageSources(article) {
     sources.push(source);
   };
 
-  const markdownImage = /!\[([^\]]{0,500})\]\((https:\/\/[^)\s]+)(?:\s+["'][^"']*["'])?\)/gi;
+  const markdownImage = /!\[([^\]]{0,500})\]\((https:\/\/[^)\s]+|\/(?:papers-img|content-images|uploads|images)\/[^)\s]+)(?:\s+["'][^"']*["'])?\)/gi;
   let match;
   while ((match = markdownImage.exec(content))) add(match[2], match[1], match.index, match[0].length);
 
   const htmlImage = /<img\b[^>]*>/gi;
   while ((match = htmlImage.exec(content))) {
-    const src = /\bsrc\s*=\s*["'](https:\/\/[^"']+)["']/i.exec(match[0])?.[1];
+    const src = /\bsrc\s*=\s*["'](https:\/\/[^"']+|\/(?:papers-img|content-images|uploads|images)\/[^"']+)["']/i.exec(match[0])?.[1];
     if (!src) continue;
     const alt = /\balt\s*=\s*["']([^"']*)["']/i.exec(match[0])?.[1] || "";
     add(src, alt, match.index, match[0].length);
