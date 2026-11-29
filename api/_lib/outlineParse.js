@@ -9,7 +9,14 @@ async function askJson(prompt, env) {
   return askModel(prompt, { env, timeoutMs: 40000, maxTokens: 6000 });
 }
 
-const PROMPT = (chunk, ctx) => "You are a careful academic curriculum extraction assistant. Extract explicit curriculum metadata and the teaching outline from the source.\n" + ctx + "\nReturn ONLY JSON: {\"year\":4,\"semester\":2,\"unit\":\"Internal Medicine\",\"course_code\":\"\",\"items\":[{\"week\":\"Week 3\",\"topic\":\"short topic name\",\"lecturer\":\"Dr Name or empty\",\"detail\":\"one short line or empty\"}]}\nRules: year is integer 1-6 only when explicitly stated, else null; semester is integer 1-3 only when explicitly stated, else null; unit is official course name only when supported by source, else empty; course_code only when explicitly present, else empty. Never guess missing metadata. One item per lecture/topic; preserve source wording, shortened without numbering. Week is Week N or range, empty if absent. Never invent lecturers. Skip headings, aims, assessment rules, book lists and page numbers. For a combined document, return only the dominant clearly identified unit or empty if unclear.\nSOURCE:\n\"\"\"\n" + chunk + "\n\"\"\"";
+const PROMPT = (chunk, ctx) => "You are a careful academic curriculum extraction assistant. Extract explicit curriculum metadata and the teaching outline from the source.
+" + ctx + "
+Return ONLY JSON: {\"year\":4,\"semester\":2,\"unit\":\"Internal Medicine\",\"course_code\":\"\",\"items\":[{\"week\":\"Week 3\",\"topic\":\"short topic name\",\"lecturer\":\"Dr Name or empty\",\"detail\":\"one short line or empty\"}]}
+Rules: year is integer 1-6 only when explicitly stated, else null; semester is integer 1-3 only when explicitly stated, else null; unit is official course name only when supported by source, else empty; course_code only when explicitly present, else empty. Never guess missing metadata. One item per lecture/topic; preserve source wording, shortened without numbering. Week is Week N or range, empty if absent. Never invent lecturers. Skip headings, aims, assessment rules, book lists and page numbers. For a combined document, return only the dominant clearly identified unit or empty if unclear.
+SOURCE:
+\"\"\"
+" + chunk + "
+\"\"\"";
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
@@ -22,7 +29,8 @@ export default async function handler(req, res) {
   const env = supabaseAiEnv(req);
   // long outlines are read in pieces so nothing is cut off
   const pieces = []; for (let i = 0; i < Math.min(text.length, 60000); i += 7000) pieces.push(text.slice(i, i + 7500));
-  const items = []; const seen = new Set();\n  let detected = { year: null, semester: null, unit: "", course_code: "" };
+  const items = []; const seen = new Set();
+  let detected = { year: null, semester: null, unit: "", course_code: "" };
   try {
     for (const piece of pieces) {
       let parsed = null;
@@ -33,7 +41,8 @@ export default async function handler(req, res) {
           parsed = m ? JSON.parse(m[0]) : null;
         } catch { parsed = null; }
       }
-      if (!detected.unit && parsed) detected = { year: Number.isInteger(parsed.year) && parsed.year >= 1 && parsed.year <= 6 ? parsed.year : null, semester: Number.isInteger(parsed.semester) && parsed.semester >= 1 && parsed.semester <= 3 ? parsed.semester : null, unit: String(parsed.unit ?? "").trim().slice(0, 120), course_code: String(parsed.course_code ?? "").trim().slice(0, 40) };\n      for (const r of Array.isArray(parsed?.items) ? parsed.items : []) {
+      if (!detected.unit && parsed) detected = { year: Number.isInteger(parsed.year) && parsed.year >= 1 && parsed.year <= 6 ? parsed.year : null, semester: Number.isInteger(parsed.semester) && parsed.semester >= 1 && parsed.semester <= 3 ? parsed.semester : null, unit: String(parsed.unit ?? "").trim().slice(0, 120), course_code: String(parsed.course_code ?? "").trim().slice(0, 40) };
+      for (const r of Array.isArray(parsed?.items) ? parsed.items : []) {
         const topic = String(r?.topic ?? "").replace(/\s+/g, " ").trim().slice(0, 140);
         if (topic.length < 3) continue;
         const key = `${r.week}|${topic}`.toLowerCase();
