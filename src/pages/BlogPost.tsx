@@ -1786,29 +1786,20 @@ export default function BlogPost() {
         setArticle(scanFirst(a));
         // a blog that has been tidied (headings, short paragraphs, lists) shows the tidied text; the stored one is never changed
         void tidiedText(a.id).then((fixed) => { if (fixed) setArticle((cur) => (cur && cur.id === a.id && !polishedIds.has(a.id) ? { ...cur, content: fixed } : cur)); });
-        // Year 1 to 3: the polished copy (title, description, text) is shown when it exists. The first visitor to a blog starts the polish; everyone after gets it saved.
+        // Show the latest saved review state, then trigger a silent fresh review on every human article access.
         if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null })) {
           void (async () => {
             let p = await getPolish(a.id);
             const show = (q: Polish | null) => { if (q) setArticle((cur) => (cur && cur.id === a.id ? applyPolish(cur, q) : cur)); };
             show(p);
-            // nothing yet, or a long page part-way: ask the server, and keep asking for the next piece while this page is open
-            const longWaiting = Boolean(p && p.status === "done" && !p.content && /left for later|too long|rejected in part/i.test(p.reason ?? "") && (a.content ?? "").length > 14000);
-            if (!p || p.status === "partial" || longWaiting) {
-              const here = window.location.pathname;
-              setPolishNote("Making this page cleaner…");
-              try {
-                let hiccups = 0;
-                for (let n = 0; n < 30; n++) {
-                  const r = await requestPolish(a.id, n > 0);
-                  if (r.hiccup && ++hiccups > 4) break; // the AI is busy: the next visit carries on
-                  if (r.status === "done" || r.status === "partial") { p = (await getPolish(a.id, true)) ?? p; show(p); }
-                  if (r.progress && r.more) setPolishNote(`Making this page cleaner… part ${r.progress.replace("/", " of ")}`);
-                  if ((!r.more && !r.hiccup) || window.location.pathname !== here) break;
-                  await new Promise((res) => setTimeout(res, r.hiccup ? 6000 : 500));
-                }
-              } finally { setPolishNote(""); }
-            }
+            const here = window.location.pathname;
+            const result = await requestPolish(a.id);
+            if (window.location.pathname !== here || result.status !== "done") return;
+            // Gemini writes approved corrections to articles.content. Re-fetch that row so this open page also receives the saved version.
+            const latest = await getArticleBySlugOrId(slug);
+            if (latest?.id === a.id) setArticle(scanFirst(latest));
+            p = await getPolish(a.id, true);
+            show(p);
           })();
         }
         const canonicalPath = buildBlogPath(a);
