@@ -89,6 +89,9 @@ export default async function handler(req, res) {
     if (existing?.status === "published" && existing.content) {
       return send(res, 200, { status: "published", saved: true, existing: true, slug, name, page: existing.content });
     }
+    if (existing?.status === "rejected") {
+      return send(res, 422, { status: "rejected", existing: true, slug, name });
+    }
     if (existing?.status === "generating" && Date.now() - new Date(existing.updated_at).getTime() < 3 * 60_000) {
       return send(res, 202, { status: "generating", slug, name });
     }
