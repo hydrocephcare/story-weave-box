@@ -366,7 +366,7 @@ export default function OmpathAIHost() {
       countQuestion();
       aiStore.patchTurn(sessionId, id, { answer });
       aiStore.flush();
-      if (answer.length > 140 && retrieval.parsed.topic) void ensureTopicPage(retrieval.parsed.topic);
+      if (answer.trim().length > 40 && retrieval.parsed.topic) void ensureTopicPage(retrieval.parsed.topic);
       // nothing on the site matched and the answer is a full note: offer it to the admin as a draft (never published without approval)
       if (!opts.context && !retrieval.grounded && retrieval.hits.filter((x) => x.group !== "Pages").length === 0 && answer.length >= 1200 && retrieval.parsed.topic) offerDraft(retrieval.parsed.topic, answer, myYear);
       if (answer.trim().length > 40) { saveCached(text, { answer, grounded: retrieval.grounded, hits: retrieval.hits, followUps: followUps(retrieval.parsed) }); void saveShared(text, answer, retrieval.grounded); }
