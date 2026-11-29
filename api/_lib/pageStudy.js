@@ -178,7 +178,12 @@ export default async function handler(req, res) {
       .filter((x) => x.q.length > 10 && x.options.length === 4 && x.options.every(Boolean) && Number.isInteger(x.answer) && x.answer >= 0 && x.answer <= 3).slice(0, 6);
     if (questions.length < 3) throw new Error("few");
     return res.status(200).json({ questions });
-  } catch {
+  } catch (error) {
+    const status = Number(error?.status || 0);
+    if (status === 401) return res.status(401).json({ error: "invalid_session", message: "Please sign in again to use AI study tools." });
+    if (status === 402) return res.status(402).json({ error: "limit", upgrade_required: true, message: "Your AI generation allowance has been reached." });
+    if (status === 403) return res.status(403).json({ error: "feature_not_allowed" });
+    if (status === 503) return res.status(503).json({ error: "ai_gateway_unavailable", message: "The AI service is temporarily unavailable. Please try again." });
     return res.status(502).json({ error: "Ompath AI could not make these just now. Please try again in a moment." });
   }
 }
