@@ -393,7 +393,7 @@ function tokenScore(target: string, candidate: string): number {
 }
 
 async function closestLivePath(table: string, param: string, prefix: "/blog" | "/mcqs" | "/flashcards" | "/essays" | "/contests", fallback: string): Promise<string | null> {
-  const rows = await sbFetch(table, "select=id,title,slug,password_protected,scheduled_at,published,deleted_at&published=eq.true&deleted_at=is.null&limit=1000");
+  const rows = await sbFetch(table, "select=id,title,slug,published,deleted_at&published=eq.true&deleted_at=is.null&limit=1000");
   let best: Record<string, string> | null = null;
   let score = 0;
   for (const row of rows || []) {
@@ -441,8 +441,8 @@ function extractUuidFromParam(value?: string | null): string | null {
  */
 const PUBLIC_METADATA_COLUMNS: Record<string, Set<string>> = {
   articles: new Set(["id", "title", "content", "slug", "published", "deleted_at", "password_protected", "scheduled_at", "meta_title", "meta_description", "og_image_url", "created_at", "updated_at", "category", "featured_image"]),
-  mcq_sets: new Set(["id", "title", "category", "questions", "slug", "created_at", "updated_at", "meta_title", "meta_description", "og_image_url", "published", "deleted_at", "source_type", "exam_year"]),
-  flashcard_sets: new Set(["id", "title", "category", "cards", "slug", "created_at", "updated_at", "published", "deleted_at"]),
+  mcq_sets: new Set(["id", "title", "category", "questions", "slug", "created_at", "updated_at", "meta_title", "meta_description", "og_image_url", "published", "deleted_at", "password_protected", "scheduled_at", "source_type", "exam_year"]),
+  flashcard_sets: new Set(["id", "title", "category", "cards", "slug", "created_at", "updated_at", "published", "deleted_at", "password_protected", "scheduled_at"]),
   app_settings: new Set(["key", "value"]),
   essays: new Set(["id", "slug", "title", "category", "created_at", "updated_at", "short_answer_questions", "long_answer_questions", "article_id", "published", "deleted_at"]),
   stories: new Set(["id", "title", "slug", "content", "category", "cover_image_url", "og_image_url", "meta_title", "meta_description", "created_at", "updated_at", "tags", "published", "deleted_at", "password_protected", "scheduled_at"]),
@@ -555,7 +555,7 @@ async function sbFetch(table: string, params: string) {
 
   // Never expose password-protected or future-scheduled content to crawlers,
   // even if a future caller forgets to add these filters.
-  if (table === "articles" || table === "stories") {
+  if (table === "articles" || table === "stories" || table === "mcq_sets" || table === "flashcard_sets") {
     where.push('"password_protected" IS NOT TRUE');
     where.push('("scheduled_at" IS NULL OR "scheduled_at" <= now())');
   }
