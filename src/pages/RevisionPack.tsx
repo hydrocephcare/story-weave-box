@@ -99,7 +99,7 @@ export default function RevisionPack() {
         if (!alive) return;
         const resolvedUnit = resolvedTopic?.unitId ? unitRows.find((u) => u.id === resolvedTopic.unitId) : undefined;
         setResolvedTopicId(resolvedTopic?.topicId || null);
-        if (resolvedTopic?.canonicalTerm && resolvedTopic.matchType === "approved_alias") setQuery(resolvedTopic.canonicalTerm);
+        if (resolvedTopic?.canonicalTerm && resolvedTopic.matchType !== "syllabus_title") setQuery(resolvedTopic.canonicalTerm);
         const hasTopicDeepLink = Boolean(deepLinkTopic || requestedUnit);
         setSelectedUnit((current) => current && unitRows.some((u) => u.id === current.id)
           ? unitRows.find((u) => u.id === current.id) || null
