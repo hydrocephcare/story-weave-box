@@ -1,3 +1,5 @@
+-- NOTE: This migration is stored in the legacy supabase/migrations folder for repository tooling,
+-- but it MUST be applied to Neon only, never to the Supabase project.
 -- Article bodies and revision snapshots belong in Neon, never in Supabase.
 -- This private schema is only accessed by the Cloudflare server runtime through DATABASE_URL.
 CREATE SCHEMA IF NOT EXISTS app_private;
