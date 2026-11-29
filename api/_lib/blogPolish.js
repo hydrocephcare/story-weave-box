@@ -27,7 +27,8 @@ function wordCount(text) {
 function metaDescription(article, candidate, drafted) {
   const existing = String(drafted?.description || article.meta_description || "").replace(/\s+/g, " ").trim();
   const source = existing.length >= 60 ? existing : plain(candidate).slice(0, 155);
-  if (source.length <= 160) return source;\n  return source.slice(0, 159).replace(/\s+\S*$/, "").replace(/[,:;\s]+$/, "") + "…";
+  if (source.length <= 160) return source;
+  return source.slice(0, 159).replace(/\s+\S*$/, "").replace(/[,:;\s]+$/, "") + "…";
 }
 
 export default async function handler(req, res) {
