@@ -14,8 +14,6 @@ export type WriteResult =
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
   | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" | "generating" };
 
-const DAY_KEY = "ompath_topic_writes";
-const PER_VISITOR_PER_DAY = 40;
 const AI_PAUSED = "ompath_ai_paused";
 
 export const aiPaused = () => {
@@ -27,18 +25,6 @@ export const looksLikeBot = () =>
   typeof navigator === "undefined"
   || /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent)
   || (navigator as Navigator & { webdriver?: boolean }).webdriver === true;
-
-const today = () => new Date().toISOString().slice(0, 10);
-function writesToday(): number {
-  try {
-    const value = JSON.parse(localStorage.getItem(DAY_KEY) ?? "null");
-    return value?.day === today() ? Number(value.n) || 0 : 0;
-  } catch { return 0; }
-}
-function countWrite() {
-  try { localStorage.setItem(DAY_KEY, JSON.stringify({ day: today(), n: writesToday() + 1 })); }
-  catch { /* storage blocked */ }
-}
 
 async function viaServer(
   name: string,
@@ -109,14 +95,12 @@ export async function writeTopicPage({
 }): Promise<WriteResult> {
   if (!validName(name)) return { status: "failed" };
   if (looksLikeBot()) return { status: "bot" };
-  if (writesToday() >= PER_VISITOR_PER_DAY) return { status: "limit" };
 
   const result = await viaServer(name, category, context, choices, keepSlug, signal);
   if (!result) return { status: "failed" };
   if (result.status !== "published") return result;
   if (!result.saved) return { status: "failed" };
 
-  countWrite();
   return {
     status: "published",
     page: result.page,
