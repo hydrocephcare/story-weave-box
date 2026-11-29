@@ -264,5 +264,6 @@ grant execute on function public.admin_topic_pages() to authenticated;
 -- Keep the public topic index available, but prevent clients from selecting the
 -- content column directly and bypassing the entitlement-aware RPC.
 revoke select on public.topic_pages from anon, authenticated;
+revoke select (content) on public.topic_pages from anon, authenticated;
 grant select (slug, name, category, status, updated_at)
   on public.topic_pages to anon, authenticated;
