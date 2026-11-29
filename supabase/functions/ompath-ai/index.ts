@@ -205,6 +205,36 @@ Deno.serve(async(req:Request)=>{
   const workflowAuthenticated=body.task==="provider_call" ? await authenticateWorkflow(req) : false;
   const token=await authenticate(req);
   if(!token&&!workflowAuthenticated)return reply({error:"login_required"},401,origin);
+  if(body.task==="reviewed_provider_call") {
+    const feature=String(body.feature||"").trim();
+    if(feature!=="ai_flashcard_generation")return reply({error:"feature_not_allowed"},403,origin);
+    const quota=await entitlement(token,feature);
+    if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+    const prompt=String(body.prompt||"").slice(0,26000);
+    const reviewPrefix=String(body.reviewPromptPrefix||"").slice(0,24000);
+    const reviewSuffix=String(body.reviewPromptSuffix||"").slice(0,4000);
+    if(prompt.length<2||reviewPrefix.length<20)return reply({error:"reviewed_prompt_required"},400,origin);
+    try {
+      const options={
+        env,fetchImpl:fetch,
+        timeoutMs:Math.min(90000,Math.max(5000,Number(body.timeoutMs)||50000)),
+        maxTokens:Math.min(10000,Math.max(500,Number(body.maxTokens)||5000)),
+        plain:true,
+        temperature:Math.min(1.2,Math.max(0,Number(body.temperature)||0.3)),
+      };
+      // One entitlement is consumed for the complete draft + independent review operation.
+      const draft=await askModel(prompt,options);
+      const reviewPrompt=(reviewPrefix+draft.text+reviewSuffix).slice(0,26000);
+      const review=await askGeminiModel(reviewPrompt,{...options,temperature:0.1});
+      return reply({
+        draft:{text:draft.text,model:draft.model||"groq"},
+        review:{text:review.text,model:review.model||"gemini"},
+      },200,origin);
+    } catch(e) {
+      console.error("Supabase reviewed provider proxy failed",String(e).slice(0,200));
+      return reply({error:"reviewed_provider_unavailable"},503,origin);
+    }
+  }
   if(body.task==="provider_call") {
     const workflow=workflowAuthenticated;
     let token=null;
