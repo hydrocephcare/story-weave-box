@@ -7,6 +7,8 @@ const sitemap = read("api/sitemap.js");
 const sitemapIndex = read("api/_lib/sitemap-index.js");
 const robots = read("public/robots.txt");
 const essayPage = read("src/pages/EssayStudy.tsx");
+const blogPost = read("src/pages/BlogPost.tsx");
+const essayPaper = read("src/lib/essayPaper.ts");
 const css = read("src/index.css");
 const auditScript = read("scripts/seo/audit-production.mjs");
 const libraryMeta = read("src/lib/libraryMeta.js");
@@ -31,6 +33,8 @@ const checks = [
   ["story crawler metadata includes sanitised article body content", meta.includes("function storyPlainText") && meta.includes("function storyBodyHtml") && meta.includes("bodyExtra = \"<article>\" + storyBodyHtml(rawStory) + \"</article>\"") && meta.includes("articleBody: plainStory.slice(0, 12000)")],
   ["crawler metadata reads generated topic JSON pages", meta.includes("/topics/") && meta.includes("topicSlug") && meta.includes("topicRes.status !== 404")],
   ["essay crawler metadata combines duplicate slug records", meta.includes("source_count: rows.length") && meta.includes('mergeQuestions("short_answer_questions")')],
+  ["published essay and SAQ papers recognise numbered question headings and model-answer sections", essayPaper.includes("/^#{1,6}\\\\s+Question\\\\s+/i") && essayPaper.includes("Model answer") && essayPaper.includes("paperHeadings.length >= 3")],
+  ["essay and SAQ articles route parsed questions through the rich per-question reveal cards", blogPost.includes("parseSaq(parserContent)") && blogPost.includes("if (isEssayPaper && saq)") && blogPost.includes("<SaqCard") && blogPost.includes("mdToHtml(item.answer, { skipTitle: true }).html")],
   ["browser essay lookup uses the same six-to-twelve character ID suffix rule", essayPage.includes("replace(/-[0-9a-f]{6,12}$/i")],
   ["shelf-rise keyframes use valid top-level CSS syntax", css.includes("@keyframes shelf-rise") && !css.includes(".paper-body@keyframes shelf-rise")],
   ["Cloudflare Pages crawler detection includes SEO audit and production-monitor user agents", pagesMiddleware.includes("openseo-audit") && pagesMiddleware.includes("ompathstudymonitor")],
