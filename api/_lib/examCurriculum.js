@@ -71,7 +71,7 @@ export function resolveCurriculumUnit(record, index) {
   const category = String(record?.category || "");
   const yearMatch = /(?:^|\b)year\s*(\d+)\s*:/i.exec(category);
   const yearNumber = yearMatch ? Number(yearMatch[1]) : 0;
-  const candidates = [record?.unit, normalizeCurriculumName(category), record?.legacy_category]
+  const candidates = [normalizeCurriculumName(category), record?.legacy_category, record?.unit]
     .filter(Boolean)
     .map(alias);
   for (const candidate of candidates) {
