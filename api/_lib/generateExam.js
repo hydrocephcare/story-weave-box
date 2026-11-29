@@ -2,7 +2,9 @@ import { neon } from "@neondatabase/serverless";
 import { randomBytes } from "node:crypto";
 import { isNeonAdmin } from "./neonAdmin.js";
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
-import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
+import { balanceBank, placeNewQuestions, seededRandom } from "../../supabase/functions/_shared/mcqPositions.js";
+import { isoWeekKey } from "./examUtils.js";
+import { verifyExamWorkflowToken } from "./githubWorkflow.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 
 const send = (res, status, data) => res.status(status).json(data);
@@ -102,9 +104,12 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return send(res, 405, { error: "POST only." });
   try {
     const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "");
-    if (!(await isNeonAdmin(token))) return send(res, 403, { error: "Administrator access required." });
+    const workflowToken = String(req.headers["x-github-oidc"] || "");
+    const workflowPayload = await verifyExamWorkflowToken(workflowToken);
+    const isAdmin = await isNeonAdmin(token);
+    if (!isAdmin && !workflowPayload) return send(res, 403, { error: "Administrator or trusted scheduled workflow access required." });
     const body = parseBody(req.body);
-    const aiEnv = supabaseAiEnv(req);
+    const aiEnv = supabaseAiEnv(req, { workflow: Boolean(workflowPayload), feature: "weekly-exams" });
     const sql = db();
 
     if (body.review) {
