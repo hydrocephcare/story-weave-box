@@ -22,6 +22,13 @@ describe("subject-aware article blueprints", () => {
     expect(blueprint.requiredAreas.join(" ")).toContain("differential diagnosis");
   });
 
+  it("recognises common clinical disease abbreviations from the topic title", () => {
+    const blueprint = getArticleBlueprint("PUD", "Surgery");
+    expect(blueprint.scope).toBe("comprehensive");
+    expect(blueprint.domain).toBe("surgery");
+    expect(blueprint.requiredAreas.join(" ")).toContain("pathophysiology");
+  });
+
   it("recognises broad clinical investigations without forcing disease headings", () => {
     const blueprint = getArticleBlueprint("Liver Function Tests", "Internal Medicine");
     expect(blueprint.domain).toBe("clinical investigation");
