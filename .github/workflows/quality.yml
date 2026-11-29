@@ -76,6 +76,16 @@ jobs:
 
       - name: Unit tests
         run: npm test -- --reporter=dot
+
+      - name: Install Deno for Supabase Edge Function type-checking
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Type-check central Supabase AI gateway
+        run: deno check --node-modules-dir=auto supabase/functions/ompath-ai/index.ts supabase/functions/_shared/topicAi.js
+      - name: Compile Cloudflare Pages Functions without deploying
+        run: npx wrangler pages functions build ./functions --outdir ./.wrangler/pages-functions --compatibility-date 2026-11-27 --compatibility-flags nodejs_compat,nodejs_compat_populate_process_env
+
       - name: Production build (reuse committed topic corpus; do not reread Supabase)
         env:
           VERCEL: "1"
