@@ -1,5 +1,4 @@
 // Topic pages are generated, clinically reviewed and persisted by the Neon-backed server route.
-import { supabase } from "@/integrations/supabase/client";
 import { slugOf, validName } from "../../supabase/functions/_shared/topicAi.js";
 import type { AiPage } from "@/lib/topics";
 import { parseQuery, streamAnswer, type Retrieval } from "@/lib/ompathAi";
@@ -13,7 +12,7 @@ export type TopicChoices = {
 
 export type WriteResult =
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" };
+  | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" | "generating" };
 
 const DAY_KEY = "ompath_topic_writes";
 const PER_VISITOR_PER_DAY = 40;
@@ -50,30 +49,27 @@ async function viaServer(
   signal?: AbortSignal,
 ): Promise<
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "busy" | "limit" }
+  | { status: "rejected" | "busy" | "limit" | "generating" }
   | null
 > {
   try {
-    const authAdapter = supabase.auth as typeof supabase.auth & { getJWTToken?: () => Promise<string | null> };
-    const token = await authAdapter.getJWTToken?.();
-    if (!token || token.split(".").length !== 3) return { status: "rejected" };
-
-    const response = await fetch("https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai", {
+    // Topic requests are public. The server applies per-IP and global limits,
+    // runs the independent medical review, and writes the approved page to Neon.
+    const response = await fetch("/api/neon-functions?name=topic-submit", {
       method: "POST",
       signal,
-      headers: {
-        "Content-Type": "application/json",
-        apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP",
-        authorization: `Bearer ${token}`,
-        "x-neon-authorization": `Bearer ${token}`,
-      },
-      body: JSON.stringify({ task: "topic", name, category, context: context.slice(0, 3000), choices, keepSlug }),
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name,
+        category,
+        context: context.slice(0, 3000),
+        choices,
+        keepSlug,
+      }),
     });
 
-    if (response.status === 401) return { status: "rejected" };
-    if (response.status === 402) return { status: "limit" };
-    if (response.status === 429 || response.status === 503) return { status: "busy" };
-
+    if (response.status === 429) return { status: "busy" };
+    if (response.status === 503) return { status: "busy" };
     const result = await response.json().catch(() => null) as {
       status?: string;
       page?: AiPage & { subject?: string };
@@ -91,9 +87,10 @@ async function viaServer(
         name: result.name,
       };
     }
+    if (result?.status === "generating" || response.status === 202) return { status: "generating" };
     if (result?.status === "rejected") return { status: "rejected" };
+    if (result?.status === "busy" || response.status === 429) return { status: "busy" };
     if (result?.status === "limit") return { status: "limit" };
-    if (result?.status === "busy") return { status: "busy" };
     return null;
   } catch {
     return null;
