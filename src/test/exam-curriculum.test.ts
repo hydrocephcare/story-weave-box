@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   buildCurriculumIndex,
+  canonicalYear4SpecialtyName,
   resolveCurriculumUnit,
   rotateUnitsByYear,
 } from "../../api/_lib/examCurriculum.js";
@@ -25,6 +26,14 @@ describe("canonical exam curriculum resolution", () => {
     expect(resolveCurriculumUnit({ category: "Weekly Exam: Year 3: General Pathology" }, index)?.yearNumber).toBe(3);
     expect(resolveCurriculumUnit({ category: "Year 1: Anatomy", unit: "Human Anatomy I" }, index)?.id).toBe("y1-anatomy");
     expect(resolveCurriculumUnit({ category: "Year 1: Aponeurosis - Histology", unit: "Human Anatomy I" }, index)?.id).toBe("y1-histology");
+  });
+
+  it("merges Year 4 surgery and paediatrics aliases into canonical specialties", () => {
+    expect(canonicalYear4SpecialtyName("Surgery")).toBe("general surgery");
+    expect(canonicalYear4SpecialtyName("General Surgery")).toBe("general surgery");
+    expect(canonicalYear4SpecialtyName("Paediatrics")).toBe("pediatrics and child health");
+    expect(canonicalYear4SpecialtyName("Pediatrics and Child Health")).toBe("pediatrics and child health");
+    expect(canonicalYear4SpecialtyName("Psychiatry")).toBe("mental health psychiatry");
   });
 
   it("does not infer an academic year from a title or an ambiguous unit name", () => {
