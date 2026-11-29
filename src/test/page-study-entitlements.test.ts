@@ -129,6 +129,27 @@ describe("page-study Premium entitlement enforcement", () => {
     expect((res.result.body as any).deck.slug).toBe("acute-kidney-injury-flashcards");
   });
 
+  it("does not publish flashcards when the independent review rejects the draft", async () => {
+    consumeEntitlement.mockResolvedValue({ allowed: true, status: 200 });
+    const cards = [
+      { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
+      { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion." },
+      { q: "What is post-renal AKI?", a: "Impaired urine drainage." },
+    ];
+    askModel.mockResolvedValue({ text: JSON.stringify({ cards }) });
+    askGeminiModel.mockResolvedValue({ text: JSON.stringify({ status: "rejected", cards: cards.slice(0, 2), issues: ["Insufficient coverage"] }), model: "gemini-review" });
+    const res = response();
+
+    await handler({
+      method: "POST",
+      headers: { authorization: "Bearer valid-neon-token" },
+      body: bodyFor("cards"),
+    } as any, res as any);
+
+    expect(res.result.statusCode).toBe(422);
+    expect(publishGeneratedFlashcardDeck).not.toHaveBeenCalled();
+  });
+
   it("does not charge the study-material allowance for spelling suggestions", async () => {
     askModel.mockResolvedValue({ text: JSON.stringify({ suggestions: ["hepatitis"] }) });
     const res = response();
