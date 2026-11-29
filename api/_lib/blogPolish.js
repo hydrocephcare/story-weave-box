@@ -64,7 +64,6 @@ export default async function handler(req, res) {
     "SELECT status,updated_at,title,description,content,reason,ai_review_status,verdict,verification_count,review_history FROM public.blog_polish WHERE article_id=$1 LIMIT 1",
     [id],
   ))[0];
-  if (existing?.verdict === "irrelevant") return res.status(200).json({ status: "skipped", more: false });
 
   // One active review per article. A later visit can always claim a fresh review after the previous one finishes.
   let claimed;
