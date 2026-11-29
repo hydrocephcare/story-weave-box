@@ -106,7 +106,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     : Number(body.year) >= 1 && Number(body.year) <= 4 ? [Number(body.year)] : [1, 2, 3, 4];
   const [curriculumRows, imageArticles, examPasswordRows] = await Promise.all([
     sql.query("SELECT u.id,u.name,u.slug,u.short_name,u.legacy_category,u.academic_year_id,ay.year_number FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.published=true AND ay.published=true"),
-    sql.query("SELECT id,title,category,unit,unit_id,featured_image,content,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL AND category ~ $1 AND (coalesce(featured_image,'')<>'' OR position('![' in coalesce(content,''))>0 OR position('<img' in lower(coalesce(content,'')))>0) ORDER BY updated_at DESC LIMIT 1600", ["^Year (" + allowedYears.join("|") + "):"]),
+    sql.query("SELECT a.id,a.title,a.category,a.unit,a.unit_id,a.featured_image,a.content,a.updated_at FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND ((a.unit_id IS NOT NULL AND EXISTS (SELECT 1 FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.id=a.unit_id AND ay.year_number = ANY($1::int[]))) OR a.category ~ $2) AND (coalesce(a.featured_image,'')<>'' OR position('![' in coalesce(a.content,''))>0 OR position('<img' in lower(coalesce(a.content,'')))>0) ORDER BY a.updated_at DESC LIMIT 1600", [allowedYears, "^Year (" + allowedYears.join("|") + "):"]),
     sql.query("SELECT value FROM public.app_settings WHERE key='exam_password' LIMIT 1"),
   ]);
   const curriculum = buildCurriculumIndex(curriculumRows);
