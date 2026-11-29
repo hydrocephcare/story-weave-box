@@ -34,7 +34,13 @@ describe("spot exam image sources", () => {
   });
 
   it("attaches the exact source image to a validated five-option question", () => {
-    const source = { image_url: "https://cdn.ompathstudy.com/images/slide.jpg", image_alt: "Histology slide" };
+    const source = {
+      image_url: "https://cdn.ompathstudy.com/images/slide.jpg",
+      image_alt: "Histology slide",
+      category: "Year 1: Aponeurosis - Histology",
+      article_title: "Aponeurosis histology spot review",
+      article_id: "histology-article",
+    };
     const result = parseSpotMcqs(JSON.stringify([{
       image_index: 0,
       question: "Which tissue is shown?",
