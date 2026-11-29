@@ -111,7 +111,7 @@ async function generateReviewedArticle(messages,customTitle,env,category,bluepri
   if(customTitle)article.title=customTitle;
   let lastReview=null;
   for(let round=0;round<=2;round++){
-    const clinical=await checkContent({title:article.title,kind:"medical education article",text:article.content,env,timeoutMs:55000});
+    const clinical=await checkContent({title:article.title,kind:"medical education article",text:article.content,env,timeoutMs:55000,coveragePlan:formatArticleBlueprint(blueprint)});
     const coverage=articleCoverageIssues(article,blueprint);
     const issues=[...(clinical.issues||[]),...coverage];
     lastReview=clinical;
@@ -127,7 +127,7 @@ async function generateReviewedArticle(messages,customTitle,env,category,bluepri
       "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
       "Correct these verified clinical and coverage findings:",
       ...issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" Correct/add: "+x.fix),
-      "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope.",
+      "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by its answer and explanation.",
       "Original Grok article:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
@@ -181,7 +181,7 @@ export default async function handler(req,res) {
         "Write the initial article as Grok (xAI). The complete article will be independently checked and, if needed, edited by Gemini before it is returned to the administrator.",
         "Use this subject-aware blueprint and adapt it to the exact topic: "+formatArticleBlueprint(blueprint),
         "Use British spelling. Put a clear title on the first line. Then include ## Summary, ## Key Points, ## Detailed Notes with numbered subsections, and ## Practice Questions.",
-        "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Never generate generic placeholder questions.",
+        "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Format each as a heading such as ### Question 1, followed by its answer and explanation. Never generate generic placeholder questions.",
         "Aim for "+wordRange+" meaningful words, expanding only when the topic requires it. Explain mechanisms and clinical reasoning, define specialist terms, preserve supplied tables and images, and do not pad.",
         "Do not fabricate facts, references, statistics, guideline recommendations or drug doses. Qualify uncertainty and distinguish established facts from context-dependent practice.",
         "Return Markdown only, no code fences and no JSON."
