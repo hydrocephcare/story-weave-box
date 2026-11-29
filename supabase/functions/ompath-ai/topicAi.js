@@ -437,6 +437,10 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
  * one structural correction and one clinical correction. Any unresolved clinical
  * issue or unavailable reviewer holds the page back: no unreviewed page is published.
  */
+/**
+ * @param {Record<string, any>} input
+ * @param {{ env?: Record<string, string | undefined>, fetchImpl?: typeof fetch, maxFixRounds?: number, timeoutMs?: number }} options
+ */
 export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 2, timeoutMs } = {}) {
   const rounds = Math.max(0, Math.min(2, Number(maxFixRounds) || 0));
   const fixes = [];
