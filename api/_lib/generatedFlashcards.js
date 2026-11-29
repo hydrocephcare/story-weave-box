@@ -16,7 +16,7 @@ const normaliseCards = (cards) => {
     question: String(card?.q ?? card?.question ?? "").trim().slice(0, 220),
     answer: String(card?.a ?? card?.answer ?? "").trim().slice(0, 900),
   })).filter((card) => {
-    if (/(?:<\\s*\\/?\\s*[a-z!]|javascript:|data:text|https?:\\/\\/|onerror\\s*=|onload\\s*=)/i.test(`${card.question} ${card.answer}`)) return false;
+    if (/(?:<\s*\/?\s*[a-z!]|javascript:|data:text|https?:\/\/|onerror\s*=|onload\s*=)/i.test(`${card.question} ${card.answer}`)) return false;
     const key = card.question.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 90);
     if (card.question.length < 9 || card.answer.length < 5 || !key || seen.has(key)) return false;
     seen.add(key);
