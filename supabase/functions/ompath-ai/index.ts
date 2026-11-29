@@ -53,6 +53,9 @@ async function authenticateWorkflow(req:Request) {
     {audience:"ompathstudy-blog-polish",refs:new Set([
       "hydrocephcare/story-weave-box/.github/workflows/blogs-polish.yml@refs/heads/main",
       "hydrocephcare/story-weave-box/.github/workflows/blogs-restructure.yml@refs/heads/main"
+    ]),events:["schedule","workflow_dispatch"]},
+    {audience:"ompathstudy-exam-generation",refs:new Set([
+      "hydrocephcare/story-weave-box/.github/workflows/weekly-exams.yml@refs/heads/main"
     ]),events:["schedule","workflow_dispatch"]}
   ];
   for(const workflow of workflows) {
