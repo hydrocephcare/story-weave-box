@@ -213,7 +213,7 @@ Deno.serve(async(req:Request)=>{
       if(!token)return reply({error:"login_required"},401,origin);
       const feature=String(body.feature||"").trim();
       if(feature) {
-        if(!["ai_flashcard_generation","ai_mcq_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
+        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
           return reply({error:"feature_not_allowed"},403,origin);
         const userToken=String(token||"");
   if(!userToken)return reply({error:"login_required"},401,origin);
@@ -269,7 +269,9 @@ Deno.serve(async(req:Request)=>{
       providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length},grok:{...grok,configuredKeys:x.length,provider:"xAI"}},
       neonStorage:storage,auth:{ok:true},functionVersion:"ompath-ai"},200,origin);
   }
-  if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)
+  // Match the numbered-key parser used by the provider adapters. This keeps
+  // GROQ_API_KEY_2… and GEMINI_API_KEY_2… valid when base keys are absent.
+  if(!providerKeys(env,"GROQ").length&&!providerKeys(env,"GEMINI").length&&!providerKeys(env,"XAI").length)
     return reply({error:"ai_provider_not_configured"},503,origin);
 
   // Full topic generation runs on Supabase. Neon remains the source of truth for topic_pages.
