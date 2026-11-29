@@ -1785,8 +1785,6 @@ export default function BlogPost() {
 
         setNotFound(false);
         setArticle(scanFirst(a));
-        // a blog that has been tidied (headings, short paragraphs, lists) shows the tidied text; the stored one is never changed
-        void tidiedText(a.id).then((fixed) => { if (fixed) setArticle((cur) => (cur && cur.id === a.id && !polishedIds.has(a.id) ? { ...cur, content: fixed } : cur)); });
         // Show the latest saved review state, then trigger a silent fresh review on every human article access.
         if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null })) {
           void (async () => {
