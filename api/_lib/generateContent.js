@@ -179,7 +179,7 @@ export default async function handler(req,res) {
     if(type==="direct-article"||type==="article") {
       const category=String(body.category||inferCategory(safe)||"Uncategorized");
       const titleHint=customTitle||safe.split(/\r?\n/).map((x)=>cleanHeading(x)).find((x)=>x.length>2)?.slice(0,140)||"Medical study topic";
-      const blueprint=getArticleBlueprint(titleHint,category,safe.slice(0,1800));
+      const blueprint=getArticleBlueprint(titleHint,category);
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
       const rolePrompt=type==="article"
         ? "Grok (xAI) is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
