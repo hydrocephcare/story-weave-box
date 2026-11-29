@@ -34,6 +34,7 @@ describe("Groq topic generation boundary", () => {
         "Nitrous oxide has a rapid onset because it is absorbed through the lungs and reaches the central nervous system quickly, producing effects within minutes.",
         "Its analgesic effect involves endogenous opioid and noradrenergic pathways, while its NMDA receptor antagonism contributes to dissociative anaesthetic effects at higher concentrations.",
         "It is used in selected clinical settings for rapid, titratable analgesia or sedation, including labour and procedural settings when appropriate monitoring and trained staff are available.",
+        "Appropriate use requires assessment of contraindications, observation of response and monitoring for adverse effects in the relevant clinical setting.",
       ],
     }));
     expect(sanitizeGatewayPage(page, { name: "Laughing gas", category: "Medicine" }).sections).toHaveLength(16);

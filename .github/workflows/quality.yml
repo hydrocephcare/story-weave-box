@@ -41,6 +41,12 @@ jobs:
           node --check api/_lib/curriculumPlan.js
           node --check api/_lib/curriculumPlans.js
           node --check api/_lib/adminAgent.js
+          node --check api/_lib/generateExam.js
+          node --check api/_lib/examCurriculum.js
+          node --check api/_lib/spotImageSources.js
+          node --check api/_lib/examUtils.js
+          node --check api/_lib/neonAdmin.js
+          node --check functions/api/generate-exam.js
           node --check api/_lib/aiChat.js
           node --check api/sitemap.js
           node --check api/_lib/topicMaintenance.js

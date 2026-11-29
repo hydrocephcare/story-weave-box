@@ -1,3 +1,9 @@
+/**
+ * LEGACY — NOT DEPLOYED TO THE CONNECTED SUPABASE PROJECT.
+ * The active generator is the Cloudflare Pages /api/generate-exam route and
+ * persists exam content in Neon. No pg_cron/pg_net schedule is active here.
+ * Do not deploy this Supabase-backed implementation.
+ */
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { balanceBank, placeNewQuestions } from "../_shared/mcqPositions.js";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.39.3";

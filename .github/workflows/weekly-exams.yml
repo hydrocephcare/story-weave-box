@@ -1,0 +1,105 @@
+name: Weekly medical exam generation
+
+on:
+  schedule:
+    # Monday 05:30 East Africa Time (02:30 UTC).
+    - cron: "30 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      units:
+        description: Written exam units to generate per year (maximum 3)
+        required: false
+        default: "1"
+      force:
+        description: Ignore the seven-day cooldown
+        required: false
+        type: boolean
+        default: false
+      dry_run:
+        description: Plan eligible papers without generating or publishing them
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: ompath-weekly-exams
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Generate weekly written and image spot papers
+        shell: bash
+        env:
+          UNITS: ${{ github.event.inputs.units || '1' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          set -euo pipefail
+          [[ "$UNITS" =~ ^[1-3]$ ]]
+          [[ "$FORCE" == "true" || "$FORCE" == "false" ]]
+          [[ "$DRY_RUN" == "true" || "$DRY_RUN" == "false" ]]
+
+          get_oidc_token() {
+            local response
+            response="$(curl --fail --silent --show-error \
+              -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=ompathstudy-exam-generation")"
+            jq -r '.value // empty' <<< "$response"
+          }
+
+          post_exam_request() {
+            local payload="$1"
+            local token
+            token="$(get_oidc_token)"
+            [[ -n "$token" && "$token" != "null" ]] || return 1
+            curl --fail --silent --show-error \
+              --request POST "https://ompathstudy.com/api/generate-exam" \
+              --header "Content-Type: application/json" \
+              --header "x-github-oidc: $token" \
+              --data "$payload" || return $?
+            echo
+          }
+
+          failures=0
+          for year in 1 2 3 4; do
+            echo "Planning Year $year image spot papers"
+            spot_units=1
+            if [[ "$year" == "1" ]]; then spot_units=3; fi
+            if plan="$(post_exam_request "{\"type\":\"spot\",\"year\":$year,\"units\":$spot_units,\"dryRun\":true,\"force\":$FORCE}")"; then
+              while IFS= read -r unit_id; do
+                [[ -n "$unit_id" ]] || continue
+                if [[ "$DRY_RUN" == "true" ]]; then
+                  echo "DRY RUN: Year $year spot paper eligible for unit $unit_id"
+                else
+                  echo "Generating Year $year image spot paper for unit $unit_id"
+                  if ! post_exam_request "{\"type\":\"spot\",\"year\":$year,\"unitId\":\"$unit_id\",\"units\":1,\"force\":$FORCE}"; then
+                    failures=1
+                  fi
+                fi
+              done < <(jq -r '.eligible_unit_ids[]? // empty' <<< "$plan")
+            else
+              failures=1
+            fi
+          done
+
+          for year in 1 2 3 4; do
+            if [[ "$DRY_RUN" == "true" ]]; then
+              echo "Planning Year $year written paper(s)"
+              plan="$(post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE,\"dryRun\":true}")"
+              jq -c '{year,eligible_units,unresolved_source_count}' <<< "$plan"
+            else
+              echo "Generating Year $year written paper(s)"
+              if ! post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE}"; then
+                failures=1
+              fi
+            fi
+          done
+
+          exit "$failures"

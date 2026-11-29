@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { examUnit, examYear, metaLine, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
+import { examUnit, examYear, isSpotExam, metaLine, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
 
 describe("exam titles", () => {
   it("turns a weekly exam title into its unit and date", () => {
@@ -17,6 +17,13 @@ describe("exam titles", () => {
     expect(examYear("Weekly Exam: Year 2: GIT Physiology")).toBe(2);
     expect(examYear("Weekly Exam: Pathology")).toBeNull();
     expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("Surgery · Year 4 · 30 questions");
+  });
+  it("recognises year-specific image spot exams", () => {
+    const category = "Spot Exam: Year 1: Aponeurosis - Histology";
+    expect(isSpotExam("Year 1: Aponeurosis - Histology Image Spot Exam", category)).toBe(true);
+    expect(examUnit(category)).toBe("Aponeurosis - Histology");
+    expect(examYear(category)).toBe(1);
+    expect(shortTitle("Year 1: Aponeurosis - Histology Image Spot Exam", category)).toBe("Aponeurosis - Histology Spotters");
   });
   it("sends banks to practice and exams to the timed page", () => {
     expect(setPath({ id: "1", slug: "a-b", kind: "bank", title: "t" })).toBe("/mcqs/a-b");

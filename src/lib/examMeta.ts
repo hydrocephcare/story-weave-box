@@ -19,13 +19,17 @@ const LONG_MONTHS = ["january", "february", "march", "april", "may", "june", "ju
 
 /** "Weekly Exam: Year 3: Medical Virology" -> "Medical Virology". */
 export function examUnit(category: string): string {
-  const c = String(category || "").replace(/^Weekly Exam\s*:?\s*/i, "").replace(/^Year\s*\d\s*:\s*/i, "").trim();
+  const c = String(category || "").replace(/^(?:Weekly|Spot) Exam\s*:?\s*/i, "").replace(/^Year\s*\d\s*:\s*/i, "").trim();
   return c || "General";
 }
 
 export function examYear(category: string, title = ""): number | null {
   const m = /Year\s*(\d)/i.exec(category || "") || /Year\s*(\d)/i.exec(title || "");
   return m ? Number(m[1]) : null;
+}
+
+export function isSpotExam(title: string, category = ""): boolean {
+  return /spot\s+exam/i.test(category) || /image\s+spot\s+exam/i.test(title);
 }
 
 export function isWeekly(title: string, category = ""): boolean {
@@ -44,6 +48,7 @@ const cut = (s: string, max: number) => (s.length <= max ? s : s.slice(0, max).r
 /** A short display title. Weekly exams become their unit; long past-paper titles lose the course code and "with Answers". */
 export function shortTitle(title: string, category = ""): string {
   const t = String(title || "").trim();
+  if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);
   if (isWeekly(t, category)) {
     const m = /^Weekly\s+(.+?)\s+Exam\b/i.exec(t);
     const unit = (m?.[1] || examUnit(category)).replace(/^Year\s*\d\s*:\s*/i, "").trim();

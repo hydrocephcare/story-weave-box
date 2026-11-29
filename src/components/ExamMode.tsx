@@ -18,6 +18,11 @@ interface McqQuestion {
   options: string[];
   correct_answer: number;
   explanation?: string;
+  image_url?: string;
+  image_alt?: string;
+  discipline?: string;
+  section?: string;
+  source_title?: string;
 }
 
 interface StudentInfo {
@@ -526,6 +531,8 @@ export default function ExamMode({
                     <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold ${selected === undefined ? "bg-muted text-muted-foreground" : ok ? "bg-emerald-500 text-white" : "bg-rose-500 text-white"}`}>{qi + 1}</span>
                     <p className="pt-0.5 text-[15px] font-semibold leading-relaxed break-words">{q.question}</p>
                   </div>
+                  {q.image_url && <img src={q.image_url} alt="Medical spot examination image" loading="lazy" className="ml-11 mt-3 max-h-[420px] w-auto max-w-[min(100%,720px)] rounded-xl border border-border object-contain" />}
+                  {q.discipline && <p className="ml-11 mt-2 text-xs font-semibold uppercase tracking-wide text-primary">{q.discipline}</p>}
                   {selected === undefined && <p className="ml-11 mt-2 text-xs font-bold uppercase tracking-wide text-amber-600 dark:text-amber-300">Skipped</p>}
                   <div className="ml-0 mt-3 space-y-1.5 sm:ml-11">
                     {q.options.map((opt, oi) => {
@@ -623,6 +630,8 @@ export default function ExamMode({
             ) : (
               <>
                 <h1 className="mt-4 font-serif text-xl font-bold leading-snug sm:text-2xl">{q.question}</h1>
+                {q.image_url && <img src={q.image_url} alt="Medical spot examination image" loading="lazy" className="mt-4 max-h-[460px] w-full rounded-xl border border-border bg-muted/20 object-contain" />}
+                {q.discipline && <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-primary">{q.discipline}</p>}
                 <div className="mt-6 space-y-3" role="radiogroup" aria-label="Answer options">
                   {q.options.map((opt, oi) => {
                     const on = selected === oi;
