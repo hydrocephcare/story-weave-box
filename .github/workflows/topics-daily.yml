@@ -69,7 +69,7 @@ jobs:
       - name: Generate, independently review with Supabase AI and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
-        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event_name == 'push' && '4') || '50' }} --parallel=3
+        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event_name == 'push' && '4') || '50' }} --parallel=1
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
         continue-on-error: true
@@ -87,6 +87,7 @@ jobs:
         timeout-minutes: 30
         env:
           TOPIC_REVIEW_COUNT: ${{ inputs.review || (github.event_name == 'push' && '4') || '40' }}
+          TOPIC_REVIEW_PARALLEL: "1"
         run: node scripts/topics/review-database-pages.mjs
       - name: Generate comprehensive deep exam notes for live topic pages
         id: live_deep
@@ -94,7 +95,7 @@ jobs:
         timeout-minutes: 60
         env:
           TOPIC_DEEP_DB_COUNT: ${{ inputs.deep || (github.event_name == 'push' && '4') || '40' }}
-          TOPIC_DEEP_DB_PARALLEL: "2"
+          TOPIC_DEEP_DB_PARALLEL: "1"
         run: node scripts/topics/deep-fill-database.mjs
       - name: Fill the static topic corpus deep-note queue
         id: static_deep
@@ -132,7 +133,7 @@ jobs:
         id: summaries
         continue-on-error: true
         timeout-minutes: 15
-        run: node scripts/summaries/fill.mjs 25 --parallel=2
+        run: node scripts/summaries/fill.mjs 25 --parallel=1
       - name: Save generated topic and review data
         if: always()
         run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml
