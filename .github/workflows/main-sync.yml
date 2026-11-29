@@ -71,6 +71,9 @@ jobs:
           node --check api/_lib/neonAdmin.js
           node --check api/_lib/ensureUser.js
           node --check api/_lib/topicWriteDb.js
+          node --check api/_lib/noteBankGeneration.js
+          node --check api/_lib/essayReview.js
+          node --check api/_lib/generateContent.js
           node --check supabase/functions/ompath-ai/topicAi.js
           node --check api/_lib/drive-notes.js
           node --check api/_lib/generateExam.js
