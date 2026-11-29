@@ -12,7 +12,8 @@ const index = JSON.parse(fs.readFileSync(indexFile, "utf8"));
 // embedded in static public topic JSON (including the local AI source files).
 const publicRevision = (p) => {
   if (!p || typeof p !== "object" || Array.isArray(p)) return p;
-  const { deep: _premiumDeepNotes, ...revision } = p;
+  const revision = { ...p };
+  delete revision.deep;
   return revision;
 };
 const ready = (p) => {
