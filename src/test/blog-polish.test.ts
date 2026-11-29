@@ -61,12 +61,15 @@ describe("applying a polish on the page", () => {
     expect(wantsPolish({ category: "Year 3: X", password_protected: true })).toBe(false);
   });
 
-  it("lays the polished title, description and text over the article", () => {
-    const a = { id: "x1", title: "old", content: "old text", meta_title: null, meta_description: null };
-    const out = applyPolish(a, { title: "New Title Here", description: "d".repeat(60), content: "new text ".repeat(40), verdict: "keep", status: "done" });
-    expect(out.title).toBe("New Title Here");
-    expect(out.meta_description).toHaveLength(60);
-    expect(out.content.startsWith("new text")).toBe(true);
+  it("keeps the database article authoritative and adds Gemini review metadata", () => {
+    const a = { id: "x1", title: "Saved article title", content: "saved database content", meta_title: "Saved SEO title", meta_description: "Saved SEO description" };
+    const out = applyPolish(a, { title: "Legacy polished title", description: "legacy description", content: "legacy polished copy", verdict: "keep", status: "done", ai_review_status: "passed", verification_count: 3 });
+    expect(out.title).toBe("Saved article title");
+    expect(out.meta_title).toBe("Saved SEO title");
+    expect(out.meta_description).toBe("Saved SEO description");
+    expect(out.content).toBe("saved database content");
+    expect((out as any).ai_review_status).toBe("passed");
+    expect((out as any).ai_review_count).toBe(3);
     expect(polishedIds.has("x1")).toBe(true);
   });
 
