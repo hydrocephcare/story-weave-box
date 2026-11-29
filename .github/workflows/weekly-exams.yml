@@ -52,7 +52,7 @@ jobs:
             local token
             token="$(get_oidc_token)"
             test -n "$token"
-            curl --fail --silent --show-error --retry 2 --retry-delay 20 \
+            curl --fail --silent --show-error \
               --request POST "https://ompathstudy.com/api/generate-exam" \
               --header "Content-Type: application/json" \
               --header "x-github-oidc: $token" \
@@ -63,7 +63,9 @@ jobs:
           failures=0
           for year in 1 2 3 4; do
             echo "Planning Year $year image spot papers"
-            if plan="$(post_exam_request "{\"type\":\"spot\",\"year\":$year,\"units\":8,\"dryRun\":true,\"force\":$FORCE}")"; then
+            spot_units=1
+            if [[ "$year" == "1" ]]; then spot_units=3; fi
+            if plan="$(post_exam_request "{\"type\":\"spot\",\"year\":$year,\"units\":$spot_units,\"dryRun\":true,\"force\":$FORCE}")"; then
               while IFS= read -r unit_id; do
                 [[ -n "$unit_id" ]] || continue
                 echo "Generating Year $year image spot paper for unit $unit_id"
