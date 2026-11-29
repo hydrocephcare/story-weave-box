@@ -11,7 +11,8 @@ const ENRICH = `
 const NOTE = (cats, enrich, continued) => `You polish medical study notes for a free website used by medical students.
 Rules:
 - Write every bullet list with a dash and a space ("- item"), never with "*" or "•". Each bullet is one short line; keep related short facts together as bullets, not as separate paragraphs.
-${continued ? "- This text is ONE PIECE in the middle or end of a longer note that is being joined afterwards. Start straight with its first section; do NOT add a \"## Quick revision\", do NOT repeat a title, and do not re-introduce the topic.\n" : ""}
+${continued ? "- This text is ONE PIECE in the middle or end of a longer note that is being joined afterwards. Start straight with its first section; do NOT add a \"## Quick revision\", do NOT repeat a title, and do not re-introduce the topic.
+" : ""}
 - Keep every fact the author wrote. Do NOT add drug doses, numbers, statistics or claims that are not in the text. If something looks wrong, keep it and add the line "Check: <what looks off>" at the end of that section.
 ${enrich ? ENRICH : ""}
 - Fix spelling and grammar. Expand an abbreviation on first use. Make it clear and exam-friendly.
@@ -55,14 +56,22 @@ export default async function handler(req, res) {
   const count = Math.max(1, Math.min(30, Number(body.count) || 10));
   const cats = (Array.isArray(body.categories) ? body.categories : []).map((c) => String(c)).filter(Boolean);
   const system = mode === "mcq_import" ? MCQ_IMPORT : mode === "mcq" ? MCQ(count) : mode === "cards" ? CARDS(count) : mode === "article" ? ARTICLE(cats) : mode === "revise" ? REVISE : NOTE(cats, Boolean(body.enrich), Boolean(body.continued));
-  const user = mode === "revise" ? `INSTRUCTION: ${String(body.instruction ?? "").slice(0, 500)}\nNOTE:\n${text}` : `${body.title ? `Title hint: ${String(body.title).slice(0, 120)}\n` : ""}${body.category ? `Category hint: ${String(body.category).slice(0, 120)}\n` : ""}${mode === "article" ? "TOPIC" : "TEXT"}:\n${text}`;
+  const user = mode === "revise" ? `INSTRUCTION: ${String(body.instruction ?? "").slice(0, 500)}
+NOTE:
+${text}` : `${body.title ? `Title hint: ${String(body.title).slice(0, 120)}
+` : ""}${body.category ? `Category hint: ${String(body.category).slice(0, 120)}
+` : ""}${mode === "article" ? "TOPIC" : "TEXT"}:
+${text}`;
   const msgs = [{ role: "system", content: system }, { role: "user", content: user }];
   // long writing jobs go to Gemini first (large context, generous free limits); short ones are fine on Groq
-  const got = await askJson(msgs, { prefer: text.length > 3500 || mode === "article" || mode === "note" ? "gemini" : "groq", temperature: 0.3, maxTokens: mode === "mcq_import" ? 7000 : 6500, authToken: token });
+  const prefer = mode === "revise" ? "gemini" : mode === "article" || mode === "note" ? "grok" : "groq";
+  const got = await askJson(msgs, { prefer, temperature: prefer === "grok" ? 0.7 : 0.3, maxTokens: mode === "mcq_import" ? 7000 : 6500, timeoutMs: 55000, authToken: token });
   if (got.error) return res.status(502).json({ error: got.error });
   const raw = got.text;
   const out = parse(raw);
-  if (out && typeof out.content === "string") out.content = out.content.replace(/\r\n/g, "\n").replace(/^(\s*)[*•]\s+(?=[^\s*])/gm, "$1- ");
+  if (out && typeof out.content === "string") out.content = out.content.replace(/\r
+/g, "
+").replace(/^(\s*)[*•]\s+(?=[^\s*])/gm, "$1- ");
   if (!out) return res.status(502).json({ error: "The writer gave an unreadable answer. Try again." });
 
   if (mode === "mcq_import") {
@@ -94,7 +103,10 @@ export default async function handler(req, res) {
   // pictures that came with the paste (links from ChatGPT or another site) expire or are not ours to show: only the site's own picture hosts stay,
   // and the note gets relevant, credited pictures from the picture job a few minutes after it is published
   const OWN = /^https:\/\/(upload\.wikimedia\.org|commons\.wikimedia\.org|res\.cloudinary\.com|cdn\.ompathstudy\.com)\//;
-  const content = String(out.content ?? "").replace(/^!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)[ \t]*$/gm, (m, url) => (OWN.test(url) ? m : "")).replace(/\n{3,}/g, "\n\n").trim();
+  const content = String(out.content ?? "").replace(/^!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)[ \t]*$/gm, (m, url) => (OWN.test(url) ? m : "")).replace(/
+{3,}/g, "
+
+").trim();
   // a search description ends at a word, not in the middle of one
   const clip = (t, n) => { const s = String(t ?? "").trim(); if (s.length <= n) return s; const cut = s.slice(0, n); const at = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(" ")); return (at > n * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,;:]+$/, "") + (at > n * 0.6 && cut.lastIndexOf(". ") === at ? "." : ""); };
   if (content.length < 80) return res.status(502).json({ error: "The writer returned too little. Try again." });
