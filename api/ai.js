@@ -15,8 +15,10 @@ import polishConfig from "./_lib/polishConfig.js";
 import runtimeHealth from "./_lib/runtimeHealth.js";
 import curriculumPlan from "./_lib/curriculumPlan.js";
 import curriculumPlans from "./_lib/curriculumPlans.js";
+import generateExam from "./_lib/generateExam.js";
+import spotExam from "./_lib/spotExam.js";
 
-const TASKS = { chat, topic, outline, study, polish, polishConfig, runtimeHealth, draft, health, agent, seo, write, transcribe, assist, curriculumPlan, curriculumPlans };
+const TASKS = { chat, topic, outline, study, polish, polishConfig, runtimeHealth, draft, health, agent, seo, write, transcribe, assist, curriculumPlan, curriculumPlans, generateExam, spotExam };
 
 export default async function handler(req, res) {
   const origin = String(req.headers.origin || "");
