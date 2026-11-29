@@ -104,7 +104,7 @@ function articleCoverageIssues(article, blueprint) {
   }];
 }
 
-async function generateReviewedArticle(messages,customTitle,env,category,blueprint,initialProvider="grok") {
+async function generateReviewedArticle(messages,customTitle,env,blueprint,initialProvider="grok") {
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
   const generated=initialProvider==="grok"
     ? await askGrokModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
@@ -193,10 +193,10 @@ export default async function handler(req,res) {
       ].join("\n\n");
       messages=[{role:"system",content:systemPrompt},{role:"user",content:(customTitle?"Title: "+customTitle+"\n\n":"")+"Category: "+category+"\n\nSource notes:\n"+safe}];
       if(type==="article") {
-        const result=await generateReviewedArticle(messages,customTitle,env,category,blueprint);
+        const result=await generateReviewedArticle(messages,customTitle,env,blueprint);
         return res.status(200).json(result);
       }
-      const result=await generateReviewedArticle(messages,customTitle,env,category,blueprint,"gemini");
+      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"gemini");
       return res.status(200).json(result);
     }
     if(type==="direct-mcqs"||type==="mcqs") {
