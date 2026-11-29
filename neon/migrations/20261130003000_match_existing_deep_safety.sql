@@ -62,9 +62,46 @@ BEGIN
   IF existing.content ? 'deep'
      AND jsonb_typeof(existing.content->'deep') = 'object'
      AND existing.content->'deep'->>'reviewStatus' = 'passed'
-     AND CASE WHEN coalesce(existing.content->'deep'->>'checked', '') ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
-              THEN (existing.content->'deep'->>'checked')::date = (now() AT TIME ZONE 'UTC')::date
-              ELSE false END
+     AND (CASE WHEN coalesce(existing.content->'deep'->>'checked', '') ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}
+     AND coalesce(existing.content->'deep'->>'reviewedAt', '') ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+     AND length(coalesce(existing.content->'deep'->>'reviewModel', '')) > 0
+     AND length((existing.content->'deep')::text) <= 90000
+     AND (existing.content->'deep')::text !~* '(https?:|www[.]|<[a-z/!]|javascript:|onerror[[:space:]]*=|data:text)'
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'sections') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'sections') ELSE 0 END) BETWEEN 7 AND 14
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'vivas') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'vivas') ELSE 0 END) BETWEEN 12 AND 20
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'exam') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'exam') ELSE 0 END) BETWEEN 12 AND 14
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'mcqs') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'mcqs') ELSE 0 END) BETWEEN 6 AND 10
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'cases') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'cases') ELSE 0 END) BETWEEN 2 AND 3
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'facts') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'facts') ELSE 0 END) BETWEEN 6 AND 12
+     AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'mistakes') = 'array'
+               THEN jsonb_array_length(existing.content->'deep'->'mistakes') ELSE 0 END) BETWEEN 5 AND 10 THEN
+    RETURN jsonb_build_object('ok', true, 'existing', true);
+  END IF;
+
+  UPDATE public.topic_pages
+  SET content = (coalesce(existing.content, '{}'::jsonb) - 'deep') || jsonb_build_object('deep', p_deep),
+      updated_at = now()
+  WHERE slug = p_slug AND status = 'published';
+  GET DIAGNOSTICS affected_rows = ROW_COUNT;
+
+  IF affected_rows = 0 THEN
+    RETURN jsonb_build_object('ok', false, 'reason', 'slug_conflict');
+  END IF;
+  RETURN jsonb_build_object('ok', true, 'saved', true);
+END;
+$function$
+;
+REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM PUBLIC, anonymous, authenticated;
+GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) TO service_role;
+
+               THEN (existing.content->'deep'->>'checked')::date = (now() AT TIME ZONE 'UTC')::date
+               ELSE false END)
      AND coalesce(existing.content->'deep'->>'reviewedAt', '') ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
      AND length(coalesce(existing.content->'deep'->>'reviewModel', '')) > 0
      AND length((existing.content->'deep')::text) <= 90000
