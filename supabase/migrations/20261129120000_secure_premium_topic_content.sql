@@ -80,7 +80,7 @@ begin
 end;
 $$;
 
-revoke all on function public.has_premium_feature(text) from public, anon, authenticated;
+revoke all on function public.has_premium_feature(text) from public, authenticated;
 
 -- Apply admin feature overrides to the same atomic quota ledger used by AI
 -- generation. Setting a feature to "free" removes its quota; Pro defaults keep
@@ -228,7 +228,7 @@ as $$
 $$;
 
 revoke all on function public.get_topic_page(text) from public;
-grant execute on function public.get_topic_page(text) to anon, authenticated;
+grant execute on function public.get_topic_page(text) to public, authenticated;
 
 -- The admin deep-notes queue still needs full topic content. Keep that read
 -- behind an explicit admin-only SECURITY DEFINER RPC.
@@ -258,12 +258,12 @@ begin
 end;
 $$;
 
-revoke all on function public.admin_topic_pages() from public, anon;
+revoke all on function public.admin_topic_pages() from public;
 grant execute on function public.admin_topic_pages() to authenticated;
 
 -- Keep the public topic index available, but prevent clients from selecting the
 -- content column directly and bypassing the entitlement-aware RPC.
-revoke select on public.topic_pages from public, anon, authenticated;
-revoke select (content) on public.topic_pages from public, anon, authenticated;
+revoke select on public.topic_pages from public, authenticated;
+revoke select (content) on public.topic_pages from public, authenticated;
 grant select (slug, name, category, status, updated_at)
-  on public.topic_pages to anon, authenticated;
+  on public.topic_pages to public, authenticated;
