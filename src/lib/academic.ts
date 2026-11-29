@@ -146,6 +146,107 @@ export async function getUnitBySlug(yearNumber: number, slug: string): Promise<U
   return units.find((u) => u.slug === slug) || null;
 }
 
+export interface ResolvedRevisionTopic {
+  topicId: string | null;
+  unitId: string | null;
+  canonicalTerm: string;
+  matchType: "syllabus_title" | "medical_concept" | "medical_concept_alias" | "approved_alias";
+}
+
+/**
+ * Resolve a deep-linked search term only through exact, approved curriculum
+ * mappings. This deliberately does not fuzzy-match broad topic-page categories.
+ */
+export async function resolveRevisionTopic(term: string): Promise<ResolvedRevisionTopic | null> {
+  const query = term.trim().replace(/\s+/g, " ");
+  if (!query || query.length > 160) return null;
+
+  const { data: directTopics } = await supabase
+    .from("syllabus_topics")
+    .select("id, unit_id, title")
+    .ilike("title", query)
+    .eq("published", true)
+    .limit(3);
+
+  if (directTopics?.length === 1) {
+    const topic = directTopics[0];
+    return { topicId: topic.id, unitId: topic.unit_id, canonicalTerm: topic.title, matchType: "syllabus_title" };
+  }
+  if (directTopics && directTopics.length > 1) return null;
+
+  // Prefer an approved canonical medical concept when one has been curated.
+  const { data: concepts } = await supabase
+    .from("medical_concepts")
+    .select("id, canonical_term, preferred_topic_id, unit_id")
+    .eq("enabled", true)
+    .eq("approved", true)
+    .ilike("canonical_term", query)
+    .limit(3);
+
+  if (concepts?.length === 1) {
+    const concept = concepts[0];
+    if (concept.preferred_topic_id || concept.unit_id) return {
+      topicId: concept.preferred_topic_id || null,
+      unitId: concept.unit_id || null,
+      canonicalTerm: concept.canonical_term,
+      matchType: "medical_concept",
+    };
+  }
+  if (concepts && concepts.length > 1) return null;
+
+  const { data: conceptAliases } = await supabase
+    .from("medical_concept_aliases")
+    .select("concept_id")
+    .eq("approved", true)
+    .ilike("alias", query)
+    .limit(5);
+
+  const conceptIds = [...new Set((conceptAliases || []).map((row) => row.concept_id))];
+  if (conceptIds.length) {
+    const { data: aliasConcepts } = await supabase
+      .from("medical_concepts")
+      .select("id, canonical_term, preferred_topic_id, unit_id")
+      .in("id", conceptIds)
+      .eq("enabled", true)
+      .eq("approved", true)
+      .limit(5);
+    if (aliasConcepts?.length === 1) {
+      const concept = aliasConcepts[0];
+      if (concept.preferred_topic_id || concept.unit_id) return {
+        topicId: concept.preferred_topic_id || null,
+        unitId: concept.unit_id || null,
+        canonicalTerm: concept.canonical_term,
+        matchType: "medical_concept_alias",
+      };
+    }
+    if (aliasConcepts && aliasConcepts.length > 1) return null;
+  }
+
+  const { data: aliases } = await supabase
+    .from("search_aliases")
+    .select("canonical_term, topic_id, unit_id, priority")
+    .eq("approved", true)
+    .ilike("alias", query)
+    .order("priority", { ascending: false })
+    .limit(5);
+
+  if (!aliases?.length) return null;
+  const destinations = new Map<string, typeof aliases[number]>();
+  for (const alias of aliases) {
+    const key = alias.topic_id || alias.unit_id || "";
+    if (key && !destinations.has(key)) destinations.set(key, alias);
+  }
+  if (destinations.size !== 1) return null;
+
+  const match = [...destinations.values()][0];
+  return {
+    topicId: match.topic_id || null,
+    unitId: match.unit_id || null,
+    canonicalTerm: match.canonical_term,
+    matchType: "approved_alias",
+  };
+}
+
 export function unitPath(yearNumber: number, slug: string) {
   return `/year/${yearNumber}/unit/${slug}`;
 }
@@ -164,7 +265,10 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const category = unit.legacy_category;
   // The editor and the admin AI file General Surgery under the shorter "Year 4: Surgery";
   // match it too so anything created there shows on the unit page.
-  const aliases: Record<string, string[]> = { "Year 4: General Surgery": ["Year 4: Surgery"] };
+  const aliases: Record<string, string[]> = {
+    "Year 4: General Surgery": ["Year 4: Surgery"],
+    "Year 4: Pediatrics and Child Health": ["Year 4: Paediatrics"],
+  };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
 

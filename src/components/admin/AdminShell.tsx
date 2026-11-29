@@ -21,6 +21,8 @@ const GROUPS: AdminNavGroup[] = [
     tab("route:/admin/content-checks", "Content checks", Check),
     tab("route:/admin/monetise", "Monetise", Wallet),
     tab("route:/admin/study-system", "Study system", BookOpen),
+    tab("route:/admin/revision-mappings", "Revision mappings", BookOpen),
+    tab("route:/admin/revision-resource-mappings", "Resource-topic links", BookOpen),
     tab("route:/admin/contests", "Contests", ListChecks),
   ] },
   { label: "Content", items: [

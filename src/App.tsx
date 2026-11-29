@@ -115,6 +115,7 @@ const Challenge = lazy(() => import("./pages/Challenge"));
 const FriendZone = lazy(() => import("./pages/FriendZone"));
 const ZoneRoom = lazy(() => import("./pages/ZoneRoom"));
 const RevisionPlanner = lazy(() => import("./pages/RevisionPlanner"));
+const RevisionPack = lazy(() => import("./pages/RevisionPack"));
 const RevisionIndex = lazy(() => import("./pages/RevisionIndex"));
 const SmartRevision = lazy(() => import("./pages/SmartRevision"));
 const Dashboard = lazy(() => import("./pages/Dashboard"));
@@ -143,6 +144,8 @@ const StaticNotesIndex = lazy(() => import("./pages/StaticNotesIndex"));
 const PastPapers = lazy(() => import("./pages/PastPapers"));
 const GlobalSearch = lazy(() => import("./pages/GlobalSearch"));
 const StudySystemAdmin = lazy(() => import("./pages/StudySystemAdmin"));
+const AdminRevisionMappings = lazy(() => import("./pages/AdminRevisionMappings"));
+const AdminRevisionResourceMappings = lazy(() => import("./pages/AdminRevisionResourceMappings"));
 const CategoryManager = lazy(() => import("./pages/CategoryManager"));
 const About = lazy(() => import("./pages/About"));
 const Partners = lazy(() => import("./pages/Partners"));
@@ -263,6 +266,7 @@ const AnimatedRoutes = () => {
             <Route path="/friend-zone" element={<SignedInRoute><FriendZone /></SignedInRoute>} />
             <Route path="/zone/:code" element={<SignedInRoute><ZoneRoom /></SignedInRoute>} />
             <Route path="/challenge/:id" element={<SignedInRoute><Challenge /></SignedInRoute>} />
+            <Route path="/revision-pack" element={<RevisionPack />} />
             <Route path="/revision-planner" element={<SignedInRoute><RevisionPlanner /></SignedInRoute>} />
             <Route path="/supplementary-revision" element={<Navigate to="/revision-index" replace />} />
             <Route path="/revision-index" element={<SignedInRoute><RevisionIndex /></SignedInRoute>} />
@@ -363,6 +367,8 @@ const AnimatedRoutes = () => {
             <Route path="/admin/editor" element={<AdminPage><AdminEditor /></AdminPage>} />
             <Route path="/admin/categories" element={<AdminPage><CategoryManager /></AdminPage>} />
             <Route path="/admin/study-system" element={<AdminPage><StudySystemAdmin /></AdminPage>} />
+            <Route path="/admin/revision-mappings" element={<AdminPage><AdminRevisionMappings /></AdminPage>} />
+            <Route path="/admin/revision-resource-mappings" element={<AdminPage><AdminRevisionResourceMappings /></AdminPage>} />
             <Route path="/admin/autopilot" element={<AdminPage><AdminAutopilot /></AdminPage>} />
             <Route path="/admin/contests" element={<AdminPage><ContestAdmin /></AdminPage>} />
             <Route path="/admin/contests/new" element={<AdminPage><ContestQuick /></AdminPage>} />

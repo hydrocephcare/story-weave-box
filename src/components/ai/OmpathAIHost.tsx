@@ -2,7 +2,7 @@ import SafeTextarea from "@/components/SafeTextarea";
 import { listen as listenRecall, recordSpeech, recordingSupported, transcribe } from "@/lib/voiceRecall";
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { ArrowUp, MoreHorizontal, Bookmark, BookOpen, Check, Copy, ExternalLink, History, FilePlus2, Loader2, MessageSquarePlus, Search, Square, Mic, LineChart, RefreshCw, Share2, Zap, ThumbsDown, ThumbsUp, Trash2, X } from "lucide-react";
+import { ArrowUp, MoreHorizontal, Bookmark, BookOpen, BookMarked, Check, Copy, ExternalLink, History, FilePlus2, Loader2, MessageSquarePlus, Search, Square, Mic, LineChart, RefreshCw, Share2, Zap, ThumbsDown, ThumbsUp, Trash2, X } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
 import { HitIcon } from "@/components/HitIcon";
 import DriveFileViewer, { type DriveFile, type DriveKind } from "@/components/DriveFileViewer";
@@ -239,6 +239,7 @@ export default function OmpathAIHost() {
     void relatedFor(topic, year).then((hits) => { if (hits.length) aiStore.patchTurn(sessionId, turnId, { hits }); });
   }
   const openSearch = (topic: string) => { setOpen(false); try { sessionStorage.setItem(RESUME_KEY, "1"); } catch { /* ignore */ } setResume(true); navigate(`/search?q=${encodeURIComponent(topic)}`); };
+  const openRevisionPack = (topic: string) => { setOpen(false); try { sessionStorage.setItem(RESUME_KEY, "1"); } catch { /* ignore */ } setResume(true); navigate(`/revision-pack?topic=${encodeURIComponent(topic)}`); };
 
   async function ask(question: string, opts: { fresh?: boolean; context?: string } = {}) {
     const text = question.trim();
@@ -549,6 +550,7 @@ export default function OmpathAIHost() {
                             {t.instant === "quick" ? <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2 py-0.5 font-semibold text-primary"><Zap className="h-3 w-3" /> Instant</span>
                               : <span className={`rounded-full px-2 py-0.5 font-semibold ${t.grounded ? "bg-primary/10 text-primary" : "bg-amber-500/15 text-amber-700 dark:text-amber-400"}`}>{t.grounded ? "From your Ompath notes" : "General guidance, not from the notes"}</span>}
                             {t.instant === "saved" && <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2 py-0.5 font-semibold text-primary"><Zap className="h-3 w-3" /> Instant · saved</span>}
+                            {t.instant !== "quick" && <button type="button" onClick={() => openRevisionPack(t.q)} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 font-semibold text-primary hover:bg-primary/10"><BookMarked className="h-3.5 w-3.5" /> Revise this topic</button>}
                             {t.instant !== "quick" && last && !busy && <button type="button" onClick={() => { dropCached(t.q); void ask(t.q, { fresh: true }); }} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 hover:bg-muted" aria-label="Answer again" title="Answer again"><RefreshCw className="h-3.5 w-3.5" /></button>}
                             {typeof navigator !== "undefined" && "share" in navigator && t.instant !== "quick" && <button type="button" onClick={() => { void navigator.share({ title: t.q, text: `${t.answer.slice(0, 600)}\n\nOmpath Study`, url: window.location.origin }).catch(() => undefined); }} className="rounded-md p-1 hover:bg-muted" aria-label="Share answer"><Share2 className="h-3.5 w-3.5" /></button>}
                             <button type="button" onClick={() => aiStore.patchTurn(session!.id, t.id, { starred: !t.starred })} aria-pressed={Boolean(t.starred)} aria-label={t.starred ? "Remove from saved" : "Save this answer"} className={`rounded-md p-1 hover:bg-muted ${t.starred ? "text-primary" : ""}`}><Bookmark className={`h-3.5 w-3.5 ${t.starred ? "fill-current" : ""}`} /></button>

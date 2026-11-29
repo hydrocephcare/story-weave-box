@@ -74,6 +74,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
       { to: "/dashboard", label: "My day", icon: LayoutDashboard },
       { to: "/performance", label: "My progress", icon: TrendingUp, children: [{ to: "/performance", label: "Performance" }, { to: "/mistakes", label: "My mistakes" }] },
       { to: "/my-revision", label: "Revision", icon: Target, children: [{ to: "/my-revision", label: "My revision" }, { to: "/must-knows", label: "Must-knows" }, { to: "/study-map", label: "Study map" }] },
+      { to: "/revision-pack", label: "Revision Pack · Premium", icon: BookMarked },
     ] },
   ];
   const more: Leaf[] = [
