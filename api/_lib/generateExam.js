@@ -245,7 +245,14 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   const created = [];
   for (const group of chosen) {
     const byArticle = new Map();
-    for (const source of group.sources) {
+    const imageHistory = lastImageUsed.get(group.unit.id) || new Map();
+    const rotatedSources = [...group.sources].sort((a, b) => {
+      const aLast = imageHistory.get(a.image_url) || 0;
+      const bLast = imageHistory.get(b.image_url) || 0;
+      if (aLast !== bLast) return aLast - bLast;
+      return String(a.article_title).localeCompare(String(b.article_title)) || String(a.image_url).localeCompare(String(b.image_url));
+    });
+    for (const source of rotatedSources) {
       const key = source.article_id || source.article_title;
       if (!byArticle.has(key)) byArticle.set(key, []);
       byArticle.get(key).push(source);
@@ -291,7 +298,13 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       skipped.push(group.unit.name + ": independent Gemini review is temporarily unavailable.");
       continue;
     }
-    questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + new Date().toISOString().slice(0, 10) }).questions);
+    questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + isoWeekKey() }).questions);
+    const layout = body.layout === "sectioned" ? "sectioned" : "mixed";
+    if (layout === "sectioned") {
+      questions.sort((a, b) => String(a.discipline || "").localeCompare(String(b.discipline || "")) || String(a.section || "").localeCompare(String(b.section || "")));
+    } else {
+      questions = shuffleQuestions(questions, group.unit.id + ":" + isoWeekKey());
+    }
     if (questions.length < minimum) {
       skipped.push(group.unit.name + ": only " + questions.length + " image questions passed independent review.");
       continue;
