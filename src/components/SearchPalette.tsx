@@ -168,6 +168,9 @@ export default function SearchPalette() {
                 <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-primary">Read more about “{topic}”</span><span className="block text-[11px] leading-4 text-muted-foreground">The full exam-ready page: causes, examination, investigations, management and the questions examiners ask.</span></span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden />
               </button>
+              <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(revisionPackHref(topic)); }} className="mt-2 inline-flex min-h-10 items-center gap-2 rounded-full border border-border px-4 text-xs font-semibold text-foreground transition hover:border-primary/50 hover:text-primary">
+                <BookMarked className="h-4 w-4" /> Open Revision Pack for “{topic}”
+              </button>
             </div>
           )}
           {topicHits.length > 0 && (
