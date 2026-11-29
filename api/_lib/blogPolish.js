@@ -1,6 +1,6 @@
 // POST /api/ai-polish { id }: runs a fresh Gemini editorial/clinical review whenever a real reader opens a public article.
 // Grok is used for the initial article draft; Gemini refines and independently checks the result on every later access.
-// Passed corrections are written to articles.content so every reader and every refresh receives the same saved version.
+// Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
@@ -116,8 +116,57 @@ export default async function handler(req, res) {
     if (passed) {
       // Optimistic content check prevents an AI review from overwriting an administrator's concurrent edit.
       const savedArticle = await sql.query(
-        "UPDATE public.articles SET content=$1,meta_title=$2,meta_description=$3,featured_image=COALESCE(NULLIF(featured_image,''),$4),og_image_url=COALESCE(NULLIF(og_image_url,''),$4),reading_time_minutes=$5,updated_at=now() WHERE id=$6 AND content=$7 AND updated_at IS NOT DISTINCT FROM $8 RETURNING id",
-        [finalContent, metaTitleValue, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ""), article.updated_at],
+        `WITH current_article AS MATERIALIZED (
+          SELECT id,title,content,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes
+          FROM public.articles
+          WHERE id=$6 AND content=$7 AND updated_at IS NOT DISTINCT FROM $8
+          FOR UPDATE
+        ),
+        updated AS (
+          UPDATE public.articles AS a
+          SET content=$1,meta_title=$2,meta_description=$3,
+              featured_image=COALESCE(NULLIF(a.featured_image,''),$4),
+              og_image_url=COALESCE(NULLIF(a.og_image_url,''),$4),
+              reading_time_minutes=$5,updated_at=now()
+          FROM current_article AS old
+          WHERE a.id=old.id
+          RETURNING a.id,
+            old.title AS previous_title,
+            old.content AS previous_content,
+            old.meta_title AS previous_meta_title,
+            old.meta_description AS previous_meta_description,
+            old.featured_image AS previous_featured_image,
+            old.og_image_url AS previous_og_image_url,
+            old.reading_time_minutes AS previous_reading_time_minutes
+        ),
+        versioned AS (
+          INSERT INTO app_private.article_versions
+            (article_id,version_number,title,content,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes,source,change_summary)
+          SELECT
+            u.id,
+            COALESCE((SELECT MAX(v.version_number)+1 FROM app_private.article_versions v WHERE v.article_id=u.id),1),
+            u.previous_title,u.previous_content,u.previous_meta_title,u.previous_meta_description,
+            u.previous_featured_image,u.previous_og_image_url,u.previous_reading_time_minutes,
+            'gemini_review',$9
+          FROM updated u
+          WHERE u.previous_content IS DISTINCT FROM $1
+          RETURNING article_id
+        ),
+        pruned AS (
+          DELETE FROM app_private.article_versions AS v
+          USING updated AS u
+          WHERE v.article_id=u.id
+            AND u.previous_content IS DISTINCT FROM $1
+            AND v.version_number <= COALESCE(
+              (SELECT MAX(existing.version_number) FROM app_private.article_versions AS existing WHERE existing.article_id=u.id),0
+            )-4
+          RETURNING v.id
+        )
+        SELECT id,
+          (SELECT COUNT(*) FROM versioned) AS versions_created,
+          (SELECT COUNT(*) FROM pruned) AS versions_pruned
+        FROM updated`,
+        [finalContent, metaTitleValue, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ''), article.updated_at, changes.summary],
       );
       if (!savedArticle.length) {
         changes.changed = false;
@@ -160,7 +209,7 @@ export default async function handler(req, res) {
         END,
         updated_at=now()
        WHERE article_id=$1 RETURNING verification_count`,
-      [id, metaTitle, metaDesc, finalText, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
+      [id, metaTitle, metaDesc, null, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
         "gemini", finalPassed ? "passed" : "held", review.model || "Gemini",
         review.at || new Date().toISOString(), issuesJson, changesJson, historyJson],
     );
