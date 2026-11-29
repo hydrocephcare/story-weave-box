@@ -12,8 +12,17 @@ const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 // the public address of a page drops the hash the database adds to a slug (the same rule the page renderer uses), so the sitemap never lists an address that redirects
 const pub = (slug) => String(slug || "").trim().toLowerCase().replace(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}-/i, "").replace(/-[0-9a-f]{6,12}$/i, "").replace(/-+/g, "-").replace(/^-|-$/g, "");
 
-// addresses that redirect (vercel.json) are never listed: a sitemap holds only the final page
-const REDIRECTED = new Set((JSON.parse(fs.readFileSync("vercel.json", "utf8")).redirects || []).map((r) => r.source));
+// Redirect configuration is optional: this repository is deployed through Cloudflare Pages,
+ // and no vercel.json is required for its sitemap build. If a Vercel config is present,
+ // continue excluding its explicit redirects.
+let redirectConfig = {};
+try {
+  if (fs.existsSync("vercel.json")) redirectConfig = JSON.parse(fs.readFileSync("vercel.json", "utf8"));
+} catch (error) {
+  console.warn("[image-sitemap] ignored unreadable optional vercel.json:", String(error?.message || error).slice(0, 120));
+}
+const REDIRECTED = new Set((Array.isArray(redirectConfig.redirects) ? redirectConfig.redirects : [])
+  .map((redirect) => String(redirect?.source || "")).filter(Boolean));
 
 const pages = new Map(); // page url -> Map(image url -> caption)
 const add = (page, img, caption = "") => {
