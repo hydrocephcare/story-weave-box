@@ -60,7 +60,7 @@ export default function AdminRevisionResourceMappings() {
   }, [resources, kind, query, mappedKeys]);
 
   const approve = async (resource: Resource) => {
-    const topicId = selected[`${resource.kind}:${resource.id}`];
+    const topicId = selected[`${resource.kind}:${resource.id}`] || topics.find((t) => normalise(t.title) === normalise(resource.title))?.id || mappings.find((m) => m.resource_type === resource.kind && m.resource_id === resource.id && !m.approved)?.topic_id;
     if (!topicId) return;
     const exact = topics.find((t) => normalise(t.title) === normalise(resource.title));
     setSaving(resource.id); setError(""); setMessage("");
