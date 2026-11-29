@@ -140,28 +140,38 @@ export default async function handler(req, res) {
     }
 
     const [articles, banks, examPasswordRows] = await Promise.all([
-      sql.query("SELECT id,title,category,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 3000"),
-      sql.query("SELECT id,title,category,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 3000"),
+      sql.query("SELECT id,title,category,updated_at,unit_id FROM public.articles WHERE published=true AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 3000"),
+      sql.query("SELECT id,title,category,created_at,unit_id FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 3000"),
       sql.query("SELECT value FROM public.app_settings WHERE key='exam_password' LIMIT 1"),
     ]);
     const groups = new Map();
     const add = (category, item, type) => {
       const unit = normalizeUnit(category);
       if (!unit || unit === "Uncategorized" || /^Weekly Exam/i.test(unit)) return;
-      if (!groups.has(unit)) groups.set(unit, { articles: [], banks: [] });
+      if (!groups.has(unit)) groups.set(unit, { articles: [], banks: [], unitId: item.unit_id || null });
+      if (!groups.get(unit).unitId && item.unit_id) groups.get(unit).unitId = item.unit_id;
       groups.get(unit)[type].push(item);
     };
     articles.forEach((x) => add(x.category, x, "articles"));
     banks.forEach((x) => add(x.category, x, "banks"));
     const requestedYear = Number(body.year) || 0;
+    if (requestedYear && (!Number.isInteger(requestedYear) || requestedYear < 1 || requestedYear > 4)) return send(res, 400, { error: "Weekly exam generation supports Years 1–4." });
     const requestedUnit = String(body.unit || "").toLowerCase();
-    const force = body.force === true;
-    const maxUnits = Math.max(1, Math.min(3, Number(body.units) || 3));
+    const force = body.force === true && !workflowPayload;
+    const layout = body.layout === "sectioned" ? "sectioned" : "mixed";
+    const maxUnits = Math.max(1, Math.min(4, Number(body.units) || (workflowPayload ? 1 : 3)));
+    const lastExamRows = await sql.query("SELECT category,MAX(created_at) AS last_created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Weekly Exam:%' GROUP BY category");
+    const lastByUnit = new Map(lastExamRows.map((row) => [String(row.category).replace(/^Weekly Exam:\s*/i, ""), new Date(row.last_created_at).getTime()]));
     const candidates = [...groups.entries()].filter(([unit, g]) =>
       g.articles.length + g.banks.length >= 3 &&
       (!requestedYear || yearOf(unit) === requestedYear) &&
       (!requestedUnit || unit.toLowerCase().includes(requestedUnit))
-    ).sort((a, b) => (b[1].articles.length + b[1].banks.length) - (a[1].articles.length + a[1].banks.length));
+    ).sort((a, b) => {
+      const aLast = lastByUnit.get(a[0]) || 0;
+      const bLast = lastByUnit.get(b[0]) || 0;
+      if (aLast !== bLast) return aLast - bLast;
+      return (b[1].articles.length + b[1].banks.length) - (a[1].articles.length + a[1].banks.length);
+    });
     const chosen = [];
     for (const [unit, group] of candidates) {
       if (chosen.length >= maxUnits) break;
