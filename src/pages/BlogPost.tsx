@@ -18,6 +18,7 @@ import OutlineLine from "@/components/OutlineLine";
 import { yearOfCategory } from "@/hooks/useMyYear";
 import HeroAurora from "@/components/HeroAurora";
 import { mdToHtml } from "@/lib/miniMarkdown";
+import { parseSaq, type SaqItem } from "@/lib/essayPaper";
 import ConnectedLearning from "@/components/ConnectedLearning";
 import PharmacologyConnections from "@/components/PharmacologyConnections";
 import drugIndex from "@/data/drugIndex.json";
@@ -258,55 +259,7 @@ function PracticeQuestion({ number, question, answer }: { number: string; questi
 /* ─── MCQ answer + explanation collapsible (used inside articles) ─── */
 /* Short-answer posts in the standard layout: "**N. question**" followed by "**Model answer:** …". Each question is a card and its answer sits
    behind the same reveal button as everywhere else, so a long paper reads as a clean list instead of one wall of text. */
-type SaqItem = { n: string; stem: string; answer: string };
-function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
-  const lines = content.replace(/\r\n/g, "\n").split("\n");
-  const questionHeading = /^#{1,6}\s+Question\s+(\d+)\s*(?:[—-]\s*(.+?))?\s*$/i;
-  const answerHeading = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*$/i;
-  const paperHeadings = lines.map((line, index) => {
-    const match = line.trim().match(questionHeading);
-    return match ? { index, n: match[1], title: (match[2] || "").trim() } : null;
-  }).filter(Boolean) as { index: number; n: string; title: string }[];
 
-  // Structured HTML and Markdown papers use a question heading followed by a
-  // Question section and a Model answer section. Keep each complete question
-  // and its rich answer together in the same card.
-  if (paperHeadings.length >= 3) {
-    const items: SaqItem[] = paperHeadings.map((heading, position) => {
-      const end = paperHeadings[position + 1]?.index ?? lines.length;
-      const block = lines.slice(heading.index + 1, end);
-      const answerAt = block.findIndex((line) => answerHeading.test(line.trim()));
-      if (answerAt < 0) return null;
-      const questionLines = block.slice(0, answerAt).filter((line) =>
-        !/^\s*(?:\*{1,2})?Question(?:\*{1,2})?\s*:?\s*$/i.test(line.trim())
-      );
-      const answerLines = block.slice(answerAt + 1);
-      return {
-        n: heading.n,
-        stem: [heading.title ? `**${heading.title}**` : "", questionLines.join("\n").trim()].filter(Boolean).join("\n\n"),
-        answer: answerLines.join("\n").trim(),
-      };
-    }).filter((item): item is SaqItem => Boolean(item && item.answer));
-    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
-  }
-
-  // Backwards-compatible format: "**N. question**" followed by
-  // "**Model answer:**" or another explicit answer label.
-  const items: SaqItem[] = [];
-  const intro: string[] = [];
-  let cur: SaqItem | null = null;
-  for (const line of lines) {
-    const m = line.match(/^\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
-    if (m) { cur = { n: m[1], stem: m[2].trim(), answer: "" }; items.push(cur); continue; }
-    if (cur) cur.answer += `${line}\n`; else intro.push(line);
-  }
-  const answered = items.filter((i) => answerHeading.test(i.answer.trim().split("\n")[0] || "")).length;
-  if (items.length < 3 || answered < 3) return null;
-  for (const i of items) {
-    i.answer = i.answer.trim().replace(/^(?:\*\*Model answer:\*\*|\*\*Suggested answer:\*\*|\*\*Answer:\*\*)\s*/i, "").trim();
-  }
-  return { intro: intro.join("\n").trim(), items };
-}
 function SaqCard({ item }: { item: SaqItem }) {
   const [open, setOpen] = useState(false);
   const access = useAccess();
