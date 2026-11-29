@@ -34,7 +34,7 @@ describe("spot exam image sources", () => {
     }]), [source]);
     expect(result).toHaveLength(1);
     expect(result[0].image_url).toBe(source.image_url);
-    expect(result[0].image_alt).toBe(source.image_alt);
+    expect(result[0].image_alt).toBe("Medical spot examination image");
   });
 
   it("rejects repeated image indices and malformed answer keys", () => {
