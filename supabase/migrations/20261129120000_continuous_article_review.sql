@@ -1,3 +1,5 @@
+-- NOTE: This migration is stored in the legacy supabase/migrations folder but targets the Neon article database only.
+-- Do not apply it to the Supabase technical project.
 -- Track every completed access-triggered Gemini review of a published article.
 -- The original article remains the source of truth; review history records the count and concise changes.
 ALTER TABLE public.blog_polish
