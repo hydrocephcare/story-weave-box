@@ -49,6 +49,12 @@ export function canonicalYear4SpecialtyName(value) {
   return YEAR4_SPECIALTIES.has(key) ? key : null;
 }
 
+export function canonicalizeYear4Unit(unit, index) {
+  if (!unit || Number(unit.yearNumber) !== 4) return unit || null;
+  const key = canonicalYear4SpecialtyName(unit.name);
+  return key ? index.byYearAndName.get("4:" + key) || unit : unit;
+}
+
 export function buildCurriculumIndex(rows = []) {
   const byId = new Map();
   const byYearAndName = new Map();
