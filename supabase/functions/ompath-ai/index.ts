@@ -181,11 +181,11 @@ Deno.serve(async(req:Request)=>{
   if(!token&&!workflowAuthenticated)return reply({error:"login_required"},401,origin);
   if(body.task==="provider_call") {
     const workflow=workflowAuthenticated;
+    const feature=String(body.feature||"").trim();
     let token=null;
     if(!workflow) {
       token=await authenticate(req);
       if(!token)return reply({error:"login_required"},401,origin);
-      const feature=String(body.feature||"").trim();
       if(feature) {
         if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
           return reply({error:"feature_not_allowed"},403,origin);
@@ -199,12 +199,25 @@ Deno.serve(async(req:Request)=>{
     if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
     const prompt=String(body.prompt||"").slice(0,26000);
     if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
+    const reviewPromptTemplate=String(body.reviewPromptTemplate||"").slice(0,14000);
+    if(reviewPromptTemplate && (workflow || provider!=="auto" || feature!=="ai_flashcard_generation" || !reviewPromptTemplate.includes("{{DRAFT}}")))
+      return reply({error:"review_not_allowed"},403,origin);
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
         temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3))};
-      const result=provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
-      return reply({text:result.text,model:result.model||provider,provider},200,origin);
+      // A flashcard deck is one billable generation: draft with Groq, then
+      // independently review with Gemini inside this same authenticated request.
+      const result=reviewPromptTemplate
+        ? await askGroqModel(prompt,options)
+        : provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
+      let review=null;
+      if(reviewPromptTemplate) {
+        const reviewPrompt=reviewPromptTemplate.replace(/\\{\\{DRAFT\\}\\}/g,String(result.text||"").slice(0,12000));
+        review=await askGeminiModel(reviewPrompt,{...options,timeoutMs:Math.min(50000,options.timeoutMs),maxTokens:Math.min(5000,Math.max(1000,options.maxTokens)),plain:true,temperature:0.1});
+      }
+      return reply({text:result.text,model:result.model||provider,provider,
+        ...(review ? {reviewText:review.text,reviewModel:review.model||"gemini"} : {})},200,origin);
     } catch(e) {
       console.error("Supabase provider proxy failed",provider,String(e).slice(0,240));
       return reply({error:"provider_unavailable",detail:String(e).slice(0,180)},503,origin);
