@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
 
 const headings = ["Definition and diagnosis", "Severity and staging", "Causes and risk factors", "Mechanisms and pathophysiology", "Clinical presentation", "Investigations and interpretation", "Management principles", "Pharmacology and safety", "Complications and prognosis", "Follow-up and prevention", "Special populations", "Differential diagnosis", "Clinical examples"];
 const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry", count = 13) => {
@@ -28,6 +28,20 @@ const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry
 };
 const goodPage = fullPage();
 const deepPage = fullPage("Oppositional defiant disorder", "Psychiatry", 13);
+
+describe("AI gateway authentication boundary", () => {
+  it("does not fall back to direct provider keys when the gateway URL is configured without a session", async () => {
+    const fetchImpl = vi.fn();
+    await expect(askModel("Generate a short study explanation", {
+      env: {
+        OMPATH_SUPABASE_AI_URL: "https://ai-gateway.example.invalid",
+        GROQ_API_KEYS: "server-provider-key",
+      },
+      fetchImpl,
+    })).rejects.toThrow("AI gateway authentication is missing");
+    expect(fetchImpl).not.toHaveBeenCalled();
+  });
+});
 
 describe("topic page writer", () => {
   it("accepts a comprehensive page and keeps its shape", () => {
