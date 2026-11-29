@@ -4,12 +4,14 @@ import { Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import PolishConnect from "@/components/PolishConnect";
 
+interface RecentRow { article_id: string; status: string; verification_count: number; ai_review_status: string | null; ai_reviewed_at: string | null; last_changes?: { summary?: string; changed?: boolean } | null; articles: { title: string; category: string; slug: string | null } | null }
 interface Row { article_id: string; status: string; verdict: string | null; reason: string | null; title: string | null; updated_at: string; ai_review_status: string | null; ai_review_issues: any[] | null; verification_count?: number; last_changes?: { changed?: boolean; summary?: string } | null; last_opened_at?: string | null; articles: { title: string; category: string; slug: string | null } | null }
 type Db = { from: (t: string) => any };
 
 /** /admin/polish: what the polish has done, and the blogs it thinks are weak or irrelevant. Nothing is deleted without a tap here. */
 export default function AdminPolish() {
   const [rows, setRows] = useState<Row[]>([]);
+  const [recentRows, setRecentRows] = useState<RecentRow[]>([]);
   const [counts, setCounts] = useState<Record<string, number>>({});
   const [msg, setMsg] = useState("");
   const [busy, setBusy] = useState(true);
@@ -20,6 +22,8 @@ export default function AdminPolish() {
     const flagged = await db.from("blog_polish").select("article_id,status,verdict,reason,title,updated_at,ai_review_status,ai_review_issues,verification_count,last_changes,last_opened_at,articles(title,category,slug)").or("verdict.in.(irrelevant,review),ai_review_status.eq.held").order("updated_at", { ascending: false }).limit(200);
     if (flagged.error) { setMsg(/relation|does not exist|schema cache/i.test(flagged.error.message) ? "setup" : flagged.error.message); setBusy(false); return; }
     setRows((flagged.data ?? []) as Row[]);
+    const recent = await db.from("blog_polish").select("article_id,status,verification_count,ai_review_status,ai_reviewed_at,last_changes,articles(title,category,slug)").gt("verification_count", 0).order("ai_reviewed_at", { ascending: false }).limit(30);
+    setRecentRows((recent.data ?? []) as RecentRow[]);
     const all = await db.from("blog_polish").select("status,ai_review_status,verification_count").limit(5000);
     const c: Record<string, number> = {};
     for (const r of (all.data ?? []) as { status: string; ai_review_status: string | null; verification_count?: number }[]) {
@@ -80,6 +84,27 @@ export default function AdminPolish() {
               </li>
             ))}
           </ul>
+          <section className="mt-14 border-t border-border pt-8">
+            <h2 className="font-serif text-2xl font-bold">Recent access-triggered checks</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Latest completed Gemini reviews, including articles that passed without needing a correction.</p>
+            {recentRows.length === 0 ? <p className="mt-5 text-sm text-muted-foreground">No completed article checks yet.</p> : (
+              <ul className="mt-5 divide-y divide-border">
+                {recentRows.map((r) => (
+                  <li key={r.article_id} className="py-4">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <div className="min-w-0">
+                        <p className="font-semibold">{r.articles?.title ?? r.article_id}</p>
+                        <p className="mt-1 text-xs text-muted-foreground">{r.articles?.category ?? "Medical notes"} · {r.ai_reviewed_at ? new Date(r.ai_reviewed_at).toLocaleString() : "Review time unavailable"}</p>
+                      </div>
+                      <span className="shrink-0 rounded-full border border-border px-3 py-1 text-xs font-semibold">{r.verification_count} {r.verification_count === 1 ? "check" : "checks"}</span>
+                    </div>
+                    <p className="mt-2 text-sm text-muted-foreground">{r.last_changes?.summary || (r.ai_review_status === "passed" ? "Gemini review passed." : "Review did not pass.")}</p>
+                    {r.articles?.slug && <Link to={"/blog/" + r.articles.slug} className="mt-2 inline-block text-sm font-semibold text-primary hover:underline">Open article</Link>}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
         </>
       )}
     </main>
