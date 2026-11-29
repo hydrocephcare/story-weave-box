@@ -35,6 +35,45 @@ async function viaGroq(msgs, opt, why) {
   return null;
 }
 
+async function viaGrok(msgs, opt, why) {
+  const keys = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || process.env.GROK_API_KEYS || process.env.GROK_API_KEY);
+  if (!keys.length) { why.push("no Grok (XAI) key"); return null; }
+  const models = list(process.env.GROK_MODELS || process.env.XAI_MODELS || "grok-4.7");
+  const start = turn++ % keys.length;
+  for (let i = 0; i < keys.length; i++) for (const model of models) {
+    try {
+      const r = await fetch("https://api.x.ai/v1/responses", {
+        method: "POST",
+        signal: AbortSignal.timeout(opt.timeoutMs || 55000),
+        headers: { "content-type": "application/json", Authorization: `Bearer ${keys[(start + i) % keys.length]}` },
+        body: JSON.stringify({
+          model,
+          input: msgs.map((m) => ({ role: m.role, content: m.content })),
+          max_output_tokens: opt.maxTokens ?? 8000,
+          temperature: opt.temperature ?? 0.7,
+          store: false,
+          reasoning: { effort: "low" },
+        }),
+      });
+      if (!r.ok) {
+        why.push(`Grok ${model}: ${r.status}`);
+        if (r.status === 429 || r.status === 404) noteFail(`grok:${model}:${i}`, r.status);
+        if (r.status === 401 || r.status === 403) break;
+        continue;
+      }
+      const data = await r.json();
+      const text = String(data.output_text ?? (data.output ?? []).flatMap((item) =>
+        (item.content ?? []).filter((part) => part.type === "output_text").map((part) => part.text ?? "")
+      ).join("\n")).trim();
+      if (text) return text;
+      why.push(`Grok ${model}: empty answer`);
+    } catch (error) {
+      why.push(`Grok ${model}: ${String(error?.message ?? error).slice(0, 60)}`);
+    }
+  }
+  return null;
+}
+
 async function viaGemini(msgs, opt, why) {
   const keys = list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY); if (!keys.length) { why.push("no Gemini key"); return null; }
   const system = msgs[0].content;
@@ -71,15 +110,19 @@ async function askSupabaseAI(msgs, opt) {
   return data.text;
 }
 export async function askJson(msgs, opt = {}) {
-  if (opt.authToken) { try { const text = await askSupabaseAI(msgs, opt); if (text) return { text, provider: "supabase" }; } catch (e) { return { error: String(e?.message || e), why: [String(e?.message || e)] }; } }
-  const order = opt.prefer === "gemini" ? [viaGemini, viaGroq] : [viaGroq, viaGemini];
+  // Explicit provider preferences are strict: Grok writes, Gemini refines, and neither silently falls back to the other.
+  if (opt.authToken && !["grok", "gemini", "groq"].includes(opt.prefer)) {
+    try { const text = await askSupabaseAI(msgs, opt); if (text) return { text, provider: "supabase" }; }
+    catch (e) { return { error: String(e?.message || e), why: [String(e?.message || e)] }; }
+  }
+  const order = opt.prefer === "grok" ? [viaGrok] : opt.prefer === "gemini" ? [viaGemini] : opt.prefer === "groq" ? [viaGroq] : [viaGroq, viaGemini];
   const why = [];
   for (let round = 0; round < 2; round++) {
-    for (const via of order) { const t = await via(msgs, opt, why); if (t) return { text: t }; }
-    if (!why.some((w) => /rate limit|429/.test(w))) break;  // only a rate limit is worth waiting for
+    for (const via of order) { const t = await via(msgs, opt, why); if (t) return { text: t, provider: opt.prefer || "fallback" }; }
+    if (!why.some((w) => /rate limit|429/.test(w))) break;
     await sleep(2500);
   }
-  const configured = list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY).length + list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY).length;
+  const configured = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || process.env.GROK_API_KEYS || process.env.GROK_API_KEY).length + list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY).length + list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY).length;
   const limited = why.some((w) => /rate limit|429/.test(w));
   return { error: !configured ? "No AI key is set on the server." : limited ? "The AI providers are rate-limited right now (free quota used up for a moment). Wait about a minute and press send again." : `The AI providers refused the request (${[...new Set(why)].slice(0, 3).join("; ")}).`, why };
 }
