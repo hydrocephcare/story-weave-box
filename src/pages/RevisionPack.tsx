@@ -77,7 +77,7 @@ export default function RevisionPack() {
         setYears(yearRows);
         setSemesters(semesterRows);
         setUnits(unitRows);
-        const normalise = (value: string) => value.toLowerCase().replace(/^year\s*\d\s*:\s*/i, "").replace(/[^a-z0-9]/g, "");
+        const normalise = (value: string) => value.toLowerCase().replace(/&/g, "and").replace(/paediatrics/g, "pediatrics").replace(/^year\s*\d\s*:\s*/i, "").replace(/[^a-z0-9]/g, "");
         const requested = normalise(requestedUnit);
         const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)).includes(requested) || requested.includes(normalise(String(value))))) : undefined;
         setSelectedUnit((current) => current && unitRows.some((u) => u.id === current.id)
