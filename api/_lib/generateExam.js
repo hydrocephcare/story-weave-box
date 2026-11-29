@@ -35,6 +35,8 @@ function parseMcqs(raw) {
       options: q.options.slice(0, 5).map((x) => String(x).trim()),
       correct_answer: Number.isInteger(q.correct_answer) ? Math.max(0, Math.min(4, q.correct_answer)) : 0,
       explanation: String(q.explanation || "").trim(),
+      image_url: /^https?:\\/\\//i.test(String(q.image_url || "")) ? String(q.image_url).trim() : undefined,
+      image_alt: String(q.image_alt || "").trim(),
     }));
   } catch { return []; }
 }
