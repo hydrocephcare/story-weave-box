@@ -6,7 +6,6 @@ Disallow: /contests/*/lobby
 Disallow: /contests/*/round/
 Disallow: /contests/*/progress
 Disallow: /contests/*/certificate/
-# filtered or tool views of a page that already has its own canonical address: no need to crawl them (Search Console: Alternate page with proper canonical tag)
 Disallow: /*?file=
 Disallow: /*&file=
 Disallow: /*?write=
@@ -14,6 +13,9 @@ Disallow: /*?tab=
 Disallow: /*?trim=
 
 Sitemap: https://www.ompathstudy.com/sitemap.xml
+Sitemap: https://www.ompathstudy.com/sitemap-main.xml
+Sitemap: https://www.ompathstudy.com/topics-sitemap.xml
+Sitemap: https://www.ompathstudy.com/research-sitemap.xml
 Sitemap: https://www.ompathstudy.com/library-sitemap.xml
 Sitemap: https://www.ompathstudy.com/image-sitemap.xml
 Sitemap: https://www.ompathstudy.com/dental-sitemap.xml
@@ -22,12 +24,10 @@ Sitemap: https://www.ompathstudy.com/business-sitemap.xml
 Sitemap: https://www.ompathstudy.com/hospitality-sitemap.xml
 Sitemap: https://www.ompathstudy.com/social-sitemap.xml
 Sitemap: https://www.ompathstudy.com/science-sitemap.xml
-Sitemap: https://www.ompathstudy.com/research-sitemap.xml
 
 User-agent: Google-Extended
 Disallow: /
 
-# Other AI training and scraping crawlers remain disallowed.
 User-agent: GPTBot
 Disallow: /
 User-agent: ChatGPT-User
