@@ -4,7 +4,7 @@ import { getPolishSql } from "./neonPolishStore.js";
 
 const bearer = (req) => String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
 const aiReady = () => Boolean(
-  String(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || process.env.GROK_API_KEYS || process.env.GROK_API_KEY || "").trim()
+  String(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || "").trim()
   && String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "").trim()
 );
 
