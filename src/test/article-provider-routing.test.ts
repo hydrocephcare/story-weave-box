@@ -12,7 +12,7 @@ describe("article publishing AI provider separation", () => {
     expect(generator).toContain("askGrokModel(base");
     expect(generator).not.toContain("askGroqModel");
     const start = aiProviders.indexOf("export async function askGrokModel");
-    const end = aiProviders.indexOf("export async function askGeminiModel", start);
+    const end = aiProviders.indexOf("export async function remoteProviderCall", start);
     const grokImplementation = aiProviders.slice(start, end);
     expect(grokImplementation).toContain("env.XAI_API_KEYS");
     expect(grokImplementation).not.toContain("GROQ_API_KEYS");
@@ -26,8 +26,7 @@ describe("article publishing AI provider separation", () => {
     expect(generator).toContain("askGeminiModel(repairPrompt");
     expect(generator).toContain("askGeminiModel(base");
     expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"gemini")');
-    expect(contentReviewer).toContain("buildCheckPrompt({ title, kind, text: piece, coveragePlan });");
-    expect(contentReviewer).toContain("askGeminiModel(prompt");
+    expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt({ title, kind, text: piece, coveragePlan })");
     expect(contentReviewer).toContain("coveragePlan");
     expect(contentReviewer).toContain("Missing coverage:");
     expect(generator).toContain("coveragePlan:formatArticleBlueprint(blueprint)");
