@@ -346,7 +346,7 @@ export default function Admin() {
         const cards = await generateFlashcards(notes, cardCount);
         setPreviewCards(cards); setPreviewTitle(buildSetTitle("Flashcards", notes, cat)); setPreviewArticle(null); setPreviewMcqs(null);
       }
-      toast({ title: "Content generated!" });
+      toast({ title: type === "article" ? "Grok draft reviewed by Gemini" : "Content generated!" });
     } catch (err: any) {
       toast({ title: "Error", description: err.message, variant: "destructive" });
     } finally { setLoading(false); setLoadingType(null); }
@@ -368,7 +368,7 @@ export default function Admin() {
       ]);
       setBatchArticle(articleResult); setBatchCards(flashcardResult); setBatchMcqs(mcqResult);
       setBatchTitle((articleResult as any)?.title || inferContentTitle(notes, "Study Notes"));
-      toast({ title: "Content generated! Review and publish below." });
+      toast({ title: genArticle ? "Grok draft reviewed by Gemini" : "Content generated!", description: "Review and publish below." });
     } catch (err: any) {
       toast({ title: "Error", description: err.message, variant: "destructive" });
     } finally { setLoading(false); setLoadingType(null); }
