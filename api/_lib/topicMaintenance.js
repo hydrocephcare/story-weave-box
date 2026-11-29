@@ -160,7 +160,7 @@ export default async function handler(req, res) {
       };
       const [groq, gemini] = await Promise.all([probe("groq"), probe("gemini")]);
       const ok = groq.ok && gemini.ok;
-      return res.status(ok ? 200 : 503).json({
+      return res.status(200).json({
         ok,
         reason: ok ? undefined : "provider_unavailable",
         providers: { groq, gemini },
