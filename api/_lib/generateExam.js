@@ -2,9 +2,10 @@ import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
-import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
+import { reviewEssayPaper } from "./essayReview.js";
 import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
 
 const send = (res, status, data) => res.status(status).json(data);
@@ -17,7 +18,7 @@ const db = () => {
 };
 
 async function generateText(prompt, maxTokens = 5000, aiEnv) {
-  const result = await askModel(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
+  const result = await askGroqModel(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
   if (!result?.text?.trim()) throw new Error("The AI writer returned an empty response.");
   return result.text;
 }
@@ -532,6 +533,18 @@ export default async function handler(req, res) {
       let essays = { saqs: [], laqs: [] };
       try { essays = parseEssays(await generateText(essayPrompt, 4500, aiEnv)); } catch {}
       if (essays.saqs.length < 4 || essays.laqs.length < 1) { skipped.push(unit + ": written paper did not pass format validation."); continue; }
+
+      let essayReview;
+      try {
+        essayReview = await reviewEssayPaper({ unit, essays, env: aiEnv });
+      } catch (error) {
+        skipped.push(unit + ": independent Gemini review failed; written paper was not published.");
+        continue;
+      }
+      if (!essayReview.validated) {
+        skipped.push(unit + ": written paper did not pass independent Gemini clinical review.");
+        continue;
+      }
 
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;

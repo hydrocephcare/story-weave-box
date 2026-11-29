@@ -1,18 +1,19 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-const { consumeEntitlement, askModel, askGeminiModel, findExistingGeneratedDeck, publishGeneratedFlashcardDeck } = vi.hoisted(() => ({
-  consumeEntitlement: vi.fn(),
+const { askModel, askReviewedModel, findExistingGeneratedDeck, publishGeneratedFlashcardDeck } = vi.hoisted(() => ({
   askModel: vi.fn(),
-  askGeminiModel: vi.fn(),
+  askReviewedModel: vi.fn(),
   findExistingGeneratedDeck: vi.fn(),
   publishGeneratedFlashcardDeck: vi.fn(),
 }));
 
-vi.mock("../../api/_lib/entitlements.js", () => ({ consumeEntitlement }));
 vi.mock("../../api/_lib/supabaseAiEnv.js", () => ({
-  supabaseAiEnv: () => ({ GROQ_API_KEY: "test-key", OMPATH_SUPABASE_AI_TOKEN: "test-token" }),
+  supabaseAiEnv: (req: any, { feature }: { feature: string }) => ({
+    OMPATH_SUPABASE_AI_TOKEN: req?.headers?.authorization ? "test-token" : "",
+    OMPATH_AI_FEATURE: feature,
+  }),
 }));
-vi.mock("../../supabase/functions/_shared/topicAi.js", () => ({ askModel, askGeminiModel }));
+vi.mock("../../supabase/functions/_shared/topicAi.js", () => ({ askModel, askReviewedModel }));
 vi.mock("../../api/_lib/generatedFlashcards.js", () => ({ findExistingGeneratedDeck, publishGeneratedFlashcardDeck }));
 
 import handler from "../../api/_lib/pageStudy.js";
@@ -40,86 +41,43 @@ const bodyFor = (mode: "cards" | "quiz" | "essays" | "spell") => ({
   source_reference: "/topic/acute-kidney-injury",
 });
 
-describe("page-study Premium entitlement enforcement", () => {
+const cards = [
+  { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
+  { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion, such as hypovolaemia." },
+  { q: "What is post-renal AKI?", a: "Impaired urine drainage due to urinary tract obstruction." },
+];
+
+describe("page-study central AI gateway and entitlement boundary", () => {
   beforeEach(() => {
     vi.clearAllMocks();
     findExistingGeneratedDeck.mockResolvedValue(null);
-  });
-
-  it.each([
-    ["cards", "ai_flashcard_generation"],
-    ["quiz", "ai_mcq_generation"],
-    ["essays", "ai_essay_generation"],
-  ] as const)("blocks %s generation when its central allowance is exhausted", async (mode, feature) => {
-    consumeEntitlement.mockResolvedValue({
-      allowed: false,
-      status: 402,
-      reason: "quota_exhausted",
-      remaining: 0,
-      limit: 2,
-      period: "week",
+    askModel.mockResolvedValue({ text: JSON.stringify({ suggestions: ["hepatitis"] }) });
+    askReviewedModel.mockResolvedValue({
+      draft: { text: JSON.stringify({ cards }) , model: "groq-draft" },
+      review: { text: JSON.stringify({ status: "passed", cards, issues: [] }), model: "gemini-review" },
     });
-    const res = response();
-
-    await handler({
-      method: "POST",
-      headers: { authorization: "Bearer valid-neon-token" },
-      body: bodyFor(mode),
-    } as any, res as any);
-
-    expect(consumeEntitlement).toHaveBeenCalledWith(expect.objectContaining({
-      headers: { authorization: "Bearer valid-neon-token" },
-    }), feature);
-    expect(res.result.statusCode).toBe(402);
-    expect((res.result.body as any).upgrade_required).toBe(true);
-    expect(askModel).not.toHaveBeenCalled();
-  });
-
-
-
-  it("reuses a previously reviewed shared deck without charging another generation", async () => {
-    findExistingGeneratedDeck.mockResolvedValue({
-      id: "deck-1",
-      slug: "acute-kidney-injury-flashcards",
-      title: "Acute kidney injury: Flashcards",
-      cards: [{ question: "What is AKI?", answer: "An abrupt decline in kidney function." }],
-    });
-    const res = response();
-
-    await handler({
-      method: "POST",
-      headers: { authorization: "Bearer valid-neon-token" },
-      body: bodyFor("cards"),
-    } as any, res as any);
-
-    expect(res.result.statusCode).toBe(200);
-    expect((res.result.body as any).deck.slug).toBe("acute-kidney-injury-flashcards");
-    expect(consumeEntitlement).not.toHaveBeenCalled();
-    expect(askModel).not.toHaveBeenCalled();
-  });
-
-  it("publishes only independently checked flashcards to the shared library", async () => {
-    consumeEntitlement.mockResolvedValue({ allowed: true, status: 200 });
-    const cards = [
-      { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
-      { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion, such as hypovolaemia." },
-      { q: "What is post-renal AKI?", a: "Impaired urine drainage due to urinary tract obstruction." },
-    ];
-    askModel.mockResolvedValue({ text: JSON.stringify({ cards }) });
-    askGeminiModel.mockResolvedValue({ text: JSON.stringify({ status: "passed", cards }), model: "gemini-review" });
     publishGeneratedFlashcardDeck.mockResolvedValue({
-      id: "deck-2", slug: "acute-kidney-injury-flashcards", title: "Acute kidney injury: Flashcards", card_count: 3, cards: [],
+      id: "deck-2", slug: "acute-kidney-injury-flashcards",
+      title: "Acute kidney injury: Flashcards", card_count: 3,
+      cards: cards.map((card) => ({ question: card.q, answer: card.a })),
     });
-    const res = response();
+  });
 
+  it("routes flashcard draft and Gemini review through one metered gateway call", async () => {
+    const res = response();
     await handler({
       method: "POST",
       headers: { authorization: "Bearer valid-neon-token" },
       body: bodyFor("cards"),
     } as any, res as any);
 
-    expect(consumeEntitlement).toHaveBeenCalledWith(expect.any(Object), "ai_flashcard_generation");
-    expect(askGeminiModel).toHaveBeenCalledTimes(1);
+    expect(askReviewedModel).toHaveBeenCalledTimes(1);
+    expect(askReviewedModel.mock.calls[0][1].env).toMatchObject({
+      OMPATH_SUPABASE_AI_TOKEN: "test-token",
+      OMPATH_AI_FEATURE: "ai_flashcard_generation",
+    });
+    expect(askReviewedModel.mock.calls[0][1].reviewPromptPrefix).toContain("independent medical-education quality reviewer");
+    expect(askModel).not.toHaveBeenCalled();
     expect(publishGeneratedFlashcardDeck).toHaveBeenCalledWith(expect.objectContaining({
       sourceReference: "/topic/acute-kidney-injury",
       sourcePath: "/topic/acute-kidney-injury",
@@ -129,17 +87,32 @@ describe("page-study Premium entitlement enforcement", () => {
     expect((res.result.body as any).deck.slug).toBe("acute-kidney-injury-flashcards");
   });
 
-  it("does not publish flashcards when the independent review rejects the draft", async () => {
-    consumeEntitlement.mockResolvedValue({ allowed: true, status: 200 });
-    const cards = [
-      { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
-      { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion." },
-      { q: "What is post-renal AKI?", a: "Impaired urine drainage." },
-    ];
-    askModel.mockResolvedValue({ text: JSON.stringify({ cards }) });
-    askGeminiModel.mockResolvedValue({ text: JSON.stringify({ status: "rejected", cards: cards.slice(0, 2), issues: ["Insufficient coverage"] }), model: "gemini-review" });
+  it("reuses a previously reviewed shared deck without another AI gateway call", async () => {
+    findExistingGeneratedDeck.mockResolvedValue({
+      id: "deck-1",
+      slug: "acute-kidney-injury-flashcards",
+      title: "Acute kidney injury: Flashcards",
+      cards: [{ question: "What is AKI?", answer: "An abrupt decline in kidney function." }],
+    });
     const res = response();
+    await handler({
+      method: "POST",
+      headers: { authorization: "Bearer valid-neon-token" },
+      body: bodyFor("cards"),
+    } as any, res as any);
 
+    expect(res.result.statusCode).toBe(200);
+    expect((res.result.body as any).deck.slug).toBe("acute-kidney-injury-flashcards");
+    expect(askReviewedModel).not.toHaveBeenCalled();
+    expect(askModel).not.toHaveBeenCalled();
+  });
+
+  it("does not publish flashcards when Gemini rejects the draft", async () => {
+    askReviewedModel.mockResolvedValue({
+      draft: { text: JSON.stringify({ cards }), model: "groq-draft" },
+      review: { text: JSON.stringify({ status: "rejected", cards: cards.slice(0, 2), issues: ["Insufficient coverage"] }), model: "gemini-review" },
+    });
+    const res = response();
     await handler({
       method: "POST",
       headers: { authorization: "Bearer valid-neon-token" },
@@ -150,17 +123,50 @@ describe("page-study Premium entitlement enforcement", () => {
     expect(publishGeneratedFlashcardDeck).not.toHaveBeenCalled();
   });
 
-  it("does not charge the study-material allowance for spelling suggestions", async () => {
-    askModel.mockResolvedValue({ text: JSON.stringify({ suggestions: ["hepatitis"] }) });
+  it.each([
+    ["quiz", "ai_mcq_generation"],
+    ["essays", "ai_essay_generation"],
+  ] as const)("passes the %s allowance to the central gateway without a local second charge", async (mode, feature) => {
+    askModel.mockResolvedValue({ text: JSON.stringify(mode === "quiz"
+      ? { questions: [
+          { q: "Which finding suggests AKI?", options: ["A", "B", "C", "D"], answer: 0, why: "Test" },
+          { q: "Which cause is pre-renal?", options: ["A", "B", "C", "D"], answer: 1, why: "Test" },
+          { q: "Which cause is post-renal?", options: ["A", "B", "C", "D"], answer: 2, why: "Test" },
+        ] }
+      : { essays: [
+          { q: "Explain AKI.", marks: 10, points: ["One", "Two"], answer: "A sufficiently detailed model answer explaining acute kidney injury and its clinical reasoning." },
+          { q: "Discuss pre-renal AKI.", marks: 10, points: ["One", "Two"], answer: "A sufficiently detailed model answer explaining pre-renal acute kidney injury and its clinical reasoning." },
+          { q: "Outline post-renal AKI.", marks: 10, points: ["One", "Two"], answer: "A sufficiently detailed model answer explaining post-renal acute kidney injury and its clinical reasoning." },
+        ] }) });
     const res = response();
-
     await handler({
       method: "POST",
-      headers: {},
+      headers: { authorization: "Bearer valid-neon-token" },
+      body: bodyFor(mode),
+    } as any, res as any);
+
+    expect(askModel).toHaveBeenCalledTimes(1);
+    expect(askModel.mock.calls[0][1].env.OMPATH_AI_FEATURE).toBe(feature);
+    expect(askReviewedModel).not.toHaveBeenCalled();
+  });
+
+  it("requires a session before spelling assistance can call the AI gateway", async () => {
+    const res = response();
+    await handler({ method: "POST", headers: {}, body: bodyFor("spell") } as any, res as any);
+    expect(res.result.statusCode).toBe(401);
+    expect(askModel).not.toHaveBeenCalled();
+  });
+
+  it("routes authenticated spelling assistance through the free search-prediction feature", async () => {
+    const res = response();
+    await handler({
+      method: "POST",
+      headers: { authorization: "Bearer valid-neon-token" },
       body: bodyFor("spell"),
     } as any, res as any);
 
-    expect(consumeEntitlement).not.toHaveBeenCalled();
+    expect(askModel).toHaveBeenCalledTimes(1);
+    expect(askModel.mock.calls[0][1].env.OMPATH_AI_FEATURE).toBe("search_prediction");
     expect(res.result.statusCode).toBe(200);
     expect((res.result.body as any).suggestions).toEqual(["hepatitis"]);
   });

@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
-import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
+import { attachDeepReviewEvidence, checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 
 describe("Gemini clinical review boundary", () => {
   it("calls Google's Gemini API directly even when Groq credentials are present", async () => {
@@ -32,6 +32,19 @@ describe("Gemini clinical review boundary", () => {
     ).rejects.toThrow("Gemini review is not configured");
 
     expect(fetchImpl).not.toHaveBeenCalled();
+  });
+
+
+  it("attaches auditable Gemini review metadata only after a clean review", () => {
+    const deep = { sections: [{ h: "A" }] };
+    const reviewed = attachDeepReviewEvidence(deep, { validated: true, model: "gemini-review-test", at: "2026-11-29" });
+    expect(reviewed).toMatchObject({
+      checked: "2026-11-29",
+      reviewStatus: "passed",
+      reviewModel: "gemini-review-test",
+      reviewedAt: "2026-11-29",
+    });
+    expect(() => attachDeepReviewEvidence(deep, { validated: false, model: "gemini-review-test", at: "2026-11-29" })).toThrow();
   });
 
   it("routes content checks through the Gemini-only reviewer", async () => {

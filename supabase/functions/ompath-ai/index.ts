@@ -77,6 +77,32 @@ async function hasAdminRole(token:string) {
   } catch { return false; }
 }
 
+const DB_WRITE_URL=Deno.env.get("NEON_DB_WRITE_URL")||"https://www.ompathstudy.com/api/neon-functions?name=topic-write";
+const DB_WRITE_SECRET=Deno.env.get("NEON_DB_GATEWAY_SECRET")||"";
+
+async function persistTopicWrite(token:string,task:string,payload:Record<string,unknown>) {
+  if(DB_WRITE_SECRET.length<32)return {ok:false,status:503,reason:"gateway_not_configured"};
+  try {
+    const response=await fetch(DB_WRITE_URL,{
+      method:"POST",
+      headers:{
+        Authorization:"Bearer "+token,
+        "Content-Type":"application/json",
+        "x-neon-db-gateway-secret":DB_WRITE_SECRET
+      },
+      body:JSON.stringify({task,...payload}),
+      signal:AbortSignal.timeout(15000)
+    });
+    const data=await response.json().catch(()=>null);
+    return response.ok&&data?.ok!==false
+      ? {ok:true,data}
+      : {ok:false,status:response.status,reason:String(data?.reason||data?.error||"persistence")};
+  } catch(e) {
+    console.error("Neon write gateway unavailable",String(e).slice(0,180));
+    return {ok:false,status:503,reason:"gateway_unavailable"};
+  }
+}
+
 async function entitlement(token:string,feature:string) {
   const r=await fetch(DATA_API_URL+"/rpc/consume_feature",{
     method:"POST",headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",Accept:"application/json"},
@@ -179,26 +205,69 @@ Deno.serve(async(req:Request)=>{
   const workflowAuthenticated=body.task==="provider_call" ? await authenticateWorkflow(req) : false;
   const token=await authenticate(req);
   if(!token&&!workflowAuthenticated)return reply({error:"login_required"},401,origin);
+  if(body.task==="reviewed_provider_call") {
+    if(!token)return reply({error:"login_required"},401,origin);
+    const feature=String(body.feature||"").trim();
+    if(feature!=="ai_flashcard_generation")return reply({error:"feature_not_allowed"},403,origin);
+    const prompt=String(body.prompt||"").slice(0,26000);
+    const reviewPrefix=String(body.reviewPromptPrefix||"").slice(0,24000);
+    const reviewSuffix=String(body.reviewPromptSuffix||"").slice(0,4000);
+    if(prompt.length<2||reviewPrefix.length<20)return reply({error:"reviewed_prompt_required"},400,origin);
+    // Check both required providers before charging the user for this two-model operation.
+    if(!providerKeys(env,"GROQ").length||!providerKeys(env,"GEMINI").length)
+      return reply({error:"review_providers_not_configured"},503,origin);
+    const quota=await entitlement(token,feature);
+    if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+    try {
+      const options={
+        env,fetchImpl:fetch,
+        timeoutMs:Math.min(90000,Math.max(5000,Number(body.timeoutMs)||50000)),
+        maxTokens:Math.min(10000,Math.max(500,Number(body.maxTokens)||5000)),
+        plain:true,
+        temperature:Math.min(1.2,Math.max(0,Number(body.temperature)||0.3)),
+      };
+      // One entitlement is consumed for the complete draft + independent review operation.
+      const draft=await askGroqModel(prompt,options);
+      const reviewPrompt=(reviewPrefix+draft.text+reviewSuffix).slice(0,26000);
+      const review=await askGeminiModel(reviewPrompt,{...options,temperature:0.1});
+      return reply({
+        draft:{text:draft.text,model:draft.model||"groq"},
+        review:{text:review.text,model:review.model||"gemini"},
+      },200,origin);
+    } catch(e) {
+      console.error("Supabase reviewed provider proxy failed",String(e).slice(0,200));
+      return reply({error:"reviewed_provider_unavailable"},503,origin);
+    }
+  }
   if(body.task==="provider_call") {
     const workflow=workflowAuthenticated;
     let token=null;
     if(!workflow) {
       token=await authenticate(req);
       if(!token)return reply({error:"login_required"},401,origin);
-      const feature=String(body.feature||"").trim();
-      if(feature) {
-        if(!["ai_flashcard_generation","ai_mcq_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
-          return reply({error:"feature_not_allowed"},403,origin);
-        const quota=await entitlement(token,feature);
-        if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
-      } else if(!await hasAdminRole(token)) {
-        return reply({error:"admin_required"},403,origin);
-      }
     }
     const provider=String(body.provider||"auto");
     if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
     const prompt=String(body.prompt||"").slice(0,26000);
     if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
+    const hasGroq=providerKeys(env,"GROQ").length>0;
+    const hasGemini=providerKeys(env,"GEMINI").length>0;
+    const hasGrok=providerKeys(env,"XAI").length>0;
+    const configured=provider==="groq"?hasGroq:provider==="grok"?hasGrok:provider==="gemini"?hasGemini:(hasGroq||hasGemini);
+    if(!configured)return reply({error:"provider_not_configured"},503,origin);
+    if(!workflow) {
+      if(!token)return reply({error:"login_required"},401,origin);
+      const userToken=token;
+      const feature=String(body.feature||"").trim();
+      if(feature) {
+        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
+          return reply({error:"feature_not_allowed"},403,origin);
+        const quota=await entitlement(userToken,feature);
+        if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+      } else if(!await hasAdminRole(userToken)) {
+        return reply({error:"admin_required"},403,origin);
+      }
+    }
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
@@ -241,7 +310,9 @@ Deno.serve(async(req:Request)=>{
       providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length},grok:{...grok,configuredKeys:x.length,provider:"xAI"}},
       neonStorage:storage,auth:{ok:true},functionVersion:"ompath-ai"},200,origin);
   }
-  if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)
+  // Match the numbered-key parser used by the provider adapters. This keeps
+  // GROQ_API_KEY_2… and GEMINI_API_KEY_2… valid when base keys are absent.
+  if(!providerKeys(env,"GROQ").length&&!providerKeys(env,"GEMINI").length&&!providerKeys(env,"XAI").length)
     return reply({error:"ai_provider_not_configured"},503,origin);
 
   // Full topic generation runs on Supabase. Neon remains the source of truth for topic_pages.
@@ -253,8 +324,11 @@ Deno.serve(async(req:Request)=>{
     const slug=slugOf(name);
     // Return an already-published topic immediately; only new topics pay the two-model generation/review cost.
     try {
+      // Published topic pages are public. Read this cache as Neon Data API's
+      // anonymous role so the authenticated user's JWT is not used for a
+      // public SELECT that the authenticated role is intentionally not granted.
       const cached=await fetch(DATA_API_URL+"/topic_pages?slug=eq."+encodeURIComponent(slug)+"&select=status,content&limit=1",{
-        headers:{Authorization:"Bearer "+token,Accept:"application/json"},
+        headers:{Accept:"application/json"},
         signal:AbortSignal.timeout(5000)
       });
       if(cached.ok) {
@@ -269,26 +343,20 @@ Deno.serve(async(req:Request)=>{
     } catch(e) {
       console.warn("Topic cache lookup timed out",String(e).slice(0,120));
     }
-    const quota=await entitlement(token,"topic_page_generation");
+    const userToken=String(token||"");
+    if(!userToken)return reply({error:"login_required"},401,origin);
+    const quota=await entitlement(userToken,"topic_page_generation");
     if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
     try {
-      const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},{env,fetchImpl:fetch,timeoutMs:75000});
-      const page=generated.page;
+      const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined},{env,fetchImpl:fetch,timeoutMs:75000});
+      const page:any=generated.page;
       if(!page?.medical)return reply({status:"rejected"},422,origin);
       if(page.aiReview?.status!=="passed"||!page.aiReview?.model)return reply({status:"failed",reason:"review"},502,origin);
-      const saved=await fetch(DATA_API_URL+"/rpc/publish_topic_page",{
-        method:"POST",
-        headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",Accept:"application/json"},
-        body:JSON.stringify({p_slug:slug,p_name:name,p_category:category,p_content:page,p_model:page.model||"groq"}),
-        signal:AbortSignal.timeout(15000)
-      });
-      if(!saved.ok) {
-        const detail=(await saved.text()).slice(0,240);
-        console.error("Topic persistence failed",saved.status,detail);
+      const persisted=await persistTopicWrite(userToken,"publish_topic",{slug,name,category,page});
+      if(!persisted.ok) {
+        console.error("Topic persistence failed",persisted.status,persisted.reason);
         return reply({status:"failed",reason:"persistence"},502,origin);
       }
-      const result=await saved.json();
-      if(!result?.ok)return reply({status:"failed",reason:result?.reason||"persistence"},502,origin);
       return reply({status:"published",page,saved:true,slug,name,quota:quota.quota},200,origin);
     } catch(e) {
       console.error("Ompath topic generation failed",String(e).slice(0,400));
@@ -303,23 +371,17 @@ Deno.serve(async(req:Request)=>{
     const base=body.base&&typeof body.base==="object"?body.base:{};
     const past=(Array.isArray(body.past)?body.past:[]).map((x:any)=>String(x).slice(0,240)).slice(0,12);
     const slug=String(body.slug||slugOf(name));
-    const quota=await entitlement(token,"ai_note_generation");
+    const userToken=String(token||"");
+    if(!userToken)return reply({error:"login_required"},401,origin);
+    const quota=await entitlement(userToken,"ai_note_generation");
     if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
     try {
       const deep=await generateCheckedDeep({name,category,base,past},{...env},fetch,55000);
-      const saved=await fetch(DATA_API_URL+"/rpc/save_topic_deep",{
-        method:"POST",
-        headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",Accept:"application/json"},
-        body:JSON.stringify({p_slug:slug,p_name:name,p_category:category||String(base.subject||""),p_base:base,p_deep:deep}),
-        signal:AbortSignal.timeout(15000)
-      });
-      if(!saved.ok) {
-        const detail=(await saved.text()).slice(0,240);
-        console.error("Deep-note persistence failed",saved.status,detail);
+      const persisted=await persistTopicWrite(userToken,"save_deep",{slug,name,category:category||String(base.subject||""),deep});
+      if(!persisted.ok) {
+        console.error("Deep-note persistence failed",persisted.status,persisted.reason);
         return reply({status:"failed",reason:"persistence"},502,origin);
       }
-      const result=await saved.json();
-      if(!result?.ok)return reply({status:"failed",reason:result?.reason||"persistence"},502,origin);
       return reply({status:"published",deep,saved:true,slug,name,quota:quota.quota},200,origin);
     } catch(e) {
       console.error("Ompath deep-note generation failed",String(e).slice(0,400));
@@ -330,11 +392,13 @@ Deno.serve(async(req:Request)=>{
   if(body.task==="search_predict") {
     const query=String(body.query??"").trim().slice(0,180);
     if(query.length<3)return reply({predictions:[]},200,origin);
-    const quota=await entitlement(token,"search_prediction");
+    const userToken=String(token||"");
+    if(!userToken)return reply({error:"login_required"},401,origin);
+    const quota=await entitlement(userToken,"search_prediction");
     if(!quota.ok)return reply({predictions:[],quota_limited:true},200,origin);
     try {
       const prompt='You are a medical-study search query predictor. Do not answer the question. Infer the most likely medical subject and return only JSON: {"queries":[string]}. Give at most three short alternate search queries using standard medical terminology, synonyms, common abbreviations or likely corrected spelling. Preserve the intended subject; do not broaden to unrelated topics, invent a year level, or include explanations. If the query is already clear and needs no expansion, return an empty array.\nQUERY: '+query;
-      const raw=await chatText(env,[{role:"system",content:"Return valid JSON only. Be conservative and precise."},{role:"user",content:prompt}],0.1,420,3000,4,true);
+      const raw=await chatText(env,[{role:"system",content:"Return valid JSON only. Be conservative and precise."},{role:"user",content:prompt}],0.1,420,3000);
       const match=raw.match(/\{[\s\S]*\}/);
       const parsed=match?JSON.parse(match[0]):{};
       const predictions=[...new Set((Array.isArray(parsed.queries)?parsed.queries:[])
@@ -352,7 +416,9 @@ Deno.serve(async(req:Request)=>{
   const clean=messages.filter((m:any)=>m&&["system","user","assistant"].includes(m.role)&&typeof m.content==="string")
     .map((m:any)=>({role:m.role,content:m.content.slice(0,12000)})).filter((m:any)=>m.content);
   if(!clean.length||!clean.some((m:any)=>m.role==="user"))return reply({error:"valid_user_message_required"},400,origin);
-  const quota=await entitlement(token,feature);
+  const userToken=String(token||"");
+  if(!userToken)return reply({error:"login_required"},401,origin);
+  const quota=await entitlement(userToken,feature);
   if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
   try {
     const answer=await chatText(env,clean,Math.min(1.5,Math.max(0,Number(body.temperature)||0.2)),

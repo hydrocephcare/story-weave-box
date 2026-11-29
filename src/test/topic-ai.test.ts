@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
 
 const headings = ["Definition and diagnosis", "Severity and staging", "Causes and risk factors", "Mechanisms and pathophysiology", "Clinical presentation", "Investigations and interpretation", "Management principles", "Pharmacology and safety", "Complications and prognosis", "Follow-up and prevention", "Special populations", "Differential diagnosis", "Clinical examples"];
 const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry", count = 13) => {
@@ -28,6 +28,20 @@ const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry
 };
 const goodPage = fullPage();
 const deepPage = fullPage("Oppositional defiant disorder", "Psychiatry", 13);
+
+describe("AI gateway authentication boundary", () => {
+  it("does not fall back to direct provider keys when the gateway URL is configured without a session", async () => {
+    const fetchImpl = vi.fn();
+    await expect(askModel("Generate a short study explanation", {
+      env: {
+        OMPATH_SUPABASE_AI_URL: "https://ai-gateway.example.invalid",
+        GROQ_API_KEYS: "server-provider-key",
+      },
+      fetchImpl,
+    })).rejects.toThrow("AI gateway authentication is missing");
+    expect(fetchImpl).not.toHaveBeenCalled();
+  });
+});
 
 describe("topic page writer", () => {
   it("accepts a comprehensive page and keeps its shape", () => {
@@ -82,6 +96,53 @@ describe("topic page writer", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+  });
+
+  it("retries a structurally thin draft with explicit section-level corrections before Gemini review", async () => {
+    const thin = fullPage();
+    thin.sections = thin.sections.map((section) => ({ h: section.h, p: "Short paragraph.", b: ["Brief item."] }));
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(thin) } }] }) })
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(deepPage) } }] }) })
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) });
+    const page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
+    expect(page.aiReview.status).toBe("passed");
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    const correctionPrompt = String(fetchImpl.mock.calls[1][1].body);
+    expect(correctionPrompt).toContain("STRUCTURAL REWRITE REQUIRED");
+    expect(correctionPrompt).toContain("thin sections");
+  });
+
+  it("preserves Gemini's independent clinical correction after a structural rewrite", async () => {
+    const thin = fullPage();
+    thin.sections = thin.sections.map((section) => ({ h: section.h, p: "Short paragraph.", b: ["Brief item."] }));
+    const issue = { verdict: "issues", issues: [{ severity: "high", where: "Management", problem: "The escalation step is incomplete.", fix: "State when urgent referral and monitoring are required." }] };
+    let groqCalls = 0;
+    let geminiCalls = 0;
+    let clinicalPrompt = "";
+    const fetchImpl = vi.fn(async (url: RequestInfo | URL, init?: RequestInit) => {
+      if (String(url).includes("api.groq.com")) {
+        groqCalls++;
+        const body = JSON.parse(String(init?.body));
+        if (groqCalls === 3) clinicalPrompt = JSON.stringify(body);
+        const content = groqCalls === 1 ? thin : deepPage;
+        return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(content) } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+      }
+      geminiCalls++;
+      const review = geminiCalls === 1 ? issue : { verdict: "ok", issues: [] };
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(review) }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+    });
+    let page: any;
+    try {
+      page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
+    } catch (error) {
+      throw new Error("Retry diagnostic: Groq calls=" + groqCalls + ", Gemini calls=" + geminiCalls + ", clinical prompt captured=" + Boolean(clinicalPrompt) + "; " + String((error as Error)?.message || error));
+    }
+    expect(page.aiReview.status).toBe("passed");
+    expect(page.aiReview.fixRounds).toBe(2);
+    expect(groqCalls).toBe(3);
+    expect(geminiCalls).toBe(2);
+    expect(clinicalPrompt).toContain("The escalation step is incomplete.");
   });
 
   it("does not use Gemini as a writer when Groq is not configured", async () => {

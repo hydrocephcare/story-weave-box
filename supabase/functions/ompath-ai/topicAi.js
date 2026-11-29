@@ -222,7 +222,8 @@ export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeou
 export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const url = String(env.OMPATH_SUPABASE_AI_URL || "");
   const token = String(env.OMPATH_SUPABASE_AI_TOKEN || "");
-  if (!url || !token) return null;
+  if (!url) return null;
+  if (!token) throw new Error("AI gateway authentication is missing; refusing direct provider fallback.");
   const authKind = env.OMPATH_SUPABASE_AI_AUTH_KIND === "github" ? "x-github-oidc" : "x-neon-authorization";
   const bearer = token.replace(/^Bearer\s+/i, "");
   const headers = { "Content-Type": "application/json", apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP") };
@@ -433,11 +434,15 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
 }
 
 /**
- * Groq drafts; Gemini independently reviews. A maximum of one targeted rewrite
- * are allowed. Any unresolved clinical issue or unavailable reviewer holds the
- * page back: topicAiCore must never save an unreviewed draft as published.
+ * Groq drafts; Gemini independently reviews. Up to two targeted rewrites are allowed:
+ * one structural correction and one clinical correction. Any unresolved clinical
+ * issue or unavailable reviewer holds the page back: no unreviewed page is published.
  */
-export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 1, timeoutMs } = {}) {
+/**
+ * @param {Record<string, any>} input
+ * @param {{ env?: Record<string, string | undefined>, fetchImpl?: typeof fetch, maxFixRounds?: number, timeoutMs?: number }} options
+ */
+export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 2, timeoutMs } = {}) {
   const rounds = Math.max(0, Math.min(2, Number(maxFixRounds) || 0));
   const fixes = [];
   let page;
@@ -446,14 +451,13 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
     try {
       page = await generateGroqTopicPage({ ...input, fixes, env, fetchImpl, timeoutMs });
     } catch (error) {
-      const message = String(error?.message ?? error);
-      const isValidationFailure = /^(?:not an object|summary not acceptable|too few sections|thin topic page:|thin sections:|full topic page needs|Groq returned no valid JSON)/i.test(message);
-      if (!isValidationFailure || round >= rounds) throw error;
-      fixes.push(
-        "The previous draft failed structural validation: " + message +
-        ". Ensure each section contains at least 65 words or four meaningful structured points, while preserving topic-specific accuracy and avoiding repetition."
-      );
-      continue;
+      const message = String(error?.message || error);
+      const structural = /thin topic page|thin sections|too few sections|summary not acceptable|full topic page needs/i.test(message);
+      if (structural && round < rounds) {
+        fixes.push(`STRUCTURAL REWRITE REQUIRED. The previous draft failed validation: ${message}. Regenerate the entire page, keep every applicable heading, and make each section contain at least four meaningful bullets/table rows OR a paragraph of at least 65 words. Ensure at least nine substantive sections, 700 meaningful words, eight applied examiner questions and three useful FAQs. Do not pad or invent facts.`);
+        continue;
+      }
+      throw error;
     }
     if (!page.medical) return { page, review: { status: "not_applicable", rounds: round } };
     const pageText = [
@@ -515,7 +519,7 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
 
 /** Writes a checked page (or {medical:false}). `fetchImpl` is injectable for tests. */
 export async function generateTopicPage(input) {
-  const result = await generateReviewedTopicPage(input, { env: input.env, fetchImpl: input.fetchImpl ?? fetch, timeoutMs: input.timeoutMs, maxFixRounds: 1 });
+  const result = await generateReviewedTopicPage(input, { env: input.env, fetchImpl: input.fetchImpl ?? fetch, timeoutMs: input.timeoutMs, maxFixRounds: 2 });
   return result.page;
 }
 
@@ -616,7 +620,7 @@ export function sanitizeDeep(parts, name = "this topic") {
 
 export async function generateDeepNotes({ name, category, base, past = [], fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const run = async (part) => {
-    const { text, model } = await askModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
+    const { text, model } = await askGroqModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
     const json = extractJson(text);
     if (!json) throw new Error("no JSON in the reply");
     return { json, model };
@@ -630,10 +634,13 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
  * clinical review performed by generateCheckedDeep.
  */
 /** Deep-note generation is Groq-only; Gemini is reserved for independent verification. */
-export async function generateDeepWithFallback(input, env) {
-  const groq = String(env.GROQ_API_KEYS ?? env.GROQ_API_KEY ?? "").trim();
-  if (!groq) throw new Error("GROQ_API_KEYS is required for deep-note generation; Gemini is reserved for verification.");
-  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env: { GROQ_API_KEYS: groq, GROQ_MODELS: env.GROQ_MODELS } });
+export async function generateDeepWithFallback(input, env = {}) {
+  // Use the same complete key parser as the provider clients so numbered
+  // slots (GROQ_API_KEY_2..21) work without weakening Gemini-only review.
+  if (!providerKeys(env, "GROQ").length) {
+    throw new Error("Groq generation is not configured; Gemini is reserved for independent verification.");
+  }
+  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
 
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
@@ -665,8 +672,8 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
   const slug = slugOf(name);
   if (!slug || slug.length > 80) return { code: 400, body: { status: "invalid" } };
   const url = env.SUPABASE_URL, svc = env.SUPABASE_SERVICE_ROLE_KEY;
-  const hasModel = env.GROQ_API_KEYS || env.GROQ_API_KEY;
-  const hasReviewer = env.GEMINI_API_KEYS || env.GEMINI_API_KEY || env.GEMINI_API_KEY_2 || env.GEMINI_API_KEY_3;
+  const hasModel = providerKeys(env, "GROQ").length > 0;
+  const hasReviewer = providerKeys(env, "GEMINI").length > 0;
   if (!url || !svc || !hasModel || !hasReviewer) return { code: 503, body: { status: "unavailable" } };
 
   const rest = (p, init = {}) => fetchImpl(`${url}/rest/v1/${p}`, { ...init, headers: { apikey: svc, Authorization: `Bearer ${svc}`, "content-type": "application/json", ...(init.headers || {}) } });
