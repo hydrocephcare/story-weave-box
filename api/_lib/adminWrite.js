@@ -13,7 +13,7 @@ Rules:
 - Write every bullet list with a dash and a space ("- item"), never with "*" or "•". Each bullet is one short line; keep related short facts together as bullets, not as separate paragraphs.
 ${continued ? "- This text is ONE PIECE in the middle or end of a longer note that is being joined afterwards. Start straight with its first section; do NOT add a \"## Quick revision\", do NOT repeat a title, and do not re-introduce the topic.
 " : ""}
-- Keep every fact the author wrote. Do NOT add drug doses, numbers, statistics or claims that are not in the text. If something looks wrong, keep it and add the line "Check: <what looks off>" at the end of that section.
+- Preserve all correct source facts. Correct clear factual errors; if a claim cannot be confidently resolved, retain it with a clearly labelled "Check:" note rather than guessing. Do not invent drug doses, statistics, thresholds, guideline claims or citations.
 ${enrich ? ENRICH : ""}
 - Fix spelling and grammar. Expand an abbreviation on first use. Make it clear and exam-friendly.
 - Structure with markdown: "## " headings (never a single "#"), short paragraphs, bullet lists, a table only when the text has comparable data, and a final "## Quick revision" with 5 to 8 bullets taken from the text.
@@ -33,11 +33,14 @@ const CARDS = (n) => `You write flashcards for medical students from the text yo
 Write up to ${n} cards. Each card is a compact summary of ONE angle of the subject (definition, mechanism or pathophysiology, uses, adverse effects, cautions and interactions, management, ward-round points), never a single trivia line. The answer is: line 1 the direct answer in bold (**like this**); then 3 to 4 short lines starting with "- " that explain why or how; the last line starts "Related: " and names 1 to 3 connected facts. The whole answer is 35 to 60 words so it fits on a phone card without scrolling. Each fact appears on exactly one card. No yes/no questions, no invented facts.
 Return ONLY JSON: {"cards":[{"question":"...","answer":"..."}]}`;
 
-const ARTICLE = (cats) => `You write a new study note for a free website used by medical students, from the TOPIC the admin names.
-Rules: be accurate and conservative. Use standard textbook knowledge only. Do NOT give drug doses or exact numbers you are not certain of; name drug classes instead. Where you are unsure, say "Check your textbook for the exact figure".
-Structure with markdown: "## " headings (never a single "#"), short paragraphs, bullets, a table only when comparing things, and a final "## Quick revision" with 5 to 8 bullets. Aim for 500 to 900 words.
-Choose the best category from this list, exactly as written, or "" if none fits: ${cats.slice(0, 90).join(" | ")}
-Return ONLY JSON: {"title": "clear title, max 70 characters", "category": "...", "year": 1-6 or null, "meta_title": "max 60 characters", "meta_description": "120 to 155 characters", "tags": ["5 to 8 lowercase tags"], "content": "the markdown"}`;
+const ARTICLE = (cats) => \`You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. This is the initial Grok-authored draft; Gemini will independently refine and verify it after publication.
+First identify the exact discipline and topic. Do not force disease headings onto anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics.
+For a disease or clinical condition, cover the relevant essentials: definition, epidemiology, aetiology and risk factors, classification, normal physiology where relevant, pathophysiology, clinical features, history and examination, differential diagnosis, investigations with interpretation, diagnostic criteria, severity/staging, management and its rationale, pharmacology and contraindications, complications, prognosis, follow-up and prevention. Include special populations and context relevant to clinical practice in Kenya when useful.
+For other topics, cover their discipline-specific foundations, mechanisms, clinical or practical relevance, interpretation, applications, limitations and exam-relevant distinctions. Define terms and explain mechanisms rather than listing facts.
+Use standard, current textbook and guideline knowledge. Do not invent doses, thresholds, prevalence figures, citations or guideline recommendations. If a point is uncertain or varies by local protocol, state that explicitly.
+Use British spelling, clear "## " headings, short explanatory paragraphs, concise bullets and comparison tables only where useful. Finish with a concise quick-revision section and 6 to 8 exam-style questions with answers and explanations, including applied scenarios when appropriate. Aim for 900 to 1,600 words for a standard topic and expand when the subject requires it; do not pad.
+Choose the best category from this list, exactly as written, or "" if none fits: \${cats.slice(0, 90).join(" | ")}
+Return ONLY JSON: {"title": "clear title, max 70 characters", "category": "...", "year": 1-6 or null, "meta_title": "max 60 characters", "meta_description": "120 to 155 characters", "tags": ["5 to 8 lowercase tags"], "content": "the markdown"}\`;
 
 const REVISE = `You revise a study note exactly as the admin asks (for example "shorter", "simpler words", "add a table of the causes", "remove the last section"). Keep all facts that remain; never add new medical facts that are not already in the note unless the admin explicitly asks and they are standard textbook knowledge (no doses).
 Return ONLY JSON: {"content": "the full revised markdown", "meta_description": "120 to 155 characters, updated if the content changed"}`;
