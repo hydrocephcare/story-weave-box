@@ -17,6 +17,7 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { Paywall } from "@/components/Paywall";
+import { getTopicProgress, setTopicProgress } from "@/lib/study";
 import { Skeleton } from "@/components/ui/skeleton";
 
 const TYPE_LABEL: Record<UnitResource["kind"], string> = {
@@ -54,11 +55,18 @@ export default function RevisionPack() {
   const requestedUnit = params.get("unit") || "";
 
   useEffect(() => {
-    try {
-      const key = user?.id ? `ompath:revision-pack:topics:${user.id}` : "ompath:revision-pack:topics:guest";
-      const saved = JSON.parse(localStorage.getItem(key) || "[]");
-      setCompletedTopics(Array.isArray(saved) ? saved : []);
-    } catch { setCompletedTopics([]); }
+    let alive = true;
+    if (user?.id) {
+      getTopicProgress(user.id)
+        .then((rows) => { if (alive) setCompletedTopics(rows.filter((row) => row.status === "completed").map((row) => row.topic_id)); })
+        .catch(() => { if (alive) setCompletedTopics([]); });
+    } else {
+      try {
+        const saved = JSON.parse(localStorage.getItem("ompath:revision-pack:topics:guest") || "[]");
+        setCompletedTopics(Array.isArray(saved) ? saved : []);
+      } catch { setCompletedTopics([]); }
+    }
+    return () => { alive = false; };
   }, [user?.id]);
 
   useEffect(() => {
@@ -79,10 +87,11 @@ export default function RevisionPack() {
         setUnits(unitRows);
         const normalise = (value: string) => value.toLowerCase().replace(/&/g, "and").replace(/paediatrics/g, "pediatrics").replace(/^year\s*\d\s*:\s*/i, "").replace(/[^a-z0-9]/g, "");
         const requested = normalise(requestedUnit);
-        const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)).includes(requested) || requested.includes(normalise(String(value))))) : undefined;
+        const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)) === requested)) : undefined;
+        const hasTopicDeepLink = Boolean(params.get("topic") || params.get("q") || requestedUnit);
         setSelectedUnit((current) => current && unitRows.some((u) => u.id === current.id)
           ? unitRows.find((u) => u.id === current.id) || null
-          : matchedUnit || unitRows[0] || null);
+          : matchedUnit || (!hasTopicDeepLink ? unitRows[0] || null : null));
         setLoading(false);
       })
       .catch(() => { if (alive) { setLoadError(true); setLoading(false); } });
@@ -125,12 +134,19 @@ export default function RevisionPack() {
   const canUsePremium = !access.loading && access.unlocked;
 
   const toggleTopic = (id: string) => {
-    const next = completedTopics.includes(id) ? completedTopics.filter((x) => x !== id) : [...completedTopics, id];
+    const wasCompleted = completedTopics.includes(id);
+    const next = wasCompleted ? completedTopics.filter((x) => x !== id) : [...completedTopics, id];
     setCompletedTopics(next);
+    if (user?.id) {
+      void setTopicProgress(user.id, id, {
+        status: wasCompleted ? "not_started" : "completed",
+        completed_at: wasCompleted ? null : new Date().toISOString(),
+      }).catch(() => { /* the checklist remains usable if progress sync is temporarily unavailable */ });
+      return;
+    }
     try {
-      const key = user?.id ? `ompath:revision-pack:topics:${user.id}` : "ompath:revision-pack:topics:guest";
-      localStorage.setItem(key, JSON.stringify(next));
-    } catch { /* local progress is optional; never block learning */ }
+      localStorage.setItem("ompath:revision-pack:topics:guest", JSON.stringify(next));
+    } catch { /* guest progress is optional; never block learning */ }
   };
 
   const chooseTopic = (topic: SyllabusTopic) => {
@@ -300,7 +316,16 @@ export default function RevisionPack() {
                 <div className="flex items-start gap-3"><ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" /><div><h3 className="font-semibold">Academic references and lecturer materials</h3><p className="mt-1 text-sm leading-6 text-muted-foreground">The unit directory currently uses the published syllabus and linked OmpathStudy resources. Textbook chapter locators, lecturer handouts and guideline citations will only be displayed when verified source mappings are available; references are never fabricated.</p></div></div>
               </section>
             </>
-          ) : <div className="rounded-2xl border border-dashed border-border p-12 text-center text-sm text-muted-foreground">Choose an academic unit to explore its revision pack.</div>}
+          ) : <div className="rounded-2xl border border-dashed border-border p-8 text-center sm:p-12">
+            {params.get("topic") || params.get("q") ? (
+              <>
+                <p className="font-semibold text-foreground">Choose the relevant academic unit</p>
+                <p className="mx-auto mt-2 max-w-lg text-sm leading-6 text-muted-foreground">
+                  We found your topic search, but it is not yet linked to one verified unit in the curriculum. Select the correct unit from the explorer; OmpathStudy will not guess the academic year or discipline.
+                </p>
+              </>
+            ) : <p className="text-sm text-muted-foreground">Choose an academic unit to explore its revision pack.</p>}
+          </div>}
         </div>
       </section>
 
@@ -316,7 +341,7 @@ export default function RevisionPack() {
         </section>
       )}
 
-      <p className="mt-6 text-center text-[11px] text-muted-foreground">Topic checklist progress is saved in this browser. Cross-device synchronisation and the advanced revision planner are separate development stages.</p>
+      <p className="mt-6 text-center text-[11px] text-muted-foreground">Signed-in topic progress is saved to your OmpathStudy account. Guest progress is saved in this browser. The existing revision planner remains a separate workspace.</p>
     </main>
   );
 }
