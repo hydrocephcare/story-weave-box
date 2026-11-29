@@ -27,6 +27,22 @@ describe("deep-note persistence security migration", () => {
   });
 });
 
+
+const readinessMigration = fs.readFileSync(
+  path.join(root, "neon/migrations/20261129242000_match_existing_deep_readiness.sql"),
+  "utf8",
+);
+
+describe("deep-note RPC readiness parity migration", () => {
+  it("requires all generated sections and rejects partial notes as already complete", () => {
+    expect(readinessMigration).toContain("^[0-9]{4}-[0-9]{2}-[0-9]{2}$");
+    expect(readinessMigration).toContain("NOT BETWEEN 12 AND 20");
+    expect(readinessMigration).toContain("NOT BETWEEN 12 AND 14");
+    expect(readinessMigration).toContain("existing.content->'deep'->'mistakes'");
+    expect(readinessMigration).toContain("TO service_role");
+  });
+});
+
 describe("published topic read grant migration", () => {
   it("restores only the authenticated SELECT table grant", () => {
     expect(migration).toContain("GRANT SELECT ON TABLE public.topic_pages TO authenticated");
