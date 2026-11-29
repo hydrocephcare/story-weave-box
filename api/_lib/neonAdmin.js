@@ -40,7 +40,7 @@ const EXAM_WORKFLOW_JWKS = createRemoteJWKSet(new URL("https://token.actions.git
 
 /** Only the repository's exact scheduled exam workflow may use the non-interactive path. */
 export async function isTrustedExamWorkflow(token) {
-  const bearer = String(token || "").replace(/^Bearer\\s+/i, "").trim();
+  const bearer = String(token || "").replace(/^Bearer\s+/i, "").trim();
   if (!bearer) return false;
   try {
     const { payload } = await jwtVerify(bearer, EXAM_WORKFLOW_JWKS, {
