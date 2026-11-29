@@ -262,7 +262,7 @@ type SaqItem = { n: string; stem: string; answer: string };
 function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
   const lines = content.replace(/\r\n/g, "\n").split("\n");
   const paperHeadings = lines.map((line, index) => {
-    const match = line.match(/^##\\s+Question\\s+(\\d+)\\s*[—-]\\s*(.+?)\\s*$/i);
+    const match = line.match(/^##\s+Question\s+(\d+)\s*[—-]\s*(.+?)\s*$/i);
     return match ? { index, n: match[1], title: match[2].trim() } : null;
   }).filter(Boolean) as { index: number; n: string; title: string }[];
 
@@ -272,17 +272,17 @@ function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
     const items: SaqItem[] = paperHeadings.map((heading, position) => {
       const end = paperHeadings[position + 1]?.index ?? lines.length;
       const block = lines.slice(heading.index + 1, end);
-      const answerAt = block.findIndex((line) => /^\\s*\\*\\*Model answer\\*\\*:?\\s*$/i.test(line.trim()));
+      const answerAt = block.findIndex((line) => /^\s*\*\*Model answer\*\*:?\s*$/i.test(line.trim()));
       if (answerAt < 0) return null;
-      const questionLines = block.slice(0, answerAt).filter((line) => !/^\\s*\\*\\*Question\\*\\*:?\\s*$/i.test(line.trim()));
+      const questionLines = block.slice(0, answerAt).filter((line) => !/^\s*\*\*Question\*\*:?\s*$/i.test(line.trim()));
       const answerLines = block.slice(answerAt + 1);
       return {
         n: heading.n,
-        stem: `**${heading.title}**\\n\\n${questionLines.join("\\n").trim()}`,
-        answer: answerLines.join("\\n").trim(),
+        stem: `**${heading.title}**\n\n${questionLines.join("\n").trim()}`,
+        answer: answerLines.join("\n").trim(),
       };
     }).filter((item): item is SaqItem => Boolean(item && item.answer));
-    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\\n").trim(), items };
+    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
   }
 
   // Backwards-compatible format: "**N. question**" followed by "**Model answer:**".
@@ -290,15 +290,15 @@ function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
   const intro: string[] = [];
   let cur: SaqItem | null = null;
   for (const line of lines) {
-    const m = line.match(/^\\*\\*(\\d+)\\.\\s+(.+?)\\*\\*\\s*$/);
+    const m = line.match(/^\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
     if (m) { cur = { n: m[1], stem: m[2].trim(), answer: "" }; items.push(cur); continue; }
-    if (cur) cur.answer += `${line}\\n`; else intro.push(line);
+    if (cur) cur.answer += `${line}\n`; else intro.push(line);
   }
-  const label = /^\\s*\\*\\*Model answer:\\*\\*\\s*/i;
+  const label = /^\s*\*\*Model answer:\*\*\s*/i;
   const answered = items.filter((i) => label.test(i.answer.trim())).length;
   if (items.length < 3 || answered < 3) return null;
   for (const i of items) i.answer = i.answer.trim().replace(label, "").trim();
-  return { intro: intro.join("\\n").trim(), items };
+  return { intro: intro.join("\n").trim(), items };
 }
 
 function SaqCard({ item }: { item: SaqItem }) {
