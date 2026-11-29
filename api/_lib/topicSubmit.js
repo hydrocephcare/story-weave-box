@@ -1,5 +1,5 @@
 import { neon } from "@neondatabase/serverless";
-import { generateReviewedTopicPage, validName, slugOf } from "../../supabase/functions/_shared/topicAi.js";
+import { validName, slugOf } from "../../supabase/functions/_shared/topicAi.js";
 import { pickSubject } from "../../supabase/functions/_shared/topicParts.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 
@@ -132,11 +132,28 @@ export default async function handler(req, res) {
     }
 
     try {
-      const env = supabaseAiEnv(req, { feature: "topic_page_generation" });
-      const generated = await generateReviewedTopicPage(
-        { name, category, context, choices: body.choices && typeof body.choices === "object" ? body.choices : undefined, env, fetchImpl: fetch },
-        { env, fetchImpl: fetch, timeoutMs: 75_000 },
-      );
+      const ai = supabaseAiEnv(req);
+      const aiResponse = await fetch(ai.OMPATH_SUPABASE_AI_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          apikey: ai.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY,
+        },
+        body: JSON.stringify({
+          task: "public_topic",
+          name,
+          category,
+          context,
+          choices: body.choices && typeof body.choices === "object" ? body.choices : undefined,
+        }),
+        signal: AbortSignal.timeout(82_000),
+      });
+      const generated = await aiResponse.json().catch(() => ({}));
+      if (!aiResponse.ok || generated?.status !== "generated") {
+        const reason = generated?.status || generated?.error || "ai_generation_failed";
+        await markStatus(sql, slug, "failed");
+        return send(res, aiResponse.status === 429 ? 429 : 502, { status: aiResponse.status === 429 ? "busy" : "failed", reason });
+      }
       const draft = generated?.page;
       if (!draft || draft.medical !== true) {
         await markStatus(sql, slug, "rejected");
