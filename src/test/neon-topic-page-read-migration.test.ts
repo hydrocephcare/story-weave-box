@@ -33,6 +33,20 @@ const readinessMigration = fs.readFileSync(
   "utf8",
 );
 
+
+const freshnessMigration = fs.readFileSync(
+  path.join(root, "neon/migrations/20261130003000_match_existing_deep_freshness.sql"),
+  "utf8",
+);
+
+describe("deep-note freshness migration", () => {
+  it("allows stale reviewed notes to be regenerated instead of treating them as current", () => {
+    expect(freshnessMigration).toContain("AT TIME ZONE 'UTC'");
+    expect(freshnessMigration).toContain("existing.content->'deep'->>'checked'");
+    expect(freshnessMigration).toContain("ELSE false END");
+  });
+});
+
 describe("deep-note RPC readiness parity migration", () => {
   it("requires all generated sections and rejects partial notes as already complete", () => {
     expect(readinessMigration).toContain("^[0-9]{4}-[0-9]{2}-[0-9]{2}$");
