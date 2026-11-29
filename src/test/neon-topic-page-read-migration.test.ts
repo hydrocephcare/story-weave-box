@@ -24,6 +24,7 @@ describe("deep-note persistence security migration", () => {
     expect(deepMigration).toContain("TO service_role");
     expect(deepMigration).toContain("FROM PUBLIC, anonymous, authenticated");
     expect(deepMigration).toContain("www[.]");
+    expect(deepMigration).toContain("$function$;");
   });
 });
 
