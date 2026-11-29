@@ -56,7 +56,7 @@ begin
     v_tier := null;
   end;
 
-  if v_tier not in ('free', 'pro') then
+  if coalesce(v_tier, '') not in ('free', 'pro') then
     v_tier := v_default_tier;
   end if;
   if v_tier = 'free' then
