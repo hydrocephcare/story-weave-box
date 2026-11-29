@@ -180,10 +180,11 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   const requestedUnitId = String(body.unitId || "").trim();
   const filtered = candidates.filter((group) => !requestedUnitId || group.unit.id === requestedUnitId);
   const history = await sql.query(
-    "SELECT unit_id,category,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Spot Exam:%' ORDER BY created_at DESC LIMIT 2000",
+    "SELECT unit_id,category,created_at,questions FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Spot Exam:%' ORDER BY created_at DESC LIMIT 3000",
   );
   const lastExam = new Map();
   const madeThisWeek = new Map();
+  const lastImageUsed = new Map();
   const weekAgo = Date.now() - 7 * 86_400_000;
   for (const row of history) {
     const unit = resolveCurriculumUnit(row, curriculum);
@@ -192,22 +193,49 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     if (!Number.isFinite(at)) continue;
     if (!lastExam.has(unit.id)) lastExam.set(unit.id, at);
     if (at > weekAgo) madeThisWeek.set(unit.yearNumber, (madeThisWeek.get(unit.yearNumber) || 0) + 1);
+    const priorQuestions = Array.isArray(row.questions) ? row.questions : [];
+    if (!lastImageUsed.has(unit.id)) lastImageUsed.set(unit.id, new Map());
+    const imageMap = lastImageUsed.get(unit.id);
+    for (const question of priorQuestions) {
+      const imageUrl = String(question?.image_url || "").trim();
+      if (imageUrl && !imageMap.has(imageUrl)) imageMap.set(imageUrl, at);
+    }
   }
   const force = body.force === true;
   const due = filtered.filter((group) => force || (lastExam.get(group.unit.id) || 0) < weekAgo);
+  const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 1));
+  const score = (group) => {
+    const last = lastExam.get(group.unit.id) || 0;
+    const waitedDays = Math.min(400, (Date.now() - last) / 86_400_000);
+    return waitedDays + Math.min(group.sources.length, 80) / 8;
+  };
+  let chosen;
+  if (allowedYears.length === 1 && allowedYears[0] === 1 && !requestedUnitId && maxUnits >= 3) {
+    const byDiscipline = new Map();
+    for (const group of [...due].sort((a, b) => score(b) - score(a))) {
+      const name = group.unit.name.toLowerCase();
+      const discipline = name.includes("histolog") ? "Histology"
+        : name.includes("embryolog") ? "Embryology" : "Gross Anatomy";
+      if (!byDiscipline.has(discipline)) byDiscipline.set(discipline, group);
+    }
+    const priority = ["Gross Anatomy", "Histology", "Embryology"];
+    const first = priority.map((name) => byDiscipline.get(name)).filter(Boolean).slice(0, maxUnits);
+    const remaining = due.filter((group) => !first.includes(group));
+    chosen = first.concat(rotateUnitsByYear(remaining, maxUnits - first.length, madeThisWeek, score));
+  } else {
+    chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, score);
+  }
   if (body.dryRun === true) return send(res, 200, {
     success: true, type: "spot", year_status: yearStatus, unit_status: unitStatus,
-    eligible_units: due.map((group) => ({
+    eligible_units: chosen.map((group) => ({
       year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
       image_sources: group.sources.length,
     })),
-    eligible_unit_ids: due.map((group) => group.unit.id),
+    eligible_unit_ids: chosen.map((group) => group.unit.id),
   });
-  const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 1));
-  const chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, (group) => group.sources.length);
   if (!chosen.length) {
     return send(res, 200, {
-      success: true, type: "spot", unit_count: 0, exams: [],
+      success: true, type: "spot", unit_count: 0, exams: [], eligible_unit_ids: [],
       skipped: ["No image spot papers were generated. Missing or insufficient images are not replaced with invented media."],
       year_status: yearStatus, unit_status: unitStatus,
     });
