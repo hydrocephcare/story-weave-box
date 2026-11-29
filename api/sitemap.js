@@ -78,8 +78,39 @@ async function extraSitemap(req, res, mode, env = {}) {
     return res.status(200).send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
   }
   if (mode === "topics") {
-    const entries = [{ slug: null, updated_at: null }];
-    let databaseReady = false;
+    const xmlEscape = (value) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+    // Edge-safe file/directory reads (Cloudflare Pages workers may not expose `fs`).
+    async function readTextFile(path) {
+      try { const fs = await import("fs"); return fs.readFileSync(path, "utf8"); } catch { return null; }
+    }
+    async function readdirSafe(dir) {
+      try { const fs = await import("fs"); return fs.readdirSync(dir); } catch { return null; }
+    }
+
+    // 1. Static topic JSONs: public/topics/<slug>.json
+    const staticSlugs = [];
+    const files = await readdirSafe("public/topics");
+    if (files) {
+      for (const file of files) {
+        if (!file.endsWith(".json")) continue;
+        const slug = file.slice(0, -5);
+        if (/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) staticSlugs.push(slug);
+      }
+    }
+
+    // 2. Redirected topic slugs to exclude (public/_redirects). Never advertise a 301'd slug.
+    const redirected = new Set();
+    const redirectsText = await readTextFile("public/_redirects");
+    if (redirectsText) {
+      for (const line of redirectsText.split(/\r?\n/)) {
+        const m = line.match(/^\/topic\/([^\s]+)\s/);
+        if (m) redirected.add(m[1]);
+      }
+    }
+
+    // 3. Neon topic_pages (published & reviewed)
+    const neonEntries = [];
     try {
       const connectionString = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
       if (connectionString) {
@@ -87,27 +118,37 @@ async function extraSitemap(req, res, mode, env = {}) {
         const rows = await db`SELECT slug, updated_at FROM public.topic_pages
           WHERE status = 'published' AND ai_review_status = 'passed'
           ORDER BY updated_at DESC LIMIT 5000`;
-        databaseReady = true;
         for (const row of rows) {
-          if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug)) entries.push(row);
+          if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug) && !redirected.has(row.slug)) {
+            neonEntries.push({ slug: row.slug, updated_at: row.updated_at });
+          }
         }
       }
     } catch (error) {
-      // Keep the hub URL available if the database is temporarily unreachable.
       console.error("[topics-sitemap] Neon lookup failed:", error instanceof Error ? error.message : String(error));
     }
-    const xmlEscape = (value) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+    // Merge + dedupe, exclude redirected slugs and query-string URLs; hub first.
+    const seen = new Set();
+    const entries = [{ slug: null, updated_at: null }];
+    const add = (slug, updated_at) => {
+      if (!slug || redirected.has(slug) || seen.has(slug)) return;
+      seen.add(slug);
+      entries.push({ slug, updated_at });
+    };
+    for (const slug of staticSlugs) add(slug);
+    for (const entry of neonEntries) add(entry.slug, entry.updated_at);
+
     const urls = entries.map((entry) => {
       const loc = entry.slug ? `${SITE}/topic/${entry.slug}` : `${SITE}/topics`;
       const lastmod = entry.updated_at ? `<lastmod>${xmlEscape(new Date(entry.updated_at).toISOString().slice(0, 10))}</lastmod>` : "";
       return `<url><loc>${xmlEscape(loc)}</loc>${lastmod}<changefreq>${entry.slug ? "monthly" : "daily"}</changefreq><priority>${entry.slug ? "0.6" : "0.7"}</priority></url>`;
     }).join("");
+
     res.setHeader("Content-Type", "application/xml; charset=utf-8");
     res.setHeader("Cache-Control", "public, s-maxage=900, stale-while-revalidate=86400");
-    if (databaseReady) res.setHeader("X-Ompath-Topics-Sitemap", "neon-v1");
     return res.status(200).send(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
   }
-  // The topics branch above lists Neon pages only after independent Gemini review; static pages remain in library-sitemap.xml.
   res.setHeader("Content-Type","application/xml; charset=utf-8");
   res.setHeader("Cache-Control","public, s-maxage=900, stale-while-revalidate=86400");
   return res.status(200).send('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' + SITE + '/topics</loc><changefreq>daily</changefreq><priority>0.7</priority></url></urlset>');
