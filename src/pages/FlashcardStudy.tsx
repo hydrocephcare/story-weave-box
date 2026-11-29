@@ -126,7 +126,7 @@ function FlashcardStudyInner({ set }: { set: FlashcardSet }) {
       </Dialog>
       <section className="mt-10 border-t border-border pt-6">
         <p className="text-sm text-muted-foreground">{set.cards.length} cards{unitName && unitName !== "Uncategorized" ? ` · ${unitName}` : ""} · updated {date}</p>
-        {sharedAiDeck && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">✓ {aiMeta.reviewer_model || "Gemini"} independently checked · shared and free to study</p>}
+        {sharedAiDeck && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">✓ {aiMeta.reviewer_model || "Gemini"} AI cross-checked · not clinician-reviewed · shared and free to study</p>}
         {sharedAiDeck && aiMeta.source_path && <Link to={aiMeta.source_path} className="mt-2 inline-flex text-sm font-semibold text-primary hover:underline">Open source study page</Link>}
         <div className="mt-4"><StudyControls resourceType="flashcard" resourceId={set.id} title={shortTitle} /></div>
         <ShareButtons url={shareUrl} title={shortTitle} description={`Flashcards: ${shortTitle}`} variant="full" className="mt-5" />
