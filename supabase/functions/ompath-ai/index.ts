@@ -206,17 +206,18 @@ Deno.serve(async(req:Request)=>{
   const token=await authenticate(req);
   if(!token&&!workflowAuthenticated)return reply({error:"login_required"},401,origin);
   if(body.task==="reviewed_provider_call") {
+    if(!token)return reply({error:"login_required"},401,origin);
     const feature=String(body.feature||"").trim();
     if(feature!=="ai_flashcard_generation")return reply({error:"feature_not_allowed"},403,origin);
+    const prompt=String(body.prompt||"").slice(0,26000);
+    const reviewPrefix=String(body.reviewPromptPrefix||"").slice(0,24000);
+    const reviewSuffix=String(body.reviewPromptSuffix||"").slice(0,4000);
+    if(prompt.length<2||reviewPrefix.length<20)return reply({error:"reviewed_prompt_required"},400,origin);
     // Check both required providers before charging the user for this two-model operation.
     if(!providerKeys(env,"GROQ").length||!providerKeys(env,"GEMINI").length)
       return reply({error:"review_providers_not_configured"},503,origin);
     const quota=await entitlement(token,feature);
     if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
-    const prompt=String(body.prompt||"").slice(0,26000);
-    const reviewPrefix=String(body.reviewPromptPrefix||"").slice(0,24000);
-    const reviewSuffix=String(body.reviewPromptSuffix||"").slice(0,4000);
-    if(prompt.length<2||reviewPrefix.length<20)return reply({error:"reviewed_prompt_required"},400,origin);
     try {
       const options={
         env,fetchImpl:fetch,
