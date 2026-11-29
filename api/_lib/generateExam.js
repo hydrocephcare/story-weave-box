@@ -101,7 +101,7 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
 }
 
 
-async function generateSpotExams({ body, sql, aiEnv }) {
+async function generateSpotExams({ body, sql, aiEnv, res }) {
   const allowedYears = Array.isArray(body.years)
     ? body.years.map(Number).filter((year) => year >= 1 && year <= 4)
     : Number(body.year) >= 1 && Number(body.year) <= 4 ? [Number(body.year)] : [1, 2, 3, 4];
@@ -293,7 +293,7 @@ export default async function handler(req, res) {
     const aiEnv = supabaseAiEnv(req, { workflow: trustedWorkflow });
     const sql = db();
 
-    if (body.type === "spot") return await generateSpotExams({ body, sql, aiEnv });
+    if (body.type === "spot") return await generateSpotExams({ body, sql, aiEnv, res });
 
     if (body.review) {
       const [sets, logs] = await Promise.all([
