@@ -453,6 +453,15 @@ export default async function handler(req, res) {
       return waitedDays + Math.min(material, 60) / 6 + Math.min(recentlyUpdated, 10) * 3;
     };
     const chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, score);
+    if (body.dryRun === true) return send(res, 200, {
+      success: true, dry_run: true, unit_count: 0, exams: [],
+      eligible_units: chosen.map((group) => ({
+        year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
+        articles: group.articles.length, mcq_banks: group.banks.length,
+      })),
+      eligible_unit_ids: chosen.map((group) => group.unit.id),
+      unresolved_source_count: unresolvedSources,
+    });
     if (!chosen.length) return send(res, 200, {
       success: true, unit_count: 0, exams: [],
       skipped: ["No eligible Year 1–4 units are due (or recent exams already exist)."],
