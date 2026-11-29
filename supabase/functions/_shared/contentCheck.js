@@ -3,7 +3,7 @@
 // "AI cross-checked" mark. This is a safety net, not a doctor's review, and the site says so. Plain JS (no Deno or Node APIs) so scripts and edge code share it.
 import { askGeminiModel, extractJson, generateDeepWithFallback } from "./topicAi.js";
 
-export const CHECK_RULES = `Check for these errors and nothing else:
+export const CHECK_RULES = `Check for the following clinical and factual errors, plus critical omissions specified in an optional subject-specific coverage plan. Do not flag stylistic preferences or irrelevant headings:
 - a wrong number, unit or threshold (for example a diagnostic cut-off, a duration, a ratio) compared with current standard guidelines (WHO, Kenya MoH, EASL/AASLD, KDIGO, ESC/AHA, BTS and similar);
 - a wrong first-line drug or step, or advice that could harm a patient;
 - a sign, test, score or eponym that is misnamed or described wrongly;
