@@ -20,8 +20,8 @@ jobs:
     steps:
       - name: Generate one due unit exam for each academic year
         env:
-          ACTIONS_ID_TOKEN_REQUEST_URL: \u0024{{ secrets.ACTIONS_ID_TOKEN_REQUEST_URL }}
-          ACTIONS_ID_TOKEN_REQUEST_TOKEN: \u0024{{ secrets.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
+          ACTIONS_ID_TOKEN_REQUEST_URL: ${{ secrets.ACTIONS_ID_TOKEN_REQUEST_URL }}
+          ACTIONS_ID_TOKEN_REQUEST_TOKEN: ${{ secrets.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
         run: |
           node --input-type=module <<'NODE'
           const endpoint = "https://ompathstudy.com/api/ai?task=generateExam";
