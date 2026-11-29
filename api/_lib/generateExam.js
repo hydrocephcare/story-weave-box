@@ -106,7 +106,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     : Number(body.year) >= 1 && Number(body.year) <= 4 ? [Number(body.year)] : [1, 2, 3, 4];
   const [curriculumRows, imageArticles, examPasswordRows] = await Promise.all([
     sql.query("SELECT u.id,u.name,u.slug,u.short_name,u.legacy_category,u.academic_year_id,ay.year_number FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.published=true AND ay.published=true"),
-    sql.query("SELECT id,title,category,unit,unit_id,featured_image,content,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL AND category ~ '^Year [1-4]:' AND (coalesce(featured_image,'')<>'' OR position('![' in coalesce(content,''))>0 OR position('<img' in lower(coalesce(content,'')))>0) ORDER BY updated_at DESC LIMIT 1600"),
+    sql.query("SELECT id,title,category,unit,unit_id,featured_image,content,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL AND category ~ $1 AND (coalesce(featured_image,'')<>'' OR position('![' in coalesce(content,''))>0 OR position('<img' in lower(coalesce(content,'')))>0) ORDER BY updated_at DESC LIMIT 1600", ["^Year (" + allowedYears.join("|") + "):"]),
     sql.query("SELECT value FROM public.app_settings WHERE key='exam_password' LIMIT 1"),
   ]);
   const curriculum = buildCurriculumIndex(curriculumRows);
@@ -180,7 +180,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   const requestedUnitId = String(body.unitId || "").trim();
   const filtered = candidates.filter((group) => !requestedUnitId || group.unit.id === requestedUnitId);
   const history = await sql.query(
-    "SELECT unit_id,category,created_at,questions FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Spot Exam:%' ORDER BY created_at DESC LIMIT 3000",
+    "SELECT unit_id,category,created_at,questions FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Spot Exam:%' AND created_at > now()-interval '180 days' ORDER BY created_at DESC LIMIT 1500",
   );
   const lastExam = new Map();
   const madeThisWeek = new Map();
