@@ -491,9 +491,20 @@ export default async function handler(req, res) {
 
       const review = await reviewQuestions(questions, true, aiEnv);
       if (review.reviewerUnavailable) { skipped.push(unit + ": independent Gemini review is temporarily unavailable."); continue; }
-      questions = balanceBank(review.kept, { seed: unit + new Date().toISOString().slice(0, 10) }).questions;
+      questions = balanceBank(review.kept, { seed: unit + ":" + isoWeekKey() }).questions;
       if (questions.length < 20) { skipped.push(unit + ": only " + questions.length + " MCQs passed independent review."); continue; }
-      questions = placeNewQuestions(questions.slice(0, 30));
+      questions = placeNewQuestions(questions.slice(0, 30)).map((question) => ({
+        ...question,
+        discipline: question.topic || unit,
+        section: question.topic || unit,
+        exam_year: "Year " + group.unit.yearNumber,
+        exam_type: "weekly",
+      }));
+      if (layout === "sectioned") {
+        questions.sort((a, b) => String(a.topic || "").localeCompare(String(b.topic || "")));
+      } else {
+        questions = shuffleQuestions(questions, group.unit.id + ":" + isoWeekKey());
+      }
 
       const essayPrompt = [
         "Create a written medical exam for " + unit + ".",
@@ -501,6 +512,7 @@ export default async function handler(req, res) {
         "Create exactly four SAQs with five marks each and one LAQ with twenty marks.",
         "Questions must require application, reasoning, comparison or justified clinical decisions, not simple recall.",
         "Each answer must be structured, proportionate to marks, clinically accurate and concise.",
+        "Use the selected unit's published source material as the syllabus boundary.\n" + context.slice(0, 14000),
         'Schema: {"saqs":[{"question":"...","model_answer":"..."}],"laqs":[{"question":"...","model_answer":"..."}]}',
       ].join("\n");
       let essays = { saqs: [], laqs: [] };
