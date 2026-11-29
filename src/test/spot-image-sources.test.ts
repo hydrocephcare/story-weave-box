@@ -45,10 +45,19 @@ describe("spot exam image sources", () => {
     expect(result).toHaveLength(1);
     expect(result[0].image_url).toBe(source.image_url);
     expect(result[0].image_alt).toBe("Medical spot examination image");
+    expect(result[0].discipline).toBe("Histology");
+    expect(result[0].section).toBe("Aponeurosis - Histology");
+    expect(result[0].source_article_id).toBe("histology-article");
   });
 
   it("rejects repeated image indices and malformed answer keys", () => {
-    const source = { image_url: "https://cdn.ompathstudy.com/images/slide.jpg", image_alt: "Slide" };
+    const source = {
+      image_url: "https://cdn.ompathstudy.com/images/slide.jpg",
+      image_alt: "Slide",
+      category: "Year 1: Aponeurosis - Histology",
+      article_title: "Aponeurosis histology spot review",
+      article_id: "histology-article",
+    };
     const result = parseSpotMcqs(JSON.stringify([
       { image_index: 0, question: "Q1", options: ["A", "B", "C", "D", "E"], correct_answer: 0 },
       { image_index: 0, question: "Q2", options: ["A", "B", "C", "D", "E"], correct_answer: 1 },
