@@ -1,7 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { createRemoteJWKSet, jwtVerify } from "jose";
 import { pickSubject } from "../../supabase/functions/_shared/topicParts.js";
-import { askModel, generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, askGroqModel, askGeminiModel, generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 import { generateCheckedDeep, checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
@@ -144,6 +144,28 @@ export default async function handler(req, res) {
     if (task === "health") {
       const rows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE status = 'published'`;
       return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0) });
+    }
+
+    if (task === "provider-health") {
+      const probe = async (provider) => {
+        try {
+          const prompt = 'Reply with exactly: OK';
+          const result = provider === "groq"
+            ? await askGroqModel(prompt, { env: aiEnv, timeoutMs: 15000, maxTokens: 24, plain: true, temperature: 0 })
+            : await askGeminiModel(prompt, { env: aiEnv, timeoutMs: 15000, maxTokens: 24, plain: true, temperature: 0 });
+          return { ok: Boolean(result.text?.trim()), model: result.model || provider };
+        } catch (error) {
+          return { ok: false, error: String(error?.message || error).slice(0, 140) };
+        }
+      };
+      const [groq, gemini] = await Promise.all([probe("groq"), probe("gemini")]);
+      const ok = groq.ok && gemini.ok;
+      return res.status(ok ? 200 : 503).json({
+        ok,
+        reason: ok ? undefined : "provider_unavailable",
+        providers: { groq, gemini },
+        checkedAt: new Date().toISOString(),
+      });
     }
 
     if (task === "zone-topics") {
@@ -505,7 +527,11 @@ PAGE TEXT:
 
     return res.status(400).json({ error: "Unknown maintenance task." });
   } catch (error) {
-    console.error("[topic-maintenance]", error instanceof Error ? error.message : String(error));
-    return res.status(502).json({ error: "Topic maintenance could not complete this task." });
+    const message = error instanceof Error ? error.message : String(error);
+    console.error("[topic-maintenance]", message.slice(0, 220));
+    if (Number(error?.status) === 503) {
+      return res.status(503).json({ error: "An AI provider is temporarily unavailable.", reason: "provider_unavailable" });
+    }
+    return res.status(502).json({ error: "Topic maintenance could not complete this task.", reason: "maintenance_failed" });
   }
 }
