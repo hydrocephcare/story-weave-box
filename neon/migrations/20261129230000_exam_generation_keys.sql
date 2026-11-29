@@ -35,12 +35,13 @@ AS $function$
     CASE WHEN jsonb_typeof(m.questions) = 'array' THEN jsonb_array_length(m.questions) ELSE 0 END,
     CASE
       WHEN m.source_type = 'past_paper' THEN 'past_paper'
-      WHEN m.exam_type IN ('weekly', 'spot', 'Main Exam', 'CAT')
-        OR m.title ILIKE '%exam%'
+      WHEN m.source_type IN ('ai_generated_weekly', 'ai_generated_spot')
+        OR m.exam_type IN ('weekly', 'spot')
         OR m.category ILIKE 'Weekly Exam%'
         OR m.category ILIKE 'Spot Exam:%'
       THEN 'exam'
       WHEN m.exam_year IS NOT NULL THEN 'past_paper'
+      WHEN m.title ILIKE '%exam%' THEN 'exam'
       ELSE 'bank'
     END,
     m.exam_year,
@@ -79,12 +80,13 @@ AS $function$
       CASE WHEN jsonb_typeof(m.questions) = 'array' THEN jsonb_array_length(m.questions) ELSE 0 END AS question_count,
       CASE
         WHEN m.source_type = 'past_paper' THEN 'Past paper'
-        WHEN m.exam_type IN ('weekly', 'spot', 'Main Exam', 'CAT')
-          OR m.title ILIKE '%exam%'
+        WHEN m.source_type IN ('ai_generated_weekly', 'ai_generated_spot')
+          OR m.exam_type IN ('weekly', 'spot')
           OR m.category ILIKE 'Weekly Exam%'
           OR m.category ILIKE 'Spot Exam:%'
         THEN 'Exam'
         WHEN m.exam_year IS NOT NULL THEN 'Past paper'
+        WHEN m.title ILIKE '%exam%' THEN 'Exam'
         ELSE 'MCQ bank'
       END AS kind
     FROM public.mcq_sets m
