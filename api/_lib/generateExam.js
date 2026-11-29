@@ -1,6 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
-import { buildCurriculumIndex, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
+import { buildCurriculumIndex, canonicalYear4SpecialtyName, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -114,10 +114,13 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   const groups = new Map();
   const skipped = [];
   const yearImageCounts = new Map(allowedYears.map((year) => [year, 0]));
-  const clinicalYear4Units = new Set([
-    "Internal Medicine", "General Surgery", "Pediatrics and Child Health",
-    "Obstetrics and Gynaecology", "Mental Health/Psychiatry",
-  ]);
+  const year4SpecialtyKeys = [
+    "internal medicine", "general surgery", "pediatrics and child health",
+    "obstetrics and gynaecology", "mental health psychiatry",
+  ];
+  const year4CanonicalUnits = new Map(year4SpecialtyKeys
+    .map((key) => [key, curriculum.byYearAndName.get("4:" + key)])
+    .filter(([, unit]) => Boolean(unit)));
   const year1Units = new Set([
     "Anatomy", "Gross Anatomy Head and Neck", "Embryology", "Aponeurosis - Anatomy", "Aponeurosis - Histology", "Aponeurosis - Embryology",
   ]);
@@ -131,8 +134,10 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       targetUnit = year3SpotUnit;
     } else if (sourceUnit.yearNumber === 1 && !year1Units.has(sourceUnit.name)) {
       continue;
-    } else if (sourceUnit.yearNumber === 4 && !clinicalYear4Units.has(sourceUnit.name)) {
-      continue;
+    } else if (sourceUnit.yearNumber === 4) {
+      const canonicalName = canonicalYear4SpecialtyName(sourceUnit.name);
+      targetUnit = canonicalName ? year4CanonicalUnits.get(canonicalName) : null;
+      if (!targetUnit) continue;
     }
     const sources = extractArticleImageSources(article);
     if (!sources.length) continue;
@@ -153,7 +158,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     if (!allowedYears.includes(year)) return false;
     if (year === 1) return year1Units.has(String(row.name));
     if (year === 3) return String(row.name) === "Spot/Practical Examination";
-    if (year === 4) return clinicalYear4Units.has(String(row.name));
+    if (year === 4) return [...year4CanonicalUnits.values()].some((unit) => unit.id === String(row.id));
     return year === 2;
   });
   const unitStatus = expectedUnits.map((row) => {
