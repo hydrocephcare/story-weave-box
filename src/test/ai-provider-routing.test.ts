@@ -38,6 +38,9 @@ describe("medical content provider separation", () => {
     expect(pageStudy).toContain("env.OMPATH_SUPABASE_AI_TOKEN");
     expect(pageStudy).not.toContain("consumeEntitlement");
     expect(pageStudy).not.toContain("./entitlements.js");
+    expect(pageStudy).toContain("status === 402");
+    expect(pageStudy).toContain("upgrade_required: true");
+    expect(pageStudy).toContain("status === 503");
   });
 
   it("keeps lightweight search prediction free without consuming a generation allowance", () => {
