@@ -550,8 +550,8 @@ export default async function handler(req, res) {
         mcqId = mcq[0]?.id;
         if (!mcqId) { skipped.push(unit + ": a weekly exam already exists for this unit this week."); continue; }
         const essay = await sql.query(
-          "INSERT INTO public.essays(title,category,short_answer_questions,long_answer_questions,published,article_id) VALUES($1,$2,$3::jsonb,$4::jsonb,false,NULL) RETURNING id",
-          [title + " (Sections B & C)", category, JSON.stringify(essays.saqs), JSON.stringify(essays.laqs)],
+          "INSERT INTO public.essays(title,category,short_answer_questions,long_answer_questions,published,article_id) VALUES($1,$2,$3::jsonb,$4::jsonb,false,$5) RETURNING id",
+          [title + " (Sections B & C)", category, JSON.stringify(essays.saqs), JSON.stringify(essays.laqs), sourceArticleIds[0] || null],
         );
         essayId = essay[0]?.id;
         if (!essayId) throw new Error("Written paper could not be saved.");
