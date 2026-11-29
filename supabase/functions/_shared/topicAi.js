@@ -168,6 +168,8 @@ export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys
  * medical editor and verifier.
  */
 export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 55000, maxTokens = 9000, temperature = 0.7 } = {}) {
+  const remote = await remoteProviderCall("grok", prompt, env);
+  if (remote) return remote;
   const keys = parseProviderKeys(
     env.XAI_API_KEYS, env.XAI_API_KEY,
     ...Array.from({ length: 20 }, (_, i) => env["XAI_API_KEY_" + (i + 2)]),
