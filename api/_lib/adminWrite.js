@@ -38,7 +38,7 @@ First identify the exact discipline and topic. Do not force disease headings ont
 For a disease or clinical condition, cover the relevant essentials: definition, epidemiology, aetiology and risk factors, classification, normal physiology where relevant, pathophysiology, clinical features, history and examination, differential diagnosis, investigations with interpretation, diagnostic criteria, severity/staging, management and its rationale, pharmacology and contraindications, complications, prognosis, follow-up and prevention. Include special populations and context relevant to clinical practice in Kenya when useful.
 For other topics, cover their discipline-specific foundations, mechanisms, clinical or practical relevance, interpretation, applications, limitations and exam-relevant distinctions. Define terms and explain mechanisms rather than listing facts.
 Use standard, current textbook and guideline knowledge. Do not invent doses, thresholds, prevalence figures, citations or guideline recommendations. If a point is uncertain or varies by local protocol, state that explicitly.
-Use British spelling, clear "## " headings, short explanatory paragraphs, concise bullets and comparison tables only where useful. Finish with a concise quick-revision section and 6 to 8 exam-style questions with answers and explanations, including applied scenarios when appropriate. Aim for 900 to 1,600 words for a standard topic and expand when the subject requires it; do not pad.
+Use British spelling, numbered "## 1. Heading" sections (at least eight substantive sections for a comprehensive note), short explanatory paragraphs, concise bullets and comparison tables only where useful. Finish with a concise quick-revision section and 8 to 10 clearly labelled "### Question 1" style exam questions with answers and explanations, including applied scenarios when appropriate. Aim for 900 to 1,600 words for a standard topic and expand when the subject requires it; do not pad.
 Choose the best category from this list, exactly as written, or "" if none fits: ${cats.slice(0, 90).join(" | ")}
 Return ONLY JSON: {"title": "clear title, max 70 characters", "category": "...", "year": 1-6 or null, "meta_title": "max 60 characters", "meta_description": "120 to 155 characters", "tags": ["5 to 8 lowercase tags"], "content": "the markdown"}`;
 
@@ -66,7 +66,7 @@ ${text}` : `${body.title ? `Title hint: ${String(body.title).slice(0, 120)}
 ` : ""}${mode === "article" ? "TOPIC" : "TEXT"}:
 ${text}`;
   const msgs = [{ role: "system", content: system }, { role: "user", content: user }];
-  // long writing jobs go to Gemini first (large context, generous free limits); short ones are fine on Groq
+  // Article/note drafts use Grok; admin-requested revisions use Gemini; question-bank tasks use Groq.
   const prefer = mode === "revise" ? "gemini" : mode === "article" || mode === "note" ? "grok" : "groq";
   const got = await askJson(msgs, { prefer, temperature: prefer === "grok" ? 0.7 : 0.3, maxTokens: mode === "mcq_import" ? 7000 : 6500, timeoutMs: 55000, authToken: token });
   if (got.error) return res.status(502).json({ error: got.error });
