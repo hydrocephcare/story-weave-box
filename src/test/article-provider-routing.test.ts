@@ -23,7 +23,8 @@ describe("article publishing AI provider separation", () => {
     expect(generator).toContain("askGeminiModel(repairPrompt");
     expect(generator).toContain("askGeminiModel(base");
     expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"gemini")');
-    expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt");
+    expect(contentReviewer).toContain("buildCheckPrompt({ title, kind, text: piece, coveragePlan });");
+    expect(contentReviewer).toContain("askGeminiModel(prompt");
     expect(contentReviewer).toContain("coveragePlan");
     expect(contentReviewer).toContain("Missing coverage:");
     expect(generator).toContain("coveragePlan:formatArticleBlueprint(blueprint)");
