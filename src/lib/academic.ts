@@ -174,6 +174,54 @@ export async function resolveRevisionTopic(term: string): Promise<ResolvedRevisi
   }
   if (directTopics && directTopics.length > 1) return null;
 
+  // Prefer an approved canonical medical concept when one has been curated.
+  const { data: concepts } = await supabase
+    .from("medical_concepts")
+    .select("id, canonical_term, preferred_topic_id, unit_id")
+    .eq("enabled", true)
+    .eq("approved", true)
+    .ilike("canonical_term", query)
+    .limit(3);
+
+  if (concepts?.length === 1) {
+    const concept = concepts[0];
+    return {
+      topicId: concept.preferred_topic_id || null,
+      unitId: concept.unit_id || null,
+      canonicalTerm: concept.canonical_term,
+      matchType: "approved_alias",
+    };
+  }
+  if (concepts && concepts.length > 1) return null;
+
+  const { data: conceptAliases } = await supabase
+    .from("medical_concept_aliases")
+    .select("concept_id")
+    .eq("approved", true)
+    .ilike("alias", query)
+    .limit(5);
+
+  const conceptIds = [...new Set((conceptAliases || []).map((row) => row.concept_id))];
+  if (conceptIds.length) {
+    const { data: aliasConcepts } = await supabase
+      .from("medical_concepts")
+      .select("id, canonical_term, preferred_topic_id, unit_id")
+      .in("id", conceptIds)
+      .eq("enabled", true)
+      .eq("approved", true)
+      .limit(5);
+    if (aliasConcepts?.length === 1) {
+      const concept = aliasConcepts[0];
+      return {
+        topicId: concept.preferred_topic_id || null,
+        unitId: concept.unit_id || null,
+        canonicalTerm: concept.canonical_term,
+        matchType: "approved_alias",
+      };
+    }
+    if (aliasConcepts && aliasConcepts.length > 1) return null;
+  }
+
   const { data: aliases } = await supabase
     .from("search_aliases")
     .select("canonical_term, topic_id, unit_id, priority")
