@@ -158,7 +158,7 @@ export interface ResolvedRevisionTopic {
  * mappings. This deliberately does not fuzzy-match broad topic-page categories.
  */
 export async function resolveRevisionTopic(term: string): Promise<ResolvedRevisionTopic | null> {
-  const query = term.trim().replace(/\\s+/g, " ");
+  const query = term.trim().replace(/\s+/g, " ");
   if (!query || query.length > 160) return null;
 
   const { data: directTopics } = await supabase
