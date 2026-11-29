@@ -2,7 +2,7 @@ import fs from "node:fs";
 
 const read = (p) => fs.readFileSync(p, "utf8");
 const meta = read("api/og-meta.ts");
-const vercel = JSON.parse(read("vercel.json"));
+const pagesMiddleware = read("functions/_middleware.ts");
 const sitemap = read("api/sitemap.js");
 const sitemapIndex = read("api/_lib/sitemap-index.js");
 const robots = read("public/robots.txt");
@@ -26,20 +26,14 @@ const checks = [
   ["exam start routes are excluded from the sitemap", sitemap.includes("exams") && sitemap.includes("start")],
   ["sitemap filters known removed URLs", sitemap.includes("REMOVED_404") && sitemap.includes("weekly-pathology-exam-april-3-2026-sections-b-and-c")],
   ["metadata API recognises both SEO audit user agents as crawlers", meta.includes('ua.includes("openseo-audit")') && meta.includes('ua.includes("ompathstudymonitor")')],
-  ["homepage crawlers receive the full static prerender rather than the lightweight metadata API", !vercel.rewrites.some((r) => r.source === "/" && r.destination === "/api/og-meta?path=/")],
-  ["topic crawlers use the rich static topic prerender instead of thin API metadata", !vercel.rewrites.some((r) => r.source === "/topic/:slug" && r.destination === "/api/og-meta?path=/topic/:slug")],
+  ["Cloudflare Pages routes crawler requests through the full metadata renderer", pagesMiddleware.includes('const target = new URL("/api/og-meta", request.url)') && pagesMiddleware.includes("return mainOgMeta(new Request(target, request));")],
+  ["Cloudflare Pages preserves the requested topic path for crawler metadata", pagesMiddleware.includes('target.searchParams.set("path", path + url.search)') && pagesMiddleware.includes("mainOgMeta(new Request(target, request))")],
   ["story crawler metadata includes sanitised article body content", meta.includes("function storyPlainText") && meta.includes("function storyBodyHtml") && meta.includes("bodyExtra = \"<article>\" + storyBodyHtml(rawStory) + \"</article>\"") && meta.includes("articleBody: plainStory.slice(0, 12000)")],
   ["crawler metadata reads generated topic JSON pages", meta.includes("/topics/") && meta.includes("topicSlug") && meta.includes("topicRes.status !== 404")],
   ["essay crawler metadata combines duplicate slug records", meta.includes("source_count: rows.length") && meta.includes('mergeQuestions("short_answer_questions")')],
   ["browser essay lookup uses the same six-to-twelve character ID suffix rule", essayPage.includes("replace(/-[0-9a-f]{6,12}$/i")],
   ["shelf-rise keyframes use valid top-level CSS syntax", css.includes("@keyframes shelf-rise") && !css.includes(".paper-body@keyframes shelf-rise")],
-  ["all crawler rewrites include the audit and production-monitor user agents", (() => {
-    const rules = (vercel.rewrites || []).filter((r) => (r.has || []).some((h) => h.type === "header" && h.key.toLowerCase() === "user-agent"));
-    return rules.length > 0 && rules.every((r) => {
-      const ua = r.has.find((h) => h.type === "header" && h.key.toLowerCase() === "user-agent").value;
-      return ua.includes("OpenSEO-Audit") && ua.includes("OmpathStudySEOMonitor");
-    });
-  })()],
+  ["Cloudflare Pages crawler detection includes SEO audit and production-monitor user agents", pagesMiddleware.includes("openseo-audit") && pagesMiddleware.includes("ompathstudymonitor")],
   ["production SEO monitor uses the crawler-specific route and rejects generic page titles", auditScript.includes('const UA = "OpenSEO-Audit/1.0 OmpathStudySEOMonitor/1.0"') && auditScript.includes("generic app-shell title") && auditScript.includes("missing a primary H1 heading") && auditScript.includes("hidden from crawlers") && auditScript.includes("MIN_VISIBLE_WORDS") && auditScript.includes("visibleWordCount(html)") && auditScript.includes("too thin for indexing") && auditScript.includes("hidden prerender wrapper or blocking loader")],
   ["production SEO monitor detects duplicate titles across sitemap samples", auditScript.includes("const titleOwners = new Map()") && auditScript.includes("Duplicate page title")],
   ["static note metadata is length-limited and the AUB page uses concise O&G metadata", seoLib.includes("buildStaticNoteMeta") && staticNotePage.includes("buildStaticNoteMeta(note)") && seoLib.includes("candidate.length <= 60") && seoLib.includes("plain.length > 160")],
