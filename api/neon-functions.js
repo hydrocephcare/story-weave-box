@@ -8,6 +8,7 @@ import { initiate as oneKittyInitiate, callback as oneKittyCallback } from "./_l
 import paperDoctor from "./_lib/paperDoctor.js";
 import generateContent from "./_lib/generateContent.js";
 import mcqQualityFix from "./_lib/mcqQualityFix.js";
+import topicSubmit from "./_lib/topicSubmit.js";
 
 /** Neon-backed function dispatcher for Cloudflare Pages and crawler requests. */
 export const config = { maxDuration: 120 };
@@ -18,6 +19,7 @@ export default async function handler(req, res) {
   }
 
   if (name === "topic-maintenance") return topicMaintenance(req, res);
+  if (name === "topic-submit") return topicSubmit(req, res);
   if (name === "send-notification") return sendNotification(req, res);
   if (name === "generate-exam") return generateExam(req, res);
   if (name === "transcribe") return transcribe(req, res);
