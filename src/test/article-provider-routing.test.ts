@@ -8,9 +8,14 @@ const legacyWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
 const adminPage = fs.readFileSync("src/pages/Admin.tsx", "utf8");
 
 describe("article publishing AI provider separation", () => {
-  it("uses xAI Grok for the initial article draft, never Groq", () => {
-    expect(generator).toContain("askGrokModel(base");
-    expect(generator).not.toContain("askGroqModel");
+  it("uses xAI Grok for article drafts while reserving Groq for structured question banks", () => {
+    const articleStart = generator.indexOf("async function generateReviewedArticle");
+    const articleEnd = generator.indexOf("export default async function handler", articleStart);
+    const articlePipeline = generator.slice(articleStart, articleEnd);
+    expect(articlePipeline).toContain("askGrokModel(base");
+    expect(articlePipeline).not.toContain("askGroqModel");
+    expect(generator).toContain("askGroqModel");
+    expect(generator).toContain("askGroqModel(messages.map");
     const start = aiProviders.indexOf("export async function askGrokModel");
     const end = aiProviders.indexOf("export async function remoteProviderCall", start);
     const grokImplementation = aiProviders.slice(start, end);
