@@ -241,7 +241,9 @@ Deno.serve(async(req:Request)=>{
       providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length},grok:{...grok,configuredKeys:x.length,provider:"xAI"}},
       neonStorage:storage,auth:{ok:true},functionVersion:"ompath-ai"},200,origin);
   }
-  if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)
+  // Use the same parser as the provider adapters so numbered key slots
+  // (GROQ_API_KEY_2… and GEMINI_API_KEY_2…) are not mistaken for missing config.
+  if(!providerKeys(env,"GROQ").length&&!providerKeys(env,"GEMINI").length)
     return reply({error:"ai_provider_not_configured"},503,origin);
 
   // Full topic generation runs on Supabase. Neon remains the source of truth for topic_pages.
