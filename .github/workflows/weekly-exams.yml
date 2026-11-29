@@ -1,0 +1,69 @@
+name: Weekly medical examinations
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: ompathstudy-weekly-exams
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Generate one due unit exam for each academic year
+        env:
+          ACTIONS_ID_TOKEN_REQUEST_URL: \u0024{{ secrets.ACTIONS_ID_TOKEN_REQUEST_URL }}
+          ACTIONS_ID_TOKEN_REQUEST_TOKEN: \u0024{{ secrets.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
+        run: |
+          node --input-type=module <<'NODE'
+          const endpoint = "https://ompathstudy.com/api/ai?task=generateExam";
+
+          async function getOidcToken() {
+            const url = new URL(process.env.ACTIONS_ID_TOKEN_REQUEST_URL);
+            url.searchParams.set("audience", "ompathstudy-weekly-exams");
+            const response = await fetch(url, {
+              headers: { Authorization: "Bearer " + process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN },
+            });
+            if (!response.ok) throw new Error("GitHub OIDC token request failed: " + response.status);
+            const data = await response.json();
+            if (!data.value) throw new Error("GitHub OIDC response did not contain a token.");
+            return data.value;
+          }
+
+          for (const year of [1, 2, 3, 4]) {
+            const oidc = await getOidcToken();
+            const response = await fetch(endpoint, {
+              method: "POST",
+              headers: {
+                "content-type": "application/json",
+                "x-github-oidc": oidc,
+              },
+              body: JSON.stringify({ year, units: 1, layout: "mixed", scheduled: true }),
+              signal: AbortSignal.timeout(240000),
+            });
+            const result = await response.json().catch(() => ({}));
+            if (!response.ok) {
+              throw new Error("Year " + year + " exam generation failed (" + response.status + "): " + (result.error || "unknown error"));
+            }
+            const exams = Array.isArray(result.exams) ? result.exams : [];
+            console.log(JSON.stringify({
+              year,
+              unit_count: result.unit_count || 0,
+              exams: exams.map((exam) => ({
+                unit: exam.unit,
+                mcq_count: exam.mcq_count,
+                saq_count: exam.saq_count,
+                laq_count: exam.laq_count,
+              })),
+              skipped: result.skipped || [],
+            }));
+          }
+          NODE
