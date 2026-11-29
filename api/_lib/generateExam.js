@@ -204,16 +204,8 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 1));
   const chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, (group) => group.sources.length);
   if (!chosen.length) {
-    const status = allowedYears.map((year) => ({
-      year,
-      image_sources: yearImageCounts.get(year) || 0,
-      ready: false,
-      reason: (yearImageCounts.get(year) || 0) === 0
-        ? "No reusable published image sources are currently indexed for this year."
-        : "No unit has enough distinct image sources for a safe spot paper, or its seven-day cooldown is active.",
-    }));
     return send(res, 200, {
-      success: true, type: "spot", unit_count: 0, exams: [], year_status: status,
+      success: true, type: "spot", unit_count: 0, exams: [],
       skipped: ["No image spot papers were generated. Missing or insufficient images are not replaced with invented media."],
       year_status: yearStatus, unit_status: unitStatus,
     });
