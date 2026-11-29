@@ -169,7 +169,7 @@ export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys
  */
 export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 55000, maxTokens = 9000, temperature = 0.7 } = {}) {
   const keys = parseProviderKeys(
-    env.XAI_API_KEYS, env.XAI_API_KEY, env.GROK_API_KEYS, env.GROK_API_KEY,
+    env.XAI_API_KEYS, env.XAI_API_KEY,
     ...Array.from({ length: 20 }, (_, i) => env["XAI_API_KEY_" + (i + 2)]),
   );
   const models = String(env.GROK_MODELS ?? env.XAI_MODELS ?? "grok-4.7").split(",").map((model) => model.trim()).filter(Boolean);
