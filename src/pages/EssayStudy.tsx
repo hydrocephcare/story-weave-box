@@ -1,12 +1,14 @@
 import { useState, useEffect } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Loader2, ChevronDown, ChevronUp, FileText, BookOpen } from "lucide-react";
+import { ArrowLeft, Loader2, ChevronDown, ChevronUp, FileText, BookOpen, Lock, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { getArticleById, getCategoryDisplayName, buildBlogPath } from "@/lib/store";
 import { motion, AnimatePresence } from "framer-motion";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import SaqPractice from "@/components/SaqPractice";
+import { useAccess } from "@/lib/access";
+import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 
 interface Essay {
   id: string;
@@ -23,6 +25,7 @@ export default function EssayStudy() {
   const location = useLocation();
   const navigate = useNavigate();
   const [essay, setEssay] = useState<Essay | null>(null);
+  const access = useAccess();
   const [loading, setLoading] = useState(true);
   const [openSaq, setOpenSaq] = useState<Set<number>>(new Set());
   const [openLaq, setOpenLaq] = useState<Set<number>>(new Set());
@@ -220,15 +223,15 @@ export default function EssayStudy() {
           <div className="space-y-2">
             {essay.long_answer_questions.map((q, i) => (
               <div key={i} className="overflow-hidden rounded-xl border border-border bg-card">
-                <button onClick={() => toggleLaq(i)} className="flex w-full items-start justify-between gap-3 p-4 text-left">
+                <button onClick={() => access.canReveal ? toggleLaq(i) : openSubscribePrompt("Subscribe or restore your pass to reveal this model answer.")} aria-expanded={access.canReveal && openLaq.has(i)} className="flex w-full items-start justify-between gap-3 p-4 text-left">
                   <div className="flex min-w-0 flex-1 items-start gap-2">
                     <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs font-bold text-accent-foreground">{i + 1}</span>
                     <p className="break-words text-sm font-medium text-foreground">{q.question}</p>
                   </div>
-                  {openLaq.has(i) ? <ChevronUp className="mt-1 h-4 w-4 shrink-0 text-muted-foreground" /> : <ChevronDown className="mt-1 h-4 w-4 shrink-0 text-muted-foreground" />}
+                  <span className="mt-1 inline-flex shrink-0 items-center gap-1.5 text-xs font-bold text-primary">{access.canReveal ? <Eye className="h-4 w-4" /> : <Lock className="h-4 w-4" />}{access.canReveal ? (openLaq.has(i) ? "Hide answer" : "Reveal answer") : "Reveal (subscription)"}{access.canReveal && (openLaq.has(i) ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />)}</span>
                 </button>
                 <AnimatePresence>
-                  {openLaq.has(i) && (
+                  {access.canReveal && openLaq.has(i) && (
                     <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
                       <div className="px-4 pb-4 pl-12">
                         <div className="rounded-lg border border-blue-500/20 bg-blue-500/5 p-3">
