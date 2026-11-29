@@ -237,6 +237,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       "Create one medical image-spot MCQ for every supplied image, for a Year " + group.unit.yearNumber + " MBChB practical examination.",
       "The image itself will be displayed to the student. Use its supplied caption and nearby article text as the evidence for the answer.",
       "Ask the candidate to identify a visible structure, histological tissue, embryological finding, organism, pathology, radiograph, clinical sign or procedure only when supported by the supplied caption/context.",
+      "Do not copy the image caption or reveal the target diagnosis/structure in the question stem; the image is displayed separately and the caption is private source evidence only.",
       "If the source does not support visual identification, ask a clinically relevant interpretation question grounded in that article instead. Never invent a label or claim to have visually inspected the image.",
       "Each item must have exactly five plausible options, one defensible best answer, and a concise explanation.",
       "Return ONLY a JSON array with objects: image_index (zero-based), question, options (five strings), correct_answer (zero-based integer), explanation.",
