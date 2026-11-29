@@ -312,11 +312,12 @@ function SaqCard({ item }: { item: SaqItem }) {
   const access = useAccess();
   const locked = !access.canReveal;
   const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }).html, [item.answer]);
+  const questionHtml = useMemo(() => mdToHtml(item.stem, { skipTitle: true }).html, [item.stem]);
   return (
     <article className="rounded-xl border border-border bg-card p-4 sm:p-5">
       <div className="flex items-start gap-3">
         <span className="mt-0.5 flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 px-1 text-xs font-bold text-primary">{item.n}</span>
-        <h3 className="flex-1 font-serif text-base font-bold leading-snug text-foreground sm:text-lg"><Inline text={item.stem} /></h3>
+        <div className="note-body min-w-0 flex-1 text-foreground" dangerouslySetInnerHTML={{ __html: questionHtml }} />
       </div>
       {item.answer && (
         <div className="mt-3">
