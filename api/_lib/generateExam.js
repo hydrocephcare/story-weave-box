@@ -1,5 +1,4 @@
 import { neon } from "@neondatabase/serverless";
-import { randomBytes } from "node:crypto";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
@@ -7,6 +6,7 @@ import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 
 const send = (res, status, data) => res.status(status).json(data);
+const randomHex = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (value) => value.toString(16).padStart(2, "0")).join("");
 const parseBody = (body) => typeof body === "string" ? JSON.parse(body || "{}") : body || {};
 const db = () => {
   const url = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
@@ -35,7 +35,7 @@ function parseMcqs(raw) {
       options: q.options.slice(0, 5).map((x) => String(x).trim()),
       correct_answer: Number.isInteger(q.correct_answer) ? Math.max(0, Math.min(4, q.correct_answer)) : 0,
       explanation: String(q.explanation || "").trim(),
-      image_url: /^https?:\\/\\//i.test(String(q.image_url || "")) ? String(q.image_url).trim() : undefined,
+      image_url: /^https?:\/\//i.test(String(q.image_url || "")) ? String(q.image_url).trim() : undefined,
       image_alt: String(q.image_alt || "").trim(),
     }));
   } catch { return []; }
@@ -251,7 +251,7 @@ export default async function handler(req, res) {
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;
       const category = "Weekly Exam: Year " + group.unit.yearNumber + ": " + unit;
-      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomBytes(4).toString("hex");
+      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomHex();
       let mcqId = null, essayId = null;
       try {
         const mcq = await sql.query(
