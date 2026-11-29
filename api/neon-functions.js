@@ -5,7 +5,6 @@ import generateExam from "./_lib/generateExam.js";
 import transcribe from "./_lib/transcribe.js";
 import aiCases from "./_lib/ai-cases.js";
 import { initiate as oneKittyInitiate, callback as oneKittyCallback } from "./_lib/onekitty.js";
-import blogPolishQueue from "./_lib/blogPolishQueue.js";
 import paperDoctor from "./_lib/paperDoctor.js";
 import generateContent from "./_lib/generateContent.js";
 import mcqQualityFix from "./_lib/mcqQualityFix.js";
@@ -25,7 +24,7 @@ export default async function handler(req, res) {
   if (name === "ai-cases") return aiCases(req, res);
   if (name === "onekitty-initiate") return oneKittyInitiate(req, res);
   if (name === "onekitty-callback") return oneKittyCallback(req, res);
-  if (name === "blog-polish-queue") return blogPolishQueue(req, res);
+  if (name === "blog-polish-queue") return res.status(410).json({ error: "Scheduled article polishing is disabled. Reviews now run only when a public article is opened." });
   if (name === "paper-doctor") return paperDoctor(req, res);
   if (name === "generate-content") return generateContent(req, res);
   if (name === "mcq-quality-fix") return mcqQualityFix(req, res);
