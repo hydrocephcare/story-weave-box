@@ -94,7 +94,7 @@ export function parseSpotMcqs(raw, sources) {
         correct_answer: correct,
         explanation: String(item.explanation || "").trim(),
         image_url: source.image_url,
-        image_alt: source.image_alt,
+        image_alt: "Medical spot examination image",
       }];
     });
   } catch {
