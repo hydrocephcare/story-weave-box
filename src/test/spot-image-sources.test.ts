@@ -15,6 +15,16 @@ describe("spot exam image sources", () => {
     expect(sources[0].context).toContain("Answer");
   });
 
+  it("resolves approved same-site paper image paths", () => {
+    const sources = extractArticleImageSources({
+      title: "Clinical biochemistry past paper",
+      category: "Year 2: Clinical Biochemistry",
+      content: "![Chemical structure](/papers-img/bisphenol-a-question.png)",
+    });
+    expect(sources).toHaveLength(1);
+    expect(sources[0].image_url).toBe("https://ompathstudy.com/papers-img/bisphenol-a-question.png");
+  });
+
   it("rejects insecure and local image URLs", () => {
     const sources = extractArticleImageSources({
       title: "Unsafe source",
