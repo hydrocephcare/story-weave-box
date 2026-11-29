@@ -66,7 +66,12 @@ jobs:
         id: image_sitemap
         continue-on-error: true
         run: node scripts/seo/image-sitemap.mjs
+      - name: Verify Groq drafting and Gemini clinical review
+        id: ai_provider_health
+        continue-on-error: true
+        run: node scripts/topics/verify-providers.mjs
       - name: Generate, independently review with Supabase AI and publish topic pages to Neon
+        if: steps.ai_provider_health.outcome == 'success'
         id: topic_pages
         continue-on-error: true
         run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event_name == 'push' && '4') || '50' }} --parallel=1
@@ -82,6 +87,7 @@ jobs:
         if: always()
         run: node scripts/git/commit-generated.mjs "Daily comprehensive topic pages" public/topics src/data/topicAi public/image-sitemap.xml
       - name: Regenerate and Gemini-review legacy published topics
+        if: steps.ai_provider_health.outcome == 'success'
         id: legacy_review
         continue-on-error: true
         timeout-minutes: 30
@@ -90,6 +96,7 @@ jobs:
           TOPIC_REVIEW_PARALLEL: "1"
         run: node scripts/topics/review-database-pages.mjs
       - name: Generate comprehensive deep exam notes for live topic pages
+        if: steps.ai_provider_health.outcome == 'success'
         id: live_deep
         continue-on-error: true
         timeout-minutes: 60
@@ -98,6 +105,7 @@ jobs:
           TOPIC_DEEP_DB_PARALLEL: "1"
         run: node scripts/topics/deep-fill-database.mjs
       - name: Fill the static topic corpus deep-note queue
+        if: steps.ai_provider_health.outcome == 'success'
         id: static_deep
         continue-on-error: true
         timeout-minutes: 45
@@ -111,11 +119,13 @@ jobs:
         continue-on-error: true
         run: node scripts/seo/image-sitemap.mjs
       - name: Cross-check library notes
+        if: steps.ai_provider_health.outcome == 'success'
         id: note_check
         continue-on-error: true
         timeout-minutes: 30
         run: node scripts/imed/validate-notes.mjs ${{ inputs.check || (github.event_name == 'push' && '4') || '40' }}
       - name: Generate note-based MCQ banks through Supabase AI and save them to Neon
+        if: steps.ai_provider_health.outcome == 'success'
         id: note_mcqs
         continue-on-error: true
         timeout-minutes: 45
@@ -123,6 +133,7 @@ jobs:
           NOTE_MCQ_COUNT: ${{ inputs.mcqs || '4' }}
         run: node scripts/topics/generate-note-banks.mjs mcqs
       - name: Generate note-based flashcard decks through Supabase AI and save them to Neon
+        if: steps.ai_provider_health.outcome == 'success'
         id: note_flashcards
         continue-on-error: true
         timeout-minutes: 45
@@ -130,6 +141,7 @@ jobs:
           NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '4' }}
         run: node scripts/topics/generate-note-banks.mjs flashcards
       - name: Write page summaries
+        if: steps.ai_provider_health.outcome == 'success'
         id: summaries
         continue-on-error: true
         timeout-minutes: 15
@@ -156,7 +168,7 @@ jobs:
           NOTE_FLASHCARDS: ${{ steps.note_flashcards.outcome }}
         run: |
           failed=0
-          for value in "$REBUILD" "$TOPICS" "$LEGACY_REVIEW" "$LIVE_DEEP" "$STATIC_DEEP" "$NOTE_CHECK" "$NOTE_MCQS" "$NOTE_FLASHCARDS" "$MERGE_NEW" "$MERGE_DEEP" "$IMAGE_INITIAL" "$IMAGE_NEW" "$IMAGE_FINAL" "$SUMMARIES"; do
+          for value in "$REBUILD" "$AI_PROVIDER_HEALTH" "$TOPICS" "$LEGACY_REVIEW" "$LIVE_DEEP" "$STATIC_DEEP" "$NOTE_CHECK" "$NOTE_MCQS" "$NOTE_FLASHCARDS" "$MERGE_NEW" "$MERGE_DEEP" "$IMAGE_INITIAL" "$IMAGE_NEW" "$IMAGE_FINAL" "$SUMMARIES"; do
             echo "$value"
             if [ "$value" != "success" ]; then failed=1; fi
           done
