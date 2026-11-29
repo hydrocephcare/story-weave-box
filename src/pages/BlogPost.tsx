@@ -2064,6 +2064,7 @@ export default function BlogPost() {
       category={article.category}
       paperLine={paperLine}
       aiReviewStatus={(article as any).ai_review_status}
+      aiReviewCount={(article as any).ai_review_count}
       verificationStatus={(article as any).verification_status}
     />
   );
