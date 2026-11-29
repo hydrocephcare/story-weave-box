@@ -5,7 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import PolishConnect from "@/components/PolishConnect";
 
 interface RecentRow { article_id: string; status: string; verification_count: number; ai_review_status: string | null; ai_reviewed_at: string | null; last_changes?: { summary?: string; changed?: boolean } | null; articles: { title: string; category: string; slug: string | null } | null }
-interface Row { article_id: string; status: string; verdict: string | null; reason: string | null; title: string | null; updated_at: string; ai_review_status: string | null; ai_review_issues: any[] | null; verification_count?: number; last_changes?: { changed?: boolean; summary?: string } | null; last_opened_at?: string | null; articles: { title: string; category: string; slug: string | null } | null }
+interface Row { article_id: string; status: string; verdict: string | null; reason: string | null; title: string | null; updated_at: string; ai_review_status: string | null; ai_review_issues: any[] | null; verification_count?: number; last_changes?: { changed?: boolean; summary?: string; issues_fixed?: any[] } | null; last_opened_at?: string | null; articles: { title: string; category: string; slug: string | null } | null }
 type Db = { from: (t: string) => any };
 
 /** /admin/polish: what the polish has done, and the blogs it thinks are weak or irrelevant. Nothing is deleted without a tap here. */
@@ -110,6 +110,13 @@ export default function AdminPolish() {
                       <span className="shrink-0 rounded-full border border-border px-3 py-1 text-xs font-semibold">{r.verification_count} {r.verification_count === 1 ? "check" : "checks"}</span>
                     </div>
                     <p className="mt-2 text-sm text-muted-foreground">{r.last_changes?.summary || (r.ai_review_status === "passed" ? "Gemini review passed." : "Review did not pass.")}</p>
+                    {Array.isArray(r.last_changes?.issues_fixed) && r.last_changes.issues_fixed.length > 0 && (
+                      <ul className="mt-2 space-y-1 pl-4 text-xs text-muted-foreground">
+                        {r.last_changes.issues_fixed.slice(0, 5).map((issue: any, index: number) => (
+                          <li key={index}>Corrected: {issue.problem || issue.where || "Content issue"}{issue.fix ? " — " + issue.fix : ""}</li>
+                        ))}
+                      </ul>
+                    )}
                     {r.articles?.slug && <Link to={"/blog/" + r.articles.slug} className="mt-2 inline-block text-sm font-semibold text-primary hover:underline">Open article</Link>}
                   </li>
                 ))}
