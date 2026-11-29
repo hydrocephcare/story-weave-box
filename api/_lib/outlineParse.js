@@ -9,15 +9,7 @@ async function askJson(prompt, env) {
   return askModel(prompt, { env, timeoutMs: 40000, maxTokens: 6000 });
 }
 
-const PROMPT = (chunk, ctx) => `You read a medical school course outline and list what is taught, week by week.
-${ctx}
-Return ONLY a JSON object: {"items":[{"week":"Week 3","topic":"short topic name","lecturer":"Dr Name or empty","detail":"one short line or empty"}]}
-Rules: one item per lecture or topic; keep the document's own wording for the topic (shortened, no numbering); "week" is "Week N" or a range like "Week 3-4" (empty if the document gives none); never invent lecturers; skip headings, aims, assessment rules, book lists and page numbers.
-
-OUTLINE TEXT:
-"""
-${chunk}
-"""`;
+const PROMPT = (chunk, ctx) => "You are a careful academic curriculum extraction assistant. Extract explicit curriculum metadata and the teaching outline from the source.\n" + ctx + "\nReturn ONLY JSON: {\"year\":4,\"semester\":2,\"unit\":\"Internal Medicine\",\"course_code\":\"\",\"items\":[{\"week\":\"Week 3\",\"topic\":\"short topic name\",\"lecturer\":\"Dr Name or empty\",\"detail\":\"one short line or empty\"}]}\nRules: year is integer 1-6 only when explicitly stated, else null; semester is integer 1-3 only when explicitly stated, else null; unit is official course name only when supported by source, else empty; course_code only when explicitly present, else empty. Never guess missing metadata. One item per lecture/topic; preserve source wording, shortened without numbering. Week is Week N or range, empty if absent. Never invent lecturers. Skip headings, aims, assessment rules, book lists and page numbers. For a combined document, return only the dominant clearly identified unit or empty if unclear.\nSOURCE:\n\"\"\"\n" + chunk + "\n\"\"\"";
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
@@ -26,11 +18,11 @@ export default async function handler(req, res) {
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const text = String(body.text ?? "").replace(/\r/g, "").trim();
   if (text.length < 40) return res.status(400).json({ error: "Paste the outline text first." });
-  const ctx = `Year ${Number(body.year) || "?"}, semester ${String(body.semester ?? "?").slice(0, 12)}${body.unit ? `, unit ${String(body.unit).slice(0, 80)}` : ""}.`;
+  const ctx = `Administrator hints (not authoritative): year ${Number(body.year) || "unspecified"}, semester ${String(body.semester ?? "unspecified").slice(0, 12)}${body.unit ? `, unit ${String(body.unit).slice(0, 80)}` : ""}. Prefer explicit source text.`;
   const env = supabaseAiEnv(req);
   // long outlines are read in pieces so nothing is cut off
   const pieces = []; for (let i = 0; i < Math.min(text.length, 60000); i += 7000) pieces.push(text.slice(i, i + 7500));
-  const items = []; const seen = new Set();
+  const items = []; const seen = new Set();\n  let detected = { year: null, semester: null, unit: "", course_code: "" };
   try {
     for (const piece of pieces) {
       let parsed = null;
@@ -41,7 +33,7 @@ export default async function handler(req, res) {
           parsed = m ? JSON.parse(m[0]) : null;
         } catch { parsed = null; }
       }
-      for (const r of Array.isArray(parsed?.items) ? parsed.items : []) {
+      if (!detected.unit && parsed) detected = { year: Number.isInteger(parsed.year) && parsed.year >= 1 && parsed.year <= 6 ? parsed.year : null, semester: Number.isInteger(parsed.semester) && parsed.semester >= 1 && parsed.semester <= 3 ? parsed.semester : null, unit: String(parsed.unit ?? "").trim().slice(0, 120), course_code: String(parsed.course_code ?? "").trim().slice(0, 40) };\n      for (const r of Array.isArray(parsed?.items) ? parsed.items : []) {
         const topic = String(r?.topic ?? "").replace(/\s+/g, " ").trim().slice(0, 140);
         if (topic.length < 3) continue;
         const key = `${r.week}|${topic}`.toLowerCase();
@@ -51,5 +43,5 @@ export default async function handler(req, res) {
     }
   } catch { /* fall through with what was read */ }
   if (!items.length) return res.status(502).json({ error: "The AI could not read this outline. Try again, or paste a cleaner copy." });
-  return res.status(200).json({ items: items.slice(0, 400) });
+  return res.status(200).json({ ...detected, items: items.slice(0, 400) });
 }
