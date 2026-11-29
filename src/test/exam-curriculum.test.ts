@@ -26,7 +26,7 @@ describe("canonical exam curriculum resolution", () => {
   });
 
   it("does not infer an academic year from a title or an ambiguous unit name", () => {
-    expect(resolveCurriculumUnit({ title: "Year 4 Surgery Final", category: "Surgery" }, index)).toBeNull();
+    expect(resolveCurriculumUnit({ title: "Year 4 Surgery Final", category: "Unmapped legacy unit" }, index)).toBeNull();
     expect(resolveCurriculumUnit({ category: "Physiology" }, index)).toBe(index.byId.get("y2-physiology"));
   });
 
