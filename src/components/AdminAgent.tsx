@@ -242,7 +242,8 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
       if (!add.length) add.push({ kind: "text", role: "assistant", content: out.actions.length ? "Here is what I will do:" : "Nothing to do there." });
       setFeed((f) => { const base = f.length; const next = [...f, ...add]; if (world.autorun) window.setTimeout(() => void autoPublish(base, add), 0); return next; });
       const rest = out.actions.filter((a) => !["go_to", ...DRAFTERS].includes(a.tool) && !READ_ONLY.has(a.tool));
-      if (rest.length) await execute(describe(rest, world), world);
+      const ready = rest.map((a) => a.tool === "prepare_curriculum_plan" ? { ...a, args: { ...a.args, source } } : a);
+      if (ready.length) await execute(describe(ready, world), world);
     } catch (e: any) { setError(e?.message || "Something went wrong."); }
     finally { setBusy(false); }
   }
