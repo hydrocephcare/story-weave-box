@@ -1,8 +1,6 @@
 // POST /api/ai-polish { id }: runs a fresh Gemini editorial/clinical review whenever a real reader opens a public article.
 // Grok is used for the initial article draft; Gemini refines and independently checks the result on every later access.
 // Passed corrections are written to articles.content so every reader and every refresh receives the same saved version.
-import { askGrokModel } from "../../supabase/functions/_shared/topicAi.js";
-import { polishArticle } from "./blogPolishRun.js";
 import { verifyBlogContent } from "./blogPolishVerify.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
@@ -35,7 +33,6 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const workflow = await isTrustedBlogWorkflow(req.headers.authorization);
-  const xai = String(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || process.env.GROK_API_KEYS || process.env.GROK_API_KEY || "").trim();
   const gem = String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "").trim();
   if (!gem) return res.status(503).json({ status: "unavailable", reason: "Gemini review is not configured." });
   const sql = getPolishSql();
@@ -85,32 +82,17 @@ export default async function handler(req, res) {
   if (!claimed.length) return res.status(200).json({ status: "working", more: false });
 
   const env = supabaseAiEnv(req, { workflow });
-  let drafted = null;
-  let candidate = String(article.content || "");
-  const firstReview = Number(existing?.verification_count || 0) === 0;
+  const candidate = String(article.content || "");
 
   try {
-    // Grok creates/enriches the initial article draft once. Repeated opens do not pay for another Grok rewrite.
-    if (firstReview && xai) {
-      try {
-        const ask = (prompt, timeoutMs, maxTokens) => askGrokModel(prompt, {
-          env: { ...env, XAI_API_KEYS: xai, GROK_MODELS: process.env.GROK_MODELS },
-          timeoutMs, maxTokens,
-        }).then((result) => result.text);
-        drafted = await polishArticle(article, ask, { chunk: false });
-        if (drafted?.content && drafted.status === "done") candidate = drafted.content;
-      } catch (error) {
-        // An existing published article can still receive Gemini review if the Grok writer is temporarily unavailable.
-        console.warn("[article-review] Grok initial draft unavailable:", String(error?.message || error).slice(0, 180));
-      }
-    }
-
-    const review = await verifyBlogContent({ ...article, content: candidate }, candidate, env, { allowRepair: true, timeoutMs: 35000 });
+    // Grok writes the initial draft at publication. This access-triggered stage is Gemini-only:
+    // it refines and independently checks the current saved article without paying for a second Grok draft.
+    const review = await verifyBlogContent(article, candidate, env, { allowRepair: true, timeoutMs: 15000 });
     const passed = review.status === "passed" && Boolean(review.content);
     const finalContent = passed ? review.content : String(article.content || "");
     const image = firstImage(finalContent) || article.featured_image || article.og_image_url || null;
-    const metaTitle = String(drafted?.title || article.meta_title || article.title || "Medical study notes").trim().slice(0, 60);
-    const metaDesc = metaDescription(article, finalContent, drafted);
+    const metaTitle = String(article.meta_title || article.title || "Medical study notes").trim().slice(0, 60);
+    const metaDesc = metaDescription(article, finalContent, null);
     const beforeWords = wordCount(article.content);
     const afterWords = wordCount(finalContent);
     const changed = passed && finalContent !== String(article.content || "");
@@ -167,7 +149,7 @@ export default async function handler(req, res) {
         updated_at=now()
        WHERE article_id=$1 RETURNING verification_count`,
       [id, metaTitle, metaDesc, finalText, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
-        firstReview ? "grok+gemini" : "gemini", finalPassed ? "passed" : "held", review.model || "Gemini",
+        "gemini", finalPassed ? "passed" : "held", review.model || "Gemini",
         review.at || new Date().toISOString(), issuesJson, changesJson, historyJson],
     );
     return res.status(200).json({
