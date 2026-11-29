@@ -1,6 +1,6 @@
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { ArrowRight, BookOpen, Minus, CalendarDays, ClipboardList, CornerDownLeft, File, FileText, FolderOpen, GraduationCap, Layers, Loader2, Newspaper, Presentation, Search, Film, Image as ImageIcon, X } from "lucide-react";
+import { ArrowRight, BookOpen, BookMarked, Minus, CalendarDays, ClipboardList, CornerDownLeft, File, FileText, FolderOpen, GraduationCap, Layers, Loader2, Newspaper, Presentation, Search, Film, Image as ImageIcon, X } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { useSiteSearch } from "@/hooks/useSiteSearch";
 import { groupSiteHits, type SiteHit } from "@/lib/siteSearch";
@@ -18,6 +18,14 @@ import { useAccess } from "@/lib/access";
 import { askable } from "@/lib/quickAnswer";
 import DidYouMean from "@/components/DidYouMean";
 
+
+const revisionPackHref = (topicName: string, category?: string) => {
+  const params = new URLSearchParams({ topic: topicName });
+  const year = category?.match(/year\\s*(\\d)/i)?.[1];
+  if (year) params.set("year", year);
+  if (category) params.set("unit", category);
+  return `/revision-pack?${params.toString()}`;
+};
 
 const RECENT_KEY = "ompath_recent_searches";
 const readRecent = (): string[] => { try { const v = JSON.parse(localStorage.getItem(RECENT_KEY) ?? "[]"); return Array.isArray(v) ? v.slice(0, 6) : []; } catch { return []; } };
@@ -166,11 +174,16 @@ export default function SearchPalette() {
             <div className="mx-3 mb-2">
               <p className="px-1 pb-1 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Topic page</p>
               {topicHits.map((t) => (
-                <button key={t.s} type="button" onClick={() => { setOpen(false); setQ(""); navigate(topicPath(t.s)); }} className="flex w-full items-center gap-3 rounded-xl border border-primary/40 bg-primary/10 px-3 py-2.5 text-left hover:bg-primary/15">
-                  <BookOpen className="h-5 w-5 shrink-0 text-primary" aria-hidden />
-                  <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-primary">{t.n}: everything in one page</span><span className="block truncate text-[11px] text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}</span></span>
-                  <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden />
-                </button>
+                <div key={t.s} className="mb-2 rounded-xl border border-primary/30 bg-primary/5 p-2">
+                  <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(topicPath(t.s)); }} className="flex w-full items-center gap-3 rounded-lg px-1 py-1.5 text-left hover:bg-primary/10">
+                    <BookOpen className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+                    <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-primary">{t.n}: everything in one page</span><span className="block truncate text-[11px] text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}</span></span>
+                    <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden />
+                  </button>
+                  <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(revisionPackHref(t.n, t.c)); }} className="mt-1 inline-flex min-h-9 items-center gap-2 rounded-lg px-2 text-xs font-semibold text-foreground/80 transition hover:bg-background hover:text-primary">
+                    <BookMarked className="h-4 w-4" aria-hidden /> Open Revision Pack{t.c ? ` · ${t.c}` : ""}
+                  </button>
+                </div>
               ))}
             </div>
           )}
