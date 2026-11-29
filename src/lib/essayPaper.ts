@@ -4,6 +4,7 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
   const lines = content.replace(/\r\n/g, "\n").split("\n");
   const questionHeading = /^#{1,6}\s+Question\s+(\d+)\s*(?:[—-]\s*(.+?))?\s*$/i;
   const answerHeading = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*$/i;
+  const answerLabel = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*/i;
   const paperHeadings = lines.map((line, index) => {
     const match = line.trim().match(questionHeading);
     return match ? { index, n: match[1], title: (match[2] || "").trim() } : null;
@@ -41,10 +42,10 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
     if (match) { cur = { n: match[1], stem: match[2].trim(), answer: "" }; items.push(cur); continue; }
     if (cur) cur.answer += `${line}\n`; else intro.push(line);
   }
-  const answered = items.filter((item) => answerHeading.test(item.answer.trim().split("\n")[0] || "")).length;
+  const answered = items.filter((item) => answerLabel.test(item.answer.trim().split("\n")[0] || "")).length;
   if (items.length < 3 || answered < 3) return null;
   for (const item of items) {
-    item.answer = item.answer.trim().replace(/^(?:\*\*Model answer:\*\*|\*\*Suggested answer:\*\*|\*\*Answer:\*\*)\s*/i, "").trim();
+    item.answer = item.answer.trim().replace(answerLabel, "").trim();
   }
   return { intro: intro.join("\n").trim(), items };
 }
