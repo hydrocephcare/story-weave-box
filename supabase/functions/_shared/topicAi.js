@@ -161,6 +161,61 @@ export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
   ...Array.from({ length: 20 }, (_, i) => env[provider + "_API_KEY_" + (i + 2)])
 );
+
+/**
+ * Grok (xAI) is the article-writing provider. Use xAI's Responses API rather
+ * than the legacy Chat Completions endpoint. Gemini remains the independent
+ * medical editor and verifier.
+ */
+export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 55000, maxTokens = 9000, temperature = 0.7 } = {}) {
+  const keys = parseProviderKeys(
+    env.XAI_API_KEYS, env.XAI_API_KEY, env.GROK_API_KEYS, env.GROK_API_KEY,
+    ...Array.from({ length: 20 }, (_, i) => env["XAI_API_KEY_" + (i + 2)]),
+  );
+  const models = String(env.GROK_MODELS ?? env.XAI_MODELS ?? "grok-4.7").split(",").map((model) => model.trim()).filter(Boolean);
+  if (!keys.length) throw new Error("Grok article generation is not configured (XAI_API_KEY).");
+  if (!models.length) throw new Error("No Grok article-writing model is configured.");
+  let lastError = new Error("All Grok article-writing attempts failed.");
+  const start = turn++ % keys.length;
+  for (let i = 0; i < keys.length; i++) {
+    const key = keys[(start + i) % keys.length];
+    for (const model of models) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        const response = await fetchImpl("https://api.x.ai/v1/responses", {
+          method: "POST",
+          signal: controller.signal,
+          headers: { "content-type": "application/json", Authorization: "Bearer " + key },
+          body: JSON.stringify({
+            model,
+            input: [{ role: "user", content: String(prompt).slice(0, 90000) }],
+            max_output_tokens: maxTokens,
+            temperature,
+            store: false,
+            reasoning: { effort: "low" },
+          }),
+        });
+        if (!response.ok) {
+          lastError = new Error("Grok article generation failed (" + response.status + ").");
+          if (response.status === 401 || response.status === 403) break;
+          continue;
+        }
+        const data = await response.json();
+        const text = String(data.output_text ?? (data.output ?? []).flatMap((item) =>
+          (item.content ?? []).filter((part) => part.type === "output_text").map((part) => part.text ?? "")
+        ).join("\\n")).trim();
+        if (text) return { text, model: String(data.model || model) };
+        lastError = new Error("Grok returned an empty article.");
+      } catch (error) {
+        lastError = error instanceof Error ? error : new Error(String(error));
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+  }
+  throw lastError;
+}
 async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const url = String(env.OMPATH_SUPABASE_AI_URL || "");
   const token = String(env.OMPATH_SUPABASE_AI_TOKEN || "");
