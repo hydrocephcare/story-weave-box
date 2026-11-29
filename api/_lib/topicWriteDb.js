@@ -30,23 +30,6 @@ function safePage(page) {
     && !/(https?:|www\.|<[a-z/!]|javascript:|onerror\s*=|data:text)/i.test(text);
 }
 
-async function runAsAuthenticatedUser(sql, user, statement) {
-  const claims = JSON.stringify({
-    ...(user.payload && typeof user.payload === "object" ? user.payload : {}),
-    sub: user.id,
-    email: user.email || user.payload?.email || "",
-    role: "authenticated",
-  });
-  const results = await sql.transaction([
-    sql`SELECT
-      set_config('request.jwt.claims', ${claims}, true),
-      set_config('request.jwt.claim.sub', ${user.id}, true),
-      set_config('request.jwt.claim.role', 'authenticated', true)`,
-    statement,
-  ]);
-  return Array.isArray(results?.[1]) ? results[1] : [];
-}
-
 function deepReady(deep) {
   if (!deep || typeof deep !== "object" || Array.isArray(deep)) return false;
   const text = JSON.stringify(deep);
@@ -98,7 +81,7 @@ export default async function topicWriteDb(req, res) {
         return res.status(400).json({ error: "Topic publication payload did not pass validation." });
       }
       const sql = neon(databaseUrl);
-      const rows = await runAsAuthenticatedUser(sql, user, sql`SELECT public.publish_topic_page_system(
+      const rows = await sql`SELECT public.publish_topic_page_system(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${String(page.model || "groq")}
       ) AS result`);
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
@@ -115,7 +98,7 @@ export default async function topicWriteDb(req, res) {
         return res.status(400).json({ error: "Deep-note payload did not pass validation." });
       }
       const sql = neon(databaseUrl);
-      const rows = await runAsAuthenticatedUser(sql, user, sql`SELECT public.save_topic_deep(
+      const rows = await sql`SELECT public.save_topic_deep(
         ${slug}, ${name}, ${category}, NULL::jsonb, ${JSON.stringify(deep)}::jsonb
       ) AS result`);
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
