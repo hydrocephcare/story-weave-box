@@ -164,7 +164,10 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const category = unit.legacy_category;
   // The editor and the admin AI file General Surgery under the shorter "Year 4: Surgery";
   // match it too so anything created there shows on the unit page.
-  const aliases: Record<string, string[]> = { "Year 4: General Surgery": ["Year 4: Surgery"] };
+  const aliases: Record<string, string[]> = {
+    "Year 4: General Surgery": ["Year 4: Surgery"],
+    "Year 4: Pediatrics and Child Health": ["Year 4: Paediatrics"],
+  };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
 
