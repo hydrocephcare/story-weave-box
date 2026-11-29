@@ -274,7 +274,7 @@ export default function Admin() {
     setLoading(true); setLoadingType("direct");
     try {
       if (directType === "article") {
-        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-article', geminiKey, title: directTitle.trim() } });
+        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-article', geminiKey, title: directTitle.trim(), category: directCategory } });
         if (error) throw new Error(error.message);
         if (data?.error) throw new Error(data.error);
         setDirectPreviewArticle({ title: data.title, content: data.content });
