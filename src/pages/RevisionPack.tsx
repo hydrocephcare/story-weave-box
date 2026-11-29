@@ -53,6 +53,7 @@ export default function RevisionPack() {
   const [loadError, setLoadError] = useState(false);
   const [completedTopics, setCompletedTopics] = useState<string[]>([]);
   const requestedUnit = params.get("unit") || "";
+  const deepLinkTopic = params.get("topic") || params.get("q") || "";
 
   useEffect(() => {
     let alive = true;
@@ -87,7 +88,10 @@ export default function RevisionPack() {
         setUnits(unitRows);
         const normalise = (value: string) => value.toLowerCase().replace(/&/g, "and").replace(/paediatrics/g, "pediatrics").replace(/^year\s*\d\s*:\s*/i, "").replace(/[^a-z0-9]/g, "");
         const requested = normalise(requestedUnit);
-        const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)) === requested)) : undefined;
+        const requestedAlias = year === 4
+          ? ({ paediatrics: "pediatricsandchildhealth", surgery: "generalsurgery" } as Record<string, string>)[requested] || requested
+          : requested;
+        const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)) === requestedAlias)) : undefined;
         const hasTopicDeepLink = Boolean(params.get("topic") || params.get("q") || requestedUnit);
         setSelectedUnit((current) => current && unitRows.some((u) => u.id === current.id)
           ? unitRows.find((u) => u.id === current.id) || null
@@ -96,7 +100,7 @@ export default function RevisionPack() {
       })
       .catch(() => { if (alive) { setLoadError(true); setLoading(false); } });
     return () => { alive = false; };
-  }, [year, requestedUnit]);
+  }, [year, requestedUnit, deepLinkTopic]);
 
   useEffect(() => {
     if (!selectedUnit) { setTopics([]); setResources([]); return; }
