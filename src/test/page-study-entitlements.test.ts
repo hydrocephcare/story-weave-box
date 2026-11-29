@@ -49,7 +49,7 @@ describe("page-study Premium entitlement enforcement", () => {
   it.each([
     ["cards", "ai_flashcard_generation"],
     ["quiz", "ai_mcq_generation"],
-    ["essays", "ai_note_generation"],
+    ["essays", "ai_essay_generation"],
   ] as const)("blocks %s generation when its central allowance is exhausted", async (mode, feature) => {
     consumeEntitlement.mockResolvedValue({
       allowed: false,
