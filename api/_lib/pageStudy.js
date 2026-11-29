@@ -2,6 +2,7 @@
 // Groq first, Gemini as the backup (keys take turns), the same as the rest of the site's AI.
 import { askModel } from "../../supabase/functions/_shared/topicAi.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
+import { consumeEntitlement } from "./entitlements.js";
 
 const hits = new Map();
 const LIMIT = 40; // per visitor per hour (best effort)
@@ -74,6 +75,31 @@ export default async function handler(req, res) {
   const title = String(body.title ?? "").slice(0, 140);
   const text = String(body.text ?? "").replace(/\s+/g, " ").trim().slice(0, 5500);
   if (text.length < 200) return res.status(400).json({ error: "There is not enough text on this page yet." });
+
+  // AI flashcards, generated MCQs and essay practice all use the same atomic
+  // Neon entitlement ledger as Ompath AI and deep-note generation. Spell
+  // correction is a lightweight search helper, not a premium generation.
+  if (requestedMode !== "spell") {
+    const allowance = await consumeEntitlement(req, feature);
+    if (!allowance.allowed) {
+      const status = Number(allowance.status) || 402;
+      const message = status === 401
+        ? "Sign in to generate study materials."
+        : status === 503
+          ? "We could not verify your Premium allowance. Please try again."
+          : "Your free generation allowance has been used. Unlock Premium to generate more study materials.";
+      return res.status(status).json({
+        error: message,
+        upgrade_required: status === 402,
+        quota: {
+          reason: allowance.reason,
+          remaining: allowance.remaining,
+          limit: allowance.limit,
+          period: allowance.period,
+        },
+      });
+    }
+  }
 
   try {
     const { text: out } = await ask(PROMPTS[mode](title, text), env, mode === "essays" ? 3400 : mode === "cards" ? 3600 : 1800);
