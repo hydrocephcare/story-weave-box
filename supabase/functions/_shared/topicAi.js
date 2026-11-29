@@ -432,11 +432,11 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
 }
 
 /**
- * Groq drafts; Gemini independently reviews. A maximum of one targeted rewrite
- * are allowed. Any unresolved clinical issue or unavailable reviewer holds the
- * page back: topicAiCore must never save an unreviewed draft as published.
+ * Groq drafts; Gemini independently reviews. Up to two targeted rewrites are allowed:
+ * one structural correction and one clinical correction. Any unresolved clinical
+ * issue or unavailable reviewer holds the page back: no unreviewed page is published.
  */
-export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 1, timeoutMs } = {}) {
+export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 2, timeoutMs } = {}) {
   const rounds = Math.max(0, Math.min(2, Number(maxFixRounds) || 0));
   const fixes = [];
   let page;
@@ -445,14 +445,13 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
     try {
       page = await generateGroqTopicPage({ ...input, fixes, env, fetchImpl, timeoutMs });
     } catch (error) {
-      const message = String(error?.message ?? error);
-      const isValidationFailure = /^(?:not an object|summary not acceptable|too few sections|thin topic page:|thin sections:|full topic page needs|Groq returned no valid JSON)/i.test(message);
-      if (!isValidationFailure || round >= rounds) throw error;
-      fixes.push(
-        "The previous draft failed structural validation: " + message +
-        ". Ensure each section contains at least 65 words or four meaningful structured points, while preserving topic-specific accuracy and avoiding repetition."
-      );
-      continue;
+      const message = String(error?.message || error);
+      const structural = /thin topic page|thin sections|too few sections|summary not acceptable|full topic page needs/i.test(message);
+      if (structural && round < rounds) {
+        fixes.push(`STRUCTURAL REWRITE REQUIRED. The previous draft failed validation: ${message}. Regenerate the entire page, keep every applicable heading, and make each section contain at least four meaningful bullets/table rows OR a paragraph of at least 65 words. Ensure at least nine substantive sections, 700 meaningful words, eight applied examiner questions and three useful FAQs. Do not pad or invent facts.`);
+        continue;
+      }
+      throw error;
     }
     if (!page.medical) return { page, review: { status: "not_applicable", rounds: round } };
     const pageText = [
