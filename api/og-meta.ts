@@ -487,7 +487,7 @@ async function sbFetch(table: string, params: string) {
   }
 
   const where: string[] = [];
-  const values: unknown[] = [];
+  const values: any[] = [];
   const filters = new Map<string, { op: string; value: unknown }>();
 
   for (const [key, raw] of search.entries()) {
