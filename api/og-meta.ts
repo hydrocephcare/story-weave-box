@@ -1217,10 +1217,16 @@ export default async function handler(req: Request): Promise<Response> {
 
       let row: Record<string, any> | null = null;
       if (!topicData) {
+        // Do NOT swallow Supabase/Neon errors here. A topic that exists in
+        // public/topics/<slug>.json is recognised via topicData above and is
+        // always indexable; a topic that exists in topic_pages must never be
+        // silently noindexed with HTTP 200 just because the metadata lookup
+        // failed. Let the error propagate to the outer handler, which answers
+        // a retryable 503 with Retry-After instead of accidental noindex.
         const rows = await sbFetch(
           "topic_pages",
           `select=slug,name,category,content&slug=eq.${encodeURIComponent(topicSlug)}&status=eq.published&limit=1`
-        ).catch(() => []);
+        );
         row = rows?.[0] ?? null;
       }
 
