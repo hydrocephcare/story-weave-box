@@ -193,7 +193,15 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   }
   const force = body.force === true;
   const due = filtered.filter((group) => force || (lastExam.get(group.unit.id) || 0) < weekAgo);
-  const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 8));
+  if (body.dryRun === true) return send(res, 200, {
+    success: true, type: "spot", year_status: yearStatus, unit_status: unitStatus,
+    eligible_units: due.map((group) => ({
+      year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
+      image_sources: group.sources.length,
+    })),
+    eligible_unit_ids: due.map((group) => group.unit.id),
+  });
+  const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 1));
   const chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, (group) => group.sources.length);
   if (!chosen.length) {
     const status = allowedYears.map((year) => ({
