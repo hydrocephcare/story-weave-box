@@ -619,7 +619,7 @@ export function sanitizeDeep(parts, name = "this topic") {
 
 export async function generateDeepNotes({ name, category, base, past = [], fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const run = async (part) => {
-    const { text, model } = await askModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
+    const { text, model } = await askGroqModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
     const json = extractJson(text);
     if (!json) throw new Error("no JSON in the reply");
     return { json, model };
