@@ -2,6 +2,7 @@
 // the browser shows it to the admin and saves it with the admin's own login after they press Publish.
 import { isAdmin } from "./adminAgent.js";
 import { askJson } from "./llm.js";
+import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 const list = (v) => [...new Set(String(v ?? "").split(/[\s,]+/).map((k) => k.trim()).filter(Boolean))];
@@ -32,14 +33,20 @@ const CARDS = (n) => `You write flashcards for medical students from the text yo
 Write up to ${n} cards. Each card is a compact summary of ONE angle of the subject (definition, mechanism or pathophysiology, uses, adverse effects, cautions and interactions, management, ward-round points), never a single trivia line. The answer is: line 1 the direct answer in bold (**like this**); then 3 to 4 short lines starting with "- " that explain why or how; the last line starts "Related: " and names 1 to 3 connected facts. The whole answer is 35 to 60 words so it fits on a phone card without scrolling. Each fact appears on exactly one card. No yes/no questions, no invented facts.
 Return ONLY JSON: {"cards":[{"question":"...","answer":"..."}]}`;
 
-const ARTICLE = (cats) => `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. This is the initial Grok-authored draft; Gemini will independently refine and verify it after publication.
-First identify the exact discipline and topic. Do not force disease headings onto anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics.
+const ARTICLE = (cats, titleHint, categoryHint, topicText) => {
+  const blueprint = getArticleBlueprint(titleHint || topicText, categoryHint, topicText);
+  const wordRange = blueprint.scope === "focused" ? "350 to 700" : blueprint.scope === "standard" ? "600 to 1,100" : "900 to 1,600";
+  return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. This is the initial Grok-authored draft; Gemini will independently refine and verify it after publication.
+First identify the exact discipline and topic. Use the following subject-aware blueprint as the minimum coverage plan, adapting it to the actual topic and combining overlapping areas naturally. Do not force irrelevant headings or add filler.
+${formatArticleBlueprint(blueprint)}
+Do not force disease headings onto anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics.
 For a disease or clinical condition, cover the relevant essentials: definition, epidemiology, aetiology and risk factors, classification, normal physiology where relevant, pathophysiology, clinical features, history and examination, differential diagnosis, investigations with interpretation, diagnostic criteria, severity/staging, management and its rationale, pharmacology and contraindications, complications, prognosis, follow-up and prevention. Include special populations and context relevant to clinical practice in Kenya when useful.
 For other topics, cover their discipline-specific foundations, mechanisms, clinical or practical relevance, interpretation, applications, limitations and exam-relevant distinctions. Define terms and explain mechanisms rather than listing facts.
 Use standard, current textbook and guideline knowledge. Do not invent doses, thresholds, prevalence figures, citations or guideline recommendations. If a point is uncertain or varies by local protocol, state that explicitly.
-Use British spelling, numbered "## 1. Heading" sections (at least eight substantive sections for a comprehensive note), short explanatory paragraphs, concise bullets and comparison tables only where useful. Finish with a concise quick-revision section and 8 to 10 clearly labelled "### Question 1" style exam questions with answers and explanations, including applied scenarios when appropriate. Aim for 900 to 1,600 words for a standard topic and expand when the subject requires it; do not pad.
+Use British spelling, numbered "## 1. Heading" sections, short explanatory paragraphs, concise bullets and comparison tables only where useful. Meet the blueprint minimum for meaningful sections and answered exam questions; use approximately 4–6 questions for focused topics, 6–8 for standard topics and 8–10 for comprehensive topics. Finish with a concise quick-revision section. Aim for ${wordRange} words, expanding only when the subject requires it; do not pad.
 Choose the best category from this list, exactly as written, or "" if none fits: ${cats.slice(0, 90).join(" | ")}
 Return ONLY JSON: {"title": "clear title, max 70 characters", "category": "...", "year": 1-6 or null, "meta_title": "max 60 characters", "meta_description": "120 to 155 characters", "tags": ["5 to 8 lowercase tags"], "content": "the markdown"}`;
+};
 
 const REVISE = `You revise a study note exactly as the admin asks (for example "shorter", "simpler words", "add a table of the causes", "remove the last section"). Keep all facts that remain; never add new medical facts that are not already in the note unless the admin explicitly asks and they are standard textbook knowledge (no doses).
 Return ONLY JSON: {"content": "the full revised markdown", "meta_description": "120 to 155 characters, updated if the content changed"}`;
@@ -57,7 +64,7 @@ export default async function handler(req, res) {
   if (text.length < (mode === "article" ? 3 : 40)) return res.status(400).json({ error: mode === "article" ? "Tell me the topic." : "Give me at least a few lines of text." });
   const count = Math.max(1, Math.min(30, Number(body.count) || 10));
   const cats = (Array.isArray(body.categories) ? body.categories : []).map((c) => String(c)).filter(Boolean);
-  const system = mode === "mcq_import" ? MCQ_IMPORT : mode === "mcq" ? MCQ(count) : mode === "cards" ? CARDS(count) : mode === "article" ? ARTICLE(cats) : mode === "revise" ? REVISE : NOTE(cats, Boolean(body.enrich), Boolean(body.continued));
+  const system = mode === "mcq_import" ? MCQ_IMPORT : mode === "mcq" ? MCQ(count) : mode === "cards" ? CARDS(count) : mode === "article" ? ARTICLE(cats, body.title, body.category, text) : mode === "revise" ? REVISE : NOTE(cats, Boolean(body.enrich), Boolean(body.continued));
   const user = mode === "revise" ? `INSTRUCTION: ${String(body.instruction ?? "").slice(0, 500)}
 NOTE:
 ${text}` : `${body.title ? `Title hint: ${String(body.title).slice(0, 120)}
