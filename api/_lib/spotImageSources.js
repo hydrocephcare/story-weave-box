@@ -94,6 +94,10 @@ export function parseSpotMcqs(raw, sources) {
         || options.length !== 5 || options.some((x) => !x)
         || !Number.isInteger(correct) || correct < 0 || correct > 4) return [];
       used.add(imageIndex);
+      const section = String(source.category || "").replace(/^Year\\s+\\d+\\s*:\\s*/i, "").trim();
+      const discipline = /histolog/i.test(section) ? "Histology"
+        : /embryolog/i.test(section) ? "Embryology"
+          : /anatom/i.test(section) ? "Gross Anatomy" : section || "Clinical Medicine";
       return [{
         question: String(item.question).trim(),
         options,
@@ -101,6 +105,10 @@ export function parseSpotMcqs(raw, sources) {
         explanation: String(item.explanation || "").trim(),
         image_url: source.image_url,
         image_alt: "Medical spot examination image",
+        discipline,
+        section,
+        source_title: source.article_title,
+        source_article_id: source.article_id,
       }];
     });
   } catch {
