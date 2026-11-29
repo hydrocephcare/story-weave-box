@@ -31,6 +31,7 @@ export async function findExistingGeneratedDeck(sourceReference) {
     `SELECT id, title, slug, cards
        FROM public.flashcard_sets
       WHERE source_reference = $1
+        AND source_type = 'ai_generated'
         AND published = true
         AND deleted_at IS NULL
       ORDER BY created_at DESC
