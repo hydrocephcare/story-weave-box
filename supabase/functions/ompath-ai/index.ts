@@ -1,3 +1,4 @@
+// Stateless technical AI gateway only: do not persist article bodies, drafts or model responses in Supabase. Persistent content is read/written through Neon Data API.
 import { generateReviewedTopicPage, validName, slugOf, askModel, askGroqModel, askGeminiModel, providerKeys } from "./topicAi.js";
 import { generateCheckedDeep } from "./contentCheck.js";
 import { createRemoteJWKSet, jwtVerify } from "npm:jose@5.9.6";
