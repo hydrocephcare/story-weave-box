@@ -5,14 +5,14 @@ import { kindOf } from "./blogPolishCore.js";
 const thinnessIssues = (text) => {
   if (kindOf(text) !== "note") return [];
   const source = String(text);
-  const words = source.trim().split(/\\s+/).filter(Boolean).length;
-  const sections = (source.match(/^##\\s+\\d+\\.\\s+.+/gm) || []).length;
-  const questions = (source.match(/^###\\s+Question\\s+\\d+/gim) || []).length;
+  const words = source.trim().split(/\s+/).filter(Boolean).length;
+  const sections = (source.match(/^##\s+\d+\.\s+.+/gm) || []).length;
+  const questions = (source.match(/^###\s+Question\s+\d+/gim) || []).length;
   if (words >= 750 && sections >= 8 && questions >= 8) return [];
   return [{ severity: "medium", where: "overall structure", problem: "The article does not meet the comprehensive-note standard: it needs at least 750 words, eight substantive numbered sections and eight taught practice questions.", fix: "Expand with topic-specific mechanisms, classification, clinical or practical applications, investigations and interpretation, management, relevant pharmacology, complications, prognosis and follow-up; add eight answered practice questions where appropriate." }];
 };
 
-const imageLines = (text) => String(text || "").split(/\\r?\\n/).filter((line) => /^!\\[[^\\]]*\\]\\([^)]*\\)\\s*$/.test(line.trim()));
+const imageLines = (text) => String(text || "").split(/\r?\n/).filter((line) => /^!\[[^\]]*\]\([^)]*\)\s*$/.test(line.trim()));
 
 function missingImages(original, revised) {
   const output = new Set(imageLines(revised));
@@ -37,7 +37,7 @@ function refinementPrompt(article, source) {
     "CATEGORY: " + category,
     "ARTICLE TO REFINE:",
     source
-  ].join("\\n\\n");
+  ].join("\n\n");
 }
 
 export async function verifyBlogContent(article, candidate, env, { allowRepair = true, timeoutMs = 35000 } = {}) {
@@ -70,13 +70,13 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
     "Correct every real issue, add the missing clinical/scientific context, and preserve all correct content, tables and original image lines. Do not shorten, summarise or invent facts, references, statistics or drug doses.",
     "If a correction depends on local guidelines or susceptibility, qualify it rather than pretending there is one universal recommendation.",
     "ISSUES:",
-    issues.map((x, i) => (i + 1) + ". [" + x.severity + "] " + x.where + ": " + x.problem + " | Required correction: " + x.fix).join("\\n"),
+    issues.map((x, i) => (i + 1) + ". [" + x.severity + "] " + x.where + ": " + x.problem + " | Required correction: " + x.fix).join("\n"),
     "TITLE: " + (article.title || "Medical education article"),
     "CATEGORY: " + (article.category || "Medical education"),
     "ARTICLE:",
     refined,
     "Return only the complete corrected Markdown."
-  ].join("\\n\\n");
+  ].join("\n\n");
   const second = await askGeminiModel(repairPrompt, { env, plain: true, timeoutMs: Math.max(timeoutMs, 45000), maxTokens: 11000, temperature: 0.1 });
   const corrected = String(second.text || "").trim();
   if (!corrected || corrected.length < Math.min(500, refined.length * 0.7) || missingImages(source, corrected).length) {
