@@ -159,7 +159,7 @@ export default async function handler(req, res) {
     const requestedUnit = String(body.unit || "").toLowerCase();
     const force = body.force === true && !workflowPayload;
     const layout = body.layout === "sectioned" ? "sectioned" : "mixed";
-    const maxUnits = Math.max(1, Math.min(4, Number(body.units) || (workflowPayload ? 1 : 3)));
+    const maxUnits = Math.max(1, Math.min(4, Number(body.units) || 3));
     const lastExamRows = await sql.query("SELECT category,MAX(created_at) AS last_created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Weekly Exam:%' GROUP BY category");
     const lastByUnit = new Map(lastExamRows.map((row) => [String(row.category).replace(/^Weekly Exam:\s*/i, ""), new Date(row.last_created_at).getTime()]));
     const candidates = [...groups.entries()].filter(([unit, g]) =>
@@ -261,6 +261,7 @@ export default async function handler(req, res) {
         await sql.query("UPDATE public.essays SET published=true,updated_at=now() WHERE id=$1", [essayId]);
         await sql.query("UPDATE public.mcq_sets SET published=true,updated_at=now() WHERE id=$1", [mcqId]);
         created.push({ unit, year, exam_id: mcqId, essay_id: essayId, title: mcq[0].title, mcq_count: questions.length, saq_count: essays.saqs.length, laq_count: essays.laqs.length, layout });
+        if (workflowPayload && created.length >= 1) break;
       } catch (error) {
         if (essayId) await sql.query("DELETE FROM public.essays WHERE id=$1", [essayId]).catch(() => {});
         if (mcqId) await sql.query("DELETE FROM public.mcq_sets WHERE id=$1", [mcqId]).catch(() => {});
