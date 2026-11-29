@@ -764,7 +764,7 @@ function structuredExamHtmlToText(html: string): string {
     String(html || "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/<img\b[^>]*alt=["']([^"']*)["'][^>]*>/gi, " [Image: $1] ")
-      .replace(/<br\s*\/?\s*>|<hr\b[^>]*>/gi, "\n")
+      .replace(/<h([1-6])\b[^>]*>/gi, (_m, level) => "\n" + "#".repeat(Number(level)) + " ")\n      .replace(/<br\s*\/?\s*>|<hr\b[^>]*>/gi, "\n")
       .replace(/<li\b[^>]*>/gi, "- ")
       .replace(/<\/(?:p|div|section|article|h[1-6]|li|tr|blockquote|ul|ol|table)>/gi, "\n")
       .replace(/<\/(?:td|th)>/gi, " | ")
@@ -932,9 +932,9 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     }
     if (codeBuf) { codeBuf.push(line); continue; }
 
-    if (/^\*{0,2}\s*(✅\s*)?(?:Answer|Model answer|Correct answer|Explanation|Rationale)\s*[:：]/i.test(t)) {
+    if (/^(?:#{1,6}\s*)?\*{0,2}\s*(✅\s*)?(?:Answer|Model answer|Correct answer|Explanation|Rationale)\s*[:：]?\s*/i.test(t)) {
       flushList(); flushFlow(); underSubheading = false;
-      const buf: string[] = [t.replace(/^\*+/, "").replace(/\*+$/g, "")];
+      const buf: string[] = [t.replace(/^#{1,6}\s*/, "").replace(/^\*+/, "").replace(/\*+$/g, "")];
       let j = i + 1;
       let sawExp = false;
       while (j < lines.length) {
