@@ -15,9 +15,6 @@ const db = () => {
   return neon(url);
 };
 
-const normalizeUnit = (value) => String(value || "Uncategorized").trim();
-const yearOf = (value) => Number(/Year\s*(\d)/i.exec(String(value))?.[1]) || 0;
-
 async function generateText(prompt, maxTokens = 5000, aiEnv) {
   const result = await askModel(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
   if (!result?.text?.trim()) throw new Error("The AI writer returned an empty response.");
@@ -149,6 +146,34 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
   }
 
   const minImages = 5;
+  const expectedUnits = curriculumRows.filter((row) => {
+    const year = Number(row.year_number);
+    if (!allowedYears.includes(year)) return false;
+    if (year === 1) return year1Units.has(String(row.name));
+    if (year === 3) return String(row.name) === "Spot/Practical Examination";
+    if (year === 4) return clinicalYear4Units.has(String(row.name));
+    return year === 2;
+  });
+  const unitStatus = expectedUnits.map((row) => {
+    const count = groups.get(String(row.id))?.sources.length || 0;
+    return {
+      year: Number(row.year_number), unit: String(row.name), unit_id: String(row.id),
+      image_sources: count, ready: count >= minImages,
+      reason: count >= minImages ? undefined : count === 0 ? "No reusable images indexed." : "Fewer than five distinct images are available.",
+    };
+  });
+  const yearStatus = allowedYears.map((year) => {
+    const yearUnits = unitStatus.filter((unit) => unit.year === year);
+    return {
+      year,
+      image_sources: yearImageCounts.get(year) || 0,
+      ready: yearUnits.some((unit) => unit.ready),
+      reason: yearUnits.some((unit) => unit.ready) ? undefined
+        : yearUnits.length && yearUnits.every((unit) => unit.image_sources === 0)
+          ? "No reusable published image sources are currently indexed for this year."
+          : "No unit currently meets the minimum image coverage.",
+    };
+  });
   const candidates = [...groups.values()].filter((group) => group.sources.length >= minImages);
   const requestedUnitId = String(body.unitId || "").trim();
   const filtered = candidates.filter((group) => !requestedUnitId || group.unit.id === requestedUnitId);
@@ -182,6 +207,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     return send(res, 200, {
       success: true, type: "spot", unit_count: 0, exams: [], year_status: status,
       skipped: ["No image spot papers were generated. Missing or insufficient images are not replaced with invented media."],
+      year_status: yearStatus, unit_status: unitStatus,
     });
   }
 
@@ -272,11 +298,8 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
 
   return send(res, 200, {
     success: true, type: "spot", unit_count: created.length, exams: created, skipped,
-    year_status: allowedYears.map((year) => ({
-      year, image_sources: yearImageCounts.get(year) || 0,
-      ready: (yearImageCounts.get(year) || 0) >= minImages,
-      reason: (yearImageCounts.get(year) || 0) < minImages ? "More distinct, labelled images are required." : undefined,
-    })),
+    year_status: yearStatus,
+    unit_status: unitStatus,
   });
 }
 
