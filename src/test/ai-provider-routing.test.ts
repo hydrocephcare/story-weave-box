@@ -5,6 +5,7 @@ const maintenance = fs.readFileSync("api/_lib/topicMaintenance.js", "utf8");
 const exams = fs.readFileSync("api/_lib/generateExam.js", "utf8");
 const mcqHardener = fs.readFileSync("supabase/functions/_shared/aiChat.js", "utf8");
 const deepGenerator = fs.readFileSync("supabase/functions/_shared/topicAi.js", "utf8");
+const aiGateway = fs.readFileSync("supabase/functions/ompath-ai/index.ts", "utf8");
 
 describe("medical content provider separation", () => {
   it("uses Groq for topic-maintenance drafts and reserves Gemini for independent checks", () => {
@@ -24,6 +25,14 @@ describe("medical content provider separation", () => {
     expect(deepPipeline).not.toContain("askModel(");
     expect(deepGuard).toContain("GROQ_API_KEYS is required");
     expect(deepGuard).toContain("Gemini is reserved for verification");
+  });
+
+
+  it("allows essay generation and recognises numbered provider-key slots in the central gateway", () => {
+    expect(aiGateway).toContain('"ai_essay_generation"');
+    expect(aiGateway).toContain('providerKeys(env,"GROQ").length');
+    expect(aiGateway).toContain('providerKeys(env,"GEMINI").length');
+    expect(aiGateway).not.toContain('if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)');
   });
 
   it("uses Groq for weekly exam drafts and retains Gemini as the independent examiner", () => {
