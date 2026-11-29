@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
+import { generateTopicPage, kindOf, remoteProviderCall, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
 
 const headings = ["Definition and diagnosis", "Severity and staging", "Causes and risk factors", "Mechanisms and pathophysiology", "Clinical presentation", "Investigations and interpretation", "Management principles", "Pharmacology and safety", "Complications and prognosis", "Follow-up and prevention", "Special populations", "Differential diagnosis", "Clinical examples"];
 const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry", count = 13) => {
@@ -157,5 +157,36 @@ describe("topic-ai flow", () => {
 
   it("rejects bad names", async () => {
     expect((await call({ name: "<b>x</b>" })).code).toBe(400);
+  });
+});
+
+describe("central gateway reviewed generation", () => {
+  it("sends the independent review template and returns Gemini's review with the Groq draft", async () => {
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
+      new Response(JSON.stringify({
+        text: JSON.stringify({ cards: [{ q: "What is AKI?", a: "An abrupt decline in kidney function." }] }),
+        model: "groq-test-model",
+        reviewText: JSON.stringify({ status: "passed", cards: [{ q: "What is AKI?", a: "An abrupt decline in kidney function." }] }),
+        reviewModel: "gemini-test-model",
+      }), { status: 200, headers: { "Content-Type": "application/json" } }),
+    );
+    const result = await remoteProviderCall("auto", "Draft three flashcards", {
+      env: {
+        OMPATH_SUPABASE_AI_URL: "https://ai.example/functions/v1/ompath-ai",
+        OMPATH_SUPABASE_AI_TOKEN: "test-user-token",
+        OMPATH_AI_FEATURE: "ai_flashcard_generation",
+      },
+      fetchImpl,
+      reviewPromptTemplate: "Review the draft below and return JSON: {{DRAFT}}",
+    });
+
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
+    const request = JSON.parse(String(fetchImpl.mock.calls[0][1]?.body));
+    expect(request.task).toBe("provider_call");
+    expect(request.feature).toBe("ai_flashcard_generation");
+    expect(request.reviewPromptTemplate).toContain("{{DRAFT}}");
+    expect(result?.model).toBe("groq-test-model");
+    expect(result?.reviewModel).toBe("gemini-test-model");
+    expect(result?.reviewText).toContain('"status":"passed"');
   });
 });
