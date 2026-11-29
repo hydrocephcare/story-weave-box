@@ -8,7 +8,7 @@ create table if not exists public.topic_submission_limits (
 );
 
 alter table public.topic_submission_limits enable row level security;
-revoke all on public.topic_submission_limits from public, anon, authenticated;
+revoke all on public.topic_submission_limits from public;
 
 create or replace function public.consume_public_topic_submission(
   p_ip_hash text,
@@ -47,8 +47,7 @@ begin
 end;
 $$;
 
-revoke all on function public.consume_public_topic_submission(text, integer) from public, anon, authenticated;
-grant execute on function public.consume_public_topic_submission(text, integer) to service_role;
+revoke all on function public.consume_public_topic_submission(text, integer) from public;
 
 do $$
 begin
