@@ -2,9 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import {
-  ArrowRight, BookMarked, BookOpen, CalendarDays, CheckCircle2, Clock3,
-  FileText, GraduationCap, Library, ListChecks, LockKeyhole, Search,
-  ShieldCheck, Sparkles, Target,
+  ArrowRight, BookMarked, CalendarDays, CheckCircle2, FileText,
+  GraduationCap, Library, ListChecks, LockKeyhole, Search, ShieldCheck, Target,
 } from "lucide-react";
 import { useAccess } from "@/lib/access";
 import { useAuth } from "@/hooks/useAuth";
@@ -52,7 +51,6 @@ export default function RevisionPack() {
   const [unitLoading, setUnitLoading] = useState(false);
   const [loadError, setLoadError] = useState(false);
   const [completedTopics, setCompletedTopics] = useState<string[]>([]);
-  const [showPaywall, setShowPaywall] = useState(false);
 
   useEffect(() => {
     try {
@@ -113,7 +111,7 @@ export default function RevisionPack() {
   const completeCount = topics.filter((t) => completedTopics.includes(t.id)).length;
   const progress = topics.length ? Math.round((completeCount / topics.length) * 100) : 0;
   const freePreviewResources = resources.filter((r) => r.kind === "article" || r.kind === "mcq").slice(0, 2);
-  const canUsePremium = access.unlocked || access.loading;
+  const canUsePremium = access.unlocked;
 
   const toggleTopic = (id: string) => {
     const next = completedTopics.includes(id) ? completedTopics.filter((x) => x !== id) : [...completedTopics, id];
