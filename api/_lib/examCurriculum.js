@@ -66,10 +66,11 @@ export function buildCurriculumIndex(rows = []) {
     byId.set(unit.id, unit);
     const names = [unit.name, unit.slug, unit.shortName, unit.legacyCategory].filter(Boolean);
     for (const name of names) {
-      const key = alias(name);
+      const normalized = normalizeCurriculumName(name);
+      const key = ALIASES.get(normalized) || normalized;
       if (!key) continue;
       const yearKey = unit.yearNumber + ":" + key;
-      if (!byYearAndName.has(yearKey)) byYearAndName.set(yearKey, unit);
+      if (!byYearAndName.has(yearKey) || normalized === key) byYearAndName.set(yearKey, unit);
       if (!byName.has(key)) byName.set(key, []);
       if (!byName.get(key).some((existing) => existing.id === unit.id)) byName.get(key).push(unit);
     }
