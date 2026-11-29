@@ -93,7 +93,7 @@ BEGIN
   END IF;
   RETURN jsonb_build_object('ok', true, 'saved', true);
 END;
-$function$
+$function$;
 
 REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM PUBLIC, anonymous, authenticated;
 GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) TO service_role;
