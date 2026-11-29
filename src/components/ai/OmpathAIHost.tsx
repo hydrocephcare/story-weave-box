@@ -162,7 +162,7 @@ export default function OmpathAIHost() {
     setOpen(true); setView("chat");
     // reopening it (closed and opened again without a refresh, no new question) goes back to the chat in progress; otherwise a new chat starts, and the earlier ones stay in the history
     { const cur = aiStore.get().sessions.find((x) => x.id === aiStore.get().activeId); const keep = !question?.trim() && closedThisVisit && cur?.turns.length; if (!keep && (!cur || cur.turns.length)) aiStore.newSession(); }
-    if (question && question.trim().length >= 2) window.setTimeout(() => void askRef.current(question), 60);
+    if (question && question.trim().length >= 2) void askRef.current(question);
     else window.setTimeout(() => inputRef.current?.focus(), 150);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -315,16 +315,20 @@ export default function OmpathAIHost() {
       aiStore.flush();
       return;
     }
-    const guide = opts.fresh || !text.length ? null : await guideReply(text, myYear);
+    // Show an immediate busy state while the slower guide/retrieval path runs.
+    setBusy(true);
+    const guide = opts.fresh || !text.length ? null : await guideReply(text, myYear).catch(() => null);
     if (guide) {
       aiStore.addTurn(sessionId, { id, q: text, answer: guide.answer, hits: [], grounded: true, followUps: guide.followUps, links: guide.links, instant: "quick", at: Date.now() });
       aiStore.flush();
+      setBusy(false);
       return;
     }
     const saved = opts.fresh ? null : getCached(text);
     if (saved) {
       aiStore.addTurn(sessionId, { id, q: text, answer: saved.answer, hits: saved.hits, grounded: saved.grounded, followUps: saved.followUps, instant: "saved", at: Date.now() });
       aiStore.flush();
+      setBusy(false);
       return;
     }
     // Someone else already asked this: their answer is shown at once, and finding the matching notes costs nothing.
