@@ -110,9 +110,9 @@ export default function AdminPolish() {
                       <span className="shrink-0 rounded-full border border-border px-3 py-1 text-xs font-semibold">{r.verification_count} {r.verification_count === 1 ? "check" : "checks"}</span>
                     </div>
                     <p className="mt-2 text-sm text-muted-foreground">{r.last_changes?.summary || (r.ai_review_status === "passed" ? "Gemini review passed." : "Review did not pass.")}</p>
-                    {Array.isArray(r.last_changes?.issues_fixed) && r.last_changes.issues_fixed.length > 0 && (
+                    {(r.last_changes?.issues_fixed?.length ?? 0) > 0 && (
                       <ul className="mt-2 space-y-1 pl-4 text-xs text-muted-foreground">
-                        {r.last_changes.issues_fixed.slice(0, 5).map((issue: any, index: number) => (
+                        {(r.last_changes?.issues_fixed ?? []).slice(0, 5).map((issue: any, index: number) => (
                           <li key={index}>Corrected: {issue.problem || issue.where || "Content issue"}{issue.fix ? " — " + issue.fix : ""}</li>
                         ))}
                       </ul>
