@@ -17,7 +17,7 @@ export interface AccessPlan {
 export interface PaymentSettings {
   /** 0 = everything free */
   price: number;
-  /** Reveal price in KES. 0 = Reveal is free; >0 requires an active subscription. */
+  /** Reveal price in KES. Defaults to 0 (free); only an explicit admin-set value >0 requires an active subscription. */
   revealPrice: number;
   /** fraction of a locked page that stays visible (0.25 = 75% hidden) */
   freeRatio: number;
@@ -85,7 +85,7 @@ export async function loadPaymentSettings(force = false): Promise<PaymentSetting
     const ratio = Number(ratioRaw);
     const value: PaymentSettings = {
       price: priceRaw === "" ? 0 : Math.max(0, Number(priceRaw) || 0),
-      revealPrice: revealPriceRaw === "" ? 5 : Math.max(0, Number(revealPriceRaw) || 0),
+      revealPrice: revealPriceRaw === "" ? 0 : Math.max(0, Number(revealPriceRaw) || 0),
       freeRatio: Number.isFinite(ratio) && ratio > 0 && ratio < 1 ? ratio : 0.25,
       downloadEnabled: (downloadRaw || "true") !== "false",
       plans,
@@ -293,7 +293,7 @@ export function useAccess() {
     isAdmin: ownerAccess,
     /** General paywall can still use admin access. */
     unlocked: isFree || hasPass || ownerAccess,
-    /** Reveal is free only when admin sets Reveal price to 0; otherwise subscription required. */
+    /** Reveal stays free by default. Subscription gating applies only after an explicit admin-set Reveal price > 0. */
     canReveal: revealIsFree || hasPass,
     canDownload: !subsOn || ownerAccess || ((settings?.downloadEnabled ?? true) && !!pass?.allow_download),
     applyPass: (p: AccessPass) => setPass(p),
