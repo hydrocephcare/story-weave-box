@@ -467,12 +467,12 @@ PAGE TEXT:
         aiEnv, fetch, 240000,
       );
       if (!deepNoteReady(deep) || JSON.stringify(deep).length > 90000) return res.status(422).json({ status: "held", slug, reason: "deep_note_validation_failed" });
-      const content = { ...(row.content || {}), deep };
-      const saved = await getDb()`UPDATE public.topic_pages
-        SET content = ${JSON.stringify(content)}::jsonb, updated_at = now()
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${row.updated_at}
-        RETURNING slug`;
-      return res.status(200).json({ status: saved.length ? "deep_saved" : "conflict", slug });
+      const saved = await getDb()`SELECT public.save_topic_deep(
+        ${slug}, ${row.name}, ${row.category || "Medicine"}, NULL::jsonb, ${JSON.stringify(deep)}::jsonb
+      ) AS result`;
+      const result = saved[0]?.result || { ok: false, reason: "empty_result" };
+      if (!result.ok) return res.status(result.reason === "busy" ? 429 : 422).json({ status: "held", slug, reason: result.reason || "deep_save_failed" });
+      return res.status(200).json({ status: result.existing ? "existing" : "deep_saved", slug });
     }
 
     if (task === "review-save") {
@@ -507,17 +507,17 @@ PAGE TEXT:
           || /https?:|www\.|<[a-z/!]|javascript:|onerror\s*=|data:text/i.test(JSON.stringify(deep))) {
         return res.status(400).json({ error: "Deep-note payload did not pass the required structure checks." });
       }
-      const rows = await getDb()`SELECT content FROM public.topic_pages
+      const rows = await getDb()`SELECT slug,name,category,content FROM public.topic_pages
         WHERE slug = ${slug} AND status = 'published' AND updated_at = ${body.updatedAt} LIMIT 1`;
       const row = rows[0];
       if (!row) return res.status(200).json({ status: "conflict", slug });
       if (deepNoteReady(row.content?.deep)) return res.status(200).json({ status: "existing", slug });
-      const content = { ...(row.content || {}), deep };
-      const saved = await getDb()`UPDATE public.topic_pages
-        SET content = ${JSON.stringify(content)}::jsonb, updated_at = now()
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${body.updatedAt}
-        RETURNING slug`;
-      return res.status(200).json({ status: saved.length ? "deep_saved" : "conflict", slug });
+      const saved = await getDb()`SELECT public.save_topic_deep(
+        ${slug}, ${row.name}, ${row.category || "Medicine"}, NULL::jsonb, ${JSON.stringify(deep)}::jsonb
+      ) AS result`;
+      const result = saved[0]?.result || { ok: false, reason: "empty_result" };
+      if (!result.ok) return res.status(result.reason === "busy" ? 429 : 422).json({ status: "held", slug, reason: result.reason || "deep_save_failed" });
+      return res.status(200).json({ status: result.existing ? "existing" : "deep_saved", slug });
     }
 
     return res.status(400).json({ error: "Unknown maintenance task." });
