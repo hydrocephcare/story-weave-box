@@ -238,8 +238,8 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
       <section id="deep-start" data-deep="1" className={DEEP_BAND}>
         <p className="text-xs font-bold uppercase tracking-wider text-primary">Deep exam notes</p>
         <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">Comprehensive notes for {name} are being prepared</h2>
-        <p className="mt-2 max-w-[60ch] text-[17px] leading-relaxed text-foreground/80">The site prepares the full exam layer automatically: mechanisms, clinical reasoning, investigations and interpretation, management and pharmacology, complications, applied questions, MCQs and cases. Groq drafts the material; Gemini independently checks it. If a check is not passed, the page stays in the queue and is retried.</p>
-        <p className="mt-3 text-sm text-muted-foreground">AI-generated content is not a substitute for clinician review or current local guidelines.</p>
+        <p className="mt-2 max-w-[60ch] text-[17px] leading-relaxed text-foreground/80">This resource is being prepared as a comprehensive exam-focused guide covering mechanisms, clinical reasoning, investigations and interpretation, management and pharmacology, complications, applied questions, MCQs and clinical cases.</p>
+        <p className="mt-3 text-sm text-muted-foreground">For learning purposes. Verify clinical decisions against current local guidelines and institutional protocols.</p>
       </section>
     );
   }
@@ -310,7 +310,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
               <Bullets items={deep.mistakes!} self={slug} />
             </Section>
           )}
-          <p className="mt-10 text-sm text-muted-foreground">AI-written{deep.checked ? ", cross-checked by a second AI on " + deep.checked : ""}, and not reviewed by a doctor. Check details against your lecture notes and the Kenya MoH guideline.</p>
+          <p className="mt-10 text-sm text-muted-foreground">For learning purposes. Confirm clinical decisions against current local guidelines and institutional protocols.</p>
         </>
       ) : (
         <section id="deep-locked" data-deep="1" className={`${DEEP_BAND} mt-10`}>
@@ -570,7 +570,7 @@ export default function TopicPage() {
             <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-sm text-muted-foreground"><button type="button" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/topics"))} className="mr-2 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-bold text-foreground/80 hover:border-primary/60"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Back</button><Link to="/topics" className="hover:text-primary hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5" /><span>{style.label}</span></nav>
             <h1 className={cn("mt-5 font-serif font-bold leading-[1.05] tracking-tight text-foreground [overflow-wrap:anywhere]", Math.max(...name.split(/\s+/).map((w) => w.length)) > 12 ? "text-[2.15rem] sm:text-6xl lg:text-7xl" : "text-5xl sm:text-6xl lg:text-7xl")}>{name}</h1>
             {aka.length > 0 && <p className="mt-3 text-lg text-muted-foreground">Also called {aka.join(", ")}</p>}
-            {(page as any)?.aiReview?.status === "passed" && <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-3 py-1.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300">AI cross-checked by Gemini · not clinician-reviewed</p>}
+            {(page as any)?.aiReview?.status === "passed" && <span role="status" aria-label="Content checks passed" title="Content checks passed" className="mt-3 inline-flex h-8 w-8 items-center justify-center rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"><Check className="h-4 w-4" aria-hidden /></span>}
             {summary ? <p className="mt-6 max-w-2xl text-xl leading-[1.65] text-foreground/85 sm:text-[1.4rem] sm:leading-[1.65]">{summary}</p> : writing ? <div className="mt-6 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-foreground/10" /><div className="h-5 w-11/12 animate-pulse rounded bg-foreground/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-foreground/10" /></div> : null}
             <OutlineLine title={name} className="mt-5 max-w-2xl" />
             {(summary || aiSections.length > 0) && <StudyTools className="mt-6 max-w-2xl" title={name} path={topicPath(slug)} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((s) => [s.h, s.p, ...(s.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
