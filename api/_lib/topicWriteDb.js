@@ -53,6 +53,9 @@ function deepReady(deep) {
   const checked = String(deep.checked || "");
   return /^\\d{4}-\\d{2}-\\d{2}$/.test(checked)
     && checked === new Date().toISOString().slice(0, 10)
+    && deep.reviewStatus === "passed"
+    && Boolean(String(deep.reviewModel || "").trim())
+    && Boolean(String(deep.reviewedAt || "").trim())
     && Array.isArray(deep.sections) && deep.sections.length >= 7 && deep.sections.length <= 14
     && Array.isArray(deep.vivas) && deep.vivas.length >= 12
     && Array.isArray(deep.mcqs) && deep.mcqs.length >= 6
