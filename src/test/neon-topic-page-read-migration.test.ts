@@ -29,7 +29,7 @@ describe("deep-note persistence security migration", () => {
 
 
 const readinessMigration = fs.readFileSync(
-  path.join(root, "neon/migrations/20261129242000_match_existing_deep_readiness.sql"),
+  path.join(root, "neon/migrations/20261130002000_match_existing_deep_readiness.sql"),
   "utf8",
 );
 
