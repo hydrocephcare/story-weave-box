@@ -31,9 +31,9 @@ const todo = index.filter((t) => {
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
 
-let done = 0, skipped = 0, failed = 0, next = 0, capReached = false;
+let done = 0, skipped = 0, failed = 0, next = 0, capReached = false, providerDown = false, providerFailureStreak = 0;
 async function worker() {
-  while (next < todo.length) {
+  while (next < todo.length && !providerDown) {
     const it = todo[next++];
     try {
       const t = JSON.parse(fs.readFileSync(path.join("public/topics", `${it.s}.json`), "utf8"));
@@ -58,14 +58,26 @@ async function worker() {
             console.log("Neon daily publishing cap reached; stopping the remaining queue.");
             break;
           }
+          if (/provider_unavailable|AI provider is temporarily unavailable/i.test(lastError)) {
+            providerFailureStreak++;
+            if (providerFailureStreak >= 3) {
+              providerDown = true;
+              next = todo.length;
+              console.log("AI provider unavailable for three consecutive attempts; stopping the remaining queue safely.");
+              break;
+            }
+          } else {
+            providerFailureStreak = 0;
+          }
           console.warn(`[topic-generation] ${t.n}, attempt ${attempt + 1}/5: ${lastError.slice(0, 300)}`);
           await new Promise((r) => setTimeout(r, 8000 * (attempt + 1)));
         }
       }
       if (!page) {
-        if (capReached) break;
+        if (capReached || providerDown) break;
         failed++; console.log("failed", t.n, "-", lastError.slice(0, 300)); continue;
       }
+      providerFailureStreak = 0;
       if (!page.medical) { skipped++; console.log("not medical", t.n); continue; }
       if (!inGitHubActions) console.log("local generation only; Neon publication is reserved for the authenticated GitHub workflow");
       fs.writeFileSync(path.join(DIR, `${it.s}.json`), JSON.stringify({ ...page, reviewed: false }, null, 1) + "\n");
@@ -75,5 +87,5 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: PAR }, worker));
-console.log(`finished: ${done} written, ${skipped} not medical, ${failed} failed${capReached ? " (daily Neon publish cap reached)" : ""}`);
+console.log(`finished: ${done} written, ${skipped} not medical, ${failed} failed${capReached ? " (daily Neon publish cap reached)" : providerDown ? " (AI provider circuit stopped the queue)" : ""}`);
 if (failed) process.exitCode = 1;
