@@ -103,7 +103,7 @@ export default async function topicWriteDb(req, res) {
 
     return res.status(400).json({ error: "Unknown topic write task." });
   } catch (error) {
-    console.error("[topic-write-db] Neon persistence failed:", String(error?.message || error).slice(0, 220));
+    console.error("[topic-write-db] Neon persistence failed:", error instanceof Error ? error.name : "UnknownError");
     return res.status(502).json({ error: "Neon persistence failed." });
   }
 }
