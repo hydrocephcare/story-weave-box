@@ -91,7 +91,6 @@ describe("page-study central gateway entitlement enforcement", () => {
   });
 
   it("publishes only independently checked flashcards to the shared library", async () => {
-    consumeEntitlement.mockResolvedValue({ allowed: true, status: 200 });
     const cards = [
       { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
       { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion, such as hypovolaemia." },
