@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   buildCurriculumIndex,
   canonicalYear4SpecialtyName,
+  canonicalizeYear4Unit,
   resolveCurriculumUnit,
   rotateUnitsByYear,
 } from "../../api/_lib/examCurriculum.js";
@@ -35,6 +36,11 @@ describe("canonical exam curriculum resolution", () => {
     expect(canonicalYear4SpecialtyName("Paediatrics")).toBe("pediatrics and child health");
     expect(canonicalYear4SpecialtyName("Pediatrics and Child Health")).toBe("pediatrics and child health");
     expect(canonicalYear4SpecialtyName("Psychiatry")).toBe("mental health psychiatry");
+  });
+
+  it("maps explicit legacy Year 4 unit IDs to canonical specialty units", () => {
+    expect(canonicalizeYear4Unit(index.byId.get("y4-paeds-legacy"), index)?.id).toBe("y4-paeds");
+    expect(canonicalizeYear4Unit(index.byId.get("y4-surgery"), index)?.id).toBe("y4-surgery");
   });
 
   it("does not infer an academic year from a title or an ambiguous unit name", () => {
