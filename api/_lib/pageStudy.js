@@ -2,7 +2,6 @@
 // Groq first, Gemini as the backup (keys take turns), the same as the rest of the site's AI.
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { consumeEntitlement } from "./entitlements.js";
 import { findExistingGeneratedDeck, publishGeneratedFlashcardDeck } from "./generatedFlashcards.js";
 
 const hits = new Map();
@@ -105,29 +104,12 @@ export default async function handler(req, res) {
     }
   }
 
-  // AI flashcards, generated MCQs and essay practice all use the same atomic
-  // Neon entitlement ledger as Ompath AI and deep-note generation. Spell
-  // correction is a lightweight search helper, not a premium generation.
-  if (requestedMode !== "spell") {
-    const allowance = await consumeEntitlement(req, feature);
-    if (!allowance.allowed) {
-      const status = Number(allowance.status) || 402;
-      const message = status === 401
-        ? "Sign in to generate study materials."
-        : status === 503
-          ? "We could not verify your Premium allowance. Please try again."
-          : "Your free generation allowance has been used. Unlock Premium to generate more study materials.";
-      return res.status(status).json({
-        error: message,
-        upgrade_required: status === 402,
-        quota: {
-          reason: allowance.reason,
-          remaining: allowance.remaining,
-          limit: allowance.limit,
-          period: allowance.period,
-        },
-      });
-    }
+  // Generated materials and spelling suggestions go through the central
+  // Supabase AI gateway, which authenticates the Neon session and consumes
+  // the feature allowance atomically. Require a token here so a missing
+  // gateway credential can never fall back to direct, unmetered provider calls.
+  if (!env.OMPATH_SUPABASE_AI_TOKEN) {
+    return res.status(401).json({ error: "Sign in to use AI study tools." });
   }
 
   try {
