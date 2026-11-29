@@ -18,6 +18,10 @@ interface McqQuestion {
   options: string[];
   correct_answer: number;
   explanation?: string;
+  image_url?: string;
+  image_alt?: string;
+  discipline?: string;
+  section?: string;
 }
 
 interface StudentInfo {
@@ -623,6 +627,8 @@ export default function ExamMode({
             ) : (
               <>
                 <h1 className="mt-4 font-serif text-xl font-bold leading-snug sm:text-2xl">{q.question}</h1>
+                {q.image_url && <img src={q.image_url} alt={q.image_alt || "Spot examination image"} loading="lazy" className="mt-5 max-h-[min(55vh,520px)] w-full rounded-2xl border border-border bg-muted object-contain" />}
+                {q.discipline && <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-primary">{q.discipline}</p>}
                 <div className="mt-6 space-y-3" role="radiogroup" aria-label="Answer options">
                   {q.options.map((opt, oi) => {
                     const on = selected === oi;
