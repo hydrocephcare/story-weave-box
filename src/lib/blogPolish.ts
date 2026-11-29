@@ -81,19 +81,12 @@ export async function requestPolish(id: string): Promise<{ status: string; more:
 /** The article with its polished title, description and text laid over it. */
 export function applyPolish<T extends { id: string; title?: string | null; content: string; meta_title?: string | null; meta_description?: string | null }>(a: T, p: Polish): T {
   const out: T = { ...a };
-  if (p.title) { out.title = p.title; out.meta_title = p.title; }
-  if (p.description) out.meta_description = p.description;
-  if (p.image_query) (out as { image_query?: string }).image_query = p.image_query;
+  // Article text and SEO metadata now come directly from the articles row. The review table is status/history only.
   (out as any).ai_review_status = p.ai_review_status ?? null;
   (out as any).ai_review_model = p.ai_review_model ?? null;
   (out as any).ai_reviewed_at = p.ai_reviewed_at ?? null;
   (out as any).ai_review_count = Number(p.verification_count || 0);
-  (out as any).ai_review_changes = p.last_changes ?? [];
-  // the text only replaces the page when the whole page is done (a long page is polished a few pieces at a time)
-  if (p.status === "done" && p.content && p.content.trim().length > 200) {
-    // a label the AI left empty ("**In short:**" with nothing after it) is not shown
-    out.content = p.content.replace(/^[ \t]*\*{0,2}\s*In short\s*:?\s*\*{0,2}\s*:?[ \t]*\n/gim, "").replace(/\n{3,}/g, "\n\n");
-    polishedIds.add(a.id);
-  }
+  (out as any).ai_review_changes = p.last_changes ?? null;
+  if (p.status === "done") polishedIds.add(a.id);
   return out;
 }
