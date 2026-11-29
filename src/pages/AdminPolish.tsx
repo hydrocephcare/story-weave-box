@@ -4,11 +4,11 @@ import { Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import PolishConnect from "@/components/PolishConnect";
 
-interface RecentRow { article_id: string; status: string; verification_count: number; ai_review_status: string | null; ai_reviewed_at: string | null; last_changes?: { summary?: string; changed?: boolean } | null; articles: { title: string; category: string; slug: string | null } | null }
+interface RecentRow { article_id: string; status: string; verification_count: number; ai_review_status: string | null; ai_reviewed_at: string | null; last_changes?: { summary?: string; changed?: boolean; issues_fixed?: any[] } | null; articles: { title: string; category: string; slug: string | null } | null }
 interface Row { article_id: string; status: string; verdict: string | null; reason: string | null; title: string | null; updated_at: string; ai_review_status: string | null; ai_review_issues: any[] | null; verification_count?: number; last_changes?: { changed?: boolean; summary?: string; issues_fixed?: any[] } | null; last_opened_at?: string | null; articles: { title: string; category: string; slug: string | null } | null }
 type Db = { from: (t: string) => any };
 
-/** /admin/polish: what the polish has done, and the blogs it thinks are weak or irrelevant. Nothing is deleted without a tap here. */
+/** /admin/polish: access-triggered Gemini review history, correction details and unresolved article issues. */
 export default function AdminPolish() {
   const [rows, setRows] = useState<Row[]>([]);
   const [recentRows, setRecentRows] = useState<RecentRow[]>([]);
