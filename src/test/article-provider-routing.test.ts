@@ -21,7 +21,8 @@ describe("article publishing AI provider separation", () => {
   it("uses Gemini to review, repair and format the article", () => {
     expect(generator).toContain("checkContent({");
     expect(generator).toContain("askGeminiModel(repairPrompt");
-    expect(generator).toContain("askGeminiModel(prompt");
+    expect(generator).toContain("askGeminiModel(base");
+    expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,category,blueprint,"gemini")');
     expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt");
   });
 
