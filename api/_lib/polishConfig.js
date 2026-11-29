@@ -11,9 +11,9 @@ const providerReadiness = async (req) => {
   try {
     const env = supabaseAiEnv(req);
     if (env.OMPATH_SUPABASE_AI_URL && env.OMPATH_SUPABASE_AI_TOKEN) {
-      const token = String(env.OMPATH_SUPABASE_AI_TOKEN).replace(/^Bearer\\s+/i, "");
+      const token = String(env.OMPATH_SUPABASE_AI_TOKEN).replace(/^Bearer\s+/i, "");
       const authKind = env.OMPATH_SUPABASE_AI_AUTH_KIND === "github" ? "x-github-oidc" : "x-neon-authorization";
-      const headers = { "Content-Type": "application/json", apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "") };
+      const headers = { "Content-Type": "application/json", apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP") };
       headers[authKind] = token;
       if (authKind === "x-neon-authorization") headers.authorization = "Bearer " + token;
       const response = await fetch(env.OMPATH_SUPABASE_AI_URL, {
