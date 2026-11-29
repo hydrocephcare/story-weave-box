@@ -961,6 +961,7 @@ function buildHtml(opts: {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${title}</title>
     <meta name="description" content="${desc}" />
+    <meta name="google-site-verification" content="WQ-oZVkclIKT-OInvOJdwY300YAl1L5qb2WVv1aERfw" />
     ${isNoindexPath(robotsPath) ? '<meta name="robots" content="noindex,follow" />' : ""}
     ${keywords ? `<meta name="keywords" content="${keywords}" />` : ""}
     <link rel="canonical" href="${url}" />

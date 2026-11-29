@@ -46,7 +46,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
   // inside Cloudflare Pages Functions, with no external deployment rewrites.
   if (host !== "stories.ompathstudy.com") {
-    if (!bot || url.searchParams.has("write") || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?)$/i.test(path)) return context.next();
+    if (!bot || url.searchParams.has("write") || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?|html)$/i.test(path) || path.startsWith("/google")) return context.next();
     const target = new URL("/api/og-meta", request.url);
     target.searchParams.set("path", path + url.search);
     return mainOgMeta(new Request(target, request));
