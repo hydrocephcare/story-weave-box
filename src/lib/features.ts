@@ -13,6 +13,7 @@ export const FEATURES: Feature[] = [
   { key: "longQuiz", label: "Practice quizzes of more than 10 questions", blurb: "\"Give me 30 MCQs on physiology\": built from the site's own questions, answers hidden until you submit.", defaultTier: "pro" },
   { key: "aiFlashcards", label: "AI-generated flashcards", blurb: "Generate and save revision flashcards from a topic or study article.", defaultTier: "pro" },
   { key: "aiMcqs", label: "AI-generated MCQ sets", blurb: "Generate exam-style multiple-choice questions from a topic or study article.", defaultTier: "pro" },
+  { key: "aiEssayPractice", label: "AI-generated essay practice", blurb: "Generate structured essay questions, marking points and model answers from a study page.", defaultTier: "pro" },
   { key: "essays", label: "Essay and short-answer practice", blurb: "Essay and SAQ questions with the model answer hidden until you tap.", defaultTier: "free" },
   { key: "fullPaper", label: "Full past papers in the AI", blurb: "Ask for a paper and read it in a pop-up, with the first part visible and the rest on tap.", defaultTier: "free" },
   { key: "studyPlanSave", label: "Save study plans and add them to a calendar", blurb: "Create, save and export study plans to your phone calendar.", defaultTier: "pro" },
