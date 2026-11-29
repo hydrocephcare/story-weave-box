@@ -68,6 +68,9 @@ function QuickAnswer({ q, topic, hits, ready }: { q: string; topic: string; hits
         <Link to={topicPath(slugFromName(topic || q.trim()))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
           Open the full exam-ready topic page <ArrowRight className="h-4 w-4" aria-hidden />
         </Link>
+        <Link to={revisionPackHref(topic || q.trim())} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+          Open Revision Pack <BookMarked className="h-4 w-4" aria-hidden />
+        </Link>
         <button type="button" onClick={() => openAI(q.trim())} className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-primary">
           Continue in the chat
         </button>
