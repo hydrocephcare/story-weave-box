@@ -1,5 +1,5 @@
 // Stateless technical AI gateway only: do not persist article bodies, drafts or model responses in Supabase. Persistent content is read/written through Neon Data API.
-import { generateReviewedTopicPage, validName, slugOf, askModel, askGroqModel, askGeminiModel, providerKeys } from "./topicAi.js";
+import { generateReviewedTopicPage, validName, slugOf, askModel, askGroqModel, askGrokModel, askGeminiModel, providerKeys } from "./topicAi.js";
 import { generateCheckedDeep } from "./contentCheck.js";
 import { createRemoteJWKSet, jwtVerify } from "npm:jose@5.9.6";
 
@@ -193,19 +193,30 @@ Deno.serve(async(req:Request)=>{
       }
     }
     const provider=String(body.provider||"auto");
-    if(!["auto","groq","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
+    if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
     const prompt=String(body.prompt||"").slice(0,26000);
     if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
         temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3))};
-      const result=provider==="groq"?await askGroqModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
+      const result=provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
       return reply({text:result.text,model:result.model||provider,provider},200,origin);
     } catch(e) {
       console.error("Supabase provider proxy failed",provider,String(e).slice(0,240));
       return reply({error:"provider_unavailable",detail:String(e).slice(0,180)},503,origin);
     }
+  }
+  if(body.task==="provider_status") {
+    const token=await authenticate(req);
+    if(!token)return reply({error:"login_required"},401,origin);
+    if(!await hasAdminRole(token))return reply({error:"admin_required"},403,origin);
+    const xai=providerKeys(env,"XAI"),gemini=providerKeys(env,"GEMINI"),groq=providerKeys(env,"GROQ");
+    return reply({providers:{
+      grok:{configured:xai.length>0,configuredKeys:xai.length,provider:"xAI"},
+      gemini:{configured:gemini.length>0,configuredKeys:gemini.length,provider:"Google"},
+      groq:{configured:groq.length>0,configuredKeys:groq.length,provider:"Groq"}
+    },checkedAt:new Date().toISOString()},200,origin);
   }
   if(body.task==="health") {
     const token=await authenticate(req);
@@ -214,17 +225,17 @@ Deno.serve(async(req:Request)=>{
     const probe=async(provider:string)=> {
       try {
         const prompt='Return only this JSON object: {"ok":true}';
-        const result=provider==="groq"?await askGroqModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):await askGeminiModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80});
+        const result=provider==="groq"?await askGroqModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):provider==="grok"?await askGrokModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):await askGeminiModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80});
         return {ok:Boolean(result.text?.trim()),model:result.model||null};
       } catch(e) { return {ok:false,error:String(e).slice(0,180)}; }
     };
-    const [groq,gemini,storage]=await Promise.all([
-      probe("groq"),probe("gemini"),
+    const [groq,gemini,grok,storage]=await Promise.all([
+      probe("groq"),probe("gemini"),probe("grok"),
       (async()=>{try{const r=await fetch(DATA_API_URL+"/topic_pages?select=slug&limit=1",{headers:{Authorization:"Bearer "+token,Accept:"application/json"},signal:AbortSignal.timeout(8000)});return {ok:r.ok,status:r.status};}catch{return {ok:false,status:0};}})()
     ]);
-    const g=providerKeys(env,"GROQ"),m=providerKeys(env,"GEMINI");
-    return reply({ok:groq.ok||gemini.ok,checkedAt:new Date().toISOString(),
-      providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length}},
+    const g=providerKeys(env,"GROQ"),m=providerKeys(env,"GEMINI"),x=providerKeys(env,"XAI");
+    return reply({ok:groq.ok||gemini.ok||grok.ok,checkedAt:new Date().toISOString(),
+      providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length},grok:{...grok,configuredKeys:x.length,provider:"xAI"}},
       neonStorage:storage,auth:{ok:true},functionVersion:"ompath-ai"},200,origin);
   }
   if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)
