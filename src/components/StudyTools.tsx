@@ -95,12 +95,12 @@ export default function StudyTools({ title, path, text, className = "", pictures
   const makeEssays = async () => {
     setBusy("essays"); setNote(null);
     try { const { essays: e } = await call("essays", title, text, { sourcePath: path, sourceReference: articleId, category }); if (alive.current) { setOpenEssay(null); setEssays(e); } }
-    catch (e) { if (alive.current) setNote({ ok: false, text: (e as Error).message }); } finally { if (alive.current) setBusy(""); }
+    catch (e) { if (alive.current) setNote({ ok: false, text: studyError(e) }); } finally { if (alive.current) setBusy(""); }
   };
   const makeQuiz = async () => {
     setBusy("quiz"); setNote(null);
     try { const { questions } = await call("quiz", title, text, { sourcePath: path, sourceReference: articleId, category }); if (alive.current) { setPicked({}); setQuiz(spread(questions)); } }
-    catch (e) { if (alive.current) setNote({ ok: false, text: (e as Error).message }); } finally { if (alive.current) setBusy(""); }
+    catch (e) { if (alive.current) setNote({ ok: false, text: studyError(e) }); } finally { if (alive.current) setBusy(""); }
   };
   const score = quiz ? quiz.filter((q, i) => picked[i] === q.answer).length : 0;
   return (
