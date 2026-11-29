@@ -76,6 +76,17 @@ export default function AdminPolish() {
                 {r.last_changes?.summary && <p className="mt-1 text-sm text-muted-foreground">Latest change: {r.last_changes.summary}</p>}
                 {r.ai_review_status === "held" && <p className="mt-2 text-sm text-amber-700 dark:text-amber-300">Gemini did not clear this article. The original remains visible; the next article access will trigger another background review. The published text remains unchanged until a review passes.</p>}
                 {r.ai_review_status === "passed" && <p className="mt-2 text-sm text-emerald-700 dark:text-emerald-300">Gemini cross-check passed.</p>}
+                {Array.isArray(r.ai_review_issues) && r.ai_review_issues.length > 0 && (
+                  <ul className="mt-3 space-y-2 rounded-xl bg-muted/40 p-3">
+                    {r.ai_review_issues.map((issue: any, index: number) => (
+                      <li key={index} className="text-sm">
+                        <p className="font-semibold">{String(issue.severity || "review").toUpperCase()} · {issue.where || "Article content"}</p>
+                        <p className="mt-1 text-muted-foreground">{issue.problem}</p>
+                        {issue.fix && <p className="mt-1"><span className="font-semibold">Correction:</span> {issue.fix}</p>}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <div className="mt-3 flex flex-wrap gap-2 text-sm font-bold">
                   {r.articles?.slug && <Link to={`/blog/${r.articles.slug}`} className="rounded-full border border-border px-4 py-2 hover:border-primary/60">Open</Link>}
                   <button type="button" onClick={() => hide(r)} className="rounded-full bg-destructive px-4 py-2 text-destructive-foreground">Hide this page</button>
