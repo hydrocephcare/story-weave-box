@@ -17,6 +17,7 @@ describe("article publishing AI provider separation", () => {
     expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"groq")');
     expect(articlePipeline).toContain("const clinical=await checkContent");
     expect(articlePipeline).toContain("const revised=await askGeminiModel");
+    expect(articlePipeline).not.toContain("askGeminiModel(base");
     expect(generator).toContain("askGroqModel(messages.map");
     const start = aiProviders.indexOf("export async function askGrokModel");
     const end = aiProviders.indexOf("export async function remoteProviderCall", start);
@@ -31,8 +32,8 @@ describe("article publishing AI provider separation", () => {
   it("uses Gemini to review, repair and format the article", () => {
     expect(generator).toContain("checkContent({");
     expect(generator).toContain("askGeminiModel(repairPrompt");
-    expect(generator).toContain("askGeminiModel(base");
-    expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"gemini")');
+    expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"groq")');
+    expect(generator).not.toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"gemini")');
     expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt({ title, kind, text: piece, coveragePlan })");
     expect(contentReviewer).toContain("coveragePlan");
     expect(contentReviewer).toContain("Missing coverage:");
