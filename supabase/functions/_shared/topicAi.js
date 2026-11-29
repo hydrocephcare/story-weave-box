@@ -218,7 +218,7 @@ export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeou
   }
   throw lastError;
 }
-export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, reviewPromptTemplate = "" } = {}) {
   const url = String(env.OMPATH_SUPABASE_AI_URL || "");
   const token = String(env.OMPATH_SUPABASE_AI_TOKEN || "");
   if (!url || !token) return null;
@@ -227,16 +227,17 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   const headers = { "Content-Type": "application/json", apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP") };
   headers[authKind] = bearer;
   if (authKind === "x-neon-authorization") headers["authorization"] = "Bearer " + bearer;
-  const response = await fetchImpl(url, { method: "POST", headers, signal: AbortSignal.timeout(timeoutMs + 1500), body: JSON.stringify({ task: "provider_call", provider, prompt: String(prompt).slice(0, 26000), plain, temperature, maxTokens, timeoutMs, feature: String(env.OMPATH_AI_FEATURE || "") }) });
+  const response = await fetchImpl(url, { method: "POST", headers, signal: AbortSignal.timeout(timeoutMs + 1500), body: JSON.stringify({ task: "provider_call", provider, prompt: String(prompt).slice(0, 26000), plain, temperature, maxTokens, timeoutMs, feature: String(env.OMPATH_AI_FEATURE || ""), ...(reviewPromptTemplate ? { reviewPromptTemplate: String(reviewPromptTemplate).slice(0, 14000) } : {}) }) });
   const data = await response.json().catch(() => ({}));
   if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; throw error; }
-  return { text: data.text, model: String(data.model || provider) };
+  return { text: data.text, model: String(data.model || provider), reviewText: typeof data.reviewText === "string" ? data.reviewText : undefined, reviewModel: typeof data.reviewModel === "string" ? data.reviewModel : undefined };
 }
-export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, reviewPromptTemplate = "" } = {}) {
   // Cloudflare callers may proxy through the central Supabase gateway. Inside Supabase,
   // the gateway URL is deliberately absent from env so this function calls providers directly.
-  const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature, reviewPromptTemplate });
   if (remote) return remote;
+  if (reviewPromptTemplate) throw new Error("Central AI gateway is required for a generation with independent review.");
 
   const timed = async (fn) => {
     const ctl = new AbortController();
