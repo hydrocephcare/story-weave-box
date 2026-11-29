@@ -58,7 +58,7 @@ async function viaServer(
     const token = await authAdapter.getJWTToken?.();
     if (!token || token.split(".").length !== 3) return { status: "rejected" };
 
-    const response = await fetch("https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai", {
+    const response = await fetch("/api/ai?task=topic", {
       method: "POST",
       signal,
       headers: {
