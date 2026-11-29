@@ -1,5 +1,5 @@
-const DISEASE_TERMS = /\\b(disease|disorder|syndrome|cancer|carcinoma|malignancy|infection|failure|ulcer|pneumonia|hepatitis|nephritis|stroke|diabetes|asthma|tuberculosis|pre-?eclampsia|eclampsia|sepsis|shock)\\b/i;
-const FOCUSED_TERMS = /\\b(score|scale|sign|symptom|tenderness|rigidity|guarding|reflex|test|criteria|grading|staging|index|formula|range|maneuver|manoeuvre|single procedure|single investigation|interpretation|comparison)\\b/i;
+const DISEASE_TERMS = /\b(disease|disorder|syndrome|cancer|carcinoma|malignancy|infection|failure|ulcer|pneumonia|hepatitis|nephritis|stroke|diabetes|asthma|tuberculosis|pre-?eclampsia|eclampsia|sepsis|shock)\b/i;
+const FOCUSED_TERMS = /\b(score|scale|sign|symptom|tenderness|rigidity|guarding|reflex|test|criteria|grading|staging|index|formula|range|maneuver|manoeuvre|single procedure|single investigation|interpretation|comparison)\b/i;
 
 const AREAS = {
   clinical: [
@@ -119,18 +119,18 @@ function detectDomain(title, category, topic) {
   const t = String(title || "").toLowerCase();
   const c = String(category || "").toLowerCase();
   const all = (t + " " + c + " " + String(topic || "").toLowerCase());
-  if (/\\b(anatomy|histology|embryology|gross structure|anatomical)\\b/.test(all)) return "anatomy";
-  if (/\\b(pharmacology|pharmacokinetics|pharmacodynamics|drug|medication|antibiotic|anticoagulant|analgesic)\\b/.test(all)) return "pharmacology";
-  if (/\\b(microbiology|bacteri|virus|viral|fung|parasite|protozo|organism)\\b/.test(all)) return "microbiology";
-  if (/\\b(biochemistry|metabolism|metabolic|enzyme|enzymatic|biochemical|lipid pathway)\\b/.test(all)) return "biochemistry";
-  if (/\\b(physiology|physiological|homeostasis|feedback mechanism)\\b/.test(all)) return "physiology";
-  if (/\\b(pathology|histopathology|morphology|neoplasm|tumou?r pathology)\\b/.test(all)) return "pathology";
-  if (/\\b(obstetric|gynaec|gynecol|pregnan|antenatal|intrapartum|postpartum|labour|labor|preeclampsia|pre-eclampsia)\\b/.test(all)) return "obstetrics";
-  if (/\\b(paediatric|pediatric|paediatrics|pediatrics|neonat|newborn|infant|child health)\\b/.test(all)) return "paediatrics";
-  if (/\\b(psychiatr|psychosis|schizophren|depression|bipolar|mental health)\\b/.test(all)) return "psychiatry";
-  if (/\\b(public health|epidemiolog|health promotion|screening programme|population health)\\b/.test(all)) return "publicHealth";
-  if (/\\b(surgery|surgical|operative|operation|procedure|postoperative|preoperative)\\b/.test(all)) return "surgery";
-  if (/\\b(investigation|laboratory test|diagnostic test|liver function tests|renal function tests|blood gas|ecg|electrocardiogram|spirometry|assay)\\b/.test(all)) return "investigation";
+  if (/\b(anatomy|histology|embryology|gross structure|anatomical)\b/.test(all)) return "anatomy";
+  if (/\b(pharmacology|pharmacokinetics|pharmacodynamics|drug|medication|antibiotic|anticoagulant|analgesic)\b/.test(all)) return "pharmacology";
+  if (/\b(microbiology|bacteri|virus|viral|fung|parasite|protozo|organism)\b/.test(all)) return "microbiology";
+  if (/\b(biochemistry|metabolism|metabolic|enzyme|enzymatic|biochemical|lipid pathway)\b/.test(all)) return "biochemistry";
+  if (/\b(physiology|physiological|homeostasis|feedback mechanism)\b/.test(all)) return "physiology";
+  if (/\b(pathology|histopathology|morphology|neoplasm|tumou?r pathology)\b/.test(all)) return "pathology";
+  if (/\b(obstetric|gynaec|gynecol|pregnan|antenatal|intrapartum|postpartum|labour|labor|preeclampsia|pre-eclampsia)\b/.test(all)) return "obstetrics";
+  if (/\b(paediatric|pediatric|paediatrics|pediatrics|neonat|newborn|infant|child health)\b/.test(all)) return "paediatrics";
+  if (/\b(psychiatr|psychosis|schizophren|depression|bipolar|mental health)\b/.test(all)) return "psychiatry";
+  if (/\b(public health|epidemiolog|health promotion|screening programme|population health)\b/.test(all)) return "publicHealth";
+  if (/\b(surgery|surgical|operative|operation|procedure|postoperative|preoperative)\b/.test(all)) return "surgery";
+  if (/\b(investigation|laboratory test|diagnostic test|liver function tests|renal function tests|blood gas|ecg|electrocardiogram|spirometry|assay)\b/.test(all)) return "investigation";
   return "clinical";
 }
 
@@ -167,5 +167,5 @@ export function formatArticleBlueprint(blueprint) {
     "Minimum quality gate: " + blueprint.minimumWords + " meaningful words, " + blueprint.minimumSections + " substantive numbered sections and " + blueprint.minimumQuestions + " answered exam questions.",
     "Cover the relevant areas: " + blueprint.requiredAreas.join("; ") + ".",
     "Combine overlapping areas naturally. Omit genuinely irrelevant areas rather than adding empty headings or padding."
-  ].join("\\n");
+  ].join("\n");
 }
