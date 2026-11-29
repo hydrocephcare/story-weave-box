@@ -1,5 +1,5 @@
 import { askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
-import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
+import { checkContent, chunkText } from "../../supabase/functions/_shared/contentCheck.js";
 import { kindOf } from "./blogPolishCore.js";
 
 const thinnessIssues = (text) => {
@@ -19,9 +19,12 @@ function missingImages(original, revised) {
   return imageLines(original).filter((line) => !output.has(line));
 }
 
-function refinementPrompt(article, source) {
+function refinementPrompt(article, source, partIndex = 1, totalParts = 1) {
   const title = article.title || "Medical education article";
   const category = article.category || "Medical education";
+  const partRule = totalParts > 1
+    ? "This is part " + partIndex + " of " + totalParts + " of one larger article. Refine only the supplied part. Preserve its section order and headings. Do not create a new introduction, conclusion, quick revision or questions that belong in other parts. Return only this refined part."
+    : "Return the complete revised article.";
   return [
     "You are Gemini acting as the senior medical/scientific editor of OmpathStudy. This is a substantive editorial and accuracy-refinement pass, not merely proofreading.",
     "Improve the actual article. Correct inaccurate, ambiguous, internally inconsistent or outdated statements; add missing context and explanations; expand thin sections; and make the article useful for clinical reasoning and examinations.",
@@ -32,61 +35,88 @@ function refinementPrompt(article, source) {
     "Check every number, unit, threshold, drug, first-line recommendation, contraindication, named sign, score, investigation and management step. Use current accepted guidance. If a recommendation depends on local protocols or antimicrobial resistance, say so. Do not invent prevalence statistics, citations, guideline statements or drug doses. State uncertainty rather than guessing.",
     "Use British spelling, define specialist terms on first use, explain the rationale behind important clinical decisions and avoid repetition or filler.",
     "Keep all original Markdown image lines and their URLs exactly unchanged and in sensible positions. Do not invent image URLs or claim clinician review.",
-    "Return the complete revised article in Markdown only. No commentary or code fences.",
+    partRule,
     "TITLE: " + title,
     "CATEGORY: " + category,
-    "ARTICLE TO REFINE:",
+    "ARTICLE PART TO REFINE:",
     source
   ].join("\n\n");
 }
 
-export async function verifyBlogContent(article, candidate, env, { allowRepair = true, timeoutMs = 35000 } = {}) {
+function repairPrompt(article, source, issues, partIndex, totalParts) {
+  return [
+    "You are Gemini, the medical editor responsible for correcting this part of a published article. A separate verification pass identified the following substantive problems.",
+    "Correct every listed issue, add the missing clinical/scientific context, and preserve all correct content, tables, headings and original image lines. Do not shorten, summarise, repeat other article sections or invent facts, references, statistics or drug doses.",
+    "If a correction depends on local guidelines or susceptibility, qualify it rather than pretending there is one universal recommendation.",
+    "This is part " + partIndex + " of " + totalParts + ". Return only this corrected part.",
+    "ISSUES:",
+    issues.map((x, i) => (i + 1) + ". [" + x.severity + "] " + x.where + ": " + x.problem + " | Required correction: " + x.fix).join("\n"),
+    "TITLE: " + (article.title || "Medical education article"),
+    "CATEGORY: " + (article.category || "Medical education"),
+    "ARTICLE PART:",
+    source,
+    "Return only the complete corrected Markdown for this part."
+  ].join("\n\n");
+}
+
+export async function verifyBlogContent(article, candidate, env, { allowRepair = true, timeoutMs = 22000 } = {}) {
   const original = String(article?.content || "");
   const source = String(candidate ?? original).trim();
   const at = () => new Date().toISOString();
   if (!source) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "high", where: "article", problem: "No article text was available to verify.", fix: "Retry after the article text is available." }] };
-  if (source.length > 24000) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article exceeds the safe single-pass refinement limit.", fix: "Process this article in verified sections before saving changes." }] };
+  if (source.length > 90000) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article exceeds the safe multi-part refinement limit.", fix: "Split the article into smaller, coherent sections before reviewing." }] };
 
-  // Gemini actively refines every access-triggered review. It is not restricted to correcting spelling or reacting to a separate reviewer's findings.
-  const first = await askGeminiModel(refinementPrompt(article, source), { env, plain: true, timeoutMs, maxTokens: 11000, temperature: 0.2 });
-  let refined = String(first.text || "").trim();
-  if (!refined || refined.length < Math.min(500, source.length * 0.7)) {
-    return { status: "held", content: null, model: first.model, at: at(), issues: [{ severity: "high", where: "refinement output", problem: "Gemini returned an incomplete or substantially shortened article.", fix: "Retry refinement without removing correct source material." }] };
-  }
-  const lostImages = missingImages(source, refined);
-  if (lostImages.length) {
-    return { status: "held", content: null, model: first.model, at: at(), issues: [{ severity: "high", where: "embedded images", problem: "The refinement omitted one or more original embedded image lines.", fix: "Restore every original image line and URL exactly before saving." }] };
+  // Gemini actively refines every access-triggered review. Long articles are divided at headings and refined in parallel.
+  const parts = chunkText(source, 12000);
+  if (parts.length > 8) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article needs more than eight refinement sections in one background run.", fix: "Review the article in smaller access-triggered batches." }] };
+  const refinedParts = await Promise.all(parts.map(async (part, index) => {
+    const result = await askGeminiModel(refinementPrompt(article, part, index + 1, parts.length), {
+      env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.2,
+    });
+    const refined = String(result.text || "").trim();
+    if (!refined || refined.length < Math.min(450, part.length * 0.7)) {
+      throw new Error("Gemini returned an incomplete article section.");
+    }
+    if (missingImages(part, refined).length) throw new Error("Gemini omitted an original embedded image.");
+    return { text: refined, model: result.model };
+  }));
+  let refined = refinedParts.map((part) => part.text).join("\n\n");
+  if (missingImages(source, refined).length) {
+    return { status: "held", content: null, model: refinedParts[0]?.model, at: at(), issues: [{ severity: "high", where: "embedded images", problem: "The refinement omitted one or more original embedded image lines.", fix: "Restore every original image line and URL exactly before saving." }] };
   }
 
   let review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: refined, env, timeoutMs });
   let issues = [...(review.issues || []), ...thinnessIssues(refined)];
   if (review.validated && issues.length === 0) {
-    return { status: "passed", content: refined, model: review.model || first.model, at: at(), issues: [], changed: refined !== source };
+    return { status: "passed", content: refined, model: review.model || refinedParts[0]?.model, at: at(), issues: [], changed: refined !== source };
   }
-  if (!allowRepair) return { status: "held", content: null, model: review.model || first.model, at: at(), issues: issues.slice(0, 12) };
+  if (!allowRepair) return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: issues.slice(0, 12) };
 
-  const repairPrompt = [
-    "You are Gemini, the medical editor responsible for correcting the article below. A separate verification pass identified the following substantive problems.",
-    "Correct every real issue, add the missing clinical/scientific context, and preserve all correct content, tables and original image lines. Do not shorten, summarise or invent facts, references, statistics or drug doses.",
-    "If a correction depends on local guidelines or susceptibility, qualify it rather than pretending there is one universal recommendation.",
-    "ISSUES:",
-    issues.map((x, i) => (i + 1) + ". [" + x.severity + "] " + x.where + ": " + x.problem + " | Required correction: " + x.fix).join("\n"),
-    "TITLE: " + (article.title || "Medical education article"),
-    "CATEGORY: " + (article.category || "Medical education"),
-    "ARTICLE:",
-    refined,
-    "Return only the complete corrected Markdown."
-  ].join("\n\n");
-  const second = await askGeminiModel(repairPrompt, { env, plain: true, timeoutMs: Math.max(timeoutMs, 45000), maxTokens: 11000, temperature: 0.1 });
-  const corrected = String(second.text || "").trim();
-  if (!corrected || corrected.length < Math.min(500, refined.length * 0.7) || missingImages(source, corrected).length) {
-    return { status: "held", content: null, model: second.model || review.model || first.model, at: at(), issues: issues.slice(0, 12) };
+  const repairedParts = await Promise.all(refinedParts.map(async (part, index) => {
+    const local = issues.filter((issue) => {
+      if (issue.where === "overall structure") return index === refinedParts.length - 1;
+      const where = String(issue.where || "").toLowerCase();
+      return where.length >= 8 && part.text.toLowerCase().includes(where);
+    });
+    if (!local.length) return part.text;
+    const result = await askGeminiModel(repairPrompt(article, part.text, local, index + 1, refinedParts.length), {
+      env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.1,
+    });
+    const corrected = String(result.text || "").trim();
+    if (!corrected || corrected.length < Math.min(450, part.text.length * 0.7) || missingImages(part.text, corrected).length) {
+      throw new Error("Gemini returned an incomplete correction.");
+    }
+    return corrected;
+  }));
+  const corrected = repairedParts.join("\n\n");
+  if (missingImages(source, corrected).length) {
+    return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: issues.slice(0, 12) };
   }
 
   review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: corrected, env, timeoutMs });
   const remaining = [...(review.issues || []), ...thinnessIssues(corrected)];
   if (!review.validated || remaining.length) {
-    return { status: "held", content: null, model: review.model || second.model || first.model, at: at(), issues: remaining.slice(0, 12) };
+    return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: remaining.slice(0, 12) };
   }
-  return { status: "passed", content: corrected, model: review.model || second.model || first.model, at: at(), issues: [], changed: corrected !== source };
+  return { status: "passed", content: corrected, model: review.model || refinedParts[0]?.model, at: at(), issues: [], changed: corrected !== source };
 }
