@@ -853,7 +853,11 @@ export async function saveArticle(article: Omit<Article, "id"> & { id?: string }
     `${article.title} — clinical study notes${cat ? " on " + cat : ""} for medical students.`,
     155,
   );
-  const normalizedOgImage = article.og_image_url?.trim() || article.featured_image?.trim() || extractFirstImageFromContent(article.content || "") || null;
+  // The first real embedded article image is the default featured image and social preview.
+  // An explicitly selected featured image always takes precedence.
+  const embeddedImage = extractFirstImageFromContent(article.content || "");
+  const normalizedFeaturedImage = article.featured_image?.trim() || embeddedImage || null;
+  const normalizedOgImage = article.og_image_url?.trim() || normalizedFeaturedImage;
 
   const payload = {
     title: article.title,
@@ -866,6 +870,7 @@ export async function saveArticle(article: Omit<Article, "id"> & { id?: string }
     meta_title: normalizedMetaTitle,
     meta_description: normalizedMetaDescription,
     og_image_url: normalizedOgImage,
+    featured_image: normalizedFeaturedImage,
   } as any;
   // Pass-through extra publishing settings if provided
   if (article.countdown !== undefined) payload.countdown = article.countdown;
@@ -874,7 +879,7 @@ export async function saveArticle(article: Omit<Article, "id"> & { id?: string }
   if (article.access_password !== undefined) payload.access_password = article.access_password;
   if (article.scheduled_at !== undefined) payload.scheduled_at = article.scheduled_at;
   payload.tags = autoTagsFromText([article.title, article.category, article.content, article.original_notes], article.tags);
-  if (article.featured_image !== undefined) payload.featured_image = article.featured_image;
+  if (article.featured_image?.trim()) payload.featured_image = article.featured_image.trim();
   if (article.reading_time_minutes !== undefined) payload.reading_time_minutes = article.reading_time_minutes;
   if (article.toc_enabled !== undefined) payload.toc_enabled = article.toc_enabled;
   if (article.comments_enabled !== undefined) payload.comments_enabled = article.comments_enabled;
