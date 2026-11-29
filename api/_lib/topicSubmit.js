@@ -141,6 +141,7 @@ export default async function handler(req, res) {
         headers: {
           "Content-Type": "application/json",
           apikey: ai.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY,
+          "x-topic-client-ip": requestIp(req),
         },
         body: JSON.stringify({
           task: "public_topic",
