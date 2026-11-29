@@ -7,7 +7,7 @@ import type { ContestStage } from "@/lib/contest";
 import type { PosterSpec } from "@/lib/statusPoster";
 import { loadCategories, removeItem } from "@/lib/adminWriter";
 
-export interface AgentAction { tool: "create_contest" | "delete_contest" | "set_stage" | "go_to" | "set_autopilot_mode" | "run_autopilot" | "seo_scan" | "seo_fix" | "site_stats" | "contest_report" | "publish_note" | "make_mcqs" | "remove_item" | "create_flashcards" | "write_article" | "find_content" | "clean_notifications" | "notification_report" | "send_notification" | "remember" | "forget" | "site_health" | "update_post" | "publish_post" | "restore_post" | "briefing" | "import_mcqs" | "generate_exam" | "check_questions" | "pending_summary" | "approve_paper_fixes" | "approve_drafts" | "job_control" | "set_subscriptions" | "billing_report" | "set_prices" | "grant_access" | "revoke_access" | "set_paywall" | "merge_posts" | "send_to_raw" | "delete_post" | "move_posts" | "set_published"; args: Record<string, any> }
+export interface AgentAction { tool: "create_contest" | "delete_contest" | "set_stage" | "go_to" | "set_autopilot_mode" | "run_autopilot" | "seo_scan" | "seo_fix" | "site_stats" | "contest_report" | "publish_note" | "make_mcqs" | "remove_item" | "create_flashcards" | "write_article" | "find_content" | "clean_notifications" | "notification_report" | "send_notification" | "remember" | "forget" | "site_health" | "update_post" | "publish_post" | "restore_post" | "briefing" | "import_mcqs" | "generate_exam" | "check_questions" | "pending_summary" | "approve_paper_fixes" | "approve_drafts" | "job_control" | "set_subscriptions" | "billing_report" | "set_prices" | "grant_access" | "revoke_access" | "set_paywall" | "merge_posts" | "send_to_raw" | "delete_post" | "move_posts" | "set_published" | "prepare_curriculum_plan"; args: Record<string, any> }
 export interface AgentContext { memory?: string[]; autorun?: boolean; categories?: string[]; page?: string; problems?: { at: string; what: string }[]; now: string; universities: { slug: string; name: string }[]; exams: string[]; contests: { slug: string; title: string; stage: string }[] }
 export interface PlanItem { action: AgentAction; line: string; danger: boolean; ok: boolean }
 
@@ -59,6 +59,7 @@ export function describe(actions: AgentAction[], w: AgentWorld): PlanItem[] {
       return { action, danger: true, ok: Boolean(c), line: c ? `DELETE the contest "${c.title}" (${c.stage}) permanently, with its registrations and results.` : `Delete contest "${a.slug}" — not found, cannot run.` };
     }
     if (action.tool === "go_to") return { action, danger: false, ok: /^\/admin(\/[a-z0-9-]+)*$/.test(String(a.path)), line: `Open ${a.path}.` };
+    if (action.tool === "prepare_curriculum_plan") return { action, danger: false, ok: Number.isInteger(Number(a.year)) && Number(a.year) >= 1 && Number(a.year) <= 6 && Number.isInteger(Number(a.semester)) && Number(a.semester) >= 1 && Number(a.semester) <= 4 && String(a.source || "").trim().length >= 150, line: `Extract a Year ${a.year}, Semester ${a.semester} curriculum proposal from the attached official source. I will check evidence quotes and save it for review in Neon; the live catalogue will not be changed.` };
     if (action.tool === "set_autopilot_mode") return { action, danger: false, ok: ["approve_access", "daily_digest"].includes(a.key) && ["off", "ask", "auto"].includes(a.mode), line: `Set Autopilot job "${a.key}" to ${a.mode}${a.mode === "auto" ? " (it will act on its own, with an Undo in the log)" : ""}.` };
     if (action.tool === "run_autopilot") return { action, danger: false, ok: true, line: "Run the Autopilot jobs now." };
     if (action.tool === "approve_paper_fixes") return { action, danger: false, ok: true, line: `Approve ${a.count === "all" || !Number(a.count) ? "all" : a.count} pending written-paper changes from the AI paper doctor and update those pages (the old text is kept, so any page can be put back).` };
@@ -103,6 +104,24 @@ const wa = (t: string) => `https://wa.me/?text=${encodeURIComponent(t)}`;
 /** Runs one confirmed action with the administrator's own login. If it stops half way it says where, and gives a link to carry on from there. */
 export async function runAction(action: AgentAction, w: AgentWorld): Promise<ActionResult> {
   const a = action.args || {};
+  if (action.tool === "prepare_curriculum_plan") {
+    const { data: session } = await supabase.auth.getSession();
+    const token = session.session?.access_token;
+    if (!token) throw new Error("Log in as an administrator first.");
+    const response = await fetch("/api/ai?task=curriculumPlan", {
+      method: "POST",
+      headers: { "content-type": "application/json", authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(90000),
+      body: JSON.stringify({ year: Number(a.year), semester: Number(a.semester), source: String(a.source || "") }),
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || "Could not prepare the curriculum proposal.");
+    const plan = result.plan || {};
+    const units = Array.isArray(plan.units) ? plan.units : [];
+    const topicCount = units.reduce((n: number, u: any) => n + (Array.isArray(u.teaching_weeks) ? u.teaching_weeks.reduce((m: number, w: any) => m + (Array.isArray(w.topics) ? w.topics.length : 0), 0) : 0), 0);
+    return { text: `Saved curriculum proposal ${result.proposal?.id || ""} for Year ${a.year}, Semester ${a.semester}. Extracted ${units.length} units and ${topicCount} syllabus topics. ${(plan.unresolved || []).length} unresolved items need review. Nothing has been added to the live catalogue yet.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
+  }
+
   if (action.tool === "set_autopilot_mode") { const { error } = await (supabase as any).rpc("admin_agent_set_mode", { p_key: a.key, p_mode: a.mode }); if (error) throw new Error(/schema cache|admin_agent_set_mode/.test(error.message) ? "Run autopilot.sql first." : error.message); return { text: `Autopilot job ${a.key} is now ${a.mode}.`, links: [{ label: "Open Autopilot", href: "/admin/autopilot" }] }; }
   if (action.tool === "run_autopilot") { const { data, error } = await (supabase as any).rpc("admin_agent_run"); if (error) throw new Error(/schema cache|admin_agent_run/.test(error.message) ? "Run autopilot.sql first." : error.message); return { text: `Autopilot ran: ${data?.approved ?? 0} approved, ${data?.queued ?? 0} waiting for you.`, links: [{ label: "See the log", href: "/admin/autopilot" }] }; }
   if (action.tool === "approve_paper_fixes") {
