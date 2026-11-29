@@ -6,6 +6,8 @@ const pagesMiddleware = read("functions/_middleware.ts");
 const sitemap = read("api/sitemap.js");
 const sitemapIndex = read("api/_lib/sitemap-index.js");
 const robots = read("public/robots.txt");
+const headers = read("public/_headers");
+const oscePage = read("src/pages/OsceStations.tsx");
 const essayPage = read("src/pages/EssayStudy.tsx");
 const blogPost = read("src/pages/BlogPost.tsx");
 const essayPaper = read("src/lib/essayPaper.ts");
@@ -32,6 +34,12 @@ const checks = [
   ["Cloudflare Pages preserves the requested topic path for crawler metadata", pagesMiddleware.includes('target.searchParams.set("path", path + url.search)') && pagesMiddleware.includes("mainOgMeta(new Request(target, request))")],
   ["story crawler metadata includes sanitised article body content", meta.includes("function storyPlainText") && meta.includes("function storyBodyHtml") && meta.includes("bodyExtra = \"<article>\" + storyBodyHtml(rawStory) + \"</article>\"") && meta.includes("articleBody: plainStory.slice(0, 12000)")],
   ["crawler metadata reads generated topic JSON pages", meta.includes("/topics/") && meta.includes("topicSlug") && meta.includes("topicRes.status !== 404")],
+  ["static Pages headers never apply a global noindex directive", !/^\s*X-Robots-Tag\s*:\s*noindex/im.test(headers)],
+  ["OSCE crawler metadata is unique and preserves its self-canonical URL", meta.includes('"/clinical/osce-stations"') && meta.includes("Winterbottom's sign") && meta.includes("Ring-enhancing brain lesion") && meta.includes("page.bodyExtra ||") && oscePage.includes('href="https://www.ompathstudy.com/clinical/osce-stations"')],
+  ["crawler metadata uses server-side Neon SQL instead of an unauthenticated Neon Data API", meta.includes('import { neon } from "@neondatabase/serverless"') && meta.includes("process.env.DATABASE_URL") && meta.includes("PUBLIC_METADATA_COLUMNS") && !meta.includes("NEON_DATA_API_URL")],
+  ["crawler metadata enforces publication, password and schedule safeguards", meta.includes("Public metadata query is missing publication safeguards.") && meta.includes('"password_protected" IS NOT TRUE') && meta.includes('"scheduled_at" IS NULL OR "scheduled_at" <= now()') && meta.includes('table === "mcq_sets"') && meta.includes('table === "flashcard_sets"')],
+  ["legacy-path matching selects only columns shared by its allowlisted tables", meta.includes("select=id,title,slug,published,deleted_at&published=eq.true&deleted_at=is.null&limit=1000") && !meta.includes("select=id,title,slug,password_protected,scheduled_at,published,deleted_at")],
+  ["crawler social-preview RPCs use the server-side Neon connection", meta.includes("SELECT public.zone_peek($1::text) AS data") && meta.includes("SELECT public.zone_peek_player($1::text, $2::text) AS data")],
   ["essay crawler metadata combines duplicate slug records", meta.includes("source_count: rows.length") && meta.includes('mergeQuestions("short_answer_questions")')],
   ["published essay and SAQ papers recognise numbered question headings and model-answer sections", essayPaper.includes("questionHeading = /^#{1,6}") && essayPaper.includes("Model answer") && essayPaper.includes("paperHeadings.length >= 3")],
   ["essay and SAQ articles route parsed questions through the rich per-question reveal cards", blogPost.includes("parseSaq(parserContent)") && blogPost.includes("if (isEssayPaper && saq)") && blogPost.includes("<SaqCard") && blogPost.includes("mdToHtml(item.answer, { skipTitle: true }).html")],
