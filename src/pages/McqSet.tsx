@@ -123,7 +123,7 @@ function Bank({ set }: { set: McqSetRow }) {
   const savedRecordForSession = useRef(false);
 
   const pick = useCallback((i: number, oi: number) => {
-    if (isLocked(i) || timerStatus === "finished") return;
+    if (isLocked(i)) return;
     if (solved.has(i) || shown.has(i) || (wrong.get(i) ?? []).includes(oi)) return;
     const q = qs[i];
     if (!sessionStartedAt) setSessionStartedAt(Date.now());
@@ -134,7 +134,7 @@ function Bank({ set }: { set: McqSetRow }) {
     }
     if (oi === q.correct_answer) setSolved((s) => new Set(s).add(i));
     else setWrong((m) => new Map(m).set(i, [...(m.get(i) ?? []), oi]));
-  }, [solved, shown, wrong, first, qs, set.id, mcqPaywallEnabled, freeLimit, access.hasPass, access.isAdmin, sessionStartedAt, timerStatus]);
+  }, [solved, shown, wrong, first, qs, set.id, mcqPaywallEnabled, freeLimit, access.hasPass, access.isAdmin, sessionStartedAt]);
 
   const done = new Set([...solved, ...shown]);
   const answered = done.size;
@@ -342,7 +342,7 @@ function Bank({ set }: { set: McqSetRow }) {
       <p className="mt-2 text-[15px] text-muted-foreground">{qs.length} questions · pick an answer; retry wrong choices · optional practice timer</p>
 
       <div className="mt-6 grid gap-8 lg:grid-cols-[200px_1fr]">
-        <aside className="hidden lg:sticky lg:top-20 lg:block lg:self-start">
+        <aside className="hidden lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain lg:pb-4 lg:self-start">
           {progress}
           <div className="mt-6">{timerPanel}</div>
         </aside>
@@ -422,7 +422,7 @@ function Bank({ set }: { set: McqSetRow }) {
                       const right = oi === q.correct_answer, was = tries.includes(oi);
                       const style = open ? (right ? "bg-emerald-500/10" : was ? "bg-rose-500/10 text-muted-foreground" : "text-muted-foreground") : was ? "bg-rose-500/10 text-muted-foreground line-through decoration-rose-500/50" : "hover:bg-primary/5";
                       return (
-                        <button key={oi} type="button" disabled={open || was || timerStatus === "finished"} onClick={() => pick(i, oi)} aria-label={`Option ${LETTERS[oi]}: ${opt}${was ? " (not correct)" : ""}`} className={`flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left text-[15px] leading-snug transition-colors ${style}`}>
+                        <button key={oi} type="button" disabled={open || was} onClick={() => pick(i, oi)} aria-label={`Option ${LETTERS[oi]}: ${opt}${was ? " (not correct)" : ""}`} className={`flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left text-[15px] leading-snug transition-colors ${style}`}>
                           <span className={`mt-px flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${open && right ? "bg-emerald-500 text-white" : was ? "bg-rose-500 text-white" : "bg-muted text-muted-foreground"}`}>{LETTERS[oi]}</span>
                           <span className="flex-1">{opt}</span>
                         </button>
@@ -432,7 +432,7 @@ function Bank({ set }: { set: McqSetRow }) {
                   {!open ? (
                     <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 px-3 text-sm">
                       {tries.length > 0 && <span className="font-semibold text-rose-600 dark:text-rose-300">Not quite. Try again.</span>}
-                      <button type="button" disabled={timerStatus === "finished"} onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
+                      <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
                     <div className="mt-3 border-l-[3px] border-primary/60 px-4 py-1">
