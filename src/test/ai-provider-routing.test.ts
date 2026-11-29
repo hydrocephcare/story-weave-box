@@ -63,6 +63,9 @@ describe("medical content provider separation", () => {
     expect((reviewedTask.match(/entitlement\(token,feature\)/g) || []).length).toBe(1);
     expect(reviewedTask).toContain("askModel(prompt,options)");
     expect(reviewedTask).toContain("askGeminiModel(reviewPrompt");
+    expect(reviewedTask).toContain('providerKeys(env,"GROQ")');
+    expect(reviewedTask).toContain('providerKeys(env,"GEMINI")');
+    expect(reviewedTask.indexOf("providerKeys") < reviewedTask.indexOf("entitlement(token,feature)")).toBe(true);
   });
 
   it("uses Groq for weekly exam drafts and retains Gemini as the independent examiner", () => {
