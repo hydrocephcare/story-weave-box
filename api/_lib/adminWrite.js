@@ -34,7 +34,8 @@ Write up to ${n} cards. Each card is a compact summary of ONE angle of the subje
 Return ONLY JSON: {"cards":[{"question":"...","answer":"..."}]}`;
 
 const ARTICLE = (cats, titleHint, categoryHint, topicText) => {
-  const blueprint = getArticleBlueprint(titleHint || topicText, categoryHint);
+  const topicHint = String(titleHint || topicText || "").split(/\r?\n/).map((line) => line.trim()).find(Boolean) || "Medical study topic";
+  const blueprint = getArticleBlueprint(topicHint, categoryHint);
   const wordRange = blueprint.scope === "focused" ? "350 to 700" : blueprint.scope === "standard" ? "600 to 1,100" : "900 to 1,600";
   return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. This is the initial Grok-authored draft; Gemini will independently refine and verify it after publication.
 First identify the exact discipline and topic. Use the following subject-aware blueprint as the minimum coverage plan, adapting it to the actual topic and combining overlapping areas naturally. Do not force irrelevant headings or add filler.
