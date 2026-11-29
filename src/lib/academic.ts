@@ -67,6 +67,8 @@ export interface UnitResource {
   completeness_status?: string | null;
   exam_year?: string | null;
   kind: ResourceType;
+  /** Approved syllabus-topic links; never inferred from category similarity. */
+  topic_ids?: string[];
 }
 
 const cache = new Map<string, { at: number; value: unknown }>();
@@ -263,8 +265,7 @@ export async function getTopicsForUnit(unitId: string): Promise<SyllabusTopic[]>
 /** Resource lists for a unit. Only summary columns are fetched. */
 export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const category = unit.legacy_category;
-  // The editor and the admin AI file General Surgery under the shorter "Year 4: Surgery";
-  // match it too so anything created there shows on the unit page.
+  // Preserve legacy category links while also supporting explicitly approved topic links.
   const aliases: Record<string, string[]> = {
     "Year 4: General Surgery": ["Year 4: Surgery"],
     "Year 4: Pediatrics and Child Health": ["Year 4: Paediatrics"],
@@ -272,41 +273,57 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
 
-  const [articles, mcqs, flashcards, essays] = await Promise.all([
-    supabase
-      .from("articles")
-      .select("id, title, slug, category, content_type, created_at, updated_at, verification_status, completeness_status, exam_year")
-      .eq("published", true)
-      .is("deleted_at", null)
-      .or(filter)
-      .order("created_at", { ascending: false })
-      .limit(200),
-    supabase
-      .from("mcq_sets")
-      .select("id, title, slug, category, content_type, created_at, updated_at")
-      .eq("published", true)
-      .is("deleted_at", null)
-      .or(filter)
-      .order("created_at", { ascending: false })
-      .limit(100),
-    supabase
-      .from("flashcard_sets")
-      .select("id, title, slug, category, content_type, created_at, updated_at")
-      .eq("published", true)
-      .is("deleted_at", null)
-      .or(filter)
-      .order("created_at", { ascending: false })
-      .limit(100),
-    // short-answer practice sets belong to a unit by category (they have no unit_id)
+  const { data: unitTopics } = await supabase
+    .from("syllabus_topics")
+    .select("id")
+    .eq("unit_id", unit.id)
+    .eq("published", true);
+  const topicIds = (unitTopics || []).map((topic) => topic.id);
+  const { data: approvedMappings } = topicIds.length
+    ? await supabase
+        .from("resource_topics")
+        .select("resource_type,resource_id,topic_id")
+        .eq("approved", true)
+        .in("topic_id", topicIds)
+    : { data: [] as { resource_type: string; resource_id: string; topic_id: string }[] };
+
+  const idsFor = (type: "article" | "mcq" | "flashcard") =>
+    [...new Set((approvedMappings || []).filter((m) => m.resource_type === type).map((m) => m.resource_id))];
+
+  const articleIds = idsFor("article");
+  const mcqIds = idsFor("mcq");
+  const flashcardIds = idsFor("flashcard");
+  const [articles, mappedArticles, mcqs, mappedMcqs, flashcards, mappedFlashcards, essays] = await Promise.all([
+    supabase.from("articles").select("id,title,slug,category,content_type,created_at,updated_at,verification_status,completeness_status,exam_year")
+      .eq("published", true).is("deleted_at", null).or(filter).order("created_at", { ascending: false }).limit(200),
+    articleIds.length ? supabase.from("articles").select("id,title,slug,category,content_type,created_at,updated_at,verification_status,completeness_status,exam_year")
+      .eq("published", true).is("deleted_at", null).in("id", articleIds) : Promise.resolve({ data: [] as any[] }),
+    supabase.from("mcq_sets").select("id,title,slug,category,content_type,created_at,updated_at")
+      .eq("published", true).is("deleted_at", null).or(filter).order("created_at", { ascending: false }).limit(100),
+    mcqIds.length ? supabase.from("mcq_sets").select("id,title,slug,category,content_type,created_at,updated_at")
+      .eq("published", true).is("deleted_at", null).in("id", mcqIds) : Promise.resolve({ data: [] as any[] }),
+    supabase.from("flashcard_sets").select("id,title,slug,category,content_type,created_at,updated_at")
+      .eq("published", true).is("deleted_at", null).or(filter).order("created_at", { ascending: false }).limit(100),
+    flashcardIds.length ? supabase.from("flashcard_sets").select("id,title,slug,category,content_type,created_at,updated_at")
+      .eq("published", true).is("deleted_at", null).in("id", flashcardIds) : Promise.resolve({ data: [] as any[] }),
+    // Short-answer practice sets remain category-linked; no resource_topics mapping is assumed for essays.
     cats.length
-      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("created_at", { ascending: false }).limit(100)
+      ? supabase.from("essays").select("id,title,slug,category,created_at,updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("created_at", { ascending: false }).limit(100)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
   ]);
 
+  const topicIdsFor = (type: "article" | "mcq" | "flashcard", id: string) =>
+    [...new Set((approvedMappings || []).filter((m) => m.resource_type === type && m.resource_id === id).map((m) => m.topic_id))];
+  const mergeRows = <T extends { id: string }>(base: T[], mapped: T[]) =>
+    [...new Map([...base, ...mapped].map((row) => [row.id, row])).values()];
+
   return [
-    ...(articles.data || []).filter((r) => isPublicStudyTitle(r.title)).map((r) => ({ ...r, kind: "article" as const })),
-    ...dedupeResourceSummaries((mcqs.data || []).filter(isPublicMcqSet)).map((r) => ({ ...r, kind: "mcq" as const })),
-    ...(flashcards.data || []).map((r) => ({ ...r, kind: "flashcard" as const })),
+    ...mergeRows(articles.data || [], mappedArticles.data || []).filter((r) => isPublicStudyTitle(r.title))
+      .map((r) => ({ ...r, kind: "article" as const, topic_ids: topicIdsFor("article", r.id) })),
+    ...dedupeResourceSummaries(mergeRows(mcqs.data || [], mappedMcqs.data || []).filter(isPublicMcqSet))
+      .map((r) => ({ ...r, kind: "mcq" as const, topic_ids: topicIdsFor("mcq", r.id) })),
+    ...mergeRows(flashcards.data || [], mappedFlashcards.data || [])
+      .map((r) => ({ ...r, kind: "flashcard" as const, topic_ids: topicIdsFor("flashcard", r.id) })),
     ...(essays.data || []).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
   ];
 }
