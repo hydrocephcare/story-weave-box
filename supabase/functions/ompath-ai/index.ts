@@ -179,7 +179,7 @@ Deno.serve(async(req:Request)=>{
     const now=Date.now(),recent=(publicTopicHits.get(ip)||[]).filter(t=>now-t<3600000);
     if(recent.length>=5)return reply({status:"busy",reason:"rate_limited"},429,origin);
     recent.push(now);publicTopicHits.set(ip,recent);if(publicTopicHits.size>5000)publicTopicHits.clear();
-    const name=String(body.name??"").trim().replace(/\\s+/g," ");
+    const name=String(body.name??"").trim().replace(/\s+/g," ");
     if(!validName(name))return reply({status:"invalid"},400,origin);
     const category=String(body.category??"").slice(0,60);
     const context=String(body.context??"").slice(0,3000);
