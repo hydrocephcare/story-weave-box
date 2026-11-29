@@ -1,0 +1,64 @@
+name: Weekly medical exam generation
+
+on:
+  schedule:
+    # Monday 05:30 East Africa Time (02:30 UTC).
+    - cron: "30 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      units:
+        description: Number of units to generate (maximum 8)
+        required: false
+        default: "4"
+      force:
+        description: Ignore the seven-day cooldown
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: ompath-weekly-exams
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Request a short-lived GitHub OIDC token
+        id: oidc
+        shell: bash
+        env:
+          REQUEST_URL: ${{ env.ACTIONS_ID_TOKEN_REQUEST_URL }}
+          REQUEST_TOKEN: ${{ env.ACTIONS_ID_TOKEN_REQUEST_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$REQUEST_URL"
+          test -n "$REQUEST_TOKEN"
+          response="$(curl --fail --silent --show-error \
+            -H "Authorization: bearer $REQUEST_TOKEN" \
+            "${REQUEST_URL}&audience=ompathstudy-exam-generation")"
+          token="$(jq -r '.value // empty' <<< "$response")"
+          test -n "$token"
+          echo "::add-mask::$token"
+          echo "token=$token" >> "$GITHUB_OUTPUT"
+
+      - name: Generate and independently review weekly papers
+        shell: bash
+        env:
+          OIDC_TOKEN: ${{ steps.oidc.outputs.token }}
+          UNITS: ${{ github.event.inputs.units || '4' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          set -euo pipefail
+          [[ "$UNITS" =~ ^[1-8]$ ]]
+          [[ "$FORCE" == "true" || "$FORCE" == "false" ]]
+          curl --fail --silent --show-error --retry 2 --retry-delay 20 \
+            --request POST "https://www.ompathstudy.com/api/generate-exam" \
+            --header "Content-Type: application/json" \
+            --header "x-github-oidc: $OIDC_TOKEN" \
+            --data "{\"units\":$UNITS,\"force\":$FORCE}"
