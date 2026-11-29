@@ -297,15 +297,15 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     supabase.from("articles").select("id,title,slug,category,content_type,created_at,updated_at,verification_status,completeness_status,exam_year")
       .eq("published", true).is("deleted_at", null).or(filter).order("created_at", { ascending: false }).limit(200),
     articleIds.length ? supabase.from("articles").select("id,title,slug,category,content_type,created_at,updated_at,verification_status,completeness_status,exam_year")
-      .eq("published", true).is("deleted_at", null).in("id", articleIds) : Promise.resolve({ data: [] as any[] }),
+      .eq("published", true).is("deleted_at", null).in("id", articleIds) : Promise.resolve({ data: [] as never[] }),
     supabase.from("mcq_sets").select("id,title,slug,category,content_type,created_at,updated_at")
       .eq("published", true).is("deleted_at", null).or(filter).order("created_at", { ascending: false }).limit(100),
     mcqIds.length ? supabase.from("mcq_sets").select("id,title,slug,category,content_type,created_at,updated_at")
-      .eq("published", true).is("deleted_at", null).in("id", mcqIds) : Promise.resolve({ data: [] as any[] }),
+      .eq("published", true).is("deleted_at", null).in("id", mcqIds) : Promise.resolve({ data: [] as never[] }),
     supabase.from("flashcard_sets").select("id,title,slug,category,content_type,created_at,updated_at")
       .eq("published", true).is("deleted_at", null).or(filter).order("created_at", { ascending: false }).limit(100),
     flashcardIds.length ? supabase.from("flashcard_sets").select("id,title,slug,category,content_type,created_at,updated_at")
-      .eq("published", true).is("deleted_at", null).in("id", flashcardIds) : Promise.resolve({ data: [] as any[] }),
+      .eq("published", true).is("deleted_at", null).in("id", flashcardIds) : Promise.resolve({ data: [] as never[] }),
     // Short-answer practice sets remain category-linked; no resource_topics mapping is assumed for essays.
     cats.length
       ? supabase.from("essays").select("id,title,slug,category,created_at,updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("created_at", { ascending: false }).limit(100)
