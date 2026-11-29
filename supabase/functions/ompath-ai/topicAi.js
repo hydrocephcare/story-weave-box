@@ -3,10 +3,10 @@
 // Nothing here is clinical advice: the page says so, and every page is saved as "not reviewed" until a person marks it reviewed.
 import { placeNewQuestions, seededRandom } from "./mcqPositions.js";
 
-export const DEEP_DISEASE = ["Relevant normal anatomy, histology and physiology", "Definition, classification and epidemiology", "Causes and risk factors, most likely first", "Pathogenesis and molecular mechanisms", "Pathology: gross and microscopic features", "Clinical presentation", "Bedside: history and how to examine", "Differential diagnosis", "Investigations and how to read them", "Severity and staging", "Management, step by step", "Pharmacology and systemic treatment", "Complications and red flags", "Special groups", "Prognosis, follow-up and prevention", "Where results can mislead"];
+export const DEEP_DISEASE = ["Definition and epidemiology", "Causes and risk factors, most likely first", "How it develops (pathophysiology)", "How it presents", "Bedside: history and how to examine", "Differential diagnosis", "Investigations and how to read them", "Severity and staging", "Complicating and confounding factors", "Management, step by step", "Complications and red flags", "Special groups", "Prognosis, follow-up and prevention", "Where results can mislead"];
 
 export const KINDS = {
-  disease: ["Relevant anatomy and normal physiology", "Definition and classification", "Causes and risk factors", "Pathogenesis", "Pathology and morphology", "Clinical presentation", "Investigations", "Severity and staging", "Management and pharmacology", "Complications and red flags", "Follow-up and prevention", "Often confused with", "Exam pearls"],
+  disease: ["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"],
   anatomy: ["Overview", "Location and structure", "Relations", "Blood supply", "Nerve supply", "Function", "Clinical relevance and injuries", "Exam pearls"],
   physiology: ["Overview", "How it works", "Regulation", "What goes wrong", "Clinical relevance", "Exam pearls"],
   pharmacology: ["Drug class and classification", "Mechanism of action", "Clinical uses", "Adverse effects", "Contraindications and interactions", "Monitoring", "Exam pearls"],
@@ -21,7 +21,7 @@ export const DEEP_KINDS = {
   anatomy: ["Definition and anatomical overview", "Embryological development", "Gross anatomy and relations", "Blood supply", "Nerve supply and lymphatic drainage", "Histology and microanatomy", "Functions and biomechanics", "Applied anatomy and clinical correlations", "Common injuries and pathology", "Imaging and examination", "Variations and congenital anomalies", "Exam approach"],
   physiology: ["Overview and homeostasis", "Normal physiology step by step", "Cellular and molecular mechanisms", "Regulation and feedback", "Integration across organ systems", "Factors affecting normal function", "Pathophysiology: what goes wrong", "Clinical manifestations", "Investigations and interpretation", "Clinical applications", "Common misconceptions", "Exam approach"],
   pharmacology: ["Drug class and classification", "Prototypes and structure-activity relationships", "Mechanism of action", "Pharmacokinetics", "Pharmacodynamics", "Indications and clinical selection", "Contraindications and precautions", "Adverse effects and toxicity", "Interactions", "Monitoring and special populations", "Resistance and stewardship", "Exam approach"],
-  pathology: ["Relevant normal anatomy and histology", "Definition and classification", "Aetiology and risk factors", "Pathogenesis step by step", "Gross morphology", "Microscopic morphology", "Clinical manifestations", "Investigations and diagnostic criteria", "Grading and staging", "Complications and prognosis", "Treatment principles", "Pharmacology and treatment rationale", "Clinical-pathological correlations", "Exam approach"],
+  pathology: ["Definition and classification", "Aetiology and risk factors", "Pathogenesis step by step", "Gross morphology", "Microscopic morphology", "Clinical manifestations", "Investigations and diagnostic criteria", "Grading and staging", "Complications and prognosis", "Treatment principles", "Clinical-pathological correlations", "Exam approach"],
   microbe: ["Classification and overview", "Morphology and structure", "Virulence factors", "Transmission and epidemiology", "Pathogenesis and host response", "Clinical manifestations", "Laboratory diagnosis and interpretation", "Treatment and antimicrobial pharmacology", "Resistance", "Prevention and public health", "Complications", "Exam approach"],
   biochemistry: ["Overview and biological role", "Structure and key components", "Pathway or mechanism step by step", "Enzymes and cofactors", "Regulation", "Integration and energy balance", "Clinical and disease correlations", "Laboratory assessment and interpretation", "Disorders and consequences", "Therapeutic implications", "Common errors", "Exam approach"],
   publicHealth: ["Definition and scope", "Epidemiology and burden", "Determinants and risk factors", "Surveillance and data interpretation", "Screening and prevention", "Interventions and implementation", "Health systems and policy", "Equity and community engagement", "Monitoring and evaluation", "Clinical relevance", "Common limitations", "Exam approach"],
@@ -36,7 +36,7 @@ export function kindOf(category = "", name = "") {
   if (/biochem|molecular|genetic|metabolic pathway/.test(c)) return "biochemistry";
   if (/public health|epidemiolog|community health|health promotion/.test(c)) return "publicHealth";
   if (/physiolog|homeostasis|physiological/.test(c)) return "physiology";
-  if (/carcinoma|cancer|neoplasm|malignan|tumou?r|medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical/.test(c)) return "disease";
+  if (/medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical/.test(c)) return "disease";
   return "general";
 }
 
@@ -128,15 +128,7 @@ export function sanitizePage(raw, options = {}) {
     if (sections.length < minimum) throw new Error(`thin topic page: ${sections.length} sections; ${minimum} required`);
     const thin = sections.filter((section) => {
       const structured = (section.b?.length ?? 0) + (section.t?.length ?? 0);
-      // Count the actual teaching content, not only the paragraph field.
-      // A section with three substantial bullets or table rows should not be
-      // rejected merely because its explanatory text is stored in b/t.
-      const sectionText = [
-        section.p ?? "",
-        ...(section.b ?? []),
-        ...(section.t ?? []).flatMap((row) => [row.a, row.b]),
-      ].filter(Boolean).join(" ");
-      const words = sectionText.split(/\s+/).filter(Boolean).length;
+      const words = (section.p ?? "").split(/\s+/).filter(Boolean).length;
       return structured < 4 && words < 65;
     });
     if (thin.length) throw new Error(`thin sections: ${thin.map((section) => section.h).slice(0, 4).join(", ")}`);
@@ -169,7 +161,64 @@ export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
   ...Array.from({ length: 20 }, (_, i) => env[provider + "_API_KEY_" + (i + 2)])
 );
-async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+
+/**
+ * Grok (xAI) is the article-writing provider. Use xAI's Responses API rather
+ * than the legacy Chat Completions endpoint. Gemini remains the independent
+ * medical editor and verifier.
+ */
+export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 55000, maxTokens = 9000, temperature = 0.7 } = {}) {
+  const remote = await remoteProviderCall("grok", prompt, env);
+  if (remote) return remote;
+  const keys = parseProviderKeys(
+    env.XAI_API_KEYS, env.XAI_API_KEY,
+    ...Array.from({ length: 20 }, (_, i) => env["XAI_API_KEY_" + (i + 2)]),
+  );
+  const models = String(env.GROK_MODELS ?? env.XAI_MODELS ?? "grok-4.7").split(",").map((model) => model.trim()).filter(Boolean);
+  if (!keys.length) throw new Error("Grok article generation is not configured (XAI_API_KEY).");
+  if (!models.length) throw new Error("No Grok article-writing model is configured.");
+  let lastError = new Error("All Grok article-writing attempts failed.");
+  const start = turn++ % keys.length;
+  for (let i = 0; i < keys.length; i++) {
+    const key = keys[(start + i) % keys.length];
+    for (const model of models) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        const response = await fetchImpl("https://api.x.ai/v1/responses", {
+          method: "POST",
+          signal: controller.signal,
+          headers: { "content-type": "application/json", Authorization: "Bearer " + key },
+          body: JSON.stringify({
+            model,
+            input: [{ role: "user", content: String(prompt).slice(0, 90000) }],
+            max_output_tokens: maxTokens,
+            temperature,
+            store: false,
+            reasoning: { effort: "low" },
+          }),
+        });
+        if (!response.ok) {
+          lastError = new Error("Grok article generation failed (" + response.status + ").");
+          if (response.status === 401 || response.status === 403) break;
+          continue;
+        }
+        const data = await response.json();
+        const text = String(data.output_text ?? (data.output ?? []).flatMap((item) =>
+          (item.content ?? []).filter((part) => part.type === "output_text").map((part) => part.text ?? "")
+        ).join("\n")).trim();
+        if (text) return { text, model: String(data.model || model) };
+        lastError = new Error("Grok returned an empty article.");
+      } catch (error) {
+        lastError = error instanceof Error ? error : new Error(String(error));
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+  }
+  throw lastError;
+}
+export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const url = String(env.OMPATH_SUPABASE_AI_URL || "");
   const token = String(env.OMPATH_SUPABASE_AI_TOKEN || "");
   if (!url || !token) return null;
@@ -424,11 +473,11 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
     const reviewHeadings = cleanChoices(input.choices).depth === "full" ? DEEP_KINDS[reviewKind] : KINDS[reviewKind];
     const reviewMinimumSections = cleanChoices(input.choices).depth === "full" ? Math.max(9, reviewHeadings.length - 1) : Math.max(3, reviewHeadings.length - 1);
     const reviewRequirements = ({
-      disease: "relevant normal organ anatomy and histology, classification, aetiology and risk factors, pathogenesis, gross and microscopic pathology where applicable, clinical features, differential diagnosis, investigations and interpretation, staging, management rationale, pharmacology and systemic treatment, adverse effects and monitoring, complications and follow-up",
+      disease: "aetiology and risk factors, pathophysiology, clinical features, differential diagnosis, investigations and interpretation, management rationale, complications and follow-up",
       anatomy: "development, spatial relations, blood and nerve supply, lymphatic drainage, histology, function and applied clinical anatomy",
       physiology: "normal mechanisms, cellular processes, feedback regulation, integration between systems, pathophysiology and clinical/laboratory correlations",
       pharmacology: "drug classification and prototypes, mechanism, pharmacokinetics, pharmacodynamics, indications, contraindications, adverse effects, interactions and monitoring",
-      pathology: "aetiology, pathogenesis, gross and microscopic morphology, diagnostic features, grading/staging, treatment principles, relevant pharmacology, complications and prognosis",
+      pathology: "aetiology, pathogenesis, gross and microscopic morphology, diagnostic features, grading/staging, complications and prognosis",
       microbe: "classification, morphology, virulence, transmission, pathogenesis, specimen selection, laboratory diagnosis, treatment, resistance and prevention",
       biochemistry: "molecules, enzymes, pathway steps, rate-limiting reactions, cofactors, regulation, laboratory assessment and clinical correlations",
       publicHealth: "epidemiology, determinants, surveillance, prevention, screening, implementation, health-system considerations, equity and evaluation",
