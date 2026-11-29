@@ -242,7 +242,7 @@ export async function askReviewedModel(draftPrompt, {
   const token = String(env.OMPATH_SUPABASE_AI_TOKEN || "");
   if (!url || !token) throw new Error("Reviewed AI requests require the authenticated central gateway.");
   const authKind = env.OMPATH_SUPABASE_AI_AUTH_KIND === "github" ? "x-github-oidc" : "x-neon-authorization";
-  const bearer = token.replace(/^Bearer\\s+/i, "");
+  const bearer = token.replace(/^Bearer\s+/i, "");
   const headers = {
     "Content-Type": "application/json",
     apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP"),
