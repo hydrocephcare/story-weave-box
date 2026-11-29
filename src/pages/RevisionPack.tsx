@@ -9,7 +9,7 @@ import { useAccess } from "@/lib/access";
 import { useAuth } from "@/hooks/useAuth";
 import {
   getAcademicYears, getSemestersForYear, getTopicsForUnit, getUnitsForYear,
-  getUnitResources, resourcePath, type AcademicYear, type Semester, type SyllabusTopic,
+  getUnitResources, resolveRevisionTopic, resourcePath, type AcademicYear, type Semester, type SyllabusTopic,
   type Unit, type UnitResource,
 } from "@/lib/academic";
 import { Button } from "@/components/ui/button";
@@ -52,6 +52,7 @@ export default function RevisionPack() {
   const [unitLoading, setUnitLoading] = useState(false);
   const [loadError, setLoadError] = useState(false);
   const [completedTopics, setCompletedTopics] = useState<string[]>([]);
+  const [resolvedTopicId, setResolvedTopicId] = useState<string | null>(null);
   const requestedUnit = params.get("unit") || "";
   const deepLinkTopic = params.get("topic") || params.get("q") || "";
 
@@ -81,7 +82,7 @@ export default function RevisionPack() {
           Promise.all([1, 2, 3, 4, 5, 6].map(getUnitsForYear)).then((rows) => rows.flat()),
         ])
       : Promise.all([getAcademicYears(), getSemestersForYear(year), getUnitsForYear(year)]);
-    academicData.then(([yearRows, semesterRows, unitRows]) => {
+    academicData.then(async ([yearRows, semesterRows, unitRows]) => {
         if (!alive) return;
         setYears(yearRows);
         setSemesters(semesterRows);
@@ -92,10 +93,16 @@ export default function RevisionPack() {
           ? ({ paediatrics: "pediatricsandchildhealth", surgery: "generalsurgery" } as Record<string, string>)[requested] || requested
           : requested;
         const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)) === requestedAlias)) : undefined;
-        const hasTopicDeepLink = Boolean(params.get("topic") || params.get("q") || requestedUnit);
+        // Deep links resolve only through an exact published syllabus title or
+        // an approved alias. Broad category similarity is never authoritative.
+        const resolvedTopic = deepLinkTopic ? await resolveRevisionTopic(deepLinkTopic) : null;
+        const resolvedUnit = resolvedTopic?.unitId ? unitRows.find((u) => u.id === resolvedTopic.unitId) : undefined;
+        setResolvedTopicId(resolvedTopic?.topicId || null);
+        if (resolvedTopic?.canonicalTerm && resolvedTopic.matchType === "approved_alias") setQuery(resolvedTopic.canonicalTerm);
+        const hasTopicDeepLink = Boolean(deepLinkTopic || requestedUnit);
         setSelectedUnit((current) => current && unitRows.some((u) => u.id === current.id)
           ? unitRows.find((u) => u.id === current.id) || null
-          : matchedUnit || (!hasTopicDeepLink ? unitRows[0] || null : null));
+          : resolvedUnit || matchedUnit || (!hasTopicDeepLink ? unitRows[0] || null : null));
         setLoading(false);
       })
       .catch(() => { if (alive) { setLoadError(true); setLoading(false); } });
@@ -279,7 +286,7 @@ export default function RevisionPack() {
                   filteredTopics.length ? <div className="mt-4 divide-y divide-border">
                     {filteredTopics.map((topic) => {
                       const done = completedTopics.includes(topic.id);
-                      return <div id={`revision-topic-${topic.id}`} key={topic.id} className="flex items-start gap-3 py-3">
+                      return <div id={`revision-topic-${topic.id}`} key={topic.id} className={`flex items-start gap-3 py-3 ${resolvedTopicId === topic.id ? "rounded-lg bg-primary/5 px-2 ring-1 ring-primary/30" : ""}`}>
                         <button type="button" onClick={() => toggleTopic(topic.id)} aria-label={done ? "Mark topic not revised" : "Mark topic revised"} aria-pressed={done}
                           className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border ${done ? "border-primary bg-primary text-primary-foreground" : "border-border"}`}>
                           {done && <CheckCircle2 className="h-4 w-4" />}
