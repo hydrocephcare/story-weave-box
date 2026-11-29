@@ -24,7 +24,9 @@ describe("medical content provider separation", () => {
     const deepGuard = deepGenerator.slice(deepEnd, deepGenerator.indexOf("export function extractJson", deepEnd));
     expect(deepPipeline).toContain("askGroqModel");
     expect(deepPipeline).not.toContain("askModel(");
-    expect(deepGuard).toContain("GROQ_API_KEYS is required");
+    expect(deepGuard).toContain('providerKeys(env, "GROQ").length');
+    expect(deepGuard).toContain("numbered");
+    expect(deepGuard).toContain("env });");
     expect(deepGuard).toContain("Gemini is reserved for verification");
   });
 
