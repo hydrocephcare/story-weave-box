@@ -13,9 +13,9 @@ const rows = await loadPublishedTopicPages();
 const queue = rows.filter((row) => !ready(row.content?.deep)).slice(0, COUNT);
 console.log("Published topics: " + rows.length + "; generating deep exam notes for " + queue.length + ".");
 
-let next = 0, savedCount = 0, failed = 0;
+let next = 0, savedCount = 0, failed = 0, providerDown = false;
 async function worker() {
-  while (true) {
+  while (!providerDown) {
     const i = next++; if (i >= queue.length) return;
     const row = queue[i];
     try {
@@ -23,7 +23,14 @@ async function worker() {
       if (result.status !== "deep_saved" && result.status !== "existing") throw new Error(result.reason || result.status || "deep-note generation did not complete");
       savedCount++; console.log("deep notes saved and independently checked: " + row.name);
     } catch (error) {
-      failed++; console.error("left in queue for retry: " + row.name + ": " + String(error?.message || error).slice(0, 180));
+      failed++;
+      const message = String(error?.message || error);
+      console.error("left in queue for retry: " + row.name + ": " + message.slice(0, 180));
+      if (/provider_unavailable|AI provider is temporarily unavailable/i.test(message)) {
+        providerDown = true;
+        next = queue.length;
+        console.error("AI provider unavailable; stopping deep-note generation safely.");
+      }
     }
   }
 }
