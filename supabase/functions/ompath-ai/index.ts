@@ -213,7 +213,7 @@ Deno.serve(async(req:Request)=>{
         : provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
       let review=null;
       if(reviewPromptTemplate) {
-        const reviewPrompt=reviewPromptTemplate.replace(/\\{\\{DRAFT\\}\\}/g,String(result.text||"").slice(0,12000));
+        const reviewPrompt=reviewPromptTemplate.replace(/\{\{DRAFT\}\}/g,String(result.text||"").slice(0,12000));
         review=await askGeminiModel(reviewPrompt,{...options,timeoutMs:Math.min(50000,options.timeoutMs),maxTokens:Math.min(5000,Math.max(1000,options.maxTokens)),plain:true,temperature:0.1});
       }
       return reply({text:result.text,model:result.model||provider,provider,
