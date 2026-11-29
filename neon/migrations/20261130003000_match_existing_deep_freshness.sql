@@ -1,4 +1,4 @@
--- Only treat a deep note as existing if its clinical review is current (UTC).
+-- Existing deep notes are reusable only when current, safe, and structurally valid.
 CREATE OR REPLACE FUNCTION public.save_topic_deep(p_slug text, p_name text, p_category text, p_base jsonb, p_deep jsonb)
  RETURNS jsonb
  LANGUAGE plpgsql
@@ -65,6 +65,8 @@ BEGIN
      AND (CASE WHEN coalesce(existing.content->'deep'->>'checked', '') ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' THEN (existing.content->'deep'->>'checked')::date = (now() AT TIME ZONE 'UTC')::date ELSE false END)
      AND coalesce(existing.content->'deep'->>'reviewedAt', '') ~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
      AND length(coalesce(existing.content->'deep'->>'reviewModel', '')) > 0
+     AND length((existing.content->'deep')::text) <= 90000
+     AND (existing.content->'deep')::text !~* '(https?:|www[.]|<[a-z/!]|javascript:|onerror[[:space:]]*=|data:text)'
      AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'sections') = 'array'
                THEN jsonb_array_length(existing.content->'deep'->'sections') ELSE 0 END) BETWEEN 7 AND 14
      AND (CASE WHEN jsonb_typeof(existing.content->'deep'->'vivas') = 'array'
