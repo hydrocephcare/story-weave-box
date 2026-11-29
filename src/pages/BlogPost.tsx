@@ -1,8 +1,8 @@
 import { useState, useEffect, useMemo, useLayoutEffect, useRef, forwardRef, memo } from "react";
 import DOMPurify from "dompurify";
 import { useReadLog } from "@/lib/readLog";
-import { looksScanned, scanFirst, tidiedText } from "@/lib/blogFix";
-import { applyPolish, getPolish, polishedIds, requestPolish, wantsPolish, type Polish } from "@/lib/blogPolish";
+import { looksScanned, scanFirst } from "@/lib/blogFix";
+import { applyPolish, getPolish, requestPolish, wantsPolish, type Polish } from "@/lib/blogPolish";
 import AdSlot from "@/components/AdSlot";
 import SideAds from "@/components/SideAds";
 import { normaliseParenOptions } from "@/lib/parenOptions";
