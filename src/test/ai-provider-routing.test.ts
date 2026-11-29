@@ -6,6 +6,7 @@ const exams = fs.readFileSync("api/_lib/generateExam.js", "utf8");
 const mcqHardener = fs.readFileSync("supabase/functions/_shared/aiChat.js", "utf8");
 const deepGenerator = fs.readFileSync("supabase/functions/_shared/topicAi.js", "utf8");
 const aiGateway = fs.readFileSync("supabase/functions/ompath-ai/index.ts", "utf8");
+const searchPredictionMigration = fs.readFileSync("neon/migrations/20261129191000_make_search_prediction_free.sql", "utf8");
 
 describe("medical content provider separation", () => {
   it("uses Groq for topic-maintenance drafts and reserves Gemini for independent checks", () => {
@@ -27,6 +28,13 @@ describe("medical content provider separation", () => {
     expect(deepGuard).toContain("Gemini is reserved for verification");
   });
 
+
+
+  it("keeps lightweight search prediction free without consuming a generation allowance", () => {
+    expect(searchPredictionMigration).toContain("p_feature = 'search_prediction'");
+    expect(searchPredictionMigration).toContain("'reason', 'feature_free'");
+    expect(searchPredictionMigration).toContain("'unlimited', true");
+  });
 
   it("allows essay generation and recognises numbered provider-key slots in the central gateway", () => {
     expect(aiGateway).toContain('"ai_essay_generation"');
