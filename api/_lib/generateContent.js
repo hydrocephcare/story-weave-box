@@ -91,8 +91,8 @@ function articleCoverageIssues(article, blueprint) {
   const words=content.trim().split(/\s+/).filter(Boolean).length;
   const sections=(content.match(/^#{2,4}\s+\d+[\.)]?\s+.+/gm)||[]).length;
   const questions=(content.match(/^#{3,4}\s*(?:Question|Q)\s*\d+/gim)||[]).length;
-  const questionBlocks=content.split(/^#{3,4}\s*(?:Question|Q)\s*\d+[^\\n]*\\n/gim).slice(1);
-  const answeredQuestions=questionBlocks.filter((block)=>/\\*\\*Answer:?\\*\\*|(?:^|\\n)\\s*Answer:/i.test(block)&&/\\*\\*Explanation:?\\*\\*|(?:^|\\n)\\s*Explanation:/i.test(block)).length;
+  const questionBlocks=content.split(/^#{3,4}\s*(?:Question|Q)\s*\d+[^\n]*\n/gim).slice(1);
+  const answeredQuestions=questionBlocks.filter((block)=>/\*\*Answer:?\*\*|(?:^|\n)\s*Answer:/i.test(block)&&/\*\*Explanation:?\*\*|(?:^|\n)\s*Explanation:/i.test(block)).length;
   const missing=[];
   if(words<blueprint.minimumWords)missing.push(words+" words; minimum "+blueprint.minimumWords);
   if(sections<blueprint.minimumSections)missing.push(sections+" numbered sections; minimum "+blueprint.minimumSections);
