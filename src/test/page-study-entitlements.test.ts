@@ -146,7 +146,7 @@ describe("page-study central AI gateway and entitlement boundary", () => {
     } as any, res as any);
 
     expect(askModel).toHaveBeenCalledTimes(1);
-    expect(askModel.mock.calls[0][1].OMPATH_AI_FEATURE).toBe(feature);
+    expect(askModel.mock.calls[0][1].env.OMPATH_AI_FEATURE).toBe(feature);
     expect(askReviewedModel).not.toHaveBeenCalled();
   });
 
@@ -166,7 +166,7 @@ describe("page-study central AI gateway and entitlement boundary", () => {
     } as any, res as any);
 
     expect(askModel).toHaveBeenCalledTimes(1);
-    expect(askModel.mock.calls[0][1].OMPATH_AI_FEATURE).toBe("search_prediction");
+    expect(askModel.mock.calls[0][1].env.OMPATH_AI_FEATURE).toBe("search_prediction");
     expect(res.result.statusCode).toBe(200);
     expect((res.result.body as any).suggestions).toEqual(["hepatitis"]);
   });
