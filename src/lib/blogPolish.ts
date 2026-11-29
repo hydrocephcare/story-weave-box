@@ -16,7 +16,7 @@ const readStored = (id: string): Polish | null | undefined => {
     if (!hit) return undefined;
     // a finished polish is kept a day; "nothing yet" only a few minutes, so a page polished meanwhile shows up soon
     if (Date.now() - hit.at > (hit.v ? 86_400_000 : 300_000)) return undefined;
-    return hit.v;
+    return hit.v ? { ...hit.v, content: null } : hit.v;
   } catch { return undefined; }
 };
 const store = (id: string, v: Polish | null) => {
@@ -25,14 +25,14 @@ const store = (id: string, v: Polish | null) => {
     const all = JSON.parse(localStorage.getItem(KEY) ?? "{}") as Record<string, { at: number; v: Polish | null }>;
     const keys = Object.keys(all);
     if (keys.length > 150) for (const k of keys.slice(0, 50)) delete all[k];
-    all[id] = { at: Date.now(), v: v ? { ...v, content: v.content } : null };
+    all[id] = { at: Date.now(), v: v ? { ...v, content: null } : null };
     localStorage.setItem(KEY, JSON.stringify(all));
   } catch { /* storage full or blocked: the page still works */ }
 };
 
 export const wantsPolish = (a: { category?: string | null; password_protected?: boolean | null }) => !a.password_protected;
 
-/** The saved polished copy, or null when there is none yet. `fresh` skips what this device remembers. */
+/** The saved review metadata, or null when there is none yet. `fresh` skips what this device remembers. */
 export async function getPolish(id: string, fresh = false): Promise<Polish | null> {
   if (!fresh) {
     if (mem.has(id)) return mem.get(id) ?? null;
@@ -41,11 +41,11 @@ export async function getPolish(id: string, fresh = false): Promise<Polish | nul
   }
   try {
     const table = supabase as unknown as { from: (t: string) => { select: (c: string) => { eq: (k: string, v: string) => { maybeSingle: () => Promise<{ data: Polish | null; error: unknown }> } } } };
-    let { data, error } = await table.from("blog_polish").select("title,description,content,image_query,reason,verdict,status,ai_review_status,ai_review_model,ai_reviewed_at,ai_review_issues,verification_count,open_count,last_opened_at,last_changes,review_history").eq("article_id", id).maybeSingle();
+    let { data, error } = await table.from("blog_polish").select("title,description,image_query,reason,verdict,status,ai_review_status,ai_review_model,ai_reviewed_at,ai_review_issues,verification_count,open_count,last_opened_at,last_changes,review_history").eq("article_id", id).maybeSingle();
     // a table made before the picture column existed: ask again without it
-    if (error) ({ data, error } = await table.from("blog_polish").select("title,description,content,reason,verdict,status,ai_review_status,ai_review_model,ai_reviewed_at,ai_review_issues,verification_count,open_count,last_opened_at,last_changes,review_history").eq("article_id", id).maybeSingle());
+    if (error) ({ data, error } = await table.from("blog_polish").select("title,description,reason,verdict,status,ai_review_status,ai_review_model,ai_reviewed_at,ai_review_issues,verification_count,open_count,last_opened_at,last_changes,review_history").eq("article_id", id).maybeSingle());
     if (error) return null; // the table may not exist yet: the page carries on as before
-    const row = data && (data.status === "done" || data.status === "partial") ? data : null;
+    const row = data && (data.status === "done" || data.status === "partial") ? { ...data, content: null } : null;
     store(id, row);
     return row;
   } catch { return null; }
@@ -78,7 +78,7 @@ export async function requestPolish(id: string): Promise<{ status: string; more:
   } catch { return none; }
 }
 
-/** The article with its polished title, description and text laid over it. */
+/** The article remains authoritative; this attaches review metadata only. */
 export function applyPolish<T extends { id: string; title?: string | null; content: string; meta_title?: string | null; meta_description?: string | null }>(a: T, p: Polish): T {
   const out: T = { ...a };
   // Article text and SEO metadata now come directly from the articles row. The review table is status/history only.
