@@ -38,6 +38,10 @@ jobs:
           node --check scripts/library/prerender.mjs
           node --check scripts/git/commit-generated.mjs
           node --check api/_lib/topicWrite.js
+          node --check api/_lib/examUtils.js
+          node --check api/_lib/githubWorkflow.js
+          node --check api/_lib/generateExam.js
+          node --check api/_lib/spotExam.js
           node --check api/_lib/curriculumPlan.js
           node --check api/_lib/curriculumPlans.js
           node --check api/_lib/adminAgent.js
