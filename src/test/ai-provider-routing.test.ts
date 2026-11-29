@@ -53,6 +53,18 @@ describe("medical content provider separation", () => {
     expect(aiGateway).not.toContain('if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)');
   });
 
+  it("runs page-study flashcard drafting and Gemini review in one metered gateway request", () => {
+    expect(pageStudy).toContain("askReviewedModel");
+    expect(pageStudy).not.toContain("askGeminiModel");
+    expect(aiGateway).toContain('body.task==="reviewed_provider_call"');
+    const start = aiGateway.indexOf('if(body.task==="reviewed_provider_call")');
+    const end = aiGateway.indexOf('if(body.task==="provider_call")', start);
+    const reviewedTask = aiGateway.slice(start, end);
+    expect((reviewedTask.match(/entitlement\(token,feature\)/g) || []).length).toBe(1);
+    expect(reviewedTask).toContain("askModel(prompt,options)");
+    expect(reviewedTask).toContain("askGeminiModel(reviewPrompt");
+  });
+
   it("uses Groq for weekly exam drafts and retains Gemini as the independent examiner", () => {
     expect(exams).toContain("askGroqModel");
     expect(exams).not.toContain("askModel(");
