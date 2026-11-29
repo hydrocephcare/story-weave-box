@@ -1,3 +1,4 @@
+import { neon } from "@neondatabase/serverless";
 import { topicTitle } from "../src/lib/topicMeta.js";
 
 /** Which subject picture (public/unit-img) goes on a share card, by the words of the unit or the page. */
@@ -30,7 +31,7 @@ function goodShareImage(title: unknown, ...urls: unknown[]): string {
   return "";
 }
 const GEO_KEYWORDS = "Kenya, Africa, global medical students, MBChB, clinical medicine, nursing, University of Nairobi, Kenyatta University, Moi University, Kabarak University, Aga Khan University";
-const STATIC_PAGE_META: Record<string, { title: string; description: string; links: string[]; image?: string }> = {
+const STATIC_PAGE_META: Record<string, { title: string; description: string; links: string[]; image?: string; bodyExtra?: string }> = {
   "/": {
     title: "OmpathStudy | Free Medical Notes, MCQs & Exams",
     description: "Free medical notes, MCQs, flashcards and timed exams for medical, clinical medicine, nursing and health students worldwide.",
@@ -60,6 +61,12 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
     title: "Timed Medical Exams | Ompath Study",
     description: "Take timed medical exams and past-paper style MCQ practice for MBChB revision by year and unit.",
     links: ["/", "/blog", "/mcqs", "/flashcards", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
+  },
+  "/clinical/osce-stations": {
+    title: "Internal Medicine OSCE Stations | Ompath Study",
+    description: "Seven Internal Medicine OSCE stations covering Winterbottom's sign, pleural effusion, ascites, clubbing, nephritic syndrome, pitting oedema and ring-enhancing brain lesions.",
+    links: ["/clinical", "/clinical/osce-2019", "/mcqs", "/blog", "/year/4"],
+    bodyExtra: `<article><h1>Internal Medicine OSCE Stations</h1><p>Seven photograph and imaging-based clinical stations with model answers. Each station trains candidates to describe the finding, identify the most likely diagnosis, give differentials, select investigations and outline management.</p><h2>Stations included</h2><ul><li>Winterbottom's sign and posterior cervical lymphadenopathy in human African trypanosomiasis</li><li>Massive pleural effusion and chest X-ray interpretation</li><li>Caput medusae, ascites and portal hypertension</li><li>Finger clubbing, miliary tuberculosis, central cyanosis and oxygen therapy</li><li>Nephritic syndrome, cola-coloured urine and indications for dialysis</li><li>Pitting oedema: grading, causes, investigations and management</li><li>Ring-enhancing brain lesion in an immunocompromised patient</li></ul><h2>How to practise</h2><p>For each station, practise a structured presentation: describe the image, state the diagnosis, justify it with clinical findings, list relevant investigations and give a safe initial management plan.</p></article>`,
   },
   "/contests": {
     title: "Inter-University Medical Contests: coming soon | Ompath Study",
@@ -386,7 +393,7 @@ function tokenScore(target: string, candidate: string): number {
 }
 
 async function closestLivePath(table: string, param: string, prefix: "/blog" | "/mcqs" | "/flashcards" | "/essays" | "/contests", fallback: string): Promise<string | null> {
-  const rows = await sbFetch(table, "select=id,title,slug,password_protected,scheduled_at,published,deleted_at&published=eq.true&deleted_at=is.null&limit=1000");
+  const rows = await sbFetch(table, "select=id,title,slug,published,deleted_at&published=eq.true&deleted_at=is.null&limit=1000");
   let best: Record<string, string> | null = null;
   let score = 0;
   for (const row of rows || []) {
@@ -426,53 +433,168 @@ function extractUuidFromParam(value?: string | null): string | null {
   return match?.[1] || null;
 }
 
-const NEON_DATA_API_URL =
-  process.env.NEON_DATA_API_URL ||
-  process.env.VITE_NEON_DATA_API_URL ||
-  "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1";
-
-/** Read-only public metadata queries through Neon. Use the Data API directly:
- * importing the Neon Auth SDK here initialises async crypto/network state at
- * Worker module scope, which Cloudflare Pages correctly rejects.
+/**
+ * Crawler requests do not have a Neon Auth session. Use the server-only
+ * DATABASE_URL with the Neon serverless driver instead of calling the
+ * Neon Data API without a JWT. Only explicitly allowlisted public tables,
+ * columns and visibility filters are available through this helper.
  */
-function trimTrailingSlashes(value: string): string {
-  let end = value.length;
-  while (end > 0 && value[end - 1] === "/") end -= 1;
-  return value.slice(0, end);
+const PUBLIC_METADATA_COLUMNS: Record<string, Set<string>> = {
+  articles: new Set(["id", "title", "content", "slug", "published", "deleted_at", "password_protected", "scheduled_at", "meta_title", "meta_description", "og_image_url", "created_at", "updated_at", "category", "featured_image"]),
+  mcq_sets: new Set(["id", "title", "category", "questions", "slug", "created_at", "updated_at", "meta_title", "meta_description", "og_image_url", "published", "deleted_at", "password_protected", "scheduled_at", "source_type", "exam_year"]),
+  flashcard_sets: new Set(["id", "title", "category", "cards", "slug", "created_at", "updated_at", "published", "deleted_at", "password_protected", "scheduled_at"]),
+  app_settings: new Set(["key", "value"]),
+  essays: new Set(["id", "slug", "title", "category", "created_at", "updated_at", "short_answer_questions", "long_answer_questions", "article_id", "published", "deleted_at"]),
+  stories: new Set(["id", "title", "slug", "content", "category", "cover_image_url", "og_image_url", "meta_title", "meta_description", "created_at", "tags", "published", "deleted_at", "password_protected", "scheduled_at"]),
+  contests: new Set(["slug", "title", "subtitle", "share_image_url", "starts_at", "ends_at", "subjects", "eligible_years", "competition_format", "published", "updated_at", "created_at"]),
+  topic_pages: new Set(["slug", "name", "category", "content", "status"]),
+};
+const PUBLIC_APP_SETTING_KEYS = new Set([
+  "subscriptions_enabled",
+  "access_price_kes",
+  "mcq_paywall_enabled",
+  "paywall_free_ratio",
+  "mcq_paywall_excluded_ids",
+]);
+
+let metadataSqlClient: any = null;
+let metadataSqlUrl = "";
+
+function getMetadataSqlClient(): any {
+  const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
+  if (!databaseUrl) throw new Error("DATABASE_URL is not configured for crawler metadata.");
+  if (!metadataSqlClient || metadataSqlUrl !== databaseUrl) {
+    metadataSqlClient = neon(databaseUrl);
+    metadataSqlUrl = databaseUrl;
+  }
+  return metadataSqlClient;
+}
+
+function metadataFilterValue(value: string): unknown {
+  if (value === "true") return true;
+  if (value === "false") return false;
+  return value;
 }
 
 async function sbFetch(table: string, params: string) {
-  if (!/^[a-z_][a-z0-9_]*$/i.test(table)) throw new Error("Invalid metadata table.");
+  const allowedColumns = PUBLIC_METADATA_COLUMNS[table];
+  if (!allowedColumns) throw new Error("Metadata table is not allowlisted.");
+
   const search = new URLSearchParams(params);
-  const url = `${trimTrailingSlashes(NEON_DATA_API_URL)}/${table}?${search.toString()}`;
-  const response = await fetch(url, {
-    method: "GET",
-    headers: { Accept: "application/json" },
-    signal: AbortSignal.timeout(12000),
-  });
-  if (!response.ok) {
-    const detail = (await response.text()).slice(0, 240);
-    throw new Error(`Neon metadata query failed on ${table} (${response.status}): ${detail}`);
+  const selected = (search.get("select") || "").split(",").map((column) => column.trim()).filter(Boolean);
+  if (!selected.length || selected.some((column) => !allowedColumns.has(column))) {
+    throw new Error("Metadata select list is not allowlisted.");
   }
-  const data = await response.json();
-  return Array.isArray(data) ? data : [];
+
+  const where: string[] = [];
+  const values: unknown[] = [];
+  const filters = new Map<string, { op: string; value: unknown }>();
+
+  for (const [key, raw] of search.entries()) {
+    if (key === "select" || key === "order" || key === "limit" || key === "offset") continue;
+    if (!allowedColumns.has(key)) throw new Error("Metadata filter column is not allowlisted.");
+
+    if (raw === "is.null" || raw === "is.not.null") {
+      where.push('"' + key + '"' + (raw === "is.null" ? " IS NULL" : " IS NOT NULL"));
+      filters.set(key, { op: raw, value: null });
+      continue;
+    }
+
+    if (raw.startsWith("eq.")) {
+      const value = metadataFilterValue(raw.slice(3));
+      values.push(value);
+      where.push('"' + key + '" = $' + values.length);
+      filters.set(key, { op: "eq", value });
+      continue;
+    }
+
+    if (raw.startsWith("neq.")) {
+      const value = metadataFilterValue(raw.slice(4));
+      values.push(value);
+      where.push('"' + key + '" <> $' + values.length);
+      filters.set(key, { op: "neq", value });
+      continue;
+    }
+
+    if (raw.startsWith("in.(") && raw.endsWith(")")) {
+      const items = raw.slice(4, -1).split(",").map((item) => item.trim()).filter(Boolean);
+      if (!items.length) return [];
+      values.push(items);
+      const cast = key === "id" ? "uuid[]" : "text[]";
+      where.push('"' + key + '" = ANY($' + values.length + "::" + cast + ")");
+      filters.set(key, { op: "in", value: items });
+      continue;
+    }
+
+    throw new Error("Unsupported metadata filter operator.");
+  }
+
+  const isEqTrue = (column: string) => {
+    const filter = filters.get(column);
+    return filter?.op === "eq" && filter.value === true;
+  };
+  const isNull = (column: string) => filters.get(column)?.op === "is.null";
+
+  if (["articles", "mcq_sets", "flashcard_sets", "essays", "stories"].includes(table)) {
+    if (!isEqTrue("published") || !isNull("deleted_at")) {
+      throw new Error("Public metadata query is missing publication safeguards.");
+    }
+  } else if (table === "contests") {
+    if (!isEqTrue("published")) throw new Error("Contest metadata must be published.");
+  } else if (table === "topic_pages") {
+    const status = filters.get("status");
+    if (status?.op !== "eq" || status.value !== "published") {
+      throw new Error("Topic metadata must be published.");
+    }
+  } else if (table === "app_settings") {
+    const keys = filters.get("key");
+    if (keys?.op !== "in" || !Array.isArray(keys.value) || keys.value.some((key) => !PUBLIC_APP_SETTING_KEYS.has(String(key)))) {
+      throw new Error("App setting is not approved for crawler metadata.");
+    }
+  }
+
+  // Never expose password-protected or future-scheduled content to crawlers,
+  // even if a future caller forgets to add these filters.
+  if (table === "articles" || table === "stories" || table === "mcq_sets" || table === "flashcard_sets") {
+    where.push('"password_protected" IS NOT TRUE');
+    where.push('("scheduled_at" IS NULL OR "scheduled_at" <= now())');
+  }
+
+  let orderSql = "";
+  const order = search.get("order");
+  if (order) {
+    const match = /^([a-z_][a-z0-9_]*)\.(asc|desc)$/i.exec(order);
+    if (!match || !allowedColumns.has(match[1])) throw new Error("Metadata order is not allowlisted.");
+    orderSql = ' ORDER BY "' + match[1] + '" ' + match[2].toUpperCase() + " NULLS LAST";
+  }
+
+  const limitRaw = search.get("limit");
+  const limit = limitRaw === null ? 1000 : Number(limitRaw);
+  const offsetRaw = search.get("offset");
+  const offset = offsetRaw === null ? 0 : Number(offsetRaw);
+  if (!Number.isInteger(limit) || limit < 1 || limit > 2000 || !Number.isInteger(offset) || offset < 0 || offset > 50000) {
+    throw new Error("Metadata query pagination is invalid.");
+  }
+  if (!where.length) throw new Error("Unfiltered metadata queries are not allowed.");
+
+  const columnsSql = selected.map((column) => '"' + column + '"').join(", ");
+  const query = "SELECT " + columnsSql + ' FROM public."' + table + '" WHERE ' + where.join(" AND ") + orderSql + " LIMIT " + limit + (offset ? " OFFSET " + offset : "");
+  const rows = await getMetadataSqlClient().query(query, values);
+  return Array.isArray(rows) ? rows : [];
 }
 
-/** Call a public, read-only PostgREST RPC through the same Neon Data API. */
+/** Read-only public RPCs used for social share previews. */
 async function neonRpc<T = unknown>(fn: string, args: Record<string, unknown>): Promise<T> {
-  if (!/^[a-z_][a-z0-9_]*$/i.test(fn)) throw new Error("Invalid metadata RPC.");
-  const url = `${trimTrailingSlashes(NEON_DATA_API_URL)}/rpc/${fn}`;
-  const response = await fetch(url, {
-    method: "POST",
-    headers: { Accept: "application/json", "Content-Type": "application/json" },
-    body: JSON.stringify(args),
-    signal: AbortSignal.timeout(12000),
-  });
-  if (!response.ok) {
-    const detail = (await response.text()).slice(0, 240);
-    throw new Error(`Neon metadata RPC failed on ${fn} (${response.status}): ${detail}`);
+  const sql = getMetadataSqlClient();
+  if (fn === "zone_peek") {
+    const rows = await sql.query("SELECT public.zone_peek($1::text) AS data", [String(args.p_code || "")]);
+    return rows?.[0]?.data as T;
   }
-  return await response.json() as T;
+  if (fn === "zone_peek_player") {
+    const rows = await sql.query("SELECT public.zone_peek_player($1::text, $2::text) AS data", [String(args.p_code || ""), String(args.p_nick || "")]);
+    return rows?.[0]?.data as T;
+  }
+  throw new Error("Metadata RPC is not allowlisted.");
 }
 
 function isPublicScheduled(row: Record<string, any> | null | undefined): boolean {
@@ -1145,7 +1267,7 @@ export default async function handler(req: Request): Promise<Response> {
       keywords = `OmpathStudy, medical notes Kenya, MCQs, flashcards, exams, MBChB revision`;
       type = "website";
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
-      bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
+      bodyExtra = page.bodyExtra || `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
         blog: {
