@@ -90,7 +90,7 @@ returns jsonb
 language plpgsql
 security definer
 set search_path = public, auth
-as $
+as $$
 declare
   v_user uuid := auth.uid();
   v_admin boolean := false;
@@ -201,7 +201,7 @@ begin
   return jsonb_build_object('allowed', true, 'reason', 'free_allowance',
     'used', v_used, 'limit', v_limit, 'remaining', greatest(0, v_limit - v_used), 'period', v_period_type);
 end;
-$;
+$$;
 
 revoke all on function public.consume_feature(text, integer) from public, anon;
 grant execute on function public.consume_feature(text, integer) to authenticated, service_role;
@@ -256,7 +256,7 @@ begin
     order by t.updated_at asc
     limit 2000;
 end;
-$;
+$$;
 
 revoke all on function public.admin_topic_pages() from public, anon;
 grant execute on function public.admin_topic_pages() to authenticated;
