@@ -58,7 +58,7 @@ export function buildCurriculumIndex(rows = []) {
       const yearKey = unit.yearNumber + ":" + key;
       if (!byYearAndName.has(yearKey)) byYearAndName.set(yearKey, unit);
       if (!byName.has(key)) byName.set(key, []);
-      byName.get(key).push(unit);
+      if (!byName.get(key).some((existing) => existing.id === unit.id)) byName.get(key).push(unit);
     }
   }
   return { byId, byYearAndName, byName };
