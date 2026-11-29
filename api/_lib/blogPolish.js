@@ -23,11 +23,11 @@ function wordCount(text) {
 }
 
 function metaTitle(article) {
-  const source = String(article.title || article.meta_title || "Medical study notes").replace(/\\s+/g, " ").trim();
+  const source = String(article.title || article.meta_title || "Medical study notes").replace(/\s+/g, " ").trim();
   if (source.length <= 60) return source;
   const cut = source.slice(0, 60);
   const boundary = cut.lastIndexOf(" ");
-  return (boundary > 35 ? cut.slice(0, boundary) : cut).replace(/[|,:;\\s]+$/, "");
+  return (boundary > 35 ? cut.slice(0, boundary) : cut).replace(/[|,:;\s]+$/, "");
 }
 
 function metaDescription(article, candidate, drafted) {
