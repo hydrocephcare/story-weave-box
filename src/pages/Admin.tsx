@@ -102,19 +102,19 @@ export default function Admin() {
   const [directPreviewCards, setDirectPreviewCards] = useState<{ question: string; answer: string }[] | null>(null);
   const [directPreviewMcqs, setDirectPreviewMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
 
-  const [batchArticle, setBatchArticle] = useState<{ title: string; content: string } | null>(null);
+  const [batchArticle, setBatchArticle] = useState<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } } | null>(null);
   const [batchCards, setBatchCards] = useState<{ question: string; answer: string }[] | null>(null);
   const [batchMcqs, setBatchMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
   const [batchCategory, setBatchCategory] = useState("");
   const [batchTitle, setBatchTitle] = useState("");
 
-  const [previewArticle, setPreviewArticle] = useState<{ title: string; content: string } | null>(null);
+  const [previewArticle, setPreviewArticle] = useState<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } } | null>(null);
   const [previewCards, setPreviewCards] = useState<{ question: string; answer: string }[] | null>(null);
   const [previewMcqs, setPreviewMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
   const [previewTitle, setPreviewTitle] = useState("");
   const [previewContent, setPreviewContent] = useState("");
 
-  const generateArticle = async (notesInput: string, categoryHint: string = category): Promise<{ title: string; content: string }> => {
+  const generateArticle = async (notesInput: string, categoryHint: string = category): Promise<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } }> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
       body: { notes: notesInput, type: 'article', category: categoryHint, geminiKey, geminiKeys: geminiKeysAll },
     });
@@ -578,6 +578,7 @@ export default function Admin() {
                     <Button size="sm" variant="ghost" onClick={() => handleRegenerateBatch("article")} disabled={loading} className="gap-1 text-xs"><RefreshCw className="h-3 w-3" /> Regenerate</Button>
                   </div>
                   <p className="text-sm font-medium text-foreground">{batchArticle.title}</p>
+                  {batchArticle.aiReview?.status === "passed" && <p className="text-[11px] text-muted-foreground mt-1">Grok (xAI) draft · Gemini reviewed · {batchArticle.aiReview.subject} ({batchArticle.aiReview.scope})</p>}
                   <p className="text-xs text-muted-foreground mt-1">{batchArticle.content.slice(0, 150)}...</p>
                 </div>
               )}
@@ -629,6 +630,7 @@ export default function Admin() {
             <div className="rounded-xl border border-border bg-card p-6">
               <div className="mb-4 flex items-center justify-between">
                 <h3 className="font-serif text-lg font-bold text-foreground">Article Preview</h3>
+                {previewArticle.aiReview?.status === "passed" && <p className="mb-3 text-xs text-muted-foreground">Writer: {previewArticle.aiReview.generator} · Editor and reviewer: {previewArticle.aiReview.editor} · Coverage: {previewArticle.aiReview.subject} ({previewArticle.aiReview.scope}) · Gemini correction rounds: {previewArticle.aiReview.fixRounds}</p>}
                 <Button size="sm" variant="ghost" onClick={() => handleGenerate("article")} disabled={loading} className="gap-1"><RefreshCw className="h-3 w-3" /> Regenerate</Button>
               </div>
               <Input value={previewTitle} onChange={(e) => setPreviewTitle(e.target.value)} className="mb-3 font-bold" placeholder="Title" />
