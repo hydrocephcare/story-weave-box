@@ -45,3 +45,31 @@ SET featured_image = e.image_url,
 FROM embedded AS e
 WHERE a.id = e.id
   AND e.image_url IS NOT NULL;
+
+-- Preserve one known completed review from the legacy first-open verifier where one exists.
+UPDATE public.blog_polish
+SET verification_count = 1,
+    open_count = GREATEST(open_count, 1),
+    last_opened_at = COALESCE(last_opened_at, ai_reviewed_at),
+    last_changes = COALESCE(NULLIF(last_changes, '[]'::jsonb), jsonb_build_object(
+      'changed', false,
+      'summary', 'A legacy Gemini cross-check was recorded before the continuous review counter was introduced.',
+      'issues_fixed', '[]'::jsonb
+    )),
+    review_history = CASE
+      WHEN jsonb_array_length(COALESCE(review_history, '[]'::jsonb)) = 0
+      THEN jsonb_build_array(jsonb_build_object(
+        'check_number', 1,
+        'checked_at', ai_reviewed_at,
+        'status', ai_review_status,
+        'model', COALESCE(ai_review_model, 'Gemini'),
+        'changed', false,
+        'issues_found', jsonb_array_length(COALESCE(ai_review_issues, '[]'::jsonb)),
+        'issues_fixed', 0,
+        'summary', 'Legacy Gemini cross-check migrated into review history.'
+      ))
+      ELSE review_history
+    END
+WHERE verification_count = 0
+  AND ai_review_status IN ('passed', 'held')
+  AND ai_reviewed_at IS NOT NULL;
