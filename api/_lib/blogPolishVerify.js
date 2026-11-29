@@ -1,15 +1,22 @@
 import { askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { checkContent, chunkText } from "../../supabase/functions/_shared/contentCheck.js";
 import { kindOf } from "./blogPolishCore.js";
+import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 
-const thinnessIssues = (text) => {
+const thinnessIssues = (text, article = {}) => {
   if (kindOf(text) !== "note") return [];
   const source = String(text);
+  const blueprint = getArticleBlueprint(article.title, article.category, source);
   const words = source.trim().split(/\s+/).filter(Boolean).length;
   const sections = (source.match(/^##\s+\d+\.\s+.+/gm) || []).length;
   const questions = (source.match(/^###\s+Question\s+\d+/gim) || []).length;
-  if (words >= 750 && sections >= 8 && questions >= 8) return [];
-  return [{ severity: "medium", where: "overall structure", problem: "The article does not meet the comprehensive-note standard: it needs at least 750 words, eight substantive numbered sections and eight taught practice questions.", fix: "Expand with topic-specific mechanisms, classification, clinical or practical applications, investigations and interpretation, management, relevant pharmacology, complications, prognosis and follow-up; add eight answered practice questions where appropriate." }];
+  if (words >= blueprint.minimumWords && sections >= blueprint.minimumSections && questions >= blueprint.minimumQuestions) return [];
+  return [{
+    severity: "medium",
+    where: "overall structure",
+    problem: "The article is below its " + blueprint.scope + " " + blueprint.domain + " coverage standard: it needs at least " + blueprint.minimumWords + " meaningful words, " + blueprint.minimumSections + " substantive numbered sections and " + blueprint.minimumQuestions + " answered exam questions.",
+    fix: "Expand using the subject blueprint: " + blueprint.requiredAreas.join("; ") + ". Add " + blueprint.questionRange + " useful questions with answers and explanations, without adding irrelevant headings or filler."
+  }];
 };
 
 const imageLines = (text) => String(text || "").split(/\r?\n/).filter((line) => /^!\[[^\]]*\]\([^)]*\)\s*$/.test(line.trim()));
@@ -22,6 +29,7 @@ function missingImages(original, revised) {
 function refinementPrompt(article, source, partIndex = 1, totalParts = 1) {
   const title = article.title || "Medical education article";
   const category = article.category || "Medical education";
+  const blueprint = getArticleBlueprint(title, category, source);
   const partRule = totalParts > 1
     ? "This is part " + partIndex + " of " + totalParts + " of one larger article. Refine only the supplied part. Preserve its section order and headings. Do not create a new introduction, conclusion, quick revision or questions that belong in other parts. Return only this refined part."
     : "Return the complete revised article.";
@@ -29,11 +37,11 @@ function refinementPrompt(article, source, partIndex = 1, totalParts = 1) {
     "You are Gemini acting as the senior medical/scientific editor of OmpathStudy. This is a substantive editorial and accuracy-refinement pass, not merely proofreading.",
     "Improve the actual article. Correct inaccurate, ambiguous, internally inconsistent or outdated statements; add missing context and explanations; expand thin sections; and make the article useful for clinical reasoning and examinations.",
     "Preserve every correct original fact, useful explanation, table, heading, clinical warning and image. Do not summarise or shorten the article. Do not remove correct content to make the result shorter.",
-    "First infer the exact subject from its title and category. Adapt the structure to that subject. For diseases, cover definition, epidemiology, aetiology/risk factors, classification, normal physiology where relevant, pathophysiology, clinical features, history and examination, differential diagnosis, investigations with interpretation, diagnostic criteria, severity/staging, management rationale, pharmacology, contraindications, complications, prognosis, follow-up and prevention. Include special populations and low-resource considerations when relevant.",
-    "For anatomy, physiology, pharmacology, pathology, microbiology, biochemistry and public health, use the corresponding discipline-specific essentials instead of forcing disease headings onto the topic.",
+    "Use this subject-aware blueprint: " + formatArticleBlueprint(blueprint),
+    "Adapt the structure to the exact topic and its clinical context. For a disease, combine the disease essentials with the relevant discipline blueprint. Omit irrelevant sections rather than padding.",
     "Add the critical questions a medical student should be able to answer from this topic. Include concise exam-style questions with answers and explanations, including applied or clinical scenarios where appropriate. Do not ask questions about facts the article has not taught.",
     "Check every number, unit, threshold, drug, first-line recommendation, contraindication, named sign, score, investigation and management step. Use current accepted guidance. If a recommendation depends on local protocols or antimicrobial resistance, say so. Do not invent prevalence statistics, citations, guideline statements or drug doses. State uncertainty rather than guessing.",
-    'Use British spelling, define specialist terms on first use, explain the rationale behind important clinical decisions and avoid repetition or filler. For a comprehensive study note, use numbered level-two headings in the form "## 1. Heading" (at least eight substantive sections) and finish with 8-10 clearly labelled "### Question 1" style exam questions, each with its answer and explanation.',
+    "Use British spelling, define specialist terms on first use, explain the rationale behind important decisions and avoid repetition or filler. Meet the blueprint minimum for meaningful words and numbered sections. Include " + blueprint.questionRange + " clearly labelled exam questions with answers and explanations; the number and depth must match the topic scope.",
     "Keep all original Markdown image lines and their URLs exactly unchanged and in sensible positions. Do not invent image URLs or claim clinician review.",
     partRule,
     "TITLE: " + title,
@@ -48,6 +56,7 @@ function repairPrompt(article, source, issues, partIndex, totalParts) {
     "You are Gemini, the medical editor responsible for correcting this part of a published article. A separate verification pass identified the following substantive problems.",
     "Correct every listed issue, add the missing clinical/scientific context, and preserve all correct content, tables, headings and original image lines. Do not shorten, summarise, repeat other article sections or invent facts, references, statistics or drug doses.",
     "If a correction depends on local guidelines or susceptibility, qualify it rather than pretending there is one universal recommendation.",
+    "Apply this subject-aware coverage plan while repairing: " + formatArticleBlueprint(getArticleBlueprint(article.title, article.category, source)),
     "This is part " + partIndex + " of " + totalParts + ". Return only this corrected part.",
     "ISSUES:",
     issues.map((x, i) => (i + 1) + ". [" + x.severity + "] " + x.where + ": " + x.problem + " | Required correction: " + x.fix).join("\n"),
@@ -86,7 +95,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   }
 
   let review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: refined, env, timeoutMs });
-  let issues = [...(review.issues || []), ...thinnessIssues(refined)];
+  let issues = [...(review.issues || []), ...thinnessIssues(refined, article)];
   if (review.validated && issues.length === 0) {
     return { status: "passed", content: refined, model: review.model || refinedParts[0]?.model, at: at(), issues: [], resolvedIssues: [], changed: refined !== source };
   }
@@ -114,7 +123,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   }
 
   review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: corrected, env, timeoutMs });
-  const remaining = [...(review.issues || []), ...thinnessIssues(corrected)];
+  const remaining = [...(review.issues || []), ...thinnessIssues(corrected, article)];
   if (!review.validated || remaining.length) {
     return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: remaining.slice(0, 12) };
   }
