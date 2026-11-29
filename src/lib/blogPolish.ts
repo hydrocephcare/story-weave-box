@@ -16,7 +16,12 @@ const readStored = (id: string): Polish | null | undefined => {
     if (!hit) return undefined;
     // a finished polish is kept a day; "nothing yet" only a few minutes, so a page polished meanwhile shows up soon
     if (Date.now() - hit.at > (hit.v ? 86_400_000 : 300_000)) return undefined;
-    return hit.v ? { ...hit.v, content: null } : hit.v;
+    const safe = hit.v ? { ...hit.v, content: null } : hit.v;
+    if (hit.v?.content) {
+      all[id] = { at: hit.at, v: safe };
+      localStorage.setItem(KEY, JSON.stringify(all));
+    }
+    return safe;
   } catch { return undefined; }
 };
 const store = (id: string, v: Polish | null) => {
