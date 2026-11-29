@@ -71,6 +71,8 @@ function repairPrompt(article, source, issues, partIndex, totalParts) {
 export async function verifyBlogContent(article, candidate, env, { allowRepair = true, timeoutMs = 22000 } = {}) {
   const original = String(article?.content || "");
   const source = String(candidate ?? original).trim();
+  const blueprint = getArticleBlueprint(article?.title, article?.category);
+  const coveragePlan = formatArticleBlueprint(blueprint);
   const at = () => new Date().toISOString();
   if (!source) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "high", where: "article", problem: "No article text was available to verify.", fix: "Retry after the article text is available." }] };
   if (source.length > 90000) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article exceeds the safe multi-part refinement limit.", fix: "Split the article into smaller, coherent sections before reviewing." }] };
@@ -94,7 +96,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
     return { status: "held", content: null, model: refinedParts[0]?.model, at: at(), issues: [{ severity: "high", where: "embedded images", problem: "The refinement omitted one or more original embedded image lines.", fix: "Restore every original image line and URL exactly before saving." }] };
   }
 
-  let review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: refined, env, timeoutMs });
+  let review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: refined, env, timeoutMs, coveragePlan });
   let issues = [...(review.issues || []), ...thinnessIssues(refined, article)];
   if (review.validated && issues.length === 0) {
     return { status: "passed", content: refined, model: review.model || refinedParts[0]?.model, at: at(), issues: [], resolvedIssues: [], changed: refined !== source };
@@ -122,7 +124,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
     return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: issues.slice(0, 12) };
   }
 
-  review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: corrected, env, timeoutMs });
+  review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: corrected, env, timeoutMs, coveragePlan });
   const remaining = [...(review.issues || []), ...thinnessIssues(corrected, article)];
   if (!review.validated || remaining.length) {
     return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: remaining.slice(0, 12) };
