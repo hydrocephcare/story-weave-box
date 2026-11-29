@@ -8,13 +8,15 @@ const legacyWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
 const adminPage = fs.readFileSync("src/pages/Admin.tsx", "utf8");
 
 describe("article publishing AI provider separation", () => {
-  it("uses xAI Grok for article drafts while reserving Groq for structured question banks", () => {
+  it("uses separate Grok/Groq draft providers and Gemini only for independent article review", () => {
     const articleStart = generator.indexOf("async function generateReviewedArticle");
     const articleEnd = generator.indexOf("export default async function handler", articleStart);
     const articlePipeline = generator.slice(articleStart, articleEnd);
     expect(articlePipeline).toContain("askGrokModel(base");
-    expect(articlePipeline).not.toContain("askGroqModel");
-    expect(generator).toContain("askGroqModel");
+    expect(articlePipeline).toContain("askGroqModel(base");
+    expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"groq")');
+    expect(articlePipeline).toContain("const clinical=await checkContent");
+    expect(articlePipeline).toContain("const revised=await askGeminiModel");
     expect(generator).toContain("askGroqModel(messages.map");
     const start = aiProviders.indexOf("export async function askGrokModel");
     const end = aiProviders.indexOf("export async function remoteProviderCall", start);
