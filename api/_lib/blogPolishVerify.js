@@ -10,11 +10,13 @@ const thinnessIssues = (text, article = {}) => {
   const words = source.trim().split(/\s+/).filter(Boolean).length;
   const sections = (source.match(/^##\s+\d+\.\s+.+/gm) || []).length;
   const questions = (source.match(/^###\s+Question\s+\d+/gim) || []).length;
-  if (words >= blueprint.minimumWords && sections >= blueprint.minimumSections && questions >= blueprint.minimumQuestions) return [];
+  const questionBlocks = source.split(/^###\s+Question\s+\d+[^\n]*\n/gim).slice(1);
+  const answeredQuestions = questionBlocks.filter((block) => /\*\*Answer:?\*\*|(?:^|\n)\s*Answer:/i.test(block) && /\*\*Explanation:?\*\*|(?:^|\n)\s*Explanation:/i.test(block)).length;
+  if (words >= blueprint.minimumWords && sections >= blueprint.minimumSections && questions >= blueprint.minimumQuestions && answeredQuestions >= blueprint.minimumQuestions) return [];
   return [{
     severity: "medium",
     where: "overall structure",
-    problem: "The article is below its " + blueprint.scope + " " + blueprint.domain + " coverage standard: it needs at least " + blueprint.minimumWords + " meaningful words, " + blueprint.minimumSections + " substantive numbered sections and " + blueprint.minimumQuestions + " answered exam questions.",
+    problem: "The article is below its " + blueprint.scope + " " + blueprint.domain + " coverage standard: it needs at least " + blueprint.minimumWords + " meaningful words, " + blueprint.minimumSections + " substantive numbered sections and " + blueprint.minimumQuestions + " question headings and fully answered questions.",
     fix: "Expand using the subject blueprint: " + blueprint.requiredAreas.join("; ") + ". Add " + blueprint.questionRange + " useful questions with answers and explanations, without adding irrelevant headings or filler."
   }];
 };
