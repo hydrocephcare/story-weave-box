@@ -22,7 +22,9 @@ describe("Cloudflare Pages runtime", () => {
     for (const path of required) expect(fs.existsSync(path), path).toBe(true);
   });
 
-  it("uses a Cloudflare Pages-native adapter for migrated API handlers", () => {
+  it("uses Cloudflare Pages without a Vercel deployment configuration", () => {
+    expect(fs.existsSync("vercel.json")).toBe(false);
+    expect(fs.existsSync("functions/_lib/vercel-adapter.js")).toBe(false);
     expect(fs.existsSync("functions/_lib/cloudflare-pages-handler.js")).toBe(true);
     const source = fs.readFileSync("functions/_lib/cloudflare-pages-handler.js", "utf8");
     expect(source).toContain("runCloudflarePagesHandler");
