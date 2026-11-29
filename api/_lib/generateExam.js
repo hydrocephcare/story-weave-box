@@ -247,14 +247,14 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     let examId = null;
     try {
       const inserted = await sql.query(
-        "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,$10) RETURNING id,title",
+        "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9) RETURNING id,title",
         [title, slug, JSON.stringify(questions), JSON.stringify({
           type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
           academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
           image_count: questions.length, source_image_count: sources.length,
           source_article_ids: [...group.articleIds],
           review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
-        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), "spot"],
+        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber)],
       );
       examId = inserted[0]?.id;
       if (!examId) throw new Error("Image spot paper could not be saved.");
@@ -438,14 +438,14 @@ export default async function handler(req, res) {
       let mcqId = null, essayId = null;
       try {
         const mcq = await sql.query(
-          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,$10) RETURNING id,title",
+          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9) RETURNING id,title",
           [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({
             type: "weekly_exam", unit, unit_id: group.unit.id,
             academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
             review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
             source_article_ids: group.articles.map((x) => x.id),
             source_mcq_set_ids: group.banks.map((x) => x.id),
-          }), category, password, group.unit.id, unit, String(group.unit.yearNumber), "weekly"],
+          }), category, password, group.unit.id, unit, String(group.unit.yearNumber)],
         );
         mcqId = mcq[0]?.id;
         if (!mcqId) throw new Error("MCQ paper could not be saved.");
