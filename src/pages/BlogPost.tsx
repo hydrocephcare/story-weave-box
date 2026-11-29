@@ -1407,6 +1407,7 @@ export default function BlogPost() {
   useEffect(() => { setQuickView(false); }, [slug]);
   const navigate = useNavigate();
   const location = useLocation();
+  const reviewTriggeredFor = useRef<string | null>(null);
   const { toast } = useToast();
   const { isAdmin, user } = useAuth();
   useHashFlash();
@@ -1786,7 +1787,8 @@ export default function BlogPost() {
         setNotFound(false);
         setArticle(scanFirst(a));
         // Show the latest saved review state, then trigger a silent fresh review on every human article access.
-        if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null })) {
+        if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null }) && reviewTriggeredFor.current !== a.id) {
+          reviewTriggeredFor.current = a.id;
           void (async () => {
             let p = await getPolish(a.id);
             const show = (q: Polish | null) => { if (q) setArticle((cur) => (cur && cur.id === a.id ? applyPolish(cur, q) : cur)); };
