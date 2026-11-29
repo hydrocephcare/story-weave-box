@@ -182,6 +182,10 @@ Deno.serve(async(req:Request)=>{
   if(body.task==="provider_call") {
     const workflow=workflowAuthenticated;
     const feature=String(body.feature||"").trim();
+    const requestedProvider=String(body.provider||"auto");
+    const reviewPromptTemplate=String(body.reviewPromptTemplate||"").slice(0,14000);
+    if(reviewPromptTemplate && (workflow || requestedProvider!=="auto" || feature!=="ai_flashcard_generation" || !reviewPromptTemplate.includes("{{DRAFT}}")))
+      return reply({error:"review_not_allowed"},403,origin);
     let token=null;
     if(!workflow) {
       token=await authenticate(req);
@@ -195,13 +199,10 @@ Deno.serve(async(req:Request)=>{
         return reply({error:"admin_required"},403,origin);
       }
     }
-    const provider=String(body.provider||"auto");
+    const provider=requestedProvider;
     if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
     const prompt=String(body.prompt||"").slice(0,26000);
     if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
-    const reviewPromptTemplate=String(body.reviewPromptTemplate||"").slice(0,14000);
-    if(reviewPromptTemplate && (workflow || provider!=="auto" || feature!=="ai_flashcard_generation" || !reviewPromptTemplate.includes("{{DRAFT}}")))
-      return reply({error:"review_not_allowed"},403,origin);
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
