@@ -1,6 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
-import { buildCurriculumIndex, canonicalYear4SpecialtyName, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
+import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -136,8 +136,8 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       continue;
     } else if (sourceUnit.yearNumber === 4) {
       const canonicalName = canonicalYear4SpecialtyName(sourceUnit.name);
-      targetUnit = canonicalName ? year4CanonicalUnits.get(canonicalName) : null;
-      if (!targetUnit) continue;
+      targetUnit = canonicalizeYear4Unit(sourceUnit, curriculum);
+      if (!canonicalName || !targetUnit) continue;
     }
     const sources = extractArticleImageSources(article);
     if (!sources.length) continue;
