@@ -71,6 +71,14 @@ describe("medical content provider separation", () => {
     expect(reviewedTask.indexOf("providerKeys") < reviewedTask.indexOf("entitlement(token,feature)")).toBe(true);
   });
 
+  it("checks provider availability before consuming user AI allowances", () => {
+    const start = aiGateway.indexOf('if(body.task==="provider_call")');
+    const end = aiGateway.indexOf('if(body.task==="provider_status")', start);
+    const providerTask = aiGateway.slice(start, end);
+    expect(providerTask).toContain("provider_not_configured");
+    expect(providerTask.indexOf("provider_not_configured") < providerTask.indexOf("entitlement(userToken,feature)")).toBe(true);
+  });
+
   it("uses Groq for weekly exam drafts and retains Gemini as the independent examiner", () => {
     expect(exams).toContain("askGroqModel");
     expect(exams).not.toContain("askModel(");
