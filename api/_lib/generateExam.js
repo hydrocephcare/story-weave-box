@@ -1,6 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { randomBytes } from "node:crypto";
-import { isNeonAdmin } from "./neonAdmin.js";
+import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
+import { buildCurriculumIndex, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
@@ -102,9 +103,11 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return send(res, 405, { error: "POST only." });
   try {
     const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "");
-    if (!(await isNeonAdmin(token))) return send(res, 403, { error: "Administrator access required." });
+    const workflowToken = String(req.headers["x-github-oidc"] || "");
+    const trustedWorkflow = await isTrustedExamWorkflow(workflowToken);
+    if (!trustedWorkflow && !(await isNeonAdmin(token))) return send(res, 403, { error: "Administrator access required." });
     const body = parseBody(req.body);
-    const aiEnv = supabaseAiEnv(req);
+    const aiEnv = supabaseAiEnv(req, { workflow: trustedWorkflow });
     const sql = db();
 
     if (body.review) {
@@ -134,46 +137,77 @@ export default async function handler(req, res) {
       return send(res, 200, { success: true, title: target.title, before: before.length, kept: balanced.length, dropped: review.dropped, disputed: review.disputed.length, fixed: review.fixed, remaining: pending.length - 1 });
     }
 
-    const [articles, banks, examPasswordRows] = await Promise.all([
-      sql.query("SELECT id,title,category,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 3000"),
-      sql.query("SELECT id,title,category,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 3000"),
+    const [curriculumRows, articles, banks, examPasswordRows] = await Promise.all([
+      sql.query("SELECT u.id,u.name,u.slug,u.short_name,u.legacy_category,u.academic_year_id,ay.year_number FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.published=true AND ay.published=true"),
+      sql.query("SELECT id,title,category,unit,unit_id,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 5000"),
+      sql.query("SELECT id,title,category,unit,unit_id,exam_year,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 5000"),
       sql.query("SELECT value FROM public.app_settings WHERE key='exam_password' LIMIT 1"),
     ]);
+    const curriculum = buildCurriculumIndex(curriculumRows);
     const groups = new Map();
-    const add = (category, item, type) => {
-      const unit = normalizeUnit(category);
-      if (!unit || unit === "Uncategorized" || /^Weekly Exam/i.test(unit)) return;
-      if (!groups.has(unit)) groups.set(unit, { articles: [], banks: [] });
-      groups.get(unit)[type].push(item);
+    let unresolvedSources = 0;
+    const add = (item, type) => {
+      const unit = resolveCurriculumUnit(item, curriculum);
+      if (!unit) { unresolvedSources++; return; }
+      if (!groups.has(unit.id)) groups.set(unit.id, { unit, articles: [], banks: [] });
+      groups.get(unit.id)[type].push(item);
     };
-    articles.forEach((x) => add(x.category, x, "articles"));
-    banks.forEach((x) => add(x.category, x, "banks"));
+    articles.forEach((x) => add(x, "articles"));
+    banks.forEach((x) => {
+      if (!/^Weekly Exam/i.test(String(x.category || ""))) add(x, "banks");
+    });
+
     const requestedYear = Number(body.year) || 0;
-    const requestedUnit = String(body.unit || "").toLowerCase();
+    const requestedUnitId = String(body.unitId || "").trim();
+    const requestedUnit = String(body.unit || "").trim().toLowerCase();
+    const allowedYears = Array.isArray(body.years)
+      ? body.years.map(Number).filter((year) => year >= 1 && year <= 4)
+      : requestedYear ? [requestedYear] : [1, 2, 3, 4];
     const force = body.force === true;
-    const maxUnits = Math.max(1, Math.min(3, Number(body.units) || 3));
-    const candidates = [...groups.entries()].filter(([unit, g]) =>
-      g.articles.length + g.banks.length >= 3 &&
-      (!requestedYear || yearOf(unit) === requestedYear) &&
-      (!requestedUnit || unit.toLowerCase().includes(requestedUnit))
-    ).sort((a, b) => (b[1].articles.length + b[1].banks.length) - (a[1].articles.length + a[1].banks.length));
-    const chosen = [];
-    for (const [unit, group] of candidates) {
-      if (chosen.length >= maxUnits) break;
-      if (!force) {
-        const recent = await sql.query("SELECT id FROM public.mcq_sets WHERE category=$1 AND created_at > now()-interval '7 days' LIMIT 1", ["Weekly Exam: " + unit]);
-        if (recent.length) continue;
-      }
-      chosen.push([unit, group]);
+    const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 4));
+    const candidates = [...groups.values()].filter((group) =>
+      group.articles.length + group.banks.length >= 3
+      && allowedYears.includes(group.unit.yearNumber)
+      && (!requestedUnitId || group.unit.id === requestedUnitId)
+      && (!requestedUnit || group.unit.name.toLowerCase().includes(requestedUnit))
+    );
+
+    const examHistory = await sql.query(
+      "SELECT unit_id,category,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Weekly Exam:%' ORDER BY created_at DESC LIMIT 3000",
+    );
+    const lastExam = new Map();
+    const madeThisWeek = new Map();
+    const weekAgo = Date.now() - 7 * 86_400_000;
+    for (const row of examHistory) {
+      const unit = resolveCurriculumUnit(row, curriculum);
+      if (!unit) continue;
+      const at = Date.parse(row.created_at || "");
+      if (!Number.isFinite(at)) continue;
+      if (!lastExam.has(unit.id)) lastExam.set(unit.id, at);
+      if (at > weekAgo) madeThisWeek.set(unit.yearNumber, (madeThisWeek.get(unit.yearNumber) || 0) + 1);
     }
-    if (!chosen.length) return send(res, 200, { success: true, unit_count: 0, exams: [], skipped: ["No eligible units found (or recent exams already exist)."] });
+    const due = candidates.filter((group) => force || (lastExam.get(group.unit.id) || 0) < weekAgo);
+    const score = (group) => {
+      const material = group.articles.length + group.banks.length;
+      const last = lastExam.get(group.unit.id) || 0;
+      const waitedDays = Math.min(400, (Date.now() - last) / 86_400_000);
+      const recentlyUpdated = group.articles.filter((x) => x.updated_at && Date.parse(x.updated_at) > weekAgo).length;
+      return waitedDays + Math.min(material, 60) / 6 + Math.min(recentlyUpdated, 10) * 3;
+    };
+    const chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, score);
+    if (!chosen.length) return send(res, 200, {
+      success: true, unit_count: 0, exams: [],
+      skipped: ["No eligible Year 1–4 units are due (or recent exams already exist)."],
+      unresolved_source_count: unresolvedSources,
+    });
 
     const password = String(examPasswordRows[0]?.value || "");
     const created = [], skipped = [];
-    for (const [unit, group] of chosen) {
+    for (const group of chosen) {
+      const unit = group.unit.name;
       const [unitArticles, unitBanks] = await Promise.all([
-        sql.query("SELECT title,content FROM public.articles WHERE published=true AND deleted_at IS NULL AND category=$1 ORDER BY updated_at DESC LIMIT 20", [unit]),
-        sql.query("SELECT title,questions FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category=$1 ORDER BY created_at DESC LIMIT 10", [unit]),
+        sql.query("SELECT title,content FROM public.articles WHERE id = ANY($1::uuid[]) ORDER BY updated_at DESC LIMIT 25", [group.articles.map((x) => x.id)]),
+        sql.query("SELECT title,questions FROM public.mcq_sets WHERE id = ANY($1::uuid[]) ORDER BY created_at DESC LIMIT 10", [group.banks.map((x) => x.id)]),
       ]);
       const articleContext = unitArticles.map((x) => "[Article] " + x.title + ": " + String(x.content || "").slice(0, 700));
       const mcqContext = unitBanks.flatMap((x) => (Array.isArray(x.questions) ? x.questions.slice(0, 8) : []).map((q) => "[MCQ] " + String(q?.question || "")));
@@ -194,7 +228,7 @@ export default async function handler(req, res) {
       catch (error) { skipped.push(unit + ": " + (error instanceof Error ? error.message : String(error))); continue; }
       if (questions.length < 20) { skipped.push(unit + ": only " + questions.length + " usable MCQs generated."); continue; }
 
-      const review = await reviewQuestions(questions, true);
+      const review = await reviewQuestions(questions, true, aiEnv);
       if (review.reviewerUnavailable) { skipped.push(unit + ": independent Gemini review is temporarily unavailable."); continue; }
       questions = balanceBank(review.kept, { seed: unit + new Date().toISOString().slice(0, 10) }).questions;
       if (questions.length < 20) { skipped.push(unit + ": only " + questions.length + " MCQs passed independent review."); continue; }
@@ -213,32 +247,48 @@ export default async function handler(req, res) {
       if (essays.saqs.length < 4 || essays.laqs.length < 1) { skipped.push(unit + ": written paper did not pass format validation."); continue; }
 
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
-      const title = "Weekly " + unit + " Exam - " + date;
+      const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;
+      const category = "Weekly Exam: Year " + group.unit.yearNumber + ": " + unit;
       const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomBytes(4).toString("hex");
       let mcqId = null, essayId = null;
       try {
         const mcq = await sql.query(
-          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password) VALUES($1,$2,$3::jsonb,false,$4,$5,$6) RETURNING id,title",
-          [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({ type: "weekly_exam", unit, review: "Independent Gemini review passed", generated_at: new Date().toISOString() }), "Weekly Exam: " + unit, password],
+          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,$10) RETURNING id,title",
+          [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({
+            type: "weekly_exam", unit, unit_id: group.unit.id,
+            academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
+            review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
+            source_article_ids: group.articles.map((x) => x.id),
+            source_mcq_set_ids: group.banks.map((x) => x.id),
+          }), category, password, group.unit.id, unit, String(group.unit.yearNumber), "weekly"],
         );
         mcqId = mcq[0]?.id;
         if (!mcqId) throw new Error("MCQ paper could not be saved.");
         const essay = await sql.query(
           "INSERT INTO public.essays(title,category,short_answer_questions,long_answer_questions,published,article_id) VALUES($1,$2,$3::jsonb,$4::jsonb,false,NULL) RETURNING id",
-          [title + " (Sections B & C)", "Weekly Exam: " + unit, JSON.stringify(essays.saqs), JSON.stringify(essays.laqs)],
+          [title + " (Sections B & C)", category, JSON.stringify(essays.saqs), JSON.stringify(essays.laqs)],
         );
         essayId = essay[0]?.id;
         if (!essayId) throw new Error("Written paper could not be saved.");
         await sql.query("UPDATE public.essays SET published=true,updated_at=now() WHERE id=$1", [essayId]);
         await sql.query("UPDATE public.mcq_sets SET published=true,updated_at=now() WHERE id=$1", [mcqId]);
-        created.push({ unit, exam_id: mcqId, title: mcq[0].title, mcq_count: questions.length, saq_count: essays.saqs.length, laq_count: essays.laqs.length });
+        created.push({
+        year: group.unit.yearNumber, unit, unit_id: group.unit.id,
+        academic_year_id: group.unit.academicYearId, exam_id: mcqId,
+        title: mcq[0].title, mcq_count: questions.length,
+        saq_count: essays.saqs.length, laq_count: essays.laqs.length,
+      });
       } catch (error) {
         if (essayId) await sql.query("DELETE FROM public.essays WHERE id=$1", [essayId]).catch(() => {});
         if (mcqId) await sql.query("DELETE FROM public.mcq_sets WHERE id=$1", [mcqId]).catch(() => {});
         skipped.push(unit + ": " + (error instanceof Error ? error.message : String(error)));
       }
     }
-    return send(res, 200, { success: true, unit_count: created.length, exams: created, skipped, tried: chosen.map((x) => x[0]) });
+    return send(res, 200, {
+      success: true, unit_count: created.length, exams: created, skipped,
+      tried: chosen.map((x) => ({ year: x.unit.yearNumber, unit_id: x.unit.id, unit: x.unit.name })),
+      unresolved_source_count: unresolvedSources,
+    });
   } catch (error) {
     console.error("[generate-exam]", error instanceof Error ? error.message : String(error));
     return send(res, 500, { error: error instanceof Error ? error.message : "Exam generation failed." });
