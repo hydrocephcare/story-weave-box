@@ -16,19 +16,19 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function firstImage(content) {
   const text = String(content || "");
-  return text.match(/!\\[[^\\]]*\\]\\((https?:\\/\\/[^\\s)]+)\\)/i)?.[1]
-    || text.match(/<img[^>]+src=["'](https?:\\/\\/[^"']+)["'][^>]*>/i)?.[1]
+  return text.match(/!\[[^\]]*\]\((https?:\/\/[^\s)]+)\)/i)?.[1]
+    || text.match(/<img[^>]+src=["'](https?:\/\/[^"']+)["'][^>]*>/i)?.[1]
     || null;
 }
 
 function wordCount(text) {
-  return plain(text).split(/\\s+/).filter(Boolean).length;
+  return plain(text).split(/\s+/).filter(Boolean).length;
 }
 
 function metaDescription(article, candidate, drafted) {
-  const existing = String(drafted?.description || article.meta_description || "").replace(/\\s+/g, " ").trim();
+  const existing = String(drafted?.description || article.meta_description || "").replace(/\s+/g, " ").trim();
   const source = existing.length >= 60 ? existing : plain(candidate).slice(0, 155);
-  return source.slice(0, 160).replace(/\\s+\\S*$/, "").replace(/[,:;\\s]+$/, "") + (source.length > 160 ? "." : "");
+  return source.slice(0, 160).replace(/\s+\S*$/, "").replace(/[,:;\s]+$/, "") + (source.length > 160 ? "." : "");
 }
 
 export default async function handler(req, res) {
