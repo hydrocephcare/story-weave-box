@@ -1,7 +1,7 @@
 import { FormEvent, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ArrowRight, BookOpen, Search, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, BookMarked, Search, Sparkles } from "lucide-react";
 import { slugFromName, topicPath, useTopicIndex } from "@/lib/topics";
 import { openAI } from "@/lib/aiEvents";
 import { useSmartSearch } from "@/hooks/useSmartSearch";
@@ -18,6 +18,14 @@ import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
+const revisionPackHref = (topicName: string, category?: string, selectedYear?: string) => {
+  const params = new URLSearchParams({ topic: topicName });
+  const yearMatch = category?.match(/year\\s*(\\d)/i)?.[1];
+  const yearValue = yearMatch || selectedYear;
+  if (yearValue) params.set("year", yearValue);
+  if (category) params.set("unit", category);
+  return `/revision-pack?${params.toString()}`;
+};
 /** A short answer to what was searched, written from the site's own results first. Asked once per search, remembered for the session. */
 function QuickAnswer({ q, topic, hits, ready }: { q: string; topic: string; hits: SiteHit[]; ready: boolean }) {
   const { hasPass } = useAccess();
@@ -147,7 +155,10 @@ export default function GlobalSearch() {
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic page</p>
             <ul className="mt-2 space-y-1">
               {topicHits.map((t) => (
-                <li key={t.s}><Link to={topicPath(t.s)} className="group flex items-start gap-3 py-2"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">{t.n}: everything in one page</span><span className="text-sm text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}{t.i ? ` · ${t.i} images` : ""}</span></span></Link></li>
+                <li key={t.s} className="border-b border-border/70 py-2 last:border-0">
+                  <Link to={topicPath(t.s)} className="group flex items-start gap-3 py-1"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">{t.n}: everything in one page</span><span className="text-sm text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}{t.i ? ` · ${t.i} images` : ""}</span></span></Link>
+                  <Link to={revisionPackHref(t.n, t.c, year)} className="ml-7 mt-1 inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"><BookMarked className="h-3.5 w-3.5" /> Open Revision Pack{t.c ? ` · ${t.c}` : ""}<ArrowRight className="h-3.5 w-3.5" /></Link>
+                </li>
               ))}
             </ul>
           </section>
