@@ -115,6 +115,7 @@ const Challenge = lazy(() => import("./pages/Challenge"));
 const FriendZone = lazy(() => import("./pages/FriendZone"));
 const ZoneRoom = lazy(() => import("./pages/ZoneRoom"));
 const RevisionPlanner = lazy(() => import("./pages/RevisionPlanner"));
+const RevisionPack = lazy(() => import("./pages/RevisionPack"));
 const RevisionIndex = lazy(() => import("./pages/RevisionIndex"));
 const SmartRevision = lazy(() => import("./pages/SmartRevision"));
 const Dashboard = lazy(() => import("./pages/Dashboard"));
@@ -263,6 +264,7 @@ const AnimatedRoutes = () => {
             <Route path="/friend-zone" element={<SignedInRoute><FriendZone /></SignedInRoute>} />
             <Route path="/zone/:code" element={<SignedInRoute><ZoneRoom /></SignedInRoute>} />
             <Route path="/challenge/:id" element={<SignedInRoute><Challenge /></SignedInRoute>} />
+            <Route path="/revision-pack" element={<RevisionPack />} />
             <Route path="/revision-planner" element={<SignedInRoute><RevisionPlanner /></SignedInRoute>} />
             <Route path="/supplementary-revision" element={<Navigate to="/revision-index" replace />} />
             <Route path="/revision-index" element={<SignedInRoute><RevisionIndex /></SignedInRoute>} />
