@@ -89,8 +89,13 @@ export function parseSpotMcqs(raw, sources) {
       const imageIndex = Number(item?.image_index);
       const source = Number.isInteger(imageIndex) ? sources[imageIndex] : null;
       const options = Array.isArray(item?.options) ? item.options.slice(0, 5).map((x) => String(x || "").trim()) : [];
+      const question = String(item?.question || "").trim();
+      const caption = cleanText(source?.image_alt || "", MAX_ALT).toLowerCase();
+      const copiedCaption = caption.length >= 24
+        && caption !== String(source?.article_title || "").toLowerCase()
+        && question.toLowerCase().includes(caption);
       const correct = Number(item?.correct_answer);
-      if (!source || used.has(imageIndex) || !String(item?.question || "").trim()
+      if (!source || used.has(imageIndex) || !question || copiedCaption
         || options.length !== 5 || options.some((x) => !x)
         || !Number.isInteger(correct) || correct < 0 || correct > 4) return [];
       used.add(imageIndex);
@@ -99,7 +104,7 @@ export function parseSpotMcqs(raw, sources) {
         : /embryolog/i.test(section) ? "Embryology"
           : /anatom/i.test(section) ? "Gross Anatomy" : section || "Clinical Medicine";
       return [{
-        question: String(item.question).trim(),
+        question,
         options,
         correct_answer: correct,
         explanation: String(item.explanation || "").trim(),
