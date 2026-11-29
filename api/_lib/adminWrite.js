@@ -71,9 +71,7 @@ ${text}`;
   if (got.error) return res.status(502).json({ error: got.error });
   const raw = got.text;
   const out = parse(raw);
-  if (out && typeof out.content === "string") out.content = out.content.replace(/\r
-/g, "
-").replace(/^(\s*)[*•]\s+(?=[^\s*])/gm, "$1- ");
+  if (out && typeof out.content === "string") out.content = out.content.replace(/\r\n/g, "\n").replace(/^(\s*)[*•]\s+(?=[^\s*])/gm, "$1- ");
   if (!out) return res.status(502).json({ error: "The writer gave an unreadable answer. Try again." });
 
   if (mode === "mcq_import") {
