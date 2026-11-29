@@ -305,7 +305,7 @@ function SaqCard({ item }: { item: SaqItem }) {
   const [open, setOpen] = useState(false);
   const access = useAccess();
   const locked = !access.canReveal;
-  const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }), [item.answer]);
+  const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }).html, [item.answer]);
   const questionHtml = useMemo(() => mdToHtml(item.stem, { skipTitle: true }).html, [item.stem]);
   return (
     <article className="rounded-xl border border-border bg-card p-4 sm:p-5">
