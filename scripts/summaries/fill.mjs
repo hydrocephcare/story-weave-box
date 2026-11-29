@@ -38,9 +38,9 @@ async function ask(page) {
   return maintenanceRequest("summarize", { title: page.title, where: page.where, text: page.text.slice(0, 5000) });
 }
 
-let next = 0, done = 0, failed = 0;
+let next = 0, done = 0, failed = 0, providerDown = false;
 async function worker() {
-  while (next < batch.length) {
+  while (next < batch.length && !providerDown) {
     const p = batch[next++];
     try {
       const j = await ask(p);
@@ -50,7 +50,16 @@ async function worker() {
       have[p.key] = { s, t };
       done++;
       if (done % 10 === 0) { fs.writeFileSync(FILE, JSON.stringify(have)); console.log(`done ${done}/${batch.length}`); }
-    } catch (e) { failed++; if (failed <= 3) console.log("fail:", p.key, String(e.message).slice(0, 100)); }
+    } catch (e) {
+      failed++;
+      const message = String(e?.message || e);
+      if (failed <= 3) console.log("fail:", p.key, message.slice(0, 100));
+      if (/provider_unavailable|AI provider is temporarily unavailable/i.test(message)) {
+        providerDown = true;
+        next = batch.length;
+        console.log("AI provider unavailable; stopping summary generation safely.");
+      }
+    }
   }
 }
 await Promise.all(Array.from({ length: PAR }, worker));
