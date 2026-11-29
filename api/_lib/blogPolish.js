@@ -52,7 +52,7 @@ export default async function handler(req, res) {
   if (!UUID.test(id)) return res.status(400).json({ status: "invalid" });
 
   const got = await sql.query(
-    "SELECT id,title,category,content,original_notes,published,deleted_at,password_protected,scheduled_at,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes FROM public.articles WHERE id=$1 LIMIT 1",
+    "SELECT id,title,category,content,original_notes,published,deleted_at,password_protected,scheduled_at,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes,updated_at FROM public.articles WHERE id=$1 LIMIT 1",
     [id],
   );
   const article = got[0];
@@ -108,8 +108,8 @@ export default async function handler(req, res) {
     if (passed) {
       // Optimistic content check prevents an AI review from overwriting an administrator's concurrent edit.
       const savedArticle = await sql.query(
-        "UPDATE public.articles SET content=$1,meta_title=$2,meta_description=$3,featured_image=COALESCE(NULLIF(featured_image,''),$4),og_image_url=COALESCE(NULLIF(og_image_url,''),$4),reading_time_minutes=$5,updated_at=now() WHERE id=$6 AND content=$7 RETURNING id",
-        [finalContent, metaTitle, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || "")],
+        "UPDATE public.articles SET content=$1,meta_title=$2,meta_description=$3,featured_image=COALESCE(NULLIF(featured_image,''),$4),og_image_url=COALESCE(NULLIF(og_image_url,''),$4),reading_time_minutes=$5,updated_at=now() WHERE id=$6 AND content=$7 AND updated_at IS NOT DISTINCT FROM $8 RETURNING id",
+        [finalContent, metaTitle, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ""), article.updated_at],
       );
       if (!savedArticle.length) {
         changes.changed = false;
