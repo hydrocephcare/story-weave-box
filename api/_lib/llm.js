@@ -1,3 +1,4 @@
+import { remoteProviderCall } from "../../supabase/functions/_shared/topicAi.js";
 // One place that talks to the AI providers for every admin tool. It tries several models on several keys, in an order that suits the job, retries when a provider
 // says "slow down", drops options a model rejects, and tells the caller WHY it failed (rate limit, missing key, refused) instead of a bare "busy".
 const list = (v) => {
@@ -41,6 +42,11 @@ async function viaGroq(msgs, opt, why) {
 }
 
 async function viaGrok(msgs, opt, why) {
+  const remotePrompt = msgs.map((m) => String(m.role).toUpperCase() + ":\n" + String(m.content || "")).join("\n\n");
+  try {
+    const remote = await remoteProviderCall("grok", remotePrompt, { env: opt.env || {}, timeoutMs: opt.timeoutMs || 55000, maxTokens: opt.maxTokens || 8000, plain: false, temperature: opt.temperature ?? 0.7 });
+    if (remote?.text) return remote.text;
+  } catch (error) { why.push("Supabase Grok gateway: " + String(error?.message || error).slice(0, 80)); }
   const keys = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY);
   if (!keys.length) { why.push("no Grok (XAI) key"); return null; }
   const models = list(process.env.GROK_MODELS || process.env.XAI_MODELS || "grok-4.7");
@@ -80,6 +86,11 @@ async function viaGrok(msgs, opt, why) {
 }
 
 async function viaGemini(msgs, opt, why) {
+  const remotePrompt = msgs.map((m) => String(m.role).toUpperCase() + ":\n" + String(m.content || "")).join("\n\n");
+  try {
+    const remote = await remoteProviderCall("gemini", remotePrompt, { env: opt.env || {}, timeoutMs: opt.timeoutMs || 50000, maxTokens: opt.maxTokens || 8000, plain: false, temperature: opt.temperature ?? 0.3 });
+    if (remote?.text) return remote.text;
+  } catch (error) { why.push("Supabase Gemini gateway: " + String(error?.message || error).slice(0, 80)); }
   const keys = list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY); if (!keys.length) { why.push("no Gemini key"); return null; }
   const system = msgs[0].content;
   const contents = msgs.slice(1).map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
