@@ -20,7 +20,7 @@ import { trackEngagement } from "@/lib/analytics";
 const YEARS = [1, 2, 3, 4, 5, 6];
 const revisionPackHref = (topicName: string, category?: string, selectedYear?: string) => {
   const params = new URLSearchParams({ topic: topicName });
-  const yearMatch = category?.match(/year\\s*(\\d)/i)?.[1];
+  const yearMatch = category?.match(/year\s*(\d)/i)?.[1];
   const yearValue = yearMatch || selectedYear;
   if (yearValue) params.set("year", yearValue);
   if (category) params.set("unit", category);
