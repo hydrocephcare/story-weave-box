@@ -103,17 +103,25 @@ describe("topic page writer", () => {
     const thin = fullPage();
     thin.sections = thin.sections.map((section) => ({ h: section.h, p: "Short paragraph.", b: ["Brief item."] }));
     const issue = { verdict: "issues", issues: [{ severity: "high", where: "Management", problem: "The escalation step is incomplete.", fix: "State when urgent referral and monitoring are required." }] };
-    const fetchImpl = vi.fn()
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(thin) } }] }) })
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(deepPage) } }] }) })
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: JSON.stringify(issue) }] } }] }) })
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(deepPage) } }] }) })
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) });
+    let groqCalls = 0;
+    let geminiCalls = 0;
+    const fetchImpl = vi.fn(async (url: RequestInfo | URL, init?: RequestInit) => {
+      if (String(url).includes("api.groq.com")) {
+        groqCalls++;
+        const body = JSON.parse(String(init?.body));
+        if (groqCalls === 3) expect(body.messages?.[0]?.content).toContain("The escalation step is incomplete.");
+        const content = groqCalls === 1 ? thin : deepPage;
+        return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(content) } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+      }
+      geminiCalls++;
+      const review = geminiCalls === 1 ? issue : { verdict: "ok", issues: [] };
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(review) }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+    });
     const page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
     expect(page.aiReview.status).toBe("passed");
     expect(page.aiReview.fixRounds).toBe(2);
-    expect(fetchImpl).toHaveBeenCalledTimes(5);
-    expect(String(fetchImpl.mock.calls[3][1].body)).toContain("The escalation step is incomplete.");
+    expect(groqCalls).toBe(3);
+    expect(geminiCalls).toBe(2);
   });
 
   it("does not use Gemini as a writer when Groq is not configured", async () => {
