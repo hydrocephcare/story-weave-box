@@ -14,7 +14,8 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
   const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
   if (!token || !(await isNeonAdmin(token))) return res.status(403).json({ error: "Administrators only." });
-  const user = await verifyNeonToken(token);\n  if (!user) return res.status(403).json({ error: "Your administrator session could not be verified." });\n  if (!user) return res.status(403).json({ error: "Your administrator session could not be verified." });
+  const user = await verifyNeonToken(token);
+  if (!user) return res.status(403).json({ error: "Your administrator session could not be verified." });
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const year = Number(body.year), semester = Number(body.semester);
   const source = String(body.source || "").trim();
