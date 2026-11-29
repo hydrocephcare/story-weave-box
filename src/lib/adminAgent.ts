@@ -76,7 +76,7 @@ export function describe(actions: AgentAction[], w: AgentWorld): PlanItem[] {
     if (operation === "list") {
       const rows = Array.isArray(result.proposals) ? result.proposals : [];
       if (!rows.length) return { text: "There are no curriculum proposals awaiting review." };
-      return { text: `Curriculum proposals (latest first):\\n${rows.slice(0, 20).map((p: any) => `• Year ${p.academic_year}, Semester ${p.semester_number} — ${p.title}\\n  Status: ${p.status} · ID: ${p.id} · Units: ${p.plan?.units?.length || 0}`).join("\\n")}\\n\\nReview a proposal by its ID. Approve it first, then apply it.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
+      return { text: `Curriculum proposals (latest first):\n${rows.slice(0, 20).map((p: any) => `• Year ${p.academic_year}, Semester ${p.semester_number} — ${p.title}\n  Status: ${p.status} · ID: ${p.id} · Units: ${p.plan?.units?.length || 0}`).join("\n")}\n\nReview a proposal by its ID. Approve it first, then apply it.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
     }
     if (operation === "apply") return { text: `Applied approved curriculum proposal. ${result.units} units processed and ${result.topics} topics processed. Existing units were matched by year and slug; duplicate topic titles were skipped. The operation was transactional.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
     return { text: `Curriculum proposal ${result.proposal?.id || a.proposal_id} is now ${result.proposal?.status || operation + "d"}.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
