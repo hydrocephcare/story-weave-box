@@ -25,6 +25,7 @@ begin
     when 'longQuiz' then 'pro'
     when 'aiFlashcards' then 'pro'
     when 'aiMcqs' then 'pro'
+    when 'aiEssayPractice' then 'pro'
     when 'essays' then 'free'
     when 'fullPaper' then 'free'
     when 'studyPlanSave' then 'pro'
@@ -139,6 +140,7 @@ begin
     when 'ai_picture_questions' then 'unlimitedPictures'
     when 'ai_flashcard_generation' then 'aiFlashcards'
     when 'ai_mcq_generation' then 'aiMcqs'
+    when 'ai_essay_generation' then 'aiEssayPractice'
     else null
   end;
   if v_feature_key is not null and public.has_premium_feature(v_feature_key) then
@@ -150,6 +152,7 @@ begin
     when 'ai_note_generation' then v_key := 'free_ai_note_generation_weekly'; v_period_type := 'week';
     when 'ai_flashcard_generation' then v_key := 'free_ai_flashcard_generation_weekly'; v_period_type := 'week';
     when 'ai_mcq_generation' then v_key := 'free_ai_mcq_generation_weekly'; v_period_type := 'week';
+    when 'ai_essay_generation' then v_key := 'free_ai_essay_generation_weekly'; v_period_type := 'week';
     when 'ai_picture_questions' then v_key := 'free_ai_picture_questions_daily'; v_period_type := 'day';
     when 'topic_page_generation' then v_key := 'free_topic_page_generation_weekly'; v_period_type := 'week';
     else
@@ -166,6 +169,7 @@ begin
       when 'free_ai_note_generation_weekly' then 2
       when 'free_ai_flashcard_generation_weekly' then 2
       when 'free_ai_mcq_generation_weekly' then 2
+      when 'free_ai_essay_generation_weekly' then 2
       when 'free_ai_picture_questions_daily' then 15
       when 'free_topic_page_generation_weekly' then 1
       else 0
