@@ -4,6 +4,7 @@ import fs from "node:fs";
 const reviewRoute = fs.readFileSync("api/_lib/blogPolish.js", "utf8");
 const reviewClient = fs.readFileSync("src/lib/blogPolish.ts", "utf8");
 const aiGateway = fs.readFileSync("supabase/functions/ompath-ai/index.ts", "utf8");
+const dataClient = fs.readFileSync("src/integrations/supabase/client.ts", "utf8");
 
 describe("article storage boundary", () => {
   it("writes revised article bodies to Neon articles and snapshots only to the private Neon schema", () => {
@@ -26,5 +27,8 @@ describe("article storage boundary", () => {
     expect(aiGateway).toContain("DATA_API_URL+\"/topic_pages");
     expect(aiGateway).not.toContain('supabase.from("articles")');
     expect(aiGateway).not.toContain("storage.from(");
+    expect(dataClient).toContain("@neondatabase/neon-js");
+    expect(dataClient).toContain("This is not a Supabase database client");
+    expect(dataClient).toContain("Never persist article bodies, drafts or article versions in Supabase DB or Storage.");
   });
 });
