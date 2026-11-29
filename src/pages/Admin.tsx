@@ -2066,7 +2066,7 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
           </Button>
         </div>
         <p className="mt-4 text-xs text-muted-foreground">Weekly generation is also scheduled automatically for Years 1–4 every Monday at 06:00 East Africa Time. Year 1 spot papers draw from Gross Anatomy, Histology and Embryology image collections, with duplicate images removed.</p>
-      </div>>
+      </div>
     </div>
   );
 }
