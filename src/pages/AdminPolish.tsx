@@ -70,7 +70,7 @@ export default function AdminPolish() {
                 {r.reason && <p className="mt-1 text-[15px] text-muted-foreground">{r.reason}</p>}
                 <p className="mt-2 text-sm font-semibold text-foreground/75">Gemini checks completed: {Number(r.verification_count || 0)}</p>
                 {r.last_changes?.summary && <p className="mt-1 text-sm text-muted-foreground">Latest change: {r.last_changes.summary}</p>}
-                {r.ai_review_status === "held" && <p className="mt-2 text-sm text-amber-700 dark:text-amber-300">Gemini did not clear this article. The original remains visible; the daily job will attempt an automatic correction and re-check.</p>}
+                {r.ai_review_status === "held" && <p className="mt-2 text-sm text-amber-700 dark:text-amber-300">Gemini did not clear this article. The original remains visible; the next article access will trigger another background review. The published text remains unchanged until a review passes.</p>}
                 {r.ai_review_status === "passed" && <p className="mt-2 text-sm text-emerald-700 dark:text-emerald-300">Gemini cross-check passed.</p>}
                 <div className="mt-3 flex flex-wrap gap-2 text-sm font-bold">
                   {r.articles?.slug && <Link to={`/blog/${r.articles.slug}`} className="rounded-full border border-border px-4 py-2 hover:border-primary/60">Open</Link>}
