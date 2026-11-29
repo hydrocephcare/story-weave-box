@@ -36,6 +36,8 @@ export default function SearchGate() {
       void (track !== "medicine" ? loadDentalSearch() : loadPalette()).catch(() => undefined);
     };
     let idleId: number | undefined;
+    const onPreload = () => preload();
+    window.addEventListener("ompath:preload-search", onPreload);
     let timeoutId: number | undefined;
     if ("requestIdleCallback" in window) {
       idleId = window.requestIdleCallback(preload, { timeout: 2500 });
@@ -45,6 +47,7 @@ export default function SearchGate() {
     return () => {
       if (idleId !== undefined && "cancelIdleCallback" in window) window.cancelIdleCallback(idleId);
       if (timeoutId !== undefined) window.clearTimeout(timeoutId);
+      window.removeEventListener("ompath:preload-search", onPreload);
     };
   }, [track]);
 
