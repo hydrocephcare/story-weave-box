@@ -1774,6 +1774,9 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [generatingExam, setGeneratingExam] = useState(false);
+  const [generatingSpotExam, setGeneratingSpotExam] = useState(false);
+  const [examYear, setExamYear] = useState("1");
+  const [examLayout, setExamLayout] = useState<"mixed" | "sectioned">("mixed");
   const [auditRunning, setAuditRunning] = useState(false);
   const [auditLog, setAuditLog] = useState<string[]>([]);
   const { toast } = useToast();
@@ -1823,16 +1826,55 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
     finally { setSaving(false); }
   };
 
+  const requestExamGeneration = async (payload: Record<string, unknown>) => {
+    const { data: sessionData } = await supabase.auth.getSession();
+    const accessToken = sessionData.session?.access_token;
+    if (!accessToken) throw new Error("Your administrator session has expired. Sign in again.");
+    const response = await fetch("/api/generate-exam", {
+      method: "POST",
+      headers: { "content-type": "application/json", authorization: "Bearer " + accessToken },
+      body: JSON.stringify(payload),
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || "Exam generation failed.");
+    return result;
+  };
+
   const handleGenerateExam = async () => {
     setGeneratingExam(true);
     try {
-      const { data, error } = await supabase.functions.invoke('generate-exam');
-      if (error) throw new Error(error.message);
-      if (data?.error) throw new Error(data.error);
-      toast({ title: `Exam generation complete`, description: `${data?.unit_count || 0} unit exam(s) created.` });
+      const data = await requestExamGeneration({ year: Number(examYear), units: 3, layout: examLayout });
+      const created = Array.isArray(data.exams) ? data.exams : [];
+      toast({
+        title: created.length ? "Weekly examination created" : "No new weekly exam was needed",
+        description: created.length
+          ? created.map((x: any) => x.unit + ": " + x.mcq_count + " MCQs, " + x.saq_count + " SAQs, " + x.laq_count + " LAQ").join(" · ")
+          : (data.skipped || ["Eligible units already have a recent exam."]).join(" · "),
+      });
     } catch (err: any) {
       toast({ title: "Exam generation failed", description: err.message, variant: "destructive" });
     } finally { setGeneratingExam(false); }
+  };
+
+  const handleGenerateSpotExam = async () => {
+    setGeneratingSpotExam(true);
+    try {
+      const data = await requestExamGeneration({
+        type: "spot",
+        year: Number(examYear),
+        units: examYear === "1" ? 3 : 1,
+        layout: examLayout,
+      });
+      const created = Array.isArray(data.exams) ? data.exams : [];
+      toast({
+        title: created.length ? "Image spot examination created" : "No eligible image spot paper",
+        description: created.length
+          ? created.map((x: any) => "Year " + x.year + " " + x.unit + ": " + x.image_count + " images").join(" · ")
+          : (data.skipped || ["No unit has enough unique published images yet."]).join(" · "),
+      });
+    } catch (err: any) {
+      toast({ title: "Spot exam generation failed", description: err.message, variant: "destructive" });
+    } finally { setGeneratingSpotExam(false); }
   };
 
   // MCQ Audit — find essay content misclassified as MCQs
@@ -2006,12 +2048,32 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
         </div>
       </div>
       <div className="rounded-xl border border-primary/30 bg-primary/5 p-6">
-        <h3 className="mb-2 font-serif text-lg font-bold text-foreground">Weekly Exam Generator</h3>
-        <p className="mb-4 text-sm text-muted-foreground">Generates a comprehensive exam from all published content.</p>
-        <Button onClick={handleGenerateExam} disabled={generatingExam} className="gap-2">
-          {generatingExam && <Loader2 className="h-4 w-4 animate-spin" />}
-          {generatingExam ? "Generating Exam..." : "Generate Exam Now"}
-        </Button>
+        <h3 className="mb-2 font-serif text-lg font-bold text-foreground">Examination generation · Years 1–4</h3>
+        <p className="mb-4 text-sm text-muted-foreground">Generate a weekly 30-MCQ paper with a companion written paper (4 SAQs + 1 LAQ), or an image-based spot paper. All generated MCQs pass independent review before publication.</p>
+        <div className="mb-4 grid gap-3 sm:grid-cols-2">
+          <label className="text-xs font-semibold text-muted-foreground">Academic year
+            <select value={examYear} onChange={(e) => setExamYear(e.target.value)} className="mt-1.5 h-10 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground">
+              {[1, 2, 3, 4].map((year) => <option key={year} value={year}>Year {year}</option>)}
+            </select>
+          </label>
+          <label className="text-xs font-semibold text-muted-foreground">Question arrangement
+            <select value={examLayout} onChange={(e) => setExamLayout(e.target.value as "mixed" | "sectioned")} className="mt-1.5 h-10 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground">
+              <option value="mixed">Mixed / random order</option>
+              <option value="sectioned">Grouped by topic or discipline</option>
+            </select>
+          </label>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Button onClick={handleGenerateExam} disabled={generatingExam || generatingSpotExam} className="gap-2">
+            {generatingExam && <Loader2 className="h-4 w-4 animate-spin" />}
+            {generatingExam ? "Generating weekly paper..." : "Generate weekly + written exam"}
+          </Button>
+          <Button onClick={handleGenerateSpotExam} disabled={generatingExam || generatingSpotExam} variant="outline" className="gap-2">
+            {generatingSpotExam && <Loader2 className="h-4 w-4 animate-spin" />}
+            {generatingSpotExam ? "Building image spot paper..." : "Generate image spot exam"}
+          </Button>
+        </div>
+        <p className="mt-4 text-xs text-muted-foreground">Automatic generation runs every Monday at 05:30 East Africa Time. It rotates through due units across Years 1–4. Year 1 spot papers rotate through Gross Anatomy, Histology and Embryology source collections; years without enough published images are skipped rather than filled with invented media.</p>
       </div>
     </div>
   );
