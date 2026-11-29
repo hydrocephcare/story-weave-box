@@ -56,7 +56,7 @@ jobs:
               --request POST "https://ompathstudy.com/api/generate-exam" \
               --header "Content-Type: application/json" \
               --header "x-github-oidc: $token" \
-              --data "$payload"
+              --data "$payload" || return $?
             echo
           }
 
