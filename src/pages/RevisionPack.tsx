@@ -39,7 +39,7 @@ export default function RevisionPack() {
   const { user } = useAuth();
   const access = useAccess();
   const [years, setYears] = useState<AcademicYear[]>([]);
-  const [year, setYear] = useState(Number(params.get("year")) || 1);
+  const [year, setYear] = useState<number | "all">(Number(params.get("year")) || "all");
   const [semesters, setSemesters] = useState<Semester[]>([]);
   const [semester, setSemester] = useState<number | "all">("all");
   const [units, setUnits] = useState<Unit[]>([]);
@@ -51,6 +51,7 @@ export default function RevisionPack() {
   const [unitLoading, setUnitLoading] = useState(false);
   const [loadError, setLoadError] = useState(false);
   const [completedTopics, setCompletedTopics] = useState<string[]>([]);
+  const requestedUnit = params.get("unit") || "";
 
   useEffect(() => {
     try {
@@ -64,20 +65,29 @@ export default function RevisionPack() {
     let alive = true;
     setLoading(true);
     setLoadError(false);
-    Promise.all([getAcademicYears(), getSemestersForYear(year), getUnitsForYear(year)])
-      .then(([yearRows, semesterRows, unitRows]) => {
+    const academicData = year === "all"
+      ? Promise.all([
+          getAcademicYears(),
+          Promise.all([1, 2, 3, 4, 5, 6].map(getSemestersForYear)).then((rows) => rows.flat()),
+          Promise.all([1, 2, 3, 4, 5, 6].map(getUnitsForYear)).then((rows) => rows.flat()),
+        ])
+      : Promise.all([getAcademicYears(), getSemestersForYear(year), getUnitsForYear(year)]);
+    academicData.then(([yearRows, semesterRows, unitRows]) => {
         if (!alive) return;
         setYears(yearRows);
         setSemesters(semesterRows);
         setUnits(unitRows);
+        const normalise = (value: string) => value.toLowerCase().replace(/^year\\s*\\d\\s*:\\s*/i, "").replace(/[^a-z0-9]/g, "");
+        const requested = normalise(requestedUnit);
+        const matchedUnit = requested ? unitRows.find((u) => [u.name, u.short_name, u.legacy_category].filter(Boolean).some((value) => normalise(String(value)).includes(requested) || requested.includes(normalise(String(value))))) : undefined;
         setSelectedUnit((current) => current && unitRows.some((u) => u.id === current.id)
           ? unitRows.find((u) => u.id === current.id) || null
-          : unitRows[0] || null);
+          : matchedUnit || unitRows[0] || null);
         setLoading(false);
       })
       .catch(() => { if (alive) { setLoadError(true); setLoading(false); } });
     return () => { alive = false; };
-  }, [year]);
+  }, [year, requestedUnit]);
 
   useEffect(() => {
     if (!selectedUnit) { setTopics([]); setResources([]); return; }
@@ -96,9 +106,10 @@ export default function RevisionPack() {
 
   const visibleUnits = useMemo(() => {
     const q = query.trim().toLowerCase();
+    const matchingUnitExists = !q || units.some((u) => [u.name, u.short_name, u.course_code, u.description].filter(Boolean).join(" ").toLowerCase().includes(q));
     return units.filter((u) => {
       const semesterMatch = semester === "all" || semesters.find((s) => s.id === u.semester_id)?.semester_number === semester;
-      const textMatch = !q || [u.name, u.short_name, u.course_code, u.description].filter(Boolean).join(" ").toLowerCase().includes(q);
+      const textMatch = !q || !matchingUnitExists || [u.name, u.short_name, u.course_code, u.description].filter(Boolean).join(" ").toLowerCase().includes(q);
       return semesterMatch && textMatch;
     });
   }, [units, semester, semesters, query]);
@@ -182,9 +193,9 @@ export default function RevisionPack() {
             <h2 className="font-semibold">Curriculum explorer</h2>
           </div>
           <label htmlFor="rp-academic-year" className="mt-5 block text-xs font-semibold text-muted-foreground">Academic year</label>
-          <select id="rp-academic-year" value={year} onChange={(e) => { setYear(Number(e.target.value)); setSemester("all"); }}
+          <select id="rp-academic-year" value={year} onChange={(e) => { setYear(e.target.value === "all" ? "all" : Number(e.target.value)); setSemester("all"); }}
             className="mt-1 min-h-11 w-full rounded-xl border border-border bg-background px-3 text-sm">
-            {(years.length ? years.map((y) => y.year_number) : [1, 2, 3, 4, 5, 6]).map((y) => <option key={y} value={y}>Year {y}</option>)}
+            <option value="all">All years</option>{(years.length ? years.map((y) => y.year_number) : [1, 2, 3, 4, 5, 6]).map((y) => <option key={y} value={y}>Year {y}</option>)}
           </select>
           <label htmlFor="rp-semester" className="mt-4 block text-xs font-semibold text-muted-foreground">Semester</label>
           <select id="rp-semester" value={semester} onChange={(e) => setSemester(e.target.value === "all" ? "all" : Number(e.target.value))}
@@ -206,7 +217,7 @@ export default function RevisionPack() {
                 <button key={unit.id} type="button" onClick={() => setSelectedUnit(unit)}
                   className={`w-full rounded-xl border px-3 py-2.5 text-left transition ${selectedUnit?.id === unit.id ? "border-primary/50 bg-primary/5" : "border-transparent hover:border-border hover:bg-muted/60"}`}>
                   <span className="block text-sm font-semibold text-foreground">{unit.name}</span>
-                  <span className="mt-0.5 block text-[11px] text-muted-foreground">{unit.course_code || `Year ${year} unit`}</span>
+                  <span className="mt-0.5 block text-[11px] text-muted-foreground">{unit.course_code || `Year ${years.find((y) => y.id === unit.academic_year_id)?.year_number ?? year} unit`}</span>
                 </button>
               ))}
             {!loading && !visibleUnits.length && <p className="rounded-xl border border-dashed border-border p-4 text-xs text-muted-foreground">No units match this search and semester.</p>}
@@ -220,7 +231,7 @@ export default function RevisionPack() {
               <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-primary">{selectedUnit.course_code || `Year ${year} · Academic unit`}</p>
+                    <p className="text-xs font-bold uppercase tracking-wider text-primary">{selectedUnit.course_code || `Year ${years.find((y) => y.id === selectedUnit.academic_year_id)?.year_number ?? year} · Academic unit`}</p>
                     <h2 className="mt-1 font-serif text-2xl font-bold">{selectedUnit.name}</h2>
                     {selectedUnit.description && <p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">{selectedUnit.description}</p>}
                   </div>
