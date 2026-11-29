@@ -144,6 +144,7 @@ const StaticNotesIndex = lazy(() => import("./pages/StaticNotesIndex"));
 const PastPapers = lazy(() => import("./pages/PastPapers"));
 const GlobalSearch = lazy(() => import("./pages/GlobalSearch"));
 const StudySystemAdmin = lazy(() => import("./pages/StudySystemAdmin"));
+const AdminRevisionMappings = lazy(() => import("./pages/AdminRevisionMappings"));
 const CategoryManager = lazy(() => import("./pages/CategoryManager"));
 const About = lazy(() => import("./pages/About"));
 const Partners = lazy(() => import("./pages/Partners"));
@@ -365,6 +366,7 @@ const AnimatedRoutes = () => {
             <Route path="/admin/editor" element={<AdminPage><AdminEditor /></AdminPage>} />
             <Route path="/admin/categories" element={<AdminPage><CategoryManager /></AdminPage>} />
             <Route path="/admin/study-system" element={<AdminPage><StudySystemAdmin /></AdminPage>} />
+            <Route path="/admin/revision-mappings" element={<AdminPage><AdminRevisionMappings /></AdminPage>} />
             <Route path="/admin/autopilot" element={<AdminPage><AdminAutopilot /></AdminPage>} />
             <Route path="/admin/contests" element={<AdminPage><ContestAdmin /></AdminPage>} />
             <Route path="/admin/contests/new" element={<AdminPage><ContestQuick /></AdminPage>} />
