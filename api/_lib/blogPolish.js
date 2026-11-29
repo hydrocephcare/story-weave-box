@@ -109,8 +109,8 @@ export default async function handler(req, res) {
     if (passed) {
       // Optimistic content check prevents an AI review from overwriting an administrator's concurrent edit.
       const savedArticle = await sql.query(
-        "UPDATE public.articles SET content=$1,meta_title=$2,meta_description=$3,featured_image=COALESCE(NULLIF(featured_image,''),$4),og_image_url=COALESCE(NULLIF(og_image_url,''),$4),updated_at=now() WHERE id=$5 AND content=$6 RETURNING id",
-        [finalContent, metaTitle, metaDesc, image, id, String(article.content || "")],
+        "UPDATE public.articles SET content=$1,meta_title=$2,meta_description=$3,featured_image=COALESCE(NULLIF(featured_image,''),$4),og_image_url=COALESCE(NULLIF(og_image_url,''),$4),reading_time_minutes=$5,updated_at=now() WHERE id=$6 AND content=$7 RETURNING id",
+        [finalContent, metaTitle, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || "")],
       );
       if (!savedArticle.length) {
         changes.changed = false;
