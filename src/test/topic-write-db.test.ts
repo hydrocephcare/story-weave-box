@@ -132,7 +132,7 @@ describe("server-side Neon topic persistence gateway", () => {
   });
 
   it("returns a controlled persistence error when Neon fails", async () => {
-    mockQuery.mockRejectedValue(new Error("database connection details must not be returned"));
+    mockTransaction.mockRejectedValue(new Error("database connection details must not be returned"));
     const res = response();
     await topicWriteDb(request("publish_topic", { slug: "test-topic", name: "Test topic", page: validPage }), res);
     expect(res.status).toHaveBeenCalledWith(502);
