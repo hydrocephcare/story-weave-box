@@ -1,5 +1,5 @@
 // All the site's AI endpoints in one serverless function (the Hobby plan allows twelve functions in total).
-// /api/ai-chat, /api/topic-write, /api/outline-parse and /api/page-study and /api/ai-polish are rewritten to /api/ai?task=chat|topic|outline|study|polish (vercel.json).
+// Cloudflare Pages Functions route these tasks to this shared handler; no Vercel rewrites or runtime are used.
 import chat from "./_lib/aiChat.js";
 import topic from "./_lib/topicWrite.js";
 import outline from "./_lib/outlineParse.js";
