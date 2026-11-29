@@ -146,6 +146,59 @@ export async function getUnitBySlug(yearNumber: number, slug: string): Promise<U
   return units.find((u) => u.slug === slug) || null;
 }
 
+export interface ResolvedRevisionTopic {
+  topicId: string | null;
+  unitId: string | null;
+  canonicalTerm: string;
+  matchType: "syllabus_title" | "approved_alias";
+}
+
+/**
+ * Resolve a deep-linked search term only through exact, approved curriculum
+ * mappings. This deliberately does not fuzzy-match broad topic-page categories.
+ */
+export async function resolveRevisionTopic(term: string): Promise<ResolvedRevisionTopic | null> {
+  const query = term.trim().replace(/\\s+/g, " ");
+  if (!query || query.length > 160) return null;
+
+  const { data: directTopics } = await supabase
+    .from("syllabus_topics")
+    .select("id, unit_id, title")
+    .ilike("title", query)
+    .eq("published", true)
+    .limit(3);
+
+  if (directTopics?.length === 1) {
+    const topic = directTopics[0];
+    return { topicId: topic.id, unitId: topic.unit_id, canonicalTerm: topic.title, matchType: "syllabus_title" };
+  }
+  if (directTopics && directTopics.length > 1) return null;
+
+  const { data: aliases } = await supabase
+    .from("search_aliases")
+    .select("canonical_term, topic_id, unit_id, priority")
+    .eq("approved", true)
+    .ilike("alias", query)
+    .order("priority", { ascending: false })
+    .limit(5);
+
+  if (!aliases?.length) return null;
+  const destinations = new Map<string, typeof aliases[number]>();
+  for (const alias of aliases) {
+    const key = alias.topic_id || alias.unit_id || "";
+    if (key && !destinations.has(key)) destinations.set(key, alias);
+  }
+  if (destinations.size !== 1) return null;
+
+  const match = [...destinations.values()][0];
+  return {
+    topicId: match.topic_id || null,
+    unitId: match.unit_id || null,
+    canonicalTerm: match.canonical_term,
+    matchType: "approved_alias",
+  };
+}
+
 export function unitPath(yearNumber: number, slug: string) {
   return `/year/${yearNumber}/unit/${slug}`;
 }
