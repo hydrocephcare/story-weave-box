@@ -28,7 +28,7 @@ describe("medical content provider separation", () => {
     expect(deepGuard).toContain('providerKeys(env, "GROQ").length');
     expect(deepGuard).toContain("numbered");
     expect(deepGuard).toContain("env });");
-    expect(deepGuard).toContain("Gemini is reserved for verification");
+    expect(deepGuard).toContain("Gemini is reserved for independent verification");
   });
 
 
