@@ -127,10 +127,19 @@ ${text}`;
 }
 
 function deepReady(deep) {
-  return Boolean(deep?.checked) && (deep?.sections?.length || 0) >= 7
-    && (deep?.vivas?.length || 0) >= 12 && (deep?.mcqs?.length || 0) >= 6
-    && (deep?.cases?.length || 0) >= 2 && (deep?.facts?.length || 0) >= 6
-    && (deep?.mistakes?.length || 0) >= 5 && (deep?.exam?.length || 0) >= 12;
+  const date = /^\d{4}-\d{2}-\d{2}$/;
+  return date.test(String(deep?.checked || ""))
+    && deep.checked === new Date().toISOString().slice(0, 10)
+    && deep.reviewStatus === "passed"
+    && Boolean(String(deep.reviewModel || "").trim())
+    && date.test(String(deep.reviewedAt || ""))
+    && (deep?.sections?.length || 0) >= 7 && (deep?.sections?.length || 0) <= 14
+    && (deep?.vivas?.length || 0) >= 12 && (deep?.vivas?.length || 0) <= 20
+    && (deep?.mcqs?.length || 0) >= 6 && (deep?.mcqs?.length || 0) <= 10
+    && (deep?.cases?.length || 0) >= 2 && (deep?.cases?.length || 0) <= 3
+    && (deep?.facts?.length || 0) >= 6 && (deep?.facts?.length || 0) <= 12
+    && (deep?.mistakes?.length || 0) >= 5 && (deep?.mistakes?.length || 0) <= 10
+    && (deep?.exam?.length || 0) >= 12 && (deep?.exam?.length || 0) <= 14;
 }
 
 export default async function handler(req, res) {
