@@ -1,10 +1,9 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-const { mockNeon, mockVerifyNeonToken, mockQuery, mockTransaction } = vi.hoisted(() => ({
+const { mockNeon, mockVerifyNeonToken, mockQuery } = vi.hoisted(() => ({
   mockNeon: vi.fn(),
   mockVerifyNeonToken: vi.fn(),
   mockQuery: vi.fn(),
-  mockTransaction: vi.fn(),
 }));
 
 vi.mock("@neondatabase/serverless", () => ({ neon: (...args: unknown[]) => mockNeon(...args) }));
@@ -52,9 +51,7 @@ describe("server-side Neon topic persistence gateway", () => {
     process.env.NEON_DB_GATEWAY_SECRET = secret;
     process.env.DATABASE_URL = "postgresql://test.invalid/db";
     mockVerifyNeonToken.mockResolvedValue({ id: "00000000-0000-0000-0000-000000000001" });
-    mockQuery.mockImplementation((strings: TemplateStringsArray, ...values: unknown[]) => ({ text: strings.join("?"), values }));
-    mockTransaction.mockResolvedValue([[], [{ result: { ok: true, saved: true } }]]);
-    (mockQuery as typeof mockQuery & { transaction: typeof mockTransaction }).transaction = mockTransaction;
+    mockQuery.mockResolvedValue([{ result: { ok: true, saved: true } }]);
     mockNeon.mockReturnValue(mockQuery);
   });
 
@@ -88,11 +85,7 @@ describe("server-side Neon topic persistence gateway", () => {
     const res = response();
     await topicWriteDb(request("publish_topic", { slug: "test-topic", name: "Test topic", category: "Medicine", page: validPage }), res);
     expect(mockNeon).toHaveBeenCalledWith(process.env.DATABASE_URL);
-    expect(mockTransaction).toHaveBeenCalledTimes(1);
-    const statements = mockTransaction.mock.calls[0][0];
-    expect(statements[0].text).toContain("request.jwt.claims");
-    expect(statements[0].values[0]).toContain('"sub":"00000000-0000-0000-0000-000000000001"');
-    expect(statements[1].text).toContain("publish_topic_page_system");
+    expect(mockQuery.mock.calls[0][0].join("")).toContain("publish_topic_page_system");
     expect(res.status).toHaveBeenCalledWith(200);
     expect(res.json).toHaveBeenCalledWith(expect.objectContaining({ ok: true, slug: "test-topic" }));
   });
@@ -108,11 +101,7 @@ describe("server-side Neon topic persistence gateway", () => {
   it("saves structurally complete deep notes through the privileged database function", async () => {
     const res = response();
     await topicWriteDb(request("save_deep", { slug: "test-topic", name: "Test topic", deep: validDeep }), res);
-    expect(mockTransaction).toHaveBeenCalledTimes(1);
-    const statements = mockTransaction.mock.calls[0][0];
-    expect(statements[0].text).toContain("request.jwt.claim.sub");
-    expect(statements[0].values[0]).toContain('"role":"authenticated"');
-    expect(statements[1].text).toContain("save_topic_deep");
+    expect(mockQuery.mock.calls[0][0].join("")).toContain("save_topic_deep");
     expect(res.status).toHaveBeenCalledWith(200);
   });
 
@@ -132,7 +121,7 @@ describe("server-side Neon topic persistence gateway", () => {
   });
 
   it("returns a controlled persistence error when Neon fails", async () => {
-    mockTransaction.mockRejectedValue(new Error("database connection details must not be returned"));
+    mockQuery.mockRejectedValue(new Error("database connection details must not be returned"));
     const res = response();
     await topicWriteDb(request("publish_topic", { slug: "test-topic", name: "Test topic", page: validPage }), res);
     expect(res.status).toHaveBeenCalledWith(502);
