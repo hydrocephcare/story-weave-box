@@ -223,7 +223,7 @@ Deno.serve(async(req:Request)=>{
         temperature:Math.min(1.2,Math.max(0,Number(body.temperature)||0.3)),
       };
       // One entitlement is consumed for the complete draft + independent review operation.
-      const draft=await askModel(prompt,options);
+      const draft=await askGroqModel(prompt,options);
       const reviewPrompt=(reviewPrefix+draft.text+reviewSuffix).slice(0,26000);
       const review=await askGeminiModel(reviewPrompt,{...options,temperature:0.1});
       return reply({
