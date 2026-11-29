@@ -23,7 +23,8 @@ export default function AdminPolish() {
     const all = await db.from("blog_polish").select("status,ai_review_status,verification_count").limit(5000);
     const c: Record<string, number> = {};
     for (const r of (all.data ?? []) as { status: string; ai_review_status: string | null; verification_count?: number }[]) {
-      c[r.status] = (c[r.status] ?? 0) + 1;\n      c.checks = (c.checks ?? 0) + Number(r.verification_count || 0);
+      c[r.status] = (c[r.status] ?? 0) + 1;
+      c.checks = (c.checks ?? 0) + Number(r.verification_count || 0);
       if (r.ai_review_status === "passed") c.verified = (c.verified ?? 0) + 1;
       if (r.ai_review_status === "held") c.held = (c.held ?? 0) + 1;
     }
@@ -66,7 +67,9 @@ export default function AdminPolish() {
               <li key={r.article_id}>
                 <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">{r.verdict === "irrelevant" ? "Not study material" : r.ai_review_status === "held" ? "AI review held · automatic retry" : "Weak or unclear"} · {r.articles?.category ?? ""}</p>
                 <p className="mt-1 font-serif text-2xl font-bold">{r.articles?.title ?? r.article_id}</p>
-                {r.reason && <p className="mt-1 text-[15px] text-muted-foreground">{r.reason}</p>}\n                <p className="mt-2 text-sm font-semibold text-foreground/75">Gemini checks completed: {Number(r.verification_count || 0)}</p>\n                {r.last_changes?.summary && <p className="mt-1 text-sm text-muted-foreground">Latest change: {r.last_changes.summary}</p>}
+                {r.reason && <p className="mt-1 text-[15px] text-muted-foreground">{r.reason}</p>}
+                <p className="mt-2 text-sm font-semibold text-foreground/75">Gemini checks completed: {Number(r.verification_count || 0)}</p>
+                {r.last_changes?.summary && <p className="mt-1 text-sm text-muted-foreground">Latest change: {r.last_changes.summary}</p>}
                 {r.ai_review_status === "held" && <p className="mt-2 text-sm text-amber-700 dark:text-amber-300">Gemini did not clear this article. The original remains visible; the daily job will attempt an automatic correction and re-check.</p>}
                 {r.ai_review_status === "passed" && <p className="mt-2 text-sm text-emerald-700 dark:text-emerald-300">Gemini cross-check passed.</p>}
                 <div className="mt-3 flex flex-wrap gap-2 text-sm font-bold">
