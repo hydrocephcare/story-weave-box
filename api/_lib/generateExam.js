@@ -328,7 +328,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
           image_count: questions.length, source_image_count: sources.length,
           source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
           review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
-        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), JSON.stringify(sourceArticleIds), generationKey],
+        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), sourceArticleIds[0] || null, generationKey],
       );
       examId = inserted[0]?.id;
       if (!examId) { skipped.push(group.unit.name + ": a spot paper already exists for this unit this week."); continue; }
@@ -545,7 +545,7 @@ export default async function handler(req, res) {
             academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
             review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
             source_article_ids: sourceArticleIds, source_mcq_set_ids: sourceMcqIds,
-          }), category, password, group.unit.id, unit, String(group.unit.yearNumber), JSON.stringify({ articles: sourceArticleIds, mcq_sets: sourceMcqIds }), generationKey],
+          }), category, password, group.unit.id, unit, String(group.unit.yearNumber), sourceArticleIds[0] || sourceMcqIds[0] || null, generationKey],
         );
         mcqId = mcq[0]?.id;
         if (!mcqId) { skipped.push(unit + ": a weekly exam already exists for this unit this week."); continue; }
