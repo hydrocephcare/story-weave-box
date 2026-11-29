@@ -493,9 +493,8 @@ export default function TopicPage() {
         {phase === "writing" && <Writing name={name} />}
         {phase === "limit" && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">Topic page allowance reached</h1>
-            <p className="mt-2 text-sm text-muted-foreground">The full-page generator has reached the available usage allowance for this account. Quick Answer is separate and can continue working. Try again when the allowance resets, or check the available plans.</p>
-            <button type="button" onClick={() => openSubscribePrompt("Unlock more full topic-page generation on Ompath Study.")} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">View plans</button>
+            <h1 className="font-serif text-2xl font-bold">Topic request limit reached</h1>
+            <p className="mt-2 text-sm text-muted-foreground">Too many new topic pages have been requested recently. Existing topic pages remain available to everyone. Please try again later.</p>
           </div>
         )}
         {phase === "busy" && (
