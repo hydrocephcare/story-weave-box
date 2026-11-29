@@ -23,6 +23,8 @@ begin
     when 'unlimitedAi' then 'pro'
     when 'unlimitedPictures' then 'pro'
     when 'longQuiz' then 'pro'
+    when 'aiFlashcards' then 'pro'
+    when 'aiMcqs' then 'pro'
     when 'essays' then 'free'
     when 'fullPaper' then 'free'
     when 'studyPlanSave' then 'pro'
