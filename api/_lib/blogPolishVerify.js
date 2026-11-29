@@ -33,7 +33,7 @@ function refinementPrompt(article, source, partIndex = 1, totalParts = 1) {
     "For anatomy, physiology, pharmacology, pathology, microbiology, biochemistry and public health, use the corresponding discipline-specific essentials instead of forcing disease headings onto the topic.",
     "Add the critical questions a medical student should be able to answer from this topic. Include concise exam-style questions with answers and explanations, including applied or clinical scenarios where appropriate. Do not ask questions about facts the article has not taught.",
     "Check every number, unit, threshold, drug, first-line recommendation, contraindication, named sign, score, investigation and management step. Use current accepted guidance. If a recommendation depends on local protocols or antimicrobial resistance, say so. Do not invent prevalence statistics, citations, guideline statements or drug doses. State uncertainty rather than guessing.",
-    "Use British spelling, define specialist terms on first use, explain the rationale behind important clinical decisions and avoid repetition or filler.",
+    "Use British spelling, define specialist terms on first use, explain the rationale behind important clinical decisions and avoid repetition or filler. For a comprehensive study note, use numbered level-two headings in the form "## 1. Heading" (at least eight substantive sections) and finish with 8-10 clearly labelled "### Question 1" style exam questions, each with its answer and explanation.",
     "Keep all original Markdown image lines and their URLs exactly unchanged and in sensible positions. Do not invent image URLs or claim clinician review.",
     partRule,
     "TITLE: " + title,
