@@ -30,7 +30,7 @@ function goodShareImage(title: unknown, ...urls: unknown[]): string {
   return "";
 }
 const GEO_KEYWORDS = "Kenya, Africa, global medical students, MBChB, clinical medicine, nursing, University of Nairobi, Kenyatta University, Moi University, Kabarak University, Aga Khan University";
-const STATIC_PAGE_META: Record<string, { title: string; description: string; links: string[]; image?: string }> = {
+const STATIC_PAGE_META: Record<string, { title: string; description: string; links: string[]; image?: string; bodyExtra?: string }> = {
   "/": {
     title: "OmpathStudy | Free Medical Notes, MCQs & Exams",
     description: "Free medical notes, MCQs, flashcards and timed exams for medical, clinical medicine, nursing and health students worldwide.",
@@ -60,6 +60,12 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
     title: "Timed Medical Exams | Ompath Study",
     description: "Take timed medical exams and past-paper style MCQ practice for MBChB revision by year and unit.",
     links: ["/", "/blog", "/mcqs", "/flashcards", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
+  },
+  "/clinical/osce-stations": {
+    title: "Internal Medicine OSCE Stations | Ompath Study",
+    description: "Seven Internal Medicine OSCE stations covering Winterbottom's sign, pleural effusion, ascites, clubbing, nephritic syndrome, pitting oedema and ring-enhancing brain lesions.",
+    links: ["/clinical", "/clinical/osce-2019", "/mcqs", "/blog", "/year/4"],
+    bodyExtra: `<article><h1>Internal Medicine OSCE Stations</h1><p>Seven photograph and imaging-based clinical stations with model answers. Each station trains candidates to describe the finding, identify the most likely diagnosis, give differentials, select investigations and outline management.</p><h2>Stations included</h2><ul><li>Winterbottom's sign and posterior cervical lymphadenopathy in human African trypanosomiasis</li><li>Massive pleural effusion and chest X-ray interpretation</li><li>Caput medusae, ascites and portal hypertension</li><li>Finger clubbing, miliary tuberculosis, central cyanosis and oxygen therapy</li><li>Nephritic syndrome, cola-coloured urine and indications for dialysis</li><li>Pitting oedema: grading, causes, investigations and management</li><li>Ring-enhancing brain lesion in an immunocompromised patient</li></ul><h2>How to practise</h2><p>For each station, practise a structured presentation: describe the image, state the diagnosis, justify it with clinical findings, list relevant investigations and give a safe initial management plan.</p></article>`,
   },
   "/contests": {
     title: "Inter-University Medical Contests: coming soon | Ompath Study",
@@ -1144,7 +1150,7 @@ export default async function handler(req: Request): Promise<Response> {
       keywords = `OmpathStudy, medical notes Kenya, MCQs, flashcards, exams, MBChB revision`;
       type = "website";
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
-      bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
+      bodyExtra = page.bodyExtra || `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
         blog: {
