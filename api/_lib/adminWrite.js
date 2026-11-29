@@ -75,7 +75,7 @@ ${text}`;
   const msgs = [{ role: "system", content: system }, { role: "user", content: user }];
   // Article/note drafts use Grok; admin-requested revisions use Gemini; question-bank tasks use Groq.
   const prefer = mode === "revise" ? "gemini" : mode === "article" || mode === "note" ? "grok" : "groq";
-  const got = await askJson(msgs, { prefer, temperature: prefer === "grok" ? 0.7 : 0.3, maxTokens: mode === "mcq_import" ? 7000 : 6500, timeoutMs: 55000, authToken: token });
+  const got = await askJson(msgs, { prefer, temperature: prefer === "grok" ? 0.7 : 0.3, maxTokens: mode === "mcq_import" ? 7000 : 6500, timeoutMs: 55000, authToken: token, env: aiEnv });
   if (got.error) return res.status(502).json({ error: got.error });
   const raw = got.text;
   const out = parse(raw);
