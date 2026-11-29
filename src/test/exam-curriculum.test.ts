@@ -7,6 +7,7 @@ import {
 
 const index = buildCurriculumIndex([
   { id: "y1-anatomy", name: "Anatomy", slug: "anatomy", academic_year_id: "ay1", year_number: 1 },
+  { id: "y1-histology", name: "Aponeurosis - Histology", slug: "aponeurosis-histology", academic_year_id: "ay1", year_number: 1 },
   { id: "y2-physiology", name: "Physiology", slug: "physiology", academic_year_id: "ay2", year_number: 2 },
   { id: "y3-pathology", name: "General Pathology", slug: "general-pathology", academic_year_id: "ay3", year_number: 3 },
   { id: "y4-surgery", name: "General Surgery", slug: "general-surgery", academic_year_id: "ay4", year_number: 4 },
@@ -23,6 +24,7 @@ describe("canonical exam curriculum resolution", () => {
     expect(resolveCurriculumUnit({ category: "Year 4: Surgery" }, index)?.id).toBe("y4-surgery");
     expect(resolveCurriculumUnit({ category: "Weekly Exam: Year 3: General Pathology" }, index)?.yearNumber).toBe(3);
     expect(resolveCurriculumUnit({ category: "Year 1: Anatomy", unit: "Human Anatomy I" }, index)?.id).toBe("y1-anatomy");
+    expect(resolveCurriculumUnit({ category: "Year 1: Aponeurosis - Histology", unit: "Human Anatomy I" }, index)?.id).toBe("y1-histology");
   });
 
   it("does not infer an academic year from a title or an ambiguous unit name", () => {
