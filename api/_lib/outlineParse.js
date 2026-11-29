@@ -9,14 +9,7 @@ async function askJson(prompt, env) {
   return askModel(prompt, { env, timeoutMs: 40000, maxTokens: 6000 });
 }
 
-const PROMPT = (chunk, ctx) => "You are a careful academic curriculum extraction assistant. Extract explicit curriculum metadata and the teaching outline from the source.
-" + ctx + "
-Return ONLY JSON: {\"year\":4,\"semester\":2,\"unit\":\"Internal Medicine\",\"course_code\":\"\",\"items\":[{\"week\":\"Week 3\",\"topic\":\"short topic name\",\"lecturer\":\"Dr Name or empty\",\"detail\":\"one short line or empty\"}]}
-Rules: year is integer 1-6 only when explicitly stated, else null; semester is integer 1-3 only when explicitly stated, else null; unit is official course name only when supported by source, else empty; course_code only when explicitly present, else empty. Never guess missing metadata. One item per lecture/topic; preserve source wording, shortened without numbering. Week is Week N or range, empty if absent. Never invent lecturers. Skip headings, aims, assessment rules, book lists and page numbers. For a combined document, return only the dominant clearly identified unit or empty if unclear.
-SOURCE:
-\"\"\"
-" + chunk + "
-\"\"\"";
+const PROMPT = (chunk, ctx) => "You are a careful academic curriculum extraction assistant. Extract explicit curriculum metadata and the teaching outline from the source.\n" + ctx + "\nReturn ONLY JSON: {\"year\":4,\"semester\":2,\"unit\":\"Internal Medicine\",\"course_code\":\"\",\"items\":[{\"week\":\"Week 3\",\"topic\":\"short topic name\",\"lecturer\":\"Dr Name or empty\",\"detail\":\"one short line or empty\"}]}\nRules: year is integer 1-6 only when explicitly stated, else null; semester is integer 1-3 only when explicitly stated, else null; unit is official course name only when supported by source, else empty; course_code only when explicitly present, else empty. Never guess missing metadata. One item per lecture/topic; preserve source wording, shortened without numbering. Week is Week N or range, empty if absent. Never invent lecturers. Skip headings, aims, assessment rules, book lists and page numbers. For a combined document, return only the dominant clearly identified unit or empty if unclear.\nSOURCE:\n\"\"\"\n" + chunk + "\n\"\"\"";
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
