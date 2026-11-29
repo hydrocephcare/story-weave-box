@@ -14,8 +14,9 @@ import assist from "./_lib/storyAssist.js";
 import polishConfig from "./_lib/polishConfig.js";
 import runtimeHealth from "./_lib/runtimeHealth.js";
 import curriculumPlan from "./_lib/curriculumPlan.js";
+import curriculumPlans from "./_lib/curriculumPlans.js";
 
-const TASKS = { chat, topic, outline, study, polish, polishConfig, runtimeHealth, draft, health, agent, seo, write, transcribe, assist, curriculumPlan };
+const TASKS = { chat, topic, outline, study, polish, polishConfig, runtimeHealth, draft, health, agent, seo, write, transcribe, assist, curriculumPlan, curriculumPlans };
 
 export default async function handler(req, res) {
   const origin = String(req.headers.origin || "");
