@@ -197,19 +197,19 @@ export default async function handler(req, res) {
     const historyJson = JSON.stringify(historyEntry);
     const saved = await sql.query(
       `UPDATE public.blog_polish SET
-        title=COALESCE($2,title), description=COALESCE($3,description), content=$4,
-        verdict=CASE WHEN $7='passed' THEN 'keep' ELSE COALESCE(verdict,'review') END, reason=$5, status='done', model=$6,
-        ai_review_status=$7, ai_review_model=$8, ai_reviewed_at=$9,
-        ai_review_issues=$10::jsonb, verification_count=verification_count+1,
-        last_changes=$11::jsonb,
+        title=COALESCE($2,title), description=COALESCE($3,description), content=NULL,
+        verdict=CASE WHEN $6='passed' THEN 'keep' ELSE COALESCE(verdict,'review') END, reason=$4, status='done', model=$5,
+        ai_review_status=$6, ai_review_model=$7, ai_reviewed_at=$8,
+        ai_review_issues=$9::jsonb, verification_count=verification_count+1,
+        last_changes=$10::jsonb,
         review_history=CASE
           WHEN jsonb_array_length(COALESCE(review_history,'[]'::jsonb))>=25
-            THEN (COALESCE(review_history,'[]'::jsonb)-0)||jsonb_build_array($12::jsonb)
-          ELSE COALESCE(review_history,'[]'::jsonb)||jsonb_build_array($12::jsonb)
+            THEN (COALESCE(review_history,'[]'::jsonb)-0)||jsonb_build_array($11::jsonb)
+          ELSE COALESCE(review_history,'[]'::jsonb)||jsonb_build_array($11::jsonb)
         END,
         updated_at=now()
        WHERE article_id=$1 RETURNING verification_count`,
-      [id, metaTitle, metaDesc, null, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
+      [id, metaTitle, metaDesc, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
         "gemini", finalPassed ? "passed" : "held", review.model || "Gemini",
         review.at || new Date().toISOString(), issuesJson, changesJson, historyJson],
     );
