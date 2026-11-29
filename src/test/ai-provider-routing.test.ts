@@ -7,6 +7,7 @@ const mcqHardener = fs.readFileSync("supabase/functions/_shared/aiChat.js", "utf
 const deepGenerator = fs.readFileSync("supabase/functions/_shared/topicAi.js", "utf8");
 const aiGateway = fs.readFileSync("supabase/functions/ompath-ai/index.ts", "utf8");
 const searchPredictionMigration = fs.readFileSync("neon/migrations/20261129191000_make_search_prediction_free.sql", "utf8");
+const pageStudy = fs.readFileSync("api/_lib/pageStudy.js", "utf8");
 
 describe("medical content provider separation", () => {
   it("uses Groq for topic-maintenance drafts and reserves Gemini for independent checks", () => {
@@ -31,6 +32,13 @@ describe("medical content provider separation", () => {
   });
 
 
+
+  it("uses the central AI gateway as the sole entitlement consumer for page-study generation", () => {
+    expect(pageStudy).toContain("supabaseAiEnv(req, { feature })");
+    expect(pageStudy).toContain("env.OMPATH_SUPABASE_AI_TOKEN");
+    expect(pageStudy).not.toContain("consumeEntitlement");
+    expect(pageStudy).not.toContain("./entitlements.js");
+  });
 
   it("keeps lightweight search prediction free without consuming a generation allowance", () => {
     expect(searchPredictionMigration).toContain("p_feature = 'search_prediction'");
