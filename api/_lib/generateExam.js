@@ -5,6 +5,7 @@ import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
+import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
 
 const send = (res, status, data) => res.status(status).json(data);
 const randomHex = () => Array.from(crypto.getRandomValues(new Uint8Array(4)), (value) => value.toString(16).padStart(2, "0")).join("");
@@ -35,6 +36,7 @@ function parseMcqs(raw) {
       explanation: String(q.explanation || "").trim(),
       image_url: /^https?:\/\//i.test(String(q.image_url || "")) ? String(q.image_url).trim() : undefined,
       image_alt: String(q.image_alt || "").trim(),
+      topic: String(q.topic || q.discipline || "General").trim().slice(0, 80),
     }));
   } catch { return []; }
 }
@@ -64,7 +66,7 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
       "For every question determine your own single best answer, status (ok, incomplete, ambiguous), and rewrite options to similar length and grammar without changing their meaning or order.",
       "Do not preserve an incorrect answer key. If your answer differs from the supplied key or two answers could be correct, mark ambiguous.",
       "Return ONLY a JSON array: [{\"i\":0,\"your_answer\":0,\"status\":\"ok\",\"options\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"explanation\":\"...\"}].",
-      chunk.map((q, k) => k + ". " + q.question + "\n" + q.options.map((o, n) => "ABCDE"[n] + ". " + o).join("\n") + "\nKey: " + q.correct_answer + "\nExplanation: " + q.explanation).join("\n\n"),
+      chunk.map((q, k) => k + ". " + q.question + "\n" + q.options.map((o, n) => "ABCDE"[n] + ". " + o).join("\n") + "\nKey: " + q.correct_answer + "\nExplanation: " + q.explanation + (q.discipline ? "\nDiscipline: " + q.discipline : "") + (q.source_title ? "\nSource collection: " + q.source_title : "")).join("\n\n"),
     ].join("\n\n");
     let result = null;
     for (let attempt = 0; attempt < (strict ? 2 : 1); attempt++) {
