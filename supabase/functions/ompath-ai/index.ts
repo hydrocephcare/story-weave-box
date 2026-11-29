@@ -256,13 +256,15 @@ Deno.serve(async(req:Request)=>{
     const configured=provider==="groq"?hasGroq:provider==="grok"?hasGrok:provider==="gemini"?hasGemini:(hasGroq||hasGemini);
     if(!configured)return reply({error:"provider_not_configured"},503,origin);
     if(!workflow) {
+      if(!token)return reply({error:"login_required"},401,origin);
+      const userToken=token;
       const feature=String(body.feature||"").trim();
       if(feature) {
         if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
           return reply({error:"feature_not_allowed"},403,origin);
-        const quota=await entitlement(token,feature);
+        const quota=await entitlement(userToken,feature);
         if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
-      } else if(!await hasAdminRole(token)) {
+      } else if(!await hasAdminRole(userToken)) {
         return reply({error:"admin_required"},403,origin);
       }
     }
