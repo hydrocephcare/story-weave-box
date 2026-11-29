@@ -112,7 +112,9 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
   const generated=initialProvider==="grok"
     ? await askGrokModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
-    : await askGeminiModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
+    : initialProvider==="groq"
+      ? await askGroqModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
+      : (()=>{throw new Error("Unsupported medical article draft provider.");})();
   let article=normalizeArticleOutput(generated.text);
   if(customTitle)article.title=customTitle;
   let lastReview=null;
@@ -122,13 +124,13 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
     const issues=[...(clinical.issues||[]),...coverage];
     lastReview=clinical;
     if(!issues.length){
-      return {...article,aiReview:{status:"passed",generator:initialProvider==="grok"?(generated.model||"Grok (xAI)"):"Original source refined by Gemini",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
+      return {...article,aiReview:{status:"passed",generator:initialProvider==="grok"?(generated.model||"Grok (xAI)"):(generated.model||"Groq"),editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
     }
     if(round===2){
       throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
     }
     const repairPrompt=[
-      "You are Gemini, the medical education editor and proofreader. Grok (xAI) wrote the initial draft. You must correct and improve it.",
+      "You are Gemini, the independent medical education editor and proofreader. The initial draft was written by "+(initialProvider==="grok"?"Grok (xAI)":"Groq")+". Correct and improve it.",
       "Preserve accurate material, the author's intended scope, useful tables and every Markdown image. Do not invent doses, thresholds, references, statistics or guideline recommendations.",
       "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
       "Correct these verified clinical and coverage findings:",
@@ -224,7 +226,7 @@ export default async function handler(req,res) {
         const result=await generateReviewedArticle(messages,customTitle,env,blueprint);
         return res.status(200).json(result);
       }
-      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"gemini");
+      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"groq");
       return res.status(200).json(result);
     }
     if(type==="direct-mcqs"||type==="mcqs") {
