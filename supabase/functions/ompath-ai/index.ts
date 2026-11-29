@@ -279,8 +279,11 @@ Deno.serve(async(req:Request)=>{
     const slug=slugOf(name);
     // Return an already-published topic immediately; only new topics pay the two-model generation/review cost.
     try {
+      // Published topic pages are public. Read this cache as Neon Data API's
+      // anonymous role so the authenticated user's JWT is not used for a
+      // public SELECT that the authenticated role is intentionally not granted.
       const cached=await fetch(DATA_API_URL+"/topic_pages?slug=eq."+encodeURIComponent(slug)+"&select=status,content&limit=1",{
-        headers:{Authorization:"Bearer "+token,Accept:"application/json"},
+        headers:{Accept:"application/json"},
         signal:AbortSignal.timeout(5000)
       });
       if(cached.ok) {
