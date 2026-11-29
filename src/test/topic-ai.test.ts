@@ -118,7 +118,12 @@ describe("topic page writer", () => {
       const review = geminiCalls === 1 ? issue : { verdict: "ok", issues: [] };
       return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(review) }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
     });
-    const page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
+    let page: any;
+    try {
+      page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
+    } catch (error) {
+      throw new Error("Retry diagnostic: Groq calls=" + groqCalls + ", Gemini calls=" + geminiCalls + ", clinical prompt captured=" + Boolean(clinicalPrompt) + "; " + String((error as Error)?.message || error));
+    }
     expect(page.aiReview.status).toBe("passed");
     expect(page.aiReview.fixRounds).toBe(2);
     expect(groqCalls).toBe(3);
