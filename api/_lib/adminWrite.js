@@ -11,8 +11,7 @@ const ENRICH = `
 const NOTE = (cats, enrich, continued) => `You polish medical study notes for a free website used by medical students.
 Rules:
 - Write every bullet list with a dash and a space ("- item"), never with "*" or "•". Each bullet is one short line; keep related short facts together as bullets, not as separate paragraphs.
-${continued ? "- This text is ONE PIECE in the middle or end of a longer note that is being joined afterwards. Start straight with its first section; do NOT add a \"## Quick revision\", do NOT repeat a title, and do not re-introduce the topic.
-" : ""}
+${continued ? "- This text is ONE PIECE in the middle or end of a longer note that is being joined afterwards. Start straight with its first section; do NOT add a \"## Quick revision\", do NOT repeat a title, and do not re-introduce the topic.\n" : ""}
 - Preserve all correct source facts. Correct clear factual errors; if a claim cannot be confidently resolved, retain it with a clearly labelled "Check:" note rather than guessing. Do not invent drug doses, statistics, thresholds, guideline claims or citations.
 ${enrich ? ENRICH : ""}
 - Fix spelling and grammar. Expand an abbreviation on first use. Make it clear and exam-friendly.
