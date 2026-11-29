@@ -28,6 +28,10 @@ export function examYear(category: string, title = ""): number | null {
   return m ? Number(m[1]) : null;
 }
 
+export function isSpotExam(title: string, category = ""): boolean {
+  return /spot\\s+exam/i.test(category) || /image\\s+spot\\s+exam/i.test(title);
+}
+
 export function isWeekly(title: string, category = ""): boolean {
   return /^Weekly\b/i.test(title) || /^Weekly Exam/i.test(category);
 }
@@ -44,7 +48,7 @@ const cut = (s: string, max: number) => (s.length <= max ? s : s.slice(0, max).r
 /** A short display title. Weekly exams become their unit; long past-paper titles lose the course code and "with Answers". */
 export function shortTitle(title: string, category = ""): string {
   const t = String(title || "").trim();
-  if (isWeekly(t, category)) {
+  if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);\n  if (isWeekly(t, category)) {
     const m = /^Weekly\s+(.+?)\s+Exam\b/i.exec(t);
     const unit = (m?.[1] || examUnit(category)).replace(/^Year\s*\d\s*:\s*/i, "").trim();
     return unit || "Weekly exam";
