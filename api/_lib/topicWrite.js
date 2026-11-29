@@ -1,10 +1,7 @@
 import { neon } from "@neondatabase/serverless";
-import { createRemoteJWKSet, jwtVerify } from "jose";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
-const jwksUrl = process.env.NEON_AUTH_JWKS_URL;
-const jwks = jwksUrl ? createRemoteJWKSet(new URL(jwksUrl)) : null;
 const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
 let database;
 const getDb = () => {
@@ -17,13 +14,6 @@ const LIMIT = 30;
 
 function bearer(req) {
   return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
-}
-async function verifyUserToken(token) {
-  if (!token || !jwks) return false;
-  try {
-    const { payload } = await jwtVerify(token, jwks);
-    return Boolean(payload.sub && /^[0-9a-f-]{36}$/i.test(String(payload.sub)));
-  } catch { return false; }
 }
 async function invokeGateway(token, payload, timeoutMs = 90000) {
   try {
@@ -65,7 +55,7 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const token = bearer(req);
-  if (!(await verifyUserToken(token))) return res.status(401).json({ status: "rejected", reason: "login_required" });
+  if (!token) return res.status(401).json({ status: "rejected", reason: "login_required" });
 
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const name = String(body.name ?? "").trim();
@@ -79,7 +69,7 @@ export default async function handler(req, res) {
   if (hits.size > 5000) hits.clear();
 
   const deepMode = body.mode === "deep";
-  const slug = String(body.slug || body.keepSlug || "").trim() || name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const slug = String(body.slug || body.keepSlug || "").trim() || name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ status: "invalid" });
 
   const payload = deepMode
