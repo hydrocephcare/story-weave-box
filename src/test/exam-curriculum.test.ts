@@ -12,6 +12,7 @@ const index = buildCurriculumIndex([
   { id: "y2-physiology", name: "Physiology", slug: "physiology", academic_year_id: "ay2", year_number: 2 },
   { id: "y3-pathology", name: "General Pathology", slug: "general-pathology", academic_year_id: "ay3", year_number: 3 },
   { id: "y4-surgery", name: "General Surgery", slug: "general-surgery", academic_year_id: "ay4", year_number: 4 },
+  { id: "y4-paeds-legacy", name: "Paediatrics", slug: "paediatrics", academic_year_id: "ay4", year_number: 4 },
   { id: "y4-paeds", name: "Pediatrics and Child Health", slug: "pediatrics-child-health", academic_year_id: "ay4", year_number: 4 },
 ]);
 
