@@ -297,7 +297,8 @@ fs.mkdirSync(OUT, { recursive: true });
 const aiDir = "src/data/topicAi";
 const publicRevision = (p) => {
   if (!p || typeof p !== "object" || Array.isArray(p)) return p;
-  const { deep: _premiumDeepNotes, ...revision } = p;
+  const revision = { ...p };
+  delete revision.deep;
   return revision;
 };
 const readyAi = (p) => {
