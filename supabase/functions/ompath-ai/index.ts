@@ -215,7 +215,9 @@ Deno.serve(async(req:Request)=>{
       if(feature) {
         if(!["ai_flashcard_generation","ai_mcq_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
           return reply({error:"feature_not_allowed"},403,origin);
-        const quota=await entitlement(token,feature);
+        const userToken=String(token||"");
+  if(!userToken)return reply({error:"login_required"},401,origin);
+  const quota=await entitlement(userToken,feature);
         if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
       } else if(!await hasAdminRole(token)) {
         return reply({error:"admin_required"},403,origin);
@@ -298,14 +300,16 @@ Deno.serve(async(req:Request)=>{
     } catch(e) {
       console.warn("Topic cache lookup timed out",String(e).slice(0,120));
     }
-    const quota=await entitlement(token,"topic_page_generation");
+    const userToken=String(token||"");
+    if(!userToken)return reply({error:"login_required"},401,origin);
+    const quota=await entitlement(userToken,"topic_page_generation");
     if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
     try {
-      const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},{env,fetchImpl:fetch,timeoutMs:75000});
-      const page=generated.page;
+      const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined},{env,fetchImpl:fetch,timeoutMs:75000});
+      const page:any=generated.page;
       if(!page?.medical)return reply({status:"rejected"},422,origin);
       if(page.aiReview?.status!=="passed"||!page.aiReview?.model)return reply({status:"failed",reason:"review"},502,origin);
-      const persisted=await persistTopicWrite(token,"publish_topic",{slug,name,category,page});
+      const persisted=await persistTopicWrite(userToken,"publish_topic",{slug,name,category,page});
       if(!persisted.ok) {
         console.error("Topic persistence failed",persisted.status,persisted.reason);
         return reply({status:"failed",reason:"persistence"},502,origin);
@@ -324,11 +328,13 @@ Deno.serve(async(req:Request)=>{
     const base=body.base&&typeof body.base==="object"?body.base:{};
     const past=(Array.isArray(body.past)?body.past:[]).map((x:any)=>String(x).slice(0,240)).slice(0,12);
     const slug=String(body.slug||slugOf(name));
-    const quota=await entitlement(token,"ai_note_generation");
+    const userToken=String(token||"");
+    if(!userToken)return reply({error:"login_required"},401,origin);
+    const quota=await entitlement(userToken,"ai_note_generation");
     if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
     try {
       const deep=await generateCheckedDeep({name,category,base,past},{...env},fetch,55000);
-      const persisted=await persistTopicWrite(token,"save_deep",{slug,name,category:category||String(base.subject||""),deep});
+      const persisted=await persistTopicWrite(userToken,"save_deep",{slug,name,category:category||String(base.subject||""),deep});
       if(!persisted.ok) {
         console.error("Deep-note persistence failed",persisted.status,persisted.reason);
         return reply({status:"failed",reason:"persistence"},502,origin);
@@ -343,11 +349,13 @@ Deno.serve(async(req:Request)=>{
   if(body.task==="search_predict") {
     const query=String(body.query??"").trim().slice(0,180);
     if(query.length<3)return reply({predictions:[]},200,origin);
-    const quota=await entitlement(token,"search_prediction");
+    const userToken=String(token||"");
+    if(!userToken)return reply({error:"login_required"},401,origin);
+    const quota=await entitlement(userToken,"search_prediction");
     if(!quota.ok)return reply({predictions:[],quota_limited:true},200,origin);
     try {
       const prompt='You are a medical-study search query predictor. Do not answer the question. Infer the most likely medical subject and return only JSON: {"queries":[string]}. Give at most three short alternate search queries using standard medical terminology, synonyms, common abbreviations or likely corrected spelling. Preserve the intended subject; do not broaden to unrelated topics, invent a year level, or include explanations. If the query is already clear and needs no expansion, return an empty array.\nQUERY: '+query;
-      const raw=await chatText(env,[{role:"system",content:"Return valid JSON only. Be conservative and precise."},{role:"user",content:prompt}],0.1,420,3000,4,true);
+      const raw=await chatText(env,[{role:"system",content:"Return valid JSON only. Be conservative and precise."},{role:"user",content:prompt}],0.1,420,3000);
       const match=raw.match(/\{[\s\S]*\}/);
       const parsed=match?JSON.parse(match[0]):{};
       const predictions=[...new Set((Array.isArray(parsed.queries)?parsed.queries:[])
@@ -365,7 +373,9 @@ Deno.serve(async(req:Request)=>{
   const clean=messages.filter((m:any)=>m&&["system","user","assistant"].includes(m.role)&&typeof m.content==="string")
     .map((m:any)=>({role:m.role,content:m.content.slice(0,12000)})).filter((m:any)=>m.content);
   if(!clean.length||!clean.some((m:any)=>m.role==="user"))return reply({error:"valid_user_message_required"},400,origin);
-  const quota=await entitlement(token,feature);
+  const userToken=String(token||"");
+  if(!userToken)return reply({error:"login_required"},401,origin);
+  const quota=await entitlement(userToken,feature);
   if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
   try {
     const answer=await chatText(env,clean,Math.min(1.5,Math.max(0,Number(body.temperature)||0.2)),
