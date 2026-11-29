@@ -150,7 +150,7 @@ export interface ResolvedRevisionTopic {
   topicId: string | null;
   unitId: string | null;
   canonicalTerm: string;
-  matchType: "syllabus_title" | "approved_alias";
+  matchType: "syllabus_title" | "medical_concept" | "medical_concept_alias" | "approved_alias";
 }
 
 /**
@@ -185,11 +185,11 @@ export async function resolveRevisionTopic(term: string): Promise<ResolvedRevisi
 
   if (concepts?.length === 1) {
     const concept = concepts[0];
-    return {
+    if (concept.preferred_topic_id || concept.unit_id) return {
       topicId: concept.preferred_topic_id || null,
       unitId: concept.unit_id || null,
       canonicalTerm: concept.canonical_term,
-      matchType: "approved_alias",
+      matchType: "medical_concept",
     };
   }
   if (concepts && concepts.length > 1) return null;
@@ -212,11 +212,11 @@ export async function resolveRevisionTopic(term: string): Promise<ResolvedRevisi
       .limit(5);
     if (aliasConcepts?.length === 1) {
       const concept = aliasConcepts[0];
-      return {
+      if (concept.preferred_topic_id || concept.unit_id) return {
         topicId: concept.preferred_topic_id || null,
         unitId: concept.unit_id || null,
         canonicalTerm: concept.canonical_term,
-        matchType: "approved_alias",
+        matchType: "medical_concept_alias",
       };
     }
     if (aliasConcepts && aliasConcepts.length > 1) return null;
