@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
-import { Check, Eye, RotateCcw, Trophy } from "lucide-react";
+import { Check, Eye, Lock, RotateCcw, Trophy } from "lucide-react";
+import { useAccess } from "@/lib/access";
+import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 
 export type Saq = { question: string; answer: string; marks?: number };
 
@@ -20,10 +22,12 @@ const load = (key: string): Saved => {
 export default function SaqPractice({ id, questions }: { id: string; questions: Saq[] }) {
   const key = `saq-practice:${id}`;
   const [state, setState] = useState<Saved>(() => load(key));
+  const access = useAccess();
   useEffect(() => { try { localStorage.setItem(key, JSON.stringify(state)); } catch { /* the page still works without saving */ } }, [key, state]);
 
   const rows = useMemo(() => questions.map((q) => { const pts = pointsOf(q.answer); return { q, pts, marks: pts.length || Number(q.marks) || 0 }; }), [questions]);
-  const shown = new Set(state.shown);
+  // Previously revealed answers are hidden again when the learner no longer has access.
+  const shown = new Set(access.canReveal ? state.shown : []);
   const earned = (i: number) => (state.ticks[i] ?? []).length;
   const markable = rows.filter((r) => r.pts.length);
   const doneRows = markable.filter((_, k) => shown.has(rows.indexOf(markable[k])));
@@ -33,7 +37,13 @@ export default function SaqPractice({ id, questions }: { id: string; questions: 
   const finished = rows.length > 0 && rows.every((_, i) => shown.has(i));
 
   const setText = (i: number, v: string) => setState((s) => ({ ...s, text: { ...s.text, [i]: v } }));
-  const reveal = (i: number) => setState((s) => (s.shown.includes(i) ? s : { ...s, shown: [...s.shown, i] }));
+  const reveal = (i: number) => {
+    if (!access.canReveal) {
+      openSubscribePrompt("Subscribe or restore your pass to reveal this model answer.");
+      return;
+    }
+    setState((s) => (s.shown.includes(i) ? { ...s, shown: s.shown.filter((n) => n !== i) } : { ...s, shown: [...s.shown, i] }));
+  };
   const toggle = (i: number, p: number) => setState((s) => {
     const cur = new Set(s.ticks[i] ?? []); cur.has(p) ? cur.delete(p) : cur.add(p);
     return { ...s, ticks: { ...s.ticks, [i]: [...cur] } };
@@ -78,7 +88,7 @@ export default function SaqPractice({ id, questions }: { id: string; questions: 
 
               {!open && (
                 <button type="button" onClick={() => reveal(i)} className="mt-3 inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground hover:opacity-90">
-                  <Eye className="h-4 w-4" aria-hidden /> Show marking key
+                  {access.canReveal ? <Eye className="h-4 w-4" aria-hidden /> : <Lock className="h-4 w-4" aria-hidden />} {access.canReveal ? "Reveal marking key" : "Reveal marking key (subscription)"}
                 </button>
               )}
 
