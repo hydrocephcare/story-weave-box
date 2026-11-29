@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       units:
-        description: Number of units to generate (maximum 8)
+        description: Number of written-exam units to generate (maximum 8)
         required: false
         default: "4"
       force:
@@ -29,50 +29,42 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Request a short-lived GitHub OIDC token
-        id: oidc
-        shell: bash
-        run: |
-          set -euo pipefail
-          test -n "$ACTIONS_ID_TOKEN_REQUEST_URL"
-          test -n "$ACTIONS_ID_TOKEN_REQUEST_TOKEN"
-          response="$(curl --fail --silent --show-error \
-            -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
-            "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=ompathstudy-exam-generation")"
-          token="$(jq -r '.value // empty' <<< "$response")"
-          test -n "$token"
-          echo "::add-mask::$token"
-          echo "token=$token" >> "$GITHUB_OUTPUT"
-
-      - name: Generate year-specific image spot papers
+      - name: Generate weekly written and image spot papers
         shell: bash
         env:
-          OIDC_TOKEN: ${{ steps.oidc.outputs.token }}
-          FORCE: ${{ github.event.inputs.force || 'false' }}
-        run: |
-          set -euo pipefail
-          for year in 1 2 3 4; do
-            echo "Checking Year $year image spot coverage"
-            curl --fail --silent --show-error --retry 2 --retry-delay 20 \
-              --request POST "https://www.ompathstudy.com/api/generate-exam" \
-              --header "Content-Type: application/json" \
-              --header "x-github-oidc: $OIDC_TOKEN" \
-              --data "{\"type\":\"spot\",\"year\":$year,\"units\":8,\"force\":$FORCE}"
-            echo
-          done
-
-      - name: Generate and independently review weekly papers
-        shell: bash
-        env:
-          OIDC_TOKEN: ${{ steps.oidc.outputs.token }}
           UNITS: ${{ github.event.inputs.units || '4' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
         run: |
           set -euo pipefail
           [[ "$UNITS" =~ ^[1-8]$ ]]
           [[ "$FORCE" == "true" || "$FORCE" == "false" ]]
-          curl --fail --silent --show-error --retry 2 --retry-delay 20 \
-            --request POST "https://www.ompathstudy.com/api/generate-exam" \
-            --header "Content-Type: application/json" \
-            --header "x-github-oidc: $OIDC_TOKEN" \
-            --data "{\"units\":$UNITS,\"force\":$FORCE}"
+
+          get_oidc_token() {
+            local response
+            response="$(curl --fail --silent --show-error \
+              -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=ompathstudy-exam-generation")"
+            jq -r '.value // empty' <<< "$response"
+          }
+
+          post_exam_request() {
+            local payload="$1"
+            local token
+            token="$(get_oidc_token)"
+            test -n "$token"
+            echo "::add-mask::$token"
+            curl --fail --silent --show-error --retry 2 --retry-delay 20 \
+              --request POST "https://www.ompathstudy.com/api/generate-exam" \
+              --header "Content-Type: application/json" \
+              --header "x-github-oidc: $token" \
+              --data "$payload"
+            echo
+          }
+
+          for year in 1 2 3 4; do
+            echo "Checking Year $year image spot coverage"
+            post_exam_request "{\"type\":\"spot\",\"year\":$year,\"units\":8,\"force\":$FORCE}"
+          done
+
+          echo "Generating the weekly written papers"
+          post_exam_request "{\"units\":$UNITS,\"force\":$FORCE}"
