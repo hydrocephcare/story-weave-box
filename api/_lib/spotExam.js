@@ -170,7 +170,7 @@ export default async function handler(req, res) {
     }
 
     const review = await independentlyReview(uniqueQuestions, aiEnv);
-    let questions = review.kept;
+    let questions = review.kept.map(({ source_answer, source_question, ...question }) => question);
     if (questions.length < 8) {
       return send(res, 422, { error: "Fewer than eight spot questions passed independent review; nothing was published.", generated: uniqueQuestions.length, rejected: review.dropped });
     }
