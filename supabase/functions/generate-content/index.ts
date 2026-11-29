@@ -172,47 +172,100 @@ Do not repeat these errors. Preserve the article structure and correct only what
 }
 
 
+function questionSimilarity(a: string, b: string): number {
+  const words = (value: string) => new Set(compactWhitespace(value.toLowerCase()).replace(/[^a-z0-9]+/g, " ").split(" ").filter((w) => w.length > 2));
+  const left = words(a), right = words(b);
+  if (!left.size || !right.size) return 0;
+  let overlap = 0;
+  left.forEach((word) => { if (right.has(word)) overlap++; });
+  return overlap / (left.size + right.size - overlap);
+}
+
 function parseAndNormalizeMcqs(raw: string, expectedCount: number) {
   const jsonMatch = raw.match(/\[[\s\S]*\]/);
   if (!jsonMatch) throw new Error("Failed to parse MCQs from AI response");
-
   const parsed = JSON.parse(jsonMatch[0]);
   if (!Array.isArray(parsed)) throw new Error("MCQ response was not an array");
 
-  const cleaned = parsed
-    .map((item: any) => {
-      if (!item?.question || !Array.isArray(item?.options) || item.options.length < 2) return null;
-      const question = compactWhitespace(String(item.question));
-      const options = item.options.slice(0, 6).map((o: any) => compactWhitespace(String(o)));
-      const correct_answer = Number.isInteger(item.correct_answer) ? Math.min(Math.max(item.correct_answer, 0), options.length - 1) : 0;
-      const explanation = item.explanation ? compactWhitespace(String(item.explanation)) : "";
-      if (!question) return null;
-      const balanced = options.map((opt: string) => opt.replace(/\s+—\s+related\s+(?:option|finding)$/i, "").slice(0, 140));
-      return {
-        question,
-        options: balanced,
-        correct_answer,
-        correct_answer_text: balanced[correct_answer],
-        explanation,
-      };
-    })
-    .filter(Boolean);
-
-  const unique: any[] = [];
-  const seen = new Set<string>();
-  for (const q of cleaned) {
-    if (!q) continue;
-    const key = q.question.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-    if (!seen.has(key)) {
-      seen.add(key);
-      unique.push(q);
+  const cleaned: any[] = [];
+  const rejected: string[] = [];
+  for (let index = 0; index < parsed.length; index++) {
+    const item = parsed[index];
+    if (!item?.question || !Array.isArray(item?.options) || item.options.length !== 4) {
+      rejected.push(`Q${index + 1}: expected a stem and exactly four options`);
+      continue;
     }
+    const question = compactWhitespace(String(item.question));
+    const options = item.options.map((o: any) => compactWhitespace(String(o).replace(/\s+—\s+related\s+(?:option|finding)$/i, "")).slice(0, 180));
+    const answer = item.correct_answer;
+    const explanation = item.explanation ? compactWhitespace(String(item.explanation)) : "";
+    if (!question || options.some((o: string) => !o) || !Number.isInteger(answer) || answer < 0 || answer > 3) {
+      rejected.push(`Q${index + 1}: missing stem/option or invalid answer index`);
+      continue;
+    }
+    const normalizedOptions = options.map((o: string) => o.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim());
+    if (new Set(normalizedOptions).size !== 4) {
+      rejected.push(`Q${index + 1}: duplicate or equivalent answer options`);
+      continue;
+    }
+    if (options.some((o: string) => /^(all|none) of the above$|^(both|neither) [A-D](?:,?\s*(?:and|or)\s*[A-D])*$/i.test(o))) {
+      rejected.push(`Q${index + 1}: options refer to other options or use an all/none shortcut`);
+      continue;
+    }
+    if (explanation.length < 20) {
+      rejected.push(`Q${index + 1}: explanation is too short to teach the reasoning`);
+      continue;
+    }
+    cleaned.push({ question, options, correct_answer: answer, correct_answer_text: options[answer], explanation });
   }
 
-  // Where the right answers sit is decided here, not by the model: one evenly filled, shuffled deal for the whole batch. (Forcing a new letter on
-  // every question, as this used to do, is itself a pattern: a student could rule out the previous answer's letter.)
-  const result = placeNewQuestions(unique.slice(0, expectedCount));
-  return result;
+  const unique: any[] = [];
+  for (const q of cleaned) {
+    if (unique.some((prior) => questionSimilarity(prior.question, q.question) >= 0.84)) {
+      rejected.push(`Duplicate or near-duplicate question: ${q.question.slice(0, 100)}`);
+      continue;
+    }
+    unique.push(q);
+  }
+  if (unique.length !== expectedCount) {
+    throw new Error(`MCQ quality gate: requested ${expectedCount}, received ${unique.length} usable non-duplicate questions. ${rejected.slice(0, 5).join("; ")}. Regenerate with more varied, complete questions.`);
+  }
+
+  // Applied to every generated and formatted MCQ batch: balance correct-answer positions without changing answer meaning or creating a cycle.
+  return placeNewQuestions(unique);
+}
+
+async function generateReviewedMcqs(messages: any[], expectedCount: number, geminiKey?: string, allKeys?: string[]) {
+  let draftMessages = messages;
+  let lastIssues: string[] = [];
+  for (let round = 0; round < 2; round++) {
+    const raw = await callAI(draftMessages, geminiKey, allKeys);
+    const questions = parseAndNormalizeMcqs(raw, expectedCount);
+    const sourceNotes = String(messages.find((m: any) => m.role === "user")?.content || "").slice(0, 18000);
+    const reviewPrompt = `Review this medical MCQ bank as a strict independent senior examiner. Do not rewrite it. Return ONLY JSON: {"verdict":"pass"|"revise","issues":[{"question":1,"problem":"specific issue","required_fix":"specific correction"}]}.
+Check every item against the source notes and standard accepted medical knowledge. Require exactly one defensible best answer; flag ambiguity, missing clinical details, inaccurate keys or explanations. Distractors must be plausible, related near-misses from the same conceptual category, mutually exclusive, parallel in grammar and similar in specificity. Reject silly/unrelated/obviously false distractors and options that reveal the answer through length, wording or detail. Prefer applied clinical vignettes, interpretation and decision-making where appropriate; do not accept a recall-only bank. Detect repeated and near-repeated stems or repeated learning objectives. Explanations must justify the key and distinguish the strongest distractor when useful. Do not invent facts. Ignore answer-letter distribution because the app balances positions separately.
+SOURCE NOTES:
+${sourceNotes}
+MCQ BANK:
+${JSON.stringify(questions).slice(0, 24000)}`;
+    const reviewRaw = await callAI([{ role: "system", content: "Be strict. Return valid JSON only." }, { role: "user", content: reviewPrompt }], geminiKey, allKeys);
+    const match = reviewRaw.match(/\{[\s\S]*\}/);
+    if (!match) throw new Error("MCQ quality gate: reviewer returned invalid output; nothing was saved.");
+    let review: any;
+    try { review = JSON.parse(match[0]); } catch { throw new Error("MCQ quality gate: reviewer response was not valid JSON; nothing was saved."); }
+    if (review?.verdict === "pass" && Array.isArray(review.issues) && review.issues.length === 0) return questions;
+    if (review?.verdict !== "revise" || !Array.isArray(review.issues) || !review.issues.length) {
+      throw new Error("MCQ quality gate: reviewer could not verify the bank; nothing was saved.");
+    }
+    lastIssues = review.issues.slice(0, 12).map((x: any) => `Q${Number(x?.question) || "?"}: ${compactWhitespace(String(x?.problem || "quality issue"))}. Fix: ${compactWhitespace(String(x?.required_fix || "revise the item"))}`);
+    if (round === 0) {
+      draftMessages = [
+        ...messages.filter((m: any) => m.role === "system"),
+        { role: "user", content: `${sourceNotes}\n\nRevise the complete bank of exactly ${expectedCount} questions. Correct all findings, replace repeated items, and improve distractor plausibility. Return JSON only.\nREVIEW FINDINGS:\n- ${lastIssues.join("\n- ")}\nPREVIOUS BANK:\n${JSON.stringify(questions).slice(0, 18000)}` },
+      ];
+    }
+  }
+  throw new Error("MCQ quality gate rejected the bank after one correction round: " + lastIssues.join(" | ").slice(0, 900));
 }
 
 function parseEssayOutput(raw: string) {
@@ -528,8 +581,7 @@ Rules:
         { role: "user", content: safeNotes },
       ];
 
-      const text = await callAI(messages, geminiKey, allKeys);
-      const result = parseAndNormalizeMcqs(text, cardCount);
+      const result = await generateReviewedMcqs(messages, cardCount, geminiKey, allKeys);
       return new Response(JSON.stringify(result), {
         headers: { ...corsHeaders, "Content-Type": "application/json" },
       });
@@ -727,15 +779,21 @@ STRICT FORMAT:
 - Keep tables in proper markdown format
 - No code fences`;
     } else if (type === "mcqs") {
-      systemPrompt = `You are a senior medical exam writer. Create EXACTLY ${cardCount} clinically-oriented MCQs.
+      systemPrompt = `You are a senior medical examiner and assessment writer. Create EXACTLY ${cardCount} high-quality medical MCQs from the supplied notes.
 
-CRITICAL RULES:
-1. The correct answers MUST be evenly distributed across A, B, C, D. NO TWO consecutive questions may share the same correct letter. Vary the correct letter for every single question.
-2. ALL FOUR options for each question must have SIMILAR LENGTH (within 25% of each other in word count). Never make the correct option obviously longer or shorter than the distractors. Distractors must be plausible, of comparable specificity, and the same grammatical form as the correct answer.
-3. Each option must read as a complete answer to the stem - not "All of the above" or "None of the above".
+- Prioritise clinical vignettes, applied reasoning, investigation interpretation, differential diagnosis, mechanisms and next-best-step decisions where supported by the notes. Avoid a bank made mostly of simple recall.
+- Include enough relevant patient details to make each clinical decision answerable; avoid irrelevant padding.
+- Each item must test a distinct learning objective. Do not repeat the same fact with superficial rewording.
+- Provide exactly four mutually exclusive options, all plausible and from the same clinical/scientific category.
+- Distractors must be realistic near-misses: common misconceptions, close differentials, alternative mechanisms, tests or management choices. Never use silly, unrelated or obviously false choices.
+- Keep option length, grammar and specificity comparable. Do not let the correct answer stand out through extra detail, grammar, absolute wording or repeated stem phrases.
+- Never use "all/none of the above", "both A and B", joke options or overlapping options.
+- There must be exactly one defensible best answer. If the notes do not support a safe, unambiguous question, choose another learning objective rather than inventing facts.
+- Each explanation must justify the correct answer and distinguish it from the strongest distractor when useful.
+- Vary answer positions naturally; do not force an A-B-C-D cycle or a no-repeat pattern. The application balances answer positions after generation.
 
-Return ONLY valid JSON array with schema:
-{"question":"...","options":["A","B","C","D"],"correct_answer":0,"explanation":"..."}`;
+Return ONLY a JSON array with exactly ${cardCount} objects:
+{"question":"...","options":["...","...","...","..."],"correct_answer":0,"explanation":"..."}`;
     } else {
       systemPrompt = `You are a medical education expert. Create EXACTLY ${cardCount} high-yield flashcards.
 Return ONLY valid JSON array: [{"question":"...","answer":"..."}]`;
@@ -761,14 +819,14 @@ Return ONLY valid JSON array: [{"question":"...","answer":"..."}]`;
       });
     }
 
-    const text = await callAI(messages, geminiKey, allKeys);
-
     let result: any;
-    if (type === "article") {
-      result = normalizeArticleOutput(text);
-    } else if (type === "mcqs") {
-      result = parseAndNormalizeMcqs(text, cardCount);
+    if (type === "mcqs") {
+      result = await generateReviewedMcqs(messages, cardCount, geminiKey, allKeys);
     } else {
+      const text = await callAI(messages, geminiKey, allKeys);
+      if (type === "article") {
+        result = normalizeArticleOutput(text);
+      } else {
       const jsonMatch = text.match(/\[[\s\S]*\]/);
       if (!jsonMatch) throw new Error("Failed to parse flashcards");
       const parsed = JSON.parse(jsonMatch[0]);
@@ -776,6 +834,7 @@ Return ONLY valid JSON array: [{"question":"...","answer":"..."}]`;
         .filter((item: any) => item?.question && item?.answer)
         .map((item: any) => ({ question: String(item.question).trim(), answer: String(item.answer).trim() }))
         .slice(0, cardCount);
+      }
     }
 
     return new Response(JSON.stringify(result), {
