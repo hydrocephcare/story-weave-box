@@ -111,7 +111,7 @@ export default function RevisionPack() {
   const completeCount = topics.filter((t) => completedTopics.includes(t.id)).length;
   const progress = topics.length ? Math.round((completeCount / topics.length) * 100) : 0;
   const freePreviewResources = resources.filter((r) => r.kind === "article" || r.kind === "mcq").slice(0, 2);
-  const canUsePremium = access.unlocked;
+  const canUsePremium = !access.loading && access.unlocked;
 
   const toggleTopic = (id: string) => {
     const next = completedTopics.includes(id) ? completedTopics.filter((x) => x !== id) : [...completedTopics, id];
