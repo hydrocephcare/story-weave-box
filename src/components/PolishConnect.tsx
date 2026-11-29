@@ -75,7 +75,7 @@ export default function PolishConnect() {
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>The review secret is stored in Neon and takes effect immediately when created or rotated here.</li>
           <li>Article drafts, published content and prior versions are stored in Neon. Supabase is a technical AI gateway only; it does not store article bodies.</li>
-          <li>Cloudflare Pages production and preview runtimes need <strong>DATABASE_URL</strong>, <strong>XAI_API_KEYS</strong> and <strong>GEMINI_API_KEYS</strong>. Never paste provider secrets into this page or into chat.</li>
+          <li>The Supabase <strong>ompath-ai</strong> Edge Function is the preferred stateless AI gateway and should hold <strong>XAI_API_KEYS</strong> for Grok and <strong>GEMINI_API_KEYS</strong> for Gemini. Cloudflare Pages uses <strong>DATABASE_URL</strong> for Neon and may hold provider keys only as a fallback. Never paste provider secrets into this page or into chat.</li>
           <li>Article-open reviews are triggered by readers. They do not run on a timer or consume credits for articles nobody opens.</li>
           <li>The optional copied key is only for the local manual batch utility and protected provider-health checks.</li>
         </ul>
