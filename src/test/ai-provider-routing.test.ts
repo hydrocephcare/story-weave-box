@@ -16,12 +16,14 @@ describe("medical content provider separation", () => {
   it("uses Groq for MCQ hardening and deep-note drafts, with Gemini reserved for review", () => {
     expect(mcqHardener).toContain("askGroqModel");
     expect(mcqHardener).not.toContain("askModel(");
-    const deepStart = deepGenerator.indexOf("export async function generateDeepWithFallback");
-    const deepEnd = deepGenerator.indexOf("export async function generateReviewedTopicPage", deepStart);
+    const deepStart = deepGenerator.indexOf("export async function generateDeepNotes");
+    const deepEnd = deepGenerator.indexOf("export async function generateDeepWithFallback", deepStart);
     const deepPipeline = deepGenerator.slice(deepStart, deepEnd);
+    const deepGuard = deepGenerator.slice(deepEnd, deepGenerator.indexOf("export function extractJson", deepEnd));
     expect(deepPipeline).toContain("askGroqModel");
     expect(deepPipeline).not.toContain("askModel(");
-    expect(deepPipeline).toContain("No Gemini writer fallback here");
+    expect(deepGuard).toContain("GROQ_API_KEYS is required");
+    expect(deepGuard).toContain("Gemini is reserved for verification");
   });
 
   it("uses Groq for weekly exam drafts and retains Gemini as the independent examiner", () => {
