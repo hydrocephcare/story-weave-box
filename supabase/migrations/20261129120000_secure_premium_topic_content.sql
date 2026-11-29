@@ -14,11 +14,23 @@ declare
   v_email text := lower(coalesce(auth.jwt()->>'email', ''));
   v_subscriptions boolean := false;
   v_tier text := null;
+  v_default_tier text;
   v_config jsonb := '{}'::jsonb;
 begin
-  -- This helper currently protects the separately gated Deep Exam Notes.
-  -- Unknown feature keys fail closed rather than inheriting an entitlement.
-  if p_feature <> 'deepNotes' then
+  -- Keep this allow-list aligned with src/lib/features.ts. Unknown keys fail closed.
+  v_default_tier := case p_feature
+    when 'deepNotes' then 'pro'
+    when 'unlimitedAi' then 'pro'
+    when 'unlimitedPictures' then 'pro'
+    when 'longQuiz' then 'pro'
+    when 'essays' then 'free'
+    when 'fullPaper' then 'free'
+    when 'studyPlanSave' then 'pro'
+    when 'reminders' then 'pro'
+    when 'review' then 'pro'
+    else null
+  end;
+  if v_default_tier is null then
     return false;
   end if;
 
@@ -39,12 +51,14 @@ begin
     from public.app_settings
     where key = 'site_config'
     limit 1;
-    v_tier := v_config #>> '{proFeatures,deepNotes}';
+    v_tier := v_config #>> array['proFeatures', p_feature];
   exception when others then
     v_tier := null;
   end;
 
-  -- An administrator may explicitly make this feature free.
+  if v_tier not in ('free', 'pro') then
+    v_tier := v_default_tier;
+  end if;
   if v_tier = 'free' then
     return true;
   end if;
