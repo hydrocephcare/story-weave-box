@@ -292,11 +292,21 @@ export default function RevisionPack() {
                           className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border ${done ? "border-primary bg-primary text-primary-foreground" : "border-border"}`}>
                           {done && <CheckCircle2 className="h-4 w-4" />}
                         </button>
-                        <button type="button" onClick={() => chooseTopic(topic)} className="min-w-0 flex-1 text-left">
-                          <span className={`block text-sm font-semibold ${done ? "text-muted-foreground line-through" : "text-foreground"}`}>{topic.title}</span>
-                          {topic.description && <span className="mt-1 block line-clamp-2 text-xs leading-5 text-muted-foreground">{topic.description}</span>}
-                          {topic.learning_objectives && <span className="mt-1 block text-[11px] text-muted-foreground">Learning objectives available</span>}
-                        </button>
+                        <div className="min-w-0 flex-1">
+                          <button type="button" onClick={() => chooseTopic(topic)} className="w-full text-left">
+                            <span className={`block text-sm font-semibold ${done ? "text-muted-foreground line-through" : "text-foreground"}`}>{topic.title}</span>
+                            {topic.description && <span className="mt-1 block line-clamp-2 text-xs leading-5 text-muted-foreground">{topic.description}</span>}
+                            {topic.learning_objectives && <span className="mt-1 block text-[11px] text-muted-foreground">Learning objectives available</span>}
+                          </button>
+                          {resources.filter((resource) => resource.topic_ids?.includes(topic.id)).map((resource) => (
+                            <Link key={`${resource.kind}:${resource.id}:${topic.id}`} to={resourcePath(resource)}
+                              className="mt-2 flex max-w-2xl items-center gap-2 rounded-lg border border-border/70 bg-muted/30 px-2.5 py-2 text-xs transition hover:border-primary/40 hover:bg-muted">
+                              <span className="min-w-0 flex-1 truncate font-medium">{resource.title}</span>
+                              <span className="shrink-0 text-[10px] text-muted-foreground">{TYPE_LABEL[resource.kind] || "Resource"}</span>
+                              <ArrowRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
+                            </Link>
+                          ))}
+                        </div>
                         {topic.importance && <Badge variant="outline" className="shrink-0 text-[10px]">{topic.importance}</Badge>}
                       </div>;
                     })}
