@@ -15,10 +15,10 @@ export const CHECK_RULES = `Check for these errors and nothing else:
 Do not comment on style, length or formatting. Do not suggest additions that are merely nice to have.
 Be CERTAIN before you flag anything. If the text already says what you would say, it is correct: do not flag it. Your "fix" must say something DIFFERENT from the text. Units such as cells/µL and cells/mm³ are the same unit. Ignore missing units when the unit is stated nearby.`;
 
-export function buildCheckPrompt({ title, kind = "note", text }) {
+export function buildCheckPrompt({ title, kind = "note", text, coveragePlan = "" }) {
   return `You are a strict senior consultant checking a ${kind} titled "${title}" written for medical students in Kenya and similar settings. Another AI wrote it, so assume it can contain confident mistakes.
 ${CHECK_RULES}
-
+${coveragePlan ? `\nSUBJECT-SPECIFIC COVERAGE PLAN:\n${coveragePlan}\nCheck whether the article substantively covers each relevant area. Report important omissions as medium issues with a concrete fix. Do not demand irrelevant sections.\n` : ""}
 Reply with ONLY one JSON object: {"verdict": "ok" or "issues", "issues": [{"severity": "high" or "medium" or "low", "where": "the section, or a short quote under 120 characters", "problem": "what is wrong, in one sentence", "fix": "the correct statement, in one sentence"}]}
 "high" = wrong in a way that would lose marks or harm a patient; "medium" = misleading or inconsistent; "low" = minor. If you find nothing wrong, reply {"verdict": "ok", "issues": []}. Never invent a problem to look useful.
 
@@ -74,11 +74,11 @@ export function chunkText(text, max = 14000) {
 }
 
 /** Checks the whole text (in pieces) with the AI keys in env; returns { validated, high, medium, issues, model }. Throws when no answer could be had. */
-export async function checkContent({ title, kind = "note", text, env, fetchImpl = fetch, timeoutMs = 50000 }) {
+export async function checkContent({ title, kind = "note", text, env, fetchImpl = fetch, timeoutMs = 50000, coveragePlan = "" }) {
   let model = "";
   const pieces = chunkText(text).filter((p) => p.trim());
   const results = await Promise.all(pieces.map(async (piece) => {
-    const r = await askGeminiModel(buildCheckPrompt({ title, kind, text: piece }), { env, fetchImpl, timeoutMs, maxTokens: 3500 });
+    const r = await askGeminiModel(buildCheckPrompt({ title, kind, text: piece, coveragePlan }), { env, fetchImpl, timeoutMs, maxTokens: 3500 });
     model = r.model;
     const json = extractJson(r.text);
     if (!json) throw new Error("no JSON in the reply");
