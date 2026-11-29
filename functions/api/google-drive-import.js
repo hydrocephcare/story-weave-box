@@ -1,4 +1,4 @@
 import handler from "../../api/google-drive-import.js";
-import { runVercelHandler } from "../_lib/vercel-adapter.js";
+import { runCloudflarePagesHandler } from "../_lib/cloudflare-pages-handler.js";
 
-export const onRequest = ({ request }) => runVercelHandler(handler, request);
+export const onRequest = ({ request }) => runCloudflarePagesHandler(handler, request);
