@@ -348,12 +348,12 @@ Deno.serve(async(req:Request)=>{
   if(body.task==="search_predict") {
     const query=String(body.query??"").trim().slice(0,180);
     if(query.length<3)return reply({predictions:[]},200,origin);
+    const quota=await entitlement(token,"search_prediction");
+    if(!quota.ok)return reply({predictions:[],quota_limited:true},200,origin);
     const cacheKey=query.toLowerCase().replace(/\\s+/g," ").trim();
     const now=Date.now();
     const cached=searchPredictionCache.get(cacheKey);
     if(cached&&cached.expiresAt>now)return reply({predictions:cached.predictions,cached:true},200,origin);
-    const quota=await entitlement(token,"search_prediction");
-    if(!quota.ok)return reply({predictions:[],quota_limited:true},200,origin);
     let clientKey="unknown";
     try { const {payload}=await jwtVerify(token,jwks!); clientKey=String(payload.sub||"unknown"); } catch {}
     const recent=(searchPredictionHits.get(clientKey)||[]).filter((t)=>now-t<60_000);
