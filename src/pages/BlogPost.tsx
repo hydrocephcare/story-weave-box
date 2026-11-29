@@ -260,19 +260,45 @@ function PracticeQuestion({ number, question, answer }: { number: string; questi
    behind the same reveal button as everywhere else, so a long paper reads as a clean list instead of one wall of text. */
 type SaqItem = { n: string; stem: string; answer: string };
 function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
+  const lines = content.replace(/\r\n/g, "\n").split("\n");
+  const paperHeadings = lines.map((line, index) => {
+    const match = line.match(/^##\\s+Question\\s+(\\d+)\\s*[—-]\\s*(.+?)\\s*$/i);
+    return match ? { index, n: match[1], title: match[2].trim() } : null;
+  }).filter(Boolean) as { index: number; n: string; title: string }[];
+
+  // Structured past papers use "## Question N — title", followed by a Question
+  // section and a Model answer section. Render these as individual reveal cards.
+  if (paperHeadings.length >= 3) {
+    const items: SaqItem[] = paperHeadings.map((heading, position) => {
+      const end = paperHeadings[position + 1]?.index ?? lines.length;
+      const block = lines.slice(heading.index + 1, end);
+      const answerAt = block.findIndex((line) => /^\\s*\\*\\*Model answer\\*\\*:?\\s*$/i.test(line.trim()));
+      if (answerAt < 0) return null;
+      const questionLines = block.slice(0, answerAt).filter((line) => !/^\\s*\\*\\*Question\\*\\*:?\\s*$/i.test(line.trim()));
+      const answerLines = block.slice(answerAt + 1);
+      return {
+        n: heading.n,
+        stem: `**${heading.title}**\\n\\n${questionLines.join("\\n").trim()}`,
+        answer: answerLines.join("\\n").trim(),
+      };
+    }).filter((item): item is SaqItem => Boolean(item && item.answer));
+    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\\n").trim(), items };
+  }
+
+  // Backwards-compatible format: "**N. question**" followed by "**Model answer:**".
   const items: SaqItem[] = [];
   const intro: string[] = [];
   let cur: SaqItem | null = null;
-  for (const line of content.replace(/\r\n/g, "\n").split("\n")) {
-    const m = line.match(/^\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
+  for (const line of lines) {
+    const m = line.match(/^\\*\\*(\\d+)\\.\\s+(.+?)\\*\\*\\s*$/);
     if (m) { cur = { n: m[1], stem: m[2].trim(), answer: "" }; items.push(cur); continue; }
-    if (cur) cur.answer += `${line}\n`; else intro.push(line);
+    if (cur) cur.answer += `${line}\\n`; else intro.push(line);
   }
-  const label = /^\s*\*\*Model answer:\*\*\s*/i;
+  const label = /^\\s*\\*\\*Model answer:\\*\\*\\s*/i;
   const answered = items.filter((i) => label.test(i.answer.trim())).length;
   if (items.length < 3 || answered < 3) return null;
   for (const i of items) i.answer = i.answer.trim().replace(label, "").trim();
-  return { intro: intro.join("\n").trim(), items };
+  return { intro: intro.join("\\n").trim(), items };
 }
 
 function SaqCard({ item }: { item: SaqItem }) {
@@ -280,11 +306,12 @@ function SaqCard({ item }: { item: SaqItem }) {
   const access = useAccess();
   const locked = !access.canReveal;
   const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }), [item.answer]);
+  const questionHtml = useMemo(() => mdToHtml(item.stem, { skipTitle: true }).html, [item.stem]);
   return (
     <article className="rounded-xl border border-border bg-card p-4 sm:p-5">
       <div className="flex items-start gap-3">
         <span className="mt-0.5 flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 px-1 text-xs font-bold text-primary">{item.n}</span>
-        <h3 className="flex-1 font-serif text-base font-bold leading-snug text-foreground sm:text-lg"><Inline text={item.stem} /></h3>
+        <div className="note-body min-w-0 flex-1 text-foreground" dangerouslySetInnerHTML={{ __html: questionHtml }} />
       </div>
       {item.answer && (
         <div className="mt-3">
