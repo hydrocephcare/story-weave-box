@@ -523,20 +523,23 @@ export default async function handler(req, res) {
       const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;
       const category = "Weekly Exam: Year " + group.unit.yearNumber + ": " + unit;
       const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomHex();
+      let generationKey = "weekly:" + isoWeekKey() + ":" + group.unit.id;
+      if (force) generationKey += ":manual:" + randomHex();
+      const sourceArticleIds = group.articles.map((x) => x.id);
+      const sourceMcqIds = group.banks.map((x) => x.id);
       let mcqId = null, essayId = null;
       try {
         const mcq = await sql.query(
-          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9) RETURNING id,title",
+          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type,source_type,source_reference,generation_key,verification_status,contains_answer_key,answer_key_verified,requires_review,confidence_score) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,'weekly','ai_generated_weekly',$10,$11,'reviewed',true,true,false,0.9) ON CONFLICT (generation_key) WHERE generation_key IS NOT NULL DO NOTHING RETURNING id,title",
           [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({
-            type: "weekly_exam", unit, unit_id: group.unit.id,
+            type: "weekly_exam", unit, unit_id: group.unit.id, layout, generation_key: generationKey,
             academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
             review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
-            source_article_ids: group.articles.map((x) => x.id),
-            source_mcq_set_ids: group.banks.map((x) => x.id),
-          }), category, password, group.unit.id, unit, String(group.unit.yearNumber)],
+            source_article_ids: sourceArticleIds, source_mcq_set_ids: sourceMcqIds,
+          }), category, password, group.unit.id, unit, String(group.unit.yearNumber), JSON.stringify({ articles: sourceArticleIds, mcq_sets: sourceMcqIds }), generationKey],
         );
         mcqId = mcq[0]?.id;
-        if (!mcqId) throw new Error("MCQ paper could not be saved.");
+        if (!mcqId) { skipped.push(unit + ": a weekly exam already exists for this unit this week."); continue; }
         const essay = await sql.query(
           "INSERT INTO public.essays(title,category,short_answer_questions,long_answer_questions,published,article_id) VALUES($1,$2,$3::jsonb,$4::jsonb,false,NULL) RETURNING id",
           [title + " (Sections B & C)", category, JSON.stringify(essays.saqs), JSON.stringify(essays.laqs)],
@@ -549,7 +552,7 @@ export default async function handler(req, res) {
         year: group.unit.yearNumber, unit, unit_id: group.unit.id,
         academic_year_id: group.unit.academicYearId, exam_id: mcqId,
         title: mcq[0].title, mcq_count: questions.length,
-        saq_count: essays.saqs.length, laq_count: essays.laqs.length,
+        saq_count: essays.saqs.length, laq_count: essays.laqs.length, layout,
       });
       } catch (error) {
         if (essayId) await sql.query("DELETE FROM public.essays WHERE id=$1", [essayId]).catch(() => {});
