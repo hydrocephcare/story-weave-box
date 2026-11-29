@@ -175,7 +175,7 @@ Deno.serve(async(req:Request)=>{
     }
   }
   if(body.task==="public_topic") {
-    const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    const ip=req.headers.get("x-topic-client-ip")||req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
     const now=Date.now(),recent=(publicTopicHits.get(ip)||[]).filter(t=>now-t<3600000);
     if(recent.length>=5)return reply({status:"busy",reason:"rate_limited"},429,origin);
     recent.push(now);publicTopicHits.set(ip,recent);if(publicTopicHits.size>5000)publicTopicHits.clear();
