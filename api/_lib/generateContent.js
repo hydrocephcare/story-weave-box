@@ -91,10 +91,13 @@ function articleCoverageIssues(article, blueprint) {
   const words=content.trim().split(/\s+/).filter(Boolean).length;
   const sections=(content.match(/^#{2,4}\s+\d+[\.)]?\s+.+/gm)||[]).length;
   const questions=(content.match(/^#{3,4}\s*(?:Question|Q)\s*\d+/gim)||[]).length;
+  const questionBlocks=content.split(/^#{3,4}\s*(?:Question|Q)\s*\d+[^\\n]*\\n/gim).slice(1);
+  const answeredQuestions=questionBlocks.filter((block)=>/\\*\\*Answer:?\\*\\*|(?:^|\\n)\\s*Answer:/i.test(block)&&/\\*\\*Explanation:?\\*\\*|(?:^|\\n)\\s*Explanation:/i.test(block)).length;
   const missing=[];
   if(words<blueprint.minimumWords)missing.push(words+" words; minimum "+blueprint.minimumWords);
   if(sections<blueprint.minimumSections)missing.push(sections+" numbered sections; minimum "+blueprint.minimumSections);
-  if(questions<blueprint.minimumQuestions)missing.push(questions+" answered questions; minimum "+blueprint.minimumQuestions);
+  if(questions<blueprint.minimumQuestions)missing.push(questions+" question headings; minimum "+blueprint.minimumQuestions);
+  if(answeredQuestions<blueprint.minimumQuestions)missing.push(answeredQuestions+" fully answered questions; minimum "+blueprint.minimumQuestions);
   if(!missing.length)return [];
   return [{
     severity:"medium",
@@ -129,7 +132,7 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
       "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
       "Correct these verified clinical and coverage findings:",
       ...issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" Correct/add: "+x.fix),
-      "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by its answer and explanation.",
+      "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections.",
       "Original Grok article:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
@@ -186,7 +189,7 @@ export default async function handler(req,res) {
         rolePrompt,
         "Use this subject-aware blueprint and adapt it to the exact topic: "+formatArticleBlueprint(blueprint),
         "Use British spelling. Put a clear title on the first line. Then include ## Summary, ## Key Points, ## Detailed Notes with numbered subsections, and ## Practice Questions.",
-        "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Format each as a heading such as ### Question 1, followed by its answer and explanation. Never generate generic placeholder questions.",
+        "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Format each as a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections. Never generate generic placeholder questions.",
         "Aim for "+wordRange+" meaningful words, expanding only when the topic requires it. Explain mechanisms and clinical reasoning, define specialist terms, preserve supplied tables and images, and do not pad.",
         "Do not fabricate facts, references, statistics, guideline recommendations or drug doses. Qualify uncertainty and distinguish established facts from context-dependent practice.",
         "Return Markdown only, no code fences and no JSON."
