@@ -4,6 +4,7 @@ import fs from "node:fs";
 const generator = fs.readFileSync("api/_lib/generateContent.js", "utf8");
 const aiProviders = fs.readFileSync("supabase/functions/_shared/topicAi.js", "utf8");
 const contentReviewer = fs.readFileSync("supabase/functions/_shared/contentCheck.js", "utf8");
+const legacyWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
 const adminPage = fs.readFileSync("src/pages/Admin.tsx", "utf8");
 
 describe("article publishing AI provider separation", () => {
@@ -16,6 +17,8 @@ describe("article publishing AI provider separation", () => {
     expect(grokImplementation).toContain("env.XAI_API_KEYS");
     expect(grokImplementation).not.toContain("GROQ_API_KEYS");
     expect(grokImplementation).not.toContain("GROK_API_KEYS");
+    expect(legacyWriter).toContain('remoteProviderCall("grok"');
+    expect(legacyWriter).toContain('remoteProviderCall("gemini"');
   });
 
   it("uses Gemini to review, repair and format the article", () => {
