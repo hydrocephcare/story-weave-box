@@ -630,9 +630,9 @@ export default function Admin() {
             <div className="rounded-xl border border-border bg-card p-6">
               <div className="mb-4 flex items-center justify-between">
                 <h3 className="font-serif text-lg font-bold text-foreground">Article Preview</h3>
-                {previewArticle.aiReview?.status === "passed" && <p className="mb-3 text-xs text-muted-foreground">Writer: {previewArticle.aiReview.generator} · Editor and reviewer: {previewArticle.aiReview.editor} · Coverage: {previewArticle.aiReview.subject} ({previewArticle.aiReview.scope}) · Gemini correction rounds: {previewArticle.aiReview.fixRounds}</p>}
                 <Button size="sm" variant="ghost" onClick={() => handleGenerate("article")} disabled={loading} className="gap-1"><RefreshCw className="h-3 w-3" /> Regenerate</Button>
               </div>
+              {previewArticle.aiReview?.status === "passed" && <p className="mb-3 text-xs text-muted-foreground">Writer: {previewArticle.aiReview.generator} · Editor and reviewer: {previewArticle.aiReview.editor} · Coverage: {previewArticle.aiReview.subject} ({previewArticle.aiReview.scope}) · Gemini correction rounds: {previewArticle.aiReview.fixRounds}</p>}
               <Input value={previewTitle} onChange={(e) => setPreviewTitle(e.target.value)} className="mb-3 font-bold" placeholder="Title" />
               <Textarea value={previewContent} onChange={(e) => setPreviewContent(e.target.value)} className="mb-4 min-h-[200px]" />
               <div className="flex flex-wrap gap-3">
