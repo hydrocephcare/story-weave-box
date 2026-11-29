@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import { Check, Copy, KeyRound, Loader2, RefreshCw } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 
-type Config = { configured: boolean; runtimeReady: boolean; aiReady: boolean; updatedAt: string | null; key?: string };
+type Config = { configured: boolean; runtimeReady: boolean; aiReady: boolean; grokReady?: boolean; geminiReady?: boolean; updatedAt: string | null; key?: string };
 export default function PolishConnect() {
   const [config, setConfig] = useState<Config | null>(null);
   const [key, setKey] = useState<string | null>(null);
@@ -58,7 +58,7 @@ export default function PolishConnect() {
       ) : (
         <div className="mt-3 space-y-2 text-sm">
           <p className="flex items-center gap-2">{config?.configured ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} Site-managed secret: {config?.configured ? "active in Neon" : "not configured"}</p>
-          <p className="flex items-center gap-2">{config?.aiReady ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} xAI Grok and Gemini keys: {config?.aiReady ? "present in Cloudflare runtime" : "one or both missing"}</p>
+          <p className="flex items-center gap-2">{config?.grokReady ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} Grok (xAI) writer key: {config?.grokReady ? "configured in Cloudflare runtime" : "missing from Cloudflare runtime"}</p>\n          <p className="flex items-center gap-2">{config?.geminiReady ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} Gemini reviewer key: {config?.geminiReady ? "configured in Cloudflare runtime" : "missing from Cloudflare runtime"}</p>
           {config?.updatedAt && <p className="text-xs text-muted-foreground">Last changed: {new Date(config.updatedAt).toLocaleString()}</p>}
         </div>
       )}
