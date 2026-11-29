@@ -160,9 +160,9 @@ export default function TopicsIndex() {
           <div className="mt-10 max-w-xl">
             <p className="font-serif text-2xl font-bold">Looking for “{q}”?</p>
             <DidYouMean query={q} className="mt-4" />
-            <p className="mt-4 text-base text-muted-foreground">Open its page to read the overview, causes, tests and management, or search the notes for it.</p>
+            <p className="mt-4 text-base text-muted-foreground">Can’t find it? Request a new topic page. It is checked by the medical-content review before being published for everyone.</p>
             <div className="mt-5 flex flex-wrap gap-3">
-              {slugFromName(q).length >= 3 && <Link to={topicPath(slugFromName(q))} className="rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground">Open the page on {q}</Link>}
+              {slugFromName(q).length >= 3 && <Link to={topicPath(slugFromName(q))} className="rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground">Request this topic page</Link>}
               <Link to={`/search?q=${encodeURIComponent(q)}`} className="rounded-full border border-border px-6 py-3 text-base font-bold hover:border-primary/60">Search the whole site</Link>
             </div>
           </div>
