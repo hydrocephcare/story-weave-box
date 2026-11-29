@@ -56,6 +56,21 @@ describe("spot exam image sources", () => {
     expect(result[0].source_article_id).toBe("histology-article");
   });
 
+  it("rejects a question stem that copies the answer-bearing image caption", () => {
+    const source = {
+      image_url: "https://cdn.ompathstudy.com/images/rough-er.jpg",
+      image_alt: "Rough endoplasmic reticulum on electron microscopy",
+      article_title: "Cell histology",
+    };
+    const result = parseSpotMcqs(JSON.stringify([{
+      image_index: 0,
+      question: "Rough endoplasmic reticulum on electron microscopy is shown. Identify it.",
+      options: ["A", "B", "C", "D", "E"],
+      correct_answer: 1,
+    }]), [source]);
+    expect(result).toHaveLength(0);
+  });
+
   it("rejects repeated image indices and malformed answer keys", () => {
     const source = {
       image_url: "https://cdn.ompathstudy.com/images/slide.jpg",
