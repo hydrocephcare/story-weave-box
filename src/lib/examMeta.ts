@@ -48,7 +48,7 @@ const cut = (s: string, max: number) => (s.length <= max ? s : s.slice(0, max).r
 /** A short display title. Weekly exams become their unit; long past-paper titles lose the course code and "with Answers". */
 export function shortTitle(title: string, category = ""): string {
   const t = String(title || "").trim();
-  if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);\n  if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);
+  if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);
   if (isWeekly(t, category)) {
     const m = /^Weekly\s+(.+?)\s+Exam\b/i.exec(t);
     const unit = (m?.[1] || examUnit(category)).replace(/^Year\s*\d\s*:\s*/i, "").trim();
