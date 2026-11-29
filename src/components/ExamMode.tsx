@@ -626,7 +626,7 @@ export default function ExamMode({
             ) : (
               <>
                 <h1 className="mt-4 font-serif text-xl font-bold leading-snug sm:text-2xl">{q.question}</h1>
-                {q.image_url && <img src={q.image_url} alt={q.image_alt || "Exam spot image"} loading="lazy" className="mt-4 max-h-[460px] w-full rounded-xl border border-border bg-muted/20 object-contain" />}
+                {q.image_url && <img src={q.image_url} alt="Medical spot examination image" loading="lazy" className="mt-4 max-h-[460px] w-full rounded-xl border border-border bg-muted/20 object-contain" />}
                 <div className="mt-6 space-y-3" role="radiogroup" aria-label="Answer options">
                   {q.options.map((opt, oi) => {
                     const on = selected === oi;
