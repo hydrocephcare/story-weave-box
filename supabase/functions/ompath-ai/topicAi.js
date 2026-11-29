@@ -127,9 +127,10 @@ export function sanitizePage(raw, options = {}) {
     const minimum = Math.max(9, expected.length - 1);
     if (sections.length < minimum) throw new Error(`thin topic page: ${sections.length} sections; ${minimum} required`);
     const thin = sections.filter((section) => {
-      const structured = (section.b?.length ?? 0) + (section.t?.length ?? 0);
-      const words = (section.p ?? "").split(/\s+/).filter(Boolean).length;
-      return structured < 4 && words < 65;
+      const structuredText = [...(section.b ?? []), ...(section.t ?? []).flatMap((row) => [row.a, row.b])].join(" ");
+      const structuredWords = structuredText.split(/\s+/).filter(Boolean).length;
+      const paragraphWords = (section.p ?? "").split(/\s+/).filter(Boolean).length;
+      return structuredWords + paragraphWords < 65;
     });
     if (thin.length) throw new Error(`thin sections: ${thin.map((section) => section.h).slice(0, 4).join(", ")}`);
     if ((raw.exam ?? []).filter((x) => String(x).includes("—")).length < 8) throw new Error("full topic page needs at least 8 applied examiner questions");
