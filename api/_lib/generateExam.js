@@ -421,6 +421,7 @@ export default async function handler(req, res) {
       ? body.years.map(Number).filter((year) => year >= 1 && year <= 4)
       : requestedYear ? [requestedYear] : [1, 2, 3, 4];
     const force = body.force === true;
+    const layout = body.layout === "sectioned" ? "sectioned" : "mixed";
     const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 4));
     const candidates = [...groups.values()].filter((group) =>
       group.articles.length + group.banks.length >= 3
@@ -468,6 +469,8 @@ export default async function handler(req, res) {
       ]);
       const articleContext = unitArticles.map((x) => "[Article] " + x.title + ": " + String(x.content || "").slice(0, 700));
       const mcqContext = unitBanks.flatMap((x) => (Array.isArray(x.questions) ? x.questions.slice(0, 8) : []).map((q) => "[MCQ] " + String(q?.question || "")));
+      const previousSets = await sql.query("SELECT questions FROM public.mcq_sets WHERE category=$1 AND published=true AND deleted_at IS NULL AND created_at > now()-interval '90 days' ORDER BY created_at DESC LIMIT 3", ["Weekly Exam: Year " + group.unit.yearNumber + ": " + unit]);
+      const recentStems = previousSets.flatMap((row) => Array.isArray(row.questions) ? row.questions.map((q) => String(q?.question || "").slice(0, 180)) : []).filter(Boolean).slice(0, 60);
       const context = articleContext.concat(mcqContext).join("\n");
       if (context.length < 300) { skipped.push(unit + ": insufficient source content."); continue; }
 
@@ -476,8 +479,9 @@ export default async function handler(req, res) {
         "At least 20 must be short clinical or applied scenarios requiring two-step reasoning.",
         "Avoid simple recall. Use exactly five plausible options A-E, with similar grammar and length.",
         "Do not use all/none of the above. Vary the correct answer position and do not repeat the same tested fact.",
+        "Avoid repeating these recently examined stems or tested facts: " + recentStems.join(" | "),
         "Each explanation must be one concise sentence of no more than 25 words.",
-        "Return ONLY a valid JSON array with objects: question, options (five strings), correct_answer (zero-based integer), explanation.",
+        "Return ONLY a valid JSON array with objects: question, topic (short section label), options (five strings), correct_answer (zero-based integer), explanation.",
         "Use the following source material as the syllabus context:\n" + context,
       ].join("\n\n");
       let questions = [];
