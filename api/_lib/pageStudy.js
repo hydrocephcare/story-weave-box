@@ -153,14 +153,20 @@ export default async function handler(req, res) {
         return res.status(422).json({ error: "The independent medical content check did not pass. No shared deck was published; please try again with a clearer source page." });
       }
 
-      const deck = await publishGeneratedFlashcardDeck({
-        title,
-        category,
-        sourceReference,
-        sourcePath,
-        cards: reviewedCards,
-        reviewerModel: review.model || "Gemini",
-      });
+      let deck;
+      try {
+        deck = await publishGeneratedFlashcardDeck({
+          title,
+          category,
+          sourceReference,
+          sourcePath,
+          cards: reviewedCards,
+          reviewerModel: review.model || "Gemini",
+        });
+      } catch (error) {
+        console.error("[page-study] reviewed flashcard publication failed", String(error?.message || error).slice(0, 180));
+        return res.status(503).json({ error: "The flashcards passed their content check but could not be saved to the shared library. Please try again." });
+      }
       const savedCards = (Array.isArray(deck.cards) ? deck.cards : reviewedCards.map((card) => ({ question: card.q, answer: card.a })))
         .map((card) => ({ q: String(card?.question ?? card?.q ?? ""), a: String(card?.answer ?? card?.a ?? "") }));
       return res.status(200).json({
