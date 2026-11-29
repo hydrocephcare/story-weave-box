@@ -96,6 +96,7 @@ export default function RevisionPack() {
         // Deep links resolve only through an exact published syllabus title or
         // an approved alias. Broad category similarity is never authoritative.
         const resolvedTopic = deepLinkTopic ? await resolveRevisionTopic(deepLinkTopic) : null;
+        if (!alive) return;
         const resolvedUnit = resolvedTopic?.unitId ? unitRows.find((u) => u.id === resolvedTopic.unitId) : undefined;
         setResolvedTopicId(resolvedTopic?.topicId || null);
         if (resolvedTopic?.canonicalTerm && resolvedTopic.matchType === "approved_alias") setQuery(resolvedTopic.canonicalTerm);
