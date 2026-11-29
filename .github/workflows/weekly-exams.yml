@@ -51,7 +51,7 @@ jobs:
             local payload="$1"
             local token
             token="$(get_oidc_token)"
-            test -n "$token"
+            [[ -n "$token" && "$token" != "null" ]] || return 1
             curl --fail --silent --show-error \
               --request POST "https://ompathstudy.com/api/generate-exam" \
               --header "Content-Type: application/json" \
