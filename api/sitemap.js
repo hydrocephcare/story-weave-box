@@ -128,9 +128,9 @@ async function extraSitemap(req, res, mode, env = {}) {
       console.error("[topics-sitemap] Neon lookup failed:", error instanceof Error ? error.message : String(error));
     }
 
-    // Merge + dedupe, exclude redirected slugs and query-string URLs; hub first.
+    // Merge + dedupe, exclude redirected slugs and query-string URLs.
     const seen = new Set();
-    const entries = [{ slug: null, updated_at: null }];
+    const entries = [];
     const add = (slug, updated_at) => {
       if (!slug || redirected.has(slug) || seen.has(slug)) return;
       seen.add(slug);
@@ -140,7 +140,7 @@ async function extraSitemap(req, res, mode, env = {}) {
     for (const entry of neonEntries) add(entry.slug, entry.updated_at);
 
     const urls = entries.map((entry) => {
-      const loc = entry.slug ? `${SITE}/topic/${entry.slug}` : `${SITE}/topics`;
+      const loc = `${SITE}/topic/${entry.slug}`;
       const lastmod = entry.updated_at ? `<lastmod>${xmlEscape(new Date(entry.updated_at).toISOString().slice(0, 10))}</lastmod>` : "";
       return `<url><loc>${xmlEscape(loc)}</loc>${lastmod}<changefreq>${entry.slug ? "monthly" : "daily"}</changefreq><priority>${entry.slug ? "0.6" : "0.7"}</priority></url>`;
     }).join("");
