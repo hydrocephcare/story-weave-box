@@ -105,11 +105,12 @@ describe("topic page writer", () => {
     const issue = { verdict: "issues", issues: [{ severity: "high", where: "Management", problem: "The escalation step is incomplete.", fix: "State when urgent referral and monitoring are required." }] };
     let groqCalls = 0;
     let geminiCalls = 0;
+    let clinicalPrompt = "";
     const fetchImpl = vi.fn(async (url: RequestInfo | URL, init?: RequestInit) => {
       if (String(url).includes("api.groq.com")) {
         groqCalls++;
         const body = JSON.parse(String(init?.body));
-        if (groqCalls === 3) expect(body.messages?.[0]?.content).toContain("The escalation step is incomplete.");
+        if (groqCalls === 3) clinicalPrompt = JSON.stringify(body);
         const content = groqCalls === 1 ? thin : deepPage;
         return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(content) } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
       }
@@ -122,6 +123,7 @@ describe("topic page writer", () => {
     expect(page.aiReview.fixRounds).toBe(2);
     expect(groqCalls).toBe(3);
     expect(geminiCalls).toBe(2);
+    expect(clinicalPrompt).toContain("The escalation step is incomplete.");
   });
 
   it("does not use Gemini as a writer when Groq is not configured", async () => {
