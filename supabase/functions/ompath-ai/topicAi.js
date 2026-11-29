@@ -633,10 +633,13 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
  * clinical review performed by generateCheckedDeep.
  */
 /** Deep-note generation is Groq-only; Gemini is reserved for independent verification. */
-export async function generateDeepWithFallback(input, env) {
-  const groq = String(env.GROQ_API_KEYS ?? env.GROQ_API_KEY ?? "").trim();
-  if (!groq) throw new Error("GROQ_API_KEYS is required for deep-note generation; Gemini is reserved for verification.");
-  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env: { GROQ_API_KEYS: groq, GROQ_MODELS: env.GROQ_MODELS } });
+export async function generateDeepWithFallback(input, env = {}) {
+  // Use the same complete key parser as the provider clients so numbered
+  // slots (GROQ_API_KEY_2..21) work without weakening Gemini-only review.
+  if (!providerKeys(env, "GROQ").length) {
+    throw new Error("Groq generation is not configured; Gemini is reserved for independent verification.");
+  }
+  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
 
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
@@ -668,8 +671,8 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
   const slug = slugOf(name);
   if (!slug || slug.length > 80) return { code: 400, body: { status: "invalid" } };
   const url = env.SUPABASE_URL, svc = env.SUPABASE_SERVICE_ROLE_KEY;
-  const hasModel = env.GROQ_API_KEYS || env.GROQ_API_KEY;
-  const hasReviewer = env.GEMINI_API_KEYS || env.GEMINI_API_KEY || env.GEMINI_API_KEY_2 || env.GEMINI_API_KEY_3;
+  const hasModel = providerKeys(env, "GROQ").length > 0;
+  const hasReviewer = providerKeys(env, "GEMINI").length > 0;
   if (!url || !svc || !hasModel || !hasReviewer) return { code: 503, body: { status: "unavailable" } };
 
   const rest = (p, init = {}) => fetchImpl(`${url}/rest/v1/${p}`, { ...init, headers: { apikey: svc, Authorization: `Bearer ${svc}`, "content-type": "application/json", ...(init.headers || {}) } });
