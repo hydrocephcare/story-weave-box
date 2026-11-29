@@ -321,7 +321,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     let examId = null;
     try {
       const inserted = await sql.query(
-        "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type,source_type,source_reference,generation_key,verification_status,contains_answer_key,answer_key_verified,requires_review,confidence_score) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,'spot','ai_generated_spot',$10,$11,'reviewed',true,true,false,0.9) ON CONFLICT (generation_key) WHERE generation_key IS NOT NULL DO NOTHING RETURNING id,title",
+        "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type,source_type,source_reference,generation_key,verification_status,contains_answer_key,answer_key_verified,requires_review,confidence_score) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,'spot','ai_generated_spot',$10,$11,'reviewed',true,true,false,NULL) ON CONFLICT (generation_key) WHERE generation_key IS NOT NULL DO NOTHING RETURNING id,title",
         [title, slug, JSON.stringify(questions), JSON.stringify({
           type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
           academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
