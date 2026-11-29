@@ -230,6 +230,37 @@ $$;
 revoke all on function public.get_topic_page(text) from public;
 grant execute on function public.get_topic_page(text) to anon, authenticated;
 
+-- The admin deep-notes queue still needs full topic content. Keep that read
+-- behind an explicit admin-only SECURITY DEFINER RPC.
+create or replace function public.admin_topic_pages()
+returns table (
+  slug text,
+  name text,
+  category text,
+  content jsonb,
+  ai_review_status text
+)
+language plpgsql
+stable
+security definer
+set search_path = public, auth
+as $
+begin
+  if auth.uid() is null or not public.has_role(auth.uid(), 'admin'::public.app_role) then
+    return;
+  end if;
+  return query
+    select t.slug, t.name, t.category, t.content, t.ai_review_status::text
+    from public.topic_pages t
+    where t.status = 'published'
+    order by t.updated_at asc
+    limit 2000;
+end;
+$;
+
+revoke all on function public.admin_topic_pages() from public, anon;
+grant execute on function public.admin_topic_pages() to authenticated;
+
 -- Keep the public topic index available, but prevent clients from selecting the
 -- content column directly and bypassing the entitlement-aware RPC.
 revoke select on public.topic_pages from anon, authenticated;
