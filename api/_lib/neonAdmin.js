@@ -35,3 +35,23 @@ export async function isNeonAdmin(token) {
     return false;
   }
 }
+
+const EXAM_WORKFLOW_JWKS = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
+
+/** Only the repository's exact scheduled exam workflow may use the non-interactive path. */
+export async function isTrustedExamWorkflow(token) {
+  const bearer = String(token || "").replace(/^Bearer\\s+/i, "").trim();
+  if (!bearer) return false;
+  try {
+    const { payload } = await jwtVerify(bearer, EXAM_WORKFLOW_JWKS, {
+      issuer: "https://token.actions.githubusercontent.com",
+      audience: "ompathstudy-exam-generation",
+    });
+    return payload.repository === "hydrocephcare/story-weave-box"
+      && payload.ref === "refs/heads/main"
+      && payload.workflow_ref === "hydrocephcare/story-weave-box/.github/workflows/weekly-exams.yml@refs/heads/main"
+      && ["schedule", "workflow_dispatch"].includes(String(payload.event_name || ""));
+  } catch {
+    return false;
+  }
+}
