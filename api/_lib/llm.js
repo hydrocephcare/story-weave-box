@@ -1,6 +1,11 @@
 // One place that talks to the AI providers for every admin tool. It tries several models on several keys, in an order that suits the job, retries when a provider
 // says "slow down", drops options a model rejects, and tells the caller WHY it failed (rate limit, missing key, refused) instead of a bare "busy".
-const list = (v) => [...new Set(String(v ?? "").split(/[\s,]+/).map((k) => k.trim()).filter(Boolean))];
+const list = (v) => {
+  const raw = String(v ?? "").trim();
+  if (!raw) return [];
+  try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return [...new Set(parsed.map((key) => String(key).trim()).filter(Boolean))]; } catch {}
+  return [...new Set(raw.split(/[\\s,;]+/).map((key) => key.trim()).filter(Boolean))];
+};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let turn = 0;
 // a model that just said "quota used up" (429) or "does not exist" (404) is skipped for a while, so one bad model does not slow every request
