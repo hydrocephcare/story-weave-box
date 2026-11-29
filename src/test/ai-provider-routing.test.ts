@@ -61,7 +61,7 @@ describe("medical content provider separation", () => {
     const end = aiGateway.indexOf('if(body.task==="provider_call")', start);
     const reviewedTask = aiGateway.slice(start, end);
     expect((reviewedTask.match(/entitlement\(token,feature\)/g) || []).length).toBe(1);
-    expect(reviewedTask).toContain("askModel(prompt,options)");
+    expect(reviewedTask).toContain("askGroqModel(prompt,options)");
     expect(reviewedTask).toContain("askGeminiModel(reviewPrompt");
     expect(reviewedTask).toContain('providerKeys(env,"GROQ")');
     expect(reviewedTask).toContain('providerKeys(env,"GEMINI")');
