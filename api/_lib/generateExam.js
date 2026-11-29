@@ -1,6 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
+import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
@@ -99,6 +100,186 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
   return { kept, dropped, disputed, fixed, reviewerUnavailable };
 }
 
+
+async function generateSpotExams({ body, sql, aiEnv }) {
+  const allowedYears = Array.isArray(body.years)
+    ? body.years.map(Number).filter((year) => year >= 1 && year <= 4)
+    : Number(body.year) >= 1 && Number(body.year) <= 4 ? [Number(body.year)] : [1, 2, 3, 4];
+  const [curriculumRows, imageArticles, examPasswordRows] = await Promise.all([
+    sql.query("SELECT u.id,u.name,u.slug,u.short_name,u.legacy_category,u.academic_year_id,ay.year_number FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.published=true AND ay.published=true"),
+    sql.query("SELECT id,title,category,unit,unit_id,featured_image,content,updated_at FROM public.articles WHERE published=true AND deleted_at IS NULL AND category ~ '^Year [1-4]:' AND (coalesce(featured_image,'')<>'' OR content LIKE '%![' OR content ILIKE '%<img%') ORDER BY updated_at DESC LIMIT 1600"),
+    sql.query("SELECT value FROM public.app_settings WHERE key='exam_password' LIMIT 1"),
+  ]);
+  const curriculum = buildCurriculumIndex(curriculumRows);
+  const year3SpotUnit = curriculum.byYearAndName.get("3:spot practical examination");
+  const groups = new Map();
+  const skipped = [];
+  const yearImageCounts = new Map(allowedYears.map((year) => [year, 0]));
+  const clinicalYear4Units = new Set([
+    "Internal Medicine", "General Surgery", "Pediatrics and Child Health",
+    "Obstetrics and Gynaecology", "Mental Health/Psychiatry",
+  ]);
+  const year1Units = new Set([
+    "Anatomy", "Aponeurosis - Anatomy", "Aponeurosis - Histology", "Aponeurosis - Embryology",
+  ]);
+
+  for (const article of imageArticles) {
+    const sourceUnit = resolveCurriculumUnit(article, curriculum);
+    if (!sourceUnit || !allowedYears.includes(sourceUnit.yearNumber)) continue;
+    let targetUnit = sourceUnit;
+    if (sourceUnit.yearNumber === 3) {
+      if (!year3SpotUnit) continue;
+      targetUnit = year3SpotUnit;
+    } else if (sourceUnit.yearNumber === 1 && !year1Units.has(sourceUnit.name)) {
+      continue;
+    } else if (sourceUnit.yearNumber === 4 && !clinicalYear4Units.has(sourceUnit.name)) {
+      continue;
+    }
+    const sources = extractArticleImageSources(article);
+    if (!sources.length) continue;
+    if (!groups.has(targetUnit.id)) groups.set(targetUnit.id, { unit: targetUnit, sources: [], articleIds: new Set(), seen: new Set() });
+    const group = groups.get(targetUnit.id);
+    group.articleIds.add(String(article.id));
+    for (const source of sources) {
+      if (group.seen.has(source.image_url)) continue;
+      group.seen.add(source.image_url);
+      group.sources.push(source);
+      yearImageCounts.set(sourceUnit.yearNumber, (yearImageCounts.get(sourceUnit.yearNumber) || 0) + 1);
+    }
+  }
+
+  const minImages = 5;
+  const candidates = [...groups.values()].filter((group) => group.sources.length >= minImages);
+  const requestedUnitId = String(body.unitId || "").trim();
+  const filtered = candidates.filter((group) => !requestedUnitId || group.unit.id === requestedUnitId);
+  const history = await sql.query(
+    "SELECT unit_id,category,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Spot Exam:%' ORDER BY created_at DESC LIMIT 2000",
+  );
+  const lastExam = new Map();
+  const madeThisWeek = new Map();
+  const weekAgo = Date.now() - 7 * 86_400_000;
+  for (const row of history) {
+    const unit = resolveCurriculumUnit(row, curriculum);
+    if (!unit) continue;
+    const at = Date.parse(row.created_at || "");
+    if (!Number.isFinite(at)) continue;
+    if (!lastExam.has(unit.id)) lastExam.set(unit.id, at);
+    if (at > weekAgo) madeThisWeek.set(unit.yearNumber, (madeThisWeek.get(unit.yearNumber) || 0) + 1);
+  }
+  const force = body.force === true;
+  const due = filtered.filter((group) => force || (lastExam.get(group.unit.id) || 0) < weekAgo);
+  const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 8));
+  const chosen = rotateUnitsByYear(due, maxUnits, madeThisWeek, (group) => group.sources.length);
+  if (!chosen.length) {
+    const status = allowedYears.map((year) => ({
+      year,
+      image_sources: yearImageCounts.get(year) || 0,
+      ready: false,
+      reason: (yearImageCounts.get(year) || 0) === 0
+        ? "No reusable published image sources are currently indexed for this year."
+        : "No unit has enough distinct image sources for a safe spot paper, or its seven-day cooldown is active.",
+    }));
+    return send(res, 200, {
+      success: true, type: "spot", unit_count: 0, exams: [], year_status: status,
+      skipped: ["No image spot papers were generated. Missing or insufficient images are not replaced with invented media."],
+    });
+  }
+
+  const password = String(examPasswordRows[0]?.value || "");
+  const created = [];
+  for (const group of chosen) {
+    const byArticle = new Map();
+    for (const source of group.sources) {
+      const key = source.article_id || source.article_title;
+      if (!byArticle.has(key)) byArticle.set(key, []);
+      byArticle.get(key).push(source);
+    }
+    const sources = [];
+    const queues = [...byArticle.values()];
+    while (sources.length < 20 && queues.some((queue) => queue.length)) {
+      for (const queue of queues) {
+        if (sources.length >= 20) break;
+        if (queue.length) sources.push(queue.shift());
+      }
+    }
+    const sourceText = sources.map((source, index) =>
+      "IMAGE " + index + "\nArticle: " + source.article_title
+      + "\nImage caption/alt: " + source.image_alt
+      + "\nNearby source text: " + source.context
+    ).join("\n\n");
+    const prompt = [
+      "Create one medical image-spot MCQ for every supplied image, for a Year " + group.unit.yearNumber + " MBChB practical examination.",
+      "The image itself will be displayed to the student. Use its supplied caption and nearby article text as the evidence for the answer.",
+      "Ask the candidate to identify a visible structure, histological tissue, embryological finding, organism, pathology, radiograph, clinical sign or procedure only when supported by the supplied caption/context.",
+      "If the source does not support visual identification, ask a clinically relevant interpretation question grounded in that article instead. Never invent a label or claim to have visually inspected the image.",
+      "Each item must have exactly five plausible options, one defensible best answer, and a concise explanation.",
+      "Return ONLY a JSON array with objects: image_index (zero-based), question, options (five strings), correct_answer (zero-based integer), explanation.",
+      "Use each image_index exactly once and cover all supplied images.",
+      sourceText,
+    ].join("\n\n");
+    let questions = [];
+    try {
+      questions = parseSpotMcqs(await generateText(prompt, 6500, aiEnv), sources);
+    } catch (error) {
+      skipped.push(group.unit.name + ": " + (error instanceof Error ? error.message : String(error)));
+      continue;
+    }
+    const minimum = Math.min(8, sources.length);
+    if (questions.length < minimum) {
+      skipped.push(group.unit.name + ": only " + questions.length + " usable image questions were generated.");
+      continue;
+    }
+    const review = await reviewQuestions(questions, true, aiEnv);
+    if (review.reviewerUnavailable) {
+      skipped.push(group.unit.name + ": independent Gemini review is temporarily unavailable.");
+      continue;
+    }
+    questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + new Date().toISOString().slice(0, 10) }).questions);
+    if (questions.length < minimum) {
+      skipped.push(group.unit.name + ": only " + questions.length + " image questions passed independent review.");
+      continue;
+    }
+
+    const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+    const title = "Year " + group.unit.yearNumber + ": " + group.unit.name + " Image Spot Exam - " + date;
+    const category = "Spot Exam: Year " + group.unit.yearNumber + ": " + group.unit.name;
+    const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomHex();
+    let examId = null;
+    try {
+      const inserted = await sql.query(
+        "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,$10) RETURNING id,title",
+        [title, slug, JSON.stringify(questions), JSON.stringify({
+          type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
+          academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
+          image_count: questions.length, source_image_count: sources.length,
+          source_article_ids: [...group.articleIds],
+          review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
+        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), "spot"],
+      );
+      examId = inserted[0]?.id;
+      if (!examId) throw new Error("Image spot paper could not be saved.");
+      await sql.query("UPDATE public.mcq_sets SET published=true,updated_at=now() WHERE id=$1", [examId]);
+      created.push({
+        year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
+        academic_year_id: group.unit.academicYearId, exam_id: examId,
+        title: inserted[0].title, image_count: questions.length,
+      });
+    } catch (error) {
+      if (examId) await sql.query("DELETE FROM public.mcq_sets WHERE id=$1", [examId]).catch(() => {});
+      skipped.push(group.unit.name + ": " + (error instanceof Error ? error.message : String(error)));
+    }
+  }
+
+  return send(res, 200, {
+    success: true, type: "spot", unit_count: created.length, exams: created, skipped,
+    year_status: allowedYears.map((year) => ({
+      year, image_sources: yearImageCounts.get(year) || 0,
+      ready: (yearImageCounts.get(year) || 0) >= minImages,
+      reason: (yearImageCounts.get(year) || 0) < minImages ? "More distinct, labelled images are required." : undefined,
+    })),
+  });
+}
+
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method === "OPTIONS") return res.status(204).end();
@@ -111,6 +292,8 @@ export default async function handler(req, res) {
     const body = parseBody(req.body);
     const aiEnv = supabaseAiEnv(req, { workflow: trustedWorkflow });
     const sql = db();
+
+    if (body.type === "spot") return await generateSpotExams({ body, sql, aiEnv });
 
     if (body.review) {
       const [sets, logs] = await Promise.all([
