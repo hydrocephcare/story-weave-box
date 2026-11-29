@@ -104,9 +104,11 @@ function articleCoverageIssues(article, blueprint) {
   }];
 }
 
-async function generateReviewedArticle(messages,customTitle,env,category,blueprint) {
+async function generateReviewedArticle(messages,customTitle,env,category,blueprint,initialProvider="grok") {
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const generated=await askGrokModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
+  const generated=initialProvider==="grok"
+    ? await askGrokModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
+    : await askGeminiModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
   let article=normalizeArticleOutput(generated.text);
   if(customTitle)article.title=customTitle;
   let lastReview=null;
@@ -116,7 +118,7 @@ async function generateReviewedArticle(messages,customTitle,env,category,bluepri
     const issues=[...(clinical.issues||[]),...coverage];
     lastReview=clinical;
     if(!issues.length){
-      return {...article,aiReview:{status:"passed",generator:generated.model||"Grok (xAI)",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
+      return {...article,aiReview:{status:"passed",generator:initialProvider==="grok"?(generated.model||"Grok (xAI)"):"Original source refined by Gemini",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
     }
     if(round===2){
       throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
@@ -194,9 +196,7 @@ export default async function handler(req,res) {
         const result=await generateReviewedArticle(messages,customTitle,env,category,blueprint);
         return res.status(200).json(result);
       }
-      const prompt=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-      const formatted=await askGeminiModel(prompt,{env,plain:true,maxTokens:9000,timeoutMs:65000});
-      const result=normalizeArticleOutput(formatted.text); if(customTitle)result.title=customTitle;
+      const result=await generateReviewedArticle(messages,customTitle,env,category,blueprint,"gemini");
       return res.status(200).json(result);
     }
     if(type==="direct-mcqs"||type==="mcqs") {
