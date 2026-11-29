@@ -36,6 +36,19 @@ function alias(value) {
   return ALIASES.get(normalized) || normalized;
 }
 
+const YEAR4_SPECIALTIES = new Set([
+  "internal medicine",
+  "general surgery",
+  "pediatrics and child health",
+  "obstetrics and gynaecology",
+  "mental health psychiatry",
+]);
+
+export function canonicalYear4SpecialtyName(value) {
+  const key = alias(value);
+  return YEAR4_SPECIALTIES.has(key) ? key : null;
+}
+
 export function buildCurriculumIndex(rows = []) {
   const byId = new Map();
   const byYearAndName = new Map();
