@@ -83,7 +83,7 @@ export default async function topicWriteDb(req, res) {
       const sql = neon(databaseUrl);
       const rows = await sql`SELECT public.publish_topic_page_system(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${String(page.model || "groq")}
-      ) AS result`);
+      ) AS result`;
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
       if (!result.ok) return res.status(result.reason === "busy" ? 429 : 422).json(result);
       return res.status(200).json({ ...result, slug, name });
@@ -100,7 +100,7 @@ export default async function topicWriteDb(req, res) {
       const sql = neon(databaseUrl);
       const rows = await sql`SELECT public.save_topic_deep(
         ${slug}, ${name}, ${category}, NULL::jsonb, ${JSON.stringify(deep)}::jsonb
-      ) AS result`);
+      ) AS result`;
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
       if (!result.ok) return res.status(result.reason === "busy" ? 429 : 422).json(result);
       return res.status(200).json({ ...result, slug, name });
