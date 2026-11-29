@@ -41,7 +41,7 @@ async function viaGroq(msgs, opt, why) {
 }
 
 async function viaGrok(msgs, opt, why) {
-  const keys = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || process.env.GROK_API_KEYS || process.env.GROK_API_KEY);
+  const keys = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY);
   if (!keys.length) { why.push("no Grok (XAI) key"); return null; }
   const models = list(process.env.GROK_MODELS || process.env.XAI_MODELS || "grok-4.7");
   const start = turn++ % keys.length;
@@ -127,7 +127,7 @@ export async function askJson(msgs, opt = {}) {
     if (!why.some((w) => /rate limit|429/.test(w))) break;
     await sleep(2500);
   }
-  const configured = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY || process.env.GROK_API_KEYS || process.env.GROK_API_KEY).length + list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY).length + list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY).length;
+  const configured = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY).length + list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY).length + list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY).length;
   const limited = why.some((w) => /rate limit|429/.test(w));
   return { error: !configured ? "No AI key is set on the server." : limited ? "The AI providers are rate-limited right now (free quota used up for a moment). Wait about a minute and press send again." : `The AI providers refused the request (${[...new Set(why)].slice(0, 3).join("; ")}).`, why };
 }
