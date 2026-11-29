@@ -37,5 +37,17 @@ for (const item of index) {
   if (local && page.ai === local) merged++;
   fs.writeFileSync(file, JSON.stringify(page));
 }
+// Sweep every JSON file as a final defence, including any legacy file that
+// is not currently present in the index.
+let strippedLegacy = 0;
+for (const filename of fs.readdirSync(DIR).filter((name) => name.endsWith(".json") && name !== "index.json" && name !== "aliases.json")) {
+  const file = path.join(DIR, filename);
+  const page = JSON.parse(fs.readFileSync(file, "utf8"));
+  if (page.ai?.deep) {
+    page.ai = publicRevision(page.ai);
+    fs.writeFileSync(file, JSON.stringify(page));
+    strippedLegacy++;
+  }
+}
 fs.writeFileSync(indexFile, JSON.stringify(index));
-console.log("Merged " + merged + " local AI topic pages; " + indexable + " meet the verified comprehensive indexing standard.");
+console.log("Merged " + merged + " local AI topic pages; " + indexable + " meet the verified comprehensive indexing standard; stripped premium payloads from " + strippedLegacy + " legacy files.");
