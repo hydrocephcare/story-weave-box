@@ -1,5 +1,5 @@
 import { createRemoteJWKSet, jwtVerify } from "jose";
-import { askModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGrokModel } from "../../supabase/functions/_shared/topicAi.js";
 import { yearOf } from "./blogPolishCore.js";
 import { polishArticle } from "./blogPolishRun.js";
 import { verifyBlogContent } from "./blogPolishVerify.js";
@@ -28,9 +28,9 @@ export default async function handler(req,res) {
   if(!(await trustedWorkflow(req))) return json(res,403,{error:"Trusted OmpathStudy publishing workflow required."});
   try {
     const sql=getPolishSql();
-    const groq=String(process.env.GROQ_API_KEYS||process.env.GROQ_API_KEY||"");
+    const xai=String(process.env.XAI_API_KEYS||process.env.XAI_API_KEY||process.env.GROK_API_KEYS||process.env.GROK_API_KEY||"");
     const gem=String(process.env.GEMINI_API_KEYS||process.env.GEMINI_API_KEY||"");
-    if(!groq.trim()||!gem.trim()) return json(res,503,{error:"Groq and Gemini API keys are not configured."});
+    if(!xai.trim()||!gem.trim()) return json(res,503,{error:"Grok (XAI_API_KEY) and Gemini API keys are not configured."});
     if(!(await hasPolishWriteKey())) return json(res,503,{error:"The Cloudflare polishing key has not been synced to Neon. Open Admin → Polish and sync the existing Cloudflare secret."});
 
     const body=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
@@ -55,7 +55,7 @@ export default async function handler(req,res) {
     };
     const order=a=>{const y=yearOf(a.category);return y?[0,2,1,3,4,5,6].indexOf(y):7;};
     const queue=articles.filter(a=>(!onlyYear||yearOf(a.category)===onlyYear)&&eligible(a)).sort((a,b)=>order(a)-order(b));
-    const ask=(prompt,timeoutMs,maxTokens)=>askModel(prompt,{env:{GROQ_API_KEYS:groq},timeoutMs,maxTokens,plain:true}).then(r=>r.text);
+    const ask=(prompt,timeoutMs,maxTokens)=>askGrokModel(prompt,{env:{XAI_API_KEYS:xai,GROK_MODELS:process.env.GROK_MODELS},timeoutMs,maxTokens}).then(r=>r.text);
     const save=async(id,row)=>{
       const allowed=new Set(["title","description","image_query","verdict","reason","model","content","status","ai_review_status","ai_review_model","ai_reviewed_at","ai_review_issues"]);
       const entries=Object.entries(row).filter(([key,value])=>allowed.has(key)&&value!==undefined);
@@ -84,8 +84,8 @@ export default async function handler(req,res) {
           await save(a.id,{status:"partial",content:null,reason:result.reason||"The writer was interrupted; the daily queue will retry.",ai_review_status:null});
           failed++;strikes++;continue;
         }
-        const review=await verifyBlogContent(a,result.content,{GROQ_API_KEYS:groq,GEMINI_API_KEYS:gem},{allowRepair:true,timeoutMs:50000});
-        await save(a.id,{title:result.title,description:result.description,image_query:result.image_query,content:review.status==="passed"?review.content:null,verdict:result.verdict,reason:review.status==="held"?"Gemini verification held: "+(review.issues?.[0]?.problem||"review did not pass"):(result.reason||null),status:"done",model:"groq",ai_review_status:review.status,ai_review_model:review.model,ai_reviewed_at:review.at,ai_review_issues:review.issues||[]});
+        const review=await verifyBlogContent(a,result.content,{GEMINI_API_KEYS:gem},{allowRepair:true,timeoutMs:50000});
+        await save(a.id,{title:result.title,description:result.description,image_query:result.image_query,content:review.status==="passed"?review.content:null,verdict:result.verdict,reason:review.status==="held"?"Gemini verification held: "+(review.issues?.[0]?.problem||"review did not pass"):(result.reason||null),status:"done",model:"grok",ai_review_status:review.status,ai_review_model:review.model,ai_reviewed_at:review.at,ai_review_issues:review.issues||[]});
         strikes=0;
         if(review.status==="passed"&&result.content) done++;
         else if(review.status==="passed") kept++;
