@@ -114,9 +114,9 @@ export default function Admin() {
   const [previewTitle, setPreviewTitle] = useState("");
   const [previewContent, setPreviewContent] = useState("");
 
-  const generateArticle = async (notesInput: string): Promise<{ title: string; content: string }> => {
+  const generateArticle = async (notesInput: string, categoryHint: string = category): Promise<{ title: string; content: string }> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: notesInput, type: 'article', geminiKey, geminiKeys: geminiKeysAll },
+      body: { notes: notesInput, type: 'article', category: categoryHint, geminiKey, geminiKeys: geminiKeysAll },
     });
     if (error) throw new Error(error.message || "Failed to generate article");
     if (data?.error) throw new Error(data.error);
@@ -337,7 +337,7 @@ export default function Admin() {
       let cat = category;
       if (!cat) { cat = await autoCategorizе(notes); setCategory(cat); }
       if (type === "article") {
-        const result = await generateArticle(notes);
+        const result = await generateArticle(notes, cat);
         setPreviewArticle(result); setPreviewTitle(result.title); setPreviewContent(result.content); setPreviewCards(null); setPreviewMcqs(null);
       } else if (type === "mcqs") {
         const questions = await generateMcqs(notes, mcqCount);
@@ -362,7 +362,7 @@ export default function Admin() {
       if (!cat) { cat = await autoCategorizе(notes); setCategory(cat); }
       setBatchCategory(cat);
       const [articleResult, flashcardResult, mcqResult] = await Promise.all([
-        genArticle ? generateArticle(notes) : Promise.resolve(null),
+        genArticle ? generateArticle(notes, cat) : Promise.resolve(null),
         genFlashcards ? generateFlashcards(notes, cardCount) : Promise.resolve(null),
         genMcqs ? generateMcqs(notes, mcqCount) : Promise.resolve(null),
       ]);
@@ -377,7 +377,7 @@ export default function Admin() {
   const handleRegenerateBatch = async (type: "article" | "flashcards" | "mcqs") => {
     setLoading(true); setLoadingType(type);
     try {
-      if (type === "article") { const r = await generateArticle(notes); setBatchArticle(r); setBatchTitle(r.title); }
+      if (type === "article") { const r = await generateArticle(notes, batchCategory || category); setBatchArticle(r); setBatchTitle(r.title); }
       else if (type === "flashcards") { setBatchCards(await generateFlashcards(notes, cardCount)); }
       else { setBatchMcqs(await generateMcqs(notes, mcqCount)); }
       toast({ title: `${type} regenerated!` });
@@ -972,7 +972,7 @@ function RawContentTab({ geminiKey }: { geminiKey: string }) {
 
   const formatArticleWithGemini = async (article: Article) => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: (article as any).original_notes || article.content, type: 'direct-article', geminiKey, title: article.title },
+      body: { notes: (article as any).original_notes || article.content, type: 'direct-article', geminiKey, title: article.title, category: article.category },
     });
     if (error) throw new Error(error.message);
     if (data?.error) throw new Error(data.error);
