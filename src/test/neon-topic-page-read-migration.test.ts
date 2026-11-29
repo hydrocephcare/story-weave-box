@@ -44,6 +44,8 @@ describe("deep-note freshness migration", () => {
     expect(freshnessMigration).toContain("AT TIME ZONE 'UTC'");
     expect(freshnessMigration).toContain("existing.content->'deep'->>'checked'");
     expect(freshnessMigration).toContain("ELSE false END");
+    expect(freshnessMigration).toContain("length((existing.content->'deep')::text) <= 90000");
+    expect(freshnessMigration).toContain("www[.]");
   });
 });
 
