@@ -29,7 +29,7 @@ function missingImages(original, revised) {
 function refinementPrompt(article, source, partIndex = 1, totalParts = 1) {
   const title = article.title || "Medical education article";
   const category = article.category || "Medical education";
-  const blueprint = getArticleBlueprint(title, category, source);
+  const blueprint = getArticleBlueprint(title, category);
   const partRule = totalParts > 1
     ? "This is part " + partIndex + " of " + totalParts + " of one larger article. Refine only the supplied part. Preserve its section order and headings. Do not create a new introduction, conclusion, quick revision or questions that belong in other parts. Return only this refined part."
     : "Return the complete revised article.";
