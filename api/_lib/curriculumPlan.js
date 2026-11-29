@@ -14,7 +14,7 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
   const token = String(req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
   if (!token || !(await isNeonAdmin(token))) return res.status(403).json({ error: "Administrators only." });
-  const user = await verifyNeonToken(token);\n  if (!user) return res.status(403).json({ error: "Your administrator session could not be verified." });
+  const user = await verifyNeonToken(token);\n  if (!user) return res.status(403).json({ error: "Your administrator session could not be verified." });\n  if (!user) return res.status(403).json({ error: "Your administrator session could not be verified." });
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const year = Number(body.year), semester = Number(body.semester);
   const source = String(body.source || "").trim();
@@ -33,7 +33,7 @@ export default async function handler(req, res) {
   catch { return res.status(502).json({ error: "The curriculum extractor returned an invalid structure. No plan was saved." }); }
   if (!Array.isArray(plan.units) || !plan.units.length || plan.units.length > 40 || !Array.isArray(plan.notes) || !Array.isArray(plan.unresolved))
     return res.status(422).json({ error: "The source did not produce a valid unit list. No plan was saved." });
-  if (Number(plan.academic_year) !== year || Number(plan.semester_number) !== semester) return res.status(422).json({ error: "The extracted plan does not match the requested year and semester. No plan was saved." });\n  const problems = [];
+  if (Number(plan.academic_year) !== year || Number(plan.semester_number) !== semester) return res.status(422).json({ error: "The extracted plan does not match the requested year and semester. No plan was saved." });\n  if (Number(plan.academic_year) !== year || Number(plan.semester_number) !== semester) return res.status(422).json({ error: "The extracted plan does not match the requested year and semester. No plan was saved." });\n  const problems = [];
   for (const unit of plan.units) {
     if (!clean(unit.name) || !includesEvidence(source, unit.evidence)) problems.push(`Unit evidence missing or not found in source: ${clean(unit.name) || "unnamed"}`);
     if (!Array.isArray(unit.teaching_weeks)) { problems.push(`Invalid teaching weeks for ${clean(unit.name)}`); continue; }
