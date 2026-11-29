@@ -87,5 +87,4 @@ jobs:
         run: npx wrangler pages functions build ./functions --outdir ./.wrangler/pages-functions --compatibility-date 2026-11-27 --compatibility-flags nodejs_compat,nodejs_compat_populate_process_env
 
       - name: Production build (reuse committed topic corpus; do not reread Supabase)
-        env:
         run: npm run build
