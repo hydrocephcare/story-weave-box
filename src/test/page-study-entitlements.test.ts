@@ -1,7 +1,9 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-const consumeEntitlement = vi.fn();
-const askModel = vi.fn();
+const { consumeEntitlement, askModel } = vi.hoisted(() => ({
+  consumeEntitlement: vi.fn(),
+  askModel: vi.fn(),
+}));
 
 vi.mock("../../api/_lib/entitlements.js", () => ({ consumeEntitlement }));
 vi.mock("../../api/_lib/supabaseAiEnv.js", () => ({
