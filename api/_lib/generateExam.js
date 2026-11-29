@@ -187,11 +187,13 @@ export default async function handler(req, res) {
     const created = [], skipped = [];
     for (const [unit, group] of chosen) {
       const [unitArticles, unitBanks] = await Promise.all([
-        sql.query("SELECT title,content FROM public.articles WHERE published=true AND deleted_at IS NULL AND category=$1 ORDER BY updated_at DESC LIMIT 20", [unit]),
-        sql.query("SELECT title,questions FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category=$1 ORDER BY created_at DESC LIMIT 10", [unit]),
+        sql.query("SELECT id,title,content FROM public.articles WHERE published=true AND deleted_at IS NULL AND category=$1 ORDER BY updated_at DESC LIMIT 20", [unit]),
+        sql.query("SELECT id,title,questions FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category=$1 ORDER BY created_at DESC LIMIT 10", [unit]),
       ]);
       const articleContext = unitArticles.map((x) => "[Article] " + x.title + ": " + String(x.content || "").slice(0, 700));
       const mcqContext = unitBanks.flatMap((x) => (Array.isArray(x.questions) ? x.questions.slice(0, 8) : []).map((q) => "[MCQ] " + String(q?.question || "")));
+      const previousSets = await sql.query("SELECT questions FROM public.mcq_sets WHERE category=$1 AND published=true AND deleted_at IS NULL AND created_at > now()-interval '90 days' ORDER BY created_at DESC LIMIT 3", ["Weekly Exam: " + unit]);
+      const recentStems = previousSets.flatMap((row) => Array.isArray(row.questions) ? row.questions.map((q) => String(q?.question || "").slice(0, 180)) : []).filter(Boolean).slice(0, 60);
       const context = articleContext.concat(mcqContext).join("\n");
       if (context.length < 300) { skipped.push(unit + ": insufficient source content."); continue; }
 
@@ -200,6 +202,7 @@ export default async function handler(req, res) {
         "At least 20 must be short clinical or applied scenarios requiring two-step reasoning.",
         "Avoid simple recall. Use exactly five plausible options A-E, with similar grammar and length.",
         "Do not use all/none of the above. Vary the correct answer position and do not repeat the same tested fact.",
+        "Avoid repeating these recently examined stems or tested facts: " + recentStems.join(" | "),
         "Each explanation must be one concise sentence of no more than 25 words.",
         "Return ONLY a valid JSON array with objects: question, options (five strings), correct_answer (zero-based integer), explanation.",
         "Use the following source material as the syllabus context:\n" + context,
@@ -209,11 +212,15 @@ export default async function handler(req, res) {
       catch (error) { skipped.push(unit + ": " + (error instanceof Error ? error.message : String(error))); continue; }
       if (questions.length < 20) { skipped.push(unit + ": only " + questions.length + " usable MCQs generated."); continue; }
 
-      const review = await reviewQuestions(questions, true);
+      const review = await reviewQuestions(questions, true, aiEnv);
       if (review.reviewerUnavailable) { skipped.push(unit + ": independent Gemini review is temporarily unavailable."); continue; }
-      questions = balanceBank(review.kept, { seed: unit + new Date().toISOString().slice(0, 10) }).questions;
+      questions = balanceBank(review.kept, { seed: unit + ":" + isoWeekKey() }).questions;
       if (questions.length < 20) { skipped.push(unit + ": only " + questions.length + " MCQs passed independent review."); continue; }
-      questions = placeNewQuestions(questions.slice(0, 30));
+      questions = placeNewQuestions(questions.slice(0, 30)).map((q) => ({ ...q, discipline: unit.replace(/^Year\s+\d+\s*:\s*/i, ""), section: "Section A", exam_year: "Year " + (yearOf(unit) || requestedYear || ""), exam_type: "weekly" }));
+      if (layout === "mixed") {
+        const random = seededRandom(unit + ":" + isoWeekKey());
+        for (let i = questions.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [questions[i], questions[j]] = [questions[j], questions[i]]; }
+      }
 
       const essayPrompt = [
         "Create a written medical exam for " + unit + ".",
@@ -221,6 +228,7 @@ export default async function handler(req, res) {
         "Create exactly four SAQs with five marks each and one LAQ with twenty marks.",
         "Questions must require application, reasoning, comparison or justified clinical decisions, not simple recall.",
         "Each answer must be structured, proportionate to marks, clinically accurate and concise.",
+        "Use the same source material and avoid repeating the exact MCQ stems. Source material:\n" + context.slice(0, 14000),
         'Schema: {"saqs":[{"question":"...","model_answer":"..."}],"laqs":[{"question":"...","model_answer":"..."}]}',
       ].join("\n");
       let essays = { saqs: [], laqs: [] };
@@ -230,14 +238,20 @@ export default async function handler(req, res) {
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       const title = "Weekly " + unit + " Exam - " + date;
       const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 65) + "-" + randomBytes(4).toString("hex");
+      const year = yearOf(unit) || requestedYear || 0;
+      const unitRows = group.unitId ? [] : await sql.query("SELECT id FROM public.units WHERE legacy_category=$1 LIMIT 1", [unit]);
+      const unitId = group.unitId || unitRows[0]?.id || null;
+      const sourceIds = [...new Set(unitArticles.map((x) => x.id).concat(unitBanks.map((x) => x.id)).filter(Boolean))];
+      let generationKey = "weekly:" + isoWeekKey() + ":" + unit.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+      if (force) generationKey += ":manual:" + randomBytes(3).toString("hex");
       let mcqId = null, essayId = null;
       try {
         const mcq = await sql.query(
-          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password) VALUES($1,$2,$3::jsonb,false,$4,$5,$6) RETURNING id,title",
-          [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({ type: "weekly_exam", unit, review: "Independent Gemini review passed", generated_at: new Date().toISOString() }), "Weekly Exam: " + unit, password],
+          "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit,exam_year,exam_type,unit_id,source_type,source_reference,generation_key,verification_status,contains_answer_key,answer_key_verified,requires_review,confidence_score) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,'weekly',$9,'ai_generated_weekly',$10,$11,'reviewed',true,true,false,0.9) ON CONFLICT (generation_key) WHERE generation_key IS NOT NULL DO NOTHING RETURNING id,title",
+          [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({ type: "weekly_exam", year, unit, layout, source_ids: sourceIds, review: "Independent Gemini review passed", generated_at: new Date().toISOString() }), "Weekly Exam: " + unit, password, unit.replace(/^Year\s+\d+\s*:\s*/i, ""), year ? "Year " + year : "", unitId, JSON.stringify(sourceIds), generationKey],
         );
         mcqId = mcq[0]?.id;
-        if (!mcqId) throw new Error("MCQ paper could not be saved.");
+        if (!mcqId) { skipped.push(unit + ": an exam already exists for this unit this week."); continue; }
         const essay = await sql.query(
           "INSERT INTO public.essays(title,category,short_answer_questions,long_answer_questions,published,article_id) VALUES($1,$2,$3::jsonb,$4::jsonb,false,NULL) RETURNING id",
           [title + " (Sections B & C)", "Weekly Exam: " + unit, JSON.stringify(essays.saqs), JSON.stringify(essays.laqs)],
@@ -246,7 +260,7 @@ export default async function handler(req, res) {
         if (!essayId) throw new Error("Written paper could not be saved.");
         await sql.query("UPDATE public.essays SET published=true,updated_at=now() WHERE id=$1", [essayId]);
         await sql.query("UPDATE public.mcq_sets SET published=true,updated_at=now() WHERE id=$1", [mcqId]);
-        created.push({ unit, exam_id: mcqId, title: mcq[0].title, mcq_count: questions.length, saq_count: essays.saqs.length, laq_count: essays.laqs.length });
+        created.push({ unit, year, exam_id: mcqId, essay_id: essayId, title: mcq[0].title, mcq_count: questions.length, saq_count: essays.saqs.length, laq_count: essays.laqs.length, layout });
       } catch (error) {
         if (essayId) await sql.query("DELETE FROM public.essays WHERE id=$1", [essayId]).catch(() => {});
         if (mcqId) await sql.query("DELETE FROM public.mcq_sets WHERE id=$1", [mcqId]).catch(() => {});
