@@ -22,6 +22,14 @@ function wordCount(text) {
   return plain(text).split(/\s+/).filter(Boolean).length;
 }
 
+function metaTitle(article) {
+  const source = String(article.title || article.meta_title || "Medical study notes").replace(/\\s+/g, " ").trim();
+  if (source.length <= 60) return source;
+  const cut = source.slice(0, 60);
+  const boundary = cut.lastIndexOf(" ");
+  return (boundary > 35 ? cut.slice(0, boundary) : cut).replace(/[|,:;\\s]+$/, "");
+}
+
 function metaDescription(article, candidate, drafted) {
   const existing = String(drafted?.description || article.meta_description || "").replace(/\s+/g, " ").trim();
   const source = existing.length >= 60 ? existing : plain(candidate).slice(0, 155);
@@ -90,7 +98,7 @@ export default async function handler(req, res) {
     const passed = review.status === "passed" && Boolean(review.content);
     const finalContent = passed ? review.content : String(article.content || "");
     const image = firstImage(finalContent) || article.featured_image || article.og_image_url || null;
-    const metaTitle = String(article.meta_title || article.title || "Medical study notes").trim().slice(0, 60);
+    const metaTitleValue = metaTitle(article);
     const metaDesc = metaDescription(article, finalContent, null);
     const beforeWords = wordCount(article.content);
     const afterWords = wordCount(finalContent);
@@ -109,7 +117,7 @@ export default async function handler(req, res) {
       // Optimistic content check prevents an AI review from overwriting an administrator's concurrent edit.
       const savedArticle = await sql.query(
         "UPDATE public.articles SET content=$1,meta_title=$2,meta_description=$3,featured_image=COALESCE(NULLIF(featured_image,''),$4),og_image_url=COALESCE(NULLIF(og_image_url,''),$4),reading_time_minutes=$5,updated_at=now() WHERE id=$6 AND content=$7 AND updated_at IS NOT DISTINCT FROM $8 RETURNING id",
-        [finalContent, metaTitle, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ""), article.updated_at],
+        [finalContent, metaTitleValue, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ""), article.updated_at],
       );
       if (!savedArticle.length) {
         changes.changed = false;
