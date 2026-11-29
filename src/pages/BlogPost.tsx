@@ -762,30 +762,30 @@ function LockedSection({ lines }: { lines: string[] }) {
 function structuredExamHtmlToText(html: string): string {
   return decodeEntities(
     String(html || "")
-      .replace(/<!--[\\s\\S]*?-->/g, "")
-      .replace(/<img\\b[^>]*alt=["']([^"']*)["'][^>]*>/gi, " [Image: $1] ")
-      .replace(/<br\\s*\\/?\\s*>|<hr\\b[^>]*>/gi, "\n")
-      .replace(/<li\\b[^>]*>/gi, "- ")
-      .replace(/<\\/(?:p|div|section|article|h[1-6]|li|tr|blockquote|ul|ol|table)>/gi, "\n")
-      .replace(/<\\/(?:td|th)>/gi, " | ")
+      .replace(/<!--[\s\S]*?-->/g, "")
+      .replace(/<img\b[^>]*alt=["']([^"']*)["'][^>]*>/gi, " [Image: $1] ")
+      .replace(/<br\s*\/?\s*>|<hr\b[^>]*>/gi, "\n")
+      .replace(/<li\b[^>]*>/gi, "- ")
+      .replace(/<\/(?:p|div|section|article|h[1-6]|li|tr|blockquote|ul|ol|table)>/gi, "\n")
+      .replace(/<\/(?:td|th)>/gi, " | ")
       .replace(/<[^>]+>/g, "")
       .replace(/&nbsp;/gi, " ")
-  ).replace(/[ \\t]+\\n/g, "\n").replace(/\\n[ \\t]+/g, "\n")
-    .replace(/\\n{3,}/g, "\n\n").trim();
+  ).replace(/[ \t]+\n/g, "\n").replace(/\n[ \t]+/g, "\n")
+    .replace(/\n{3,}/g, "\n\n").trim();
 }
 
 type ArticleContentProps = { content: string; articleId: string; category: string; title?: string; contentKind?: string };
 /** Short-answer papers in the standard layout get question cards; everything else goes through the line-by-line renderer below. */
 const ArticleContent = memo(function ArticleContent(props: ArticleContentProps) {
-  const hasStructuredHtml = /<\\/(?:h[1-6]|p|ul|ol|table|figure|section|div)>/i.test(props.content);
+  const hasStructuredHtml = /<\/(?:h[1-6]|p|ul|ol|table|figure|section|div)>/i.test(props.content);
   const plainContent = hasStructuredHtml ? stripRichText(props.content) : props.content;
   const inferredLayout = inferArticleLayout(props.title || "", props.contentKind || "", plainContent);
   const hasMarkedModelAnswers =
-    /\\b(?:model\\s+answers?|suggested\\s+answers?|answers?)\\s*[:：]/i.test(plainContent) &&
-    /\\bmarks?\\b/i.test(plainContent) &&
-    /(?:\\bquestion\\s*\\d+|(?:^|\\n)\\s*\\d+[.)]\\s+.{8,})/im.test(plainContent);
+    /\b(?:model\s+answers?|suggested\s+answers?|answers?)\s*[:：]/i.test(plainContent) &&
+    /\bmarks?\b/i.test(plainContent) &&
+    /(?:\bquestion\s*\d+|(?:^|\n)\s*\d+[.)]\s+.{8,})/im.test(plainContent);
   const isEssayPaper = inferredLayout === "essay" ||
-    (hasMarkedModelAnswers && !/\\b(?:MCQs?|multiple[- ]choice)\\b/i.test(\`\${props.title || ""} \${props.contentKind || ""}\`));
+    (hasMarkedModelAnswers && !/\b(?:MCQs?|multiple[- ]choice)\b/i.test(`${props.title || ""} ${props.contentKind || ""}`));
   const renderStructuredPaper = hasStructuredHtml &&
     (inferredLayout === "essay" || inferredLayout === "mixed" || inferredLayout === "mcq" || hasMarkedModelAnswers);
   const [safeHtml, setSafeHtml] = useState<{ source: string; html: string } | null>(null);
