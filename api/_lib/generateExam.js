@@ -117,7 +117,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     "Obstetrics and Gynaecology", "Mental Health/Psychiatry",
   ]);
   const year1Units = new Set([
-    "Anatomy", "Aponeurosis - Anatomy", "Aponeurosis - Histology", "Aponeurosis - Embryology",
+    "Anatomy", "Gross Anatomy Head and Neck", "Embryology", "Aponeurosis - Anatomy", "Aponeurosis - Histology", "Aponeurosis - Embryology",
   ]);
 
   for (const article of imageArticles) {
