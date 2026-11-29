@@ -176,9 +176,12 @@ export default async function handler(req,res) {
       const titleHint=customTitle||safe.split(/\r?\n/).map((x)=>cleanHeading(x)).find((x)=>x.length>2)?.slice(0,140)||"Medical study topic";
       const blueprint=getArticleBlueprint(titleHint,category,safe.slice(0,1800));
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
+      const rolePrompt=type==="article"
+        ? "Grok (xAI) is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
+        : "You are Gemini, the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim to be Grok or treat this as a new initial draft.";
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
-        "Write the initial article as Grok (xAI). The complete article will be independently checked and, if needed, edited by Gemini before it is returned to the administrator.",
+        rolePrompt,
         "Use this subject-aware blueprint and adapt it to the exact topic: "+formatArticleBlueprint(blueprint),
         "Use British spelling. Put a clear title on the first line. Then include ## Summary, ## Key Points, ## Detailed Notes with numbered subsections, and ## Practice Questions.",
         "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Format each as a heading such as ### Question 1, followed by its answer and explanation. Never generate generic placeholder questions.",
