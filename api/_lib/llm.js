@@ -4,7 +4,7 @@ const list = (v) => {
   const raw = String(v ?? "").trim();
   if (!raw) return [];
   try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return [...new Set(parsed.map((key) => String(key).trim()).filter(Boolean))]; } catch {}
-  return [...new Set(raw.split(/[\\s,;]+/).map((key) => key.trim()).filter(Boolean))];
+  return [...new Set(raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean))];
 };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let turn = 0;
