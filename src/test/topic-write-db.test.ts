@@ -23,6 +23,9 @@ const validPage = {
 };
 const validDeep = {
   checked: new Date().toISOString().slice(0, 10),
+  reviewStatus: "passed",
+  reviewModel: "gemini-test",
+  reviewedAt: new Date().toISOString().slice(0, 10),
   sections: Array.from({ length: 7 }, (_, i) => ({ title: "Section " + i })),
   vivas: Array.from({ length: 12 }, (_, i) => ({ question: "Viva " + i })),
   mcqs: Array.from({ length: 6 }, (_, i) => ({ question: "MCQ " + i })),
