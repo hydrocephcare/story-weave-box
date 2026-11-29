@@ -1,11 +1,11 @@
 import { neon } from "@neondatabase/serverless";
 import { verifyNeonToken, isNeonAdmin } from "./neonAdmin.js";
 
-const clean = (v) => String(v ?? "").replace(/\\s+/g, " ").trim();
+const clean = (v) => String(v ?? "").replace(/\s+/g, " ").trim();
 const slugify = (v) => clean(v).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 100);
 
 async function auth(req) {
-  const token = String(req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
+  const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
   if (!token || !(await isNeonAdmin(token))) return null;
   const user = await verifyNeonToken(token);
   return user ? { token, user } : null;
