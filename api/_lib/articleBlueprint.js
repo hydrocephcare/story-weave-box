@@ -1,4 +1,4 @@
-const DISEASE_TERMS = /\b(disease|disorder|syndrome|cancer|carcinoma|malignancy|infection|failure|ulcer|pneumonia|hepatitis|nephritis|stroke|diabetes|asthma|tuberculosis|pre-?eclampsia|eclampsia|sepsis|shock)\b/i;
+const DISEASE_TERMS = /\b(disease|disorder|syndrome|cancer|carcinoma|malignancy|infection|failure|ulcer|pneumonia|hepatitis|nephritis|stroke|diabetes|asthma|tuberculosis|pre-?eclampsia|eclampsia|sepsis|shock|PUD|COPD|CKD|AKI|CHF|ACS|MI|TB|HIV)\b/i;
 const FOCUSED_TERMS = /\b(score|scale|sign|symptom|tenderness|rigidity|guarding|reflex|test|criteria|grading|staging|index|formula|range|maneuver|manoeuvre|single procedure|single investigation|interpretation|comparison)\b/i;
 
 const AREAS = {
@@ -115,10 +115,10 @@ const AREAS = {
   ]
 };
 
-function detectDomain(title, category, topic) {
+function detectDomain(title, category) {
   const t = String(title || "").toLowerCase();
   const c = String(category || "").toLowerCase();
-  const all = (t + " " + c + " " + String(topic || "").toLowerCase());
+  const all = t + " " + c;
   if (/\b(anatomy|histology|embryology|gross structure|anatomical)\b/.test(all)) return "anatomy";
   if (/\b(pharmacology|pharmacokinetics|pharmacodynamics|drug|medication|antibiotic|anticoagulant|analgesic)\b/.test(all)) return "pharmacology";
   if (/\b(microbiology|bacteri|virus|viral|fung|parasite|protozo|organism)\b/.test(all)) return "microbiology";
@@ -134,11 +134,11 @@ function detectDomain(title, category, topic) {
   return "clinical";
 }
 
-export function getArticleBlueprint(title, category = "", topic = "") {
+export function getArticleBlueprint(title, category = "") {
   const titleText = String(title || "").trim();
   const categoryText = String(category || "").trim();
-  const domain = detectDomain(titleText, categoryText, topic);
-  const disease = DISEASE_TERMS.test(titleText + " " + String(topic || ""));
+  const domain = detectDomain(titleText, categoryText);
+  const disease = DISEASE_TERMS.test(titleText + " " + categoryText);
   const focused = !disease && FOCUSED_TERMS.test(titleText);
   const scope = disease ? "comprehensive" : focused ? "focused" : "standard";
   const minimum = scope === "comprehensive"
