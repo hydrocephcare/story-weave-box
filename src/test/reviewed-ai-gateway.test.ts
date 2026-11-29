@@ -13,7 +13,7 @@ describe("single-charge reviewed AI gateway", () => {
     const result = await askReviewedModel("draft prompt", {
       env: {
         OMPATH_SUPABASE_AI_URL: "https://gateway.example.invalid",
-        OMPATH_SUPABASE_AI_TOKEN: "test-token",
+        OMPATH_SUPABASE_AI_TOKEN: "Bearer test-token",
         OMPATH_AI_FEATURE: "ai_flashcard_generation",
       },
       fetchImpl,
@@ -23,6 +23,8 @@ describe("single-charge reviewed AI gateway", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(1);
     const [, request] = fetchImpl.mock.calls[0];
     const body = JSON.parse(request.body);
+    expect(new Headers(request.headers).get("x-neon-authorization")).toBe("test-token");
+    expect(new Headers(request.headers).get("authorization")).toBe("Bearer test-token");
     expect(body.task).toBe("reviewed_provider_call");
     expect(body.feature).toBe("ai_flashcard_generation");
     expect(body.prompt).toBe("draft prompt");
