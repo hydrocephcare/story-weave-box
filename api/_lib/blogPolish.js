@@ -9,9 +9,8 @@ import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { plain } from "./blogPolishCore.js";
 
-const DAILY_CAP = Number(process.env.POLISH_DAILY_CAP || 40);
 const hits = new Map();
-const LIMIT = 40;
+const LIMIT = 120;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 function firstImage(content) {
@@ -28,7 +27,7 @@ function wordCount(text) {
 function metaDescription(article, candidate, drafted) {
   const existing = String(drafted?.description || article.meta_description || "").replace(/\s+/g, " ").trim();
   const source = existing.length >= 60 ? existing : plain(candidate).slice(0, 155);
-  return source.slice(0, 160).replace(/\s+\S*$/, "").replace(/[,:;\s]+$/, "") + (source.length > 160 ? "." : "");
+  if (source.length <= 160) return source;\n  return source.slice(0, 159).replace(/\s+\S*$/, "").replace(/[,:;\s]+$/, "") + "…";
 }
 
 export default async function handler(req, res) {
@@ -77,9 +76,6 @@ export default async function handler(req, res) {
       [id],
     );
   } else {
-    const since = new Date(); since.setUTCHours(0, 0, 0, 0);
-    const used = await sql.query("SELECT count(*)::int AS count FROM public.blog_polish WHERE created_at >= $1", [since.toISOString()]);
-    if (Number(used[0]?.count || 0) >= DAILY_CAP && !workflow) return res.status(429).json({ status: "busy", more: false });
     claimed = await sql.query(
       "INSERT INTO public.blog_polish (article_id,status,open_count,last_opened_at) VALUES ($1,'working',1,now()) ON CONFLICT (article_id) DO NOTHING RETURNING article_id",
       [id],
@@ -158,7 +154,7 @@ export default async function handler(req, res) {
     const saved = await sql.query(
       `UPDATE public.blog_polish SET
         title=COALESCE($2,title), description=COALESCE($3,description), content=$4,
-        verdict=COALESCE(verdict,'keep'), reason=$5, status='done', model=$6,
+        verdict=CASE WHEN $7='passed' THEN 'keep' ELSE COALESCE(verdict,'review') END, reason=$5, status='done', model=$6,
         ai_review_status=$7, ai_review_model=$8, ai_reviewed_at=$9,
         ai_review_issues=$10::jsonb, verification_count=verification_count+1,
         last_changes=$11::jsonb,
