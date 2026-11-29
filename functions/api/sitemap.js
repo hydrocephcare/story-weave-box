@@ -1,4 +1,4 @@
 import handler from "../../api/sitemap.js";
-import { runVercelHandler } from "../_lib/vercel-adapter.js";
+import { runCloudflarePagesHandler } from "../_lib/cloudflare-pages-handler.js";
 
-export const onRequest = ({ request, env }) => runVercelHandler(handler, request, env);
+export const onRequest = ({ request, env }) => runCloudflarePagesHandler(handler, request, env);

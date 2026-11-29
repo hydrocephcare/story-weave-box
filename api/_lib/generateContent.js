@@ -1,6 +1,7 @@
 import { isNeonAdmin } from "./neonAdmin.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { askModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, askGeminiModel, askGrokModel } from "../../supabase/functions/_shared/topicAi.js";
+import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 
@@ -32,18 +33,29 @@ function inferCategory(notes) {
   return "Uncategorized";
 }
 function normalizeArticleOutput(raw) {
-  const cleaned=String(raw||"").replace(/```[\s\S]*?```/g,"").trim();
+  const cleaned=String(raw||"").replace(/\x60{3}[\s\S]*?\x60{3}/g,"").trim();
   const lines=cleaned.split("\n");
-  const first=lines.find((x)=>x.trim())||"Study Article";
+  const firstIndex=lines.findIndex((x)=>x.trim());
+  const first=lines[firstIndex]||"Study Article";
   const title=cleanHeading(first)||"Study Article";
-  let body=lines.slice(lines[0]?.trim()===first.trim()?1:0).join("\n").trim().replace(/^#\s+/gm,"## ");
-  if(/^##\s+Summary\b/im.test(body)&&/^##\s+Key Points\b/im.test(body)&&/^##\s+Detailed Notes\b/im.test(body)&&/^##\s+Practice Questions\b/im.test(body))return {title,content:body};
-  const paragraphs=body.split(/\n\s*\n/).map(compact).filter(Boolean);
-  const summary=paragraphs[0]||"High-yield summary not provided.";
-  const keyPoints=paragraphs.flatMap((p)=>p.split(/(?<=[.!?])\s+/)).map((x)=>x.trim()).filter((x)=>x.length>25).slice(0,8).map((x)=>"- "+x);
-  const detailed=paragraphs.slice(1).join("\n\n")||summary;
-  const practice=[1,2,3,4,5,6,7,8].map((n)=>n+". Explain a clinically important aspect of "+title+". → Provide the key mechanism, finding or management principle.");
-  return {title,content:["## Summary",summary,"","## Key Points",...(keyPoints.length?keyPoints:["- Add high-yield points for this topic."]),"","## Detailed Notes",detailed,"","## Practice Questions",...practice].join("\n")};
+  let body=lines.filter((_,i)=>i!==firstIndex).join("\n").trim().replace(/^#\s+/gm,"## ");
+  const sections=body.split(/(?=^##\s+)/m).filter((x)=>x.trim());
+  const sectionMap={};
+  for(const section of sections){
+    const match=section.match(/^##\s+([^\n]+)\n?([\s\S]*)$/);
+    if(match)sectionMap[cleanHeading(match[1]).toLowerCase()]=String(match[2]||"").trim();
+  }
+  const summary=sectionMap.summary||"";
+  const keyPoints=sectionMap["key points"]||"";
+  const detailed=sectionMap["detailed notes"]||sections.filter((x)=>!/^##\s+(summary|key points|practice questions|exam questions)\b/i.test(x)).join("\n\n").trim()||body;
+  const practice=sectionMap["practice questions"]||sectionMap["exam questions"]||"";
+  if(summary&&keyPoints&&detailed&&practice)return {title,content:body};
+  const paragraphs=body.split(/\n\s*\n/).map((x)=>x.trim()).filter(Boolean);
+  const summaryText=summary||paragraphs[0]||"";
+  const keyText=keyPoints||paragraphs.flatMap((p)=>p.split(/(?<=[.!?])\s+/)).map((x)=>x.trim()).filter((x)=>x.length>35).slice(0,8).map((x)=>"- "+x).join("\n");
+  const parts=["## Summary",summaryText,"","## Key Points",keyText||"- Key points should be derived from the detailed notes.","","## Detailed Notes",detailed];
+  if(practice)parts.push("","## Practice Questions",practice);
+  return {title,content:parts.join("\n")};
 }
 function parseMcqs(raw,count) {
   const match=String(raw||"").match(/\[[\s\S]*\]/);
@@ -74,20 +86,61 @@ async function callAI(messages,env,{plain=false,maxTokens=6000,timeoutMs=60000}=
   if(!out?.text?.trim())throw new Error("Supabase AI returned an empty response.");
   return out.text;
 }
-async function generateReviewedArticle(messages,customTitle,env) {
-  const base=messages.map(m=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  let corrections=[];
+function articleCoverageIssues(article, blueprint) {
+  const content=String(article.content||"");
+  const words=content.trim().split(/\s+/).filter(Boolean).length;
+  const sections=(content.match(/^#{2,4}\s+\d+[\.)]?\s+.+/gm)||[]).length;
+  const questions=(content.match(/^#{3,4}\s*(?:Question|Q)\s*\d+/gim)||[]).length;
+  const questionBlocks=content.split(/^#{3,4}\s*(?:Question|Q)\s*\d+[^\n]*\n/gim).slice(1);
+  const answeredQuestions=questionBlocks.filter((block)=>/\*\*Answer:?\*\*|(?:^|\n)\s*Answer:/i.test(block)&&/\*\*Explanation:?\*\*|(?:^|\n)\s*Explanation:/i.test(block)).length;
+  const missing=[];
+  if(words<blueprint.minimumWords)missing.push(words+" words; minimum "+blueprint.minimumWords);
+  if(sections<blueprint.minimumSections)missing.push(sections+" numbered sections; minimum "+blueprint.minimumSections);
+  if(questions<blueprint.minimumQuestions)missing.push(questions+" question headings; minimum "+blueprint.minimumQuestions);
+  if(answeredQuestions<blueprint.minimumQuestions)missing.push(answeredQuestions+" fully answered questions; minimum "+blueprint.minimumQuestions);
+  if(!missing.length)return [];
+  return [{
+    severity:"medium",
+    where:"subject-specific article coverage",
+    problem:"The "+blueprint.scope+" "+blueprint.domain+" article is incomplete: "+missing.join(", ")+".",
+    fix:"Complete the subject blueprint areas: "+blueprint.requiredAreas.join("; ")+". Add "+blueprint.questionRange+" genuine, topic-specific questions with answers and explanations. Do not invent generic placeholder questions."
+  }];
+}
+
+async function generateReviewedArticle(messages,customTitle,env,blueprint,initialProvider="grok") {
+  const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
+  const generated=initialProvider==="grok"
+    ? await askGrokModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
+    : await askGeminiModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
+  let article=normalizeArticleOutput(generated.text);
+  if(customTitle)article.title=customTitle;
+  let lastReview=null;
   for(let round=0;round<=2;round++){
-    const prompt=base+(corrections.length?"\n\nCLINICAL REVIEW FINDINGS — CORRECT EACH ITEM:\n- "+corrections.join("\n- ")+"\nPreserve structure and correct only what is necessary.":"");
-    const generated=await askGroqModel(prompt,{env,plain:true,maxTokens:8000,timeoutMs:65000});
-    const article=normalizeArticleOutput(generated.text);
+    const clinical=await checkContent({title:article.title,kind:"medical education article",text:article.content,env,timeoutMs:55000,coveragePlan:formatArticleBlueprint(blueprint)});
+    const coverage=articleCoverageIssues(article,blueprint);
+    const issues=[...(clinical.issues||[]),...coverage];
+    lastReview=clinical;
+    if(!issues.length){
+      return {...article,aiReview:{status:"passed",generator:initialProvider==="grok"?(generated.model||"Grok (xAI)"):"Original source refined by Gemini",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
+    }
+    if(round===2){
+      throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
+    }
+    const repairPrompt=[
+      "You are Gemini, the medical education editor and proofreader. Grok (xAI) wrote the initial draft. You must correct and improve it.",
+      "Preserve accurate material, the author's intended scope, useful tables and every Markdown image. Do not invent doses, thresholds, references, statistics or guideline recommendations.",
+      "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
+      "Correct these verified clinical and coverage findings:",
+      ...issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" Correct/add: "+x.fix),
+      "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections.",
+      "Original Grok article:",
+      article.title+"\n\n"+article.content
+    ].join("\n\n");
+    const revised=await askGeminiModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
+    article=normalizeArticleOutput(revised.text);
     if(customTitle)article.title=customTitle;
-    const review=await checkContent({title:article.title,kind:"medical education article",text:article.content,env,timeoutMs:55000});
-    if(!review.issues?.length)return {...article,aiReview:{status:"passed",generator:generated.model,reviewer:review.model,reviewedAt:review.at,fixRounds:round}};
-    if(round===2)throw new Error("Clinical review held the article after two correction rounds: "+review.issues.map(x=>x.where+": "+x.problem).join(" | ").slice(0,500));
-    corrections=review.issues.map(x=>"["+x.severity+"] "+x.where+": "+x.problem+". Correct statement: "+x.fix);
   }
-  throw new Error("Clinical review did not approve this article.");
+  throw new Error("Gemini review did not approve this article: "+String(lastReview?.issues?.[0]?.problem||"unresolved quality gate"));
 }
 
 export default async function handler(req,res) {
@@ -124,10 +177,29 @@ export default async function handler(req,res) {
       try { return res.status(200).json(parseJson(raw)); } catch { return res.status(200).json({title:customTitle||"Untitled",content:notes,category:"Stories"}); }
     }
     if(type==="direct-article"||type==="article") {
-      messages=[{role:"system",content:"You are a medical education expert. Convert these notes into a comprehensive exam-focused study article in markdown. Title on first line. Include ## Summary, ## Key Points, ## Detailed Notes with ### subsections, and ## Practice Questions with at least 8 clinical Q→A lines. Use explanatory paragraphs, preserve all tables and content, do not use code fences. Do not fabricate facts, doses or references."},{role:"user",content:(customTitle?"Title: "+customTitle+"\n\n":"")+safe}];
-      if(type==="article") { const result=await generateReviewedArticle(messages,customTitle,env); return res.status(200).json(result); }
-      raw=await callAI(messages,env,{plain:true,maxTokens:9000});
-      const result=normalizeArticleOutput(raw); if(customTitle)result.title=customTitle;
+      const category=String(body.category||inferCategory(safe)||"Uncategorized");
+      const titleHint=customTitle||safe.split(/\r?\n/).map((x)=>cleanHeading(x)).find((x)=>x.length>2)?.slice(0,140)||"Medical study topic";
+      const blueprint=getArticleBlueprint(titleHint,category);
+      const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
+      const rolePrompt=type==="article"
+        ? "Grok (xAI) is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
+        : "You are Gemini, the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim to be Grok or treat this as a new initial draft.";
+      const systemPrompt=[
+        "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
+        rolePrompt,
+        "Use this subject-aware blueprint and adapt it to the exact topic: "+formatArticleBlueprint(blueprint),
+        "Use British spelling. Put a clear title on the first line. Then include ## Summary, ## Key Points, ## Detailed Notes with numbered subsections, and ## Practice Questions.",
+        "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Format each as a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections. Never generate generic placeholder questions.",
+        "Aim for "+wordRange+" meaningful words, expanding only when the topic requires it. Explain mechanisms and clinical reasoning, define specialist terms, preserve supplied tables and images, and do not pad.",
+        "Do not fabricate facts, references, statistics, guideline recommendations or drug doses. Qualify uncertainty and distinguish established facts from context-dependent practice.",
+        "Return Markdown only, no code fences and no JSON."
+      ].join("\n\n");
+      messages=[{role:"system",content:systemPrompt},{role:"user",content:(customTitle?"Title: "+customTitle+"\n\n":"")+"Category: "+category+"\n\nSource notes:\n"+safe}];
+      if(type==="article") {
+        const result=await generateReviewedArticle(messages,customTitle,env,blueprint);
+        return res.status(200).json(result);
+      }
+      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"gemini");
       return res.status(200).json(result);
     }
     if(type==="direct-mcqs"||type==="mcqs") {

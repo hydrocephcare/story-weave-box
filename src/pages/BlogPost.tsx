@@ -1,8 +1,8 @@
 import { useState, useEffect, useMemo, useLayoutEffect, useRef, forwardRef, memo } from "react";
 import DOMPurify from "dompurify";
 import { useReadLog } from "@/lib/readLog";
-import { looksScanned, scanFirst, tidiedText } from "@/lib/blogFix";
-import { applyPolish, getPolish, polishedIds, requestPolish, wantsPolish, type Polish } from "@/lib/blogPolish";
+import { looksScanned, scanFirst } from "@/lib/blogFix";
+import { applyPolish, getPolish, requestPolish, wantsPolish, type Polish } from "@/lib/blogPolish";
 import AdSlot from "@/components/AdSlot";
 import SideAds from "@/components/SideAds";
 import { normaliseParenOptions } from "@/lib/parenOptions";
@@ -481,7 +481,7 @@ function InArticleRelated({ articles }: { articles: any[] }) {
 }
 
 /* ─── Classic magazine-style article hero ─── */
-function ClassicHero(props: { imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; paperLine?: string; band?: boolean; aiReviewStatus?: string; verificationStatus?: string }) {
+function ClassicHero(props: { imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; paperLine?: string; band?: boolean; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
   return <ClassicHeroInner {...props} />;
 }
 
@@ -518,8 +518,8 @@ async function findClosestArticle(slugOrParam: string): Promise<{ id: string; ti
 
 /* ─── Classic hero: cinematic image with title + description overlaid ─── */
 function ClassicHeroInner({
-  title, image, imageHint, date, unit, shareUrl, description: rawDescription, category, summaryId, studyText, studyPath, articleId, minutes, paperLine, band, aiReviewStatus, verificationStatus,
-}: { band?: boolean; paperLine?: string; imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; aiReviewStatus?: string; verificationStatus?: string }) {
+  title, image, imageHint, date, unit, shareUrl, description: rawDescription, category, summaryId, studyText, studyPath, articleId, minutes, paperLine, band, aiReviewStatus, aiReviewCount, verificationStatus,
+}: { band?: boolean; paperLine?: string; imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
   const specificImage = image && !isGenericThumbnail(image) ? image : "";
   const topicImage = useTopicThumbnailInfo(title, category, !specificImage, imageHint || null);
   const heroImage = paperLine ? "" : specificImage || topicImage?.url || ""; // a past paper is a working page: no stock picture, straight to the questions
@@ -549,7 +549,8 @@ function ClassicHeroInner({
           <span className="inline-flex items-center gap-1.5"><Check className="h-4 w-4 text-emerald-500" aria-hidden /> Updated {date}</span>
           {minutes ? <span>· {minutes} min read</span> : null}
           {year ? <span>· Year {year}</span> : null}
-          {aiReviewStatus === "passed" ? <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-2.5 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300"><Check className="h-3.5 w-3.5" aria-hidden /> AI cross-checked by Gemini · not clinician-reviewed</span> : null}
+          {aiReviewStatus === "passed" && Number(aiReviewCount || 0) > 0 ? <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-2.5 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300"><Check className="h-3.5 w-3.5" aria-hidden /> Gemini cross-checked {aiReviewCount} {Number(aiReviewCount) === 1 ? "time" : "times"} · not clinician-reviewed</span> : null}
+          {aiReviewStatus === "held" && Number(aiReviewCount || 0) > 0 ? <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/5 px-2.5 py-1 text-xs font-semibold text-amber-700 dark:text-amber-300">Gemini checked {aiReviewCount} {Number(aiReviewCount) === 1 ? "time" : "times"} · correction pending</span> : null}
           {verificationStatus === "pending_review" ? <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/5 px-2.5 py-1 text-xs font-semibold text-amber-700 dark:text-amber-300">Pending academic review</span> : null}
         </p>
         <ShareButtons url={shareUrl} title={title} description={description} variant="full" className="mt-5" />
@@ -1406,6 +1407,7 @@ export default function BlogPost() {
   useEffect(() => { setQuickView(false); }, [slug]);
   const navigate = useNavigate();
   const location = useLocation();
+  const reviewTriggeredFor = useRef<string | null>(null);
   const { toast } = useToast();
   const { isAdmin, user } = useAuth();
   useHashFlash();
@@ -1784,31 +1786,21 @@ export default function BlogPost() {
 
         setNotFound(false);
         setArticle(scanFirst(a));
-        // a blog that has been tidied (headings, short paragraphs, lists) shows the tidied text; the stored one is never changed
-        void tidiedText(a.id).then((fixed) => { if (fixed) setArticle((cur) => (cur && cur.id === a.id && !polishedIds.has(a.id) ? { ...cur, content: fixed } : cur)); });
-        // Year 1 to 3: the polished copy (title, description, text) is shown when it exists. The first visitor to a blog starts the polish; everyone after gets it saved.
-        if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null })) {
+        // Show the latest saved review state, then trigger a silent fresh review on every human article access.
+        if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null }) && reviewTriggeredFor.current !== a.id) {
+          reviewTriggeredFor.current = a.id;
           void (async () => {
             let p = await getPolish(a.id);
             const show = (q: Polish | null) => { if (q) setArticle((cur) => (cur && cur.id === a.id ? applyPolish(cur, q) : cur)); };
             show(p);
-            // nothing yet, or a long page part-way: ask the server, and keep asking for the next piece while this page is open
-            const longWaiting = Boolean(p && p.status === "done" && !p.content && /left for later|too long|rejected in part/i.test(p.reason ?? "") && (a.content ?? "").length > 14000);
-            if (!p || p.status === "partial" || longWaiting) {
-              const here = window.location.pathname;
-              setPolishNote("Making this page cleaner…");
-              try {
-                let hiccups = 0;
-                for (let n = 0; n < 30; n++) {
-                  const r = await requestPolish(a.id, n > 0);
-                  if (r.hiccup && ++hiccups > 4) break; // the AI is busy: the next visit carries on
-                  if (r.status === "done" || r.status === "partial") { p = (await getPolish(a.id, true)) ?? p; show(p); }
-                  if (r.progress && r.more) setPolishNote(`Making this page cleaner… part ${r.progress.replace("/", " of ")}`);
-                  if ((!r.more && !r.hiccup) || window.location.pathname !== here) break;
-                  await new Promise((res) => setTimeout(res, r.hiccup ? 6000 : 500));
-                }
-              } finally { setPolishNote(""); }
-            }
+            const here = window.location.pathname;
+            const result = await requestPolish(a.id);
+            if (window.location.pathname !== here || result.status !== "done") return;
+            // Gemini writes approved corrections to articles.content. Re-fetch that row so this open page also receives the saved version.
+            const latest = await getArticleBySlugOrId(slug);
+            if (latest?.id === a.id) setArticle(scanFirst(latest));
+            p = await getPolish(a.id, true);
+            show(p);
           })();
         }
         const canonicalPath = buildBlogPath(a);
@@ -2072,6 +2064,7 @@ export default function BlogPost() {
       category={article.category}
       paperLine={paperLine}
       aiReviewStatus={(article as any).ai_review_status}
+      aiReviewCount={(article as any).ai_review_count}
       verificationStatus={(article as any).verification_status}
     />
   );

@@ -1,4 +1,4 @@
 import aiHandler from "../../api/ai.js";
-import { runVercelHandler } from "../_lib/vercel-adapter.js";
+import { runCloudflarePagesHandler } from "../_lib/cloudflare-pages-handler.js";
 
-export const onRequest = ({ request }) => runVercelHandler(aiHandler, request);
+export const onRequest = ({ request }) => runCloudflarePagesHandler(aiHandler, request);

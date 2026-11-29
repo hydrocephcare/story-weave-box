@@ -1,4 +1,9 @@
-/** Compatibility export retained while application imports are migrated. PostgREST queries and authentication now run through Neon. */
+/**
+ * Compatibility export retained while application imports are migrated.
+ * This is not a Supabase database client: `.from()` queries and authentication run through Neon.
+ * `.functions.invoke()` is reserved for stateless Supabase Edge Function processing.
+ * Never persist article bodies, drafts or article versions in Supabase DB or Storage.
+ */
 import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";

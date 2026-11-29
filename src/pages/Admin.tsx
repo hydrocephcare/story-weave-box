@@ -102,21 +102,21 @@ export default function Admin() {
   const [directPreviewCards, setDirectPreviewCards] = useState<{ question: string; answer: string }[] | null>(null);
   const [directPreviewMcqs, setDirectPreviewMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
 
-  const [batchArticle, setBatchArticle] = useState<{ title: string; content: string } | null>(null);
+  const [batchArticle, setBatchArticle] = useState<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } } | null>(null);
   const [batchCards, setBatchCards] = useState<{ question: string; answer: string }[] | null>(null);
   const [batchMcqs, setBatchMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
   const [batchCategory, setBatchCategory] = useState("");
   const [batchTitle, setBatchTitle] = useState("");
 
-  const [previewArticle, setPreviewArticle] = useState<{ title: string; content: string } | null>(null);
+  const [previewArticle, setPreviewArticle] = useState<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } } | null>(null);
   const [previewCards, setPreviewCards] = useState<{ question: string; answer: string }[] | null>(null);
   const [previewMcqs, setPreviewMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
   const [previewTitle, setPreviewTitle] = useState("");
   const [previewContent, setPreviewContent] = useState("");
 
-  const generateArticle = async (notesInput: string): Promise<{ title: string; content: string }> => {
+  const generateArticle = async (notesInput: string, categoryHint: string = category): Promise<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } }> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: notesInput, type: 'article', geminiKey, geminiKeys: geminiKeysAll },
+      body: { notes: notesInput, type: 'article', category: categoryHint, geminiKey, geminiKeys: geminiKeysAll },
     });
     if (error) throw new Error(error.message || "Failed to generate article");
     if (data?.error) throw new Error(data.error);
@@ -274,7 +274,7 @@ export default function Admin() {
     setLoading(true); setLoadingType("direct");
     try {
       if (directType === "article") {
-        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-article', geminiKey, title: directTitle.trim() } });
+        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-article', geminiKey, title: directTitle.trim(), category: directCategory } });
         if (error) throw new Error(error.message);
         if (data?.error) throw new Error(data.error);
         setDirectPreviewArticle({ title: data.title, content: data.content });
@@ -337,7 +337,7 @@ export default function Admin() {
       let cat = category;
       if (!cat) { cat = await autoCategorizе(notes); setCategory(cat); }
       if (type === "article") {
-        const result = await generateArticle(notes);
+        const result = await generateArticle(notes, cat);
         setPreviewArticle(result); setPreviewTitle(result.title); setPreviewContent(result.content); setPreviewCards(null); setPreviewMcqs(null);
       } else if (type === "mcqs") {
         const questions = await generateMcqs(notes, mcqCount);
@@ -346,7 +346,7 @@ export default function Admin() {
         const cards = await generateFlashcards(notes, cardCount);
         setPreviewCards(cards); setPreviewTitle(buildSetTitle("Flashcards", notes, cat)); setPreviewArticle(null); setPreviewMcqs(null);
       }
-      toast({ title: "Content generated!" });
+      toast({ title: type === "article" ? "Grok draft reviewed by Gemini" : "Content generated!" });
     } catch (err: any) {
       toast({ title: "Error", description: err.message, variant: "destructive" });
     } finally { setLoading(false); setLoadingType(null); }
@@ -362,13 +362,13 @@ export default function Admin() {
       if (!cat) { cat = await autoCategorizе(notes); setCategory(cat); }
       setBatchCategory(cat);
       const [articleResult, flashcardResult, mcqResult] = await Promise.all([
-        genArticle ? generateArticle(notes) : Promise.resolve(null),
+        genArticle ? generateArticle(notes, cat) : Promise.resolve(null),
         genFlashcards ? generateFlashcards(notes, cardCount) : Promise.resolve(null),
         genMcqs ? generateMcqs(notes, mcqCount) : Promise.resolve(null),
       ]);
       setBatchArticle(articleResult); setBatchCards(flashcardResult); setBatchMcqs(mcqResult);
       setBatchTitle((articleResult as any)?.title || inferContentTitle(notes, "Study Notes"));
-      toast({ title: "Content generated! Review and publish below." });
+      toast({ title: genArticle ? "Grok draft reviewed by Gemini" : "Content generated!", description: "Review and publish below." });
     } catch (err: any) {
       toast({ title: "Error", description: err.message, variant: "destructive" });
     } finally { setLoading(false); setLoadingType(null); }
@@ -377,7 +377,7 @@ export default function Admin() {
   const handleRegenerateBatch = async (type: "article" | "flashcards" | "mcqs") => {
     setLoading(true); setLoadingType(type);
     try {
-      if (type === "article") { const r = await generateArticle(notes); setBatchArticle(r); setBatchTitle(r.title); }
+      if (type === "article") { const r = await generateArticle(notes, batchCategory || category); setBatchArticle(r); setBatchTitle(r.title); }
       else if (type === "flashcards") { setBatchCards(await generateFlashcards(notes, cardCount)); }
       else { setBatchMcqs(await generateMcqs(notes, mcqCount)); }
       toast({ title: `${type} regenerated!` });
@@ -578,6 +578,7 @@ export default function Admin() {
                     <Button size="sm" variant="ghost" onClick={() => handleRegenerateBatch("article")} disabled={loading} className="gap-1 text-xs"><RefreshCw className="h-3 w-3" /> Regenerate</Button>
                   </div>
                   <p className="text-sm font-medium text-foreground">{batchArticle.title}</p>
+                  {batchArticle.aiReview?.status === "passed" && <p className="text-[11px] text-muted-foreground mt-1">Grok (xAI) draft · Gemini reviewed · {batchArticle.aiReview.subject} ({batchArticle.aiReview.scope})</p>}
                   <p className="text-xs text-muted-foreground mt-1">{batchArticle.content.slice(0, 150)}...</p>
                 </div>
               )}
@@ -631,6 +632,7 @@ export default function Admin() {
                 <h3 className="font-serif text-lg font-bold text-foreground">Article Preview</h3>
                 <Button size="sm" variant="ghost" onClick={() => handleGenerate("article")} disabled={loading} className="gap-1"><RefreshCw className="h-3 w-3" /> Regenerate</Button>
               </div>
+              {previewArticle.aiReview?.status === "passed" && <p className="mb-3 text-xs text-muted-foreground">Writer: {previewArticle.aiReview.generator} · Editor and reviewer: {previewArticle.aiReview.editor} · Coverage: {previewArticle.aiReview.subject} ({previewArticle.aiReview.scope}) · Gemini correction rounds: {previewArticle.aiReview.fixRounds}</p>}
               <Input value={previewTitle} onChange={(e) => setPreviewTitle(e.target.value)} className="mb-3 font-bold" placeholder="Title" />
               <Textarea value={previewContent} onChange={(e) => setPreviewContent(e.target.value)} className="mb-4 min-h-[200px]" />
               <div className="flex flex-wrap gap-3">
@@ -972,7 +974,7 @@ function RawContentTab({ geminiKey }: { geminiKey: string }) {
 
   const formatArticleWithGemini = async (article: Article) => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: (article as any).original_notes || article.content, type: 'direct-article', geminiKey, title: article.title },
+      body: { notes: (article as any).original_notes || article.content, type: 'direct-article', geminiKey, title: article.title, category: article.category },
     });
     if (error) throw new Error(error.message);
     if (data?.error) throw new Error(data.error);

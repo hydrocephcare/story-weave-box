@@ -24,10 +24,9 @@ describe("an empty label", () => {
     expect(dropEmptyLabels("*Intro.*\n**In short:**\n\n## 1. Heart\n\nText.")).not.toContain("In short");
     expect(dropEmptyLabels("**In short:** the heart pumps blood.\n\n## 1. Heart")).toContain("the heart pumps blood");
   });
-  it("is not shown on the page even when it was saved before", () => {
+  it("does not overlay legacy polished copy over the saved database article", () => {
     const body = `*Intro.*\n**In short:**\n\n## 1. Heart\n\n${"The heart pumps blood. ".repeat(20)}`;
-    const out = applyPolish({ id: "z1", title: "t", content: "old" }, { title: null, description: null, content: body, verdict: "keep", status: "done" });
-    expect(out.content).not.toContain("In short");
-    expect(out.content).toContain("The heart pumps blood");
+    const out = applyPolish({ id: "z1", title: "t", content: body }, { title: null, description: null, content: "legacy polished copy", verdict: "keep", status: "done", verification_count: 1 });
+    expect(out.content).toBe(body);
   });
 });

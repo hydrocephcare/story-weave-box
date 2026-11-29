@@ -2,7 +2,7 @@ import mainOgMeta from "../api/og-meta.ts";
 import { neon } from "@neondatabase/serverless";
 import ensureUser from "../api/_lib/ensureUser.js";
 import neonFunctions from "../api/neon-functions.js";
-import { runVercelHandler } from "./_lib/vercel-adapter.js";
+import { runCloudflarePagesHandler } from "./_lib/cloudflare-pages-handler.js";
 import { onRequest as aiChat } from "./api/ai-chat.js";
 import { onRequest as aiHistory } from "./api/ai-history.js";
 
@@ -38,13 +38,13 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested
   // function matcher accidentally omits /api/* routes.
-  if (path === "/api/ensure-user") return runVercelHandler(ensureUser, request);
-  if (path === "/api/neon-functions") return runVercelHandler(neonFunctions, request);
+  if (path === "/api/ensure-user") return runCloudflarePagesHandler(ensureUser, request);
+  if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);
   if (path === "/api/ai-chat") return aiChat(context as any);
   if (path === "/api/ai-history") return aiHistory(context as any);
 
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
-  // on Cloudflare instead of relying on Vercel rewrites.
+  // inside Cloudflare Pages Functions, with no external deployment rewrites.
   if (host !== "stories.ompathstudy.com") {
     if (!bot || url.searchParams.has("write") || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?)$/i.test(path)) return context.next();
     const target = new URL("/api/og-meta", request.url);

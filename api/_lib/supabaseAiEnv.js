@@ -1,3 +1,4 @@
+// Supabase is used here only as a technical AI gateway. The request may carry article text for model processing, but persistent article data belongs in Neon.
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
 

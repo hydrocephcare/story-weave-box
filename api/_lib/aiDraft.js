@@ -53,6 +53,7 @@ export async function health(req, res) {
   };
   const list = (v) => String(v || "").split(/[ ,\s]+/).filter(Boolean);
   const out = [];
+  for (const k of list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY)) out.push({ ...(await test("Grok", "https://api.x.ai/v1/models", k, (x) => ({ Authorization: `Bearer ${x}` }))), tail: k.slice(-4) });
   for (const k of list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY)) out.push({ ...(await test("Groq", "https://api.groq.com/openai/v1/models", k, (x) => ({ Authorization: `Bearer ${x}` }))), tail: k.slice(-4) });
   for (const k of list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY)) out.push({ ...(await test("Gemini", `https://generativelanguage.googleapis.com/v1beta/models?key=${k}`, k, () => ({}))), tail: k.slice(-4) });
   return res.status(200).json({ keys: out, writeKey: true });

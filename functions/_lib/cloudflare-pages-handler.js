@@ -1,5 +1,5 @@
-// Minimal Vercel-style request/response adapter for legacy API handlers running as Pages Functions.
-export async function runVercelHandler(handler, request, ...handlerArgs) {
+// Cloudflare Pages compatibility adapter for legacy Node-style API handlers. This runs inside Pages Functions; it does not invoke or depend on Vercel.
+export async function runCloudflarePagesHandler(handler, request, ...handlerArgs) {
   const url = new URL(request.url);
   const query = {};
   for (const [key, value] of url.searchParams) {

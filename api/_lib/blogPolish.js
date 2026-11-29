@@ -1,33 +1,52 @@
-// POST /api/ai-polish { id }: polishes a public medical education blog the first time anyone opens it, and keeps the result for everyone.
-//   - a clear title and a search description
-//   - notes in the style of the Year 4 notes (intro, numbered sections, practice questions); question banks and papers only laid out properly
-//   - a verdict (keep / review / irrelevant) that the admin can act on; nothing is ever deleted here
-// Very long pages are left to the batch job (scripts/blogs/polish-batch.mjs). The stored article is never changed: the result is saved in
-// blog_polish, which the page reads. Writing needs POLISH_WRITE_KEY in Vercel (made on /admin/polish): the database checks it, so the Supabase service key is not needed.
-import { askModel } from "../../supabase/functions/_shared/topicAi.js";
-import { metaFor, polishArticle, polishStep } from "./blogPolishRun.js";
+// POST /api/ai-polish { id }: runs a fresh Gemini editorial/clinical review whenever a real reader opens a public article.
+// Grok is used for the initial article draft; Gemini refines and independently checks the result on every later access.
+// Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
+import { plain } from "./blogPolishCore.js";
 
-const DAILY_CAP = Number(process.env.POLISH_DAILY_CAP || 40);
 const hits = new Map();
-const LIMIT = 20;
+const LIMIT = 120;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
+function firstImage(content) {
+  const text = String(content || "");
+  return text.match(/!\[[^\]]*\]\((https?:\/\/[^\s)]+)\)/i)?.[1]
+    || text.match(/<img[^>]+src=["'](https?:\/\/[^"']+)["'][^>]*>/i)?.[1]
+    || null;
+}
+
+function wordCount(text) {
+  return plain(text).split(/\s+/).filter(Boolean).length;
+}
+
+function metaTitle(article) {
+  const source = String(article.title || article.meta_title || "Medical study notes").replace(/\s+/g, " ").trim();
+  if (source.length <= 60) return source;
+  const cut = source.slice(0, 60);
+  const boundary = cut.lastIndexOf(" ");
+  return (boundary > 35 ? cut.slice(0, boundary) : cut).replace(/[|,:;\s]+$/, "");
+}
+
+function metaDescription(article, candidate, drafted) {
+  const existing = String(drafted?.description || article.meta_description || "").replace(/\s+/g, " ").trim();
+  const source = existing.length >= 60 ? existing : plain(candidate).slice(0, 155);
+  if (source.length <= 160) return source;
+  return source.slice(0, 159).replace(/\s+\S*$/, "").replace(/[,:;\s]+$/, "") + "…";
+}
 
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
-  const groq = process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY || "";
-  const gem = process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "";
   const workflow = await isTrustedBlogWorkflow(req.headers.authorization);
-  if (!workflow && (!groq.trim() || !gem.trim())) return res.status(503).json({ status: "unavailable" });
+  const gem = String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "").trim();
+  if (!gem) return res.status(503).json({ status: "unavailable", reason: "Gemini review is not configured." });
   const sql = getPolishSql();
   if (!(await hasPolishWriteKey())) return res.status(503).json({ status: "unavailable" });
-  const now = Date.now();
 
+  const now = Date.now();
   if (!workflow) {
     const ip = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
     const mine = (hits.get(ip) || []).filter((t) => now - t < 3_600_000);
@@ -40,100 +59,172 @@ export default async function handler(req, res) {
   const id = String(body.id ?? "");
   if (!UUID.test(id)) return res.status(400).json({ status: "invalid" });
 
-  // only public, published blogs
-  const got = await sql.query("SELECT id,title,category,content,original_notes,published,deleted_at,password_protected,scheduled_at FROM public.articles WHERE id=$1 LIMIT 1", [id]);
-  const a = got[0];
-  if (!a || !a.published || a.deleted_at || a.password_protected || (a.scheduled_at && new Date(a.scheduled_at).getTime() > Date.now())) return res.status(404).json({ status: "invalid" });
+  const got = await sql.query(
+    "SELECT id,title,category,content,original_notes,published,deleted_at,password_protected,scheduled_at,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes,updated_at FROM public.articles WHERE id=$1 LIMIT 1",
+    [id],
+  );
+  const article = got[0];
+  if (!article || !article.published || article.deleted_at || article.password_protected || (article.scheduled_at && new Date(article.scheduled_at).getTime() > Date.now())) {
+    return res.status(404).json({ status: "invalid" });
+  }
 
-  // already finished, or being worked on: nothing to do. A finished page is never polished again.
-  // (progress on a long page is kept at the top of its saved text as <!--parts:N-->, so no extra database column is needed)
-  const existing = (await sql.query("SELECT status,updated_at,content,title,reason,ai_review_status,verdict FROM public.blog_polish WHERE article_id=$1 LIMIT 1", [id]))[0];
-  const ageS = existing ? (now - new Date(existing.updated_at).getTime()) / 1000 : 0;
-  const long = String(a.content || "").length > 14000;
-  const marker = /^<!--parts:(\d+)(?::(\d+))?-->\n?/;
-  const doneParts = Number(existing?.content?.match(marker)?.[1] ?? 0);
-  const rawParts = Number(existing?.content?.match(marker)?.[2] ?? 0);
-  const saved = (existing?.content ?? "").replace(marker, "");
-  // a long page that is part-way carries on a few seconds after the last piece; a long page marked done before its text could be done starts now;
-  // anything else waits (a slow page an hour, a failure twelve hours)
-  const carryOn = existing?.status === "partial" && long; // no wait: the claim below is atomic, so two visitors can never work on the same page at once
-  const lateStart = existing?.status === "done" && !existing.content && long && /left for later|too long|rejected in part/i.test(existing.reason ?? "");
-  // a long page that had saved progress when the AI hiccuped carries on after a minute; any other failure waits twelve hours
-  const resumeFailed = existing?.status === "failed" && long && doneParts > 0 && ageS > 60;
-  const retryUnreviewed = existing?.status === "done" && existing.verdict !== "irrelevant" && existing.ai_review_status !== "passed" && ageS > 12 * 3600;
-  const retry = resumeFailed || retryUnreviewed || (existing?.status === "failed" && ageS > 12 * 3600) || (existing?.status === "partial" && !long && ageS > 3600) || (existing?.status === "working" && ageS > 720);
-  if (existing && !(carryOn || lateStart || retry)) return res.status(200).json({ status: existing.status, more: false });
+  const existing = (await sql.query(
+    "SELECT status,updated_at,title,description,content,reason,ai_review_status,verdict,verification_count,review_history FROM public.blog_polish WHERE article_id=$1 LIMIT 1",
+    [id],
+  ))[0];
 
-  // only when the AI has room: if several pages failed in the last half hour the keys have run out, so nobody is made to wait for nothing
-  const recent = new Date(now - 30 * 60_000).toISOString();
-  const failures = await sql.query("SELECT count(*)::int AS count FROM public.blog_polish WHERE status=$1 AND updated_at >= $2", ["failed", recent]);
-  if (Number(failures[0]?.count || 0) >= 3) return res.status(200).json({ status: existing?.status ?? "busy", more: false });
-
-  // a daily limit on new pages, so visitors cannot use up the AI quota
-  const since = new Date(); since.setUTCHours(0, 0, 0, 0);
-  const count = await sql.query("SELECT count(*)::int AS count FROM public.blog_polish WHERE created_at >= $1", [since.toISOString()]);
-  const used = Number(count[0]?.count || 0);
-  if (used >= DAILY_CAP && !existing && !workflow) return res.status(429).json({ status: "busy", more: false });
-
-  // claim it, so two visitors do not do the same page
+  // One active review per article. A later visit can always claim a fresh review after the previous one finishes.
   let claimed;
-  if (existing) claimed = await sql.query("UPDATE public.blog_polish SET status=$1, updated_at=now() WHERE article_id=$2 AND status=$3 RETURNING article_id", ["working", id, existing.status]);
-  else claimed = await sql.query("INSERT INTO public.blog_polish (article_id,status) VALUES ($1,$2) ON CONFLICT (article_id) DO NOTHING RETURNING article_id", [id, "working"]);
+  if (existing) {
+    claimed = await sql.query(
+      "UPDATE public.blog_polish SET status='working',open_count=open_count+1,last_opened_at=now(),updated_at=now() WHERE article_id=$1 AND (status<>'working' OR updated_at<now()-interval '5 minutes') RETURNING article_id",
+      [id],
+    );
+  } else {
+    claimed = await sql.query(
+      "INSERT INTO public.blog_polish (article_id,status,open_count,last_opened_at) VALUES ($1,'working',1,now()) ON CONFLICT (article_id) DO NOTHING RETURNING article_id",
+      [id],
+    );
+  }
   if (!claimed.length) return res.status(200).json({ status: "working", more: false });
 
   const env = supabaseAiEnv(req, { workflow });
-  const ask = (prompt, timeoutMs, maxTokens) => askModel(prompt, { env, timeoutMs, maxTokens, plain: true }).then((r) => r.text);
-  const save = async (row) => {
-    const allowed = new Set(["title","description","image_query","verdict","reason","model","content","status","ai_review_status","ai_review_model","ai_reviewed_at","ai_review_issues","parts_done"]);
-    const entries = Object.entries(row || {}).filter(([key, value]) => allowed.has(key) && value !== undefined);
-    if (!entries.length) return [];
-    const assignments = entries.map(([key], index) => `${key}=${index + 2}`);
-    return sql.query(`UPDATE public.blog_polish SET ${assignments.join(",")}, updated_at=now() WHERE article_id=$1 RETURNING article_id`, [id, ...entries.map(([, value]) => value)]);
-  };
+  const candidate = String(article.content || "");
 
   try {
-    if (!long) {
-      const r = await polishArticle(a, ask, { chunk: false });
-      if (r.status !== "done") {
-        await save({ title: r.title, description: r.description, image_query: r.image_query, content: null, verdict: r.verdict, reason: r.reason || null, status: "partial", ai_review_status: null, model: "groq" });
-        return res.status(200).json({ status: "partial", more: false });
+    // Grok writes the initial draft at publication. This access-triggered stage is Gemini-only:
+    // it refines and independently checks the current saved article without paying for a second Grok draft.
+    const review = await verifyBlogContent(article, candidate, env, { allowRepair: true, timeoutMs: 15000 });
+    const passed = review.status === "passed" && Boolean(review.content);
+    const finalContent = passed ? review.content : String(article.content || "");
+    const image = firstImage(finalContent) || article.featured_image || article.og_image_url || null;
+    const metaTitleValue = metaTitle(article);
+    const metaDesc = metaDescription(article, finalContent, null);
+    const beforeWords = wordCount(article.content);
+    const afterWords = wordCount(finalContent);
+    const changed = passed && finalContent !== String(article.content || "");
+    const changes = {
+      changed,
+      beforeWords,
+      afterWords,
+      summary: changed
+        ? "Gemini refined the saved article, corrected or clarified content, and added relevant teaching context."
+        : passed ? "Gemini completed the review; no material text change was required."
+          : "Review held. The published article was left unchanged.",
+    };
+
+    if (passed) {
+      // Optimistic content check prevents an AI review from overwriting an administrator's concurrent edit.
+      const savedArticle = await sql.query(
+        `WITH current_article AS MATERIALIZED (
+          SELECT id,title,content,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes
+          FROM public.articles
+          WHERE id=$6 AND content=$7 AND updated_at IS NOT DISTINCT FROM $8
+          FOR UPDATE
+        ),
+        updated AS (
+          UPDATE public.articles AS a
+          SET content=$1,meta_title=$2,meta_description=$3,
+              featured_image=COALESCE(NULLIF(a.featured_image,''),$4),
+              og_image_url=COALESCE(NULLIF(a.og_image_url,''),$4),
+              reading_time_minutes=$5,updated_at=now()
+          FROM current_article AS old
+          WHERE a.id=old.id
+          RETURNING a.id,
+            old.title AS previous_title,
+            old.content AS previous_content,
+            old.meta_title AS previous_meta_title,
+            old.meta_description AS previous_meta_description,
+            old.featured_image AS previous_featured_image,
+            old.og_image_url AS previous_og_image_url,
+            old.reading_time_minutes AS previous_reading_time_minutes
+        ),
+        versioned AS (
+          INSERT INTO app_private.article_versions
+            (article_id,version_number,title,content,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes,source,change_summary)
+          SELECT
+            u.id,
+            COALESCE((SELECT MAX(v.version_number)+1 FROM app_private.article_versions v WHERE v.article_id=u.id),1),
+            u.previous_title,u.previous_content,u.previous_meta_title,u.previous_meta_description,
+            u.previous_featured_image,u.previous_og_image_url,u.previous_reading_time_minutes,
+            'gemini_review',$9
+          FROM updated u
+          WHERE u.previous_content IS DISTINCT FROM $1
+          RETURNING article_id
+        ),
+        pruned AS (
+          DELETE FROM app_private.article_versions AS v
+          USING updated AS u
+          WHERE v.article_id=u.id
+            AND u.previous_content IS DISTINCT FROM $1
+            AND v.version_number <= COALESCE(
+              (SELECT MAX(existing.version_number) FROM app_private.article_versions AS existing WHERE existing.article_id=u.id),0
+            )-4
+          RETURNING v.id
+        )
+        SELECT id,
+          (SELECT COUNT(*) FROM versioned) AS versions_created,
+          (SELECT COUNT(*) FROM pruned) AS versions_pruned
+        FROM updated`,
+        [finalContent, metaTitleValue, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ''), article.updated_at, String(changes.summary || "Gemini correction")],
+      );
+      if (!savedArticle.length) {
+        changes.changed = false;
+        changes.summary = "A concurrent article edit was detected. No AI changes were saved; the next access can review the latest version.";
+        review.status = "held";
+        review.issues = [{ severity: "high", where: "concurrent edit", problem: "The article changed while the AI review was running.", fix: "Review the latest saved article version on the next access." }];
       }
-      const review = await verifyBlogContent(a, r.content, env, { allowRepair: true, timeoutMs: 22000 });
-      const reason = review.status === "held" ? "Gemini review held for automatic correction: " + (review.issues?.[0]?.problem || "review did not pass") : (r.reason || null);
-      await save({ title: r.title, description: r.description, image_query: r.image_query,
-        content: review.status === "passed" ? review.content : null, verdict: r.verdict, reason,
-        status: "done", model: "groq", ai_review_status: review.status, ai_review_model: review.model,
-        ai_reviewed_at: review.at, ai_review_issues: review.issues || [] });
-      return res.status(200).json({ status: "done", verified: review.status === "passed", more: false });
     }
-    // a long page: its title and description first (a small request), then a couple of pieces of the text on each visit
-    let row = {};
-    if (!existing?.title) {
-      const m = await metaFor(a, ask);
-      row = { title: m.title, description: m.description, image_query: m.image_query, verdict: m.verdict, reason: m.reason || null, model: "ai" };
-      if (m.verdict === "irrelevant") {
-        await save({ ...row, status: "done", ai_review_status: "held", ai_review_model: null, ai_reviewed_at: new Date().toISOString(),
-          ai_review_issues: [{ severity: "medium", where: "content type", problem: "This page was classified as not medical study material.", fix: "No medical verification or public-facing AI badge is applied." }] });
-        return res.status(200).json({ status: "done", more: false });
-      }
+
+    const finalPassed = review.status === "passed";
+    changes.issues_fixed = finalPassed ? (review.resolvedIssues || []) : [];
+    if (changes.issues_fixed.length) {
+      changes.summary = "Gemini corrected " + changes.issues_fixed.length + " identified issue(s), then re-checked the revised article.";
     }
-    const step = await polishStep(a, ask, { parts_done: doneParts, raw: rawParts, content: saved }, { budgetMs: existing?.title ? 36000 : 22000 });
-    const why = step.reason ? [step.reason].filter(Boolean).join(" | ") : (existing?.reason ?? null);
-    if (!step.finished) {
-      const partialText = "<!--parts:" + step.parts_done + ":" + (step.raw ?? 0) + "-->\n" + (step.content ?? "");
-      await save({ ...row, content: partialText, status: "partial", reason: (why ?? "").slice(0, 400) || null, ai_review_status: null });
-      return res.status(200).json({ status: "partial", more: true, hiccup: Boolean(step.hiccup), progress: step.parts_done + "/" + step.total });
-    }
-    const review = await verifyBlogContent(a, step.content, env, { allowRepair: true, timeoutMs: 22000 });
-    const reason = review.status === "held" ? "Gemini review held for automatic correction: " + (review.issues?.[0]?.problem || "review did not pass") : (why || null);
-    await save({ ...row, content: review.status === "passed" ? review.content : null, status: "done", reason,
-      ai_review_status: review.status, ai_review_model: review.model, ai_reviewed_at: review.at, ai_review_issues: review.issues || [] });
-    return res.status(200).json({ status: "done", verified: review.status === "passed", more: false, progress: step.parts_done + "/" + step.total });
-  } catch (e) {
-    // what is already done stays saved; the page is tried again later
-    // a long page keeps its progress and carries on; any other page waits before it is tried again
-    if (long && doneParts > 0) { await save({ status: "partial", reason: "the AI was busy; carrying on" }); return res.status(200).json({ status: "partial", more: false, hiccup: true }); }
-    await save({ status: "failed", reason: String(e?.message ?? "failed").slice(0, 200) });
-    return res.status(/429|503/.test(String(e?.message)) ? 429 : 502).json({ status: "failed", more: false });
+    const finalText = finalPassed ? finalContent : String(article.content || "");
+    const historyEntry = {
+      checked_at: review.at || new Date().toISOString(),
+      check_number: Number(existing?.verification_count || 0) + 1,
+      status: finalPassed ? "passed" : "held",
+      model: review.model || "Gemini",
+      changed: finalPassed && finalText !== String(article.content || ""),
+      issues_found: (review.issues || []).length,
+      issues_fixed: changes.issues_fixed.length,
+      summary: changes.summary,
+    };
+    const issuesJson = JSON.stringify(review.issues || []);
+    const changesJson = JSON.stringify(changes);
+    const historyJson = JSON.stringify(historyEntry);
+    const saved = await sql.query(
+      `UPDATE public.blog_polish SET
+        title=COALESCE($2,title), description=COALESCE($3,description), content=NULL,
+        verdict=CASE WHEN $6='passed' THEN 'keep' ELSE COALESCE(verdict,'review') END, reason=$4, status='done', model=$5,
+        ai_review_status=$6, ai_review_model=$7, ai_reviewed_at=$8,
+        ai_review_issues=$9::jsonb, verification_count=verification_count+1,
+        last_changes=$10::jsonb,
+        review_history=CASE
+          WHEN jsonb_array_length(COALESCE(review_history,'[]'::jsonb))>=25
+            THEN (COALESCE(review_history,'[]'::jsonb)-0)||jsonb_build_array($11::jsonb)
+          ELSE COALESCE(review_history,'[]'::jsonb)||jsonb_build_array($11::jsonb)
+        END,
+        updated_at=now()
+       WHERE article_id=$1 RETURNING verification_count`,
+      [id, metaTitle, metaDesc, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
+        "gemini", finalPassed ? "passed" : "held", review.model || "Gemini",
+        review.at || new Date().toISOString(), issuesJson, changesJson, historyJson],
+    );
+    return res.status(200).json({
+      status: "done",
+      verified: finalPassed,
+      verificationCount: Number(saved[0]?.verification_count || 0),
+      changed: Boolean(historyEntry.changed),
+      more: false,
+    });
+  } catch (error) {
+    await sql.query(
+      "UPDATE public.blog_polish SET status='failed',reason=$2,updated_at=now() WHERE article_id=$1",
+      [id, String(error?.message || "review failed").slice(0, 240)],
+    );
+    return res.status(/429|503/.test(String(error?.message || error)) ? 429 : 502).json({ status: "failed", more: false });
   }
 }
