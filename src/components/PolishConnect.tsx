@@ -58,7 +58,7 @@ export default function PolishConnect() {
       ) : (
         <div className="mt-3 space-y-2 text-sm">
           <p className="flex items-center gap-2">{config?.configured ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} Site-managed secret: {config?.configured ? "active in Neon" : "not configured"}</p>
-          <p className="flex items-center gap-2">{config?.aiReady ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} Grok and Gemini keys: {config?.aiReady ? "present in Cloudflare runtime" : "one or both missing"}</p>
+          <p className="flex items-center gap-2">{config?.aiReady ? <Check className="h-4 w-4 text-emerald-500" /> : <span className="h-2 w-2 rounded-full bg-amber-500" />} Grok and Gemini keys: {config?.aiReady ? "present in server runtime" : "one or both missing"}</p>
           {config?.updatedAt && <p className="text-xs text-muted-foreground">Last changed: {new Date(config.updatedAt).toLocaleString()}</p>}
         </div>
       )}
@@ -73,7 +73,7 @@ export default function PolishConnect() {
         <p className="font-semibold">How this works</p>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>The secret is stored in Neon and takes effect immediately when created or rotated here.</li>
-          <li>Cloudflare Production must have <strong>DATABASE_URL</strong>, <strong>XAI_API_KEYS</strong> and <strong>GEMINI_API_KEYS</strong>.</li>
+          <li>OmpathStudy server runtime must have <strong>DATABASE_URL</strong>, <strong>XAI_API_KEYS</strong> and <strong>GEMINI_API_KEYS</strong>.</li>
           <li>Article-open reviews are triggered by readers. They do not run on a timer or consume credits for articles nobody opens.</li>
           <li>The optional copied key is only for the local manual batch utility and protected provider-health checks.</li>
         </ul>
