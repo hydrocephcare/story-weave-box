@@ -21,6 +21,8 @@ let turn=0;
 const cooldown=new Map<string,number>();
 const publicAssistHits=new Map<string,number[]>();
 const publicTranscribeHits=new Map<string,number[]>();
+const searchPredictionHits=new Map<string,number[]>();
+const searchPredictionCache=new Map<string,{predictions:string[];expiresAt:number}>();
 const GEM=["gemini-3.8-flash","gemini-3.5-flash-lite"];
 const GROQ=["openai/gpt-oss-120b","openai/gpt-oss-20b"];
 const rotate=(a:any[],n:number,size:number)=>a.length?[...a.slice((n*size)%a.length),...a.slice(0,(n*size)%a.length)]:a;
@@ -346,8 +348,18 @@ Deno.serve(async(req:Request)=>{
   if(body.task==="search_predict") {
     const query=String(body.query??"").trim().slice(0,180);
     if(query.length<3)return reply({predictions:[]},200,origin);
+    const cacheKey=query.toLowerCase().replace(/\\s+/g," ").trim();
+    const now=Date.now();
+    const cached=searchPredictionCache.get(cacheKey);
+    if(cached&&cached.expiresAt>now)return reply({predictions:cached.predictions,cached:true},200,origin);
     const quota=await entitlement(token,"search_prediction");
     if(!quota.ok)return reply({predictions:[],quota_limited:true},200,origin);
+    let clientKey="unknown";
+    try { const {payload}=await jwtVerify(token,jwks!); clientKey=String(payload.sub||"unknown"); } catch {}
+    const recent=(searchPredictionHits.get(clientKey)||[]).filter((t)=>now-t<60_000);
+    if(recent.length>=30)return reply({predictions:[],rate_limited:true},200,origin);
+    recent.push(now);searchPredictionHits.set(clientKey,recent);
+    if(searchPredictionHits.size>5000)searchPredictionHits.clear();
     try {
       const prompt='You are a medical-study search query predictor. Do not answer the question. Infer the most likely medical subject and return only JSON: {"queries":[string]}. Give at most three short alternate search queries using standard medical terminology, synonyms, common abbreviations or likely corrected spelling. Preserve the intended subject; do not broaden to unrelated topics, invent a year level, or include explanations. If the query is already clear and needs no expansion, return an empty array.\nQUERY: '+query;
       const raw=await chatText(env,[{role:"system",content:"Return valid JSON only. Be conservative and precise."},{role:"user",content:prompt}],0.1,420,3000,4,true);
@@ -355,7 +367,12 @@ Deno.serve(async(req:Request)=>{
       const parsed=match?JSON.parse(match[0]):{};
       const predictions=[...new Set((Array.isArray(parsed.queries)?parsed.queries:[])
         .map((x:any)=>String(x??"").trim()).filter((x:string)=>x.length>=3&&x.length<=100&&x.toLowerCase()!==query.toLowerCase()))].slice(0,3);
-      return reply({predictions},200,origin);
+      searchPredictionCache.set(cacheKey,{predictions,expiresAt:now+15*60_000});
+      if(searchPredictionCache.size>2000) {
+        for(const [key,value] of searchPredictionCache) if(value.expiresAt<=now) searchPredictionCache.delete(key);
+        while(searchPredictionCache.size>2000) searchPredictionCache.delete(searchPredictionCache.keys().next().value!);
+      }
+      return reply({predictions,cached:false},200,origin);
     } catch(e) {
       console.warn("Search prediction unavailable",String(e).slice(0,160));
       return reply({predictions:[]},200,origin);
