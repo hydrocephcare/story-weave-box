@@ -166,7 +166,7 @@ export default async function handler(req, res) {
           (SELECT COUNT(*) FROM versioned) AS versions_created,
           (SELECT COUNT(*) FROM pruned) AS versions_pruned
         FROM updated`,
-        [finalContent, metaTitleValue, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ''), article.updated_at, changes.summary],
+        [finalContent, metaTitleValue, metaDesc, image, Math.max(1, Math.ceil(afterWords / 220)), id, String(article.content || ''), article.updated_at, String(changes.summary || "Gemini correction")],
       );
       if (!savedArticle.length) {
         changes.changed = false;
