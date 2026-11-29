@@ -87,9 +87,11 @@ function FlashcardStudyInner({ set }: { set: FlashcardSet }) {
   const shareUrl = `${SITE_URL}${buildFlashcardPath(set)}`;
   const date = new Date(set.updated_at || set.created_at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
   const shortTitle = set.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, "");
+  const aiMeta = useMemo(() => { try { return JSON.parse(set.original_notes || "{}") as { review_status?: string; reviewer_model?: string; source_path?: string }; } catch { return {}; } }, [set.original_notes]);
+  const sharedAiDeck = set.source_type === "ai_generated" && aiMeta.review_status === "passed";
   const cards = useMemo(() => set.cards.map((c, idx) => ({ question: c.question, answer: c.answer, setId: set.id, idx })), [set]);
   const ownsSet = Boolean(user?.id && set.owner_id === user.id);
-  const isLocked = !access.loading && !access.isFree && !access.hasPass && !access.isAdmin && !ownsSet;
+  const isLocked = !sharedAiDeck && !access.loading && !access.isFree && !access.hasPass && !access.isAdmin && !ownsSet;
   const previewOnly = access.loading || isLocked;
   const freeRatio = access.loading ? 0.25 : access.settings.freeRatio;
   const freeCount = Math.min(cards.length, Math.max(1, Math.ceil(cards.length * freeRatio)));
@@ -124,6 +126,8 @@ function FlashcardStudyInner({ set }: { set: FlashcardSet }) {
       </Dialog>
       <section className="mt-10 border-t border-border pt-6">
         <p className="text-sm text-muted-foreground">{set.cards.length} cards{unitName && unitName !== "Uncategorized" ? ` · ${unitName}` : ""} · updated {date}</p>
+        {sharedAiDeck && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">✓ {aiMeta.reviewer_model || "Gemini"} independently checked · shared and free to study</p>}
+        {sharedAiDeck && aiMeta.source_path && <Link to={aiMeta.source_path} className="mt-2 inline-flex text-sm font-semibold text-primary hover:underline">Open source study page</Link>}
         <div className="mt-4"><StudyControls resourceType="flashcard" resourceId={set.id} title={shortTitle} /></div>
         <ShareButtons url={shareUrl} title={shortTitle} description={`Flashcards: ${shortTitle}`} variant="full" className="mt-5" />
         <div className="mt-6"><HelpfulVote resourceType="flashcard" resourceId={set.id} /></div>
