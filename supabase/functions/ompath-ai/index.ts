@@ -245,22 +245,27 @@ Deno.serve(async(req:Request)=>{
     if(!workflow) {
       token=await authenticate(req);
       if(!token)return reply({error:"login_required"},401,origin);
-      const feature=String(body.feature||"").trim();
-      if(feature) {
-        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
-          return reply({error:"feature_not_allowed"},403,origin);
-        const userToken=String(token||"");
-  if(!userToken)return reply({error:"login_required"},401,origin);
-  const quota=await entitlement(userToken,feature);
-        if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
-      } else if(!await hasAdminRole(token)) {
-        return reply({error:"admin_required"},403,origin);
-      }
     }
     const provider=String(body.provider||"auto");
     if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
     const prompt=String(body.prompt||"").slice(0,26000);
     if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
+    const hasGroq=providerKeys(env,"GROQ").length>0;
+    const hasGemini=providerKeys(env,"GEMINI").length>0;
+    const hasGrok=providerKeys(env,"XAI").length>0;
+    const configured=provider==="groq"?hasGroq:provider==="grok"?hasGrok:provider==="gemini"?hasGemini:(hasGroq||hasGemini);
+    if(!configured)return reply({error:"provider_not_configured"},503,origin);
+    if(!workflow) {
+      const feature=String(body.feature||"").trim();
+      if(feature) {
+        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","search_prediction","ompath_ai_questions"].includes(feature))
+          return reply({error:"feature_not_allowed"},403,origin);
+        const quota=await entitlement(token,feature);
+        if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+      } else if(!await hasAdminRole(token)) {
+        return reply({error:"admin_required"},403,origin);
+      }
+    }
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
