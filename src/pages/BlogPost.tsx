@@ -260,26 +260,58 @@ function PracticeQuestion({ number, question, answer }: { number: string; questi
    behind the same reveal button as everywhere else, so a long paper reads as a clean list instead of one wall of text. */
 type SaqItem = { n: string; stem: string; answer: string };
 function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
+  const lines = content.replace(/\r\n/g, "\n").split("\n");
+  const questionHeading = /^#{1,6}\s+Question\s+(\d+)\s*(?:[—-]\s*(.+?))?\s*$/i;
+  const answerHeading = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*$/i;
+  const paperHeadings = lines.map((line, index) => {
+    const match = line.trim().match(questionHeading);
+    return match ? { index, n: match[1], title: (match[2] || "").trim() } : null;
+  }).filter(Boolean) as { index: number; n: string; title: string }[];
+
+  // Structured HTML and Markdown papers use a question heading followed by a
+  // Question section and a Model answer section. Keep each complete question
+  // and its rich answer together in the same card.
+  if (paperHeadings.length >= 3) {
+    const items: SaqItem[] = paperHeadings.map((heading, position) => {
+      const end = paperHeadings[position + 1]?.index ?? lines.length;
+      const block = lines.slice(heading.index + 1, end);
+      const answerAt = block.findIndex((line) => answerHeading.test(line.trim()));
+      if (answerAt < 0) return null;
+      const questionLines = block.slice(0, answerAt).filter((line) =>
+        !/^\s*(?:\*{1,2})?Question(?:\*{1,2})?\s*:?\s*$/i.test(line.trim())
+      );
+      const answerLines = block.slice(answerAt + 1);
+      return {
+        n: heading.n,
+        stem: [heading.title ? `**${heading.title}**` : "", questionLines.join("\n").trim()].filter(Boolean).join("\n\n"),
+        answer: answerLines.join("\n").trim(),
+      };
+    }).filter((item): item is SaqItem => Boolean(item && item.answer));
+    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
+  }
+
+  // Backwards-compatible format: "**N. question**" followed by
+  // "**Model answer:**" or another explicit answer label.
   const items: SaqItem[] = [];
   const intro: string[] = [];
   let cur: SaqItem | null = null;
-  for (const line of content.replace(/\r\n/g, "\n").split("\n")) {
+  for (const line of lines) {
     const m = line.match(/^\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
     if (m) { cur = { n: m[1], stem: m[2].trim(), answer: "" }; items.push(cur); continue; }
     if (cur) cur.answer += `${line}\n`; else intro.push(line);
   }
-  const label = /^\s*\*\*Model answer:\*\*\s*/i;
-  const answered = items.filter((i) => label.test(i.answer.trim())).length;
+  const answered = items.filter((i) => answerHeading.test(i.answer.trim().split("\n")[0] || "")).length;
   if (items.length < 3 || answered < 3) return null;
-  for (const i of items) i.answer = i.answer.trim().replace(label, "").trim();
+  for (const i of items) {
+    i.answer = i.answer.trim().replace(/^(?:\*\*Model answer:\*\*|\*\*Suggested answer:\*\*|\*\*Answer:\*\*)\s*/i, "").trim();
+  }
   return { intro: intro.join("\n").trim(), items };
 }
-
 function SaqCard({ item }: { item: SaqItem }) {
   const [open, setOpen] = useState(false);
   const access = useAccess();
   const locked = !access.canReveal;
-  const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }), [item.answer]);
+  const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }).html, [item.answer]);
   return (
     <article className="rounded-xl border border-border bg-card p-4 sm:p-5">
       <div className="flex items-start gap-3">
@@ -764,6 +796,12 @@ function structuredExamHtmlToText(html: string): string {
     String(html || "")
       .replace(/<!--[\s\S]*?-->/g, "")
       .replace(/<img\b[^>]*alt=["']([^"']*)["'][^>]*>/gi, " [Image: $1] ")
+      .replace(/<(?:strong|b)\b[^>]*>/gi, "**")
+      .replace(/<\/(?:strong|b)>/gi, "**")
+      .replace(/<(?:em|i)\b[^>]*>/gi, "*")
+      .replace(/<\/(?:em|i)>/gi, "*")
+      .replace(/<code\b[^>]*>/gi, "`")
+      .replace(/<\/code>/gi, "`")
       .replace(/<h([1-6])\b[^>]*>/gi, (_m, level) => "\n" + "#".repeat(Number(level)) + " ")
       .replace(/<br\s*\/?\s*>|<hr\b[^>]*>/gi, "\n")
       .replace(/<li\b[^>]*>/gi, "- ")
@@ -794,12 +832,24 @@ const ArticleContent = memo(function ArticleContent(props: ArticleContentProps) 
     if (!hasStructuredHtml || renderStructuredPaper) { setSafeHtml(null); return; }
     setSafeHtml({ source: props.content, html: DOMPurify.sanitize(props.content, { USE_PROFILES: { html: true } }) });
   }, [hasStructuredHtml, renderStructuredPaper, props.content]);
-  const saq = useMemo(() => parseSaq(props.content), [props.content]);
+  const parserContent = hasStructuredHtml && renderStructuredPaper ? structuredExamHtmlToText(props.content) : props.content;
+  const saq = useMemo(() => parseSaq(parserContent), [parserContent]);
   const renderedHtml = safeHtml?.source === props.content ? safeHtml.html : "";
   if (hasStructuredHtml && !renderStructuredPaper) return renderedHtml ? <div className="note-body html-article-content" dangerouslySetInnerHTML={{ __html: renderedHtml }} /> : null;
   if (renderStructuredPaper) {
-    const examText = structuredExamHtmlToText(props.content);
-    return <ArticleLines {...props} content={examText} contentKind={isEssayPaper ? "essay" : props.contentKind} />;
+    // Do not send structured SAQ/essay papers through the generic prose renderer:
+    // that separates answer toggles from their question cards and loses the
+    // polished per-question layout. Use the same rich card renderer for all
+    // published essay/SAQ papers, regardless of whether the source is HTML.
+    if (isEssayPaper && saq) {
+      return (
+        <>
+          {saq.intro && <ArticleLines {...props} content={saq.intro} />}
+          <div className="mt-6 space-y-4">{saq.items.map((item, k) => <SaqCard key={`${item.n}-${k}`} item={item} />)}</div>
+        </>
+      );
+    }
+    return <ArticleLines {...props} content={parserContent} contentKind={isEssayPaper ? "essay" : props.contentKind} />;
   }
   if (!saq) return <ArticleLines {...props} />;
   return (
