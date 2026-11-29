@@ -13,7 +13,7 @@ const hits = new Map();
 const LIMIT = 30;
 
 function bearer(req) {
-  return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
+  return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
 }
 async function invokeGateway(token, payload, timeoutMs = 90000) {
   try {
@@ -42,13 +42,13 @@ function safeTopicPage(page) {
     || JSON.stringify(page).length > 60000) return false;
   const serial = JSON.stringify(page);
   return !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
-    || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\\s*=/i.test(serial));
+    || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
 function safeDeep(deep) {
   return Boolean(deep && typeof deep === "object" && Array.isArray(deep.sections)
     && deep.sections.length >= 4 && Array.isArray(deep.exam) && deep.exam.length >= 6
     && JSON.stringify(deep).length <= 90000
-    && !/(https?:|www\\.|<[a-z/!]|javascript:|onerror\\s*=|data:text)/i.test(JSON.stringify(deep)));
+    && !/(https?:|www\.|<[a-z/!]|javascript:|onerror\s*=|data:text)/i.test(JSON.stringify(deep)));
 }
 
 export default async function handler(req, res) {
