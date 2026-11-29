@@ -183,6 +183,9 @@ Deno.serve(async(req:Request)=>{
     const workflow=workflowAuthenticated;
     const feature=String(body.feature||"").trim();
     const requestedProvider=String(body.provider||"auto");
+    if(!["auto","groq","grok","gemini"].includes(requestedProvider))return reply({error:"invalid_provider"},400,origin);
+    const prompt=String(body.prompt||"").slice(0,26000);
+    if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
     const reviewPromptTemplate=String(body.reviewPromptTemplate||"").slice(0,14000);
     if(reviewPromptTemplate && (workflow || requestedProvider!=="auto" || feature!=="ai_flashcard_generation" || !reviewPromptTemplate.includes("{{DRAFT}}")))
       return reply({error:"review_not_allowed"},403,origin);
@@ -200,9 +203,6 @@ Deno.serve(async(req:Request)=>{
       }
     }
     const provider=requestedProvider;
-    if(!["auto","groq","grok","gemini"].includes(provider))return reply({error:"invalid_provider"},400,origin);
-    const prompt=String(body.prompt||"").slice(0,26000);
-    if(prompt.length<2)return reply({error:"prompt_required"},400,origin);
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
