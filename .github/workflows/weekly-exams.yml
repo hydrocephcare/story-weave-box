@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       units:
-        description: Number of written-exam units to generate (maximum 8)
+        description: Written exam units to generate per year (maximum 3)
         required: false
-        default: "4"
+        default: "1"
       force:
         description: Ignore the seven-day cooldown
         required: false
@@ -32,11 +32,11 @@ jobs:
       - name: Generate weekly written and image spot papers
         shell: bash
         env:
-          UNITS: ${{ github.event.inputs.units || '4' }}
+          UNITS: ${{ github.event.inputs.units || '1' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
         run: |
           set -euo pipefail
-          [[ "$UNITS" =~ ^[1-8]$ ]]
+          [[ "$UNITS" =~ ^[1-3]$ ]]
           [[ "$FORCE" == "true" || "$FORCE" == "false" ]]
 
           get_oidc_token() {
@@ -54,17 +54,31 @@ jobs:
             test -n "$token"
             echo "::add-mask::$token"
             curl --fail --silent --show-error --retry 2 --retry-delay 20 \
-              --request POST "https://www.ompathstudy.com/api/generate-exam" \
+              --request POST "https://ompathstudy.com/api/generate-exam" \
               --header "Content-Type: application/json" \
               --header "x-github-oidc: $token" \
               --data "$payload"
             echo
           }
 
+          failures=0
           for year in 1 2 3 4; do
-            echo "Checking Year $year image spot coverage"
-            post_exam_request "{\"type\":\"spot\",\"year\":$year,\"units\":8,\"force\":$FORCE}"
+            echo "Planning Year $year image spot papers"
+            plan="$(post_exam_request "{\"type\":\"spot\",\"year\":$year,\"dryRun\":true,\"force\":$FORCE}")"
+            while IFS= read -r unit_id; do
+              [[ -n "$unit_id" ]] || continue
+              echo "Generating Year $year image spot paper for unit $unit_id"
+              if ! post_exam_request "{\"type\":\"spot\",\"year\":$year,\"unitId\":\"$unit_id\",\"units\":1,\"force\":$FORCE}"; then
+                failures=1
+              fi
+            done < <(jq -r '.eligible_unit_ids[]? // empty' <<< "$plan")
           done
 
-          echo "Generating the weekly written papers"
-          post_exam_request "{\"units\":$UNITS,\"force\":$FORCE}"
+          for year in 1 2 3 4; do
+            echo "Generating Year $year written paper(s)"
+            if ! post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE}"; then
+              failures=1
+            fi
+          done
+
+          exit "$failures"
