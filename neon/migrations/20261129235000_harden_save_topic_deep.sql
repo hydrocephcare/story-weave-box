@@ -1,9 +1,9 @@
--- Enforce service-role-only deep-note persistence and require independently reviewed evidence.
+-- Harden deep-note persistence and require independent clinical review evidence.
 CREATE OR REPLACE FUNCTION public.save_topic_deep(p_slug text, p_name text, p_category text, p_base jsonb, p_deep jsonb)
-RETURNS jsonb
-LANGUAGE plpgsql
-SECURITY DEFINER
-SET search_path TO 'pg_catalog'
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'pg_catalog'
 AS $function$
 DECLARE
   existing public.topic_pages%rowtype;
@@ -15,106 +15,8 @@ BEGIN
   IF p_deep IS NULL OR jsonb_typeof(p_deep) <> 'object' OR pg_column_size(p_deep) > 90000 THEN
     RETURN jsonb_build_object('ok', false, 'reason', 'size');
   END IF;
-  IF coalesce(p_deep->>'checked', '') !~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}
-    RETURN jsonb_build_object('ok', false, 'reason', 'shape');
-  END IF;
-  IF p_deep::text ~* '(https?:|www[.]|<[a-z/!]|javascript:|onerror[[:space:]]*=|data:text)' THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'unsafe');
-  END IF;
-
-  -- Deep notes enrich an existing published topic only. This RPC must never
-  -- create a new public topic or accept caller-supplied base content as a page.
-  SELECT * INTO existing
-  FROM public.topic_pages
-  WHERE slug = p_slug AND status = 'published'
-  FOR UPDATE;
-
-  IF NOT FOUND THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'missing');
-  END IF;
-
-  IF existing.content IS NULL OR jsonb_typeof(existing.content) <> 'object'
-     OR jsonb_typeof(existing.content->'sections') IS DISTINCT FROM 'array'
-     OR (CASE WHEN jsonb_typeof(existing.content->'sections') = 'array'
-              THEN jsonb_array_length(existing.content->'sections') ELSE 0 END) < 3
-     OR length(coalesce(existing.content->>'summary', '')) < 40 THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'base');
-  END IF;
-
-  IF existing.content ? 'deep'
-     AND existing.content->'deep'->>'reviewStatus' = 'passed'
-     AND length(coalesce(existing.content->'deep'->>'reviewModel', '')) > 0
-     AND length(coalesce(existing.content->'deep'->>'reviewedAt', '')) >= 8
-     AND (existing.content->'deep') ? 'vivas' THEN
-    RETURN jsonb_build_object('ok', true, 'existing', true);
-  END IF;
-
-  UPDATE public.topic_pages
-  SET content = (coalesce(existing.content, '{}'::jsonb) - 'deep') || jsonb_build_object('deep', p_deep),
-      updated_at = now()
-  WHERE slug = p_slug AND status = 'published';
-  GET DIAGNOSTICS affected_rows = ROW_COUNT;
-
-  IF affected_rows = 0 THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'slug_conflict');
-  END IF;
-  RETURN jsonb_build_object('ok', true, 'saved', true);
-END;
-$function$;
-
-REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM PUBLIC, anonymous, authenticated;
-GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) TO service_role;
-
-     OR coalesce(p_deep->>'reviewedAt', '') !~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}
-    RETURN jsonb_build_object('ok', false, 'reason', 'shape');
-  END IF;
-  IF p_deep::text ~* '(https?:|www[.]|<[a-z/!]|javascript:|onerror[[:space:]]*=|data:text)' THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'unsafe');
-  END IF;
-
-  -- Deep notes enrich an existing published topic only. This RPC must never
-  -- create a new public topic or accept caller-supplied base content as a page.
-  SELECT * INTO existing
-  FROM public.topic_pages
-  WHERE slug = p_slug AND status = 'published'
-  FOR UPDATE;
-
-  IF NOT FOUND THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'missing');
-  END IF;
-
-  IF existing.content IS NULL OR jsonb_typeof(existing.content) <> 'object'
-     OR jsonb_typeof(existing.content->'sections') IS DISTINCT FROM 'array'
-     OR (CASE WHEN jsonb_typeof(existing.content->'sections') = 'array'
-              THEN jsonb_array_length(existing.content->'sections') ELSE 0 END) < 3
-     OR length(coalesce(existing.content->>'summary', '')) < 40 THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'base');
-  END IF;
-
-  IF existing.content ? 'deep'
-     AND existing.content->'deep'->>'reviewStatus' = 'passed'
-     AND length(coalesce(existing.content->'deep'->>'reviewModel', '')) > 0
-     AND length(coalesce(existing.content->'deep'->>'reviewedAt', '')) >= 8
-     AND (existing.content->'deep') ? 'vivas' THEN
-    RETURN jsonb_build_object('ok', true, 'existing', true);
-  END IF;
-
-  UPDATE public.topic_pages
-  SET content = (coalesce(existing.content, '{}'::jsonb) - 'deep') || jsonb_build_object('deep', p_deep),
-      updated_at = now()
-  WHERE slug = p_slug AND status = 'published';
-  GET DIAGNOSTICS affected_rows = ROW_COUNT;
-
-  IF affected_rows = 0 THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'slug_conflict');
-  END IF;
-  RETURN jsonb_build_object('ok', true, 'saved', true);
-END;
-$function$;
-
-REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM PUBLIC, anonymous, authenticated;
-GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) TO service_role;
-
+  IF coalesce(p_deep->>'checked', '') !~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+     OR coalesce(p_deep->>'reviewedAt', '') !~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
      OR p_deep->>'reviewStatus' IS DISTINCT FROM 'passed'
      OR length(coalesce(p_deep->>'reviewModel', '')) = 0
      OR jsonb_typeof(p_deep->'sections') IS DISTINCT FROM 'array'
@@ -176,7 +78,7 @@ GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb)
   END IF;
   RETURN jsonb_build_object('ok', true, 'saved', true);
 END;
-$function$;
+$function$
 
 REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM PUBLIC, anonymous, authenticated;
 GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) TO service_role;
