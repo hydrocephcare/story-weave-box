@@ -52,7 +52,6 @@ jobs:
             local token
             token="$(get_oidc_token)"
             test -n "$token"
-            echo "::add-mask::$token"
             curl --fail --silent --show-error --retry 2 --retry-delay 20 \
               --request POST "https://ompathstudy.com/api/generate-exam" \
               --header "Content-Type: application/json" \
@@ -64,14 +63,17 @@ jobs:
           failures=0
           for year in 1 2 3 4; do
             echo "Planning Year $year image spot papers"
-            plan="$(post_exam_request "{\"type\":\"spot\",\"year\":$year,\"dryRun\":true,\"force\":$FORCE}")"
-            while IFS= read -r unit_id; do
-              [[ -n "$unit_id" ]] || continue
-              echo "Generating Year $year image spot paper for unit $unit_id"
-              if ! post_exam_request "{\"type\":\"spot\",\"year\":$year,\"unitId\":\"$unit_id\",\"units\":1,\"force\":$FORCE}"; then
-                failures=1
-              fi
-            done < <(jq -r '.eligible_unit_ids[]? // empty' <<< "$plan")
+            if plan="$(post_exam_request "{\"type\":\"spot\",\"year\":$year,\"dryRun\":true,\"force\":$FORCE}")"; then
+              while IFS= read -r unit_id; do
+                [[ -n "$unit_id" ]] || continue
+                echo "Generating Year $year image spot paper for unit $unit_id"
+                if ! post_exam_request "{\"type\":\"spot\",\"year\":$year,\"unitId\":\"$unit_id\",\"units\":1,\"force\":$FORCE}"; then
+                  failures=1
+                fi
+              done < <(jq -r '.eligible_unit_ids[]? // empty' <<< "$plan")
+            else
+              failures=1
+            fi
           done
 
           for year in 1 2 3 4; do
