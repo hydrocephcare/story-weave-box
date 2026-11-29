@@ -120,6 +120,10 @@ export default async function handler(req, res) {
     }
 
     const finalPassed = review.status === "passed";
+    changes.issues_fixed = finalPassed ? (review.resolvedIssues || []) : [];
+    if (changes.issues_fixed.length) {
+      changes.summary = "Gemini corrected " + changes.issues_fixed.length + " identified issue(s), then re-checked the revised article.";
+    }
     const finalText = finalPassed ? finalContent : String(article.content || "");
     const historyEntry = {
       checked_at: review.at || new Date().toISOString(),
@@ -128,6 +132,7 @@ export default async function handler(req, res) {
       model: review.model || "Gemini",
       changed: finalPassed && finalText !== String(article.content || ""),
       issues_found: (review.issues || []).length,
+      issues_fixed: changes.issues_fixed.length,
       summary: changes.summary,
     };
     const issuesJson = JSON.stringify(review.issues || []);
