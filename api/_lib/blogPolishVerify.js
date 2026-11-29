@@ -6,7 +6,7 @@ import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.
 const thinnessIssues = (text, article = {}) => {
   if (kindOf(text) !== "note") return [];
   const source = String(text);
-  const blueprint = getArticleBlueprint(article.title, article.category, source);
+  const blueprint = getArticleBlueprint(article.title, article.category);
   const words = source.trim().split(/\s+/).filter(Boolean).length;
   const sections = (source.match(/^##\s+\d+\.\s+.+/gm) || []).length;
   const questions = (source.match(/^###\s+Question\s+\d+/gim) || []).length;
@@ -56,7 +56,7 @@ function repairPrompt(article, source, issues, partIndex, totalParts) {
     "You are Gemini, the medical editor responsible for correcting this part of a published article. A separate verification pass identified the following substantive problems.",
     "Correct every listed issue, add the missing clinical/scientific context, and preserve all correct content, tables, headings and original image lines. Do not shorten, summarise, repeat other article sections or invent facts, references, statistics or drug doses.",
     "If a correction depends on local guidelines or susceptibility, qualify it rather than pretending there is one universal recommendation.",
-    "Apply this subject-aware coverage plan while repairing: " + formatArticleBlueprint(getArticleBlueprint(article.title, article.category, source)),
+    "Apply this subject-aware coverage plan while repairing: " + formatArticleBlueprint(getArticleBlueprint(article.title, article.category)),
     "This is part " + partIndex + " of " + totalParts + ". Return only this corrected part.",
     "ISSUES:",
     issues.map((x, i) => (i + 1) + ". [" + x.severity + "] " + x.where + ": " + x.problem + " | Required correction: " + x.fix).join("\n"),
