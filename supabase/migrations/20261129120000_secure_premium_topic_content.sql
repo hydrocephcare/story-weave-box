@@ -203,7 +203,7 @@ begin
 end;
 $$;
 
-revoke all on function public.consume_feature(text, integer) from public, anon;
+revoke all on function public.consume_feature(text, integer) from public;
 grant execute on function public.consume_feature(text, integer) to authenticated, service_role;
 
 create or replace function public.get_topic_page(p_slug text)
@@ -244,7 +244,7 @@ language plpgsql
 stable
 security definer
 set search_path = public, auth
-as $
+as $$
 begin
   if auth.uid() is null or not public.has_role(auth.uid(), 'admin'::public.app_role) then
     return;
