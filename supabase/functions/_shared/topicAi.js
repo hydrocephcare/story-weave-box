@@ -233,6 +233,49 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; throw error; }
   return { text: data.text, model: String(data.model || provider) };
 }
+/** Run a single metered draft + Gemini review transaction through the central gateway. */
+export async function askReviewedModel(draftPrompt, {
+  env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000,
+  reviewPromptPrefix = "", reviewPromptSuffix = "", temperature = 0.3,
+} = {}) {
+  const url = String(env.OMPATH_SUPABASE_AI_URL || "");
+  const token = String(env.OMPATH_SUPABASE_AI_TOKEN || "");
+  if (!url || !token) throw new Error("Reviewed AI requests require the authenticated central gateway.");
+  const authKind = env.OMPATH_SUPABASE_AI_AUTH_KIND === "github" ? "x-github-oidc" : "x-neon-authorization";
+  const bearer = token.replace(/^Bearer\\s+/i, "");
+  const headers = {
+    "Content-Type": "application/json",
+    apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP"),
+  };
+  headers[authKind] = bearer;
+  if (authKind === "x-neon-authorization") headers.authorization = "Bearer " + bearer;
+  const response = await fetchImpl(url, {
+    method: "POST",
+    headers,
+    signal: AbortSignal.timeout(timeoutMs + 3000),
+    body: JSON.stringify({
+      task: "reviewed_provider_call",
+      feature: String(env.OMPATH_AI_FEATURE || ""),
+      prompt: String(draftPrompt).slice(0, 26000),
+      reviewPromptPrefix: String(reviewPromptPrefix).slice(0, 24000),
+      reviewPromptSuffix: String(reviewPromptSuffix).slice(0, 4000),
+      maxTokens,
+      timeoutMs,
+      temperature,
+    }),
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok || typeof data.draft?.text !== "string" || typeof data.review?.text !== "string") {
+    const error = new Error(String(data.error || data.detail || ("Supabase reviewed AI request failed (" + response.status + ").")).slice(0, 240));
+    error.status = response.status;
+    throw error;
+  }
+  return {
+    draft: { text: data.draft.text, model: String(data.draft.model || "groq") },
+    review: { text: data.review.text, model: String(data.review.model || "gemini") },
+  };
+}
+
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   // Cloudflare callers may proxy through the central Supabase gateway. Inside Supabase,
   // the gateway URL is deliberately absent from env so this function calls providers directly.
