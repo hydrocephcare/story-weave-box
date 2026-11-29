@@ -6,6 +6,8 @@ const pagesMiddleware = read("functions/_middleware.ts");
 const sitemap = read("api/sitemap.js");
 const sitemapIndex = read("api/_lib/sitemap-index.js");
 const robots = read("public/robots.txt");
+const headers = read("public/_headers");
+const oscePage = read("src/pages/OsceStations.tsx");
 const essayPage = read("src/pages/EssayStudy.tsx");
 const blogPost = read("src/pages/BlogPost.tsx");
 const essayPaper = read("src/lib/essayPaper.ts");
@@ -48,6 +50,8 @@ const checks = [
   ["thin deep library folders are noindexed and omitted from the sitemap", libraryMeta.includes("chain.length <= 1 || totalFiles >= 3") && libraryPrerender.includes("noindex: !indexable") && libraryPrerender.includes("data.updated, indexable")],
   ["homepage is prerendered with substantive content for crawlers", libraryPrerender.includes('write("/", render({') && libraryPrerender.includes("Free medical notes, MCQs and exam resources for MBChB students") && libraryPrerender.includes("Practise and revise")],
   ["library pages expose selected descendant resources to crawlers", libraryPrerender.includes("Selected resources in this section") && libraryPrerender.includes("collectDescendants")],
+  ["static Pages headers never apply a global noindex directive", !/^\\s*X-Robots-Tag\\s*:\\s*noindex/im.test(headers)],
+  ["OSCE crawler metadata is unique and preserves its self-canonical URL", meta.includes('"/clinical/osce-stations"') && meta.includes("Winterbottom's sign") && meta.includes("Ring-enhancing brain lesion") && meta.includes("page.bodyExtra ||") && oscePage.includes('href="https://www.ompathstudy.com/clinical/osce-stations"')],
   ["robots.txt publishes the primary sitemap", /Sitemap:\s*https:\/\/www\.ompathstudy\.com\/sitemap\.xml/i.test(robots)],
   ["robots.txt permits public crawling by default", /User-agent:\s*\*\s*\nAllow:\s*\//i.test(robots)],
   ["runtime robots.txt uses real line breaks rather than literal backslash-n text", sitemapIndex.includes('lines.join("\\n")') && !sitemapIndex.includes('lines.join("\\\\n")')],
