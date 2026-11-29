@@ -88,7 +88,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   let review = await checkContent({ title: article.title || "Medical education article", kind: "published medical education article", text: refined, env, timeoutMs });
   let issues = [...(review.issues || []), ...thinnessIssues(refined)];
   if (review.validated && issues.length === 0) {
-    return { status: "passed", content: refined, model: review.model || refinedParts[0]?.model, at: at(), issues: [], changed: refined !== source };
+    return { status: "passed", content: refined, model: review.model || refinedParts[0]?.model, at: at(), issues: [], resolvedIssues: [], changed: refined !== source };
   }
   if (!allowRepair) return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: issues.slice(0, 12) };
 
@@ -118,5 +118,5 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   if (!review.validated || remaining.length) {
     return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: remaining.slice(0, 12) };
   }
-  return { status: "passed", content: corrected, model: review.model || refinedParts[0]?.model, at: at(), issues: [], changed: corrected !== source };
+  return { status: "passed", content: corrected, model: review.model || refinedParts[0]?.model, at: at(), issues: [], resolvedIssues: issues, changed: corrected !== source };
 }
