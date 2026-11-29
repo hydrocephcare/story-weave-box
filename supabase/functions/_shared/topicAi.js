@@ -204,7 +204,7 @@ export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeou
         const data = await response.json();
         const text = String(data.output_text ?? (data.output ?? []).flatMap((item) =>
           (item.content ?? []).filter((part) => part.type === "output_text").map((part) => part.text ?? "")
-        ).join("\\n")).trim();
+        ).join("\n")).trim();
         if (text) return { text, model: String(data.model || model) };
         lastError = new Error("Grok returned an empty article.");
       } catch (error) {
