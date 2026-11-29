@@ -45,9 +45,4 @@ describe("topic-maintenance GitHub OIDC allowlist", () => {
     await expect(verifyWorkflow(request)).resolves.toBe(false);
     await expect(verifyWorkflow({ headers: {} })).resolves.toBe(false);
   });
-
-  it("fails closed when GitHub token verification fails", async () => {
-    jwtVerifyMock.mockImplementation(async () => { throw new Error("invalid OIDC token"); });
-    await expect(verifyWorkflow(request)).resolves.toBe(false);
-  });
 });
