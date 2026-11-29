@@ -138,6 +138,7 @@ export function getArticleBlueprint(title, category = "") {
   const titleText = String(title || "").trim();
   const categoryText = String(category || "").trim();
   const domain = detectDomain(titleText, categoryText);
+  const categoryDomain = detectDomain("", categoryText);
   const disease = DISEASE_TERMS.test(titleText + " " + categoryText);
   const focused = !disease && FOCUSED_TERMS.test(titleText);
   const scope = disease ? "comprehensive" : focused ? "focused" : "standard";
@@ -146,12 +147,16 @@ export function getArticleBlueprint(title, category = "") {
     : scope === "focused"
       ? { words: 350, sections: 4, questions: 4, questionRange: "4–6" }
       : { words: 550, sections: 6, questions: 6, questionRange: "6–8" };
-  const requiredAreas = [...(AREAS[domain] || AREAS.clinical)];
-  if (disease && domain !== "clinical") {
-    for (const area of AREAS.clinical) if (!requiredAreas.includes(area)) requiredAreas.push(area);
+  const domains = [domain];
+  if (categoryDomain !== "clinical" && categoryDomain !== domain) domains.push(categoryDomain);
+  if (disease && !domains.includes("clinical")) domains.push("clinical");
+  const requiredAreas = [];
+  for (const key of domains) {
+    for (const area of AREAS[key] || AREAS.clinical) if (!requiredAreas.includes(area)) requiredAreas.push(area);
   }
+  const labels = domains.map((key) => key === "publicHealth" ? "public health" : key === "obstetrics" ? "obstetrics and gynaecology" : key === "paediatrics" ? "paediatrics and neonatology" : key === "investigation" ? "clinical investigation" : key);
   return {
-    domain: domain === "publicHealth" ? "public health" : domain === "obstetrics" ? "obstetrics and gynaecology" : domain === "paediatrics" ? "paediatrics and neonatology" : domain === "investigation" ? "clinical investigation" : domain,
+    domain: labels.join(" + "),
     scope,
     minimumWords: minimum.words,
     minimumSections: minimum.sections,
