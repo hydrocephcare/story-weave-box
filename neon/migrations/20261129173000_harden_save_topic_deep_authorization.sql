@@ -106,4 +106,9 @@ END;
 $function$;
 
 REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM PUBLIC;
-GRANT EXECUTE ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) TO authenticated;
+REVOKE ALL ON FUNCTION public.save_topic_deep(text, text, text, jsonb, jsonb) FROM authenticated;
+
+-- Keep this SECURITY DEFINER write RPC server-only. The student-facing edge
+-- function currently authenticates with a user JWT, so granting EXECUTE to
+-- authenticated would let a caller forge the "checked" date and bypass Gemini.
+-- The scheduled workflow writes through its server-side Neon connection.
