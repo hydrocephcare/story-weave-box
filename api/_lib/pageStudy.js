@@ -64,6 +64,7 @@ export default async function handler(req, res) {
     // a misspelt medical term: the correctly spelt terms the student most likely meant
     const typed = String(body.query ?? "").replace(/[^A-Za-z0-9 '\-,./]/g, " ").trim().slice(0, 80);
     if (typed.length < 3) return res.status(200).json({ suggestions: [] });
+    if (!env.OMPATH_SUPABASE_AI_TOKEN) return res.status(401).json({ error: "Sign in to use AI search assistance." });
     try {
       const { text: out } = await ask(`A medical student typed this into a search box and may have misspelt it: "${typed}". Give up to 5 correctly spelt medical terms (diseases, drugs, anatomy, procedures, signs) it most likely means, most likely first. If it is not medical or you cannot tell, return an empty list. Return ONLY JSON: {"suggestions":["..."]}`, env, 300);
       const j = JSON.parse(out.match(/\{[\s\S]*\}/)[0]);
@@ -104,7 +105,7 @@ export default async function handler(req, res) {
     }
   }
 
-  // Generated materials and spelling suggestions go through the central
+  // Generated study materials go through the central
   // Supabase AI gateway, which authenticates the Neon session and consumes
   // the feature allowance atomically. Require a token here so a missing
   // gateway credential can never fall back to direct, unmetered provider calls.
