@@ -66,36 +66,7 @@ BEGIN
      OR jsonb_array_length(p_deep->'exam') > 14 THEN
     RETURN jsonb_build_object('ok', false, 'reason', 'shape');
   END IF;
-  IF coalesce(p_deep->>'checked', '') !~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}
-     OR (p_deep->>'checked')::date <> current_date THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'review');
-  END IF;
-  IF p_deep::text ~* '(https?:|www\\.|<[a-z/!]|javascript:|onerror\\s*=|data:text)' THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'unsafe');
-  END IF;
-
-  SELECT * INTO existing
-  FROM public.topic_pages
-  WHERE slug = p_slug AND status = 'published'
-  FOR UPDATE;
-
-  IF NOT FOUND THEN
-    RETURN jsonb_build_object('ok', false, 'reason', 'missing');
-  END IF;
-
-  IF existing.content ? 'deep' AND (existing.content->'deep') ? 'vivas' THEN
-    RETURN jsonb_build_object('ok', true, 'existing', true);
-  END IF;
-
-  UPDATE public.topic_pages
-  SET content = (existing.content - 'deep') || jsonb_build_object('deep', p_deep),
-      updated_at = now()
-  WHERE slug = p_slug AND status = 'published';
-
-  RETURN jsonb_build_object('ok', true, 'saved', true);
-END;
-$function$
-
+  IF coalesce(p_deep->>'checked', '') !~ '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
      OR (p_deep->>'checked')::date <> current_date THEN
     RETURN jsonb_build_object('ok', false, 'reason', 'review');
   END IF;
