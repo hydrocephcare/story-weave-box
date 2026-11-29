@@ -250,14 +250,15 @@ Deno.serve(async(req:Request)=>{
     const slug=slugOf(name);
     // Return an already-published topic immediately; only new topics pay the two-model generation/review cost.
     try {
-      const cached=await fetch(DATA_API_URL+"/topic_pages?slug=eq."+encodeURIComponent(slug)+"&select=status,content&limit=1",{
-        headers:{Authorization:"Bearer "+token,Accept:"application/json"},
+      const cached=await fetch(DATA_API_URL+"/rpc/get_topic_page",{
+        method:"POST",
+        headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",Accept:"application/json"},
+        body:JSON.stringify({p_slug:slug}),
         signal:AbortSignal.timeout(5000)
       });
       if(cached.ok) {
-        const rows=await cached.json();
-        const existing=Array.isArray(rows)?rows[0]:null;
-        if(existing?.status==="published"&&existing.content) {
+        const existing=await cached.json();
+        if(existing?.content) {
           return reply({status:"published",page:existing.content,saved:true,slug,name,existing:true},200,origin);
         }
       } else {

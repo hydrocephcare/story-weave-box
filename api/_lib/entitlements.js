@@ -12,14 +12,13 @@ const jwks = createRemoteJWKSet(new URL(AUTH_JWKS_URL));
  * that accepts neither the migrated Neon JWTs nor the current database.
  */
 export async function consumeEntitlement(req, feature) {
-  const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
+  const raw = req.headers.authorization || req.headers["x-neon-authorization"] || "";
+  const token = String(raw).replace(/^Bearer\s+/i, "").trim();
   if (!token) return { allowed: false, status: 401, reason: "login_required" };
 
-  let claims;
   try {
-    const verified = await jwtVerify(token, jwks);
-    claims = verified.payload;
-    if (!claims.sub || !/^[0-9a-f-]{36}$/i.test(String(claims.sub))) {
+    const { payload } = await jwtVerify(token, jwks);
+    if (!payload.sub || !/^[0-9a-f-]{36}$/i.test(String(payload.sub))) {
       return { allowed: false, status: 401, reason: "invalid_session" };
     }
   } catch {

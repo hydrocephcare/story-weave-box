@@ -4,12 +4,10 @@ import { Link } from "react-router-dom";
 import { Check, ClipboardCheck, FileText, Image as ImageIcon, Layers, Loader2, X } from "lucide-react";
 import { openAI } from "@/lib/aiEvents";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import { generatedFlashcardPath, saveGeneratedFlashcardDeck } from "@/lib/generatedFlashcards";
 import { requestDeck } from "@/lib/myDecks";
-import { useAccess } from "@/lib/access";
-import { useAuth } from "@/hooks/useAuth";
 import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 import { cn } from "@/lib/utils";
+import { supabase } from "@/integrations/supabase/client";
 
 interface Q { q: string; options: string[]; answer: number; why: string }
 
@@ -28,33 +26,41 @@ function spread(qs: Q[]): Q[] {
 
 interface Essay { q: string; marks: number; points: string[]; answer: string }
 
-// free limits per device per day (subscribers and the admin have none): the AI behind these costs real money
-const FREE_PER_DAY: Record<"cards" | "quiz" | "essays", number> = { cards: 6, quiz: 8, essays: 4 };
-const usedKey = (m: string) => `ompath_study_${m}_${new Date().toISOString().slice(0, 10)}`;
-const used = (m: string) => { try { return Number(localStorage.getItem(usedKey(m)) ?? 0); } catch { return 0; } };
-const spendOne = (m: string) => { try { localStorage.setItem(usedKey(m), String(used(m) + 1)); } catch { /* ignore */ } };
+async function call(
+  mode: "cards" | "quiz" | "essays",
+  title: string,
+  text: string,
+  source: { sourcePath: string; sourceReference?: string; category?: string },
+) {
+  const { data, error: sessionError } = await supabase.auth.getSession();
+  const token = data.session?.access_token;
+  if (sessionError || !token) throw new Error("Sign in to generate and save study materials.");
 
-async function call(mode: "cards" | "quiz" | "essays", title: string, text: string) {
-  const r = await fetch("/api/page-study", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ mode, title, text }) });
+  const r = await fetch("/api/page-study", {
+    method: "POST",
+    headers: { "content-type": "application/json", Authorization: `Bearer ${token}` },
+    body: JSON.stringify({ mode, title, text, source_path: source.sourcePath, source_reference: source.sourceReference, category: source.category }),
+  });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(j.error || "Ompath AI could not do this just now. Please try again.");
+  if (!r.ok) {
+    const failure = new Error(j.error || "Ompath AI could not do this just now. Please try again.") as Error & { upgradeRequired?: boolean };
+    failure.upgradeRequired = Boolean(j.upgrade_required || r.status === 402);
+    throw failure;
+  }
   return j;
 }
 
+function studyError(error: unknown): string {
+  const failure = error as Error & { upgradeRequired?: boolean };
+  if (failure?.upgradeRequired) openSubscribePrompt("Unlock Premium for more AI-generated flashcards, MCQs and essay practice.");
+  return failure?.message || "Ompath AI could not do this just now. Please try again.";
+}
+
 /** Three things to do with the page you are reading: turn it into flashcards for daily review, quiz yourself on it, or listen to it. */
-export default function StudyTools({ title, path, text, className = "", pictures = false, articleId }: { title: string; path: string; text: string; className?: string; pictures?: boolean; articleId?: string }) {
+export default function StudyTools({ title, path, text, className = "", pictures = false, articleId, category = "" }: { title: string; path: string; text: string; className?: string; pictures?: boolean; articleId?: string; category?: string }) {
   const [busy, setBusy] = useState<"" | "cards" | "quiz" | "essays">("");
-  const { hasPass } = useAccess();
-  const { isAdmin } = useAuth();
-  const unlimited = hasPass || isAdmin;
   const [essays, setEssays] = useState<Essay[] | null>(null);
   const [openEssay, setOpenEssay] = useState<number | null>(null);
-  const allowed = (m: "cards" | "quiz" | "essays") => {
-    if (unlimited || used(m) < FREE_PER_DAY[m]) return true;
-    setNote({ ok: false, text: `You have used today's ${FREE_PER_DAY[m]} free ones.` });
-    openSubscribePrompt("Subscribe for unlimited flashcards, quizzes and essay practice.");
-    return false;
-  };
   const [note, setNote] = useState<{ ok: boolean; text: string } | null>(null);
   const [reviewPath, setReviewPath] = useState<string | null>(null);
   const [quiz, setQuiz] = useState<Q[] | null>(null);
@@ -65,38 +71,36 @@ export default function StudyTools({ title, path, text, className = "", pictures
   const btn = "inline-flex h-11 items-center gap-2 rounded-full border border-border bg-background px-5 text-sm font-bold transition hover:border-primary/60 hover:bg-primary/5 active:scale-[.97] disabled:opacity-60";
 
   const makeCards = async () => {
-    if (!allowed("cards")) return;
     setBusy("cards"); setNote(null); setReviewPath(null);
     try {
       // a note on the site gets a real deck: the same flashcard system as every other deck (spaced repetition, synced to the account, listed under Flashcards)
       if (articleId) {
         const real = await requestDeck(articleId);
         if (real) {
-          spendOne("cards");
           if (alive.current) { setReviewPath(real); setNote({ ok: true, text: "Your flashcards for this note are ready." }); }
           return;
         }
       }
-      const { cards } = await call("cards", title, text);
-      const deck = saveGeneratedFlashcardDeck(title, path, cards);
-      spendOne("cards");
+      const { cards, deck } = await call("cards", title, text, { sourcePath: path, sourceReference: articleId, category });
       if (alive.current) {
-        setReviewPath(generatedFlashcardPath(deck.id));
-        setNote({ ok: true, text: `${deck.cards.length} flashcards ready in the standard flashcard reviewer.` });
+        if (deck?.slug) {
+          setReviewPath(`/flashcards/${encodeURIComponent(deck.slug)}`);
+          setNote({ ok: true, text: `${deck.card_count || cards?.length || 0} reviewed flashcards are now in the shared Flashcards library.` });
+        } else {
+          setNote({ ok: false, text: "The flashcards were generated but could not be saved to the shared library. Please try again." });
+        }
       }
-    } catch (e) { if (alive.current) setNote({ ok: false, text: (e as Error).message }); } finally { if (alive.current) setBusy(""); }
+    } catch (e) { if (alive.current) setNote({ ok: false, text: studyError(e) }); } finally { if (alive.current) setBusy(""); }
   };
   const makeEssays = async () => {
-    if (!allowed("essays")) return;
     setBusy("essays"); setNote(null);
-    try { const { essays: e } = await call("essays", title, text); spendOne("essays"); if (alive.current) { setOpenEssay(null); setEssays(e); } }
-    catch (e) { if (alive.current) setNote({ ok: false, text: (e as Error).message }); } finally { if (alive.current) setBusy(""); }
+    try { const { essays: e } = await call("essays", title, text, { sourcePath: path, sourceReference: articleId, category }); if (alive.current) { setOpenEssay(null); setEssays(e); } }
+    catch (e) { if (alive.current) setNote({ ok: false, text: studyError(e) }); } finally { if (alive.current) setBusy(""); }
   };
   const makeQuiz = async () => {
-    if (!allowed("quiz")) return;
     setBusy("quiz"); setNote(null);
-    try { const { questions } = await call("quiz", title, text); spendOne("quiz"); if (alive.current) { setPicked({}); setQuiz(spread(questions)); } }
-    catch (e) { if (alive.current) setNote({ ok: false, text: (e as Error).message }); } finally { if (alive.current) setBusy(""); }
+    try { const { questions } = await call("quiz", title, text, { sourcePath: path, sourceReference: articleId, category }); if (alive.current) { setPicked({}); setQuiz(spread(questions)); } }
+    catch (e) { if (alive.current) setNote({ ok: false, text: studyError(e) }); } finally { if (alive.current) setBusy(""); }
   };
   const score = quiz ? quiz.filter((q, i) => picked[i] === q.answer).length : 0;
   return (

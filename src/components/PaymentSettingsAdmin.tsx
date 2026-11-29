@@ -28,6 +28,7 @@ export default function PaymentSettingsAdmin() {
   const [noteWeekly, setNoteWeekly] = useState("2");
   const [flashWeekly, setFlashWeekly] = useState("2");
   const [mcqWeekly, setMcqWeekly] = useState("2");
+  const [essayWeekly, setEssayWeekly] = useState("2");
   const [pictureDaily, setPictureDaily] = useState("15");
   const [topicWeekly, setTopicWeekly] = useState("1");
   const flip = async (next: boolean) => {
@@ -55,9 +56,10 @@ export default function PaymentSettingsAdmin() {
       getSetting("free_ai_note_generation_weekly"),
       getSetting("free_ai_flashcard_generation_weekly"),
       getSetting("free_ai_mcq_generation_weekly"),
+      getSetting("free_ai_essay_generation_weekly"),
       getSetting("free_ai_picture_questions_daily"),
       getSetting("free_topic_page_generation_weekly"),
-    ]).then(([p, rp, r, d, pl, fv, gsv, rn, sc, pe, ad, nw, fw, mw, pd, tw]) => {
+     ]).then(([p, rp, r, d, pl, fv, gsv, rn, sc, pe, ad, nw, fw, mw, ew, pd, tw]) => {
       setPrice(p || "0");
       setRevealPrice(rp === "" ? "5" : (rp || "5"));
       setRatio(r || "0.25");
@@ -68,7 +70,7 @@ export default function PaymentSettingsAdmin() {
       setShowCounts(sc === "true");
       setPaystackEnabled(pe === "true");
       setAiDaily(ad || "8"); setNoteWeekly(nw || "2"); setFlashWeekly(fw || "2");
-      setMcqWeekly(mw || "2"); setPictureDaily(pd || "15"); setTopicWeekly(tw || "1");
+      setMcqWeekly(mw || "2"); setEssayWeekly(ew || "2"); setPictureDaily(pd || "15"); setTopicWeekly(tw || "1");
       try {
         const parsed = JSON.parse(pl || "[]");
         if (Array.isArray(parsed) && parsed.length) setPlans(parsed);
@@ -101,6 +103,7 @@ export default function PaymentSettingsAdmin() {
         saveSetting("free_ai_note_generation_weekly", quota(noteWeekly, 100)),
         saveSetting("free_ai_flashcard_generation_weekly", quota(flashWeekly, 100)),
         saveSetting("free_ai_mcq_generation_weekly", quota(mcqWeekly, 100)),
+        saveSetting("free_ai_essay_generation_weekly", quota(essayWeekly, 100)),
         saveSetting("free_ai_picture_questions_daily", quota(pictureDaily, 1000)),
         saveSetting("free_topic_page_generation_weekly", quota(topicWeekly, 100)),
       ]);
@@ -210,6 +213,7 @@ export default function PaymentSettingsAdmin() {
           <label className="text-xs font-semibold text-foreground">AI note generations / week<input type="number" min="0" max="100" value={noteWeekly} onChange={(e) => setNoteWeekly(e.target.value)} className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2 text-sm" /></label>
           <label className="text-xs font-semibold text-foreground">AI flashcard generations / week<input type="number" min="0" max="100" value={flashWeekly} onChange={(e) => setFlashWeekly(e.target.value)} className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2 text-sm" /></label>
           <label className="text-xs font-semibold text-foreground">AI MCQ generations / week<input type="number" min="0" max="100" value={mcqWeekly} onChange={(e) => setMcqWeekly(e.target.value)} className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2 text-sm" /></label>
+          <label className="text-xs font-semibold text-foreground">AI essay practice generations / week<input type="number" min="0" max="100" value={essayWeekly} onChange={(e) => setEssayWeekly(e.target.value)} className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2 text-sm" /></label>
           <label className="text-xs font-semibold text-foreground">AI picture questions / day<input type="number" min="0" max="1000" value={pictureDaily} onChange={(e) => setPictureDaily(e.target.value)} className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2 text-sm" /></label>
           <label className="text-xs font-semibold text-foreground">AI topic pages / week<input type="number" min="0" max="100" value={topicWeekly} onChange={(e) => setTopicWeekly(e.target.value)} className="mt-1 block w-full rounded-lg border border-border bg-background px-3 py-2 text-sm" /></label>
         </div>
