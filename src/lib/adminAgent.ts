@@ -60,7 +60,28 @@ export function describe(actions: AgentAction[], w: AgentWorld): PlanItem[] {
     }
     if (action.tool === "go_to") return { action, danger: false, ok: /^\/admin(\/[a-z0-9-]+)*$/.test(String(a.path)), line: `Open ${a.path}.` };
     if (action.tool === "manage_curriculum_plans") return { action, danger: action.args?.operation === "apply" || action.args?.operation === "reject", ok: ["list", "approve", "reject", "apply"].includes(String(action.args?.operation)) && (action.args?.operation === "list" || /^[0-9a-f-]{36}$/i.test(String(action.args?.proposal_id || ""))), line: action.args?.operation === "list" ? "List the latest curriculum proposals awaiting review." : action.args?.operation === "apply" ? `Apply approved curriculum proposal ${action.args?.proposal_id} to Neon; duplicate topic titles will be skipped.` : `${String(action.args?.operation).toUpperCase()} curriculum proposal ${action.args?.proposal_id}.` };\n    if (action.tool === "prepare_curriculum_plan") return { action, danger: true, ok: Number.isInteger(Number(a.year)) && Number(a.year) >= 1 && Number(a.year) <= 6 && Number.isInteger(Number(a.semester)) && Number(a.semester) >= 1 && Number(a.semester) <= 4 && String(a.source || "").trim().length >= 150, line: `Extract a Year ${a.year}, Semester ${a.semester} curriculum proposal from the attached official source. I will check evidence quotes and save it for review in Neon; the live catalogue will not be changed.` };
-    if (action.tool === "set_autopilot_mode") return { action, danger: false, ok: ["approve_access", "daily_digest"].includes(a.key) && ["off", "ask", "auto"].includes(a.mode), line: `Set Autopilot job "${a.key}" to ${a.mode}${a.mode === "auto" ? " (it will act on its own, with an Undo in the log)" : ""}.` };
+    if (action.tool === "manage_curriculum_plans") {
+    const { data: session } = await supabase.auth.getSession();
+    const token = session.session?.access_token;
+    if (!token) throw new Error("Log in as an administrator first.");
+    const operation = String(a.operation || "list");
+    const response = await fetch("/api/ai?task=curriculumPlans", {
+      method: operation === "list" ? "GET" : "POST",
+      headers: { "content-type": "application/json", authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(30000),
+      ...(operation === "list" ? {} : { body: JSON.stringify({ operation, proposal_id: String(a.proposal_id || "") }) }),
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || "Curriculum proposal request failed.");
+    if (operation === "list") {
+      const rows = Array.isArray(result.proposals) ? result.proposals : [];
+      if (!rows.length) return { text: "There are no curriculum proposals awaiting review." };
+      return { text: `Curriculum proposals (latest first):\\n${rows.slice(0, 20).map((p: any) => `• Year ${p.academic_year}, Semester ${p.semester_number} — ${p.title}\\n  Status: ${p.status} · ID: ${p.id} · Units: ${p.plan?.units?.length || 0}`).join("\\n")}\\n\\nReview a proposal by its ID. Approve it first, then apply it.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
+    }
+    if (operation === "apply") return { text: `Applied approved curriculum proposal. ${result.units} units processed and ${result.topics} topics processed. Existing units were matched by year and slug; duplicate topic titles were skipped. The operation was transactional.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
+    return { text: `Curriculum proposal ${result.proposal?.id || a.proposal_id} is now ${result.proposal?.status || operation + "d"}.`, links: [{ label: "Open Study System", href: "/admin/study-system" }] };
+  }
+  if (action.tool === "set_autopilot_mode") return { action, danger: false, ok: ["approve_access", "daily_digest"].includes(a.key) && ["off", "ask", "auto"].includes(a.mode), line: `Set Autopilot job "${a.key}" to ${a.mode}${a.mode === "auto" ? " (it will act on its own, with an Undo in the log)" : ""}.` };
     if (action.tool === "run_autopilot") return { action, danger: false, ok: true, line: "Run the Autopilot jobs now." };
     if (action.tool === "approve_paper_fixes") return { action, danger: false, ok: true, line: `Approve ${a.count === "all" || !Number(a.count) ? "all" : a.count} pending written-paper changes from the AI paper doctor and update those pages (the old text is kept, so any page can be put back).` };
     if (action.tool === "approve_drafts") return { action, danger: false, ok: true, line: `Publish ${a.count === "all" || !Number(a.count) ? "all" : a.count} pending AI note drafts.` };
