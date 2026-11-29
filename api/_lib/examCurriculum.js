@@ -15,7 +15,7 @@ const clean = (value) => String(value || "")
 
 export function normalizeCurriculumName(value) {
   return clean(String(value || "")
-    .replace(/^weekly\s+exam\s*:?\s*/i, "")
+    .replace(/^(?:weekly|spot)\s+exam\s*:?\s*/i, "")
     .replace(/^year\s*\d+\s*:\s*/i, ""));
 }
 
