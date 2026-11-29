@@ -52,7 +52,7 @@ export default function AdminPolish() {
     <main className="mx-auto max-w-3xl px-5 py-10">
       <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Admin</p>
       <h1 className="mt-1 font-serif text-4xl font-bold">Article quality reviews</h1>
-      <p className="mt-3 text-[16px] leading-relaxed text-muted-foreground">Published articles are enhanced automatically by the Grok article writer and independently checked by Gemini. Only passed articles receive the AI cross-check label. Articles that fail verification remain unchanged and are automatically retried; AI verification is not clinician review.</p>
+      <p className="mt-3 text-[16px] leading-relaxed text-muted-foreground">Published articles are drafted by Grok (xAI) and independently refined and checked by Gemini. Article content and bounded prior versions are stored in Neon; Supabase is used as a technical AI gateway and does not store article bodies. Only passed articles receive the AI cross-check label. Articles that fail verification remain unchanged and can be retried on a later access; AI verification is not clinician review.</p>
 
       <PolishConnect />
 
