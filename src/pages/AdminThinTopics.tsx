@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
-type Db = { from: (t: string) => any };
+type Db = { from: (t: string) => any; rpc: (name: string, args?: Record<string, unknown>) => any };
 interface Row { slug: string; name: string; category: string | null; deepReady: boolean; aiReviewed: boolean; up: number; down: number }
 const isDeepReady = (deep: any) => Boolean(deep?.checked) && Array.isArray(deep?.sections) && deep.sections.length >= 7 && Array.isArray(deep?.vivas) && deep.vivas.length >= 12 && Array.isArray(deep?.mcqs) && deep.mcqs.length >= 6 && Array.isArray(deep?.cases) && deep.cases.length >= 2 && Array.isArray(deep?.facts) && deep.facts.length >= 6 && Array.isArray(deep?.mistakes) && deep.mistakes.length >= 5 && Array.isArray(deep?.exam) && deep.exam.length >= 12;
 export default function AdminThinTopics() {
@@ -12,11 +12,11 @@ export default function AdminThinTopics() {
     let live = true;
     (async () => {
       const [p, v] = await Promise.all([
-        db.from("topic_pages").select("slug,name,category,content,ai_review_status").eq("status", "published").order("updated_at", { ascending: true }).limit(2000),
+        db.rpc("admin_topic_pages"),
         db.from("topic_votes").select("slug,vote").limit(20000),
       ]);
       if (!live) return;
-      if (p.error) { setError("The topic-page queue could not be read. Check the topic_pages table and its read policy."); setBusy(false); return; }
+      if (p.error) { setError("The admin-only topic-page queue could not be read. Check the admin_topic_pages RPC and administrator access."); setBusy(false); return; }
       const votes = new Map<string, { up: number; down: number }>();
       for (const x of (v.data ?? []) as { slug: string; vote: number }[]) { const c = votes.get(x.slug) ?? { up: 0, down: 0 }; if (x.vote > 0) c.up++; else c.down++; votes.set(x.slug, c); }
       const all = ((p.data ?? []) as any[]).map((r): Row => {

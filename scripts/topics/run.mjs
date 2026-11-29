@@ -20,6 +20,10 @@ if (hostedStaticBuild && !process.env.FORCE_TOPICS && fs.existsSync("public/topi
 }
 
 const r = spawnSync(process.execPath, ["scripts/topics/build-topics.mjs", "--fresh"], { encoding: "utf8", env: { ...process.env }, maxBuffer: 64 * 1024 * 1024 });
+const merged = spawnSync(process.execPath, ["scripts/topics/merge-ai.mjs"], { encoding: "utf8", env: { ...process.env }, maxBuffer: 16 * 1024 * 1024 });
+if (merged.stdout) process.stdout.write(merged.stdout);
+if (merged.stderr) process.stderr.write(merged.stderr);
+if (merged.status !== 0) console.warn("[topics] static premium-content sanitisation could not complete (status " + merged.status + ").");
 if (r.stdout) process.stdout.write(r.stdout);
 if (r.stderr) process.stderr.write(r.stderr);
 const ok = r.status === 0;

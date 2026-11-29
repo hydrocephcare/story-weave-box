@@ -11,11 +11,8 @@ const db = supabase as unknown as { from: (t: string) => any };
 
 export interface MyDeck { id: string; title: string; slug: string | null; category: string; created_at: string; path: string; note: string }
 
-/** Asks for the deck of one note (a signed-in reader who just finished it); resolves with the deck's page when it exists. */
+/** Reuses an existing published deck for a note; new AI generation goes through the Neon-backed study-tools API. */
 export async function requestDeck(articleId: string): Promise<string | null> {
-  try {
-    await supabase.functions.invoke("note-flashcards", { body: { article_id: articleId } });
-  } catch { /* the schedule will make it anyway */ }
   try {
     const { data } = await db.from("flashcard_sets").select("id,title,slug").eq("source_reference", articleId).eq("published", true).is("deleted_at", null).limit(1);
     const d = (data || [])[0];

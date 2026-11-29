@@ -295,7 +295,17 @@ const previous = (() => { try { return { index: JSON.parse(fs.readFileSync(path.
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const aiDir = "src/data/topicAi";
-const readyAi = (p) => Boolean(p?.medical !== false && p?.aiReview?.status === "passed" && String(p?.summary || "").length >= 100 && (p?.sections?.length || 0) >= 9 && (p?.exam?.length || 0) >= 8 && (p?.faq?.length || 0) >= 3 && JSON.stringify(p).split(/\s+/).length >= 700);
+const publicRevision = (p) => {
+  if (!p || typeof p !== "object" || Array.isArray(p)) return p;
+  const revision = { ...p };
+  delete revision.deep;
+  return revision;
+};
+const readyAi = (p) => {
+  const revision = publicRevision(p);
+  return Boolean(revision?.medical !== false && revision?.aiReview?.status === "passed" && String(revision?.summary || "").length >= 100 &&
+    (revision?.sections?.length || 0) >= 9 && (revision?.exam?.length || 0) >= 8 && (revision?.faq?.length || 0) >= 3 && JSON.stringify(revision).split(/\s+/).length >= 700);
+};
 const publishedPages = new Map((await loadPublishedTopicPages()).map((r) => [r.slug, r]));
 console.log("published topic pages from the database:", publishedPages.size);
 const index = [];
@@ -319,7 +329,7 @@ topics.forEach((t, i) => {
   const dbAi = fromDb?.content ? { ...fromDb.content, reviewed: Boolean(fromDb.reviewed) } : null;
   const localAi = fs.existsSync(aiFile) ? JSON.parse(fs.readFileSync(aiFile, "utf8")) : null;
   const candidates = [localAi, dbAi].filter(Boolean).sort((a, b) => Number(readyAi(b)) - Number(readyAi(a)) || JSON.stringify(b).length - JSON.stringify(a).length);
-  const ai = candidates[0] || null;
+  const ai = publicRevision(candidates[0] || null);
   const acr = [...t.c.acronyms];
   const body = {
     s: t.slug, n: t.name, c: domain, y: years, a: acr, docs: t.nd,
@@ -338,7 +348,7 @@ topics.forEach((t, i) => {
 const have = new Set(topics.map((t) => t.slug));
 for (const [slug, r] of publishedPages) {
   if (have.has(slug) || !r.content) continue;
-  const ai = { ...r.content, reviewed: Boolean(r.reviewed) };
+  const ai = { ...publicRevision(r.content), reviewed: Boolean(r.reviewed) };
   const aka = Array.isArray(ai.aka) ? ai.aka.slice(0, 4) : [];
   const body = { s: slug, n: r.name, c: r.category && r.category.length > 2 ? r.category : "Medicine", y: [], a: aka, docs: 0, lead: null, sec: [], src: [], sets: [], snip: [], imgs: [], qs: [], es: [], rel: [], rx: null, ai };
   fs.writeFileSync(path.join(OUT, `${slug}.json`), JSON.stringify(body));
@@ -350,7 +360,9 @@ const now = new Set(index.map((t) => t.s));
 let carried = 0;
 for (const old of previous.index) {
   if (now.has(old.s) || !previous.files.has(`${old.s}.json`)) continue;
-  fs.writeFileSync(path.join(OUT, `${old.s}.json`), previous.files.get(`${old.s}.json`));
+  const oldBody = JSON.parse(previous.files.get(`${old.s}.json`));
+  if (oldBody.ai) oldBody.ai = publicRevision(oldBody.ai);
+  fs.writeFileSync(path.join(OUT, `${old.s}.json`), JSON.stringify(oldBody));
   index.push(old); aliasMap[slugify(old.n)] ??= old.s; for (const a of old.a || []) aliasMap[String(a).toLowerCase()] ??= old.s; carried++;
 }
 if (carried) console.log(`carried over ${carried} existing topic pages the library no longer backs, so no address disappears`);

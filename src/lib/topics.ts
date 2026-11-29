@@ -144,8 +144,13 @@ export const slugFromName = (name: string) => name.toLowerCase().replace(/&/g, "
 
 export async function loadStoredPage(slug: string): Promise<AiPage | null> {
   try {
-    const { data } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("content,reviewed").eq("slug", slug).eq("status", "published").maybeSingle();
-    return data?.content ? { ...(data.content as AiPage), reviewed: Boolean(data.reviewed) } : null;
+    // The database RPC returns the public revision page to everyone and adds
+    // the nested Deep Exam Notes only when the current account is entitled.
+    const { data, error } = await (supabase as unknown as {
+      rpc: (name: string, args: Record<string, unknown>) => Promise<{ data: any; error: unknown }>;
+    }).rpc("get_topic_page", { p_slug: slug });
+    if (error || !data?.content) return null;
+    return { ...(data.content as AiPage), reviewed: Boolean(data.reviewed) };
   } catch { return null; }
 }
 

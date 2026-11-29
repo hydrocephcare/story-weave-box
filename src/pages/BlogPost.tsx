@@ -260,36 +260,10 @@ function PracticeQuestion({ number, question, answer }: { number: string; questi
    behind the same reveal button as everywhere else, so a long paper reads as a clean list instead of one wall of text. */
 type SaqItem = { n: string; stem: string; answer: string };
 function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
-  const lines = content.replace(/\r\n/g, "\n").split("\n");
-  const paperHeadings = lines.map((line, index) => {
-    const match = line.match(/^##\s+Question\s+(\d+)\s*[—-]\s*(.+?)\s*$/i);
-    return match ? { index, n: match[1], title: match[2].trim() } : null;
-  }).filter(Boolean) as { index: number; n: string; title: string }[];
-
-  // Structured past papers use "## Question N — title", followed by a Question
-  // section and a Model answer section. Render these as individual reveal cards.
-  if (paperHeadings.length >= 3) {
-    const items: SaqItem[] = paperHeadings.map((heading, position) => {
-      const end = paperHeadings[position + 1]?.index ?? lines.length;
-      const block = lines.slice(heading.index + 1, end);
-      const answerAt = block.findIndex((line) => /^\s*\*\*Model answer\*\*:?\s*$/i.test(line.trim()));
-      if (answerAt < 0) return null;
-      const questionLines = block.slice(0, answerAt).filter((line) => !/^\s*\*\*Question\*\*:?\s*$/i.test(line.trim()));
-      const answerLines = block.slice(answerAt + 1);
-      return {
-        n: heading.n,
-        stem: `**${heading.title}**\n\n${questionLines.join("\n").trim()}`,
-        answer: answerLines.join("\n").trim(),
-      };
-    }).filter((item): item is SaqItem => Boolean(item && item.answer));
-    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
-  }
-
-  // Backwards-compatible format: "**N. question**" followed by "**Model answer:**".
   const items: SaqItem[] = [];
   const intro: string[] = [];
   let cur: SaqItem | null = null;
-  for (const line of lines) {
+  for (const line of content.replace(/\r\n/g, "\n").split("\n")) {
     const m = line.match(/^\*\*(\d+)\.\s+(.+?)\*\*\s*$/);
     if (m) { cur = { n: m[1], stem: m[2].trim(), answer: "" }; items.push(cur); continue; }
     if (cur) cur.answer += `${line}\n`; else intro.push(line);
@@ -305,13 +279,12 @@ function SaqCard({ item }: { item: SaqItem }) {
   const [open, setOpen] = useState(false);
   const access = useAccess();
   const locked = !access.canReveal;
-  const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }).html, [item.answer]);
-  const questionHtml = useMemo(() => mdToHtml(item.stem, { skipTitle: true }).html, [item.stem]);
+  const html = useMemo(() => mdToHtml(item.answer, { skipTitle: true }), [item.answer]);
   return (
     <article className="rounded-xl border border-border bg-card p-4 sm:p-5">
       <div className="flex items-start gap-3">
         <span className="mt-0.5 flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 px-1 text-xs font-bold text-primary">{item.n}</span>
-        <div className="note-body min-w-0 flex-1 text-foreground" dangerouslySetInnerHTML={{ __html: questionHtml }} />
+        <h3 className="flex-1 font-serif text-base font-bold leading-snug text-foreground sm:text-lg"><Inline text={item.stem} /></h3>
       </div>
       {item.answer && (
         <div className="mt-3">
@@ -570,7 +543,7 @@ function ClassicHeroInner({
         <h1 id={slugify(title)} className={paperLine ? "mt-2 scroll-mt-20 font-serif text-[1.6rem] font-bold leading-[1.15] tracking-tight text-foreground sm:text-[2.1rem]" : title.length > 55 ? "mt-2 scroll-mt-20 font-serif text-[1.85rem] font-bold leading-[1.1] tracking-tight text-foreground [overflow-wrap:anywhere] sm:text-4xl lg:text-[2.6rem]" : "mt-2 scroll-mt-20 font-serif text-[2.2rem] font-bold leading-[1.06] tracking-tight text-foreground [overflow-wrap:anywhere] sm:text-5xl lg:text-6xl"}>{title}</h1>
         {description && <p className={paperLine ? "mt-3 max-w-[68ch] text-[15px] font-medium text-foreground/70" : "mt-5 max-w-[68ch] text-xl leading-[1.65] text-foreground/85 sm:text-[1.4rem] sm:leading-[1.65]"}>{description}</p>}
         {summaryId && <PageSummary id={summaryId} className="mt-5" />}
-        {studyText && studyText.length > 600 && studyPath && <StudyTools className="mt-5" title={title} path={studyPath} text={studyText} articleId={articleId} />}
+        {studyText && studyText.length > 600 && studyPath && <StudyTools className="mt-5" title={title} path={studyPath} text={studyText} articleId={articleId} category={category} />}
         <OutlineLine title={title} year={yearOfCategory(category)} className="mt-4 max-w-[68ch]" />
         <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium text-foreground/75">
           <span className="inline-flex items-center gap-1.5"><Check className="h-4 w-4 text-emerald-500" aria-hidden /> Updated {date}</span>
