@@ -18,8 +18,12 @@ const deviceKind = () => (window.innerWidth < 768 ? "phone" : window.innerWidth 
 const device = () => deviceKind();
 
 let off = false;
+let lastHeartbeatAt = 0;
 async function send(beat: boolean) {
-  if (off || isBot()) return;
+  if (off || isBot() || document.visibilityState === "hidden") return;
+  const now = Date.now();
+  if (beat && now - lastHeartbeatAt < 20_000) return;
+  if (beat) lastHeartbeatAt = now;
   const visitor = visitorId();
   if (!visitor) return;
   try {
@@ -55,7 +59,19 @@ export function useVisitCounter() {
     }
   }, [pathname]);
   useEffect(() => {
-    const t = window.setInterval(() => { if (document.visibilityState === "visible" && !window.location.pathname.startsWith("/admin")) void send(true); }, 60_000);
-    return () => window.clearInterval(t);
+    const heartbeat = () => {
+      if (document.visibilityState === "visible" && !window.location.pathname.startsWith("/admin")) void send(true);
+    };
+    const onVisibility = () => { if (document.visibilityState === "visible") heartbeat(); };
+    window.addEventListener("focus", heartbeat);
+    window.addEventListener("pageshow", heartbeat);
+    document.addEventListener("visibilitychange", onVisibility);
+    const t = window.setInterval(heartbeat, 30_000);
+    return () => {
+      window.clearInterval(t);
+      window.removeEventListener("focus", heartbeat);
+      window.removeEventListener("pageshow", heartbeat);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
   }, []);
 }
