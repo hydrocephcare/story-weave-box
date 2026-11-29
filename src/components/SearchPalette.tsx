@@ -21,7 +21,7 @@ import DidYouMean from "@/components/DidYouMean";
 
 const revisionPackHref = (topicName: string, category?: string) => {
   const params = new URLSearchParams({ topic: topicName });
-  const year = category?.match(/year\\s*(\\d)/i)?.[1];
+  const year = category?.match(/year\s*(\d)/i)?.[1];
   if (year) params.set("year", year);
   if (category) params.set("unit", category);
   return `/revision-pack?${params.toString()}`;
