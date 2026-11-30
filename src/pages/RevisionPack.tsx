@@ -19,6 +19,7 @@ import { Progress } from "@/components/ui/progress";
 import { Paywall } from "@/components/Paywall";
 import { getTopicProgress, setTopicProgress } from "@/lib/study";
 import { Skeleton } from "@/components/ui/skeleton";
+import AiTopicOverview from "@/components/AiTopicOverview";
 
 const TYPE_LABEL: Record<UnitResource["kind"], string> = {
   article: "Notes & articles",
@@ -163,9 +164,24 @@ export default function RevisionPack() {
 
   const chooseTopic = (topic: SyllabusTopic) => {
     setQuery(topic.title);
+    setResolvedTopicId(topic.id);
     const el = document.getElementById(`revision-topic-${topic.id}`);
     el?.scrollIntoView({ behavior: "smooth", block: "center" });
   };
+
+  // Match the topic to actual published notes in this unit. The overview receives
+  // the IDs and fetches full note text; it never treats resource titles as evidence.
+  const topicNoteResources = useMemo(() => {
+    const terms = query.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2);
+    if (!terms.length) return [];
+    return resources.filter((r) => r.kind === "article").map((r) => {
+      const title = r.title.toLowerCase();
+      const score = terms.reduce((n, term) => n + (title.includes(term) ? (term.length > 5 ? 2 : 1) : 0), 0);
+      return { resource: r, score };
+    }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score || a.resource.title.localeCompare(b.resource.title)).slice(0, 5).map((x) => x.resource);
+  }, [resources, query]);
+
+  const showTopicOverview = Boolean(deepLinkTopic || resolvedTopicId) && Boolean(query.trim());
 
   return (
     <main className="mx-auto w-full max-w-7xl px-3 py-6 sm:px-5 sm:py-10">
@@ -277,6 +293,17 @@ export default function RevisionPack() {
                   </div>
                 )}
               </section>
+
+              {showTopicOverview && (
+                <section className="rounded-2xl border border-primary/25 bg-card p-5 sm:p-6">
+                  <div className="mb-3">
+                    <p className="text-xs font-bold uppercase tracking-wider text-primary">Start here · {selectedUnit.name}</p>
+                    <h3 className="mt-1 font-serif text-2xl font-bold">Understand {query} from the beginning</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">First understand what the topic is, then the normal process, the mechanism and the clinical relevance. Select an answer in the short check to reveal the explanation.</p>
+                  </div>
+                  <AiTopicOverview topic={query} unit={selectedUnit.name} noteTitles={topicNoteResources.map((r) => r.title)} noteIds={topicNoteResources.map((r) => r.id)} />
+                </section>
+              )}
 
               <section className="rounded-2xl border border-border bg-card p-5 sm:p-6">
                 <div className="flex flex-wrap items-center justify-between gap-3">
