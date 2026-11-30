@@ -1,5 +1,4 @@
-// Free pictures for a topic page, found online when a reader opens it: the lead picture of the Wikipedia article (with its short
-// description) plus a few more figures from that article, all from Wikimedia Commons with their licence and author shown.
+// Openly licensed clinical visuals for topic and article pages. Only Commons files with verified licence metadata are displayed.
 // No AI and no cost. Results are remembered on the device for a month, and nothing here may break the page: every failure returns null.
 import { useEffect, useState } from "react";
 
@@ -14,7 +13,7 @@ const SKIP_FILE = /icon|logo|symbol|ambox|flag|commons-|wikidata|wikiquote|wikti
 const NOT_CLINICAL = /air force|army|navy|military|squadron|\bbase\b|troops?|soldier|veteran|ceremon|ribbon|opening of|celebrat|\bgroup\b|staff|team|building|campus|hospital (entrance|exterior)|facility|award|graduat|portrait|president|general\b|colonel|captain/i;
 const CLINICAL = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
 const clinicalPic = (t: string, file: string) => !NOT_CLINICAL.test(`${t} ${file}`) && CLINICAL.test(`${t} ${file}`);
-const OK_LICENCE = /^(cc[- ]|public domain|pd|attribution|gfdl)/i;
+const OK_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
 
 const strip = (h: string) => h.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#039;|&quot;/g, "'").replace(/\s+/g, " ").trim();
 
