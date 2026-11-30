@@ -452,7 +452,21 @@ export default function TopicPage() {
     const base = (topic?.qs ?? []).map((q) => ({ ...q, q: q.q.replace(/\s*[-–—]{2,}\s*$/, ""), question: q.q, options: q.o.map((o) => o.replace(tail, "").trim()), correct_answer: q.a, explanation: q.e }));
     return rebalanceMcqAnswerLetters(base).map((b) => ({ q: b.q, o: b.options as string[], a: b.correct_answer as number, e: b.e, u: b.u, s: b.s }));
   }, [topic]);
-  const media = useWebMedia(name, [...(topic?.a ?? []), ...(page?.aka ?? [])], phase !== "loading");
+  const fetchedMedia = useWebMedia(name, [...(topic?.a ?? []), ...(page?.aka ?? [])], phase !== "loading" && !(page?.visuals?.length));
+  const media = useMemo(() => {
+    const visuals = page?.visuals ?? [];
+    if (!visuals.length) return fetchedMedia;
+    const hero = visuals[0];
+    const known = new Set(visuals.map((image) => image.full));
+    const more = [
+      ...visuals.slice(1),
+      ...(fetchedMedia?.more ?? []).filter((image) => !known.has(image.full)),
+    ].slice(0, 12);
+    return {
+      title: name, description: "", extract: "", intro: "", sections: [],
+      url: hero.page, hero, more,
+    };
+  }, [fetchedMedia, page?.visuals, name]);
 
   const subject = topic?.c ?? (page as { subject?: string } | null)?.subject ?? "";
   const style = DOMAIN_STYLE[subject] ?? DOMAIN_STYLE.Medicine;
