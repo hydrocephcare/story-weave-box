@@ -1,6 +1,8 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { askJson } from "../../api/_lib/llm.js";
 
+const response = (body: unknown, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => body, text: async () => JSON.stringify(body) });
+
 afterEach(() => {
   vi.unstubAllGlobals();
   vi.unstubAllEnvs();
@@ -20,10 +22,10 @@ describe("administrative AI provider fallback", () => {
       const url = String(input);
       if (url.includes("api.groq.com")) {
         tried.push(String((init?.headers as Record<string, string>)?.Authorization || ""));
-        return new Response("rate limited", { status: 429 });
+        return response({ error: "rate limited" }, 429);
       }
       if (url.includes("generativelanguage.googleapis.com")) {
-        return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: "Gemini recovered the task" }] } }] }), { status: 200 });
+        return response({ candidates: [{ content: { parts: [{ text: "Gemini recovered the task" }] } }] });
       }
       throw new Error("Unexpected URL: " + url);
     }));
@@ -44,10 +46,10 @@ describe("administrative AI provider fallback", () => {
       const url = String(input);
       if (url.includes("generativelanguage.googleapis.com")) {
         tried.push(String((init?.headers as Record<string, string>)?.["x-goog-api-key"] || ""));
-        return new Response("quota exceeded", { status: 429 });
+        return response({ error: "quota exceeded" }, 429);
       }
       if (url.includes("api.groq.com")) {
-        return new Response(JSON.stringify({ choices: [{ message: { content: "Groq recovered the task" } }] }), { status: 200 });
+        return response({ choices: [{ message: { content: "Groq recovered the task" } }] });
       }
       throw new Error("Unexpected URL: " + url);
     }));
