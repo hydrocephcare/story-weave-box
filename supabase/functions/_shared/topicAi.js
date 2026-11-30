@@ -689,7 +689,9 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
     if (have?.status === "rejected") return { code: 404, body: { status: "rejected" } };
     const age = have ? Date.now() - Date.parse(have.updated_at || 0) : Infinity;
     if (have?.status === "generating" && age < 3 * 60_000) return { code: 202, body: { status: "generating" } };
-    if (have?.status === "failed" && age < 10 * 60_000) return { code: 502, body: { status: "failed" } };
+    // Failed generations are transient (provider timeouts, rate limits or brief DB outages).
+    // Keep a short cooldown to avoid a hot retry loop, then allow a fresh attempt.
+    if (have?.status === "failed" && age < 45_000) return { code: 503, body: { status: "busy", retryAfterMs: 5000 } };
 
     const cap = Number(env.TOPIC_AI_DAILY_CAP || 60);
     const since = new Date(Date.now() - 86_400_000).toISOString();
