@@ -3,7 +3,7 @@
 //   * WhatsApp / Telegram / Facebook show the right title, description and thumbnail when a link is shared
 //     (they do not run JavaScript).
 // Output: dist/library/<year>/<folder>/.../index.html, dist/course-outlines/..., dist/library-sitemap.xml
-// This step never fails the build: if anything goes wrong the site still deploys, just without the extra pages.
+// A deployment must not succeed with the crawler-facing library pages missing or empty.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -310,12 +310,14 @@ try {
   // ---------------- information pages (so a shared link shows its own title and description) ----------------
   const info = [
     { p: "/about-us", t: "About Ompath Study | Free medical notes, past papers and MCQs", d: "Ompath Study is a free place to study medicine: notes, past papers, MCQs, flashcards and a page on every topic, organised by year and unit.", h: "About Ompath Study" },
+    { p: "/games", t: "Daily Medical Learning Games | OmpathStudy", d: "Play daily medical quizzes, clinical case challenges and pharmacology games across academic Years 1–6. Sign in to play and challenge friends.", h: "Learn medicine by playing", body: '<p>Practise medicine through short, clinically focused daily challenges. New sets rotate across academic Years 1–6 and are built around recall, clinical reasoning and safe application of medical knowledge.</p><h2>Daily clinical quizzes</h2><p>Test your knowledge with fresh single-best-answer questions and explanations.</p><h2>Clinical case challenges</h2><p>Interpret patient scenarios, recognise important findings and choose the next best step.</p><h2>Pharmacology games</h2><p>Revise drug classes, mechanisms of action, adverse effects and safe prescribing principles.</p><p><a href="/friend-zone">Sign in to play the daily games</a> and challenge a friend.</p>' },
     { p: "/partners", t: "Partner with Ompath Study | Universities, societies, publishers and sponsors", d: "Work with Ompath Study: share a free revision library with your students, publish your notes, or sponsor a series. Universities, societies, publishers and health programmes welcome.", h: "Partner with Ompath Study" },
     { p: "/contact", t: "Contact Ompath Study", d: "Send feedback, report a mistake, or share notes with Ompath Study.", h: "Contact Ompath Study" },
     { p: "/privacy", t: "Privacy, terms and medical disclaimer | Ompath Study", d: "How Ompath Study handles your data, the terms of use and the medical disclaimer.", h: "Privacy, terms and disclaimer" },
   ];
   for (const i of info) {
-    write(i.p, render({ title: i.t, description: i.d, path: i.p, image: `/api/note-card?title=${encodeURIComponent(i.h)}&kind=Ompath+Study`, keywords: [i.h, "Ompath Study", "medical students"], body: shell(crumbs([["Home", "/"], [i.h, null]]) + `<h1>${esc(i.h)}</h1><p>${esc(i.d)}</p><p><a href="/topics">Browse topics</a> · <a href="/new-notes">Recently added</a> · <a href="/contact">Contact</a></p>`), jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: i.t, url: `${site}${i.p}`, isPartOf: { "@type": "WebSite", name: registry.brand, url: site } } }), new Date().toISOString().slice(0, 10));
+    const inner = i.body ?? `<h1>${esc(i.h)}</h1><p>${esc(i.d)}</p><p><a href="/topics">Browse topics</a> · <a href="/new-notes">Recently added</a> · <a href="/contact">Contact</a></p>`;
+    write(i.p, render({ title: i.t, description: i.d, path: i.p, image: `/api/note-card?title=${encodeURIComponent(i.h)}&kind=Ompath+Study`, keywords: [i.h, "Ompath Study", "medical students"], body: shell(crumbs([["Home", "/"], [i.h, null]]) + inner + credit), jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: i.t, url: `${site}${i.p}`, isPartOf: { "@type": "WebSite", name: registry.brand, url: site } } }), new Date().toISOString().slice(0, 10));
   }
 
   // ---------------- homepage (server-rendered for crawlers and no-JS clients) ----------------
@@ -352,6 +354,31 @@ try {
       inLanguage: "en",
     },
   }), new Date().toISOString().slice(0, 10), false);
+
+  // Fail the build if a critical crawler route is missing or falls back to the JavaScript-only app shell.
+  const visibleWordCount = (html) => html
+    .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
+    .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;|&#160;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/\\s+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean).length;
+  const assertPrerenderedPage = (urlPath, expectedText) => {
+    const file = path.join(dist, urlPath.replace(/^\\/+/, ""), "index.html");
+    if (!fs.existsSync(file)) throw new Error(`Missing prerendered HTML for ${urlPath}: ${file}`);
+    const html = fs.readFileSync(file, "utf8");
+    const root = html.match(/<div id="root">([\\s\\S]*?)<\\/div>/i)?.[1] ?? "";
+    const words = visibleWordCount(root);
+    if (words < 80 || !expectedText.test(root)) {
+      throw new Error(`Prerendered HTML for ${urlPath} is incomplete: ${words} visible words.`);
+    }
+    console.log(`verified prerendered ${urlPath}: ${words} visible words`);
+  };
+  assertPrerenderedPage("/library/year-1/anatomy/histology/lecture-slides/lectures", /Histology|LECTURES/i);
+  assertPrerenderedPage("/games", /Learn medicine by playing|Daily clinical quizzes/i);
 
   // ---------------- sitemap ----------------
   const today = new Date().toISOString().slice(0, 10);
