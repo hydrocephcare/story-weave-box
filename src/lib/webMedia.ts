@@ -6,7 +6,7 @@ export interface WebImage { u: string; full: string; title: string; credit: stri
 export interface WebMedia { title: string; description: string; extract: string; intro: string; sections: { h: string; p: string[] }[]; url: string; hero: WebImage | null; more: WebImage[] }
 
 const API = "https://en.wikipedia.org/w/api.php";
-const CACHE = "ompath_webmedia_v5";
+const CACHE = "ompath_webmedia_v6";
 const DAY = 86_400_000;
 const SKIP_FILE = /icon|logo|symbol|ambox|flag|commons-|wikidata|wikiquote|wiktionary|edit-|stub|portal|question|disambig|padlock|folder|nuvola|crystal|office-book|speaker|loudspeaker|button|arrow|red_pencil|merge|increase|decrease|steady|pictogram|map_of|\.ogg|\.ogv|\.webm|\.tif|\.pdf/i;
 // a picture found by searching must look clinical, and must not be about the military, buildings, ceremonies or groups of people
@@ -142,7 +142,7 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         const i = p.imageinfo?.[0];
         const licence = strip(i?.extmetadata?.LicenseShortName?.value ?? "");
         if (!i || !/^image\/(jpeg|png)/.test(i.mime ?? "") || i.width < 300 || !OK_LICENCE.test(licence)) continue;
-        pics.push({ u: i.thumburl ?? i.url, full: i.url, title: (strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ")).slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Wikimedia Commons").slice(0, 80), licence, page: i.descriptionurl });
+        pics.push({ u: i.thumburl ?? i.url, full: i.url, title: (strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ")).slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Creator not listed").slice(0, 80), licence, page: i.descriptionurl });
       }
       const clinical = pics.filter((p) => clinicalPic(p.title, p.u));
       if (clinical.length) result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 13) };
