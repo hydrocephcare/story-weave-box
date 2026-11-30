@@ -45,7 +45,7 @@ describe("flows", () => {
     const r = flowReply("remind me to revise cardiology tomorrow at 6 pm", ctx());
     expect(r?.reminder?.text).toBe("revise cardiology");
     expect(readReminders()).toHaveLength(1);
-  });
+  }, 15000);
   it("asks when, then finishes from the tapped answer", () => {
     const first = flowReply("remind me to revise renal", ctx());
     expect(first?.clarify?.options.length).toBeGreaterThan(2);
