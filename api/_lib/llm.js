@@ -10,7 +10,7 @@ const list = (...values) => [...new Set(values.flatMap((value) => {
 const keysFor = (provider) => list(
   process.env[provider + "_API_KEYS"],
   process.env[provider + "_API_KEY"],
-  ...Array.from({ length: 20 }, (_, i) => process.env[provider + "_API_KEY_" + (i + 2)])
+  ...Array.from({ length: 21 }, (_, i) => process.env[provider + "_API_KEY_" + (i + 1)])
 );
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let turn = 0;
