@@ -121,19 +121,19 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
     const issues=[...(clinical.issues||[]),...coverage];
     lastReview=clinical;
     if(!issues.length){
-      return {...article,aiReview:{status:"passed",generator:initialProvider==="groq"?(generated.model||"Groq"):"Original source refined by Gemini",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
+      return {...article,aiReview:{status:"passed",generator:generated.model||"Primary writer",editor:clinical.model||"Independent reviewer",reviewer:clinical.model||"Independent reviewer",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
     }
     if(round===2){
       throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
     }
     const repairPrompt=[
-      "You are Gemini, the medical education editor and proofreader. Groq wrote the initial draft. You must correct and improve it.",
+      "You are the independent medical education editor and proofreader. Review the initial draft and correct or improve it where necessary.",
       "Preserve accurate material, the author's intended scope, useful tables and every Markdown image. Do not invent doses, thresholds, references, statistics or guideline recommendations.",
       "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
       "Correct these verified clinical and coverage findings:",
       ...issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" Correct/add: "+x.fix),
       "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections.",
-      "Original Groq article:",
+      "Original article draft:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
     const revised=await askGeminiModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
