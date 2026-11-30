@@ -50,6 +50,45 @@ describe("AI provider key configuration", () => {
       .toEqual(["gem-a", "gem-b", "gem-c", "gem-d"]);
     expect(providerKeys({ GROQ_API_KEYS: '["groq-a","groq-b"]' }, "GROQ"))
       .toEqual(["groq-a", "groq-b"]);
+    expect(providerKeys({ GROQ_API_KEY1: "groq-compact-1", GROQ_API_KEY2: "groq-compact-2", GEMINI_API_KEY1: "gem-compact-1" }, "GROQ"))
+      .toEqual(["groq-compact-1", "groq-compact-2"]);
+    expect(providerKeys({ GEMINI_API_KEY1: "gem-compact-1" }, "GEMINI"))
+      .toEqual(["gem-compact-1"]);
+  });
+
+  it("rotates to the next Groq key when the current key is rate-limited", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      const key = new Headers(init?.headers).get("Authorization") || "";
+      seen.push(key);
+      if (seen.length === 1) return new Response("rate limited", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }), { status: 200 });
+    });
+    const result = await askGroqModel("Write a short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-rotate-a", GROQ_API_KEY2: "groq-rotate-b", GROQ_MODELS: "test-model" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(result.text).toBe("ready");
+    expect(seen).toHaveLength(2);
+    expect(new Set(seen).size).toBe(2);
+  });
+
+  it("rotates to the next Gemini key when the current key is rate-limited", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      seen.push(new Headers(init?.headers).get("x-goog-api-key") || "");
+      if (seen.length === 1) return new Response("rate limited", { status: 429 });
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: "reviewed" }] } }] }), { status: 200 });
+    });
+    const result = await askGeminiModel("Review a clinical summary", {
+      env: { GEMINI_API_KEY1: "gem-rotate-a", GEMINI_API_KEY2: "gem-rotate-b", GEMINI_MODELS: "gemini-test" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(result.text).toBe("reviewed");
+    expect(seen).toHaveLength(2);
+    expect(new Set(seen).size).toBe(2);
   });
 });
 
