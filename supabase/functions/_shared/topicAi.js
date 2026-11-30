@@ -237,17 +237,20 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   return { text: data.text, model: String(data.model || provider) };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  // Cloudflare callers may proxy through the central Supabase gateway. Inside Supabase,
-  // the gateway URL is deliberately absent from env so this function calls providers directly.
-  const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-  if (remote) return remote;
-
+  // Cloudflare callers try the Supabase gateway first. If that gateway is
+  // unavailable, continue with the configured local provider keys as a second route.
+  let lastErr = new Error("No working Groq or Gemini provider is configured.");
+  try {
+    const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+    if (remote) return remote;
+  } catch (error) {
+    lastErr = error instanceof Error ? error : new Error(String(error));
+  }
   const timed = async (fn) => {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), timeoutMs);
     try { return await fn(ctl.signal); } finally { clearTimeout(timer); }
   };
-  let lastErr = new Error("No working Groq or Gemini provider is configured.");
 
   // Groq is the primary generation provider.
   const groqKeys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GROQ_API_KEY_" + (i + 2)]));
@@ -255,6 +258,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   const gStart = groqKeys.length ? turn++ % groqKeys.length : 0;
   for (let i = 0; i < groqKeys.length; i++) {
     const key = groqKeys[(gStart + i) % groqKeys.length];
+    if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
       if (deadModels.has(key + model)) continue;
       try {
@@ -266,7 +270,10 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
               ...(plain ? {} : { response_format: { type: "json_object" } }),
               messages: [{ role: "user", content: prompt }] }),
           });
-          if (r.status === 429 || r.status === 503 || r.status === 404) {
+          if (r.status === 429) { coolProviderKey("groq", key, 60_000); throw new Error("groq 429"); }
+          if (r.status === 401 || r.status === 403) { coolProviderKey("groq", key, 30 * 60_000); throw new Error("groq " + r.status); }
+          if (r.status === 503) { coolProviderKey("groq", key, 15_000); throw new Error("groq 503"); }
+          if (r.status === 404) {
             deadModels.add(key + model);
             setTimeout(() => deadModels.delete(key + model), 45_000).unref?.();
           }
@@ -285,7 +292,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
   for (let i = 0; i < geminiKeys.length; i++) {
     const key = geminiKeys[(mStart + i) % geminiKeys.length];
-    if (deadKeys.has(key)) continue;
+    if (deadKeys.has(key) || keyIsCooling("gemini", key)) continue;
     for (const model of geminiModels) {
       if (deadModels.has(key + model)) continue;
       try {
@@ -298,12 +305,13 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
                 ...(plain ? {} : { responseMimeType: "application/json" }),
                 ...(model.includes("2.5-flash") && !model.includes("lite") ? { thinkingConfig: { thinkingBudget: 0 } } : {}) } }),
           });
-          if (r.status === 404) deadModels.add(key + model);
-          if (r.status === 429 || r.status === 503) {
+          if (r.status === 429) { coolProviderKey("gemini", key, 60_000); throw new Error("gemini 429"); }
+          if (r.status === 503) { coolProviderKey("gemini", key, 15_000); throw new Error("gemini 503"); }
+          if (r.status === 404) {
             deadModels.add(key + model);
             setTimeout(() => deadModels.delete(key + model), 45_000).unref?.();
           }
-          if (r.status === 403 || r.status === 401) deadKeys.add(key);
+          if (r.status === 403 || r.status === 401) { deadKeys.add(key); coolProviderKey("gemini", key, 30 * 60_000); }
           if (!r.ok) throw new Error("gemini " + r.status);
           return (await r.json())?.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("");
         });
@@ -317,8 +325,8 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 }
 
 /**
- * Calls Google's Gemini API directly. This is the independent review boundary:
- * no Lovable/OmniRoute gateway and no Groq fallback are permitted here.
+ * Direct Gemini attempts. The exported wrapper falls back to Groq only after
+ * every configured Gemini key has been tried.
  */
 async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
   const keys = parseProviderKeys(env.GEMINI_API_KEYS, env.GEMINI_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GEMINI_API_KEY_" + (i + 2)]));
@@ -372,8 +380,8 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 }
 
 /**
- * Calls Groq only. This provider boundary is deliberate: content generation and
- * independent Gemini review must never silently become the same model family.
+ * Direct Groq attempts. The exported wrapper falls back to Gemini only after
+ * every configured Groq key has been tried.
  */
 async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GROQ_API_KEY_" + (i + 2)]));
