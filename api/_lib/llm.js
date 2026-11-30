@@ -5,7 +5,7 @@ const list = (...values) => [...new Set(values.flatMap((value) => {
   const raw = String(value ?? "").trim();
   if (!raw) return [];
   try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.map((key) => String(key).trim()).filter(Boolean); } catch {}
-  return raw.split(/[\\s,;]+/).map((key) => key.trim()).filter(Boolean);
+  return raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean);
 }))];
 const keysFor = (provider) => list(
   process.env[provider + "_API_KEYS"],
