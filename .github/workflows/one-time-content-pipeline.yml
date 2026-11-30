@@ -122,6 +122,7 @@ jobs:
 
             // Continue through the remaining pipelines even if an earlier one
             // fails, so every subsystem is exercised and its status is reported.
+            await dispatchAndWait("zone-daily.yml", {}, 45);
             await dispatchAndWait("weekly-exams.yml", {
               units: "1",
               force: "false",
@@ -130,7 +131,6 @@ jobs:
               unit_id: "",
               replace_exam_id: "",
             }, 40);
-            await dispatchAndWait("zone-daily.yml", {}, 45);
             await dispatchAndWait("blogs-polish.yml", { count: "40", year: "" }, 60);
 
             const failed = results.filter((item) => item.conclusion !== "success");
