@@ -32,16 +32,16 @@ jobs:
           const url = "https://www.ompathstudy.com/library/year-1/anatomy/histology/lecture-slides/lectures";
           const headers = { "user-agent": "OpenSEO-Audit/1.0 OmpathStudySEOMonitor/1.0" };
           const visibleWords = (html) => html
-            .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
-            .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
-            .replace(/<nav\\b[\\s\\S]*?<\\/nav>/gi, " ")
-            .replace(/<footer\\b[\\s\\S]*?<\\/footer>/gi, " ")
+            .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
+            .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
+            .replace(/<nav\b[\s\S]*?<\/nav>/gi, " ")
+            .replace(/<footer\b[\s\S]*?<\/footer>/gi, " ")
             .replace(/<[^>]+>/g, " ")
             .replace(/&nbsp;|&#160;/gi, " ")
             .replace(/&amp;/gi, "&")
-            .replace(/\\s+/g, " ")
+            .replace(/\s+/g, " ")
             .trim()
-            .split(/\\s+/)
+            .split(/\s+/)
             .filter(Boolean).length;
           for (let attempt = 1; attempt <= 36; attempt++) {
             try {
