@@ -84,10 +84,23 @@ describe("topic page writer", () => {
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
-  it("does not use Gemini as a writer when Groq is not configured", async () => {
-    const fetchImpl = vi.fn();
-    await expect(generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GEMINI_API_KEYS: "v" }, fetchImpl })).rejects.toThrow("Groq generation is not configured");
-    expect(fetchImpl).not.toHaveBeenCalled();
+  it("uses Gemini as the writer fallback when Groq is not configured", async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: JSON.stringify(deepPage) }] } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
+      }), { status: 200 }));
+    const page = await generateTopicPage({
+      name: "Oppositional defiant disorder",
+      category: "Psychiatry",
+      env: { GEMINI_API_KEYS: "v" },
+      fetchImpl,
+    });
+    expect(page.medical).toBe(true);
+    expect(fetchImpl).toHaveBeenCalled();
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
   });
 });
 
