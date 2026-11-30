@@ -26,13 +26,17 @@ export default function ArticleCompletionQuiz({ articleId, title, category }: { 
         const valid = (rows: any[]) => rows.flatMap((row) => Array.isArray(row.questions) ? row.questions : [])
           .filter((q: any) => q?.question && Array.isArray(q.options) && q.options.length === 4
             && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer < 4);
-        const own = await db.from("mcq_sets").select("questions").eq("source_reference", articleId).eq("published", true).is("deleted_at", null).limit(2);
+        const own = await db.from("mcq_sets").select("title,questions").eq("source_reference", articleId).eq("published", true).is("deleted_at", null).limit(2);
         let found = valid(own.data ?? []);
         if (found.length < 3 && category) {
-          const nearby = await db.from("mcq_sets").select("questions").eq("published", true).eq("category", category).is("deleted_at", null).limit(12);
-          const all = valid(nearby.data ?? []);
-          const related = all.filter((q: Mcq) => keys.some((key) => (q.question + " " + q.options.join(" ")).toLowerCase().includes(key)));
-          found = [...found, ...related];
+          const nearby = await db.from("mcq_sets").select("title,questions").eq("published", true).eq("category", category).is("deleted_at", null).limit(50);
+          const banks = nearby.data ?? [];
+          const titleMatched = banks
+            .filter((row: any) => keys.some((key) => String(row.title || "").toLowerCase().includes(key)))
+            .flatMap((row: any) => valid([row]));
+          const questionMatched = valid(banks).filter((q: Mcq) =>
+            keys.some((key) => (q.question + " " + q.options.join(" ")).toLowerCase().includes(key)));
+          found = [...found, ...titleMatched, ...questionMatched];
         }
         const unique = new Map<string, Mcq>();
         for (const q of found) unique.set(q.question.trim().toLowerCase(), q);
