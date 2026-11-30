@@ -13,7 +13,8 @@ const save = (k: string, text: string) => { try { const m = JSON.parse(localStor
 
 /** The first step of a revision pack: a short overview written by Ompath AI for this topic, in this unit, from the unit's own notes. */
 export default function AiTopicOverview({ topic, unit, noteTitles, noteIds = [] }: { topic: string; unit: string; noteTitles: string[]; noteIds?: string[] }) {
-  const key = `${topic.toLowerCase()}|${unit}`;
+  const noteKey = noteIds.slice(0, 4).join("|");
+  const key = `${topic.toLowerCase()}|${unit}|${noteKey}`;
   const [text, setText] = useState<string | null>(() => read(key));
   const [state, setState] = useState<"idle" | "loading" | "failed">(text ? "idle" : "loading");
   const [sourceText, setSourceText] = useState("");
@@ -27,7 +28,7 @@ export default function AiTopicOverview({ topic, unit, noteTitles, noteIds = [] 
       // Retrieve the actual published note text, not just titles, so the overview stays tied to the material students can open below.
       const articles = await Promise.all(noteIds.slice(0, 4).map((id) => getArticleById(id).catch(() => null)));
       if (ctl.signal.aborted) return;
-      const source = articles.filter((a) => a?.content).map((a) => `SOURCE NOTE: ${a!.title}\n${String(a!.content).slice(0, 4200)}`).join("\n\n").slice(0, 13000);
+      const source = articles.filter((a) => a?.content).map((a) => `SOURCE NOTE: ${a!.title}\n${String(a!.content).slice(0, 4200)}`).join("\n\n").slice(0, 900);
       setSourceText(source);
       const q = `Teach "${topic}"${unit ? ` in the ${unit} unit` : ""} to an MBChB student from absolute basics. Begin with a clear one-sentence definition of what it is and what it does/means. Then explain the normal anatomy or physiology needed to understand it, define every technical term, and build the topic step by step from simple to clinical. For a disease, cover cause → pathophysiology → clinical features → investigations and interpretation → management only where relevant. For a physiological process, explain the normal sequence and the role of each step; do not force disease headings onto it. Keep every detail specific to this topic. Do not add loosely related wound healing, repair or other neighbouring topics unless they directly explain the requested topic. Use these headings: ## What this topic is about, ## Start with the basics, ## How it works (step by step), ## Why it matters clinically, ## What to remember for exams. Keep it clear and compact, around 450–600 words. Use the published notes below as the primary source; do not invent facts, timelines, thresholds or clinical claims. If the notes do not cover a detail, label it as standard additional context rather than implying it came from the notes.\n\nPUBLISHED NOTE TITLES: ${noteTitles.slice(0, 8).join("; ")}\n\nPUBLISHED NOTE CONTENT:\n${source || "No full note text was available; use standard accepted medical knowledge and say when adding context."}`;
       const t = await askOmpathAi(q, "", topic, unit);
