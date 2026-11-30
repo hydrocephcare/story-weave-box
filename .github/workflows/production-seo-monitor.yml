@@ -29,7 +29,6 @@ jobs:
         if: github.event_name != 'schedule'
         run: |
           node --input-type=module <<'NODE'
-          const url = "https://www.ompathstudy.com/library/year-1/anatomy/histology/lecture-slides/lectures";
           const headers = { "user-agent": "OpenSEO-Audit/1.0 OmpathStudySEOMonitor/1.0" };
           const visibleWords = (html) => html
             .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
@@ -43,22 +42,37 @@ jobs:
             .trim()
             .split(/\s+/)
             .filter(Boolean).length;
-          for (let attempt = 1; attempt <= 36; attempt++) {
-            try {
-              const response = await fetch(url, { headers, redirect: "follow" });
-              const html = await response.text();
-              const words = visibleWords(html);
-              if (response.ok && words >= 80 && /Histology|LECTURES/i.test(html)) {
-                console.log(`Cloudflare crawler HTML is live: HTTP ${response.status}, ${words} visible words (attempt ${attempt}).`);
-                process.exit(0);
+          const targets = [
+            {
+              label: "library folder",
+              url: "https://www.ompathstudy.com/library/year-1/anatomy/histology/lecture-slides/lectures",
+              expected: /Histology|LECTURES/i,
+            },
+            {
+              label: "daily games landing page",
+              url: "https://www.ompathstudy.com/games",
+              expected: /Learn medicine by playing|Daily clinical quizzes/i,
+            },
+          ];
+          async function verify(target) {
+            for (let attempt = 1; attempt <= 36; attempt++) {
+              try {
+                const response = await fetch(target.url, { headers, redirect: "follow" });
+                const html = await response.text();
+                const words = visibleWords(html);
+                if (response.ok && words >= 80 && target.expected.test(html)) {
+                  console.log(`Cloudflare ${target.label} is live: HTTP ${response.status}, ${words} visible words (attempt ${attempt}).`);
+                  return;
+                }
+                console.log(`Waiting for ${target.label}: HTTP ${response.status}, ${words} visible words, content-type ${response.headers.get("content-type")}, final URL ${response.url}, snippet ${html.slice(0, 180).replace(/\\s+/g, " ")} (attempt ${attempt}/36).`);
+              } catch (error) {
+                console.log(`Waiting for ${target.label} (attempt ${attempt}/36): ${error.message}`);
               }
-              console.log(`Waiting for Cloudflare production: HTTP ${response.status}, ${words} visible words (attempt ${attempt}/36).`);
-            } catch (error) {
-              console.log(`Waiting for Cloudflare production (attempt ${attempt}/36): ${error.message}`);
+              await new Promise((resolve) => setTimeout(resolve, 20_000));
             }
-            await new Promise((resolve) => setTimeout(resolve, 20_000));
+            throw new Error(`Cloudflare did not serve the full prerendered ${target.label} within 12 minutes.`);
           }
-          throw new Error("Cloudflare did not serve the full prerendered library HTML within 12 minutes.");
+          await Promise.all(targets.map(verify));
           NODE
       - name: Audit live robots.txt, sitemaps and indexable pages
         run: npm run seo:audit
