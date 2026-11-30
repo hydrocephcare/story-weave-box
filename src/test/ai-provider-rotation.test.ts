@@ -1,8 +1,12 @@
 import { describe, expect, it } from "vitest";
 import { askGeminiModel, askGroqModel, parseProviderKeys } from "../../supabase/functions/_shared/topicAi.js";
 
-const json = (body: unknown, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+const json = (body: unknown, status = 200) => ({
+  ok: status >= 200 && status < 300,
+  status,
+  json: async () => body,
+  text: async () => JSON.stringify(body),
+});
 
 describe("AI provider key rotation and cross-provider recovery", () => {
   it("parses and deduplicates comma-separated, whitespace-separated and JSON-array key lists", () => {
