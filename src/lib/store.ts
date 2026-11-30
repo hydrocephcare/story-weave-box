@@ -1,4 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
+import { buildYearResourceFilter } from "@/lib/year-resource-filter";
 import { extractFirstImageFromContent, stripRichText, autoIndexUrls, SITE_URL } from "@/lib/seo";
 import { getYear3Semester } from "@/lib/year3Semesters";
 import { sanitizeMcqQuestions } from "@/lib/mcq-normalization";
@@ -631,6 +632,31 @@ export async function getPublishedArticles(): Promise<Article[]> {
 
 const articleSummaryInflight = new Map<string, Promise<Article[]>>();
 const yearSummaryCache = new Map<string, { data: Article[]; expiresAt: number }>();
+const yearUnitIdCache = new Map<string, { ids: string[]; expiresAt: number }>();
+
+async function getYearUnitIds(year: string): Promise<string[]> {
+  const cached = yearUnitIdCache.get(year);
+  if (cached && cached.expiresAt > Date.now()) return cached.ids;
+  const yearNumber = Number(year.match(/^Year ([1-6])$/)?.[1]);
+  if (!yearNumber) return [];
+  const { data: years, error: yearError } = await supabase
+    .from("academic_years")
+    .select("id")
+    .eq("year_number", yearNumber)
+    .limit(1);
+  if (yearError) throw yearError;
+  const yearId = years?.[0]?.id;
+  if (!yearId) return [];
+  const { data: units, error: unitsError } = await supabase
+    .from("units")
+    .select("id")
+    .eq("academic_year_id", yearId)
+    .limit(100);
+  if (unitsError) throw unitsError;
+  const ids = (units || []).map((unit: { id: string }) => unit.id).filter(Boolean);
+  yearUnitIdCache.set(year, { ids, expiresAt: Date.now() + 5 * 60 * 1000 });
+  return ids;
+}
 
 export async function getPublishedArticleSummaries(year?: string): Promise<Article[]> {
   const cacheKey = year || "__all__";
@@ -654,9 +680,8 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
       .order("updated_at", { ascending: false });
 
     if (year && /^Year [1-6]$/.test(year)) {
-      query = year === "Year 2"
-        ? query.or("category.like.Year 2:%,category.like.Year 1: Aponeurosis%")
-        : query.like("category", `${year}:%`);
+      const unitIds = await getYearUnitIds(year);
+      query = query.or(buildYearResourceFilter(year, unitIds));
     }
 
     const data = await readInPages<any>(query);
@@ -688,11 +713,19 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
     .limit(20); // keep public search payloads bounded; the UI can request a narrower query
 
   if (year && /^Year [1-6]$/.test(year)) {
-    query = query.like("category", `${year}:%`);
+    const unitIds = await getYearUnitIds(year);
+    query = query.or(buildYearResourceFilter(year, unitIds));
   }
 
   if (unit) {
-    query = query.eq("category", unit);
+    const { data: unitRows, error: unitError } = await supabase
+      .from("units")
+      .select("id")
+      .eq("legacy_category", unit)
+      .limit(1);
+    if (unitError) throw unitError;
+    const unitId = unitRows?.[0]?.id;
+    query = unitId ? query.or(`unit_id.eq.${unitId},category.eq.${unit}`) : query.eq("category", unit);
   }
 
   const { data, error } = await query;
