@@ -126,13 +126,30 @@ jobs:
           done
 
           for year in "${YEARS[@]}"; do
+            echo "Checking Year $year written-paper eligibility"
+            if ! plan="$(post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE,\"dryRun\":true}")"; then
+              failures=1
+              continue
+            fi
+            jq -c '{year,eligible_units,unresolved_source_count}' <<< "$plan"
+            eligible_count="$(jq -r '(.eligible_units // []) | length' <<< "$plan")"
+            if [[ "$eligible_count" -lt 1 ]]; then
+              echo "Year $year has no eligible written-exam source set; this run must not be reported as successful."
+              failures=1
+              continue
+            fi
             if [[ "$DRY_RUN" == "true" ]]; then
-              echo "Planning Year $year written paper(s)"
-              plan="$(post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE,\"dryRun\":true}")"
-              jq -c '{year,eligible_units,unresolved_source_count}' <<< "$plan"
+              echo "DRY RUN: Year $year has $eligible_count eligible unit(s); no exam was published."
             else
               echo "Generating Year $year written paper(s)"
-              if ! post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE}"; then
+              if result="$(post_exam_request "{\"year\":$year,\"units\":$UNITS,\"force\":$FORCE}")"; then
+                unit_count="$(jq -r '.unit_count // 0' <<< "$result")"
+                if [[ "$unit_count" -lt 1 ]]; then
+                  echo "Year $year returned no published exam."
+                  jq -c '{skipped,tried}' <<< "$result"
+                  failures=1
+                fi
+              else
                 failures=1
               fi
             fi
