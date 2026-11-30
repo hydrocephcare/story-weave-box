@@ -645,7 +645,7 @@ PAGE TEXT:
     console.error("[topic-maintenance]", JSON.stringify({
       task, message, stack: error instanceof Error ? String(error.stack || "").slice(0, 1600) : "",
     }));
-    const validationFailure = /failed (?:independent|structural|clinical)|did not pass|too few valid|incomplete|validation failed|review did not pass/i.test(message);
+    const validationFailure = /failed (?:independent|structural|clinical)|did not pass|too few|incomplete|validation failed|review did not pass/i.test(message);
     return res.status(validationFailure ? 422 : 500).json({
       error: message, task, retryable: !validationFailure,
     });
