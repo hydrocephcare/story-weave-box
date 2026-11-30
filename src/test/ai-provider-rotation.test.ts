@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { askGeminiModel, askGroqModel, parseProviderKeys } from "../../supabase/functions/_shared/topicAi.js";
+import { askGeminiModel, askGroqModel, parseProviderKeys, providerKeys } from "../../supabase/functions/_shared/topicAi.js";
 
 const json = (body: unknown, status = 200) => ({
   ok: status >= 200 && status < 300,
@@ -15,6 +15,19 @@ describe("AI provider key rotation and cross-provider recovery", () => {
     ]);
   });
 
+  it("loads the unnumbered key and every numbered key suffix, including suffix 1", () => {
+    expect(providerKeys({
+      GROQ_API_KEY: "groq-main",
+      GROQ_API_KEY_1: "groq-one",
+      GROQ_API_KEY_2: "groq-two",
+      GROQ_API_KEY_3: "groq-three",
+    }, "GROQ")).toEqual(["groq-main", "groq-one", "groq-two", "groq-three"]);
+    expect(providerKeys({
+      GEMINI_API_KEY: "gemini-main",
+      GEMINI_API_KEY_1: "gemini-one",
+      GEMINI_API_KEY_2: "gemini-two",
+    }, "GEMINI")).toEqual(["gemini-main", "gemini-one", "gemini-two"]);
+  });
   it("tries every Groq key before falling back to Gemini", async () => {
     const triedGroq: string[] = [];
     const fetchImpl = async (url: string | URL, init?: RequestInit) => {
