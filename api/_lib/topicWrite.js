@@ -158,17 +158,21 @@ export default async function handler(req, res) {
 
     if (data.status === "published" && data.saved) return res.status(200).json(data);
     if (data.status !== "generated" || !safeTopicPage(data.page)) {
+      if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(502).json({ status: "failed", reason: "topic_validation" });
     }
-    const category = String(body.category ?? "").slice(0, 60);
     const rows = await getDb()`SELECT public.publish_topic_page(
       ${slug}, ${name.slice(0, 80)}, ${category}, ${JSON.stringify(data.page)}::jsonb, ${String(data.page.model || "groq").slice(0, 60)}
     ) AS result`;
     const saved = rows[0]?.result;
-    if (!saved?.ok) return res.status(saved?.reason === "busy" ? 429 : 502).json({ status: "failed", reason: saved?.reason || "persistence" });
+    if (!saved?.ok) {
+      if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      return res.status(saved?.reason === "busy" ? 429 : 502).json({ status: "failed", reason: saved?.reason || "persistence" });
+    }
     return res.status(200).json({ status: "published", page: data.page, saved: true, slug, name, quota: data.quota, existing: saved.existing === true });
   } catch (error) {
     console.error("[topic-write] Neon persistence failed:", String(error?.message || error).slice(0, 220));
+    if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
     return res.status(503).json({ status: "failed", reason: "persistence_unavailable" });
   }
 }
