@@ -1,4 +1,5 @@
 import { neon } from "@neondatabase/serverless";
+import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
@@ -11,6 +12,8 @@ const getDb = () => {
 };
 const hits = new Map();
 const LIMIT = 30;
+const GUEST_HOURLY_LIMIT = 5;
+const GUEST_DAILY_LIMIT = 15;
 
 function bearer(req) {
   return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
@@ -51,36 +54,87 @@ function safeDeep(deep) {
     && !/(https?:|www\.|<[a-z/!]|javascript:|onerror\s*=|data:text)/i.test(JSON.stringify(deep)));
 }
 
+async function generateGuestTopic({ slug, name, category, context, choices }) {
+  const existing = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+  const row = existing[0];
+  if (row?.status === "published" && safeTopicPage(row.content)) {
+    return { status: 200, data: { status: "published", page: row.content, saved: true, slug, name: row.name || name, existing: true } };
+  }
+  if (row?.status === "rejected") return { status: 404, data: { status: "rejected" } };
+  const age = row ? Date.now() - Date.parse(row.updated_at || 0) : Infinity;
+  if (row?.status === "generating" && age < 3 * 60_000) return { status: 202, data: { status: "generating", slug, name } };
+  if (row?.status === "failed" && age < 45_000) return { status: 503, data: { status: "busy", retryAfterMs: 5000 } };
+
+  const cap = Number(process.env.TOPIC_AI_DAILY_CAP || 60);
+  const count = await getDb()`SELECT count(*)::int AS total FROM public.topic_pages WHERE created_at >= now() - interval '24 hours'`;
+  if (Number(count[0]?.total || 0) >= cap) return { status: 429, data: { status: "busy", reason: "daily_topic_cap" } };
+
+  const claimed = await getDb()`INSERT INTO public.topic_pages (slug, name, category, status, updated_at)
+    VALUES (${slug}, ${name}, ${category || null}, 'generating', now())
+    ON CONFLICT (slug) DO UPDATE
+      SET name = EXCLUDED.name, category = EXCLUDED.category, status = 'generating', updated_at = now()
+      WHERE topic_pages.status <> 'published'
+        AND (topic_pages.status <> 'generating' OR topic_pages.updated_at < now() - interval '3 minutes')
+    RETURNING slug`;
+  if (!claimed.length) return { status: 202, data: { status: "generating", slug, name } };
+
+  try {
+    const env = { ...process.env };
+    // Guest requests use Cloudflare's server-side provider keys and the same
+    // Groq-generation/Gemini-review pipeline, without requiring a user JWT.
+    delete env.OMPATH_SUPABASE_AI_URL;
+    delete env.OMPATH_SUPABASE_AI_TOKEN;
+    delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
+    delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
+    const generated = await generateReviewedTopicPage(
+      { name, category, context: String(context || "").slice(0, 3000), choices },
+      { env, fetchImpl: fetch, timeoutMs: 85000 },
+    );
+    if (!generated?.page?.medical) {
+      await getDb()`UPDATE public.topic_pages SET status = 'rejected', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      return { status: 404, data: { status: "rejected" } };
+    }
+    return { status: 200, data: { status: "generated", page: generated.page } };
+  } catch (error) {
+    console.error("[topic-write] Guest topic generation failed:", String(error?.message || error).slice(0, 180));
+    await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+    return { status: 503, data: { status: "busy", retryAfterMs: 5000 } };
+  }
+}
+
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const token = bearer(req);
-  if (!token) return res.status(401).json({ status: "rejected", reason: "login_required" });
-
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const name = String(body.name ?? "").trim();
   if (name.length < 3 || name.length > 100) return res.status(400).json({ status: "invalid" });
 
-  const ip = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
-  const now = Date.now();
-  const mine = (hits.get(ip) || []).filter((t) => now - t < 3_600_000);
-  if (mine.length >= LIMIT) return res.status(429).json({ status: "busy" });
-  hits.set(ip, [...mine, now]);
-  if (hits.size > 5000) hits.clear();
-
   const deepMode = body.mode === "deep";
+  if (!token && deepMode) return res.status(401).json({ status: "rejected", reason: "login_required" });
   const slug = String(body.slug || body.keepSlug || "").trim() || name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ status: "invalid" });
 
+  const ip = String(req.headers["cf-connecting-ip"] || req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
+  const now = Date.now();
+  const mine = (hits.get(ip) || []).filter((t) => now - t < 86_400_000);
+  const hourly = mine.filter((t) => now - t < 3_600_000).length;
+  if (hourly >= (token ? LIMIT : GUEST_HOURLY_LIMIT) || (!token && mine.length >= GUEST_DAILY_LIMIT)) {
+    return res.status(429).json({ status: "busy", retryAfterMs: 3_600_000 });
+  }
+  hits.set(ip, [...mine, now]);
+  if (hits.size > 5000) hits.clear();
+
+  const category = String(body.category ?? "").slice(0, 60);
   const payload = deepMode
-    ? { task: "deep", name, category: String(body.category ?? "").slice(0, 60),
-        base: body.base && typeof body.base === "object" ? body.base : {},
+    ? { task: "deep", name, category, base: body.base && typeof body.base === "object" ? body.base : {},
         past: (Array.isArray(body.past) ? body.past : []).map((x) => String(x).slice(0, 240)).slice(0, 12), slug }
-    : { task: "topic", name, category: String(body.category ?? "").slice(0, 60),
-        context: String(body.context ?? "").slice(0, 3000),
+    : { task: "topic", name, category, context: String(body.context ?? "").slice(0, 3000),
         choices: body.choices && typeof body.choices === "object" ? body.choices : undefined };
 
-  const result = await invokeGateway(token, payload, 90000);
+  const result = token
+    ? await invokeGateway(token, payload, 90000)
+    : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices });
   if (result.status < 200 || result.status >= 300) return res.status(result.status).json(result.data);
   const data = result.data || {};
   // Another request may already be generating this topic. Preserve the 202
