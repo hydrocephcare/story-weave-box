@@ -35,8 +35,8 @@ export async function maintenanceRequest(task, fields = {}) {
       console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}`);
     } catch (error) {
       lastError = error instanceof Error ? error : new Error(String(error));
-      if (attempt === 2 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422/.test(lastError.message)) throw lastError;
-      console.warn(`[topic-maintenance] ${task} transient failure; retry ${attempt + 1}/2: ${lastError.message.slice(0, 160)}`);
+      if (attempt === maxAttempts - 1 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422/.test(lastError.message)) throw lastError;
+      console.warn(`[topic-maintenance] ${task} transient failure; retry ${attempt + 1}/${maxAttempts - 1}: ${lastError.message.slice(0, 160)}`);
     }
     await new Promise((resolve) => setTimeout(resolve, 2500 * (attempt + 1)));
   }
