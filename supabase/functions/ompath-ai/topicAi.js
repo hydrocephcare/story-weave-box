@@ -414,7 +414,7 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
             max_tokens: maxTokens,
             reasoning_effort: "low",
             ...(plain ? {} : { response_format: { type: "json_object" } }),
-            messages: [{ role: "user", content: plain || /\\bjson\\b/i.test(prompt) ? prompt : prompt + "\\n\\nReturn the response as valid JSON." }],
+            messages: [{ role: "user", content: plain || /\bjson\b/i.test(prompt) ? prompt : prompt + "\n\nReturn the response as valid JSON." }],
           }),
         });
         if (!response.ok) {
