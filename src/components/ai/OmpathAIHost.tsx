@@ -318,9 +318,11 @@ export default function OmpathAIHost() {
     }
     // Show an immediate busy state while the slower guide/retrieval path runs.
     setBusy(true);
-    const prior = (aiStore.get().sessions.find((s) => s.id === sessionId)?.turns ?? []).slice(-3).flatMap((t) => [{ role: "user" as const, content: t.q }, { role: "assistant" as const, content: t.answer }]).filter((m) => m.content);
+    const conversationTurns = aiStore.get().sessions.find((s) => s.id === sessionId)?.turns ?? [];
+    const prior = conversationTurns.slice(-3).flatMap((t) => [{ role: "user" as const, content: t.q }, { role: "assistant" as const, content: t.answer }]).filter((m) => m.content);
     const confusionFollowUp = isConfusionFollowUp(text) && prior.some((m) => m.role === "assistant");
-    const previousTopic = [...prior].reverse().find((m) => m.role === "user" && !isConfusionFollowUp(m.content))?.content;
+    // Keep retrieval anchored to the original topic even after several consecutive "I don't understand" turns.
+    const previousTopic = [...conversationTurns].reverse().find((t) => !isConfusionFollowUp(t.q))?.q;
     const retrievalQuery = confusionFollowUp && previousTopic ? previousTopic : text;
     const guide = opts.fresh || confusionFollowUp || !text.length ? null : await guideReply(text, myYear).catch(() => null);
     if (guide) {
