@@ -28,7 +28,7 @@ const revisionPackHref = (topicName: string, category?: string, selectedYear?: s
   return `/revision-pack?${params.toString()}`;
 };
 /** A short answer to what was searched, written from the site's own results first. Asked once per search, remembered for the session. */
-function QuickAnswer({ q, topic, hits, ready }: { q: string; topic: string; hits: SiteHit[]; ready: boolean }) {
+function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topic: string; hits: SiteHit[]; ready: boolean; existingTopic: boolean }) {
   const { hasPass } = useAccess();
   const [text, setText] = useState("");
   const [state, setState] = useState<"idle" | "busy" | "done" | "limit" | "off">("idle");
@@ -58,7 +58,7 @@ function QuickAnswer({ q, topic, hits, ready }: { q: string; topic: string; hits
   const notMedical = /^\\s*NOT_MEDICAL\\s*:/i.test(text);
   const inferredTopic = text.match(/^\\s*TOPIC\\s*:\\s*([^\\n]+)/im)?.[1]?.trim();
   const answerText = text.replace(/^\\s*(?:TOPIC\\s*:[^\\n]*|NOT_MEDICAL\\s*:)\\s*/im, "").trim();
-  const targetTopic = inferredTopic || topic || q.trim();
+  const targetTopic = inferredTopic || (existingTopic ? topic : "");
   return (
     <section aria-label="Quick answer" className="mt-8">
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
@@ -158,7 +158,7 @@ export default function GlobalSearch() {
           <p className="mt-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
         )}
 
-        <QuickAnswer q={asked} topic={topicHits[0]?.n ?? parsed?.topic ?? asked} hits={hits} ready={searched && !loading} />
+        <QuickAnswer q={asked} topic={topicHits[0]?.n ?? parsed?.topic ?? asked} hits={hits} ready={searched && !loading} existingTopic={topicHits.length > 0} />
 
         {topicHits.length > 0 ? (
           <section className="mt-8" aria-label="Topic pages">
