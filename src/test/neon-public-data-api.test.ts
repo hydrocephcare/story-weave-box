@@ -20,14 +20,13 @@ describe("Neon public Data API authentication", () => {
         ? tokenResponse("anonymous-jwt", 2_000_000_000)
         : new Response("[]", { status: 200 });
     }) as unknown as typeof fetch;
-    const client = createNeonPublicDataApi({ authUrl: AUTH_URL, origin: "https://www.ompathstudy.com", fetchImpl });
+    const client = createNeonPublicDataApi({ authUrl: AUTH_URL, fetchImpl });
 
     const response = await client.fetch(DATA_URL, { method: "GET" });
 
     expect(response.status).toBe(200);
     expect(calls[0].input).toBe(AUTH_URL + "/token/anonymous");
     expect(calls[0].init?.method).toBe("GET");
-    expect(new Headers(calls[0].init?.headers).get("Origin")).toBe("https://www.ompathstudy.com");
     expect(calls[1].input).toBe(DATA_URL);
     expect(new Headers(calls[1].init?.headers).get("Authorization")).toBe("Bearer anonymous-jwt");
   });
