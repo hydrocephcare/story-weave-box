@@ -3,7 +3,6 @@ name: Weekly medical exam generation
 on:
   schedule:
     # Monday 05:30 East Africa Time (02:30 UTC).
-    # Monday 05:30 East Africa Time (02:30 UTC).
     - cron: "30 2 * * 1"
   workflow_dispatch:
     inputs:
