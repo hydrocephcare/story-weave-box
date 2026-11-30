@@ -303,11 +303,26 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
   ]);
 
+  // Essays do not have unit_id themselves, but many are attached to an article
+  // that does. Include those linked SAQ sets as well as legacy category matches.
+  const articleIds = (articles.data || []).map((article) => article.id).filter(Boolean);
+  const linkedEssays = articleIds.length
+    ? await supabase
+        .from("essays")
+        .select("id, title, slug, category, created_at, updated_at")
+        .eq("published", true)
+        .is("deleted_at", null)
+        .in("article_id", articleIds)
+        .order("created_at", { ascending: false })
+        .limit(100)
+    : { data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] };
+  const essayRows = [...new Map([...(essays.data || []), ...(linkedEssays.data || [])].map((row) => [row.id, row])).values()];
+
   return [
     ...(articles.data || []).filter((r) => isPublicStudyTitle(r.title)).map((r) => ({ ...r, kind: "article" as const })),
     ...dedupeResourceSummaries((mcqs.data || []).filter(isPublicMcqSet)).map((r) => ({ ...r, kind: "mcq" as const })),
     ...(flashcards.data || []).map((r) => ({ ...r, kind: "flashcard" as const })),
-    ...(essays.data || []).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
+    ...essayRows.map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
   ];
 }
 
