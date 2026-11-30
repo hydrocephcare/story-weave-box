@@ -50,7 +50,7 @@ async function viaServer(
   signal?: AbortSignal,
 ): Promise<
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "busy" | "limit" }
+  | { status: "rejected" | "busy" | "generating" | "limit" }
   | null
 > {
   try {
