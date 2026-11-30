@@ -684,17 +684,13 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
   return { ...sanitizeDeep(done.map((d) => d.json), name), model: done[0].model, generatedAt: new Date().toISOString().slice(0, 10) };
 }
 
-/**
- * Deep-note generation is Groq-only. Gemini is reserved for the independent
- * clinical review performed by generateCheckedDeep.
- */
-/** Deep-note generation is Groq-only; Gemini is reserved for independent verification. */
+/** Deep-note generation prefers Groq, then uses every Gemini key if Groq is exhausted. */
 export async function generateDeepWithFallback(input, env) {
-  const groq = String(env.GROQ_API_KEYS ?? env.GROQ_API_KEY ?? "").trim();
-  if (!groq) throw new Error("GROQ_API_KEYS is required for deep-note generation; Gemini is reserved for verification.");
-  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env: { GROQ_API_KEYS: groq, GROQ_MODELS: env.GROQ_MODELS } });
+  const groqKeys = providerKeys(env, "GROQ");
+  const geminiKeys = providerKeys(env, "GEMINI");
+  if (!groqKeys.length && !geminiKeys.length) throw new Error("No Groq or Gemini API keys are configured for deep-note generation.");
+  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
-
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
 export function extractJson(text) {
   const t = String(text ?? "");
