@@ -1,4 +1,4 @@
-// Study notes that ship with the site, written as markdown in src/content/notes/ (not content-drafts/, which Vercel ignores).
+// Study notes that ship with the site, written as markdown in src/content/notes/ (content-drafts/ is excluded from production builds).
 // To add one:
 //   1. put the .md file in src/content/notes/
 //   2. add an entry to staticNotes.json (slug, year, unit, group, title, description, updated, file)
