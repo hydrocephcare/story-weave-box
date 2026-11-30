@@ -64,7 +64,7 @@ Daily dose (5 questions), drug of the day, case of the day, the reminder bar and
 
 ## 6. Things only you can do
 
-- Pay for or renew the domain, and keep the Supabase and Vercel accounts reachable by an e-mail you can open.
+- Keep the Cloudflare and Supabase accounts reachable through an e-mail address you can access.
 - Add an extra free AI key when the daily quota is not enough (section 1).
 - Read the e-mails from GitHub when a check fails; each one says which page is wrong.
 - Review a few new AI cases and notes each week for medical accuracy. The AI writes; a clinician should still check.
