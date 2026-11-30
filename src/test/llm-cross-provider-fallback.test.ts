@@ -12,8 +12,9 @@ describe("administrative AI provider fallback", () => {
   it("tries every numbered Groq key before using Gemini", async () => {
     vi.stubEnv("GROQ_API_KEYS", "");
     vi.stubEnv("GROQ_API_KEY", "");
-    vi.stubEnv("GROQ_API_KEY_2", "groq-numbered-a");
-    vi.stubEnv("GROQ_API_KEY_3", "groq-numbered-b");
+    for (let i = 1; i <= 21; i++) vi.stubEnv("GROQ_API_KEY_" + i, "");
+    vi.stubEnv("GROQ_API_KEY_1", "groq-numbered-a");
+    vi.stubEnv("GROQ_API_KEY_2", "groq-numbered-b");
     vi.stubEnv("GEMINI_API_KEYS", "gemini-fallback-a,gemini-fallback-b");
     vi.stubEnv("GROQ_CHAT_MODELS", "test-groq-model");
     vi.stubEnv("GEMINI_CHAT_MODELS", "test-gemini-model");
@@ -38,6 +39,8 @@ describe("administrative AI provider fallback", () => {
 
   it("tries every Gemini key before using Groq", async () => {
     vi.stubEnv("GEMINI_API_KEYS", "gemini-primary-a,gemini-primary-b,gemini-primary-c");
+    vi.stubEnv("GEMINI_API_KEY", "");
+    for (let i = 1; i <= 21; i++) vi.stubEnv("GEMINI_API_KEY_" + i, "");
     vi.stubEnv("GROQ_API_KEYS", "groq-fallback-a,groq-fallback-b");
     vi.stubEnv("GEMINI_CHAT_MODELS", "test-gemini-model");
     vi.stubEnv("GROQ_CHAT_MODELS", "test-groq-model");
