@@ -261,13 +261,26 @@ export function useTopicPage(slug: string) {
         if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
         if (res.status === "generating") { setPhase("writing"); await new Promise((r) => setTimeout(r, 4000)); continue; }
         if (res.status === "busy") {
-          transientRetries += 1;
+          // A gateway timeout can be returned while the original generation is still
+          // completing and saving. Do not launch another paid generation request here.
+          // Poll the persisted page first; the original request may finish in the background.
+          setPhase("writing");
+          let recovered: AiPage | null = null;
+          for (let poll = 0; poll < 36 && on; poll++) {
+            await new Promise((r) => setTimeout(r, 5000));
+            if (!on) return;
+            recovered = await loadStoredPage(slug);
+            if (recovered) break;
+          }
+          if (!on) return;
+          if (recovered) {
+            setPage(recovered);
+            setPhase("ready");
+            setFresh(Boolean(t));
+            return;
+          }
           setPhase("busy");
-          if (transientRetries > 6) return;
-          // Brief provider/network outages are retried with bounded back-off. Quota limits
-          // are returned separately as "limit" and are never retried or charged repeatedly.
-          await new Promise((r) => setTimeout(r, Math.min(2500 * transientRetries, 10000)));
-          continue;
+          return;
         }
         if (res.status === "limit") { setPhase("limit"); return; }
         if (res.status === "rejected") { setPhase(t ? "ready" : "rejected"); return; }
