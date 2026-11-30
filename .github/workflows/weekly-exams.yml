@@ -3,7 +3,8 @@ name: Weekly medical exam generation
 on:
   schedule:
     # Monday 05:30 East Africa Time (02:30 UTC).
-    - cron: "45 13 30 11 *"
+    # Monday 05:30 East Africa Time (02:30 UTC).
+    - cron: "30 2 * * 1"
   workflow_dispatch:
     inputs:
       units:
@@ -52,9 +53,9 @@ jobs:
           UNITS: ${{ github.event.inputs.units || '1' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.dry_run || 'true') || 'false' }}
-          YEAR: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.year || '' }}
-          UNIT_ID: ${{ github.event_name == 'schedule' && '80504d42-7c95-401a-89b0-134ac6401188' || github.event.inputs.unit_id || '' }}
-          REPLACE_EXAM_ID: ${{ github.event_name == 'schedule' && '071ae441-f79f-4205-b44f-ec618c9d0fc0' || github.event.inputs.replace_exam_id || '' }}
+          YEAR: ${{ github.event.inputs.year || '' }}
+          UNIT_ID: ${{ github.event.inputs.unit_id || '' }}
+          REPLACE_EXAM_ID: ${{ github.event.inputs.replace_exam_id || '' }}
         run: |
           set -euo pipefail
           [[ "$UNITS" =~ ^[1-3]$ ]]
