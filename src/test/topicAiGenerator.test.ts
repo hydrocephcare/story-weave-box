@@ -90,6 +90,13 @@ describe("AI provider key configuration", () => {
     expect(result.text).toBe("ready");
     expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model"]);
     expect(new Set(seen.map((x) => x.key)).size).toBe(1);
+
+    await askGroqModel("Write another short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-model-fallback", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model", "light-model"]);
   });
 
   it("rotates to the next Gemini key when the current key is rate-limited", async () => {
