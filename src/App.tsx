@@ -113,6 +113,7 @@ const MyMistakes = lazy(() => import("./pages/MyMistakes"));
 const SmartPractice = lazy(() => import("./pages/SmartPractice"));
 const Challenge = lazy(() => import("./pages/Challenge"));
 const FriendZone = lazy(() => import("./pages/FriendZone"));
+const GamesLanding = lazy(() => import("./pages/GamesLanding"));
 const ZoneRoom = lazy(() => import("./pages/ZoneRoom"));
 const RevisionPlanner = lazy(() => import("./pages/RevisionPlanner"));
 const RevisionPack = lazy(() => import("./pages/RevisionPack"));
@@ -263,6 +264,7 @@ const AnimatedRoutes = () => {
             <Route path="/mistakes" element={<SignedInRoute><MyMistakes /></SignedInRoute>} />
             <Route path="/smart-practice" element={<SignedInRoute><SmartPractice /></SignedInRoute>} />
             <Route path="/challenge" element={<Navigate to="/friend-zone" replace />} />
+            <Route path="/games" element={<GamesLanding />} />
             <Route path="/friend-zone" element={<SignedInRoute><FriendZone /></SignedInRoute>} />
             <Route path="/zone/:code" element={<SignedInRoute><ZoneRoom /></SignedInRoute>} />
             <Route path="/challenge/:id" element={<SignedInRoute><Challenge /></SignedInRoute>} />
