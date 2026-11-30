@@ -28,27 +28,41 @@ const plan = [["quiz", 1], ["quiz", 3], ["case", 4], ["case", 5], ["drug", 3], [
 const labels = { quiz: "Quiz", case: "Case Showdown", drug: "Drug Duel" };
 const games = [];
 
+const usedTopics = new Set();
 for (const [kind, targetYear] of plan) {
-  const topic = pool.find((item) => item.year >= targetYear - 1 && item.year <= targetYear + 1
-    && !games.some((game) => game.topic.toLowerCase() === item.name.toLowerCase()))
-    || pool.find((item) => !games.some((game) => game.topic.toLowerCase() === item.name.toLowerCase()));
-  if (!topic) continue;
-
-  console.log(`${labels[kind]}: ${topic.name} (Year ${topic.year})`);
-  const result = await maintenanceRequest("zone-write", { kind, topic });
-  if (!result.validated || !Array.isArray(result.questions) || result.questions.length < 5) {
-    console.warn("  independent medical review did not pass; game skipped");
-    continue;
+  const candidates = pool.filter((item) => !usedTopics.has(item.name.toLowerCase()))
+    .sort((a, b) => {
+      const score = (item) => Math.abs(item.year - targetYear);
+      return score(a) - score(b);
+    });
+  let written = false;
+  for (const topic of candidates.slice(0, 4)) {
+    console.log(`${labels[kind]}: ${topic.name} (Year ${topic.year})`);
+    try {
+      const result = await maintenanceRequest("zone-write", { kind, topic });
+      if (!result.validated || !Array.isArray(result.questions) || result.questions.length < 5) {
+        console.warn("  independent medical review did not pass; trying another source topic");
+        usedTopics.add(topic.name.toLowerCase());
+        continue;
+      }
+      games.push({
+        id: `${today}-${games.length + 1}`,
+        title: kind === "quiz" ? `${topic.name}: quick quiz` : kind === "case" ? `${topic.name}: case showdown` : `${topic.name}: drug duel`,
+        game: kind,
+        topic: topic.name,
+        year: topic.year,
+        blurb: `${labels[kind]} for Year ${topic.year} and above, reviewed before release.`,
+        questions: result.questions,
+      });
+      usedTopics.add(topic.name.toLowerCase());
+      written = true;
+      break;
+    } catch (error) {
+      usedTopics.add(topic.name.toLowerCase());
+      console.warn(`  ${topic.name} did not produce a valid ${kind} set: ${String(error?.message || error).slice(0, 180)}`);
+    }
   }
-  games.push({
-    id: `${today}-${games.length + 1}`,
-    title: kind === "quiz" ? `${topic.name}: quick quiz` : kind === "case" ? `${topic.name}: case showdown` : `${topic.name}: drug duel`,
-    game: kind,
-    topic: topic.name,
-    year: topic.year,
-    blurb: `${labels[kind]} for Year ${topic.year} and above, reviewed before release.`,
-    questions: result.questions,
-  });
+  if (!written) console.warn(`  No validated ${kind} set found for target Year ${targetYear}; continuing to the next game.`);
 }
 
 if (games.length < 4) throw new Error("Fewer than four medically validated games were produced; yesterday's file has been preserved.");
