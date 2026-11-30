@@ -148,8 +148,11 @@ export function sanitizePage(raw, options = {}) {
 let turn = 0;
 // Cool down only the key that is exhausted or rejected, then continue with the next configured key.
 const providerKeyCooldowns = new Map();
+const providerModelCooldowns = new Map();
 const keyIsCooling = (provider, key) => (providerKeyCooldowns.get(provider + ":" + key) || 0) > Date.now();
 const coolProviderKey = (provider, key, durationMs) => providerKeyCooldowns.set(provider + ":" + key, Date.now() + durationMs);
+const modelIsCooling = (provider, key, model) => (providerModelCooldowns.get(provider + ":" + key + ":" + model) || 0) > Date.now();
+const coolProviderModel = (provider, key, model, durationMs) => providerModelCooldowns.set(provider + ":" + key + ":" + model, Date.now() + durationMs);
 const deadKeys = new Set();
 const deadModels = new Set();
 export const parseProviderKeys = (...values) => [...new Set(values.flatMap((value) => {
@@ -188,6 +191,7 @@ export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeou
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     for (const model of models) {
+      if (modelIsCooling("groq", key, model)) continue;
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
@@ -348,6 +352,7 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("gemini", key)) continue;
     for (const model of models) {
+      if (modelIsCooling("gemini", key, model)) continue;
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
@@ -368,7 +373,7 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
         if (!response.ok) {
           const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
           lastError = Object.assign(new Error(`Gemini review failed (${response.status})${detail ? ": " + detail : "."}`), { status: response.status });
-          if (response.status === 429) { coolProviderKey("gemini", key, 60_000); continue; }
+          if (response.status === 429) { coolProviderModel("gemini", key, model, 60_000); continue; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("gemini", key, 30 * 60_000); break; }
           continue;
         }
@@ -420,7 +425,7 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
         if (!response.ok) {
           const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
           lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")" + (detail ? ": " + detail : ".")), { status: response.status });
-          if (response.status === 429) { coolProviderKey("groq", key, 60_000); continue; }
+          if (response.status === 429) { coolProviderModel("groq", key, model, 60_000); continue; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("groq", key, 30 * 60_000); break; }
           continue;
         }
