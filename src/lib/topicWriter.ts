@@ -54,9 +54,13 @@ async function viaServer(
   | null
 > {
   try {
-    const authAdapter = supabase.auth as typeof supabase.auth & { getJWTToken?: () => Promise<string | null> };
-    const token = await authAdapter.getJWTToken?.();
-    if (!token || token.split(".").length !== 3) return { status: "rejected" };
+    // The app's auth adapter is Neon Auth (via the Supabase compatibility export).
+    // Its supported session API is getSession(); getJWTToken is not part of the
+    // Neon client contract and silently returned undefined, blocking every write.
+    const { data: { session }, error: sessionError } = await supabase.auth.getSession();
+    if (sessionError || !session?.access_token) return { status: "rejected" };
+    const token = session.access_token;
+    if (token.split(".").length !== 3) return { status: "rejected" };
 
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
