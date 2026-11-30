@@ -44,7 +44,7 @@ describe("spot exam image sources", () => {
     const result = parseSpotMcqs(JSON.stringify([{
       image_index: 0,
       question: "Which tissue is shown?",
-      options: ["A", "B", "C", "D", "E"],
+      options: ["Dense regular connective tissue", "Hyaline cartilage", "Skeletal muscle", "Smooth muscle", "Elastic cartilage"],
       correct_answer: 1,
       explanation: "The caption identifies the tissue.",
     }]), [source]);
@@ -54,6 +54,8 @@ describe("spot exam image sources", () => {
     expect(result[0].discipline).toBe("Histology");
     expect(result[0].section).toBe("Aponeurosis - Histology");
     expect(result[0].source_article_id).toBe("histology-article");
+    expect(result[0].source_caption).toBe("Histology slide");
+    expect(result[0].source_context).toBeUndefined();
   });
 
   it("rejects a question stem that copies the answer-bearing image caption", () => {
@@ -65,6 +67,23 @@ describe("spot exam image sources", () => {
     const result = parseSpotMcqs(JSON.stringify([{
       image_index: 0,
       question: "Rough endoplasmic reticulum on electron microscopy is shown. Identify it.",
+      options: ["Ectopic primordial germ cells", "Persistent primitive streak cells", "Neural crest cells", "Endodermal cells", "Pharyngeal arch mesenchyme"],
+      correct_answer: 1,
+    }]), [source]);
+    expect(result).toHaveLength(0);
+  });
+
+  it("rejects five letter-only placeholder choices", () => {
+    const source = {
+      image_url: "https://cdn.ompathstudy.com/images/slide.jpg",
+      image_alt: "Embryology diagram",
+      category: "Year 1: Aponeurosis - Embryology",
+      article_title: "Aponeurosis embryology",
+      article_id: "embryology-article",
+    };
+    const result = parseSpotMcqs(JSON.stringify([{
+      image_index: 0,
+      question: "Which embryonic structure is shown?",
       options: ["A", "B", "C", "D", "E"],
       correct_answer: 1,
     }]), [source]);
@@ -80,9 +99,9 @@ describe("spot exam image sources", () => {
       article_id: "histology-article",
     };
     const result = parseSpotMcqs(JSON.stringify([
-      { image_index: 0, question: "Q1", options: ["A", "B", "C", "D", "E"], correct_answer: 0 },
-      { image_index: 0, question: "Q2", options: ["A", "B", "C", "D", "E"], correct_answer: 1 },
-      { image_index: 1, question: "Q3", options: ["A", "B", "C", "D", "E"], correct_answer: 1 },
+      { image_index: 0, question: "Q1", options: ["Option alpha", "Option beta", "Option gamma", "Option delta", "Option epsilon"], correct_answer: 0 },
+      { image_index: 0, question: "Q2", options: ["Option alpha", "Option beta", "Option gamma", "Option delta", "Option epsilon"], correct_answer: 1 },
+      { image_index: 1, question: "Q3", options: ["Option alpha", "Option beta", "Option gamma", "Option delta", "Option epsilon"], correct_answer: 1 },
     ]), [source]);
     expect(result).toHaveLength(1);
   });
