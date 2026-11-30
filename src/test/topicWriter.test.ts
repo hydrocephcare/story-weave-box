@@ -65,8 +65,20 @@ describe("topic generation authentication", () => {
     expect(result).toEqual({ status: "generating" });
   });
 
-  it("does not call the generation endpoint without an authenticated session", async () => {
+  it("allows a guest visitor to generate a public medical topic without an account", async () => {
     auth.getSession.mockResolvedValue({ data: { session: null }, error: null });
+    vi.stubGlobal("fetch", vi.fn(async (_url: string, init: RequestInit) => {
+      const headers = new Headers(init.headers);
+      expect(headers.has("authorization")).toBe(false);
+      expect(headers.has("x-neon-authorization")).toBe(false);
+      return new Response(JSON.stringify({
+        status: "published",
+        saved: true,
+        slug: "nephrotic-syndrome",
+        name: "Nephrotic syndrome",
+        page: { summary: "A sufficiently detailed summary.", sections: [] },
+      }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }));
 
     const result = await writeTopicPage({
       name: "Nephrotic syndrome",
@@ -74,7 +86,8 @@ describe("topic generation authentication", () => {
       context: "",
     });
 
-    expect(result).toEqual({ status: "failed" });
-    expect(fetch).not.toHaveBeenCalled();
+    expect(auth.getSession).toHaveBeenCalledOnce();
+    expect(fetch).toHaveBeenCalledOnce();
+    expect(result).toMatchObject({ status: "published", saved: true, slug: "nephrotic-syndrome" });
   });
 });
