@@ -16,6 +16,25 @@ const makePage = (title: string, subject: string, count = 16) => {
 };
 
 
+describe("remote AI gateway JSON compatibility", () => {
+  it("adds the JSON instruction before sending a structured Groq request through the gateway", async () => {
+    const fetchImpl = vi.fn().mockResolvedValue(new Response(JSON.stringify({ text: '{"ok":true}', model: "groq-test" }), {
+      status: 200, headers: { "Content-Type": "application/json" },
+    }));
+    const result = await askGroqModel("Create a structured medical topic payload", {
+      env: {
+        OMPATH_SUPABASE_AI_URL: "https://ai-gateway.example.test",
+        OMPATH_SUPABASE_AI_TOKEN: "test-token",
+      },
+      fetchImpl,
+    });
+    const payload = JSON.parse(fetchImpl.mock.calls[0][1].body);
+    expect(payload.prompt).toContain("Return the response as valid JSON.");
+    expect(payload.plain).toBe(false);
+    expect(result.text).toBe('{"ok":true}');
+  });
+});
+
 describe("medical topic classification", () => {
   it("classifies common disease names as disease pages even without a supplied category", () => {
     expect(kindOf("", "Rheumatoid arthritis")).toBe("disease");
