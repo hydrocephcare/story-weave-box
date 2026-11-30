@@ -40,14 +40,26 @@ async function callGemini(apiKey: string, prompt: string, maxTokens = 8000): Pro
   // numbered Groq key pool before falling back to the supplied or configured Gemini key.
   const env = Deno.env.toObject();
   if (apiKey?.trim()) env.GEMINI_API_KEY = apiKey.trim();
-  const result = await askGroqModel(prompt, {
-    env,
-    fetchImpl: fetch,
-    timeoutMs: 40000,
-    maxTokens,
-    temperature: 0.3,
-  });
-  return result.text.trim();
+  try {
+    const result = await askGroqModel(prompt, {
+      env,
+      fetchImpl: fetch,
+      timeoutMs: 40000,
+      maxTokens,
+      temperature: 0.3,
+    });
+    return result.text.trim();
+  } catch (error) {
+    const omni = omniRouteConfig();
+    if (omni) {
+      return await callOmniRoute(omni, {
+        messages: [{ role: "user", content: prompt }],
+        maxTokens,
+        temperature: 0.3,
+      });
+    }
+    throw error;
+  }
 }
 
 async function generateArticleImage(prompt: string): Promise<string> {
