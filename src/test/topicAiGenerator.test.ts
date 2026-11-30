@@ -74,6 +74,24 @@ describe("AI provider key configuration", () => {
     expect(new Set(seen).size).toBe(2);
   });
 
+  it("tries a second Groq model after a model-specific 429 before abandoning the key", async () => {
+    const seen: Array<{ key: string; model: string }> = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      const body = JSON.parse(String(init?.body));
+      seen.push({ key: new Headers(init?.headers).get("Authorization") || "", model: body.model });
+      if (seen.length === 1) return new Response("model rate limited", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }), { status: 200 });
+    });
+    const result = await askGroqModel("Write a short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-model-fallback", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(result.text).toBe("ready");
+    expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model"]);
+    expect(new Set(seen.map((x) => x.key)).size).toBe(1);
+  });
+
   it("rotates to the next Gemini key when the current key is rate-limited", async () => {
     const seen: string[] = [];
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
