@@ -1,4 +1,5 @@
 import { topicTitle } from "../src/lib/topicMeta.js";
+import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
 
 /** Which subject picture (public/unit-img) goes on a share card, by the words of the unit or the page. */
 const SUBJECT_PICS: [RegExp, string][] = [
@@ -445,7 +446,7 @@ async function sbFetch(table: string, params: string) {
   if (!/^[a-z_][a-z0-9_]*$/i.test(table)) throw new Error("Invalid metadata table.");
   const search = new URLSearchParams(params);
   const url = `${trimTrailingSlashes(NEON_DATA_API_URL)}/${table}?${search.toString()}`;
-  const response = await fetch(url, {
+  const response = await neonPublicFetch(url, {
     method: "GET",
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(12000),
@@ -462,7 +463,7 @@ async function sbFetch(table: string, params: string) {
 async function neonRpc<T = unknown>(fn: string, args: Record<string, unknown>): Promise<T> {
   if (!/^[a-z_][a-z0-9_]*$/i.test(fn)) throw new Error("Invalid metadata RPC.");
   const url = `${trimTrailingSlashes(NEON_DATA_API_URL)}/rpc/${fn}`;
-  const response = await fetch(url, {
+  const response = await neonPublicFetch(url, {
     method: "POST",
     headers: { Accept: "application/json", "Content-Type": "application/json" },
     body: JSON.stringify(args),
