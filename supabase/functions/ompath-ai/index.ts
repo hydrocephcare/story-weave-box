@@ -206,7 +206,7 @@ Deno.serve(async(req:Request)=>{
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
         temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3))};
       const result=provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
-      return reply({text:result.text,model:result.model||provider,provider},200,origin);
+      return reply({text:result.text,model:result.model||provider,provider,providerUsed:result.providerUsed||provider,fallbackFrom:result.fallbackFrom||null},200,origin);
     } catch(e) {
       console.error("Supabase provider proxy failed",provider,String(e).slice(0,240));
       return reply({error:"provider_unavailable",detail:String(e).slice(0,180)},503,origin);
@@ -231,7 +231,8 @@ Deno.serve(async(req:Request)=>{
       try {
         const prompt='Return only this JSON object: {"ok":true}';
         const result=provider==="groq"?await askGroqModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):provider==="grok"?await askGrokModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):await askGeminiModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80});
-        return {ok:Boolean(result.text?.trim()),model:result.model||null};
+        const providerUsed=String(result.providerUsed||provider);
+        return {ok:Boolean(result.text?.trim())&&providerUsed===provider,recovered:Boolean(result.text?.trim()),providerUsed,fallbackFrom:result.fallbackFrom||null,model:result.model||null};
       } catch(e) { return {ok:false,error:String(e).slice(0,180)}; }
     };
     const [groq,gemini,grok,storage]=await Promise.all([
