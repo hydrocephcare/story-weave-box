@@ -27,12 +27,4 @@ edit("api/og-meta.ts", (s) => {
   return s;
 });
 
-edit("vercel.json", (s) => {
-  if (s.includes("/contests/:slug/leaderboard")) return s;
-  const bot = '".*([Bb]ot|[Cc]rawl|[Ss]pider|facebookexternalhit|[Ww]hats[Aa]pp|[Tt]witter[Bb]ot|[Ss]lack[Bb]ot|[Tt]elegram[Bb]ot|[Dd]iscord[Bb]ot|[Ll]inked[Ii]n[Bb]ot).*"';
-  const rule = (page) => `    {\n      "source": "/contests/:slug/${page}",\n      "has": [\n        {\n          "type": "header",\n          "key": "user-agent",\n          "value": ${bot}\n        }\n      ],\n      "destination": "/api/og-meta?path=/contests/:slug/${page}"\n    },\n`;
-  const at = s.indexOf('    {\n      "source": "/contests/:slug/briefing",');
-  if (at < 0) throw new Error("briefing rule not found");
-  return s.slice(0, at) + rule("leaderboard") + rule("register") + s.slice(at);
-});
-console.log("contest share links fixed");
+console.log("Cloudflare Pages middleware handles contest crawler routes; no rewrite file is required.");
