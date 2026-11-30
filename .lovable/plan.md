@@ -41,7 +41,7 @@ Fix the critical bugs and SEO/structure problems on ompathstudy.com in one focus
 
 ### 8. Crawler / share-link rendering
 - Verify `og-preview` edge function returns proper SSR HTML for `/blog/*`, `/mcqs/*`, `/flashcards/*`, `/stories/*` so ChatGPT/Claude/Google can read full title + description + first paragraph.
-- Update `vercel.json` rewrites to route bot user-agents to `og-preview`.
+- Use Cloudflare Pages middleware to route bot user-agents through the existing `og-preview` and `api/og-meta` handlers; no separate rewrite file is needed.
 
 ## Out of scope for this pass (will flag, not fix)
 - Full comments moderation UI, payment flow changes, PWA tweaks.
