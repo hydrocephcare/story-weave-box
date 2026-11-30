@@ -1,6 +1,6 @@
 import { isNeonAdmin } from "./neonAdmin.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { askModel, askGroqModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -107,11 +107,9 @@ function articleCoverageIssues(article, blueprint) {
   }];
 }
 
-async function generateReviewedArticle(messages,customTitle,env,blueprint,initialProvider="groq") {
+async function generateReviewedArticle(messages,customTitle,env,blueprint) {
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const generated=initialProvider==="groq"
-    ? await askGroqModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
-    : await askGeminiModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
+  const generated=await askGroqModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
   let article=normalizeArticleOutput(generated.text);
   if(customTitle)article.title=customTitle;
   let lastReview=null;
@@ -199,7 +197,7 @@ export default async function handler(req,res) {
         const result=await generateReviewedArticle(messages,customTitle,env,blueprint);
         return res.status(200).json(result);
       }
-      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"groq");
+      const result=await generateReviewedArticle(messages,customTitle,env,blueprint);
       return res.status(200).json(result);
     }
     if(type==="direct-mcqs"||type==="mcqs") {
