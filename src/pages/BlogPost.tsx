@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo, useLayoutEffect, useRef, forwardRef, memo
 import DOMPurify from "dompurify";
 import { useReadLog } from "@/lib/readLog";
 import { looksScanned, scanFirst } from "@/lib/blogFix";
-import { applyPolish, getPolish, requestPolish, wantsPolish, type Polish } from "@/lib/blogPolish";
+import { applyPolish, getPolish, requestPageFix, wantsPolish, type Polish } from "@/lib/blogPolish";
 import AdSlot from "@/components/AdSlot";
 import SideAds from "@/components/SideAds";
 import { normaliseParenOptions } from "@/lib/parenOptions";
@@ -1450,6 +1450,7 @@ export default function BlogPost() {
   const reviewTriggeredFor = useRef<string | null>(null);
   const { toast } = useToast();
   const { isAdmin, user } = useAuth();
+  const access = useAccess();
   useHashFlash();
 
   const [article, setArticle] = useState<Article | null>(null);
@@ -1465,7 +1466,36 @@ export default function BlogPost() {
   useEffect(() => { const f = () => setNoteReady((n) => n + 1); window.addEventListener("ompath:note-ready", f); return () => window.removeEventListener("ompath:note-ready", f); }, []);
   const [previewOpen, setPreviewOpen] = useState(false);
   useReadLog(article?.title);
-  const [polishNote, setPolishNote] = useState(""); // shown while the AI is making the page cleaner
+  const [polishNote, setPolishNote] = useState(""); // retained for existing admin repair flows
+
+  const handleProPageFix = async () => {
+    if (!article?.id || (!access.hasPass && !isAdmin)) return;
+    setActionLoading("fix-page");
+    try {
+      const result = await requestPageFix(article.id);
+      if (result.status === "done" && result.verified) {
+        toast({
+          title: result.changed ? "Page corrected" : "Page verified",
+          description: result.changed
+            ? "Gemini checked the correction. The updated page is reloading."
+            : "Gemini found no correction that needed saving. Reloading the verified page.",
+        });
+        window.location.reload();
+        return;
+      }
+      if (result.status === "working") {
+        toast({ title: "Page repair already running", description: "Please wait a moment, then reload the page." });
+        return;
+      }
+      throw new Error(result.reason || (result.status === "login_required"
+        ? "Please sign in again to use this Pro feature."
+        : "Gemini could not verify a safe correction. The original page has been preserved."));
+    } catch (error: any) {
+      toast({ title: "Page repair not completed", description: error?.message || "Please try again later.", variant: "destructive" });
+    } finally {
+      setActionLoading(null);
+    }
+  };
 
   // A paper that was only scanned: the page pictures are stored apart from the text (they are heavy), so they are fetched now and shown instead of reading noise.
   const scanId = article && looksScanned(article) && !String((article as { original_notes?: string }).original_notes ?? "").includes("![") ? article.id : null;
@@ -1826,22 +1856,13 @@ export default function BlogPost() {
 
         setNotFound(false);
         setArticle(scanFirst(a));
-        // Show the latest saved review state, then trigger a silent fresh review on every human article access.
+        // Show the saved review status without silently spending AI capacity on every visit.
+        // A Pro reader can explicitly request a Gemini repair using the action below.
         if (wantsPolish(a as { category?: string | null; password_protected?: boolean | null }) && reviewTriggeredFor.current !== a.id) {
           reviewTriggeredFor.current = a.id;
-          void (async () => {
-            let p = await getPolish(a.id);
-            const show = (q: Polish | null) => { if (q) setArticle((cur) => (cur && cur.id === a.id ? applyPolish(cur, q) : cur)); };
-            show(p);
-            const here = window.location.pathname;
-            const result = await requestPolish(a.id);
-            if (window.location.pathname !== here || result.status !== "done") return;
-            // Gemini writes approved corrections to articles.content. Re-fetch that row so this open page also receives the saved version.
-            const latest = await getArticleBySlugOrId(slug);
-            if (latest?.id === a.id) setArticle(scanFirst(latest));
-            p = await getPolish(a.id, true);
-            show(p);
-          })();
+          void getPolish(a.id).then((p) => {
+            if (p) setArticle((cur) => (cur && cur.id === a.id ? applyPolish(cur, p) : cur));
+          });
         }
         const canonicalPath = buildBlogPath(a);
         if (location.pathname !== canonicalPath) navigate(`${canonicalPath}${location.hash || ""}`, { replace: true });
@@ -2218,7 +2239,22 @@ export default function BlogPost() {
 
             <SourceAttribution article={article} />
 
-            <div className="not-prose mb-5"><StudyControls resourceType="article" resourceId={article.id} title={cleanMetaTitle(article)} /></div>
+            <div className="not-prose mb-5 flex flex-wrap items-center gap-2">
+              <StudyControls resourceType="article" resourceId={article.id} title={cleanMetaTitle(article)} />
+              {(access.hasPass || isAdmin) && !(article as any).password_protected && (
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  onClick={() => void handleProPageFix()}
+                  disabled={actionLoading === "fix-page"}
+                  className="gap-2"
+                >
+                  {actionLoading === "fix-page" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />}
+                  {actionLoading === "fix-page" ? "Checking page…" : "Fix page"}
+                </Button>
+              )}
+            </div>
 
             <HtmlEmbed data={(article as any).html_embed} position="top" />
             <VimeoEmbed url={(article as any).html_embed?.vimeo_url} />
