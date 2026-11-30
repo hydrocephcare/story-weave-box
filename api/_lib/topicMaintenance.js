@@ -181,7 +181,7 @@ export default async function handler(req, res) {
         "Unit: " + unit.name,
         unit.description || "",
         unit.learning_objectives || "",
-      ].filter(Boolean).join("\\n").slice(0, 5000);
+      ].filter(Boolean).join("\n").slice(0, 5000);
       const prompt = `You are a senior medical educator writing a comprehensive clinical teaching article for OmpathStudy.
 Create a substantial, clinically accurate revision guide for the broad medical-school unit below.
 Do not claim this is an official or exhaustive university syllabus. Where detailed local learning objectives are absent, make clear that this is a general clinical revision guide aligned to the unit title, not a substitute for the learner's local curriculum.
@@ -194,11 +194,11 @@ Preserve accuracy over breadth. Output only the finished Markdown article, with 
 UNIT CONTEXT:
 ${context}`;
       let draft = await askModel(prompt, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9000 });
-      let content = String(draft.text || "").replace(/^\`\`\`(?:markdown|md)?\\s*/i, "").replace(/\`\`\`\\s*$/, "").trim();
+      let content = String(draft.text || "").replace(/^\`\`\`(?:markdown|md)?\s*/i, "").replace(/\`\`\`\s*$/, "").trim();
       const quality = (text) => ({
-        words: text.split(/\\s+/).filter(Boolean).length,
-        sections: (text.match(/^##\\s+\\d+\\.\\s+/gm) || []).length,
-        questions: (text.match(/^###\\s+Question\\s+\\d+/gim) || []).length,
+        words: text.split(/\s+/).filter(Boolean).length,
+        sections: (text.match(/^##\s+\\d+\\.\s+/gm) || []).length,
+        questions: (text.match(/^###\s+Question\s+\\d+/gim) || []).length,
       });
       let metrics = quality(content);
       let review = null;
@@ -210,7 +210,7 @@ ${context}`;
             metrics.questions < 6 ? "It has only " + metrics.questions + " practice questions; at least 6 with answers and explanations are required." : "",
           ].filter(Boolean);
           if (round === 1) throw new Error("Generated unit guide failed structural checks: " + issues.join(" "));
-          draft = await askModel("Expand and correct this article to satisfy every requirement. Preserve accurate content; do not invent local guidelines, doses, statistics or references.\n" + issues.join("\\n") + "\\n\nARTICLE:\\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
+          draft = await askModel("Expand and correct this article to satisfy every requirement. Preserve accurate content; do not invent local guidelines, doses, statistics or references.\n" + issues.join("\n") + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
           content = String(draft.text || "").trim();
           metrics = quality(content);
           continue;
@@ -218,8 +218,8 @@ ${context}`;
         review = await checkContent({ title, kind: "senior medical student clinical teaching article", text: content, env: aiEnv, timeoutMs: 45000 });
         if (review.validated === true && review.model) break;
         if (round === 1) throw new Error("Gemini clinical review did not pass; the unit guide was not published.");
-        const findings = (review.issues || []).map((item, index) => (index + 1) + ". " + item.problem + " Correct: " + item.fix).join("\\n");
-        draft = await askModel("Correct the clinical and factual issues below, then return the complete article. Preserve the full teaching scope and structure. Do not invent doses, statistics, references or local protocols.\nISSUES:\\n" + findings + "\\n\nARTICLE:\\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
+        const findings = (review.issues || []).map((item, index) => (index + 1) + ". " + item.problem + " Correct: " + item.fix).join("\n");
+        draft = await askModel("Correct the clinical and factual issues below, then return the complete article. Preserve the full teaching scope and structure. Do not invent doses, statistics, references or local protocols.\nISSUES:\n" + findings + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
         content = String(draft.text || "").trim();
         metrics = quality(content);
       }
