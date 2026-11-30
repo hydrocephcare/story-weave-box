@@ -1,13 +1,13 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.49.1";
 import { callOmniRoute, omniRouteConfig, omniRouteConfigured } from "../_shared/omniroute.ts";
+import { askGroqModel, providerKeys } from "../_shared/topicAi.js";
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version",
 };
 
-const GEMINI_MODELS = ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-2.5-pro"];
 const DEFAULT_SITE_URL = "https://ompathstudy.com";
 
 function normalizeBaseUrl(url: string | null | undefined): string {
@@ -36,48 +36,18 @@ async function resolveSiteUrlFromBodyOrSettings(
 }
 
 async function callGemini(apiKey: string, prompt: string, maxTokens = 8000): Promise<string> {
-  // Prefer the OmniRoute combo (free providers) when configured; fall back to Gemini.
-  const omni = omniRouteConfig();
-  if (omni) {
-    try {
-      return await callOmniRoute(omni, {
-        messages: [{ role: "user", content: prompt }],
-        maxTokens,
-        temperature: 0.3,
-      });
-    } catch (e: any) {
-      console.log("OmniRoute unavailable, falling back to Gemini:", e?.message || String(e));
-    }
-  }
-
-  for (const model of GEMINI_MODELS) {
-    try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 40_000);
-
-      const res = await fetch(url, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: { maxOutputTokens: maxTokens, temperature: 0.3 },
-        }),
-        signal: controller.signal,
-      });
-
-      clearTimeout(timeout);
-      if (!res.ok) continue;
-
-      const data = await res.json();
-      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (text) return text.trim();
-    } catch {
-      continue;
-    }
-  }
-
-  throw new Error("All Gemini models failed");
+  // Groq is the primary text writer/editor. askGroqModel exhausts the complete
+  // numbered Groq key pool before falling back to the supplied or configured Gemini key.
+  const env = Deno.env.toObject();
+  if (apiKey?.trim()) env.GEMINI_API_KEY = apiKey.trim();
+  const result = await askGroqModel(prompt, {
+    env,
+    fetchImpl: fetch,
+    timeoutMs: 40000,
+    maxTokens,
+    temperature: 0.3,
+  });
+  return result.text.trim();
 }
 
 async function generateArticleImage(prompt: string): Promise<string> {
@@ -185,7 +155,8 @@ serve(async (req) => {
       : Deno.env.get("GEMINI_API_KEY");
 
     if (action === "scan") {
-      if (!geminiKey && !omniRouteConfigured()) throw new Error("No AI provider configured. Set OMNIROUTE_BASE_URL/OMNIROUTE_API_KEY secrets or a GEMINI_API_KEY.");
+      if (!geminiKey && !omniRouteConfigured() && !providerKeys(Deno.env.toObject(), "GROQ").length)
+        throw new Error("No text AI provider configured. Set Groq keys, OmniRoute, or a Gemini fallback key.");
 
       const { data: articles } = await sb
         .from("articles")
@@ -232,7 +203,8 @@ Return ONLY the JSON array, no markdown.`;
     }
 
     if (action === "upgrade") {
-      if (!geminiKey && !omniRouteConfigured()) throw new Error("No AI provider configured. Set OMNIROUTE_BASE_URL/OMNIROUTE_API_KEY secrets or a GEMINI_API_KEY.");
+      if (!geminiKey && !omniRouteConfigured() && !providerKeys(Deno.env.toObject(), "GROQ").length)
+        throw new Error("No text AI provider configured. Set Groq keys, OmniRoute, or a Gemini fallback key.");
 
       const id = body?.id;
       const upgradeType = body?.type || "format";
@@ -295,7 +267,8 @@ Return ONLY the improved content.`;
     }
 
     if (action === "year2_article_pass") {
-      if (!geminiKey && !omniRouteConfigured()) throw new Error("No AI provider configured. Set OMNIROUTE_BASE_URL/OMNIROUTE_API_KEY secrets or a GEMINI_API_KEY.");
+      if (!geminiKey && !omniRouteConfigured() && !providerKeys(Deno.env.toObject(), "GROQ").length)
+        throw new Error("No text AI provider configured. Set Groq keys, OmniRoute, or a Gemini fallback key.");
       const batchSize = Math.min(Math.max(Number(body?.batch_size || 4), 1), 8);
       const cursor = typeof body?.cursor === "string" && body.cursor ? body.cursor : null;
       let query = sb
@@ -458,7 +431,8 @@ Style requirements:
 
     // Generate SEO metadata for articles using Gemini
     if (action === "generate_seo") {
-      if (!geminiKey && !omniRouteConfigured()) throw new Error("No AI provider configured. Set OMNIROUTE_BASE_URL/OMNIROUTE_API_KEY secrets or a GEMINI_API_KEY.");
+      if (!geminiKey && !omniRouteConfigured() && !providerKeys(Deno.env.toObject(), "GROQ").length)
+        throw new Error("No text AI provider configured. Set Groq keys, OmniRoute, or a Gemini fallback key.");
 
       const yearFilter = body?.year || null;
       const batchSize = Math.min(Math.max(Number(body?.batch_size || 10), 1), 25);
@@ -562,7 +536,8 @@ Content: ${contentSnippet}`;
 
     // Generate SEO for a single article
     if (action === "generate_seo_single") {
-      if (!geminiKey && !omniRouteConfigured()) throw new Error("No AI provider configured. Set OMNIROUTE_BASE_URL/OMNIROUTE_API_KEY secrets or a GEMINI_API_KEY.");
+      if (!geminiKey && !omniRouteConfigured() && !providerKeys(Deno.env.toObject(), "GROQ").length)
+        throw new Error("No text AI provider configured. Set Groq keys, OmniRoute, or a Gemini fallback key.");
 
       const id = body?.id;
       if (!id) throw new Error("Missing article id");
@@ -624,7 +599,8 @@ Content preview: ${contentSnippet}`;
     }
 
     if (action === "bulk_seo") {
-      if (!geminiKey && !omniRouteConfigured()) throw new Error("No AI provider configured. Set OMNIROUTE_BASE_URL/OMNIROUTE_API_KEY secrets or a GEMINI_API_KEY.");
+      if (!geminiKey && !omniRouteConfigured() && !providerKeys(Deno.env.toObject(), "GROQ").length)
+        throw new Error("No text AI provider configured. Set Groq keys, OmniRoute, or a Gemini fallback key.");
 
       const { data: articles, error: fetchError } = await sb
         .from("articles")
