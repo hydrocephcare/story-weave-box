@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { buildYearResourceFilter } from "@/lib/year-resource-filter";
 import { groupHits, parseYearNumber, SEARCH_GROUPS, type SearchHit } from "@/lib/search";
 import { dedupeResourceSummaries, hasEssayContent, hasStoryContent, isPublicMcqSet, isPublicStudyTitle } from "@/lib/content-policy";
 
@@ -93,5 +94,24 @@ describe("groupHits", () => {
     for (const key of Object.keys(grouped)) {
       expect([...SEARCH_GROUPS, "Best Explanation"]).toContain(key);
     }
+  });
+});
+
+
+describe("unit-aware year resource filters", () => {
+  it("includes resources linked to Year 4 units even when their category is legacy", () => {
+    expect(buildYearResourceFilter("Year 4", ["0a23a97a-c7cd-4458-9eff-949aa6403cbf"])).toBe(
+      "unit_id.in.(0a23a97a-c7cd-4458-9eff-949aa6403cbf),category.like.Year 4:%",
+    );
+  });
+
+  it("preserves the Year 2 aponeurosis compatibility rule", () => {
+    expect(buildYearResourceFilter("Year 2", [])).toBe(
+      "category.like.Year 2:%,category.like.Year 1: Aponeurosis%",
+    );
+  });
+
+  it("ignores malformed unit IDs and keeps the category fallback", () => {
+    expect(buildYearResourceFilter("Year 6", ["not-a-uuid"])).toBe("category.like.Year 6:%");
   });
 });
