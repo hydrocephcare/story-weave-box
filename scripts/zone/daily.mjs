@@ -24,7 +24,7 @@ const { topics = [] } = await maintenanceRequest("zone-topics");
 const pool = shuffle(topics);
 if (pool.length < 6) throw new Error("Not enough published MCQ topics in Neon to generate today's games.");
 
-const plan = [["quiz", 1], ["quiz", 3], ["case", 4], ["case", 5], ["drug", 3], ["drug", 4]];
+const plan = [["quiz", 1], ["quiz", 2], ["case", 3], ["case", 4], ["drug", 5], ["drug", 6]];
 const labels = { quiz: "Quiz", case: "Case Showdown", drug: "Drug Duel" };
 const games = [];
 const attempted = new Set();
