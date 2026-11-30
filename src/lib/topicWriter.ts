@@ -58,7 +58,7 @@ async function viaServer(
     // Its supported session API is getSession(); getJWTToken is not part of the
     // Neon client contract and silently returned undefined, blocking every write.
     const { data: { session }, error: sessionError } = await supabase.auth.getSession();
-    if (sessionError || !session?.access_token) return { status: "rejected" };
+    if (sessionError || !session?.access_token) return null;
     const token = session.access_token;
     if (token.split(".").length !== 3) return { status: "rejected" };
 
@@ -74,7 +74,7 @@ async function viaServer(
       body: JSON.stringify({ task: "topic", name, category, context: context.slice(0, 3000), choices, keepSlug }),
     });
 
-    if (response.status === 401) return { status: "rejected" };
+    if (response.status === 401) return null;
     if (response.status === 402) return { status: "limit" };
     if (response.status === 429 || response.status === 503) return { status: "busy" };
 
