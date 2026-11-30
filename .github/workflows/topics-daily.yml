@@ -125,10 +125,6 @@ jobs:
         env:
           YEAR_UNITS: ${{ inputs.year_units || '4' }}
         run: node scripts/topics/generate-year-unit-notes.mjs
-      - name: Verify that all six academic years have published content
-        id: year_coverage
-        continue-on-error: true
-        run: node scripts/topics/check-year-coverage.mjs
       - name: Generate note-based MCQ banks through Supabase AI and save them to Neon
         id: note_mcqs
         continue-on-error: true
@@ -143,6 +139,10 @@ jobs:
         env:
           NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '4' }}
         run: node scripts/topics/generate-note-banks.mjs flashcards
+      - name: Verify that all six academic years have published content
+        id: year_coverage
+        continue-on-error: true
+        run: node scripts/topics/check-year-coverage.mjs
       - name: Write page summaries
         id: summaries
         continue-on-error: true
