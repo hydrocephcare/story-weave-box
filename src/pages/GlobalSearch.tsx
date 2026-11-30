@@ -55,9 +55,9 @@ function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topi
   }, [q, ready]);
 
   if (state === "idle" || state === "off") return null;
-  const notMedical = /^\\s*NOT_MEDICAL\\s*:/i.test(text);
-  const inferredTopic = text.match(/^\\s*TOPIC\\s*:\\s*([^\\n]+)/im)?.[1]?.trim();
-  const answerText = text.replace(/^\\s*(?:TOPIC\\s*:[^\\n]*|NOT_MEDICAL\\s*:)\\s*/im, "").trim();
+  const notMedical = /^\s*NOT_MEDICAL\s*:/i.test(text);
+  const inferredTopic = text.match(/^\s*TOPIC\s*:\s*([^\n]+)/im)?.[1]?.trim();
+  const answerText = text.replace(/^\s*(?:TOPIC\s*:[^\n]*|NOT_MEDICAL\s*:)\s*/im, "").trim();
   const targetTopic = inferredTopic || (existingTopic ? topic : "");
   return (
     <section aria-label="Quick answer" className="mt-8">
