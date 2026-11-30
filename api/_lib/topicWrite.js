@@ -97,7 +97,7 @@ async function generateGuestTopic({ slug, name, category, context, choices }) {
     return { status: 200, data: { status: "generated", page: generated.page } };
   } catch (error) {
     console.error("[topic-write] Guest topic generation failed:", String(error?.message || error).slice(0, 180));
-    await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+    try { await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`; } catch { /* retain the original provider error */ }
     return { status: 503, data: { status: "busy", retryAfterMs: 5000 } };
   }
 }
