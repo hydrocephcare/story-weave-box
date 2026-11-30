@@ -1,5 +1,5 @@
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
-import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
+import { getPolishSql } from "./neonPolishStore.js";
 import { yearOf } from "./blogPolishCore.js";
 
 const json=(res,status,body)=>res.status(status).json(body);
@@ -10,10 +10,6 @@ export default async function handler(req,res) {
   if(req.method!=="POST") return json(res,405,{error:"POST only."});
   if(!(await isTrustedBlogWorkflow(req.headers.authorization))) return json(res,403,{error:"Trusted OmpathStudy publishing workflow required."});
   try {
-    const groq=String(process.env.GROQ_API_KEYS||process.env.GROQ_API_KEY||"");
-    const gem=String(process.env.GEMINI_API_KEYS||process.env.GEMINI_API_KEY||"");
-    if(!groq.trim()||!gem.trim()) return json(res,503,{error:"Groq and Gemini API keys are not configured in Cloudflare."});
-    if(!(await hasPolishWriteKey())) return json(res,503,{error:"The Cloudflare polishing key has not been synced to Neon. Open Admin → Polish and sync the existing Cloudflare secret."});
     const body=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
     const count=Math.max(1,Math.min(100,Number(body.count)||40));
     const onlyYear=Math.max(0,Math.min(6,Number(body.year)||0));
