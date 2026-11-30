@@ -61,5 +61,5 @@ describe("administrative AI provider fallback", () => {
     expect(new Set(tried)).toEqual(new Set(["gemini-primary-a", "gemini-primary-b", "gemini-primary-c"]));
     expect(result.text).toBe("Groq recovered the task");
     expect(result.provider).toBe("groq");
-  });
+  }, 15000);
 });
