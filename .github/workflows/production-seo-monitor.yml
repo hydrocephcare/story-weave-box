@@ -25,9 +25,41 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Wait for the successful deployment to settle
-        if: github.event_name == 'deployment_status'
-        run: sleep 60
+      - name: Wait until Cloudflare serves the full prerendered library page
+        if: github.event_name != 'schedule'
+        run: |
+          node --input-type=module <<'NODE'
+          const url = "https://www.ompathstudy.com/library/year-1/anatomy/histology/lecture-slides/lectures";
+          const headers = { "user-agent": "OpenSEO-Audit/1.0 OmpathStudySEOMonitor/1.0" };
+          const visibleWords = (html) => html
+            .replace(/<script\\b[\\s\\S]*?<\\/script>/gi, " ")
+            .replace(/<style\\b[\\s\\S]*?<\\/style>/gi, " ")
+            .replace(/<nav\\b[\\s\\S]*?<\\/nav>/gi, " ")
+            .replace(/<footer\\b[\\s\\S]*?<\\/footer>/gi, " ")
+            .replace(/<[^>]+>/g, " ")
+            .replace(/&nbsp;|&#160;/gi, " ")
+            .replace(/&amp;/gi, "&")
+            .replace(/\\s+/g, " ")
+            .trim()
+            .split(/\\s+/)
+            .filter(Boolean).length;
+          for (let attempt = 1; attempt <= 36; attempt++) {
+            try {
+              const response = await fetch(url, { headers, redirect: "follow" });
+              const html = await response.text();
+              const words = visibleWords(html);
+              if (response.ok && words >= 80 && /Histology|LECTURES/i.test(html)) {
+                console.log(`Cloudflare crawler HTML is live: HTTP ${response.status}, ${words} visible words (attempt ${attempt}).`);
+                process.exit(0);
+              }
+              console.log(`Waiting for Cloudflare production: HTTP ${response.status}, ${words} visible words (attempt ${attempt}/36).`);
+            } catch (error) {
+              console.log(`Waiting for Cloudflare production (attempt ${attempt}/36): ${error.message}`);
+            }
+            await new Promise((resolve) => setTimeout(resolve, 20_000));
+          }
+          throw new Error("Cloudflare did not serve the full prerendered library HTML within 12 minutes.");
+          NODE
       - name: Audit live robots.txt, sitemaps and indexable pages
         run: npm run seo:audit
         env:
