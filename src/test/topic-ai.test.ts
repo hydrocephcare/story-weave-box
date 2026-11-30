@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
+import { generateTopicPage, kindOf, providerKeys, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
 
 const headings = ["Definition and diagnosis", "Severity and staging", "Causes and risk factors", "Mechanisms and pathophysiology", "Clinical presentation", "Investigations and interpretation", "Management principles", "Pharmacology and safety", "Complications and prognosis", "Follow-up and prevention", "Special populations", "Differential diagnosis", "Clinical examples"];
 const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry", count = 13) => {
@@ -28,6 +28,21 @@ const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry
 };
 const goodPage = fullPage();
 const deepPage = fullPage("Oppositional defiant disorder", "Psychiatry", 13);
+
+describe("provider secret discovery", () => {
+  it("recognises compact numbered Supabase secrets and underscore-style names", () => {
+    const env = {
+      GROQ_API_KEY1: "groq-one",
+      GROQ_API_KEY2: "groq-two",
+      GROQ_API_KEY9: "groq-nine",
+      GROQ_API_KEY_3: "groq-three",
+      GEMINI_API_KEY: "gemini-primary",
+      GEMINI_API_KEY2: "gemini-two",
+    };
+    expect(providerKeys(env, "GROQ")).toEqual(["groq-one", "groq-two", "groq-three", "groq-nine"]);
+    expect(providerKeys(env, "GEMINI")).toEqual(["gemini-primary", "gemini-two"]);
+  });
+});
 
 describe("topic page writer", () => {
   it("accepts a comprehensive page and keeps its shape", () => {
