@@ -2,7 +2,8 @@
 // Groq is used for initial article drafting; Gemini independently refines and checks published articles in the background.
 // Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
-import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
+import { getPolishSql } from "./neonPolishStore.js";
+import { verifyNeonToken } from "./neonAdmin.js";
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { plain } from "./blogPolishCore.js";
@@ -41,10 +42,13 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const workflow = await isTrustedBlogWorkflow(req.headers.authorization);
-  const gem = String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "").trim();
-  if (!gem && !workflow) return res.status(503).json({ status: "unavailable", reason: "Gemini review is not configured on this request path." });
+  // Scheduled jobs are authenticated by their exact GitHub OIDC workflow identity.
+  // Interactive repairs require a valid Neon Auth session; the AI gateway enforces
+  // the Pro entitlement before Gemini is invoked.
+  if (!workflow && !(await verifyNeonToken(req.headers.authorization))) {
+    return res.status(401).json({ status: "login_required" });
+  }
   const sql = getPolishSql();
-  if (!(await hasPolishWriteKey())) return res.status(503).json({ status: "unavailable" });
 
   const now = Date.now();
   if (!workflow) {
@@ -88,7 +92,7 @@ export default async function handler(req, res) {
   }
   if (!claimed.length) return res.status(200).json({ status: "working", more: false });
 
-  const env = supabaseAiEnv(req, { workflow });
+  const env = supabaseAiEnv(req, { workflow, feature: workflow ? "" : "ai_page_fix" });
   const candidate = String(article.content || "");
 
   try {
