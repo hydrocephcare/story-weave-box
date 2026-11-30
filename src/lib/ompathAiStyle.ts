@@ -16,7 +16,7 @@ export function answerStyle(text: string, year: number | null, student = ""): st
   else if (/\b(mnemonic|how (do|can) i remember)\b/i.test(text)) hints.push("Give one short memorable mnemonic and what each letter stands for.");
   else if (/\b(explain|what is|what are|why|how does|how do)\b/i.test(text) && !isConfusionFollowUp(text)) hints.push("Use short paragraphs and bullets, bold the key terms, end with one exam tip.");
   hints.push("Be accurate: if the site's notes do not cover it or you are unsure, say so plainly instead of guessing.");
-  if (text.trim().length > 12 && !/^(hi|hello|thanks)/i.test(text.trim())) hints.push("End with one short 'Check yourself:' question on the main point.");
+  if (text.trim().length > 12 && !isConfusionFollowUp(text) && !/^(hi|hello|thanks)/i.test(text.trim())) hints.push("End with one short 'Check yourself:' question on the main point.");
   if (student) hints.push(student);
   return hints.length ? `${text}\n\n(${hints.join(" ")})` : text;
 }
