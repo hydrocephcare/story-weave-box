@@ -95,20 +95,26 @@ describe("Groq topic generation boundary", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(1);
     expect(fetchImpl.mock.calls[0][0]).toBe("https://api.groq.com/openai/v1/chat/completions");
     expect(new Headers(fetchImpl.mock.calls[0][1]?.headers).get("Authorization")).toBe("Bearer groq-test-key");
-    expect(result).toEqual({ text: '{"medical":true}', model: "openai/gpt-oss-120b" });
+    expect(result).toEqual({ text: '{"medical":true}', model: "openai/gpt-oss-120b", providerUsed: "groq" });
   });
 
-  it("does not fall back to Gemini when Groq is not configured", async () => {
-    const fetchImpl = vi.fn();
+  it("uses Gemini as the fallback writer when Groq is not configured", async () => {
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
+      new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '{"medical":true}' }] } }],
+      }), { status: 200, headers: { "Content-Type": "application/json" } }),
+    );
 
-    await expect(
-      askGroqModel("Write a topic page", {
-        env: { GEMINI_API_KEYS: "gemini-test-key" },
-        fetchImpl,
-      }),
-    ).rejects.toThrow("Groq generation is not configured");
+    const result = await askGroqModel("Write a topic page", {
+      env: { GEMINI_API_KEYS: "gemini-test-key" },
+      fetchImpl,
+    });
 
-    expect(fetchImpl).not.toHaveBeenCalled();
+    expect(fetchImpl).toHaveBeenCalled();
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
+    expect(result.text).toBe('{"medical":true}');
+    expect(result.providerUsed).toBe("gemini");
+    expect(result.fallbackFrom).toBe("groq");
   });
 
   it("publishes only after Gemini approves the Groq-generated page", async () => {
