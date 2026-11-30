@@ -205,7 +205,7 @@ Deno.serve(async(req:Request)=>{
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
         temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3))};
-      const result=provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
+      const result=provider==="groq"||provider==="grok"?await askGroqModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
       return reply({text:result.text,model:result.model||provider,provider,providerUsed:result.providerUsed||provider,fallbackFrom:result.fallbackFrom||null},200,origin);
     } catch(e) {
       console.error("Supabase provider proxy failed",provider,String(e).slice(0,240));
