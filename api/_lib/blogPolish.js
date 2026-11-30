@@ -52,7 +52,7 @@ export default async function handler(req, res) {
     if (!user) return res.status(401).json({ status: "login_required" });
     const admin = await isNeonAdmin(token);
     const grants = await sql.query(
-      "SELECT EXISTS (SELECT 1 FROM public.access_grants WHERE (user_id=$1 OR lower(coalesce(email,''))=lower(coalesce($2,''))) AND expires_at>now() AND coalesce(scope,'all') IN ('all','premium','content')) AS active",
+      "SELECT EXISTS (SELECT 1 FROM public.access_grants WHERE (user_id=$1 OR lower(coalesce(email,''))=lower(coalesce($2,''))) AND (expires_at IS NULL OR expires_at>now()) AND coalesce(scope,'all') IN ('all','premium','content')) AS active",
       [user.id, user.email || ""],
     );
     if (!admin && grants[0]?.active !== true) {
