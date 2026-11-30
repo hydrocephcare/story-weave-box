@@ -6,7 +6,7 @@ const read = (path: string) => readFileSync(path, "utf8");
 describe("OmpathStudy publishing automation coverage", () => {
   it("runs weekly exams for all six academic years", () => {
     const workflow = read(".github/workflows/weekly-exams.yml");
-    expect(workflow).toContain('cron: "30 2 * * 1"');
+    expect(workflow).toContain('cron: "0 5 * * 1"');
     expect(workflow).toContain("YEARS=(1 2 3 4 5 6)");
     expect(workflow).toContain("[1-6]");
     expect(workflow).not.toContain("071ae441-f79f-4205-b44f-ec618c9d0fc0");
@@ -36,6 +36,16 @@ describe("OmpathStudy publishing automation coverage", () => {
     const daily = read("scripts/zone/daily.mjs");
     expect(maintenance).toContain("FROM public.units u JOIN public.academic_years ay");
     expect(daily).toContain('[["quiz", 1], ["quiz", 2], ["case", 3], ["case", 4], ["drug", 5], ["drug", 6]]');
+  });
+
+  it("waits for Cloudflare production before running all publishing workflows once", () => {
+    const release = read(".github/workflows/one-time-content-pipeline.yml");
+    expect(release).toContain('Cloudflare Pages: ompathstudy-main');
+    expect(release).toContain('createWorkflowDispatch');
+    expect(release).toContain('topics-daily.yml');
+    expect(release).toContain('zone-daily.yml');
+    expect(release).toContain('weekly-exams.yml');
+    expect(release).toContain('blogs-polish.yml');
   });
 
   it("includes published articles, MCQs, flashcards and weekly exams in the live sitemap", () => {
