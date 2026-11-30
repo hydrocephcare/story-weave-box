@@ -1448,7 +1448,10 @@ function ArticleVisualReferences({ title, content, enabled }: { title: string; c
   const embedded = [...content.matchAll(/!\[[^\]]*\]\(([^)]+)\)|<img[^>]+src=["']([^"']+)["']/gi)]
     .map((m) => (m[1] || m[2] || "").toLowerCase());
   const pictures = [ ...(media?.hero ? [media.hero] : []), ...(media?.more ?? []) ]
-    .filter((image) => !embedded.some((src) => src.includes(image.u.toLowerCase()) || image.u.toLowerCase().includes(src)))
+    .filter((image) => {
+      const refs = [image.u, image.full].map((url) => decodeURIComponent(url.split("/").pop()?.split("?")[0] ?? "").toLowerCase()).filter(Boolean);
+      return !embedded.some((src) => refs.some((ref) => src.includes(ref)));
+    })
     .slice(0, 4);
   if (!pictures.length) return null;
   return (
