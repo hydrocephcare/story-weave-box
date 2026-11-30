@@ -54,5 +54,5 @@ export function useReadLog(title: string | null | undefined, articleId?: string 
     const ev = ["scroll", "pointerdown", "keydown", "touchmove"] as const;
     ev.forEach((n) => window.addEventListener(n, touch, { passive: true }));
     return () => { window.clearInterval(tick); ev.forEach((n) => window.removeEventListener(n, touch)); };
-  }, [title, uid]);
+  }, [title, uid, articleId]);
 }
