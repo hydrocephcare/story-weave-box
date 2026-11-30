@@ -243,10 +243,16 @@ serve(async (req) => {
       const found = await wikiExact(cand.map((c) => c.term).slice(0, 120));
       const takenSec = new Set<number>();
       for (const c of cand) {
-        const f = found.get(c.term); if (!f || used.has(imageKey(f.url)) || takenSec.has(c.sec) || picked.length >= 6) continue;
-        used.add(imageKey(f.url)); takenSec.add(c.sec);
-        const cap = `${f.title} · Image from the Wikipedia article, Wikimedia Commons`.replace(/[\[\]()\n]/g, " ").replace(/\s+/g, " ");
-        picked.push({ i: c.sec, line: `![${cap}](${f.url})`, why: `Wikipedia: ${f.title}` });
+        const f = found.get(c.term);
+        if (!f || takenSec.has(c.sec) || picked.length >= 8) continue;
+        const details = await commonsDetails(f.url);
+        if (!details || used.has(imageKey(details.url))) continue;
+        used.add(imageKey(details.url)); takenSec.add(c.sec);
+        picked.push({
+          i: c.sec,
+          line: `![${details.title}](${details.url})\n\n*[${details.credit}](${details.page}) · ${details.licence}*`,
+          why: details.title,
+        });
         trace.push(`exact: ${c.term}`);
       }
     } catch (e) { trace.push(`exact pass failed ${String(e).slice(0, 60)}`); }
@@ -269,17 +275,26 @@ serve(async (req) => {
       } catch (e) { aiDown = true; pickIdx = -1; trace.push(`  AI failed ${String(e).slice(0, 80)}`); }
       const c = ok[pickIdx]; if (!c) continue;
       used.add(imageKey(c.url));
-      const cap = `${c.title}  · ${c.credit}, ${c.licence}, Wikimedia Commons`.replace(/[\[\]()\n]/g, " ").replace(/\s+/g, " ").slice(0, 200);
-      picked.push({ i: sec.i, line: `![${cap}](${c.url.split("?")[0]})`, why: c.title });
+      picked.push({
+        i: sec.i,
+        line: `![${c.title}](${c.url.split("?")[0]})\n\n*[${c.credit}](${c.page}) · ${c.licence}*`,
+        why: c.title,
+      });
     }
     // no section had a picture it could be sure of: use the lead picture of the Wikipedia article on the note's subject, so no note is left without one
     if (!picked.length) {
       try {
         const subject = head.replace(/^\s*\d+\s*[a-z]?\s*[.):-]?\s+/i, "").replace(/\.(pptx?|pdf|docx?).*$/i, "").replace(/[-_ ]wk\s*\d+.*$/i, "").trim() || head;
         const lead = await wikiLead(subject, words(subject));
-        if (lead && !used.has(imageKey(lead.url))) {
-          const first = lines.findIndex((l, i) => i >= 1 && /^#{2,4}\s/.test(l));
-          if (first > 0) { picked.push({ i: first, line: `![${lead.caption}](${lead.url})`, why: `Wikipedia: ${lead.title}` }); trace.push(`lead picture: ${lead.title}`); }
+        if (lead) {
+          const details = await commonsDetails(lead.url);
+          if (details && !used.has(imageKey(details.url))) {
+            const first = lines.findIndex((l, i) => i >= 1 && /^#{2,4}\s/.test(l));
+            if (first > 0) {
+              picked.push({ i: first, line: `![${details.title}](${details.url})\n\n*[${details.credit}](${details.page}) · ${details.licence}*`, why: details.title });
+              trace.push(`lead picture: ${details.title}`);
+            }
+          }
         }
       } catch { /* no lead picture */ }
     }
