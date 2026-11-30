@@ -13,6 +13,7 @@ const css = read("src/index.css");
 const auditScript = read("scripts/seo/audit-production.mjs");
 const libraryMeta = read("src/lib/libraryMeta.js");
 const libraryPrerender = read("scripts/library/prerender.mjs");
+const prerenderedRoutes = read("functions/_lib/prerendered-routes.ts");
 const htmlTemplate = read("index.html");
 const seoLib = read("src/lib/seo.ts");
 const staticNotePage = read("src/pages/StaticNote.tsx");
@@ -42,6 +43,7 @@ const checks = [
   ["production SEO monitor detects duplicate titles across sitemap samples", auditScript.includes("const titleOwners = new Map()") && auditScript.includes("Duplicate page title")],
   ["static note metadata is length-limited and the AUB page uses concise O&G metadata", seoLib.includes("buildStaticNoteMeta") && staticNotePage.includes("buildStaticNoteMeta(note)") && seoLib.includes("candidate.length <= 60") && seoLib.includes("plain.length > 160")],
   ["prerendered content is placed directly in the root before JavaScript loads", !htmlTemplate.includes(".prerendered") && !htmlTemplate.includes("clip:rect(0 0 0 0)") && libraryPrerender.includes('html = html.replace(/<div id="root">') && libraryPrerender.includes('(?=<script type="module")') && libraryPrerender.includes('${body}</div>')],
+  ["critical library and games pages are verified before Cloudflare builds succeed", libraryPrerender.includes('assertPrerenderedPage("/library/year-1/anatomy/histology/lecture-slides/lectures"') && libraryPrerender.includes('assertPrerenderedPage("/games"') && libraryPrerender.includes("process.exitCode = 1") && libraryPrerender.includes("throw err") && prerenderedRoutes.includes('"/games"')],
   ["static note titles and descriptions are capped before prerendering", libraryPrerender.includes("boundedSeoTitle") && libraryPrerender.includes("boundedSeoDescription") && libraryPrerender.includes("boundedSeoTitle(n.title") && libraryPrerender.includes("boundedSeoDescription(n.description)")],
   ["library metadata is capped at search snippet lengths", libraryMeta.includes("boundedTitle") && libraryMeta.includes("boundedDescription") && libraryMeta.includes("value.length <= 60") && libraryMeta.includes("text.length <= 160")],
   ["nested library folder titles preserve subject, parent and leaf context within the 60-character limit", libraryMeta.includes("const context = names.length > 2 ? names.slice(-2) : names.slice(1)") && libraryMeta.includes("const withYear =") && libraryMeta.includes("const withoutYear =") && libraryMeta.includes("candidate.length <= 60")],
