@@ -35,6 +35,8 @@ jobs:
           node --check scripts/topics/deep-fill-database.mjs
           node --check scripts/topics/review-database-pages.mjs
           node --check scripts/seo/audit-production.mjs
+          node --check scripts/seo/image-sitemap.mjs
+          node --check scripts/topics/build-topics.mjs
           node --check scripts/library/prerender.mjs
           node --check scripts/git/commit-generated.mjs
           node --check api/_lib/topicWrite.js
