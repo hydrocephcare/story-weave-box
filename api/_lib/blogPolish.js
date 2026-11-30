@@ -1,5 +1,5 @@
 // POST /api/ai-polish { id }: runs a fresh Gemini editorial/clinical review whenever a real reader opens a public article.
-// Grok is used for the initial article draft; Gemini refines and independently checks the result on every later access.
+// Groq is used for initial article drafting; Gemini independently refines and checks published articles in the background.
 // Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
@@ -42,7 +42,7 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const workflow = await isTrustedBlogWorkflow(req.headers.authorization);
   const gem = String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "").trim();
-  if (!gem) return res.status(503).json({ status: "unavailable", reason: "Gemini review is not configured." });
+  if (!gem && !workflow) return res.status(503).json({ status: "unavailable", reason: "Gemini review is not configured on this request path." });
   const sql = getPolishSql();
   if (!(await hasPolishWriteKey())) return res.status(503).json({ status: "unavailable" });
 
@@ -92,8 +92,8 @@ export default async function handler(req, res) {
   const candidate = String(article.content || "");
 
   try {
-    // Grok writes the initial draft at publication. This access-triggered stage is Gemini-only:
-    // it refines and independently checks the current saved article without paying for a second Grok draft.
+    // Groq writes the initial draft at publication. This review stage is Gemini-only:
+    // it refines and independently checks the current saved article without generating a second draft.
     const review = await verifyBlogContent(article, candidate, env, { allowRepair: true, timeoutMs: 15000 });
     const passed = review.status === "passed" && Boolean(review.content);
     const finalContent = passed ? review.content : String(article.content || "");
