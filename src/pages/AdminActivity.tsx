@@ -64,7 +64,7 @@ export default function AdminActivity() {
     if (!data?.secret) { setKeyMsg("Make the polish key first on /admin/polish."); return; }
     try {
       const r = await fetch("/api/ai?task=health", { headers: { "x-polish-key": data.secret } });
-      if (!r.ok) { setKeyMsg("The server did not accept the key. Is POLISH_WRITE_KEY in Vercel the same value?"); return; }
+      if (!r.ok) { setKeyMsg("The server did not accept the key. Is POLISH_WRITE_KEY in the Cloudflare Pages environment the same value?"); return; }
       setKeys(((await r.json()) as { keys: Key[] }).keys); setKeyMsg("");
     } catch { setKeyMsg("Could not reach the server."); }
   };
