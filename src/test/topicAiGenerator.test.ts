@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { askGeminiModel, askGroqModel, askModel as askSharedModel, buildPrompt, generateReviewedTopicPage, providerKeys, sanitizePage, topicAiCore } from "../../supabase/functions/_shared/topicAi.js";
+import { askGeminiModel, askGroqModel, askModel as askSharedModel, buildPrompt, generateReviewedTopicPage, providerKeys, sanitizePage, topicAiCore, kindOf } from "../../supabase/functions/_shared/topicAi.js";
 import { askModel as askGatewayModel, sanitizePage as sanitizeGatewayPage } from "../../supabase/functions/ompath-ai/topicAi.js";
 const sectionNames = ["Relevant anatomy, histology and physiology","Definition and classification","Causes and risk factors","Pathogenesis and molecular mechanisms","Pathology: gross and microscopic features","Clinical presentation","Bedside history and examination","Differential diagnosis","Investigations and interpretation","Severity and staging","Management principles","Pharmacology and systemic treatment","Complications and red flags","Follow-up and prevention","Special populations","Where results can mislead"];
 const makePage = (title: string, subject: string, count = 16) => {
@@ -15,6 +15,14 @@ const makePage = (title: string, subject: string, count = 16) => {
   };
 };
 
+
+describe("medical topic classification", () => {
+  it("classifies common disease names as disease pages even without a supplied category", () => {
+    expect(kindOf("", "Rheumatoid arthritis")).toBe("disease");
+    expect(kindOf("", "Osteoporosis")).toBe("disease");
+    expect(kindOf("", "Nephropathy")).toBe("disease");
+  });
+});
 
 describe("AI provider key configuration", () => {
   it("parses comma, whitespace, semicolon and JSON-array key lists without duplicates", () => {
