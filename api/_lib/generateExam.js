@@ -329,17 +329,33 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     if (force) generationKey += ":manual:" + randomHex();
     const sourceArticleIds = [...group.articleIds];
     const sourceImageUrls = [...new Set(questions.map((question) => question.image_url).filter(Boolean))];
+    const originalNotes = JSON.stringify({
+      type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
+      academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
+      image_count: questions.length, source_image_count: sources.length,
+      source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
+      review: "Groq-first independent review passed; Gemini is the fallback", generated_at: new Date().toISOString(),
+    });
     let examId = null;
     try {
+      if (body.replaceExamId) {
+        const replaced = await sql.query(
+          "UPDATE public.mcq_sets SET title=$3,slug=$4,questions=$5::jsonb,original_notes=$6,source_reference=$7,verification_status='reviewed',contains_answer_key=true,answer_key_verified=true,requires_review=false,confidence_score=NULL,updated_at=now() WHERE id=$1 AND unit_id=$2 AND published=true AND category LIKE 'Spot Exam:%' RETURNING id,title",
+          [String(body.replaceExamId), group.unit.id, title, slug, JSON.stringify(questions), originalNotes, sourceArticleIds[0] || null],
+        );
+        examId = replaced[0]?.id;
+        if (!examId) { skipped.push(group.unit.name + ": the requested published spot exam could not be found for this unit; no existing exam was changed."); continue; }
+        created.push({
+          year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
+          academic_year_id: group.unit.academicYearId, exam_id: examId,
+          title: replaced[0].title, image_count: questions.length, layout, replaced: true,
+          disciplines: [...new Set(questions.map((question) => question.discipline).filter(Boolean))],
+        });
+        continue;
+      }
       const inserted = await sql.query(
         "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type,source_type,source_reference,generation_key,verification_status,contains_answer_key,answer_key_verified,requires_review,confidence_score) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,'spot','ai_generated_spot',$10,$11,'reviewed',true,true,false,NULL) ON CONFLICT (generation_key) WHERE generation_key IS NOT NULL DO NOTHING RETURNING id,title",
-        [title, slug, JSON.stringify(questions), JSON.stringify({
-          type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
-          academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
-          image_count: questions.length, source_image_count: sources.length,
-          source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
-          review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
-        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), sourceArticleIds[0] || null, generationKey],
+        [title, slug, JSON.stringify(questions), originalNotes, category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), sourceArticleIds[0] || null, generationKey],
       );
       examId = inserted[0]?.id;
       if (!examId) { skipped.push(group.unit.name + ": a spot paper already exists for this unit this week."); continue; }
