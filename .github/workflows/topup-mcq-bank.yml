@@ -1,6 +1,10 @@
 name: Create or top up topic MCQ banks
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "data/mcq-batch-request.json"
   workflow_dispatch:
     inputs:
       set_ids:
@@ -32,3 +36,4 @@ jobs:
         env:
           MCQ_SET_IDS: ${{ inputs.set_ids }}
           ARTICLE_IDS: ${{ inputs.article_ids }}
+          MCQ_BATCH_REQUEST_FILE: data/mcq-batch-request.json
