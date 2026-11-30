@@ -209,7 +209,8 @@ export default function SearchPalette() {
                   onOpen={() => { setOpen(false); setQ(""); navigate(topicPath(t.s)); }}
                   onRevision={() => { setOpen(false); setQ(""); navigate(revisionPackHref(t.n, t.c)); }}
                 />
-              ))}          </div>
+              ))}
+            </div>
           )}
           {q.trim().length >= 3 && topicHits.length === 0 && <div className="px-4 pb-1 pt-3" onClick={() => { setOpen(false); setQ(""); }}><DidYouMean query={q} /></div>}
           {q.trim().length < 2 ? null : searched && flat.length === 0 ? (
