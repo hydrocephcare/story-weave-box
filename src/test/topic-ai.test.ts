@@ -96,6 +96,9 @@ describe("topic page writer", () => {
     expect(page.kind).toBe("disease");
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+    const groqBody = JSON.parse(String(fetchImpl.mock.calls[0][1].body));
+    expect(groqBody.messages[0].content.toLowerCase()).toContain("json");
+    expect(groqBody.response_format).toEqual({ type: "json_object" });
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
