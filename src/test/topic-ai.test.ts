@@ -170,6 +170,7 @@ describe("topic-ai flow", () => {
   let rows: Record<string, any>;
   let groqReply: any;
   let reviewReply: any;
+  let geminiReply: any;
   let modelCalls: number;
   const fetchImpl: any = async (url: string, init: any = {}) => {
     if (String(url).includes("api.groq.com")) {
@@ -178,7 +179,7 @@ describe("topic-ai flow", () => {
       const prompt = String(body.messages?.[0]?.content || "");
       return prompt.includes("independent senior clinical and scientific reviewer") ? reviewReply : groqReply;
     }
-    if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; return reviewReply; }
+    if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; return geminiReply; }
     const u = new URL(url);
     if (init.method === "POST" || init.method === "PATCH") {
       const b = JSON.parse(init.body);
@@ -194,7 +195,8 @@ describe("topic-ai flow", () => {
     rows = {};
     modelCalls = 0;
     groqReply = { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(deepPage) } }] }) };
-    reviewReply = { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) };
+    reviewReply = { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }) };
+    geminiReply = { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: JSON.stringify(deepPage) }] } }] }) };
   });
 
   it("says unavailable when both model keys are not set up", async () => {
@@ -229,6 +231,7 @@ describe("topic-ai flow", () => {
 
   it("fails politely when the Groq writer is down", async () => {
     groqReply = { ok: false, status: 500, json: async () => ({}) };
+    geminiReply = { ok: false, status: 500, json: async () => ({}) };
     const r = await call({ name: "Nephrotic syndrome" });
     expect(r.code).toBe(502);
     expect(rows["nephrotic-syndrome"].status).toBe("failed");
