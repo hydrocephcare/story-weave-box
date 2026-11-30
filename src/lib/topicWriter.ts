@@ -146,7 +146,7 @@ export async function askOmpathAi(prompt: string, history = "", topic = "", unit
   const question = [prompt, topic ? `Topic: ${topic}` : "", unit ? `Unit: ${unit}` : ""].filter(Boolean).join("\n\n");
   // Some callers embed the exact published note text in their prompt. Mark only those
   // requests as grounded; generic AI-generated games and guides remain general guidance.
-  const embeddedNotes = /(?:PUBLISHED NOTE CONTENT:|SOURCE NOTE EXTRACT:|SOURCE NOTES:)\\s*\\S{100,}/i.test(question);
+  const embeddedNotes = /(?:PUBLISHED NOTE CONTENT:|SOURCE NOTE EXTRACT:|SOURCE NOTES:)\s*\S{100,}/i.test(question);
   const retrieval: Retrieval = { parsed: parseQuery(question), hits: [], passages: [], grounded: embeddedNotes };
   const prior = history.trim() ? [{ role: "user" as const, content: history.trim().slice(0, 1800) }] : [];
   return streamAnswer({ question, history: prior, retrieval }, { onText: () => undefined });
