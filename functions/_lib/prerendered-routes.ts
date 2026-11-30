@@ -15,6 +15,6 @@ const PRERENDERED_ROOTS = [
  * generic app-shell metadata response used for database-backed pages.
  */
 export function isPrerenderedStaticPath(pathname: string): boolean {
-  const path = pathname.replace(/\\/+$/, "") || "/";
+  const path = pathname.replace(/\/+$/, "") || "/";
   return PRERENDERED_ROOTS.some((root) => path === root || path.startsWith(root + "/"));
 }
