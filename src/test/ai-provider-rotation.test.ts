@@ -37,12 +37,19 @@ describe("AI provider key rotation and cross-provider recovery", () => {
       GROQ_API_KEY_1: "groq-one",
       GROQ_API_KEY_2: "groq-two",
       GROQ_API_KEY_3: "groq-three",
-    }, "GROQ")).toEqual(["groq-main", "groq-one", "groq-two", "groq-three"]);
+      GROQ_API_KEY4: "groq-compact-four",
+    }, "GROQ")).toEqual(["groq-main", "groq-one", "groq-two", "groq-three", "groq-compact-four"]);
     expect(providerKeys({
       GEMINI_API_KEY: "gemini-main",
       GEMINI_API_KEY_1: "gemini-one",
       GEMINI_API_KEY_2: "gemini-two",
-    }, "GEMINI")).toEqual(["gemini-main", "gemini-one", "gemini-two"]);
+      GEMINI_API_KEY3: "gemini-compact-three",
+    }, "GEMINI")).toEqual(["gemini-main", "gemini-one", "gemini-two", "gemini-compact-three"]);
+    expect(providerKeys({
+      XAI_API_KEY: "xai-main",
+      XAI_API_KEY_1: "xai-one",
+      XAI_API_KEY2: "xai-compact-two",
+    }, "XAI")).toEqual(["xai-main", "xai-one", "xai-compact-two"]);
   });
   it("tries every Groq key before falling back to Gemini", async () => {
     const triedGroq: string[] = [];
