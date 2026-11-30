@@ -54,6 +54,7 @@ import { scoringTerms } from "@/lib/ompathAiQuery";
 import { dropCached, getCached, getShared, getTrending, quickReply, reportShared, saveCached, saveShared } from "@/lib/ompathAiQuick";
 import { logSearch } from "@/lib/search";
 import type { SiteHit } from "@/lib/siteSearch";
+import { useWebMedia } from "@/lib/webMedia";
 
 import { CLOSE_OVERLAYS_EVENT } from "@/lib/subscribe-prompt";
 import { AI_RESUME_KEY as RESUME_KEY, AI_STATE_EVENT, OPEN_AI_EVENT } from "@/lib/aiEvents";
@@ -97,10 +98,37 @@ function SourceRow({ h, onOpen, canMark, onLocked }: { h: SiteHit; onOpen: (h: S
 // set once the assistant has been closed since this page was loaded (a refresh resets it, which starts a fresh chat)
 let closedThisVisit = false;
 
+
+/** Small, topic-specific clinical visuals directly beneath an Ompath AI explanation. */
+function AiAnswerVisuals({ question }: { question: string }) {
+  const topic = parseQuery(question).topic.trim();
+  const media = useWebMedia(topic, [], topic.length >= 3);
+  const pictures = media ? [ ...(media.hero ? [media.hero] : []), ...media.more ].slice(0, 3) : [];
+  if (!pictures.length) return null;
+  return (
+    <section className="mt-4 border-t border-border/70 pt-3" aria-label={`Clinical images related to ${topic}`}>
+      <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground">Visual learning · {topic}</p>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {pictures.map((image) => (
+          <figure key={image.full} className="min-w-0 overflow-hidden rounded-xl border border-border bg-background">
+            <a href={image.page} target="_blank" rel="noreferrer" className="block bg-white p-1.5">
+              <img src={image.u} alt={image.title || topic} loading="lazy" decoding="async" className="h-28 w-full object-contain sm:h-36" />
+            </a>
+            <figcaption className="border-t border-border px-2 py-1.5">
+              <p className="line-clamp-2 text-[10px] leading-snug text-foreground">{image.title}</p>
+              <a href={image.page} target="_blank" rel="noreferrer" className="mt-1 block truncate text-[9px] text-muted-foreground underline underline-offset-2">{image.credit} · {image.licence}</a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export default function OmpathAIHost() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
-  const { user, isAdmin } = useAuth();
+  const { user, isAdmin, loading: authLoading } = useAuth();
   const access = useAccess();
   const { sessions, activeId } = useAiStore();
   const [open, setOpen] = useState(false);
@@ -128,7 +156,6 @@ export default function OmpathAIHost() {
   const siteCfg = useSiteConfig();
   const [profileYear, setProfileYear] = useState<number | null>(null);
   const [toldYear, setToldYear] = useState<number | null>(() => { try { const n = Number(localStorage.getItem("ompath_my_year")); return n >= 1 && n <= 6 ? n : null; } catch { return null; } });
-  const { user, loading: authLoading } = useAuth();
   useEffect(() => {
     if (!user) { setProfileYear(null); return; }
     (supabase as unknown as { from: (t: string) => any }).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle() // eslint-disable-line @typescript-eslint/no-explicit-any
@@ -537,7 +564,7 @@ export default function OmpathAIHost() {
                     <article key={t.id} className="space-y-3">
                       <div className="ml-auto w-fit max-w-[94%] rounded-2xl rounded-br-md bg-primary px-4 py-3 text-sm leading-relaxed text-primary-foreground sm:max-w-[86%]">{t.q}</div>
                       <div className="min-w-0 rounded-2xl border border-border/70 bg-card/70 px-3.5 py-4 shadow-sm sm:px-5 sm:py-5">
-                        {t.answer ? <Answer text={t.answer} /> : t.error ? <p className="rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground">{t.error}</p>
+                        {t.answer ? <><Answer text={t.answer} />{!t.error && <AiAnswerVisuals question={t.q} />}</> : t.error ? <p className="rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground">{t.error}</p>
                           : <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> {t.hits.length ? "Writing your answer…" : "Searching your notes…"}</p>}
                         {t.answer && !t.error && (
                           <div className="mt-2 flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
