@@ -155,7 +155,7 @@ export default function Index() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                navigate(query.trim() ? `/blog?q=${encodeURIComponent(query.trim())}` : "/blog");
+                navigate(query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search");
               }}
               className="mt-7 flex overflow-hidden rounded-xl bg-white shadow-lg shadow-black/20"
             >
