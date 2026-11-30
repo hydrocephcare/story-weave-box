@@ -1445,7 +1445,7 @@ function SidebarToc({ items, activeId }: { items: TocItem[]; activeId: string })
 /** Adds relevant, openly licensed clinical visuals to medical notes that do not already contain the same image. */
 function ArticleVisualReferences({ title, content, enabled }: { title: string; content: string; enabled: boolean }) {
   const media = useWebMedia(title, [], enabled);
-  const embedded = [...content.matchAll(/!\\[[^\\]]*\\]\\(([^)]+)\\)|<img[^>]+src=["']([^"']+)["']/gi)]
+  const embedded = [...content.matchAll(/!\[[^\]]*\]\(([^)]+)\)|<img[^>]+src=["']([^"']+)["']/gi)]
     .map((m) => (m[1] || m[2] || "").toLowerCase());
   const pictures = [ ...(media?.hero ? [media.hero] : []), ...(media?.more ?? []) ]
     .filter((image) => !embedded.some((src) => src.includes(image.u.toLowerCase()) || image.u.toLowerCase().includes(src)))
