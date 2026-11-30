@@ -17,6 +17,7 @@ import { Answer } from "@/components/ai/AnswerText";
 import { useAccess } from "@/lib/access";
 import { askable } from "@/lib/quickAnswer";
 import DidYouMean from "@/components/DidYouMean";
+import { useWebMedia } from "@/lib/webMedia";
 
 
 const revisionPackHref = (topicName: string, category?: string) => {
@@ -35,6 +36,31 @@ const SUGGESTED = [
   { label: "Course outlines", href: "/course-outlines", icon: ClipboardList },
   { label: "Year 1 library", href: "/library/year-1", icon: FolderOpen },
 ];
+/** Visual topic result using only Wikimedia files with a verified open licence. */
+function VisualTopicResult({ item, onOpen, onRevision }: { item: { s: string; n: string; c: string; d: number; q: number }; onOpen: () => void; onRevision: () => void }) {
+  const media = useWebMedia(item.n);
+  const picture = media?.hero ?? media?.more?.[0] ?? null;
+  return (
+    <div className="mb-2 overflow-hidden rounded-2xl border border-primary/25 bg-card shadow-sm">
+      <button type="button" onClick={onOpen} className="flex w-full items-center gap-3 p-2.5 text-left transition hover:bg-primary/5">
+        {picture ? (
+          <img src={picture.u} alt={picture.title || item.n} loading="lazy" decoding="async" className="h-20 w-24 shrink-0 rounded-xl bg-white object-contain p-1 ring-1 ring-border/60 sm:h-24 sm:w-32" />
+        ) : (
+          <span className="flex h-20 w-24 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary sm:h-24 sm:w-32"><BookOpen className="h-7 w-7" aria-hidden /></span>
+        )}
+        <span className="min-w-0 flex-1">
+          <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-primary">Topic match</span>
+          <span className="mt-1 block text-sm font-bold leading-snug text-foreground">{item.n}</span>
+          <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground">Complete topic · {Math.max(1, item.d)} related pages{item.q ? " · " + item.q + " questions" : ""}</span>
+          <span className="mt-1.5 inline-flex items-center gap-1 text-xs font-bold text-primary">Open full topic <ArrowRight className="h-3.5 w-3.5" /></span>
+        </span>
+      </button>
+      {picture && <div className="border-t border-border/70 px-3 py-1.5 text-[10px] text-muted-foreground"><a href={picture.page} target="_blank" rel="noreferrer" className="hover:underline">{picture.credit} · {picture.licence}</a></div>}
+      <div className="px-3 pb-2"><button type="button" onClick={onRevision} className="inline-flex min-h-8 items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-foreground/75 hover:bg-muted hover:text-primary"><BookMarked className="h-3.5 w-3.5" /> Open Revision Pack{item.c ? " · " + item.c : ""}</button></div>
+    </div>
+  );
+}
+
 
 /** Ctrl/⌘ + K anywhere: live search over notes, library files, outline topics and pages. */
 export default function SearchPalette() {
@@ -177,18 +203,13 @@ export default function SearchPalette() {
             <div className="mx-3 mb-2">
               <p className="px-1 pb-1 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Topic page</p>
               {topicHits.map((t) => (
-                <div key={t.s} className="mb-2 rounded-xl border border-primary/30 bg-primary/5 p-2">
-                  <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(topicPath(t.s)); }} className="flex w-full items-center gap-3 rounded-lg px-1 py-1.5 text-left hover:bg-primary/10">
-                    <BookOpen className="h-5 w-5 shrink-0 text-primary" aria-hidden />
-                    <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-primary">{t.n}: everything in one page</span><span className="block truncate text-[11px] text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}</span></span>
-                    <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden />
-                  </button>
-                  <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(revisionPackHref(t.n, t.c)); }} className="mt-1 inline-flex min-h-9 items-center gap-2 rounded-lg px-2 text-xs font-semibold text-foreground/80 transition hover:bg-background hover:text-primary">
-                    <BookMarked className="h-4 w-4" aria-hidden /> Open Revision Pack{t.c ? ` · ${t.c}` : ""}
-                  </button>
-                </div>
-              ))}
-            </div>
+                <VisualTopicResult
+                  key={t.s}
+                  item={t}
+                  onOpen={() => { setOpen(false); setQ(""); navigate(topicPath(t.s)); }}
+                  onRevision={() => { setOpen(false); setQ(""); navigate(revisionPackHref(t.n, t.c)); }}
+                />
+              ))}          </div>
           )}
           {q.trim().length >= 3 && topicHits.length === 0 && <div className="px-4 pb-1 pt-3" onClick={() => { setOpen(false); setQ(""); }}><DidYouMean query={q} /></div>}
           {q.trim().length < 2 ? null : searched && flat.length === 0 ? (
