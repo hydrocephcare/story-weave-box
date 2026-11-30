@@ -38,9 +38,19 @@ export function extractArticleImageSources(article) {
     const imageUrl = safeImageUrl(rawUrl);
     if (!imageUrl) return;
     const alt = cleanText(rawAlt || article?.title || "Medical spot image", MAX_ALT);
-    const context = position >= 0
-      ? cleanText(content.slice(Math.max(0, position - 260), Math.min(content.length, position + matchLength + 650)), 900)
-      : cleanText(article?.excerpt || article?.title || "", 900);
+    // Keep each image paired with its own source question and answer. A fixed
+    // window can bleed the next question's answer into this image and generate
+    // a perfectly plausible MCQ about the wrong picture.
+    let sectionContext = "";
+    if (position >= 0) {
+      const headings = [...content.matchAll(/^#{1,6}\\s+.+$/gm)].map((item) => item.index ?? -1).filter((index) => index >= 0);
+      const previousHeading = headings.filter((index) => index <= position).pop();
+      const nextHeading = headings.find((index) => index > position);
+      const start = previousHeading === undefined ? Math.max(0, position - 500) : previousHeading;
+      const end = nextHeading === undefined ? Math.min(content.length, position + 1800) : nextHeading;
+      sectionContext = content.slice(start, Math.max(position + matchLength, end));
+    }
+    const context = cleanText(sectionContext || article?.excerpt || article?.title || "", 1500);
     const existing = byUrl.get(imageUrl);
     if (existing) {
       if (existing.image_alt.length < 8 && alt.length > existing.image_alt.length) existing.image_alt = alt;
@@ -90,12 +100,15 @@ export function parseSpotMcqs(raw, sources) {
       const source = Number.isInteger(imageIndex) ? sources[imageIndex] : null;
       const options = Array.isArray(item?.options) ? item.options.slice(0, 5).map((x) => String(x || "").trim()) : [];
       const question = String(item?.question || "").trim();
+      // A–E are option markers, not answer choices. Image-spot banks must
+      // contain actual anatomical/clinical alternatives, never empty labels.
+      const labelOnlyOptions = options.length === 5 && options.every((value) => /^[A-E][.)]?$/.test(value));
       const caption = cleanText(source?.image_alt || "", MAX_ALT).toLowerCase();
       const copiedCaption = caption.length >= 24
         && caption !== String(source?.article_title || "").toLowerCase()
         && question.toLowerCase().includes(caption);
       const correct = Number(item?.correct_answer);
-      if (!source || used.has(imageIndex) || !question || copiedCaption
+      if (!source || used.has(imageIndex) || !question || copiedCaption || labelOnlyOptions
         || options.length !== 5 || options.some((x) => !x)
         || !Number.isInteger(correct) || correct < 0 || correct > 4) return [];
       used.add(imageIndex);
@@ -110,6 +123,8 @@ export function parseSpotMcqs(raw, sources) {
         explanation: String(item.explanation || "").trim(),
         image_url: source.image_url,
         image_alt: "Medical spot examination image",
+        source_caption: source.image_alt,
+        source_context: source.context,
         discipline,
         section,
         source_title: source.article_title,
