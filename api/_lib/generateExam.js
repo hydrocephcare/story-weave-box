@@ -477,6 +477,8 @@ export default async function handler(req, res) {
       if (!lastExam.has(unit.id)) lastExam.set(unit.id, at);
       if (at > weekAgo) madeThisWeek.set(unit.yearNumber, (madeThisWeek.get(unit.yearNumber) || 0) + 1);
     }
+    const alreadyCovered = candidates.filter((group) => (lastExam.get(group.unit.id) || 0) >= weekAgo)
+      .map((group) => ({ year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id }));
     const due = candidates.filter((group) => force || (lastExam.get(group.unit.id) || 0) < weekAgo);
     const score = (group) => {
       const material = group.articles.length + group.banks.length;
@@ -492,12 +494,14 @@ export default async function handler(req, res) {
         year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
         articles: group.articles.length, mcq_banks: group.banks.length,
       })),
+      already_covered: alreadyCovered,
       eligible_unit_ids: chosen.map((group) => group.unit.id),
       unresolved_source_count: unresolvedSources,
     });
     if (!chosen.length) return send(res, 200, {
       success: true, unit_count: 0, exams: [],
-      skipped: ["No eligible Year 1–6 units are due (or recent exams already exist)."],
+      skipped: ["No new eligible units are due; check already_covered for a current weekly paper."],
+      already_covered: alreadyCovered,
       unresolved_source_count: unresolvedSources,
     });
 
@@ -605,6 +609,7 @@ export default async function handler(req, res) {
     return send(res, 200, {
       success: true, unit_count: created.length, exams: created, skipped,
       tried: chosen.map((x) => ({ year: x.unit.yearNumber, unit_id: x.unit.id, unit: x.unit.name })),
+      already_covered: alreadyCovered,
       unresolved_source_count: unresolvedSources,
     });
   } catch (error) {
