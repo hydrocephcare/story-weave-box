@@ -147,9 +147,23 @@ export default async function handler(req, res) {
     }
 
     if (task === "zone-topics") {
-      const rows = await getDb()`SELECT title,category FROM public.mcq_sets
-        WHERE published=true AND deleted_at IS NULL AND title IS NOT NULL
-        ORDER BY updated_at DESC LIMIT 1000`;
+      // Use published banks, substantial study articles and the live academic-year
+      // unit catalogue. This keeps Years 5 and 6 in the daily game pool even before
+      // their first MCQ bank has been generated.
+      const rows = await getDb()`SELECT title,category FROM (
+        SELECT title,category,updated_at FROM public.mcq_sets
+          WHERE published=true AND deleted_at IS NULL AND title IS NOT NULL
+        UNION ALL
+        SELECT title,category,updated_at FROM public.articles
+          WHERE published=true AND deleted_at IS NULL AND category ~ '^Year [1-6]'
+            AND length(content)>=1500
+            AND title !~* '(mcq|question bank|past paper|exam paper|quiz set)'
+        UNION ALL
+        SELECT u.name AS title,coalesce(u.legacy_category,'Year '||ay.year_number||': '||u.name) AS category,u.updated_at
+          FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id
+          WHERE u.published=true AND ay.year_number BETWEEN 1 AND 6
+      ) AS sources
+      ORDER BY updated_at DESC LIMIT 2000`;
       const seen = new Set();
       const topics = rows.map((row) => {
         const year = /^Year\s*(\d)/i.exec(String(row.category || ""))?.[1];
