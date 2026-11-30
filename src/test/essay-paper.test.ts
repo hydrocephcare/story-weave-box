@@ -60,6 +60,25 @@ describe("published essay and SAQ paper parsing", () => {
     expect(parsed?.items[0].answer).toContain("AUB is abnormal");
   });
 
+  it("accepts model-answer headings with descriptive suffixes", () => {
+    const content = [
+      "## Question 1. Comparison (5 marks)",
+      "Compare the conditions.",
+      "### Model answer — comparison",
+      "The conditions differ in their location.",
+      "## Question 2. Clinical case (5 marks)",
+      "A patient presents.",
+      "### Model answer",
+      "Assess and manage the patient.",
+      "## Question 3. Prevention (5 marks)",
+      "List measures.",
+      "### Model answer",
+      "Vaccination and screening.",
+    ].join("\n");
+    expect(parseSaq(content)?.items).toHaveLength(3);
+    expect(parseSaq(content)?.items[0].answer).toContain("The conditions differ");
+  });
+
   it("continues to support the older bold-numbered paper format", () => {
     const content = [
       "**1. First question**",
