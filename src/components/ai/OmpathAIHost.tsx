@@ -431,7 +431,7 @@ export default function OmpathAIHost() {
   return (
     <>
       <Sheet open={open} onOpenChange={setOpen}>
-        <SheetContent side="right" className="flex h-[100dvh] w-full flex-col gap-0 p-0 sm:max-w-xl [&>button]:hidden">
+        <SheetContent side="right" className="flex h-[100dvh] w-full flex-col gap-0 p-0 sm:max-w-2xl lg:max-w-3xl [&>button]:hidden">
           <SheetTitle className="sr-only">Ompath AI</SheetTitle>
           <SheetDescription className="sr-only">Ask a question and get answers and notes from Ompath Study.</SheetDescription>
 
@@ -535,7 +535,7 @@ export default function OmpathAIHost() {
                   const last = ti === turns.length - 1;
                   return (
                     <article key={t.id} className="space-y-3">
-                      <div className="ml-auto w-fit max-w-[88%] rounded-2xl rounded-br-sm bg-primary px-3.5 py-2 text-sm text-primary-foreground">{t.q}</div>
+                      <div className="ml-auto w-fit max-w-[94%] rounded-2xl rounded-br-md bg-primary px-4 py-3 text-sm leading-relaxed text-primary-foreground sm:max-w-[86%]">{t.q}</div>
                       <div>
                         {t.answer ? <Answer text={t.answer} /> : t.error ? <p className="rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground">{t.error}</p>
                           : <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> {t.hits.length ? "Writing your answer…" : "Searching your notes…"}</p>}
