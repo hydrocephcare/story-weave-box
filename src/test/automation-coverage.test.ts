@@ -36,6 +36,15 @@ describe("OmpathStudy publishing automation coverage", () => {
     expect(daily).toContain('[["quiz", 1], ["quiz", 2], ["case", 3], ["case", 4], ["drug", 5], ["drug", 6]]');
   });
 
+  it("includes published articles, MCQs, flashcards and weekly exams in the live sitemap", () => {
+    const sitemap = read("api/generate-sitemap.ts");
+    expect(sitemap).toContain('fetchAllPublished(sql, "mcq_sets"');
+    expect(sitemap).toContain('fetchAllPublished(sql, "flashcard_sets"');
+    expect(sitemap).toContain('fetchAllPublished(sql, "essays"');
+    expect(sitemap).toContain('const years = new Set<number>([1, 2, 3, 4, 5, 6])');
+    expect(sitemap).toContain('const examPath = `/exams/${m.slug}`');
+  });
+
   it("keeps provider credentials out of tracked documentation", () => {
     const readme = read("README.md");
     expect(readme).not.toMatch(/AIza[0-9A-Za-z_-]{30,}/);
