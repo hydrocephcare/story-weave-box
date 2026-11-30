@@ -720,9 +720,9 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
   const slug = slugOf(name);
   if (!slug || slug.length > 80) return { code: 400, body: { status: "invalid" } };
   const url = env.SUPABASE_URL, svc = env.SUPABASE_SERVICE_ROLE_KEY;
-  const hasModel = env.GROQ_API_KEYS || env.GROQ_API_KEY;
-  const hasReviewer = env.GEMINI_API_KEYS || env.GEMINI_API_KEY || env.GEMINI_API_KEY_2 || env.GEMINI_API_KEY_3;
-  if (!url || !svc || !hasModel || !hasReviewer) return { code: 503, body: { status: "unavailable" } };
+  // Either provider can draft and review when the other provider is absent or exhausted.
+  const configuredKeys = providerKeys(env, "GROQ").length + providerKeys(env, "GEMINI").length;
+  if (!url || !svc || configuredKeys === 0) return { code: 503, body: { status: "unavailable" } };
 
   const rest = (p, init = {}) => fetchImpl(`${url}/rest/v1/${p}`, { ...init, headers: { apikey: svc, Authorization: `Bearer ${svc}`, "content-type": "application/json", ...(init.headers || {}) } });
   const save = async (row, createIfMissing = false) => {
