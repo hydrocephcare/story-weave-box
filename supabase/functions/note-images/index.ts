@@ -21,10 +21,11 @@ interface Pic { url: string; title: string; about: string; credit: string; licen
 /** Verify a Wikipedia lead-image URL against Commons metadata before reuse; Commons URLs alone do not replace attribution. */
 async function commonsDetails(rawUrl: string): Promise<{ url: string; full: string; title: string; credit: string; licence: string; page: string } | null> {
   try {
-    const path = decodeURIComponent(new URL(rawUrl).pathname);
-    const parts = path.split("/");
+    const parsedUrl = new URL(rawUrl);
+    if (parsedUrl.hostname !== "upload.wikimedia.org") return null;
+    const parts = decodeURIComponent(parsedUrl.pathname).split("/");
     const thumb = parts.indexOf("thumb");
-    const filename = (thumb >= 0 ? parts[thumb + 2] : parts[parts.length - 1])?.replace(/_/g, " ");
+    const filename = (thumb >= 0 ? parts[thumb + 3] : parts[parts.length - 1])?.replace(/_/g, " ");
     if (!filename) return null;
     const p = new URLSearchParams({ action: "query", format: "json", titles: `File:${filename}`, prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiurlwidth: "900", iiextmetadatafilter: "ImageDescription|Artist|LicenseShortName" });
     const r = await fetch(`https://commons.wikimedia.org/w/api.php?${p}`, { headers: { "User-Agent": "OmpathStudy/1.0 (https://www.ompathstudy.com)" } });
