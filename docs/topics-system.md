@@ -73,5 +73,5 @@ The daily GitHub workflow authenticates to the same-origin `/api/topic-maintenan
 The route verifies the repository, main branch and exact workflow identity, then reads and updates `articles`, `mcq_sets`, `essays` and
 `topic_pages` using the server-side Neon connection and AI provider keys already held by the deployment. No database password or long-lived
 write secret is stored in GitHub Actions. The workflow rebuilds static topic pages, updates the image sitemap, reviews legacy pages with Gemini,
-and fills the deep-note queue. The Vercel build merges committed, Gemini-passed content without rereading the entire database.
+and fills the deep-note queue. The Cloudflare Pages build merges committed, Gemini-passed content without rereading the entire database.
 Newly generated static pages are included in the topic index, prerendered HTML and sitemap on the next deployment.
