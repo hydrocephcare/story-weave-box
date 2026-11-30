@@ -1,5 +1,6 @@
 const PRERENDERED_ROOTS = [
   "/library",
+  "/games",
   "/notes",
   "/topic",
   "/topics",
