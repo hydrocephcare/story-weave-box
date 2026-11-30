@@ -136,8 +136,8 @@ export default function TopicRevise() {
         </section>
       )}
 
-      <Step n={1} title="Start with the overview" hint="Written by Ompath AI: a short, complete picture of the topic before the detail.">
-        <AiTopicOverview topic={q} unit={unitName} noteTitles={count("notes").map((a: any) => a.title)} />
+      <Step n={1} title="Understand the topic from the beginning" hint="Start with what the topic is, learn the normal process, then build towards the clinical and examination detail. Answer the questions to check your understanding.">
+        <AiTopicOverview topic={q} unit={unitName} noteTitles={count("notes").map((a: any) => a.title)} noteIds={count("notes").slice(0, 4).map((a: any) => a.id)} />
       </Step>
 
       <Step n={2} title="Read the notes" hint={ranked.primary ? `Notes in ${unitName} first, then lecturers' slides and PDFs.` : "Best matches first."}>
