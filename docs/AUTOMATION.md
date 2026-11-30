@@ -54,7 +54,7 @@ Any workflow can be started by hand: Actions > pick it > Run workflow.
 
 Property: `https://www.ompathstudy.com/`. Sitemaps submitted: `sitemap.xml`, `image-sitemap.xml`, `library-sitemap.xml`, `dental-sitemap.xml`, `topics-sitemap.xml`, `sitemap-dynamic.xml`. New pages are found through them. Look at Pages > "Why pages aren't indexed" about once a month. Some entries are normal and not errors: pages marked noindex on purpose (search results, exam start pages), old addresses that redirect, and `/contests/.../register` (blocked in robots.txt on purpose).
 
-## 4. The website itself (Vercel)
+## 4. The website itself (Cloudflare Pages)
 
 Every push to `main` deploys automatically. `api/sitemap.js` builds the sitemaps live from the database, so new notes, MCQ sets, flashcards, essays and clinical cases are listed the day they exist.
 
