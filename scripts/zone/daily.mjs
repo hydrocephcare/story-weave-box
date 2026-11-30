@@ -27,6 +27,7 @@ if (pool.length < 6) throw new Error("Not enough published MCQ topics in Neon to
 const plan = [["quiz", 1], ["quiz", 3], ["case", 4], ["case", 5], ["drug", 3], ["drug", 4]];
 const labels = { quiz: "Quiz", case: "Case Showdown", drug: "Drug Duel" };
 const games = [];
+const attempted = new Set();
 
 const usedTopics = new Set();
 for (const [kind, targetYear] of plan) {
