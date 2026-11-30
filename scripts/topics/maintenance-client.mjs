@@ -17,7 +17,7 @@ export async function maintenanceRequest(task, fields = {}) {
   const timeout = task === "deep-topic" || task === "deep-static" || task === "year-unit-note" ? 260000 : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000 : 58000;
   const retryable = new Set([408, 425, 429, 500, 502, 503, 504]);
   let lastError;
-  const maxAttempts = task === "generate-publish" ? 1 : 2;
+  const maxAttempts = task === "generate-publish" ? 1 : 3;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
       // Refresh the short-lived OIDC identity on each retry.
