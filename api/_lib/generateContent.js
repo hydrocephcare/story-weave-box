@@ -1,6 +1,6 @@
 import { isNeonAdmin } from "./neonAdmin.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { askModel, askGeminiModel, askGrokModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, askGroqModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -107,10 +107,10 @@ function articleCoverageIssues(article, blueprint) {
   }];
 }
 
-async function generateReviewedArticle(messages,customTitle,env,blueprint,initialProvider="grok") {
+async function generateReviewedArticle(messages,customTitle,env,blueprint,initialProvider="groq") {
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const generated=initialProvider==="grok"
-    ? await askGrokModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
+  const generated=initialProvider==="groq"
+    ? await askGroqModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000})
     : await askGeminiModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
   let article=normalizeArticleOutput(generated.text);
   if(customTitle)article.title=customTitle;
@@ -121,7 +121,7 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
     const issues=[...(clinical.issues||[]),...coverage];
     lastReview=clinical;
     if(!issues.length){
-      return {...article,aiReview:{status:"passed",generator:initialProvider==="grok"?(generated.model||"Grok (xAI)"):"Original source refined by Gemini",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
+      return {...article,aiReview:{status:"passed",generator:initialProvider==="groq"?(generated.model||"Groq"):"Original source refined by Gemini",editor:"Gemini",reviewer:clinical.model||"Gemini",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
     }
     if(round===2){
       throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
@@ -182,7 +182,7 @@ export default async function handler(req,res) {
       const blueprint=getArticleBlueprint(titleHint,category);
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
       const rolePrompt=type==="article"
-        ? "Grok (xAI) is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
+        ? "Groq is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
         : "You are Gemini, the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim to be Grok or treat this as a new initial draft.";
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
