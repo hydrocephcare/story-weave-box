@@ -16,7 +16,10 @@ describe("exam titles", () => {
     expect(examUnit("Weekly Exam: Year 2: GIT Physiology")).toBe("GIT Physiology");
     expect(examYear("Weekly Exam: Year 2: GIT Physiology")).toBe(2);
     expect(examYear("Weekly Exam: Pathology")).toBeNull();
-    expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("Surgery · Year 4 · 30 questions");
+    expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("General Surgery · Year 4 · 30 questions");
+    expect(examUnit("Weekly Exam: Year 4: Paediatrics")).toBe("Pediatrics and Child Health");
+    expect(examUnit("Weekly Exam: Year 4: Surgery")).toBe("General Surgery");
+    expect(shortTitle("Weekly Year 4: Surgery Exam - November 20, 2026", "Weekly Exam: Year 4: Surgery")).toBe("General Surgery");
   });
   it("recognises year-specific image spot exams", () => {
     const category = "Spot Exam: Year 1: Aponeurosis - Histology";
