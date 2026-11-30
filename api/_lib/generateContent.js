@@ -124,7 +124,7 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
       return {...article,aiReview:{status:"passed",generator:generated.model||"Primary writer",editor:clinical.model||"Independent reviewer",reviewer:clinical.model||"Independent reviewer",reviewedAt:clinical.at,fixRounds:round,subject:blueprint.domain,scope:blueprint.scope}};
     }
     if(round===2){
-      throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
+      throw new Error("Medical review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
     }
     const repairPrompt=[
       "You are the independent medical education editor and proofreader. Review the initial draft and correct or improve it where necessary.",
@@ -136,11 +136,11 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
       "Original article draft:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
-    const revised=await askGeminiModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
+    const revised=await askGroqModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
     article=normalizeArticleOutput(revised.text);
     if(customTitle)article.title=customTitle;
   }
-  throw new Error("Gemini review did not approve this article: "+String(lastReview?.issues?.[0]?.problem||"unresolved quality gate"));
+  throw new Error("Medical review did not approve this article: "+String(lastReview?.issues?.[0]?.problem||"unresolved quality gate"));
 }
 
 export default async function handler(req,res) {
@@ -182,8 +182,8 @@ export default async function handler(req,res) {
       const blueprint=getArticleBlueprint(titleHint,category);
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
       const rolePrompt=type==="article"
-        ? "Groq is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
-        : "You are Gemini, the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim to be Groq or treat this as a new initial draft.";
+        ? "Groq is the initial article writer. The full Groq key pool will independently check the draft and make necessary corrections; Gemini is the fallback when all Groq keys are exhausted."
+        : "Groq is the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Gemini is the fallback when all Groq keys are exhausted.";
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
         rolePrompt,
@@ -199,7 +199,7 @@ export default async function handler(req,res) {
         const result=await generateReviewedArticle(messages,customTitle,env,blueprint);
         return res.status(200).json(result);
       }
-      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"gemini");
+      const result=await generateReviewedArticle(messages,customTitle,env,blueprint,"groq");
       return res.status(200).json(result);
     }
     if(type==="direct-mcqs"||type==="mcqs") {
