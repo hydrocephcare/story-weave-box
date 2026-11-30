@@ -1,7 +1,8 @@
 name: Daily topic pages and AI overviews
 on:
   schedule:
-    - cron: "0 2 * * *"
+    # 03:00 East Africa Time; allow up to three hours for the daily content run.
+    - cron: "0 0 * * *"
   # Use workflow_dispatch after a controlled Cloudflare release; scheduled runs keep publishing daily.
   workflow_dispatch:
     inputs:
