@@ -1,6 +1,6 @@
-// POST /api/ai-polish { id }: runs a fresh Gemini editorial/clinical review whenever a real reader opens a public article.
-// Groq is used for initial article drafting; Gemini independently refines and checks published articles in the background.
-// Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
+// POST /api/ai-polish { id }: runs a Gemini editorial/clinical repair for a trusted scheduled job or an authenticated Pro user.
+// Gemini refines the article, an independent content check validates it, and only verified corrections are saved to Neon.
+// Bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
 import { getPolishSql } from "./neonPolishStore.js";
 import { verifyNeonToken, isNeonAdmin } from "./neonAdmin.js";
