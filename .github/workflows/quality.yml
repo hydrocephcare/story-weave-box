@@ -77,5 +77,4 @@ jobs:
       - name: Unit tests
         run: npm test -- --reporter=dot
       - name: Production build (reuse committed topic corpus; do not reread Supabase)
-        env:
         run: npm run build
