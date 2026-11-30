@@ -40,7 +40,7 @@ function VisualTopicSearchResult({ item, revisionHref }: { item: { s: string; n:
         <span className="min-w-0 flex-1">
           <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-primary">Topic match</span>
           <span className="mt-1 block font-serif text-xl font-bold leading-tight group-hover:text-primary">{item.n}</span>
-          <span className="mt-1 block text-xs text-muted-foreground">{Math.max(1, item.d)} related pages{item.q ? " · " + item.q + " questions" : ""}{item.i ? " · " + item.i + " images" : ""}</span>
+          <span className="mt-1 block text-xs text-muted-foreground">{item.d > 0 ? item.d + " related pages" + (item.q ? " · " + item.q + " questions" : "") : "New topic page · clinical revision"}{item.i ? " · " + item.i + " images" : ""}</span>
           <span className="mt-1.5 block text-xs font-bold text-primary">Open full topic →</span>
         </span>
       </Link>
@@ -172,13 +172,15 @@ export default function GlobalSearch() {
           <p className="mt-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
         )}
         <QuickAnswer q={asked} topic={topicHits[0]?.n ?? parsed?.topic ?? asked} hits={hits} ready={searched && !loading} existingTopic={topicHits.length > 0} />
-        {topicHits.length > 0 ? (
+        {(topicHits.length > 0 || Boolean(parsed?.topic?.trim() && parsed.topic.trim().length >= 3)) ? (
           <section className="mt-8" aria-label="Topic pages">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic pages and close matches</p>
             <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-              {topicHits.map((t) => (
+              {topicHits.length > 0 ? topicHits.map((t) => (
                 <VisualTopicSearchResult key={t.s} item={t} revisionHref={revisionPackHref(t.n, t.c, year)} />
-              ))}
+              )) : parsed?.topic?.trim() ? (
+                <VisualTopicSearchResult item={{ s: slugFromName(parsed.topic), n: parsed.topic, c: "Medicine", d: 0, q: 0, i: 0 }} revisionHref={revisionPackHref(parsed.topic, "Medicine", year)} />
+              ) : null}
             </ul>
           </section>
         ) : null}
