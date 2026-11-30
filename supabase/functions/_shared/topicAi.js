@@ -179,10 +179,7 @@ export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys
 export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 55000, maxTokens = 9000, temperature = 0.7 } = {}) {
   const remote = await remoteProviderCall("grok", prompt, env);
   if (remote) return remote;
-  const keys = parseProviderKeys(
-    env.XAI_API_KEYS, env.XAI_API_KEY,
-    ...Array.from({ length: 20 }, (_, i) => env["XAI_API_KEY_" + (i + 2)]),
-  );
+  const keys = providerKeys(env, "XAI");
   const models = String(env.GROK_MODELS ?? env.XAI_MODELS ?? "grok-4.7").split(",").map((model) => model.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Grok article generation is not configured (XAI_API_KEY).");
   if (!models.length) throw new Error("No Grok article-writing model is configured.");
