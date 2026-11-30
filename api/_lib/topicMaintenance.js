@@ -150,11 +150,23 @@ export default async function handler(req, res) {
 
 
     if (task === "year-coverage") {
+      // Curriculum unit ownership is authoritative; legacy categories are a fallback.
       const rows = await getDb()`SELECT ay.year_number,
-        (SELECT count(*)::int FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS articles,
-        (SELECT count(*)::int FROM public.mcq_sets m WHERE m.published=true AND m.deleted_at IS NULL AND m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS mcqs,
-        (SELECT count(*)::int FROM public.flashcard_sets f WHERE f.published=true AND f.deleted_at IS NULL AND f.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS flashcards,
-        (SELECT count(*)::int FROM public.essays e WHERE e.published=true AND e.deleted_at IS NULL AND e.category ~ ('(^|: )Year '||ay.year_number::text||'([^0-9]|$)')) AS exams
+        (SELECT count(*)::int FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL
+          AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=a.unit_id AND u.academic_year_id=ay.id)
+            OR (a.unit_id IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS articles,
+        (SELECT count(*)::int FROM public.mcq_sets m WHERE m.published=true AND m.deleted_at IS NULL
+          AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=m.unit_id AND u.academic_year_id=ay.id)
+            OR (m.unit_id IS NULL AND m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS mcqs,
+        (SELECT count(*)::int FROM public.flashcard_sets f WHERE f.published=true AND f.deleted_at IS NULL
+          AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=f.unit_id AND u.academic_year_id=ay.id)
+            OR (f.unit_id IS NULL AND f.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS flashcards,
+        (SELECT count(*)::int FROM public.essays e
+          LEFT JOIN public.articles a ON a.id=e.article_id AND a.published=true AND a.deleted_at IS NULL
+          WHERE e.published=true AND e.deleted_at IS NULL
+            AND ((a.unit_id IS NOT NULL AND EXISTS (SELECT 1 FROM public.units u WHERE u.id=a.unit_id AND u.academic_year_id=ay.id))
+              OR (a.id IS NOT NULL AND a.unit_id IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)'))
+              OR (a.id IS NULL AND e.category ~ ('(^|: )Year '||ay.year_number::text||'([^0-9]|$)')))) AS exams
         FROM public.academic_years ay WHERE ay.year_number BETWEEN 1 AND 6 ORDER BY ay.year_number`;
       return res.status(200).json({ success: true, years: rows });
     }
@@ -335,23 +347,23 @@ ${context}`;
         if (!top.length) return res.status(200).json({ success: true, done: true });
         const sets = await getDb().query("SELECT id,title,category,questions,source_reference,original_notes FROM public.mcq_sets WHERE id=$1::uuid LIMIT 1",[top[0].id]);
         const set=sets[0]; if(!set) return res.status(404).json({error:"MCQ bank not found."});
-        const src=await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid LIMIT 1",[set.source_reference]);
+        const src=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid LIMIT 1",[set.source_reference]);
         const article=src[0]; if(!article) return res.status(200).json({success:true,status:"no source"});
         const have=Array.isArray(set.questions)?set.questions:[];
         const needed=Math.max(0,Math.min(30,Math.round(cleanStudyNote(article.content).length/250))-have.length);
         if(needed<4){await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"already enough"})]);return res.status(200).json({success:true,status:"already enough"});}
         const extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,18),have.map(q=>q.question));
         const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})].slice(0,36);
-        await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)})]);
+        await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,unit_id=coalesce(unit_id,$5::uuid),updated_at=now() ",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)}),article.unit_id]);
         await getDb().query("DELETE FROM public.mcq_review_log WHERE set_id=$1::uuid",[set.id]);
         return res.status(200).json({success:true,status:"topped up",title:set.title,questions:merged.length});
       }
-      const rows=await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
+      const rows=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
       const article=rows[0]; if(!article)return res.status(404).json({error:"Published study note not found."});
       const questionsResult=await generateNoteMcqs(article,aiEnv,Math.max(12,Math.min(30,Math.round(cleanStudyNote(article.content).length/250))));
       const title=`${cleanTopicTitle(article.title)}: MCQs`;
       const slug=`${title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70)}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
-      await getDb().query("INSERT INTO public.mcq_sets(title,slug,category,questions,published,source_reference,source_type,meta_description,original_notes,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,now())",[title,slug,article.category,JSON.stringify(questionsResult.questions),String(article.id),`${questionsResult.questions.length} practice MCQs with explanations on ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`,JSON.stringify({type:"note_mcqs",article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_model:questionsResult.review.model||null})]);
+      await getDb().query("INSERT INTO public.mcq_sets(title,slug,category,questions,published,source_reference,source_type,meta_description,original_notes,unit_id,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,$8::uuid,now())",[title,slug,article.category,JSON.stringify(questionsResult.questions),String(article.id),`${questionsResult.questions.length} practice MCQs with explanations on ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`,JSON.stringify({type:"note_mcqs",article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_model:questionsResult.review.model||null}),article.unit_id]);
       return res.status(200).json({success:true,title:article.title,questions:questionsResult.questions.length,reviewed:true});
     }
 
@@ -368,19 +380,19 @@ ${context}`;
         if(old.length){candidate=[{id:old[0].source_reference}];upgrade={id:old[0].id};}
       }
       if(!candidate.length)return res.status(200).json({success:true,done:true});
-      const rows=await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
+      const rows=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
       const article=rows[0];if(!article)return res.status(404).json({error:"Published study note not found."});
       const cards=await generateNoteFlashcards(article,aiEnv);
       const description=`${cards.length} flashcards to revise ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`;
       const meta=JSON.stringify({type:"note_flashcards",v:2,article_id:article.id,generated_at:new Date().toISOString()});
       if(upgrade){
-        await getDb().query("UPDATE public.flashcard_sets SET cards=$2::jsonb,original_notes=$3,meta_description=$4,updated_at=now() WHERE id=$1::uuid",[upgrade.id,JSON.stringify(cards),meta,description]);
+        await getDb().query("UPDATE public.flashcard_sets SET cards=$2::jsonb,original_notes=$3,meta_description=$4,unit_id=coalesce(unit_id,$5::uuid),updated_at=now()",[upgrade.id,JSON.stringify(cards),meta,description,article.unit_id]);
         return res.status(200).json({success:true,title:article.title,cards:cards.length,upgraded:true});
       }
       const title=`${cleanTopicTitle(article.title)}: Flashcards`;
       const base=title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70);
       const slug=`${base}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
-      await getDb().query("INSERT INTO public.flashcard_sets(title,slug,category,cards,published,source_reference,source_type,meta_description,original_notes,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,now())",[title,slug,article.category,JSON.stringify(cards),String(article.id),description,meta]);
+      await getDb().query("INSERT INTO public.flashcard_sets(title,slug,category,cards,published,source_reference,source_type,meta_description,original_notes,unit_id,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,$8::uuid,now())",[title,slug,article.category,JSON.stringify(cards),String(article.id),description,meta,article.unit_id]);
       return res.status(200).json({success:true,title:article.title,cards:cards.length});
     }
 
@@ -626,7 +638,16 @@ PAGE TEXT:
 
     return res.status(400).json({ error: "Unknown maintenance task." });
   } catch (error) {
-    console.error("[topic-maintenance]", error instanceof Error ? error.message : String(error));
-    return res.status(502).json({ error: "Topic maintenance could not complete this task." });
+    const message = String(error instanceof Error ? error.message : error || "Unknown error")
+      .replace(/postgres(?:ql)?:\/\/\S+/gi, "[redacted database URL]")
+      .replace(/(?:api[_-]?key|token|secret)\s*[:=]\s*\S+/gi, "[redacted credential]")
+      .slice(0, 500);
+    console.error("[topic-maintenance]", JSON.stringify({
+      task, message, stack: error instanceof Error ? String(error.stack || "").slice(0, 1600) : "",
+    }));
+    const validationFailure = /failed (?:independent|structural|clinical)|did not pass|too few valid|incomplete|validation failed|review did not pass/i.test(message);
+    return res.status(validationFailure ? 422 : 500).json({
+      error: message, task, retryable: !validationFailure,
+    });
   }
 }
