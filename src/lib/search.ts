@@ -1,4 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
+import { buildGlobalSearchYearFilter } from "@/lib/year-resource-filter";
 import { getAcademicYears, getUnitsForYear, type ResourceType } from "./academic";
 import { buildBlogPath, buildFlashcardPath, buildMcqPath } from "./store";
 import { dedupeResourceSummaries, hasStoryContent, isPublicMcqSet, isPublicStudyTitle } from "./content-policy";
@@ -106,12 +107,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
   const yearId = yearNumber ? idByYear.get(yearNumber) : undefined;
   const yearUnits = yearNumber ? await getUnitsForYear(yearNumber) : [];
   const yearUnitIds = yearUnits.map((unit) => unit.id);
-  const yearScope = yearLabel
-    ? [
-        `category.ilike.${yearLabel}:%`,
-        ...(yearUnitIds.length ? [`unit_id.in.(${yearUnitIds.join(",")})`] : []),
-      ].join(",")
-    : null;
+  const yearScope = yearLabel ? buildGlobalSearchYearFilter(yearLabel, yearUnitIds) : null;
 
   const recentSince = new Date(Date.now() - 60 * 86400000).toISOString();
 
