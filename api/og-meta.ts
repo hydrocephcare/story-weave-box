@@ -1598,7 +1598,22 @@ ${explanationLine}
     // A temporary database/network failure is not evidence that a public page has moved.
     // Never issue a permanent redirect to a section hub here: Google can cache that 301
     // and replace a valid article's canonical URL with the hub. Return a retryable 503.
-    console.error("og-meta temporary failure:", err instanceof Error ? err.message : String(err));
+    const failureMessage = err instanceof Error ? err.message : String(err);
+    const authFailure = failureMessage.match(/Neon anonymous-token request failed \((\d+)\)/);
+    const dataFailure = failureMessage.match(/Neon metadata query failed on ([a-z_]+) \((\d+)\)/i);
+    const rpcFailure = failureMessage.match(/Neon metadata RPC failed on ([a-z_]+) \((\d+)\)/i);
+    const errorCode = authFailure
+      ? "NEON_AUTH_HTTP_" + authFailure[1]
+      : dataFailure
+        ? "NEON_DATA_" + dataFailure[1].toUpperCase() + "_HTTP_" + dataFailure[2]
+        : rpcFailure
+          ? "NEON_RPC_" + rpcFailure[1].toUpperCase() + "_HTTP_" + rpcFailure[2]
+          : /timeout|abort/i.test(failureMessage)
+            ? "NEON_REQUEST_TIMEOUT"
+            : /fetch failed|network/i.test(failureMessage)
+              ? "NEON_NETWORK_FAILURE"
+              : "OG_META_UNEXPECTED_ERROR";
+    console.error("og-meta temporary failure:", failureMessage);
     return new Response(
       "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Temporarily unavailable | OmpathStudy</title></head><body><h1>Temporarily unavailable</h1><p>Please retry this page shortly.</p></body></html>",
       {
@@ -1607,6 +1622,7 @@ ${explanationLine}
           "content-type": "text/html; charset=utf-8",
           "cache-control": "no-store",
           "retry-after": "300",
+          "x-og-error-code": errorCode,
         },
       },
     );
