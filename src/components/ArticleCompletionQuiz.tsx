@@ -5,7 +5,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 const STOP = new Set("about after again also because before between could during every other should their there these those through under which while would with from have this that into than them what when where will your".split(" "));
-const terms = (value: string) => [...new Set(value.toLowerCase().replace(/[^a-z0-9\\s-]/g, " ").split(/\\s+/).filter((w) => w.length > 3 && !STOP.has(w)))].slice(0, 8);
+const terms = (value: string) => [...new Set(value.toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !STOP.has(w)))].slice(0, 8);
 
 export default function ArticleCompletionQuiz({ articleId, title, category }: { articleId: string; title: string; category: string }) {
   const [open, setOpen] = useState(false);
