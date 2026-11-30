@@ -29,7 +29,7 @@ function record(uid: string | null | undefined, e: ReadEntry) {
 }
 
 /** Counts the seconds the page is visible AND the student is active (scrolling, tapping, typing); logs the page once it passes READ_SECONDS. */
-export function useReadLog(title: string | null | undefined) {
+export function useReadLog(title: string | null | undefined, articleId?: string | null) {
   const { user } = useAuth();
   const uid = user?.id;
   useEffect(() => {
@@ -45,7 +45,11 @@ export function useReadLog(title: string | null | undefined) {
       secs += 5;
       addStudySeconds(uid, 5);
       measure();
-      if (!logged && secs >= needSeconds() && depth >= MIN_DEPTH) { logged = true; record(uid, { t: title.slice(0, 120), p: path, at: Date.now(), secs }); }
+      if (!logged && secs >= needSeconds() && depth >= MIN_DEPTH) {
+        logged = true;
+        record(uid, { t: title.slice(0, 120), p: path, at: Date.now(), secs });
+        if (articleId) window.dispatchEvent(new CustomEvent("ompath:note-read", { detail: { id: articleId, title } }));
+      }
     }, 5000);
     const ev = ["scroll", "pointerdown", "keydown", "touchmove"] as const;
     ev.forEach((n) => window.addEventListener(n, touch, { passive: true }));
