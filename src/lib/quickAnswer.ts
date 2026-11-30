@@ -16,8 +16,8 @@ export const askable = (q: string) => q.trim().length >= 4 && !/^[A-Za-z]{3,4}\s
 async function once(q: string, sources: { title: string; subtitle?: string; snippet?: string }[], signal: AbortSignal, onText: (t: string) => void): Promise<string> {
   let token: string | null = null;
   try {
-    const authAdapter = supabase.auth as typeof supabase.auth & { getJWTToken?: () => Promise<string | null> };
-    token = await authAdapter.getJWTToken?.();
+    const { data, error } = await supabase.auth.getSession();
+    token = error ? null : data.session?.access_token ?? null;
   } catch {
     token = null;
   }
@@ -28,7 +28,7 @@ async function once(q: string, sources: { title: string; subtitle?: string; snip
   }
 
   const query = q.trim();
-  const body = { question: `Explain "${query}" for a medical student in exactly three short bullet points, about 60 words in all. Start with what it is. Use the site's notes first. If a word appears misspelled, infer and answer the most likely intended medical term, especially when any part of the query is clearly medical. Only reply with NOT_MEDICAL when the query is clearly unrelated to medicine or health even after correcting likely typos.`, history: [], sources: sources.slice(0, 5).map((h) => ({ kind: "site", title: h.title, subtitle: h.subtitle, snippet: (h.snippet ?? "").slice(0, 900) })) };
+  const body = { question: `Identify what the student most likely means by "${query}". First output exactly one control line: TOPIC: <canonical medical topic> when it is a medical/scientific topic, or NOT_MEDICAL: <brief explanation and a helpful clarification question> when it is clearly unrelated to medicine or health. Correct likely spelling errors and common abbreviations. If the phrase is ambiguous, state the most likely medical interpretation and mention one alternative only when genuinely plausible. After the control line, give exactly three concise, clinically accurate bullet points (about 60 words total) explaining the intended topic. Use the site's notes first; do not invent a medical interpretation for clearly unrelated words.`, history: [], sources: sources.slice(0, 5).map((h) => ({ kind: "site", title: h.title, subtitle: h.subtitle, snippet: (h.snippet ?? "").slice(0, 900) })) };
   const headers: Record<string, string> = {
     "content-type": "application/json",
     "authorization": `Bearer ${token}`,
@@ -46,10 +46,10 @@ async function once(q: string, sources: { title: string; subtitle?: string; snip
     for (const l of lines) {
       const d = l.trim(); if (!d.startsWith("data:")) continue;
       const p = d.slice(5).trim(); if (!p || p === "[DONE]") continue;
-      try { const piece = JSON.parse(p)?.choices?.[0]?.delta?.content; if (piece) { out += piece; if (!"NOT_MEDICAL".startsWith(out.trim().toUpperCase().slice(0, 11))) onText(out); } } catch { /* partial */ }
+      try { const piece = JSON.parse(p)?.choices?.[0]?.delta?.content; if (piece) { out += piece; onText(out); } } catch { /* partial */ }
     }
   }
-  if (!out.trim() || /^NOT_MEDICAL/i.test(out.trim())) throw new Error("not medical");
+  if (!out.trim()) throw new Error("empty answer");
   spend();
   try { sessionStorage.setItem(`ompath_qa2_${query.toLowerCase()}`, out); } catch { /* ignore */ }
   return out;
