@@ -36,6 +36,8 @@ jobs:
 
       - name: Validate production monitor syntax
         run: node --check scripts/seo/audit-production.mjs
+          node --check scripts/seo/image-sitemap.mjs
+          node --check scripts/topics/build-topics.mjs
 
       - name: Validate automation script syntax
         run: |
