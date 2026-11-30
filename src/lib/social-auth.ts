@@ -17,7 +17,7 @@ export function safePostLoginPath(value: unknown): string {
 
 /**
  * Google sign-in for students, so subscriptions can be tied to an account.
- * Uses a plain full-page redirect (works on Vercel and inside the preview).
+ * Uses a plain full-page redirect in production and preview environments.
  */
 export async function signInWithGoogle(): Promise<{ redirected?: boolean; error?: string }> {
   try {
