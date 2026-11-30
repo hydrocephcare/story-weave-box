@@ -93,10 +93,10 @@ jobs:
           # exam and unit. It exits before any other weekly papers are touched.
           if [[ -n "$REPLACE_EXAM_ID" ]]; then
             if [[ "$DRY_RUN" == "true" ]]; then
-              post_exam_request "{\\"type\\":\\"spot\\",\\"year\\":$YEAR,\\"unitId\\":\\"$UNIT_ID\\",\\"units\\":1,\\"dryRun\\":true,\\"force\\":true}"
+              post_exam_request "{\"type\":\"spot\",\"year\":$YEAR,\"unitId\":\"$UNIT_ID\",\"units\":1,\"dryRun\":true,\"force\":true}"
               echo "DRY RUN only: no exam has been replaced."
             else
-              post_exam_request "{\\"type\\":\\"spot\\",\\"year\\":$YEAR,\\"unitId\\":\\"$UNIT_ID\\",\\"units\\":1,\\"force\\":true,\\"replaceExamId\\":\\"$REPLACE_EXAM_ID\\"}"
+              post_exam_request "{\"type\":\"spot\",\"year\":$YEAR,\"unitId\":\"$UNIT_ID\",\"units\":1,\"force\":true,\"replaceExamId\":\"$REPLACE_EXAM_ID\"}"
             fi
             exit 0
           fi
