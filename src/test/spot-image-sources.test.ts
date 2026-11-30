@@ -15,6 +15,33 @@ describe("spot exam image sources", () => {
     expect(sources[0].context).toContain("Answer");
   });
 
+  it("keeps an image paired with its own heading and answer, not the next question", () => {
+    const sources = extractArticleImageSources({
+      id: "article-2",
+      title: "Embryology spot bank",
+      content: [
+        "## Q80: Identify the anomaly",
+        "",
+        "![Oropharyngeal mass](https://cdn.ompathstudy.com/images/oropharyngeal-mass.jpg)",
+        "",
+        "**Answer:**",
+        "- Anomaly: oropharyngeal teratoma",
+        "- Basis: ectopic primordial germ cells",
+        "",
+        "## Q81: Identify another anomaly",
+        "",
+        "![Limb constriction bands](https://cdn.ompathstudy.com/images/limb-bands.jpg)",
+        "",
+        "**Answer:**",
+        "- Anomaly: amniotic band syndrome",
+      ].join("\\n"),
+    });
+    expect(sources).toHaveLength(2);
+    expect(sources[0].context).toContain("ectopic primordial germ cells");
+    expect(sources[0].context).not.toContain("amniotic band syndrome");
+    expect(sources[1].context).toContain("amniotic band syndrome");
+  });
+
   it("resolves approved same-site paper image paths", () => {
     const sources = extractArticleImageSources({
       title: "Clinical biochemistry past paper",
