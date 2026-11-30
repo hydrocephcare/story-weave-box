@@ -1,4 +1,4 @@
-# Year 4 MBChB Gynaecology CAT Revision Paper: 15 Short-Answer and 5 Long-Answer Questions with Model Answers
+# Year 4 Gynaecology CAT Revision: 15 Short-Answer and 5 Long-Answer Questions
 
 **Mount Kenya University · MBChB Year 4 · Obstetrics and Gynaecology**
 
@@ -123,7 +123,7 @@ Treatment should be individualised; not every fibroid requires intervention.
 
 Differentiate adenomyosis from endometriosis under five headings. (5 marks)
 
-### Model answer
+### Model answer — comparison
 
 | Feature | Adenomyosis | Endometriosis |
 |---|---|---|
@@ -293,7 +293,7 @@ Features: sudden severe unilateral pelvic pain, nausea/vomiting, adnexal tendern
 
 Differentiate bacterial vaginosis, vulvovaginal candidiasis and trichomoniasis by discharge and one distinguishing clinical or bedside feature for each. (5 marks)
 
-### Model answer
+### Model answer — comparison
 
 | Condition | Typical discharge | Distinguishing feature |
 |---|---|---|
