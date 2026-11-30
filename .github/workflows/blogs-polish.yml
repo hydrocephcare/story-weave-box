@@ -1,9 +1,7 @@
 name: Polish and verify published articles
 on:
-  schedule:
-    # Process the published-article backlog throughout the day, not just once.
-    # The batch script still applies its per-run time and count limits.
-    - cron: "0 3,9,15,21 * * *"
+  # Manual only until the existing Cloudflare POLISH_WRITE_KEY has been synced
+  # into Neon from Admin → Polish. This avoids a scheduled job that cannot run.
   workflow_dispatch:
     inputs:
       count:
