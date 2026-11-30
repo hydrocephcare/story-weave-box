@@ -180,6 +180,7 @@ async function askServer(slug: string, name: string, category: string, context: 
   if (r.status === "rejected") { markRejected(slug); return { status: "rejected" }; }
   if (r.status === "limit") return { status: "limit" };
   if (r.status === "busy") return { status: "busy" };
+  if (r.status === "generating") return { status: "generating" };
   return { status: r.status === "bot" || r.status === "paused" ? "unavailable" : "failed" };
 }
 
@@ -251,7 +252,7 @@ export function useTopicPage(slug: string) {
       const context = t ? [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...t.snip.map((s) => s.t)].filter(Boolean).join("\n") : "";
       setAsking(true);
       try {
-      for (let i = 0; i < 16 && on; i++) {
+      for (let i = 0; i < 45 && on; i++) {
         const res = await askServer(slug, name, category, context);
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
