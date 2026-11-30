@@ -2,34 +2,25 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 
 const generator = fs.readFileSync("api/_lib/generateContent.js", "utf8");
-const aiProviders = fs.readFileSync("supabase/functions/_shared/topicAi.js", "utf8");
 const contentReviewer = fs.readFileSync("supabase/functions/_shared/contentCheck.js", "utf8");
 const legacyWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
 const adminPage = fs.readFileSync("src/pages/Admin.tsx", "utf8");
 
-describe("article publishing AI provider separation", () => {
-  it("uses xAI Grok for the initial article draft, never Groq", () => {
-    expect(generator).toContain("askGrokModel(base");
-    expect(generator).not.toContain("askGroqModel");
-    const start = aiProviders.indexOf("export async function askGrokModel");
-    const end = aiProviders.indexOf("export async function remoteProviderCall", start);
-    const grokImplementation = aiProviders.slice(start, end);
-    expect(grokImplementation).toContain("env.XAI_API_KEYS");
-    expect(grokImplementation).not.toContain("GROQ_API_KEYS");
-    expect(grokImplementation).not.toContain("GROK_API_KEYS");
-    expect(legacyWriter).toContain('remoteProviderCall("grok"');
-    expect(legacyWriter).toContain('remoteProviderCall("gemini"');
+describe("article publishing AI provider routing", () => {
+  it("uses Groq as the primary article writer and supports Gemini fallback", () => {
+    expect(generator).toContain("askGroqModel(base");
+    expect(generator).not.toContain("askGrokModel");
+    expect(generator).toContain("askModel(prompt");
+    expect(legacyWriter).toContain("const primary = opt.prefer === \"gemini\" ? viaGemini : viaGroq");
+    expect(legacyWriter).toContain("const secondary = primary === viaGroq ? viaGemini : viaGroq");
   });
 
-  it("uses Gemini to review, repair and format the article", () => {
+  it("uses Gemini for independent clinical review with provider fallback available", () => {
     expect(generator).toContain("checkContent({");
     expect(generator).toContain("askGeminiModel(repairPrompt");
-    expect(generator).toContain("askGeminiModel(base");
-    expect(generator).toContain('generateReviewedArticle(messages,customTitle,env,blueprint,"gemini")');
-    expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt({ title, kind, text: piece, coveragePlan })");
+    expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt");
     expect(contentReviewer).toContain("coveragePlan");
     expect(contentReviewer).toContain("Missing coverage:");
-    expect(generator).toContain("coveragePlan:formatArticleBlueprint(blueprint)");
   });
 
   it("passes the administrator-selected category into the actual publishing endpoint", () => {

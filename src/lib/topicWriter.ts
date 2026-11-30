@@ -57,10 +57,14 @@ async function viaServer(
     // The app's auth adapter is Neon Auth (via the Supabase compatibility export).
     // Its supported session API is getSession(); getJWTToken is not part of the
     // Neon client contract and silently returned undefined, blocking every write.
-    const { data: { session }, error: sessionError } = await supabase.auth.getSession();
-    if (sessionError || !session?.access_token) return null;
-    const token = session.access_token;
-    if (token.split(".").length !== 3) return null;
+    let token: string | null = null;
+    try {
+      const { data: { session }, error: sessionError } = await supabase.auth.getSession();
+      if (!sessionError) token = session?.access_token || null;
+    } catch {
+      // An unavailable guest session must not block public medical topic search.
+    }
+    if (token && token.split(".").length !== 3) return null;
 
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
@@ -68,8 +72,10 @@ async function viaServer(
       headers: {
         "Content-Type": "application/json",
         apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP",
-        authorization: `Bearer ${token}`,
-        "x-neon-authorization": `Bearer ${token}`,
+        ...(token ? {
+          authorization: `Bearer ${token}`,
+          "x-neon-authorization": `Bearer ${token}`,
+        } : {}),
       },
       body: JSON.stringify({ task: "topic", name, category, context: context.slice(0, 3000), choices, keepSlug }),
     });

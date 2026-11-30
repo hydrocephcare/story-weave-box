@@ -14,14 +14,31 @@ async function getWorkflowToken() {
 }
 
 export async function maintenanceRequest(task, fields = {}) {
-  const token = await getWorkflowToken();
-  const response = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-    body: JSON.stringify({ task, ...fields }),
-    signal: AbortSignal.timeout(task === "deep-topic" || task === "deep-static" ? 260000 : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000 : 58000),
-  });
-  const result = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(result.error || `Topic maintenance API returned HTTP ${response.status}`);
-  return result;
+  const timeout = task === "deep-topic" || task === "deep-static" ? 260000 : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000 : 58000;
+  const retryable = new Set([408, 425, 429, 500, 502, 503, 504]);
+  let lastError;
+  const maxAttempts = task === "generate-publish" ? 1 : 2;
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    try {
+      // Refresh the short-lived OIDC identity on each retry.
+      const token = await getWorkflowToken();
+      const response = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ task, ...fields }),
+        signal: AbortSignal.timeout(timeout),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (response.ok) return result;
+      lastError = new Error(result.error || `Topic maintenance API returned HTTP ${response.status}`);
+      if (!retryable.has(response.status) || attempt === maxAttempts - 1) throw lastError;
+      console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}`);
+    } catch (error) {
+      lastError = error instanceof Error ? error : new Error(String(error));
+      if (attempt === maxAttempts - 1 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422/.test(lastError.message)) throw lastError;
+      console.warn(`[topic-maintenance] ${task} transient failure; retry ${attempt + 1}/${maxAttempts - 1}: ${lastError.message.slice(0, 160)}`);
+    }
+    await new Promise((resolve) => setTimeout(resolve, 2500 * (attempt + 1)));
+  }
+  throw lastError || new Error("Topic maintenance API failed after retries.");
 }

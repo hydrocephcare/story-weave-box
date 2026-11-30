@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useReadLog } from "@/lib/readLog";
+import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
 import ImedLinks from "@/components/ImedLinks";
 import NoteNavCards from "@/components/NoteNavCards";
 import NoteComments from "@/components/NoteComments";
@@ -52,7 +53,7 @@ export default function StaticNotePage() {
 function StaticNoteView() {
   const { slug = "" } = useParams();
   const note = findStaticNote(slug);
-  useReadLog(note?.title);
+  useReadLog(note?.title, note?.paper ? undefined : note?.slug);
   const location = useLocation();
   const navigate = useNavigate();
   const navType = useNavigationType();
@@ -269,6 +270,7 @@ function StaticNoteView() {
       {quick && <QuickSummaryDialog summary={quick} />}
 
       {!note.paper && <PageSummary id={`n:${note.slug}`} className="mt-5" />}
+      {!note.paper && <ArticleCompletionQuiz articleId={note.slug} title={note.title} category={`Year ${note.year}: ${note.unit}`} />}
       {!note.paper && <OutlineLine title={note.title} year={note.year} unit={note.unit} className="mt-4" />}
       {!note.paper && <NoteOutlineBox note={note} />}
 

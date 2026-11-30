@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { generateTopicPage, kindOf, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
+import { generateTopicPage, kindOf, providerKeys, sanitizePage, slugOf, topicAiCore, validName } from "../../supabase/functions/_shared/topicAi.js";
 
 const headings = ["Definition and diagnosis", "Severity and staging", "Causes and risk factors", "Mechanisms and pathophysiology", "Clinical presentation", "Investigations and interpretation", "Management principles", "Pharmacology and safety", "Complications and prognosis", "Follow-up and prevention", "Special populations", "Differential diagnosis", "Clinical examples"];
 const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry", count = 13) => {
@@ -28,6 +28,21 @@ const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry
 };
 const goodPage = fullPage();
 const deepPage = fullPage("Oppositional defiant disorder", "Psychiatry", 13);
+
+describe("provider secret discovery", () => {
+  it("recognises compact numbered Supabase secrets and underscore-style names", () => {
+    const env = {
+      GROQ_API_KEY1: "groq-one",
+      GROQ_API_KEY2: "groq-two",
+      GROQ_API_KEY9: "groq-nine",
+      GROQ_API_KEY_3: "groq-three",
+      GEMINI_API_KEY: "gemini-primary",
+      GEMINI_API_KEY2: "gemini-two",
+    };
+    expect(providerKeys(env, "GROQ")).toEqual(["groq-one", "groq-two", "groq-three", "groq-nine"]);
+    expect(providerKeys(env, "GEMINI")).toEqual(["gemini-primary", "gemini-two"]);
+  });
+});
 
 describe("topic page writer", () => {
   it("accepts a comprehensive page and keeps its shape", () => {
@@ -81,13 +96,72 @@ describe("topic page writer", () => {
     expect(page.kind).toBe("disease");
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+    const groqBody = JSON.parse(String(fetchImpl.mock.calls[0][1].body));
+    expect(groqBody.messages[0].content.toLowerCase()).toContain("json");
+    expect(groqBody.response_format).toEqual({ type: "json_object" });
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
-  it("does not use Gemini as a writer when Groq is not configured", async () => {
-    const fetchImpl = vi.fn();
-    await expect(generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GEMINI_API_KEYS: "v" }, fetchImpl })).rejects.toThrow("Groq generation is not configured");
-    expect(fetchImpl).not.toHaveBeenCalled();
+  it("uses Groq for the clinical review when Gemini is unavailable", async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
+      }), { status: 200 }));
+    const page = await generateTopicPage({
+      name: "Oppositional defiant disorder",
+      category: "Psychiatry",
+      env: { GROQ_API_KEYS: "groq-only-key" },
+      fetchImpl,
+    });
+    expect(page.aiReview.status).toBe("passed");
+    expect(page.aiReview.provider).toBe("groq");
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+  });
+
+  it("falls back to Groq when Gemini returns malformed clinical-review JSON", async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: "not valid review JSON" }] } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
+      }), { status: 200 }));
+    const page = await generateTopicPage({
+      name: "Oppositional defiant disorder",
+      category: "Psychiatry",
+      env: { GROQ_API_KEYS: "groq-review-key", GEMINI_API_KEYS: "gemini-review-key" },
+      fetchImpl,
+    });
+    expect(page.aiReview.status).toBe("passed");
+    expect(page.aiReview.provider).toBe("groq");
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
+  });
+
+  it("uses Gemini as the writer fallback when Groq is not configured", async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: JSON.stringify(deepPage) }] } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
+      }), { status: 200 }));
+    const page = await generateTopicPage({
+      name: "Oppositional defiant disorder",
+      category: "Psychiatry",
+      env: { GEMINI_API_KEYS: "v" },
+      fetchImpl,
+    });
+    expect(page.medical).toBe(true);
+    expect(fetchImpl).toHaveBeenCalled();
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
   });
 });
 

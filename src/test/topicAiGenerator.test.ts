@@ -16,6 +16,25 @@ const makePage = (title: string, subject: string, count = 16) => {
 };
 
 
+describe("remote AI gateway JSON compatibility", () => {
+  it("adds the JSON instruction before sending a structured Groq request through the gateway", async () => {
+    const fetchImpl = vi.fn().mockResolvedValue(new Response(JSON.stringify({ text: '{"ok":true}', model: "groq-test" }), {
+      status: 200, headers: { "Content-Type": "application/json" },
+    }));
+    const result = await askGroqModel("Create a structured medical topic payload", {
+      env: {
+        OMPATH_SUPABASE_AI_URL: "https://ai-gateway.example.test",
+        OMPATH_SUPABASE_AI_TOKEN: "test-token",
+      },
+      fetchImpl,
+    });
+    const payload = JSON.parse(fetchImpl.mock.calls[0][1].body);
+    expect(payload.prompt).toContain("Return the response as valid JSON.");
+    expect(payload.plain).toBe(false);
+    expect(result.text).toBe('{"ok":true}');
+  });
+});
+
 describe("medical topic classification", () => {
   it("classifies common disease names as disease pages even without a supplied category", () => {
     expect(kindOf("", "Rheumatoid arthritis")).toBe("disease");
@@ -31,6 +50,70 @@ describe("AI provider key configuration", () => {
       .toEqual(["gem-a", "gem-b", "gem-c", "gem-d"]);
     expect(providerKeys({ GROQ_API_KEYS: '["groq-a","groq-b"]' }, "GROQ"))
       .toEqual(["groq-a", "groq-b"]);
+    expect(providerKeys({ GROQ_API_KEY1: "groq-compact-1", GROQ_API_KEY2: "groq-compact-2", GEMINI_API_KEY1: "gem-compact-1" }, "GROQ"))
+      .toEqual(["groq-compact-1", "groq-compact-2"]);
+    expect(providerKeys({ GEMINI_API_KEY1: "gem-compact-1" }, "GEMINI"))
+      .toEqual(["gem-compact-1"]);
+  });
+
+  it("rotates to the next Groq key when the current key is rate-limited", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      const key = new Headers(init?.headers).get("Authorization") || "";
+      seen.push(key);
+      if (seen.length === 1) return new Response("rate limited", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }), { status: 200 });
+    });
+    const result = await askGroqModel("Write a short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-rotate-a", GROQ_API_KEY2: "groq-rotate-b", GROQ_MODELS: "test-model" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(result.text).toBe("ready");
+    expect(seen).toHaveLength(2);
+    expect(new Set(seen).size).toBe(2);
+  });
+
+  it("tries a second Groq model after a model-specific 429 before abandoning the key", async () => {
+    const seen: Array<{ key: string; model: string }> = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      const body = JSON.parse(String(init?.body));
+      seen.push({ key: new Headers(init?.headers).get("Authorization") || "", model: body.model });
+      if (seen.length === 1) return new Response("model rate limited", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }), { status: 200 });
+    });
+    const result = await askGroqModel("Write a short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-model-fallback", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(result.text).toBe("ready");
+    expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model"]);
+    expect(new Set(seen.map((x) => x.key)).size).toBe(1);
+
+    await askGroqModel("Write another short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-model-fallback", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model", "light-model"]);
+  });
+
+  it("rotates to the next Gemini key when the current key is rate-limited", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      seen.push(new Headers(init?.headers).get("x-goog-api-key") || "");
+      if (seen.length === 1) return new Response("rate limited", { status: 429 });
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: "reviewed" }] } }] }), { status: 200 });
+    });
+    const result = await askGeminiModel("Review a clinical summary", {
+      env: { GEMINI_API_KEY1: "gem-rotate-a", GEMINI_API_KEY2: "gem-rotate-b", GEMINI_MODELS: "gemini-test" },
+      fetchImpl,
+      plain: true,
+    } as any);
+    expect(result.text).toBe("reviewed");
+    expect(seen).toHaveLength(2);
+    expect(new Set(seen).size).toBe(2);
   });
 });
 
@@ -95,20 +178,26 @@ describe("Groq topic generation boundary", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(1);
     expect(fetchImpl.mock.calls[0][0]).toBe("https://api.groq.com/openai/v1/chat/completions");
     expect(new Headers(fetchImpl.mock.calls[0][1]?.headers).get("Authorization")).toBe("Bearer groq-test-key");
-    expect(result).toEqual({ text: '{"medical":true}', model: "openai/gpt-oss-120b" });
+    expect(result).toEqual({ text: '{"medical":true}', model: "openai/gpt-oss-120b", providerUsed: "groq" });
   });
 
-  it("does not fall back to Gemini when Groq is not configured", async () => {
-    const fetchImpl = vi.fn();
+  it("uses Gemini as the fallback writer when Groq is not configured", async () => {
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
+      new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '{"medical":true}' }] } }],
+      }), { status: 200, headers: { "Content-Type": "application/json" } }),
+    );
 
-    await expect(
-      askGroqModel("Write a topic page", {
-        env: { GEMINI_API_KEYS: "gemini-test-key" },
-        fetchImpl,
-      }),
-    ).rejects.toThrow("Groq generation is not configured");
+    const result = await askGroqModel("Write a topic page", {
+      env: { GEMINI_API_KEYS: "gemini-test-key" },
+      fetchImpl,
+    });
 
-    expect(fetchImpl).not.toHaveBeenCalled();
+    expect(fetchImpl).toHaveBeenCalled();
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
+    expect(result.text).toBe('{"medical":true}');
+    expect(result.providerUsed).toBe("gemini");
+    expect(result.fallbackFrom).toBe("groq");
   });
 
   it("publishes only after Gemini approves the Groq-generated page", async () => {
@@ -141,7 +230,7 @@ describe("Groq topic generation boundary", () => {
     )).rejects.toThrow();
   });
 
-  it("performs a targeted Groq rewrite when Gemini identifies a clinical issue", async () => {
+  it("performs a targeted Groq rewrite when the independent reviewer identifies a clinical issue", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))

@@ -127,10 +127,9 @@ export function sanitizePage(raw, options = {}) {
     const minimum = Math.max(9, expected.length - 1);
     if (sections.length < minimum) throw new Error(`thin topic page: ${sections.length} sections; ${minimum} required`);
     const thin = sections.filter((section) => {
-      const structuredText = [...(section.b ?? []), ...(section.t ?? []).flatMap((row) => [row.a, row.b])].join(" ");
-      const structuredWords = structuredText.split(/\s+/).filter(Boolean).length;
-      const paragraphWords = (section.p ?? "").split(/\s+/).filter(Boolean).length;
-      return structuredWords + paragraphWords < 65;
+      const structured = (section.b?.length ?? 0) + (section.t?.length ?? 0);
+      const words = (section.p ?? "").split(/\s+/).filter(Boolean).length;
+      return structured < 4 && words < 65;
     });
     if (thin.length) throw new Error(`thin sections: ${thin.map((section) => section.h).slice(0, 4).join(", ")}`);
     if ((raw.exam ?? []).filter((x) => String(x).includes("—")).length < 8) throw new Error("full topic page needs at least 8 applied examiner questions");
@@ -147,6 +146,13 @@ export function sanitizePage(raw, options = {}) {
  * env is a plain object of secrets. Throws if every route fails.
  */
 let turn = 0;
+// Cool down only the key that is exhausted or rejected, then continue with the next configured key.
+const providerKeyCooldowns = new Map();
+const providerModelCooldowns = new Map();
+const keyIsCooling = (provider, key) => (providerKeyCooldowns.get(provider + ":" + key) || 0) > Date.now();
+const coolProviderKey = (provider, key, durationMs) => providerKeyCooldowns.set(provider + ":" + key, Date.now() + durationMs);
+const modelIsCooling = (provider, key, model) => (providerModelCooldowns.get(provider + ":" + key + ":" + model) || 0) > Date.now();
+const coolProviderModel = (provider, key, model, durationMs) => providerModelCooldowns.set(provider + ":" + key + ":" + model, Date.now() + durationMs);
 const deadKeys = new Set();
 const deadModels = new Set();
 export const parseProviderKeys = (...values) => [...new Set(values.flatMap((value) => {
@@ -158,9 +164,14 @@ export const parseProviderKeys = (...values) => [...new Set(values.flatMap((valu
   } catch {}
   return raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean);
 }))];
+// Accept both numbered-secret styles used in Supabase: GROQ_API_KEY_1 and GROQ_API_KEY1.
+ // Keep the plural list and unnumbered primary key for backwards compatibility.
 export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys(
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
-  ...Array.from({ length: 20 }, (_, i) => env[provider + "_API_KEY_" + (i + 2)])
+  ...Array.from({ length: 100 }, (_, i) => [
+    env[provider + "_API_KEY_" + (i + 1)],
+    env[provider + "_API_KEY" + (i + 1)],
+  ]).flat()
 );
 
 /**
@@ -171,10 +182,7 @@ export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys
 export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 55000, maxTokens = 9000, temperature = 0.7 } = {}) {
   const remote = await remoteProviderCall("grok", prompt, env);
   if (remote) return remote;
-  const keys = parseProviderKeys(
-    env.XAI_API_KEYS, env.XAI_API_KEY,
-    ...Array.from({ length: 20 }, (_, i) => env["XAI_API_KEY_" + (i + 2)]),
-  );
+  const keys = providerKeys(env, "XAI");
   const models = String(env.GROK_MODELS ?? env.XAI_MODELS ?? "grok-4.7").split(",").map((model) => model.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Grok article generation is not configured (XAI_API_KEY).");
   if (!models.length) throw new Error("No Grok article-writing model is configured.");
@@ -226,32 +234,39 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   const authKind = env.OMPATH_SUPABASE_AI_AUTH_KIND === "github" ? "x-github-oidc" : "x-neon-authorization";
   const bearer = token.replace(/^Bearer\s+/i, "");
   const headers = { "Content-Type": "application/json", apikey: String(env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY || "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP") };
+  const remotePrompt = !plain && provider !== "gemini" && !String(prompt).toLowerCase().includes("json")
+    ? String(prompt) + "\nReturn the response as valid JSON."
+    : String(prompt);
   headers[authKind] = bearer;
   if (authKind === "x-neon-authorization") headers["authorization"] = "Bearer " + bearer;
-  const response = await fetchImpl(url, { method: "POST", headers, signal: AbortSignal.timeout(timeoutMs + 1500), body: JSON.stringify({ task: "provider_call", provider, prompt: String(prompt).slice(0, 26000), plain, temperature, maxTokens, timeoutMs, feature: String(env.OMPATH_AI_FEATURE || "") }) });
+  const response = await fetchImpl(url, { method: "POST", headers, signal: AbortSignal.timeout(timeoutMs + 1500), body: JSON.stringify({ task: "provider_call", provider, prompt: remotePrompt.slice(0, 26000), plain, temperature, maxTokens, timeoutMs, feature: String(env.OMPATH_AI_FEATURE || "") }) });
   const data = await response.json().catch(() => ({}));
   if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; throw error; }
-  return { text: data.text, model: String(data.model || provider) };
+  return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  // Cloudflare callers may proxy through the central Supabase gateway. Inside Supabase,
-  // the gateway URL is deliberately absent from env so this function calls providers directly.
-  const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-  if (remote) return remote;
-
+  // Cloudflare callers try the Supabase gateway first. If that gateway is
+  // unavailable, continue with the configured local provider keys as a second route.
+  let lastErr = new Error("No working Groq or Gemini provider is configured.");
+  try {
+    const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+    if (remote) return remote;
+  } catch (error) {
+    lastErr = error instanceof Error ? error : new Error(String(error));
+  }
   const timed = async (fn) => {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), timeoutMs);
     try { return await fn(ctl.signal); } finally { clearTimeout(timer); }
   };
-  let lastErr = new Error("No working Groq or Gemini provider is configured.");
 
   // Groq is the primary generation provider.
-  const groqKeys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GROQ_API_KEY_" + (i + 2)]));
+  const groqKeys = providerKeys(env, "GROQ");
   const groqModels = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   const gStart = groqKeys.length ? turn++ % groqKeys.length : 0;
   for (let i = 0; i < groqKeys.length; i++) {
     const key = groqKeys[(gStart + i) % groqKeys.length];
+    if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
       if (deadModels.has(key + model)) continue;
       try {
@@ -263,7 +278,10 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
               ...(plain ? {} : { response_format: { type: "json_object" } }),
               messages: [{ role: "user", content: prompt }] }),
           });
-          if (r.status === 429 || r.status === 503 || r.status === 404) {
+          if (r.status === 429) { coolProviderKey("groq", key, 60_000); throw new Error("groq 429"); }
+          if (r.status === 401 || r.status === 403) { coolProviderKey("groq", key, 30 * 60_000); throw new Error("groq " + r.status); }
+          if (r.status === 503) { coolProviderKey("groq", key, 15_000); throw new Error("groq 503"); }
+          if (r.status === 404) {
             deadModels.add(key + model);
             setTimeout(() => deadModels.delete(key + model), 45_000).unref?.();
           }
@@ -277,12 +295,12 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // Gemini is the independent fallback when Groq is unavailable.
-  const geminiKeys = parseProviderKeys(env.GEMINI_API_KEYS, env.GEMINI_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GEMINI_API_KEY_" + (i + 2)]));
+  const geminiKeys = providerKeys(env, "GEMINI");
   const geminiModels = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
   for (let i = 0; i < geminiKeys.length; i++) {
     const key = geminiKeys[(mStart + i) % geminiKeys.length];
-    if (deadKeys.has(key)) continue;
+    if (deadKeys.has(key) || keyIsCooling("gemini", key)) continue;
     for (const model of geminiModels) {
       if (deadModels.has(key + model)) continue;
       try {
@@ -295,12 +313,13 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
                 ...(plain ? {} : { responseMimeType: "application/json" }),
                 ...(model.includes("2.5-flash") && !model.includes("lite") ? { thinkingConfig: { thinkingBudget: 0 } } : {}) } }),
           });
-          if (r.status === 404) deadModels.add(key + model);
-          if (r.status === 429 || r.status === 503) {
+          if (r.status === 429) { coolProviderKey("gemini", key, 60_000); throw new Error("gemini 429"); }
+          if (r.status === 503) { coolProviderKey("gemini", key, 15_000); throw new Error("gemini 503"); }
+          if (r.status === 404) {
             deadModels.add(key + model);
             setTimeout(() => deadModels.delete(key + model), 45_000).unref?.();
           }
-          if (r.status === 403 || r.status === 401) deadKeys.add(key);
+          if (r.status === 403 || r.status === 401) { deadKeys.add(key); coolProviderKey("gemini", key, 30 * 60_000); }
           if (!r.ok) throw new Error("gemini " + r.status);
           return (await r.json())?.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("");
         });
@@ -314,13 +333,11 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 }
 
 /**
- * Calls Google's Gemini API directly. This is the independent review boundary:
- * no Lovable/OmniRoute gateway and no Groq fallback are permitted here.
+ * Direct Gemini attempts. The exported wrapper falls back to Groq only after
+ * every configured Gemini key has been tried.
  */
-export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
-  const remote = await remoteProviderCall("gemini", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-  if (remote) return remote;
-  const keys = parseProviderKeys(env.GEMINI_API_KEYS, env.GEMINI_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GEMINI_API_KEY_" + (i + 2)]));
+async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
+  const keys = providerKeys(env, "GEMINI");
 
 
 
@@ -332,7 +349,9 @@ export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, time
   let lastError = new Error("All Gemini review attempts failed.");
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
+    if (keyIsCooling("gemini", key)) continue;
     for (const model of models) {
+      if (modelIsCooling("gemini", key, model)) continue;
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
@@ -351,7 +370,10 @@ export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, time
           }),
         });
         if (!response.ok) {
-          lastError = new Error(`Gemini review failed (${response.status}).`);
+          const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
+          lastError = Object.assign(new Error(`Gemini review failed (${response.status})${detail ? ": " + detail : "."}`), { status: response.status });
+          if (response.status === 429) { coolProviderModel("gemini", key, model, 60_000); continue; }
+          if (response.status === 401 || response.status === 403) { coolProviderKey("gemini", key, 30 * 60_000); break; }
           continue;
         }
         const text = (await response.json())?.candidates?.[0]?.content?.parts?.map((part) => part.text ?? "").join("");
@@ -368,13 +390,11 @@ export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, time
 }
 
 /**
- * Calls Groq only. This provider boundary is deliberate: content generation and
- * independent Gemini review must never silently become the same model family.
+ * Direct Groq attempts. The exported wrapper falls back to Gemini only after
+ * every configured Groq key has been tried.
  */
-export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  const remote = await remoteProviderCall("groq", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-  if (remote) return remote;
-  const keys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GROQ_API_KEY_" + (i + 2)]));
+async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+  const keys = providerKeys(env, "GROQ");
   const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");
   if (!models.length) throw new Error("No Groq generation model is configured.");
@@ -383,7 +403,9 @@ export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeou
   let lastError = new Error("All Groq generation attempts failed.");
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
+    if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
+      if (modelIsCooling("groq", key, model)) continue;
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
@@ -397,11 +419,14 @@ export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeou
             max_tokens: maxTokens,
             reasoning_effort: "low",
             ...(plain ? {} : { response_format: { type: "json_object" } }),
-            messages: [{ role: "user", content: prompt }],
+            messages: [{ role: "user", content: plain || /\bjson\b/i.test(prompt) ? prompt : prompt + "\n\nReturn the response as valid JSON." }],
           }),
         });
         if (!response.ok) {
-          lastError = new Error("Groq generation failed (" + response.status + ").");
+          const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
+          lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")" + (detail ? ": " + detail : ".")), { status: response.status });
+          if (response.status === 429) { coolProviderModel("groq", key, model, 60_000); continue; }
+          if (response.status === 401 || response.status === 403) { coolProviderKey("groq", key, 30 * 60_000); break; }
           continue;
         }
         const text = (await response.json())?.choices?.[0]?.message?.content;
@@ -417,7 +442,53 @@ export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeou
   throw lastError;
 }
 
-/** Generates and sanitizes a topic page using Groq, without Gemini generation fallback. */
+/**
+ * Resilient provider boundary. Each provider exhausts every configured key
+ * before the other provider is attempted. Provider-specific direct functions
+ * never call each other, preventing fallback recursion.
+ */
+async function runProviderWithFallback(primary, prompt, options = {}) {
+  const secondary = primary === "groq" ? "gemini" : "groq";
+  const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
+  const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
+  let primaryError = null;
+  // First use the central Supabase gateway, then the same provider's local
+  // Cloudflare-side keys if the gateway itself cannot be reached.
+  try {
+    const remote = await remoteProviderCall(primary, prompt, options);
+    if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
+  } catch (error) {
+    primaryError = error;
+    if ([400, 413, 422].includes(Number(error?.status))) throw error;
+  }
+  try {
+    return { ...(await direct(prompt, options)), providerUsed: primary };
+  } catch (error) {
+    primaryError = error;
+    if ([400, 413, 422].includes(Number(error?.status))) throw error;
+  }
+  try {
+    const remote = await remoteProviderCall(secondary, prompt, options);
+    if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
+  } catch (error) {
+    if ([400, 413, 422].includes(Number(error?.status))) throw error;
+  }
+  try {
+    return { ...(await fallbackDirect(prompt, options)), providerUsed: secondary, fallbackFrom: primary };
+  } catch (fallbackError) {
+    const first = String(primaryError?.message || primaryError || "primary provider unavailable").slice(0, 180);
+    const second = String(fallbackError?.message || fallbackError || "fallback provider unavailable").slice(0, 180);
+    throw new Error("Both AI providers are unavailable after exhausting their configured keys. " + primary + ": " + first + "; " + secondary + ": " + second);
+  }
+}
+export async function askGroqModel(prompt, options = {}) {
+  return runProviderWithFallback("groq", prompt, options);
+}
+export async function askGeminiModel(prompt, options = {}) {
+  return runProviderWithFallback("gemini", prompt, options);
+}
+
+/** Generates and sanitizes a topic page with Groq first and Gemini only after all Groq keys fail. */
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const deep = cleanChoices(choices).depth === "full";
   const { text, model } = await askGroqModel(buildPrompt({ name, category, context, choices, fixes }), {
@@ -433,9 +504,9 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
 }
 
 /**
- * Groq drafts; Gemini independently reviews. A maximum of one targeted rewrite
- * are allowed. Any unresolved clinical issue or unavailable reviewer holds the
- * page back: topicAiCore must never save an unreviewed draft as published.
+ * Groq is the preferred drafter; Gemini is the preferred independent reviewer.
+ * Each provider exhausts its configured keys before falling back to the other.
+ * Any unresolved clinical issue still holds the page back.
  */
 export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 1, timeoutMs } = {}) {
   const rounds = Math.max(0, Math.min(2, Number(maxFixRounds) || 0));
@@ -490,10 +561,30 @@ CATEGORY: ${input.category ?? "unspecified"}
 SELECTED SCOPE: ${page.clinicalScope ?? "not stated"}
 PAGE:
 ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary: page.summary, sections: page.sections, whenToSeekHelp: page.whenToSeekHelp, faq: page.faq, exam: page.exam }).slice(0, 24000)}`;
-    const result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
-    const parsed = extractJson(result.text);
-    if (!parsed || !Array.isArray(parsed.issues) || !["ok", "issues"].includes(parsed.verdict) || (parsed.verdict === "issues" && parsed.issues.length === 0) || (parsed.verdict === "ok" && parsed.issues.length !== 0)) {
-      throw new Error("Gemini clinical review returned an invalid response; page held back.");
+    let result;
+    let reviewerProvider = "gemini";
+    let parsed;
+    const validReview = (value) => value && Array.isArray(value.issues) &&
+      ["ok", "issues"].includes(value.verdict) &&
+      !(value.verdict === "issues" && value.issues.length === 0) &&
+      !(value.verdict === "ok" && value.issues.length !== 0);
+    try {
+      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
+      reviewerProvider = result.providerUsed || "gemini";
+      parsed = extractJson(result.text);
+    } catch (geminiError) {
+      if (!providerKeys(env, "GROQ").length) throw geminiError;
+    }
+    // A syntactically successful Gemini response can still be unusable (for
+    // example, malformed JSON or a missing verdict). In that case, give Groq
+    // one independent review attempt before holding the page back.
+    if (!validReview(parsed) && reviewerProvider !== "groq" && providerKeys(env, "GROQ").length) {
+      result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      reviewerProvider = result.providerUsed || "groq";
+      parsed = extractJson(result.text);
+    }
+    if (!validReview(parsed)) {
+      throw new Error("Clinical review returned an invalid structured response; page held back.");
     }
     const issues = parsed.issues.map((x) => ({
       severity: x?.severity === "high" ? "high" : "medium",
@@ -502,9 +593,9 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
       fix: clip(x?.fix, 300),
     })).filter((x) => x.where && x.problem.length >= 8 && x.fix.length >= 8).slice(0, 12);
     if (parsed.verdict === "issues" && issues.length === 0) throw new Error("Gemini returned malformed clinical findings; page held back.");
-    review = { status: issues.length ? "issues" : "passed", model: result.model, rounds: round, issues };
+    review = { status: issues.length ? "issues" : "passed", model: result.model, provider: reviewerProvider, rounds: round, issues };
     if (!issues.length) {
-      return { page: { ...page, aiReview: { status: "passed", model: result.model, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round } }, review };
+      return { page: { ...page, aiReview: { status: "passed", model: result.model, provider: reviewerProvider, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round } }, review };
     }
     if (round === rounds) break;
     fixes.push(...issues.map((x) => `[${x.severity}] ${x.where}: ${x.problem}. Correct statement: ${x.fix}`));
@@ -625,17 +716,13 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
   return { ...sanitizeDeep(done.map((d) => d.json), name), model: done[0].model, generatedAt: new Date().toISOString().slice(0, 10) };
 }
 
-/**
- * Deep-note generation is Groq-only. Gemini is reserved for the independent
- * clinical review performed by generateCheckedDeep.
- */
-/** Deep-note generation is Groq-only; Gemini is reserved for independent verification. */
+/** Deep-note generation prefers Groq, then uses every Gemini key if Groq is exhausted. */
 export async function generateDeepWithFallback(input, env) {
-  const groq = String(env.GROQ_API_KEYS ?? env.GROQ_API_KEY ?? "").trim();
-  if (!groq) throw new Error("GROQ_API_KEYS is required for deep-note generation; Gemini is reserved for verification.");
-  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env: { GROQ_API_KEYS: groq, GROQ_MODELS: env.GROQ_MODELS } });
+  const groqKeys = providerKeys(env, "GROQ");
+  const geminiKeys = providerKeys(env, "GEMINI");
+  if (!groqKeys.length && !geminiKeys.length) throw new Error("No Groq or Gemini API keys are configured for deep-note generation.");
+  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
-
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
 export function extractJson(text) {
   const t = String(text ?? "");
@@ -665,9 +752,9 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
   const slug = slugOf(name);
   if (!slug || slug.length > 80) return { code: 400, body: { status: "invalid" } };
   const url = env.SUPABASE_URL, svc = env.SUPABASE_SERVICE_ROLE_KEY;
-  const hasModel = env.GROQ_API_KEYS || env.GROQ_API_KEY;
-  const hasReviewer = env.GEMINI_API_KEYS || env.GEMINI_API_KEY || env.GEMINI_API_KEY_2 || env.GEMINI_API_KEY_3;
-  if (!url || !svc || !hasModel || !hasReviewer) return { code: 503, body: { status: "unavailable" } };
+  // Either provider can draft and review when the other provider is absent or exhausted.
+  const configuredKeys = providerKeys(env, "GROQ").length + providerKeys(env, "GEMINI").length;
+  if (!url || !svc || configuredKeys === 0) return { code: 503, body: { status: "unavailable" } };
 
   const rest = (p, init = {}) => fetchImpl(`${url}/rest/v1/${p}`, { ...init, headers: { apikey: svc, Authorization: `Bearer ${svc}`, "content-type": "application/json", ...(init.headers || {}) } });
   const save = async (row, createIfMissing = false) => {
@@ -690,7 +777,9 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
     if (have?.status === "rejected") return { code: 404, body: { status: "rejected" } };
     const age = have ? Date.now() - Date.parse(have.updated_at || 0) : Infinity;
     if (have?.status === "generating" && age < 3 * 60_000) return { code: 202, body: { status: "generating" } };
-    if (have?.status === "failed" && age < 10 * 60_000) return { code: 502, body: { status: "failed" } };
+    // Failed generations are transient (provider timeouts, rate limits or brief DB outages).
+    // Keep a short cooldown to avoid a hot retry loop, then allow a fresh attempt.
+    if (have?.status === "failed" && age < 45_000) return { code: 503, body: { status: "busy", retryAfterMs: 5000 } };
 
     const cap = Number(env.TOPIC_AI_DAILY_CAP || 60);
     const since = new Date(Date.now() - 86_400_000).toISOString();

@@ -114,30 +114,47 @@ Deno.serve(async(req:Request)=>{
     if(audio.length<400)return reply({error:"No sound was received."},400,origin);
     if(audio.length>3800000)return reply({error:"That clip is too long."},413,origin);
     const mime=String(body.mime||"audio/webm").slice(0,40);
-    const hint=String(body.hint||"").replace(/\s+/g," ").trim().slice(0,400);
+    const hint=String(body.hint||"").replace(/\\s+/g," ").trim().slice(0,400);
     const ext=/mp4|m4a|aac/i.test(mime)?"m4a":/ogg/i.test(mime)?"ogg":/wav/i.test(mime)?"wav":/mpeg|mp3/i.test(mime)?"mp3":"webm";
-    const keys=providerKeys(env,"GROQ").reverse();
-    if(!keys.length)return reply({error:"Voice transcription is not configured."},503,origin);
+    const groqKeys=rotate(providerKeys(env,"GROQ"),turn++,1);
+    const geminiKeys=rotate(providerKeys(env,"GEMINI"),turn++,1);
+    if(!groqKeys.length&&!geminiKeys.length)return reply({error:"Voice transcription is not configured."},503,origin);
     let lastStatus=0;
-    try {
-      const bytes=Uint8Array.from(atob(audio),c=>c.charCodeAt(0));
-      for(const key of keys)for(const model of ["whisper-large-v3-turbo","whisper-large-v3"]) {
-        try {
-          const form=new FormData();
-          form.append("file",new Blob([bytes],{type:mime}),"clip."+ext);
-          form.append("model",model);form.append("language","en");form.append("temperature","0");form.append("response_format","json");
-          if(hint)form.append("prompt",hint);
-          const response=await fetch("https://api.groq.com/openai/v1/audio/transcriptions",{method:"POST",headers:{Authorization:"Bearer "+key},body:form,signal:AbortSignal.timeout(25000)});
-          if(response.ok) {
-            const text=String((await response.json())?.text||"").replace(/\s+/g," ").trim();
-            return reply({text:/^(thank you[.!]?|thanks for watching[.!]?|you)$/i.test(text)?"":text},200,origin);
-          }
-          lastStatus=response.status;
-          if(response.status===400)return reply({error:"That recording could not be read."},400,origin);
-        } catch(e) { console.warn("Whisper attempt failed",String(e).slice(0,100)); }
-      }
-    } catch(e) { console.warn("Whisper request failed",String(e).slice(0,100)); }
-    return reply({error:"The voice service is busy ("+lastStatus+"). Try again."},502,origin);
+    if(groqKeys.length) {
+      try {
+        const bytes=Uint8Array.from(atob(audio),c=>c.charCodeAt(0));
+        for(const key of groqKeys)for(const model of ["whisper-large-v3-turbo","whisper-large-v3"]) {
+          try {
+            const form=new FormData();
+            form.append("file",new Blob([bytes],{type:mime}),"clip."+ext);
+            form.append("model",model);form.append("language","en");form.append("temperature","0");form.append("response_format","json");
+            if(hint)form.append("prompt",hint);
+            const response=await fetch("https://api.groq.com/openai/v1/audio/transcriptions",{method:"POST",headers:{Authorization:"Bearer "+key},body:form,signal:AbortSignal.timeout(25000)});
+            if(response.ok) {
+              const text=String((await response.json())?.text||"").replace(/\\s+/g," ").trim();
+              return reply({text:/^(thank you[.!]?|thanks for watching[.!]?|you)$/i.test(text)?"":text},200,origin);
+            }
+            lastStatus=response.status;
+          } catch(e) { console.warn("Whisper attempt failed",String(e).slice(0,100)); }
+        }
+      } catch(e) { console.warn("Whisper request failed",String(e).slice(0,100)); }
+    }
+    // If every Groq transcription key fails, send the same audio to Gemini.
+    const audioModels=split(env.GEMINI_AUDIO_MODELS||"gemini-2.5-flash,gemini-2.5-flash-lite");
+    for(const key of geminiKeys)for(const model of audioModels) {
+      try {
+        const response=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent",{
+          method:"POST",headers:{"content-type":"application/json","x-goog-api-key":key},signal:AbortSignal.timeout(35000),
+          body:JSON.stringify({contents:[{parts:[{text:"Transcribe the audio accurately. Return only the spoken words. Preserve the original language and do not summarise."},{inline_data:{mime_type:mime,data:audio}}]}],generationConfig:{temperature:0,maxOutputTokens:6000}})
+        });
+        if(response.ok) {
+          const data=await response.json();
+          const text=String(data?.candidates?.[0]?.content?.parts?.map((part:any)=>part.text||"").join(" ")||"").replace(/\\s+/g," ").trim();
+          if(text)return reply({text:/^(thank you[.!]?|thanks for watching[.!]?|you)$/i.test(text)?"":text},200,origin);
+        } else lastStatus=response.status;
+      } catch(e) { console.warn("Gemini audio fallback failed",String(e).slice(0,100)); }
+    }
+    return reply({error:lastStatus===400?"That recording could not be read.":"The voice service is temporarily unavailable. Please try again."},lastStatus===400?400:502,origin);
   }
   if(body.task==="public_assist") {
     const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
@@ -205,8 +222,8 @@ Deno.serve(async(req:Request)=>{
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
         temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3))};
-      const result=provider==="groq"?await askGroqModel(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
-      return reply({text:result.text,model:result.model||provider,provider},200,origin);
+      const result=provider==="groq"||provider==="grok"?await askGroqModel(prompt,options):provider==="gemini"?await askGeminiModel(prompt,options):await askModel(prompt,options);
+      return reply({text:result.text,model:result.model||provider,provider,providerUsed:result.providerUsed||provider,fallbackFrom:result.fallbackFrom||null},200,origin);
     } catch(e) {
       console.error("Supabase provider proxy failed",provider,String(e).slice(0,240));
       return reply({error:"provider_unavailable",detail:String(e).slice(0,180)},503,origin);
@@ -231,7 +248,8 @@ Deno.serve(async(req:Request)=>{
       try {
         const prompt='Return only this JSON object: {"ok":true}';
         const result=provider==="groq"?await askGroqModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):provider==="grok"?await askGrokModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80}):await askGeminiModel(prompt,{env,fetchImpl:fetch,timeoutMs:12000,maxTokens:80});
-        return {ok:Boolean(result.text?.trim()),model:result.model||null};
+        const providerUsed=String(result.providerUsed||provider);
+        return {ok:Boolean(result.text?.trim())&&providerUsed===provider,recovered:Boolean(result.text?.trim()),providerUsed,fallbackFrom:result.fallbackFrom||null,model:result.model||null};
       } catch(e) { return {ok:false,error:String(e).slice(0,180)}; }
     };
     const [groq,gemini,grok,storage]=await Promise.all([
@@ -243,7 +261,7 @@ Deno.serve(async(req:Request)=>{
       providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length},grok:{...grok,configuredKeys:x.length,provider:"xAI"}},
       neonStorage:storage,auth:{ok:true},functionVersion:"ompath-ai"},200,origin);
   }
-  if(!env.GROQ_API_KEYS&&!env.GROQ_API_KEY&&!env.GEMINI_API_KEYS&&!env.GEMINI_API_KEY&&!env.GROQ_API_KEYS_EXTRA)
+  if(!providerKeys(env,"GROQ").length&&!providerKeys(env,"GEMINI").length)
     return reply({error:"ai_provider_not_configured"},503,origin);
 
   // Full topic generation runs on Supabase. Neon remains the source of truth for topic_pages.
