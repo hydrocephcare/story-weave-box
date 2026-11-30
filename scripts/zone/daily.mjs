@@ -22,7 +22,10 @@ const shuffle = (items) => {
 
 const { topics = [] } = await maintenanceRequest("zone-topics");
 const pool = shuffle(topics);
-if (pool.length < 6) throw new Error("Not enough published MCQ topics in Neon to generate today's games.");
+if (pool.length < 6) throw new Error("Not enough published learning topics in Neon to generate all six daily games.");
+for (const year of [1, 2, 3, 4, 5, 6]) {
+  if (!pool.some((topic) => topic.year === year)) throw new Error("Year " + year + " has no source topics for the day.");
+}
 
 const plan = [["quiz", 1], ["quiz", 2], ["case", 3], ["case", 4], ["drug", 5], ["drug", 6]];
 const labels = { quiz: "Quiz", case: "Case Showdown", drug: "Drug Duel" };
@@ -31,7 +34,7 @@ const attempted = new Set();
 
 const usedTopics = new Set();
 for (const [kind, targetYear] of plan) {
-  const candidates = pool.filter((item) => !usedTopics.has(item.name.toLowerCase()))
+  const candidates = pool.filter((item) => item.year === targetYear && !usedTopics.has(item.name.toLowerCase()))
     .sort((a, b) => {
       const score = (item) => Math.abs(item.year - targetYear);
       return score(a) - score(b);
@@ -66,7 +69,7 @@ for (const [kind, targetYear] of plan) {
   if (!written) console.warn(`  No validated ${kind} set found for target Year ${targetYear}; continuing to the next game.`);
 }
 
-if (games.length < 4) throw new Error("Fewer than four medically validated games were produced; yesterday's file has been preserved.");
+if (games.length !== plan.length) throw new Error("Not all six academic years received a medically validated game; the previous file has been preserved.");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify({ date: today, games }, null, 1) + "\n");
 console.log(`Wrote ${games.length} validated games to public/data/zone-daily.json`);
