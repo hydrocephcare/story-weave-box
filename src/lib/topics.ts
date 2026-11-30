@@ -164,6 +164,7 @@ const writeLocal = (slug: string, page: AiPage) => { try { const m = JSON.parse(
 const REJ = "ompath_topic_rejected";
 const wasRejected = (slug: string) => { try { const m = JSON.parse(localStorage.getItem(REJ) ?? "{}") as Record<string, number>; return Date.now() - (m[slug] ?? 0) < 7 * 86_400_000; } catch { return false; } };
 const markRejected = (slug: string) => { try { const m = JSON.parse(localStorage.getItem(REJ) ?? "{}") as Record<string, number>; m[slug] = Date.now(); localStorage.setItem(REJ, JSON.stringify(m)); } catch { /* ignore */ } };
+const clearRejected = (slug: string) => { try { const m = JSON.parse(localStorage.getItem(REJ) ?? "{}") as Record<string, number>; delete m[slug]; localStorage.setItem(REJ, JSON.stringify(m)); } catch { /* ignore */ } };
 
 async function askServer(slug: string, name: string, category: string, context: string): Promise<Ask> {
   if (wasRejected(slug)) return { status: "rejected" };
@@ -280,7 +281,7 @@ export function useTopicPage(slug: string) {
     return () => { on = false; };
   }, [slug, attempt]);
 
-  const retry = useCallback(() => { try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; delete m[slug]; sessionStorage.setItem(TRIED, JSON.stringify(m)); } catch { /* ignore */ } setAttempt((a) => a + 1); }, [slug]);
+  const retry = useCallback(() => { clearRejected(slug); try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; delete m[slug]; sessionStorage.setItem(TRIED, JSON.stringify(m)); } catch { /* ignore */ } setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
   return { topic, page, phase, fresh, redirectTo, retry, writing, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
 }
