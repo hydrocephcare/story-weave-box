@@ -1,8 +1,8 @@
 name: Polish and verify published articles
 on:
   schedule:
-    # Saturday 06:00 East Africa Time (03:00 UTC).
-    - cron: "0 3 * * 6"
+    # Daily at 07:00 East Africa Time (04:00 UTC), after the topic-generation run.
+    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       count:
