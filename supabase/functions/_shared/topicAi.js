@@ -161,9 +161,12 @@ export const parseProviderKeys = (...values) => [...new Set(values.flatMap((valu
   } catch {}
   return raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean);
 }))];
+// Accept both numbered-secret styles used in Supabase: GROQ_API_KEY_1 and GROQ_API_KEY1.
+ // Keep the plural list and unnumbered primary key for backwards compatibility.
 export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys(
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
-  ...Array.from({ length: 21 }, (_, i) => env[provider + "_API_KEY_" + (i + 1)])
+  ...Array.from({ length: 100 }, (_, i) => env[provider + "_API_KEY_" + (i + 1)]),
+  ...Array.from({ length: 100 }, (_, i) => env[provider + "_API_KEY" + (i + 1)])
 );
 
 /**
@@ -384,7 +387,7 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
  * every configured Groq key has been tried.
  */
 async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  const keys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 21 }, (_, i) => env["GROQ_API_KEY_" + (i + 1)]));
+  const keys = providerKeys(env, "GROQ");
   const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");
   if (!models.length) throw new Error("No Groq generation model is configured.");
@@ -549,7 +552,19 @@ CATEGORY: ${input.category ?? "unspecified"}
 SELECTED SCOPE: ${page.clinicalScope ?? "not stated"}
 PAGE:
 ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary: page.summary, sections: page.sections, whenToSeekHelp: page.whenToSeekHelp, faq: page.faq, exam: page.exam }).slice(0, 24000)}`;
-    const result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
+    let result;
+    let reviewerProvider = "gemini";
+    try {
+      if (!providerKeys(env, "GEMINI").length) throw new Error("Gemini reviewer is not configured.");
+      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
+    } catch (geminiError) {
+      // If Gemini is absent, rate-limited or unavailable, use the independent Groq
+      // request path as a continuity fallback. The response still must pass the
+      // same strict structured clinical review; otherwise the page is held back.
+      if (!providerKeys(env, "GROQ").length) throw geminiError;
+      reviewerProvider = "groq";
+      result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+    }
     const parsed = extractJson(result.text);
     if (!parsed || !Array.isArray(parsed.issues) || !["ok", "issues"].includes(parsed.verdict) || (parsed.verdict === "issues" && parsed.issues.length === 0) || (parsed.verdict === "ok" && parsed.issues.length !== 0)) {
       throw new Error("Gemini clinical review returned an invalid response; page held back.");
@@ -561,9 +576,9 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
       fix: clip(x?.fix, 300),
     })).filter((x) => x.where && x.problem.length >= 8 && x.fix.length >= 8).slice(0, 12);
     if (parsed.verdict === "issues" && issues.length === 0) throw new Error("Gemini returned malformed clinical findings; page held back.");
-    review = { status: issues.length ? "issues" : "passed", model: result.model, rounds: round, issues };
+    review = { status: issues.length ? "issues" : "passed", model: result.model, provider: reviewerProvider, rounds: round, issues };
     if (!issues.length) {
-      return { page: { ...page, aiReview: { status: "passed", model: result.model, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round } }, review };
+      return { page: { ...page, aiReview: { status: "passed", model: result.model, provider: reviewerProvider, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round } }, review };
     }
     if (round === rounds) break;
     fixes.push(...issues.map((x) => `[${x.severity}] ${x.where}: ${x.problem}. Correct statement: ${x.fix}`));
