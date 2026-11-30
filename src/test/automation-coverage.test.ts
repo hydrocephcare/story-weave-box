@@ -55,6 +55,8 @@ describe("OmpathStudy publishing automation coverage", () => {
     expect(sitemap).toContain('fetchAllPublished(sql, "essays"');
     expect(sitemap).toContain('const years = new Set<number>([1, 2, 3, 4, 5, 6])');
     expect(sitemap).toContain('const examPath = `/exams/${m.slug}`');
+    expect(sitemap).toContain('["/games", "0.8", "daily"]');
+    expect(read("src/App.tsx")).toContain('path="/games"');
   });
 
   it("keeps provider credentials out of tracked documentation", () => {
