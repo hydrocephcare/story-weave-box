@@ -29,6 +29,7 @@ import { buildBlogPath } from "@/lib/store";
 import { cn } from "@/lib/utils";
 import { openAI } from "@/lib/aiEvents";
 import DidYouMean from "@/components/DidYouMean";
+import LibrarySearchHits from "@/components/LibrarySearchHits";
 
 const SITE = "https://www.ompathstudy.com";
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -490,7 +491,18 @@ export default function TopicPage() {
     return (
       <main className="mx-auto max-w-xl px-5 py-16">
         <Helmet><title>{name} | Ompath Study</title><meta name="robots" content="noindex" /></Helmet>
-        {phase === "writing" && <Writing name={name} />}
+        {phase === "writing" && (
+          <div className="space-y-6">
+            <div>
+              <h1 className="font-serif text-2xl font-bold">Preparing your medical topic: {name}</h1>
+              <p className="mt-2 text-sm text-muted-foreground">You can keep learning while the full page is prepared. We are checking OmpathStudy notes and course resources related to this term.</p>
+            </div>
+            <Writing name={name} />
+            <LibrarySearchHits query={name} />
+            <NotesAbout name={name} />
+            <p className="text-xs text-muted-foreground">Related resources are existing study materials, not a substitute for the completed topic page.</p>
+          </div>
+        )}
         {phase === "limit" && (
           <div className="text-center">
             <h1 className="font-serif text-2xl font-bold">Topic page allowance reached</h1>
@@ -832,7 +844,7 @@ function NotesAbout({ name }: { name: string }) {
     const words = name.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3).slice(0, 3);
     if (!words.length) { setRows([]); return; }
     const filter = words.map((w) => `title.ilike.%${w}%`).join(",");
-    void Promise.resolve((supabase as any).from("articles").select("id,title,slug,category").eq("published", true).is("deleted_at", null).or(filter).limit(40)).then(({ data }: { data: { id: string; title: string; slug: string | null; category: string }[] | null }) => {
+    void Promise.resolve((supabase as any).from("articles").select("id,title,slug,category").eq("published", true).is("deleted_at", null).eq("password_protected", false).or("scheduled_at.is.null,scheduled_at.lte." + new Date().toISOString()).or(filter).limit(40)).then(({ data }: { data: { id: string; title: string; slug: string | null; category: string }[] | null }) => {
       if (!on) return;
       const score = (t: string) => words.filter((w) => t.toLowerCase().includes(w)).length;
       setRows((data ?? []).filter((r) => !/mcq|question|exam|paper|quiz|bank/i.test(r.title)).sort((a, b) => score(b.title) - score(a.title)).slice(0, 8));
