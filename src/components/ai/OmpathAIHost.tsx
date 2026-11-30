@@ -30,7 +30,7 @@ import { relatedFor } from "@/lib/ompathAiRelated";
 import { reportAiFailure } from "@/lib/aiHealth";
 import { saveAnswerAsDraft } from "@/lib/answerToNote";
 import { toast } from "@/hooks/use-toast";
-import { answerStyle } from "@/lib/ompathAiStyle";
+import { answerStyle, isConfusionFollowUp } from "@/lib/ompathAiStyle";
 import { learnerNote } from "@/lib/learner";
 import { useFeatures } from "@/lib/features";
 import { UNIVERSITIES, benefitsFor, shortName, useUniversity } from "@/lib/university";
@@ -318,14 +318,18 @@ export default function OmpathAIHost() {
     }
     // Show an immediate busy state while the slower guide/retrieval path runs.
     setBusy(true);
-    const guide = opts.fresh || !text.length ? null : await guideReply(text, myYear).catch(() => null);
+    const prior = (aiStore.get().sessions.find((s) => s.id === sessionId)?.turns ?? []).slice(-3).flatMap((t) => [{ role: "user" as const, content: t.q }, { role: "assistant" as const, content: t.answer }]).filter((m) => m.content);
+    const confusionFollowUp = isConfusionFollowUp(text) && prior.some((m) => m.role === "assistant");
+    const previousTopic = [...prior].reverse().find((m) => m.role === "user" && !isConfusionFollowUp(m.content))?.content;
+    const retrievalQuery = confusionFollowUp && previousTopic ? previousTopic : text;
+    const guide = opts.fresh || confusionFollowUp || !text.length ? null : await guideReply(text, myYear).catch(() => null);
     if (guide) {
       aiStore.addTurn(sessionId, { id, q: text, answer: guide.answer, hits: [], grounded: true, followUps: guide.followUps, links: guide.links, instant: "quick", at: Date.now() });
       aiStore.flush();
       setBusy(false);
       return;
     }
-    const saved = opts.fresh ? null : getCached(text);
+    const saved = opts.fresh || confusionFollowUp ? null : getCached(text);
     if (saved) {
       aiStore.addTurn(sessionId, { id, q: text, answer: saved.answer, hits: saved.hits, grounded: saved.grounded, followUps: saved.followUps, instant: "saved", at: Date.now() });
       aiStore.flush();
@@ -333,7 +337,7 @@ export default function OmpathAIHost() {
       return;
     }
     // Someone else already asked this: their answer is shown at once, and finding the matching notes costs nothing.
-    if (!opts.fresh) {
+    if (!opts.fresh && !confusionFollowUp) {
       setBusy(true);
       const shared = await getShared(text);
       if (shared) {
@@ -347,14 +351,13 @@ export default function OmpathAIHost() {
       setBusy(false);
     }
     setBusy(true);
-    const prior = (aiStore.get().sessions.find((s) => s.id === sessionId)?.turns ?? []).slice(-3).flatMap((t) => [{ role: "user" as const, content: t.q }, { role: "assistant" as const, content: t.answer }]).filter((m) => m.content);
     aiStore.addTurn(sessionId, { id, q: text, answer: "", hits: [], grounded: true, at: Date.now() });
     abort.current = new AbortController();
     let retrieval: Retrieval | null = null;
     try {
-      retrieval = await retrieve(text, myYear);
+      retrieval = await retrieve(retrievalQuery, myYear);
       aiStore.patchTurn(sessionId, id, { hits: retrieval.hits, grounded: retrieval.grounded, followUps: followUps(retrieval.parsed) });
-      void logSearch(retrieval.parsed.topic || text, retrieval.hits.length);
+      void logSearch(retrieval.parsed.topic || retrievalQuery, retrieval.hits.length);
       // Pure look-ups ("psychiatry notes") are answered by the list itself; the model only writes when there is something to explain.
       const lookupOnly = retrieval.parsed.isLookup && !retrieval.parsed.isQuestion && retrieval.hits.length > 0 && (retrieval.parsed.wants === "papers" || retrieval.parsed.wants === "files" || retrieval.parsed.wants === "timetable");
       if (lookupOnly) {
