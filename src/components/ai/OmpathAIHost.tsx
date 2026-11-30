@@ -2,7 +2,7 @@ import SafeTextarea from "@/components/SafeTextarea";
 import { listen as listenRecall, recordSpeech, recordingSupported, transcribe } from "@/lib/voiceRecall";
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { ArrowUp, MoreHorizontal, Bookmark, BookOpen, BookMarked, Check, Copy, ExternalLink, History, FilePlus2, Loader2, MessageSquarePlus, Search, Square, Mic, LineChart, RefreshCw, Share2, Zap, ThumbsDown, ThumbsUp, Trash2, X } from "lucide-react";
+import { ArrowUp, MoreHorizontal, Bookmark, BookOpen, BookMarked, Check, Copy, ExternalLink, History, Loader2, MessageSquarePlus, Search, Square, Mic, LineChart, RefreshCw, Share2, Zap, ThumbsDown, ThumbsUp, Trash2, X } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
 import { HitIcon } from "@/components/HitIcon";
 import DriveFileViewer, { type DriveFile, type DriveKind } from "@/components/DriveFileViewer";
@@ -10,7 +10,6 @@ import { SubscribeModal } from "@/components/SubscribeModal";
 import NotePreview from "@/components/ai/NotePreview";
 import OmpathMark from "@/components/ai/OmpathMark";
 import { Answer } from "@/components/ai/AnswerText";
-import { offerDraft } from "@/lib/aiDraft";
 import QuestionDrill from "@/components/ai/QuestionDrill";
 import UpgradeCard from "@/components/ai/UpgradeCard";
 import LoginCard from "@/components/ai/LoginCard";
@@ -28,9 +27,8 @@ import { essayIntent, paperIntent, quizIntent } from "@/lib/ompathAiTools";
 import { pharmReply } from "@/lib/ompathAiPharm";
 import { relatedFor } from "@/lib/ompathAiRelated";
 import { reportAiFailure } from "@/lib/aiHealth";
-import { saveAnswerAsDraft } from "@/lib/answerToNote";
 import { toast } from "@/hooks/use-toast";
-import { answerStyle } from "@/lib/ompathAiStyle";
+import { answerStyle, isConfusionFollowUp } from "@/lib/ompathAiStyle";
 import { learnerNote } from "@/lib/learner";
 import { useFeatures } from "@/lib/features";
 import { UNIVERSITIES, benefitsFor, shortName, useUniversity } from "@/lib/university";
@@ -102,7 +100,7 @@ let closedThisVisit = false;
 export default function OmpathAIHost() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
-  const { isAdmin } = useAuth();
+  const { user, isAdmin } = useAuth();
   const access = useAccess();
   const { sessions, activeId } = useAiStore();
   const [open, setOpen] = useState(false);
@@ -318,14 +316,20 @@ export default function OmpathAIHost() {
     }
     // Show an immediate busy state while the slower guide/retrieval path runs.
     setBusy(true);
-    const guide = opts.fresh || !text.length ? null : await guideReply(text, myYear).catch(() => null);
+    const conversationTurns = aiStore.get().sessions.find((s) => s.id === sessionId)?.turns ?? [];
+    const prior = conversationTurns.slice(-3).flatMap((t) => [{ role: "user" as const, content: t.q }, { role: "assistant" as const, content: t.answer }]).filter((m) => m.content);
+    const confusionFollowUp = isConfusionFollowUp(text) && prior.some((m) => m.role === "assistant");
+    // Keep retrieval anchored to the original topic even after several consecutive "I don't understand" turns.
+    const previousTopic = [...conversationTurns].reverse().find((t) => !isConfusionFollowUp(t.q))?.q;
+    const retrievalQuery = confusionFollowUp && previousTopic ? previousTopic : text;
+    const guide = opts.fresh || confusionFollowUp || !text.length ? null : await guideReply(text, myYear).catch(() => null);
     if (guide) {
       aiStore.addTurn(sessionId, { id, q: text, answer: guide.answer, hits: [], grounded: true, followUps: guide.followUps, links: guide.links, instant: "quick", at: Date.now() });
       aiStore.flush();
       setBusy(false);
       return;
     }
-    const saved = opts.fresh ? null : getCached(text);
+    const saved = opts.fresh || confusionFollowUp ? null : getCached(text);
     if (saved) {
       aiStore.addTurn(sessionId, { id, q: text, answer: saved.answer, hits: saved.hits, grounded: saved.grounded, followUps: saved.followUps, instant: "saved", at: Date.now() });
       aiStore.flush();
@@ -333,7 +337,7 @@ export default function OmpathAIHost() {
       return;
     }
     // Someone else already asked this: their answer is shown at once, and finding the matching notes costs nothing.
-    if (!opts.fresh) {
+    if (!opts.fresh && !confusionFollowUp) {
       setBusy(true);
       const shared = await getShared(text);
       if (shared) {
@@ -347,14 +351,13 @@ export default function OmpathAIHost() {
       setBusy(false);
     }
     setBusy(true);
-    const prior = (aiStore.get().sessions.find((s) => s.id === sessionId)?.turns ?? []).slice(-3).flatMap((t) => [{ role: "user" as const, content: t.q }, { role: "assistant" as const, content: t.answer }]).filter((m) => m.content);
     aiStore.addTurn(sessionId, { id, q: text, answer: "", hits: [], grounded: true, at: Date.now() });
     abort.current = new AbortController();
     let retrieval: Retrieval | null = null;
     try {
-      retrieval = await retrieve(text, myYear);
+      retrieval = await retrieve(retrievalQuery, myYear);
       aiStore.patchTurn(sessionId, id, { hits: retrieval.hits, grounded: retrieval.grounded, followUps: followUps(retrieval.parsed) });
-      void logSearch(retrieval.parsed.topic || text, retrieval.hits.length);
+      void logSearch(retrieval.parsed.topic || retrievalQuery, retrieval.hits.length);
       // Pure look-ups ("psychiatry notes") are answered by the list itself; the model only writes when there is something to explain.
       const lookupOnly = retrieval.parsed.isLookup && !retrieval.parsed.isQuestion && retrieval.hits.length > 0 && (retrieval.parsed.wants === "papers" || retrieval.parsed.wants === "files" || retrieval.parsed.wants === "timetable");
       if (lookupOnly) {
@@ -368,9 +371,8 @@ export default function OmpathAIHost() {
       aiStore.patchTurn(sessionId, id, { answer });
       aiStore.flush();
       if (answer.length > 140 && retrieval.parsed.topic) void ensureTopicPage(retrieval.parsed.topic);
-      // nothing on the site matched and the answer is a full note: offer it to the admin as a draft (never published without approval)
-      if (!opts.context && !retrieval.grounded && retrieval.hits.filter((x) => x.group !== "Pages").length === 0 && answer.length >= 1200 && retrieval.parsed.topic) offerDraft(retrieval.parsed.topic, answer, myYear);
-      if (answer.trim().length > 40) { saveCached(text, { answer, grounded: retrieval.grounded, hits: retrieval.hits, followUps: followUps(retrieval.parsed) }); void saveShared(text, answer, retrieval.grounded); }
+      // A confusion-repair answer depends on this learner’s previous topic; never cache or share it as a standalone answer.
+      if (!confusionFollowUp && answer.trim().length > 40) { saveCached(text, { answer, grounded: retrieval.grounded, hits: retrieval.hits, followUps: followUps(retrieval.parsed) }); void saveShared(text, answer, retrieval.grounded); }
     } catch (e) {
       if ((e as Error).name === "AbortError") { aiStore.flush(); return; }
       if (/free Ompath AI allowance|sign in to use Ompath AI|verify your access/i.test(String((e as Error).message || ""))) {
@@ -405,14 +407,6 @@ export default function OmpathAIHost() {
     navigate(hit.href);
   };
 
-  /** Admin only: the answer becomes a draft note on the site (private until the admin publishes it). */
-  const publishAsNote = async (t: AiTurn) => {
-    try {
-      const { draft } = await saveAnswerAsDraft(t.q, t.answer, t.hits);
-      toast({ title: "Saved as a draft note", description: `“${draft.title}”${draft.category ? ` in ${draft.category}` : ""}. Open Admin → Articles to read it and publish.` });
-    } catch (e) { toast({ title: "Could not save the draft", description: (e as Error).message, variant: "destructive" }); }
-  };
-
   const copy = async (t: AiTurn) => {
     try { await navigator.clipboard.writeText(t.answer); setCopied(t.id); window.setTimeout(() => setCopied(null), 1500); } catch { /* clipboard blocked */ }
   };
@@ -437,7 +431,7 @@ export default function OmpathAIHost() {
   return (
     <>
       <Sheet open={open} onOpenChange={setOpen}>
-        <SheetContent side="right" className="flex h-[100dvh] w-full flex-col gap-0 p-0 sm:max-w-xl [&>button]:hidden">
+        <SheetContent side="right" className="flex h-[100dvh] w-full flex-col gap-0 p-0 sm:max-w-2xl lg:max-w-3xl [&>button]:hidden">
           <SheetTitle className="sr-only">Ompath AI</SheetTitle>
           <SheetDescription className="sr-only">Ask a question and get answers and notes from Ompath Study.</SheetDescription>
 
@@ -531,7 +525,7 @@ export default function OmpathAIHost() {
                   <div className="mt-2 flex flex-wrap gap-2">{suggestions.chips.map((s) => <button key={s} type="button" onClick={() => void ask(s)} className="rounded-full border border-border px-3 py-1.5 text-left text-sm hover:border-primary hover:text-primary">{s}</button>)}</div>
                 </section>
               )}
-              <div className="space-y-7">
+              <div className="mx-auto w-full max-w-4xl space-y-8">
                 {turns.map((t, ti) => {
                   const notes = t.hits.filter((h) => h.group === "Notes" && h.kind !== "paper" && h.kind !== "mcq");
                   const papers = t.hits.filter((h) => h.kind === "paper");
@@ -541,8 +535,8 @@ export default function OmpathAIHost() {
                   const last = ti === turns.length - 1;
                   return (
                     <article key={t.id} className="space-y-3">
-                      <div className="ml-auto w-fit max-w-[88%] rounded-2xl rounded-br-sm bg-primary px-3.5 py-2 text-sm text-primary-foreground">{t.q}</div>
-                      <div>
+                      <div className="ml-auto w-fit max-w-[94%] rounded-2xl rounded-br-md bg-primary px-4 py-3 text-sm leading-relaxed text-primary-foreground sm:max-w-[86%]">{t.q}</div>
+                      <div className="min-w-0 rounded-2xl border border-border/70 bg-card/70 px-3.5 py-4 shadow-sm sm:px-5 sm:py-5">
                         {t.answer ? <Answer text={t.answer} /> : t.error ? <p className="rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground">{t.error}</p>
                           : <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> {t.hits.length ? "Writing your answer…" : "Searching your notes…"}</p>}
                         {t.answer && !t.error && (
@@ -554,7 +548,6 @@ export default function OmpathAIHost() {
                             {t.instant !== "quick" && last && !busy && <button type="button" onClick={() => { dropCached(t.q); void ask(t.q, { fresh: true }); }} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 hover:bg-muted" aria-label="Answer again" title="Answer again"><RefreshCw className="h-3.5 w-3.5" /></button>}
                             {typeof navigator !== "undefined" && "share" in navigator && t.instant !== "quick" && <button type="button" onClick={() => { void navigator.share({ title: t.q, text: `${t.answer.slice(0, 600)}\n\nOmpath Study`, url: window.location.origin }).catch(() => undefined); }} className="rounded-md p-1 hover:bg-muted" aria-label="Share answer"><Share2 className="h-3.5 w-3.5" /></button>}
                             <button type="button" onClick={() => aiStore.patchTurn(session!.id, t.id, { starred: !t.starred })} aria-pressed={Boolean(t.starred)} aria-label={t.starred ? "Remove from saved" : "Save this answer"} className={`rounded-md p-1 hover:bg-muted ${t.starred ? "text-primary" : ""}`}><Bookmark className={`h-3.5 w-3.5 ${t.starred ? "fill-current" : ""}`} /></button>
-                            {isAdmin && t.grounded && t.answer.length > 200 && <button type="button" onClick={() => void publishAsNote(t)} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 font-semibold text-primary hover:bg-primary/10" aria-label="Publish as a note on the site" title="Publish as a note on the site (saved as a draft)"><FilePlus2 className="h-3.5 w-3.5" /> Publish as a note</button>}
                             <button type="button" onClick={() => void copy(t)} className="inline-flex items-center gap-1 rounded-md px-1.5 py-1 hover:bg-muted" aria-label="Copy answer">{copied === t.id ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}</button>
                             <button type="button" onClick={() => aiStore.patchTurn(session!.id, t.id, { vote: t.vote === "up" ? undefined : "up" })} aria-pressed={t.vote === "up"} aria-label="Good answer" className={`rounded-md p-1 hover:bg-muted ${t.vote === "up" ? "text-primary" : ""}`}><ThumbsUp className="h-3.5 w-3.5" /></button>
                             <button type="button" onClick={() => { if (t.vote !== "down") { dropCached(t.q); if (t.instant === "saved") void reportShared(t.q); } aiStore.patchTurn(session!.id, t.id, { vote: t.vote === "down" ? undefined : "down" }); }} aria-pressed={t.vote === "down"} aria-label="Bad answer" className={`rounded-md p-1 hover:bg-muted ${t.vote === "down" ? "text-destructive" : ""}`}><ThumbsDown className="h-3.5 w-3.5" /></button>
@@ -582,7 +575,7 @@ export default function OmpathAIHost() {
                           <button type="button" onClick={() => { const topic = parseQuery(t.q).topic || t.q; setOpen(false); try { sessionStorage.setItem(RESUME_KEY, "1"); } catch { /* ignore */ } setResume(true); navigate(`/search?q=${encodeURIComponent(topic)}`); }} className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline"><BookOpen className="h-3.5 w-3.5" /> See every result <ExternalLink className="h-3 w-3" /></button>
                         </div>
                       )}
-                      {!busy && t.answer && t.answer.length > 140 && !t.instant && !t.links?.length && (() => {
+                      {!busy && t.answer && t.answer.length > 140 && !t.instant && !t.links?.length && !isConfusionFollowUp(t.q) && (() => {
                         // the answer is a one-off; the topic page is saved once and stays on the site for everyone (it is written the first time it is opened)
                         const topic = (parseQuery(t.q).topic || "").trim();
                         const slug = topic.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
