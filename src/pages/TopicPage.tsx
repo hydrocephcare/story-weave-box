@@ -500,8 +500,8 @@ export default function TopicPage() {
         )}
         {phase === "busy" && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">Topic generation is temporarily busy</h1>
-            <p className="mt-2 text-sm text-muted-foreground">The full-page service is temporarily unavailable. Your Quick Answer feature is unaffected. Please try again shortly.</p>
+            <h1 className="font-serif text-2xl font-bold">This topic is taking longer than usual</h1>
+            <p className="mt-2 text-sm text-muted-foreground">The page may still be finishing in the background. We have checked for the saved version; if it has not appeared yet, try again shortly. Your Quick Answer feature is unaffected.</p>
             <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
           </div>
         )}
