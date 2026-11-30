@@ -60,7 +60,7 @@ async function viaServer(
     const { data: { session }, error: sessionError } = await supabase.auth.getSession();
     if (sessionError || !session?.access_token) return null;
     const token = session.access_token;
-    if (token.split(".").length !== 3) return { status: "rejected" };
+    if (token.split(".").length !== 3) return null;
 
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
