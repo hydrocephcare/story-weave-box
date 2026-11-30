@@ -49,6 +49,22 @@ describe("topic generation authentication", () => {
     });
   });
 
+
+  it("keeps an in-progress generation in the polling state", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(
+      JSON.stringify({ status: "generating", slug: "nephrotic-syndrome" }),
+      { status: 202, headers: { "Content-Type": "application/json" } },
+    )));
+
+    const result = await writeTopicPage({
+      name: "Nephrotic syndrome",
+      category: "Medicine",
+      context: "",
+    });
+
+    expect(result).toEqual({ status: "generating" });
+  });
+
   it("does not call the generation endpoint without an authenticated session", async () => {
     auth.getSession.mockResolvedValue({ data: { session: null }, error: null });
 
