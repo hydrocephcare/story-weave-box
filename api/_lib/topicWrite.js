@@ -46,7 +46,7 @@ async function findTopicVisuals(name) {
       const full = image.url;
       const page = image.descriptionurl;
       try {
-        if (new URL(u).hostname !== "upload.wikimedia.org" || new URL(full).hostname !== "upload.wikimedia.org" || new URL(page).hostname !== "commons.wikimedia.org") continue;
+        if (new URL(u).protocol !== "https:" || new URL(u).hostname !== "upload.wikimedia.org" || new URL(full).protocol !== "https:" || new URL(full).hostname !== "upload.wikimedia.org" || new URL(page).protocol !== "https:" || new URL(page).hostname !== "commons.wikimedia.org") continue;
       } catch { continue; }
       if (seen.has(full)) continue;
       seen.add(full);
@@ -64,11 +64,16 @@ function safeTopicVisuals(visuals) {
   if (visuals === undefined) return true;
   if (!Array.isArray(visuals) || visuals.length > 13) return false;
   return visuals.every((image) => {
-    if (!image || typeof image !== "object" || !String(image.title || "").trim() || !OPEN_IMAGE_LICENCE.test(String(image.licence || ""))) return false;
+    if (!image || typeof image !== "object"
+      || Object.keys(image).some((key) => !["u", "full", "title", "credit", "licence", "page"].includes(key))
+      || !String(image.title || "").trim() || String(image.title).length > 180
+      || !String(image.credit || "").trim() || String(image.credit).length > 100
+      || !OPEN_IMAGE_LICENCE.test(String(image.licence || ""))) return false;
     try {
-      return new URL(image.u).hostname === "upload.wikimedia.org"
-        && new URL(image.full).hostname === "upload.wikimedia.org"
-        && new URL(image.page).hostname === "commons.wikimedia.org";
+      const thumb = new URL(image.u), full = new URL(image.full), page = new URL(image.page);
+      return thumb.protocol === "https:" && thumb.hostname === "upload.wikimedia.org"
+        && full.protocol === "https:" && full.hostname === "upload.wikimedia.org"
+        && page.protocol === "https:" && page.hostname === "commons.wikimedia.org";
     } catch { return false; }
   });
 }
