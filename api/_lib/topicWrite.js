@@ -83,6 +83,11 @@ export default async function handler(req, res) {
   const result = await invokeGateway(token, payload, 90000);
   if (result.status < 200 || result.status >= 300) return res.status(result.status).json(result.data);
   const data = result.data || {};
+  // Another request may already be generating this topic. Preserve the 202
+  // response so the browser can poll instead of treating it as validation failure.
+  if (result.status === 202 || data.status === "generating") {
+    return res.status(202).json({ status: "generating", slug: data.slug || slug, name: data.name || name });
+  }
 
   try {
     if (deepMode) {
