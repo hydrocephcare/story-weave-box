@@ -18,6 +18,7 @@ import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { parseTopicIntentAnswer } from "@/lib/topicIntentAnswer";
+import { useWebMedia } from "@/lib/webMedia";
 const YEARS = [1, 2, 3, 4, 5, 6];
 const revisionPackHref = (topicName: string, category?: string, selectedYear?: string) => {
   const params = new URLSearchParams({ topic: topicName });
@@ -27,6 +28,28 @@ const revisionPackHref = (topicName: string, category?: string, selectedYear?: s
   if (category) params.set("unit", category);
   return `/revision-pack?${params.toString()}`;
 };
+
+/** Image-led topic match for the full search page. */
+function VisualTopicSearchResult({ item, revisionHref }: { item: { s: string; n: string; c: string; d: number; q: number; i: number }; revisionHref: string }) {
+  const media = useWebMedia(item.n);
+  const image = media?.hero ?? media?.more?.[0] ?? null;
+  return (
+    <li className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+      <Link data-no-peek to={topicPath(item.s)} className="group flex items-center gap-3 p-3 transition hover:bg-primary/5">
+        {image ? <img src={image.u} alt={image.title || item.n} loading="lazy" decoding="async" className="h-20 w-24 shrink-0 rounded-xl bg-white object-contain p-1 sm:h-24 sm:w-32" /> : <span className="flex h-20 w-24 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary sm:h-24 sm:w-32"><BookOpen className="h-7 w-7" /></span>}
+        <span className="min-w-0 flex-1">
+          <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-primary">Topic match</span>
+          <span className="mt-1 block font-serif text-xl font-bold leading-tight group-hover:text-primary">{item.n}</span>
+          <span className="mt-1 block text-xs text-muted-foreground">{Math.max(1, item.d)} related pages{item.q ? " · " + item.q + " questions" : ""}{item.i ? " · " + item.i + " images" : ""}</span>
+          <span className="mt-1.5 block text-xs font-bold text-primary">Open full topic →</span>
+        </span>
+      </Link>
+      {image && <p className="border-t border-border px-3 py-1.5 text-[10px] text-muted-foreground"><a href={image.page} target="_blank" rel="noreferrer" className="hover:underline">{image.credit} · {image.licence}</a></p>}
+      <div className="px-3 pb-2"><Link to={revisionHref} className="inline-flex min-h-8 items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-foreground/75 hover:bg-muted hover:text-primary"><BookMarked className="h-3.5 w-3.5" /> Open Revision Pack</Link></div>
+    </li>
+  );
+}
+
 /** A short answer to what was searched, written from the site's own results first. Asked once per search, remembered for the session. */
 function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topic: string; hits: SiteHit[]; ready: boolean; existingTopic: boolean }) {
   const { hasPass } = useAccess();
@@ -152,12 +175,9 @@ export default function GlobalSearch() {
         {topicHits.length > 0 ? (
           <section className="mt-8" aria-label="Topic pages">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic pages and close matches</p>
-            <ul className="mt-2 space-y-1">
+            <ul className="mt-3 grid gap-3 sm:grid-cols-2">
               {topicHits.map((t) => (
-                <li key={t.s} className="border-b border-border/70 py-2 last:border-0">
-                  <Link data-no-peek to={topicPath(t.s)} className="group flex items-start gap-3 py-1"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">{t.n}: everything in one page</span><span className="text-sm text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}{t.i ? ` · ${t.i} images` : ""}</span></span></Link>
-                  <Link to={revisionPackHref(t.n, t.c, year)} className="ml-7 mt-1 inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"><BookMarked className="h-3.5 w-3.5" /> Open Revision Pack{t.c ? ` · ${t.c}` : ""}<ArrowRight className="h-3.5 w-3.5" /></Link>
-                </li>
+                <VisualTopicSearchResult key={t.s} item={t} revisionHref={revisionPackHref(t.n, t.c, year)} />
               ))}
             </ul>
           </section>
