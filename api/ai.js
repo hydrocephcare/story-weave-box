@@ -1,5 +1,5 @@
 // All the site's AI endpoints in one serverless function (the Hobby plan allows twelve functions in total).
-// Cloudflare Pages Functions route these tasks to this shared handler; no Vercel rewrites or runtime are used.
+// Cloudflare Pages Functions route these tasks to this shared handler.
 import chat from "./_lib/aiChat.js";
 import topic from "./_lib/topicWrite.js";
 import outline from "./_lib/outlineParse.js";
