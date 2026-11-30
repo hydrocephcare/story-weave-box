@@ -157,7 +157,7 @@ export default async function handler(req, res) {
             OR (a.unit_id IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS articles,
         (SELECT count(*)::int FROM public.mcq_sets m WHERE m.published=true AND m.deleted_at IS NULL
           AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=m.unit_id AND u.academic_year_id=ay.id)
-            OR (m.unit_id IS NULL AND m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS mcqs,
+            OR (m.unit_id IS NULL AND (m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)') OR m.category ~ ('^(Weekly Exam|Spot Exam): Year '||ay.year_number::text||':'))))) AS mcqs,
         (SELECT count(*)::int FROM public.flashcard_sets f WHERE f.published=true AND f.deleted_at IS NULL
           AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=f.unit_id AND u.academic_year_id=ay.id)
             OR (f.unit_id IS NULL AND f.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS flashcards,
