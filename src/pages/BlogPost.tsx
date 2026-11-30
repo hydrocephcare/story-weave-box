@@ -55,6 +55,7 @@ import { openSubscribePrompt, useScrollSubscribePrompt } from "@/lib/subscribe-p
 import StudyControls from "@/components/StudyControls";
 import HelpfulVote from "@/components/HelpfulVote";
 import ArticleMcqOption from "@/components/ArticleMcqOption";
+import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
 import {
   splitLeakedAnswer, cleanMetaTitle, cleanMetaDescription,
   articleHaystack, inferExamType, inferUnit,
@@ -2244,9 +2245,12 @@ export default function BlogPost() {
             </div>
 
             {!slideDeck && (
-              <ArticleSubscribeGate
-                hasMcqs={/(?:^|\n)\s*(?:✅\s*)?(?:answer|correct answer)\s*[:：]/i.test(article.content || "")}
-              />
+              <>
+                <ArticleSubscribeGate
+                  hasMcqs={/(?:^|\n)\s*(?:✅\s*)?(?:answer|correct answer)\s*[:：]/i.test(article.content || "")}
+                />
+                <ArticleCompletionQuiz articleId={article.id} title={cleanMetaTitle(article)} category={article.category || ""} />
+              </>
             )}
 
             <HtmlEmbed data={(article as any).html_embed} position="bottom" />
