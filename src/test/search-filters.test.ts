@@ -113,11 +113,11 @@ describe("unit-aware year resource filters", () => {
 
   it("ignores malformed unit IDs and keeps the category fallback", () => {
     expect(buildYearResourceFilter("Year 6", ["not-a-uuid"])).toBe("category.like.Year 6:%");
-  
+  });
+
   it("includes legacy year-labelled weekly and spot exams without guessing a unit", () => {
     expect(buildGlobalSearchYearFilter("Year 4", ["0a23a97a-c7cd-4458-9eff-949aa6403cbf"])).toBe(
       "unit_id.in.(0a23a97a-c7cd-4458-9eff-949aa6403cbf),category.like.Year 4:%,category.ilike.Weekly Exam: Year 4:%,category.ilike.Spot Exam: Year 4:%",
     );
   });
-});
 });
