@@ -140,7 +140,7 @@ Deno.serve(async(req:Request)=>{
       } catch(e) { console.warn("Whisper request failed",String(e).slice(0,100)); }
     }
     // If every Groq transcription key fails, send the same audio to Gemini.
-    const audioModels=split(env.GEMINI_AUDIO_MODELS||env.GEMINI_MODELS||"gemini-2.5-flash,gemini-2.5-flash-lite");
+    const audioModels=split(env.GEMINI_AUDIO_MODELS||"gemini-2.5-flash,gemini-2.5-flash-lite");
     for(const key of geminiKeys)for(const model of audioModels) {
       try {
         const response=await fetch("https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent",{
