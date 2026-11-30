@@ -437,13 +437,19 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
  */
 async function runProviderWithFallback(primary, prompt, options = {}) {
   const secondary = primary === "groq" ? "gemini" : "groq";
-  const env = options.env || {};
   const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
   const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
-  let primaryError;
+  let primaryError = null;
+  // First use the central Supabase gateway, then the same provider's local
+  // Cloudflare-side keys if the gateway itself cannot be reached.
   try {
     const remote = await remoteProviderCall(primary, prompt, options);
     if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
+  } catch (error) {
+    primaryError = error;
+    if ([400, 413, 422].includes(Number(error?.status))) throw error;
+  }
+  try {
     return { ...(await direct(prompt, options)), providerUsed: primary };
   } catch (error) {
     primaryError = error;
@@ -452,6 +458,10 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   try {
     const remote = await remoteProviderCall(secondary, prompt, options);
     if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
+  } catch (error) {
+    if ([400, 413, 422].includes(Number(error?.status))) throw error;
+  }
+  try {
     return { ...(await fallbackDirect(prompt, options)), providerUsed: secondary, fallbackFrom: primary };
   } catch (fallbackError) {
     const first = String(primaryError?.message || primaryError || "primary provider unavailable").slice(0, 180);
