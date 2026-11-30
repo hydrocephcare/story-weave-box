@@ -64,7 +64,7 @@ jobs:
                   console.log(`Cloudflare ${target.label} is live: HTTP ${response.status}, ${words} visible words (attempt ${attempt}).`);
                   return;
                 }
-                console.log(`Waiting for ${target.label}: HTTP ${response.status}, ${words} visible words, content-type ${response.headers.get("content-type")}, final URL ${response.url}, snippet ${html.slice(0, 180).replace(/\\s+/g, " ")} (attempt ${attempt}/36).`);
+                console.log(`Waiting for ${target.label}: HTTP ${response.status}, ${words} visible words, content-type ${response.headers.get("content-type")}, final URL ${response.url}, snippet ${html.slice(0, 180).replace(/\s+/g, " ")} (attempt ${attempt}/36).`);
               } catch (error) {
                 console.log(`Waiting for ${target.label} (attempt ${attempt}/36): ${error.message}`);
               }
