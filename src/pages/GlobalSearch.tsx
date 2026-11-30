@@ -65,7 +65,7 @@ function QuickAnswer({ q, topic, hits, ready }: { q: string; topic: string; hits
         <div className="mt-3 max-w-[68ch] text-foreground/90"><Answer text={text} /></div>
       )}
       <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
-        <Link to={topicPath(slugFromName(topic || q.trim()))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
+        <Link data-no-peek to={topicPath(slugFromName(topic || q.trim()))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
           Open the full exam-ready topic page <ArrowRight className="h-4 w-4" aria-hidden />
         </Link>
         <Link to={revisionPackHref(topic || q.trim())} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
@@ -159,14 +159,14 @@ export default function GlobalSearch() {
             <ul className="mt-2 space-y-1">
               {topicHits.map((t) => (
                 <li key={t.s} className="border-b border-border/70 py-2 last:border-0">
-                  <Link to={topicPath(t.s)} className="group flex items-start gap-3 py-1"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">{t.n}: everything in one page</span><span className="text-sm text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}{t.i ? ` · ${t.i} images` : ""}</span></span></Link>
+                  <Link data-no-peek to={topicPath(t.s)} className="group flex items-start gap-3 py-1"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">{t.n}: everything in one page</span><span className="text-sm text-muted-foreground">{Math.max(1, t.d)} page{Math.max(1, t.d) === 1 ? "" : "s"}{t.q ? ` · ${t.q} questions` : ""}{t.i ? ` · ${t.i} images` : ""}</span></span></Link>
                   <Link to={revisionPackHref(t.n, t.c, year)} className="ml-7 mt-1 inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"><BookMarked className="h-3.5 w-3.5" /> Open Revision Pack{t.c ? ` · ${t.c}` : ""}<ArrowRight className="h-3.5 w-3.5" /></Link>
                 </li>
               ))}
             </ul>
           </section>
         ) : topicIndex && q.trim().length >= 4 && /^[A-Za-z][A-Za-z0-9 '’()\-,./&]{3,70}$/.test(q.trim()) ? (
-          <Link to={topicPath(slugFromName(q.trim()))} className="group mt-8 flex items-start gap-3 py-2"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">Read about “{q.trim().slice(0, 50)}”</span><span className="text-sm text-muted-foreground">Open a full page on this topic: overview, causes, tests, management and questions.</span></span></Link>
+          <Link data-no-peek to={topicPath(slugFromName(q.trim()))} className="group mt-8 flex items-start gap-3 py-2"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">Read about “{q.trim().slice(0, 50)}”</span><span className="text-sm text-muted-foreground">Open a full page on this topic: overview, causes, tests, management and questions.</span></span></Link>
         ) : null}
 
         {related.length > 0 && (
