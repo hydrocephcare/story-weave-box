@@ -197,8 +197,8 @@ ${context}`;
       let content = String(draft.text || "").replace(/^\`\`\`(?:markdown|md)?\s*/i, "").replace(/\`\`\`\s*$/, "").trim();
       const quality = (text) => ({
         words: text.split(/\s+/).filter(Boolean).length,
-        sections: (text.match(/^##\s+\\d+\\.\s+/gm) || []).length,
-        questions: (text.match(/^###\s+Question\s+\\d+/gim) || []).length,
+        sections: (text.match(/^##\s+\d+\.\s+/gm) || []).length,
+        questions: (text.match(/^###\s+Question\s+\d+/gim) || []).length,
       });
       let metrics = quality(content);
       let review = null;
