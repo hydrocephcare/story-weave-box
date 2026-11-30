@@ -1,4 +1,4 @@
-// Consolidated utility endpoints. Public URLs remain unchanged through vercel.json rewrites.
+// Consolidated utility endpoints. Cloudflare Pages Functions preserve these public URLs without separate deployment rewrites.
 import aiCases from "./_lib/ai-cases.js";
 import imageProxy from "./_lib/image-proxy.js";
 import driveNotes from "./_lib/drive-notes.js";
