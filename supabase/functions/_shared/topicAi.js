@@ -366,7 +366,8 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
           }),
         });
         if (!response.ok) {
-          lastError = Object.assign(new Error(`Gemini review failed (${response.status}).`), { status: response.status });
+          const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
+          lastError = Object.assign(new Error(`Gemini review failed (${response.status})${detail ? ": " + detail : "."}`), { status: response.status });
           if (response.status === 429) { coolProviderKey("gemini", key, 60_000); break; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("gemini", key, 30 * 60_000); break; }
           continue;
@@ -417,7 +418,8 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
           }),
         });
         if (!response.ok) {
-          lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")."), { status: response.status });
+          const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
+          lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")" + (detail ? ": " + detail : ".")), { status: response.status });
           if (response.status === 429) { coolProviderKey("groq", key, 60_000); break; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("groq", key, 30 * 60_000); break; }
           continue;
