@@ -1,0 +1,42 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+
+const read = (path: string) => readFileSync(path, "utf8");
+
+describe("OmpathStudy publishing automation coverage", () => {
+  it("runs weekly exams for all six academic years", () => {
+    const workflow = read(".github/workflows/weekly-exams.yml");
+    expect(workflow).toContain('cron: "30 2 * * 1"');
+    expect(workflow).toContain("YEARS=(1 2 3 4 5 6)");
+    expect(workflow).toContain("[1-6]");
+    expect(workflow).not.toContain("071ae441-f79f-4205-b44f-ec618c9d0fc0");
+  });
+
+  it("generates missing senior-year notes and checks all-year coverage daily", () => {
+    const workflow = read(".github/workflows/topics-daily.yml");
+    expect(workflow).toContain("scripts/topics/generate-year-unit-notes.mjs");
+    expect(workflow).toContain("scripts/topics/check-year-coverage.mjs");
+    expect(read("api/_lib/topicMaintenance.js")).toContain('task === "year-unit-note"');
+    expect(read("api/_lib/topicMaintenance.js")).toContain('task === "year-coverage"');
+  });
+
+  it("sources daily games from the unit catalogue and rotates through Years 1–6", () => {
+    const maintenance = read("api/_lib/topicMaintenance.js");
+    const daily = read("scripts/zone/daily.mjs");
+    expect(maintenance).toContain("FROM public.units u JOIN public.academic_years ay");
+    expect(daily).toContain('[["quiz", 1], ["quiz", 2], ["case", 3], ["case", 4], ["drug", 5], ["drug", 6]]');
+  });
+
+  it("routes the scheduled blog queue and restricts manual repair to paid access", () => {
+    const dispatcher = read("api/neon-functions.js");
+    const queue = read("api/_lib/blogPolishQueue.js");
+    const repair = read("api/_lib/blogPolish.js");
+    const page = read("src/pages/BlogPost.tsx");
+    expect(dispatcher).toContain('if (name === "blog-polish-queue") return blogPolishQueue(req, res);');
+    expect(queue).toContain("isTrustedBlogWorkflow");
+    expect(repair).toContain("public.access_grants");
+    expect(repair).toContain('feature: workflow ? "" : "ai_page_fix"');
+    expect(page).toContain("Fix page");
+    expect(page).toContain("access.hasPass || isAdmin");
+  });
+});
