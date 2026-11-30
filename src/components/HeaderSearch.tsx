@@ -12,8 +12,9 @@ export default function HeaderSearch({ variant = "desktop", onNavigate }: Header
 
   if (variant === "desktop") {
     return (
-      <button type="button" onClick={open} aria-label="Search notes, files and outlines (Ctrl K)" title="Search (Ctrl K)" className="flex h-9 w-9 shrink-0 items-center justify-center gap-2 rounded-lg bg-white/10 text-white/85 transition-colors hover:bg-white/20 sm:w-auto sm:px-2.5">
+      <button type="button" onClick={open} aria-label="Search notes, files and outlines (Ctrl K)" title="Search (Ctrl K)" className="flex h-9 shrink-0 items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 text-white/90 shadow-sm transition-colors hover:border-white/35 hover:bg-white/20">
         <Search className="h-4 w-4" aria-hidden="true" />
+        <span className="text-xs font-semibold">Search</span>
         <kbd className="hidden rounded border border-white/25 px-1 text-[9px] font-semibold text-white/60 xl:block">Ctrl K</kbd>
       </button>
     );

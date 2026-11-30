@@ -38,6 +38,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { getArticleBySlugOrId, getPublishedArticleSummaries, getRelatedContent, getCategoryDisplayName, getYearFromCategory, buildBlogPath, buildMcqPath, buildFlashcardPath, type Article } from "@/lib/store";
 import { extractFirstImageFromContent, SITE_URL, stripRichText, readableSummary, updateMetaTags } from "@/lib/seo";
 import { isGenericThumbnail, useTopicThumbnail, useTopicThumbnailInfo } from "@/lib/topicThumbnail";
+import { useWebMedia } from "@/lib/webMedia";
 import NoteTopics from "@/components/NoteTopics";
 import TopicGame from "@/components/TopicGame";
 import { KeywordLinkProvider, useKeywordLinks, linkifyText } from "@/lib/keyword-link";
@@ -1440,6 +1441,42 @@ function SidebarToc({ items, activeId }: { items: TocItem[]; activeId: string })
   );
 }
 
+
+/** Adds relevant, openly licensed clinical visuals to medical notes that do not already contain the same image. */
+function ArticleVisualReferences({ title, content, enabled }: { title: string; content: string; enabled: boolean }) {
+  const media = useWebMedia(title, [], enabled);
+  const embedded = [...content.matchAll(/!\[[^\]]*\]\(([^)]+)\)|<img[^>]+src=["']([^"']+)["']/gi)]
+    .map((m) => (m[1] || m[2] || "").toLowerCase());
+  const pictures = [ ...(media?.hero ? [media.hero] : []), ...(media?.more ?? []) ]
+    .filter((image) => {
+      const refs = [image.u, image.full].map((url) => decodeURIComponent(url.split("/").pop()?.split("?")[0] ?? "").toLowerCase()).filter(Boolean);
+      return !embedded.some((src) => refs.some((ref) => src.includes(ref)));
+    })
+    .slice(0, 4);
+  if (!pictures.length) return null;
+  return (
+    <section className="not-prose my-10 rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Clinical visual references for ${title}`}>
+      <div className="mb-4">
+        <h2 className="font-serif text-xl font-bold text-foreground">Visual references</h2>
+        <p className="mt-1 text-xs text-muted-foreground">Clinical images and diagrams to support this topic.</p>
+      </div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        {pictures.map((image) => (
+          <figure key={image.full} className="min-w-0 overflow-hidden rounded-xl border border-border bg-background">
+            <a href={image.page} target="_blank" rel="noreferrer" className="block bg-white p-2">
+              <img src={image.u} alt={image.title || title} loading="lazy" decoding="async" className="mx-auto max-h-72 w-full object-contain" />
+            </a>
+            <figcaption className="border-t border-border px-3 py-2">
+              <p className="text-sm font-semibold text-foreground">{image.title}</p>
+              <a href={image.page} target="_blank" rel="noreferrer" className="mt-1 block text-[10px] text-muted-foreground underline underline-offset-2">{image.credit} · {image.licence}</a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 /* ─── Main BlogPost component ─── */
 export default function BlogPost() {
   const { slug } = useParams();
@@ -2279,6 +2316,8 @@ export default function BlogPost() {
                   : <ArticleContent content={quickView && canCondense(article) ? condenseNote(article.content) : article.content} articleId={article.id} category={article.category || ""} title={article.title || ""} contentKind={article.content_kind || ""} />}
               </KeywordLinkProvider>
             </div>
+
+            {!slideDeck && <ArticleVisualReferences title={article.title || ""} content={article.content || ""} enabled={!isPaperTitle(article.title || "") && !/(?:past paper|question paper|mcq bank|exam paper)/i.test(article.title || "")} />}
 
             {!slideDeck && (
               <>

@@ -15,6 +15,69 @@ const LIMIT = 30;
 const GUEST_HOURLY_LIMIT = 5;
 const GUEST_DAILY_LIMIT = 15;
 
+const OPEN_IMAGE_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
+const CLINICAL_IMAGE = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
+const stripMetadata = (value) => String(value || "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&#039;|&quot;/g, "'").replace(/\s+/g, " ").trim().slice(0, 180);
+
+/** Resolve open-licence Commons images before a newly generated topic page is saved. */
+async function findTopicVisuals(name) {
+  try {
+    const api = "https://commons.wikimedia.org/w/api.php";
+    const search = new URLSearchParams({ action: "query", format: "json", origin: "*", list: "search", srnamespace: "6", srsearch: name + " medical", srlimit: "24" });
+    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(4000), headers: { "User-Agent": "OmpathStudy/1.0 (https://ompathstudy.com)" } });
+    if (!foundResponse.ok) return [];
+    const found = await foundResponse.json();
+    const titles = (found?.query?.search || []).map((item) => item.title).filter((title) => !/logo|icon|flag|map|poster|cover|book|journal|group|building|portrait|military/i.test(title)).slice(0, 24);
+    if (!titles.length) return [];
+    const infoQuery = new URLSearchParams({ action: "query", format: "json", origin: "*", titles: titles.join("|"), prop: "imageinfo", iiprop: "url|extmetadata|size|mime", iiurlwidth: "900", iiextmetadatafilter: "LicenseShortName|Artist|ImageDescription" });
+    const infoResponse = await fetch(api + "?" + infoQuery, { signal: AbortSignal.timeout(7000) });
+    if (!infoResponse.ok) return [];
+    const info = await infoResponse.json();
+    const visuals = [];
+    const seen = new Set();
+    for (const file of Object.values(info?.query?.pages || {})) {
+      const image = file?.imageinfo?.[0];
+      if (!image || !/^image\/(jpeg|png|svg\+xml)$/i.test(image.mime || "") || image.width < 300 || image.height < 200) continue;
+      const licence = stripMetadata(image.extmetadata?.LicenseShortName?.value);
+      if (!OPEN_IMAGE_LICENCE.test(licence)) continue;
+      const title = stripMetadata(image.extmetadata?.ImageDescription?.value) || String(file.title || "").replace(/^File:/, "").replace(/\.[a-z0-9]+$/i, "").replace(/_/g, " ");
+      if (!CLINICAL_IMAGE.test(title + " " + file.title) || /army|navy|military|ceremony|building|campus|staff|team|portrait/i.test(title + " " + file.title)) continue;
+      const u = image.thumburl || image.url;
+      const full = image.url;
+      const page = image.descriptionurl;
+      try {
+        if (new URL(u).protocol !== "https:" || new URL(u).hostname !== "upload.wikimedia.org" || new URL(full).protocol !== "https:" || new URL(full).hostname !== "upload.wikimedia.org" || new URL(page).protocol !== "https:" || new URL(page).hostname !== "commons.wikimedia.org") continue;
+      } catch { continue; }
+      if (seen.has(full)) continue;
+      seen.add(full);
+      visuals.push({ u, full, title, credit: stripMetadata(image.extmetadata?.Artist?.value) || "Creator not listed", licence, page });
+      if (visuals.length >= 13) break;
+    }
+    return visuals;
+  } catch {
+    // Image lookup is additive: a Commons outage must never prevent a valid topic from publishing.
+    return [];
+  }
+}
+
+function safeTopicVisuals(visuals) {
+  if (visuals === undefined) return true;
+  if (!Array.isArray(visuals) || visuals.length > 13) return false;
+  return visuals.every((image) => {
+    if (!image || typeof image !== "object"
+      || Object.keys(image).some((key) => !["u", "full", "title", "credit", "licence", "page"].includes(key))
+      || !String(image.title || "").trim() || String(image.title).length > 180
+      || !String(image.credit || "").trim() || String(image.credit).length > 100
+      || !OPEN_IMAGE_LICENCE.test(String(image.licence || ""))) return false;
+    try {
+      const thumb = new URL(image.u), full = new URL(image.full), page = new URL(image.page);
+      return thumb.protocol === "https:" && thumb.hostname === "upload.wikimedia.org"
+        && full.protocol === "https:" && full.hostname === "upload.wikimedia.org"
+        && page.protocol === "https:" && page.hostname === "commons.wikimedia.org";
+    } catch { return false; }
+  });
+}
+
 function bearer(req) {
   return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
 }
@@ -42,9 +105,10 @@ function safeTopicPage(page) {
   if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
     || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 3
     || !Array.isArray(page.exam) || page.exam.length < 8 || String(page.summary || "").length < 100
-    || JSON.stringify(page).length > 60000) return false;
-  const serial = JSON.stringify(page);
-  return !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
+    || !safeTopicVisuals(page.visuals)) return false;
+  const { visuals: _visuals, ...textPage } = page;
+  const serial = JSON.stringify(textPage);
+  return serial.length <= 60000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
     || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
 function safeDeep(deep) {
@@ -167,7 +231,14 @@ export default async function handler(req, res) {
     }
 
     if (data.status === "published" && data.saved) return res.status(200).json(data);
-    if (data.status !== "generated" || !safeTopicPage(data.page)) {
+    if (data.status !== "generated" || !data.page || data.page.medical !== true) {
+      if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      return res.status(502).json({ status: "failed", reason: "topic_validation" });
+    }
+    // Attach licensed visual references before persistence; lookup failures never block publication.
+    const visuals = await findTopicVisuals(name);
+    if (visuals.length) data.page.visuals = visuals;
+    if (!safeTopicPage(data.page)) {
       if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(502).json({ status: "failed", reason: "topic_validation" });
     }

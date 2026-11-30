@@ -1,5 +1,4 @@
-// Free pictures for a topic page, found online when a reader opens it: the lead picture of the Wikipedia article (with its short
-// description) plus a few more figures from that article, all from Wikimedia Commons with their licence and author shown.
+// Openly licensed clinical visuals for topic and article pages. Only Commons files with verified licence metadata are displayed.
 // No AI and no cost. Results are remembered on the device for a month, and nothing here may break the page: every failure returns null.
 import { useEffect, useState } from "react";
 
@@ -7,14 +6,14 @@ export interface WebImage { u: string; full: string; title: string; credit: stri
 export interface WebMedia { title: string; description: string; extract: string; intro: string; sections: { h: string; p: string[] }[]; url: string; hero: WebImage | null; more: WebImage[] }
 
 const API = "https://en.wikipedia.org/w/api.php";
-const CACHE = "ompath_webmedia_v5";
+const CACHE = "ompath_webmedia_v6";
 const DAY = 86_400_000;
 const SKIP_FILE = /icon|logo|symbol|ambox|flag|commons-|wikidata|wikiquote|wiktionary|edit-|stub|portal|question|disambig|padlock|folder|nuvola|crystal|office-book|speaker|loudspeaker|button|arrow|red_pencil|merge|increase|decrease|steady|pictogram|map_of|\.ogg|\.ogv|\.webm|\.tif|\.pdf/i;
 // a picture found by searching must look clinical, and must not be about the military, buildings, ceremonies or groups of people
 const NOT_CLINICAL = /air force|army|navy|military|squadron|\bbase\b|troops?|soldier|veteran|ceremon|ribbon|opening of|celebrat|\bgroup\b|staff|team|building|campus|hospital (entrance|exterior)|facility|award|graduat|portrait|president|general\b|colonel|captain/i;
-const CLINICAL = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
+const CLINICAL = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
 const clinicalPic = (t: string, file: string) => !NOT_CLINICAL.test(`${t} ${file}`) && CLINICAL.test(`${t} ${file}`);
-const OK_LICENCE = /^(cc[- ]|public domain|pd|attribution|gfdl)/i;
+const OK_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
 
 const strip = (h: string) => h.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#039;|&quot;/g, "'").replace(/\s+/g, " ").trim();
 
@@ -83,7 +82,7 @@ async function describeFiles(titles: string[]): Promise<WebImage[]> {
     const licence = strip(i.extmetadata?.LicenseShortName?.value ?? "");
     if (!OK_LICENCE.test(licence)) continue;
     const title = strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ");
-    out.push({ u: i.thumburl ?? i.url, full: i.url, title: title.slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Wikimedia Commons").slice(0, 80), licence, page: i.descriptionurl });
+    out.push({ u: i.thumburl ?? i.url, full: i.url, title: title.slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Creator not listed").slice(0, 80), licence, page: i.descriptionurl });
   }
   return out;
 }
@@ -115,10 +114,9 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
       // Wikipedia reuses stock pictures of neighbouring conditions; keep those only when the file name mentions this topic
       const files = (first?.images ?? []).map((x) => x.title).filter((t) => !SKIP_FILE.test(t) && (!/blausen|medical gallery/i.test(t) || words.some((w) => t.toLowerCase().includes(w))));
       const lead = article.original?.source ? article.original.source.split("/").pop() : "";
-      const gallery = (await describeFiles(files.slice(0, 14)).catch(() => [])).filter((g) => !NOT_CLINICAL.test(`${g.title} ${g.u}`));
-      const heroSrc = article.thumbnail?.source ?? null;
+      const gallery = (await describeFiles(files.slice(0, 30)).catch(() => [])).filter((g) => clinicalPic(g.title, g.u));
       const heroFile = gallery.find((g) => lead && decodeURIComponent(g.full).includes(decodeURIComponent(lead)));
-      const hero: WebImage | null = heroFile ?? (heroSrc ? { u: heroSrc, full: article.original?.source ?? heroSrc, title: article.title, credit: "", licence: "free licence", page: article.fullurl ?? "https://commons.wikimedia.org" } : null);
+      const hero: WebImage | null = heroFile ?? gallery[0] ?? null;
       result = {
         title: article.title,
         description: article.description ?? "",
@@ -127,10 +125,11 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         sections,
         url: article.fullurl ?? `https://en.wikipedia.org/wiki/${encodeURIComponent(article.title)}`,
         hero,
-        more: gallery.filter((g) => g.full !== hero?.full).slice(0, 6),
+        more: gallery.filter((g) => g.full !== hero?.full).slice(0, 12),
       };
-    } else {
-      // no Wikipedia article: search Wikimedia Commons directly so the page is never without pictures
+    }
+    if (!result?.hero || result.more.length < 3) {
+      // Search Commons directly as a supplement when the article has too few suitable clinical images.
       const q = new URLSearchParams({ action: "query", format: "json", origin: "*", list: "search", srnamespace: "6", srsearch: `${names[0]} medical`, srlimit: "12" });
       const found = await json<{ query?: { search?: { title: string }[] } }>(`https://commons.wikimedia.org/w/api.php?${q}`).catch(() => null);
       const subjectWords = names[0].toLowerCase().split(/\W+/).filter((w) => w.length >= 4);
@@ -144,10 +143,24 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         const i = p.imageinfo?.[0];
         const licence = strip(i?.extmetadata?.LicenseShortName?.value ?? "");
         if (!i || !/^image\/(jpeg|png)/.test(i.mime ?? "") || i.width < 300 || !OK_LICENCE.test(licence)) continue;
-        pics.push({ u: i.thumburl ?? i.url, full: i.url, title: (strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ")).slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Wikimedia Commons").slice(0, 80), licence, page: i.descriptionurl });
+        pics.push({ u: i.thumburl ?? i.url, full: i.url, title: (strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ")).slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Creator not listed").slice(0, 80), licence, page: i.descriptionurl });
       }
       const clinical = pics.filter((p) => clinicalPic(p.title, p.u));
-      if (clinical.length) result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 7) };
+      if (clinical.length) {
+        if (result) {
+          const existing = [ ...(result.hero ? [result.hero] : []), ...result.more ];
+          const known = new Set(existing.map((image) => image.full));
+          const extra = clinical.filter((image) => !known.has(image.full));
+          const hero = result.hero ?? clinical[0];
+          result = {
+            ...result,
+            hero,
+            more: [ ...result.more, ...extra ].filter((image) => image.full !== hero.full).slice(0, 12),
+          };
+        } else {
+          result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 13) };
+        }
+      }
     }
   } catch { result = null; }
 

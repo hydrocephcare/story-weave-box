@@ -155,9 +155,9 @@ export default function Index() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                navigate(query.trim() ? `/blog?q=${encodeURIComponent(query.trim())}` : "/blog");
+                navigate(query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search");
               }}
-              className="mt-7 flex overflow-hidden rounded-xl bg-white shadow-lg shadow-black/20"
+              className="mt-7 flex min-h-14 overflow-hidden rounded-2xl bg-white shadow-lg shadow-black/20 ring-1 ring-white/20 transition focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
             >
               <span className="flex items-center pl-4 text-muted-foreground"><Search className="h-4 w-4" /></span>
               <input
@@ -165,10 +165,10 @@ export default function Index() {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search a topic — e.g. atherosclerosis, TB drugs…"
                 aria-label="Search study notes"
-                className="min-w-0 flex-1 bg-transparent px-3 py-3.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
+                className="min-w-0 flex-1 bg-transparent px-3 py-4 text-[15px] text-foreground placeholder:text-muted-foreground focus:outline-none"
               />
-              <button type="submit" className="bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90">
-                Search
+              <button type="submit" className="inline-flex items-center gap-2 bg-primary px-5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90">
+                Search <ArrowRight className="h-4 w-4" aria-hidden />
               </button>
             </form>
 
