@@ -15,7 +15,37 @@ const words = (t: string) => [...new Set(t.toLowerCase().replace(/[^a-z0-9\s-]/g
 const strip = (h: string) => String(h || "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#0?39;|&quot;/g, "'").replace(/\s+/g, " ").trim();
 const FREE = /^(cc[- ]|public domain|pd[- ]|attribution|cc0|gfdl)/i;
 
-interface Pic { url: string; title: string; about: string; credit: string; licence: string; w: number }
+interface Pic { url: string; title: string; about: string; credit: string; licence: string; page: string; w: number }
+
+
+/** Verify a Wikipedia lead-image URL against Commons metadata before reuse; Commons URLs alone do not replace attribution. */
+async function commonsDetails(rawUrl: string): Promise<{ url: string; full: string; title: string; credit: string; licence: string; page: string } | null> {
+  try {
+    const path = decodeURIComponent(new URL(rawUrl).pathname);
+    const parts = path.split("/");
+    const thumb = parts.indexOf("thumb");
+    const filename = (thumb >= 0 ? parts[thumb + 2] : parts[parts.length - 1])?.replace(/_/g, " ");
+    if (!filename) return null;
+    const p = new URLSearchParams({ action: "query", format: "json", titles: `File:${filename}`, prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiurlwidth: "900", iiextmetadatafilter: "ImageDescription|Artist|LicenseShortName" });
+    const r = await fetch(`https://commons.wikimedia.org/w/api.php?${p}`, { headers: { "User-Agent": "OmpathStudy/1.0 (https://www.ompathstudy.com)" } });
+    if (!r.ok) return null;
+    const pages = Object.values(((await r.json())?.query?.pages ?? {}) as Record<string, any>);
+    const info = (pages[0] as any)?.imageinfo?.[0];
+    if (!info || !/^image\/(jpeg|png|svg)/.test(info.mime || "") || (info.width || 0) < 300) return null;
+    const licence = strip(info.extmetadata?.LicenseShortName?.value);
+    if (!FREE.test(licence)) return null;
+    const url = String(info.thumburl || info.url || "");
+    const full = String(info.url || "");
+    const page = String(info.descriptionurl || "");
+    if (!/^https:\/\/upload\.wikimedia\.org\//.test(url) || !/^https:\/\/upload\.wikimedia\.org\//.test(full) || !/^https:\/\/commons\.wikimedia\.org\//.test(page)) return null;
+    return {
+      url, full,
+      title: strip(info.extmetadata?.ImageDescription?.value) || filename,
+      credit: strip(info.extmetadata?.Artist?.value).slice(0, 50) || "Creator not listed",
+      licence, page,
+    };
+  } catch { return null; }
+}
 
 async function commons(query: string): Promise<Pic[]> {
   const p = new URLSearchParams({ action: "query", format: "json", generator: "search", gsrnamespace: "6", gsrlimit: "14", gsrsearch: `${query} filetype:bitmap|drawing`, prop: "imageinfo", iiprop: "url|extmetadata|mime|size", iiurlwidth: "900", iiextmetadatafilter: "ImageDescription|Artist|LicenseShortName|ObjectName" });
@@ -33,7 +63,7 @@ async function commons(query: string): Promise<Pic[]> {
     const title = String(pg.title || "").replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ");
     const about = strip(m.ImageDescription?.value).slice(0, 220);
     if (BAD.test(`${title} ${about}`)) continue;
-    out.push({ url, title, about, credit: strip(m.Artist?.value).slice(0, 50) || "Wikimedia Commons", licence: lic, w: info.width || 0 });
+    out.push({ url, title, about, credit: strip(m.Artist?.value).slice(0, 50) || "Creator not listed", licence: lic, page: String(info.descriptionurl || ""), w: info.width || 0 });
   }
   return out;
 }
@@ -56,7 +86,7 @@ async function wikiLead(subject: string, keys: string[]): Promise<{ url: string;
     if (!keys.length || !(keys.every((k) => t.includes(k)) || (longest && longest.length >= 7 && t.includes(longest)))) continue;
     const desc = String(pg.terms?.description?.[0] || "");
     if (!MEDICAL.test(desc)) continue;
-    return { url, title, caption: `${title} · Image from the Wikipedia article, Wikimedia Commons`.replace(/[\[\]()\n]/g, " ") };
+    return { url, title, caption: title };
   }
   return null;
 }
@@ -221,9 +251,9 @@ serve(async (req) => {
       }
     } catch (e) { trace.push(`exact pass failed ${String(e).slice(0, 60)}`); }
     let tries = 0;
-    for (const sec of heads.slice(0, picked.length >= 3 ? 0 : 16)) {
+    for (const sec of heads.slice(0, picked.length >= 6 ? 0 : 24)) {
       if (tries++ >= 12) break;
-      if (picked.length >= 5) break;
+      if (picked.length >= 8) break;
       const secKeys = sec.keys.length > 2 ? [...sec.keys].sort((x, y) => y.length - x.length).slice(0, 2) : sec.keys; // a long heading is searched by its two most specific words
       const q = secKeys.join(" ");
       const cands = (await commons(q)).filter((c, k, arr) => arr.findIndex((x) => imageKey(x.url) === imageKey(c.url)) === k && !used.has(imageKey(c.url)));
