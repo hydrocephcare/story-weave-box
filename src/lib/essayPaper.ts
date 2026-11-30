@@ -2,8 +2,8 @@ export type SaqItem = { n: string; stem: string; answer: string };
 
 export function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
   const lines = content.replace(/\r\n/g, "\n").split("\n");
-  const questionHeading = /^#{1,6}\s+Question\s+(\d+)\s*(?:[—-]\s*(.+?))?\s*$/i;
-  const answerHeading = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*$/i;
+  const questionHeading = /^#{1,6}\s+Question\s+(\d+)\s*(?:[.．—-]\s*(.+?))?\s*$/i;
+  const answerHeading = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*(?:[—-]\s*.+)?\s*[:：]?\s*$/i;
   const answerLabel = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*/i;
   const paperHeadings = lines.map((line, index) => {
     const match = line.trim().match(questionHeading);

@@ -53,7 +53,9 @@ export default function StaticNotePage() {
 function StaticNoteView() {
   const { slug = "" } = useParams();
   const note = findStaticNote(slug);
-  useReadLog(note?.title, note?.paper ? undefined : note?.slug);
+  // CAT revision notes use the same paper layout even when they have no sitting/scan metadata.
+  const isPaperLayout = Boolean(note?.paper || /CAT revision/i.test(note?.group || ""));
+  useReadLog(note?.title, isPaperLayout ? undefined : note?.slug);
   const location = useLocation();
   const navigate = useNavigate();
   const navType = useNavigationType();
@@ -114,7 +116,7 @@ function StaticNoteView() {
   useEffect(() => { void pullProgress(railUser?.id).then(() => setDoneTick((n) => n + 1)); }, [railUser?.id]);
   const [fontStep, setFontStep] = useState(() => { try { return Number(localStorage.getItem("ompath_note_font") ?? 0) || 0; } catch { return 0; } });
   useEffect(() => { try { localStorage.setItem("ompath_note_font", String(fontStep)); } catch { /* ignore */ } }, [fontStep]);
-  useEffect(() => { if (!note || note.paper || !parsed) return; const t = window.setTimeout(() => { savePlace(railUser?.id, { slug: note.slug, title: note.title, progress: spy.progress }); pushProgress(railUser?.id, note.slug, { progress: spy.progress, finished }); }, 600); return () => window.clearTimeout(t); }, [spy.progress, note, parsed, railUser?.id]);
+  useEffect(() => { if (!note || isPaperLayout || !parsed) return; const t = window.setTimeout(() => { savePlace(railUser?.id, { slug: note.slug, title: note.title, progress: spy.progress }); pushProgress(railUser?.id, note.slug, { progress: spy.progress, finished }); }, 600); return () => window.clearTimeout(t); }, [spy.progress, note, parsed, railUser?.id]);
   const imedTopic = note ? topicForNote(note.slug) : null;
   const finishedKey = `ompath_note_done_${railUser?.id ?? "guest"}`;
   const finished = (() => { void doneTick; try { if (imedTopic && doneTopics(railUser?.id).has(imedTopic.topic.id)) return true; return (JSON.parse(localStorage.getItem(finishedKey) ?? "[]") as string[]).includes(note?.slug ?? ""); } catch { return false; } })();
@@ -131,7 +133,7 @@ function StaticNoteView() {
   };
   const saved = (() => { void savedTick; return note ? isSaved(railUser?.id, note.slug) : false; })();
   useEffect(() => {
-    if (!note || note.paper || !parsed) return;
+    if (!note || isPaperLayout || !parsed) return;
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
       if (e.ctrlKey || e.metaKey || e.altKey || (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable))) return;
@@ -186,9 +188,9 @@ function StaticNoteView() {
   };
 
   return (
-    <div data-ad-anchor className={`w-full min-w-0 overflow-x-clip ${note.paper ? "mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-10" : "pb-16"}`}>
+    <div data-ad-anchor className={`w-full min-w-0 overflow-x-clip ${isPaperLayout ? "mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-10" : "pb-16"}`}>
       <SideAds title={note.title} />
-      {note.paper ? (
+      {isPaperLayout ? (
         <>
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-xs font-semibold text-muted-foreground print:hidden">
         <Link to="/" className="hover:text-primary">Home</Link> ›
@@ -199,8 +201,8 @@ function StaticNoteView() {
         <HeroAurora about={`${note.unit} ${note.title}`} year={note.year} />
         <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Year {note.year} · {note.unit}</p>
         {note.series && <div className="mt-2 flex flex-wrap items-center gap-2"><span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-primary">{note.series}</span>{note.week && <span className="inline-flex rounded-full border border-border bg-card px-3 py-1 text-[11px] font-bold text-foreground">{note.week}</span>}{(note.slug === "paediatrics-history-taking-and-examination" || note.slug === "paediatrics-growth-and-development") && <Link to={note.slug === "paediatrics-history-taking-and-examination" ? "/course-outlines/paediatrics#pd-t1-01" : "/course-outlines/paediatrics#pd-t1-02"} className="text-xs font-bold text-primary hover:underline">View course outline ↗</Link>}</div>}
-        <h1 className={`mt-1 font-serif font-bold leading-tight text-foreground ${note.paper ? "text-3xl sm:text-4xl" : "text-4xl sm:text-5xl"}`}>{note.title}</h1>
-        {!note.paper && <p className="mt-2 text-sm font-semibold text-muted-foreground">{note.group ?? note.unit}{text ? ` · ${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read` : ""}{parsed && parsed.headings.length ? ` · ${parsed.headings.length} sections` : ""}</p>}
+        <h1 className={`mt-1 font-serif font-bold leading-tight text-foreground ${isPaperLayout ? "text-3xl sm:text-4xl" : "text-4xl sm:text-5xl"}`}>{note.title}</h1>
+        {!isPaperLayout && <p className="mt-2 text-sm font-semibold text-muted-foreground">{note.group ?? note.unit}{text ? ` · ${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read` : ""}{parsed && parsed.headings.length ? ` · ${parsed.headings.length} sections` : ""}</p>}
         <p className="mt-2 text-sm text-muted-foreground">Updated {new Date(note.updated).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}</p>
         {(contentMarks as { notes: Record<string, string> }).notes[note.slug] && <p data-testid="checked-badge" title={`Cross-checked by a second AI on ${new Date((contentMarks as { notes: Record<string, string> }).notes[note.slug]).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}. Not a doctor’s review.`} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300"><BadgeCheck className="h-4 w-4" aria-hidden /> Cross-checked</p>}
         <button type="button" onClick={() => window.print()} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-1.5 text-xs font-bold text-muted-foreground hover:border-primary/50 hover:text-primary print:hidden"><Printer className="h-3.5 w-3.5" /> Print or save as PDF</button>
@@ -226,7 +228,7 @@ function StaticNoteView() {
         </header>
       )}
 
-      <div className={note.paper ? "" : "mx-auto max-w-6xl px-5 pt-10"}>
+      <div className={isPaperLayout ? "" : "mx-auto max-w-6xl px-5 pt-10"}>
 
       <div className={railOn ? "lg:grid lg:grid-cols-[15rem_minmax(0,52rem)] lg:gap-8" : ""}>
         {railOn && parsed && (
@@ -269,10 +271,10 @@ function StaticNoteView() {
         )}
       {quick && <QuickSummaryDialog summary={quick} />}
 
-      {!note.paper && <PageSummary id={`n:${note.slug}`} className="mt-5" />}
-      {!note.paper && <ArticleCompletionQuiz articleId={note.slug} title={note.title} category={`Year ${note.year}: ${note.unit}`} />}
-      {!note.paper && <OutlineLine title={note.title} year={note.year} unit={note.unit} className="mt-4" />}
-      {!note.paper && <NoteOutlineBox note={note} />}
+      {!isPaperLayout && <PageSummary id={`n:${note.slug}`} className="mt-5" />}
+      {!isPaperLayout && <ArticleCompletionQuiz articleId={note.slug} title={note.title} category={`Year ${note.year}: ${note.unit}`} />}
+      {!isPaperLayout && <OutlineLine title={note.title} year={note.year} unit={note.unit} className="mt-4" />}
+      {!isPaperLayout && <NoteOutlineBox note={note} />}
 
       {note.paper && (
         <aside aria-label="Past paper" className="mt-4 rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm print:hidden">
@@ -309,20 +311,20 @@ function StaticNoteView() {
             </nav>
           )}
 
-          {!note.paper && <PharmacologyConnections ids={linked.ids} conditionIds={note.condition ? [note.condition] : []} leave={leave} className="mt-4" />}
+          {!isPaperLayout && <PharmacologyConnections ids={linked.ids} conditionIds={note.condition ? [note.condition] : []} leave={leave} className="mt-4" />}
 
-          {note.paper && text ? <PaperBody text={text} onClick={onBodyClick} /> : (
+          {isPaperLayout && text ? <PaperBody text={text} onClick={onBodyClick} /> : (
             <>
-            {examMode && !note.paper && (
+            {examMode && !isPaperLayout && (
               <div role="status" className="mt-6 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2.5 text-sm"><span><b>Exam mode.</b> Showing the {examOnly(linked.html).match(/<h2[\s>]/g)?.length ?? 0} sections examiners draw on, out of {examSectionCount(linked.html)}.</span><button type="button" onClick={() => setExamMode(false)} className="font-bold text-primary hover:underline">Show everything</button></div>
             )}
-            <article style={note.paper ? undefined : { fontSize: `${1 + fontStep * 0.0625}em` }} className={`note-body mt-6 ${note.paper ? "" : "note-topic"}`} onClick={onBodyClick} onKeyDown={(e) => { if ((e.key === "Enter" || e.key === " ") && pickOption(e.target as HTMLElement)) e.preventDefault(); }} dangerouslySetInnerHTML={{ __html: note.paper ? linked.html : hideAnswers(examMode ? examOnly(linked.html) : linked.html) }} />
+            <article style={isPaperLayout ? undefined : { fontSize: `${1 + fontStep * 0.0625}em` }} className={`note-body mt-6 ${isPaperLayout ? "" : "note-topic"}`} onClick={onBodyClick} onKeyDown={(e) => { if ((e.key === "Enter" || e.key === " ") && pickOption(e.target as HTMLElement)) e.preventDefault(); }} dangerouslySetInnerHTML={{ __html: isPaperLayout ? linked.html : hideAnswers(examMode ? examOnly(linked.html) : linked.html) }} />
             </>
           )}
-          {!note.paper && <ImedLinks slug={note.slug} />}
-          {!note.paper && <NoteNavCards slug={note.slug} />}
-          {!note.paper && <MyNotesBox title={note.title} />}
-          {!note.paper && <NoteComments slug={note.slug} title={note.title} />}
+          {!isPaperLayout && <ImedLinks slug={note.slug} />}
+          {!isPaperLayout && <NoteNavCards slug={note.slug} />}
+          {!isPaperLayout && <MyNotesBox title={note.title} />}
+          {!isPaperLayout && <NoteComments slug={note.slug} title={note.title} />}
 
           <div className="print:hidden"><ContentCredit /></div>
 
