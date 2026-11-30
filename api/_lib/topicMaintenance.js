@@ -232,7 +232,7 @@ ${context}`;
          tags,unit_id,content_type,content_kind,verification_status,completeness_status,
          reviewed_at,source_type,source_reference,confidence_score,requires_review,is_raw)
         SELECT ${title},${content},${category},true,${originalNotes},${slug},${title},${metaDescription},now(),
-          ARRAY[${"Year " + unit.year_number},${unit.name},"clinical revision"],${unit.id}::uuid,
+          ARRAY[${"Year " + unit.year_number},${unit.name},${"clinical revision"}],${unit.id}::uuid,
           'Medical Notes','study_note','verified','complete',now(),'ai_generated',${String(unit.id)},0.95,false,false
         WHERE NOT EXISTS (SELECT 1 FROM public.articles WHERE published=true AND deleted_at IS NULL AND (unit_id=${unit.id}::uuid OR category=${category}))
         RETURNING id,slug`;
