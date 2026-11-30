@@ -1,0 +1,73 @@
+import { describe, expect, it } from "vitest";
+import { askGeminiModel, askGroqModel, parseProviderKeys } from "../../supabase/functions/_shared/topicAi.js";
+
+const json = (body: unknown, status = 200) =>
+  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+
+describe("AI provider key rotation and cross-provider recovery", () => {
+  it("parses and deduplicates comma-separated, whitespace-separated and JSON-array key lists", () => {
+    expect(parseProviderKeys('["g-a","g-b"]', "g-b", "g-c, g-d")).toEqual([
+      "g-a", "g-b", "g-c", "g-d",
+    ]);
+  });
+
+  it("tries every Groq key before falling back to Gemini", async () => {
+    const triedGroq: string[] = [];
+    const fetchImpl = async (url: string | URL, init?: RequestInit) => {
+      const target = String(url);
+      if (target.includes("api.groq.com")) {
+        triedGroq.push(String((init?.headers as Record<string, string>)?.Authorization || ""));
+        return json({ error: { message: "rate limit" } }, 429);
+      }
+      if (target.includes("generativelanguage.googleapis.com")) {
+        return json({ candidates: [{ content: { parts: [{ text: "reviewed fallback" }] } }] });
+      }
+      throw new Error("Unexpected provider URL: " + target);
+    };
+    const result = await askGroqModel("test prompt", {
+      env: {
+        GROQ_API_KEYS: "groq-a,groq-b,groq-c",
+        GEMINI_API_KEYS: "gemini-a,gemini-b",
+        GROQ_MODELS: "test-groq-model",
+        GEMINI_MODELS: "test-gemini-model",
+      },
+      fetchImpl,
+      timeoutMs: 1000,
+    });
+    expect(triedGroq).toHaveLength(3);
+    expect(new Set(triedGroq)).toEqual(new Set(["Bearer groq-a", "Bearer groq-b", "Bearer groq-c"]));
+    expect(result.text).toBe("reviewed fallback");
+    expect(result.providerUsed).toBe("gemini");
+    expect(result.fallbackFrom).toBe("groq");
+  });
+
+  it("tries every Gemini key before falling back to Groq", async () => {
+    const triedGemini: string[] = [];
+    const fetchImpl = async (url: string | URL, init?: RequestInit) => {
+      const target = String(url);
+      if (target.includes("generativelanguage.googleapis.com")) {
+        triedGemini.push(String((init?.headers as Record<string, string>)?.["x-goog-api-key"] || ""));
+        return json({ error: { message: "quota exceeded" } }, 429);
+      }
+      if (target.includes("api.groq.com")) {
+        return json({ choices: [{ message: { content: "groq fallback" } }] });
+      }
+      throw new Error("Unexpected provider URL: " + target);
+    };
+    const result = await askGeminiModel("test prompt", {
+      env: {
+        GEMINI_API_KEYS: "gemini-c,gemini-d,gemini-e",
+        GROQ_API_KEYS: "groq-f,groq-g",
+        GEMINI_MODELS: "test-gemini-model",
+        GROQ_MODELS: "test-groq-model",
+      },
+      fetchImpl,
+      timeoutMs: 1000,
+    });
+    expect(triedGemini).toHaveLength(3);
+    expect(new Set(triedGemini)).toEqual(new Set(["gemini-c", "gemini-d", "gemini-e"]));
+    expect(result.text).toBe("groq fallback");
+    expect(result.providerUsed).toBe("groq");
+    expect(result.fallbackFrom).toBe("gemini");
+  });
+});
