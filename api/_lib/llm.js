@@ -1,12 +1,17 @@
 import { remoteProviderCall } from "../../supabase/functions/_shared/topicAi.js";
 // One place that talks to the AI providers for every admin tool. It tries several models on several keys, in an order that suits the job, retries when a provider
 // says "slow down", drops options a model rejects, and tells the caller WHY it failed (rate limit, missing key, refused) instead of a bare "busy".
-const list = (v) => {
-  const raw = String(v ?? "").trim();
+const list = (...values) => [...new Set(values.flatMap((value) => {
+  const raw = String(value ?? "").trim();
   if (!raw) return [];
-  try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return [...new Set(parsed.map((key) => String(key).trim()).filter(Boolean))]; } catch {}
-  return [...new Set(raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean))];
-};
+  try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.map((key) => String(key).trim()).filter(Boolean); } catch {}
+  return raw.split(/[\\s,;]+/).map((key) => key.trim()).filter(Boolean);
+}))];
+const keysFor = (provider) => list(
+  process.env[provider + "_API_KEYS"],
+  process.env[provider + "_API_KEY"],
+  ...Array.from({ length: 20 }, (_, i) => process.env[provider + "_API_KEY_" + (i + 2)])
+);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let turn = 0;
 // a model that just said "quota used up" (429) or "does not exist" (404) is skipped for a while, so one bad model does not slow every request
@@ -18,7 +23,7 @@ const GROQ_MODELS = () => list(process.env.GROQ_CHAT_MODELS || "openai/gpt-oss-1
 const GEMINI_MODELS = () => list(process.env.GEMINI_CHAT_MODELS || "gemini-3.8-flash,gemini-3.5-flash-lite,gemini-2.5-flash,gemini-2.5-flash-lite");
 
 async function viaGroq(msgs, opt, why) {
-  const keys = list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY); if (!keys.length) { why.push("no Groq key"); return null; }
+  const keys = keysFor("GROQ"); if (!keys.length) { why.push("no Groq key"); return null; }
   const start = turn++ % keys.length;
   const tooBig = new Set();   // a request that is too large for a model is too large on every key: do not repeat it
   const models = opt.fast ? ["openai/gpt-oss-20b", ...GROQ_MODELS().filter((m) => m !== "openai/gpt-oss-20b")] : GROQ_MODELS();
@@ -47,7 +52,7 @@ async function viaGrok(msgs, opt, why) {
     const remote = await remoteProviderCall("grok", remotePrompt, { env: opt.env || {}, timeoutMs: opt.timeoutMs || 55000, maxTokens: opt.maxTokens || 8000, plain: false, temperature: opt.temperature ?? 0.7 });
     if (remote?.text) return remote.text;
   } catch (error) { why.push("Supabase Grok gateway: " + String(error?.message || error).slice(0, 80)); }
-  const keys = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY);
+  const keys = keysFor("XAI");
   if (!keys.length) { why.push("no Grok (XAI) key"); return null; }
   const models = list(process.env.GROK_MODELS || process.env.XAI_MODELS || "grok-4.7");
   const start = turn++ % keys.length;
@@ -91,7 +96,7 @@ async function viaGemini(msgs, opt, why) {
     const remote = await remoteProviderCall("gemini", remotePrompt, { env: opt.env || {}, timeoutMs: opt.timeoutMs || 50000, maxTokens: opt.maxTokens || 8000, plain: false, temperature: opt.temperature ?? 0.3 });
     if (remote?.text) return remote.text;
   } catch (error) { why.push("Supabase Gemini gateway: " + String(error?.message || error).slice(0, 80)); }
-  const keys = list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY); if (!keys.length) { why.push("no Gemini key"); return null; }
+  const keys = keysFor("GEMINI"); if (!keys.length) { why.push("no Gemini key"); return null; }
   const system = msgs[0].content;
   const contents = msgs.slice(1).map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
   const start = turn++ % keys.length;
@@ -126,19 +131,31 @@ async function askSupabaseAI(msgs, opt) {
   return data.text;
 }
 export async function askJson(msgs, opt = {}) {
-  // Explicit provider preferences are strict: Grok writes, Gemini refines, and neither silently falls back to the other.
-  if (opt.authToken && !["grok", "gemini", "groq"].includes(opt.prefer)) {
-    try { const text = await askSupabaseAI(msgs, opt); if (text) return { text, provider: "supabase" }; }
-    catch (e) { return { error: String(e?.message || e), why: [String(e?.message || e)] }; }
-  }
-  const order = opt.prefer === "grok" ? [viaGrok] : opt.prefer === "gemini" ? [viaGemini] : opt.prefer === "groq" ? [viaGroq] : [viaGroq, viaGemini];
+  // Prefer the Supabase gateway when authenticated; if it is unavailable, use
+  // the Cloudflare-side key lists as a second route.
   const why = [];
+  if (opt.authToken) {
+    try {
+      const text = await askSupabaseAI(msgs, opt);
+      if (text) return { text, provider: "supabase" };
+    } catch (e) {
+      why.push("AI gateway unavailable: " + String(e?.message || e).slice(0, 120));
+    }
+  }
+  // Provider preference controls order, not exclusivity: exhaust all keys of
+  // the preferred provider, then try every key of the other provider.
+  const primary = opt.prefer === "gemini" ? viaGemini : viaGroq;
+  const secondary = primary === viaGroq ? viaGemini : viaGroq;
+  const order = [primary, secondary];
   for (let round = 0; round < 2; round++) {
-    for (const via of order) { const t = await via(msgs, opt, why); if (t) return { text: t, provider: opt.prefer || "fallback" }; }
+    for (const via of order) {
+      const result = await via(msgs, opt, why);
+      if (result) return { text: result, provider: via === primary ? (opt.prefer === "gemini" ? "gemini" : "groq") : (opt.prefer === "gemini" ? "groq" : "gemini") };
+    }
     if (!why.some((w) => /rate limit|429/.test(w))) break;
     await sleep(2500);
   }
-  const configured = list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY).length + list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY).length + list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY).length;
+  const configured = keysFor("GROQ").length + keysFor("GEMINI").length;
   const limited = why.some((w) => /rate limit|429/.test(w));
-  return { error: !configured ? "No AI key is set on the server." : limited ? "The AI providers are rate-limited right now (free quota used up for a moment). Wait about a minute and press send again." : `The AI providers refused the request (${[...new Set(why)].slice(0, 3).join("; ")}).`, why };
+  return { error: !configured ? "No AI key is set on the server." : limited ? "All configured AI keys are temporarily rate-limited. The system tried both providers; please retry shortly." : "The AI providers could not complete this request. " + [...new Set(why)].slice(0, 3).join("; "), why };
 }
