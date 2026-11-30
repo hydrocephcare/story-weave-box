@@ -146,6 +146,10 @@ export function sanitizePage(raw, options = {}) {
  * env is a plain object of secrets. Throws if every route fails.
  */
 let turn = 0;
+// Cool down only the key that is exhausted or rejected, then continue with the next configured key.
+const providerKeyCooldowns = new Map();
+const keyIsCooling = (provider, key) => (providerKeyCooldowns.get(provider + ":" + key) || 0) > Date.now();
+const coolProviderKey = (provider, key, durationMs) => providerKeyCooldowns.set(provider + ":" + key, Date.now() + durationMs);
 const deadKeys = new Set();
 const deadModels = new Set();
 export const parseProviderKeys = (...values) => [...new Set(values.flatMap((value) => {
@@ -331,6 +335,7 @@ export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, time
   let lastError = new Error("All Gemini review attempts failed.");
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
+    if (keyIsCooling("gemini", key)) continue;
     for (const model of models) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -351,6 +356,8 @@ export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, time
         });
         if (!response.ok) {
           lastError = new Error(`Gemini review failed (${response.status}).`);
+          if (response.status === 429) { coolProviderKey("gemini", key, 60_000); break; }
+          if (response.status === 401 || response.status === 403) { coolProviderKey("gemini", key, 30 * 60_000); break; }
           continue;
         }
         const text = (await response.json())?.candidates?.[0]?.content?.parts?.map((part) => part.text ?? "").join("");
@@ -382,6 +389,7 @@ export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeou
   let lastError = new Error("All Groq generation attempts failed.");
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
+    if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -401,6 +409,8 @@ export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeou
         });
         if (!response.ok) {
           lastError = new Error("Groq generation failed (" + response.status + ").");
+          if (response.status === 429) { coolProviderKey("groq", key, 60_000); break; }
+          if (response.status === 401 || response.status === 403) { coolProviderKey("groq", key, 30 * 60_000); break; }
           continue;
         }
         const text = (await response.json())?.choices?.[0]?.message?.content;
