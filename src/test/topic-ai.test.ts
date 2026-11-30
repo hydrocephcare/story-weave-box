@@ -119,6 +119,29 @@ describe("topic page writer", () => {
     expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
   });
 
+  it("falls back to Groq when Gemini returns malformed clinical-review JSON", async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: "not valid review JSON" }] } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
+      }), { status: 200 }));
+    const page = await generateTopicPage({
+      name: "Oppositional defiant disorder",
+      category: "Psychiatry",
+      env: { GROQ_API_KEYS: "groq-review-key", GEMINI_API_KEYS: "gemini-review-key" },
+      fetchImpl,
+    });
+    expect(page.aiReview.status).toBe("passed");
+    expect(page.aiReview.provider).toBe("groq");
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
+  });
+
   it("uses Gemini as the writer fallback when Groq is not configured", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({
