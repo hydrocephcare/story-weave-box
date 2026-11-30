@@ -127,13 +127,13 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint,initia
       throw new Error("Gemini review held the article after two correction rounds: "+issues.map((x)=>x.where+": "+x.problem).join(" | ").slice(0,650));
     }
     const repairPrompt=[
-      "You are Gemini, the medical education editor and proofreader. Grok (xAI) wrote the initial draft. You must correct and improve it.",
+      "You are Gemini, the medical education editor and proofreader. Groq wrote the initial draft. You must correct and improve it.",
       "Preserve accurate material, the author's intended scope, useful tables and every Markdown image. Do not invent doses, thresholds, references, statistics or guideline recommendations.",
       "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
       "Correct these verified clinical and coverage findings:",
       ...issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" Correct/add: "+x.fix),
       "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections.",
-      "Original Grok article:",
+      "Original Groq article:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
     const revised=await askGeminiModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
@@ -183,7 +183,7 @@ export default async function handler(req,res) {
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
       const rolePrompt=type==="article"
         ? "Groq is the initial article writer. Gemini will independently check the draft and make any necessary corrections before it is returned to the administrator."
-        : "You are Gemini, the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim to be Grok or treat this as a new initial draft.";
+        : "You are Gemini, the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim to be Groq or treat this as a new initial draft.";
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
         rolePrompt,
