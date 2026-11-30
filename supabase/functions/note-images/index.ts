@@ -258,7 +258,7 @@ serve(async (req) => {
       }
     } catch (e) { trace.push(`exact pass failed ${String(e).slice(0, 60)}`); }
     let tries = 0;
-    for (const sec of heads.slice(0, picked.length >= 6 ? 0 : 24)) {
+    for (const sec of heads.slice(0, picked.length >= 8 ? 0 : 24)) {
       if (tries++ >= 12) break;
       if (picked.length >= 8) break;
       const secKeys = sec.keys.length > 2 ? [...sec.keys].sort((x, y) => y.length - x.length).slice(0, 2) : sec.keys; // a long heading is searched by its two most specific words
