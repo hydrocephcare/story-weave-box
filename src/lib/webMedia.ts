@@ -83,7 +83,7 @@ async function describeFiles(titles: string[]): Promise<WebImage[]> {
     const licence = strip(i.extmetadata?.LicenseShortName?.value ?? "");
     if (!OK_LICENCE.test(licence)) continue;
     const title = strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ");
-    out.push({ u: i.thumburl ?? i.url, full: i.url, title: title.slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Wikimedia Commons").slice(0, 80), licence, page: i.descriptionurl });
+    out.push({ u: i.thumburl ?? i.url, full: i.url, title: title.slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Creator not listed").slice(0, 80), licence, page: i.descriptionurl });
   }
   return out;
 }
@@ -115,10 +115,10 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
       // Wikipedia reuses stock pictures of neighbouring conditions; keep those only when the file name mentions this topic
       const files = (first?.images ?? []).map((x) => x.title).filter((t) => !SKIP_FILE.test(t) && (!/blausen|medical gallery/i.test(t) || words.some((w) => t.toLowerCase().includes(w))));
       const lead = article.original?.source ? article.original.source.split("/").pop() : "";
-      const gallery = (await describeFiles(files.slice(0, 14)).catch(() => [])).filter((g) => !NOT_CLINICAL.test(`${g.title} ${g.u}`));
+      const gallery = (await describeFiles(files.slice(0, 30)).catch(() => [])).filter((g) => clinicalPic(g.title, g.u));
       const heroSrc = article.thumbnail?.source ?? null;
       const heroFile = gallery.find((g) => lead && decodeURIComponent(g.full).includes(decodeURIComponent(lead)));
-      const hero: WebImage | null = heroFile ?? (heroSrc ? { u: heroSrc, full: article.original?.source ?? heroSrc, title: article.title, credit: "", licence: "free licence", page: article.fullurl ?? "https://commons.wikimedia.org" } : null);
+      const hero: WebImage | null = heroFile ?? null;
       result = {
         title: article.title,
         description: article.description ?? "",
@@ -127,7 +127,7 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         sections,
         url: article.fullurl ?? `https://en.wikipedia.org/wiki/${encodeURIComponent(article.title)}`,
         hero,
-        more: gallery.filter((g) => g.full !== hero?.full).slice(0, 6),
+        more: gallery.filter((g) => g.full !== hero?.full).slice(0, 12),
       };
     } else {
       // no Wikipedia article: search Wikimedia Commons directly so the page is never without pictures
@@ -147,7 +147,7 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         pics.push({ u: i.thumburl ?? i.url, full: i.url, title: (strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ")).slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Wikimedia Commons").slice(0, 80), licence, page: i.descriptionurl });
       }
       const clinical = pics.filter((p) => clinicalPic(p.title, p.u));
-      if (clinical.length) result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 7) };
+      if (clinical.length) result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 13) };
     }
   } catch { result = null; }
 
