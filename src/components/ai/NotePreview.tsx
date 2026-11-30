@@ -51,10 +51,10 @@ export default function NotePreview({ hit, terms, onClose, onOpenFull }: { hit: 
 
   return (
     <Dialog open={Boolean(hit)} onOpenChange={(o) => { if (!o) onClose(); }}>
-      <DialogContent className="flex h-[88dvh] w-[96vw] max-w-3xl flex-col gap-0 overflow-hidden p-0">
+      <DialogContent className="flex h-[94dvh] w-[calc(100vw-0.75rem)] max-w-5xl flex-col gap-0 overflow-hidden p-0 sm:h-[88dvh] sm:w-[96vw]">
         <DialogTitle className="truncate border-b border-border px-4 py-3 pr-12 text-base font-semibold">{hit?.title}</DialogTitle>
         <DialogDescription className="sr-only">Preview of {hit?.title}. Close it to go back to Ompath AI.</DialogDescription>
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4">
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-4 sm:px-6 sm:py-5">
           {hit?.subtitle && <p className="mb-3 text-xs text-muted-foreground">{hit.subtitle}</p>}
           {failed ? (
             <p className="rounded-lg border border-border bg-muted px-3 py-3 text-sm text-muted-foreground">This one is best read on its own page. Use “Open full page” below.</p>
@@ -63,7 +63,7 @@ export default function NotePreview({ hit, terms, onClose, onOpenFull }: { hit: 
           ) : isPaper ? (
             <PaperBody text={text} onClick={() => undefined} />
           ) : (
-            <article className="note-body" dangerouslySetInnerHTML={{ __html: html }} />
+            <article className="note-body mx-auto w-full max-w-4xl" dangerouslySetInnerHTML={{ __html: html }} />
           )}
         </div>
         <div className="flex items-center justify-between gap-2 border-t border-border bg-muted/30 px-4 py-2.5">
