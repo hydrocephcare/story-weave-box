@@ -34,7 +34,7 @@ describe("spot exam image sources", () => {
         "",
         "**Answer:**",
         "- Anomaly: amniotic band syndrome",
-      ].join("\\n"),
+      ].join("\n"),
     });
     expect(sources).toHaveLength(2);
     expect(sources[0].context).toContain("ectopic primordial germ cells");
