@@ -43,7 +43,7 @@ export function extractArticleImageSources(article) {
     // a perfectly plausible MCQ about the wrong picture.
     let sectionContext = "";
     if (position >= 0) {
-      const headings = [...content.matchAll(/^#{1,6}\\s+.+$/gm)].map((item) => item.index ?? -1).filter((index) => index >= 0);
+      const headings = [...content.matchAll(/^#{1,6}\s+.+$/gm)].map((item) => item.index ?? -1).filter((index) => index >= 0);
       const previousHeading = headings.filter((index) => index <= position).pop();
       const nextHeading = headings.find((index) => index > position);
       const start = previousHeading === undefined ? Math.max(0, position - 500) : previousHeading;
