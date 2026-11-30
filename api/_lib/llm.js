@@ -7,11 +7,17 @@ const list = (...values) => [...new Set(values.flatMap((value) => {
   try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.map((key) => String(key).trim()).filter(Boolean); } catch {}
   return raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean);
 }))];
-const keysFor = (provider) => list(
-  process.env[provider + "_API_KEYS"],
-  process.env[provider + "_API_KEY"],
-  ...Array.from({ length: 21 }, (_, i) => process.env[provider + "_API_KEY_" + (i + 1)])
+// Match the Supabase topic generator: plural lists, the primary key, and both numbered
+// secret conventions (PROVIDER_API_KEY_1 and PROVIDER_API_KEY1), up to 100 keys.
+export const parseProviderKeyEnv = (env = process.env, provider = "GROQ") => list(
+  env[provider + "_API_KEYS"],
+  env[provider + "_API_KEY"],
+  ...Array.from({ length: 100 }, (_, i) => [
+    env[provider + "_API_KEY_" + (i + 1)],
+    env[provider + "_API_KEY" + (i + 1)],
+  ]).flat()
 );
+const keysFor = (provider) => parseProviderKeyEnv(process.env, provider);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let turn = 0;
 // a model that just said "quota used up" (429) or "does not exist" (404) is skipped for a while, so one bad model does not slow every request
