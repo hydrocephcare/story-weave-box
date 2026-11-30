@@ -165,8 +165,10 @@ export const parseProviderKeys = (...values) => [...new Set(values.flatMap((valu
  // Keep the plural list and unnumbered primary key for backwards compatibility.
 export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys(
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
-  ...Array.from({ length: 100 }, (_, i) => env[provider + "_API_KEY_" + (i + 1)]),
-  ...Array.from({ length: 100 }, (_, i) => env[provider + "_API_KEY" + (i + 1)])
+  ...Array.from({ length: 100 }, (_, i) => [
+    env[provider + "_API_KEY_" + (i + 1)],
+    env[provider + "_API_KEY" + (i + 1)],
+  ]).flat()
 );
 
 /**
