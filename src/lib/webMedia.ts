@@ -151,10 +151,11 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
           const existing = [ ...(result.hero ? [result.hero] : []), ...result.more ];
           const known = new Set(existing.map((image) => image.full));
           const extra = clinical.filter((image) => !known.has(image.full));
+          const hero = result.hero ?? clinical[0];
           result = {
             ...result,
-            hero: result.hero ?? clinical[0],
-            more: [ ...result.more, ...extra.filter((image) => image.full !== (result?.hero?.full ?? "")) ].slice(0, 12),
+            hero,
+            more: [ ...result.more, ...extra ].filter((image) => image.full !== hero.full).slice(0, 12),
           };
         } else {
           result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 13) };
