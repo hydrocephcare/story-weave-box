@@ -12,3 +12,16 @@ export function buildYearResourceFilter(year: string, unitIds: string[] = []): s
   if (year === "Year 2") clauses.push("category.like.Year 1: Aponeurosis%");
   return clauses.join(",");
 }
+
+/**
+ * Global search also indexes explicitly year-labelled weekly and spot exam
+ * banks. Some historical exam sets predate unit_id links, so preserve their
+ * year prefix as a fallback without assigning them to a guessed unit.
+ */
+export function buildGlobalSearchYearFilter(year: string, unitIds: string[] = []): string {
+  return [
+    buildYearResourceFilter(year, unitIds),
+    `category.ilike.Weekly Exam: ${year}:%`,
+    `category.ilike.Spot Exam: ${year}:%`,
+  ].join(",");
+}
