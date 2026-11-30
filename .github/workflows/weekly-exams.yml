@@ -21,7 +21,7 @@ on:
         type: boolean
         default: true
       year:
-        description: Target one year (1–4) for a controlled run; leave empty for all years
+        description: Target one year (1–6) for a controlled run; leave empty for all years
         required: false
         default: ""
       unit_id:
@@ -60,7 +60,7 @@ jobs:
           [[ "$UNITS" =~ ^[1-3]$ ]]
           [[ "$FORCE" == "true" || "$FORCE" == "false" ]]
           [[ "$DRY_RUN" == "true" || "$DRY_RUN" == "false" ]]
-          [[ -z "$YEAR" || "$YEAR" =~ ^[1-4]$ ]]
+          [[ -z "$YEAR" || "$YEAR" =~ ^[1-6]$ ]]
           [[ -z "$UNIT_ID" || "$UNIT_ID" =~ ^[0-9a-fA-F-]{36}$ ]]
           [[ -z "$REPLACE_EXAM_ID" || "$REPLACE_EXAM_ID" =~ ^[0-9a-fA-F-]{36}$ ]]
           if [[ -n "$REPLACE_EXAM_ID" && ( -z "$YEAR" || -z "$UNIT_ID" ) ]]; then
@@ -102,7 +102,7 @@ jobs:
           fi
 
           failures=0
-          YEARS=(1 2 3 4)
+          YEARS=(1 2 3 4 5 6)
           if [[ -n "$YEAR" ]]; then YEARS=("$YEAR"); fi
           for year in "${YEARS[@]}"; do
             echo "Planning Year $year image spot papers"
