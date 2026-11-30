@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { askGeminiModel, askGroqModel, askModel as askSharedModel, buildPrompt, generateReviewedTopicPage, providerKeys, sanitizePage, topicAiCore, kindOf } from "../../supabase/functions/_shared/topicAi.js";
-import { askModel as askGatewayModel, sanitizePage as sanitizeGatewayPage } from "../../supabase/functions/ompath-ai/topicAi.js";
+import { askModel as askGatewayModel, sanitizePage as sanitizeGatewayPage, kindOf as gatewayKindOf } from "../../supabase/functions/ompath-ai/topicAi.js";
 const sectionNames = ["Relevant anatomy, histology and physiology","Definition and classification","Causes and risk factors","Pathogenesis and molecular mechanisms","Pathology: gross and microscopic features","Clinical presentation","Bedside history and examination","Differential diagnosis","Investigations and interpretation","Severity and staging","Management principles","Pharmacology and systemic treatment","Complications and red flags","Follow-up and prevention","Special populations","Where results can mislead"];
 const makePage = (title: string, subject: string, count = 16) => {
   const explanation = Array.from({ length: 8 }, (_, i) => title + " clinical detail " + (i + 1) + " explains the mechanism, clinical significance, diagnostic reasoning and management implications in an accurate, evidence-based way.").join(" ");
@@ -21,6 +21,7 @@ describe("medical topic classification", () => {
     expect(kindOf("", "Rheumatoid arthritis")).toBe("disease");
     expect(kindOf("", "Osteoporosis")).toBe("disease");
     expect(kindOf("", "Nephropathy")).toBe("disease");
+    expect(gatewayKindOf("", "Rheumatoid arthritis")).toBe("disease");
   });
 });
 
