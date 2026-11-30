@@ -31,8 +31,8 @@ export default function TopicKnowledgeCheck({ topic, unit, overview, sourceText 
 
   useEffect(() => {
     let alive = true;
-    setLoading(true); setFailed(false);
-    const prompt = `Create exactly 3 short formative single-best-answer questions to check whether a medical student understood this topic after reading the explanation. Start with basic understanding, then mechanism, then a clinical/exam application if appropriate. Four concise options per question. One unambiguously correct answer. The explanation must teach why the answer is right in simple language. Use only facts explicitly supported by the explanation or source notes; do not add unrelated facts, arbitrary timelines, unsupported thresholds or advanced distractors. Return ONLY JSON array: [{"question":"...","options":["...","...","...","..."],"answer":0,"explanation":"..."}].\nTOPIC: ${topic} ${unit}\nEXPLANATION:\n${overview.slice(0, 1250)}\nSOURCE NOTE EXTRACT:\n${sourceText.slice(0, 350)}`;
+    setLoading(true); setFailed(false); setQuestions([]); setIndex(0); setSelected(null); setScore(0); setFinished(false);
+    const prompt = `Create exactly 3 short formative single-best-answer questions to check whether a medical student understood this topic after reading the explanation. Start with basic understanding, then mechanism, then a clinical/exam application if appropriate. Four concise options per question. One unambiguously correct answer. The explanation must teach why the answer is right in simple language. Use only facts explicitly supported by the explanation or source notes; do not add unrelated facts, arbitrary timelines, unsupported thresholds or advanced distractors. Return ONLY JSON array: [{"question":"...","options":["...","...","...","..."],"answer":0,"explanation":"..."}].\nTOPIC: ${topic} ${unit}\nEXPLANATION:\n${overview.slice(0, 1800)}\nSOURCE NOTE EXTRACT:\n${sourceText.slice(0, 1800)}`;
     askOmpathAi(prompt, "", topic, unit).then((raw) => {
       if (!alive) return;
       const parsed = parseQuestions(raw);
