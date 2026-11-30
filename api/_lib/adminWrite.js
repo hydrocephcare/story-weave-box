@@ -108,8 +108,8 @@ ${text}`;
     if (!cards.length) return res.status(502).json({ error: "The writer could not make usable flashcards from that text." });
     return res.status(200).json({ cards: cards.slice(0, count) });
   }
-  // pictures that came with the paste (links from ChatGPT or another site) expire or are not ours to show: only the site's own picture hosts stay,
-  // and the note gets relevant, credited pictures from the picture job a few minutes after it is published
+  // pictures that came with the paste (links from ChatGPT or another site) expire or are not ours to show: only the site's own picture hosts stay.
+  // Relevant, licensed clinical visuals are added by the article/topic display pipeline rather than trusted from model output.
   const OWN = /^https:\/\/(upload\.wikimedia\.org|commons\.wikimedia\.org|res\.cloudinary\.com|cdn\.ompathstudy\.com)\//;
   const content = String(out.content ?? "").replace(/^!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)[ \t]*$/gm, (m, url) => (OWN.test(url) ? m : "")).replace(/\n{3,}/g, "\n\n").trim();
   // a search description ends at a word, not in the middle of one
