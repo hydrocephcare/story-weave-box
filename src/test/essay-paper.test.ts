@@ -37,6 +37,29 @@ describe("published essay and SAQ paper parsing", () => {
     expect(parsed?.items[2].answer).toContain("### Immediate management");
   });
 
+  it("recognises numbered headings with a full stop as used in note-based CAT papers", () => {
+    const content = [
+      "# Gynaecology CAT",
+      "# Section A: Short-answer questions",
+      "## Question 1. Abnormal uterine bleeding (10 marks)",
+      "**(a)** Define AUB.",
+      "### Model answer",
+      "AUB is abnormal uterine bleeding.",
+      "## Question 2. Fibroids (5 marks)",
+      "Explain the types.",
+      "### Model answer",
+      "Fibroids are benign myometrial tumours.",
+      "## Question 3. PID (5 marks)",
+      "List features.",
+      "### Model answer",
+      "Features include pelvic pain.",
+    ].join("\n");
+    const parsed = parseSaq(content);
+    expect(parsed?.items).toHaveLength(3);
+    expect(parsed?.items[0].stem).toContain("Abnormal uterine bleeding");
+    expect(parsed?.items[0].answer).toContain("AUB is abnormal");
+  });
+
   it("continues to support the older bold-numbered paper format", () => {
     const content = [
       "**1. First question**",
