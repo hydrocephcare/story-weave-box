@@ -2,7 +2,7 @@ import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
-import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askModel, askGeminiModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
@@ -64,14 +64,18 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
     const prompt = [
       "You are an independent medical examiner. Check each MCQ against current medical knowledge.",
       "For every question determine your own single best answer, status (ok, incomplete, ambiguous), and rewrite options to similar length and grammar without changing their meaning or order.",
+      "For image-spot questions, verify that the question, correct answer and all distractors match the exact image caption and its nearby source text. Reject any question whose picture and tested fact do not match.",
+      "Reject placeholder choices such as A, B, C, D, E: choices must be full, meaningful anatomical, embryological, histological or clinical alternatives. If the question asks about a label in the picture, the choices must still name the actual structures.",
       "Do not preserve an incorrect answer key. If your answer differs from the supplied key or two answers could be correct, mark ambiguous.",
       "Return ONLY a JSON array: [{\"i\":0,\"your_answer\":0,\"status\":\"ok\",\"options\":[\"A\",\"B\",\"C\",\"D\",\"E\"],\"explanation\":\"...\"}].",
-      chunk.map((q, k) => k + ". " + q.question + "\n" + q.options.map((o, n) => "ABCDE"[n] + ". " + o).join("\n") + "\nKey: " + q.correct_answer + "\nExplanation: " + q.explanation + (q.discipline ? "\nDiscipline: " + q.discipline : "") + (q.source_title ? "\nSource collection: " + q.source_title : "")).join("\n\n"),
+      chunk.map((q, k) => k + ". " + q.question + "\n" + q.options.map((o, n) => "ABCDE"[n] + ". " + o).join("\n") + "\nKey: " + q.correct_answer + "\nExplanation: " + q.explanation + (q.discipline ? "\nDiscipline: " + q.discipline : "") + (q.source_title ? "\nSource collection: " + q.source_title : "") + (q.source_caption ? "\nExact image caption: " + q.source_caption : "") + (q.source_context ? "\nExact nearby source evidence: " + q.source_context : "")).join("\n\n"),
     ].join("\n\n");
     let result = null;
     for (let attempt = 0; attempt < (strict ? 2 : 1); attempt++) {
       try {
-        const answer = await askGeminiModel(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000 });
+        // Groq is the primary reviewer; its wrapper rotates the full Groq key
+        // pool and falls back to Gemini only after all Groq routes fail.
+        const answer = await askGroqModel(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
         const match = answer.text.match(/\[[\s\S]*\]/);
         result = match ? JSON.parse(match[0]) : null;
         if (Array.isArray(result)) break;
@@ -280,7 +284,8 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       "The image itself will be displayed to the student. Use its supplied caption and nearby article text as the evidence for the answer.",
       "Ask the candidate to identify a visible structure, histological tissue, embryological finding, organism, pathology, radiograph, clinical sign or procedure only when supported by the supplied caption/context.",
       "Do not copy the image caption or reveal the target diagnosis/structure in the question stem; the image is displayed separately and the caption is private source evidence only.",
-      "If the source does not support visual identification, ask a clinically relevant interpretation question grounded in that article instead. Never invent a label or claim to have visually inspected the image.",
+      "If the source does not support visual identification, ask a clinically relevant interpretation question grounded in that exact image's own section instead. If the image-specific section has no answer evidence, skip that image; do not borrow an answer from a neighbouring image or another question.",
+      "Never invent a label or claim to have visually inspected the image. Never use A/B/C/D/E as the answer choices; those letters are only the interface labels. Every choice must be a complete, meaningful alternative.",
       "Each item must have exactly five plausible options, one defensible best answer, and a concise explanation.",
       "Return ONLY a JSON array with objects: image_index (zero-based), question, options (five strings), correct_answer (zero-based integer), explanation.",
       "Use each image_index exactly once and cover all supplied images.",
@@ -300,10 +305,11 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     }
     const review = await reviewQuestions(questions, true, aiEnv);
     if (review.reviewerUnavailable) {
-      skipped.push(group.unit.name + ": independent Gemini review is temporarily unavailable.");
+      skipped.push(group.unit.name + ": independent review is temporarily unavailable from both Groq and Gemini.");
       continue;
     }
-    questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + isoWeekKey() }).questions);
+    questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + isoWeekKey() }).questions)
+      .map(({ source_caption, source_context, ...question }) => question);
     const layout = body.layout === "sectioned" ? "sectioned" : "mixed";
     if (layout === "sectioned") {
       questions.sort((a, b) => String(a.discipline || "").localeCompare(String(b.discipline || "")) || String(a.section || "").localeCompare(String(b.section || "")));
@@ -323,17 +329,33 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     if (force) generationKey += ":manual:" + randomHex();
     const sourceArticleIds = [...group.articleIds];
     const sourceImageUrls = [...new Set(questions.map((question) => question.image_url).filter(Boolean))];
+    const originalNotes = JSON.stringify({
+      type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
+      academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
+      image_count: questions.length, source_image_count: sources.length,
+      source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
+      review: "Groq-first independent review passed; Gemini is the fallback", generated_at: new Date().toISOString(),
+    });
     let examId = null;
     try {
+      if (body.replaceExamId) {
+        const replaced = await sql.query(
+          "UPDATE public.mcq_sets SET title=$3,slug=$4,questions=$5::jsonb,original_notes=$6,source_reference=$7,verification_status='reviewed',contains_answer_key=true,answer_key_verified=true,requires_review=false,confidence_score=NULL,updated_at=now() WHERE id=$1 AND unit_id=$2 AND published=true AND category LIKE 'Spot Exam:%' RETURNING id,title",
+          [String(body.replaceExamId), group.unit.id, title, slug, JSON.stringify(questions), originalNotes, sourceArticleIds[0] || null],
+        );
+        examId = replaced[0]?.id;
+        if (!examId) { skipped.push(group.unit.name + ": the requested published spot exam could not be found for this unit; no existing exam was changed."); continue; }
+        created.push({
+          year: group.unit.yearNumber, unit: group.unit.name, unit_id: group.unit.id,
+          academic_year_id: group.unit.academicYearId, exam_id: examId,
+          title: replaced[0].title, image_count: questions.length, layout, replaced: true,
+          disciplines: [...new Set(questions.map((question) => question.discipline).filter(Boolean))],
+        });
+        continue;
+      }
       const inserted = await sql.query(
         "INSERT INTO public.mcq_sets(title,slug,questions,published,original_notes,category,access_password,unit_id,unit,exam_year,exam_type,source_type,source_reference,generation_key,verification_status,contains_answer_key,answer_key_verified,requires_review,confidence_score) VALUES($1,$2,$3::jsonb,false,$4,$5,$6,$7,$8,$9,'spot','ai_generated_spot',$10,$11,'reviewed',true,true,false,NULL) ON CONFLICT (generation_key) WHERE generation_key IS NOT NULL DO NOTHING RETURNING id,title",
-        [title, slug, JSON.stringify(questions), JSON.stringify({
-          type: "image_spot_exam", unit_id: group.unit.id, unit: group.unit.name,
-          academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
-          image_count: questions.length, source_image_count: sources.length,
-          source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
-          review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
-        }), category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), sourceArticleIds[0] || null, generationKey],
+        [title, slug, JSON.stringify(questions), originalNotes, category, password, group.unit.id, group.unit.name, String(group.unit.yearNumber), sourceArticleIds[0] || null, generationKey],
       );
       examId = inserted[0]?.id;
       if (!examId) { skipped.push(group.unit.name + ": a spot paper already exists for this unit this week."); continue; }

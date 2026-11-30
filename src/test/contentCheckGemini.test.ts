@@ -3,7 +3,7 @@ import { askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 
 describe("independent clinical review with cross-provider recovery", () => {
-  it("prefers Gemini when Gemini credentials are available", async () => {
+  it("can call Gemini directly when explicitly requested", async () => {
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
       new Response(JSON.stringify({
         candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
@@ -37,10 +37,10 @@ describe("independent clinical review with cross-provider recovery", () => {
     expect(result.providerUsed).toBe("groq");
   });
 
-  it("routes content checks through Gemini first when it is available", async () => {
+  it("routes content checks through Groq first when it is available", async () => {
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
       new Response(JSON.stringify({
-        candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
+        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
       }), { status: 200, headers: { "Content-Type": "application/json" } }),
     );
 
@@ -53,6 +53,6 @@ describe("independent clinical review with cross-provider recovery", () => {
 
     expect(result.validated).toBe(true);
     expect(fetchImpl).toHaveBeenCalledTimes(1);
-    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
   });
 });

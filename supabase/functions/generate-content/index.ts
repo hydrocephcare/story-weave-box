@@ -135,8 +135,8 @@ function normalizeArticleOutput(raw: string): { title: string; content: string }
 }
 
 /**
- * Medical articles use a strict two-model pipeline: Groq drafts, Gemini checks.
- * Up to two targeted rewrites are permitted. If Gemini cannot review or issues
+ * Medical articles use Groq for drafting and primary independent checking; the full Groq key pool is exhausted before Gemini fallback.
+ * Up to two targeted rewrites are permitted. If neither reviewer can clear the article or issues
  * remain after the final pass, the article is not returned for publication.
  */
 async function generateReviewedArticle(messages: any[], customTitle: string): Promise<any> {

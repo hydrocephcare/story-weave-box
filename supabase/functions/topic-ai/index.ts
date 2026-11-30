@@ -1,4 +1,4 @@
-// POST { name, category?, context? } -> writes a full topic page once with Gemini (the same gateway Ompath AI uses), saves it in
+// POST { name, category?, context? } -> writes a full topic page with Groq first and Gemini fallback, saves it in
 // topic_pages, and hands the saved copy to everyone after that. The logic lives in ../_shared/topicAi.js so it can be tested.
 import { topicAiCore } from "../_shared/topicAi.js";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";

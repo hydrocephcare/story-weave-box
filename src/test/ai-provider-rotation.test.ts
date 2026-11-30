@@ -51,6 +51,15 @@ describe("AI provider key rotation and cross-provider recovery", () => {
       XAI_API_KEY2: "xai-compact-two",
     }, "XAI")).toEqual(["xai-main", "xai-one", "xai-compact-two"]);
   });
+  it("loads all nine compact Groq keys for generation and review", () => {
+    const env = Object.fromEntries(Array.from({ length: 9 }, (_, index) => [
+      "GROQ_API_KEY" + (index + 1), "groq-key-" + (index + 1),
+    ]));
+    expect(providerKeys(env, "GROQ")).toEqual(
+      Array.from({ length: 9 }, (_, index) => "groq-key-" + (index + 1)),
+    );
+  });
+
   it("tries every Groq key before falling back to Gemini", async () => {
     const triedGroq: string[] = [];
     const fetchImpl = async (url: string | URL, init?: RequestInit) => {
