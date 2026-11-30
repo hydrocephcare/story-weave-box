@@ -7,7 +7,7 @@ const dayKey = () => `ompath_search_ai_${new Date().toISOString().slice(0, 10)}`
 export const usedToday = () => { try { return Number(localStorage.getItem(dayKey()) ?? 0); } catch { return 0; } };
 const spend = () => { try { localStorage.setItem(dayKey(), String(usedToday() + 1)); } catch { /* ignore */ } };
 
-export const cachedAnswer = (q: string): string | null => { try { return sessionStorage.getItem(`ompath_qa2_${q.trim().toLowerCase()}`); } catch { return null; } };
+export const cachedAnswer = (q: string): string | null => { try { return sessionStorage.getItem(`ompath_qa3_${q.trim().toLowerCase()}`); } catch { return null; } };
 
 /** Worth asking about: a real question or term, not a course code. */
 export const askable = (q: string) => q.trim().length >= 4 && !/^[A-Za-z]{3,4}\s?\d{3,4}/.test(q.trim());
@@ -51,7 +51,7 @@ async function once(q: string, sources: { title: string; subtitle?: string; snip
   }
   if (!out.trim()) throw new Error("empty answer");
   spend();
-  try { sessionStorage.setItem(`ompath_qa2_${query.toLowerCase()}`, out); } catch { /* ignore */ }
+  try { sessionStorage.setItem(`ompath_qa3_${query.toLowerCase()}`, out); } catch { /* ignore */ }
   return out;
 }
 
