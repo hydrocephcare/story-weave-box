@@ -191,7 +191,6 @@ export async function askGrokModel(prompt, { env = {}, fetchImpl = fetch, timeou
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     for (const model of models) {
-      if (modelIsCooling("groq", key, model)) continue;
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
