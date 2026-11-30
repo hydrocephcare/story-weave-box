@@ -116,9 +116,8 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
       const files = (first?.images ?? []).map((x) => x.title).filter((t) => !SKIP_FILE.test(t) && (!/blausen|medical gallery/i.test(t) || words.some((w) => t.toLowerCase().includes(w))));
       const lead = article.original?.source ? article.original.source.split("/").pop() : "";
       const gallery = (await describeFiles(files.slice(0, 30)).catch(() => [])).filter((g) => clinicalPic(g.title, g.u));
-      const heroSrc = article.thumbnail?.source ?? null;
       const heroFile = gallery.find((g) => lead && decodeURIComponent(g.full).includes(decodeURIComponent(lead)));
-      const hero: WebImage | null = heroFile ?? null;
+      const hero: WebImage | null = heroFile ?? gallery[0] ?? null;
       result = {
         title: article.title,
         description: article.description ?? "",
