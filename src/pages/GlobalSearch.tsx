@@ -17,7 +17,7 @@ import HeroAurora from "@/components/HeroAurora";
 import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
-
+import { parseTopicIntentAnswer } from "@/lib/topicIntentAnswer";
 const YEARS = [1, 2, 3, 4, 5, 6];
 const revisionPackHref = (topicName: string, category?: string, selectedYear?: string) => {
   const params = new URLSearchParams({ topic: topicName });
@@ -53,12 +53,9 @@ function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topi
     return () => ctl.abort();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, ready]);
-
   if (state === "idle" || state === "off") return null;
-  const notMedical = /^\s*NOT_MEDICAL\s*:/i.test(text);
-  const inferredTopic = text.match(/^\s*TOPIC\s*:\s*([^\n]+)/im)?.[1]?.trim();
-  const answerText = text.replace(/^\s*(?:TOPIC\s*:[^\n]*|NOT_MEDICAL\s*:)\s*/im, "").trim();
-  const targetTopic = inferredTopic || (existingTopic ? topic : "");
+  const intent = parseTopicIntentAnswer(text);
+  const targetTopic = intent.topic || (existingTopic ? topic : "");
   return (
     <section aria-label="Quick answer" className="mt-8">
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
@@ -67,9 +64,9 @@ function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topi
       ) : !text ? (
         <div className="mt-3 space-y-2.5" role="status" aria-label="Checking the term with Ompath AI"><Skeleton className="h-4 w-full" /><Skeleton className="h-4 w-11/12" /><Skeleton className="h-4 w-3/4" /></div>
       ) : (
-        <div className="mt-3 max-w-[68ch] text-foreground/90"><Answer text={answerText || text} /></div>
+        <div className="mt-3 max-w-[68ch] text-foreground/90"><Answer text={intent.answer || text} /></div>
       )}
-      {state === "done" && !notMedical && targetTopic && (
+      {state === "done" && !intent.notMedical && targetTopic && (
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
           <Link data-no-peek to={topicPath(slugFromName(targetTopic))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
             Open the full page for {targetTopic} <ArrowRight className="h-4 w-4" aria-hidden />
@@ -87,7 +84,6 @@ function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topi
     </section>
   );
 }
-
 /** /search: a quick answer first, then the topic page, then everything the site has, flowing down the page. */
 export default function GlobalSearch() {
   const [params, setParams] = useSearchParams();
@@ -96,7 +92,6 @@ export default function GlobalSearch() {
   const [asked, setAsked] = useState(params.get("q") || "");
   const [year, setYear] = useState(params.get("year") || "");
   const [contentType, setContentType] = useState(params.get("type") || "");
-
   const opts = useMemo(() => ({ year: year || undefined, contentType: contentType || undefined }), [year, contentType]);
   const { hits, related, loading, deepLoading, searched, parsed } = useSmartSearch(deferredQuery, opts);
   const groups = useMemo(() => groupSiteHits(hits), [hits]);
@@ -106,7 +101,6 @@ export default function GlobalSearch() {
     if (topicQuery.length < 2 || !topicIndex) return [];
     return matchTopicIndex(topicQuery, topicIndex, 3);
   }, [topicQuery, topicIndex]);
-
   useEffect(() => {
     const timer = window.setTimeout(() => {
       const trimmed = q.trim();
@@ -119,7 +113,6 @@ export default function GlobalSearch() {
     return () => window.clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, year, contentType]);
-
   // the quick answer is asked when the search is submitted, or after a pause in typing: never on every key
   useEffect(() => { const t = setTimeout(() => setAsked(q.trim()), 2500); return () => clearTimeout(t); }, [q]);
   const onSubmit = (e?: FormEvent) => { e?.preventDefault(); const term = q.trim(); setAsked(term); if (term.length >= 2) void trackEngagement("search"); };
@@ -128,7 +121,6 @@ export default function GlobalSearch() {
   return (
     <main>
       <Helmet><title>Search Medical Study Resources | Ompath Study</title><meta name="robots" content="noindex,follow" /></Helmet>
-
       <header className="relative isolate overflow-hidden">
         <HeroAurora about={deferredQuery} year={year ? Number(year) : null} />
         <div className="mx-auto max-w-3xl px-5 pb-9 pt-9 sm:pt-14">
@@ -152,14 +144,11 @@ export default function GlobalSearch() {
           </form>
         </div>
       </header>
-
       <div className="mx-auto max-w-3xl px-5 pb-16">
         {parsed && searched && (parsed.topic && parsed.topic.toLowerCase() !== q.trim().toLowerCase() || parsed.year) && (
           <p className="mt-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
         )}
-
         <QuickAnswer q={asked} topic={topicHits[0]?.n ?? parsed?.topic ?? asked} hits={hits} ready={searched && !loading} existingTopic={topicHits.length > 0} />
-
         {topicHits.length > 0 ? (
           <section className="mt-8" aria-label="Topic pages">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic pages and close matches</p>
@@ -173,11 +162,9 @@ export default function GlobalSearch() {
             </ul>
           </section>
         ) : null}
-
         {related.length > 0 && (
           <p className="mt-6 flex flex-wrap items-center gap-2 text-sm"><span className="text-muted-foreground">Related:</span>{related.map((x) => <button key={x} type="button" onClick={() => setQ(x)} className="rounded-full border border-border px-3 py-1 font-semibold hover:border-primary/60 hover:text-primary">{x}</button>)}</p>
         )}
-
         {loading && !hits.length ? (
           <div className="mt-10 space-y-8">{[1, 2].map((g) => <div key={g}><Skeleton className="mb-3 h-7 w-40" /><Skeleton className="mb-2 h-5 w-full" /><Skeleton className="mb-2 h-5 w-5/6" /></div>)}</div>
         ) : searched && hits.length === 0 && topicHits.length > 0 ? null : searched && hits.length === 0 ? (
