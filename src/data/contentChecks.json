@@ -1563,21 +1563,27 @@
   "thyroid-emergency": {
    "hash": "29a37431ebb6",
    "validated": false,
-   "high": 1,
+   "high": 2,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "Examiner bedside questions: Explain the rationale for giving glucocorticoids in myxoedema coma",
-     "problem": "Glucocorticoids reduce peripheral conversion of T4 to T3, which is actually a property of PTU/beta-blockers; glucocorticoids treat potential co-existent adrenal insufficiency (stress-dose coverage).",
-     "fix": "Glucocorticoids provide stress-dose adrenal support to cover potential co-existent primary or secondary adrenal insufficiency."
+     "where": "Burch–Wartofsky Point Scale table",
+     "problem": "Temperature points are listed as 4–7, which is incorrect; the scale assigns 5–25 points depending on temperature range.",
+     "fix": "Use the correct Burch–Wartofsky temperature points: 37.8‑38.2 °C = 5, 38.3‑38.9 °C = 10, 39.0‑39.4 °C = 15, 39.5‑39.9 °C = 20, ≥40 °C = 25."
+    },
+    {
+     "severity": "high",
+     "where": "Thyroid storm drug table – PTU dosing",
+     "problem": "PTU 10 mg/kg IV q6 h (max 800 mg) exceeds recommended maximum doses and can cause hepatotoxicity.",
+     "fix": "Give PTU 10‑15 mg/kg loading dose orally/IV, then 100‑150 mg IV q6 h (max 200 mg per dose, total 800 mg per day)."
     }
    ],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-27",
-   "repairStatus": "held-too-long",
-   "repairAttempts": 8,
-   "lastAttempt": "2026-11-27T11:01:55.841Z"
+   "model": "openai/gpt-oss-120b",
+   "at": "2026-11-30",
+   "repairStatus": "held",
+   "repairAttempts": 9,
+   "lastAttempt": "2026-11-30T14:52:55.468Z"
   },
   "adrenal": {
    "hash": "a93bc1fb322a",
@@ -1594,33 +1600,27 @@
   "calcium": {
    "hash": "180adc25ff05",
    "validated": false,
-   "high": 3,
-   "medium": 0,
+   "high": 0,
+   "medium": 2,
    "issues": [
     {
-     "severity": "high",
-     "where": "Severe hypercalcaemia (> 1.75 mmol/L)",
-     "problem": "The numerical values given for calcium severity grading are in mmol/L for ionised calcium, but 1.75 mmol/L is profoundly high/fatal for ionised calcium and these thresholds actually correspond to total calcium in mmol/L or vice versa.",
-     "fix": "Severe hypercalcaemia for total calcium is typically > 3.0 mmol/L (or > 1.75 mmol/L for ionised calcium)."
+     "severity": "medium",
+     "where": "Severity grading – Hypocalcaemia thresholds",
+     "problem": "The severe hypocalcaemia cut‑off of <0.9 mmol/L (≈3.5 mg/dL) is lower than the guideline threshold of <1.0 mmol/L.",
+     "fix": "Define severe hypocalcaemia as <1.0 mmol/L (≈3.8 mg/dL), moderate 1.0–1.2 mmol/L, mild 1.2–1.3 mmol/L."
     },
     {
-     "severity": "high",
-     "where": "Severe hypocalcaemia (< 0.9 mmol/L)",
-     "problem": "The severity thresholds for calcium given in mmol/L are mixed up between total and ionised calcium.",
-     "fix": "Severe hypocalcaemia for total calcium is < 1.9 mmol/L (or < 1.0 mmol/L for ionised calcium)."
-    },
-    {
-     "severity": "high",
-     "where": "Question 2 answer explanation: magnesium can worsen neuromuscular irritability in acute seizures; calcium is the priority.",
-     "problem": "Magnesium sulfate is actually the first-line treatment for eclamptic seizures and is used to treat hypomagnesemia-induced hypocalcemia, not contraindicated because of neuromuscular irritability.",
-     "fix": "Magnesium sulfate is not contraindicated for seizures and is specifically indicated if hypomagnesemia is the cause of refractory hypocalcaemia."
+     "severity": "medium",
+     "where": "Severity grading – Hypercalcaemia thresholds",
+     "problem": "The moderate hypercalcaemia range 1.45–2.75 mmol/L is lower than the guideline range of 2.5–3.0 mmol/L.",
+     "fix": "Set moderate hypercalcaemia as 2.5–3.0 mmol/L (≈10–12 mg/dL), severe >3.0 mmol/L."
     }
    ],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-27",
-   "repairStatus": "held-too-long",
-   "repairAttempts": 8,
-   "lastAttempt": "2026-11-27T11:02:14.507Z"
+   "model": "openai/gpt-oss-20b",
+   "at": "2026-11-30",
+   "repairStatus": "held",
+   "repairAttempts": 9,
+   "lastAttempt": "2026-11-30T14:53:13.385Z"
   },
   "pituitary": {
    "hash": "d2d12864ab5e",
@@ -1688,21 +1688,21 @@
   "neuropathy": {
    "hash": "20d05da1c367",
    "validated": false,
-   "high": 0,
-   "medium": 1,
+   "high": 1,
+   "medium": 0,
    "issues": [
     {
-     "severity": "medium",
-     "where": "Question 2 answer explanation: autonomic dysreflexia",
-     "problem": "Autonomic dysreflexia is a specific syndrome seen in spinal cord injuries above T6, not Guillain-Barré syndrome.",
-     "fix": "The explanation should attribute this to autonomic instability or dysfunction of GBS rather than autonomic dysreflexia."
+     "severity": "high",
+     "where": "Question 2",
+     "problem": "Autonomic dysreflexia is incorrect for GBS; the text describes autonomic instability/dysfunction, not autonomic dysreflexia which occurs in spinal cord injury.",
+     "fix": "Change the answer to Autonomic instability or Autonomic dysfunction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-27",
-   "repairStatus": "held-too-long",
-   "repairAttempts": 8,
-   "lastAttempt": "2026-11-27T11:02:32.703Z"
+   "at": "2026-11-30",
+   "repairStatus": "held",
+   "repairAttempts": 9,
+   "lastAttempt": "2026-11-30T14:53:22.881Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -2240,6 +2240,18 @@
    "issues": [],
    "model": "gemini-2.5-flash-lite",
    "at": "2026-11-16"
+  },
+  "papers-gynaecology-year-4-cat-revision-15-saq-5-laq": {
+   "hash": "0eeed7d0ae8e",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "openai/gpt-oss-20b",
+   "at": "2026-11-30",
+   "repairStatus": "clean",
+   "repairAttempts": 0,
+   "lastAttempt": "2026-11-30T14:52:42.106Z"
   }
  },
  "topics": {}
