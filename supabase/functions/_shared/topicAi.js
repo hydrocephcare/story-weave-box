@@ -361,7 +361,7 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
           }),
         });
         if (!response.ok) {
-          lastError = new Error(`Gemini review failed (${response.status}).`);
+          lastError = Object.assign(new Error(`Gemini review failed (${response.status}).`), { status: response.status });
           if (response.status === 429) { coolProviderKey("gemini", key, 60_000); break; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("gemini", key, 30 * 60_000); break; }
           continue;
@@ -412,7 +412,7 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
           }),
         });
         if (!response.ok) {
-          lastError = new Error("Groq generation failed (" + response.status + ").");
+          lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")."), { status: response.status });
           if (response.status === 429) { coolProviderKey("groq", key, 60_000); break; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("groq", key, 30 * 60_000); break; }
           continue;
@@ -443,14 +443,15 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   let primaryError;
   try {
     const remote = await remoteProviderCall(primary, prompt, options);
-    if (remote) return { ...remote, providerUsed: primary };
+    if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
     return { ...(await direct(prompt, options)), providerUsed: primary };
   } catch (error) {
     primaryError = error;
+    if ([400, 413, 422].includes(Number(error?.status))) throw error;
   }
   try {
     const remote = await remoteProviderCall(secondary, prompt, options);
-    if (remote) return { ...remote, providerUsed: secondary, fallbackFrom: primary };
+    if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
     return { ...(await fallbackDirect(prompt, options)), providerUsed: secondary, fallbackFrom: primary };
   } catch (fallbackError) {
     const first = String(primaryError?.message || primaryError || "primary provider unavailable").slice(0, 180);
