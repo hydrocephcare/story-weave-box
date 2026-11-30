@@ -128,7 +128,7 @@ function AiAnswerVisuals({ question }: { question: string }) {
 export default function OmpathAIHost() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
-  const { user, isAdmin } = useAuth();
+  const { user, isAdmin, loading: authLoading } = useAuth();
   const access = useAccess();
   const { sessions, activeId } = useAiStore();
   const [open, setOpen] = useState(false);
@@ -156,7 +156,6 @@ export default function OmpathAIHost() {
   const siteCfg = useSiteConfig();
   const [profileYear, setProfileYear] = useState<number | null>(null);
   const [toldYear, setToldYear] = useState<number | null>(() => { try { const n = Number(localStorage.getItem("ompath_my_year")); return n >= 1 && n <= 6 ? n : null; } catch { return null; } });
-  const { user, loading: authLoading } = useAuth();
   useEffect(() => {
     if (!user) { setProfileYear(null); return; }
     (supabase as unknown as { from: (t: string) => any }).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle() // eslint-disable-line @typescript-eslint/no-explicit-any
