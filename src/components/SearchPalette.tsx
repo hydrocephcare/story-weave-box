@@ -51,7 +51,7 @@ function VisualTopicResult({ item, onOpen, onRevision }: { item: { s: string; n:
         <span className="min-w-0 flex-1">
           <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-primary">Topic match</span>
           <span className="mt-1 block text-sm font-bold leading-snug text-foreground">{item.n}</span>
-          <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground">Complete topic · {Math.max(1, item.d)} related pages{item.q ? " · " + item.q + " questions" : ""}</span>
+          <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground">{item.d > 0 ? item.d + " related pages" + (item.q ? " · " + item.q + " questions" : "") : "Full topic explanation · clinical revision"}</span>
           <span className="mt-1.5 inline-flex items-center gap-1 text-xs font-bold text-primary">Open full topic <ArrowRight className="h-3.5 w-3.5" /></span>
         </span>
       </button>
@@ -189,14 +189,11 @@ export default function SearchPalette() {
           )}
           {readMore && (
             <div className="mx-3 mb-2">
-              <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(topicPath(slugFromName(topic))); }} className="flex w-full items-center gap-3 rounded-xl border border-primary/40 bg-primary/10 px-3 py-3 text-left hover:bg-primary/15">
-                <BookOpen className="h-5 w-5 shrink-0 text-primary" aria-hidden />
-                <span className="min-w-0 flex-1"><span className="block truncate text-sm font-bold text-primary">Read more about “{topic}”</span><span className="block text-[11px] leading-4 text-muted-foreground">The full exam-ready page: causes, examination, investigations, management and the questions examiners ask.</span></span>
-                <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden />
-              </button>
-              <button type="button" onClick={() => { setOpen(false); setQ(""); navigate(revisionPackHref(topic)); }} className="mt-2 inline-flex min-h-10 items-center gap-2 rounded-full border border-border px-4 text-xs font-semibold text-foreground transition hover:border-primary/50 hover:text-primary">
-                <BookMarked className="h-4 w-4" /> Open Revision Pack for “{topic}”
-              </button>
+              <VisualTopicResult
+                item={{ s: slugFromName(topic), n: topic, c: "Medicine", d: 0, q: 0 }}
+                onOpen={() => { setOpen(false); setQ(""); navigate(topicPath(slugFromName(topic))); }}
+                onRevision={() => { setOpen(false); setQ(""); navigate(revisionPackHref(topic)); }}
+              />
             </div>
           )}
           {topicHits.length > 0 && (
