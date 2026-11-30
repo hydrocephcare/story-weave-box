@@ -366,6 +366,8 @@ for (const old of previous.index) {
   index.push(old); aliasMap[slugify(old.n)] ??= old.s; for (const a of old.a || []) aliasMap[String(a).toLowerCase()] ??= old.s; carried++;
 }
 if (carried) console.log(`carried over ${carried} existing topic pages the library no longer backs, so no address disappears`);
+// Common misspelling: "rheumatoid heart disease" is not the disease entity; route it to the existing rheumatic heart disease page.
+aliasMap["rheumatoid-heart-disease"] = "rheumatic-heart-disease";
 index.sort((a, b) => b.d - a.d);
 fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify(index));
 fs.writeFileSync(path.join(OUT, "aliases.json"), JSON.stringify(aliasMap));
