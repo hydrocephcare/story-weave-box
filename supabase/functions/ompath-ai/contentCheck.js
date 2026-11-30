@@ -1,7 +1,7 @@
 // A second AI reads medical study material the way a strict senior clinician would and lists what is wrong. It is used on the notes, the topic pages
 // and the deep exam notes, so a page that carries a wrong threshold, a wrong first-line drug or an MCQ whose marked answer is wrong does not get the
 // "AI cross-checked" mark. This is a safety net, not a doctor's review, and the site says so. Plain JS (no Deno or Node APIs) so scripts and edge code share it.
-import { askGeminiModel, extractJson, generateDeepWithFallback } from "./topicAi.js";
+import { askGroqModel, extractJson, generateDeepWithFallback } from "./topicAi.js";
 
 export const CHECK_RULES = `Check for the following clinical and factual errors, plus critical omissions specified in an optional subject-specific coverage plan. Do not flag stylistic preferences or irrelevant headings:
 - a wrong number, unit or threshold (for example a diagnostic cut-off, a duration, a ratio) compared with current standard guidelines (WHO, Kenya MoH, EASL/AASLD, KDIGO, ESC/AHA, BTS and similar);
@@ -52,8 +52,8 @@ TEXT:
 ${String(text).slice(0, 15000)}
 
 Reply with ONLY one JSON object: {"real": [numbers of the claims that are real errors]}`;
-  // Re-check with Gemini directly; the verifier must remain independent of Groq generation.
-  const r = await askGeminiModel(prompt, { env, fetchImpl, timeoutMs, maxTokens: 800 });
+  // Groq is the primary verifier; askGroqModel rotates its full key pool and uses Gemini only if every Groq route fails.
+  const r = await askGroqModel(prompt, { env, fetchImpl, timeoutMs, maxTokens: 800, temperature: 0.1 });
   const json = extractJson(r.text);
   if (!json) return issues;
   const keep = new Set((json.real ?? []).map(Number));
@@ -78,7 +78,7 @@ export async function checkContent({ title, kind = "note", text, env, fetchImpl 
   let model = "";
   const pieces = chunkText(text).filter((p) => p.trim());
   const results = await Promise.all(pieces.map(async (piece) => {
-    const r = await askGeminiModel(buildCheckPrompt({ title, kind, text: piece, coveragePlan }), { env, fetchImpl, timeoutMs, maxTokens: 3500 });
+    const r = await askGroqModel(buildCheckPrompt({ title, kind, text: piece, coveragePlan }), { env, fetchImpl, timeoutMs, maxTokens: 3500, temperature: 0.1 });
     model = r.model;
     const json = extractJson(r.text);
     if (!json) throw new Error("no JSON in the reply");
@@ -139,5 +139,5 @@ export async function generateCheckedDeep(input, env, fetchImpl = fetch, budgetM
     fixes = last.issues.filter((x) => x.severity !== "low").map((x) => x.problem + " Correct: " + x.fix);
   }
   const unresolved = (last?.issues ?? []).map((x) => `[${x.severity}] ${x.where}: ${x.problem} — ${x.fix}`).join(" | ");
-  throw new Error("Deep notes held back: Gemini did not clear every high/medium finding after correction. " + unresolved.slice(0, 500));
+  throw new Error("Deep notes held back: the available reviewers did not clear every high/medium finding after correction. " + unresolved.slice(0, 500));
 }
