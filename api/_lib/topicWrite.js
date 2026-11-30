@@ -24,7 +24,7 @@ async function findTopicVisuals(name) {
   try {
     const api = "https://commons.wikimedia.org/w/api.php";
     const search = new URLSearchParams({ action: "query", format: "json", origin: "*", list: "search", srnamespace: "6", srsearch: name + " medical", srlimit: "24" });
-    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(7000) });
+    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(4000), headers: { "User-Agent": "OmpathStudy/1.0 (https://ompathstudy.com)" } });
     if (!foundResponse.ok) return [];
     const found = await foundResponse.json();
     const titles = (found?.query?.search || []).map((item) => item.title).filter((title) => !/logo|icon|flag|map|poster|cover|book|journal|group|building|portrait|military/i.test(title)).slice(0, 24);
