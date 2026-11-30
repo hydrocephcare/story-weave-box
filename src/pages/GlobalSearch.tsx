@@ -16,6 +16,7 @@ import { HitIcon } from "@/components/HitIcon";
 import HeroAurora from "@/components/HeroAurora";
 import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
+import { matchTopicIndex } from "@/lib/topicSearchMatch";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
 const revisionPackHref = (topicName: string, category?: string, selectedYear?: string) => {
@@ -54,27 +55,35 @@ function QuickAnswer({ q, topic, hits, ready }: { q: string; topic: string; hits
   }, [q, ready]);
 
   if (state === "idle" || state === "off") return null;
+  const notMedical = /^\\s*NOT_MEDICAL\\s*:/i.test(text);
+  const inferredTopic = text.match(/^\\s*TOPIC\\s*:\\s*([^\\n]+)/im)?.[1]?.trim();
+  const answerText = text.replace(/^\\s*(?:TOPIC\\s*:[^\\n]*|NOT_MEDICAL\\s*:)\\s*/im, "").trim();
+  const targetTopic = inferredTopic || topic || q.trim();
   return (
     <section aria-label="Quick answer" className="mt-8">
-      <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Quick answer</p>
+      <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
       {state === "limit" ? (
-        <p className="mt-2 text-[15px] text-muted-foreground">You have used today's free quick answers. The results below are all still here, and Ompath AI in the chat can answer more.</p>
+        <p className="mt-2 text-[15px] text-muted-foreground">You have used today's free quick answers. Existing site results are still available below.</p>
       ) : !text ? (
-        <div className="mt-3 space-y-2.5" role="status" aria-label="Writing the answer"><Skeleton className="h-4 w-full" /><Skeleton className="h-4 w-11/12" /><Skeleton className="h-4 w-3/4" /></div>
+        <div className="mt-3 space-y-2.5" role="status" aria-label="Checking the term with Ompath AI"><Skeleton className="h-4 w-full" /><Skeleton className="h-4 w-11/12" /><Skeleton className="h-4 w-3/4" /></div>
       ) : (
-        <div className="mt-3 max-w-[68ch] text-foreground/90"><Answer text={text} /></div>
+        <div className="mt-3 max-w-[68ch] text-foreground/90"><Answer text={answerText || text} /></div>
       )}
-      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
-        <Link data-no-peek to={topicPath(slugFromName(topic || q.trim()))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
-          Open the full exam-ready topic page <ArrowRight className="h-4 w-4" aria-hidden />
-        </Link>
-        <Link to={revisionPackHref(topic || q.trim())} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
-          Open Revision Pack <BookMarked className="h-4 w-4" aria-hidden />
-        </Link>
-        <button type="button" onClick={() => openAI(q.trim())} className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-primary">
+      {state === "done" && !notMedical && targetTopic && (
+        <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+          <Link data-no-peek to={topicPath(slugFromName(targetTopic))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
+            Open the full page for {targetTopic} <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
+          <Link to={revisionPackHref(targetTopic)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+            Open Revision Pack <BookMarked className="h-4 w-4" aria-hidden />
+          </Link>
+        </div>
+      )}
+      {state === "done" && (
+        <button type="button" onClick={() => openAI(q.trim())} className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-primary">
           Continue in the chat
         </button>
-      </div>
+      )}
     </section>
   );
 }
@@ -92,11 +101,11 @@ export default function GlobalSearch() {
   const { hits, related, loading, deepLoading, searched, parsed } = useSmartSearch(deferredQuery, opts);
   const groups = useMemo(() => groupSiteHits(hits), [hits]);
   const topicIndex = useTopicIndex();
+  const topicQuery = parsed?.topic?.trim() || deferredQuery.trim();
   const topicHits = useMemo(() => {
-    const needle = deferredQuery.trim().toLowerCase();
-    if (needle.length < 3 || !topicIndex) return [];
-    return topicIndex.filter((t) => t.n.toLowerCase() === needle || t.a.some((a) => a.toLowerCase() === needle) || t.n.toLowerCase().startsWith(needle)).sort((a, b) => Number(b.ai) - Number(a.ai) || b.d - a.d).slice(0, 3);
-  }, [deferredQuery, topicIndex]);
+    if (topicQuery.length < 2 || !topicIndex) return [];
+    return matchTopicIndex(topicQuery, topicIndex, 3);
+  }, [topicQuery, topicIndex]);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -151,11 +160,11 @@ export default function GlobalSearch() {
           <p className="mt-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
         )}
 
-        <QuickAnswer q={asked} topic={parsed?.topic ?? asked} hits={hits} ready={searched && !loading} />
+        <QuickAnswer q={asked} topic={topicHits[0]?.n ?? parsed?.topic ?? asked} hits={hits} ready={searched && !loading} />
 
         {topicHits.length > 0 ? (
           <section className="mt-8" aria-label="Topic pages">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic page</p>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic pages and close matches</p>
             <ul className="mt-2 space-y-1">
               {topicHits.map((t) => (
                 <li key={t.s} className="border-b border-border/70 py-2 last:border-0">
@@ -175,7 +184,7 @@ export default function GlobalSearch() {
 
         {loading && !hits.length ? (
           <div className="mt-10 space-y-8">{[1, 2].map((g) => <div key={g}><Skeleton className="mb-3 h-7 w-40" /><Skeleton className="mb-2 h-5 w-full" /><Skeleton className="mb-2 h-5 w-5/6" /></div>)}</div>
-        ) : searched && hits.length === 0 && (topicHits.length > 0 || readAbout) ? null : searched && hits.length === 0 ? (
+        ) : searched && hits.length === 0 && topicHits.length > 0 ? null : searched && hits.length === 0 ? (
           <div className="mt-12">
             <p className="font-serif text-2xl font-bold">Nothing found for “{q}”{hasFilters ? " with these filters" : ""}</p>
             <p className="mt-2 text-[16px] text-muted-foreground">Try a broader medical term or a course code{hasFilters ? <>, or <button type="button" onClick={() => { setYear(""); setContentType(""); }} className="font-semibold text-primary hover:underline">clear the filters</button></> : ", or check the spelling"}.</p>
