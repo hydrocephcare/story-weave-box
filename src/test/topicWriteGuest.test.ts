@@ -90,15 +90,16 @@ describe("public guest topic generation", () => {
       }]);
       return Promise.resolve([]);
     });
-    const res = responseRecorder();
-    await handler({
-      method: "POST",
-      headers: { "cf-connecting-ip": "198.51.100.12" },
-      body: { name: "Nephrotic syndrome" },
-    } as any, res as any);
-
-    expect(res.statusCode).toBe(200);
-    expect(res.body).toMatchObject({ status: "published", existing: true });
+    for (let i = 0; i < 7; i++) {
+      const res = responseRecorder();
+      await handler({
+        method: "POST",
+        headers: { "cf-connecting-ip": "198.51.100.12" },
+        body: { name: "Nephrotic syndrome" },
+      } as any, res as any);
+      expect(res.statusCode).toBe(200);
+      expect(res.body).toMatchObject({ status: "published", existing: true });
+    }
     expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
   });
 });
