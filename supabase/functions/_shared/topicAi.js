@@ -476,7 +476,7 @@ export async function askGeminiModel(prompt, options = {}) {
   return runProviderWithFallback("gemini", prompt, options);
 }
 
-/** Generates and sanitizes a topic page using Groq, without Gemini generation fallback. */
+/** Generates and sanitizes a topic page with Groq first and Gemini only after all Groq keys fail. */
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const deep = cleanChoices(choices).depth === "full";
   const { text, model } = await askGroqModel(buildPrompt({ name, category, context, choices, fixes }), {
@@ -492,9 +492,9 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
 }
 
 /**
- * Groq drafts; Gemini independently reviews. A maximum of one targeted rewrite
- * are allowed. Any unresolved clinical issue or unavailable reviewer holds the
- * page back: topicAiCore must never save an unreviewed draft as published.
+ * Groq is the preferred drafter; Gemini is the preferred independent reviewer.
+ * Each provider exhausts its configured keys before falling back to the other.
+ * Any unresolved clinical issue still holds the page back.
  */
 export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 1, timeoutMs } = {}) {
   const rounds = Math.max(0, Math.min(2, Number(maxFixRounds) || 0));
