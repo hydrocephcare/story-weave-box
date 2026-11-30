@@ -19,7 +19,10 @@ const LONG_MONTHS = ["january", "february", "march", "april", "may", "june", "ju
 
 /** "Weekly Exam: Year 3: Medical Virology" -> "Medical Virology". */
 export function examUnit(category: string): string {
-  const c = String(category || "").replace(/^(?:Weekly|Spot) Exam\s*:?\s*/i, "").replace(/^Year\s*\d\s*:\s*/i, "").trim();
+  const raw = String(category || "");
+  const c = raw.replace(/^(?:Weekly|Spot) Exam\s*:?\s*/i, "").replace(/^Year\s*\d\s*:\s*/i, "").trim();
+  if (/Year\s*4\s*:/i.test(raw) && /^Paediatrics$/i.test(c)) return "Pediatrics and Child Health";
+  if (/Year\s*4\s*:/i.test(raw) && /^Surgery$/i.test(c)) return "General Surgery";
   return c || "General";
 }
 
@@ -51,7 +54,8 @@ export function shortTitle(title: string, category = ""): string {
   if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);
   if (isWeekly(t, category)) {
     const m = /^Weekly\s+(.+?)\s+Exam\b/i.exec(t);
-    const unit = (m?.[1] || examUnit(category)).replace(/^Year\s*\d\s*:\s*/i, "").trim();
+    const categoryUnit = examUnit(category);
+    const unit = (categoryUnit !== "General" ? categoryUnit : (m?.[1] || "Weekly exam").replace(/^Year\s*\d\s*:\s*/i, "").trim());
     return unit || "Weekly exam";
   }
   const s = t
