@@ -1,4 +1,4 @@
-// Access-triggered article review state. Gemini corrections are saved to articles.content; this client only displays review status and history.
+// Article repair state. Gemini corrections are saved to articles.content; this client displays review status and exposes the Pro repair action.
 import { supabase } from "@/integrations/supabase/client";
 
 export interface Polish { title: string | null; description: string | null; content: string | null; image_query?: string | null; reason?: string | null; verdict: string | null; status: string; ai_review_status?: "passed" | "held" | null; ai_review_model?: string | null; ai_reviewed_at?: string | null; ai_review_issues?: unknown[]; verification_count?: number; open_count?: number; last_opened_at?: string | null; last_changes?: { summary?: string; changed?: boolean; issues_fixed?: unknown[] } | null; review_history?: unknown[] }
