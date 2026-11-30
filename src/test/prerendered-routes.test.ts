@@ -1,0 +1,29 @@
+import { describe, expect, it } from "vitest";
+import { isPrerenderedStaticPath } from "../../functions/_lib/prerendered-routes";
+
+describe("Cloudflare crawler prerender routing", () => {
+  it("serves build-time HTML directly for the static SEO routes", () => {
+    for (const path of [
+      "/library/year-1/anatomy/histology/lecture-slides/lectures",
+      "/notes/acute-kidney-injury",
+      "/topic/rheumatoid-arthritis",
+      "/topics",
+      "/course-outlines/year-4",
+      "/timetable/year-4",
+      "/papers",
+      "/dental/anatomy",
+    ]) {
+      expect(isPrerenderedStaticPath(path), path).toBe(true);
+    }
+  });
+
+  it("does not bypass dynamic crawler rendering for database-backed routes", () => {
+    expect(isPrerenderedStaticPath("/mcqs")).toBe(false);
+    expect(isPrerenderedStaticPath("/blog")).toBe(false);
+    expect(isPrerenderedStaticPath("/exams")).toBe(false);
+  });
+
+  it("normalizes trailing slashes", () => {
+    expect(isPrerenderedStaticPath("/library/year-1/")).toBe(true);
+  });
+});
