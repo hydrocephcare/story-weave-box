@@ -305,7 +305,7 @@ Be warm, accurate, plain-language and exam-aware.${sourceContext}`;
     { role: "system", content: system },
     ...t.history.slice(-6).filter((m) => m && (m.role === "user" || m.role === "assistant"))
       .map((m) => ({ role: m.role, content: String(m.content).slice(0, 3000) })),
-    { role: "user", content: question.slice(0, 2500) },
+    { role: "user", content: question.slice(0, 8000) },
   ];
   // Neon Auth's Supabase compatibility getSession() can expose the opaque
   // Better Auth session token. The adapter's getJWTToken() returns the signed
