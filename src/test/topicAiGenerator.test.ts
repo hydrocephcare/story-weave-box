@@ -147,12 +147,12 @@ describe("Groq topic generation boundary", () => {
     )).rejects.toThrow();
   });
 
-  it("performs a targeted Groq rewrite when Gemini identifies a clinical issue", async () => {
+  it("performs a targeted Gemini rewrite when the reviewer identifies a clinical issue", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"issues","issues":[{"severity":"high","where":"Management: inhaled treatment","problem":"The statement omits the required clinical safety qualification.","fix":"State the appropriate guideline-based safety qualification."}]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(page) }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
     const result = await generateReviewedTopicPage(
@@ -163,7 +163,7 @@ describe("Groq topic generation boundary", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(4);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("generativelanguage.googleapis.com");
     expect(String(fetchImpl.mock.calls[2][1]?.body)).toContain("appropriate guideline-based safety qualification");
     expect(result.page.aiReview.fixRounds).toBe(1);
   });
