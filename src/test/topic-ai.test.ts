@@ -87,7 +87,7 @@ describe("topic page writer", () => {
     expect(validName("a")).toBe(false);
   });
 
-  it("uses Groq for generation and Gemini for independent verification", async () => {
+  it("uses Groq for generation and Groq for independent review", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) });
@@ -99,7 +99,7 @@ describe("topic page writer", () => {
     const groqBody = JSON.parse(String(fetchImpl.mock.calls[0][1].body));
     expect(groqBody.messages[0].content.toLowerCase()).toContain("json");
     expect(groqBody.response_format).toEqual({ type: "json_object" });
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
   });
 
   it("uses Groq for the clinical review when Gemini is unavailable", async () => {
@@ -172,7 +172,12 @@ describe("topic-ai flow", () => {
   let reviewReply: any;
   let modelCalls: number;
   const fetchImpl: any = async (url: string, init: any = {}) => {
-    if (String(url).includes("api.groq.com")) { modelCalls++; return groqReply; }
+    if (String(url).includes("api.groq.com")) {
+      modelCalls++;
+      const body = JSON.parse(String(init.body || "{}"));
+      const prompt = String(body.messages?.[0]?.content || "");
+      return prompt.includes("independent senior clinical and scientific reviewer") ? reviewReply : groqReply;
+    }
     if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; return reviewReply; }
     const u = new URL(url);
     if (init.method === "POST" || init.method === "PATCH") {
