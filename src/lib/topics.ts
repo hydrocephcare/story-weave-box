@@ -252,14 +252,23 @@ export function useTopicPage(slug: string) {
       const context = t ? [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...t.snip.map((s) => s.t)].filter(Boolean).join("\n") : "";
       setAsking(true);
       try {
+      let transientRetries = 0;
       for (let i = 0; i < 45 && on; i++) {
         const res = await askServer(slug, name, category, context);
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
         if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
-        if (res.status === "generating") { await new Promise((r) => setTimeout(r, 4000)); continue; }
+        if (res.status === "generating") { setPhase("writing"); await new Promise((r) => setTimeout(r, 4000)); continue; }
+        if (res.status === "busy") {
+          transientRetries += 1;
+          setPhase("busy");
+          if (transientRetries > 6) return;
+          // Brief provider/network outages are retried with bounded back-off. Quota limits
+          // are returned separately as "limit" and are never retried or charged repeatedly.
+          await new Promise((r) => setTimeout(r, Math.min(2500 * transientRetries, 10000)));
+          continue;
+        }
         if (res.status === "limit") { setPhase("limit"); return; }
-        if (res.status === "busy") { setPhase("busy"); return; }
         if (res.status === "rejected") { setPhase(t ? "ready" : "rejected"); return; }
         setPhase(t ? "ready" : res.status === "unavailable" ? "unavailable" : "failed");
         if (t) setFresh(false);
