@@ -1,5 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
-import { getAcademicYears, type ResourceType } from "./academic";
+import { getAcademicYears, getUnitsForYear, type ResourceType } from "./academic";
 import { buildBlogPath, buildFlashcardPath, buildMcqPath } from "./store";
 import { dedupeResourceSummaries, hasStoryContent, isPublicMcqSet, isPublicStudyTitle } from "./content-policy";
 
@@ -95,6 +95,24 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
   const yearNumber = parseYearNumber(filters.year);
   const yearLabel = yearNumber ? `Year ${yearNumber}` : null;
 
+  // A year is a curriculum relationship, not just a category prefix. Older
+  // resources may use categories such as "Paediatrics" or
+  // "Obstetrics and Gynaecology" while still being assigned to a Year 4 unit.
+  // Include those resources through their authoritative units.unit_id link.
+  const years = await getAcademicYears();
+  const yearsById = new Map<string, number>();
+  const idByYear = new Map<number, string>();
+  for (const y of years) { yearsById.set(y.id, y.year_number); idByYear.set(y.year_number, y.id); }
+  const yearId = yearNumber ? idByYear.get(yearNumber) : undefined;
+  const yearUnits = yearNumber ? await getUnitsForYear(yearNumber) : [];
+  const yearUnitIds = yearUnits.map((unit) => unit.id);
+  const yearScope = yearLabel
+    ? [
+        `category.ilike.${yearLabel}:%`,
+        ...(yearUnitIds.length ? [`unit_id.in.(${yearUnitIds.join(",")})`] : []),
+      ].join(",")
+    : null;
+
   const recentSince = new Date(Date.now() - 60 * 86400000).toISOString();
 
   let articleQ = supabase
@@ -108,7 +126,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
     .or("scheduled_at.is.null,scheduled_at.lte." + new Date().toISOString())
     .or(orIlike(["title", "meta_description", "category", "unit", "university"], terms))
     .limit(40);
-  if (yearLabel) articleQ = articleQ.ilike("category", `${yearLabel}:%`);
+  if (yearScope) articleQ = articleQ.or(yearScope);
   if (filters.unitId) articleQ = articleQ.eq("unit_id", filters.unitId);
   if (filters.examYear) articleQ = articleQ.eq("exam_year", filters.examYear);
   if (filters.recentOnly) articleQ = articleQ.gte("updated_at", recentSince);
@@ -120,7 +138,7 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
     .is("deleted_at", null)
     .or(orIlike(["title", "category"], terms))
     .limit(40);
-  if (yearLabel) mcqQ = mcqQ.ilike("category", `${yearLabel}:%`);
+  if (yearScope) mcqQ = mcqQ.or(yearScope);
   if (filters.unitId) mcqQ = mcqQ.eq("unit_id", filters.unitId);
   if (filters.examYear) mcqQ = mcqQ.eq("exam_year", filters.examYear);
   if (filters.recentOnly) mcqQ = mcqQ.gte("updated_at", recentSince);
@@ -132,17 +150,9 @@ export async function globalSearch(query: string, filters: SearchFilters = {}): 
     .is("deleted_at", null)
     .or(orIlike(["title", "category"], terms))
     .limit(40);
-  if (yearLabel) flashQ = flashQ.ilike("category", `${yearLabel}:%`);
+  if (yearScope) flashQ = flashQ.or(yearScope);
   if (filters.unitId) flashQ = flashQ.eq("unit_id", filters.unitId);
   if (filters.recentOnly) flashQ = flashQ.gte("updated_at", recentSince);
-
-  // Reuse the shared, cached academic-years lookup instead of an extra
-  // roundtrip on every keystroke — this table rarely changes.
-  const years = await getAcademicYears();
-  const yearsById = new Map<string, number>();
-  const idByYear = new Map<number, string>();
-  for (const y of years) { yearsById.set(y.id, y.year_number); idByYear.set(y.year_number, y.id); }
-  const yearId = yearNumber ? idByYear.get(yearNumber) : undefined;
 
   let unitQ = supabase
     .from("units")
