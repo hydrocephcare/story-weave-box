@@ -20,6 +20,7 @@ import { Paywall } from "@/components/Paywall";
 import { getTopicProgress, setTopicProgress } from "@/lib/study";
 import { Skeleton } from "@/components/ui/skeleton";
 import AiTopicOverview from "@/components/AiTopicOverview";
+import { searchPublishedArticles } from "@/lib/store";
 
 const TYPE_LABEL: Record<UnitResource["kind"], string> = {
   article: "Notes & articles",
@@ -48,6 +49,7 @@ export default function RevisionPack() {
   const [selectedUnit, setSelectedUnit] = useState<Unit | null>(null);
   const [topics, setTopics] = useState<SyllabusTopic[]>([]);
   const [resources, setResources] = useState<UnitResource[]>([]);
+  const [topicSearchNotes, setTopicSearchNotes] = useState<{ id: string; title: string }[]>([]);
   const [query, setQuery] = useState(params.get("topic") || params.get("q") || "");
   const [loading, setLoading] = useState(true);
   const [unitLoading, setUnitLoading] = useState(false);
@@ -171,6 +173,21 @@ export default function RevisionPack() {
 
   // Match the topic to actual published notes in this unit. The overview receives
   // the IDs and fetches full note text; it never treats resource titles as evidence.
+  const showTopicOverview = Boolean(deepLinkTopic || resolvedTopicId) && Boolean(query.trim());
+
+  useEffect(() => {
+    if (!showTopicOverview || query.trim().length < 3) { setTopicSearchNotes([]); return; }
+    let alive = true;
+    void searchPublishedArticles(query).then((rows) => {
+      if (!alive) return;
+      const unitCategory = (selectedUnit?.legacy_category || "").toLowerCase();
+      const matches = rows.filter((row) => row.category !== "Stories")
+        .sort((a, b) => Number(b.category?.toLowerCase() === unitCategory) - Number(a.category?.toLowerCase() === unitCategory));
+      setTopicSearchNotes(matches.slice(0, 6).map((row) => ({ id: row.id, title: row.title })));
+    }).catch(() => { if (alive) setTopicSearchNotes([]); });
+    return () => { alive = false; };
+  }, [query, selectedUnit?.legacy_category, showTopicOverview]);
+
   const topicNoteResources = useMemo(() => {
     const terms = query.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2);
     if (!terms.length) return [];
@@ -178,10 +195,13 @@ export default function RevisionPack() {
       const title = r.title.toLowerCase();
       const score = terms.reduce((n, term) => n + (title.includes(term) ? (term.length > 5 ? 2 : 1) : 0), 0);
       return { resource: r, score };
-    }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score || a.resource.title.localeCompare(b.resource.title)).slice(0, 5).map((x) => x.resource);
+    }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score || a.resource.title.localeCompare(b.resource.title)).slice(0, 5).map((x) => ({ id: x.resource.id, title: x.resource.title }));
   }, [resources, query]);
 
-  const showTopicOverview = Boolean(deepLinkTopic || resolvedTopicId) && Boolean(query.trim());
+  const topicNoteRefs = useMemo(() => {
+    const seen = new Set<string>();
+    return [...topicSearchNotes, ...topicNoteResources].filter((r) => r.id && !seen.has(r.id) && seen.add(r.id)).slice(0, 6);
+  }, [topicSearchNotes, topicNoteResources]);
 
   return (
     <main className="mx-auto w-full max-w-7xl px-3 py-6 sm:px-5 sm:py-10">
@@ -301,7 +321,7 @@ export default function RevisionPack() {
                     <h3 className="mt-1 font-serif text-2xl font-bold">Understand {query} from the beginning</h3>
                     <p className="mt-1 text-sm text-muted-foreground">First understand what the topic is, then the normal process, the mechanism and the clinical relevance. Select an answer in the short check to reveal the explanation.</p>
                   </div>
-                  <AiTopicOverview topic={query} unit={selectedUnit.name} noteTitles={topicNoteResources.map((r) => r.title)} noteIds={topicNoteResources.map((r) => r.id)} />
+                  <AiTopicOverview topic={query} unit={selectedUnit.name} noteTitles={topicNoteRefs.map((r) => r.title)} noteIds={topicNoteRefs.map((r) => r.id)} />
                 </section>
               )}
 
