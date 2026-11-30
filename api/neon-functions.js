@@ -1,4 +1,5 @@
 import topicMaintenance from "./_lib/topicMaintenance.js";
+import blogPolishQueue from "./_lib/blogPolishQueue.js";
 import paystackHandler from "./paystack.js";
 import sendNotification from "./_lib/sendNotification.js";
 import generateExam from "./_lib/generateExam.js";
@@ -24,7 +25,7 @@ export default async function handler(req, res) {
   if (name === "ai-cases") return aiCases(req, res);
   if (name === "onekitty-initiate") return oneKittyInitiate(req, res);
   if (name === "onekitty-callback") return oneKittyCallback(req, res);
-  if (name === "blog-polish-queue") return res.status(410).json({ error: "Scheduled article polishing is disabled. Reviews now run only when a public article is opened." });
+  if (name === "blog-polish-queue") return blogPolishQueue(req, res);
   if (name === "paper-doctor") return paperDoctor(req, res);
   if (name === "generate-content") return generateContent(req, res);
   if (name === "mcq-quality-fix") return mcqQualityFix(req, res);
