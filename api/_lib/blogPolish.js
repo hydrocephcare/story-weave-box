@@ -47,7 +47,7 @@ export default async function handler(req, res) {
   // the Pro entitlement before Gemini is invoked.
   const sql = getPolishSql();
   if (!workflow) {
-    const token = String(req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
+    const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
     const user = await verifyNeonToken(token);
     if (!user) return res.status(401).json({ status: "login_required" });
     const admin = await isNeonAdmin(token);
