@@ -258,7 +258,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   };
 
   // Groq is the primary generation provider.
-  const groqKeys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 21 }, (_, i) => env["GROQ_API_KEY_" + (i + 1)]));
+  const groqKeys = providerKeys(env, "GROQ");
   const groqModels = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   const gStart = groqKeys.length ? turn++ % groqKeys.length : 0;
   for (let i = 0; i < groqKeys.length; i++) {
@@ -292,7 +292,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // Gemini is the independent fallback when Groq is unavailable.
-  const geminiKeys = parseProviderKeys(env.GEMINI_API_KEYS, env.GEMINI_API_KEY, ...Array.from({ length: 21 }, (_, i) => env["GEMINI_API_KEY_" + (i + 1)]));
+  const geminiKeys = providerKeys(env, "GEMINI");
   const geminiModels = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
   for (let i = 0; i < geminiKeys.length; i++) {
@@ -334,7 +334,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
  * every configured Gemini key has been tried.
  */
 async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
-  const keys = parseProviderKeys(env.GEMINI_API_KEYS, env.GEMINI_API_KEY, ...Array.from({ length: 21 }, (_, i) => env["GEMINI_API_KEY_" + (i + 1)]));
+  const keys = providerKeys(env, "GEMINI");
 
 
 
@@ -556,20 +556,28 @@ PAGE:
 ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary: page.summary, sections: page.sections, whenToSeekHelp: page.whenToSeekHelp, faq: page.faq, exam: page.exam }).slice(0, 24000)}`;
     let result;
     let reviewerProvider = "gemini";
+    let parsed;
+    const validReview = (value) => value && Array.isArray(value.issues) &&
+      ["ok", "issues"].includes(value.verdict) &&
+      !(value.verdict === "issues" && value.issues.length === 0) &&
+      !(value.verdict === "ok" && value.issues.length !== 0);
     try {
-      if (!providerKeys(env, "GEMINI").length) throw new Error("Gemini reviewer is not configured.");
       result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
+      reviewerProvider = result.providerUsed || "gemini";
+      parsed = extractJson(result.text);
     } catch (geminiError) {
-      // If Gemini is absent, rate-limited or unavailable, use the independent Groq
-      // request path as a continuity fallback. The response still must pass the
-      // same strict structured clinical review; otherwise the page is held back.
       if (!providerKeys(env, "GROQ").length) throw geminiError;
-      reviewerProvider = "groq";
-      result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
     }
-    const parsed = extractJson(result.text);
-    if (!parsed || !Array.isArray(parsed.issues) || !["ok", "issues"].includes(parsed.verdict) || (parsed.verdict === "issues" && parsed.issues.length === 0) || (parsed.verdict === "ok" && parsed.issues.length !== 0)) {
-      throw new Error("Gemini clinical review returned an invalid response; page held back.");
+    // A syntactically successful Gemini response can still be unusable (for
+    // example, malformed JSON or a missing verdict). In that case, give Groq
+    // one independent review attempt before holding the page back.
+    if (!validReview(parsed) && reviewerProvider !== "groq" && providerKeys(env, "GROQ").length) {
+      result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      reviewerProvider = result.providerUsed || "groq";
+      parsed = extractJson(result.text);
+    }
+    if (!validReview(parsed)) {
+      throw new Error("Clinical review returned an invalid structured response; page held back.");
     }
     const issues = parsed.issues.map((x) => ({
       severity: x?.severity === "high" ? "high" : "medium",
