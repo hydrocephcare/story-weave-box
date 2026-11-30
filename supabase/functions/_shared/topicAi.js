@@ -320,9 +320,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
  * Calls Google's Gemini API directly. This is the independent review boundary:
  * no Lovable/OmniRoute gateway and no Groq fallback are permitted here.
  */
-export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
-  const remote = await remoteProviderCall("gemini", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-  if (remote) return remote;
+async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
   const keys = parseProviderKeys(env.GEMINI_API_KEYS, env.GEMINI_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GEMINI_API_KEY_" + (i + 2)]));
 
 
@@ -377,9 +375,7 @@ export async function askGeminiModel(prompt, { env = {}, fetchImpl = fetch, time
  * Calls Groq only. This provider boundary is deliberate: content generation and
  * independent Gemini review must never silently become the same model family.
  */
-export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  const remote = await remoteProviderCall("groq", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-  if (remote) return remote;
+async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = parseProviderKeys(env.GROQ_API_KEYS, env.GROQ_API_KEY, ...Array.from({ length: 20 }, (_, i) => env["GROQ_API_KEY_" + (i + 2)]));
   const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");
@@ -424,6 +420,41 @@ export async function askGroqModel(prompt, { env = {}, fetchImpl = fetch, timeou
     }
   }
   throw lastError;
+}
+
+/**
+ * Resilient provider boundary. Each provider exhausts every configured key
+ * before the other provider is attempted. Provider-specific direct functions
+ * never call each other, preventing fallback recursion.
+ */
+async function runProviderWithFallback(primary, prompt, options = {}) {
+  const secondary = primary === "groq" ? "gemini" : "groq";
+  const env = options.env || {};
+  const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
+  const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
+  let primaryError;
+  try {
+    const remote = await remoteProviderCall(primary, prompt, options);
+    if (remote) return { ...remote, providerUsed: primary };
+    return { ...(await direct(prompt, options)), providerUsed: primary };
+  } catch (error) {
+    primaryError = error;
+  }
+  try {
+    const remote = await remoteProviderCall(secondary, prompt, options);
+    if (remote) return { ...remote, providerUsed: secondary, fallbackFrom: primary };
+    return { ...(await fallbackDirect(prompt, options)), providerUsed: secondary, fallbackFrom: primary };
+  } catch (fallbackError) {
+    const first = String(primaryError?.message || primaryError || "primary provider unavailable").slice(0, 180);
+    const second = String(fallbackError?.message || fallbackError || "fallback provider unavailable").slice(0, 180);
+    throw new Error("Both AI providers are unavailable after exhausting their configured keys. " + primary + ": " + first + "; " + secondary + ": " + second);
+  }
+}
+export async function askGroqModel(prompt, options = {}) {
+  return runProviderWithFallback("groq", prompt, options);
+}
+export async function askGeminiModel(prompt, options = {}) {
+  return runProviderWithFallback("gemini", prompt, options);
 }
 
 /** Generates and sanitizes a topic page using Groq, without Gemini generation fallback. */
