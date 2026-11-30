@@ -207,6 +207,7 @@ export default async function handler(req, res) {
         ["/stories", "0.8", "daily"],
         ["/share-your-story", "0.7", "monthly"],
         ["/flashcards", "0.8", "daily"],
+        ["/games", "0.8", "daily"],
         ["/mcqs", "0.8", "daily"],
         ["/essays", "0.8", "weekly"],
         ["/exams", "0.8", "weekly"],

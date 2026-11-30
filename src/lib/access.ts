@@ -307,7 +307,7 @@ export function freeItemCount(total: number, freeRatio: number): number {
   return Math.max(1, Math.floor(total * freeRatio));
 }
 
-export type PaidFeature = "ompath_ai_questions" | "ai_note_generation" | "ai_flashcard_generation" | "ai_mcq_generation" | "ai_picture_questions" | "topic_page_generation";
+export type PaidFeature = "ompath_ai_questions" | "ai_note_generation" | "ai_flashcard_generation" | "ai_mcq_generation" | "ai_picture_questions" | "topic_page_generation" | "ai_page_fix";
 export interface FeatureAllowance { allowed: boolean; reason: string; remaining?: number; limit?: number; unlimited?: boolean; period?: "day" | "week"; }
 
 /** Atomically consumes a server-side free allowance; browser storage is never authoritative. */

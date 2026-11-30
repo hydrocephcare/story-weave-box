@@ -122,6 +122,8 @@ ${text}`;
   const draft=await askModel(prompt,{env,plain:true,timeoutMs:55000,maxTokens:7000});
   const cards=parseNoteCards(draft.text);
   if(cards.length<8)throw new Error("Flashcard generation returned too few distinct usable cards.");
+  const review=await checkContent({title:article.title,kind:"medical revision flashcards",text:JSON.stringify(cards),env,timeoutMs:45000});
+  if(!review.validated)throw new Error("Flashcards failed independent medical review: "+(review.issues||[]).slice(0,3).map(x=>x.problem).join("; "));
   return cards;
 }
 
@@ -146,10 +148,118 @@ export default async function handler(req, res) {
       return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0) });
     }
 
+
+    if (task === "year-coverage") {
+      const rows = await getDb()`SELECT ay.year_number,
+        (SELECT count(*)::int FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS articles,
+        (SELECT count(*)::int FROM public.mcq_sets m WHERE m.published=true AND m.deleted_at IS NULL AND m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS mcqs,
+        (SELECT count(*)::int FROM public.flashcard_sets f WHERE f.published=true AND f.deleted_at IS NULL AND f.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS flashcards,
+        (SELECT count(*)::int FROM public.essays e WHERE e.published=true AND e.deleted_at IS NULL AND e.category ~ ('(^|: )Year '||ay.year_number::text||'([^0-9]|$)')) AS exams
+        FROM public.academic_years ay WHERE ay.year_number BETWEEN 1 AND 6 ORDER BY ay.year_number`;
+      return res.status(200).json({ success: true, years: rows });
+    }
+
+    if (task === "year-unit-note") {
+      const units = await getDb()`SELECT u.id,u.name,u.slug,u.description,u.learning_objectives,u.legacy_category,ay.year_number
+        FROM public.units u
+        JOIN public.academic_years ay ON ay.id=u.academic_year_id
+        WHERE u.published=true AND ay.year_number IN (5,6)
+          AND NOT EXISTS (
+            SELECT 1 FROM public.articles a
+            WHERE a.published=true AND a.deleted_at IS NULL
+              AND (a.unit_id=u.id OR (
+                a.category=u.legacy_category
+                AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)'
+              ))
+          )
+        ORDER BY ay.year_number DESC,u.display_order,u.name
+        LIMIT 1`;
+      const unit = units[0];
+      if (!unit) return res.status(200).json({ success: true, done: true });
+      const title = String(unit.name).trim() + ": Clinical Revision Guide";
+      const category = String(unit.legacy_category || ("Year " + unit.year_number + ": " + unit.name)).slice(0, 120);
+      const context = [
+        "Academic year: " + unit.year_number,
+        "Unit: " + unit.name,
+        unit.description || "",
+        unit.learning_objectives || "",
+      ].filter(Boolean).join("\n").slice(0, 5000);
+      const prompt = `You are a senior medical educator writing a comprehensive clinical teaching article for OmpathStudy.
+Create a substantial, clinically accurate revision guide for the broad medical-school unit below.
+Do not claim this is an official or exhaustive university syllabus. Where detailed local learning objectives are absent, make clear that this is a general clinical revision guide aligned to the unit title, not a substitute for the learner's local curriculum.
+Use standard accepted medical knowledge. Explain mechanisms and clinical reasoning. Use British spelling.
+Do not invent Kenyan or institutional protocols, statistics, references, drug doses, or diagnostic thresholds. Where management depends on current local guidelines or patient factors, say so.
+Include relevant anatomy/physiology, classification, assessment, clinical presentation, differential diagnosis, investigations with interpretation, management principles, pharmacology and safety, complications, prevention/follow-up, and clinical cases as appropriate to the unit. Adapt headings to the subject; do not force irrelevant sections.
+Write at least 1,400 useful words, at least 7 numbered level-two headings (## 1. ...), and at least 6 practice questions with answers and explanations (### Question 1, **Answer:**, **Explanation:**). Avoid filler and duplicate headings.
+Preserve accuracy over breadth. Output only the finished Markdown article, with no title line and no code fences.
+
+UNIT CONTEXT:
+${context}`;
+      let draft = await askModel(prompt, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9000 });
+      let content = String(draft.text || "").replace(/^\`\`\`(?:markdown|md)?\s*/i, "").replace(/\`\`\`\s*$/, "").trim();
+      const quality = (text) => ({
+        words: text.split(/\s+/).filter(Boolean).length,
+        sections: (text.match(/^##\s+\d+\.\s+/gm) || []).length,
+        questions: (text.match(/^###\s+Question\s+\d+/gim) || []).length,
+      });
+      let metrics = quality(content);
+      let review = null;
+      for (let round = 0; round < 2; round++) {
+        if (metrics.words < 1400 || metrics.sections < 7 || metrics.questions < 6) {
+          const issues = [
+            metrics.words < 1400 ? "The article is too short (" + metrics.words + " words; at least 1,400 required)." : "",
+            metrics.sections < 7 ? "It has only " + metrics.sections + " numbered sections; at least 7 are required." : "",
+            metrics.questions < 6 ? "It has only " + metrics.questions + " practice questions; at least 6 with answers and explanations are required." : "",
+          ].filter(Boolean);
+          if (round === 1) throw new Error("Generated unit guide failed structural checks: " + issues.join(" "));
+          draft = await askModel("Expand and correct this article to satisfy every requirement. Preserve accurate content; do not invent local guidelines, doses, statistics or references.\n" + issues.join("\n") + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
+          content = String(draft.text || "").trim();
+          metrics = quality(content);
+          continue;
+        }
+        review = await checkContent({ title, kind: "senior medical student clinical teaching article", text: content, env: aiEnv, timeoutMs: 45000 });
+        if (review.validated === true && review.model) break;
+        if (round === 1) throw new Error("Gemini clinical review did not pass; the unit guide was not published.");
+        const findings = (review.issues || []).map((item, index) => (index + 1) + ". " + item.problem + " Correct: " + item.fix).join("\n");
+        draft = await askModel("Correct the clinical and factual issues below, then return the complete article. Preserve the full teaching scope and structure. Do not invent doses, statistics, references or local protocols.\nISSUES:\n" + findings + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
+        content = String(draft.text || "").trim();
+        metrics = quality(content);
+      }
+      if (!review?.validated || !review?.model) throw new Error("Independent Gemini clinical review was not completed.");
+      const slug = ("year-" + unit.year_number + "-" + String(unit.slug || unit.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-clinical-revision-guide").slice(0, 110).replace(/-+$/g, "");
+      const metaDescription = "Clinical revision guide covering assessment, investigations, management principles and practice questions for " + unit.name + ".";
+      const originalNotes = JSON.stringify({ source: "academic_unit", unit_id: unit.id, generator: draft.model || "AI", reviewer: review.model, reviewed_at: review.at || new Date().toISOString() });
+      const saved = await getDb()`INSERT INTO public.articles
+        (title,content,category,published,original_notes,slug,meta_title,meta_description,updated_at,
+         tags,unit_id,content_type,content_kind,verification_status,completeness_status,
+         reviewed_at,source_type,source_reference,confidence_score,requires_review,is_raw)
+        SELECT ${title},${content},${category},true,${originalNotes},${slug},${title},${metaDescription},now(),
+          ARRAY[${"Year " + unit.year_number},${unit.name},${"clinical revision"}],${unit.id}::uuid,
+          'Medical Notes','study_note','verified','complete',now(),'ai_generated',${String(unit.id)},0.95,false,false
+        WHERE NOT EXISTS (SELECT 1 FROM public.articles WHERE published=true AND deleted_at IS NULL AND (unit_id=${unit.id}::uuid OR category=${category}))
+        RETURNING id,slug`;
+      if (!saved.length) return res.status(200).json({ success: true, existing: true, title, year: unit.year_number });
+      return res.status(200).json({ success: true, done: false, title, year: unit.year_number, articleId: saved[0].id, slug: saved[0].slug, reviewModel: review.model });
+    }
+
     if (task === "zone-topics") {
-      const rows = await getDb()`SELECT title,category FROM public.mcq_sets
-        WHERE published=true AND deleted_at IS NULL AND title IS NOT NULL
-        ORDER BY updated_at DESC LIMIT 1000`;
+      // Use published banks, substantial study articles and the live academic-year
+      // unit catalogue. This keeps Years 5 and 6 in the daily game pool even before
+      // their first MCQ bank has been generated.
+      const rows = await getDb()`SELECT title,category FROM (
+        SELECT title,category,updated_at FROM public.mcq_sets
+          WHERE published=true AND deleted_at IS NULL AND title IS NOT NULL
+        UNION ALL
+        SELECT title,category,updated_at FROM public.articles
+          WHERE published=true AND deleted_at IS NULL AND category ~ '^Year [1-6]'
+            AND length(content)>=1500
+            AND title !~* '(mcq|question bank|past paper|exam paper|quiz set)'
+        UNION ALL
+        SELECT u.name AS title,coalesce(u.legacy_category,'Year '||ay.year_number||': '||u.name) AS category,u.updated_at
+          FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id
+          WHERE u.published=true AND ay.year_number BETWEEN 1 AND 6
+      ) AS sources
+      ORDER BY updated_at DESC LIMIT 2000`;
       const seen = new Set();
       const topics = rows.map((row) => {
         const year = /^Year\s*(\d)/i.exec(String(row.category || ""))?.[1];

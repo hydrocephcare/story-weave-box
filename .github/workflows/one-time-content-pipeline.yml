@@ -1,0 +1,146 @@
+name: One-time production content pipeline verification
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trigger-content-pipelines.flag"
+
+permissions:
+  actions: write
+  checks: read
+  contents: read
+
+concurrency:
+  group: ompathstudy-one-time-content-pipeline
+  cancel-in-progress: false
+
+jobs:
+  verify-and-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Wait for the main Cloudflare Pages production deployment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+            const deadline = Date.now() + 20 * 60 * 1000;
+            let deployment = null;
+            while (Date.now() < deadline) {
+              const response = await github.rest.checks.listForRef({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                ref: context.sha,
+                per_page: 100,
+              });
+              deployment = response.data.check_runs.find((run) => run.name === "Cloudflare Pages: ompathstudy-main");
+              if (deployment?.status === "completed") break;
+              core.info("Waiting for Cloudflare Pages production deployment to complete...");
+              await sleep(20000);
+            }
+            if (!deployment || deployment.status !== "completed") {
+              throw new Error("Cloudflare Pages production deployment did not complete within 20 minutes.");
+            }
+            if (deployment.conclusion !== "success") {
+              throw new Error("Cloudflare Pages production deployment failed: " + deployment.conclusion);
+            }
+            core.info("Cloudflare Pages production deployment succeeded: " + deployment.html_url);
+
+      - name: Run each publishing workflow and wait for its result
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const results = [];
+
+            async function dispatchAndWait(file, inputs, timeoutMinutes) {
+              const startedAt = Date.now();
+              core.info("Dispatching " + file + "...");
+              await github.rest.actions.createWorkflowDispatch({
+                owner,
+                repo,
+                workflow_id: file,
+                ref: "main",
+                inputs,
+              });
+
+              const findDeadline = Date.now() + 3 * 60 * 1000;
+              let run = null;
+              while (Date.now() < findDeadline && !run) {
+                const response = await github.rest.actions.listWorkflowRuns({
+                  owner,
+                  repo,
+                  workflow_id: file,
+                  event: "workflow_dispatch",
+                  branch: "main",
+                  per_page: 20,
+                });
+                run = response.data.workflow_runs.find((item) =>
+                  Date.parse(item.created_at) >= startedAt - 10000
+                ) || null;
+                if (!run) await sleep(10000);
+              }
+              if (!run) throw new Error("GitHub did not create a run for " + file + ".");
+
+              core.info(file + " started: " + run.html_url);
+              const deadline = Date.now() + timeoutMinutes * 60 * 1000;
+              while (Date.now() < deadline) {
+                const latest = await github.rest.actions.getWorkflowRun({ owner, repo, run_id: run.id });
+                if (latest.data.status === "completed") {
+                  const result = {
+                    workflow: file,
+                    run_id: run.id,
+                    conclusion: latest.data.conclusion,
+                    url: latest.data.html_url,
+                  };
+                  results.push(result);
+                  core.info(JSON.stringify(result));
+                  return result;
+                }
+                await sleep(30000);
+              }
+              const timedOut = { workflow: file, run_id: run.id, conclusion: "timed_out", url: run.html_url };
+              results.push(timedOut);
+              core.error(file + " exceeded its " + timeoutMinutes + " minute verification window.");
+              return timedOut;
+            }
+
+            // Create the senior-year source material first. MCQs and flashcards
+            // are generated from those newly reviewed articles in the same run.
+            await dispatchAndWait("topics-daily.yml", {
+              count: "4",
+              review: "4",
+              deep: "4",
+              check: "4",
+              mcqs: "15",
+              flashcards: "15",
+              year_units: "15",
+            }, 190);
+
+            // Continue through the remaining pipelines even if an earlier one
+            // fails, so every subsystem is exercised and its status is reported.
+            await dispatchAndWait("zone-daily.yml", {}, 45);
+            await dispatchAndWait("weekly-exams.yml", {
+              units: "1",
+              force: "false",
+              dry_run: "false",
+              year: "",
+              unit_id: "",
+              replace_exam_id: "",
+            }, 40);
+            await dispatchAndWait("blogs-polish.yml", { count: "40", year: "" }, 60);
+
+            const failed = results.filter((item) => item.conclusion !== "success");
+            core.summary.addHeading("OmpathStudy publishing pipeline verification");
+            for (const item of results) {
+              core.summary.addRaw("- " + item.workflow + ": **" + item.conclusion + "** — " + item.url + "\n");
+            }
+            await core.summary.write();
+            if (failed.length) {
+              core.setFailed(failed.length + " publishing workflow(s) did not complete successfully.");
+            } else {
+              core.info("All publishing workflows completed successfully.");
+            }

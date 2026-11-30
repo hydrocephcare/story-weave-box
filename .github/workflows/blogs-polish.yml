@@ -1,7 +1,8 @@
 name: Polish and verify published articles
 on:
-  # Manual only until the existing Cloudflare POLISH_WRITE_KEY has been synced
-  # into Neon from Admin → Polish. This avoids a scheduled job that cannot run.
+  schedule:
+    # Daily at 09:00 East Africa Time (06:00 UTC), after notes, games and weekly exams.
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       count:

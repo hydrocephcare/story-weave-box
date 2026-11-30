@@ -1,8 +1,9 @@
-// POST /api/ai-polish { id }: runs a fresh Gemini editorial/clinical review whenever a real reader opens a public article.
-// Groq is used for initial article drafting; Gemini independently refines and checks published articles in the background.
-// Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
+// POST /api/ai-polish { id }: runs a Gemini editorial/clinical repair for a trusted scheduled job or an authenticated Pro user.
+// Gemini refines the article, an independent content check validates it, and only verified corrections are saved to Neon.
+// Bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
-import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
+import { getPolishSql } from "./neonPolishStore.js";
+import { verifyNeonToken, isNeonAdmin } from "./neonAdmin.js";
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { plain } from "./blogPolishCore.js";
@@ -41,10 +42,23 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const workflow = await isTrustedBlogWorkflow(req.headers.authorization);
-  const gem = String(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "").trim();
-  if (!gem && !workflow) return res.status(503).json({ status: "unavailable", reason: "Gemini review is not configured on this request path." });
+  // Scheduled jobs are authenticated by their exact GitHub OIDC workflow identity.
+  // Interactive repairs require a valid Neon Auth session; the AI gateway enforces
+  // the Pro entitlement before Gemini is invoked.
   const sql = getPolishSql();
-  if (!(await hasPolishWriteKey())) return res.status(503).json({ status: "unavailable" });
+  if (!workflow) {
+    const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
+    const user = await verifyNeonToken(token);
+    if (!user) return res.status(401).json({ status: "login_required" });
+    const admin = await isNeonAdmin(token);
+    const grants = await sql.query(
+      "SELECT EXISTS (SELECT 1 FROM public.access_grants WHERE (user_id=$1 OR lower(coalesce(email,''))=lower(coalesce($2,''))) AND (expires_at IS NULL OR expires_at>now()) AND coalesce(scope,'all') IN ('all','premium','content')) AS active",
+      [user.id, user.email || ""],
+    );
+    if (!admin && grants[0]?.active !== true) {
+      return res.status(403).json({ status: "pro_required", reason: "This repair tool is available to active Pro subscribers." });
+    }
+  }
 
   const now = Date.now();
   if (!workflow) {
@@ -88,7 +102,7 @@ export default async function handler(req, res) {
   }
   if (!claimed.length) return res.status(200).json({ status: "working", more: false });
 
-  const env = supabaseAiEnv(req, { workflow });
+  const env = supabaseAiEnv(req, { workflow, feature: workflow ? "" : "ai_page_fix" });
   const candidate = String(article.content || "");
 
   try {

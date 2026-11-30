@@ -79,7 +79,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   if (!source) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "high", where: "article", problem: "No article text was available to verify.", fix: "Retry after the article text is available." }] };
   if (source.length > 90000) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article exceeds the safe multi-part refinement limit.", fix: "Split the article into smaller, coherent sections before reviewing." }] };
 
-  // Gemini actively refines every access-triggered review. Long articles are divided at headings and refined in parallel.
+  // Gemini actively refines every Pro-requested or scheduled review. Long articles are divided at headings and refined in parallel.
   const parts = chunkText(source, 12000);
   if (parts.length > 8) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article needs more than eight refinement sections in one background run.", fix: "Review the article in smaller access-triggered batches." }] };
   const refinedParts = await Promise.all(parts.map(async (part, index) => {

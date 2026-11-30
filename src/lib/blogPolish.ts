@@ -1,4 +1,4 @@
-// Access-triggered article review state. Gemini corrections are saved to articles.content; this client only displays review status and history.
+// Article repair state. Gemini corrections are saved to articles.content; this client displays review status and exposes the Pro repair action.
 import { supabase } from "@/integrations/supabase/client";
 
 export interface Polish { title: string | null; description: string | null; content: string | null; image_query?: string | null; reason?: string | null; verdict: string | null; status: string; ai_review_status?: "passed" | "held" | null; ai_review_model?: string | null; ai_reviewed_at?: string | null; ai_review_issues?: unknown[]; verification_count?: number; open_count?: number; last_opened_at?: string | null; last_changes?: { summary?: string; changed?: boolean; issues_fixed?: unknown[] } | null; review_history?: unknown[] }
@@ -94,4 +94,27 @@ export function applyPolish<T extends { id: string; title?: string | null; conte
   (out as any).ai_review_changes = p.last_changes ?? null;
   if (p.status === "done") polishedIds.add(a.id);
   return out;
+}
+
+/** A deliberate Pro-only repair request. The server validates the Neon session and the AI gateway checks the entitlement. */
+export async function requestPageFix(id: string): Promise<{ status: string; verified: boolean; changed: boolean; reason?: string }> {
+  try {
+    const { data } = await supabase.auth.getSession();
+    const token = data?.session?.access_token;
+    if (!token) return { status: "login_required", verified: false, changed: false };
+    const response = await fetch("/api/ai-polish", {
+      method: "POST",
+      headers: { "content-type": "application/json", Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ id }),
+    });
+    const result = await response.json().catch(() => ({})) as { status?: string; verified?: boolean; changed?: boolean; reason?: string };
+    return {
+      status: result.status || (response.ok ? "unknown" : "failed"),
+      verified: result.verified === true,
+      changed: result.changed === true,
+      reason: result.reason || (!response.ok ? "The page could not be repaired right now." : undefined),
+    };
+  } catch {
+    return { status: "failed", verified: false, changed: false, reason: "The page could not be repaired right now. Please try again." };
+  }
 }
