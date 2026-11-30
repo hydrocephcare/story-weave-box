@@ -54,7 +54,7 @@ function safeDeep(deep) {
     && !/(https?:|www\.|<[a-z/!]|javascript:|onerror\s*=|data:text)/i.test(JSON.stringify(deep)));
 }
 
-async function generateGuestTopic({ slug, name, category, context, choices }) {
+async function generateGuestTopic({ slug, name, category, context, choices, ip }) {
   const existing = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
   const row = existing[0];
   if (row?.status === "published" && safeTopicPage(row.content)) {
@@ -64,6 +64,16 @@ async function generateGuestTopic({ slug, name, category, context, choices }) {
   const age = row ? Date.now() - Date.parse(row.updated_at || 0) : Infinity;
   if (row?.status === "generating" && age < 3 * 60_000) return { status: 202, data: { status: "generating", slug, name } };
   if (row?.status === "failed" && age < 45_000) return { status: 503, data: { status: "busy", retryAfterMs: 5000 } };
+
+  // Only new anonymous generation consumes the per-IP allowance; cached public topics stay freely readable.
+  const now = Date.now();
+  const mine = (hits.get(ip) || []).filter((t) => now - t < 86_400_000);
+  const hourly = mine.filter((t) => now - t < 3_600_000).length;
+  if (hourly >= GUEST_HOURLY_LIMIT || mine.length >= GUEST_DAILY_LIMIT) {
+    return { status: 429, data: { status: "busy", retryAfterMs: 3_600_000 } };
+  }
+  hits.set(ip, [...mine, now]);
+  if (hits.size > 5000) hits.clear();
 
   const cap = Number(process.env.TOPIC_AI_DAILY_CAP || 60);
   const count = await getDb()`SELECT count(*)::int AS total FROM public.topic_pages WHERE created_at >= now() - interval '24 hours'`;
@@ -116,14 +126,14 @@ export default async function handler(req, res) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ status: "invalid" });
 
   const ip = String(req.headers["cf-connecting-ip"] || req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "unknown";
-  const now = Date.now();
-  const mine = (hits.get(ip) || []).filter((t) => now - t < 86_400_000);
-  const hourly = mine.filter((t) => now - t < 3_600_000).length;
-  if (hourly >= (token ? LIMIT : GUEST_HOURLY_LIMIT) || (!token && mine.length >= GUEST_DAILY_LIMIT)) {
-    return res.status(429).json({ status: "busy", retryAfterMs: 3_600_000 });
+  if (token) {
+    const now = Date.now();
+    const mine = (hits.get(ip) || []).filter((t) => now - t < 86_400_000);
+    const hourly = mine.filter((t) => now - t < 3_600_000).length;
+    if (hourly >= LIMIT) return res.status(429).json({ status: "busy", retryAfterMs: 3_600_000 });
+    hits.set(ip, [...mine, now]);
+    if (hits.size > 5000) hits.clear();
   }
-  hits.set(ip, [...mine, now]);
-  if (hits.size > 5000) hits.clear();
 
   const category = String(body.category ?? "").slice(0, 60);
   const payload = deepMode
@@ -134,7 +144,7 @@ export default async function handler(req, res) {
 
   const result = token
     ? await invokeGateway(token, payload, 90000)
-    : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices });
+    : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
   if (result.status < 200 || result.status >= 300) return res.status(result.status).json(result.data);
   const data = result.data || {};
   // Another request may already be generating this topic. Preserve the 202
