@@ -118,7 +118,7 @@ jobs:
               mcqs: "15",
               flashcards: "15",
               year_units: "15",
-            }, 210);
+            }, 190);
 
             // Continue through the remaining pipelines even if an earlier one
             // fails, so every subsystem is exercised and its status is reported.
@@ -129,9 +129,9 @@ jobs:
               year: "",
               unit_id: "",
               replace_exam_id: "",
-            }, 45);
-            await dispatchAndWait("zone-daily.yml", {}, 60);
-            await dispatchAndWait("blogs-polish.yml", { count: "40", year: "" }, 70);
+            }, 40);
+            await dispatchAndWait("zone-daily.yml", {}, 45);
+            await dispatchAndWait("blogs-polish.yml", { count: "40", year: "" }, 60);
 
             const failed = results.filter((item) => item.conclusion !== "success");
             core.summary.addHeading("OmpathStudy publishing pipeline verification");
