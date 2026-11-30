@@ -13,7 +13,7 @@ export type TopicChoices = {
 
 export type WriteResult =
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" };
+  | { status: "rejected" | "failed" | "busy" | "generating" | "limit" | "bot" | "paused" };
 
 const DAY_KEY = "ompath_topic_writes";
 const PER_VISITOR_PER_DAY = 40;
@@ -76,7 +76,8 @@ async function viaServer(
 
     if (response.status === 401) return null;
     if (response.status === 402) return { status: "limit" };
-    if (response.status === 429 || response.status === 503) return { status: "busy" };
+    if (response.status === 202) return { status: "generating" };
+    if (response.status === 429 || response.status === 503 || response.status >= 500) return { status: "busy" };
 
     const result = await response.json().catch(() => null) as {
       status?: string;
@@ -95,6 +96,7 @@ async function viaServer(
         name: result.name,
       };
     }
+    if (result?.status === "generating") return { status: "generating" };
     if (result?.status === "rejected") return { status: "rejected" };
     if (result?.status === "limit") return { status: "limit" };
     if (result?.status === "busy") return { status: "busy" };
