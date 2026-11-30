@@ -604,6 +604,7 @@ export default function TopicPage() {
               <button type="button" onClick={() => setHeroZoom(true)} aria-label={`Enlarge the picture of ${name}`} className="block w-full overflow-hidden rounded-2xl bg-white p-2 shadow-md ring-1 ring-black/5 md:rounded-3xl md:p-3">
                 <img src={media.hero.u} alt={name} loading="eager" decoding="async" className="mx-auto h-44 w-full rounded-xl bg-white object-contain sm:h-52 md:aspect-[4/3] md:h-auto" />
               </button>
+              <figcaption className="mt-2 text-right text-[10px] text-muted-foreground"><a href={media.hero.page} target="_blank" rel="noreferrer" className="hover:underline">{media.hero.credit} · {media.hero.licence}</a></figcaption>
               <Dialog open={heroZoom} onOpenChange={setHeroZoom}>
                 <DialogContent className="max-h-[92dvh] overflow-y-auto sm:max-w-3xl">
                   <DialogTitle className="text-base">{name}</DialogTitle>
@@ -731,7 +732,7 @@ export default function TopicPage() {
                   <DialogContent className="max-h-[92dvh] overflow-y-auto sm:max-w-3xl">
                     <DialogTitle className="text-base">{webZoom !== null ? media.more[(aiSections.length || wikiSections.length) + webZoom].title : ""}</DialogTitle>
                     <DialogDescription className="sr-only">Enlarged picture with its author and licence</DialogDescription>
-                    {webZoom !== null && <><img src={media.more[(aiSections.length || wikiSections.length) + webZoom].u} alt={media.more[webZoom].title} className="mx-auto max-h-[65dvh] w-auto rounded-lg bg-white" /><p className="text-xs text-muted-foreground">Picture credit: {[media.more[(aiSections.length || wikiSections.length) + webZoom].credit, media.more[(aiSections.length || wikiSections.length) + webZoom].licence].filter(Boolean).join(", ")}.</p></>}
+                    {webZoom !== null && <><img src={media.more[(aiSections.length || wikiSections.length) + webZoom].u} alt={media.more[(aiSections.length || wikiSections.length) + webZoom].title} className="mx-auto max-h-[65dvh] w-auto rounded-lg bg-white" /><p className="text-xs text-muted-foreground">Picture credit: {[media.more[(aiSections.length || wikiSections.length) + webZoom].credit, media.more[(aiSections.length || wikiSections.length) + webZoom].licence].filter(Boolean).join(", ")}.</p></>}
                   </DialogContent>
                 </Dialog>
               </Section>
