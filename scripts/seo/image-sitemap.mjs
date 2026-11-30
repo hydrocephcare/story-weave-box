@@ -13,7 +13,7 @@ const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 const pub = (slug) => String(slug || "").trim().toLowerCase().replace(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}-/i, "").replace(/-[0-9a-f]{6,12}$/i, "").replace(/-+/g, "-").replace(/^-|-$/g, "");
 
 // Cloudflare Pages reads redirects from a _redirects text file. Do not depend on
-// vercel.json: this repository is deployed on Cloudflare Pages, and no such file is required.
+// Cloudflare Pages uses public/_redirects for route handling; the image sitemap uses canonical public paths.
 const redirectRules = [];
 for (const file of ["public/_redirects", "_redirects"]) {
   if (!fs.existsSync(file)) continue;
