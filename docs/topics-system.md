@@ -47,7 +47,7 @@ topic_page_generation entitlement in Neon, drafts with Groq and independently re
 browser can fall back to the Neon-backed **/api/ai-chat** route and assemble the page in short parts. The completed page is saved through
 the Neon Data API's **publish_topic_page** RPC. It is written once per topic; subsequent readers load the saved row from Neon.
 
-The server requires GROQ_API_KEYS (or GROQ_API_KEY) and GEMINI_API_KEYS (or GEMINI_API_KEY) in the Vercel environment.
+The Supabase Edge Function `ompath-ai` reads GROQ_API_KEYS and GEMINI_API_KEYS from Supabase function secrets.
 If generation, review, authentication or persistence fails, the page keeps its existing library material and offers a retry; an unreviewed
 or malformed page must not be published.
 
