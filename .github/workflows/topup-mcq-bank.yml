@@ -1,0 +1,29 @@
+name: Top up MCQ bank
+
+on:
+  workflow_dispatch:
+    inputs:
+      set_id:
+        description: "Existing MCQ bank UUID to top up from its linked study article"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  top-up:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Top up the selected MCQ bank
+        run: node scripts/topics/topup-mcq-bank.mjs
+        env:
+          MCQ_SET_ID: ${{ inputs.set_id }}
