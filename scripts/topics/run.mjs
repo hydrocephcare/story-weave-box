@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import { spawnSync } from "node:child_process";
 
-// Hosted Vercel and Cloudflare Pages builds must not read the whole library from Neon. The daily workflow commits the corpus;
+// Hosted Cloudflare Pages builds must not read the whole library from Neon. The daily workflow commits the corpus;
 // this deploy-time merge only attaches complete, Gemini-passed local topic JSON to the static pages.
 const hostedStaticBuild = Boolean(process.env.VERCEL || process.env.CF_PAGES || process.env.CF_PAGES_BRANCH);
 if (hostedStaticBuild && !process.env.FORCE_TOPICS && fs.existsSync("public/topics/index.json")) {
