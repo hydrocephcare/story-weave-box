@@ -525,7 +525,7 @@ export default function OmpathAIHost() {
                   <div className="mt-2 flex flex-wrap gap-2">{suggestions.chips.map((s) => <button key={s} type="button" onClick={() => void ask(s)} className="rounded-full border border-border px-3 py-1.5 text-left text-sm hover:border-primary hover:text-primary">{s}</button>)}</div>
                 </section>
               )}
-              <div className="space-y-7">
+              <div className="mx-auto w-full max-w-4xl space-y-8">
                 {turns.map((t, ti) => {
                   const notes = t.hits.filter((h) => h.group === "Notes" && h.kind !== "paper" && h.kind !== "mcq");
                   const papers = t.hits.filter((h) => h.kind === "paper");
@@ -536,7 +536,7 @@ export default function OmpathAIHost() {
                   return (
                     <article key={t.id} className="space-y-3">
                       <div className="ml-auto w-fit max-w-[94%] rounded-2xl rounded-br-md bg-primary px-4 py-3 text-sm leading-relaxed text-primary-foreground sm:max-w-[86%]">{t.q}</div>
-                      <div>
+                      <div className="min-w-0 rounded-2xl border border-border/70 bg-card/70 px-3.5 py-4 shadow-sm sm:px-5 sm:py-5">
                         {t.answer ? <Answer text={t.answer} /> : t.error ? <p className="rounded-lg border border-border bg-muted px-3 py-2 text-sm text-muted-foreground">{t.error}</p>
                           : <p className="flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> {t.hits.length ? "Writing your answer…" : "Searching your notes…"}</p>}
                         {t.answer && !t.error && (
