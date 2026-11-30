@@ -553,7 +553,7 @@ export default function ExamMode({
                     </div>
                   )}
                   {!ok && (
-                    <button type="button" onClick={() => openAI(`Explain this exam question simply and tell me what the examiner wants:\n${q.question}\nOptions: ${q.options.map((o, i) => `${String.fromCharCode(65 + i)}. ${o}`).join("; ")}\nCorrect answer: ${String.fromCharCode(65 + q.correct_answer)}`)} className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline sm:ml-11"><OmpathMark className="h-5 w-5" /> Explain with Ompath AI</button>
+                    <button type="button" onClick={() => openAI(`Teach me this exam question from absolute zero. Assume I do not yet understand the disease or the medical terms. First explain what the condition/concept is in ordinary language, define the key terms, and explain the normal physiology needed. Then build the abnormal mechanism step by step, tell me exactly what the examiner is testing, identify why the correct answer is right, and briefly explain why each other option is wrong. Do not jump straight to jargon or investigations/management before teaching the basic concept.\nQuestion: ${q.question}\nOptions: ${q.options.map((o, i) => `${String.fromCharCode(65 + i)}. ${o}`).join("; ")}\nCorrect answer: ${String.fromCharCode(65 + q.correct_answer)}`)} className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline sm:ml-11"><OmpathMark className="h-5 w-5" /> Explain with Ompath AI</button>
                   )}
                 </article>
               );
