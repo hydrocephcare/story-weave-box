@@ -375,7 +375,8 @@ export default function OmpathAIHost() {
       if (answer.length > 140 && retrieval.parsed.topic) void ensureTopicPage(retrieval.parsed.topic);
       // nothing on the site matched and the answer is a full note: offer it to the admin as a draft (never published without approval)
       if (!opts.context && !retrieval.grounded && retrieval.hits.filter((x) => x.group !== "Pages").length === 0 && answer.length >= 1200 && retrieval.parsed.topic) offerDraft(retrieval.parsed.topic, answer, myYear);
-      if (answer.trim().length > 40) { saveCached(text, { answer, grounded: retrieval.grounded, hits: retrieval.hits, followUps: followUps(retrieval.parsed) }); void saveShared(text, answer, retrieval.grounded); }
+      // A confusion-repair answer depends on this learner’s previous topic; never cache or share it as a standalone answer.
+      if (!confusionFollowUp && answer.trim().length > 40) { saveCached(text, { answer, grounded: retrieval.grounded, hits: retrieval.hits, followUps: followUps(retrieval.parsed) }); void saveShared(text, answer, retrieval.grounded); }
     } catch (e) {
       if ((e as Error).name === "AbortError") { aiStore.flush(); return; }
       if (/free Ompath AI allowance|sign in to use Ompath AI|verify your access/i.test(String((e as Error).message || ""))) {
@@ -587,7 +588,7 @@ export default function OmpathAIHost() {
                           <button type="button" onClick={() => { const topic = parseQuery(t.q).topic || t.q; setOpen(false); try { sessionStorage.setItem(RESUME_KEY, "1"); } catch { /* ignore */ } setResume(true); navigate(`/search?q=${encodeURIComponent(topic)}`); }} className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline"><BookOpen className="h-3.5 w-3.5" /> See every result <ExternalLink className="h-3 w-3" /></button>
                         </div>
                       )}
-                      {!busy && t.answer && t.answer.length > 140 && !t.instant && !t.links?.length && (() => {
+                      {!busy && t.answer && t.answer.length > 140 && !t.instant && !t.links?.length && !isConfusionFollowUp(t.q) && (() => {
                         // the answer is a one-off; the topic page is saved once and stays on the site for everyone (it is written the first time it is opened)
                         const topic = (parseQuery(t.q).topic || "").trim();
                         const slug = topic.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
