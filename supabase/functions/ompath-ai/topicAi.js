@@ -406,6 +406,7 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
+      if (modelIsCooling("groq", key, model)) continue;
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
