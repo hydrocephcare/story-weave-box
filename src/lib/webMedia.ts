@@ -127,8 +127,9 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         hero,
         more: gallery.filter((g) => g.full !== hero?.full).slice(0, 12),
       };
-    } else {
-      // no Wikipedia article: search Wikimedia Commons directly so the page is never without pictures
+    }
+    if (!result?.hero || result.more.length < 3) {
+      // Search Commons directly as a supplement when the article has too few suitable clinical images.
       const q = new URLSearchParams({ action: "query", format: "json", origin: "*", list: "search", srnamespace: "6", srsearch: `${names[0]} medical`, srlimit: "12" });
       const found = await json<{ query?: { search?: { title: string }[] } }>(`https://commons.wikimedia.org/w/api.php?${q}`).catch(() => null);
       const subjectWords = names[0].toLowerCase().split(/\W+/).filter((w) => w.length >= 4);
@@ -145,7 +146,20 @@ export async function loadWebMedia(names: string[]): Promise<WebMedia | null> {
         pics.push({ u: i.thumburl ?? i.url, full: i.url, title: (strip(i.extmetadata?.ImageDescription?.value ?? "") || p.title.replace(/^File:/, "").replace(/\.[a-z]+$/i, "").replace(/_/g, " ")).slice(0, 140), credit: strip(i.extmetadata?.Artist?.value ?? "Creator not listed").slice(0, 80), licence, page: i.descriptionurl });
       }
       const clinical = pics.filter((p) => clinicalPic(p.title, p.u));
-      if (clinical.length) result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 13) };
+      if (clinical.length) {
+        if (result) {
+          const existing = [ ...(result.hero ? [result.hero] : []), ...result.more ];
+          const known = new Set(existing.map((image) => image.full));
+          const extra = clinical.filter((image) => !known.has(image.full));
+          result = {
+            ...result,
+            hero: result.hero ?? clinical[0],
+            more: [ ...result.more, ...extra.filter((image) => image.full !== (result?.hero?.full ?? "")) ].slice(0, 12),
+          };
+        } else {
+          result = { title: names[0], description: "", extract: "", intro: "", sections: [], url: "https://commons.wikimedia.org", hero: clinical[0], more: clinical.slice(1, 13) };
+        }
+      }
     }
   } catch { result = null; }
 
