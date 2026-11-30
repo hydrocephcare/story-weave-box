@@ -12,6 +12,15 @@ describe("OmpathStudy publishing automation coverage", () => {
     expect(workflow).not.toContain("071ae441-f79f-4205-b44f-ec618c9d0fc0");
   });
 
+  it("allows weekly exam generation to resolve Years 5 and 6 from reviewed article and MCQ sources", () => {
+    const generator = read("api/_lib/generateExam.js");
+    expect(generator).toContain("year <= 6");
+    expect(generator).toContain("group.articles.length >= 1 && group.banks.length >= 1");
+    const workflow = read(".github/workflows/weekly-exams.yml");
+    expect(workflow).toContain("eligible_count");
+    expect(workflow).toContain("unit_count");
+  });
+
   it("generates missing senior-year notes and checks all-year coverage daily", () => {
     const workflow = read(".github/workflows/topics-daily.yml");
     expect(workflow).toContain("scripts/topics/generate-year-unit-notes.mjs");
