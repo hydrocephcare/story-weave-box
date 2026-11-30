@@ -3,7 +3,7 @@ import { parseTopicIntentAnswer } from "@/lib/topicIntentAnswer";
 
 describe("search AI topic intent", () => {
   it("extracts a canonical medical topic from the first line", () => {
-    expect(parseTopicIntentAnswer("TOPIC: Rheumatoid arthritis\\n- An autoimmune inflammatory arthritis.")).toEqual({
+    expect(parseTopicIntentAnswer("TOPIC: Rheumatoid arthritis\n- An autoimmune inflammatory arthritis.")).toEqual({
       topic: "Rheumatoid arthritis",
       notMedical: false,
       answer: "- An autoimmune inflammatory arthritis.",
