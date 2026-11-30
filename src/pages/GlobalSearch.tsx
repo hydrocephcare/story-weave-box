@@ -189,7 +189,7 @@ export default function GlobalSearch() {
                 <ul className="mt-3 space-y-1">
                   {rows.slice(0, 40).map((h) => (
                     <li key={h.key}>
-                      <Link to={h.href} className="group flex min-w-0 items-start gap-3 py-3">
+                      <Link to={h.href} data-no-peek={h.href.startsWith("/topic/") ? "" : undefined} className="group flex min-w-0 items-start gap-3 py-3">
                         <span className="mt-0.5 shrink-0 text-primary"><HitIcon hit={h} /></span>
                         <span className="min-w-0 flex-1">
                           <span className="line-clamp-2 block text-[17px] font-semibold leading-snug text-foreground group-hover:text-primary"><Highlight text={h.title} query={q} /></span>
