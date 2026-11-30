@@ -19,6 +19,8 @@ describe("OmpathStudy publishing automation coverage", () => {
     const workflow = read(".github/workflows/weekly-exams.yml");
     expect(workflow).toContain("eligible_count");
     expect(workflow).toContain("unit_count");
+    expect(workflow).toContain("covered_count");
+    expect(generator).toContain("already_covered: alreadyCovered");
   });
 
   it("generates missing senior-year notes and checks all-year coverage daily", () => {
