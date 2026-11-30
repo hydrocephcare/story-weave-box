@@ -1,5 +1,4 @@
 const DEFAULT_AUTH_URL = "https://ep-dry-haze-benks3ew.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth";
-const DEFAULT_ORIGIN = "https://www.ompathstudy.com";
 const TOKEN_REFRESH_SKEW_MS = 60_000;
 
 /**
@@ -11,7 +10,6 @@ const TOKEN_REFRESH_SKEW_MS = 60_000;
  */
 export function createNeonPublicDataApi(options = {}) {
   const authUrl = String(options.authUrl || process.env.NEON_AUTH_URL || process.env.VITE_NEON_AUTH_URL || DEFAULT_AUTH_URL).replace(/\\/+$/, "");
-  const origin = String(options.origin || DEFAULT_ORIGIN);
   const fetchImpl = options.fetchImpl || fetch;
   const now = options.now || Date.now;
   const timeoutMs = Number(options.timeoutMs || 8000);
@@ -29,7 +27,6 @@ export function createNeonPublicDataApi(options = {}) {
         method: "GET",
         headers: {
           Accept: "application/json",
-          Origin: origin,
         },
         signal: AbortSignal.timeout(timeoutMs),
       });
