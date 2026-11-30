@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, ChevronRight, X } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
@@ -10,17 +10,23 @@ const terms = (value: string) => [...new Set(value.toLowerCase().replace(/[^a-z0
 export default function ArticleCompletionQuiz({ articleId, title, category }: { articleId: string; title: string; category: string }) {
   const [open, setOpen] = useState(false);
   const [questions, setQuestions] = useState<Mcq[]>([]);
-  const [loading, setLoading] = useState(false);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
-  const [loaded, setLoaded] = useState(false);
+  const loadedRef = useRef(false);
+  const loadingRef = useRef(false);
   const keys = useMemo(() => terms(title), [title]);
 
   useEffect(() => {
     let live = true;
+    loadedRef.current = false;
+    loadingRef.current = false;
+    setQuestions([]);
+    setIndex(0);
+    setSelected(null);
+    setOpen(false);
     const load = async () => {
-      if (loaded || loading) return;
-      setLoading(true);
+      if (loadedRef.current || loadingRef.current) return;
+      loadingRef.current = true;
       try {
         const db = supabase as any;
         const valid = (rows: any[]) => rows.flatMap((row) => Array.isArray(row.questions) ? row.questions : [])
@@ -40,9 +46,15 @@ export default function ArticleCompletionQuiz({ articleId, title, category }: { 
         }
         const unique = new Map<string, Mcq>();
         for (const q of found) unique.set(q.question.trim().toLowerCase(), q);
-        if (live) { setQuestions([...unique.values()].slice(0, 5)); setLoaded(true); }
-      } catch { if (live) setLoaded(true); }
-      finally { if (live) setLoading(false); }
+        if (live) {
+          setQuestions([...unique.values()].slice(0, 5));
+          loadedRef.current = true;
+        }
+      } catch {
+        if (live) loadedRef.current = true;
+      } finally {
+        loadingRef.current = false;
+      }
     };
     const onRead = (event: Event) => {
       const detail = (event as CustomEvent<{ id?: string }>).detail;
@@ -51,7 +63,7 @@ export default function ArticleCompletionQuiz({ articleId, title, category }: { 
     };
     window.addEventListener("ompath:note-read", onRead);
     return () => { live = false; window.removeEventListener("ompath:note-read", onRead); };
-  }, [articleId, category, keys, loaded, loading]);
+  }, [articleId, category, keys]);
 
   const q = questions[index];
   return (
