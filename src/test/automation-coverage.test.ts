@@ -27,6 +27,11 @@ describe("OmpathStudy publishing automation coverage", () => {
     expect(daily).toContain('[["quiz", 1], ["quiz", 2], ["case", 3], ["case", 4], ["drug", 5], ["drug", 6]]');
   });
 
+  it("keeps provider credentials out of tracked documentation", () => {
+    const readme = read("README.md");
+    expect(readme).not.toMatch(/AIza[0-9A-Za-z_-]{30,}/);
+  });
+
   it("routes the scheduled blog queue and restricts manual repair to paid access", () => {
     const dispatcher = read("api/neon-functions.js");
     const queue = read("api/_lib/blogPolishQueue.js");
@@ -38,5 +43,6 @@ describe("OmpathStudy publishing automation coverage", () => {
     expect(repair).toContain('feature: workflow ? "" : "ai_page_fix"');
     expect(page).toContain("Fix page");
     expect(page).toContain("access.hasPass || isAdmin");
+    expect(read("neon/migrations/20261130140000_add_pro_page_fix_entitlement.sql")).toContain("ai_page_fix");
   });
 });
