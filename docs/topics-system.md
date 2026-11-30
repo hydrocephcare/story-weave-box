@@ -27,7 +27,7 @@ The same words inside any study note become links to their topic page. The sitem
 ## AI overviews (optional)
 
 1. In GitHub: Settings > Secrets and variables > Actions > New repository secret `ANTHROPIC_API_KEY`.
-2. Optional: a Vercel deploy hook as the secret `VERCEL_DEPLOY_HOOK`, so the site is rebuilt every day even when nothing else changed.
+2. Cloudflare Pages automatically rebuilds when generated files are committed to `main`; no separate deploy hook is required.
 3. The workflow writes up to five overviews a day for the most-used topics that have none. Change the number when you run it by hand.
 
 Safety: the model is given only what the site already says and is told to leave out anything it is not sure of; anything that looks like a
