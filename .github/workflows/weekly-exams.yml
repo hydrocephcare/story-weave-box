@@ -51,7 +51,7 @@ jobs:
         env:
           UNITS: ${{ github.event.inputs.units || '1' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
-          DRY_RUN: ${{ github.event.inputs.dry_run || 'true' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.dry_run || 'true') || 'false' }}
           YEAR: ${{ github.event.inputs.year || '' }}
           UNIT_ID: ${{ github.event.inputs.unit_id || '' }}
           REPLACE_EXAM_ID: ${{ github.event.inputs.replace_exam_id || '' }}
