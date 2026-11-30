@@ -1,12 +1,19 @@
+import { readFileSync } from "node:fs";
 import { maintenanceRequest } from "./maintenance-client.mjs";
 
 const parseIds = (value) => String(value || "").split(",").map((id) => id.trim()).filter(Boolean);
-const setIds = parseIds(process.env.MCQ_SET_IDS || process.env.MCQ_SET_ID);
-const articleIds = parseIds(process.env.ARTICLE_IDS || process.env.ARTICLE_ID);
+let request = {};
+const requestFile = String(process.env.MCQ_BATCH_REQUEST_FILE || "").trim();
+if (requestFile) {
+  try { request = JSON.parse(readFileSync(requestFile, "utf8")); }
+  catch (error) { throw new Error(`Could not read MCQ batch request file: ${error instanceof Error ? error.message : error}`); }
+}
+const setIds = [...new Set([...parseIds(process.env.MCQ_SET_IDS || process.env.MCQ_SET_ID), ...(Array.isArray(request.set_ids) ? request.set_ids : [])].map(String))];
+const articleIds = [...new Set([...parseIds(process.env.ARTICLE_IDS || process.env.ARTICLE_ID), ...(Array.isArray(request.article_ids) ? request.article_ids : [])].map(String))];
 const allIds = [...setIds, ...articleIds];
 
 if (!allIds.length || allIds.length > 20 || allIds.some((id) => !/^[0-9a-f-]{36}$/i.test(id))) {
-  throw new Error("Supply 1–20 valid UUIDs through MCQ_SET_IDS and/or ARTICLE_IDS.");
+  throw new Error("Supply 1–20 valid UUIDs through the workflow inputs or MCQ batch request file.");
 }
 
 const completed = [];
