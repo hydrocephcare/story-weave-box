@@ -10,7 +10,7 @@ on:
         required: false
         default: "50"
       review:
-        description: "How many legacy topic pages to regenerate and Gemini-review"
+        description: "How many legacy topic pages to regenerate and Groq-review (Gemini fallback)"
         required: false
         default: "40"
       deep:
@@ -66,7 +66,7 @@ jobs:
         id: image_sitemap
         continue-on-error: true
         run: node scripts/seo/image-sitemap.mjs
-      - name: Generate, independently review with Supabase AI and publish topic pages to Neon
+      - name: Generate, Groq-first independently review (Gemini fallback), and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
         run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event_name == 'push' && '4') || '50' }} --parallel=3
@@ -81,7 +81,7 @@ jobs:
       - name: Save new topic pages immediately
         if: always()
         run: node scripts/git/commit-generated.mjs "Daily comprehensive topic pages" public/topics src/data/topicAi public/image-sitemap.xml
-      - name: Regenerate and Gemini-review legacy published topics
+      - name: Regenerate and independently review legacy published topics (Groq-first, Gemini fallback)
         id: legacy_review
         continue-on-error: true
         timeout-minutes: 30
