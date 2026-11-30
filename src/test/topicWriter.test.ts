@@ -58,7 +58,7 @@ describe("topic generation authentication", () => {
       context: "",
     });
 
-    expect(result).toEqual({ status: "rejected" });
+    expect(result).toEqual({ status: "failed" });
     expect(fetch).not.toHaveBeenCalled();
   });
 });
