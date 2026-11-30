@@ -1,4 +1,4 @@
-// Cloudflare Pages compatibility adapter for legacy Node-style API handlers. This runs inside Pages Functions; it does not invoke or depend on Vercel.
+// Cloudflare Pages compatibility adapter for legacy Node-style API handlers. This runs entirely inside Pages Functions.
 export async function runCloudflarePagesHandler(handler, request, ...handlerArgs) {
   const url = new URL(request.url);
   const query = {};
