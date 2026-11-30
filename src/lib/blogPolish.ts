@@ -95,3 +95,26 @@ export function applyPolish<T extends { id: string; title?: string | null; conte
   if (p.status === "done") polishedIds.add(a.id);
   return out;
 }
+
+/** A deliberate Pro-only repair request. The server validates the Neon session and the AI gateway checks the entitlement. */
+export async function requestPageFix(id: string): Promise<{ status: string; verified: boolean; changed: boolean; reason?: string }> {
+  try {
+    const { data } = await supabase.auth.getSession();
+    const token = data?.session?.access_token;
+    if (!token) return { status: "login_required", verified: false, changed: false };
+    const response = await fetch("/api/ai-polish", {
+      method: "POST",
+      headers: { "content-type": "application/json", Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ id }),
+    });
+    const result = await response.json().catch(() => ({})) as { status?: string; verified?: boolean; changed?: boolean; reason?: string };
+    return {
+      status: result.status || (response.ok ? "unknown" : "failed"),
+      verified: result.verified === true,
+      changed: result.changed === true,
+      reason: result.reason || (!response.ok ? "The page could not be repaired right now." : undefined),
+    };
+  } catch {
+    return { status: "failed", verified: false, changed: false, reason: "The page could not be repaired right now. Please try again." };
+  }
+}
