@@ -15,10 +15,10 @@ describe("article publishing AI provider routing", () => {
     expect(legacyWriter).toContain("const secondary = primary === viaGroq ? viaGemini : viaGroq");
   });
 
-  it("uses Gemini for independent clinical review with provider fallback available", () => {
+  it("uses Groq-first independent clinical review with Gemini fallback available", () => {
     expect(generator).toContain("checkContent({");
-    expect(generator).toContain("askGeminiModel(repairPrompt");
-    expect(contentReviewer).toContain("askGeminiModel(buildCheckPrompt");
+    expect(generator).toContain("askGroqModel(repairPrompt");
+    expect(contentReviewer).toContain("askGroqModel(buildCheckPrompt");
     expect(contentReviewer).toContain("coveragePlan");
     expect(contentReviewer).toContain("Missing coverage:");
   });
