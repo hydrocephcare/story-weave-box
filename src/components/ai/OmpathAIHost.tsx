@@ -371,7 +371,6 @@ export default function OmpathAIHost() {
       aiStore.patchTurn(sessionId, id, { answer });
       aiStore.flush();
       if (answer.length > 140 && retrieval.parsed.topic) void ensureTopicPage(retrieval.parsed.topic);
-      // nothing on the site matched and the answer is a full note: offer it to the admin as a draft (never published without approval)
       // A confusion-repair answer depends on this learner’s previous topic; never cache or share it as a standalone answer.
       if (!confusionFollowUp && answer.trim().length > 40) { saveCached(text, { answer, grounded: retrieval.grounded, hits: retrieval.hits, followUps: followUps(retrieval.parsed) }); void saveShared(text, answer, retrieval.grounded); }
     } catch (e) {
