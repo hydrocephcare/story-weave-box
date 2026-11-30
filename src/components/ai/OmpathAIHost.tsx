@@ -27,6 +27,7 @@ import { essayIntent, paperIntent, quizIntent } from "@/lib/ompathAiTools";
 import { pharmReply } from "@/lib/ompathAiPharm";
 import { relatedFor } from "@/lib/ompathAiRelated";
 import { reportAiFailure } from "@/lib/aiHealth";
+import { toast } from "@/hooks/use-toast";
 import { answerStyle, isConfusionFollowUp } from "@/lib/ompathAiStyle";
 import { learnerNote } from "@/lib/learner";
 import { useFeatures } from "@/lib/features";
@@ -99,7 +100,7 @@ let closedThisVisit = false;
 export default function OmpathAIHost() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
-  const { user } = useAuth();
+  const { user, isAdmin } = useAuth();
   const access = useAccess();
   const { sessions, activeId } = useAiStore();
   const [open, setOpen] = useState(false);
@@ -407,7 +408,6 @@ export default function OmpathAIHost() {
     navigate(hit.href);
   };
 
-  /** Admin only: the answer becomes a draft note on the site (private until the admin publishes it). */
   const copy = async (t: AiTurn) => {
     try { await navigator.clipboard.writeText(t.answer); setCopied(t.id); window.setTimeout(() => setCopied(null), 1500); } catch { /* clipboard blocked */ }
   };
