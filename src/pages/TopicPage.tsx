@@ -670,9 +670,9 @@ export default function TopicPage() {
                 </Section>
                 {media?.more[i] && (
                   <figure className="my-7 overflow-hidden rounded-2xl border border-border bg-card">
-                    <button type="button" onClick={() => setWebZoom(i)} className="block w-full bg-white p-2 text-left">
+                    <a href={media.more[i].page} target="_blank" rel="noreferrer" className="block w-full bg-white p-2">
                       <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="mx-auto max-h-[28rem] w-full object-contain" />
-                    </button>
+                    </a>
                     <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-3 py-2 text-xs text-muted-foreground">
                       <span>{media.more[i].title}</span>
                       <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
