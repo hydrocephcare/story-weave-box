@@ -21,6 +21,8 @@ let turn=0;
 const cooldown=new Map<string,number>();
 const publicAssistHits=new Map<string,number[]>();
 const publicTranscribeHits=new Map<string,number[]>();
+// Coalesce simultaneous requests for the same topic within this warm edge-function isolate.
+const activeTopicWrites=new Map<string,number>();
 const GEM=["gemini-3.8-flash","gemini-3.5-flash-lite"];
 const GROQ=["openai/gpt-oss-120b","openai/gpt-oss-20b"];
 const rotate=(a:any[],n:number,size:number)=>a.length?[...a.slice((n*size)%a.length),...a.slice(0,(n*size)%a.length)]:a;
@@ -269,30 +271,38 @@ Deno.serve(async(req:Request)=>{
     } catch(e) {
       console.warn("Topic cache lookup timed out",String(e).slice(0,120));
     }
-    const quota=await entitlement(token,"topic_page_generation");
-    if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+    // A second reader arriving while this isolate is generating the same topic should wait
+    // for the first write rather than spend another generation entitlement.
+    if(activeTopicWrites.has(slug))return reply({status:"generating",slug,name},202,origin);
+    activeTopicWrites.set(slug,Date.now());
     try {
-      const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},{env,fetchImpl:fetch,timeoutMs:75000});
-      const page=generated.page;
-      if(!page?.medical)return reply({status:"rejected"},422,origin);
-      if(page.aiReview?.status!=="passed"||!page.aiReview?.model)return reply({status:"failed",reason:"review"},502,origin);
-      const saved=await fetch(DATA_API_URL+"/rpc/publish_topic_page",{
-        method:"POST",
-        headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",Accept:"application/json"},
-        body:JSON.stringify({p_slug:slug,p_name:name,p_category:category,p_content:page,p_model:page.model||"groq"}),
-        signal:AbortSignal.timeout(15000)
-      });
-      if(!saved.ok) {
-        const detail=(await saved.text()).slice(0,240);
-        console.error("Topic persistence failed",saved.status,detail);
-        return reply({status:"failed",reason:"persistence"},502,origin);
+      const quota=await entitlement(token,"topic_page_generation");
+      if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+      try {
+        const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},{env,fetchImpl:fetch,timeoutMs:75000});
+        const page=generated.page;
+        if(!page?.medical)return reply({status:"rejected"},422,origin);
+        if(page.aiReview?.status!=="passed"||!page.aiReview?.model)return reply({status:"failed",reason:"review"},502,origin);
+        const saved=await fetch(DATA_API_URL+"/rpc/publish_topic_page",{
+          method:"POST",
+          headers:{Authorization:"Bearer "+token,"Content-Type":"application/json",Accept:"application/json"},
+          body:JSON.stringify({p_slug:slug,p_name:name,p_category:category,p_content:page,p_model:page.model||"groq"}),
+          signal:AbortSignal.timeout(15000)
+        });
+        if(!saved.ok) {
+          const detail=(await saved.text()).slice(0,240);
+          console.error("Topic persistence failed",saved.status,detail);
+          return reply({status:"failed",reason:"persistence"},502,origin);
+        }
+        const result=await saved.json();
+        if(!result?.ok)return reply({status:"failed",reason:result?.reason||"persistence"},502,origin);
+        return reply({status:"published",page,saved:true,slug,name,quota:quota.quota},200,origin);
+      } catch(e) {
+        console.error("Ompath topic generation failed",String(e).slice(0,400));
+        return reply({status:"failed",reason:"generation"},502,origin);
       }
-      const result=await saved.json();
-      if(!result?.ok)return reply({status:"failed",reason:result?.reason||"persistence"},502,origin);
-      return reply({status:"published",page,saved:true,slug,name,quota:quota.quota},200,origin);
-    } catch(e) {
-      console.error("Ompath topic generation failed",String(e).slice(0,400));
-      return reply({status:"failed",reason:"generation"},502,origin);
+    } finally {
+      activeTopicWrites.delete(slug);
     }
   }
 

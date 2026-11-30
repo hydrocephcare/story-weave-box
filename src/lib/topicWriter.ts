@@ -13,7 +13,7 @@ export type TopicChoices = {
 
 export type WriteResult =
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" };
+  | { status: "rejected" | "failed" | "busy" | "generating" | "limit" | "bot" | "paused" };
 
 const DAY_KEY = "ompath_topic_writes";
 const PER_VISITOR_PER_DAY = 40;
@@ -50,13 +50,17 @@ async function viaServer(
   signal?: AbortSignal,
 ): Promise<
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "busy" | "limit" }
+  | { status: "rejected" | "busy" | "generating" | "limit" }
   | null
 > {
   try {
-    const authAdapter = supabase.auth as typeof supabase.auth & { getJWTToken?: () => Promise<string | null> };
-    const token = await authAdapter.getJWTToken?.();
-    if (!token || token.split(".").length !== 3) return { status: "rejected" };
+    // The app's auth adapter is Neon Auth (via the Supabase compatibility export).
+    // Its supported session API is getSession(); getJWTToken is not part of the
+    // Neon client contract and silently returned undefined, blocking every write.
+    const { data: { session }, error: sessionError } = await supabase.auth.getSession();
+    if (sessionError || !session?.access_token) return null;
+    const token = session.access_token;
+    if (token.split(".").length !== 3) return null;
 
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
@@ -70,9 +74,10 @@ async function viaServer(
       body: JSON.stringify({ task: "topic", name, category, context: context.slice(0, 3000), choices, keepSlug }),
     });
 
-    if (response.status === 401) return { status: "rejected" };
+    if (response.status === 401) return null;
     if (response.status === 402) return { status: "limit" };
-    if (response.status === 429 || response.status === 503) return { status: "busy" };
+    if (response.status === 202) return { status: "generating" };
+    if (response.status === 429 || response.status === 503 || response.status >= 500) return { status: "busy" };
 
     const result = await response.json().catch(() => null) as {
       status?: string;
@@ -91,6 +96,7 @@ async function viaServer(
         name: result.name,
       };
     }
+    if (result?.status === "generating") return { status: "generating" };
     if (result?.status === "rejected") return { status: "rejected" };
     if (result?.status === "limit") return { status: "limit" };
     if (result?.status === "busy") return { status: "busy" };
