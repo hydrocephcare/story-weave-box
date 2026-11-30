@@ -1,11 +1,15 @@
-name: Top up MCQ bank
+name: Create or top up topic MCQ banks
 
 on:
   workflow_dispatch:
     inputs:
-      set_id:
-        description: "Existing MCQ bank UUID to top up from its linked study article"
-        required: true
+      set_ids:
+        description: "Comma-separated existing MCQ bank UUIDs to top up"
+        required: false
+        type: string
+      article_ids:
+        description: "Comma-separated published article UUIDs that need a new MCQ bank"
+        required: false
         type: string
 
 permissions:
@@ -13,9 +17,9 @@ permissions:
   id-token: write
 
 jobs:
-  top-up:
+  mcq-banks:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 120
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -23,7 +27,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Top up the selected MCQ bank
+      - name: Generate or top up the selected MCQ banks
         run: node scripts/topics/topup-mcq-bank.mjs
         env:
-          MCQ_SET_ID: ${{ inputs.set_id }}
+          MCQ_SET_IDS: ${{ inputs.set_ids }}
+          ARTICLE_IDS: ${{ inputs.article_ids }}
