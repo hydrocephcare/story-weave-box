@@ -125,8 +125,6 @@ export default function GlobalSearch() {
   const onSubmit = (e?: FormEvent) => { e?.preventDefault(); const term = q.trim(); setAsked(term); if (term.length >= 2) void trackEngagement("search"); };
   const hasFilters = year || contentType;
   const chip = (on: boolean) => cn("h-9 shrink-0 rounded-full border px-4 text-sm font-semibold transition", on ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/60");
-
-    const readAbout = topicHits.length === 0 && Boolean(topicIndex) && q.trim().length >= 4 && /^[A-Za-z][A-Za-z0-9 '’()\-,./&]{3,70}$/.test(q.trim());
   return (
     <main>
       <Helmet><title>Search Medical Study Resources | Ompath Study</title><meta name="robots" content="noindex,follow" /></Helmet>
@@ -174,8 +172,6 @@ export default function GlobalSearch() {
               ))}
             </ul>
           </section>
-        ) : topicIndex && q.trim().length >= 4 && /^[A-Za-z][A-Za-z0-9 '’()\-,./&]{3,70}$/.test(q.trim()) ? (
-          <Link data-no-peek to={topicPath(slugFromName(q.trim()))} className="group mt-8 flex items-start gap-3 py-2"><BookOpen className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span><span className="block font-serif text-xl font-bold group-hover:text-primary">Read about “{q.trim().slice(0, 50)}”</span><span className="text-sm text-muted-foreground">Open a full page on this topic: overview, causes, tests, management and questions.</span></span></Link>
         ) : null}
 
         {related.length > 0 && (
