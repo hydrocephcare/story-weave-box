@@ -99,6 +99,26 @@ describe("topic page writer", () => {
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
+  it("uses Groq for the clinical review when Gemini is unavailable", async () => {
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
+      }), { status: 200 }));
+    const page = await generateTopicPage({
+      name: "Oppositional defiant disorder",
+      category: "Psychiatry",
+      env: { GROQ_API_KEYS: "groq-only-key" },
+      fetchImpl,
+    });
+    expect(page.aiReview.status).toBe("passed");
+    expect(page.aiReview.provider).toBe("groq");
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+  });
+
   it("uses Gemini as the writer fallback when Groq is not configured", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({
