@@ -12,6 +12,7 @@ export interface TopicImage { u: string; a: string; p: string; s: string }
 export interface TopicQuestion { q: string; o: string[]; a: number; e: string; u: string; s: string }
 export interface TopicEssay { q: string; m: string; k: number | null; u: string; s: string }
 /** A full write-up of a topic: written by AI from the site's own notes plus standard medical knowledge, saved once, shown to everyone. */
+export interface TopicVisual { u: string; full: string; title: string; credit: string; licence: string; page: string }
 export interface AiPage {
   summary: string;
   aka?: string[];
@@ -25,6 +26,8 @@ export interface AiPage {
   model?: string;
   generatedAt?: string;
   reviewed?: boolean;
+  /** Open-licence Commons images attached by the publishing pipeline, with creator and licence metadata. */
+  visuals?: TopicVisual[];
   /** The deep exam notes: written once, on request, from what the revision page lacks. */
   deep?: DeepNotes;
 }
