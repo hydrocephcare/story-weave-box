@@ -668,6 +668,17 @@ export default function TopicPage() {
                   {s.t && s.t.length > 0 && <TestTable rows={s.t} />}
                   {s.b && s.b.length > 0 && <Bullets items={s.b} self={slug} />}
                 </Section>
+                {media?.more[i] && (
+                  <figure className="my-7 overflow-hidden rounded-2xl border border-border bg-card">
+                    <button type="button" onClick={() => setWebZoom(i)} className="block w-full bg-white p-2 text-left">
+                      <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="mx-auto max-h-[28rem] w-full object-contain" />
+                    </button>
+                    <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-3 py-2 text-xs text-muted-foreground">
+                      <span>{media.more[i].title}</span>
+                      <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
+                    </figcaption>
+                  </figure>
+                )}
                 {i === Math.floor((aiSections.length - 1) / 2) && <div className="mt-12"><Disclaimer disease={isDisease} /></div>}
                 {/* the warning signs come right after the treatment, where a worried reader needs them */}
                 {i === seekAfter && page?.whenToSeekHelp && page.whenToSeekHelp.length > 0 && (
@@ -680,10 +691,21 @@ export default function TopicPage() {
               </div>
             ))}
 
-            {wikiSections.map((w) => (
-              <Section key={w.h} id={anchor(w.h)} title={w.h}>
-                {w.p.map((p, i) => <Paras key={i} text={p} self={slug} />)}
-              </Section>
+            {wikiSections.map((w, i) => (
+              <div key={w.h}>
+                <Section id={anchor(w.h)} title={w.h}>
+                  {w.p.map((p, j) => <Paras key={j} text={p} self={slug} />)}
+                </Section>
+                {media?.more[i] && (
+                  <figure className="my-7 overflow-hidden rounded-2xl border border-border bg-card">
+                    <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="mx-auto max-h-[28rem] w-full bg-white object-contain p-2" />
+                    <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-3 py-2 text-xs text-muted-foreground">
+                      <span>{media.more[i].title}</span>
+                      <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
+                    </figcaption>
+                  </figure>
+                )}
+              </div>
             ))}
 
             {page?.exam && page.exam.length > 0 && (
@@ -694,10 +716,10 @@ export default function TopicPage() {
             )}
 
 
-            {media && media.more.length > 0 && (
+            {media && media.more.length > (aiSections.length || wikiSections.length) && (
               <Section id="web-images" title={`Pictures of ${name}`}>
                 <ul className="-mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden">
-                  {media.more.map((im, i) => (
+                  {media.more.slice(aiSections.length || wikiSections.length).map((im, i) => (
                     <li key={im.full} className="w-[74%] shrink-0 snap-start sm:w-60"><button type="button" onClick={() => setWebZoom(i)} className="group block w-full overflow-hidden rounded-2xl border border-border bg-white text-left">
                       <img src={im.u} alt={im.title} loading="lazy" decoding="async" className="aspect-square w-full object-contain p-1 transition duration-300 group-hover:scale-105" />
                       <span className="line-clamp-2 block border-t border-border bg-background p-2.5 text-xs font-medium leading-snug text-muted-foreground">{im.title}</span>
@@ -707,9 +729,9 @@ export default function TopicPage() {
                 <p className="text-xs text-muted-foreground">Tap a picture to enlarge it.</p>
                 <Dialog open={webZoom !== null} onOpenChange={(o) => !o && setWebZoom(null)}>
                   <DialogContent className="max-h-[92dvh] overflow-y-auto sm:max-w-3xl">
-                    <DialogTitle className="text-base">{webZoom !== null ? media.more[webZoom].title : ""}</DialogTitle>
+                    <DialogTitle className="text-base">{webZoom !== null ? media.more[(aiSections.length || wikiSections.length) + webZoom].title : ""}</DialogTitle>
                     <DialogDescription className="sr-only">Enlarged picture with its author and licence</DialogDescription>
-                    {webZoom !== null && <><img src={media.more[webZoom].u} alt={media.more[webZoom].title} className="mx-auto max-h-[65dvh] w-auto rounded-lg bg-white" /><p className="text-xs text-muted-foreground">Picture credit: {[media.more[webZoom].credit, media.more[webZoom].licence].filter(Boolean).join(", ")}.</p></>}
+                    {webZoom !== null && <><img src={media.more[(aiSections.length || wikiSections.length) + webZoom].u} alt={media.more[webZoom].title} className="mx-auto max-h-[65dvh] w-auto rounded-lg bg-white" /><p className="text-xs text-muted-foreground">Picture credit: {[media.more[(aiSections.length || wikiSections.length) + webZoom].credit, media.more[(aiSections.length || wikiSections.length) + webZoom].licence].filter(Boolean).join(", ")}.</p></>}
                   </DialogContent>
                 </Dialog>
               </Section>
