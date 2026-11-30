@@ -143,18 +143,18 @@ describe("Groq topic generation boundary", () => {
     expect(prompt).toContain('"clinicalScope"');
   });
 
-  it("instructs Gemini to check entity mixing, heading accuracy and missing sections", async () => {
+  it("instructs Groq to check entity mixing, heading accuracy and missing sections", async () => {
     const page = makePage("Umbilical Vein Thrombosis", "Paediatrics", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockImplementationOnce(async (_url: RequestInfo | URL, init?: RequestInit) => {
         const body = JSON.parse(String(init?.body));
-        const prompt = body.contents[0].parts[0].text;
+        const prompt = body.messages?.[0]?.content || "";
         expect(prompt).toContain("flag mixed entities");
         expect(prompt).toContain("section whose content does not match its heading");
         expect(prompt).toContain("topic-type missing-sections and minimum-depth check");
         expect(prompt).toContain("Paediatrics / Neonatal");
-        return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+        return new Response(JSON.stringify({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
       });
 
     await generateReviewedTopicPage(
@@ -200,11 +200,11 @@ describe("Groq topic generation boundary", () => {
     expect(result.fallbackFrom).toBe("groq");
   });
 
-  it("publishes only after Gemini approves the Groq-generated page", async () => {
+  it("publishes only after Groq approves the generated page", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
     const result = await generateReviewedTopicPage(
       { name: "Asthma", category: "Medicine" },
@@ -213,16 +213,17 @@ describe("Groq topic generation boundary", () => {
 
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.review.status).toBe("passed");
   });
 
-  it("holds a page back when Gemini cannot review it", async () => {
+  it("holds a page back when both Groq and Gemini cannot review it", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response("review unavailable", { status: 503 }));
+      .mockResolvedValueOnce(new Response("Groq review unavailable", { status: 503 }))
+      .mockResolvedValueOnce(new Response("Gemini review unavailable", { status: 503 }));
 
     await expect(generateReviewedTopicPage(
       { name: "Asthma", category: "Medicine" },
@@ -230,13 +231,13 @@ describe("Groq topic generation boundary", () => {
     )).rejects.toThrow();
   });
 
-  it("performs a targeted Groq rewrite when the independent reviewer identifies a clinical issue", async () => {
+  it("performs a targeted Groq rewrite when the Groq reviewer identifies a clinical issue", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"issues","issues":[{"severity":"high","where":"Management: inhaled treatment","problem":"The statement omits the required clinical safety qualification.","fix":"State the appropriate guideline-based safety qualification."}]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: '{"verdict":"issues","issues":[{"severity":"high","where":"Management: inhaled treatment","problem":"The statement omits the required clinical safety qualification.","fix":"State the appropriate guideline-based safety qualification."}]}' } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
     const result = await generateReviewedTopicPage(
       { name: "Asthma", category: "Medicine" },
@@ -245,7 +246,7 @@ describe("Groq topic generation boundary", () => {
 
     expect(fetchImpl).toHaveBeenCalledTimes(4);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[2][1]?.body)).toContain("appropriate guideline-based safety qualification");
     expect(result.page.aiReview.fixRounds).toBe(1);
@@ -282,11 +283,11 @@ describe("Groq topic generation boundary", () => {
     expect(saved.content.aiReview.status).toBe("passed");
   });
 
-  it("fails closed when Gemini labels findings but supplies no usable correction", async () => {
+  it("fails closed when Groq labels findings but supplies no usable correction", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"issues","issues":[{"severity":"high","where":"","problem":"Error","fix":""}]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: '{"verdict":"issues","issues":[{"severity":"high","where":"","problem":"Error","fix":""}]}' } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
     await expect(generateReviewedTopicPage(
       { name: "Asthma", category: "Medicine" },
@@ -309,7 +310,7 @@ describe("topic validation and provider routing", () => {
     expect(() => sanitizePage(page, { name: "Asthma", category: "Medicine" })).toThrow("thin sections");
   });
 
-  it("retries a structural draft failure before invoking the independent Gemini review", async () => {
+  it("retries a structural draft failure before invoking the Groq review", async () => {
     const thinPage = makePage("Asthma", "Medicine", 4);
     const completePage = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
@@ -319,7 +320,7 @@ describe("topic validation and provider routing", () => {
         expect(body.messages?.[0]?.content).toContain("previous draft failed structural validation");
         return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(completePage) } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
       })
-      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
     const result = await generateReviewedTopicPage(
       { name: "Asthma", category: "Medicine" },
@@ -329,7 +330,7 @@ describe("topic validation and provider routing", () => {
     expect(fetchImpl).toHaveBeenCalledTimes(3);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.page.aiReview.fixRounds).toBe(1);
   });
