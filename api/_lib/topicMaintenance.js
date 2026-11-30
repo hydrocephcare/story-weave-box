@@ -122,6 +122,8 @@ ${text}`;
   const draft=await askModel(prompt,{env,plain:true,timeoutMs:55000,maxTokens:7000});
   const cards=parseNoteCards(draft.text);
   if(cards.length<8)throw new Error("Flashcard generation returned too few distinct usable cards.");
+  const review=await checkContent({title:article.title,kind:"medical revision flashcards",text:JSON.stringify(cards),env,timeoutMs:45000});
+  if(!review.validated)throw new Error("Flashcards failed independent medical review: "+(review.issues||[]).slice(0,3).map(x=>x.problem).join("; "));
   return cards;
 }
 
