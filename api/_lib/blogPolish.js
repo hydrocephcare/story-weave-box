@@ -3,7 +3,7 @@
 // Passed corrections are written to Neon articles.content; bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
 import { verifyBlogContent } from "./blogPolishVerify.js";
 import { getPolishSql } from "./neonPolishStore.js";
-import { verifyNeonToken } from "./neonAdmin.js";
+import { verifyNeonToken, isNeonAdmin } from "./neonAdmin.js";
 import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { plain } from "./blogPolishCore.js";
@@ -45,10 +45,20 @@ export default async function handler(req, res) {
   // Scheduled jobs are authenticated by their exact GitHub OIDC workflow identity.
   // Interactive repairs require a valid Neon Auth session; the AI gateway enforces
   // the Pro entitlement before Gemini is invoked.
-  if (!workflow && !(await verifyNeonToken(req.headers.authorization))) {
-    return res.status(401).json({ status: "login_required" });
-  }
   const sql = getPolishSql();
+  if (!workflow) {
+    const token = String(req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
+    const user = await verifyNeonToken(token);
+    if (!user) return res.status(401).json({ status: "login_required" });
+    const admin = await isNeonAdmin(token);
+    const grants = await sql.query(
+      "SELECT EXISTS (SELECT 1 FROM public.access_grants WHERE (user_id=$1 OR lower(coalesce(email,''))=lower(coalesce($2,''))) AND expires_at>now() AND coalesce(scope,'all') IN ('all','premium','content')) AS active",
+      [user.id, user.email || ""],
+    );
+    if (!admin && grants[0]?.active !== true) {
+      return res.status(403).json({ status: "pro_required", reason: "This repair tool is available to active Pro subscribers." });
+    }
+  }
 
   const now = Date.now();
   if (!workflow) {
