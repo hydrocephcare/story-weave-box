@@ -13,6 +13,7 @@ const REPOSITORY = "hydrocephcare/story-weave-box";
 const WORKFLOW_REFS = new Set([
   "hydrocephcare/story-weave-box/.github/workflows/topics-daily.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
+  "hydrocephcare/story-weave-box/.github/workflows/topup-mcq-bank.yml@refs/heads/main",
 ]);
 const jwks = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
