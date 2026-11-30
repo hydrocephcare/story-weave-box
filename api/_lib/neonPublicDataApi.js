@@ -9,7 +9,7 @@ const TOKEN_REFRESH_SKEW_MS = 60_000;
  * short-lived, and is never written to persistent storage or logged.
  */
 export function createNeonPublicDataApi(options = {}) {
-  const authUrl = String(options.authUrl || process.env.NEON_AUTH_URL || process.env.VITE_NEON_AUTH_URL || DEFAULT_AUTH_URL).replace(/\\/+$/, "");
+  const authUrl = String(options.authUrl || process.env.NEON_AUTH_URL || process.env.VITE_NEON_AUTH_URL || DEFAULT_AUTH_URL).replace(/\/+$/, "");
   const fetchImpl = options.fetchImpl || fetch;
   const now = options.now || Date.now;
   const timeoutMs = Number(options.timeoutMs || 8000);
