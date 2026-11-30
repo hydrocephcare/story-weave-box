@@ -36,7 +36,7 @@ export function kindOf(category = "", name = "") {
   if (/biochem|molecular|genetic|metabolic pathway/.test(c)) return "biochemistry";
   if (/public health|epidemiolog|community health|health promotion/.test(c)) return "publicHealth";
   if (/physiolog|homeostasis|physiological/.test(c)) return "physiology";
-  if (/medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical|arthritis|arthropathy|itis\\b|osis\\b|(?:a?emia)\\b|opathy\\b|algia\\b|oma\\b|cancer|infection|infarct|failure|ulcer|fracture|thrombosis|embolism|aneurysm|neoplasm|carcinoma|tumou?r/.test(c)) return "disease";
+  if (/medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical|arthritis|arthropathy|itis\b|osis\b|(?:a?emia)\b|opathy\b|algia\b|oma\b|cancer|infection|infarct|failure|ulcer|fracture|thrombosis|embolism|aneurysm|neoplasm|carcinoma|tumou?r/.test(c)) return "disease";
   return "general";
 }
 
