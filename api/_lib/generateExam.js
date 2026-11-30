@@ -106,8 +106,8 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
 
 async function generateSpotExams({ body, sql, aiEnv, res }) {
   const allowedYears = Array.isArray(body.years)
-    ? body.years.map(Number).filter((year) => year >= 1 && year <= 4)
-    : Number(body.year) >= 1 && Number(body.year) <= 4 ? [Number(body.year)] : [1, 2, 3, 4];
+    ? body.years.map(Number).filter((year) => year >= 1 && year <= 6)
+    : Number(body.year) >= 1 && Number(body.year) <= 6 ? [Number(body.year)] : [1, 2, 3, 4, 5, 6];
   const [curriculumRows, imageArticles, examPasswordRows] = await Promise.all([
     sql.query("SELECT u.id,u.name,u.slug,u.short_name,u.legacy_category,u.academic_year_id,ay.year_number FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.published=true AND ay.published=true"),
     sql.query("SELECT a.id,a.title,a.category,a.unit,a.unit_id,a.featured_image,a.content,a.updated_at FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND ((a.unit_id IS NOT NULL AND EXISTS (SELECT 1 FROM public.units u JOIN public.academic_years ay ON ay.id=u.academic_year_id WHERE u.id=a.unit_id AND ay.year_number = ANY(string_to_array($1, ',')::int[]))) OR a.category ~ $2) AND (coalesce(a.featured_image,'')<>'' OR position('![' in coalesce(a.content,''))>0 OR position('<img' in lower(coalesce(a.content,'')))>0) ORDER BY a.updated_at DESC LIMIT 1600", [allowedYears.join(","), "^Year (" + allowedYears.join("|") + "):"]),
@@ -445,17 +445,23 @@ export default async function handler(req, res) {
     const requestedUnitId = String(body.unitId || "").trim();
     const requestedUnit = String(body.unit || "").trim().toLowerCase();
     const allowedYears = Array.isArray(body.years)
-      ? body.years.map(Number).filter((year) => year >= 1 && year <= 4)
-      : requestedYear ? [requestedYear] : [1, 2, 3, 4];
+      ? body.years.map(Number).filter((year) => year >= 1 && year <= 6)
+      : requestedYear >= 1 && requestedYear <= 6 ? [requestedYear] : [1, 2, 3, 4, 5, 6];
     const force = body.force === true;
     const layout = body.layout === "sectioned" ? "sectioned" : "mixed";
     const maxUnits = Math.max(1, Math.min(8, Number(body.units) || 4));
-    const candidates = [...groups.values()].filter((group) =>
-      group.articles.length + group.banks.length >= 3
-      && allowedYears.includes(group.unit.yearNumber)
-      && (!requestedUnitId || group.unit.id === requestedUnitId)
-      && (!requestedUnit || group.unit.name.toLowerCase().includes(requestedUnit))
-    );
+    const candidates = [...groups.values()].filter((group) => {
+      // Earlier years have a broad source library. For newly onboarded senior
+      // years, require both a reviewed study article and its independently
+      // reviewed MCQ bank rather than making those years permanently ineligible.
+      const enoughSources = group.unit.yearNumber >= 5
+        ? group.articles.length >= 1 && group.banks.length >= 1
+        : group.articles.length + group.banks.length >= 3;
+      return enoughSources
+        && allowedYears.includes(group.unit.yearNumber)
+        && (!requestedUnitId || group.unit.id === requestedUnitId)
+        && (!requestedUnit || group.unit.name.toLowerCase().includes(requestedUnit));
+    });
 
     const examHistory = await sql.query(
       "SELECT unit_id,category,created_at FROM public.mcq_sets WHERE published=true AND deleted_at IS NULL AND category LIKE 'Weekly Exam:%' ORDER BY created_at DESC LIMIT 3000",
@@ -491,7 +497,7 @@ export default async function handler(req, res) {
     });
     if (!chosen.length) return send(res, 200, {
       success: true, unit_count: 0, exams: [],
-      skipped: ["No eligible Year 1–4 units are due (or recent exams already exist)."],
+      skipped: ["No eligible Year 1–6 units are due (or recent exams already exist)."],
       unresolved_source_count: unresolvedSources,
     });
 
