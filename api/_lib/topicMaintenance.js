@@ -214,10 +214,11 @@ export default async function handler(req, res) {
       const candidate = body.article_id
         ? [{ id: String(body.article_id) }]
         : await getDb().query("SELECT id FROM public.note_mcq_candidates(1)");
-      // Also cover substantial medical articles in course categories without a Year label.
-      if (!candidate.length && !body.article_id) {
-        const extra = await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_reference=a.id::text AND m.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_type='note_generated' AND m.deleted_at IS NULL AND m.published=true AND m.category=a.category AND m.title=left(a.title,80) || ': MCQs') ORDER BY a.updated_at DESC LIMIT 1");
-        candidate.push(...extra);
+      // Work through substantial medical articles outside Year-labelled categories too.
+      // Put this queue first so repeated daily calls progressively cover the full library.
+      if (!body.article_id) {
+        const extra = await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_reference=a.id::text AND m.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_type='note_generated' AND m.deleted_at IS NULL AND m.published=true AND m.category=a.category AND m.title=left(a.title,80) || ': MCQs') ORDER BY a.created_at ASC LIMIT 1");
+        candidate.unshift(...extra);
       }
       if (!candidate.length) {
         const top = body.set_id ? [{ id: String(body.set_id) }] : await getDb().query("SELECT id FROM public.note_mcq_topup_candidates(1)");
@@ -246,10 +247,10 @@ export default async function handler(req, res) {
 
     if (task === "note-flashcards") {
       let candidate=body.article_id?[{id:String(body.article_id)}]:await getDb().query("SELECT id FROM public.note_flashcard_candidates(1)");
-      // Also cover substantial medical articles in course categories without a Year label.
-      if(!candidate.length&&!body.article_id){
-        const extra=await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.flashcard_sets f WHERE f.source_reference=a.id::text AND f.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.flashcard_sets f WHERE f.deleted_at IS NULL AND f.published=true AND f.category=a.category AND f.title=left(a.title,80) || ': Flashcards') ORDER BY a.updated_at DESC LIMIT 1");
-        candidate.push(...extra);
+      // Work through substantial medical articles outside Year-labelled categories too.
+      if(!body.article_id){
+        const extra=await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.flashcard_sets f WHERE f.source_reference=a.id::text AND f.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.flashcard_sets f WHERE f.deleted_at IS NULL AND f.published=true AND f.category=a.category AND f.title=left(a.title,80) || ': Flashcards') ORDER BY a.created_at ASC LIMIT 1");
+        candidate.unshift(...extra);
       }
       let upgrade=null;
       if(!candidate.length){
