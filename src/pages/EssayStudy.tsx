@@ -24,7 +24,6 @@ export default function EssayStudy() {
   const navigate = useNavigate();
   const [essay, setEssay] = useState<Essay | null>(null);
   const [loading, setLoading] = useState(true);
-  const [openSaq, setOpenSaq] = useState<Set<number>>(new Set());
   const [linkedArticlePath, setLinkedArticlePath] = useState<string | null>(null);
 
   useEffect(() => {
@@ -152,14 +151,6 @@ export default function EssayStudy() {
       mounted = false;
     };
   }, [essay?.article_id]);
-
-  const toggleSaq = (i: number) => {
-    setOpenSaq((prev) => {
-      const n = new Set(prev);
-      n.has(i) ? n.delete(i) : n.add(i);
-      return n;
-    });
-  };
 
   if (loading) {
     return <div className="flex items-center justify-center py-20"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" /></div>;
