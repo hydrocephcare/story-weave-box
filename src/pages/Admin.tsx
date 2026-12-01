@@ -32,6 +32,7 @@ import { autoIndexUrls, SITE_URL, slugifyText } from "@/lib/seo";
 import { Helmet } from "react-helmet-async";
 import AdminWorkspace from "@/components/admin/AdminWorkspace";
 import { FullPaperAdmin } from "@/components/admin/FullPaperAdmin";
+import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 import { useAuth } from "@/hooks/useAuth";
 import { ARTICLE_COLUMNS } from "@/lib/article-columns";
 
@@ -114,6 +115,21 @@ export default function Admin() {
   const [previewMcqs, setPreviewMcqs] = useState<{ question: string; options: string[]; correct_answer: number; explanation?: string }[] | null>(null);
   const [previewTitle, setPreviewTitle] = useState("");
   const [previewContent, setPreviewContent] = useState("");
+  const [publicationRequest, setPublicationRequest] = useState<{ title: string; destinations: PublicationDestination[]; action: (destinations: PublicationDestination[]) => Promise<void> } | null>(null);
+  const [publicationBusy, setPublicationBusy] = useState(false);
+  const requestPublication = (title: string, action: (destinations: PublicationDestination[]) => Promise<void>, defaults: PublicationDestination[] = ["mcq_library"]) => {
+    setPublicationRequest({ title, destinations: defaults, action });
+  };
+  const confirmPublication = async () => {
+    if (!publicationRequest) return;
+    setPublicationBusy(true);
+    try {
+      await publicationRequest.action(publicationRequest.destinations);
+      setPublicationRequest(null);
+    } catch (error: any) {
+      toast({ title: "Publication failed", description: error?.message || "Could not publish this content.", variant: "destructive" });
+    } finally { setPublicationBusy(false); }
+  };
 
   const generateArticle = async (notesInput: string, categoryHint: string = category): Promise<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } }> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
@@ -256,7 +272,13 @@ export default function Admin() {
         const limited = parsed.slice(0, clampRequestedCount(directTargetCount));
         if (!limited.length) throw new Error(`Could not read any MCQ with an answer. ${mcqSkipped.current.slice(0, 3).map((x) => `Q${x.n}: ${x.why}`).join("; ")}`);
         if (mcqSkipped.current.length && !window.confirm(`${mcqSkipped.current.length} question(s) were left out:\n\n${mcqSkipped.current.slice(0, 8).map((x) => `Q${x.n}: ${x.why}`).join("\n")}\n\nPublish the other ${limited.length}?`)) { toast({ title: "Not published", description: "Fix the questions that were left out and paste again." }); return; }
-        await saveMcqSet({ title: directTitle.trim() || `MCQ Set – ${new Date().toLocaleDateString()}`, questions: limited, created_at: new Date().toISOString(), published: true, original_notes: directContent, category: finalCategory, access_password: "", is_raw: true } as any);
+        const title = directTitle.trim() || `MCQ Set – ${new Date().toLocaleDateString()}`;
+        requestPublication("Where should these MCQs be published?", async (destinations) => {
+          await saveMcqSet({ title, questions: limited, created_at: new Date().toISOString(), published: true, original_notes: directContent, category: finalCategory, access_password: "", is_raw: true, publication_destinations: destinations } as any);
+          toast({ title: "MCQs published", description: destinations.map((d) => d.replace(/_/g, " ")).join(" · ") });
+          setDirectContent(""); setDirectTitle(""); setDirectCategory("");
+        });
+        return;
       } else {
         const parsed = parseDirectFlashcards(directContent);
         const limited = parsed.slice(0, clampRequestedCount(directTargetCount));
@@ -317,7 +339,16 @@ export default function Admin() {
       if (directPreviewArticle) {
         await saveArticle({ title: directPreviewArticle.title, content: directPreviewArticle.content, created_at: new Date().toISOString(), published: publish, original_notes: directContent, category: finalCategory });
       } else if (directPreviewMcqs) {
-        await saveMcqSet({ title: directTitle.trim() || buildSetTitle("MCQ", directContent, finalCategory), questions: directPreviewMcqs, created_at: new Date().toISOString(), published: publish, original_notes: directContent, category: finalCategory, access_password: "" });
+        const title = directTitle.trim() || buildSetTitle("MCQ", directContent, finalCategory);
+        if (publish) {
+          requestPublication("Where should these MCQs be published?", async (destinations) => {
+            await saveMcqSet({ title, questions: directPreviewMcqs, created_at: new Date().toISOString(), published: true, original_notes: directContent, category: finalCategory, access_password: "", publication_destinations: destinations });
+            toast({ title: "MCQs published" });
+            setDirectContent(""); setDirectTitle(""); setDirectPreviewArticle(null); setDirectPreviewCards(null); setDirectPreviewMcqs(null);
+          });
+          return;
+        }
+        await saveMcqSet({ title, questions: directPreviewMcqs, created_at: new Date().toISOString(), published: false, original_notes: directContent, category: finalCategory, access_password: "" });
       } else if (directPreviewCards) {
         await saveFlashcardSet({ title: directTitle.trim() || buildSetTitle("Flashcards", directContent, finalCategory), cards: directPreviewCards, created_at: new Date().toISOString(), published: publish, original_notes: directContent, category: finalCategory });
       } else {
@@ -388,19 +419,26 @@ export default function Admin() {
   };
 
   const handlePublishAll = async () => {
-    setLoading(true);
-    try {
-      const cat = batchCategory || category || "Uncategorized";
-      const saves: Promise<any>[] = [];
-      if (batchArticle) saves.push(saveArticle({ title: batchArticle.title, content: batchArticle.content, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
-      if (batchCards) saves.push(saveFlashcardSet({ title: buildSetTitle("Flashcards", batchTitle || notes, cat), cards: batchCards, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
-      if (batchMcqs) saves.push(saveMcqSet({ title: buildSetTitle("MCQ", batchTitle || notes, cat), questions: batchMcqs, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat, access_password: "" }));
-      await Promise.all(saves);
-      toast({ title: "All content published!" });
-      setBatchArticle(null); setBatchCards(null); setBatchMcqs(null); setNotes(""); setCategory("");
-    } catch (err: any) {
-      toast({ title: "Error", description: err.message, variant: "destructive" });
-    } finally { setLoading(false); }
+    const cat = batchCategory || category || "Uncategorized";
+    const publish = async (destinations?: PublicationDestination[]) => {
+      setLoading(true);
+      try {
+        const saves: Promise<any>[] = [];
+        if (batchArticle) saves.push(saveArticle({ title: batchArticle.title, content: batchArticle.content, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
+        if (batchCards) saves.push(saveFlashcardSet({ title: buildSetTitle("Flashcards", batchTitle || notes, cat), cards: batchCards, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
+        if (batchMcqs) saves.push(saveMcqSet({ title: buildSetTitle("MCQ", batchTitle || notes, cat), questions: batchMcqs, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat, access_password: "", publication_destinations: destinations || ["mcq_library"] }));
+        await Promise.all(saves);
+        toast({ title: "All content published!" });
+        setBatchArticle(null); setBatchCards(null); setBatchMcqs(null); setNotes(""); setCategory("");
+      } catch (err: any) {
+        toast({ title: "Error", description: err.message, variant: "destructive" });
+      } finally { setLoading(false); }
+    };
+    if (batchMcqs) {
+      requestPublication("Where should the generated MCQs be published?", async (destinations) => publish(destinations));
+      return;
+    }
+    await publish();
   };
 
   const handleSave = async (publish: boolean) => {
@@ -408,7 +446,17 @@ export default function Admin() {
       const cat = category || "Uncategorized";
       if (previewArticle) await saveArticle({ title: previewTitle, content: previewContent, created_at: new Date().toISOString(), published: publish, original_notes: notes, category: cat });
       else if (previewCards) await saveFlashcardSet({ title: previewTitle, cards: previewCards, created_at: new Date().toISOString(), published: publish, original_notes: notes, category: cat });
-      else if (previewMcqs) await saveMcqSet({ title: previewTitle, questions: previewMcqs, created_at: new Date().toISOString(), published: publish, original_notes: notes, category: cat, access_password: "" });
+      else if (previewMcqs) {
+        if (publish) {
+          requestPublication("Where should these MCQs be published?", async (destinations) => {
+            await saveMcqSet({ title: previewTitle, questions: previewMcqs, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat, access_password: "", publication_destinations: destinations });
+            toast({ title: "MCQs published" });
+            setPreviewArticle(null); setPreviewCards(null); setPreviewMcqs(null); setNotes(""); setCategory("");
+          });
+          return;
+        }
+        await saveMcqSet({ title: previewTitle, questions: previewMcqs, created_at: new Date().toISOString(), published: false, original_notes: notes, category: cat, access_password: "" });
+      }
       toast({ title: publish ? "Published!" : "Draft saved!" });
       setPreviewArticle(null); setPreviewCards(null); setPreviewMcqs(null); setNotes(""); setCategory("");
     } catch (err: any) {
@@ -497,6 +545,16 @@ export default function Admin() {
         onSelect={openAdminTab}
         onViewSite={() => navigate("/")}
       >
+      <PublicationDestinationDialog
+        open={Boolean(publicationRequest)}
+        title={publicationRequest?.title || "Where should this content be published?"}
+        value={publicationRequest?.destinations || []}
+        onChange={(destinations) => setPublicationRequest((current) => current ? { ...current, destinations } : current)}
+        onCancel={() => setPublicationRequest(null)}
+        onConfirm={() => void confirmPublication()}
+        busy={publicationBusy}
+        allowed={["mcq_library", "past_papers", "exam_center"]}
+      />
       {tab === "payments" && (<><Link to="/admin/billing" className="mb-4 block rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm font-bold text-foreground hover:border-primary/60">Open the new Billing page <span className="block text-xs font-normal text-muted-foreground">Income, prices and plans, access passes and payments in one place. The admin assistant can do all of it too.</span></Link><PaymentSettingsAdmin /></>)}
       {tab === "notifications" && <NotificationAdmin />}
       {tab === "students" && <StudentAccessAdmin />}

@@ -6,6 +6,7 @@ import { runCloudflarePagesHandler } from "./_lib/cloudflare-pages-handler.js";
 import { isPrerenderedStaticPath } from "./_lib/prerendered-routes.ts";
 import { onRequest as aiChat } from "./api/ai-chat.js";
 import { onRequest as aiHistory } from "./api/ai-history.js";
+import { onRequest as publishingMcp } from "./api/mcp.js";
 
 type StoriesEnv = { DATABASE_URL?: string };
 type PagesContext = { request: Request; env: StoriesEnv; next: () => Promise<Response> };
@@ -43,6 +44,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);
   if (path === "/api/ai-chat") return aiChat(context as any);
   if (path === "/api/ai-history") return aiHistory(context as any);
+  if (path === "/api/mcp") return publishingMcp(context as any);
 
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
   // inside Cloudflare Pages Functions, with no external deployment rewrites.

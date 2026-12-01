@@ -99,6 +99,9 @@ export interface McqSet {
   exam_type?: string;
   exam_year?: string;
   unit?: string;
+  source_type?: string | null;
+  source_reference?: string | null;
+  publication_destinations?: string[];
 }
 
 export interface Story {
@@ -1064,6 +1067,7 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
     meta_description: autoMetaDesc,
     og_image_url: set.og_image_url?.trim() || set.featured_image?.trim() || defaultMcqThumb,
   } as any;
+  if (set.publication_destinations !== undefined) payload.publication_destinations = set.publication_destinations;
   if (set.countdown !== undefined) payload.countdown = set.countdown;
   if (set.html_embed !== undefined) payload.html_embed = set.html_embed;
   if (set.password_protected !== undefined) payload.password_protected = set.password_protected;
@@ -1079,6 +1083,8 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
   if (set.exam_type !== undefined) payload.exam_type = set.exam_type || null;
   if (set.exam_year !== undefined) payload.exam_year = set.exam_year || null;
   if (set.unit !== undefined) payload.unit = set.unit || null;
+  if (set.source_type !== undefined) payload.source_type = set.source_type || null;
+  if (set.source_reference !== undefined) payload.source_reference = set.source_reference || null;
 
   if (set.id) {
     const { data, error } = await supabase

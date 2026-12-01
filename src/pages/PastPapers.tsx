@@ -70,14 +70,28 @@ function ScanLibrary({ year }: { year: number }) {
 export default function PastPapers() {
   const [params, setParams] = useSearchParams();
   const [fullPapers, setFullPapers] = useState<any[]>([]);
+  const [fullPaperSearch, setFullPaperSearch] = useState("");
+  const [fullPaperExamType, setFullPaperExamType] = useState("all");
+  const [fullPaperUniversity, setFullPaperUniversity] = useState("all");
   useEffect(() => {
     let active = true;
-    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
+    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,university,school,unit,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).or("publication_destinations.cs.{past_papers},publication_destinations.cs.{full_papers}").is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
       .then(({ data, error }) => { if (active && !error) setFullPapers(data || []); });
     return () => { active = false; };
   }, []);
   const view = params.get("view") === "coverage" ? "coverage" : "papers";
   const yr = [1, 2, 3, 4, 5, 6].includes(Number(params.get("year"))) ? Number(params.get("year")) : 4;
+  const fullPaperTypes = useMemo(() => [...new Set(fullPapers.map((p) => String(p.exam_type || "").trim()).filter(Boolean))].sort(), [fullPapers]);
+  const fullPaperUniversities = useMemo(() => [...new Set(fullPapers.map((p) => String(p.university || "").trim()).filter(Boolean))].sort(), [fullPapers]);
+  const visibleFullPapers = useMemo(() => {
+    const term = fullPaperSearch.trim().toLowerCase();
+    return fullPapers.filter((p) =>
+      (!p.academic_year || Number(p.academic_year) === Number(yr)) &&
+      (fullPaperExamType === "all" || p.exam_type === fullPaperExamType) &&
+      (fullPaperUniversity === "all" || p.university === fullPaperUniversity) &&
+      (!term || `${p.title || ""} ${p.category || ""} ${p.unit || ""} ${p.exam_type || ""} ${p.exam_year || ""} ${p.university || ""}`.toLowerCase().includes(term))
+    );
+  }, [fullPapers, yr, fullPaperExamType, fullPaperUniversity, fullPaperSearch]);
   const here = useMemo(() => PAPER_NOTES.filter((p) => p.year === yr), [yr]);
   const now = trimesterOf(new Date());
   const trimParam = params.get("trim");
@@ -114,18 +128,27 @@ export default function PastPapers() {
       {fullPapers.length > 0 && (
         <section className="mt-6 rounded-2xl border border-primary/20 bg-primary/[0.03] p-4 sm:p-5">
           <div className="flex flex-wrap items-end justify-between gap-2">
-            <div><p className="text-[11px] font-bold uppercase tracking-widest text-primary">Complete examination papers</p><h2 className="mt-1 font-serif text-xl font-bold text-foreground">Full papers with all question types</h2><p className="mt-1 text-xs text-muted-foreground">MCQs, essay questions, SAQs and LAQs in one paper.</p></div>
-            <span className="text-xs font-semibold text-muted-foreground">{fullPapers.length} published</span>
+            <div><p className="text-[11px] font-bold uppercase tracking-widest text-primary">Complete examination papers</p><h2 className="mt-1 font-serif text-xl font-bold text-foreground">Full papers with all question types</h2><p className="mt-1 text-xs text-muted-foreground">MCQs, essays, SAQs and LAQs in one paper.</p></div>
+            <span className="text-xs font-semibold text-muted-foreground">{visibleFullPapers.length} matching · {fullPapers.length} published</span>
           </div>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {fullPapers.filter((p) => !p.academic_year || Number(p.academic_year) === Number(yr)).map((p) => (
+          <div className="mt-4 grid gap-2 sm:grid-cols-[1fr_180px_220px]">
+            <input value={fullPaperSearch} onChange={(e) => setFullPaperSearch(e.target.value)} placeholder="Search title, subject, year or institution" aria-label="Search full papers" className="h-10 min-w-0 rounded-lg border border-input bg-card px-3 text-sm outline-none focus:border-primary" />
+            <select value={fullPaperExamType} onChange={(e) => setFullPaperExamType(e.target.value)} aria-label="Filter by exam type" className="h-10 rounded-lg border border-input bg-card px-3 text-sm">
+              <option value="all">All exam types</option>{fullPaperTypes.map((v) => <option key={v} value={v}>{v}</option>)}
+            </select>
+            <select value={fullPaperUniversity} onChange={(e) => setFullPaperUniversity(e.target.value)} aria-label="Filter by institution" className="h-10 rounded-lg border border-input bg-card px-3 text-sm">
+              <option value="all">All institutions</option>{fullPaperUniversities.map((v) => <option key={v} value={v}>{v}</option>)}
+            </select>
+          </div>
+          {visibleFullPapers.length ? <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {visibleFullPapers.map((p) => (
               <li key={p.id}><Link to={`/papers/${p.slug}`} className="block h-full rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{[p.academic_year ? `Year ${p.academic_year}` : null, p.category, p.exam_type, p.exam_year].filter(Boolean).join(" · ")}</p>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{[p.academic_year ? `Year ${p.academic_year}` : null, p.category, p.exam_type, p.exam_year, p.university].filter(Boolean).join(" · ")}</p>
                 <h3 className="mt-1 text-[15px] font-bold leading-snug text-foreground">{p.title}</h3>
                 <p className="mt-2 text-xs text-muted-foreground">{p.mcqs?.length || 0} MCQs · {p.essay_questions?.length || 0} essays · {p.short_answer_questions?.length || 0} SAQs · {p.long_answer_questions?.length || 0} LAQs</p>
               </Link></li>
             ))}
-          </ul>
+          </ul> : <p className="mt-4 rounded-xl border border-dashed border-border p-5 text-center text-sm text-muted-foreground">No full papers match these filters.</p>}
         </section>
       )}
 

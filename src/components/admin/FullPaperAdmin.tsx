@@ -11,17 +11,21 @@ import { parseMcqText } from "@/lib/mcqParse";
 import { parseSaq } from "@/lib/essayPaper";
 import PaperBody from "@/components/PaperBody";
 import { extractFullPaper } from "@/lib/adminWriter";
+import { saveMcqSet } from "@/lib/store";
 import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
+import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
+import PublishingConnectorAdmin from "@/components/admin/PublishingConnectorAdmin";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
+type QueuedPaper = { id: string; label: string; text: string; addedAt: number };
 type FullPaper = {
   id: string; title: string; slug: string; category: string; university: string; school: string;
   unit: string | null; academic_year: number | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
   duration_minutes: number | null; instructions: string; introduction: string; mcqs: Mcq[];
   essay_questions: Written[]; short_answer_questions: Written[]; long_answer_questions: Written[];
-  published: boolean; created_at: string; meta_title?: string | null; meta_description?: string | null;
+  published: boolean; created_at: string; meta_title?: string | null; meta_description?: string | null; publication_destinations?: PublicationDestination[];
 };
 
 const slugify = (value: string) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 90) || "full-paper";
@@ -67,11 +71,15 @@ export function FullPaperAdmin() {
   const [saving, setSaving] = useState(false);
   const [extractBusy, setExtractBusy] = useState(false);
   const [rawPaper, setRawPaper] = useState("");
+  const [pasteQueue, setPasteQueue] = useState<QueuedPaper[]>(() => { try { return JSON.parse(localStorage.getItem("ompath-paper-paste-queue") || "[]"); } catch { return []; } });
+  const [activeQueueId, setActiveQueueId] = useState<string | null>(null);
   const [extractWarnings, setExtractWarnings] = useState<string[]>([]);
   const [previewOpen, setPreviewOpen] = useState(false);
   const [previewDevice, setPreviewDevice] = useState<"mobile" | "desktop">("desktop");
   const [editingId, setEditingId] = useState<string | null>(null);
   const [form, setForm] = useState(EMPTY);
+  const [destinationOpen, setDestinationOpen] = useState(false);
+  const [destinations, setDestinations] = useState<PublicationDestination[]>(["past_papers", "exam_center", "full_papers"]);
   const mcqs = useMemo(() => parseMcqs(form.mcqRaw), [form.mcqRaw]);
   const essays = useMemo(() => parseWritten(form.essayRaw), [form.essayRaw]);
   const saqs = useMemo(() => parseWritten(form.saqRaw), [form.saqRaw]);
@@ -85,11 +93,13 @@ export function FullPaperAdmin() {
     setLoading(false);
   };
   useEffect(() => { void refresh(); }, []);
+  useEffect(() => { try { window.localStorage.setItem("ompath-paper-paste-queue", JSON.stringify(pasteQueue)); } catch { /* queue remains usable for this session if storage is unavailable */ } }, [pasteQueue]);
 
   const reset = () => { setEditingId(null); setForm(EMPTY); setPreviewOpen(false); };
 
   const edit = (paper: FullPaper) => {
     setEditingId(paper.id);
+    setDestinations(paper.publication_destinations || ["past_papers", "exam_center", "full_papers"]);
     const toRaw = (items: Written[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
     setForm({
       ...EMPTY, title: paper.title, university: paper.university || "Mount Kenya University", school: paper.school || "School of Medicine", category: paper.category || "", unit: paper.unit || "", academic_year: paper.academic_year ? String(paper.academic_year) : "",
@@ -102,7 +112,7 @@ export function FullPaperAdmin() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const save = async (publish: boolean) => {
+  const save = async (publish: boolean, selectedDestinations: PublicationDestination[] = destinations) => {
     if (!form.title.trim()) { toast({ title: "Enter the paper title first", variant: "destructive" }); return; }
     if (publish && !form.academic_year) { toast({ title: "Choose the academic year", description: "This places the paper under the correct year in Past Papers.", variant: "destructive" }); return; }
     if (publish && !form.category.trim()) { toast({ title: "Confirm the unit title", description: "This places the paper under the correct subject in Past Papers.", variant: "destructive" }); return; }
@@ -126,7 +136,7 @@ export function FullPaperAdmin() {
         academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
         mcqs: mcqs.questions, essay_questions: essays, short_answer_questions: saqs, long_answer_questions: laqs,
-        published: publish, meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
+        published: publish, publication_destinations: publish ? selectedDestinations : [], meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
         meta_description: `Complete ${form.exam_type || "examination"} paper: ${mcqs.questions.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`.slice(0, 155),
         updated_at: new Date().toISOString(),
       };
@@ -134,19 +144,38 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
+      const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
+      if (publish && selectedDestinations.includes("mcq_library") && mcqs.questions.length) {
+          await saveMcqSet({
+            ...(linkedBank?.id ? { id: linkedBank.id } : {}),
+            title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
+            questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
+            access_password: "", is_raw: false, source_type: "full_paper_projection", source_reference: query.data.id,
+            exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
+            unit: form.unit.trim() || null, publication_destinations: ["mcq_library"],
+          } as any);
+      } else if (linkedBank?.id) {
+        const { error: hideError } = await (supabase as any).from("mcq_sets").update({ published: false, deleted_at: new Date().toISOString() }).eq("id", linkedBank.id);
+        if (hideError) throw hideError;
+      }
       toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /papers/${query.data.slug}` : "You can continue editing this paper." });
       reset();
+      if (activeQueueId) {
+        setPasteQueue((queue) => queue.filter((item) => item.id !== activeQueueId));
+        setActiveQueueId(null);
+        setRawPaper("");
+      }
       await refresh();
     } catch (error: any) {
       toast({ title: "Save failed", description: error?.message || "Could not save this paper.", variant: "destructive" });
     } finally { setSaving(false); }
   };
 
-  const preparePaper = async () => {
-    if (!rawPaper.trim()) { toast({ title: "Paste the complete paper first", variant: "destructive" }); return; }
+  const preparePaper = async (sourceText = rawPaper) => {
+    if (!sourceText.trim()) { toast({ title: "Paste the complete paper first", variant: "destructive" }); return; }
     setExtractBusy(true); setExtractWarnings([]);
     try {
-      const data = await extractFullPaper(rawPaper);
+      const data = await extractFullPaper(sourceText);
       const toRaw = (items: { question: string; answer: string; marks?: number | null }[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
       setForm((f) => ({
         ...f, title: data.title || f.title || "Untitled examination paper",
@@ -173,6 +202,27 @@ export function FullPaperAdmin() {
     } finally { setExtractBusy(false); }
   };
 
+  const addPasteToQueue = () => {
+    const text = rawPaper.trim();
+    if (text.length < 80) { toast({ title: "Paste a complete paper first", description: "Each queued paper needs at least 80 characters.", variant: "destructive" }); return; }
+    const firstLine = text.split("\n").map((line) => line.trim()).find(Boolean) || "Untitled paper";
+    const label = firstLine.replace(/^#+\s*/, "").slice(0, 72);
+    setPasteQueue((queue) => [...queue, { id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, label, text, addedAt: Date.now() }]);
+    setRawPaper("");
+    toast({ title: "Added to publishing queue", description: "The source text is saved in this browser. Add another paper or prepare the next one." });
+  };
+
+  const prepareNextQueuedPaper = () => {
+    if (activeQueueId) { toast({ title: "Finish the current queued paper first", description: "Publish it or save it as a draft before moving to the next item." }); return; }
+    const next = pasteQueue[0];
+    if (!next) { toast({ title: "The publishing queue is empty" }); return; }
+    setActiveQueueId(next.id);
+    setRawPaper("");
+    setExtractWarnings([]);
+    setForm(EMPTY);
+    void preparePaper(next.text);
+  };
+
   const remove = async (paper: FullPaper) => {
     if (!window.confirm(`Move “${paper.title}” to the recycle bin?`)) return;
     const { error } = await supabase.from("full_papers").update({ deleted_at: new Date().toISOString(), published: false }).eq("id", paper.id);
@@ -190,13 +240,24 @@ export function FullPaperAdmin() {
         <p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">Create one complete examination paper with four distinct sections. MCQs use the practice-bank question structure; written questions use the standard reveal-answer cards.</p>
       </header>
 
+      <PublishingConnectorAdmin />
+
       <div className="rounded-2xl border border-primary/25 bg-card p-4 sm:p-6">
         <h3 className="font-serif text-xl font-bold">Paste the complete examination paper</h3>
         <p className="mt-1 text-sm leading-6 text-muted-foreground">Paste everything together — university heading, MCQs, answer keys, essays, SAQs and LAQs. AI extracts metadata and separates the sections in one request. It does not generate replacement questions.</p>
         <Textarea value={rawPaper} onChange={(e) => setRawPaper(e.target.value)} rows={18} className="mt-3 font-mono text-xs" placeholder="Paste the complete paper here…"/>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <Button onClick={preparePaper} disabled={extractBusy || saving || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
-          <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one AI extraction request</span>
+          <Button onClick={() => void preparePaper()} disabled={extractBusy || saving || Boolean(activeQueueId) || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
+          <Button type="button" variant="outline" onClick={addPasteToQueue} disabled={extractBusy || saving || rawPaper.trim().length < 80}>Add paste to queue</Button>
+          <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one extraction request per paper</span>
+        </div>
+        <div className="mt-4 rounded-xl border border-border bg-background p-3 sm:p-4">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div><p className="text-sm font-semibold">Publishing queue <span className="ml-1 rounded-full bg-muted px-2 py-0.5 text-xs">{pasteQueue.length}</span></p><p className="text-xs text-muted-foreground">Queue several papers, prepare them one at a time, review, then publish. The queue survives a page refresh on this browser.</p></div>
+            <Button size="sm" onClick={prepareNextQueuedPaper} disabled={!pasteQueue.length || Boolean(activeQueueId) || extractBusy || saving}><Sparkles className="mr-2 h-4 w-4"/>Prepare next paper</Button>
+          </div>
+          {activeQueueId && <p className="mt-3 rounded-lg bg-primary/5 px-3 py-2 text-xs font-medium text-primary">Currently reviewing a queued paper. Save it as a draft or publish it to remove it from the queue before preparing the next.</p>}
+          {pasteQueue.length > 0 && <ol className="mt-3 divide-y divide-border">{pasteQueue.map((item, index) => <li key={item.id} className="flex items-center gap-3 py-2"><span className="w-6 shrink-0 text-xs tabular-nums text-muted-foreground">{index + 1}.</span><span className="min-w-0 flex-1 truncate text-sm">{item.label}</span><span className="shrink-0 text-[11px] text-muted-foreground">{activeQueueId === item.id ? "In review" : "Waiting"}</span><Button size="sm" variant="ghost" disabled={activeQueueId === item.id} onClick={() => setPasteQueue((queue) => queue.filter((entry) => entry.id !== item.id))}>Remove</Button></li>)}</ol>}
         </div>
         {extractWarnings.length > 0 && <div className="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3"><p className="text-sm font-bold">Please check these items</p><ul className="mt-1 list-disc space-y-1 pl-5 text-xs leading-relaxed">{extractWarnings.map((w, i) => <li key={i}>{w}</li>)}</ul></div>}
         {extractWarnings.some((w) => w.includes("Academic year")) && <label className="mt-4 block max-w-xs text-sm font-semibold">Which academic year should this paper appear under?
@@ -257,7 +318,7 @@ export function FullPaperAdmin() {
       <div className="flex flex-wrap gap-2">
         <Button variant="outline" onClick={() => setPreviewOpen((v) => !v)}><Eye className="mr-2 h-4 w-4" />{previewOpen ? "Hide preview" : "Preview paper"}</Button>
         <Button variant="outline" onClick={() => save(false)} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />Save draft</Button>
-        <Button onClick={() => save(true)} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
+        <Button onClick={() => { setDestinations(editingId ? destinations : ["past_papers", "exam_center", "full_papers"]); setDestinationOpen(true); }} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
         <Button variant="ghost" onClick={reset} disabled={saving}><RotateCcw className="mr-2 h-4 w-4" />Clear form</Button>
       </div>
 
@@ -281,6 +342,8 @@ export function FullPaperAdmin() {
           </div>
         </section>
       )}
+
+      <PublicationDestinationDialog open={destinationOpen} value={destinations} onChange={setDestinations} onCancel={() => setDestinationOpen(false)} onConfirm={() => { setDestinationOpen(false); void save(true, destinations); }} busy={saving} allowed={["past_papers", "exam_center", "full_papers", ...(mcqs.questions.length ? ["mcq_library" as const] : [])]} title="Where should this examination paper appear?" />
 
       <section className="rounded-2xl border border-border bg-muted/20 p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">

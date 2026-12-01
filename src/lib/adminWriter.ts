@@ -137,7 +137,7 @@ export interface Published { id: string; href: string; url: string; thumb: strin
 export function splitLongNote(content: string): string[] { return [content]; }
 
 /** Saves with the same function the editor uses, so slug, tags, search description and share picture are filled in the same way. */
-export async function publishDraft(d: Draft, publish: boolean): Promise<Published> {
+export async function publishDraft(d: Draft, publish: boolean, destinations?: string[]): Promise<Published> {
   if (d.type === "note") {
     const saved = await saveArticle({
       title: d.title, content: d.content, published: publish, original_notes: d.raw, category: d.category || "", is_raw: false,
@@ -154,6 +154,7 @@ export async function publishDraft(d: Draft, publish: boolean): Promise<Publishe
   const saved = await saveMcqSet({
     title: d.title, questions: d.questions as any, published: publish, original_notes: "", category: d.category || "", access_password: "", is_raw: false,
     meta_description: `${d.questions.length} clinical MCQs with answers and explanations: ${d.title}.`,
+    publication_destinations: destinations,
   } as any);
   const href = buildMcqPath(saved);
   return { id: saved.id, href, url: SITE + href, thumb: thumbFor(d.title, "MCQs"), title: d.title, table: "mcq_sets", published: publish };
