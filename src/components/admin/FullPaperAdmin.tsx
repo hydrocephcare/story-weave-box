@@ -217,7 +217,7 @@ export function FullPaperAdmin() {
     const next = pasteQueue[0];
     if (!next) { toast({ title: "The publishing queue is empty" }); return; }
     setActiveQueueId(next.id);
-    setRawPaper(next.text);
+    setRawPaper("");
     setExtractWarnings([]);
     setForm(EMPTY);
     void preparePaper(next.text);
@@ -247,7 +247,7 @@ export function FullPaperAdmin() {
         <p className="mt-1 text-sm leading-6 text-muted-foreground">Paste everything together — university heading, MCQs, answer keys, essays, SAQs and LAQs. AI extracts metadata and separates the sections in one request. It does not generate replacement questions.</p>
         <Textarea value={rawPaper} onChange={(e) => setRawPaper(e.target.value)} rows={18} className="mt-3 font-mono text-xs" placeholder="Paste the complete paper here…"/>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <Button onClick={() => void preparePaper()} disabled={extractBusy || saving || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
+          <Button onClick={() => void preparePaper()} disabled={extractBusy || saving || Boolean(activeQueueId) || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
           <Button type="button" variant="outline" onClick={addPasteToQueue} disabled={extractBusy || saving || rawPaper.trim().length < 80}>Add paste to queue</Button>
           <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one extraction request per paper</span>
         </div>
