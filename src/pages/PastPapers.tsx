@@ -69,6 +69,13 @@ function ScanLibrary({ year }: { year: number }) {
 
 export default function PastPapers() {
   const [params, setParams] = useSearchParams();
+  const [fullPapers, setFullPapers] = useState<any[]>([]);
+  useEffect(() => {
+    let active = true;
+    supabase.from("full_papers").select("id,title,slug,category,exam_year,exam_type,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
+      .then(({ data, error }) => { if (active && !error) setFullPapers(data || []); });
+    return () => { active = false; };
+  }, []);
   const view = params.get("view") === "coverage" ? "coverage" : "papers";
   const yr = [1, 2, 3, 4, 5, 6].includes(Number(params.get("year"))) ? Number(params.get("year")) : 4;
   const here = useMemo(() => PAPER_NOTES.filter((p) => p.year === yr), [yr]);
@@ -103,6 +110,24 @@ export default function PastPapers() {
       </p>
 
       <ContentCredit />
+
+      {fullPapers.length > 0 && (
+        <section className="mt-6 rounded-2xl border border-primary/20 bg-primary/[0.03] p-4 sm:p-5">
+          <div className="flex flex-wrap items-end justify-between gap-2">
+            <div><p className="text-[11px] font-bold uppercase tracking-widest text-primary">Complete examination papers</p><h2 className="mt-1 font-serif text-xl font-bold text-foreground">Full papers with all question types</h2><p className="mt-1 text-xs text-muted-foreground">MCQs, essay questions, SAQs and LAQs in one paper.</p></div>
+            <span className="text-xs font-semibold text-muted-foreground">{fullPapers.length} published</span>
+          </div>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {fullPapers.filter((p) => !p.exam_year || String(p.exam_year).includes(String(yr))).map((p) => (
+              <li key={p.id}><Link to={`/full-papers/${p.slug}`} className="block h-full rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{[p.category, p.exam_type, p.exam_year].filter(Boolean).join(" · ")}</p>
+                <h3 className="mt-1 text-[15px] font-bold leading-snug text-foreground">{p.title}</h3>
+                <p className="mt-2 text-xs text-muted-foreground">{p.mcqs?.length || 0} MCQs · {p.essay_questions?.length || 0} essays · {p.short_answer_questions?.length || 0} SAQs · {p.long_answer_questions?.length || 0} LAQs</p>
+              </Link></li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <nav aria-label="Choose your year" className="no-scrollbar -mx-1 mt-4 flex gap-2 overflow-x-auto px-1 pb-1">
         {[1, 2, 3, 4, 5, 6].map((y) => {
