@@ -72,7 +72,7 @@ export default function PastPapers() {
   const [fullPapers, setFullPapers] = useState<any[]>([]);
   useEffect(() => {
     let active = true;
-    (supabase as any).from("full_papers").select("id,title,slug,category,exam_year,exam_type,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
+    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
       .then(({ data, error }) => { if (active && !error) setFullPapers(data || []); });
     return () => { active = false; };
   }, []);
@@ -118,9 +118,9 @@ export default function PastPapers() {
             <span className="text-xs font-semibold text-muted-foreground">{fullPapers.length} published</span>
           </div>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {fullPapers.filter((p) => !p.exam_year || String(p.exam_year).includes(String(yr))).map((p) => (
+            {fullPapers.filter((p) => !p.academic_year || Number(p.academic_year) === Number(yr)).map((p) => (
               <li key={p.id}><Link to={`/papers/${p.slug}`} className="block h-full rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{[p.category, p.exam_type, p.exam_year].filter(Boolean).join(" · ")}</p>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{[p.academic_year ? `Year ${p.academic_year}` : null, p.category, p.exam_type, p.exam_year].filter(Boolean).join(" · ")}</p>
                 <h3 className="mt-1 text-[15px] font-bold leading-snug text-foreground">{p.title}</h3>
                 <p className="mt-2 text-xs text-muted-foreground">{p.mcqs?.length || 0} MCQs · {p.essay_questions?.length || 0} essays · {p.short_answer_questions?.length || 0} SAQs · {p.long_answer_questions?.length || 0} LAQs</p>
               </Link></li>
