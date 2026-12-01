@@ -205,8 +205,8 @@ export function FullPaperAdmin() {
   const addPasteToQueue = () => {
     const text = rawPaper.trim();
     if (text.length < 80) { toast({ title: "Paste a complete paper first", description: "Each queued paper needs at least 80 characters.", variant: "destructive" }); return; }
-    const firstLine = text.split("\\n").map((line) => line.trim()).find(Boolean) || "Untitled paper";
-    const label = firstLine.replace(/^#+\\s*/, "").slice(0, 72);
+    const firstLine = text.split("\n").map((line) => line.trim()).find(Boolean) || "Untitled paper";
+    const label = firstLine.replace(/^#+\s*/, "").slice(0, 72);
     setPasteQueue((queue) => [...queue, { id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, label, text, addedAt: Date.now() }]);
     setRawPaper("");
     toast({ title: "Added to publishing queue", description: "The source text is saved in this browser. Add another paper or prepare the next one." });
