@@ -36,7 +36,7 @@ Deno.serve(async (req) => {
     const currency = pricingCountry === "KE" ? "KES" : "USD";
     const amount = currency === "KES" ? Number(selectedPlan.price) : Number(selectedPlan.internationalPrice ?? 21);
     if (!Number.isInteger(amount) || amount < (currency === "USD" ? 2 : 3) || amount > 1000000) return json({ success: false, error: "The configured subscription price is invalid." }, 400);
-    if ((pricingCountry !== "KE" || countryCode !== "KE") && method !== "card") return json({ success: false, error: "International visitors and non-Kenyan numbers must use card checkout." }, 400);
+    if ((pricingCountry !== "KE" || countryCode !== "KE") && method !== "card" && method !== "paystack") return json({ success: false, error: "International visitors and non-Kenyan numbers must use card checkout." }, 400);
     const reference = "OMP-" + crypto.randomUUID();
     const callbackUrl = new URL("https://www.ompathstudy.com/");
     try {
@@ -65,7 +65,7 @@ Deno.serve(async (req) => {
       if (isCard) payload.channels = ["card"];
       payload.callback_url = callbackUrl.toString();
     } else payload.mobile_money = { phone, provider: method === "mpesa" ? "mpesa" : "atl" };
-    const upstream = await fetch("https://api.paystack.co/" + (isCard ? "transaction/initialize" : "charge"), {
+    const upstream = await fetch("https://api.paystack.co/" + (usesRedirectCheckout ? "transaction/initialize" : "charge"), {
       method: "POST", headers: { Authorization: "Bearer " + secretKey, "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload)
     });
     const result = await upstream.json().catch(() => ({}));
