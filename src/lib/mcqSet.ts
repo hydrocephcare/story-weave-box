@@ -5,10 +5,10 @@ import { isWeekly } from "@/lib/examMeta";
 import { seededRandom, shuffleQuestionOptions } from "../../supabase/functions/_shared/mcqPositions.js";
 
 export interface McqQ { question: string; options: string[]; correct_answer: number; explanation?: string }
-export interface McqSetRow { id: string; title: string; slug: string | null; category: string; questions: McqQ[]; exam_year: string | null; source_type: string | null }
+export interface McqSetRow { id: string; title: string; slug: string | null; category: string; questions: McqQ[]; exam_year: string | null; source_type: string | null; original_notes: string | null }
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const COLS = "id, title, slug, category, questions, exam_year, source_type";
+const COLS = "id, title, slug, category, questions, exam_year, source_type, original_notes";
 
 /** Finds a published question set from a link: its id, its stored slug, or the clean public slug (the stored one minus the id suffix). */
 export async function resolveMcqSet(param: string): Promise<McqSetRow | null> {
