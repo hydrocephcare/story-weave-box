@@ -180,14 +180,20 @@ export function Paywall({
     const params = new URLSearchParams(window.location.search);
     const ref = params.get("paystack_ref") || params.get("onekitty_ref");
     const returnedPlan = params.get("paystack_plan") || params.get("onekitty_plan") || plan.id;
+    const wasCancelled = params.get("paystack_cancel") === "1";
     if (!ref) return;
     window.history.replaceState({}, "", window.location.pathname + window.location.hash);
+    if (wasCancelled) {
+      setState("error");
+      setMessage("Checkout was cancelled or not completed. No access has been activated. You can try again.");
+      return;
+    }
     setState("waiting");
     setMessage("Checkout returned. Confirming your payment securely…");
     void pollPayment(ref, returnedPlan);
   }, []);
 
-  const startPaystackPayment = async () => {
+  const startPaystackPayment = async (hostedCheckout = false) => {
     if (!user) { setState("error"); setMessage("Please sign in first."); return; }
     if (!pricingCountryReady || !pricingCountry) { setState("error"); setMessage("We are still confirming your country. Please try again in a moment."); return; }
     const digits = phone.replace(/\D/g, "");
@@ -209,7 +215,7 @@ export function Paywall({
         amount: amountForPlan(plan),
         currency,
         pricing_country: pricingCountry,
-        method: selectedMethod,
+        method: hostedCheckout ? "paystack" : selectedMethod,
         package_type: plan.id,
         phone: internationalPhone,
         country_code: resolvedCountry,
@@ -221,7 +227,7 @@ export function Paywall({
       setMessage(data?.error || error?.message || "We could not start your payment. Please try again.");
       return;
     }
-    if (selectedMethod === "card") {
+    if (hostedCheckout || selectedMethod === "card") {
       if (!data.checkout_url) { setState("error"); setMessage("A secure checkout link was not returned. Please try again."); return; }
       window.location.assign(data.checkout_url);
       return;
@@ -346,8 +352,11 @@ export function Paywall({
                 <div><label htmlFor="pay-phone" className="mb-2 block text-sm font-medium text-foreground">Mobile number</label><div className="flex min-h-12 min-w-0 items-center gap-2 rounded-lg border border-border bg-background px-3 focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/15"><span className="shrink-0 text-lg" aria-hidden="true">{countries[countryCode]?.flag||"🌍"}</span><input id="pay-phone" value={phone} onChange={(e)=>{const next=e.target.value.replace(/[^0-9+ ]/g,"");setPhone(next);const detected=detectCountry(next);if(detected){setCountryCode(detected);if(detected!=="KE")setPaymentMethod("card");}else if(!next.trim()){setCountryCode(initialCountry);setPaymentMethod(initialCountry==="KE"?"mpesa":"card");}setState("idle");setMessage("");}} inputMode="tel" autoComplete="tel" placeholder={countryCode==="KE"?"07… / 01… / 11… / +254…":"+country code"} className="min-w-0 flex-1 bg-transparent py-3 text-base text-foreground outline-none placeholder:text-muted-foreground/60"/><span className="hidden shrink-0 text-xs text-muted-foreground sm:inline">{countries[countryCode]?.name||"International"}</span></div></div>
                 <div><p className="mb-2 text-sm font-medium text-foreground">Payment method</p>{(resolvedCountry==="KE" || !resolvedCountry)?<div className="grid grid-cols-3 overflow-hidden rounded-lg border border-border" role="group" aria-label="Payment method">{([["mpesa","M-Pesa"],["airtel","Airtel Money"],["card","Debit / credit card"]] as const).map(([method,title])=><button key={method} type="button" onClick={()=>setPaymentMethod(method)} aria-pressed={paymentMethod===method} className={`min-h-12 border-r border-border px-2 py-3 text-xs font-semibold last:border-r-0 sm:text-sm ${paymentMethod===method?"bg-foreground text-background":"bg-background text-muted-foreground hover:bg-muted/50"}`}>{title}</button>)}</div>:<div className="rounded-lg border border-border bg-muted/30 px-4 py-3"><p className="text-sm font-semibold text-foreground">Debit or credit card</p><p className="mt-1 text-xs text-muted-foreground">Secure card payment.</p></div>}</div>
                 {!paystackEnabled&&<p role="status" className="rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-xs text-amber-700 dark:text-amber-300">Online payments are temporarily unavailable. Please use an existing pass code or try again later.</p>}
-                <button type="button" onClick={startPaystackPayment} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||!detectCountry(phone)||phone.replace(/\D/g,"").length<9} className="flex min-h-14 w-full items-center justify-center rounded-lg bg-primary px-5 py-4 text-base font-semibold text-primary-foreground transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-50">{busy?(state==="waiting"?"Waiting for payment confirmation…":"Starting payment…"):"Continue to secure payment"}</button>
-                <p className="text-center text-xs leading-5 text-muted-foreground">{selectedMethod==="card"?"You will continue to secure card checkout.":"A payment prompt will be sent to your phone."}</p>
+                <button type="button" onClick={()=>startPaystackPayment(false)} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||!detectCountry(phone)||phone.replace(/\D/g,"").length<9} className="flex min-h-14 w-full items-center justify-center rounded-lg bg-primary px-5 py-4 text-base font-semibold text-primary-foreground transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-50">{busy?(state==="waiting"?"Waiting for payment confirmation…":"Starting payment…"):selectedMethod==="mpesa"?"Continue with M-Pesa":selectedMethod==="airtel"?"Continue with Airtel Money":"Continue with card"}</button>
+                <p className="text-center text-xs leading-5 text-muted-foreground">{selectedMethod==="card"?"Secure card checkout.":"A payment prompt will be sent to your phone."}</p>
+                <div className="relative py-1"><div className="absolute inset-0 flex items-center"><span className="w-full border-t border-border"/></div><div className="relative flex justify-center"><span className="bg-card px-3 text-xs font-medium text-muted-foreground">OR</span></div></div>
+                <button type="button" onClick={()=>startPaystackPayment(true)} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||!detectCountry(phone)||phone.replace(/\D/g,"").length<9} className="flex min-h-14 w-full items-center justify-center gap-2 rounded-lg border border-border bg-background px-5 py-4 text-base font-semibold text-foreground transition hover:bg-muted/50 disabled:cursor-not-allowed disabled:opacity-50">{busy?"Opening Paystack checkout…":"Pay with Paystack"}</button>
+                <p className="text-center text-xs leading-5 text-muted-foreground">Choose from the payment methods available on Paystack’s secure checkout.</p>
               </div>
             </div>
             {busy&&<div className="mt-4 rounded-lg border border-border bg-muted/30 p-4 text-sm text-muted-foreground"><span className="inline-flex items-center gap-2 font-semibold text-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Payment in progress</span><p className="mt-2">Keep this page open while we confirm your payment. Your access will unlock automatically.</p></div>}
