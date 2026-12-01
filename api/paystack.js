@@ -47,19 +47,24 @@ async function initiate(req, res) {
   const country = String(b.pricing_country || b.country_code || "KE").toUpperCase();
   const countryCode = String(b.country_code || "KE").toUpperCase();
   const phone = phoneNumber(b.phone);
+  const card = method === "card";
   const planId = String(b.package_type || "annual").slice(0, 80);
   if (!["card", "mpesa", "airtel"].includes(method)) return out(res, 400, { success: false, error: "Choose Card, M-Pesa or Airtel Money." });
-  if (!phone) return out(res, 400, { success: false, error: "Enter a valid mobile number with country code." });
-  if ((country !== "KE" || countryCode !== "KE") && method !== "card") return out(res, 400, { success: false, error: "International visitors must use card checkout." });
+  if (!card && !phone) return out(res, 400, { success: false, error: "Enter a valid mobile number with country code." });
+  if ((country !== "KE" || countryCode !== "KE") && !card) return out(res, 400, { success: false, error: "International visitors must use card checkout." });
   const sql = db();
   const setting = await sql.query("SELECT value FROM public.app_settings WHERE key = 'access_plans' LIMIT 1");
   let plans = [];
   try { plans = JSON.parse(String(setting[0]?.value || "[]")); } catch {}
   const plan = plans.find((p) => p && p.id === planId);
   if (!plan) return out(res, 400, { success: false, error: "That subscription plan is no longer available. Refresh and try again." });
-  const currency = country === "KE" ? "KES" : "USD";
-  const amount = currency === "KES" ? Number(plan.price) : Number(plan.internationalPrice ?? 21);
-  if (!Number.isInteger(amount) || amount < (currency === "KES" ? 3 : 2) || amount > 1000000) return out(res, 400, { success: false, error: "The configured subscription price is invalid." });
+  // Card is always charged in USD, including when the buyer is in Kenya.
+  // M-Pesa and Airtel Money are Kenyan mobile-money methods and use the KES plan price.
+  const currency = card ? "USD" : "KES";
+  const amount = card ? Number(plan.internationalPrice ?? 21) : Number(plan.price);
+  const validAmount = Number.isFinite(amount) && amount >= (card ? 2 : 3) && amount <= 1000000 &&
+    (card ? Math.round(amount * 100) / 100 === amount : Number.isInteger(amount));
+  if (!validAmount) return out(res, 400, { success: false, error: "The configured subscription price is invalid." });
   const enabled = await sql.query("SELECT value FROM public.app_settings WHERE key = 'paystack_enabled' LIMIT 1");
   if (String(enabled[0]?.value || "").toLowerCase() !== "true") return out(res, 503, { success: false, error: "Online payments are temporarily unavailable." });
   const reference = "OMP-" + randomBytes(16).toString("hex").toUpperCase();
@@ -72,8 +77,7 @@ async function initiate(req, res) {
   callbackUrl.searchParams.set("paystack_ref", reference);
   callbackUrl.searchParams.set("paystack_plan", planId);
   await sql.query("INSERT INTO public.payments (phone_number,amount,currency,pricing_country,payment_status,transaction_id,provider_txn_id,package_type,buyer_email,buyer_name,user_id) VALUES ($1,$2,$3,$4,'pending',$5,$6,$7,$8,$9,$10)",
-    [phone, amount, currency, country, reference, "paystack:" + reference, planId, user.email, user.name || null, user.id]);
-  const card = method === "card";
+    [phone || "CARD", amount, currency, country, reference, "paystack:" + reference, planId, user.email, user.name || null, user.id]);
   const payload = {
     email: user.email, amount: String(amount * 100), currency, reference,
     metadata: { user_id: user.id, package_type: planId, source: "ompathstudy" },
