@@ -77,7 +77,7 @@ async function initiate(req, res) {
   const planId = String(b.package_type || "annual").slice(0, 80);
   if (!["card", "mpesa", "airtel", "paystack"].includes(method)) return out(res, 400, { success: false, error: "Choose a supported payment method." });
   if (!phone || !detectedCountry) return out(res, 400, { success: false, error: "Enter a valid mobile number with its international country code. Kenyan numbers may also use 07… or 01… format." });
-  if (detectedCountry !== "KE" && method !== "card") return out(res, 400, { success: false, error: "M-Pesa and Airtel Money are available here only for Kenyan numbers. Please use card checkout." });
+  if (detectedCountry !== "KE" && method !== "card" && method !== "paystack") return out(res, 400, { success: false, error: "M-Pesa and Airtel Money are available here only for Kenyan numbers. Please use card checkout." });
 
   const sql = db();
   const setting = await sql.query("SELECT value FROM public.app_settings WHERE key = 'access_plans' LIMIT 1");
@@ -122,7 +122,7 @@ async function initiate(req, res) {
       ? { ...(method === "card" ? { channels: ["card"] } : {}), callback_url: callbackUrl.toString() }
       : { mobile_money: { phone, provider: method === "mpesa" ? "mpesa" : "atl" } })
   };
-  const response = await fetch("https://api.paystack.co/" + (method === "card" ? "transaction/initialize" : "charge"), {
+  const response = await fetch("https://api.paystack.co/" + (method === "card" || method === "paystack" ? "transaction/initialize" : "charge"), {
     method: "POST",
     headers: { Authorization: "Bearer " + secret, "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify(payload)
