@@ -15,7 +15,8 @@ function normalizePhone(value) {
   const raw = String(value || "").trim();
   const digits = raw.replace(/\D/g, "");
   if (/^(?:07|01)\d{8}$/.test(digits)) return "+254" + digits.slice(1);
-  if (digits.startsWith("254") && digits.length === 12) return "+" + digits;
+  if (/^[17]\d{8}$/.test(digits)) return "+254" + digits;
+  if (/^254[17]\d{8}$/.test(digits)) return "+" + digits;
   if (raw.startsWith("+") && digits.length >= 8 && digits.length <= 15) return "+" + digits;
   return "";
 }
