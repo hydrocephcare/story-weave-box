@@ -113,7 +113,7 @@ export function readStoredPass(): AccessPass | null {
     if (!raw) return null;
     const pass = JSON.parse(raw) as AccessPass;
     if (!pass?.code || !pass?.expires_at) return null;
-    if (new Date(pass.expires_at).getTime() < Date.now()) {
+    if (new Date(pass.expires_at).getTime() <= Date.now()) {
       localStorage.removeItem(PASS_KEY);
       return null;
     }
@@ -231,6 +231,39 @@ export function useAccess() {
       window.removeEventListener("storage", syncPass);
     };
   }, []);
+
+  // Expire an access pass in the open tab at its actual server-issued expiry time.
+  // This is important for short plans such as 1 hour; access must not linger until reload.
+  useEffect(() => {
+    let timer: number | undefined;
+    let cancelled = false;
+    const scheduleExpiryCheck = () => {
+      if (cancelled) return;
+      const stored = readStoredPass();
+      if (!stored) {
+        clearPass();
+        setPass(null);
+        linkedAccountCache = null;
+        return;
+      }
+      const remaining = new Date(stored.expires_at).getTime() - Date.now();
+      timer = window.setTimeout(() => {
+        const current = readStoredPass();
+        if (!current) {
+          clearPass();
+          setPass(null);
+          linkedAccountCache = null;
+        } else {
+          scheduleExpiryCheck();
+        }
+      }, Math.max(1, Math.min(remaining + 5, 2_147_000_000)));
+    };
+    if (pass) scheduleExpiryCheck();
+    return () => {
+      cancelled = true;
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
+  }, [pass?.expires_at]);
 
   useEffect(() => {
     let active = true;
