@@ -66,7 +66,6 @@ export interface FlashcardSet {
   owner_id?: string | null;
   source_reference?: string | null;
   source_type?: string | null;
-  publication_destinations?: string[];
 }
 
 export interface McqSet {
