@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowLeft, Loader2, RotateCcw, Sparkles, Save, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -124,7 +124,7 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
-      toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /full-papers/${query.data.slug}` : "You can continue editing this paper." });
+      toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /papers/${query.data.slug}` : "You can continue editing this paper." });
       reset();
       await refresh();
     } catch (error: any) {
@@ -242,7 +242,7 @@ export function FullPaperAdmin() {
         {rows.length === 0 ? <p className="py-8 text-sm text-muted-foreground">No full papers have been created yet.</p> : <ul className="mt-4 divide-y divide-border">
           {rows.map((paper) => <li key={paper.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
             <div className="min-w-0 flex-1"><p className="truncate font-semibold">{paper.title}</p><p className="mt-0.5 text-xs text-muted-foreground">{paper.category} · {paper.exam_year || "Undated"} · {paper.mcqs?.length || 0} MCQs · {(paper.essay_questions?.length || 0) + (paper.short_answer_questions?.length || 0) + (paper.long_answer_questions?.length || 0)} written</p></div>
-            <div className="flex items-center gap-2"><span className={paper.published ? "text-xs font-bold text-emerald-600" : "text-xs font-bold text-muted-foreground"}>{paper.published ? "Published" : "Draft"}</span>{paper.published && <Link to={`/full-papers/${paper.slug}`} target="_blank" className="text-xs font-bold text-primary hover:underline">View</Link>}<Button size="sm" variant="outline" onClick={() => edit(paper)}>Edit</Button><Button size="icon" variant="ghost" aria-label="Move to recycle bin" onClick={() => void remove(paper)}><Trash2 className="h-4 w-4" /></Button></div>
+            <div className="flex items-center gap-2"><span className={paper.published ? "text-xs font-bold text-emerald-600" : "text-xs font-bold text-muted-foreground"}>{paper.published ? "Published" : "Draft"}</span>{paper.published && <Link to={`/papers/${paper.slug}`} target="_blank" className="text-xs font-bold text-primary hover:underline">View</Link>}<Button size="sm" variant="outline" onClick={() => edit(paper)}>Edit</Button><Button size="icon" variant="ghost" aria-label="Move to recycle bin" onClick={() => void remove(paper)}><Trash2 className="h-4 w-4" /></Button></div>
           </li>)}
         </ul>}
       </section>
@@ -293,7 +293,7 @@ export default function FullPaperPage() {
   const section = (label: string, items: Written[]) => items.length ? <section className="mt-9"><h2 className="mb-4 font-serif text-2xl font-bold">{label}</h2><PaperBody text={toWrittenMarkdown(label, items)} onClick={() => {}} /></section> : null;
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 sm:py-10">
-      <Helmet><title>{paper.meta_title || paper.title}</title><meta name="description" content={paper.meta_description || `Complete examination paper with ${paper.mcqs.length} MCQs and written questions with model answers.`} /><link rel="canonical" href={`https://www.ompathstudy.com/full-papers/${paper.slug}`} /></Helmet>
+      <Helmet><title>{paper.meta_title || paper.title}</title><meta name="description" content={paper.meta_description || `Complete examination paper with ${paper.mcqs.length} MCQs and written questions with model answers.`} /><link rel="canonical" href={`https://www.ompathstudy.com/papers/${paper.slug}`} /></Helmet>
       <Link to="/papers" className="inline-flex items-center gap-2 text-sm font-semibold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Past papers</Link>
       <header className="mt-5 rounded-2xl border border-border bg-card p-5 sm:p-8">
         <p className="text-xs font-bold uppercase tracking-widest text-primary">{paper.university} · {paper.school}</p>
