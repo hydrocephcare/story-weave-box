@@ -66,6 +66,7 @@ export interface FlashcardSet {
   owner_id?: string | null;
   source_reference?: string | null;
   source_type?: string | null;
+  publication_destinations?: string[];
 }
 
 export interface McqSet {
@@ -1063,6 +1064,7 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
     meta_title: autoMetaTitle,
     meta_description: autoMetaDesc,
     og_image_url: set.og_image_url?.trim() || set.featured_image?.trim() || defaultMcqThumb,
+    publication_destinations: set.publication_destinations || ["mcq_library"],
   } as any;
   if (set.countdown !== undefined) payload.countdown = set.countdown;
   if (set.html_embed !== undefined) payload.html_embed = set.html_embed;
