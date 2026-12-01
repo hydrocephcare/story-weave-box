@@ -11,6 +11,7 @@ import { clearProblems, recentProblems, type Problem } from "@/lib/adminProblems
 import { agentContext, askAgent, describe, loadAgentWorld, runAction, runReadOnly, type ActionResult, type AgentAction, type AgentWorld, type PlanItem } from "@/lib/adminAgent";
 import { deleteChat, listChats, loadChat, saveChat, type ChatMeta } from "@/lib/adminChats";
 import { draftArticle, draftCards, draftMcqs, draftNote, importMcqs, publishDraft, reviseNote, seoChecks, thumbFor, type Draft, type NoteDraft } from "@/lib/adminWriter";
+import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 
 type DraftState = "ready" | "published" | "saved" | "discarded";
 type Item =
@@ -67,6 +68,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
   const [progress, setProgress] = useState(0);
   const [examQuery, setExamQuery] = useState("");
   const [problems, setProblems] = useState<Problem[]>([]);
+  const [pendingMcqDestination, setPendingMcqDestination] = useState<{ index: number; destinations: PublicationDestination[] } | null>(null);
   useEffect(() => { const read = () => setProblems(recentProblems()); read(); const t = window.setInterval(read, 2000); return () => window.clearInterval(t); }, []);
   // Auto-run on: a new problem is looked at and fixed by the assistant without being asked (once per distinct problem, at most three in a row)
   const autoFixed = useRef<Set<string>>(new Set());
@@ -269,13 +271,14 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
     setBusy(false);
   }
 
-  async function decide(index: number, publish: boolean | null, given?: Draft) {
+  async function decide(index: number, publish: boolean | null, given?: Draft, destinations?: PublicationDestination[]) {
     const it = given ? ({ kind: "draft", draft: given, state: "ready" } as Item) : feed[index]; if (!it || it.kind !== "draft") return;
     const mark = (state: DraftState) => setFeed((f) => f.map((x, i) => (i === index && x.kind === "draft" ? { ...x, state } : x)));
     if (publish === null) { mark("discarded"); return; }
+    if (publish && it.draft.type === "mcq" && !destinations) { setPendingMcqDestination({ index, destinations: ["mcq_library"] }); return; }
     setBusy(true); setError("");
     try {
-      const p = await publishDraft(it.draft, publish);
+      const p = await publishDraft(it.draft, publish, destinations);
       mark(publish ? "published" : "saved");
       push({ kind: "result", result: {
         thumb: p.thumb, poster: posterFor(it.draft, p.url, publish), text: publish ? `Published "${p.title}". It is live with a search title, description and a share picture.` : `Saved "${p.title}" as a draft. Students cannot see it yet; read it, then publish from the editor.`,
@@ -301,6 +304,21 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
 
   return (
     <section className={compact ? "flex h-full min-h-0 flex-col bg-gradient-to-b from-primary/[0.12] via-background to-background px-3 pb-3 pt-3 sm:px-4" : "rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/5 to-card p-4 sm:p-5"} aria-label="Admin assistant">
+      <PublicationDestinationDialog
+        open={Boolean(pendingMcqDestination)}
+        title="Where should these AI-prepared MCQs be published?"
+        value={pendingMcqDestination?.destinations || []}
+        onChange={(destinations) => setPendingMcqDestination((current) => current ? { ...current, destinations } : current)}
+        onCancel={() => setPendingMcqDestination(null)}
+        onConfirm={() => {
+          if (!pendingMcqDestination) return;
+          const pending = pendingMcqDestination;
+          setPendingMcqDestination(null);
+          void decide(pending.index, true, undefined, pending.destinations);
+        }}
+        busy={busy}
+        allowed={["mcq_library", "past_papers", "exam_center"]}
+      />
       <header className="shrink-0 pr-11">
         <div className="flex items-center gap-3">
           <OmpathMark className="h-11 w-11 shrink-0 shadow-lg shadow-primary/30" />
