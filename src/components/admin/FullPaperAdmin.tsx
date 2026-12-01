@@ -18,7 +18,7 @@ type FullPaper = {
   unit: string | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
   duration_minutes: number | null; instructions: string; introduction: string; mcqs: Mcq[];
   essay_questions: Written[]; short_answer_questions: Written[]; long_answer_questions: Written[];
-  published: boolean; created_at: string;
+  published: boolean; created_at: string; meta_title?: string | null; meta_description?: string | null;
 };
 
 const slugify = (value: string) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 90) || "full-paper";
