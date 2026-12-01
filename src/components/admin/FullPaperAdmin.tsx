@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ArrowLeft, Loader2, RotateCcw, Sparkles, Save, Trash2 } from "lucide-react";
+import { ArrowLeft, Eye, Loader2, RotateCcw, Sparkles, Save, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -63,6 +63,8 @@ export function FullPaperAdmin() {
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [aiBusy, setAiBusy] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [previewDevice, setPreviewDevice] = useState<"mobile" | "desktop">("desktop");
   const [editingId, setEditingId] = useState<string | null>(null);
   const [form, setForm] = useState(EMPTY);
   const mcqs = useMemo(() => parseMcqs(form.mcqRaw), [form.mcqRaw]);
@@ -221,11 +223,33 @@ export function FullPaperAdmin() {
       </div>
 
       <div className="flex flex-wrap gap-2">
+        <Button variant="outline" onClick={() => setPreviewOpen((v) => !v)}><Eye className="mr-2 h-4 w-4" />{previewOpen ? "Hide preview" : "Preview paper"}</Button>
         <Button variant="outline" onClick={aiFormatWritten} disabled={aiBusy || saving}><Sparkles className="mr-2 h-4 w-4" />{aiBusy ? "AI checking format…" : "AI format written sections"}</Button>
         <Button variant="outline" onClick={() => save(false)} disabled={saving || aiBusy}><Save className="mr-2 h-4 w-4" />Save draft</Button>
         <Button onClick={() => save(true)} disabled={saving || aiBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
         <Button variant="ghost" onClick={reset} disabled={saving}><RotateCcw className="mr-2 h-4 w-4" />Clear form</Button>
       </div>
+
+      {previewOpen && (
+        <section className="rounded-2xl border border-border bg-muted/20 p-4 sm:p-6">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <div><h3 className="font-serif text-xl font-bold">Live student preview</h3><p className="text-xs text-muted-foreground">The same responsive components used by the published paper.</p></div>
+            <div className="flex gap-2"><Button size="sm" variant={previewDevice === "mobile" ? "default" : "outline"} onClick={() => setPreviewDevice("mobile")}>Mobile</Button><Button size="sm" variant={previewDevice === "desktop" ? "default" : "outline"} onClick={() => setPreviewDevice("desktop")}>Desktop</Button></div>
+          </div>
+          <div className={previewDevice === "mobile" ? "mx-auto max-w-[390px] overflow-hidden rounded-2xl border border-border bg-background p-3" : "w-full rounded-2xl border border-border bg-background p-5 sm:p-7"}>
+            <header className="rounded-2xl border border-border bg-card p-4 sm:p-6">
+              <p className="text-[10px] font-bold uppercase tracking-widest text-primary">Mount Kenya University · School of Medicine</p>
+              <h2 className="mt-2 font-serif text-xl font-bold leading-tight sm:text-3xl">{form.title || "Untitled examination paper"}</h2>
+              <p className="mt-2 text-xs text-muted-foreground">{[form.unit, form.category, form.exam_type, form.exam_year, form.exam_date].filter(Boolean).join(" · ")}</p>
+              {form.instructions && <p className="mt-3 rounded-xl bg-muted/60 p-3 text-sm">{form.instructions}</p>}
+            </header>
+            {mcqs.questions.length > 0 && <McqSection questions={mcqs.questions} />}
+            {essays.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section B · Essay questions</h2><PaperBody text={toWrittenMarkdown(essays)} onClick={() => {}} /></section>}
+            {saqs.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section C · Short-answer questions</h2><PaperBody text={toWrittenMarkdown(saqs)} onClick={() => {}} /></section>}
+            {laqs.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section D · Long-answer questions</h2><PaperBody text={toWrittenMarkdown(laqs)} onClick={() => {}} /></section>}
+          </div>
+        </section>
+      )}
 
       <section className="rounded-2xl border border-border bg-muted/20 p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
