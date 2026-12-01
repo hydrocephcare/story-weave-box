@@ -73,21 +73,22 @@ export default function AdminBilling() {
 
       <section className={card} aria-label="Plans and prices">
         <h2 className="font-serif text-xl font-bold">Site-wide subscription plans and prices (KES + USD)</h2>
-        <p className="mt-1 text-sm text-muted-foreground">These plans are shared by paywalls across OmpathStudy. Set any KES amount and duration (for example KES 10 for 1 day or KES 15 for 1 day). M-Pesa and Airtel use KES; card checkout always uses the USD price, defaulting to $21. The annual plan is selected by default when available.</p>
+        <p className="mt-1 text-sm text-muted-foreground">These plans are shared by paywalls across OmpathStudy. Set independent Kenyan and international prices. The customer’s mobile number determines the price: +254 numbers pay the KES price even by card; other country codes pay the USD price. Payment method only selects Card, M-Pesa or Airtel. Set access duration in minutes, hours, days, weeks, months or years.</p>
         <ul className="mt-3 space-y-2">
           {pr.plans.map((p, i) => (
-            <li key={p.id} className="grid grid-cols-2 gap-2 rounded-xl border border-border p-3 sm:grid-cols-[1fr_100px_100px_100px_auto_auto]">
+            <li key={p.id} className="grid grid-cols-2 gap-2 rounded-xl border border-border p-3 sm:grid-cols-[1fr_90px_90px_90px_110px_auto_auto]">
               <input className={`${field} col-span-2 sm:col-span-1`} value={p.label} onChange={(e) => setPlan(i, { label: e.target.value })} placeholder="Plan name" aria-label="Plan name" />
-              <label className="text-[11px] font-bold text-muted-foreground">Price (KES)<input className={field} type="number" min={0} value={p.price} onChange={(e) => setPlan(i, { price: Number(e.target.value) })} /></label>
-              <label className="text-[11px] font-bold text-muted-foreground">Price (USD)<input className={field} type="number" min={2} step="0.01" value={p.internationalPrice ?? 21} onChange={(e) => setPlan(i, { internationalPrice: Number(e.target.value) })} /></label>
-              <label className="text-[11px] font-bold text-muted-foreground">Days<input className={field} type="number" min={1} value={p.days} onChange={(e) => setPlan(i, { days: Number(e.target.value) })} /></label>
+              <label className="text-[11px] font-bold text-muted-foreground">Kenyan price (KES)<input className={field} type="number" min={3} step="1" value={p.price} onChange={(e) => setPlan(i, { price: Number(e.target.value) })} /></label>
+              <label className="text-[11px] font-bold text-muted-foreground">International price (USD)<input className={field} type="number" min={2} step="0.01" value={p.internationalPrice ?? 21} onChange={(e) => setPlan(i, { internationalPrice: Number(e.target.value) })} /></label>
+              <label className="text-[11px] font-bold text-muted-foreground">Duration<input className={field} type="number" min={1} step="1" value={p.durationValue ?? p.days} onChange={(e) => setPlan(i, { durationValue: Number(e.target.value) })} /></label>
+              <label className="text-[11px] font-bold text-muted-foreground">Unit<select className={field} value={p.durationUnit ?? "days"} onChange={(e) => setPlan(i, { durationUnit: e.target.value as "minutes" | "hours" | "days" | "weeks" | "months" | "years" })}><option value="minutes">Minutes</option><option value="hours">Hours</option><option value="days">Days</option><option value="weeks">Weeks</option><option value="months">Months</option><option value="years">Years</option></select></label>
               <label className="flex items-center gap-2 self-end pb-2 text-xs font-semibold"><input type="checkbox" checked={p.download !== false} onChange={(e) => setPlan(i, { download: e.target.checked })} className="h-4 w-4" /> Downloads</label>
               <button type="button" aria-label={`Remove ${p.label || "plan"}`} onClick={() => setPr({ ...pr, plans: pr.plans.filter((_, k) => k !== i) })} className="self-end rounded-lg border border-border p-2.5 hover:border-destructive hover:text-destructive"><Trash2 className="h-4 w-4" /></button>
             </li>
           ))}
           {pr.plans.length === 0 && <li className="text-sm text-muted-foreground">No plans yet. Add one below.</li>}
         </ul>
-        <button type="button" onClick={() => setPr({ ...pr, plans: [...pr.plans, { id: `plan-${Date.now().toString(36)}`, label: "1-day access", price: 10, internationalPrice: 21, days: 1, download: false }] })} className="mt-3 inline-flex h-10 items-center gap-1.5 rounded-full border border-border px-4 text-sm font-bold hover:border-primary/50"><Plus className="h-4 w-4" /> Add a plan</button>
+        <button type="button" onClick={() => setPr({ ...pr, plans: [...pr.plans, { id: `plan-${Date.now().toString(36)}`, label: "1-hour access", price: 10, internationalPrice: 2, durationValue: 1, durationUnit: "hours", days: 1, download: false }] })} className="mt-3 inline-flex h-10 items-center gap-1.5 rounded-full border border-border px-4 text-sm font-bold hover:border-primary/50"><Plus className="h-4 w-4" /> Add a plan</button>
 
         <div className="mt-5 grid gap-3 sm:grid-cols-3">
           <label className="text-sm font-semibold">Reveal price<input className={field} type="number" min={0} value={pr.revealPrice} onChange={(e) => setPr({ ...pr, revealPrice: Number(e.target.value) })} /><span className="text-[11px] font-normal text-muted-foreground">Per reveal. 0 = free.</span></label>
@@ -97,6 +98,7 @@ export default function AdminBilling() {
           <label className="text-sm font-semibold">Free part of a locked page (%)<input className={field} type="number" min={5} max={90} value={pr.freePercent} onChange={(e) => setPr({ ...pr, freePercent: Number(e.target.value) })} /></label>
           <label className="flex items-center gap-2 self-end pb-2 text-sm font-semibold"><input type="checkbox" checked={pr.downloads} onChange={(e) => setPr({ ...pr, downloads: e.target.checked })} className="h-4 w-4" /> Allow PDF downloads</label>
         </div>
+        <p className="mt-3 text-xs text-muted-foreground">Paystack minimums for this Kenyan merchant account: KES 3.00 and USD 2.00. A USD 0.10 card charge will be rejected by Paystack. Kenyan cards are charged in KES at the same local plan price as Kenyan mobile money.</p>
         <button type="button" onClick={() => void save({ plans: pr.plans, revealPrice: pr.revealPrice, examPrice: pr.examPrice, mcqPrice: pr.mcqPrice, mcqFreeLimit: pr.mcqFreeLimit, freePercent: pr.freePercent, downloads: pr.downloads })} className="mt-4 h-11 rounded-full bg-primary px-7 text-sm font-bold text-primary-foreground">Save prices</button>
         <p className="mt-3 text-xs text-muted-foreground">Answers payment pop-up for past papers: <Link to="/admin/paywall" className="font-bold text-primary hover:underline">open its settings</Link>. M-Pesa payments run through PalPluss; its keys are stored in Supabase secrets (<code>PALPLUSS_API_KEY</code>, <code>PALPLUSS_CHANNEL_ID</code>).</p>
       </section>
