@@ -43,7 +43,7 @@ export interface PageTemplateAudit {
   version: string;
   checkedAt: string;
   viewport: { width: number; height: number; mode: "mobile" | "desktop" };
-  headings: Array<{ level: number; text: string }>;
+  headings: Array<{ level: number }>;
   headingSkips: string[];
   h1Count: number;
   imageCount: number;
@@ -62,7 +62,6 @@ export function collectPageTemplateAudit(template: PageTemplate): PageTemplateAu
   const headingNodes = [...root.querySelectorAll("h1,h2,h3,h4,h5,h6")];
   const headings = headingNodes.slice(0, 40).map((node) => ({
     level: Number(node.tagName.slice(1)),
-    text: (node.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
   }));
   const headingSkips: string[] = [];
   for (let i = 1; i < headings.length; i++) {

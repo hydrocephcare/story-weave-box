@@ -279,6 +279,41 @@ const SUPABASE_AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/o
 // A Supabase publishable key is designed to be included in browser requests.
 const SUPABASE_AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
 
+/** One admin-only, low-frequency review of a reusable page template through the production Ompath AI gateway. */
+export async function reviewPageTemplate(prompt: string): Promise<string> {
+  const authAdapter = supabase.auth as typeof supabase.auth & {
+    getJWTToken?: () => Promise<string | null>;
+  };
+  const accessToken = await authAdapter.getJWTToken?.();
+  if (!accessToken || accessToken.split(".").length !== 3) {
+    throw new Error("Your secure admin session is unavailable. Please sign in again.");
+  }
+  const response = await fetch(SUPABASE_AI_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      apikey: SUPABASE_AI_PUBLISHABLE_KEY,
+      authorization: `Bearer ${accessToken}`,
+      "x-neon-authorization": `Bearer ${accessToken}`,
+    },
+    body: JSON.stringify({
+      task: "provider_call",
+      provider: "auto",
+      prompt: prompt.slice(0, 12000),
+      plain: true,
+      temperature: 0.1,
+      maxTokens: 1200,
+      timeoutMs: 30000,
+    }),
+    signal: AbortSignal.timeout(32000),
+  });
+  const result = await response.json().catch(() => ({}));
+  if (!response.ok || typeof result?.text !== "string" || !result.text.trim()) {
+    throw new Error(String(result?.error || result?.detail || `Ompath AI review failed (${response.status}).`).slice(0, 220));
+  }
+  return result.text;
+}
+
 export interface StreamHandlers { onText: (full: string) => void; signal?: AbortSignal }
 
 /** Sends grounded Ompath AI prompts through the dedicated Supabase Edge Function. */
