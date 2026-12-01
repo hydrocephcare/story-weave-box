@@ -24,6 +24,18 @@ export default function PaymentSettingsAdmin() {
   const [paystackEnabled, setPaystackEnabled] = useState(false);
   const subsOn = useSubscriptionMode();
   const [switching, setSwitching] = useState(false);
+  const [savingPaystack, setSavingPaystack] = useState(false);
+  const togglePaystack = async (enabled: boolean) => {
+    setSavingPaystack(true);
+    try {
+      await saveSetting("paystack_enabled", enabled ? "true" : "false");
+      setPaystackEnabled(enabled);
+      await loadPaymentSettings(true);
+      toast({ title: enabled ? "Paystack checkout enabled" : "Paystack checkout disabled", description: enabled ? "The payment option is now visible to readers." : "The payment option is hidden. Pass-code redemption remains available." });
+    } catch (e) {
+      toast({ title: "Could not update Paystack", description: e instanceof Error ? e.message : "Please try again.", variant: "destructive" });
+    } finally { setSavingPaystack(false); }
+  };
   const [aiDaily, setAiDaily] = useState("8");
   const [noteWeekly, setNoteWeekly] = useState("2");
   const [flashWeekly, setFlashWeekly] = useState("2");
@@ -159,11 +171,11 @@ export default function PaymentSettingsAdmin() {
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground">Master switch for Paystack checkout on OmpathStudy. When off, new card, M-Pesa and Airtel payments are blocked. Existing OneKitty and PalPlus integrations are unaffected.</p>
           </div>
           <label className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-foreground">
-            <input type="checkbox" checked={paystackEnabled} onChange={(e) => setPaystackEnabled(e.target.checked)} className="h-4 w-4 accent-primary" />
-            {paystackEnabled ? "Active" : "Inactive"}
+            <input type="checkbox" checked={paystackEnabled} disabled={savingPaystack} onChange={(e) => void togglePaystack(e.target.checked)} className="h-4 w-4 accent-primary" />
+            {savingPaystack ? "Saving…" : paystackEnabled ? "Active" : "Inactive"}
           </label>
         </div>
-        <p className="mt-2 text-[11px] text-muted-foreground">Save settings below to apply the change. The server also checks this setting before accepting a payment request.</p>
+        <p className="mt-2 text-[11px] text-muted-foreground">This switch saves immediately. OFF hides all Paystack checkout options from readers and blocks new payment requests; ON restores them. Existing pass-code redemption and previously issued passes remain available.</p>
       </div>
 
       <div className="rounded-xl border border-border bg-card p-5">
