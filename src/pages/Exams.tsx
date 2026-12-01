@@ -83,6 +83,15 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
   const mcq = mode === "mcq";
   const [params, setParams] = useSearchParams();
   const { rows, failed } = useCatalog();
+  const [fullPapers, setFullPapers] = useState<any[]>([]);
+  useEffect(() => {
+    if (mcq) return;
+    let live = true;
+    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions,duration_minutes")
+      .eq("published", true).contains("publication_destinations", ["exam_center"]).is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
+      .then(({ data, error }: { data: any[] | null; error: unknown }) => { if (live && !error) setFullPapers(data || []); });
+    return () => { live = false; };
+  }, [mcq]);
   const [q, setQ] = useState("");
   const [type, setType] = useState<"all" | "weekly" | "past_paper">("all");
   const [unit, setUnit] = useState<string | null>(null);
@@ -117,6 +126,13 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
   const thisWeek = useMemo(() => (mcq || q || unit || type !== "all" ? [] : inYear.filter((r) => isWeekly(r.title, r.category) && Date.now() - Date.parse(r.created_at) < 8 * DAY).slice(0, 6)), [inYear, mcq, q, unit, type]);
   const featuredIds = new Set(thisWeek.map((r) => r.id));
   const rest = list.filter((r) => !featuredIds.has(r.id));
+  const fullPaperList = useMemo(() => {
+    if (mcq) return [];
+    const term = q.trim().toLowerCase();
+    return fullPapers.filter((p) => (!year || Number(p.academic_year) === year) &&
+      (!unit || String(p.category || "").replace(/^Year\\s*\\d+\\s*:\\s*/i, "").trim() === unit) &&
+      (!term || `${p.title || ""} ${p.category || ""} ${p.exam_type || ""} ${p.exam_year || ""}`.toLowerCase().includes(term)));
+  }, [fullPapers, mcq, year, unit, q]);
   const loading = rows === null;
 
   const seg = (on: boolean) => `shrink-0 rounded-full px-4 py-2 text-sm font-bold transition-colors ${on ? "bg-primary text-primary-foreground shadow" : "text-muted-foreground hover:bg-muted hover:text-foreground"}`;
@@ -186,6 +202,23 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
           <p className="rounded-2xl border border-border bg-card p-8 text-center text-muted-foreground">The list did not load. Check your connection and refresh the page.</p>
         ) : (
           <>
+            {!mcq && fullPaperList.length > 0 && (
+              <section>
+                <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
+                  <div><h2 className="font-serif text-xl font-bold">Complete examination papers</h2><p className="text-xs text-muted-foreground">Full papers with MCQs and written sections.</p></div>
+                  <span className="text-xs font-semibold text-muted-foreground">{fullPaperList.length} papers</span>
+                </div>
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {fullPaperList.slice(0, visible).map((paper) => (
+                    <Link key={paper.id} to={`/papers/${paper.slug}`} className="group flex min-h-[168px] flex-col rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-lg">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-primary">{[paper.academic_year ? `Year ${paper.academic_year}` : null, paper.exam_type, paper.exam_year].filter(Boolean).join(" · ")}</span>
+                      <h3 className="mt-2 font-serif text-lg font-bold leading-snug">{paper.title}</h3>
+                      <p className="mt-auto pt-4 text-xs text-muted-foreground">{paper.mcqs?.length || 0} MCQs · {(paper.essay_questions?.length || 0) + (paper.short_answer_questions?.length || 0) + (paper.long_answer_questions?.length || 0)} written questions{paper.duration_minutes ? ` · ${paper.duration_minutes} min` : ""}</p>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
             {thisWeek.length > 0 && (
               <div>
                 <h2 className="mb-3 flex items-center gap-2 font-serif text-xl font-bold"><Timer className="h-5 w-5 text-primary" aria-hidden /> This week's exams</h2>
