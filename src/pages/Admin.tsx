@@ -71,7 +71,7 @@ export default function Admin() {
 
   // Persist tab in URL hash for refresh resilience
   const hashTab = location.hash.replace("#", "") as Tab;
-  const [tab, setTab] = useState<Tab>(hashTab && ["create","articles","flashcards","mcqs","full-papers","stories","raw","exams","recycle","settings","institutions","upgrade","import","cleanup","seo","categories","editor","meta-manager","corrections","payments","notifications","students","google-drive","site-manager","page-quality"].includes(hashTab) ? hashTab : "create");
+  const [tab, setTab] = useState<Tab>(hashTab && ["create","articles","flashcards","mcqs","full-papers","stories","raw","exams","recycle","settings","institutions","upgrade","import","cleanup","seo","categories","editor","meta-manager","corrections","payments","notifications","students","google-drive","site-manager"].includes(hashTab) ? hashTab : "create");
   
   const setTabAndHash = (t: Tab) => {
     setTab(t);
@@ -465,7 +465,7 @@ export default function Admin() {
   const tabGroups = [
     { label: "Open next", items: pageLinks as unknown as typeof tabs },
     { label: "Content", items: tabs.filter(t => ["create","unedited","editor","articles","categories","flashcards","mcqs","full-papers","stories","exams","corrections"].includes(t.id)) },
-    { label: "Tools", items: tabs.filter(t => ["seo","note-quality","page-quality","ai-questions","answer-positions"].includes(t.id)) },
+    { label: "Tools", items: tabs.filter(t => ["seo","note-quality","ai-questions","answer-positions"].includes(t.id)) },
     { label: "Data", items: tabs.filter(t => ["import"].includes(t.id)) },
     { label: "System", items: tabs.filter(t => ["institutions","payments","notifications","students","google-drive","ai-health","site-manager","settings"].includes(t.id)) },
   ];

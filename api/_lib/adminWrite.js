@@ -105,7 +105,7 @@ ${text}`;
     })).filter((q) => q.question.length > 5 && q.options.length >= 2 && q.options.length <= 6 && q.options.every(Boolean) && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer < q.options.length);
     const essays = cleanWritten(out.essay_questions), saqs = cleanWritten(out.short_answer_questions), laqs = cleanWritten(out.long_answer_questions);
     if (!mcqs.length && !essays.length && !saqs.length && !laqs.length) return res.status(502).json({ error: "I could not reliably identify examination questions. Your source text has not been changed." });
-    const date = String(out.exam_date ?? "").match(/^\\d{4}-\\d{2}-\\d{2}$/) ? String(out.exam_date) : "";
+    const date = String(out.exam_date ?? "").match(/^\d{4}-\d{2}-\d{2}$/) ? String(out.exam_date) : "";
     const year = Number(out.academic_year);
     return res.status(200).json({
       title: String(out.title ?? "").trim(), university: String(out.university ?? "").trim(), school: String(out.school ?? "").trim(),
