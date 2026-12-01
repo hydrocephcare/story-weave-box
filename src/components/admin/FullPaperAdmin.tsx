@@ -32,7 +32,7 @@ function parseMcqs(raw: string): { questions: Mcq[]; skipped: string[] } {
       const questions = json.map((q: any) => {
         const options = Array.isArray(q.options) ? q.options.map((v: unknown) => String(v).trim()) : [];
         const correct = Number.isInteger(q.correct_answer) ? q.correct_answer : Number.isInteger(q.correctIndex) ? q.correctIndex : -1;
-        if (!q.question || options.length < 4 || options.length > 5 || options.some((option: string) => !option) || correct < 0 || correct >= options.length) return null;
+        if (!String(q.question || "").trim() || options.length < 4 || options.length > 5 || options.some((option: string) => !option) || correct < 0 || correct >= options.length) return null;
         return { question: String(q.question).trim(), options, correct_answer: correct, explanation: q.explanation ? String(q.explanation).trim() : "" };
       }).filter(Boolean) as Mcq[];
       return { questions, skipped: questions.length === json.length ? [] : ["Some JSON MCQs are missing a question, four or five complete options, or a valid answer index."] };
@@ -45,7 +45,7 @@ function parseMcqs(raw: string): { questions: Mcq[]; skipped: string[] } {
 function parseWritten(raw: string): Written[] {
   if (!raw.trim()) return [];
   const parsed = parseSaq(raw);
-  return parsed?.items.map((q) => ({ question: q.stem, answer: q.answer, marks: 0 })) || [];
+  return parsed?.items.filter((q) => q.stem.trim() && q.answer.trim()).map((q) => ({ question: q.stem, answer: q.answer, marks: 0 })) || [];
 }
 
 function toWrittenMarkdown(questions: Written[]) {
