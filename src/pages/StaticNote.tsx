@@ -25,6 +25,7 @@ import MyNotesBox from "@/components/MyNotesBox";
 import DriveFileViewer, { type DriveFile } from "@/components/DriveFileViewer";
 import { startDownload } from "@/lib/driveDownload";
 import PaperBody from "@/components/PaperBody";
+import { parseSaq } from "@/lib/essayPaper";
 import NoteOutlineBox from "@/components/NoteOutlineBox";
 import QuickSummaryDialog from "@/components/QuickSummaryDialog";
 import NoteTopics from "@/components/NoteTopics";
@@ -80,6 +81,10 @@ function StaticNoteView() {
   useEffect(() => { if (text) logStudy(5); }, [text]);
 
   const parsed = useMemo(() => (text ? mdToHtml(text, { skipTitle: true, questions: !note?.paper }) : null), [text, note]);
+  // Render structured SAQ/LAQ material with the same question-and-answer cards
+  // even when it is published as an ordinary study note rather than a past paper.
+  const hasStructuredEssay = useMemo(() => Boolean(text && parseSaq(text)), [text]);
+  const renderPaperBody = isPaperLayout || hasStructuredEssay;
   const topicIndex = useTopicIndex();
   const linked = useMemo(() => {
     if (!parsed) return null;
@@ -313,7 +318,7 @@ function StaticNoteView() {
 
           {!isPaperLayout && <PharmacologyConnections ids={linked.ids} conditionIds={note.condition ? [note.condition] : []} leave={leave} className="mt-4" />}
 
-          {isPaperLayout && text ? <PaperBody text={text} onClick={onBodyClick} /> : (
+          {renderPaperBody && text ? <PaperBody text={text} onClick={onBodyClick} /> : (
             <>
             {examMode && !isPaperLayout && (
               <div role="status" className="mt-6 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2.5 text-sm"><span><b>Exam mode.</b> Showing the {examOnly(linked.html).match(/<h2[\s>]/g)?.length ?? 0} sections examiners draw on, out of {examSectionCount(linked.html)}.</span><button type="button" onClick={() => setExamMode(false)} className="font-bold text-primary hover:underline">Show everything</button></div>
