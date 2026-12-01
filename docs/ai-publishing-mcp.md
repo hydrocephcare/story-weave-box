@@ -21,7 +21,7 @@ Protocol version: `2025-11-25`
 Use the Claude Code CLI (replace the placeholder with the token generated in Admin):
 
 ```sh
-claude mcp add --transport http --header "Authorization: Bearer YOUR_TOKEN" ompathstudy https://www.ompathstudy.com/api/mcp
+claude mcp add --transport http ompathstudy https://www.ompathstudy.com/api/mcp --header "Authorization: Bearer YOUR_TOKEN"
 ```
 
 Check the connection with `claude mcp list`, then ask Claude Code to inspect the OmpathStudy publishing drafts or create a draft from a supplied examination paper.
