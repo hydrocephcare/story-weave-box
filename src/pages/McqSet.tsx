@@ -72,8 +72,8 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   // Admins, active subscribers and explicitly exempt banks retain full access.
   const isLocked = (index: number) =>
     mcqPaywallEnabled &&
+    access.subscriptionsEnabled &&
     !access.loading &&
-    !access.isFree &&
     !access.hasPass &&
     !access.isAdmin &&
     !excludedIds.includes(set.id) &&
