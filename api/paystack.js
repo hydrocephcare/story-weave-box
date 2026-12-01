@@ -75,7 +75,7 @@ async function initiate(req, res) {
   const phone = normalizePhone(b.phone);
   const detectedCountry = countryFromPhone(phone);
   const planId = String(b.package_type || "annual").slice(0, 80);
-  if (!["card", "mpesa", "airtel"].includes(method)) return out(res, 400, { success: false, error: "Choose Card, M-Pesa or Airtel Money." });
+  if (!["card", "mpesa", "airtel", "paystack"].includes(method)) return out(res, 400, { success: false, error: "Choose a supported payment method." });
   if (!phone || !detectedCountry) return out(res, 400, { success: false, error: "Enter a valid mobile number with its international country code. Kenyan numbers may also use 07… or 01… format." });
   if (detectedCountry !== "KE" && method !== "card") return out(res, 400, { success: false, error: "M-Pesa and Airtel Money are available here only for Kenyan numbers. Please use card checkout." });
 
@@ -106,6 +106,8 @@ async function initiate(req, res) {
   const callbackUrl = new URL(callback);
   callbackUrl.searchParams.set("paystack_ref", reference);
   callbackUrl.searchParams.set("paystack_plan", planId);
+  const cancelUrl = new URL(callbackUrl.toString());
+  cancelUrl.searchParams.set("paystack_cancel", "1");
   await sql.query(
     "INSERT INTO public.payments (phone_number,amount,currency,pricing_country,payment_status,transaction_id,provider_txn_id,package_type,buyer_email,buyer_name,user_id) VALUES ($1,$2,$3,$4,'pending',$5,$6,$7,$8,$9,$10)",
     [phone, amount, currency, detectedCountry, reference, "paystack:" + reference, planId, user.email, user.name || null, user.id]
@@ -115,9 +117,9 @@ async function initiate(req, res) {
     amount: String(Math.round(amount * 100)),
     currency,
     reference,
-    metadata: { user_id: user.id, package_type: planId, source: "ompathstudy", pricing_country: detectedCountry },
-    ...(method === "card"
-      ? { channels: ["card"], callback_url: callbackUrl.toString() }
+    metadata: { user_id: user.id, package_type: planId, source: "ompathstudy", pricing_country: detectedCountry, cancel_action: cancelUrl.toString() },
+    ...(method === "card" || method === "paystack"
+      ? { ...(method === "card" ? { channels: ["card"] } : {}), callback_url: callbackUrl.toString() }
       : { mobile_money: { phone, provider: method === "mpesa" ? "mpesa" : "atl" } })
   };
   const response = await fetch("https://api.paystack.co/" + (method === "card" ? "transaction/initialize" : "charge"), {
@@ -130,7 +132,7 @@ async function initiate(req, res) {
     await sql.query("UPDATE public.payments SET payment_status='failed',updated_at=now() WHERE transaction_id=$1 AND payment_status='pending'", [reference]);
     return out(res, 502, { success: false, error: String(result.message || "Paystack could not start the payment.").slice(0, 240) });
   }
-  if (method === "card") {
+  if (method === "card" || method === "paystack") {
     const url = String(result.data?.authorization_url || "");
     if (!/^https:\/\/checkout\.paystack\.com\//i.test(url)) {
       await sql.query("UPDATE public.payments SET payment_status='failed',updated_at=now() WHERE transaction_id=$1 AND payment_status='pending'", [reference]);
