@@ -1,7 +1,15 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
-function normalizePhone(value: unknown): string { const digits = String(value || "").replace(/\D/g, ""); return digits.length >= 9 && digits.length <= 15 ? "+" + digits : ""; }
+function normalizePhone(value: unknown): string {
+  const raw = String(value || "").trim();
+  const digits = raw.replace(/\D/g, "");
+  if (/^(?:07|01)\d{8}$/.test(digits)) return "+254" + digits.slice(1);
+  if (/^[17]\d{8}$/.test(digits)) return "+254" + digits;
+  if (/^254[17]\d{8}$/.test(digits)) return "+" + digits;
+  if (raw.startsWith("+") && digits.length >= 8 && digits.length <= 15) return "+" + digits;
+  return "";
+}
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
   if (req.method !== "POST") return json({ success: false, error: "Method not allowed" }, 405);
