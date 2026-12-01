@@ -329,6 +329,8 @@ export function useAccess() {
     isAdmin: ownerAccess,
     /** General paywall can still use admin access. */
     unlocked: isFree || hasPass || ownerAccess,
+    /** Master subscription switch; independent of whether a particular reveal has a separate price. */
+    subscriptionsEnabled: subsOn,
     /** Reveal stays free by default. Subscription gating applies only after an explicit admin-set Reveal price > 0. */
     canReveal: revealIsFree || hasPass,
     canDownload: !subsOn || ownerAccess || ((settings?.downloadEnabled ?? true) && !!pass?.allow_download),
