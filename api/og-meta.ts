@@ -677,7 +677,7 @@ async function resolveCanonicalDetailPath(section: string, param: string): Promi
     if (section === "papers") {
     const rows = (await sbFetch("full_papers", "select=id,title,slug,category,exam_year&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
     const links = rows.map((row: Record<string, string>) => link(`/papers/${cleanPublicSlug(row.slug, row.title, "paper")}`, row.title, [row.category, row.exam_year].filter(Boolean).join(" · ")));
-    return links.length ? `<section><h2>Complete examination papers</h2><ul>${links.join("\\n")}</ul></section>` : "";
+    return links.length ? `<section><h2>Complete examination papers</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   if (section === "flashcards") {
       const set = await fetchFlashcardSetBySlugOrId(param);
