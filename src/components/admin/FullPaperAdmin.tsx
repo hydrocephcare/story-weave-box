@@ -138,9 +138,8 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
-      if (publish) {
-        const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
-        if (selectedDestinations.includes("mcq_library") && mcqs.questions.length) {
+      const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
+      if (publish && selectedDestinations.includes("mcq_library") && mcqs.questions.length) {
           const bankPayload = {
             title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
             questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
@@ -152,10 +151,9 @@ export function FullPaperAdmin() {
             ? await (supabase as any).from("mcq_sets").update(bankPayload).eq("id", linkedBank.id)
             : await (supabase as any).from("mcq_sets").insert(bankPayload);
           if (bankWrite.error) throw bankWrite.error;
-        } else if (linkedBank?.id) {
-          const { error: hideError } = await (supabase as any).from("mcq_sets").update({ published: false, deleted_at: new Date().toISOString() }).eq("id", linkedBank.id);
-          if (hideError) throw hideError;
-        }
+      } else if (linkedBank?.id) {
+        const { error: hideError } = await (supabase as any).from("mcq_sets").update({ published: false, deleted_at: new Date().toISOString() }).eq("id", linkedBank.id);
+        if (hideError) throw hideError;
       }
       toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /papers/${query.data.slug}` : "You can continue editing this paper." });
       reset();
