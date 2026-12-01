@@ -31,7 +31,11 @@ export async function revokePass(args: { id?: string; email?: string }): Promise
 export async function loadPrices(): Promise<Prices> {
   const [on, reveal, access, ratio, pdf, plans, exam, mcq, free] = await Promise.all([loadSubscriptionMode(true), getSetting("reveal_price_kes"), getSetting("access_price_kes"), getSetting("paywall_free_ratio"), getSetting("pdf_download_enabled"), getSetting("access_plans"), getSetting("exam_price"), getSetting("mcq_price"), getSetting("mcq_free_limit")]);
   let parsed: AccessPlan[] = [];
-  try { const p = JSON.parse(String(plans ?? "[]")); if (Array.isArray(p)) parsed = p.map((x: any) => ({ id: String(x.id || "").trim() || `plan-${Math.random().toString(36).slice(2, 6)}`, label: String(x.label || ""), price: num(x.price), internationalPrice: num(x.internationalPrice, 21), days: num(x.days, 30), download: x.download !== false })); } catch { /* keep empty */ }
+  try { const p = JSON.parse(String(plans ?? "[]")); if (Array.isArray(p)) parsed = p.map((x: any) => {
+      const durationUnit = ["minutes", "hours", "days", "weeks", "months", "years"].includes(String(x.durationUnit)) ? x.durationUnit : "days";
+      const durationValue = num(x.durationValue, num(x.days, 30));
+      return { id: String(x.id || "").trim() || `plan-${Math.random().toString(36).slice(2, 6)}`, label: String(x.label || ""), price: num(x.price), internationalPrice: num(x.internationalPrice, 21), durationValue, durationUnit, days: num(x.days, durationValue), download: x.download !== false };
+    }); } catch { /* keep empty */ }
   return { subscriptions: on, revealPrice: num(reveal), accessPrice: num(access), freePercent: Math.round((1 - 0) * 0 + num(ratio, 0.25) * 100), downloads: pdf !== "false", plans: parsed, examPrice: num(exam, 5), mcqPrice: num(mcq, 10), mcqFreeLimit: num(free, 10) };
 }
 
@@ -41,7 +45,16 @@ export async function savePrices(p: Partial<Prices>): Promise<void> {
   if (p.accessPrice !== undefined) await saveSetting("access_price_kes", String(Math.max(0, Math.round(p.accessPrice))));
   if (p.freePercent !== undefined) await saveSetting("paywall_free_ratio", String(Math.min(0.9, Math.max(0.05, p.freePercent / 100))));
   if (p.downloads !== undefined) await saveSetting("pdf_download_enabled", p.downloads ? "true" : "false");
-  if (p.plans !== undefined) await saveSetting("access_plans", JSON.stringify(p.plans.filter((x) => x.label.trim() && x.price >= 0 && x.days >= 1).map((x) => ({ id: x.id, label: x.label.trim(), price: Math.round(x.price), internationalPrice: Math.round(num(x.internationalPrice, 21) * 100) / 100, days: Math.round(x.days), download: x.download !== false }))));
+  if (p.plans !== undefined) await saveSetting("access_plans", JSON.stringify(p.plans.filter((x) => {
+    const value = num(x.durationValue, num(x.days, 30));
+    return x.label.trim() && x.price >= 3 && num(x.internationalPrice, 21) >= 2 && value > 0 &&
+      ["minutes", "hours", "days", "weeks", "months", "years"].includes(String(x.durationUnit || "days"));
+  }).map((x) => {
+    const durationUnit = x.durationUnit || "days";
+    const durationValue = num(x.durationValue, num(x.days, 30));
+    const durationInDays = durationUnit === "minutes" ? durationValue / 1440 : durationUnit === "hours" ? durationValue / 24 : durationUnit === "weeks" ? durationValue * 7 : durationUnit === "months" ? durationValue * 30.4375 : durationUnit === "years" ? durationValue * 365.25 : durationValue;
+    return { id: x.id, label: x.label.trim(), price: Math.round(x.price), internationalPrice: Math.round(num(x.internationalPrice, 21) * 100) / 100, durationValue, durationUnit, days: Math.max(1, Math.ceil(durationInDays)), download: x.download !== false };
+  })));
   if (p.examPrice !== undefined) await saveSetting("exam_price", String(Math.max(0, Math.round(p.examPrice))));
   if (p.mcqPrice !== undefined) await saveSetting("mcq_price", String(Math.max(0, Math.round(p.mcqPrice))));
   if (p.mcqFreeLimit !== undefined) await saveSetting("mcq_free_limit", String(Math.max(0, Math.round(p.mcqFreeLimit))));
@@ -55,7 +68,7 @@ export const money = (n: number, currency = "KES") => currency.toUpperCase() ===
 /** One short text of the money position, for the admin assistant. */
 export async function billingReport(): Promise<string> {
   const [o, pr] = await Promise.all([loadOverview(), loadPrices()]);
-  const plans = pr.plans.map((p) => `${p.label}: ${kes(p.price)} / ${money(p.internationalPrice ?? 21, "USD")} for ${p.days} days`).join("; ") || "none set";
+  const plans = pr.plans.map((p) => `${p.label}: ${kes(p.price)} / ${money(p.internationalPrice ?? 21, "USD")} for ${p.durationValue ?? p.days} ${p.durationUnit ?? "days"}`).join("; ") || "none set";
   return [
     `Subscriptions are ${pr.subscriptions ? "ON" : "OFF (everything is free)"}.`,
     `Income by currency: ${(o.by_currency || []).map((c) => `${c.currency}: today ${money(c.today, c.currency)}, 7 days ${money(c.d7, c.currency)}, 30 days ${money(c.d30, c.currency)}, all time ${money(c.total, c.currency)}`).join("; ") || `today ${kes(o.today)}, 7 days ${kes(o.d7)}, 30 days ${kes(o.d30)}, all time ${kes(o.total)}`} from ${o.completed} payments (${o.failed} failed, ${o.pending} pending). ${o.active_passes} access passes are active.`,
