@@ -20,13 +20,29 @@ const LETTERS = "ABCDEF";
 const mixOrder = <T,>(a: T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 function renderSaqNotes(raw: string) {
   const lines = raw.split(/\r?\n/).filter((line) => line.trim() && !/^##?\s*Section B:/i.test(line.trim()));
-  return lines.map((line, index) => {
+  const groups: { title: string; lines: string[] }[] = [];
+  for (const line of lines) {
     const value = line.trim().replace(/^#{1,4}\s*/, "").replace(/^[-*]\s+/, "").replace(/^\d+\.\s+/, "").replace(/\*\*/g, "").replace(/\*/g, "");
-    if (/^SAQ\s*\d+/i.test(value)) return <h3 key={index} className="mt-6 font-serif text-lg font-bold text-foreground">{value}</h3>;
-    if (/^(Clinical note:)/i.test(value)) return <p key={index} className="mt-3 rounded-xl bg-muted/60 p-3 text-sm leading-relaxed text-muted-foreground">{value}</p>;
-    if (/^\d+\.\s+/.test(line.trim()) || /^[-*]\s+/.test(line.trim())) return <p key={index} className="ml-4 list-item list-decimal py-0.5 text-[15px] leading-relaxed text-foreground">{value}</p>;
-    return <p key={index} className="mt-2 text-[15px] leading-relaxed text-foreground">{value}</p>;
-  });
+    if (/^SAQ\s*\d+/i.test(value)) {
+      groups.push({ title: value, lines: [] });
+    } else {
+      if (!groups.length) groups.push({ title: "Short-answer questions", lines: [] });
+      groups[groups.length - 1].lines.push(line);
+    }
+  }
+  return groups.map((group, groupIndex) => (
+    <article key={groupIndex} className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-6">
+      <h3 className="font-serif text-lg font-bold text-foreground">{group.title}</h3>
+      <div className="mt-3 space-y-2">
+        {group.lines.map((line, index) => {
+          const value = line.trim().replace(/^#{1,4}\s*/, "").replace(/^[-*]\s+/, "").replace(/^\d+\.\s+/, "").replace(/\*\*/g, "").replace(/\*/g, "");
+          if (/^Clinical note:/i.test(value)) return <p key={index} className="rounded-xl bg-muted/60 p-3 text-sm leading-relaxed text-muted-foreground">{value}</p>;
+          if (/^\d+\.\s+/.test(line.trim()) || /^[-*]\s+/.test(line.trim())) return <p key={index} className="ml-4 list-item list-disc py-0.5 text-[15px] leading-relaxed text-foreground">{value}</p>;
+          return <p key={index} className="text-[15px] leading-relaxed text-foreground">{value}</p>;
+        })}
+      </div>
+    </article>
+  ));
 }
 
 type PracticeSnapshot = {
@@ -475,7 +491,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
             <section id="short-answer-questions" className="mt-10 border-t-2 border-primary/20 pt-8">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Section B</p>
               <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">Short-answer questions (SAQs)</h2>
-              <div className="mt-4 rounded-2xl border border-border bg-card p-4 sm:p-6">
+              <div className="mt-4 grid gap-4">
                 {renderSaqNotes(set.original_notes)}
               </div>
             </section>
