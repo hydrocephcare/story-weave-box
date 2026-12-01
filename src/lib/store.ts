@@ -100,6 +100,7 @@ export interface McqSet {
   exam_type?: string;
   exam_year?: string;
   unit?: string;
+  publication_destinations?: string[];
 }
 
 export interface Story {
