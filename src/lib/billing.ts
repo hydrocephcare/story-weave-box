@@ -41,6 +41,17 @@ export async function loadPrices(): Promise<Prices> {
 
 /** Saves only what is given, so the admin and the AI can change one price at a time. */
 export async function savePrices(p: Partial<Prices>): Promise<void> {
+  if (p.plans !== undefined) {
+    const invalid = p.plans.find((x) => {
+      const value = num(x.durationValue, num(x.days, 30));
+      const unit = x.durationUnit || "days";
+      return !x.label.trim() || !Number.isFinite(x.price) || x.price < 3 ||
+        !Number.isFinite(num(x.internationalPrice, 21)) || num(x.internationalPrice, 21) < 2 ||
+        !Number.isFinite(value) || value <= 0 ||
+        !["minutes", "hours", "days", "weeks", "months", "years"].includes(unit);
+    });
+    if (invalid) throw new Error("Each plan needs a name, a Kenyan price of at least KES 3, an international price of at least USD 2, and a positive duration.");
+  }
   if (p.revealPrice !== undefined) await saveSetting("reveal_price_kes", String(Math.max(0, Math.round(p.revealPrice))));
   if (p.accessPrice !== undefined) await saveSetting("access_price_kes", String(Math.max(0, Math.round(p.accessPrice))));
   if (p.freePercent !== undefined) await saveSetting("paywall_free_ratio", String(Math.min(0.9, Math.max(0.05, p.freePercent / 100))));
