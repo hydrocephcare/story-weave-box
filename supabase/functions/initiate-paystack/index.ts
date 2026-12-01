@@ -25,7 +25,7 @@ Deno.serve(async (req) => {
     const method = String(body.method || "card").toLowerCase(), countryCode = String(body.country_code || "KE").toUpperCase();
     const pricingCountry = String(body.pricing_country || countryCode || "KE").toUpperCase();
     const phone = normalizePhone(body.phone), packageType = String(body.package_type || "annual").slice(0, 80);
-    if (!["card", "mpesa", "airtel"].includes(method)) return json({ success: false, error: "Choose Card, M-Pesa or Airtel Money." }, 400);
+    if (!["card", "mpesa", "airtel", "paystack"].includes(method)) return json({ success: false, error: "Choose a supported payment method." }, 400);
     if (!phone) return json({ success: false, error: "Enter a valid mobile number with country code." }, 400);
     const { data: planSetting, error: planError } = await admin.from("app_settings").select("value").eq("key", "access_plans").maybeSingle();
     if (planError) return json({ success: false, error: "Could not load the current subscription price. Please try again." }, 503);
@@ -46,6 +46,8 @@ Deno.serve(async (req) => {
       }
     } catch { /* use canonical homepage */ }
     callbackUrl.searchParams.set("paystack_ref", reference); callbackUrl.searchParams.set("paystack_plan", packageType);
+    const cancelUrl = new URL(callbackUrl.toString());
+    cancelUrl.searchParams.set("paystack_cancel", "1");
     const { error: insertError } = await admin.from("payments").insert({
       phone_number: phone, amount, currency, pricing_country: pricingCountry, payment_status: "pending", transaction_id: reference, provider_txn_id: "paystack:" + reference,
       package_type: packageType, buyer_email: auth.user.email.toLowerCase(),
@@ -53,12 +55,16 @@ Deno.serve(async (req) => {
     });
     if (insertError) { console.error("Paystack pending payment insert failed:", insertError.message); return json({ success: false, error: "Could not create your payment record. Please try again." }, 500); }
     const isCard = method === "card";
+    const isHostedCheckout = method === "paystack";
+    const usesRedirectCheckout = isCard || isHostedCheckout;
     const payload: Record<string, unknown> = {
       email: auth.user.email, amount: String(Math.round(amount * 100)), currency, reference,
-      metadata: { user_id: auth.user.id, package_type: packageType, source: "ompathstudy" }
+      metadata: { user_id: auth.user.id, package_type: packageType, source: "ompathstudy", cancel_action: cancelUrl.toString() }
     };
-    if (isCard) { payload.channels = ["card"]; payload.callback_url = callbackUrl.toString(); }
-    else payload.mobile_money = { phone, provider: method === "mpesa" ? "mpesa" : "atl" };
+    if (usesRedirectCheckout) {
+      if (isCard) payload.channels = ["card"];
+      payload.callback_url = callbackUrl.toString();
+    } else payload.mobile_money = { phone, provider: method === "mpesa" ? "mpesa" : "atl" };
     const upstream = await fetch("https://api.paystack.co/" + (isCard ? "transaction/initialize" : "charge"), {
       method: "POST", headers: { Authorization: "Bearer " + secretKey, "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload)
     });
@@ -68,7 +74,7 @@ Deno.serve(async (req) => {
       console.error("Paystack initiation failed:", upstream.status, result?.message || "unknown provider response");
       return json({ success: false, error: String(result?.message || "Paystack could not start the payment.").slice(0, 240) }, 502);
     }
-    if (isCard) {
+    if (usesRedirectCheckout) {
       const checkoutUrl = String(result?.data?.authorization_url || "");
       if (!/^https:\/\/checkout\.paystack\.com\//i.test(checkoutUrl)) {
         await admin.from("payments").update({ payment_status: "failed", updated_at: new Date().toISOString() }).eq("transaction_id", reference);
