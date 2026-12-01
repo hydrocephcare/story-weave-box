@@ -30,12 +30,12 @@ function parseMcqs(raw: string): { questions: Mcq[]; skipped: string[] } {
     const json = JSON.parse(input);
     if (Array.isArray(json)) {
       const questions = json.map((q: any) => {
-        const options = Array.isArray(q.options) ? q.options.map((v: unknown) => String(v).trim()).filter(Boolean) : [];
+        const options = Array.isArray(q.options) ? q.options.map((v: unknown) => String(v).trim()) : [];
         const correct = Number.isInteger(q.correct_answer) ? q.correct_answer : Number.isInteger(q.correctIndex) ? q.correctIndex : -1;
-        if (!q.question || options.length !== 4 || correct < 0 || correct > 3) return null;
+        if (!q.question || options.length < 4 || options.length > 5 || options.some((option: string) => !option) || correct < 0 || correct >= options.length) return null;
         return { question: String(q.question).trim(), options, correct_answer: correct, explanation: q.explanation ? String(q.explanation).trim() : "" };
       }).filter(Boolean) as Mcq[];
-      return { questions, skipped: questions.length === json.length ? [] : ["Some JSON MCQs are missing a question, four options, or a valid answer index."] };
+      return { questions, skipped: questions.length === json.length ? [] : ["Some JSON MCQs are missing a question, four or five complete options, or a valid answer index."] };
     }
   } catch { /* use the text parser below */ }
   const result = parseMcqText(input);
