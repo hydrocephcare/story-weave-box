@@ -75,7 +75,7 @@ export default function PastPapers() {
   const [fullPaperUniversity, setFullPaperUniversity] = useState("all");
   useEffect(() => {
     let active = true;
-    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,university,school,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).or("publication_destinations.cs.{past_papers},publication_destinations.cs.{full_papers}").is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
+    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,university,school,unit,created_at,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).or("publication_destinations.cs.{past_papers},publication_destinations.cs.{full_papers}").is("deleted_at", null).order("created_at", { ascending: false }).limit(100)
       .then(({ data, error }) => { if (active && !error) setFullPapers(data || []); });
     return () => { active = false; };
   }, []);
