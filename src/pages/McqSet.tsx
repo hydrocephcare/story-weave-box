@@ -23,26 +23,70 @@ function renderSaqNotes(raw: string) {
   const groups: { title: string; lines: string[] }[] = [];
   for (const line of lines) {
     const value = line.trim().replace(/^#{1,4}\s*/, "").replace(/^[-*]\s+/, "").replace(/^\d+\.\s+/, "").replace(/\*\*/g, "").replace(/\*/g, "");
-    if (/^SAQ\s*\d+/i.test(value)) {
-      groups.push({ title: value, lines: [] });
-    } else {
+    if (/^SAQ\s*\d+/i.test(value)) groups.push({ title: value, lines: [] });
+    else {
       if (!groups.length) groups.push({ title: "Short-answer questions", lines: [] });
       groups[groups.length - 1].lines.push(line);
     }
   }
-  return groups.map((group, groupIndex) => (
-    <article key={groupIndex} className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-6">
-      <h3 className="font-serif text-lg font-bold text-foreground">{group.title}</h3>
-      <div className="mt-3 space-y-2">
-        {group.lines.map((line, index) => {
-          const value = line.trim().replace(/^#{1,4}\s*/, "").replace(/^[-*]\s+/, "").replace(/^\d+\.\s+/, "").replace(/\*\*/g, "").replace(/\*/g, "");
-          if (/^Clinical note:/i.test(value)) return <p key={index} className="rounded-xl bg-muted/60 p-3 text-sm leading-relaxed text-muted-foreground">{value}</p>;
-          if (/^\d+\.\s+/.test(line.trim()) || /^[-*]\s+/.test(line.trim())) return <p key={index} className="ml-4 list-item list-disc py-0.5 text-[15px] leading-relaxed text-foreground">{value}</p>;
-          return <p key={index} className="text-[15px] leading-relaxed text-foreground">{value}</p>;
-        })}
-      </div>
-    </article>
-  ));
+
+  const clean = (line: string) => line.trim().replace(/^#{1,4}\s*/, "").replace(/\*\*/g, "").replace(/\*/g, "");
+  const cells = (line: string) => line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim());
+  const isTableRow = (line: string) => /^\s*\|.*\|\s*$/.test(line);
+  const isTableDivider = (line: string) => /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(line);
+
+  return groups.map((group, groupIndex) => {
+    const content: React.ReactNode[] = [];
+    let i = 0;
+    while (i < group.lines.length) {
+      const line = group.lines[i];
+      if (isTableRow(line)) {
+        const tableLines: string[] = [];
+        while (i < group.lines.length && (isTableRow(group.lines[i]) || isTableDivider(group.lines[i]))) {
+          if (!isTableDivider(group.lines[i])) tableLines.push(group.lines[i]);
+          i++;
+        }
+        if (tableLines.length > 0) {
+          const header = cells(tableLines[0]);
+          const body = tableLines.slice(1);
+          content.push(
+            <div key={i} className="my-4 w-full max-w-full overflow-x-auto rounded-xl border border-border">
+              <table className="w-full min-w-[680px] border-collapse text-left text-sm">
+                <thead className="bg-muted">
+                  <tr>{header.map((cell, cellIndex) => <th key={cellIndex} className="border-b border-border px-4 py-3 font-bold text-foreground">{cell}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {body.map((row, rowIndex) => (
+                    <tr key={rowIndex} className={rowIndex % 2 === 1 ? "bg-muted/30" : "bg-card"}>
+                      {cells(row).map((cell, cellIndex) => <td key={cellIndex} className="border-b border-border/70 px-4 py-3 align-top leading-relaxed text-foreground last:border-b-0">{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+        continue;
+      }
+      i++;
+      const value = clean(line).replace(/^[-*]\s+/, "").replace(/^\d+\.\s+/, "");
+      if (/^Clinical note:/i.test(value)) {
+        content.push(<p key={i} className="rounded-xl bg-muted/60 p-3 text-sm leading-relaxed text-muted-foreground">{value}</p>);
+      } else if (/^\s*\d+\.\s+/.test(line)) {
+        content.push(<li key={i} className="ml-5 list-decimal py-0.5 pl-1 text-[15px] leading-relaxed text-foreground">{value}</li>);
+      } else if (/^\s*[-*]\s+/.test(line)) {
+        content.push(<li key={i} className="ml-5 list-disc py-0.5 pl-1 text-[15px] leading-relaxed text-foreground">{value}</li>);
+      } else {
+        content.push(<p key={i} className="text-[15px] leading-relaxed text-foreground">{value}</p>);
+      }
+    }
+    return (
+      <article key={groupIndex} className="min-w-0 overflow-hidden rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-6">
+        <h3 className="font-serif text-lg font-bold text-foreground">{group.title}</h3>
+        <div className="mt-3 space-y-2">{content}</div>
+      </article>
+    );
+  });
 }
 
 type PracticeSnapshot = {
