@@ -160,7 +160,7 @@ export function FullPaperAdmin() {
       }
       toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /papers/${query.data.slug}` : "You can continue editing this paper." });
       reset();
-      if (publish && activeQueueId) {
+      if (activeQueueId) {
         setPasteQueue((queue) => queue.filter((item) => item.id !== activeQueueId));
         setActiveQueueId(null);
         setRawPaper("");
@@ -256,7 +256,7 @@ export function FullPaperAdmin() {
             <div><p className="text-sm font-semibold">Publishing queue <span className="ml-1 rounded-full bg-muted px-2 py-0.5 text-xs">{pasteQueue.length}</span></p><p className="text-xs text-muted-foreground">Queue several papers, prepare them one at a time, review, then publish. The queue survives a page refresh on this browser.</p></div>
             <Button size="sm" onClick={prepareNextQueuedPaper} disabled={!pasteQueue.length || Boolean(activeQueueId) || extractBusy || saving}><Sparkles className="mr-2 h-4 w-4"/>Prepare next paper</Button>
           </div>
-          {activeQueueId && <p className="mt-3 rounded-lg bg-primary/5 px-3 py-2 text-xs font-medium text-primary">Currently reviewing a queued paper. Publish it to automatically remove it from the queue before preparing the next.</p>}
+          {activeQueueId && <p className="mt-3 rounded-lg bg-primary/5 px-3 py-2 text-xs font-medium text-primary">Currently reviewing a queued paper. Save it as a draft or publish it to remove it from the queue before preparing the next.</p>}
           {pasteQueue.length > 0 && <ol className="mt-3 divide-y divide-border">{pasteQueue.map((item, index) => <li key={item.id} className="flex items-center gap-3 py-2"><span className="w-6 shrink-0 text-xs tabular-nums text-muted-foreground">{index + 1}.</span><span className="min-w-0 flex-1 truncate text-sm">{item.label}</span><span className="shrink-0 text-[11px] text-muted-foreground">{activeQueueId === item.id ? "In review" : "Waiting"}</span><Button size="sm" variant="ghost" disabled={activeQueueId === item.id} onClick={() => setPasteQueue((queue) => queue.filter((entry) => entry.id !== item.id))}>Remove</Button></li>)}</ol>}
         </div>
         {extractWarnings.length > 0 && <div className="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3"><p className="text-sm font-bold">Please check these items</p><ul className="mt-1 list-disc space-y-1 pl-5 text-xs leading-relaxed">{extractWarnings.map((w, i) => <li key={i}>{w}</li>)}</ul></div>}
