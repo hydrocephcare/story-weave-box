@@ -87,7 +87,7 @@ export default function PublishingConnectorAdmin() {
       <summary className="cursor-pointer text-sm font-semibold">How to connect AI tools</summary>
       <div className="mt-3 space-y-3 text-sm leading-6">
         <div><p className="font-semibold">Claude Code</p><p className="text-xs text-muted-foreground">Run this in your terminal after generating a token. Replace YOUR_TOKEN with the one-time token.</p><pre className="mt-2 overflow-x-auto rounded-lg bg-muted p-3 text-xs">claude mcp add --transport http --header "Authorization: Bearer YOUR_TOKEN" ompathstudy {ENDPOINT}</pre></div>
-        <div><p className="font-semibold">ChatGPT</p><p className="text-xs text-muted-foreground">On ChatGPT web, open Plugins / Apps, choose Add custom MCP server, enter the server URL, and configure bearer-token authentication if your account exposes that connection option. Availability of write actions depends on the ChatGPT plan and workspace settings.</p></div>
+        <div><p className="font-semibold">ChatGPT</p><p className="text-xs text-muted-foreground">ChatGPT custom MCP access is plan- and workspace-gated. Current OpenAI documentation limits full write-capable MCP access to Business / Enterprise / Edu; Pro connections are read/fetch only, and Free accounts may not expose custom MCP connections. This connector needs write access to create drafts, so use Claude Code or another MCP client if your ChatGPT account cannot run write tools.</p></div>
         <div><p className="font-semibold">Other MCP-compatible clients</p><p className="text-xs text-muted-foreground">Add a remote Streamable HTTP MCP server at the URL above and supply the token as an HTTP Bearer authorization header.</p></div>
       </div>
     </details>
