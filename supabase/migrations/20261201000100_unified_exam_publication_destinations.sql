@@ -17,3 +17,5 @@ CREATE TABLE IF NOT EXISTS public.content_publication_destinations (
 
 CREATE INDEX IF NOT EXISTS content_publication_destinations_lookup_idx
   ON public.content_publication_destinations (destination, content_type, content_id);
+
+ALTER TABLE public.content_publication_destinations ENABLE ROW LEVEL SECURITY;
