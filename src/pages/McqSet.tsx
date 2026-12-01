@@ -48,7 +48,7 @@ function loadPracticeHistory(id: string): PracticeRecord[] {
  * A question bank as a reading page. A wrong choice is marked and you may try again; the answer opens when you get it right or tap "Show answer".
  * Your score counts the first try only, so retrying teaches without inflating it.
  */
-function Bank({ set }: { set: McqSetRow }) {
+export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?: boolean }) {
   const [qs, setQs] = useState(() => loadPractice(set.id).qs || set.questions);
   const access = useAccess();
   const [mcqPaywallEnabled, setMcqPaywallEnabled] = useState(false);
@@ -56,6 +56,7 @@ function Bank({ set }: { set: McqSetRow }) {
   const [excludedIds, setExcludedIds] = useState<string[]>([]);
   const freeLimit = Math.min(qs.length, Math.max(1, Math.ceil(qs.length * freeRatio)));
   useEffect(() => {
+    if (!track) return;
     let active = true;
     Promise.all([getSetting("mcq_paywall_enabled"), getSetting("paywall_free_ratio"), getSetting("mcq_paywall_excluded_ids")]).then(([enabled, ratio, excluded]) => {
       if (!active) return;
@@ -65,7 +66,7 @@ function Bank({ set }: { set: McqSetRow }) {
       try { const ids = JSON.parse(excluded || "[]"); setExcludedIds(Array.isArray(ids) ? ids.map(String) : []); } catch { setExcludedIds([]); }
     }).catch(() => { if (active) setMcqPaywallEnabled(false); });
     return () => { active = false; };
-  }, []);
+  }, [track]);
   // MCQ banks are currently free: checkout/paywall has been removed from the student experience.
   const isLocked = (_index: number) => false;   // Reset mixes the questions and their options again, so positions cannot be memorised
   const [first, setFirst] = useState<Map<number, number>>(() => new Map(loadPractice(set.id).first || []));          // the first choice made on each question (this is what is scored)
@@ -87,6 +88,7 @@ function Bank({ set }: { set: McqSetRow }) {
   const [accountHistorySynced, setAccountHistorySynced] = useState(false);
   const [timerExpanded, setTimerExpanded] = useState(false);
   useEffect(() => {
+    if (!track) return;
     let active = true;
     const loadAccountHistory = async () => {
       const { data: { user } } = await supabase.auth.getUser();
@@ -118,7 +120,7 @@ function Bank({ set }: { set: McqSetRow }) {
     };
     void loadAccountHistory();
     return () => { active = false; };
-  }, [set.id]);
+  }, [set.id, track]);
 
   const savedRecordForSession = useRef(false);
 
@@ -129,12 +131,14 @@ function Bank({ set }: { set: McqSetRow }) {
     if (!sessionStartedAt) setSessionStartedAt(Date.now());
     if (!first.has(i)) {
       setFirst((m) => new Map(m).set(i, oi));
-      void trackAnswer({ mcq_set_id: set.id, question_index: i, question_text: q.question, selected_answer: oi, correct_answer: q.correct_answer, is_correct: oi === q.correct_answer }).catch(() => {});
-      void trackEngagement("mcq_answer", { course: set.category, resource_type: "mcq", correct: oi === q.correct_answer });
+      if (track) {
+        void trackAnswer({ mcq_set_id: set.id, question_index: i, question_text: q.question, selected_answer: oi, correct_answer: q.correct_answer, is_correct: oi === q.correct_answer }).catch(() => {});
+        void trackEngagement("mcq_answer", { course: set.category, resource_type: "mcq", correct: oi === q.correct_answer });
+      }
     }
     if (oi === q.correct_answer) setSolved((s) => new Set(s).add(i));
     else setWrong((m) => new Map(m).set(i, [...(m.get(i) ?? []), oi]));
-  }, [solved, shown, wrong, first, qs, set.id, mcqPaywallEnabled, freeLimit, access.hasPass, access.isAdmin, sessionStartedAt]);
+  }, [solved, shown, wrong, first, qs, set.id, set.category, mcqPaywallEnabled, freeLimit, access.hasPass, access.isAdmin, sessionStartedAt, track]);
 
   const done = new Set([...solved, ...shown]);
   const answered = done.size;
@@ -181,6 +185,7 @@ function Bank({ set }: { set: McqSetRow }) {
     const next = [record, ...loadPracticeHistory(set.id)].slice(0, 20);
     try { localStorage.setItem(`ompath_mcq_history_${set.id}`, JSON.stringify(next)); } catch { /* best effort */ }
     setHistory(next);
+    if (!track) return;
     void (async () => {
       const { data: { user } } = await supabase.auth.getUser();
       if (!user) return;
@@ -202,7 +207,7 @@ function Bank({ set }: { set: McqSetRow }) {
         console.warn("Could not sync MCQ practice history:", error.message);
       }
     })();
-  }, [attemptFinished, set.id, sessionStartedAt, correct, tried, qs.length, elapsedSeconds, timerStatus, timerMinutes]);
+  }, [attemptFinished, set.id, sessionStartedAt, correct, tried, qs.length, elapsedSeconds, timerStatus, timerMinutes, track]);
 
   const startTimer = () => {
     const now = Date.now();
@@ -485,7 +490,7 @@ export default function McqSet() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet><title>{resourceSeoTitle(set.title, set.slug, set.category, "MCQs")}</title><meta name="description" content={`${set.questions.length} practice questions with explanations: ${title}.`} /></Helmet>
-      <Bank key={set.id} set={set} />
+      <McqPracticeBank key={set.id} set={set} />
     </div>
   );
 }
