@@ -48,8 +48,8 @@ function parseWritten(raw: string): Written[] {
   return parsed?.items.map((q) => ({ question: q.stem, answer: q.answer, marks: 0 })) || [];
 }
 
-function toWrittenMarkdown(title: string, questions: Written[]) {
-  return [`## ${title}`, ...questions.flatMap((q, i) => [`## Question ${i + 1}. ${q.question.replace(/\n/g, " ")}`, "", "### Model answer", "", q.answer, ""])].join("\n");
+function toWrittenMarkdown(questions: Written[]) {
+  return questions.flatMap((q, i) => [`## Question ${i + 1}. ${q.question.replace(/\n/g, " ")}`, "", "### Model answer", "", q.answer, ""]).join("\n");
 }
 
 const EMPTY = {
