@@ -130,7 +130,7 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
     if (mcq) return [];
     const term = q.trim().toLowerCase();
     return fullPapers.filter((p) => (!year || Number(p.academic_year) === year) &&
-      (!unit || String(p.category || "").replace(/^Year\\s*\\d+\\s*:\\s*/i, "").trim() === unit) &&
+      (!unit || String(p.category || "").replace(/^Year\s*\d+\s*:\s*/i, "").trim() === unit) &&
       (!term || `${p.title || ""} ${p.category || ""} ${p.exam_type || ""} ${p.exam_year || ""}`.toLowerCase().includes(term)));
   }, [fullPapers, mcq, year, unit, q]);
   const loading = rows === null;
