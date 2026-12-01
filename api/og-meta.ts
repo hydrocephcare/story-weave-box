@@ -57,6 +57,11 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
     description: "Practice structured short- and long-answer medical questions with model answers for exam revision.",
     links: ["/", "/blog", "/mcqs", "/flashcards", "/exams", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
   },
+  "/papers": {
+    title: "Medical Past Papers and Complete Examination Papers | Ompath Study",
+    description: "Browse medical past papers and complete examination papers with MCQs, essay questions, short-answer questions and long-answer questions with model answers.",
+    links: ["/", "/blog", "/mcqs", "/essays", "/exams", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
+  },
   "/exams": {
     title: "Timed Medical Exams | Ompath Study",
     description: "Take timed medical exams and past-paper style MCQ practice for MBChB revision by year and unit.",
@@ -730,6 +735,13 @@ async function fetchEssayByIdOrSlug(param: string) {
 }
 
 
+async function fetchFullPaperBySlug(slug: string) {
+  const decoded = decodeURIComponent(slug).trim();
+  const cols = "id,title,slug,category,university,school,unit,exam_type,exam_year,exam_date,duration_minutes,instructions,introduction,mcqs,essay_questions,short_answer_questions,long_answer_questions,meta_title,meta_description,created_at,updated_at";
+  const rows = await sbFetch("full_papers", `select=${cols}&slug=eq.${encodeURIComponent(decoded)}&published=eq.true&deleted_at=is.null&limit=1`);
+  return rows?.[0] || null;
+}
+
 async function fetchEssayBySlugOrId(param: string) {
   const decoded = decodeURIComponent(param).trim();
   const cols = "id,title,slug,category,short_answer_questions,long_answer_questions,article_id,created_at,updated_at";
@@ -1147,7 +1159,7 @@ export default async function handler(req: Request): Promise<Response> {
       type = "website";
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
       bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
-    } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams"].includes(section)) {
+    } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams", "papers"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
         blog: {
           title: "Medical Study Notes | Ompath Study",
@@ -1168,6 +1180,11 @@ export default async function handler(req: Request): Promise<Response> {
           title: "Stories | Read and Publish Original Stories",
           description: "Read personal experiences, ideas, knowledge and reflections from writers around the world. Publish your own story.",
           keywords: "Stories, personal stories, articles, experiences, ideas, community writing",
+        },
+        papers: {
+          title: "Medical Past Papers and Complete Examination Papers | Ompath Study",
+          description: "Browse complete medical examination papers with MCQs, essay questions, SAQs and LAQs with model answers.",
+          keywords: "OmpathStudy, medical past papers, full examination papers, MCQs, SAQ, LAQ, MBChB revision",
         },
         exams: {
           title: "Timed Medical Exams | Ompath Study",
@@ -1478,6 +1495,33 @@ ${explanationLine}
         });
         bodyExtra = `<p>Timed exam with ${qCount} MCQs. Unit: ${exam.category || "General"}. Free to take on Ompath Study.</p>`;
       }
+
+    } else if (section === "papers" && param) {
+      const paper = await fetchFullPaperBySlug(param);
+      if (!paper) return redirectOrGone(null, "/papers", `/papers/${param}`);
+      const canonicalPaperPath = `/papers/${cleanPublicSlug(paper.slug, paper.title, "paper")}`;
+      if (canonicalPaperPath !== `/papers/${param}`) return permanentRedirect(canonicalPaperPath);
+      const mcqs = Array.isArray(paper.mcqs) ? paper.mcqs : [];
+      const essays = Array.isArray(paper.essay_questions) ? paper.essay_questions : [];
+      const saqs = Array.isArray(paper.short_answer_questions) ? paper.short_answer_questions : [];
+      const laqs = Array.isArray(paper.long_answer_questions) ? paper.long_answer_questions : [];
+      title = toMetaTitle(String(paper.meta_title || ""), `${paper.title} | Full Examination Paper | Ompath Study`);
+      description = toMetaDescription(String(paper.meta_description || ""), `Complete ${paper.exam_type || "medical examination"} paper with ${mcqs.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`);
+      ogImage = cardUrl(paper.title, paper.category, "Full Examination Paper");
+      keywords = `OmpathStudy, medical past papers, full examination paper, ${paper.category || ""}, MCQs, essay questions, SAQ, LAQ, medical exams Kenya`;
+      type = "article";
+      const mcqHtml = mcqs.map((q: any, i: number) => {
+        const options = Array.isArray(q.options) ? q.options : [];
+        const answer = Number.isInteger(q.correct_answer) ? String.fromCharCode(65 + q.correct_answer) : "";
+        return `<li><strong>MCQ ${i + 1}.</strong> ${htmlEscape(String(q.question || ""))}<ol type="A">${options.map((option: unknown) => `<li>${htmlEscape(String(option))}</li>`).join("")}</ol>${answer ? `<p><strong>Correct answer:</strong> ${answer}</p>` : ""}${q.explanation ? `<p><strong>Explanation:</strong> ${htmlEscape(String(q.explanation))}</p>` : ""}</li>`;
+      }).join("");
+      const writtenHtml = (items: any[], label: string) => items.length ? `<section><h2>${htmlEscape(label)}</h2><ol>${items.map((q: any) => `<li><strong>${htmlEscape(String(q.question || ""))}</strong>${q.answer ? `<p><strong>Model answer:</strong> ${htmlEscape(String(q.answer))}</p>` : ""}</li>`).join("")}</ol></section>` : "";
+      bodyExtra = `<article><h1>${htmlEscape(paper.title)}</h1><p>${htmlEscape([paper.university, paper.school, paper.unit, paper.exam_type, paper.exam_year].filter(Boolean).join(" · "))}</p>${paper.instructions ? `<p><strong>Instructions:</strong> ${htmlEscape(String(paper.instructions))}</p>` : ""}${mcqHtml ? `<section><h2>Section A: Multiple-choice questions</h2><ol>${mcqHtml}</ol></section>` : ""}${writtenHtml(essays, "Section B: Essay questions")}${writtenHtml(saqs, "Section C: Short-answer questions")}${writtenHtml(laqs, "Section D: Long-answer questions")}</article>`;
+      schemaJson = JSON.stringify({
+        "@context": "https://schema.org", "@type": "LearningResource", name: title,
+        description, url: absoluteUrl, datePublished: paper.created_at, dateModified: paper.updated_at || paper.created_at,
+        learningResourceType: "Examination paper", educationalUse: "Assessment", provider: { "@type": "Organization", name: "OmpathStudy" }
+      });
 
     } else if (section === "essays" && param) {
       const essay = await fetchEssayBySlugOrId(param);
