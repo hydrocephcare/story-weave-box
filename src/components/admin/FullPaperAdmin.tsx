@@ -15,6 +15,7 @@ import { saveMcqSet } from "@/lib/store";
 import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
 import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
+import PublishingConnectorAdmin from "@/components/admin/PublishingConnectorAdmin";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -238,6 +239,8 @@ export function FullPaperAdmin() {
         <h2 className="mt-1 font-serif text-2xl font-bold">Full paper publisher</h2>
         <p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">Create one complete examination paper with four distinct sections. MCQs use the practice-bank question structure; written questions use the standard reveal-answer cards.</p>
       </header>
+
+      <PublishingConnectorAdmin />
 
       <div className="rounded-2xl border border-primary/25 bg-card p-4 sm:p-6">
         <h3 className="font-serif text-xl font-bold">Paste the complete examination paper</h3>
