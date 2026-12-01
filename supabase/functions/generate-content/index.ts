@@ -370,9 +370,10 @@ Rules:
         { role: "user", content: safeNotes.slice(0, 12000) },
       ];
       const raw = await callAI(messages, geminiKey, allKeys);
-      const match = raw.match(/\\{[\\s\\S]*\\}/);
-      if (!match) throw new Error("Page-template review returned invalid JSON");
-      const report = JSON.parse(match[0]);
+      const jsonStart = raw.indexOf("{");
+      const jsonEnd = raw.lastIndexOf("}");
+      if (jsonStart < 0 || jsonEnd <= jsonStart) throw new Error("Page-template review returned invalid JSON");
+      const report = JSON.parse(raw.slice(jsonStart, jsonEnd + 1));
       if (!Array.isArray(report.findings)) throw new Error("Page-template review did not include findings");
       return new Response(JSON.stringify({
         status: report.status === "healthy" ? "healthy" : "needs_attention",
