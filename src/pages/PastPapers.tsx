@@ -180,14 +180,28 @@ export default function PastPapers() {
   );
 }
 
-type YearPaper = { id: string; title: string; slug: string | null; category: string; content_type: string | null; exam_year: string | null; created_at: string };
-/** Year 1 to 3 papers on the site as cards, grouped by unit. */
+type YearPaper = { id: string; title: string; slug: string | null; category: string; content_type: string | null; exam_year: string | null; created_at: string; href: string; question_count?: number; source: "article" | "mcq" };
+type ExamCatalogPaper = { id: string; title: string; slug: string | null; category: string; created_at: string; question_count: number; kind: string; exam_year: string | null; university: string | null };
+/** Published written papers and timed MCQ past papers, grouped by unit. */
 function BlogPaperCards({ year }: { year: number }) {
   const [rows, setRows] = useState<YearPaper[] | null>(null);
   useEffect(() => {
     let on = true;
-    void Promise.resolve((supabase as any).from("articles").select("id,title,slug,category,content_type,exam_year,created_at").eq("published", true).is("deleted_at", null).eq("content_kind", "past_paper").ilike("category", `Year ${year}:%`).order("created_at", { ascending: false }).limit(200))
-      .then(({ data }: { data: YearPaper[] | null }) => { if (on) setRows(data ?? []); }, () => { if (on) setRows([]); });
+    const load = async () => {
+      const [articleResult, examResult] = await Promise.all([
+        (supabase as any).from("articles").select("id,title,slug,category,content_type,exam_year,created_at").eq("published", true).is("deleted_at", null).eq("content_kind", "past_paper").ilike("category", `Year ${year}:%`).order("created_at", { ascending: false }).limit(200),
+        (supabase as any).rpc("exam_catalog", undefined, { get: true }),
+      ]);
+      if (!on) return;
+      const articles: YearPaper[] = ((articleResult.data ?? []) as Omit<YearPaper, "href" | "source">[]).map((p) => ({ ...p, href: buildBlogPath(p as any), source: "article" }));
+      const mcqPapers: YearPaper[] = ((examResult.data ?? []) as ExamCatalogPaper[])
+        .filter((p) => p.kind === "past_paper" && p.category.toLowerCase().startsWith(`year ${year}:`) && p.question_count > 0)
+        .map((p) => ({ id: p.id, title: p.title, slug: p.slug, category: p.category, content_type: "Past Paper", exam_year: p.exam_year, created_at: p.created_at, href: `/exams/${(p.slug || "").trim() || p.id}/start`, question_count: p.question_count, source: "mcq" }));
+      const unique = new Map<string, YearPaper>();
+      for (const p of [...articles, ...mcqPapers]) unique.set(p.id, p);
+      setRows([...unique.values()].sort((a, b) => b.created_at.localeCompare(a.created_at)));
+    };
+    void load().catch(() => { if (on) setRows([]); });
     return () => { on = false; };
   }, [year]);
   const groups = useMemo(() => {
@@ -205,9 +219,9 @@ function BlogPaperCards({ year }: { year: number }) {
             <div className="mb-2 flex items-center gap-3"><h3 className="text-sm font-bold uppercase tracking-wider text-primary">{unit}</h3><div className="h-px flex-1 bg-border" /></div>
             <div className="grid gap-2.5 sm:grid-cols-2">
               {list.map((p) => (
-                <Link key={p.id} to={buildBlogPath(p as any)} className="group flex items-start gap-3 rounded-xl border border-border bg-card p-3.5 transition-colors hover:border-primary/50">
-                  <span className={`mt-0.5 shrink-0 rounded-md px-2 py-1 text-[10px] font-bold uppercase tracking-wide ${p.content_type === "CAT" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : "bg-primary/10 text-primary"}`}>{p.content_type === "CAT" ? "CAT" : "Exam"}</span>
-                  <span className="min-w-0 flex-1"><span className="block text-sm font-semibold leading-snug text-foreground group-hover:text-primary">{p.title}</span>{p.exam_year && <span className="mt-0.5 block text-xs text-muted-foreground">{p.exam_year}</span>}</span>
+                <Link key={p.id} to={p.href} className="group flex items-start gap-3 rounded-xl border border-border bg-card p-3.5 transition-colors hover:border-primary/50">
+                  <span className={`mt-0.5 shrink-0 rounded-md px-2 py-1 text-[10px] font-bold uppercase tracking-wide ${p.source === "mcq" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : p.content_type === "CAT" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : "bg-primary/10 text-primary"}`}>{p.source === "mcq" ? "Past paper" : p.content_type === "CAT" ? "CAT" : "Exam"}</span>
+                  <span className="min-w-0 flex-1"><span className="block text-sm font-semibold leading-snug text-foreground group-hover:text-primary">{p.title}</span><span className="mt-0.5 block text-xs text-muted-foreground">{[p.exam_year, p.question_count ? `${p.question_count} MCQs` : ""].filter(Boolean).join(" · ")}</span></span>
                 </Link>
               ))}
             </div>
