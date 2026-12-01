@@ -158,8 +158,15 @@ export function Paywall({
   const plan: AccessPlan = plans.find((p) => p.id === planId) || {
     id: "semester", label: "Semester pass (3 months)", price: settings.price, internationalPrice: 21, days: 90, download: true,
   };
-  const currency = pricingCountry === "KE" ? "KES" : "USD";
-  const amountForPlan = (p: AccessPlan) => !pricingCountryReady ? 0 : pricingCountry === "KE" ? Number(p.price || settings.price || 150) : Number(p.internationalPrice ?? 21);
+  const detectedPhoneCountry = detectCountry(phone);
+  const resolvedCountry = detectedPhoneCountry === "OTHER" ? "OTHER" : detectedPhoneCountry || countryCode;
+  const selectedMethod = pricingCountry === "KE" && resolvedCountry === "KE" ? paymentMethod : "card";
+  // The selected method determines the currency: card is always USD; Kenyan mobile money is KES.
+  const currency = selectedMethod === "card" ? "USD" : "KES";
+  const requiresPhone = selectedMethod !== "card";
+  const amountForPlan = (p: AccessPlan) => !pricingCountryReady ? 0 : selectedMethod === "card"
+    ? Number(p.internationalPrice ?? 21)
+    : Number(p.price ?? settings.price ?? 150);
   const formatPlanAmount = (p: AccessPlan) => !pricingCountryReady ? "Checking your location…" : currency === "KES"
     ? `KES ${amountForPlan(p).toLocaleString("en-KE")}`
     : "$" + amountForPlan(p).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -210,15 +217,12 @@ export function Paywall({
     if (!user) { setState("error"); setMessage("Please sign in first."); return; }
     if (!pricingCountryReady || !pricingCountry) { setState("error"); setMessage("We are still confirming your country. Please try again in a moment."); return; }
     const digits = phone.replace(/\D/g, "");
-    const detected = detectCountry(phone) || countryCode;
-    if (digits.length < 9) { setState("error"); setMessage("Enter a complete mobile number."); return; }
-    const resolvedCountry = detected === "OTHER" ? "OTHER" : detected;
-    const internationalPhone = phone.trim().startsWith("+") || (countries[resolvedCountry] && digits.startsWith(countries[resolvedCountry].dial))
-      ? digits : (countries[resolvedCountry]?.dial || "") + digits.replace(/^0/, "");
-    if (user) {
+    if (requiresPhone && digits.length < 9) { setState("error"); setMessage("Enter a complete mobile number for mobile-money payment."); return; }
+    const internationalPhone = digits.length < 9 ? "" : (phone.trim().startsWith("+") || (countries[resolvedCountry] && digits.startsWith(countries[resolvedCountry].dial))
+      ? digits : (countries[resolvedCountry]?.dial || "") + digits.replace(/^0/, ""));
+    if (user && internationalPhone) {
       await supabase.auth.updateUser({ data: { payment_phone: internationalPhone, payment_country: resolvedCountry } });
     }
-    const selectedMethod = pricingCountry === "KE" && resolvedCountry === "KE" ? paymentMethod : "card";
     setState("sending"); setMessage("");
     const { data, error } = await supabase.functions.invoke("initiate-paystack", {
       body: {
@@ -359,11 +363,11 @@ export function Paywall({
               <div className="flex items-center justify-between gap-3"><h3 className="text-sm font-semibold text-foreground">Payment details</h3><span className="text-xs text-muted-foreground">Final step</span></div>
               {!user&&!authLoading&&<div className="mt-4 rounded-xl border border-border bg-background p-4"><p className="text-sm font-semibold text-foreground">Sign in to continue</p><p className="mt-1 text-xs leading-5 text-muted-foreground">Your subscription will be linked to your account and available on your other devices.</p><button type="button" onClick={startGoogle} disabled={signingIn} className="mt-4 flex min-h-12 w-full items-center justify-center rounded-lg bg-foreground px-4 py-3 text-sm font-semibold text-background disabled:opacity-60">{signingIn?"Connecting…":"Continue with Google"}</button><button type="button" onClick={()=>{setMode("code");setState("idle");}} className="mt-3 w-full text-center text-xs font-medium text-primary underline underline-offset-4">Already have a pass code?</button></div>}
               <div className={`mt-4 space-y-4 ${!user&&!authLoading?"pointer-events-none opacity-40":""}`}>
-                <div><label htmlFor="pay-phone" className="mb-2 block text-sm font-medium text-foreground">Mobile number</label><div className="flex min-h-12 items-center rounded-lg border border-border bg-background px-3 focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/15"><span className="mr-3 text-lg" aria-hidden="true">{countries[countryCode]?.flag||"🌍"}</span><input id="pay-phone" value={phone} onChange={(e)=>{const next=e.target.value.replace(/[^0-9+ ]/g,"");setPhone(next);const detected=detectCountry(next);if(detected){setCountryCode(detected);if(detected!=="KE")setPaymentMethod("card");else if(paymentMethod==="card")setPaymentMethod("mpesa");}setState("idle");setMessage("");}} inputMode="tel" autoComplete="tel" placeholder={countryCode==="KE"?"07XX XXX XXX or +254…":`+${countries[countryCode]?.dial || ""} mobile number` } className="min-w-0 flex-1 bg-transparent py-3 text-base text-foreground outline-none placeholder:text-muted-foreground/60"/><span className="ml-2 shrink-0 text-xs text-muted-foreground">{countries[countryCode]?.name||"International"}</span></div><p className="mt-2 text-xs leading-5 text-muted-foreground">Enter the number that should receive your payment request.</p></div>
+                <div><label htmlFor="pay-phone" className="mb-2 block text-sm font-medium text-foreground">Mobile number {requiresPhone ? "(required for mobile money)" : "(optional for card)"}</label><div className="flex min-h-12 items-center rounded-lg border border-border bg-background px-3 focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/15"><span className="mr-3 text-lg" aria-hidden="true">{countries[countryCode]?.flag||"🌍"}</span><input id="pay-phone" value={phone} onChange={(e)=>{const next=e.target.value.replace(/[^0-9+ ]/g,"");setPhone(next);const detected=detectCountry(next);if(detected){setCountryCode(detected);if(detected!=="KE")setPaymentMethod("card");else if(paymentMethod==="card")setPaymentMethod("mpesa");}setState("idle");setMessage("");}} inputMode="tel" autoComplete="tel" placeholder={countryCode==="KE"?"07XX XXX XXX or +254…":`+${countries[countryCode]?.dial || ""} mobile number` } className="min-w-0 flex-1 bg-transparent py-3 text-base text-foreground outline-none placeholder:text-muted-foreground/60"/><span className="ml-2 shrink-0 text-xs text-muted-foreground">{countries[countryCode]?.name||"International"}</span></div><p className="mt-2 text-xs leading-5 text-muted-foreground">{requiresPhone ? "Enter the number that should receive your mobile-money payment request." : "Card checkout does not require a mobile number."}</p></div>
                 <div><p className="mb-2 text-sm font-medium text-foreground">Payment method</p>{pricingCountry==="KE" && countryCode==="KE"?<div className="grid grid-cols-3 overflow-hidden rounded-lg border border-border" role="group" aria-label="Payment method">{([["mpesa","M-Pesa"],["airtel","Airtel Money"],["card","Debit / credit card"]] as const).map(([method,title])=><button key={method} type="button" onClick={()=>setPaymentMethod(method)} aria-pressed={paymentMethod===method} className={`min-h-12 border-r border-border px-2 py-3 text-xs font-semibold last:border-r-0 sm:text-sm ${paymentMethod===method?"bg-foreground text-background":"bg-background text-muted-foreground hover:bg-muted/50"}`}>{title}</button>)}</div>:<div className="rounded-lg border border-border bg-muted/30 px-4 py-3"><p className="text-sm font-semibold text-foreground">Debit or credit card</p><p className="mt-1 text-xs text-muted-foreground">Secure card payment.</p></div>}</div>
                 {!paystackEnabled&&<p role="status" className="rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-xs text-amber-700 dark:text-amber-300">Online payments are temporarily unavailable. Please use an existing pass code or try again later.</p>}
-                <button type="button" onClick={startPaystackPayment} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||phone.replace(/\D/g,"").length<9} className="flex min-h-14 w-full items-center justify-center rounded-lg bg-primary px-5 py-4 text-base font-semibold text-primary-foreground transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-50">{busy?(state==="waiting"?"Waiting for payment confirmation…":"Starting payment…"):"Continue to secure payment"}</button>
-                <p className="text-center text-xs leading-5 text-muted-foreground">{paymentMethod==="card"||pricingCountry!=="KE"||countryCode!=="KE"?"You will continue to secure card checkout.":"A payment prompt will be sent to your phone. Approve it using your mobile-money PIN."}</p>
+                <button type="button" onClick={startPaystackPayment} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||(requiresPhone&&phone.replace(/\D/g,"").length<9)} className="flex min-h-14 w-full items-center justify-center rounded-lg bg-primary px-5 py-4 text-base font-semibold text-primary-foreground transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-50">{busy?(state==="waiting"?"Waiting for payment confirmation…":"Starting payment…"):"Continue to secure payment"}</button>
+                <p className="text-center text-xs leading-5 text-muted-foreground">{selectedMethod==="card"?"You will continue to secure card checkout in USD.":"A payment prompt will be sent to your phone. Approve it using your mobile-money PIN."}</p>
               </div>
             </div>
             {busy&&<div className="mt-4 rounded-lg border border-border bg-muted/30 p-4 text-sm text-muted-foreground"><span className="inline-flex items-center gap-2 font-semibold text-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Payment in progress</span><p className="mt-2">Keep this page open while we confirm your payment. Your access will unlock automatically.</p></div>}
