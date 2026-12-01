@@ -244,9 +244,9 @@ export function FullPaperAdmin() {
               {form.instructions && <p className="mt-3 rounded-xl bg-muted/60 p-3 text-sm">{form.instructions}</p>}
             </header>
             {mcqs.questions.length > 0 && <McqSection questions={mcqs.questions} />}
-            {essays.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section B · Essay questions</h2><PaperBody text={toWrittenMarkdown(essays)} onClick={() => {}} /></section>}
-            {saqs.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section C · Short-answer questions</h2><PaperBody text={toWrittenMarkdown(saqs)} onClick={() => {}} /></section>}
-            {laqs.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section D · Long-answer questions</h2><PaperBody text={toWrittenMarkdown(laqs)} onClick={() => {}} /></section>}
+            {essays.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section B · Essay questions</h2><PaperBody text={toWrittenMarkdown(essays)} onClick={() => {}} showSubscribeModal={true} /></section>}
+            {saqs.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section C · Short-answer questions</h2><PaperBody text={toWrittenMarkdown(saqs)} onClick={() => {}} showSubscribeModal={essays.length === 0} /></section>}
+            {laqs.length > 0 && <section className="mt-8"><h2 className="mb-4 font-serif text-2xl font-bold">Section D · Long-answer questions</h2><PaperBody text={toWrittenMarkdown(laqs)} onClick={() => {}} showSubscribeModal={essays.length === 0 && saqs.length === 0} /></section>}
           </div>
         </section>
       )}
@@ -323,7 +323,7 @@ export default function FullPaperPage() {
   }, [slug]);
   if (paper === undefined) return <div className="flex min-h-[50vh] items-center justify-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-5 w-5 animate-spin" /> Loading examination paper…</div>;
   if (!paper) return <main className="mx-auto max-w-3xl px-4 py-16"><Link to="/papers" className="text-sm font-bold text-primary">← Back to past papers</Link><h1 className="mt-5 font-serif text-3xl font-bold">Paper not found</h1></main>;
-  const section = (label: string, items: Written[]) => items.length ? <section className="mt-9"><h2 className="mb-4 font-serif text-2xl font-bold">{label}</h2><PaperBody text={toWrittenMarkdown(items)} onClick={() => {}} /></section> : null;
+  const section = (label: string, items: Written[], showSubscribeModal = false) => items.length ? <section className="mt-9"><h2 className="mb-4 font-serif text-2xl font-bold">{label}</h2><PaperBody text={toWrittenMarkdown(items)} onClick={() => {}} showSubscribeModal={showSubscribeModal} /></section> : null;
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 sm:py-10">
       <Helmet><title>{paper.meta_title || paper.title}</title><meta name="description" content={paper.meta_description || `Complete examination paper with ${paper.mcqs.length} MCQs and written questions with model answers.`} /><link rel="canonical" href={`https://www.ompathstudy.com/papers/${paper.slug}`} /></Helmet>
@@ -337,9 +337,9 @@ export default function FullPaperPage() {
         {paper.introduction && <p className="mt-4 text-sm leading-relaxed">{paper.introduction}</p>}
       </header>
       <McqSection questions={paper.mcqs || []} />
-      {section("Section B · Essay questions", paper.essay_questions || [])}
-      {section("Section C · Short-answer questions", paper.short_answer_questions || [])}
-      {section("Section D · Long-answer questions", paper.long_answer_questions || [])}
+      {section("Section B · Essay questions", paper.essay_questions || [], (paper.essay_questions || []).length > 0)}
+      {section("Section C · Short-answer questions", paper.short_answer_questions || [], !(paper.essay_questions || []).length)}
+      {section("Section D · Long-answer questions", paper.long_answer_questions || [], !(paper.essay_questions || []).length && !(paper.short_answer_questions || []).length)}
       <div className="mt-10 border-t border-border pt-5 text-xs text-muted-foreground">OmpathStudy · Full examination paper · Written model answers are provided for revision.</div>
     </main>
   );
