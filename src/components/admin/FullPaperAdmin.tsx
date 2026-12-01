@@ -10,6 +10,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { parseMcqText } from "@/lib/mcqParse";
 import { parseSaq } from "@/lib/essayPaper";
 import PaperBody from "@/components/PaperBody";
+import { extractFullPaper } from "@/lib/adminWriter";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -53,7 +54,7 @@ function toWrittenMarkdown(questions: Written[]) {
 }
 
 const EMPTY = {
-  title: "", category: "", unit: "", academic_year: "", exam_type: "Main Examination", exam_year: "", exam_date: "",
+  title: "", university: "Mount Kenya University", school: "School of Medicine", category: "", unit: "", academic_year: "", exam_type: "Main Examination", exam_year: "", exam_date: "",
   duration_minutes: "", instructions: "", introduction: "", mcqRaw: "", essayRaw: "", saqRaw: "", laqRaw: "",
 };
 
@@ -62,7 +63,9 @@ export function FullPaperAdmin() {
   const [rows, setRows] = useState<FullPaper[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [aiBusy, setAiBusy] = useState(false);
+  const [extractBusy, setExtractBusy] = useState(false);
+  const [rawPaper, setRawPaper] = useState("");
+  const [extractWarnings, setExtractWarnings] = useState<string[]>([]);
   const [previewOpen, setPreviewOpen] = useState(false);
   const [previewDevice, setPreviewDevice] = useState<"mobile" | "desktop">("desktop");
   const [editingId, setEditingId] = useState<string | null>(null);
@@ -87,7 +90,7 @@ export function FullPaperAdmin() {
     setEditingId(paper.id);
     const toRaw = (items: Written[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
     setForm({
-      ...EMPTY, title: paper.title, category: paper.category || "", unit: paper.unit || "", academic_year: paper.academic_year ? String(paper.academic_year) : "",
+      ...EMPTY, title: paper.title, university: paper.university || "Mount Kenya University", school: paper.school || "School of Medicine", category: paper.category || "", unit: paper.unit || "", academic_year: paper.academic_year ? String(paper.academic_year) : "",
       exam_type: paper.exam_type || "Main Examination", exam_year: paper.exam_year || "",
       exam_date: paper.exam_date || "", duration_minutes: paper.duration_minutes ? String(paper.duration_minutes) : "",
       instructions: paper.instructions || "", introduction: paper.introduction || "",
@@ -100,8 +103,8 @@ export function FullPaperAdmin() {
   const save = async (publish: boolean) => {
     if (!form.title.trim()) { toast({ title: "Enter the paper title first", variant: "destructive" }); return; }
     if (form.academic_year && !/^[1-6]$/.test(form.academic_year.trim())) { toast({ title: "Choose an academic year from 1 to 6", variant: "destructive" }); return; }
-    if (publish && (!mcqs.questions.length || !essays.length || !saqs.length || !laqs.length)) {
-      toast({ title: "This is not a complete paper yet", description: "A published full paper must contain MCQs, essay questions, SAQs and LAQs, each with model answers.", variant: "destructive" });
+    if (publish && (!mcqs.questions.length || !(essays.length + saqs.length + laqs.length))) {
+      toast({ title: "The paper is incomplete", description: "A published full paper needs MCQs and at least one written-question section, with model answers.", variant: "destructive" });
       return;
     }
     if (publish && mcqs.skipped.length) {
@@ -114,7 +117,7 @@ export function FullPaperAdmin() {
       if (duplicate?.id && duplicate.id !== editingId) slug = `${slug}-${form.exam_type.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
       const payload = {
         title: form.title.trim(), slug, category: form.category.trim() || "Uncategorized",
-        university: "Mount Kenya University", school: "School of Medicine", unit: form.unit.trim() || null,
+        university: form.university.trim() || "Mount Kenya University", school: form.school.trim() || "School of Medicine", unit: form.unit.trim() || null,
         exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
         academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
@@ -135,37 +138,35 @@ export function FullPaperAdmin() {
     } finally { setSaving(false); }
   };
 
-  const aiFormatWritten = async () => {
-    if (![form.essayRaw, form.saqRaw, form.laqRaw].some((v) => v.trim())) {
-      toast({ title: "Add written questions first", variant: "destructive" }); return;
-    }
-    setAiBusy(true);
+  const preparePaper = async () => {
+    if (!rawPaper.trim()) { toast({ title: "Paste the complete paper first", variant: "destructive" }); return; }
+    setExtractBusy(true); setExtractWarnings([]);
     try {
-      const fields = [
-        { key: "essayRaw" as const, value: form.essayRaw },
-        { key: "saqRaw" as const, value: form.saqRaw },
-        { key: "laqRaw" as const, value: form.laqRaw },
-      ];
-      const updated = { ...form };
-      let changed = 0;
-      for (const field of fields) {
-        if (!field.value.trim()) continue;
-        const before = parseWritten(field.value);
-        const { data, error } = await supabase.functions.invoke("generate-content", {
-          body: { type: "publish-format", title: form.title, notes: field.value },
-        });
-        if (error || data?.error || !data?.content) continue;
-        const after = parseWritten(String(data.content));
-        if (after.length === before.length && after.every((q) => q.question && q.answer)) {
-          updated[field.key] = String(data.content);
-          changed++;
-        }
-      }
-      setForm(updated);
-      toast({ title: changed ? "AI formatting review complete" : "No safe formatting changes found", description: changed ? `${changed} written section(s) were tidied without changing the number of questions.` : "Your original question text has been preserved." });
+      const data = await extractFullPaper(rawPaper);
+      const toRaw = (items: { question: string; answer: string; marks?: number | null }[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
+      setForm((f) => ({
+        ...f, title: data.title || f.title || "Untitled examination paper",
+        university: data.university || f.university, school: data.school || f.school,
+        category: data.unit_title || f.category, unit: data.unit_code || f.unit,
+        academic_year: data.academic_year ? String(data.academic_year) : f.academic_year,
+        exam_type: data.exam_type || f.exam_type, exam_year: data.exam_year || f.exam_year,
+        exam_date: data.exam_date || f.exam_date,
+        duration_minutes: data.duration_minutes ? String(data.duration_minutes) : f.duration_minutes,
+        instructions: data.instructions || f.instructions, introduction: data.introduction || f.introduction,
+        mcqRaw: JSON.stringify(data.mcqs || [], null, 2),
+        essayRaw: toRaw(data.essay_questions || []), saqRaw: toRaw(data.short_answer_questions || []), laqRaw: toRaw(data.long_answer_questions || []),
+      }));
+      const warnings = [...(data.warnings || [])];
+      if (data.dropped_mcqs) warnings.push(`${data.dropped_mcqs} MCQ(s) could not be parsed into complete question-and-option records; check the original paste.`);
+      if (!data.academic_year) warnings.push("Academic year was not clear. Select the correct year before publishing.");
+      if (!data.unit_title) warnings.push("Unit title was not detected. Confirm the unit/category before publishing.");
+      if (!data.mcqs?.length) warnings.push("No MCQs were extracted.");
+      if (!(data.essay_questions?.length || data.short_answer_questions?.length || data.long_answer_questions?.length)) warnings.push("No written questions were extracted.");
+      setExtractWarnings(warnings); setPreviewOpen(true);
+      toast({ title: "Paper extracted — review before publishing", description: `${data.mcqs?.length || 0} MCQs · ${data.essay_questions?.length || 0} essays · ${data.short_answer_questions?.length || 0} SAQs · ${data.long_answer_questions?.length || 0} LAQs` });
     } catch (error: any) {
-      toast({ title: "AI formatting failed", description: error?.message || "Try again later.", variant: "destructive" });
-    } finally { setAiBusy(false); }
+      toast({ title: "Could not extract the paper", description: error?.message || "Your pasted source has been kept. Try again.", variant: "destructive" });
+    } finally { setExtractBusy(false); }
   };
 
   const remove = async (paper: FullPaper) => {
@@ -185,10 +186,24 @@ export function FullPaperAdmin() {
         <p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">Create one complete examination paper with four distinct sections. MCQs use the practice-bank question structure; written questions use the standard reveal-answer cards.</p>
       </header>
 
-      <div className="rounded-2xl border border-border bg-card p-4 sm:p-6">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="rounded-2xl border border-primary/25 bg-card p-4 sm:p-6">
+        <h3 className="font-serif text-xl font-bold">Paste the complete examination paper</h3>
+        <p className="mt-1 text-sm leading-6 text-muted-foreground">Paste everything together — university heading, MCQs, answer keys, essays, SAQs and LAQs. AI extracts metadata and separates the sections in one request. It does not generate replacement questions.</p>
+        <Textarea value={rawPaper} onChange={(e) => setRawPaper(e.target.value)} rows={18} className="mt-3 font-mono text-xs" placeholder="Paste the complete paper here…"/>
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <Button onClick={preparePaper} disabled={extractBusy || saving || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
+          <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one AI extraction request</span>
+        </div>
+        {extractWarnings.length > 0 && <div className="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3"><p className="text-sm font-bold">Please check these items</p><ul className="mt-1 list-disc space-y-1 pl-5 text-xs leading-relaxed">{extractWarnings.map((w, i) => <li key={i}>{w}</li>)}</ul></div>}
+      </div>
+
+      <details className="rounded-2xl border border-border bg-card p-4 sm:p-6">
+        <summary className="cursor-pointer text-sm font-semibold">Paper details and extracted sections — review or correct before publishing</summary>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <label className="text-sm font-semibold">Paper title<Input value={form.title} onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))} placeholder="e.g. Paediatrics Main Examination 2026" className="mt-1" /></label>
-          <label className="text-sm font-semibold">Unit / category<Input value={form.category} onChange={(e) => setForm((f) => ({ ...f, category: e.target.value }))} placeholder="Paediatrics and Child Health" className="mt-1" /></label>
+          <label className="text-sm font-semibold">University<Input value={form.university} onChange={(e) => setForm((f) => ({ ...f, university: e.target.value }))} placeholder="Mount Kenya University" className="mt-1" /></label>
+          <label className="text-sm font-semibold">School / faculty<Input value={form.school} onChange={(e) => setForm((f) => ({ ...f, school: e.target.value }))} placeholder="School of Medicine" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Unit title / category<Input value={form.category} onChange={(e) => setForm((f) => ({ ...f, category: e.target.value }))} placeholder="Paediatrics and Child Health" className="mt-1" /></label>
           <label className="text-sm font-semibold">Unit code / name<Input value={form.unit} onChange={(e) => setForm((f) => ({ ...f, unit: e.target.value }))} placeholder="MBPE 4300" className="mt-1" /></label>
           <label className="text-sm font-semibold">Academic year (1–6)<Input type="number" min="1" max="6" value={form.academic_year} onChange={(e) => setForm((f) => ({ ...f, academic_year: e.target.value }))} placeholder="4" className="mt-1" /></label>
           <label className="text-sm font-semibold">Exam type<Input value={form.exam_type} onChange={(e) => setForm((f) => ({ ...f, exam_type: e.target.value }))} placeholder="Main Examination / CAT" className="mt-1" /></label>
@@ -198,9 +213,11 @@ export function FullPaperAdmin() {
         </div>
         <label className="mt-4 block text-sm font-semibold">Candidate instructions<Textarea value={form.instructions} onChange={(e) => setForm((f) => ({ ...f, instructions: e.target.value }))} rows={2} placeholder="Answer all questions. Choose the single best answer…" className="mt-1" /></label>
         <label className="mt-4 block text-sm font-semibold">Paper introduction (optional)<Textarea value={form.introduction} onChange={(e) => setForm((f) => ({ ...f, introduction: e.target.value }))} rows={2} placeholder="Institutional heading, course details, or introductory notes…" className="mt-1" /></label>
-      </div>
+      </details>
 
-      <div className="grid gap-4 xl:grid-cols-2">
+      <details className="rounded-2xl border border-border bg-card p-4 sm:p-6">
+        <summary className="cursor-pointer text-sm font-semibold">Advanced section corrections (optional)</summary>
+        <div className="mt-4 grid gap-4 xl:grid-cols-2">
         <section className="rounded-2xl border border-border bg-card p-4">
           <div className="flex items-center justify-between gap-2"><h3 className="font-serif text-lg font-bold">1. MCQs</h3><span className="text-xs font-bold text-muted-foreground">{mcqs.questions.length} parsed</span></div>
           <p className="mt-1 text-xs text-muted-foreground">Paste MCQ JSON or numbered questions with four options and an answer key.</p>
@@ -222,13 +239,13 @@ export function FullPaperAdmin() {
           <p className="mt-1 text-xs text-muted-foreground">Long structured answers are displayed in the same expandable cards as the reference page.</p>
           <Textarea value={form.laqRaw} onChange={(e) => setForm((f) => ({ ...f, laqRaw: e.target.value }))} rows={12} className="mt-3 font-mono text-xs" placeholder={'## Question 1. Discuss the management of …\n\n### Model answer\n\n### Initial assessment\n- …'} />
         </section>
-      </div>
+        </div>
+      </details>
 
       <div className="flex flex-wrap gap-2">
         <Button variant="outline" onClick={() => setPreviewOpen((v) => !v)}><Eye className="mr-2 h-4 w-4" />{previewOpen ? "Hide preview" : "Preview paper"}</Button>
-        <Button variant="outline" onClick={aiFormatWritten} disabled={aiBusy || saving}><Sparkles className="mr-2 h-4 w-4" />{aiBusy ? "AI checking format…" : "AI format written sections"}</Button>
-        <Button variant="outline" onClick={() => save(false)} disabled={saving || aiBusy}><Save className="mr-2 h-4 w-4" />Save draft</Button>
-        <Button onClick={() => save(true)} disabled={saving || aiBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
+        <Button variant="outline" onClick={() => save(false)} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />Save draft</Button>
+        <Button onClick={() => save(true)} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
         <Button variant="ghost" onClick={reset} disabled={saving}><RotateCcw className="mr-2 h-4 w-4" />Clear form</Button>
       </div>
 
@@ -240,7 +257,7 @@ export function FullPaperAdmin() {
           </div>
           <div className={previewDevice === "mobile" ? "mx-auto max-w-[390px] overflow-hidden rounded-2xl border border-border bg-background p-3" : "w-full rounded-2xl border border-border bg-background p-5 sm:p-7"}>
             <header className="rounded-2xl border border-border bg-card p-4 sm:p-6">
-              <p className="text-[10px] font-bold uppercase tracking-widest text-primary">Mount Kenya University · School of Medicine</p>
+              <p className="text-[10px] font-bold uppercase tracking-widest text-primary">{form.university || "Mount Kenya University"} · {form.school || "School of Medicine"}</p>
               <h2 className="mt-2 font-serif text-xl font-bold leading-tight sm:text-3xl">{form.title || "Untitled examination paper"}</h2>
               <p className="mt-2 text-xs text-muted-foreground">{[form.academic_year ? `Year ${form.academic_year}` : null, form.unit, form.category, form.exam_type, form.exam_year, form.exam_date].filter(Boolean).join(" · ")}</p>
               {form.instructions && <p className="mt-3 rounded-xl bg-muted/60 p-3 text-sm">{form.instructions}</p>}

@@ -173,3 +173,22 @@ export const seoChecks = (d: NoteDraft) => [
   { ok: d.tags.length >= 3, label: `${d.tags.length} tags` },
   { ok: Boolean(d.category), label: d.category ? d.category : "No category yet" },
 ];
+
+
+export interface ExtractedFullPaper {
+  title: string; university: string; school: string; unit_code: string; unit_title: string;
+  academic_year: number | null; exam_type: string; exam_year: string; exam_date: string;
+  duration_minutes: number | null; instructions: string; introduction: string;
+  mcqs: { question: string; options: string[]; correct_answer: number; explanation: string }[];
+  essay_questions: { question: string; answer: string; marks: number | null }[];
+  short_answer_questions: { question: string; answer: string; marks: number | null }[];
+  long_answer_questions: { question: string; answer: string; marks: number | null }[];
+  warnings: string[]; dropped_mcqs?: number;
+}
+
+/** One AI request extracts a pasted complete paper; it preserves source questions rather than regenerating them. */
+export async function extractFullPaper(text: string): Promise<ExtractedFullPaper> {
+  if (text.trim().length < 80) throw new Error("Paste the full examination paper first.");
+  if (text.length > 60000) throw new Error("This paste is over 60,000 characters. Split it into separate papers or remove duplicated scan text.");
+  return call<ExtractedFullPaper>({ mode: "full_paper", text });
+}
