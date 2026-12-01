@@ -138,6 +138,25 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
+      if (publish) {
+        const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
+        if (selectedDestinations.includes("mcq_library") && mcqs.questions.length) {
+          const bankPayload = {
+            title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
+            questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
+            access_password: "", is_raw: false, source_type: "full_paper_projection", source_reference: query.data.id,
+            exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
+            unit: form.unit.trim() || null, publication_destinations: ["mcq_library"],
+          };
+          const bankWrite = linkedBank?.id
+            ? await (supabase as any).from("mcq_sets").update(bankPayload).eq("id", linkedBank.id)
+            : await (supabase as any).from("mcq_sets").insert(bankPayload);
+          if (bankWrite.error) throw bankWrite.error;
+        } else if (linkedBank?.id) {
+          const { error: hideError } = await (supabase as any).from("mcq_sets").update({ published: false, deleted_at: new Date().toISOString() }).eq("id", linkedBank.id);
+          if (hideError) throw hideError;
+        }
+      }
       toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /papers/${query.data.slug}` : "You can continue editing this paper." });
       reset();
       await refresh();
