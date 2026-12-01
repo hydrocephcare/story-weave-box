@@ -172,13 +172,6 @@ export function FullPaperAdmin() {
     else { toast({ title: "Moved to recycle bin" }); await refresh(); }
   };
 
-  const writtenPreview = (label: string, items: Written[]) => items.length ? (
-    <section className="mt-6">
-      <h3 className="mb-3 font-serif text-xl font-bold">{label} <span className="text-sm font-sans font-medium text-muted-foreground">({items.length})</span></h3>
-      <PaperBody text={toWrittenMarkdown(label, items)} onClick={() => {}} />
-    </section>
-  ) : null;
-
   if (loading) return <div className="flex items-center gap-2 py-10 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading full papers…</div>;
 
   return (
