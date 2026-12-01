@@ -93,7 +93,7 @@ export function FullPaperAdmin() {
     setLoading(false);
   };
   useEffect(() => { void refresh(); }, []);
-  useEffect(() => { try { localStorage.setItem("ompath-paper-paste-queue", JSON.stringify(pasteQueue)); } catch { /* queue remains usable for this session if storage is unavailable */ } }, [pasteQueue]);
+  useEffect(() => { try { window.localStorage.setItem("ompath-paper-paste-queue", JSON.stringify(pasteQueue)); } catch { /* queue remains usable for this session if storage is unavailable */ } }, [pasteQueue]);
 
   const reset = () => { setEditingId(null); setForm(EMPTY); setPreviewOpen(false); };
 
