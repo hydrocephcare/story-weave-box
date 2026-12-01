@@ -50,7 +50,7 @@ describe("subscription prompt over the AI panel", () => {
     expect(annual.getAttribute("aria-checked")).toBe("false");
     fireEvent.click(annual);
     expect(annual.getAttribute("aria-checked")).toBe("true");
-    expect(screen.getByText("Questions and full answer keys")).toBeTruthy();
-    expect(screen.getByText("Explanations and study resources")).toBeTruthy();
+    expect(screen.getByText("MCQ banks, answer keys, worked explanations and revision questions.")).toBeTruthy();
+    expect(screen.getByText("Medical notes, topic guides, clinical cases and structured learning resources.")).toBeTruthy();
   });
 });
