@@ -200,7 +200,7 @@ export default function EssayStudy() {
             <FileText className="h-5 w-5 text-accent" /> Long Answer Questions ({essay.long_answer_questions.length})
           </h2>
           <PaperBody
-            text={essay.long_answer_questions.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n")}
+            text={essay.long_answer_questions.map((q, i) => `## Question ${i + 1}. ${String(q.question).replace(/\\n/g, " ")}\n\n### Model answer\n\n${q.answer}`).join("\n\n")}
             onClick={() => {}}
           />
         </div>
