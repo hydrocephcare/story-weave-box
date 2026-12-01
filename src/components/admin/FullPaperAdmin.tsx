@@ -18,6 +18,7 @@ import { PublicationDestinationDialog, type PublicationDestination } from "@/com
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
+type QueuedPaper = { id: string; label: string; text: string; addedAt: number };
 type FullPaper = {
   id: string; title: string; slug: string; category: string; university: string; school: string;
   unit: string | null; academic_year: number | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
@@ -69,6 +70,8 @@ export function FullPaperAdmin() {
   const [saving, setSaving] = useState(false);
   const [extractBusy, setExtractBusy] = useState(false);
   const [rawPaper, setRawPaper] = useState("");
+  const [pasteQueue, setPasteQueue] = useState<QueuedPaper[]>(() => { try { return JSON.parse(localStorage.getItem("ompath-paper-paste-queue") || "[]"); } catch { return []; } });
+  const [activeQueueId, setActiveQueueId] = useState<string | null>(null);
   const [extractWarnings, setExtractWarnings] = useState<string[]>([]);
   const [previewOpen, setPreviewOpen] = useState(false);
   const [previewDevice, setPreviewDevice] = useState<"mobile" | "desktop">("desktop");
@@ -89,6 +92,7 @@ export function FullPaperAdmin() {
     setLoading(false);
   };
   useEffect(() => { void refresh(); }, []);
+  useEffect(() => { try { localStorage.setItem("ompath-paper-paste-queue", JSON.stringify(pasteQueue)); } catch { /* queue remains usable for this session if storage is unavailable */ } }, [pasteQueue]);
 
   const reset = () => { setEditingId(null); setForm(EMPTY); setPreviewOpen(false); };
 
@@ -155,17 +159,22 @@ export function FullPaperAdmin() {
       }
       toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /papers/${query.data.slug}` : "You can continue editing this paper." });
       reset();
+      if (publish && activeQueueId) {
+        setPasteQueue((queue) => queue.filter((item) => item.id !== activeQueueId));
+        setActiveQueueId(null);
+        setRawPaper("");
+      }
       await refresh();
     } catch (error: any) {
       toast({ title: "Save failed", description: error?.message || "Could not save this paper.", variant: "destructive" });
     } finally { setSaving(false); }
   };
 
-  const preparePaper = async () => {
-    if (!rawPaper.trim()) { toast({ title: "Paste the complete paper first", variant: "destructive" }); return; }
+  const preparePaper = async (sourceText = rawPaper) => {
+    if (!sourceText.trim()) { toast({ title: "Paste the complete paper first", variant: "destructive" }); return; }
     setExtractBusy(true); setExtractWarnings([]);
     try {
-      const data = await extractFullPaper(rawPaper);
+      const data = await extractFullPaper(sourceText);
       const toRaw = (items: { question: string; answer: string; marks?: number | null }[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
       setForm((f) => ({
         ...f, title: data.title || f.title || "Untitled examination paper",
@@ -192,6 +201,27 @@ export function FullPaperAdmin() {
     } finally { setExtractBusy(false); }
   };
 
+  const addPasteToQueue = () => {
+    const text = rawPaper.trim();
+    if (text.length < 80) { toast({ title: "Paste a complete paper first", description: "Each queued paper needs at least 80 characters.", variant: "destructive" }); return; }
+    const firstLine = text.split("\\n").map((line) => line.trim()).find(Boolean) || "Untitled paper";
+    const label = firstLine.replace(/^#+\\s*/, "").slice(0, 72);
+    setPasteQueue((queue) => [...queue, { id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, label, text, addedAt: Date.now() }]);
+    setRawPaper("");
+    toast({ title: "Added to publishing queue", description: "The source text is saved in this browser. Add another paper or prepare the next one." });
+  };
+
+  const prepareNextQueuedPaper = () => {
+    if (activeQueueId) { toast({ title: "Finish the current queued paper first", description: "Publish it or save it as a draft before moving to the next item." }); return; }
+    const next = pasteQueue[0];
+    if (!next) { toast({ title: "The publishing queue is empty" }); return; }
+    setActiveQueueId(next.id);
+    setRawPaper(next.text);
+    setExtractWarnings([]);
+    setForm(EMPTY);
+    void preparePaper(next.text);
+  };
+
   const remove = async (paper: FullPaper) => {
     if (!window.confirm(`Move “${paper.title}” to the recycle bin?`)) return;
     const { error } = await supabase.from("full_papers").update({ deleted_at: new Date().toISOString(), published: false }).eq("id", paper.id);
@@ -214,8 +244,17 @@ export function FullPaperAdmin() {
         <p className="mt-1 text-sm leading-6 text-muted-foreground">Paste everything together — university heading, MCQs, answer keys, essays, SAQs and LAQs. AI extracts metadata and separates the sections in one request. It does not generate replacement questions.</p>
         <Textarea value={rawPaper} onChange={(e) => setRawPaper(e.target.value)} rows={18} className="mt-3 font-mono text-xs" placeholder="Paste the complete paper here…"/>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <Button onClick={preparePaper} disabled={extractBusy || saving || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
-          <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one AI extraction request</span>
+          <Button onClick={() => void preparePaper()} disabled={extractBusy || saving || rawPaper.trim().length < 80}><Sparkles className="mr-2 h-4 w-4"/>{extractBusy ? "Extracting paper…" : "Extract paper with AI"}</Button>
+          <Button type="button" variant="outline" onClick={addPasteToQueue} disabled={extractBusy || saving || rawPaper.trim().length < 80}>Add paste to queue</Button>
+          <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one extraction request per paper</span>
+        </div>
+        <div className="mt-4 rounded-xl border border-border bg-background p-3 sm:p-4">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div><p className="text-sm font-semibold">Publishing queue <span className="ml-1 rounded-full bg-muted px-2 py-0.5 text-xs">{pasteQueue.length}</span></p><p className="text-xs text-muted-foreground">Queue several papers, prepare them one at a time, review, then publish. The queue survives a page refresh on this browser.</p></div>
+            <Button size="sm" onClick={prepareNextQueuedPaper} disabled={!pasteQueue.length || Boolean(activeQueueId) || extractBusy || saving}><Sparkles className="mr-2 h-4 w-4"/>Prepare next paper</Button>
+          </div>
+          {activeQueueId && <p className="mt-3 rounded-lg bg-primary/5 px-3 py-2 text-xs font-medium text-primary">Currently reviewing a queued paper. Publish it to automatically remove it from the queue before preparing the next.</p>}
+          {pasteQueue.length > 0 && <ol className="mt-3 divide-y divide-border">{pasteQueue.map((item, index) => <li key={item.id} className="flex items-center gap-3 py-2"><span className="w-6 shrink-0 text-xs tabular-nums text-muted-foreground">{index + 1}.</span><span className="min-w-0 flex-1 truncate text-sm">{item.label}</span><span className="shrink-0 text-[11px] text-muted-foreground">{activeQueueId === item.id ? "In review" : "Waiting"}</span><Button size="sm" variant="ghost" disabled={activeQueueId === item.id} onClick={() => setPasteQueue((queue) => queue.filter((entry) => entry.id !== item.id))}>Remove</Button></li>)}</ol>}
         </div>
         {extractWarnings.length > 0 && <div className="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3"><p className="text-sm font-bold">Please check these items</p><ul className="mt-1 list-disc space-y-1 pl-5 text-xs leading-relaxed">{extractWarnings.map((w, i) => <li key={i}>{w}</li>)}</ul></div>}
         {extractWarnings.some((w) => w.includes("Academic year")) && <label className="mt-4 block max-w-xs text-sm font-semibold">Which academic year should this paper appear under?
