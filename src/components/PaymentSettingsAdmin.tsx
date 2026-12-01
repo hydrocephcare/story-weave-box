@@ -24,17 +24,17 @@ export default function PaymentSettingsAdmin() {
   const [paystackEnabled, setPaystackEnabled] = useState(false);
   const subsOn = useSubscriptionMode();
   const [switching, setSwitching] = useState(false);
-  const [savingPaystack, setSavingPaystack] = useState(false);
-  const togglePaystack = async (enabled: boolean) => {
-    setSavingPaystack(true);
+  const [hostedCheckoutEnabled, setHostedCheckoutEnabled] = useState(false);
+  const [savingHostedCheckout, setSavingHostedCheckout] = useState(false);
+  const toggleHostedCheckout = async (enabled: boolean) => {
+    setSavingHostedCheckout(true);
     try {
-      await saveSetting("paystack_enabled", enabled ? "true" : "false");
-      setPaystackEnabled(enabled);
-      await loadPaymentSettings(true);
-      toast({ title: enabled ? "Paystack checkout enabled" : "Paystack checkout disabled", description: enabled ? "The payment option is now visible to readers." : "The payment option is hidden. Pass-code redemption remains available." });
+      await saveSetting("paystack_hosted_checkout_enabled", enabled ? "true" : "false");
+      setHostedCheckoutEnabled(enabled);
+      toast({ title: enabled ? "Paystack redirect button enabled" : "Paystack redirect button hidden", description: enabled ? "The separate Paystack checkout button is now visible." : "The separate Paystack checkout button is hidden. The normal on-page payment options remain available." });
     } catch (e) {
-      toast({ title: "Could not update Paystack", description: e instanceof Error ? e.message : "Please try again.", variant: "destructive" });
-    } finally { setSavingPaystack(false); }
+      toast({ title: "Could not update the redirect button", description: e instanceof Error ? e.message : "Please try again.", variant: "destructive" });
+    } finally { setSavingHostedCheckout(false); }
   };
   const [aiDaily, setAiDaily] = useState("8");
   const [noteWeekly, setNoteWeekly] = useState("2");
@@ -64,6 +64,7 @@ export default function PaymentSettingsAdmin() {
       getSetting("redacted_names"),
       getSetting("show_content_counts"),
       getSetting("paystack_enabled"),
+      getSetting("paystack_hosted_checkout_enabled"),
       getSetting("free_ompath_ai_daily"),
       getSetting("free_ai_note_generation_weekly"),
       getSetting("free_ai_flashcard_generation_weekly"),
@@ -71,7 +72,7 @@ export default function PaymentSettingsAdmin() {
       getSetting("free_ai_essay_generation_weekly"),
       getSetting("free_ai_picture_questions_daily"),
       getSetting("free_topic_page_generation_weekly"),
-     ]).then(([p, rp, r, d, pl, fv, gsv, rn, sc, pe, ad, nw, fw, mw, ew, pd, tw]) => {
+     ]).then(([p, rp, r, d, pl, fv, gsv, rn, sc, pe, hosted, ad, nw, fw, mw, ew, pd, tw]) => {
       setPrice(p || "0");
       setRevealPrice(rp === "" ? "5" : (rp || "5"));
       setRatio(r || "0.25");
@@ -81,6 +82,7 @@ export default function PaymentSettingsAdmin() {
       setRedacted((rn ?? "").trim() || DEFAULT_SITE_SETTINGS.redactedNames.join(", "));
       setShowCounts(sc === "true");
       setPaystackEnabled(pe === "true");
+      setHostedCheckoutEnabled(hosted === "true");
       setAiDaily(ad || "8"); setNoteWeekly(nw || "2"); setFlashWeekly(fw || "2");
       setMcqWeekly(mw || "2"); setEssayWeekly(ew || "2"); setPictureDaily(pd || "15"); setTopicWeekly(tw || "1");
       try {
@@ -171,11 +173,25 @@ export default function PaymentSettingsAdmin() {
             <p className="mt-1 text-xs leading-relaxed text-muted-foreground">Master switch for Paystack checkout on OmpathStudy. When off, new card, M-Pesa and Airtel payments are blocked. Existing OneKitty and PalPlus integrations are unaffected.</p>
           </div>
           <label className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-foreground">
-            <input type="checkbox" checked={paystackEnabled} disabled={savingPaystack} onChange={(e) => void togglePaystack(e.target.checked)} className="h-4 w-4 accent-primary" />
-            {savingPaystack ? "Saving…" : paystackEnabled ? "Active" : "Inactive"}
+            <input type="checkbox" checked={paystackEnabled} onChange={(e) => setPaystackEnabled(e.target.checked)} className="h-4 w-4 accent-primary" />
+            {paystackEnabled ? "Active" : "Inactive"}
           </label>
         </div>
-        <p className="mt-2 text-[11px] text-muted-foreground">This switch saves immediately. OFF hides all Paystack checkout options from readers and blocks new payment requests; ON restores them. Existing pass-code redemption and previously issued passes remain available.</p>
+        <p className="mt-2 text-[11px] text-muted-foreground">Save settings below to apply the change. The server also checks this setting before accepting a payment request.</p>
+      </div>
+
+      <div className="rounded-xl border border-border bg-card p-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-sm font-bold text-foreground">Separate Paystack redirect button</p>
+            <p className="mt-1 text-xs leading-relaxed text-muted-foreground">Controls only the “Pay with Paystack” button that sends readers to a separate Paystack page. Turning this off does not affect the normal on-page M-Pesa, Airtel or card payment options.</p>
+          </div>
+          <label className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-foreground">
+            <input type="checkbox" checked={hostedCheckoutEnabled} disabled={savingHostedCheckout} onChange={(e) => void toggleHostedCheckout(e.target.checked)} className="h-4 w-4 accent-primary" />
+            {savingHostedCheckout ? "Saving…" : hostedCheckoutEnabled ? "Visible" : "Hidden"}
+          </label>
+        </div>
+        <p className="mt-2 text-[11px] text-muted-foreground">This switch saves immediately. Default: hidden.</p>
       </div>
 
       <div className="rounded-xl border border-border bg-card p-5">
