@@ -30,7 +30,7 @@ function AnswerReveal({ html, onClick }: { html: string; onClick: React.MouseEve
         {!locked && <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />}
       </button>
       {/* The answer is only put on the page once a subscriber opens it. */}
-      {open && !locked && <div className="note-body paper-body mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3" onClick={onClick} dangerouslySetInnerHTML={{ __html: html }} />}
+      {open && !locked && <div className="note-body mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-[15px] leading-7" onClick={onClick} dangerouslySetInnerHTML={{ __html: html }} />}
     </div>
   );
 }
