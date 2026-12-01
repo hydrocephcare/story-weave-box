@@ -196,7 +196,7 @@ function BlogPaperCards({ year }: { year: number }) {
       const articles: YearPaper[] = ((articleResult.data ?? []) as Omit<YearPaper, "href" | "source">[]).map((p) => ({ ...p, href: buildBlogPath(p as any), source: "article" }));
       const mcqPapers: YearPaper[] = ((examResult.data ?? []) as ExamCatalogPaper[])
         .filter((p) => p.kind === "past_paper" && p.category.toLowerCase().startsWith(`year ${year}:`) && p.question_count > 0)
-        .map((p) => ({ id: p.id, title: p.title, slug: p.slug, category: p.category, content_type: "Past Paper", exam_year: p.exam_year, created_at: p.created_at, href: `/exams/${(p.slug || "").trim() || p.id}/start`, question_count: p.question_count, source: "mcq" }));
+        .map((p) => ({ id: p.id, title: p.title, slug: p.slug, category: p.category, content_type: "Past Paper", exam_year: p.exam_year, created_at: p.created_at, href: `/mcqs/${(p.slug || "").trim() || p.id}?view=mcq`, question_count: p.question_count, source: "mcq" }));
       const unique = new Map<string, YearPaper>();
       for (const p of [...articles, ...mcqPapers]) unique.set(p.id, p);
       setRows([...unique.values()].sort((a, b) => b.created_at.localeCompare(a.created_at)));
