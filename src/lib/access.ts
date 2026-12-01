@@ -10,6 +10,9 @@ export interface AccessPlan {
   price: number;
   /** USD price charged to visitors outside Kenya. */
   internationalPrice?: number;
+  /** Configurable duration; days remains for compatibility with older plans. */
+  durationValue?: number;
+  durationUnit?: "minutes" | "hours" | "days" | "weeks" | "months" | "years";
   days: number;
   download?: boolean;
 }
@@ -26,7 +29,7 @@ export interface PaymentSettings {
 }
 
 export const DEFAULT_PLANS: AccessPlan[] = [
-  { id: "annual", label: "Annual subscription (12 months)", price: 150, internationalPrice: 21, days: 365, download: true },
+  { id: "annual", label: "Annual subscription (12 months)", price: 150, internationalPrice: 21, durationValue: 1, durationUnit: "years", days: 365, download: true },
 ];
 
 export const DEFAULT_SETTINGS: PaymentSettings = {
