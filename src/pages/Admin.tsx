@@ -419,28 +419,26 @@ export default function Admin() {
   };
 
   const handlePublishAll = async () => {
-    setLoading(true);
-    try {
-      const cat = batchCategory || category || "Uncategorized";
-      const saves: Promise<any>[] = [];
-      if (batchArticle) saves.push(saveArticle({ title: batchArticle.title, content: batchArticle.content, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
-      if (batchCards) saves.push(saveFlashcardSet({ title: buildSetTitle("Flashcards", batchTitle || notes, cat), cards: batchCards, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
-      if (batchMcqs) {
-        const title = buildSetTitle("MCQ", batchTitle || notes, cat);
-        requestPublication("Where should the generated MCQs be published?", async (destinations) => {
-          saves.push(saveMcqSet({ title, questions: batchMcqs, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat, access_password: "", publication_destinations: destinations }));
-          await Promise.all(saves);
-          toast({ title: "Generated content published" });
-          setBatchArticle(null); setBatchCards(null); setBatchMcqs(null); setNotes(""); setCategory("");
-        });
-        return;
-      }
-      await Promise.all(saves);
-      toast({ title: "All content published!" });
-      setBatchArticle(null); setBatchCards(null); setBatchMcqs(null); setNotes(""); setCategory("");
-    } catch (err: any) {
-      toast({ title: "Error", description: err.message, variant: "destructive" });
-    } finally { setLoading(false); }
+    const cat = batchCategory || category || "Uncategorized";
+    const publish = async (destinations?: PublicationDestination[]) => {
+      setLoading(true);
+      try {
+        const saves: Promise<any>[] = [];
+        if (batchArticle) saves.push(saveArticle({ title: batchArticle.title, content: batchArticle.content, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
+        if (batchCards) saves.push(saveFlashcardSet({ title: buildSetTitle("Flashcards", batchTitle || notes, cat), cards: batchCards, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat }));
+        if (batchMcqs) saves.push(saveMcqSet({ title: buildSetTitle("MCQ", batchTitle || notes, cat), questions: batchMcqs, created_at: new Date().toISOString(), published: true, original_notes: notes, category: cat, access_password: "", publication_destinations: destinations || ["mcq_library"] }));
+        await Promise.all(saves);
+        toast({ title: "All content published!" });
+        setBatchArticle(null); setBatchCards(null); setBatchMcqs(null); setNotes(""); setCategory("");
+      } catch (err: any) {
+        toast({ title: "Error", description: err.message, variant: "destructive" });
+      } finally { setLoading(false); }
+    };
+    if (batchMcqs) {
+      requestPublication("Where should the generated MCQs be published?", async (destinations) => publish(destinations));
+      return;
+    }
+    await publish();
   };
 
   const handleSave = async (publish: boolean) => {
