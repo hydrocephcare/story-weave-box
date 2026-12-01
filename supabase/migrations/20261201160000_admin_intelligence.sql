@@ -132,6 +132,12 @@ BEGIN
   IF NOT public.has_role(auth.uid(),'admin') THEN RAISE EXCEPTION 'admin only'; END IF;
   SELECT jsonb_build_object(
     'since',since_day,
+    'totals',jsonb_build_object(
+      'pageViews',(SELECT coalesce(sum(views),0) FROM public.site_page_daily WHERE day>=since_day),
+      'searches',(SELECT coalesce(sum(searches),0) FROM public.site_search_daily WHERE day>=since_day),
+      'activeStudents',(SELECT count(DISTINCT user_id) FROM public.site_user_activity_daily WHERE day>=since_day),
+      'navClicks',(SELECT coalesce(sum(clicks),0) FROM public.site_navigation_daily WHERE day>=since_day)
+    ),
     'topPages',(SELECT coalesce(jsonb_agg(to_jsonb(x)),'[]'::jsonb) FROM (
       SELECT path,sum(views)::bigint views FROM public.site_page_daily WHERE day>=since_day GROUP BY path ORDER BY views DESC LIMIT 100
     ) x),
