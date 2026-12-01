@@ -1,567 +1,217 @@
 {
  "medical": true,
+ "clinicalScope": "Peripheral neuropathy in adults presenting to low‑resource East African hospitals, focusing on common metabolic, infectious, toxic and inflammatory causes.",
  "title": "Peripheral Neuropathy",
  "subject": "Medicine",
- "summary": "Peripheral neuropathy is damage to peripheral nerves causing sensory, motor and autonomic deficits. Diagnosis relies on history, focused exam and targeted investigations, especially where resources are limited.",
+ "summary": "Peripheral neuropathy is damage to the nerves outside the brain and spinal cord, causing numbness, tingling, weakness and sometimes autonomic problems. In East African district hospitals the most frequent triggers are diabetes, HIV, isoniazid therapy and alcohol‑related malnutrition.",
  "aka": [
-  "Peripheral nerve disease",
-  "Polyneuropathy"
+  "Peripheral nerve disease"
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Peripheral neuropathy refers to dysfunction of peripheral nerves beyond the spinal cord, presenting with sensory loss, pain, weakness or autonomic change. Diagnosis requires a compatible clinical picture and exclusion of mimics.",
+   "h": "Definition and epidemiology",
+   "p": "Peripheral neuropathy (PN) denotes any disorder of the peripheral nervous system that impairs sensory, motor or autonomic fibers. In sub‑Saharan Africa prevalence estimates range from 5‑10 % in the general adult population, rising to >30 % among people with diabetes or HIV. The condition is a leading cause of disability because it predisposes to foot ulceration, falls and chronic pain.",
    "b": [
-    "Distinguish distal symmetric polyneuropathy from mononeuritis multiplex.",
-    "Identify length‑dependent pattern (feet before hands)."
+    "Distal symmetric polyneuropathy (DSP) – length‑dependent loss starting in the feet.",
+    "Mononeuritis multiplex – asymmetric, often painful, nerve‑by‑nerve involvement.",
+    "Small‑fiber neuropathy – predominant pain with normal routine nerve studies.",
+    "Autonomic neuropathy – orthostatic hypotension, gastroparesis, sudomotor loss."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by symptom burden and functional impact, often using the Toronto Clinical Scoring System (0‑19). Staging guides urgency of treatment.",
+   "h": "Causes and risk factors, most likely first",
+   "p": "In low‑resource settings the hierarchy of aetiologies reflects disease burden and drug exposure. Diabetes mellitus is the single most common cause worldwide and in East Africa. HIV infection (direct viral injury or antiretroviral toxicity) follows, then isoniazid prophylaxis or treatment without pyridoxine. Chronic alcohol misuse, nutritional deficiencies (B‑vitamins), and endemic infections (malaria‑related vasculitis, schistosomiasis) complete the list.",
    "b": [
-    "Mild: score ≤5, minimal functional loss.",
-    "Moderate: score 6‑12, gait disturbance or daily activity limitation.",
-    "Severe: score >12, profound weakness or autonomic failure."
+    "Diabetes mellitus – hyperglycaemia‑induced axonal degeneration.",
+    "HIV infection / antiretroviral neurotoxicity – especially stavudine, didanosine.",
+    "Isoniazid therapy without pyridoxine – pyridoxine‑dependent enzyme inhibition.",
+    "Alcohol excess – thiamine deficiency and direct toxic effect.",
+    "Nutritional B‑vitamin deficiency – folate, B12, B6.",
+    "Infectious vasculitis – malaria, schistosomiasis, syphilis."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common etiologies are infectious, metabolic and drug‑related.",
+   "h": "How it develops (pathophysiology)",
+   "p": "Hyperglycaemia triggers polyol pathway flux, oxidative stress and advanced glycation end‑products, damaging axonal mitochondria and myelin. HIV proteins (gp120, Tat) provoke inflammatory cytokines that injure Schwann cells. Isoniazid forms a hydrazine that depletes pyridoxal‑5‑phosphate, a co‑factor for neurotransmitter synthesis, leading to axonal degeneration. Alcohol and B‑vitamin deficits impair myelin synthesis. Vascular inflammation from malaria or schistosomiasis produces ischemic nerve injury.",
    "b": [
-    "Diabetes mellitus – leading cause worldwide.",
-    "HIV infection and antiretroviral neurotoxicity.",
-    "Isoniazid therapy – pyridoxine deficiency.",
-    "Alcohol excess – nutritional deficiency.",
-    "Malaria or schistosomiasis‑related vasculitis (rare).",
-    "Herbal remedies containing neurotoxic compounds."
+    "Axonal degeneration – loss of transport proteins, distal ‘dying‑back’ pattern.",
+    "Demyelination – segmental loss of myelin sheath, slowing conduction.",
+    "Inflammatory infiltration – perivascular lymphocytes in vasculitic neuropathy.",
+    "Metabolic failure – ATP depletion, calcium overload, oxidative injury."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Patients usually report a gradual, symmetric numbness and tingling that starts in the toes and ascends. Pain may be burning or electric. Weakness, foot drop, and autonomic signs (dry skin, orthostatic hypotension) can appear later.",
+   "p": "Patients usually report a symmetric “stocking‑glove” tingling that began in the toes and progressed proximally. Sensory loss follows a length‑dependent gradient; vibration and proprioception are lost early, pin‑prick later. Reflexes (ankle, then knee) diminish. Motor weakness may appear after months, starting with foot dorsiflexion (foot drop). Autonomic signs include orthostatic dizziness, dry skin, and urinary retention. In mononeuritis multiplex, pain and weakness are patchy, affecting individual nerves.",
    "b": [
-    "Positive sensory symptoms (paresthesia, dysesthesia).",
-    "Loss of vibration and pin‑prick in a stocking‑glove distribution.",
-    "Reduced ankle reflexes early; later may involve knee reflexes.",
-    "Motor weakness progressing proximally."
+    "Paresthesia – burning, “pins‑and‑needles” in feet then hands.",
+    "Loss of sensation – vibration, pin‑prick, temperature.",
+    "Reduced deep tendon reflexes – first ankle, then knee.",
+    "Motor weakness – foot dorsiflexion, then proximal muscles.",
+    "Autonomic dysfunction – orthostatic hypotension, anhidrosis."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "When a test is unavailable, rely on clinical clues (e.g., diabetic history, HIV risk factors) and treat empirically while arranging referral.",
+   "h": "Bedside: history and how to examine",
+   "p": "A focused history asks about diabetes control, HIV status, recent TB treatment, alcohol intake, nutritional diet, exposure to herbal remedies, and rapidity of symptom evolution. Ask for red‑flag features (weight loss, fever, night sweats). Examination proceeds from inspection (skin changes, ulcers, muscle wasting) to sensory testing (light touch, pin‑prick, vibration with a 128‑Hz tuning fork), reflexes, motor strength (Medical Research Council scale), and autonomic testing (blood pressure lying/standing).",
+   "b": [
+    "History of diabetes, HIV, TB drugs, alcohol, diet.",
+    "Onset pattern – gradual vs. rapid progression.",
+    "Red‑flag symptoms – fever, weight loss, asymmetric pain.",
+    "Sensory exam – compare both sides, document stocking‑glove distribution.",
+    "Reflexes – note absent ankle reflexes early."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Distinguish peripheral neuropathy from central causes (spinal cord compression), radiculopathy, myopathy, and functional disorders. In low‑resource settings consider leprosy (patchy sensory loss with skin lesions), vitamin B12 deficiency (macrocytic anaemia, dorsal column signs), and peripheral vascular disease causing ischemic pain without sensory loss.",
+   "b": [
+    "Diabetic distal symmetric polyneuropathy vs. HIV‑related neuropathy.",
+    "Mononeuritis multiplex vs. vasculitic neuropathy (e.g., hepatitis B).",
+    "B12 deficiency – macrocytosis, loss of vibration in lower limbs.",
+    "Leprosy – hypoesthetic skin patches, thickened nerves."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
    "t": [
     {
-     "a": "Fasting blood glucose / HbA1c",
-     "b": "Is diabetes present? – Elevated glucose/HbA1c confirms diabetic neuropathy."
+     "a": "Fasting glucose / HbA1c",
+     "b": "Is hyperglycaemia the primary driver? – >126 mg/dL fasting or HbA1c ≥6.5 % confirms diabetes."
     },
     {
      "a": "HIV rapid test",
-     "b": "Is HIV infection a cause? – Positive test prompts ART review."
+     "b": "Is HIV infection present? – Positive test prompts ART review for neurotoxic drugs."
     },
     {
      "a": "Serum vitamin B12",
-     "b": "Is B12 deficiency contributing? – Low level suggests pernicious or dietary cause."
-    },
-    {
-     "a": "Serum folate & methylmalonic acid (if B12 unavailable)",
-     "b": "Distinguish folate from B12 deficiency – Normal MMA with low folate points to folate deficiency."
+     "b": "Is B12 deficiency contributing? – <200 pg/mL suggests supplementation."
     },
     {
      "a": "Nerve conduction study (if available)",
-     "b": "Characterise axonal vs demyelinating pattern – Guides prognosis and specific causes."
-    },
-    {
-     "a": "Urine dipstick for protein",
-     "b": "Screen for diabetic nephropathy as a systemic complication – Proteinuria indicates renal involvement."
+     "b": "Is the neuropathy axonal or demyelinating? – Reduced amplitude = axonal loss; slowed velocity = demyelination."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that demand urgent action.",
+   "h": "Severity and staging",
+   "p": "The Toronto Clinical Neuropathy Score (TCNS) is practical in low‑resource settings. Scores 0‑5 = mild, 6‑12 = moderate, >12 = severe. Severe disease predicts functional loss, foot ulceration and autonomic complications. Document baseline TCNS and repeat every 3–6 months to track progression.",
    "b": [
-    "Rapidly progressive weakness or respiratory involvement.",
-    "Severe autonomic dysfunction (e.g., orthostatic collapse).",
-    "Unexplained weight loss or fever suggesting vasculitis.",
-    "New onset foot ulceration due to loss of protective sensation."
+    "Mild (TCNS ≤5) – occasional tingling, normal gait.",
+    "Moderate (TCNS 6‑12) – gait disturbance, difficulty with shoes.",
+    "Severe (TCNS >12) – foot drop, ulceration, orthostatic hypotension.",
+    "Stage correlates with need for multidisciplinary care."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide symptomatic and supportive care.",
+   "h": "Complicating and confounding factors",
+   "p": "Co‑existing peripheral vascular disease can mask neuropathic pain and accelerate ulcer formation. Chronic kidney disease reduces drug clearance and may cause uraemic neuropathy. Malnutrition and concurrent infections (TB, malaria) can worsen nerve injury. In patients on multiple TB drugs, isoniazid‑induced neuropathy may be confounded by rifampicin‑induced hepatotoxicity, limiting pyridoxine dosing.",
    "b": [
-    "Glycaemic control for diabetes – tight control slows progression.",
-    "Antiretroviral regimen review if neurotoxic agents present.",
-    "Analgesia: gabapentin or pregabalin (first‑line) for neuropathic pain; avoid high‑dose opioids.",
-    "Foot care education and protective footwear to prevent ulcers.",
-    "Physiotherapy to maintain strength and gait."
+    "Peripheral arterial disease – worsens foot ulcer risk.",
+    "Chronic kidney disease – uraemic neuropathy, altered drug metabolism.",
+    "Concurrent infections – malaria, TB increase inflammatory load.",
+    "Polypharmacy – drug‑drug interactions affecting pyridoxine supplementation."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of symptom score, glycaemic status and drug toxicities is essential.",
+   "h": "Management, step by step",
    "b": [
-    "Re‑assess Toronto score every 3‑6 months.",
-    "Screen for diabetic retinopathy and nephropathy concurrently.",
-    "Encourage abstinence from alcohol and safe use of herbal medicines."
+    "Cause‑directed therapy – glucose, ART, pyridoxine, B12.",
+    "Neuropathic pain agents – gabapentin/pregabalin, topical lidocaine.",
+    "Foot protection – monofilament screening, custom shoes.",
+    "Physiotherapy – balance training, muscle strengthening."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic peripheral neuropathy.",
+   "h": "Complications and red flags",
+   "p": "Rapidly progressive weakness may herald Guillain‑Barré syndrome or vasculitic neuropathy and requires urgent referral. Autonomic failure leading to orthostatic collapse, severe constipation, or urinary retention is a red flag. New foot ulceration, especially with loss of protective sensation, risks infection and osteomyelitis. Fever, weight loss or palpable purpura suggest systemic vasculitis.",
    "b": [
-    "Peripheral vascular disease – causes claudication without sensory loss.",
-    "Myopathy – presents with proximal weakness but preserved sensation.",
-    "Radiculopathy – dermatomal distribution rather than stocking‑glove."
+    "Rapid weakness – consider Guillain‑Barré or vasculitis.",
+    "Orthostatic hypotension – autonomic neuropathy.",
+    "Foot ulceration – risk of infection, need podiatry input.",
+    "Systemic signs – fever, purpura → vasculitic work‑up."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnant women with diabetes need tighter glucose targets to prevent fetal neuropathy. Children with HIV on stavudine require early neuropathy screening. Elderly patients often have mixed aetiology (diabetes + vascular disease) and may present with atypical pain. In patients with sickle cell disease, vaso‑occlusive crises can precipitate acute neuropathy.",
+   "b": [
+    "Pregnancy – intensified glucose monitoring.",
+    "Pediatric HIV – early NCS or monofilament screening.",
+    "Elderly – poly‑etiology, higher fall risk.",
+    "Sickle cell – crisis‑related ischemic neuropathy."
+   ]
+  },
+  {
+   "h": "Prognosis, follow‑up and prevention",
+   "p": "With optimal control of diabetes (HbA1c <7 %) and HIV (viral suppression), progression can be slowed but not reversed. Regular foot examinations and patient education reduce ulcer incidence by up to 50 % in low‑resource settings. Annual TCNS assessment guides escalation of physiotherapy or referral to a neurologist. Primary prevention focuses on lifestyle (diet, exercise, alcohol moderation) and prophylactic pyridoxine for anyone on isoniazid.",
+   "b": [
+    "Slow progression with good metabolic control.",
+    "Annual TCNS and foot exam essential.",
+    "Patient education cuts ulcer risk.",
+    "Pyridoxine prophylaxis prevents drug‑induced neuropathy."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "p": "Normal fasting glucose does not exclude pre‑diabetes; HbA1c may be falsely low in anaemia or hemoglobinopathies common in Africa. Vitamin B12 assays can be normal in early deficiency; a methylmalonic acid test is more sensitive but often unavailable. NCS may be normal in pure small‑fiber neuropathy, leading to false reassurance.",
    "b": [
-    "Normal B12 level does not exclude functional deficiency; check MMA if suspicion remains.",
-    "Negative HIV rapid test in early infection – repeat after window period if risk persists."
+    "HbA1c unreliable with anaemia or sickle cell.",
+    "Serum B12 may miss early deficiency – consider MMA if possible.",
+    "Normal NCS does not exclude small‑fiber disease.",
+    "Monofilament false‑negative if patient is inattentive."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of ability to walk or breathe",
-  "Severe autonomic collapse (syncope, arrhythmia)",
-  "Rapidly spreading skin lesions suggesting vasculitis"
+  "Rapidly worsening weakness or respiratory muscle involvement",
+  "New onset foot ulcer with loss of sensation",
+  "Severe orthostatic hypotension causing syncope",
+  "Fever, weight loss or palpable purpura suggesting vasculitis"
  ],
  "faq": [
   {
-   "q": "Why does isoniazid cause neuropathy?",
-   "a": "It depletes pyridoxine, a co‑factor for neurotransmitter synthesis, leading to nerve damage."
+   "q": "Why is pyridoxine given with isoniazid?",
+   "a": "Isoniazid depletes pyridoxal‑5‑phosphate, a co‑factor for neurotransmitter synthesis; supplementation prevents axonal degeneration."
   },
   {
-   "q": "Can neuropathy be reversible?",
-   "a": "If the underlying cause is identified and treated early, symptoms may improve; chronic damage may be permanent."
+   "q": "Can HIV‑related neuropathy improve after changing ART?",
+   "a": "Yes, switching from neurotoxic nucleoside analogues (e.g., stavudine) to newer agents often reduces symptoms."
   },
   {
-   "q": "What is the first step when a patient presents with new peripheral neuropathy?",
-   "a": "Take a focused history for diabetes, HIV, drug exposure and nutritional deficiencies, then perform a targeted neurological exam."
+   "q": "What is the simplest bedside test for loss of protective sensation?",
+   "a": "A 10‑gram monofilament applied to three sites on each foot; inability to feel it indicates high ulcer risk."
   }
  ],
  "exam": [
-  "What bedside tests would you perform to differentiate a length‑dependent polyneuropathy from a mononeuritis multiplex? — Test vibration, pin‑prick, reflexes in a stocking‑glove pattern; look for asymmetric focal deficits.",
-  "How does HIV‑related neuropathy differ clinically from diabetic neuropathy? — HIV neuropathy often has a distal symmetric pattern with prominent pain and may occur at younger age without hyperglycaemia.",
-  "A patient presents with foot ulceration and loss of sensation. Which red flag does this represent and what is the immediate action? — Loss of protective sensation is a complication; arrange wound care, off‑loading and urgent podiatry review.",
-  "Explain why a normal serum B12 does not completely rule out B12‑related neuropathy. — Functional deficiency can exist; elevated methylmalonic acid would confirm true deficiency.",
-  "When nerve conduction studies are unavailable, how can you still stage severity? — Use clinical scoring systems (Toronto) and functional assessment of gait and activities of daily living.",
-  "Why are opioids generally avoided as first‑line therapy for neuropathic pain? — They provide limited benefit for neuropathic mechanisms and carry high risk of dependence and side‑effects.",
-  "What autonomic signs would alert you to a life‑threatening complication of neuropathy? — Orthostatic hypotension, severe constipation, urinary retention, or cardiac arrhythmias."
+  "A 55‑year‑old diabetic man presents with burning feet for 8 months; monofilament test is abnormal. What is the next best management step? — Initiate foot‑care education, provide protective footwear and schedule quarterly TCNS reassessment.",
+  "How does HIV‑associated distal symmetric polyneuropathy differ from antiretroviral‑induced toxicity? — HIV neuropathy is usually sensory‑dominant, gradual; drug toxicity often follows exposure to stavudine/didanosine and improves after regimen change.",
+  "Explain why HbA1c may be misleading in a patient with sickle cell disease. — Hemoglobin variants alter glycation rates, giving falsely low HbA1c; use fasting glucose or fructosamine instead.",
+  "A patient with rapid asymmetric weakness and palpable purpura is suspected of vasculitic neuropathy. Which test will most directly support the diagnosis? — Nerve biopsy showing necrotising vasculitis, or skin biopsy of purpura if nerve biopsy unavailable.",
+  "When is a nerve conduction study most useful in this setting? — To differentiate demyelinating from axonal loss when the clinical picture is unclear, especially before starting immunotherapy for suspected inflammatory neuropathy.",
+  "What are the red‑flag features that mandate urgent referral for a patient with peripheral neuropathy? — Rapid progression, respiratory muscle weakness, autonomic collapse, systemic signs (fever, weight loss, purpura).",
+  "Why is tight glycaemic control important for neuropathy progression, and what target is recommended? — Hyperglycaemia drives axonal injury; aim for HbA1c <7 % to slow progression.",
+  "List two non‑pharmacologic measures that reduce ulcer risk in diabetic neuropathy. — Daily foot inspection and use of properly fitting protective shoes.",
+  "A patient on metronidazole for anaerobic infection develops tingling after 4 weeks. What is the likely mechanism and management? — Metronidazole‑induced neurotoxicity; discontinue drug and consider alternative antibiotic; symptoms usually improve."
  ],
  "related": [
   "Diabetic foot disease",
-  "HIV neuropathy",
-  "Nutritional deficiencies",
-  "Drug‑induced peripheral neuropathy",
+  "HIV‑associated neuropathy",
+  "Isoniazid‑induced peripheral neuropathy",
+  "Small‑fiber neuropathy",
+  "Guillain‑Barré syndrome",
+  "Vasculitic neuropathy",
   "Autonomic neuropathy"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam differentiate length‑dependent polyneuropathy from mononeuritis multiplex and reveal red‑flag features.",
-    "b": [
-     "Onset: gradual vs acute; months‑long suggests metabolic, days‑weeks suggests vasculitis or toxin",
-     "Symmetry: stocking‑glove distribution points to polyneuropathy; focal deficits suggest mononeuritis",
-     "Risk factors: diabetes, HIV, TB treatment, alcohol, malnutrition, chemotherapy, herbal remedies",
-     "Pain quality: burning/dysesthetic vs sharp lancinating",
-     "Autonomic symptoms: orthostatic dizziness, gastroparesis, urinary retention, erectile dysfunction",
-     "Functional impact: gait instability, falls, need for assistive devices",
-     "Systemic red flags: fever, weight loss, rapid weakness, respiratory muscle involvement"
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for foot ulceration, deformities, muscle wasting; positive indicates chronic motor neuropathy or loss of protective sensation"
-     },
-     {
-      "a": "Sensory testing",
-      "b": "Use 10‑g monofilament, tuning fork (128 Hz) and pin‑prick; loss of vibration or pin‑prick in a stocking pattern confirms length‑dependent loss; bedside test cannot quantify axonal loss"
-     },
-     {
-      "a": "Reflex assessment",
-      "b": "Tap ankle then knee; absent ankle reflex early in polyneuropathy; preserved reflexes suggest central or focal process"
-     },
-     {
-      "a": "Motor strength",
-      "b": "Medical Research Council grading of foot dorsiflexors and plantar flexors; weakness indicates motor fiber involvement; bedside cannot differentiate demyelination vs axonal loss"
-     },
-     {
-      "a": "Autonomic bedside screen",
-      "b": "Measure supine and standing BP/HR; orthostatic drop >20 mmHg systolic or >10 mmHg diastolic signals autonomic failure; bedside cannot grade severity of sudomotor loss"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer a specific clinical question; interpret results with local reference ranges and consider alternatives when unavailable.",
-    "b": [
-     "Full blood count – screens for anemia, infection, eosinophilia (vasculitis)",
-     "Fasting glucose/HbA1c – confirms diabetic etiology; HbA1c ≥7 % supports chronic hyperglycaemia",
-     "Serum B12 and MMA – normal B12 does not exclude functional deficiency; elevated MMA confirms B12‑related neuropathy",
-     "HIV ELISA/viral load – positive result directs to HIV‑associated distal sensory polyneuropathy"
-    ],
-    "t": [
-     {
-      "a": "Nerve conduction study (NCS)",
-      "b": "Answers: demyelinating vs axonal pattern; reduced amplitude with normal velocity = axonal loss typical of diabetic neuropathy; unavailable → rely on clinical severity scores"
-     },
-     {
-      "a": "Electromyography (EMG)",
-      "b": "Detects denervation in distal muscles; fibrillation potentials support axonal neuropathy; if unavailable, monitor motor weakness progression"
-     },
-     {
-      "a": "Serum creatinine/eGFR",
-      "b": "Identifies renal failure causing uremic neuropathy; eGFR <30 mL/min/1.73 m² raises suspicion"
-     },
-     {
-      "a": "Liver function tests",
-      "b": "Elevated transaminases may indicate alcoholic or drug‑induced neuropathy; normal LFT does not exclude nutritional deficiency"
-     },
-     {
-      "a": "Urine toxicology for heavy metals",
-      "b": "Detects lead or arsenic exposure; positive result mandates chelation; if unavailable, obtain exposure history"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply recognised criteria to classify neuropathy and guide management decisions.",
-    "b": [
-     "Diagnosis requires compatible history, length‑dependent sensory loss, and at least one objective sign (reflex loss, abnormal NCS, or monofilament deficit)",
-     "Toronto Clinical Scoring System: 0‑5 mild, 6‑12 moderate, >12 severe; score based on symptoms, sensory loss, reflexes, and motor function",
-     "Severity grading incorporates functional impact: mild – no gait change; moderate – gait instability or activity limitation; severe – wheelchair dependence, autonomic crisis, or ulceration",
-     "Stage 1 (early) – sensory symptoms only; Stage 2 – sensory plus reflex loss; Stage 3 – motor weakness appears; Stage 4 – autonomic failure or complications"
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Conditions that mimic peripheral neuropathy must be considered, especially in low‑resource settings.",
-    "b": [
-     "Mononeuritis multiplex – painful, asymmetric deficits; nerve biopsy or angiography separates from polyneuropathy",
-     "Radiculopathy – dermatomal sensory loss with back pain; straight‑leg raise and MRI differentiate",
-     "Myopathy – proximal weakness without sensory loss; CK elevation and EMG pattern distinguish",
-     "Peripheral vascular disease – claudication pain, preserved sensation; ankle‑brachial index <0.9 confirms vascular cause"
-    ],
-    "t": [
-     {
-      "a": "Mononeuritis multiplex",
-      "b": "Points: acute painful focal deficits, systemic vasculitis signs; separate by lack of stocking‑glove pattern and presence of multiple nerve territories"
-     },
-     {
-      "a": "Lumbar radiculopathy",
-      "b": "Points: back pain, dermatomal distribution, positive straight‑leg raise; MRI or CT confirms nerve root compression"
-     },
-     {
-      "a": "Diabetic foot ischemia",
-      "b": "Points: absent pulses, cool skin, ulcer with poor healing; ankle‑brachial index <0.9 differentiates from pure neuropathy"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat neuropathy in a staged, resource‑aware manner, prioritising reversible causes, pain control, and functional recovery.",
-    "b": [
-     "1. Identify and treat reversible cause (e.g., stop neurotoxic drugs, give pyridoxine for isoniazid, correct vitamin B12 deficiency).",
-     "2. Initiate first‑line neuropathic pain therapy (gabapentinoids or duloxetine) unless contraindicated.",
-     "3. Provide non‑pharmacologic support (exercise, balance training, footwear, foot care education).",
-     "4. Monitor symptom progression with a simple clinical score (Toronto Clinical Scoring System) every 4–6 weeks.",
-     "5. Escalate to stronger analgesics (opioids) only if pain is uncontrolled and other measures fail, monitoring for sedation and constipation.",
-     "6. Refer to specialist or tertiary centre if rapid progression, respiratory weakness, severe autonomic instability, or if investigations are inconclusive."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Neuropathic agents and treatments carry specific adverse effects and interactions that must be anticipated and managed.",
-    "b": [
-     "Gabapentinoids: sedation, dizziness, weight gain – counsel patients to avoid driving until effect known; monitor for worsening depression.",
-     "Duloxetine: nausea, dry mouth, increased blood pressure – check baseline BP, avoid in severe hypertension.",
-     "Opioids: constipation, respiratory depression, delirium – prescribe laxatives, educate on safe use, avoid in severe COPD.",
-     "Antiretroviral neurotoxicity (e.g., stavudine): monitor for neuropathic symptoms, consider regimen change if severe.",
-     "Chemotherapy agents (vincristine, cisplatin): monitor for neuropathy, dose‑adjust or switch if cumulative dose limits reached."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalat",
-    "p": "Neuropathy can lead to serious complications; early recognition dictates escalation of care.",
-    "b": [
-     "Foot ulceration or infection – refer to wound care team, start antibiotics if signs of infection.",
-     "Severe autonomic dysfunction (orthostatic hypotension, cardiac arrhythmia) – urgent cardiology or ICU referral.",
-     "Rapidly progressive weakness or respiratory compromise – immediate neurology and possible ventilatory support.",
-     "Unexplained weight loss or fever – evaluate for vasculitic or infectious causes, consider biopsy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Multiple comorbidities alter presentation, investigations and treatment choices.",
-    "b": [
-     "HIV: increases risk of sensory neuropathy, may mask diabetic neuropathy; use antiretroviral regimens with lower neurotoxicity.",
-     "Malnutrition: low protein and vitamin levels worsen neuropathy; provide balanced diet and supplements.",
-     "Pregnancy: avoid teratogenic drugs (e.g., duloxetine), use gabapentinoids cautiously.",
-     "Diabetes: high glucose worsens neuropathy; tight glycaemic control is essential.",
-     "Herbal remedies: some contain neurotoxins; inquire about use.",
-     "Alcohol: chronic intake exacerbates neuropathy; advise cessation.",
-     "Renal failure: dose‑adjust gabapentinoids and duloxetine; avoid nephrotoxic agents.",
-     "Liver failure: limit duloxetine, monitor for hepatotoxicity.",
-     "Age extremes: elderly may have atypical presentation, increased sensitivity to opioids; children require lower doses and careful monitoring."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor assessment and management to the unique needs of vulnerable populations.",
-    "b": [
-     "Children: use age‑appropriate pain scales, avoid high‑dose opioids, prefer gabapentinoids.",
-     "Pregnancy: avoid teratogenic drugs, use lowest effective dose of gabapentinoids, monitor fetal growth.",
-     "Elderly: start low, go slow with analgesics, monitor for falls and cognitive changes.",
-     "People with HIV: prioritize antiretroviral regimens with minimal neurotoxicity, monitor for drug interactions.",
-     "Low‑resource settings: rely on clinical scoring, use inexpensive drugs (gabapentin, amitriptyline), provide education on foot care, and use community health workers for follow‑up."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Toronto Clinical Scoring System: 0‑5 mild, 6‑12 moderate, >12 severe",
-   "Length‑dependent neuropathy: symptoms start in toes then ascend to fingers",
-   "Distal symmetric polyneuropathy vs mononeuritis multiplex: stocking‑glove loss vs patchy nerve distribution",
-   "Common drug‑induced causes: stavudine, vincristine, taxanes, platinum agents",
-   "Diabetic autonomic neuropathy most common presentation in men: erectile dysfunction",
-   "Nerve conduction: reduced amplitude = axonal loss; velocity normal = demyelination absent",
-   "Alcoholic neuropathy: thiamine deficiency, symmetric distal sensory loss",
-   "HIV neuropathy: distal painful sensory neuropathy, often with normal nerve studies",
-   "Red flag: rapid progression, respiratory muscle weakness, autonomic collapse"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What bedside tests differentiate distal symmetric polyneuropathy from mononeuritis multiplex?",
-    "a": "Perform vibration/pin‑prick testing in a stocking‑glove pattern, compare reflexes, and test individual nerve territories (e.g., ulnar, radial) for focal deficits.",
-    "hot": true
-   },
-   {
-    "q": "How does HIV‑related neuropathy differ clinically from diabetic neuropathy?",
-    "a": "HIV neuropathy is often painful, distal, and may occur with normal glucose; diabetic neuropathy is more associated with sensory loss and autonomic signs.",
-    "hot": true
-   },
-   {
-    "q": "Which vitamin must be supplemented with high‑dose isoniazid to prevent neuropathy?",
-    "a": "Pyridoxine (vitamin B6).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which class of plant‑derived antineoplastic drugs causes neuropathy by disrupting microtubule assembly?",
-    "a": "Vinca alkaloids (e.g., vincristine).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What specific foot change is caused by motor neuropathy in diabetic foot disease?",
-    "a": "Intrinsic muscle wasting leading to claw toe and hammer toe deformities.",
-    "past": true
-   },
-   {
-    "q": "Primary pathological mechanism of tri‑cresyl phosphate‑induced neuropathy?",
-    "a": "Organophosphate‑induced axonal degeneration of distal motor neurons.",
-    "past": true
-   },
-   {
-    "q": "Which vinca alkaloid is dose‑limited by peripheral neuropathy rather than myelosuppression?",
-    "a": "Vincristine.",
-    "past": true
-   },
-   {
-    "q": "Name a plant alkaloid commonly causing chemotherapy‑induced peripheral neuropathy.",
-    "a": "Vincristine (vinca alkaloid) or paclitaxel (taxane).",
-    "past": true
-   },
-   {
-    "q": "Nerve study shows reduced amplitude, normal velocity. What pathology does this suggest?",
-    "a": "Predominant axonal loss with preserved myelin.",
-    "past": true
-   },
-   {
-    "q": "Most common autonomic presentation in male diabetics?",
-    "a": "Erectile dysfunction due to parasympathetic loss.",
-    "past": true
-   },
-   {
-    "q": "Why are opioids avoided as first‑line therapy for neuropathic pain?",
-    "a": "They provide limited relief, risk dependence, and worsen constipation which can exacerbate neuropathy complications."
-   },
-   {
-    "q": "What urgent red flag does foot ulceration with loss of sensation represent?",
-    "a": "Impending infection and possible osteomyelitis requiring immediate debridement and antibiotics."
-   },
-   {
-    "q": "How would you stage severity when nerve conduction studies are unavailable?",
-    "a": "Use the Toronto Clinical Scoring System based on symptom burden and functional impact."
-   },
-   {
-    "q": "What bedside sign cannot differentiate axonal from demyelinating neuropathy?",
-    "a": "Absent reflexes; both patterns can produce it."
-   },
-   {
-    "q": "When a patient on antiretroviral therapy presents with painful stocking‑glove neuropathy, what is the next step?",
-    "a": "Assess for stavudine or didanosine use and consider switching regimen; add gabapentin or duloxetine for pain control."
-   },
-   {
-    "q": "What is the first‑line pharmacologic treatment for diabetic peripheral neuropathic pain?",
-    "a": "Duloxetine or pregabalin, titrated to effect."
-   },
-   {
-    "q": "Which investigation confirms B12‑related neuropathy when serum B12 is normal?",
-    "a": "Measure methylmalonic acid or homocysteine – elevated levels indicate functional B12 deficiency."
-   },
-   {
-    "q": "How do you assess autonomic dysfunction at the bedside?",
-    "a": "Check orthostatic blood pressure, heart rate variability, resting tachycardia, and inquire about gastrointestinal motility and bladder function."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 55‑year‑old diabetic man presents with burning feet, loss of vibration sense, and absent ankle reflexes. Which drug is most appropriate as first‑line analgesic?",
-    "o": [
-     "Tramadol",
-     "Duloxetine",
-     "Morphine",
-     "Ibuprofen"
-    ],
-    "a": 1,
-    "e": "Duloxetine is first‑line for diabetic neuropathic pain."
-   },
-   {
-    "q": "A patient on high‑dose isoniazid develops peripheral neuropathy. Which supplement prevents this?",
-    "o": [
-     "Vitamin B6",
-     "Vitamin B12",
-     "Folic acid",
-     "Vitamin C"
-    ],
-    "a": 0,
-    "e": "Isoniazid antagonises vitamin B6, requiring pyridoxine supplementation.",
-    "past": true
-   },
-   {
-    "q": "Which finding distinguishes mononeuritis multiplex from distal symmetric polyneuropathy?",
-    "o": [
-     "Stocking‑glove sensory loss",
-     "Symmetric distal weakness",
-     "Reduced ankle reflexes",
-     "Patchy focal deficits in separate nerves"
-    ],
-    "a": 3,
-    "e": "Mononeuritis multiplex shows asymmetric, focal nerve involvement."
-   },
-   {
-    "q": "A cancer patient on vincristine develops severe peripheral neuropathy. Which symptom is most typical?",
-    "o": [
-     "Severe constipation",
-     "Foot drop",
-     "Agranulocytosis",
-     "Mucositis"
-    ],
-    "a": 1,
-    "e": "Vincristine causes motor neuropathy leading to foot drop.",
-    "past": true
-   },
-   {
-    "q": "In nerve conduction studies of diabetic neuropathy, amplitude is reduced while velocity is near normal. This pattern indicates:",
-    "o": [
-     "Demyelination",
-     "Conduction block",
-     "Axonal loss",
-     "Normal study"
-    ],
-    "a": 2,
-    "e": "Reduced amplitude with preserved velocity reflects axonal degeneration.",
-    "past": true
-   },
-   {
-    "q": "Which autonomic symptom is most common in male diabetics?",
-    "o": [
-     "Orthostatic hypotension",
-     "Urinary retention",
-     "Gastroparesis",
-     "Erectile dysfunction"
-    ],
-    "a": 3,
-    "e": "Erectile dysfunction is the prevalent autonomic manifestation in men.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "45‑year‑old man with type 2 diabetes presents with burning toes, loss of ankle reflexes, and a 1‑cm ulcer on the plantar surface of the right foot. No fever. Vibration sense absent to the mid‑shin.",
-    "qs": [
-     {
-      "q": "Which bedside test confirms autonomic involvement?",
-      "a": "Measure orthostatic blood pressure; a drop ≥20 mmHg systolic indicates autonomic dysfunction."
-     },
-     {
-      "q": "Initial management steps for his neuropathy and ulcer?",
-      "a": "Optimize glycaemic control, start duloxetine for pain, provide pyridoxine if on isoniazid, off‑load ulcer with a total contact cast, and start broad‑spectrum antibiotics if infection suspected."
-     }
-    ]
-   },
-   {
-    "v": "30‑year‑old woman with newly diagnosed HIV, CD4 250, on stavudine‑based ART, complains of painful tingling in both feet worsening over months. Examination shows reduced pin‑prick, normal reflexes, no motor weakness.",
-    "qs": [
-     {
-      "q": "What is the most likely cause of her neuropathy?",
-      "a": "Stavudine‑induced distal sensory neuropathy, a toxic effect of nucleoside reverse transcriptase inhibitors."
-     },
-     {
-      "q": "What investigation would you order if nerve studies are unavailable?",
-      "a": "Use the Toronto Clinical Scoring System based on symptoms and functional impact to stage severity."
-     },
-     {
-      "q": "Management plan for her neuropathic pain?",
-      "a": "Switch to a less neurotoxic ART regimen if possible, add gabapentin or duloxetine for pain, and ensure pyridoxine supplementation."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Prescribing high‑dose opioids as first‑line for neuropathic pain, ignoring limited efficacy and side‑effects",
-   "Failing to give pyridoxine with isoniazid, leading to preventable B6 deficiency neuropathy",
-   "Confusing B12 deficiency with isoniazid toxicity; isoniazid antagonises B6, not B12",
-   "Relying solely on nerve conduction studies to stage severity when they may be unavailable",
-   "Missing autonomic signs such as orthostatic hypotension, which are red flags for life‑threatening complications",
-   "Assuming all peripheral neuropathies are length‑dependent; mononeuritis multiplex requires a different diagnostic approach"
-  ],
-  "exam": [
-   "What bedside tests differentiate distal symmetric polyneuropathy from mononeuritis multiplex? — Perform vibration/pin‑prick testing in a stocking‑glove pattern, compare reflexes, and test individual nerve territories (e.g., ulnar, radial) for focal deficits.",
-   "How does HIV‑related neuropathy differ clinically from diabetic neuropathy? — HIV neuropathy is often painful, distal, and may occur with normal glucose; diabetic neuropathy is more associated with sensory loss and autonomic signs.",
-   "Which vitamin must be supplemented with high‑dose isoniazid to prevent neuropathy? — Pyridoxine (vitamin B6).",
-   "Which class of plant‑derived antineoplastic drugs causes neuropathy by disrupting microtubule assembly? — Vinca alkaloids (e.g., vincristine).",
-   "What specific foot change is caused by motor neuropathy in diabetic foot disease? — Intrinsic muscle wasting leading to claw toe and hammer toe deformities.",
-   "Primary pathological mechanism of tri‑cresyl phosphate‑induced neuropathy? — Organophosphate‑induced axonal degeneration of distal motor neurons.",
-   "Which vinca alkaloid is dose‑limited by peripheral neuropathy rather than myelosuppression? — Vincristine.",
-   "Name a plant alkaloid commonly causing chemotherapy‑induced peripheral neuropathy. — Vincristine (vinca alkaloid) or paclitaxel (taxane).",
-   "Nerve study shows reduced amplitude, normal velocity. What pathology does this suggest? — Predominant axonal loss with preserved myelin.",
-   "Most common autonomic presentation in male diabetics? — Erectile dysfunction due to parasympathetic loss.",
-   "Why are opioids avoided as first‑line therapy for neuropathic pain? — They provide limited relief, risk dependence, and worsen constipation which can exacerbate neuropathy complications.",
-   "What urgent red flag does foot ulceration with loss of sensation represent? — Impending infection and possible osteomyelitis requiring immediate debridement and antibiotics.",
-   "How would you stage severity when nerve conduction studies are unavailable? — Use the Toronto Clinical Scoring System based on symptom burden and functional impact.",
-   "What bedside sign cannot differentiate axonal from demyelinating neuropathy? — Absent reflexes; both patterns can produce it."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-30",
-  "checked": "2026-10-30",
-  "trimmed": 1
- }
+ "generatedAt": "2026-12-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "openai/gpt-oss-20b",
+  "provider": "groq",
+  "reviewedAt": "2026-12-01",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

@@ -1,585 +1,221 @@
 {
  "medical": true,
- "title": "Human Immunodeficiency Virus Infection",
+ "clinicalScope": "Human Immunodeficiency Virus (HIV) infection in adults and adolescents presenting to low‑resource East African hospitals.",
+ "title": "HIV Infection",
  "subject": "Medicine",
- "summary": "HIV infection is a chronic retroviral disease causing progressive CD4+ T‑cell loss and immune failure. Staging follows WHO clinical stages and CD4 counts. Management combines antiretroviral therapy, opportunistic infection prophylaxis and supportive care, adapted to low‑resource settings.",
+ "summary": "HIV is a retroviral disease that slowly destroys CD4+ T‑cells, leaving the body vulnerable to many infections. In East Africa it is common, often transmitted sexually or from mother to child, and requires careful clinical reasoning when resources are limited.",
  "aka": [
-  "AIDS",
-  "Human Immunodeficiency Virus"
+  "AIDS virus",
+  "Human immunodeficiency virus infection"
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "HIV is a lentivirus that infects CD4+ T‑lymphocytes, macrophages and dendritic cells, leading to gradual immune collapse. Diagnosis requires detection of viral antigen or nucleic acid, or serology after the window period.",
+   "h": "Definition and epidemiology",
+   "p": "HIV infection is a chronic retroviral illness caused by HIV‑1 or HIV‑2 that leads to progressive CD4+ T‑cell depletion and cell‑mediated immunodeficiency. Worldwide, > 38 million people live with HIV; the highest burden is in sub‑Saharan Africa, where prevalence in adults can exceed 5 %. In East African referral hospitals, new diagnoses are frequently made in young adults (15‑35 y) presenting with opportunistic infections or during antenatal screening.",
    "b": [
-    "Positive rapid HIV‑1/2 antibody test or 4th‑generation Ag/Ab combo.",
-    "Confirmatory HIV‑1 RNA PCR if initial test is discordant.",
-    "Baseline CD4 count and full blood count to assess immune status."
+    "HIV‑1 accounts for > 95 % of infections in Africa; HIV‑2 is rare.",
+    "Transmission: unprotected vaginal sex (most common), mother‑to‑child, unsafe injections, and less often IV drug use.",
+    "Incidence peaks in sexually active age groups; women acquire infection slightly earlier due to biological susceptibility.",
+    "Key public‑health metric: prevalence, incidence, and viral‑load suppression rates reported by national HIV programmes."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Two systems are used: WHO clinical stages (1‑4) based on symptoms, and CD4 count thresholds. Staging guides prophylaxis and urgency of ART initiation.",
+   "h": "Causes and risk factors, most likely first",
+   "p": "The virus is transmitted through exposure to infected bodily fluids. In low‑resource settings, additional risk enhancers include limited access to condoms, high rates of teenage pregnancy, and cultural practices that discourage open discussion of sexual health.",
    "b": [
-    "Stage 1: Asymptomatic, CD4 ≥ 500 cells/µL.",
-    "Stage 2: Mild opportunistic infections, CD4 350‑499 cells/µL.",
-    "Stage 3: Advanced infections, CD4 200‑349 cells/µL.",
-    "Stage 4 (AIDS): Severe disease, CD4 < 200 cells/µL or AIDS‑defining illness."
+    "Unprotected vaginal intercourse – primary driver of new cases.",
+    "Mother‑to‑child transmission during pregnancy, labour, or breastfeeding.",
+    "Reuse of needles in informal health settings or traditional scarification.",
+    "Co‑infection with TB or HSV‑2, which increase viral shedding and acquisition risk."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "HIV infection is acquired through blood, sexual contact, or mother‑to‑child transmission. In East Africa, heterosexual transmission and perinatal spread dominate.",
+   "h": "How it develops (pathophysiology)",
+   "p": "After entry, HIV binds CD4 and a co‑receptor (CCR5 or CXCR4) to fuse with the host cell. Reverse transcription creates proviral DNA that integrates into the genome, establishing a latent reservoir. Ongoing replication depletes CD4+ cells via direct cytopathic effect, apoptosis, and chronic immune activation. Loss of Th17 cells in gut mucosa leads to microbial translocation, fueling systemic inflammation and accelerating CD4 decline.",
    "b": [
-    "Unprotected vaginal intercourse (most common).",
-    "Mother‑to‑child transmission during pregnancy, delivery or breastfeeding.",
-    "Unsafe medical injections or blood transfusion.",
-    "Intravenous drug use (less common locally)."
+    "Acute phase (2‑4 weeks): high plasma viral load, flu‑like syndrome.",
+    "Clinical latency: viral set‑point stabilises; CD4 slowly falls.",
+    "Progression: CD4 < 350 cells/µL → opportunistic infections become common.",
+    "AIDS: CD4 < 200 cells/µL or AIDS‑defining illness; immune failure."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Early infection may be asymptomatic or present with a self‑limited febrile illness (acute retroviral syndrome). Chronic infection progresses to weight loss, chronic diarrhoea, oral candidiasis, and opportunistic infections.",
+   "p": "Presentation varies by stage. Acute seroconversion may mimic mononucleosis. During latency patients are often asymptomatic, but routine testing (e.g., antenatal) may reveal infection. Advanced disease shows weight loss, chronic fever, night sweats, persistent diarrhoea, and opportunistic infections such as TB, cryptococcal meningitis, or Kaposi sarcoma.",
    "b": [
-    "Acute phase: fever, rash, lymphadenopathy, sore throat (2‑4 weeks post‑exposure).",
-    "Chronic phase: persistent fever, night sweats, weight loss, lymphadenopathy.",
-    "AIDS‑defining illnesses: TB, cryptococcal meningitis, Kaposi sarcoma, PCP."
+    "Acute retroviral syndrome: fever, rash, pharyngitis, lymphadenopathy.",
+    "Chronic: unexplained weight loss, generalized lymphadenopathy, oral thrush.",
+    "AIDS‑defining illnesses: TB, PCP, cryptococcal meningitis, Kaposi sarcoma.",
+    "Neurologic signs (cognitive decline, peripheral neuropathy) may appear late."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Testing must answer three questions: presence of infection, immune status, and co‑morbidities.",
+   "h": "Bedside: history and how to examine",
+   "p": "A focused history should explore risk exposures, timing of possible contacts, prior testing, and symptoms of opportunistic infections. Physical exam emphasizes lymph node distribution, oral cavity, skin lesions, respiratory findings, and neurologic status. In low‑resource settings, a simple WHO staging checklist guides severity assessment.",
+   "b": [
+    "Ask about sexual partners, condom use, pregnancy history, and blood transfusions.",
+    "Screen for TB symptoms (cough > 2 weeks, night sweats, haemoptysis).",
+    "Inspect oral cavity for candidiasis; examine skin for Kaposi lesions.",
+    "Neurologic exam: mental status, gait, reflexes to detect meningitis or HIV‑associated dementia."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Many infections and malignancies mimic early HIV or its complications. Consider malaria, typhoid, lymphoma, and chronic hepatitis B when fever, weight loss, and lymphadenopathy are present. Distinguish opportunistic infections (e.g., PCP vs. bacterial pneumonia) by clinical pattern and available investigations.",
+   "b": [
+    "Malaria: periodic fever, splenomegaly, rapid response to antimalarials.",
+    "Typhoid: sustained fever, abdominal pain, positive Widal or blood culture.",
+    "Lymphoma: firm, non‑tender nodes, B‑symptoms, abnormal imaging.",
+    "PCP vs. bacterial pneumonia: dry cough, normal chest X‑ray early in PCP."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "In low‑resource hospitals, the essential panel includes a rapid HIV‑1/2 antibody/antigen test, CD4 count, full blood count, and basic chemistry. When available, HIV‑1 RNA viral load and chest X‑ray guide management. If a test is unavailable, clinical staging substitutes.",
    "t": [
     {
-     "a": "Rapid HIV 1/2 antibody/antigen test",
-     "b": "Is the patient infected? Positive result confirms infection; negative requires repeat after window period."
+     "a": "Rapid HIV‑1/2 antibody/Ag combo",
+     "b": "Does the patient have HIV infection? Positive = infection; negative = rule out with repeat after window period."
     },
     {
-     "a": "HIV‑1 RNA PCR (viral load)",
-     "b": "How active is replication? Detectable > 1000 copies/mL indicates uncontrolled infection; guides ART monitoring."
+     "a": "CD4 count",
+     "b": "What is immune status? ≥ 500 cells/µL – stage 1; 350‑499 – stage 2; 200‑349 – stage 3; < 200 – stage 4 (AIDS)."
     },
     {
-     "a": "CD4+ T‑cell count (flow cytometry)",
-     "b": "What is immune competence? < 200 cells/µL defines AIDS; thresholds guide prophylaxis."
+     "a": "Full blood count",
+     "b": "Is there anaemia or cytopenia suggesting bone‑marrow involvement or opportunistic infection? Low Hb, neutropenia raise suspicion for TB or lymphoma."
     },
     {
-     "a": "Full blood count and liver function tests",
-     "b": "Baseline organ status before ART; anemia or transaminitis may affect drug choice."
+     "a": "Chest X‑ray (if available)",
+     "b": "Does the patient have pulmonary TB or PCP? Upper‑lobe infiltrates suggest TB; diffuse interstitial pattern suggests PCP."
     },
     {
-     "a": "Screen for TB (sputum GeneXpert or chest X‑ray)",
-     "b": "Is co‑existent TB present? Positive test mandates TB treatment before or with ART."
-    },
-    {
-     "a": "If PCR unavailable: repeat rapid test after 4 weeks",
-     "b": "Confirm infection when molecular testing not possible; ensures false‑negative window is covered."
+     "a": "HIV‑1 RNA viral load (if available)",
+     "b": "Is antiretroviral therapy (ART) suppressing virus? < 1000 copies/mL indicates good response; > 100 000 suggests poor adherence or resistance."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid CD4 decline, opportunistic infections, and HIV‑associated malignancies signal imminent deterioration.",
+   "h": "Severity and staging",
+   "p": "WHO clinical staging (1‑4) combined with CD4 count provides a pragmatic severity framework. Stage 1 is asymptomatic; Stage 4 includes AIDS‑defining illnesses. Staging directs timing of ART initiation, prophylaxis, and referral.",
+   "b": [
+    "Stage 1: CD4 ≥ 500 cells/µL, no symptoms.",
+    "Stage 2: CD4 350‑499 cells/µL, mild mucocutaneous infections.",
+    "Stage 3: CD4 200‑349 cells/µL, pulmonary TB, severe bacterial infections.",
+    "Stage 4: CD4 < 200 cells/µL or any AIDS‑defining disease."
+   ]
+  },
+  {
+   "h": "Complicating and confounding factors",
+   "p": "Co‑infection with TB, hepatitis B/C, and malaria is common and can mask HIV symptoms or alter lab values. Pregnancy changes CD4 thresholds and drug safety. Traditional herbal remedies may cause hepatotoxicity, affecting ART choice.",
+   "b": [
+    "TB co‑infection: may lower CD4 count transiently; start TB treatment before ART if CD4 < 50 cells/µL.",
+    "Hepatitis B: tenofovir‑based regimens preferred; avoid lamivudine monotherapy.",
+    "Pregnancy: efavirenz avoided in first trimester; dolutegravir now first‑line where available.",
+    "Herbal medicines: monitor liver enzymes; consider switching to less hepatotoxic ART."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "The cornerstone is lifelong combination antiretroviral therapy (cART). In low‑resource settings WHO recommends tenofovir + lamivudine (or emtricitabine) + efavirenz as first‑line. Initiate ART as soon as possible after diagnosis, but treat active TB first if CD4 < 50 cells/µL. Provide cotrimoxazole prophylaxis when CD4 < 350 cells/µL or WHO stage ≥ 2, and fluconazole for cryptococcal disease.",
+   "b": [
+    "Start first‑line cART within 2 weeks of diagnosis; earlier if CD4 < 350 cells/µL.",
+    "Treat active TB before ART if CD4 < 50 cells/µL; otherwise start ART within 2 weeks of TB therapy.",
+    "Cotrimoxazole prophylaxis for CD4 < 350 cells/µL or WHO stage ≥ 2.",
+    "Vaccinate against hepatitis B, pneumococcus, and seasonal influenza where possible."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Rapid CD4 decline, persistent fever, or new neurologic signs signal opportunistic infection or treatment failure. In low‑resource settings, watch for cryptococcal meningitis (headache, neck stiffness), disseminated TB (weight loss, night sweats), and severe anaemia.",
    "b": [
     "CD4 < 50 cells/µL with fever → consider disseminated TB or cryptococcal meningitis.",
     "Persistent diarrhoea > 2 weeks → think CMV colitis.",
-    "New skin lesions → rule out Kaposi sarcoma or bacillary angiomatosis."
+    "New skin nodules → differentiate Kaposi sarcoma from bacillary angiomatosis.",
+    "Neurologic decline → evaluate for HIV‑associated dementia or CNS opportunistic infection."
    ]
   },
   {
-   "h": "Management",
-   "p": "Start lifelong combination antiretroviral therapy (cART) as soon as diagnosis is confirmed, regardless of CD4 count, unless contraindicated.",
+   "h": "Special groups",
+   "p": "Pregnant women, children, and adolescents have distinct considerations. Pregnancy requires ART that is safe for the fetus; tenofovir‑based regimens are now preferred. Children need weight‑based dosing and often start with lopinavir/ritonavir‑based regimens where efavirenz is contraindicated. Adolescents benefit from adherence counseling and peer support.",
    "b": [
-    "First‑line regimen (low‑resource WHO recommendation): Tenofovir + Lamivudine + Efavirenz.",
-    "Avoid protease inhibitors in severe liver disease; avoid efavirenz in pregnancy after first trimester.",
-    "Provide cotrimoxazole prophylaxis when CD4 < 350 cells/µL or WHO stage ≥ 2.",
-    "Treat active TB before ART if CD4 < 50 cells/µL; otherwise start ART within 2 weeks of TB therapy.",
-    "Manage opportunistic infections with guideline‑directed regimens (e.g., fluconazole for cryptococcal meningitis)."
+    "Pregnancy: start/continue tenofovir + lamivudine + efavirenz after first trimester; provide infant prophylaxis with nevirapine.",
+    "Infants: diagnose with HIV‑1 DNA PCR at 4‑6 weeks; start ART within weeks of positive result.",
+    "Adolescents: address stigma, mental health, and transition to adult services.",
+    "Elderly patients: screen for comorbid cardiovascular disease and adjust ART for renal function."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of viral load and CD4 count assesses treatment success. Prevention includes counseling, condom distribution, PMTCT, and needle‑safety.",
+   "h": "Prognosis, follow‑up and prevention",
+   "p": "With sustained viral suppression, life expectancy approaches that of the general population. Follow‑up includes CD4 and viral load every 6 months, adherence counseling, and screening for TB, cervical cancer, and cardiovascular risk. Prevention relies on condom promotion, pre‑exposure prophylaxis (PrEP) for high‑risk partners, and safe injection practices.",
    "b": [
-    "Viral load at 3 months, then every 6 months; aim for < 50 copies/mL.",
-    "CD4 count every 6‑12 months; increase indicates immune recovery.",
-    "PMTCT: maternal ART from 14 weeks gestation, infant prophylaxis with nevirapine for 6 weeks.",
-    "Community education on safe sex and safe injection practices."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic HIV‑related weight loss and lymphadenopathy.",
-   "b": [
-    "Tuberculosis – chronic cough, night sweats; differentiate with sputum GeneXpert.",
-    "Malaria – intermittent fever, splenomegaly; malaria rapid test helps.",
-    "Lymphoma – rapidly enlarging nodes; biopsy required."
+    "Viral load < 1000 copies/mL at 3 months predicts long‑term suppression.",
+    "Annual screening for TB symptoms; chest X‑ray if symptomatic.",
+    "Cervical cancer screening (Pap smear) every 3 years for women > 30 y.",
+    "PrEP (tenofovir + emtricitabine) for seronegative high‑risk individuals."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal early in infection or altered by co‑morbidities.",
+   "p": "In early infection, rapid antibody tests may be negative (window period). CD4 counts can be falsely high during acute infection due to lymphocyte redistribution. Hepatitis B surface antigen positivity may be misread as HIV co‑infection; confirm with separate assays. In malaria‑endemic areas, fever is often attributed to malaria, delaying HIV testing.",
    "b": [
-    "Rapid antibody test may be negative during the window period; repeat after 4 weeks.",
-    "CD4 count can be transiently elevated during acute infections; interpret trends.",
-    "Liver enzymes may rise from ART rather than hepatitis; review medication history."
+    "Negative rapid test < 3 weeks post‑exposure → repeat after 4 weeks.",
+    "Elevated CD4 during acute seroconversion → do not delay ART initiation.",
+    "Concurrent hepatitis B positivity → order HBV DNA to guide therapy.",
+    "Fever in malaria season → perform malaria rapid test and HIV test concurrently."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever > 38.5 °C with CD4 < 200 cells/µL",
-  "New neurological deficits or severe headache",
-  "Rapid weight loss > 10 % in 1 month",
-  "Unexplained severe diarrhoea or vomiting"
+  "Fever > 38.5 °C with CD4 < 50 cells/µL",
+  "New onset seizures or focal neurologic deficit",
+  "Severe dyspnoea with cough (possible PCP or TB)",
+  "Profound weight loss (> 10 % in 1 month) or persistent diarrhoea"
  ],
  "faq": [
   {
-   "q": "Can HIV be cured?",
-   "a": "No; current therapy suppresses replication but does not eradicate latent reservoirs."
+   "q": "Why is CD4 count still used when viral load is available?",
+   "a": "CD4 guides prophylaxis and staging, especially where viral load testing is unavailable or delayed."
   },
   {
-   "q": "Why start ART regardless of CD4 count?",
-   "a": "Early treatment reduces morbidity, transmission risk and improves survival."
+   "q": "Can HIV be cured with current therapy?",
+   "a": "No; ART suppresses replication but does not eradicate latent reservoirs."
   },
   {
-   "q": "What is the most common opportunistic infection in East Africa?",
-   "a": "Pulmonary tuberculosis, often presenting with chronic cough and weight loss."
+   "q": "Is it safe to breastfeed if the mother is on ART?",
+   "a": "Yes, if the mother is virally suppressed; infant receives nevirapine prophylaxis for 6 weeks."
   }
  ],
  "exam": [
-  "What immediate investigations would you order for a newly diagnosed HIV patient presenting with fever and cough? — Rapid HIV test confirmation, CD4 count, sputum GeneXpert, full blood count, liver function; to identify TB and immune status.",
-  "A patient on first‑line cART develops new skin lesions and lymphadenopathy. How do you differentiate Kaposi sarcoma from bacillary angiomatosis? — Look for violaceous plaques, HHV‑8 serology, and response to azithromycin; biopsy if uncertain.",
-  "Why is efavirenz avoided in the first trimester of pregnancy? — It is teratogenic, associated with neural tube defects; alternative regimens use nevirapine or integrase inhibitors.",
-  "Explain the rationale for giving cotrimoxazole prophylaxis in a patient with CD4 = 300 cells/µL. — Prevents Pneumocystis jirovecii pneumonia and bacterial infections; WHO recommends at WHO stage ≥ 2 or CD4 < 350 cells/µL.",
-  "A patient with HIV and CD4 = 45 cells/µL presents with headache and neck stiffness. What is your next step? — Perform lumbar puncture for cryptococcal antigen; start high‑dose fluconazole while arranging amphotericin if available.",
-  "How does TB co‑infection alter the timing of ART initiation? — Start TB treatment first; if CD4 < 50 cells/µL begin ART within 2 weeks, otherwise within 8 weeks to reduce IRIS risk.",
-  "What are the WHO clinical stage criteria for stage 3 disease? — Unexplained severe weight loss, chronic diarrhoea, persistent fever, oral candidiasis, pulmonary TB, severe bacterial infections.",
-  "Describe how you would counsel a serodiscordant couple on prevention of HIV transmission. — Emphasize consistent condom use, ART for the positive partner to achieve viral suppression, and consider pre‑exposure prophylaxis for the negative partner."
+  "A 28‑year‑old woman presents with chronic cough, night sweats and CD4 180 cells/µL. What is the next step and why? — Start TB treatment first, then initiate ART within 2 weeks because low CD4 increases mortality.",
+  "Explain why cotrimoxazole prophylaxis is given at CD4 < 350 cells/µL. — It prevents Pneumocystis pneumonia, toxoplasmosis, and bacterial infections, reducing mortality in moderate immunosuppression.",
+  "A patient on tenofovir/lamivudine/efavirenz develops elevated transaminases. How do you manage? — Assess for hepatitis B co‑infection; if present, continue tenofovir, switch efavirenz to dolutegravir if available; otherwise consider alternative regimen.",
+  "What distinguishes cryptococcal meningitis from TB meningitis in an HIV patient with headache? — Positive cryptococcal antigen in CSF; TB meningitis shows lymphocytic CSF with low glucose and high protein.",
+  "Why is ART initiation delayed until 2 weeks after starting TB therapy in a patient with CD4 300 cells/µL? — To reduce risk of immune reconstitution inflammatory syndrome (IRIS) while still treating TB promptly.",
+  "List three WHO clinical stage 3 conditions and their relevance to ART timing. — Pulmonary TB, severe bacterial infection, chronic diarrhoea; they trigger earlier ART initiation (within 2 weeks of TB treatment).",
+  "How does loss of Th17 cells contribute to HIV pathogenesis? — Impairs gut mucosal barrier, allowing microbial translocation and chronic inflammation that accelerates CD4 loss.",
+  "A pregnant woman in her first trimester tests HIV‑positive. Which regimen is preferred and why? — Tenofovir + lamivudine + efavirenz avoided in first trimester; switch to tenofovir + lamivudine + dolutegravir (if available) or continue efavirenz after counseling.",
+  "Interpret a viral load of 150 000 copies/mL after 6 months of ART. What does this indicate? — Treatment failure; assess adherence, drug resistance, and consider regimen change.",
+  "What are the red‑flag signs of IRIS after starting ART in a patient with TB? — Worsening fever, enlarging lymph nodes, new pulmonary infiltrates despite TB therapy."
  ],
  "related": [
-  "Tuberculosis",
-  "Cryptococcal meningitis",
-  "Kaposi sarcoma",
-  "Antiretroviral therapy",
-  "Pre‑exposure prophylaxis",
-  "Mother‑to‑child transmission"
+  "Tuberculosis co‑infection",
+  "Opportunistic infections in HIV",
+  "Antiretroviral therapy guidelines",
+  "WHO clinical staging of HIV",
+  "Pregnancy and HIV",
+  "HIV testing algorithms",
+  "Cotrimoxazole prophylaxis"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam identify opportunistic infections, immune status and co‑morbidities that guide staging and urgent management.",
-    "b": [
-     "Recent exposure risks: unprotected sex, needle sticks, mother‑to‑child, blood products",
-     "Acute retroviral syndrome symptoms in past 4‑6 weeks",
-     "Weight trend, appetite, night sweats, fever pattern",
-     "Pulmonary symptoms: cough, dyspnoea, haemoptysis",
-     "Neurological symptoms: headache, focal deficits, seizures",
-     "Gastro‑intestinal symptoms: diarrhoea >2 weeks, odynophagia, oral lesions",
-     "Skin lesions: papules, nodules, ulcerations, rash",
-     "Medication history: ART, prophylaxis, TB treatment, herbal remedies"
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Identify cachexia, oral thrush, Kaposi lesions; presence suggests advanced disease, but cannot quantify CD4"
-     },
-     {
-      "a": "Palpation of lymph nodes",
-      "b": "Enlarged, non‑tender nodes in cervical, axillary, inguinal regions indicate chronic infection; cannot differentiate TB vs HIV lymphadenitis"
-     },
-     {
-      "a": "Chest examination (inspection, palpation, percussion, auscultation)",
-      "b": "Crackles, wheeze or pleural rub suggest pulmonary TB or PCP; auscultation alone cannot confirm pathogen"
-     },
-     {
-      "a": "Abdominal exam (inspection, palpation, percussion, shifting dullness)",
-      "b": "Ascites or hepatomegaly may reflect TB peritonitis or lymphoma; bedside fluid thrill cannot determine etiology"
-     },
-     {
-      "a": "Neurological exam (cranial nerves, motor, sensory, reflexes)",
-      "b": "Focal deficits raise suspicion for cryptococcal meningitis, TB meningitis or CNS lymphoma; bedside test cannot replace CSF analysis"
-     },
-     {
-      "a": "Skin examination (Dermatology)",
-      "b": "Papular rash, violaceous plaques point to Kaposi sarcoma or bacillary angiomatosis; visual assessment cannot replace biopsy or culture"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a stepwise algorithm; each test answers a specific clinical question and guides treatment. When a test is unavailable, rely on clinical algorithms and alternative specimens.",
-    "b": [
-     "Rapid HIV 4th‑generation Ag/Ab combo – positive screen; proceed to WHO three‑test algorithm for confirmation",
-     "HIV‑1 RNA PCR – confirms infection when serology discordant or for early infant diagnosis",
-     "CD4 count – immune status; <200 cells/µL = high risk for opportunistic infections; <50 cells/µL = consider cryptococcal antigen screening",
-     "Full blood count – anaemia, neutropenia, thrombocytopenia may indicate bone‑marrow involvement or drug toxicity",
-     "Serum creatinine & eGFR – assess renal function before tenofovir or TDF/TAF use",
-     "Liver function tests – baseline before NNRTI/PI; ALT >5 × ULN warrants regimen change",
-     "Hepatitis B surface antigen – co‑infection influences ART choice (tenofovir + lamivudine)",
-     "Tuberculin skin test or Interferon‑γ release assay – screen for latent TB; if unavailable, give IPT to all PLWH after ruling out active TB",
-     "Chest X‑ray – looks for infiltrates, cavitation, hilar lymphadenopathy; cannot differentiate PCP from TB without sputum",
-     "Sputum GeneXpert MTB/RIF – detects Mycobacterium tuberculosis and rifampicin resistance; negative does not exclude PCP",
-     "Induced sputum or BAL – for PCP staining (Gomori methenamine silver); positive confirms diagnosis",
-     "Serum cryptococcal antigen – positive with CD4 < 100 cells/µL warrants lumbar puncture; titre >1:8 suggests high fungal burden",
-     "CSF analysis (opening pressure, cell count, protein, glucose, India ink, CrAg, culture) – confirms cryptococcal meningitis; high pressure >250 mm H₂O needs therapeutic drainage",
-     "Stool ova/parasite and culture – for chronic diarrhoea; identify opportunistic parasites (Cryptosporidium, Isospora)",
-     "Upper GI endoscopy with biopsy – for odynophagia; CMV ulcer shows large cells with intranuclear inclusion; biopsy needed for Kaposi",
-     "Abdominal ultrasound – detects lymphadenopathy, splenomegaly, ascites; cannot specify cause without further testing"
-    ],
-    "t": [
-     {
-      "a": "When CD4 count unavailable",
-      "b": "Use WHO clinical stage to estimate immune status; stage 3 or 4 warrants prophylaxis and ART regardless of CD4"
-     },
-     {
-      "a": "If GeneXpert unavailable",
-      "b": "Perform sputum smear microscopy and start empirical TB treatment if high clinical suspicion; consider PCP if cough with diffuse infiltrates"
-     },
-     {
-      "a": "If serum CrAg unavailable",
-      "b": "Screen high‑risk patients (CD4 < 100) with lumbar puncture if neurological signs; treat empirically for cryptococcal meningitis if suspicion strong"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical stage, CD4 count and laboratory findings to classify disease and prioritize interventions.",
-    "b": [
-     "WHO clinical stage 1: asymptomatic, no WHO stage 2–4 conditions",
-     "WHO clinical stage 2: mild opportunistic infections (e.g., oral candidiasis, herpes zoster)",
-     "WHO clinical stage 3: advanced infections (e.g., pulmonary TB, severe bacterial pneumonia, chronic diarrhoea)",
-     "WHO clinical stage 4 (AIDS): severe AIDS‑defining illnesses (e.g., cryptococcal meningitis, Kaposi sarcoma, PCP)",
-     "Immunologic severity: CD4 ≥ 500 cells/µL – mild; 350‑499 cells/µL – moderate; 200‑349 cells/µL – severe; <200 cells/µL – very severe; <50 cells/µL – critical"
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic HIV‑related presentations; key discriminators are epidemiology, specific signs and targeted investigations.",
-    "b": [
-     "Condition: Tuberculosis (extra‑pulmonary) – presents with weight loss, night sweats, lymphadenopathy; differentiate by GeneXpert, culture, and radiology; TB nodes are often matted and caseating",
-     "Condition: Lymphoma – rapid node enlargement, B symptoms; diagnosis by excisional biopsy and immunophenotyping; HIV‑associated lymphoma often CD20+ diffuse large B‑cell",
-     "Condition: Chronic hepatitis B – transaminase elevation, fatigue; differentiate by HBsAg, HBV DNA; does not cause oral thrush or Kaposi lesions",
-     "Condition: Malaria (severe) – fever, anaemia, splenomegaly; rapid diagnostic test for Plasmodium; malaria does not cause CD4‑related opportunistic infections"
-    ],
-    "t": [
-     {
-      "a": "Key point to separate TB from lymphoma",
-      "b": "TB nodes are usually tender, may have sinus tracts; lymphoma nodes are firm, non‑tender, progressive; tissue biopsy is definitive"
-     },
-     {
-      "a": "Key point to separate PCP from bacterial pneumonia",
-      "b": "PCP shows dry cough, progressive dyspnoea, diffuse bilateral interstitial infiltrates on CXR; sputum PCR for P. jirovecii confirms; bacterial pneumonia shows lobar consolidation"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures safe initiation of antiretroviral therapy, prophylaxis, and treatment of opportunistic infections while recognising when to refer.",
-    "b": [
-     "Confirm HIV infection with a three‑test algorithm (initial rapid Ag/Ab, second different rapid, third tie‑breaker assay).",
-     "Stage disease clinically and obtain CD4 count and viral load; if CD4 ≤ 350 cells/µL or WHO stage 2‑4, start cotrimoxazole prophylaxis.",
-     "Begin first‑line ART for all adults: tenofovir + lamivudine (or emtricitabine) + dolutegravir, unless contraindicated.",
-     "If active TB is present, start TB treatment first, then add ART within 2‑8 weeks (within 2 weeks if CD4 < 50 cells/µL).",
-     "Provide isoniazid preventive therapy to all PLWH after ruling out active TB, regardless of CD4.",
-     "Monitor viral load at 3 months, then every 6‑12 months; repeat CD4 if clinical decline.",
-     "Escalate to second‑line regimen (protease inhibitor‑based) if viral load > 1000 copies/mL after adherence counseling.",
-     "Refer to specialist if opportunistic infection requires intravenous therapy, if ART failure persists, or if pregnancy, renal/hepatic failure, or severe malnutrition complicate care."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse events early prevents morbidity and guides regimen modification.",
-    "b": [
-     "Dolutegravir may cause modest weight gain; counsel on nutrition and monitor BMI.",
-     "Tenofovir can reduce eGFR; check renal function at baseline and every 6 months, switch to abacavir if eGFR < 30 mL/min/1.73 m² and HLA‑B*57:01 negative.",
-     "Lamivudine/emtricitabine are generally well tolerated; watch for rare hypersensitivity.",
-     "Cotrimoxazole may cause rash or neutropenia; stop if severe skin reaction, treat mild rash with antihistamines, and consider alternative prophylaxis.",
-     "Amphotericin B (for cryptococcal meningitis) causes nephrotoxicity and electrolyte loss; hydrate, monitor electrolytes, and switch to fluconazole for consolidation.",
-     "Flucytosine, when available, adds efficacy but causes bone‑marrow suppression; monitor CBC weekly."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications often signal immune deterioration or drug toxicity and dictate urgent action.",
-    "b": [
-     "New opportunistic infection (e.g., PCP, CMV retinitis) with CD4 < 200 cells/µL → intensify prophylaxis, assess ART adherence, consider resistance testing.",
-     "Persistent fever, weight loss, diarrhoea with CD4 < 50 cells/µL → evaluate for disseminated TB, cryptococcal disease, and start appropriate empiric therapy.",
-     "Elevated viral load > 1000 copies/mL after 6 months of ART with good adherence → perform resistance test, switch to second‑line regimen.",
-     "Severe anaemia or neutropenia on cotrimoxazole → discontinue, treat infection, and consider alternative prophylaxis (e.g., dapsone).",
-     "Renal impairment (eGFR < 30 mL/min/1.73 m²) while on tenofovir → switch to abacavir or zidovudine, monitor renal function closely.",
-     "Hepatotoxicity (ALT/AST > 5 × ULN) on isoniazid or ART → stop offending drug, treat hepatitis, and re‑introduce after recovery if possible."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Multiple co‑morbidities alter presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "TB co‑infection masks HIV symptoms; use GeneXpert or sputum culture, and start TB treatment before or with ART per WHO timing.",
-     "Malnutrition lowers CD4 counts and may blunt inflammatory signs; provide nutritional supplementation and monitor weight.",
-     "Pregnancy increases plasma volume, potentially lowering measured CD4; use viral load to guide ART efficacy and prefer dolutegravir.",
-     "Diabetes predisposes to fungal infections; screen for candidiasis and monitor glucose when using protease inhibitors.",
-     "Herbal remedies (e.g., St. John’s wort) induce CYP enzymes and reduce dolutegravir levels; advise avoidance.",
-     "Alcohol use worsens liver disease and adherence; screen with AUDIT and provide counseling.",
-     "Renal failure limits tenofovir use; choose abacavir or zidovudine and adjust dosing of renally cleared drugs.",
-     "Advanced age (> 65 years) increases polypharmacy risk; review drug‑drug interactions and renal function frequently."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored strategies are required for children, pregnant women, the elderly and low‑resource environments.",
-    "b": [
-     "Children > 3 years: use weight‑based dolutegravir plus two NRTIs; monitor growth and neurodevelopment.",
-     "Infants < 3 years: use raltegravir or lopinavir/ritonavir‑based regimens per WHO paediatric guidelines; ensure caregiver adherence.",
-     "Pregnancy: dolutegravir is preferred throughout gestation; provide folic acid supplementation and monitor for neural‑tube defects in first trimester.",
-     "Elderly: start with lower‑pill‑burden regimens, assess frailty, renal and hepatic function, and avoid nephrotoxic tenofovir if eGFR < 30 mL/min/1.73 m².",
-     "Low‑resource settings: prioritize fixed‑dose tenofovir/lamivudine/dolutegravir, use point‑of‑care CD4 if viral load unavailable, and rely on clinical staging for prophylaxis decisions."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions to test mastery of the above material.",
-    "b": [
-     "What three tests constitute the WHO algorithm for confirming HIV infection?",
-     "List the components of first‑line ART for an adult without contraindications and explain why each is chosen.",
-     "A patient with CD4 = 45 cells/µL presents with headache and positive India‑ink. Outline induction therapy, monitoring, and when to refer.",
-     "How does active TB alter the timing of ART initiation in a patient with CD4 = 30 cells/µL?",
-     "Describe the bedside examination for ascites and explain why shifting dullness is useful.",
-     "Interpret a serum‑ascites albumin gradient of 1.5 g/dL in an HIV patient with abdominal distension.",
-     "When should cotrimoxazole prophylaxis be started in a newly diagnosed PLWH?",
-     "Identify two major drug‑drug interactions involving dolutegravir and how to manage them.",
-     "What adjustments are required for ART in a patient with eGFR = 25 mL/min/1.73 m²?",
-     "Outline the key differences in ART choice for a pregnant woman versus a non‑pregnant adult."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Dolutegravir + Tenofovir + Lamivudine is WHO preferred first‑line ART for adults and adolescents.",
-   "CD4 ≤ 350 cells/µL or WHO clinical stage 2‑4 triggers cotrimoxazole prophylaxis.",
-   "Isoniazid preventive therapy (IPT) is given to all PLWH after ruling out active TB, irrespective of CD4.",
-   "Cryptococcal meningitis induction: amphotericin B + flucytosine for 2 weeks, then fluconazole consolidation.",
-   "ART should start within 2 weeks of TB treatment if CD4 < 50 cells/µL, otherwise within 8 weeks.",
-   "Rapid HIV‑1/2 antibody/Ag‑Ab combo positive → confirm with a second different rapid test; if discordant, use a third assay per WHO 3‑test algorithm.",
-   "WHO clinical stage 3 includes severe weight loss, chronic diarrhoea, oral thrush, and pulmonary TB.",
-   "Pregnant women: dolutegravir is now first‑line; efavirenz avoided only for known teratogenic risk in early data.",
-   "Tenofovir disoproxil fumarate requires dose adjustment if eGFR < 50 mL/min; tenofovir alafenamide is safe to eGFR 15 mL/min.",
-   "HIV enteropathy: persistent diarrhoea with low stool osmotic gap (< 50 mOsm/kg) and normal colonoscopy."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define the three questions that HIV testing must answer.",
-    "a": "Presence of infection, immune status (CD4), and co‑morbidities (TB, hepatitis, etc.).",
-    "hot": true
-   },
-   {
-    "q": "What is the first bedside investigation for suspected cryptococcal meningitis?",
-    "a": "Perform a lumbar puncture and send CSF for India ink, cryptococcal antigen, and opening pressure measurement.",
-    "hot": true
-   },
-   {
-    "q": "Why is dolutegravir now preferred over efavirenz in pregnancy?",
-    "a": "Dolutegravir has a better safety profile, no teratogenic signal, and higher barrier to resistance; WHO recommends it for all pregnant women.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a CD4 count of 320 cells/µL in a newly diagnosed patient.",
-    "a": "Immune status is moderate; start ART immediately and give cotrimoxazole prophylaxis (≤350).",
-    "hot": true
-   },
-   {
-    "q": "A 29‑year‑old man with HIV (CD4 350) needs emergency laparotomy. How do you manage his HIV status peri‑operatively?",
-    "a": "Continue his current ART, give peri‑operative prophylactic antibiotics, and start cotrimoxazole if not already on it; no need to stop ART.",
-    "past": true
-   },
-   {
-    "q": "What is the primary clinical objective of initiating ART in a newly diagnosed adult?",
-    "a": "Suppress plasma HIV‑1 RNA below detection to restore immune function and prevent opportunistic infections.",
-    "past": true
-   },
-   {
-    "q": "How does maternal HIV infection affect malaria in pregnancy in stable transmission areas?",
-    "a": "It increases the risk of severe malaria and placental parasitaemia, leading to higher maternal anaemia and low birth weight.",
-    "past": true
-   },
-   {
-    "q": "Which complication is linked to delayed HAART in an HIV patient with chronic diarrhoea and weight loss?",
-    "a": "Progressive HIV enteropathy leading to severe malabsorption and opportunistic infections like CMV colitis.",
-    "past": true
-   },
-   {
-    "q": "What functional hallmark characterises HIV enteropathy from the acute phase onward?",
-    "a": "Low stool osmotic gap (< 50 mOsm/kg) indicating secretory diarrhoea despite normal endoscopy.",
-    "past": true
-   },
-   {
-    "q": "Which demographic group has the highest HIV prevalence in East Africa?",
-    "a": "Adolescent and young adult women aged 15‑24 years.",
-    "past": true
-   },
-   {
-    "q": "Identify the organism causing meningitis in a patient with CD4 45 and India‑ink positive CSF.",
-    "a": "Cryptococcus neoformans.",
-    "past": true
-   },
-   {
-    "q": "What is the definitive test for suspected Pneumocystis jirovecii pneumonia?",
-    "a": "Induced sputum or broncho‑alveolar lavage with immunofluorescent staining or PCR for P. jirovecii.",
-    "past": true
-   },
-   {
-    "q": "List the major oral manifestations of HIV and one key pathogen for each.",
-    "a": "Oral thrush (Candida albicans), hairy leukoplakia (EBV), Kaposi sarcoma (HHV‑8), ulcerative necrotizing stomatitis (HSV)."
-   },
-   {
-    "q": "Explain the cellular mechanism leading to CD4+ T‑cell depletion.",
-    "a": "Direct viral killing of infected CD4 cells, chronic immune activation causing apoptosis, and destruction of gut-associated lymphoid tissue."
-   },
-   {
-    "q": "Summarise global trends in new HIV infections and AIDS deaths since 2010.",
-    "a": "New infections fell ~30 % and AIDS deaths fell ~40 % worldwide, driven by expanded testing and ART coverage."
-   },
-   {
-    "q": "What are the key bedside steps to assess for opportunistic infection in a febrile HIV patient?",
-    "a": "Full history (TB exposure, cough, diarrhoea, skin lesions), vitals, focused exam (lung auscultation, lymph nodes, skin, neuro), and targeted point‑of‑care tests (urine LAM, rapid TB test)."
-   },
-   {
-    "q": "When is cotrimoxazole prophylaxis contraindicated?",
-    "a": "Severe sulfa allergy, G6PD deficiency with high risk of hemolysis, or previous severe adverse reaction."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 35‑year‑old woman with HIV (CD4 180) presents with new cough and weight loss. Sputum is Xpert MTB/RIF positive. When should ART be started?",
-    "o": [
-     "Immediately, before TB treatment",
-     "Within 8 weeks of TB therapy",
-     "Within 2 weeks of TB therapy",
-     "After completing TB treatment"
-    ],
-    "a": 1,
-    "e": "Guidelines advise ART within 8 weeks for TB when CD4 ≥ 50."
-   },
-   {
-    "q": "Which regimen is recommended for induction therapy of cryptococcal meningitis in a low‑resource setting where flucytosine is unavailable?",
-    "o": [
-     "Amphotericin B alone",
-     "Liposomal amphotericin B alone",
-     "Fluconazole high‑dose alone",
-     "Amphotericin B + fluconazole"
-    ],
-    "a": 3,
-    "e": "Amphotericin B plus high‑dose fluconazole is the WHO alternative when flucytosine is not available."
-   },
-   {
-    "q": "A patient on tenofovir disoproxil fumarate has an eGFR of 45 mL/min. What is the correct action?",
-    "o": [
-     "Switch to tenofovir alafenamide",
-     "Reduce dose by 50 %",
-     "Continue unchanged",
-     "Stop tenofovir and start abacavir"
-    ],
-    "a": 0,
-    "e": "TDF requires dose adjustment below 50 mL/min; switching to TAF is preferred."
-   },
-   {
-    "q": "In a pregnant woman newly diagnosed with HIV, which ART regimen is now first‑line according to WHO 2023?",
-    "o": [
-     "Zidovudine + lamivudine + efavirenz",
-     "Protease inhibitor‑based triple therapy",
-     "Nevirapine + tenofovir + emtricitabine",
-     "Dolutegravir + tenofovir + lamivudine"
-    ],
-    "a": 3,
-    "e": "Dolutegravir‑based triple therapy is preferred for all adults, including pregnant women."
-   },
-   {
-    "q": "A patient with HIV presents with chronic diarrhoea. Stool osmotic gap is 30 mOsm/kg. What does this suggest?",
-    "o": [
-     "Osmotic diarrhoea from malabsorption",
-     "Secretory diarrhoea from HIV enteropathy",
-     "Inflammatory diarrhoea from CMV colitis",
-     "Lactose intolerance"
-    ],
-    "a": 1,
-    "e": "Low osmotic gap (<50) indicates secretory diarrhoea, typical of HIV enteropathy."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old man, newly diagnosed HIV, CD4 120, presents with fever, headache, neck stiffness. CSF opening pressure 260 mmH2O, India‑ink shows yeast.",
-    "qs": [
-     {
-      "q": "What is the immediate management?",
-      "a": "Start amphotericin B + flucytosine induction, control intracranial pressure with serial lumbar punctures, then fluconazole consolidation."
-     },
-     {
-      "q": "When can ART be safely introduced?",
-      "a": "After 2 weeks of antifungal induction, once the patient is clinically stable, to avoid immune reconstitution inflammatory syndrome."
-     },
-     {
-      "q": "What prophylaxis should be given now?",
-      "a": "Begin cotrimoxazole prophylaxis (CD4 ≤ 350) and consider secondary prophylaxis with fluconazole after induction."
-     }
-    ]
-   },
-   {
-    "v": "A 42‑year‑old woman, pregnant 20 weeks, HIV positive, CD4 400, no opportunistic infections. She is ART‑naïve.",
-    "qs": [
-     {
-      "q": "Which ART regimen should be started?",
-      "a": "Dolutegravir + tenofovir + lamivudine (or emtricitabine) as first‑line, safe in pregnancy."
-     },
-     {
-      "q": "Is cotrimoxazole prophylaxis indicated now?",
-      "a": "No, CD4 > 350 and no WHO stage 2‑4 disease; start when CD4 falls ≤ 350 or stage progresses."
-     },
-     {
-      "q": "What counseling points are essential for this serodiscordant couple?",
-      "a": "Adherence to ART, use of condoms, consider pre‑exposure prophylaxis for the negative partner, and safe breastfeeding practices if applicable."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Stating that a positive rapid test always requires PCR confirmation; the WHO algorithm uses a second rapid test and a third assay if discordant.",
-   "Recommending fluconazole alone for cryptococcal meningitis induction; amphotericin B‑based therapy is required.",
-   "Limiting cotrimoxazole prophylaxis to CD4 ≤ 200; current guidance extends it to ≤ 350 or WHO stage 2‑4.",
-   "Suggesting IPT only for CD4 < 350; WHO recommends IPT for all PLWH after ruling out active TB.",
-   "Claiming efavirenz is the preferred first‑line drug in pregnancy; dolutegravir is now preferred.",
-   "Confusing TDF with TAF renal dosing; TAF is safe to eGFR 15 mL/min, TDF needs adjustment below 50 mL/min.",
-   "Using CD4 thresholds to define WHO clinical stages; stages are based on clinical signs, CD4 is supplemental.",
-   "Delaying ART for TB meningitis beyond 2 weeks in patients with CD4 < 50; early ART reduces mortality."
-  ],
-  "exam": [
-   "Define the three questions that HIV testing must answer. — Presence of infection, immune status (CD4), and co‑morbidities (TB, hepatitis, etc.).",
-   "What is the first bedside investigation for suspected cryptococcal meningitis? — Perform a lumbar puncture and send CSF for India ink, cryptococcal antigen, and opening pressure measurement.",
-   "Why is dolutegravir now preferred over efavirenz in pregnancy? — Dolutegravir has a better safety profile, no teratogenic signal, and higher barrier to resistance; WHO recommends it for all pregnant women.",
-   "Interpret a CD4 count of 320 cells/µL in a newly diagnosed patient. — Immune status is moderate; start ART immediately and give cotrimoxazole prophylaxis (≤350).",
-   "A 29‑year‑old man with HIV (CD4 350) needs emergency laparotomy. How do you manage his HIV status peri‑operatively? — Continue his current ART, give peri‑operative prophylactic antibiotics, and start cotrimoxazole if not already on it; no need to stop ART.",
-   "What is the primary clinical objective of initiating ART in a newly diagnosed adult? — Suppress plasma HIV‑1 RNA below detection to restore immune function and prevent opportunistic infections.",
-   "How does maternal HIV infection affect malaria in pregnancy in stable transmission areas? — It increases the risk of severe malaria and placental parasitaemia, leading to higher maternal anaemia and low birth weight.",
-   "Which complication is linked to delayed HAART in an HIV patient with chronic diarrhoea and weight loss? — Progressive HIV enteropathy leading to severe malabsorption and opportunistic infections like CMV colitis.",
-   "What functional hallmark characterises HIV enteropathy from the acute phase onward? — Low stool osmotic gap (< 50 mOsm/kg) indicating secretory diarrhoea despite normal endoscopy.",
-   "Which demographic group has the highest HIV prevalence in East Africa? — Adolescent and young adult women aged 15‑24 years.",
-   "Identify the organism causing meningitis in a patient with CD4 45 and India‑ink positive CSF. — Cryptococcus neoformans.",
-   "What is the definitive test for suspected Pneumocystis jirovecii pneumonia? — Induced sputum or broncho‑alveolar lavage with immunofluorescent staining or PCR for P. jirovecii.",
-   "List the major oral manifestations of HIV and one key pathogen for each. — Oral thrush (Candida albicans), hairy leukoplakia (EBV), Kaposi sarcoma (HHV‑8), ulcerative necrotizing stomatitis (HSV).",
-   "Explain the cellular mechanism leading to CD4+ T‑cell depletion. — Direct viral killing of infected CD4 cells, chronic immune activation causing apoptosis, and destruction of gut-associated lymphoid tissue."
-  ],
+ "generatedAt": "2026-12-01",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-02",
-  "checked": "2026-11-02",
-  "trimmed": 2
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-01",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

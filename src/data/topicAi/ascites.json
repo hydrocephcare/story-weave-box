@@ -1,582 +1,226 @@
 {
  "medical": true,
- "summary": "Ascites is the abnormal accumulation of fluid in the peritoneal cavity. It is most commonly caused by cirrhosis of the liver and is a key factor in assessing liver disease severity and patient prognosis.",
+ "clinicalScope": "Ascites in adult patients presenting to low‑resource hospitals in East Africa, most often secondary to cirrhosis, heart failure, tuberculosis or malignancy.",
+ "title": "Ascites",
+ "subject": "Medicine",
+ "summary": "Ascites is the abnormal buildup of fluid in the peritoneal cavity. It signals serious underlying disease such as liver cirrhosis, heart failure, infection or cancer, and its amount and cause guide urgent management.",
  "aka": [
-  "Abdominal dropsy"
+  "abdominal fluid accumulation",
+  "peritoneal effusion"
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Ascites is the pathological accumulation of excess fluid within the peritoneal cavity. Diagnosis is usually made clinically by physical examination, confirmed by imaging or paracentesis. The presence of ascites significantly impacts prognosis, especially in liver disease.",
+   "h": "Definition and epidemiology",
+   "p": "Ascites is the pathological accumulation of fluid within the peritoneal cavity, detectable clinically or by imaging. In sub‑Saharan Africa it is most frequently linked to chronic liver disease from hepatitis B/C and alcohol, but heart failure, peritoneal tuberculosis and ovarian or gastrointestinal cancers are also common. Prevalence among cirrhotic patients is about 50 % and rises with advancing Child‑Pugh class. The condition markedly worsens prognosis, reducing 5‑year survival to roughly 56 % in cirrhosis.",
    "b": [
-    "Fluid accumulation in the abdomen.",
-    "Often a sign of underlying serious disease."
+    "Fluid is usually a transudate (low protein) when caused by portal hypertension; exudates (high protein) suggest infection or malignancy.",
+    "In low‑resource settings, limited access to imaging means bedside examination remains pivotal for diagnosis.",
+    "Ascites is one of five components of the Child‑Pugh score, influencing treatment decisions such as transplant eligibility.",
+    "Male predominance reflects higher rates of alcohol‑related liver disease in the region."
+   ]
+  },
+  {
+   "h": "Causes and risk factors, most likely first",
+   "p": "Understanding the hierarchy of etiologies helps prioritize investigations. In East Africa the leading cause is cirrhosis from chronic viral hepatitis or alcohol. Next are heart failure (especially rheumatic valvular disease), peritoneal tuberculosis, and intra‑abdominal malignancies (ovarian, gastric, colorectal, hepatocellular). Less common triggers include nephrotic syndrome, pancreatitis, and Budd‑Chiari syndrome. Risk factors such as unsafe injection practices, herbal hepatotoxins, and HIV co‑infection raise the likelihood of infectious or malignant ascites.",
+   "b": [
+    "Cirrhosis with portal hypertension – most common; look for stigmata of chronic liver disease.",
+    "Right‑sided heart failure – often secondary to rheumatic mitral disease; assess for peripheral edema and jugular venous distension.",
+    "Peritoneal tuberculosis – common in HIV‑positive patients; consider fever, night sweats, and a history of TB exposure.",
+    "Malignancy – ovarian, gastric, colorectal, pancreatic, hepatocellular; suspect when fluid is bloody or contains malignant cells."
+   ]
+  },
+  {
+   "h": "How it develops (pathophysiology)",
+   "p": "Four reinforcing mechanisms drive fluid accumulation: (1) portal hypertension increases hydrostatic pressure in splanchnic capillaries; (2) hypoalbuminemia lowers plasma oncotic pressure; (3) renal sodium‑water retention mediated by activation of the renin‑angiotensin‑aldosterone system (RAAS) and sympathetic nervous system; (4) lymphatic obstruction or increased permeability from inflammation or tumor invasion. The net result is net filtration of plasma into the peritoneal space.",
+   "b": [
+    "Elevated portal pressure pushes fluid across the hepatic sinusoidal endothelium.",
+    "Low serum albumin (< 2.5 g/dL) reduces oncotic pull, favoring transudation.",
+    "RAAS activation causes sodium re‑absorption, expanding intravascular volume and worsening ascites.",
+    "Peritoneal inflammation (TB, malignancy) increases capillary permeability, producing exudative fluid."
+   ]
+  },
+  {
+   "h": "How it presents",
+   "p": "Patients notice progressive abdominal girth, a feeling of fullness, early satiety, and shortness of breath when the fluid is large. Physical signs include a distended abdomen, shifting dullness, fluid wave, and sometimes a positive “balloon sign”. Associated findings depend on the underlying cause: jaundice and spider angiomas in cirrhosis, peripheral edema in heart failure, fever and night sweats in TB, or a palpable ovarian mass in malignancy.",
+   "b": [
+    "Gradual increase in waist circumference measured with a tape measure.",
+    "Shifting dullness – dullness over dependent flank, resonance over upper flank when patient turns.",
+    "Fluid wave – palpable impulse transmitted across the abdomen when a wave is generated on one side.",
+    "Concurrent systemic signs (jaundice, fever, edema) point toward specific etiologies."
+   ]
+  },
+  {
+   "h": "Bedside: history and how to examine",
+   "p": "A focused history asks about alcohol intake, hepatitis exposure, cardiac symptoms, TB contacts, weight loss, and menstrual/gynecologic history in women. Examination proceeds from general (vital signs, nutrition) to specific (abdominal girth, percussion for shifting dullness, fluid wave, liver span, cardiac auscultation, lower‑limb edema). Documenting the volume of fluid (e.g., “moderate ascites – fluid wave present, shifting dullness positive”) guides urgency of paracentesis.",
+   "b": [
+    "Ask about recent infections, travel, and HIV status – clues for TB or opportunistic infections.",
+    "Measure blood pressure and pulse; hypotension may signal spontaneous bacterial peritonitis (SBP).",
+    "Percuss all quadrants; note dullness that shifts with position.",
+    "Inspect for spider angiomas, palmar erythema, or gynecomastia – signs of chronic liver disease."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Key differentials include: (1) simple obesity‑related abdominal distension, (2) massive pleural effusion mimicking abdominal swelling, (3) intra‑abdominal masses (e.g., ovarian cyst), (4) peritoneal dialysis fluid, and (5) intra‑abdominal hemorrhage. Distinguish by imaging, fluid analysis, and clinical context. For example, a unilateral massive cyst will be localized and not shift with position, whereas ascitic fluid is usually bilateral and mobile.",
+   "b": [
+    "Obesity – no shifting dullness; fluid wave absent.",
+    "Pleural effusion – respiratory signs dominate; chest X‑ray shows fluid above diaphragm.",
+    "Ovarian cyst/tumor – palpable mass, often unilateral, may have solid components on ultrasound.",
+    "Hemoperitoneum – acute onset, hypotension, and grossly bloody fluid on tap."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "In low‑resource settings, bedside ultrasound is the most valuable tool; it confirms free fluid, assesses volume, and detects septations or solid masses. Diagnostic paracentesis with fluid analysis (cell count, albumin, protein, Gram stain, culture, adenosine deaminase for TB) is essential when infection or malignancy is suspected. Serum‑ascites albumin gradient (SAAG) differentiates portal‑hypertensive (SAAG ≥ 1.1 g/dL) from non‑portal causes.",
+   "b": [
+    "If ultrasound is unavailable, percussion and shifting dullness remain reliable bedside clues.",
+    "When paracentesis cannot be performed (coagulopathy, lack of sterile equipment), treat presumptively for SBP if fever and neutrophils are likely."
    ],
    "t": [
     {
-     "a": "Physical Examination (Flank dullness, Shifting dullness, Fluid thrill)",
-     "b": "To detect the presence of free fluid in the peritoneal cavity. Dullness in dependent areas that shifts with position suggests free fluid."
+     "a": "Bedside ultrasound",
+     "b": "Is there free fluid and are there septations or solid components? – Positive fluid confirms ascites; septations or solid nodules suggest infection or malignancy."
     },
     {
-     "a": "Ultrasound of the Abdomen",
-     "b": "To confirm the presence and estimate the volume of ascites. It can also help identify septations or solid components within the fluid, suggesting malignancy."
+     "a": "Serum‑ascites albumin gradient (SAAG)",
+     "b": "Is SAAG ≥ 1.1 g/dL? – ≥ 1.1 g/dL indicates portal hypertension; < 1.1 g/dL points to TB, malignancy, pancreatitis."
     },
     {
-     "a": "Paracentesis (Diagnostic)",
-     "b": "To analyze the ascitic fluid. This is crucial for determining the cause, especially differentiating between transudative (e.g., cirrhosis) and exudative (e.g., infection, malignancy) ascites."
+     "a": "Ascitic fluid cell count",
+     "b": "Is neutrophil count ≥ 250 cells/µL? – ≥ 250 cells/µL defines spontaneous bacterial peritonitis (SBP)."
+    },
+    {
+     "a": "Ascitic fluid culture (aerobic/anaerobic)",
+     "b": "Is a pathogen grown? – Positive culture confirms secondary peritonitis; negative culture with high neutrophils still meets SBP criteria."
+    },
+    {
+     "a": "Adenosine deaminase (ADA) level",
+     "b": "Is ADA > 40 U/L? – > 40 U/L strongly suggests tuberculous peritonitis, especially with lymphocytic predominance."
+    },
+    {
+     "a": "Serum bilirubin, INR, albumin",
+     "b": "What is liver function status? – High bilirubin, INR > 1.5, albumin < 2.5 g/dL indicate decompensated cirrhosis and influence Child‑Pugh class."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Ascites is often staged based on its volume and the underlying cause. In cirrhosis, it is a key component of the Child-Pugh score, which stratifies patients into classes A, B, and C, correlating with severity and survival.",
+   "p": "Ascites severity is graded clinically (Grade 1: mild – only detectable by ultrasound; Grade 2: moderate – evident on physical exam; Grade 3: large – marked abdominal distension). For cirrhosis, the Child‑Pugh score incorporates ascites (none, mild/moderate, refractory) and predicts 1‑year mortality. Refractory ascites (unresponsive to sodium restriction and maximal diuretics) signals advanced disease and prompts consideration of large‑volume paracentesis or transjugular intra‑hepatic portosystemic shunt (TIPS) where available.",
    "b": [
-    "Child-Pugh score incorporates ascites (and encephalopathy) to grade liver disease severity.",
-    "Presence of ascites in cirrhosis is associated with poorer survival rates."
-   ],
-   "t": [
-    {
-     "a": "Child-Pugh Score",
-     "b": "Assesses liver disease severity. Ascites is graded (0=none, 1=mild, 2=moderate, 3=large). A higher score indicates more severe disease and worse prognosis."
-    }
+    "Grade 1 – fluid only seen on ultrasound, no physical signs.",
+    "Grade 2 – shifting dullness positive, mild abdominal distension.",
+    "Grade 3 – fluid wave present, marked distension, respiratory compromise.",
+    "Refractory ascites – persists despite sodium restriction (< 2 g/day) and high‑dose spironolactone + furosemide."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The most common cause of ascites globally is cirrhosis, particularly due to alcohol or viral hepatitis (B and C). Other causes include malignancy, heart failure, kidney disease, and infections like tuberculosis.",
+   "h": "Complicating and confounding factors",
+   "p": "Common complications include spontaneous bacterial peritonitis, hepatorenal syndrome, hepatic hydrothorax, and umbilical hernia rupture. In low‑resource settings, delayed presentation and limited microbiology increase SBP mortality. Co‑existing HIV infection can mask typical inflammatory signs, while chronic kidney disease may exaggerate fluid overload, confusing the primary source.",
    "b": [
-    "Cirrhosis (Alcoholic, Viral Hepatitis B/C, NASH).",
-    "Malignancy (Ovarian, Colorectal, Gastric, Pancreatic, Hepatocellular).",
-    "Heart Failure.",
-    "Nephrotic Syndrome.",
-    "Tuberculosis (Peritoneal TB).",
-    "Pancreatitis.",
-    "Budd-Chiari Syndrome."
+    "SBP – fever, abdominal pain, altered mental status; treat promptly with cefotaxime or ceftriaxone.",
+    "Hepatorenal syndrome – rising creatinine with stable volume status; avoid nephrotoxic drugs.",
+    "Hepatic hydrothorax – right‑sided pleural effusion with low pleural‑serum albumin gradient > 1.2 g/dL.",
+    "Umbilical hernia – risk of rupture when ascites is large; surgical repair often delayed until fluid control."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may present with abdominal distension, early satiety, weight gain, and discomfort. In advanced stages, shortness of breath can occur due to diaphragmatic splinting. Signs of underlying disease, like jaundice or edema, may also be present.",
+   "h": "Management, step by step",
+   "p": "First, treat the underlying cause (antivirals for hepatitis, anti‑TB therapy, heart failure optimisation). Then control fluid: sodium restriction (< 2 g/day) and diuretics (spironolactone + furosemide in a 100:40 ratio). Large‑volume paracentesis with albumin infusion (if available) relieves tension and prevents circulatory dysfunction. In refractory cases, consider TIPS or peritoneovenous shunt where expertise exists. Antibiotic prophylaxis (e.g., norfloxacin) is indicated after an episode of SBP or in patients with low protein ascites (< 1 g/dL).",
    "b": [
-    "Progressive abdominal swelling.",
-    "Feeling of fullness and early satiety.",
-    "Shortness of breath.",
-    "Peripheral edema (legs, periorbital)."
+    "Sodium restriction – dietary counseling; aim for < 2 g/day."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm ascites, determine its cause, and assess the severity of the underlying condition. This includes laboratory tests, imaging, and analysis of ascitic fluid.",
-   "t": [
-    {
-     "a": "Serum Albumin and Bilirubin",
-     "b": "To assess liver synthetic function and detect jaundice. Low albumin contributes to fluid transudation."
-    },
-    {
-     "a": "Complete Blood Count (CBC)",
-     "b": "To check for anemia (common in chronic liver disease) or signs of infection (leukocytosis)."
-    },
-    {
-     "a": "Renal Function Tests (Urea, Creatinine)",
-     "b": "To assess kidney function, important in fluid balance and management of diuretic therapy."
-    },
-    {
-     "a": "Ascitic Fluid Analysis (Cell count, Protein, Albumin, Cytology, Culture)",
-     "b": "Crucial for diagnosis. Differentiates transudate (low SAAG) from exudate (high SAAG). Identifies infection (neutrophils), malignancy (cytology), and specific organisms (culture)."
-    },
-    {
-     "a": "Serum Ascites Albumin Gradient (SAAG)",
-     "b": "Calculated as Serum Albumin - Ascitic Fluid Albumin. A SAAG >= 1.1 g/dL suggests portal hypertension (e.g., cirrhosis, heart failure). A SAAG < 1.1 g/dL suggests other causes (e.g., malignancy, infection, pancreatitis)."
-    },
-    {
-     "a": "CT Scan or MRI Abdomen",
-     "b": "To visualize liver structure, detect masses, assess for portal vein thrombosis, and identify other causes of ascites like malignancy or peritoneal thickening."
-    }
+   "h": "Complications and red flags",
+   "p": "Urgent red flags: fever with abdominal pain, mental status change, rapid abdominal distension, hypotension, or new-onset renal failure. These signal SBP, hepatorenal syndrome, or hemorrhage. Immediate paracentesis, empirical antibiotics, and supportive care are mandatory. In settings without labs, treat presumptively for SBP if any two of fever, abdominal tenderness, and leukocytosis are present.",
+   "b": [
+    "Fever + abdominal pain → SBP – obtain fluid, start cefotaxime.",
+    "Sudden weight gain + dyspnea → large‑volume ascites causing respiratory compromise – consider therapeutic paracentesis.",
+    "Rising creatinine with stable fluid status → hepatorenal syndrome – avoid nephrotoxic drugs, give albumin.",
+    "Hypotension after paracentesis → post‑paracentesis circulatory dysfunction – give albumin if possible."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Spontaneous bacterial peritonitis (SBP) is a life-threatening complication. Other serious issues include hepatorenal syndrome, hepatic encephalopathy, and respiratory compromise. Signs of peritonitis or worsening systemic illness require urgent attention.",
+   "h": "Special groups",
+   "p": "Pregnant women with ascites require careful diuretic use (avoid high doses) and safe paracentesis under ultrasound guidance. HIV‑positive patients are prone to TB peritonitis and may have atypical SBP presentations; CD4 count guides urgency of anti‑TB therapy. Children rarely develop ascites from cirrhosis; when present, think of congenital heart disease or nephrotic syndrome. In the elderly, diuretic tolerance is lower and renal function must be monitored closely.",
    "b": [
-    "Spontaneous Bacterial Peritonitis (SBP): fever, abdominal pain, worsening encephalopathy.",
-    "Hepatorenal Syndrome: worsening kidney function in liver disease.",
-    "Respiratory distress: due to large ascites or pleural effusion.",
-    "Worsening jaundice or encephalopathy."
+    "Pregnancy – limit spironolactone; use albumin‑sparing paracentesis.",
+    "HIV/TB – prioritize ADA testing; start anti‑TB regimen promptly if TB suspected.",
+    "Pediatrics – evaluate for congenital heart disease, nephrotic syndrome; avoid adult diuretic doses.",
+    "Elderly – start diuretics at half dose, monitor electrolytes and renal function."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause and relieving symptoms. For cirrhotic ascites, sodium restriction and diuretics are first-line. Therapeutic paracentesis may be needed for large-volume ascites. SBP requires prompt antibiotic treatment.",
+   "h": "Prognosis, follow‑up and prevention",
+   "p": "Ascites indicates decompensated disease; 1‑year survival is ~85 % in Child‑Pugh A, dropping to < 30 % in class C. Regular follow‑up includes weight, abdominal girth, serum electrolytes, renal function, and ultrasound every 3–6 months. Primary prevention focuses on hepatitis B vaccination, safe injection practices, alcohol reduction, and early treatment of heart failure. Secondary prevention includes sodium restriction, adherence to diuretics, and prophylactic antibiotics after SBP.",
    "b": [
-    "Sodium restriction (<2g/day).",
-    "Diuretics (Spironolactone, Furosemide) to reduce fluid volume.",
-    "Therapeutic paracentesis for symptomatic relief of large-volume ascites.",
-    "Antibiotics for Spontaneous Bacterial Peritonitis (SBP).",
-    "Shunting procedures (e.g., TIPS) for refractory ascites."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of weight, abdominal girth, and electrolytes is essential. Prevention strategies target the underlying causes, such as alcohol cessation, antiviral therapy for hepatitis, and management of heart failure or kidney disease.",
-   "b": [
-    "Regular clinical and laboratory monitoring.",
-    "Adherence to dietary and medication regimens.",
-    "Alcohol cessation.",
-    "Vaccination against Hepatitis A and B.",
-    "Management of comorbidities."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Ascites can be mistaken for generalized edema, obesity, or large ovarian cysts. Distinguishing between transudative and exudative ascites is critical for diagnosis.",
-   "b": [
-    "Generalized edema (e.g., from heart failure or nephrotic syndrome).",
-    "Abdominal obesity.",
-    "Ovarian cyst or other large abdominal mass.",
-    "Full bladder."
+    "Monitor weight gain > 2 kg in a week – may signal fluid accumulation.",
+    "Check serum electrolytes and creatinine every 2 weeks while on diuretics.",
+    "Vaccinate against hepatitis B and provide antiviral therapy for chronic hepatitis.",
+    "Educate patients on low‑salt diet and early reporting of fever or abdominal pain."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "A low SAAG (<1.1 g/dL) can sometimes be seen in early cirrhosis or portal hypertension. Malignancy can present with a high SAAG if it causes significant portal hypertension. SBP can occur with minimal symptoms.",
+   "p": "SAAG can be falsely low if the patient is on large‑volume paracentesis with albumin replacement, or if serum albumin is acutely low from malnutrition. Fluid cultures may be negative in SBP after prior antibiotics, yet the diagnosis still stands if neutrophils are ≥ 250 cells/µL. In TB‑endemic areas, a high ADA (> 40 U/L) is highly suggestive but not definitive; malignancy can also raise ADA. Ultrasound may miss small septations, leading to under‑recognition of malignant ascites.",
    "b": [
-    "Low SAAG (<1.1) can occur in early cirrhosis.",
-    "High SAAG (>=1.1) can occur with malignancy causing portal hypertension.",
-    "Normal white cell count in early SBP.",
-    "Normal liver function tests in some causes of ascites."
+    "Low SAAG after albumin infusion – interpret with caution; consider timing of sample.",
+    "Negative culture with high neutrophils – still treat as SBP.",
+    "Elevated ADA in malignancy – corroborate with cytology and imaging.",
+    "Ultrasound without Doppler – may miss vascularized septa indicating malignancy."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Fever with abdominal pain or tenderness",
+  "Sudden increase in abdominal girth causing breathing difficulty",
+  "Altered mental status or new encephalopathy",
+  "Rapid rise in serum creatinine or drop in urine output"
+ ],
  "faq": [
   {
-   "q": "What is the most common cause of ascites?",
-   "a": "The most common cause is cirrhosis of the liver, usually due to alcohol abuse or viral hepatitis."
+   "q": "Why is SAAG the preferred test to differentiate causes?",
+   "a": "SAAG reflects the pressure gradient between portal and systemic circulation; a value ≥ 1.1 g/dL indicates portal hypertension, the most common cause in low‑resource settings."
   },
   {
-   "q": "What is spontaneous bacterial peritonitis (SBP)?",
-   "a": "SBP is a serious infection of the ascitic fluid, often occurring in patients with cirrhosis, and requires prompt antibiotic treatment."
+   "q": "Can ascites resolve without treatment?",
+   "a": "Mild, early‑stage ascites may improve with strict sodium restriction and diuretics, but underlying disease must still be addressed."
   },
   {
-   "q": "How is ascites managed?",
-   "a": "Management involves treating the underlying cause, restricting sodium, using diuretics, and sometimes therapeutic paracentesis or shunting procedures."
+   "q": "Is albumin replacement always needed after large‑volume paracentesis?",
+   "a": "Ideally yes to prevent circulatory dysfunction, but when unavailable, limit fluid removal to ≤ 5 L and monitor blood pressure closely."
   }
  ],
  "exam": [
-  "How would you differentiate between ascites due to cirrhosis and ascites due to malignancy?",
-  "What are the key investigations to perform when ascites is suspected?",
-  "Describe the management of spontaneous bacterial peritonitis."
+  "A 45‑year‑old man with known hepatitis B presents with increasing abdominal girth and mild fever. What is the next best step and why? — Perform diagnostic paracentesis; neutrophils ≥ 250 cells/µL confirm SBP, requiring immediate antibiotics.",
+  "Explain how SAAG differentiates portal‑hypertensive from non‑portal ascites and give the threshold value. — SAAG = serum albumin − ascitic albumin; ≥ 1.1 g/dL indicates portal hypertension.",
+  "A patient with refractory ascites is not a transplant candidate. Which procedure is most appropriate in a tertiary centre and what is its physiological rationale? — TIPS; it creates a low‑resistance channel between portal and hepatic veins, reducing portal pressure and fluid formation.",
+  "List four bedside signs that help confirm ascites and describe what you would feel or hear with each. — Shifting dullness (dull dependent flank, resonant upper flank), fluid wave (impulse transmitted across abdomen), bulging flanks (visible bulge when patient lies supine), and positive ‘balloon sign’ (abdominal distension that rebounds when pressure released).",
+  "A patient with cirrhosis and ascites has serum albumin 2.0 g/dL, bilirubin 4 mg/dL, INR 1.8, encephalopathy grade 2, and moderate ascites. What Child‑Pugh class does he belong to and what is the prognostic implication? — Class C (score ≥ 10); predicts 1‑year survival < 30 % without transplant.",
+  "A woman with ovarian cancer presents with ascites. Fluid analysis shows protein 4 g/dL, SAAG 0.8 g/dL, and malignant cells on cytology. How does this guide management? — Exudative malignant ascites; focus on oncologic therapy and consider therapeutic paracentesis for symptom relief; diuretics are less effective.",
+  "Describe the pathophysiological link between cirrhosis‑related hypoalbuminemia and ascites formation. — Low albumin reduces plasma oncotic pressure, allowing fluid to leak into the peritoneal cavity, compounding portal hypertension‑driven filtration.",
+  "In a resource‑limited hospital without culture facilities, how would you diagnose and treat SBP? — Use neutrophil count ≥ 250 cells/µL from paracentesis; start empirical cefotaxime or ceftriaxone without waiting for culture.",
+  "What are the red‑flag signs that mandate immediate paracentesis in a patient with known ascites? — Fever, abdominal pain/tenderness, altered mental status, hypotension, rapid abdominal distension, or new renal dysfunction."
  ],
  "related": [
   "Cirrhosis",
-  "Portal Hypertension",
-  "Liver Failure",
-  "Spontaneous Bacterial Peritonitis",
-  "Hepatorenal Syndrome",
-  "Hepatic Encephalopathy",
-  "Malignancy",
-  "Tuberculosis"
+  "Spontaneous bacterial peritonitis",
+  "Hepatorenal syndrome",
+  "Hepatic hydrothorax",
+  "Portal hypertension",
+  "Peritoneal tuberculosis",
+  "Malignant peritoneal effusion",
+  "Diuretic therapy in liver disease"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Ask about the onset and progression of abdominal distension: Is it sudden or gradual? Is it associated with pain or discomfort?",
-     "Inquire about associated symptoms: shortness of breath (orthopnea, paroxysmal nocturnal dyspnea), peripheral edema, changes in urine output, jaundice, easy bruising, confusion, fever, or weight changes.",
-     "Explore risk factors for liver disease: history of alcohol consumption (type, quantity, duration), viral hepatitis exposure, intravenous drug use, blood transfusions, family history of liver disease, or autoimmune conditions.",
-     "Ask about medications, including herbal remedies, and any history of heart failure, kidney disease, or malignancy.",
-     "Inspection: Observe for generalized abdominal distension, bulging flanks, everted umbilicus, dilated superficial abdominal veins (caput medusae, suggesting portal hypertension), and any signs of recent trauma or surgery.",
-     "Palpation: Gently palpate the abdomen to assess for tenderness, organomegaly (e.g., hepatomegaly, splenomegaly), and to confirm the presence of fluid. A fluid thrill can be elicited by placing one hand on one flank and flicking the opposite flank, feeling for a transmitted impulse. This sign is less reliable for small to moderate ascites.",
-     "Percussion: Begin by percussing from the epigastrium outwards. Flank dullness is noted when fluid accumulates in the dependent parts of the abdomen. Shifting dullness is elicited by percussing from the midline towards the flank until dullness is noted, then asking the patient to roll onto the opposite side and re-percussing the same area. If dullness shifts to resonance, it ind",
-     "A bedside examination cannot reliably quantify the exact volume of ascitic fluid, differentiate between transudative and exudative fluid, or definitively determine the underlying etiology without further investigations. It also cannot detect small volumes of ascites (less than 1-1.5 liters)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Diagnostic Paracentesis (Ascitic Fluid Analysis)",
-      "b": "This is the most crucial investigation. It answers: Is it ascites? What is the cause? Is there infection? How to read: Send for cell count and differential, total protein, albumin, glucose, LDH, Gram stain, and culture. Consider cytology for malignancy, ADA for TB, and amylase for pancreatitis. When unavailable: If par"
-     },
-     {
-      "a": "Serum-Ascites Albumin Gradient (SAAG)",
-      "b": "This answers: Is the ascites due to portal hypertension? How to read: Calculated as (Serum Albumin - Ascitic Fluid Albumin). A SAAG of 1.1 g/dL or more indicates portal hypertension (e.g., cirrhosis, heart failure, Budd-Chiari syndrome). A SAAG less than 1.1 g/dL suggests non-portal hypertensive causes (e.g., malignanc"
-     },
-     {
-      "a": "Ascitic Fluid Cell Count and Differential",
-      "b": "This answers: Is there spontaneous bacterial peritonitis (SBP)? How to read: A polymorphonuclear (PMN) count of 250 cells/mm³ or more, even in the absence of positive culture, is diagnostic of SBP. A PMN count of 500 cells/mm³ or more with a positive culture confirms SBP. A high lymphocyte count with high protein sugge"
-     },
-     {
-      "a": "Ascitic Fluid Total Protein",
-      "b": "This answers: Is the fluid transudative or exudative? How to read: Historically used, but less reliable than SAAG. A value less than 2.5 g/dL often suggests transudative fluid (e.g., cirrhosis), while 2.5 g/dL or more suggests exudative fluid (e.g., malignancy, TB, pancreatitis). However, SAAG is the preferred diagnost"
-     },
-     {
-      "a": "Ascitic Fluid Adenosine Deaminase (ADA)",
-      "b": "This answers: Is there peritoneal tuberculosis? How to read: An ascitic fluid ADA of 30-40 U/L or more (depending on local cut-offs) with lymphocytic predominance and high protein is highly suggestive of peritoneal TB, especially in endemic areas. Confirmation requires acid-fast bacilli smear, culture, or PCR, or perit"
-     },
-     {
-      "a": "Ascitic Fluid Cytology",
-      "b": "This answers: Is there malignancy? How to read: Positive cytology for malignant cells confirms carcinomatosis. Multiple samples may be required to increase sensitivity."
-     },
-     {
-      "a": "Renal Function Tests (Urea, Creatinine, Electrolytes)",
-      "b": "This answers: Is there kidney impairment or electrolyte imbalance? How to read: Elevated creatinine and urea, especially in the context of cirrhosis and ascites, raise suspicion for hepatorenal syndrome (HRS). Hyponatremia (Na⁺ <125 mmol/L) can be a complication of diuretic use or advanced liver disease. Hyperkalemia ("
-     },
-     {
-      "a": "Liver Function Tests (LFTs)",
-      "b": "This answers: Is there underlying liver disease and its severity? How to read: Elevated bilirubin, transaminases, and alkaline phosphatase can indicate liver injury or cholestasis. Low albumin and prolonged prothrombin time/INR suggest synthetic dysfunction of the liver, indicating severe liver disease."
-     },
-     {
-      "a": "Abdominal Ultrasound",
-      "b": "This answers: Confirms ascites, quantifies fluid, assesses liver morphology, screens for portal hypertension, and identifies other pathologies. How to read: Visualizes free fluid in the peritoneal cavity, assesses liver size, texture, presence of nodules, portal vein patency, and splenomegaly. Can guide paracentesis."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Diagnosis of ascites is primarily clinical, confirmed by imaging (ultrasound) and diagnostic paracentesis.",
-     "Ascites is staged based on volume: Grade 1 (mild, detectable only by ultrasound), Grade 2 (moderate, detectable by physical examination with shifting dullness), and Grade 3 (large or massive, with marked abdominal distension).",
-     "The Child-Pugh score incorporates ascites (absent, mild/moderate, or severe/refractory) along with bilirubin, albumin, prothrombin time/INR, and hepatic encephalopathy to grade the severity of liver cirrhosis (Class A, B, or C).",
-     "Refractory ascites is defined as ascites that is unresponsive to high-dose diuretic treatment (e.g., spironolactone 400 mg/day and furosemide 160 mg/day) or recurs rapidly after therapeutic paracentesis.",
-     "Hepatorenal Syndrome Type 1 (HRS-1) is defined by an acute kidney injury (AKI) in a patient with cirrhosis and ascites, with specific criteria including a rise in serum creatinine of 0.3 mg/dL or more within 48 hours, or a 50% or more increase in serum creatinine from baseline within 7 days, to an absolute value of 1.5 mg/dL or more, in the absence of other causes of AKI and af",
-     "Spontaneous Bacterial Peritonitis (SBP) is diagnosed by an ascitic fluid PMN count of 250 cells/mm³ or more, with or without a positive ascitic fluid culture."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Obesity",
-      "b": "What points to it: Generalized increase in body fat, often with a history of chronic weight gain. How to separate: Abdominal examination reveals diffuse fat rather than fluid. Percussion will be resonant throughout, and no fluid thrill or shifting dullness will be present. Ultrasound will confirm absence of free fluid."
-     },
-     {
-      "a": "Ovarian Cyst/Mass",
-      "b": "What points to it: Localized abdominal swelling, often in the lower abdomen, sometimes with pelvic pain or menstrual irregularities. How to separate: Palpation may reveal a distinct mass. Percussion may show dullness over the mass but resonance elsewhere, without shifting dullness. Ultrasound will clearly delineate a c"
-     },
-     {
-      "a": "Distended Bladder",
-      "b": "What points to it: Suprapubic swelling, often with urgency, frequency, or inability to void. How to separate: Palpation reveals a smooth, tender suprapubic mass. Percussion is dull over the bladder. Catheterization will drain a large volume of urine and resolve the swelling. Ultrasound confirms a distended bladder."
-     },
-     {
-      "a": "Intestinal Obstruction",
-      "b": "What points to it: Abdominal distension, colicky abdominal pain, vomiting, obstipation, and tinkling bowel sounds. How to separate: Abdominal X-ray shows dilated bowel loops with air-fluid levels. Percussion may be tympanitic due to gas. No shifting dullness or fluid thrill. Ultrasound or CT scan can confirm obstructio"
-     },
-     {
-      "a": "Large Abdominal Tumour",
-      "b": "What points to it: Localized or generalized abdominal swelling, often with weight loss, anorexia, or specific symptoms related to the tumour's origin. How to separate: Palpation may reveal a firm, irregular mass. Percussion may be dull over the mass but not shift. Ultrasound or CT scan will identify a solid mass rather"
-     },
-     {
-      "a": "Peritoneal Dialysis Fluid",
-      "b": "What points to it: History of end-stage renal disease and current peritoneal dialysis. How to separate: The presence of fluid is expected and controlled by the dialysis regimen. The fluid is instilled and drained. Ascitic fluid analysis would show characteristics of dialysis fluid."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "Initial assessment and stabilization: Evaluate for signs of decompensation (encephalopathy, variceal bleed, SBP) and address immediately. Assess fluid status and electrolyte balance.",
-     "Dietary sodium restriction: Advise strict sodium restriction, typically to 80-120 mmol/day (2000-3000 mg/day), as the cornerstone of ascites management. This reduces fluid retention by decreasing osmotic drive for water reabsorption.",
-     "Diuretic dose titration: Gradually increase diuretic doses every 3-5 days to achieve a weight loss of 0.5 kg/day in patients without peripheral edema and up to 1 kg/day in those with edema. Monitor electrolytes, renal function, and clinical response closely.",
-     "Management of refractory ascites: If ascites does not respond to maximum diuretic doses (e.g., spironolactone 400mg/day and furosemide 160mg/day) or recurs rapidly after LVP, consider serial LVPs, transjugular intrahepatic portosystemic shunt (TIPS), or liver transplantation evaluation.",
-     "Spontaneous Bacterial Peritonitis (SBP) treatment: If SBP is suspected or confirmed, initiate empirical broad-spectrum antibiotics, typically a third-generation cephalosporin, promptly. Continue for 5-7 days. Consider albumin administration at the time of SBP diagnosis and on day 3 to prevent hepatorenal syndrome.",
-     "Prophylaxis for SBP: Patients who have had an episode of SBP should receive long-term oral antibiotic prophylaxis to prevent recurrence. Consider prophylaxis for patients with low ascitic fluid protein (<1.5 g/dL) and impaired renal function or liver failure."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "Hyperkalaemia with spironolactone: Spironolactone is potassium-sparing. Reduce spironolactone dose or add potassium-binding resin if serum K⁺ >5.0 mmol/L, or consider stopping if K⁺ >5.5 mmol/L. Monitor potassium levels frequently, especially during dose escalation.",
-     "Hypokalaemia with furosemide: Furosemide is potassium-wasting. If hypokalaemia develops, consider reducing furosemide dose, increasing spironolactone, or adding oral potassium supplementation. Monitor potassium levels regularly.",
-     "Hyponatraemia (dilutional): Diuretics can worsen dilutional hyponatraemia. Pause furosemide if serum creatinine rises >0.3 mg/dL or if Na⁺ <125 mmol/L, or if there is a rapid drop in Na⁺. Fluid restriction may be necessary in severe cases.",
-     "Renal impairment/Hepatorenal Syndrome (HRS): Diuretics can precipitate or worsen renal dysfunction. Monitor serum creatinine and electrolytes closely. If creatinine rises significantly (e.g., >0.3 mg/dL or 50% from baseline), pause diuretics and evaluate for HRS. HRS-1 is defined by an acute kidney injury (AKI) in a patient with cirrhosis and ascites, with specific criteria inc",
-     "Encephalopathy: Diuretic-induced electrolyte imbalances (especially hypokalaemia) or dehydration can precipitate or worsen hepatic encephalopathy. Adjust diuretic doses and correct electrolyte abnormalities. Avoid over-diuresis.",
-     "Gynaecomastia/Breast tenderness with spironolactone: This is a common side effect. If severe, consider switching to eplerenone, another mineralocorticoid receptor antagonist, if available, or reducing the spironolactone dose."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "Spontaneous Bacterial Peritonitis (SBP): Suspect SBP if there is fever, new or worsening abdominal pain, unexplained encephalopathy, or worsening renal function. Ascitic fluid analysis showing a polymorphonuclear (PMN) count of 250 or more cells/mm³ confirms SBP. Escalate to immediate empirical broad-spectrum antibiotics and consider albumin.",
-     "Hepatorenal Syndrome (HRS): Characterized by acute kidney injury in a patient with cirrhosis and ascites, without other identifiable causes of renal failure. It is a severe complication requiring urgent management, often with vasoconstrictors (e.g., terlipressin) and albumin, and consideration for liver transplantation. Escalate if serum creatinine rises significantly and other",
-     "Refractory Ascites: Defined as ascites unresponsive to maximum diuretic therapy (e.g., spironolactone 400mg/day and furosemide 160mg/day) or recurrent rapidly after LVP. This indicates a need for alternative strategies such as serial LVPs, TIPS, or evaluation for liver transplantation. Escalate to a specialist hepatology service.",
-     "Pleural Effusion (Hepatic Hydrothorax): Ascitic fluid can pass through diaphragmatic defects into the pleural cavity, usually on the right side, causing shortness of breath. Management involves diuretics and LVP, but sometimes thoracentesis or TIPS may be required. Escalate if respiratory distress is significant.",
-     "Umbilical Hernia Complications: Tense ascites can lead to rupture or incarceration of umbilical hernias, which are common in cirrhotic patients. Rupture is a surgical emergency due to risk of peritonitis and evisceration. Escalate for surgical review if signs of incarceration or impending rupture.",
-     "Severe Electrolyte Imbalance: Profound hyponatraemia (<120 mmol/L) or hyperkalaemia (>6.0 mmol/L) can be life-threatening. Requires immediate correction and careful adjustment of diuretic regimen. Escalate to intensive care if severe and symptomatic."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "HIV: Co-infection with HIV can accelerate liver disease progression, especially in viral hepatitis. Immunosuppression increases the risk of opportunistic infections, including peritoneal TB, which can present as ascites. Antiretroviral therapy (ART) can have hepatotoxic effects or drug interactions with ascites medications.",
-     "Tuberculosis (TB): Peritoneal TB is a common cause of ascites in endemic areas, particularly in immunocompromised individuals. Ascitic fluid analysis typically shows lymphocytic predominance, high protein, and an ascitic fluid ADA >30-40 U/L (depending on local cut-offs). Diagnosis can be challenging and may require peritoneal biopsy.",
-     "Malnutrition: Common in advanced liver disease, exacerbating muscle wasting and impairing immune function. Malnutrition can worsen outcomes and complicate recovery. Nutritional support is crucial but must be balanced with sodium and fluid restriction.",
-     "Pregnancy: Ascites in pregnancy is rare but can be due to pre-existing liver disease, severe pre-eclampsia, or acute fatty liver of pregnancy. Management is complex, requiring careful consideration of fetal safety when using diuretics or other medications. LVP may be preferred for symptom relief.",
-     "Diabetes: Often co-exists with non-alcoholic steatohepatitis (NASH), a common cause of cirrhosis. Diabetes management can be complicated by liver disease, and some oral hypoglycemic agents may be contraindicated or require dose adjustment.",
-     "Drugs and Herbal Remedies: Many medications, including over-the-counter drugs and herbal remedies, can be hepatotoxic or interact with diuretics and other ascites treatments. Always take a thorough drug history, including traditional medicines, which are common in East African settings.",
-     "Alcohol: Chronic alcohol consumption is a major cause of cirrhosis and ascites. Continued alcohol intake worsens liver function, increases portal hypertension, and complicates management. Complete abstinence is critical for prognosis.",
-     "Kidney or Liver Failure: Ascites is a hallmark of decompensated liver failure. Worsening kidney function (HRS) is a severe complication. Both conditions represent end-stage organ dysfunction, often requiring organ transplantation. The presence of both significantly increases mortality.",
-     "Age Extremes: In children, the most common underlying etiology for ascites is nephrotic syndrome, followed by liver disease (e.g., biliary atresia, metabolic disorders) and heart failure. In neonates, severe coagulopathy, ascites, and multiorgan failure with elevated iron saturation and normal transferrin levels suggest neonatal hemochromatosis, requiring urgent chelation or ex"
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "Children: The most common underlying etiology for ascites in the pediatric population is nephrotic syndrome. Other causes include liver disease (e.g., biliary atresia, metabolic disorders), heart failure, and peritoneal infections. Diuretic use requires careful dose titration and monitoring, especially in younger children, as furosemide is often preferred initially due to its r",
-     "Pregnancy: Ascites during pregnancy is uncommon and often indicates severe underlying pathology. Management must prioritize both maternal and fetal well-being. Diuretics should be used cautiously, and LVP may be a safer option for symptomatic relief. Underlying causes like acute fatty liver of pregnancy or severe pre-eclampsia require specific management.",
-     "The Elderly: Older patients often have multiple comorbidities and are more prone to adverse effects of diuretics, including electrolyte disturbances, dehydration, and renal impairment. Careful monitoring of renal function and electrolytes is essential, and lower initial diuretic doses may be appropriate. Polypharmacy and drug interactions are also significant concerns.",
-     "People with HIV: Co-infection with HIV can complicate ascites management due to increased risk of opportunistic infections (e.g., peritoneal TB), accelerated liver disease progression (especially with viral hepatitis), and potential drug-drug interactions between antiretrovirals and ascites medications. A comprehensive approach considering immune status and specific infections ",
-     "Low-resource settings: Diagnostic tools like ascitic fluid analysis (e.g., SAAG, cell count, culture, ADA) may be limited or unavailable. In such cases, clinical judgment is paramount. When tests are unavailable, treat empirically for SBP if fever, abdominal pain, encephalopathy, or high clinical suspicion exists. Management relies heavily on clinical assessment, sodium restric"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "SAAG > 1.1 g/dL indicates portal hypertension (e.g., cirrhosis).",
-   "SAAG < 1.1 g/dL indicates non-portal hypertensive causes (e.g., malignancy, infection, pancreatitis).",
-   "Ascitic fluid protein < 2.5 g/dL suggests portal hypertension.",
-   "Ascitic fluid protein > 2.5 g/dL suggests non-portal hypertensive causes.",
-   "Peritoneal TB: ascitic fluid ADA >30-40 U/L or lymphocytic predominance with high protein.",
-   "Spontaneous Bacterial Peritonitis (SBP) diagnosis: PMN count > 250 cells/mm³.",
-   "SBP treatment: IV cefotaxime or ceftriaxone.",
-   "Hepatorenal Syndrome Type 1 (HRS-1): AKI in cirrhosis/ascites with serum creatinine rise >0.3 mg/dL in <48h or doubling of baseline creatinine to >1.5 mg/dL.",
-   "Large volume paracentesis (>5 L) requires albumin 6-8 g/L of fluid removed.",
-   "Reduce spironolactone or add potassium-binder if serum K⁺ >5.0 mmol/L.",
-   "Pause furosemide if serum creatinine rises >0.3 mg/dL or if Na⁺ <125 mmol/L."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "How would you differentiate between ascites due to cirrhosis and ascites due to malignancy on ascitic fluid analysis?",
-    "a": "The key is the Serum-Ascites Albumin Gradient (SAAG). A SAAG > 1.1 g/dL strongly suggests portal hypertension, common in cirrhosis. A SAAG < 1.1 g/dL points towards malignancy, infection, or pancreatitis.",
-    "hot": true
-   },
-   {
-    "q": "What is the most important bedside test to assess for ascites, and what are its limitations?",
-    "a": "Shifting dullness is the most reliable bedside sign. Percuss the abdomen, noting resonance; then have the patient roll to one side. Fluid will pool in the dependent flank, causing dullness there, while the upper flank becomes resonant. It cannot quantify the volume or determine the cause.",
-    "hot": true
-   },
-   {
-    "q": "A patient with decompensated cirrhosis and ascites develops fever, abdominal pain, and worsening confusion. What is your immediate concern and how would you investigate?",
-    "a": "The immediate concern is Spontaneous Bacterial Peritonitis (SBP). I would perform a diagnostic paracentesis to send fluid for cell count (PMN), protein, albumin, glucose, and Gram stain. A PMN count > 250 cells/mm³ confirms SBP.",
-    "hot": true
-   },
-   {
-    "q": "What is Hepatorenal Syndrome (HRS) and how is Type 1 HRS diagnosed?",
-    "a": "HRS is a functional renal failure in patients with advanced liver disease and ascites. Type 1 HRS is diagnosed by an acute kidney injury (AKI) in this setting, defined by a rise in serum creatinine >0.3 mg/dL in <48 hours or doubling of baseline creatinine to >1.5 mg/dL, with no other identifiable cause of AKI.",
-    "hot": true
-   },
-   {
-    "q": "A 60-year-old patient with decompensated cirrhosis and massive ascites requires biliary decompression for malignant stricture. Why does severe ascites represent a major contraindication for percutaneous transhepatic biliary drainage?",
-    "a": "Massive ascites increases the risk of haemorrhage during the procedure due to the large volume of fluid and potential for coagulopathy in cirrhosis. It also increases the risk of bile leak and peritonitis post-procedure.",
-    "past": true
-   },
-   {
-    "q": "A 62-year-old man with decompensated cirrhosis, severe ascites, and malignant obstructive jaundice is evaluated for percutaneous transhepatic biliary drainage. What is the primary risk associated with performing this procedure?",
-    "a": "The primary risk is severe bleeding due to coagulopathy common in decompensated cirrhosis and the potential for needle track seeding of malignant cells if the stricture is malignant.",
-    "past": true
-   },
-   {
-    "q": "A 6-year-old child is evaluated for progressive abdominal distension, shifting dullness, and pedal edema. What is the most common underlying etiology for the development of ascites in the pediatric population?",
-    "a": "The most common cause of ascites in children is nephrotic syndrome, particularly in younger children. Other causes include infection (TB), malignancy, and heart failure.",
-    "past": true
-   },
-   {
-    "q": "During the abdominal examination of a child with Acute Glomerulonephritis (AGN), ascites is detected. This physical finding indicates the presence of what component in the disease process?",
-    "a": "Ascites in AGN is typically due to fluid overload and hypoalbuminemia, which are components of the nephrotic range proteinuria and impaired renal function seen in severe AGN.",
-    "past": true
-   },
-   {
-    "q": "A term neonate presents with severe coagulopathy, ascites, and multiorgan failure within hours of birth. Laboratory testing reveals elevated iron saturation and normal transferrin levels. What is the most appropriate acute management?",
-    "a": "This presentation suggests neonatal hemochromatosis. Acute management involves supportive care, fluid resuscitation, and correction of coagulopathy. Definitive treatment requires exchange transfusion and consideration for liver transplant.",
-    "past": true
-   },
-   {
-    "q": "A patient presents with new-onset ascites due to chronic liver disease. What is the expected Serum-Ascites Albumin Gradient (SAAG) value?",
-    "a": "In ascites due to chronic liver disease (cirrhosis), the SAAG is typically high, meaning > 1.1 g/dL. This reflects portal hypertension.",
-    "past": true
-   },
-   {
-    "q": "A patient with refractory ascites and portal hypertension develops renal impairment. Which specific laboratory finding characterizes Hepatorenal Syndrome?",
-    "a": "The key laboratory finding is a significant rise in serum creatinine, typically >1.5 mg/dL (or >133 µmol/L), in the absence of other causes of renal dysfunction, reflecting severe renal vasoconstriction.",
-    "past": true
-   },
-   {
-    "q": "Discuss the etiologies of liver cirrhosis, the clinical manifestations of decompensated liver disease, and provide a comprehensive overview of the pathophysiology, differential diagnosis, investigation, and stepwise management.",
-    "a": "Etiologies include viral hepatitis (B, C), alcohol, NASH, autoimmune hepatitis, and genetic disorders. Decompensated features are ascites, encephalopathy, variceal bleeding, and jaundice. Pathophysiology involves fibrosis, portal hypertension, and impaired liver function. DDx includes malignancy, heart failure, nephrotic syndrome. Investigations: LFTs, viral serology, imaging, SAAG, ascitic fluid analysis. Management: diuretics, paracentesis, TIPS, liver transplant, treating complications.",
-    "past": true
-   },
-   {
-    "q": "Discuss the comprehensive management of variceal hemorrhage, ascites, and associated presentations in portal hypertension.",
-    "a": "Variceal hemorrhage: resuscitation, antibiotics, endoscopy (banding/sclerotherapy), TIPS, beta-blockers for prophylaxis. Ascites: sodium restriction, diuretics (spironolactone/furosemide), paracentesis, SBP management, HRS treatment. Encephalopathy: lactulose, rifaximin.",
-    "past": true
-   },
-   {
-    "q": "A 55-year-old male with a long history of chronic viral hepatitis and significant alcohol intake presents with progressive abdominal distension, confusion, and easy bruising. Physical examination reveals scleral icterus, spider angiomas, palmar erythema, and ascites. What is the most likely diagnosis and what are the i",
-    "a": "The most likely diagnosis is decompensated cirrhosis with portal hypertension, complicated by ascites and likely hepatic encephalopathy. Immediate priorities include fluid/electrolyte management, lactulose for encephalopathy, diuretics for ascites, and vitamin K for coagulopathy.",
-    "past": true
-   },
-   {
-    "q": "A 50-year-old male with a significant history of chronic heavy alcohol consumption presents with progressive jaundice, abdominal swelling, and easy bruising. On physical examination, spider angiomas, palmar erythema, and ascites are noted. What is the likely cause of his ascites and what is the first-line pharmacologic",
-    "a": "The likely cause of ascites is cirrhosis due to alcohol abuse, leading to portal hypertension. First-line pharmacological management involves spironolactone and furosemide, alongside strict sodium restriction.",
-    "past": true
-   },
-   {
-    "q": "What is the role of the SAAG calculation in assessing ascites?",
-    "a": "The SAAG (Serum-Ascites Albumin Gradient) helps differentiate between ascites due to portal hypertension (SAAG > 1.1 g/dL) and ascites due to other causes like malignancy, infection, or pancreatitis (SAAG < 1.1 g/dL)."
-   },
-   {
-    "q": "How do you assess for ascites on physical examination?",
-    "a": "Inspection for abdominal distension, palpation for a fluid thrill (less reliable), percussion for flank dullness and shifting dullness. Shifting dullness is elicited by percussing the flanks, noting dullness, then having the patient roll to one side and percussing again; the dullness should shift to the dependent side."
-   },
-   {
-    "q": "What are the key investigations for ascitic fluid analysis?",
-    "a": "Cell count with differential (especially polymorphonuclear cells - PMNs), total protein, albumin, glucose, amylase, cytology, Gram stain, and culture. ADA is useful for suspected TB."
-   },
-   {
-    "q": "What is the management of ascites in cirrhosis?",
-    "a": "First-line: sodium restriction (<2g/day) and diuretics (spironolactone, then add furosemide if needed). Second-line: large volume paracentesis (with albumin replacement) for refractory ascites. Third-line: transjugular intrahepatic portosystemic shunt (TIPS) or liver transplantation."
-   },
-   {
-    "q": "What are the main complications of ascites in cirrhosis?",
-    "a": "Spontaneous bacterial peritonitis (SBP), hepato-renal syndrome (HRS), umbilical hernia, hydrocele, respiratory compromise, malnutrition, and electrolyte disturbances (hyponatremia)."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 58-year-old man with known alcoholic cirrhosis presents with increasing abdominal distension, mild fever, and discomfort. His ascitic fluid analysis shows: Total protein 2.0 g/dL, Albumin 1.0 g/dL, WBC 400 cells/mm³ (80% neutrophils). What is the most likely diagnosis?",
-    "o": [
-     "Spontaneous Bacterial Peritonitis (SBP)",
-     "Malignant ascites",
-     "Pancreatic ascites",
-     "Tuberculous peritonitis"
-    ],
-    "a": 0,
-    "e": "The high neutrophil count (>250 cells/mm³) in the ascitic fluid is diagnostic of Spontaneous Bacterial Peritonitis (SBP)."
-   },
-   {
-    "q": "A 3-year-old child presents with generalized edema, frothy urine, and abdominal distension. Examination reveals ascites and mild pedal edema. What is the most likely cause of ascites in this child?",
-    "o": [
-     "Cirrhosis",
-     "Nephrotic syndrome",
-     "Peritoneal tuberculosis",
-     "Heart failure"
-    ],
-    "a": 1,
-    "e": "Nephrotic syndrome is the most common cause of ascites in young children, characterized by heavy proteinuria, hypoalbuminemia, edema, and hyperlipidemia."
-   },
-   {
-    "q": "Which of the following is NOT a typical cause of low SAAG ascites (< 1.1 g/dL)?",
-    "o": [
-     "Ovarian cancer with peritoneal spread",
-     "Tuberculous peritonitis",
-     "Congestive heart failure",
-     "Pancreatitis"
-    ],
-    "a": 2,
-    "e": "Congestive heart failure typically causes ascites due to increased hydrostatic pressure from portal hypertension, resulting in a high SAAG."
-   },
-   {
-    "q": "A patient with cirrhosis and ascites develops worsening renal function (serum creatinine rises from 1.0 to 2.0 mg/dL) and hyponatremia (Na+ 120 mmol/L). What is the most appropriate immediate management regarding diuretics?",
-    "o": [
-     "Increase furosemide dose",
-     "Pause furosemide and spironolactone",
-     "Add a potassium-binding resin",
-     "Administer intravenous albumin"
-    ],
-    "a": 1,
-    "e": "Given the rising creatinine and hyponatremia, diuretics should be paused to prevent further deterioration and potential HRS. Intravenous albumin may be considered for volume expansion."
-   },
-   {
-    "q": "A patient with ascites has ascitic fluid sent for analysis. The polymorphonuclear (PMN) count is 350 cells/mm³. This finding is most indicative of:",
-    "o": [
-     "Malignant ascites",
-     "Tuberculous peritonitis",
-     "Spontaneous Bacterial Peritonitis (SBP)",
-     "Pancreatic ascites"
-    ],
-    "a": 2,
-    "e": "A PMN count of 250 cells/mm³ or higher is diagnostic of Spontaneous Bacterial Peritonitis (SBP)."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 65-year-old man with a known history of chronic alcohol abuse presents with progressive abdominal distension over the last 3 months, early satiety, and mild shortness of breath. On examination, he has a distended abdomen with shifting dullness and bilateral pedal edema. His serum albumin is 2.8 g/dL and creatinine is 1.2 mg/dL.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis and what is the initial management strategy?",
-      "a": "The most likely diagnosis is ascites due to decompensated cirrhosis and portal hypertension. Initial management involves strict sodium restriction (<2g/day) and diuretics, typically spironolactone, with furosemide added if necessary."
-     },
-     {
-      "q": "What is the SAAG for this patient, and what does it imply?",
-      "a": "Assuming his serum albumin is 2.8 g/dL and ascitic fluid albumin is 1.0 g/dL (typical for cirrhosis), the SAAG would be 2.8 - 1.0 = 1.8 g/dL. A SAAG > 1.1 g/dL strongly suggests ascites due to portal hypertension, consistent with cirrhosis."
-     },
-     {
-      "q": "What are the immediate investigations you would order for this patient?",
-      "a": "A diagnostic paracentesis is crucial to analyze the ascitic fluid for cell count (PMNs), protein, albumin, glucose, and Gram stain/culture to rule out Spontaneous Bacterial Peritonitis (SBP). Liver function tests, electrolytes, and renal function tests are also essential."
-     }
-    ]
-   },
-   {
-    "v": "A 40-year-old woman presents with a 2-month history of increasing abdominal girth, vague abdominal pain, and unintentional weight loss. She has no history of liver disease or significant alcohol intake. On examination, she has a tense abdomen with dullness in the flanks. Her SAAG is 0.7 g/dL and ascitic fluid analysis shows: Total protein 4.0 g/dL, WBC 150 cells/mm³ (50% lymphocytes), ADA 45 U/L.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis based on the SAAG and ascitic fluid findings?",
-      "a": "The low SAAG (< 1.1 g/dL) and high ascitic fluid protein (> 2.5 g/dL) suggest a non-portal hypertensive cause. The lymphocytic predominance and elevated ADA (>30-40 U/L) are highly suggestive of tuberculous peritonitis."
-     },
-     {
-      "q": "What is the management for this condition?",
-      "a": "Management involves a standard anti-tuberculosis regimen, typically consisting of isoniazid, rifampicin, pyrazinamide, and ethambutol for an initial intensive phase, followed by a continuation phase. Ascitic fluid drainage may be considered for symptomatic relief."
-     },
-     {
-      "q": "What other investigations would you consider to confirm the diagnosis or assess for systemic involvement?",
-      "a": "Chest X-ray to look for pulmonary TB, sputum microscopy/culture if there are respiratory symptoms, abdominal ultrasound or CT scan to assess for peritoneal thickening or lymphadenopathy, and potentially laparoscopy for biopsy if diagnosis remains uncertain."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing SAAG calculation and interpretation: e.g., assuming high SAAG means malignancy or low SAAG means cirrhosis.",
-   "Misinterpreting ascitic fluid cell counts: e.g., not recognizing that >250 PMNs/mm³ is diagnostic of SBP.",
-   "Forgetting to administer albumin with large volume paracentesis, leading to circulatory dysfunction and HRS.",
-   "Delaying paracentesis in new-onset ascites, missing the diagnosis of SBP or malignancy.",
-   "Over-diuresis in patients with cirrhosis, leading to electrolyte imbalances (hyponatremia, hyperkalemia) and worsening renal function.",
-   "Not considering peritoneal TB in patients with lymphocytic ascites and a low SAAG, especially in endemic areas.",
-   "Failing to correct coagulopathy before invasive procedures like paracentesis.",
-   "Misdiagnosing Hepatorenal Syndrome as intrinsic renal disease, leading to inappropriate management."
-  ],
-  "exam": [
-   "How would you differentiate between ascites due to cirrhosis and ascites due to malignancy on ascitic fluid analysis? — The key is the Serum-Ascites Albumin Gradient (SAAG). A SAAG > 1.1 g/dL strongly suggests portal hypertension, common in cirrhosis. A SAAG < 1.1 g/dL points towards malignancy, infection, or pancreatitis.",
-   "What is the most important bedside test to assess for ascites, and what are its limitations? — Shifting dullness is the most reliable bedside sign. Percuss the abdomen, noting resonance; then have the patient roll to one side. Fluid will pool in the dependent flank, causing dullness there, while the upper flank becomes resonant. It cannot quantify the volume or determine the cause.",
-   "A patient with decompensated cirrhosis and ascites develops fever, abdominal pain, and worsening confusion. What is your immediate concern and how would you investigate? — The immediate concern is Spontaneous Bacterial Peritonitis (SBP). I would perform a diagnostic paracentesis to send fluid for cell count (PMN), protein, albumin, glucose, and Gram stain. A PMN count > 250 cells/mm³ confirms SBP.",
-   "What is Hepatorenal Syndrome (HRS) and how is Type 1 HRS diagnosed? — HRS is a functional renal failure in patients with advanced liver disease and ascites. Type 1 HRS is diagnosed by an acute kidney injury (AKI) in this setting, defined by a rise in serum creatinine >0.3 mg/dL in <48 hours or doubling of baseline creatinine to >1.5 mg/dL, with no other identifiable cause of AKI.",
-   "A 60-year-old patient with decompensated cirrhosis and massive ascites requires biliary decompression for malignant stricture. Why does severe ascites represent a major contraindication for percutaneous transhepatic biliary drainage? — Massive ascites increases the risk of haemorrhage during the procedure due to the large volume of fluid and potential for coagulopathy in cirrhosis. It also increases the risk of bile leak and peritonitis post-procedure.",
-   "A 62-year-old man with decompensated cirrhosis, severe ascites, and malignant obstructive jaundice is evaluated for percutaneous transhepatic biliary drainage. What is the primary risk associated with performing this procedure? — The primary risk is severe bleeding due to coagulopathy common in decompensated cirrhosis and the potential for needle track seeding of malignant cells if the stricture is malignant.",
-   "A 6-year-old child is evaluated for progressive abdominal distension, shifting dullness, and pedal edema. What is the most common underlying etiology for the development of ascites in the pediatric population? — The most common cause of ascites in children is nephrotic syndrome, particularly in younger children. Other causes include infection (TB), malignancy, and heart failure.",
-   "During the abdominal examination of a child with Acute Glomerulonephritis (AGN), ascites is detected. This physical finding indicates the presence of what component in the disease process? — Ascites in AGN is typically due to fluid overload and hypoalbuminemia, which are components of the nephrotic range proteinuria and impaired renal function seen in severe AGN.",
-   "A term neonate presents with severe coagulopathy, ascites, and multiorgan failure within hours of birth. Laboratory testing reveals elevated iron saturation and normal transferrin levels. What is the most appropriate acute management? — This presentation suggests neonatal hemochromatosis. Acute management involves supportive care, fluid resuscitation, and correction of coagulopathy. Definitive treatment requires exchange transfusion and consideration for liver transplant.",
-   "A patient presents with new-onset ascites due to chronic liver disease. What is the expected Serum-Ascites Albumin Gradient (SAAG) value? — In ascites due to chronic liver disease (cirrhosis), the SAAG is typically high, meaning > 1.1 g/dL. This reflects portal hypertension.",
-   "A patient with refractory ascites and portal hypertension develops renal impairment. Which specific laboratory finding characterizes Hepatorenal Syndrome? — The key laboratory finding is a significant rise in serum creatinine, typically >1.5 mg/dL (or >133 µmol/L), in the absence of other causes of renal dysfunction, reflecting severe renal vasoconstriction.",
-   "Discuss the etiologies of liver cirrhosis, the clinical manifestations of decompensated liver disease, and provide a comprehensive overview of the pathophysiology, differential diagnosis, investigation, and stepwise management. — Etiologies include viral hepatitis (B, C), alcohol, NASH, autoimmune hepatitis, and genetic disorders. Decompensated features are ascites, encephalopathy, variceal bleeding, and jaundice. Pathophysiology involves fibrosis, portal hypertension, and impaired liver function. DDx includes malignancy, heart failure, nephrotic syndrome. Investigations: LFTs, viral serology, imaging, SAAG, ascitic fluid analysis. Management: diuretics, paracentesis, TIPS, liver transplant, treating complications.",
-   "Discuss the comprehensive management of variceal hemorrhage, ascites, and associated presentations in portal hypertension. — Variceal hemorrhage: resuscitation, antibiotics, endoscopy (banding/sclerotherapy), TIPS, beta-blockers for prophylaxis. Ascites: sodium restriction, diuretics (spironolactone/furosemide), paracentesis, SBP management, HRS treatment. Encephalopathy: lactulose, rifaximin.",
-   "A 55-year-old male with a long history of chronic viral hepatitis and significant alcohol intake presents with progressive abdominal distension, confusion, and easy bruising. Physical examination reveals scleral icterus, spider angiomas, palmar erythema, and ascites. What is the most likely diagnosis and what are the i — The most likely diagnosis is decompensated cirrhosis with portal hypertension, complicated by ascites and likely hepatic encephalopathy. Immediate priorities include fluid/electrolyte management, lactulose for encephalopathy, diuretics for ascites, and vitamin K for coagulopathy."
-  ],
-  "model": "gemini-2.5-flash",
-  "generatedAt": "2026-10-26",
-  "checked": "2026-10-26",
-  "trimmed": 2
- }
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "reviewedAt": "2026-12-01",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

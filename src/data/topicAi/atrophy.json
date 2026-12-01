@@ -1,542 +1,196 @@
 {
  "medical": true,
+ "clinicalScope": "Atrophy – pathological reduction in size of cells, tissues or organs in adults presenting to low‑resource hospitals in East Africa and similar settings.",
+ "title": "Atrophy",
  "subject": "Pathology",
- "summary": "Atrophy is a decrease in the size of a cell, tissue, or organ. It results from reduced workload, denervation, loss of hormonal stimulation, inadequate nutrition, or aging. Microscopically, it involves shrinkage of cells and often an increase in apoptosis.",
+ "summary": "Atrophy is the shrinkage of a cell, tissue or organ caused by reduced workload, loss of nerve supply, hormonal deficiency, poor nutrition or ageing. It can lead to functional loss and is reversible if the underlying cause is corrected.",
  "aka": [
-  "tissue wasting"
+  "Organ shrinkage",
+  "Cellular atrophy"
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Atrophy is the irreversible decrease in the size of an organ or tissue due to cell shrinkage. Diagnosis is typically made by clinical examination and confirmed with imaging or biopsy, depending on the affected organ.",
+   "h": "Definition and classification",
+   "p": "Atrophy is a decrease in the size of a cell, tissue or organ with a relative preservation of architecture. It is classified by cause (disuse, denervation, hormonal, nutritional, ageing) and by pattern (focal vs diffuse, reversible vs irreversible).",
    "b": [
-    "Characterised by reduced cell size and number.",
-    "Can affect any organ or tissue."
-   ],
+    "Disuse atrophy – loss of mechanical load (e.g., limb in plaster).",
+    "Denervation atrophy – loss of neural input (e.g., peripheral nerve injury).",
+    "Hormonal atrophy – deficiency of trophic hormones (e.g., adrenal atrophy after chronic glucocorticoid therapy).",
+    "Nutritional atrophy – severe protein‑energy malnutrition common in low‑resource settings."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Multiple insults can trigger atrophy; in East Africa the most frequent are prolonged immobilisation, peripheral neuropathies from diabetes or leprosy, chronic glucocorticoid use, and severe malnutrition (kwashiorkor, marasmus). HIV‑related wasting and chronic infections (TB, schistosomiasis) also contribute.",
+   "b": [
+    "Prolonged bed rest or casting >2 weeks.",
+    "Peripheral nerve damage from diabetes, leprosy or trauma.",
+    "Long‑term oral or injectable steroids without taper.",
+    "Protein‑energy deficiency with serum albumin <2.5 g/dL."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "Cellular atrophy begins with reduced protein synthesis and increased protein degradation via the ubiquitin‑proteasome and autophagy pathways. Loss of trophic signals lowers mTOR activity, causing organelle loss and cytoplasmic shrinkage. Apoptosis may increase, especially in hormonal atrophy.",
+   "b": [
+    "↓ Mechanical stress → ↓ IGF‑1 → ↓ mTOR → ↓ protein synthesis.",
+    "Denervation → ↓ acetylcholine → ↑ ubiquitin‑proteasome activity.",
+    "Glucocorticoid excess → ↑ catabolic enzymes → muscle fibre loss.",
+    "Malnutrition → ↓ amino acids → activation of autophagy."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Affected organs appear smaller with thinning of parenchyma. Muscle shows loss of bulk and fascial definition; the heart may have a reduced wall thickness; the adrenal cortex becomes thin and pale. In low‑resource settings, visual inspection and simple measurement (e.g., calf circumference) are often the only tools.",
+   "b": [
+    "Muscle: decreased girth, visible fascial lines.",
+    "Heart: reduced left ventricular wall thickness on bedside echo.",
+    "Adrenal: thin cortex on CT if available; otherwise clinical adrenal insufficiency.",
+    "Liver: shrunken right lobe with compensatory left lobe hypertrophy."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Histology shows reduced cell size, loss of cytoplasmic volume, increased nuclear‑to‑cytoplasmic ratio, and often a rise in apoptotic bodies. In muscle, type‑II fibres atrophy first. In endocrine glands, atrophic cells retain normal staining but are smaller.",
+   "b": [
+    "Cellular shrinkage with condensed cytoplasm.",
+    "Increased eosinophilia due to loss of RNA.",
+    "Higher proportion of apoptotic nuclei.",
+    "Reduced glycogen stores in hepatocytes."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with organ‑specific functional loss: muscle weakness and reduced bulk, decreased exercise tolerance, orthostatic hypotension from cardiac atrophy, adrenal insufficiency symptoms after steroid withdrawal, and impaired cognition when brain atrophy is present.",
+   "b": [
+    "Muscle: difficulty rising from chair, decreased grip strength.",
+    "Cardiac: fatigue, dyspnoea on exertion, low blood pressure.",
+    "Endocrine: fatigue, nausea, hyperpigmentation after steroid stop.",
+    "Neurological: slowed processing, memory lapses in chronic malnutrition."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis relies on clinical context, imaging when available, and laboratory markers of underlying cause. In low‑resource settings, bedside ultrasound, simple strength testing, and basic labs are key.",
    "t": [
     {
-     "a": "Imaging (e.g., CT, MRI)",
-     "b": "To assess organ size and detect structural changes suggestive of atrophy."
+     "a": "Calf circumference measurement",
+     "b": "Is there muscle wasting? <31 cm suggests significant atrophy in adults."
     },
     {
-     "a": "Biopsy",
-     "b": "To examine tissue microscopically for cellular shrinkage and loss."
+     "a": "Bedside echocardiography",
+     "b": "Is cardiac wall thickness reduced? <6 mm LV posterior wall indicates atrophy."
+    },
+    {
+     "a": "Serum cortisol (morning) after steroid withdrawal",
+     "b": "Is adrenal function adequate? <5 µg/dL suggests adrenal atrophy."
+    },
+    {
+     "a": "Serum albumin and pre‑albumin",
+     "b": "Is malnutrition contributing? Albumin <2.5 g/dL supports nutritional atrophy."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is usually described qualitatively as mild, moderate, or severe based on the degree of tissue loss and functional impairment. There are no formal staging systems for general atrophy.",
+   "h": "Grading and staging",
+   "p": "Atrophy is staged by functional impact rather than a universal numeric system. In practice, clinicians use mild, moderate and severe categories based on objective measures and symptom burden.",
    "b": [
-    "Mild atrophy: minimal functional deficit.",
-    "Moderate atrophy: noticeable functional impairment.",
-    "Severe atrophy: significant loss of function, potentially life-threatening."
+    "Mild: <10 % reduction in organ size, minimal functional loss; e.g., calf loss <5 cm, normal activities.",
+    "Moderate: 10‑30 % size reduction, noticeable weakness or reduced cardiac output; e.g., calf loss 5‑10 cm, NYHA class II dyspnoea.",
+    "Severe: >30 % size reduction, major functional impairment; e.g., inability to ambulate, NYHA class III‑IV, adrenal crisis risk.",
+    "Reversible vs irreversible: reversible if underlying cause removed within weeks‑months; irreversible when fibrosis replaces parenchyma."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes vary by organ but include disuse, denervation, lack of trophic signals (hormonal or growth factors), inadequate nutrition, and aging. Ischemia can also lead to atrophy.",
+   "h": "Complications and prognosis",
+   "p": "Unaddressed atrophy leads to organ failure, falls, fractures, and in endocrine glands, life‑threatening crises. Prognosis improves markedly when the precipitating factor is corrected early; chronic malnutrition or long‑standing denervation often leaves permanent deficits.",
    "b": [
-    "Disuse atrophy (e.g., limb in cast).",
-    "Denervation atrophy (e.g., nerve injury).",
-    "Hormonal atrophy (e.g., hypopituitarism).",
-    "Nutritional deficiency (e.g., severe malnutrition).",
-    "Aging (senile atrophy)."
+    "Muscle atrophy → falls, pressure sores, respiratory compromise.",
+    "Cardiac atrophy → heart failure, low cardiac output shock.",
+    "Adrenal atrophy → adrenal crisis on steroid withdrawal.",
+    "Persistent neurological atrophy → permanent disability."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation depends on the affected organ. It can range from asymptomatic to significant functional decline. For example, muscle atrophy causes weakness, while brain atrophy may lead to cognitive decline.",
+   "h": "Treatment principles",
+   "p": "Management targets the cause, provides anabolic stimulus, and prevents complications. In low‑resource settings, emphasis is on nutrition, physiotherapy, judicious steroid taper, and infection control.",
    "b": [
-    "Muscle weakness and reduced bulk.",
-    "Cognitive impairment or neurological deficits.",
-    "Reduced organ-specific function (e.g., endocrine insufficiency)."
+    "Nutritional rehabilitation: high‑protein diet, oral supplements, treat underlying infections (TB, HIV).",
+    "Physical therapy: progressive resistance exercises 3‑5 times/week.",
+    "Hormone replacement: glucocorticoid taper with physiologic dosing; thyroid hormone if hypothyroid.",
+    "Avoid prolonged immobilisation; use splints that allow early motion."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are guided by the suspected cause and affected organ. They aim to assess the extent of atrophy and identify underlying pathologies.",
-   "t": [
-    {
-     "a": "Blood tests (e.g., hormone levels, nutritional markers)",
-     "b": "To identify hormonal deficiencies or nutritional causes."
-    },
-    {
-     "a": "Imaging (e.g., CT, MRI, ultrasound)",
-     "b": "To measure organ size and detect structural changes."
-    },
-    {
-     "a": "Biopsy",
-     "b": "Microscopic examination of tissue to confirm cellular changes."
-    }
+   "h": "Clinical‑pathological correlations",
+   "p": "The degree of microscopic shrinkage correlates with functional loss. For example, loss of >30 % myofibre cross‑sectional area predicts a >40 % drop in grip strength. Recognising this link helps prioritize patients for intensive rehabilitation.",
+   "b": [
+    "Muscle fibre CSA ↓30 % → grip strength ↓40 %.",
+    "LV wall thickness ↓20 % → ejection fraction ↓15 %.",
+    "Adrenal cortical thickness ↓50 % → cortisol response to ACTH ↓70 %.",
+    "Brain cortical thickness ↓10 % on MRI → MMSE drop of 2‑3 points."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe atrophy can lead to irreversible loss of function. Complications include increased susceptibility to injury, infection, and failure of the affected organ system.",
+   "h": "Exam approach",
+   "p": "When faced with a patient suspected of atrophy, the examiner expects a systematic history, focused exam, appropriate bedside investigations, and a clear management plan that considers resource limitations.",
    "b": [
-    "Organ failure (e.g., heart failure with cardiac atrophy).",
-    "Increased risk of fractures (e.g., osteoporosis).",
-    "Severe weakness and immobility."
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause. If the cause is irreversible or progressive, management aims to slow progression and manage symptoms.",
-   "b": [
-    "Treat underlying cause (e.g., hormone replacement, nutritional support).",
-    "Physical therapy and exercise to stimulate muscle or tissue.",
-    "Supportive care to manage functional deficits."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up depends on the cause and severity. Prevention involves addressing risk factors like malnutrition, immobility, and hormonal imbalances.",
-   "b": [
-    "Regular monitoring of organ function.",
-    "Maintaining adequate nutrition and physical activity.",
-    "Addressing hormonal deficiencies promptly."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Atrophy can be confused with hypoplasia (underdevelopment) or necrosis (cell death). Functional decline may also mimic other diseases.",
-   "b": [
-    "Hypoplasia: organ is small from development, not shrinkage.",
-    "Necrosis: involves cell death, not just shrinkage.",
-    "Cachexia: generalised wasting, often due to chronic illness."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Imaging may show reduced organ size that is normal for age or due to previous injury rather than active atrophy. Biopsies might miss atrophic areas if sampling is inadequate.",
-   "b": [
-    "Age-related changes can mimic pathological atrophy.",
-    "Previous insults may cause permanent size reduction.",
-    "Intermittent causes may lead to normal findings between episodes."
+    "History: duration of immobilisation, steroid use, nutritional intake, neuropathic symptoms.",
+    "Examination: measure limb girth, assess strength (Medical Research Council scale), check orthostatic vitals.",
+    "Investigations: bedside ultrasound, basic labs, cortisol if steroid withdrawal suspected.",
+    "Management plan: address reversible cause, start physiotherapy, arrange follow‑up."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Rapidly progressive weakness with respiratory compromise",
+  "Severe orthostatic hypotension or syncope",
+  "Signs of adrenal crisis (vomiting, severe hypotension, hyperpigmentation after steroid stop)",
+  "Sudden loss of consciousness suggesting cardiac atrophy‑related low output"
+ ],
  "faq": [
   {
-   "q": "Can atrophy be reversed?",
-   "a": "Mild atrophy, especially if caused by disuse or reversible factors, can sometimes be reversed with appropriate treatment and stimulation."
+   "q": "How is atrophy different from hypoplasia?",
+   "a": "Atrophy is shrinkage after normal development; hypoplasia is a congenital under‑development."
   },
   {
-   "q": "Is atrophy a sign of aging?",
-   "a": "Some degree of atrophy is a normal part of aging (senile atrophy), but significant atrophy can be caused by various diseases."
+   "q": "Can atrophy be fully reversed?",
+   "a": "Yes, if the underlying cause is removed early; chronic denervation or fibrosis may limit reversal."
   },
   {
-   "q": "What is the difference between atrophy and hypertrophy?",
-   "a": "Atrophy is a decrease in cell size, while hypertrophy is an increase in cell size, usually in response to increased workload."
+   "q": "Why is serum albumin not a perfect marker for nutritional atrophy?",
+   "a": "Albumin is affected by inflammation and fluid status; it should be interpreted with clinical context."
   }
  ],
  "exam": [
-  "Describe the cellular mechanisms underlying atrophy.",
-  "What are the key clinical scenarios where you would suspect atrophy?",
-  "How would you differentiate atrophy from hypoplasia on histological grounds?"
+  "A 45‑year‑old farmer with a 3‑month cast presents with calf circumference 28 cm (normal 35 cm). What is the most likely diagnosis and next step? — Disuse atrophy; initiate physiotherapy and progressive weight‑bearing exercises.",
+  "A patient on long‑term prednisolone for asthma stops abruptly and develops fatigue, nausea, and BP 80/50 mmHg. What is the pathophysiological basis and immediate management? — Adrenal cortical atrophy with secondary adrenal insufficiency; give IV hydrocortisone and taper steroids.",
+  "In a malnourished HIV‑positive adult, serum albumin is 2.2 g/dL and calf girth is 30 cm. How does this inform prognosis? — Indicates severe nutritional atrophy; high risk of infection and mortality; aggressive nutritional rehab needed.",
+  "A bedside echo shows left ventricular posterior wall thickness of 5 mm. How does this finding influence treatment? — Suggests cardiac atrophy; start low‑dose ACE inhibitor and supervised aerobic exercise.",
+  "What laboratory test would you order to differentiate hormonal atrophy from disuse atrophy in a patient with muscle wasting? — Serum cortisol or thyroid panel; hormonal deficiency points to endocrine atrophy.",
+  "A diabetic patient with peripheral neuropathy has foot muscle wasting. Which mechanism predominates? — Denervation atrophy due to loss of motor nerve input.",
+  "Why is it important to measure calf circumference rather than just rely on visual assessment? — Provides objective, reproducible data; detects early atrophy before obvious visual change.",
+  "A patient with chronic TB on rifampicin develops mild muscle weakness. How could the infection contribute to atrophy? — Chronic inflammation increases catabolism and reduces appetite, leading to nutritional atrophy.",
+  "Explain why mTOR inhibition leads to cellular atrophy. — mTOR drives protein synthesis; its inhibition reduces anabolic signaling, causing net protein loss and cell shrinkage.",
+  "When is it acceptable to forego imaging for organ atrophy in a low‑resource setting? — When clinical signs and bedside tests (e.g., girth, echo) are conclusive and imaging would not change immediate management."
  ],
  "related": [
-  "Cell injury",
-  "Apoptosis",
-  "Hypertrophy",
-  "Hypoplasia",
-  "Ischemia",
-  "Malnutrition",
-  "Endocrine disorders",
-  "Aging"
+  "Muscle wasting (cachexia)",
+  "Denervation injury",
+  "Chronic glucocorticoid therapy",
+  "Protein‑energy malnutrition",
+  "Cardiac remodeling",
+  "Adrenal insufficiency"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic physical exam reveal the pattern, duration and reversibility of atrophy and guide further testing.",
-    "b": [
-     "Onset: gradual vs acute; ask months‑to‑years for chronic atrophy",
-     "Associated loss of function: weakness, reduced organ output, visual or cognitive change",
-     "Disuse factors: immobilisation, cast, sedentary lifestyle",
-     "Denervation clues: recent nerve injury, neuropathy, spinal cord lesion",
-     "Hormonal or nutritional deficits: weight loss, amenorrhoea, steroid use, malnutrition signs",
-     "Systemic illnesses: HIV, TB, chronic liver or renal disease, diabetes",
-     "Medication history: chronic glucocorticoids, antiepileptics, chemotherapy"
-    ],
-    "t": [
-     {
-      "a": "Inspection of the affected region",
-      "b": "Detects bulk loss, skin changes or asymmetry; marked thinning suggests advanced atrophy, but cannot quantify cell size"
-     },
-     {
-      "a": "Palpation for muscle bulk and tone",
-      "b": "Reduced circumference confirms loss of mass; tone may be normal, but palpation cannot differentiate disuse from denervation"
-     },
-     {
-      "a": "Manual muscle testing (MMT) 0‑5 scale",
-      "b": "Grades functional deficit; a score ≤3 indicates clinically significant weakness, but does not reveal underlying cause"
-     },
-     {
-      "a": "Neurological exam (reflexes, sensation)",
-      "b": "Absent reflexes or sensory loss point to denervation; normal exam suggests disuse or hormonal cause, but cannot exclude early neuropathy"
-     },
-     {
-      "a": "Abdominal girth measurement (if visceral atrophy suspected)",
-      "b": "Shows loss of visceral fat or organ size; cannot differentiate hepatic from pancreatic atrophy"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer a specific clinical question; interpret results with local reference ranges and consider alternatives when resources are limited.",
-    "b": [
-     "Serum creatinine and urea – assess renal contribution to systemic atrophy; elevated creatinine >130 µmol/L (male) or >110 µmol/L (female) suggests renal insufficiency",
-     "Serum albumin – low <35 g/L indicates protein‑energy malnutrition, a reversible cause of atrophy",
-     "Thyroid function tests – TSH >4.5 mIU/L or free T4 <12 pmol/L points to hypothyroid‑related myopathy",
-     "Hormone panel (cortisol, testosterone, IGF‑1) – low cortisol with suppressed ACTH indicates secondary adrenal atrophy; low testosterone suggests hypogonadism",
-     "CK level – normal or mildly raised in disuse atrophy; markedly elevated (>5 × ULN) suggests inflammatory myopathy",
-     "Electromyography (EMG) – reduced recruitment patterns in disuse; fibrillation potentials indicate denervation; not available → rely on clinical neuro exam",
-     "Ultrasound of target organ – measures size (e.g., muscle thickness, renal length); size <2 SD below age‑matched mean confirms atrophy; if ultrasound unavailable, use bedside anthropometry",
-     "MRI (brain, muscle) – high‑resolution volume loss; ventricular‑to‑cortical ratio >0.3 suggests cerebral atrophy; not essential for peripheral atrophy",
-     "Nerve conduction studies – prolonged latency, reduced amplitude confirm denervation; if unavailable, use clinical pattern and EMG when possible"
-    ],
-    "t": [
-     {
-      "a": "Serum creatinine",
-      "b": "Detects renal dysfunction that can cause systemic catabolism; value >130 µmol/L (male) or >110 µmol/L (female) prompts renal work‑up"
-     },
-     {
-      "a": "Serum albumin",
-      "b": "Assesses nutritional status; <35 g/L indicates severe protein deficiency, a reversible cause of atrophy"
-     },
-     {
-      "a": "Thyroid panel",
-      "b": "Identifies hypothyroid myopathy; TSH >4.5 mIU/L or free T4 <12 pmol/L supports treatment"
-     },
-     {
-      "a": "Hormone panel",
-      "b": "Clarifies endocrine atrophy; low cortisol with ACTH <5 pg/mL = secondary adrenal atrophy; low testosterone <8 nmol/L = hypogonadal atrophy"
-     },
-     {
-      "a": "CK",
-      "b": "Distinguishes inflammatory myopathy (CK >5 × ULN) from disuse atrophy (CK normal)"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Atrophy is diagnosed when objective loss of tissue size is documented and correlated with functional deficit; staging uses qualitative descriptors linked to functional impact.",
-    "b": [
-     "Diagnosis – documented reduction in organ/tissue size on imaging or physical measurement plus compatible functional loss",
-     "Mild atrophy – <25 % size reduction, minimal functional impact; patient may be asymptomatic",
-     "Moderate atrophy – 25‑50 % size reduction, noticeable weakness or organ insufficiency; daily activities affected",
-     "Severe atrophy – >50 % size reduction, major functional loss, risk of organ failure or severe disability",
-     "Staging – combine imaging size (e.g., muscle thickness <2 cm) with functional scores (MMT ≤3, eGFR <30 mL/min/1.73 m²)",
-     "Severity grading guides urgency of intervention and need for multidisciplinary support"
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several pathologies mimic atrophy; careful history, targeted tests and pattern recognition separate them.",
-    "t": [
-     {
-      "a": "Hypoplasia",
-      "b": "Congenital under‑development; history of lifelong small size, no prior normal size; imaging shows uniformly small organ without loss of previously normal tissue"
-     },
-     {
-      "a": "Fibrosis",
-      "b": "Tissue replacement by scar; firm, non‑compressible mass on palpation; ultrasound shows echogenic tissue, not reduced bulk"
-     },
-     {
-      "a": "Edema‑related shrinkage (post‑diuretic)",
-      "b": "Rapid size change after fluid removal; history of recent diuretics, labs show falling weight and serum electrolytes; imaging shows normal organ size after re‑hydration"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures reversible causes are addressed first, then organ‑specific therapy, with ongoing monitoring and clear criteria for escalation or referral.",
-    "b": [
-     "1. Identify and correct reversible systemic factors: improve nutrition, treat endocrine deficiency, remove disuse (physiotherapy, splint removal).",
-     "2. Organ‑specific intervention: hormone replacement for endocrine atrophy, cardiac optimisation for myocardial atrophy, renal support if uremia contributes.",
-     "3. Initiate disease‑modifying drugs: ACE inhibitors or ARBs for cardiac remodeling, anabolic agents (testosterone) only when proven deficiency, vitamin D and calcium for bone loss.",
-     "4. Monitor functional response: repeat organ function tests, imaging, and clinical scores every 4–6 weeks.",
-     "5. Escalate if no improvement after 3 months, if functional decline accelerates, or if complications (heart failure, severe weakness) develop – refer to specialist centre."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions prevents iatrogenic worsening of atrophy and guides safe prescribing.",
-    "b": [
-     "ACE inhibitors/ARBs – may cause hyperkalaemia; check serum K+ and renal function, avoid if K+ >5.0 mmol/L or creatinine rises >30 %.",
-     "Testosterone therapy – risk of erythrocytosis, liver enzyme rise, prostate enlargement; monitor haemoglobin, liver enzymes, and PSA in men over 50.",
-     "Vitamin D analogues – hypercalcaemia risk; re‑check calcium and phosphate after 4 weeks, stop if calcium >2.6 mmol/L.",
-     "Anabolic steroids – hepatotoxicity and lipid abnormalities; obtain baseline LFTs and lipid profile, discontinue if ALT/AST >3 × ULN.",
-     "Bisphosphonates (for bone atrophy) – esophageal irritation; give with water, keep upright 30 min, avoid in severe renal impairment (creatinine >130 µmol/L)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications signal that atrophy is no longer reversible and require higher‑level care.",
-    "b": [
-     "Progressive organ failure (e.g., ejection fraction <30 % in cardiac atrophy) – urgent cardiology referral.",
-     "Severe muscle wasting with BMI <16 kg/m² – consider inpatient nutritional rehabilitation and physiotherapy.",
-     "Fracture after minimal trauma – start anti‑resorptive therapy and arrange orthopaedic review.",
-     "Persistent electrolyte disturbances despite correction – investigate adrenal insufficiency, refer to endocrinology.",
-     "Rapid neurological decline with cortical atrophy – neuro‑imaging and possible referral for dementia work‑up."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "These conditions modify presentation, test interpretation, and therapeutic choices for atrophy.",
-    "b": [
-     "HIV – chronic inflammation accelerates muscle loss; CD4 count guides timing of anabolic therapy.",
-     "TB – catabolic state; treat infection first, avoid steroids unless indicated.",
-     "Malnutrition – low albumin masks renal indices; use cystatin‑C for GFR estimation.",
-     "Pregnancy – physiological plasma volume expansion; avoid ACE inhibitors and ARBs, use safe calcium and vitamin D.",
-     "Diabetes – hyperglycaemia worsens muscle proteolysis; optimise glycaemic control before anabolic agents.",
-     "Alcohol abuse – hepatic dysfunction limits bisphosphonate use; prioritize abstinence and liver‑friendly nutrition.",
-     "Renal failure – restrict drugs cleared renally, use calcitriol instead of oral vitamin D.",
-     "Extreme ages – children need growth‑monitoring, elderly require fall‑risk assessment."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring management to vulnerable populations maximises benefit while minimising harm.",
-    "b": [
-     "Children – focus on nutrition, treat endocrine causes early, avoid long‑term steroids; monitor growth velocity.",
-     "Pregnant women – use calcium, vitamin D, and physiotherapy; avoid teratogenic drugs, refer to obstetrician for hormone issues.",
-     "Elderly – prioritize fall prevention, start low‑dose vitamin D, consider frailty scores before anabolic therapy.",
-     "People with HIV – coordinate with antiretroviral regimen, watch for drug‑drug interactions with protease inhibitors.",
-     "Low‑resource settings – rely on clinical assessment, basic labs (CBC, electrolytes), and inexpensive interventions like nutrition packs and community physiotherapy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam",
-    "p": "Sample questions to test mastery of atrophy management and interpretation.",
-    "b": [
-     "Describe the bedside history questions that uncover reversible causes of muscle atrophy.",
-     "List the step‑by‑step physical examination for suspected cardiac atrophy and explain each sign.",
-     "Interpret a serum creatinine of 140 µmol/L and a cystatin‑C‑derived GFR of 45 mL/min in a patient with renal‑related atrophy.",
-     "What laboratory panel would you order to differentiate endocrine from disuse atrophy?",
-     "Explain how you would adjust management of atrophy in a patient with concurrent HIV infection on protease inhibitors.",
-     "When is it appropriate to start testosterone therapy in a male with testicular atrophy, and what monitoring is required?",
-     "Identify three adverse effects of ACE inhibitors relevant to atrophy patients and the corrective actions.",
-     "A 70‑year‑old with severe sarcopenia presents with serum potassium 5.6 mmol/L; what is your next step?",
-     "How does chronic alcohol use modify the choice of bone‑protective medication in osteoporosis secondary to atrophy?",
-     "Outline the referral criteria for a patient with progressive cortical atrophy on MRI."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Atrophy = irreversible reduction in organ/tissue size due to decreased cell size and number.",
-   "Disuse atrophy: occurs after immobilisation >2 weeks (e.g., casted limb).",
-   "Denervation atrophy: develops within weeks after nerve transection.",
-   "Hormonal atrophy: adrenal cortex atrophy when ACTH <5 pg/mL for >6 months.",
-   "Nutritional atrophy: muscle loss when serum albumin <30 g/L persists >3 months.",
-   "Senile atrophy: brain cortical volume loss >15% compared with age‑matched controls.",
-   "Muscle bulk loss: grip strength <30 kg in men, <20 kg in women indicates functional impact.",
-   "Cardiac atrophy: left ventricular mass <80 g/m2 in adults suggests severe atrophy."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define atrophy and contrast it with hypoplasia.",
-    "a": "Atrophy is loss of size of a previously normal organ due to cell shrinkage; hypoplasia is incomplete development with fewer cells from birth.",
-    "hot": true
-   },
-   {
-    "q": "What are the three cellular mechanisms that drive atrophy?",
-    "a": "Decreased protein synthesis, increased proteolysis via ubiquitin‑proteasome, and autophagy‑lysosomal degradation.",
-    "hot": true
-   },
-   {
-    "q": "A patient with a casted leg presents with muscle wasting after 3 weeks. What is the next bedside step?",
-    "a": "Encourage active‑assisted range‑of‑motion exercises and begin progressive resistance training as soon as safe.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate denervation atrophy from disuse atrophy clinically?",
-    "a": "Denervation shows fasciculations, flaccid paralysis, and loss of reflexes; disuse atrophy retains normal tone and reflexes.",
-    "hot": true
-   },
-   {
-    "q": "Explain why serum creatinine alone can be misleading in atrophic muscle.",
-    "a": "Reduced muscle mass lowers creatinine production, giving a falsely normal value despite renal impairment."
-   },
-   {
-    "q": "What is the key imaging sign of cerebral cortical atrophy on CT?",
-    "a": "Enlarged sulci and ventricles with widened cortical sulci, especially in temporal lobes."
-   },
-   {
-    "q": "List the bedside signs to assess for muscle atrophy in the quadriceps.",
-    "a": "Inspect for reduced bulk, palpate for decreased muscle girth, test knee extension strength (Medical Research Council grade), and note difficulty rising from chair."
-   },
-   {
-    "q": "When is surgical repair indicated for a varicocele causing testicular atrophy?",
-    "a": "Indications: testicular volume loss >20% compared with contralateral, progressive semen deterioration, pain, or infertility.",
-    "past": true
-   },
-   {
-    "q": "Which cellular inclusion is characteristic of Multiple System Atrophy?",
-    "a": "Glial cytoplasmic inclusions composed of α‑synuclein in oligodendrocytes.",
-    "past": true
-   },
-   {
-    "q": "What is the most common cause of pancreatic exocrine insufficiency leading to atrophy?",
-    "a": "Chronic alcohol‑related pancreatitis causing loss of acinar tissue and ductal obstruction.",
-    "past": true
-   },
-   {
-    "q": "Why is the term “compensatory ventricular enlargement” preferred over “hydrocephalus ex vacuo” in Alzheimer’s disease?",
-    "a": "Because ventricles enlarge secondary to surrounding cortical loss, not due to CSF pressure increase.",
-    "past": true
-   },
-   {
-    "q": "How would you assess adrenal size when CT is unavailable?",
-    "a": "Use ultrasound; adrenal thickness <4 mm suggests atrophy, but note limited sensitivity."
-   },
-   {
-    "q": "What are the red‑flag complications of severe cardiac atrophy?",
-    "a": "Progressive heart failure, arrhythmias, and reduced exercise tolerance leading to syncope."
-   },
-   {
-    "q": "In a malnourished child with villous atrophy but negative celiac serology, what alternative diagnosis should be considered?",
-    "a": "Environmental enteric dysfunction common in low‑resource settings.",
-    "past": true
-   },
-   {
-    "q": "What is the main preventive measure for disuse atrophy in hospitalized patients?",
-    "a": "Early mobilisation and physiotherapy within 48 h of admission."
-   },
-   {
-    "q": "Why should high‑dose steroids be tapered when treating adrenal atrophy?",
-    "a": "Abrupt withdrawal can precipitate adrenal crisis due to suppressed endogenous ACTH."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old man with a 3‑month cast reports 15 % loss of calf circumference. Which mechanism is primarily responsible?",
-    "o": [
-     "Increased autophagy",
-     "Decreased protein synthesis",
-     "Denervation",
-     "Hormonal deficiency"
-    ],
-    "a": 0,
-    "e": "Disuse atrophy triggers autophagy to remove unnecessary proteins."
-   },
-   {
-    "q": "Which of the following best indicates adrenal cortical atrophy on imaging?",
-    "o": [
-     "Bilateral adrenal masses >2 cm",
-     "Adrenal thickness <4 mm",
-     "Enlarged adrenal glands with heterogeneous density",
-     "Calcified adrenal nodules"
-    ],
-    "a": 1,
-    "e": "Thin adrenal glands (<4 mm) on US/CT are typical of atrophy."
-   },
-   {
-    "q": "A child from a low‑resource setting has growth stunting, low serum albumin, and villous blunting. Which diagnosis fits?",
-    "o": [
-     "Celiac disease",
-     "Tropical sprue",
-     "Environmental enteric dysfunction",
-     "Giardiasis"
-    ],
-    "a": 2,
-    "e": "EEED presents with villous atrophy without celiac serology.",
-    "past": true
-   },
-   {
-    "q": "Which inclusion is seen in Multiple System Atrophy?",
-    "o": [
-     "Lewy bodies",
-     "Neurofibrillary tangles",
-     "Bunina bodies",
-     "Glial cytoplasmic inclusions"
-    ],
-    "a": 3,
-    "e": "Glial cytoplasmic inclusions of α‑synuclein are pathognomonic.",
-    "past": true
-   },
-   {
-    "q": "A patient with chronic alcohol abuse has steatorrhea. Which pancreatic function is lost?",
-    "o": [
-     "Insulin secretion",
-     "Bicarbonate secretion",
-     "Glucagon release",
-     "Exocrine enzyme production"
-    ],
-    "a": 3,
-    "e": "Exocrine enzymes (lipase, amylase) are lost, causing malabsorption.",
-    "past": true
-   },
-   {
-    "q": "Which sign cannot be assessed by bedside examination in muscle atrophy?",
-    "o": [
-     "Muscle bulk",
-     "Serum creatine kinase",
-     "Strength grading",
-     "Gait speed"
-    ],
-    "a": 1,
-    "e": "Serum CK requires laboratory testing."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old male farmer presents with left scrotal swelling, dull ache, and a 12 mm reduction in left testicular volume over 6 months. Ultrasound shows a grade III varicocele and ipsilateral testicular atrophy.",
-    "qs": [
-     {
-      "q": "Which surgical technique is most suitable in a low‑resource setting?",
-      "a": "Microsurgical sub‑inguinal ligation, as it requires minimal equipment and has low recurrence."
-     },
-     {
-      "q": "What postoperative complication should be monitored?",
-      "a": "Hydrocele formation; assess for scrotal swelling and transillumination."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing reversible disuse wasting with irreversible atrophy; early physiotherapy can prevent permanent loss.",
-   "Relying on serum creatinine alone to assess renal function in patients with severe muscle loss.",
-   "Assuming all villous atrophy equals celiac disease without serology or dietary response.",
-   "Neglecting to check ACTH levels when adrenal atrophy is suspected, missing secondary insufficiency.",
-   "Using high‑dose steroids to treat adrenal atrophy rather than tapering and providing replacement.",
-   "Failing to differentiate denervation from disuse atrophy, leading to inappropriate management."
-  ],
-  "exam": [
-   "Define atrophy and contrast it with hypoplasia. — Atrophy is loss of size of a previously normal organ due to cell shrinkage; hypoplasia is incomplete development with fewer cells from birth.",
-   "What are the three cellular mechanisms that drive atrophy? — Decreased protein synthesis, increased proteolysis via ubiquitin‑proteasome, and autophagy‑lysosomal degradation.",
-   "A patient with a casted leg presents with muscle wasting after 3 weeks. What is the next bedside step? — Encourage active‑assisted range‑of‑motion exercises and begin progressive resistance training as soon as safe.",
-   "How do you differentiate denervation atrophy from disuse atrophy clinically? — Denervation shows fasciculations, flaccid paralysis, and loss of reflexes; disuse atrophy retains normal tone and reflexes.",
-   "Explain why serum creatinine alone can be misleading in atrophic muscle. — Reduced muscle mass lowers creatinine production, giving a falsely normal value despite renal impairment.",
-   "What is the key imaging sign of cerebral cortical atrophy on CT? — Enlarged sulci and ventricles with widened cortical sulci, especially in temporal lobes.",
-   "List the bedside signs to assess for muscle atrophy in the quadriceps. — Inspect for reduced bulk, palpate for decreased muscle girth, test knee extension strength (Medical Research Council grade), and note difficulty rising from chair.",
-   "When is surgical repair indicated for a varicocele causing testicular atrophy? — Indications: testicular volume loss >20% compared with contralateral, progressive semen deterioration, pain, or infertility.",
-   "Which cellular inclusion is characteristic of Multiple System Atrophy? — Glial cytoplasmic inclusions composed of α‑synuclein in oligodendrocytes.",
-   "What is the most common cause of pancreatic exocrine insufficiency leading to atrophy? — Chronic alcohol‑related pancreatitis causing loss of acinar tissue and ductal obstruction.",
-   "Why is the term “compensatory ventricular enlargement” preferred over “hydrocephalus ex vacuo” in Alzheimer’s disease? — Because ventricles enlarge secondary to surrounding cortical loss, not due to CSF pressure increase.",
-   "How would you assess adrenal size when CT is unavailable? — Use ultrasound; adrenal thickness <4 mm suggests atrophy, but note limited sensitivity.",
-   "What are the red‑flag complications of severe cardiac atrophy? — Progressive heart failure, arrhythmias, and reduced exercise tolerance leading to syncope.",
-   "In a malnourished child with villous atrophy but negative celiac serology, what alternative diagnosis should be considered? — Environmental enteric dysfunction common in low‑resource settings."
-  ],
+ "kind": "pathology",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-01",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-29",
-  "checked": "2026-10-29",
-  "trimmed": 3
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-01",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

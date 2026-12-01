@@ -1,623 +1,251 @@
 {
  "medical": true,
+ "clinicalScope": "Malabsorption syndromes in children and adults presenting to low‑resource East African hospitals, with emphasis on infectious and HIV‑related causes.",
  "title": "Malabsorption Syndromes",
  "subject": "Medicine",
- "summary": "Malabsorption is the impaired digestion or absorption of nutrients, leading to weight loss, diarrhoea and micronutrient deficiencies. In low‑resource settings tropical infections, HIV and TB are common causes. Diagnosis relies on clinical clues and targeted tests, often with limited laboratory support.",
+ "summary": "Malabsorption means the gut cannot properly digest or absorb nutrients, causing weight loss, diarrhoea and vitamin deficiencies. In East Africa the most common drivers are infections, HIV enteropathy and tropical sprue, often with limited laboratory support.",
  "aka": [
-  "Intestinal malabsorption",
-  "Nutrient malabsorption"
+  "Nutrient malabsorption",
+  "Intestinal malabsorption"
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Malabsorption refers to the failure of the gastrointestinal tract to adequately digest or absorb macronutrients, micronutrients, electrolytes, or water, despite normal intake.",
+   "h": "Definition and epidemiology",
+   "p": "Malabsorption is the impaired digestion or absorption of macronutrients, micronutrients and electrolytes despite adequate oral intake. In sub‑Saharan Africa prevalence is highest among patients with chronic diarrhoea, HIV infection and intestinal parasites; exact rates are unknown but these conditions account for the majority of cases seen on ward rounds.",
    "b": [
-    "Key diagnostic criteria: chronic diarrhoea (>4 weeks), weight loss >5% body weight, steatorrhea, and laboratory evidence of nutrient loss.",
-    "Rule out pancreatic insufficiency, bile acid diarrhoea and overt infection first."
+    "Weight loss >5% body weight is a key clinical clue.",
+    "Steatorrhea (fatty, foul‑smelling stools) suggests fat malabsorption.",
+    "Chronic diarrhoea >4 weeks is the usual time‑frame for work‑up.",
+    "Micronutrient deficiencies (vitamin A, D, K, B12, iron) often coexist."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by clinical impact and laboratory deficits.",
+   "h": "Causes and risk factors, most likely first",
+   "p": "In low‑resource settings the hierarchy of causes begins with luminal infections, followed by mucosal diseases, then post‑absorptive disorders.",
    "b": [
-    "Mild: <5% weight loss, normal serum albumin, no electrolyte disturbance.",
-    "Moderate: 5‑10% weight loss, mild hypoalbuminaemia (30‑35 g/L), mild anaemia.",
-    "Severe: >10% weight loss, albumin <30 g/L, severe electrolyte or vitamin deficiencies, or failure to thrive in children."
+    "Giardia lamblia – fatty, foul stools; common after unsafe water.",
+    "Strongyloides stercoralis – chronic diarrhoea, eosinophilia; worsens with steroids.",
+    "HIV enteropathy – direct viral injury, immune activation, villous blunting.",
+    "Tropical sprue – unexplained malabsorption after travel in tropics; responds to antibiotics and folate.",
+    "Intestinal tuberculosis – ulcerating lesions in ileum/caecum; may mimic Crohn’s.",
+    "Celiac disease – rare but possible; serology often unavailable.",
+    "Chronic pancreatitis – exocrine insufficiency; low fecal elastase.",
+    "Ileal resection or disease – bile‑acid loss leading to diarrhoea."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped by anatomic level: luminal, mucosal, and post‑absorptive.",
+   "h": "How it develops (pathophysiology)",
+   "p": "Malabsorption results from disruption at any step of the digestive‑absorption continuum: luminal digestion, mucosal transport, or post‑absorptive processing.",
    "b": [
-    "Luminal: Giardia lamblia, Strongyloides, chronic helminths, tropical sprue, HIV enteropathy.",
-    "Mucosal: Celiac disease (rare in East Africa), Crohn’s disease, intestinal TB, radiation enteritis.",
-    "Post‑absorptive: Chronic pancreatitis, pancreatic exocrine insufficiency, bile‑acid deficiency after ileal resection."
+    "Luminal infection damages brush‑border enzymes, reducing carbohydrate and protein breakdown.",
+    "Inflammation or villous atrophy shortens absorptive surface, limiting nutrient uptake.",
+    "Fat malabsorption leaves unabsorbed fatty acids to bind calcium, freeing oxalate (enteric hyperoxaluria).",
+    "Bile‑acid deficiency impairs micelle formation, worsening fat and fat‑soluble vitamin loss.",
+    "Pancreatic enzyme deficiency leaves triglycerides undigested, leading to steatorrhea."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Patients present with chronic diarrhoea (often fatty and foul‑smelling), weight loss, abdominal bloating, and signs of specific deficiencies.",
+   "p": "The clinical picture reflects the type and severity of nutrient loss.",
    "b": [
-    "Fat‑soluble vitamin deficiency → night blindness (vit A), easy bruising (vit K).",
+    "Weight loss and failure to thrive, especially in children.",
+    "Chronic watery or fatty diarrhoea; may be intermittent.",
+    "Steatorrhea – pale, bulky, foul‑smelling stools that float.",
+    "Fat‑soluble vitamin deficiency: night blindness (vit A), easy bruising (vit K), bone pain (vit D).",
     "Iron or folate deficiency → microcytic or macrocytic anaemia.",
-    "Calcium oxalate kidney stones from fat malabsorption (enteric hyperoxaluria)."
+    "Enteric hyperoxaluria → calcium oxalate kidney stones."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that answer a specific clinical question; adapt when resources are limited.",
+   "h": "Bedside: history and how to examine",
+   "p": "A focused history and physical exam narrow the differential and guide investigations.",
+   "b": [
+    "Ask about duration of diarrhoea, stool characteristics, weight change, and recent travel or water sources.",
+    "Screen for HIV risk factors, TB exposure, and use of immunosuppressants.",
+    "Examine for signs of malnutrition (muscle wasting, loss of subcutaneous fat).",
+    "Look for peripheral edema (hypoalbuminaemia) and bruising (vit K deficiency).",
+    "Palpate abdomen for tenderness, masses, or organomegaly (e.g., splenomegaly in TB)."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Distinguish malabsorption from other causes of chronic diarrhoea and weight loss.",
+   "b": [
+    "Irritable bowel syndrome – pain‑predominant, no weight loss or nutrient loss.",
+    "Inflammatory bowel disease – may have blood in stool, extra‑intestinal signs.",
+    "Colorectal cancer – usually older patients, occult bleeding.",
+    "Hyperthyroidism – diarrhoea with tachycardia, heat intolerance.",
+    "Chronic infections (e.g., HIV, TB) – systemic features and specific tests."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Prioritise tests that are feasible locally; interpret results in the clinical context.",
    "t": [
     {
-     "a": "Stool microscopy for ova/parasites",
-     "b": "Detect luminal parasites (Giardia, Strongyloides) → positive result confirms infectious cause."
+     "a": "Stool microscopy with concentration",
+     "b": "Detects ova, cysts or trophozoites; positive for Giardia or Strongyloides confirms luminal infection."
     },
     {
-     "a": "Serum albumin and electrolytes",
-     "b": "Assess severity; hypoalbuminaemia <30 g/L signals severe protein loss."
+     "a": "Fecal fat quantification (72‑hour collection or Sudan stain)",
+     "b": "Elevated fat (>7 g/day) indicates fat malabsorption; if unavailable, look for steatorrhea clinically."
     },
     {
-     "a": "Serum vitamin levels (A, D, E, K) if available",
-     "b": "Identify specific micronutrient deficiencies; treat accordingly."
+     "a": "Serum albumin",
+     "b": "Low (<30 g/L) suggests severe protein loss; guides severity staging."
     },
     {
-     "a": "D‑xylose absorption test (if available)",
-     "b": "Differentiates mucosal from pancreatic causes; low serum D‑xylose suggests mucosal disease."
+     "a": "Complete blood count with indices",
+     "b": "Microcytic anaemia → iron loss; macrocytic → folate/B12 deficiency."
     },
     {
-     "a": "Abdominal ultrasound",
-     "b": "Looks for pancreatic calcifications, biliary dilatation, or ascites when CT is unavailable."
+     "a": "Serum vitamin levels (A, D, K, B12) if available",
+     "b": "Deficiencies confirm specific micronutrient loss; treat accordingly."
+    },
+    {
+     "a": "HIV rapid test",
+     "b": "Positive result points to HIV enteropathy as a primary driver."
+    },
+    {
+     "a": "Chest X‑ray or abdominal ultrasound (if available)",
+     "b": "Look for TB signs (hilar lymphadenopathy) or pancreatic calcifications."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised severe malabsorption can rapidly become life‑threatening.",
+   "h": "Severity and staging",
+   "p": "Staging helps decide intensity of monitoring and need for inpatient care.",
    "b": [
-    "Severe electrolyte disturbance (hypokalaemia, hyponatraemia).",
-    "Profound hypoalbuminaemia leading to oedema or anasarca.",
-    "Vitamin K deficiency causing coagulopathy.",
-    "Enteric hyperoxaluria with renal colic or acute kidney injury."
+    "Mild: <5 % weight loss, albumin ≥35 g/L, no electrolyte disturbance.",
+    "Moderate: 5‑10 % weight loss, albumin 30‑34 g/L, mild anaemia or hypokalaemia.",
+    "Severe: >10 % weight loss, albumin <30 g/L, severe electrolyte or vitamin deficiency, or oedema.",
+    "Children: weight‑for‑height <‑2 SD or growth‑curve crossing ≥2 centiles = moderate‑severe."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then replace lost nutrients and support gut function.",
+   "h": "Complicating and confounding factors",
+   "p": "Co‑existing conditions can mask or worsen malabsorption.",
    "b": [
-    "Antiparasitics (metronidazole for Giardia, ivermectin for Strongyloides) – eradicate luminal infection.",
-    "Broad‑spectrum antibiotics for tropical sprue (tetracycline) – reduce bacterial overgrowth.",
-    "Pancreatic enzyme replacement (pancrelipase) for pancreatic insufficiency – improves fat digestion.",
-    "High‑calorie, low‑fat diet with medium‑chain triglycerides – easier absorption.",
-    "Supplement vitamins A, D, E, K, B12, iron, folate as indicated – correct deficiencies.",
-    "Avoid high‑oxalate foods (spinach, nuts) when fat malabsorption present – reduce kidney stone risk."
+    "HIV‑related opportunistic infections (e.g., cryptosporidiosis) add diarrhoea.",
+    "Concurrent TB treatment (rifampicin) can cause hepatotoxicity, affecting vitamin D metabolism.",
+    "Chronic kidney disease reduces conversion of vitamin D to active form.",
+    "Use of broad‑spectrum antibiotics may precipitate C. difficile colitis.",
+    "Malnutrition itself impairs immune response, perpetuating infection."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor weight, nutritional labs and symptom resolution; educate on hygiene and safe water.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause first, then replace lost nutrients and monitor complications.",
    "b": [
-    "Re‑check weight and stool frequency every 2‑4 weeks until stable.",
-    "Repeat stool microscopy after treatment to confirm eradication.",
-    "Vaccinate against rotavirus and hepatitis A/B where available to reduce secondary infections."
+    "If HIV positive, start/optimise antiretroviral therapy; consider prophylaxis for opportunistic infections.",
+    "Pancreatic enzyme replacement (lipase‑based) for exocrine insufficiency; dose titrated to stool response.",
+    "Correct electrolytes (IV potassium, magnesium) and albumin if severe hypoalbuminaemia with oedema.",
+    "Educate on safe water, hand hygiene, and nutrition‑dense local foods."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Recognise when malabsorption threatens life or organ function.",
+   "b": [
+    "Severe hypokalaemia (<2.5 mmol/L) → cardiac arrhythmia.",
+    "Profound hypoalbuminaemia (<20 g/L) → anasarca, ascites.",
+    "Vitamin K deficiency → prolonged PT/INR, bleeding.",
+    "Enteric hyperoxaluria → recurrent calcium oxalate nephrolithiasis, possible AKI.",
+    "Persistent weight loss despite therapy → consider malignancy or refractory TB."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Children, pregnant women and HIV‑positive patients have unique considerations.",
+   "b": [
+    "Children: growth monitoring, higher protein/calorie needs, avoid vitamin A megadoses.",
+    "Pregnancy: prioritize folic acid and iron; avoid teratogenic drugs; monitor for pre‑eclampsia if severe hypoalbuminaemia.",
+    "HIV: watch for drug‑drug interactions with ART; prophylactic cotrimoxazole may affect gut flora.",
+    "Elderly: higher risk of osteoporosis from vitamin D loss; adjust supplementation."
+   ]
+  },
+  {
+   "h": "Prognosis, follow‑up and prevention",
+   "p": "With appropriate therapy most patients improve; chronic cases need long‑term monitoring.",
+   "b": [
+    "Re‑assess weight, stool frequency and nutrient labs every 4‑6 weeks initially.",
+    "Vaccinate against rotavirus and hepatitis A to reduce infectious triggers.",
+    "In HIV, viral suppression correlates with reversal of enteropathy.",
+    "Severe cases may need referral for nutritional rehabilitation centres."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Conditions that mimic malabsorption but have different pathophysiology.",
+   "p": "Malabsorption is frequently mixed up with chronic diarrhoea of non‑absorptive origin and with tropical sprue, yet they differ in pathogenesis and management.",
    "b": [
-    "Irritable bowel syndrome – functional pain without nutrient loss.",
-    "Chronic pancreatitis with pain‑dominant presentation – may have malabsorption but requires imaging confirmation."
+    "Chronic diarrhoea without nutrient loss (e.g., functional bowel disorder) lacks weight loss, steatorrhea and laboratory evidence of deficiencies.",
+    "Tropical sprue is an infection‑related malabsorption that typically responds to a prolonged course of tetracycline and folate, whereas luminal parasitic infections require specific antiparasitics.",
+    "Pancreatic exocrine insufficiency presents with fat malabsorption but normal mucosal histology; enzyme replacement is the mainstay.",
+    "Celiac disease shares villous atrophy but is autoimmune and managed by a strict gluten‑free diet, rarely seen in East Africa."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource settings.",
+   "p": "In low‑resource settings some investigations have limited sensitivity or specificity, leading to false reassurance or unnecessary treatment.",
    "b": [
-    "Normal serum albumin can be falsely reassuring in early disease; weight loss is more sensitive.",
-    "Stool fat may appear normal if collection is incomplete; use clinical steatorrhea clues."
+    "Stool microscopy may miss low‑grade Giardia; a single negative does not exclude infection – repeat if suspicion remains.",
+    "Serum albumin falls in inflammation as well as protein loss; correlate with clinical signs of oedema.",
+    "Fecal fat quantification is cumbersome; reliance on clinical steatorrhea can over‑estimate fat malabsorption.",
+    "Rapid HIV tests have high sensitivity but rare false‑positives; confirm with a second assay if possible."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration or electrolyte imbalance",
-  "Rapid weight loss >10% in 2 weeks",
-  "Bleeding diathesis or unexplained bruising"
+  "Severe electrolyte disturbance (e.g., potassium <2.5 mmol/L).",
+  "Profound hypoalbuminaemia (<20 g/L) with oedema or ascites.",
+  "Bleeding diathesis from vitamin K deficiency (INR >1.5).",
+  "Acute kidney injury from enteric hyperoxaluria."
  ],
  "faq": [
   {
-   "q": "Why does fat malabsorption cause calcium oxalate stones?",
-   "a": "Unabsorbed fatty acids bind calcium, leaving free oxalate to be absorbed and excreted in urine, forming stones."
+   "q": "Why does fat malabsorption cause kidney stones?",
+   "a": "Unabsorbed fat binds calcium, leaving free oxalate to be absorbed; high urinary oxalate precipitates calcium oxalate stones."
   },
   {
-   "q": "Can HIV alone cause malabsorption without opportunistic infection?",
-   "a": "Yes, HIV enteropathy directly damages enterocytes, leading to villous blunting and nutrient loss."
+   "q": "Can I treat malabsorption without knowing the exact cause?",
+   "a": "Empiric therapy (antiparasitics, antibiotics, vitamin supplements) is reasonable when resources are limited, but targeted treatment improves outcomes and avoids unnecessary drugs."
   },
   {
-   "q": "Is a low‑fat diet always recommended?",
-   "a": "Low‑fat diets help when fat malabsorption is severe; however, adequate calories must be provided via medium‑chain triglycerides."
+   "q": "Is a low‑fat diet helpful?",
+   "a": "In fat malabsorption a low‑fat diet reduces steatorrhea but may worsen calorie deficit; instead give medium‑chain triglyceride (MCT) oil, which is absorbed without bile."
   }
  ],
  "exam": [
-  "What bedside clues would make you suspect malabsorption in a patient with chronic diarrhoea? — Look for steatorrhea, weight loss, abdominal distension, and signs of vitamin deficiencies.",
-  "How would you differentiate tropical sprue from Giardia infection using limited tests? — Perform stool microscopy; Giardia shows cysts/ trophozoites, while sprue often has normal stool but responds to tetracycline.",
-  "A patient with HIV presents with diarrhoea and weight loss but negative stool studies. What is your next step? — Consider HIV enteropathy; start empirical antiretroviral optimisation and give broad micronutrient supplementation.",
-  "When is pancreatic enzyme replacement indicated, and why avoid high‑fat meals initially? — Indicated in pancreatic insufficiency confirmed by low fecal elastase; high‑fat meals worsen steatorrhea until enzymes are effective.",
-  "Explain why serum albumin may be normal early in malabsorption and how you would still assess severity. — Albumin has a long half‑life; use weight trend, stool volume, and electrolyte panels instead.",
-  "A child with chronic diarrhoea has normal stool microscopy but low vitamin A. What condition is most likely and how to treat? — Tropical sprue; give tetracycline for 3 weeks plus vitamin A and other micronutrient repletion.",
-  "What red‑flag symptom mandates urgent referral in a malabsorption patient? — Severe electrolyte disturbance or rapid weight loss >10% in two weeks.",
-  "Why are medium‑chain triglycerides preferred in fat malabsorption? — They are absorbed directly into the portal circulation without requiring micelle formation."
+  "A 35‑year‑old HIV‑positive man presents with 8‑week watery diarrhoea, 12 kg weight loss and steatorrhea. Which investigation should be ordered first and why? — Stool microscopy for Giardia because luminal infection is the most common reversible cause in this setting.",
+  "Explain how enteric hyperoxaluria develops in fat malabsorption and its clinical consequence. — Unabsorbed fatty acids bind calcium, freeing oxalate; increased oxalate absorption leads to calcium oxalate kidney stones.",
+  "A child with chronic diarrhoea has normal stool microscopy. What is the next best step? — Empiric treatment for tropical sprue (tetracycline + folate) while arranging serology for celiac if available.",
+  "How does HIV enteropathy cause malabsorption without overt infection? — Direct viral injury to enterocytes, immune activation and villous blunting reduce absorptive surface.",
+  "Interpret a serum albumin of 28 g/L in a patient with malabsorption. What does it indicate and how does it affect management? — Indicates moderate‑severe protein loss; warrants inpatient monitoring, electrolyte correction and aggressive nutritional support.",
+  "Why is vitamin K supplementation critical before starting broad‑spectrum antibiotics in malabsorptive patients? — Antibiotics can further disrupt gut flora that synthesize vitamin K, worsening coagulopathy.",
+  "Differentiate between pancreatic exocrine insufficiency and tropical sprue as causes of fat malabsorption. — Pancreatic insufficiency shows low fecal elastase and responds to enzyme replacement; tropical sprue shows villous atrophy, responds to antibiotics and folate.",
+  "A patient on ART develops diarrhoea and weight loss. Which drug interaction should you consider when prescribing metronidazole? — Metronidazole can increase serum levels of protease inhibitors; monitor for toxicity.",
+  "What red‑flag laboratory finding would prompt urgent IV electrolyte replacement? — Serum potassium <2.5 mmol/L or sodium <125 mmol/L.",
+  "Outline the nutritional counseling you would give to a family with a child diagnosed with giardiasis‑related malabsorption. — Emphasise safe drinking water, boiled or filtered water, rehydration with ORS, high‑protein diet, MCT oil for calories, and repeat stool exam after treatment."
  ],
  "related": [
-  "Chronic diarrhoea",
-  "Tropical sprue",
   "Giardiasis",
-  "Pancreatic exocrine insufficiency",
   "HIV enteropathy",
-  "Intestinal tuberculosis"
+  "Tropical sprue",
+  "Intestinal tuberculosis",
+  "Pancreatic exocrine insufficiency",
+  "Celiac disease",
+  "Enteric hyperoxaluria",
+  "Micronutrient deficiencies"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions: duration and character of diarrhoea (frequency, consistency, colour, odour, presence of blood/mucus), associated abdominal pain, bloating, nausea, vomiting, appetite, recent travel, diet, alcohol intake, previous GI surgery, family history of GI disease, and symptoms of nutritional deficiencies (fatigue, bruising, bleeding, night blindness, bone pain, neu",
-     "Weight loss: quantify percentage loss over a defined period (e.g., >5% in 6-12 months, or >10% in 6 months).",
-     "Ask about symptoms suggestive of specific deficiencies: easy bruising/bleeding (Vit K), night blindness/poor vision (Vit A), bone pain/fractures (Vit D/Calcium), fatigue/dyspnoea (iron/folate), neurological symptoms (Vit B12).",
-     "Inquire about symptoms of underlying conditions: joint pain (Crohn's, coeliac), skin rashes (coeliac, dermatitis herpetiformis), fever/night sweats (TB, infection).",
-     "Abdominal examination: Inspection for distension or scars. Palpation for tenderness, masses, or organomegaly. Percussion for ascites (dullness) or tympany. Auscultation for bowel sounds (hyperactive in diarrhoea, reduced in ileus)."
-    ],
-    "t": [
-     {
-      "a": "Abdominal distension",
-      "b": "Inspection: visible generalised or localised swelling. Positive if present. Indicates gas, fluid, or mass. Bedside tests cannot quantify the cause or volume."
-     },
-     {
-      "a": "Tenderness",
-      "b": "Palpation: localised or generalised pain on pressure. Positive if elicited. Indicates inflammation or irritation. Bedside tests cannot determine the specific cause of inflammation."
-     },
-     {
-      "a": "Shifting dullness",
-      "b": "Percussion: patient lies on side, percuss from midline to flank. Dullness shifts to dependent flank, resonance to upper flank. Positive if shifting occurs. Indicates ascites. Bedside tests cannot differentiate transudate from exudate."
-     },
-     {
-      "a": "Fluid thrill",
-      "b": "Percussion: patient/assistant presses hand firmly on midline abdomen, tap flank. Positive if a fluid impulse is felt across the abdomen. Indicates significant ascites. Bedside tests cannot determine the cause of ascites."
-     },
-     {
-      "a": "Digital rectal examination",
-      "b": "Inspection of perianal area for fissures, fistulae, or skin tags. Palpation for masses or tenderness. Assessment of stool colour and presence of blood. Positive if abnormalities found. Bedside tests cannot confirm mucosal pathology or internal disease."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Serum albumin",
-      "b": "Answers: protein loss/synthetic capacity. Low values (<30 g/L) suggest significant chronic malabsorption or protein-losing enteropathy. Normal values do not exclude mild/moderate malabsorption. Unavailable: difficult to substitute; monitor clinical signs of oedema."
-     },
-     {
-      "a": "Full blood count (FBC)",
-      "b": "Answers: anaemia and its type. Microcytic anaemia suggests iron deficiency. Macrocytic anaemia suggests B12/folate deficiency. Normocytic anaemia can occur early or with chronic disease. Unavailable: clinical assessment of pallor, fatigue."
-     },
-     {
-      "a": "Serum vitamin levels (A, D, E, K, B12, folate)",
-      "b": "Answers: specific nutrient deficiencies. Low levels confirm deficiency and guide replacement. Serum B12: <148 pmol/L confirms deficiency. Unavailable: use clinical signs of deficiency; monitor response to empirical replacement."
-     },
-     {
-      "a": "Amylase and lipase",
-      "b": "Answers: pancreatic exocrine function. Elevated levels can indicate acute pancreatitis. Persistently normal or low levels may suggest chronic pancreatitis or insufficiency. Unavailable: clinical assessment of steatorrhea and response to pancreatic enzymes."
-     },
-     {
-      "a": "Endoscopy with biopsy",
-      "b": "Answers: mucosal histology. Duodenal biopsy crucial for coeliac disease (villous atrophy, crypt hyperplasia, increased intraepithelial lymphocytes) and tropical sprue (villous atrophy, inflammation). Unavailable: empirical treatment based on clinical suspicion."
-     },
-     {
-      "a": "Abdominal ultrasound",
-      "b": "Answers: structural abnormalities, pancreatic calcification, gallstones, ascites. Can suggest chronic pancreatitis or biliary obstruction. Unavailable: clinical assessment; CT/MRI if available."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Diagnosis is confirmed by a combination of clinical features (chronic diarrhoea, weight loss, steatorrhea), laboratory evidence (e.g., quantitative fecal fat test, D-xylose test), and response to treatment.",
-     "Severity of malabsorption is assessed based on the degree of weight loss, nutritional deficiencies, and impact on organ function.",
-     "Red‑flag symptoms: persistent vomiting, severe abdominal pain, high fever, bloody diarrhoea, signs of dehydration, acute kidney injury, or profound electrolyte imbalance.",
-     "Persistent weight loss (>5% in 6-12 months, or >10% in 6 months) is a key indicator of significant malabsorption.",
-     "Severe electrolyte disturbance (hypokalaemia, hyponatraemia) requires urgent correction and investigation.",
-     "Profound hypoalbuminemia (albumin <30 g/L) leads to oedema or anasarca and indicates severe protein loss.",
-     "Vitamin K deficiency causing coagulopathy (prolonged PT/INR) mandates urgent vitamin K replacement and investigation for the cause.",
-     "Enteric hyperoxaluria with renal colic or acute kidney injury from fat malabsorption requires aggressive fluid management and calcium intake modification."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Irritable Bowel Syndrome (IBS)",
-      "b": "Points to it: Chronic diarrhoea, bloating, abdominal pain, often alternating with constipation. No significant weight loss or nutritional deficiencies. How to separate: IBS symptoms are typically related to bowel habit and pain, without objective evidence of malabsorption (normal fecal fat, D-xylose)."
-     },
-     {
-      "a": "Chronic infections (e.g., Giardia, Strongyloides, intestinal TB)",
-      "b": "Points to it: Chronic diarrhoea, weight loss, bloating. Giardia: foul-smelling stools. Strongyloides: can cause malabsorption, especially in immunocompromised. Intestinal TB: fever, night sweats, weight loss, abdominal pain, ascites. How to separate: Stool O&P for parasites. AFB smears/cultures for TB. Response to anti"
-     },
-     {
-      "a": "Pancreatic exocrine insufficiency",
-      "b": "Points to it: Steatorrhea (fatty, foul-smelling stools), weight loss, abdominal pain, bloating. Often secondary to chronic pancreatitis, cystic fibrosis, or post-pancreatectomy. How to separate: Elevated serum amylase/lipase in acute flares. Fecal elastase is a sensitive marker. Response to pancreatic enzyme replacemen"
-     },
-     {
-      "a": "Bile acid malabsorption",
-      "b": "Points to it: Chronic watery diarrhoea, urgency, faecal incontinence, especially after ileal resection or cholecystectomy. Steatorrhea is less prominent than in other malabsorption types. How to separate: History of ileal resection or cholecystectomy. Se-HCAT test (if available). Response to bile acid sequestrants (e.g"
-     },
-     {
-      "a": "Coeliac disease",
-      "b": "Points to it: Chronic diarrhoea, weight loss, bloating, anaemia, fatigue, specific nutrient deficiencies. Dermatitis herpetiformis is pathognomonic. How to separate: Serological tests (anti-tTG, EMA). Duodenal biopsy showing villous atrophy. Rare in East Africa but should be considered."
-     },
-     {
-      "a": "Tropical sprue",
-      "b": "Points to it: Chronic diarrhoea, weight loss, malabsorption, macrocytic anaemia (folate deficiency). Common in travellers to tropics. How to separate: Diagnosis of exclusion after other causes ruled out. Duodenal biopsy shows diffuse villous atrophy and inflammation. Responds to broad-spectrum antibiotics (e.g., tetrac"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "Initial assessment and stabilization: Address immediate life threats such as severe dehydration, electrolyte imbalances (especially hypokalaemia and hyponatraemia), and profound hypoalbuminaemia. Correct severe anaemia (Hb <7 g/dL or symptomatic anaemia) – consider blood transfusion.",
-     "Nutritional support: Commence with easily digestible nutrients. Medium-chain triglycerides (MCTs) are preferred as they are absorbed directly into the portal circulation without requiring bile salts or pancreatic enzymes. Gradually introduce long-chain triglycerides as tolerance improves.",
-     "Empirical treatment for common infections: In endemic areas, empirical treatment for parasitic infections like Giardia lamblia (metronidazole) and Strongyloides (ivermectin) is often warranted, especially if diagnostic facilities are limited. For tropical sprue, a combination of tetracycline and folic acid is the first-line therapy.",
-     "Specific treatment of underlying cause: Once a diagnosis is established, target the specific aetiology. This may involve antiparasitic agents, antibiotics for bacterial overgrowth, immunosuppressants for inflammatory conditions (e.g., Crohn's disease), or surgical intervention for obstructive causes.",
-     "Replacement of deficiencies: Systematically correct deficiencies in vitamins (fat-soluble A, D, E, K; water-soluble B vitamins, especially B12 and folate) and minerals (iron, calcium, zinc, magnesium).",
-     "Pancreatic enzyme replacement therapy (PERT): For pancreatic insufficiency, start oral pancreatic enzymes. These should be taken with meals and snacks. Dosing is adjusted based on symptoms and stool consistency. Concurrent use of acid suppression (e.g., PPIs) may enhance efficacy.",
-     "Monitoring and follow-up: Regular clinical assessment for weight gain, resolution of diarrhoea, and improvement in nutritional status. Monitor relevant laboratory parameters (e.g., albumin, haemoglobin, vitamin levels, electrolytes) to assess treatment response and identify ongoing deficiencies.",
-     "Escalation and referral: Refer patients with severe, refractory malabsorption, significant complications (e.g., renal failure, coagulopathy), or those failing to respond to initial management to a specialist centre for further investigation and management."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "t": [
-     {
-      "a": "Metronidazole",
-      "b": "Adverse effects: Nausea, metallic taste, peripheral neuropathy (with prolonged use), disulfiram-like reaction with alcohol. Action: Counsel patients to avoid alcohol during and for 48 hours after treatment. Monitor for neurological symptoms with prolonged courses."
-     },
-     {
-      "a": "Ivermectin",
-      "b": "Adverse effects: Dizziness, headache, rash, potential for severe neurological reactions in patients with Loa loa co-infection (Massive Cutaneous Adverse Events - MCRAE). Action: Screen for Loa loa if prevalent in the region before administration. Monitor for adverse reactions."
-     },
-     {
-      "a": "Tetracycline",
-      "b": "Adverse effects: Photosensitivity, gastrointestinal upset, tooth discolouration in children, vaginal candidiasis. Action: Advise patients to avoid excessive sun exposure and use sunscreen. Take with adequate fluid to prevent oesophageal irritation. Avoid in pregnancy and young children."
-     },
-     {
-      "a": "Pancreatic enzyme replacement therapy (PERT)",
-      "b": "Adverse effects: Constipation, diarrhoea, abdominal cramps, hyperuricosuria (rare). Action: Ensure adequate hydration. Adjust dose if symptoms persist. Monitor for signs of hyperuricosuria (e.g., kidney stones) if on high doses for prolonged periods."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "Severe malnutrition and cachexia: Characterized by profound weight loss (>10% body weight), muscle wasting, and impaired immune function. Escalation: Requires aggressive nutritional support, often including parenteral nutrition if enteral feeding is insufficient.",
-     "Electrolyte disturbances: Hypokalaemia can lead to cardiac arrhythmias and muscle weakness. Hyponatraemia can cause confusion and seizures. Escalation: Requires urgent electrolyte correction, often with intravenous fluids and close monitoring.",
-     "Osteoporosis and fractures: Due to malabsorption of calcium and vitamin D. Escalation: Requires calcium and vitamin D supplementation, bone density monitoring, and consideration of bisphosphonates if severe.",
-     "Coagulopathy: Vitamin K deficiency leads to impaired synthesis of clotting factors, increasing the risk of bleeding. Escalation: Requires vitamin K replacement and monitoring of prothrombin time/INR. Urgent management if active bleeding occurs.",
-     "Renal calculi: Enteric hyperoxaluria from fat malabsorption can lead to calcium oxalate stones. Escalation: Requires increased fluid intake, calcium supplementation (to bind oxalate in the gut), and dietary modification.",
-     "Neurological complications: Vitamin B12 deficiency can cause peripheral neuropathy, ataxia, and cognitive impairment. Vitamin A deficiency can lead to night blindness and xerophthalmia. Escalation: Requires specific vitamin replacement and neurological assessment.",
-     "Failure to thrive in children: Persistent malabsorption in children leads to poor growth, developmental delay, and increased susceptibility to infections. Escalation: Requires multidisciplinary team approach including paediatric gastroenterologists and dietitians."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "HIV infection: HIV enteropathy can cause malabsorption at any CD4 count. Opportunistic infections (e.g., Cryptosporidium, Microsporidium) are also common causes of diarrhoea and malabsorption. Management requires treating the underlying HIV and any concurrent infections.",
-     "Tuberculosis (TB): Intestinal TB can present with malabsorption, mimicking other causes. Diagnosis can be challenging. Management requires standard anti-TB therapy, which may need to be prolonged.",
-     "Malnutrition: Pre-existing malnutrition exacerbates malabsorption and impairs recovery. It also increases susceptibility to infections. Management requires careful nutritional rehabilitation and addressing the cause of malabsorption.",
-     "Pregnancy: Increased physiological demands can unmask or worsen malabsorption. Certain investigations and treatments may be contraindicated. Management requires careful consideration of maternal and fetal well-being, with safer alternatives for drugs.",
-     "Diabetes Mellitus: Autonomic neuropathy can affect gut motility, contributing to malabsorption. Certain medications used in diabetes can also affect gut function. Management requires optimizing glycaemic control and considering drug effects.",
-     "Drugs and herbal remedies: Many medications (e.g., metformin, antibiotics, laxatives) and herbal preparations can cause diarrhoea or malabsorption. A thorough drug history is crucial. Management involves identifying and discontinuing offending agents where possible.",
-     "Alcohol abuse: Chronic alcohol use can lead to pancreatic damage (chronic pancreatitis) and direct mucosal injury, causing maldigestion and malabsorption. Management involves alcohol cessation and addressing pancreatic insufficiency.",
-     "Renal or liver failure: These conditions can affect nutrient metabolism and excretion, and may be associated with secondary gastrointestinal issues. Management requires addressing the primary organ failure and supportive care for malabsorption.",
-     "Age extremes (very young and elderly): Infants have immature digestive systems, making them prone to malabsorption. The elderly may have reduced digestive capacity, altered gut motility, and polypharmacy, increasing their risk. Management needs to be tailored to age-specific physiological changes and risks."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "Children: Malabsorption can lead to failure to thrive, developmental delay, and rickets. Investigations need to be adapted for paediatric use. Management focuses on nutritional rehabilitation and addressing the specific cause, with careful monitoring of growth.",
-     "Pregnancy: Nutritional deficiencies can affect both mother and fetus. Investigations like endoscopy or biopsies may be deferred if possible. Treatment choices must consider teratogenicity; metronidazole is generally avoided in the first trimester for giardiasis.",
-     "Elderly: May have reduced digestive enzyme production, altered gut motility, and polypharmacy, increasing the risk of malabsorption. Investigations should be approached cautiously. Management focuses on optimizing nutrition and simplifying medication regimens.",
-     "People with HIV: Malabsorption is common due to HIV enteropathy or opportunistic infections. Management requires addressing the underlying HIV infection with antiretroviral therapy and treating any specific enteric pathogens.",
-     "Low-resource settings: Diagnostic facilities are often limited. Management relies heavily on clinical assessment, empirical treatment for common infections (e.g., Giardia, Strongyloides), and nutritional support. Stool microscopy for parasites is a key bedside tool."
-    ],
-    "t": []
-   },
-   {
-    "h": "exam",
-    "t": [
-     {
-      "a": "A 45-year-old female presents with persistent diarrhoea, weight loss, and suspected malabsorption. A duodenal biopsy is ",
-      "b": "Amyloidosis (secondary to chronic inflammation or other causes, not primary celiac disease which is rare in East Africa)."
-     },
-     {
-      "a": "A 45-year-old man presents with chronic steatorrhea and abdominal pain. Endoscopic workup reveals exocrine pancreatic in",
-      "b": "Lipase deficiency."
-     },
-     {
-      "a": "A patient with an ileal resection develops severe vitamin B12 deficiency and bile salt malabsorption. Which specific tra",
-      "b": "The ileal bile acid transporter (IBAT) and the vitamin B12-intrinsic factor complex transporter."
-     },
-     {
-      "a": "A patient with fat malabsorption secondary to Crohn's disease exhibits areflexia and haemolytic anaemia. Which fat-solub",
-      "b": "Vitamin E."
-     },
-     {
-      "a": "A patient presents with chronic malabsorption and foul-smelling steatorrhea. Duodenal biopsy confirms Giardia lamblia in",
-      "b": "By adhering to the brush border and causing villous blunting and crypt hyperplasia, leading to impaired absorptive surface area."
-     },
-     {
-      "a": "An infant who underwent a massive bowel resection for gangrenous intussusception develops severe malabsorption and fluid",
-      "b": "Short bowel syndrome."
-     },
-     {
-      "a": "A 6-year-old child presents with chronic intermittent abdominal pain, malabsorption, and recurrent episodes of vomiting.",
-      "b": "Malrotation with midgut volvulus (or other malrotation-related anomaly)."
-     },
-     {
-      "a": "A patient with systemic sclerosis presents with severe gastrointestinal dysmotility and malabsorption. What is the under",
-      "b": "Fibrosis and smooth muscle atrophy."
-     },
-     {
-      "a": "Distinguish between maldigestion and malabsorption in the context of chronic diarrhoea.",
-      "b": "Maldigestion refers to the impaired breakdown of food (e.g., pancreatic insufficiency, bile deficiency), while malabsorption refers to the impaired uptake of nutrients across the intestinal mucosa."
-     },
-     {
-      "a": "A patient died following prolonged cholestasis. On post-mortem examination, the skin showed evidence of xanthomas and th",
-      "b": "Prolonged cholestasis leads to a deficiency of bile salts in the intestinal lumen, impairing micelle formation essential for the absorption of fats and fat-soluble vitamins."
-     },
-     {
-      "a": "In a post-mortem examination, you note signs of severe fat malabsorption in the gastrointestinal tract. Briefly describe",
-      "b": "1. Emulsification of dietary fats to increase surface area for lipase action. 2. Formation of micelles with fatty acids, monoglycerides, and fat-soluble vitamins to facilitate their absorption."
-     },
-     {
-      "a": "A patient with chronic liver disease presented with generalized pruritus, pale stools, and dark urine prior to death. Po",
-      "b": "Cholestasis. b) Explain the underlying mechanisms for the malabsorption observed."
-     }
-    ],
-    "b": []
-   }
-  ],
-  "facts": [
-   "Serum B12: <148 pmol/L confirms deficiency.",
-   "Rapid weight loss: >5% in 6-12 months or >10% in 6 months.",
-   "Serum albumin: <30 g/L indicates severe hypoalbuminaemia.",
-   "Hb <7 g/dL or symptomatic anaemia: consider blood transfusion.",
-   "Tropical sprue treatment: tetracycline and folic acid.",
-   "Giardiasis in pregnancy (2nd/3rd trimester): metronidazole."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A 45-year-old female presents with persistent diarrhea, weight loss, and suspected malabsorption. A duodenal biopsy is stained with Congo red, showing orange-red deposits that display apple-green birefringence under polarized light. What is the most likely diagnosis?",
-    "a": "This finding is pathognomonic for amyloidosis. Amyloid deposition in the small bowel can lead to malabsorption by interfering with mucosal integrity and function.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 45-year-old man presents with chronic steatorrhea and abdominal pain. Endoscopic workup reveals exocrine pancreatic insufficiency. Which digestive enzyme deficiency is the primary cause of his lipid malabsorption?",
-    "a": "Lipase deficiency is the primary cause of lipid malabsorption in exocrine pancreatic insufficiency. Lipase is essential for breaking down triglycerides into absorbable fatty acids and monoglycerides.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient with an ileal resection develops severe vitamin B12 deficiency and bile salt malabsorption. Which specific transporter mechanism in the terminal ileum is disrupted by this surgical intervention?",
-    "a": "The intrinsic factor-vitamin B12 receptor complex (also known as cubilin-amnionless complex) is disrupted, preventing B12 absorption. Additionally, the apical sodium-dependent bile acid transporter (ASBT) is disrupted, leading to bile salt malabsorption.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient with fat malabsorption secondary to Crohn's disease exhibits areflexia and hemolytic anemia. Which fat-soluble vitamin acts primarily as an intracellular antioxidant?",
-    "a": "Vitamin E (tocopherol) acts primarily as an intracellular antioxidant. Its deficiency can lead to neurological symptoms like areflexia and hemolytic anemia due to oxidative damage to red blood cell membranes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient presents with chronic malabsorption and foul-smelling steatorrhea. Duodenal biopsy confirms Giardia lamblia infection. How does this parasite primarily induce malabsorption without invading the mucosal epithelium?",
-    "a": "Giardia lamblia causes malabsorption by adhering to the brush border of the small intestine, forming a physical barrier. This interferes with nutrient absorption, damages microvilli, and can induce inflammation, leading to impaired enzyme function and increased permeability.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "An infant who underwent a massive bowel resection for gangrenous intussusception develops severe malabsorption and fluid balance issues postoperatively. Which complication of surgical management is this infant most likely experiencing?",
-    "a": "This infant is most likely experiencing short bowel syndrome. This condition results from extensive loss of small intestine, leading to inadequate surface area for nutrient and fluid absorption.",
-    "past": true
-   },
-   {
-    "q": "A 6-year-old child presents with chronic intermittent abdominal pain, malabsorption, and recurrent episodes of vomiting. An upper GI contrast study reveals that the duodenojejunal junction lies to the right of the midline. What is the most likely diagnosis?",
-    "a": "This finding suggests intestinal malrotation. Malrotation can lead to chronic abdominal pain, malabsorption due to altered anatomy and potential intermittent volvulus, and recurrent vomiting.",
-    "past": true
-   },
-   {
-    "q": "A patient with systemic sclerosis presents with severe gastrointestinal dysmotility and malabsorption. What is the underlying histological change in the bowel wall?",
-    "a": "The underlying histological change is fibrosis and atrophy of the smooth muscle layers, along with vascular changes and neural degeneration. This leads to impaired peristalsis and nutrient transit.",
-    "past": true
-   },
-   {
-    "q": "Distinguish between maldigestion and malabsorption in the context of chronic diarrhea.",
-    "a": "Maldigestion is the impaired breakdown of nutrients into absorbable forms, often due to enzyme deficiencies (e.g., pancreatic insufficiency). Malabsorption is the impaired uptake of digested nutrients across the intestinal mucosa into the bloodstream or lymphatics (e.g., celiac disease).",
-    "past": true
-   },
-   {
-    "q": "A patient died following prolonged cholestasis. On post-mortem examination, the skin showed evidence of xanthomas and the gastrointestinal tract revealed signs of severe malabsorption. Explain the underlying mechanisms for malabsorption in this context.",
-    "a": "Prolonged cholestasis leads to reduced bile flow into the intestine. Bile salts are crucial for emulsifying dietary fats and forming micelles, which are necessary for fat-soluble vitamin absorption. Their deficiency results in severe fat and fat-soluble vitamin malabsorption.",
-    "past": true
-   },
-   {
-    "q": "In a post-mortem examination, you note signs of severe fat malabsorption in the gastrointestinal tract. Briefly describe the two primary functions of bile that are essential for normal digestion and excretion.",
-    "a": "Bile's primary functions are: 1) Emulsification of dietary fats in the small intestine, increasing their surface area for enzymatic digestion by lipase. 2) Formation of micelles with digested fats and fat-soluble vitamins, facilitating their transport to the intestinal brush border for absorption. Bile also aids in cholesterol and bilirubin excretion.",
-    "past": true
-   },
-   {
-    "q": "A patient with chronic liver disease presented with generalized pruritus, pale stools, and dark urine prior to death. Post-mortem examination showed evidence of significant bile retention. What is the clinical term for this condition, and how does it relate to malabsorption?",
-    "a": "The clinical term is cholestasis. Bile retention leads to a lack of bile salts in the intestine, impairing fat emulsification and micelle formation. This results in severe fat malabsorption, causing pale stools (steatorrhea) and deficiency of fat-soluble vitamins.",
-    "past": true
-   },
-   {
-    "q": "What bedside clues would make you suspect malabsorption in a patient with chronic diarrhoea?",
-    "a": "Key clues include chronic, often foul-smelling, fatty diarrhoea (steatorrhea), significant unintentional weight loss, abdominal bloating or distension, muscle wasting, and signs of specific nutrient deficiencies like pallor (anaemia), easy bruising (vitamin K), or night blindness (vitamin A)."
-   },
-   {
-    "q": "How would you differentiate tropical sprue from Giardia infection using limited tests?",
-    "a": "Stool microscopy for Giardia cysts/trophozoites is key for Giardia. If negative, a therapeutic trial of metronidazole for Giardia can be considered. For tropical sprue, a D-xylose absorption test showing impaired absorption, along with a good response to broad-spectrum antibiotics (tetracycline and folic acid), would support the diagnosis."
-   },
-   {
-    "q": "A patient with HIV presents with diarrhoea and weight loss but negative stool studies. What is your next step in investigation?",
-    "a": "Consider HIV enteropathy, opportunistic infections not detected by routine stool studies (e.g., Cryptosporidium, Microsporidia, CMV), or other causes like intestinal TB. Further steps include upper endoscopy with duodenal biopsy, colonoscopy with biopsies, and specific PCR tests for opportunistic pathogens if available."
-   },
-   {
-    "q": "When is pancreatic enzyme replacement indicated, and why avoid high-fat meals initially?",
-    "a": "Pancreatic enzyme replacement therapy (PERT) is indicated for exocrine pancreatic insufficiency causing steatorrhea and malabsorption. Patients should not necessarily avoid high-fat meals; instead, PERT should be dosed appropriately to allow for digestion of fat, often requiring higher doses with fatty meals."
-   },
-   {
-    "q": "Explain why serum albumin may be normal early in malabsorption and how you would still assess severity.",
-    "a": "Serum albumin has a long half-life, so levels may remain normal early in malabsorption despite ongoing protein loss. Severity is still assessed by the degree of weight loss, other specific nutrient deficiencies (e.g., iron, folate, fat-soluble vitamins), and clinical impact on the patient's functional status."
-   },
-   {
-    "q": "A child with chronic diarrhoea has normal stool microscopy but low vitamin A. What condition is most likely?",
-    "a": "Given normal stool microscopy and low vitamin A (a fat-soluble vitamin), conditions causing fat malabsorption are most likely. This could include pancreatic insufficiency, tropical sprue, or less commonly, celiac disease (though rare in East Africa)."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30-year-old patient presents with chronic diarrhea, weight loss, and abdominal pain. Stool microscopy shows numerous Giardia lamblia trophozoites. Which of the following is the primary mechanism by which Giardia causes malabsorption?",
-    "o": [
-     "Invasion and destruction of intestinal enterocytes.",
-     "Production of toxins that damage the intestinal villi.",
-     "Induction of severe systemic inflammation leading to gut dysmotility.",
-     "Adherence to the brush border, creating a physical barrier and damaging microvilli."
-    ],
-    "a": 3,
-    "e": "Giardia lamblia adheres to the brush border of the small intestine, forming a physical barrier that interferes with nutrient absorption and causes microvillus damage without direct invasion.",
-    "past": true
-   },
-   {
-    "q": "A patient with a history of extensive ileal resection for Crohn's disease develops severe vitamin B12 deficiency and chronic diarrhea. The diarrhea is most likely due to:",
-    "o": [
-     "Bile salt malabsorption leading to colonic irritation.",
-     "Loss of the intrinsic factor-B12 receptor complex.",
-     "Increased bacterial overgrowth in the small intestine.",
-     "Reduced pancreatic enzyme secretion."
-    ],
-    "a": 0,
-    "e": "Ileal resection disrupts the absorption of bile salts, which then enter the colon, causing osmotic diarrhea and irritation. The B12 deficiency is also due to loss of the ileal receptor, but the diarrhea is primarily from bile salt malabsorption.",
-    "past": true
-   },
-   {
-    "q": "A 35-year-old pregnant woman in her second trimester presents with chronic diarrhea and weight loss. Stool studies confirm Giardia lamblia infection. Which of the following is the most appropriate first-line treatment?",
-    "o": [
-     "Albendazole.",
-     "Ivermectin.",
-     "Metronidazole.",
-     "Nitazoxanide."
-    ],
-    "a": 2,
-    "e": "Metronidazole is generally considered safe and effective for giardiasis in the second and third trimesters of pregnancy. Albendazole and nitazoxanide are less preferred, and ivermectin is for Strongyloides."
-   },
-   {
-    "q": "Which of the following is a red-flag symptom in a patient with suspected malabsorption that mandates urgent referral?",
-    "o": [
-     "Chronic abdominal bloating.",
-     "Mild weight loss of 3% over 6 months.",
-     "Intermittent steatorrhea.",
-     "Severe electrolyte disturbance (e.g., hypokalaemia)."
-    ],
-    "a": 3,
-    "e": "Severe electrolyte disturbances (e.g., hypokalaemia, hyponatraemia) indicate significant physiological derangement and can rapidly become life-threatening, requiring urgent medical attention."
-   },
-   {
-    "q": "A patient with suspected malabsorption undergoes a D-xylose absorption test. A serum D-xylose level of 15 mg/dL at 1 hour is obtained. This result indicates:",
-    "o": [
-     "Normal mucosal absorptive capacity.",
-     "Impaired mucosal absorptive capacity.",
-     "Pancreatic exocrine insufficiency.",
-     "Bile acid malabsorption."
-    ],
-    "a": 1,
-    "e": "A serum D-xylose level <25 mg/dL at 1 hour indicates impaired mucosal absorptive capacity, as D-xylose is absorbed directly by the small intestinal mucosa without requiring pancreatic enzymes."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28-year-old female presents to the clinic with a 3-month history of chronic, foul-smelling, bulky stools that are difficult to flush. She reports unintentional weight loss of 7 kg (15% of her body weight) during this period, along with generalized fatigue and abdominal bloating. She has no significant past medical history and denies recent travel. On examination, she appears thin, with evidence of muscle wasting. Her conjunctivae are pale. Abdominal examination reveals mild distension but no tenderness or organomegaly.",
-    "qs": [
-     {
-      "q": "What are the key clinical features suggesting malabsorption in this patient?",
-      "a": "The key features are chronic steatorrhea (foul-smelling, bulky, difficult-to-flush stools), significant unintentional weight loss (>10% in 3 months), generalized fatigue, abdominal bloating, muscle wasting, and pallor (suggesting anaemia)."
-     },
-     {
-      "q": "What initial investigations would you order to confirm malabsorption and identify potential causes, considering a low-resource setting?",
-      "a": "Initial investigations would include: 1) Stool microscopy for fat globules (Sudan III stain) and ova/cysts/parasites (e.g., Giardia). 2) Full blood count (for anaemia, microcytic/macrocytic). 3) Serum albumin (for protein status). 4) Electrolytes (to check for imbalances). 5) If available, a D-xylose absorption test to assess mucosal function. If not, consider a therapeutic trial for common causes like Giardia or tropical sprue."
-     },
-     {
-      "q": "If her stool microscopy is negative for parasites but she has impaired D-xylose absorption, what would be your next diagnostic and management step?",
-      "a": "Impaired D-xylose absorption suggests mucosal disease. Given the context, tropical sprue is a strong possibility. The next step would be a therapeutic trial with broad-spectrum antibiotics (tetracycline) and folic acid. If there's a good clinical response, it supports the diagnosis of tropical sprue. If no response, further investigation like endoscopy with duodenal biopsy (if available) would be considered to rule out other mucosal pathologies."
-     }
-    ]
-   },
-   {
-    "v": "A 5-year-old child is brought to the hospital by his mother due to persistent poor weight gain, recurrent abdominal pain, and frequent loose, pale stools for the past 8 months. He is below the 3rd percentile for weight and height. His mother reports he often complains of 'tummy ache' after meals. Physical examination reveals a distended abdomen, thin limbs, and signs of vitamin A deficiency (Bitot's spots on conjunctivae). Stool microscopy shows numerous undigested fat globules.",
-    "qs": [
-     {
-      "q": "What is the most likely type of malabsorption in this child, and what specific nutrient deficiency is evident?",
-      "a": "The most likely type is fat malabsorption, indicated by undigested fat globules in stool and pale stools. The evident specific nutrient deficiency is vitamin A deficiency, manifested by Bitot's spots."
-     },
-     {
-      "q": "Considering the child's age and presentation, what are the most probable causes of malabsorption in this low-resource setting?",
-      "a": "Probable causes include chronic parasitic infections (e.g., Giardia, Strongyloides), pancreatic exocrine insufficiency (e.g., due to cystic fibrosis, though rare, or severe malnutrition), tropical sprue, or less commonly, intestinal tuberculosis or HIV enteropathy."
-     },
-     {
-      "q": "Outline the immediate management priorities for this child.",
-      "a": "Immediate priorities include: 1) Nutritional support: high-calorie, nutrient-dense diet, possibly with medium-chain triglycerides. 2) Supplementation of fat-soluble vitamins (A, D, E, K) and other micronutrients. 3) Treatment of underlying cause: empiric antiparasitic therapy (e.g., metronidazole) if Giardia is suspected, or broad-spectrum antibiotics if tropical sprue is considered. 4) Address dehydration and electrolyte imbalances if present. 5) Monitor weight gain and clinical improvement closely."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Stating that >10% weight loss in 2 weeks is the threshold for rapid weight loss; the correct threshold is >5% in 6-12 months or >10% in 6 months.",
-   "Applying specific albumin cut-offs (e.g., <30 g/L for severe) as standard diagnostic criteria for staging malabsorption severity, rather than as indicators of protein loss.",
-   "Stating the cut-off for vitamin B12 deficiency as <150 pmol/L; the correct value is <148 pmol/L.",
-   "Claiming a specific Stage I, II, III system for malabsorption severity; no such standardized system is widely recognized.",
-   "Stating that HIV enteropathy often has CD4 <200 cells/µL; it can occur at any CD4 count.",
-   "Advising patients with pancreatic insufficiency to avoid high-fat meals; instead, PERT should be dosed appropriately for fat digestion."
-  ],
-  "exam": [
-   "A 45-year-old female presents with persistent diarrhea, weight loss, and suspected malabsorption. A duodenal biopsy is stained with Congo red, showing orange-red deposits that display apple-green birefringence under polarized light. What is the most likely diagnosis? — This finding is pathognomonic for amyloidosis. Amyloid deposition in the small bowel can lead to malabsorption by interfering with mucosal integrity and function.",
-   "A 45-year-old man presents with chronic steatorrhea and abdominal pain. Endoscopic workup reveals exocrine pancreatic insufficiency. Which digestive enzyme deficiency is the primary cause of his lipid malabsorption? — Lipase deficiency is the primary cause of lipid malabsorption in exocrine pancreatic insufficiency. Lipase is essential for breaking down triglycerides into absorbable fatty acids and monoglycerides.",
-   "A patient with an ileal resection develops severe vitamin B12 deficiency and bile salt malabsorption. Which specific transporter mechanism in the terminal ileum is disrupted by this surgical intervention? — The intrinsic factor-vitamin B12 receptor complex (also known as cubilin-amnionless complex) is disrupted, preventing B12 absorption. Additionally, the apical sodium-dependent bile acid transporter (ASBT) is disrupted, leading to bile salt malabsorption.",
-   "A patient with fat malabsorption secondary to Crohn's disease exhibits areflexia and hemolytic anemia. Which fat-soluble vitamin acts primarily as an intracellular antioxidant? — Vitamin E (tocopherol) acts primarily as an intracellular antioxidant. Its deficiency can lead to neurological symptoms like areflexia and hemolytic anemia due to oxidative damage to red blood cell membranes.",
-   "A patient presents with chronic malabsorption and foul-smelling steatorrhea. Duodenal biopsy confirms Giardia lamblia infection. How does this parasite primarily induce malabsorption without invading the mucosal epithelium? — Giardia lamblia causes malabsorption by adhering to the brush border of the small intestine, forming a physical barrier. This interferes with nutrient absorption, damages microvilli, and can induce inflammation, leading to impaired enzyme function and increased permeability.",
-   "An infant who underwent a massive bowel resection for gangrenous intussusception develops severe malabsorption and fluid balance issues postoperatively. Which complication of surgical management is this infant most likely experiencing? — This infant is most likely experiencing short bowel syndrome. This condition results from extensive loss of small intestine, leading to inadequate surface area for nutrient and fluid absorption.",
-   "A 6-year-old child presents with chronic intermittent abdominal pain, malabsorption, and recurrent episodes of vomiting. An upper GI contrast study reveals that the duodenojejunal junction lies to the right of the midline. What is the most likely diagnosis? — This finding suggests intestinal malrotation. Malrotation can lead to chronic abdominal pain, malabsorption due to altered anatomy and potential intermittent volvulus, and recurrent vomiting.",
-   "A patient with systemic sclerosis presents with severe gastrointestinal dysmotility and malabsorption. What is the underlying histological change in the bowel wall? — The underlying histological change is fibrosis and atrophy of the smooth muscle layers, along with vascular changes and neural degeneration. This leads to impaired peristalsis and nutrient transit.",
-   "Distinguish between maldigestion and malabsorption in the context of chronic diarrhea. — Maldigestion is the impaired breakdown of nutrients into absorbable forms, often due to enzyme deficiencies (e.g., pancreatic insufficiency). Malabsorption is the impaired uptake of digested nutrients across the intestinal mucosa into the bloodstream or lymphatics (e.g., celiac disease).",
-   "A patient died following prolonged cholestasis. On post-mortem examination, the skin showed evidence of xanthomas and the gastrointestinal tract revealed signs of severe malabsorption. Explain the underlying mechanisms for malabsorption in this context. — Prolonged cholestasis leads to reduced bile flow into the intestine. Bile salts are crucial for emulsifying dietary fats and forming micelles, which are necessary for fat-soluble vitamin absorption. Their deficiency results in severe fat and fat-soluble vitamin malabsorption.",
-   "In a post-mortem examination, you note signs of severe fat malabsorption in the gastrointestinal tract. Briefly describe the two primary functions of bile that are essential for normal digestion and excretion. — Bile's primary functions are: 1) Emulsification of dietary fats in the small intestine, increasing their surface area for enzymatic digestion by lipase. 2) Formation of micelles with digested fats and fat-soluble vitamins, facilitating their transport to the intestinal brush border for absorption. Bile also aids in cholesterol and bilirubin excretion.",
-   "A patient with chronic liver disease presented with generalized pruritus, pale stools, and dark urine prior to death. Post-mortem examination showed evidence of significant bile retention. What is the clinical term for this condition, and how does it relate to malabsorption? — The clinical term is cholestasis. Bile retention leads to a lack of bile salts in the intestine, impairing fat emulsification and micelle formation. This results in severe fat malabsorption, causing pale stools (steatorrhea) and deficiency of fat-soluble vitamins.",
-   "What bedside clues would make you suspect malabsorption in a patient with chronic diarrhoea? — Key clues include chronic, often foul-smelling, fatty diarrhoea (steatorrhea), significant unintentional weight loss, abdominal bloating or distension, muscle wasting, and signs of specific nutrient deficiencies like pallor (anaemia), easy bruising (vitamin K), or night blindness (vitamin A).",
-   "How would you differentiate tropical sprue from Giardia infection using limited tests? — Stool microscopy for Giardia cysts/trophozoites is key for Giardia. If negative, a therapeutic trial of metronidazole for Giardia can be considered. For tropical sprue, a D-xylose absorption test showing impaired absorption, along with a good response to broad-spectrum antibiotics (tetracycline and folic acid), would support the diagnosis."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-10-30",
-  "checked": "2026-10-30",
-  "trimmed": 1
- }
+ "generatedAt": "2026-12-01",
+ "aiReview": {
+  "status": "passed",
+  "model": "openai/gpt-oss-20b",
+  "provider": "groq",
+  "reviewedAt": "2026-12-01",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }
