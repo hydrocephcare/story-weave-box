@@ -67,8 +67,17 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
     }).catch(() => { if (active) setMcqPaywallEnabled(false); });
     return () => { active = false; };
   }, [track]);
-  // MCQ banks are currently free: checkout/paywall has been removed from the student experience.
-  const isLocked = (_index: number) => false;   // Reset mixes the questions and their options again, so positions cannot be memorised
+  // Lock only after settings and access status have loaded. The MCQ switch controls
+  // the preview boundary; subscriptions must also be enabled so checkout has real prices.
+  // Admins, active subscribers and explicitly exempt banks retain full access.
+  const isLocked = (index: number) =>
+    mcqPaywallEnabled &&
+    !access.loading &&
+    !access.isFree &&
+    !access.hasPass &&
+    !access.isAdmin &&
+    !excludedIds.includes(set.id) &&
+    index >= freeLimit;
   const [first, setFirst] = useState<Map<number, number>>(() => new Map(loadPractice(set.id).first || []));          // the first choice made on each question (this is what is scored)
   const [wrong, setWrong] = useState<Map<number, number[]>>(() => new Map(loadPractice(set.id).wrong || []));        // wrong choices already tried, per question
   const [solved, setSolved] = useState<Set<number>>(() => new Set(loadPractice(set.id).solved || []));               // answered correctly (on any try)
