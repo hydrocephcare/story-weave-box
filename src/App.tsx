@@ -316,6 +316,7 @@ const AnimatedRoutes = () => {
             <Route path="/daily" element={<SignedInRoute><DailyDose /></SignedInRoute>} />
             <Route path="/daily/week" element={<SignedInRoute><WeekReview /></SignedInRoute>} />
             <Route path="/revision-pack" element={<SignedInRoute><TopicRevise /></SignedInRoute>} />
+            <Route path="/papers/:slug" element={<FullPaperPage />} />
             <Route path="/full-papers/:slug" element={<FullPaperPage />} />
             <Route path="/papers" element={<SignedInRoute><PastPapers /></SignedInRoute>} />
             <Route path="/brand" element={<Brand />} />
