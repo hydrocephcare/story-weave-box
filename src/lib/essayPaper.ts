@@ -13,7 +13,7 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
   // Structured Markdown and HTML-converted papers use headings such as
   // "## Question N", "## SAQ N", or "## Long Answer Question N", followed
   // by a question and model-answer section. Keep each complete item together.
-  if (paperHeadings.length >= 3) {
+  if (paperHeadings.length >= 1) {
     const items: SaqItem[] = paperHeadings.map((heading, position) => {
       const end = paperHeadings[position + 1]?.index ?? lines.length;
       const block = lines.slice(heading.index + 1, end);
