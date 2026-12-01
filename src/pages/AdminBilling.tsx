@@ -73,7 +73,7 @@ export default function AdminBilling() {
 
       <section className={card} aria-label="Plans and prices">
         <h2 className="font-serif text-xl font-bold">Site-wide subscription plans and prices (KES + USD)</h2>
-        <p className="mt-1 text-sm text-muted-foreground">These plans are shared by paywalls across OmpathStudy. The annual plan is selected by default at checkout when available; you can add, edit or remove other durations here.</p>
+        <p className="mt-1 text-sm text-muted-foreground">These plans are shared by paywalls across OmpathStudy. Set any KES amount and duration (for example KES 10 for 1 day or KES 15 for 1 day). M-Pesa and Airtel use KES; card checkout always uses the USD price, defaulting to $21. The annual plan is selected by default when available.</p>
         <ul className="mt-3 space-y-2">
           {pr.plans.map((p, i) => (
             <li key={p.id} className="grid grid-cols-2 gap-2 rounded-xl border border-border p-3 sm:grid-cols-[1fr_100px_100px_100px_auto_auto]">
@@ -87,7 +87,7 @@ export default function AdminBilling() {
           ))}
           {pr.plans.length === 0 && <li className="text-sm text-muted-foreground">No plans yet. Add one below.</li>}
         </ul>
-        <button type="button" onClick={() => setPr({ ...pr, plans: [...pr.plans, { id: `plan-${Date.now().toString(36)}`, label: "", price: 150, internationalPrice: 21, days: 90, download: true }] })} className="mt-3 inline-flex h-10 items-center gap-1.5 rounded-full border border-border px-4 text-sm font-bold hover:border-primary/50"><Plus className="h-4 w-4" /> Add a plan</button>
+        <button type="button" onClick={() => setPr({ ...pr, plans: [...pr.plans, { id: `plan-${Date.now().toString(36)}`, label: "1-day access", price: 10, internationalPrice: 21, days: 1, download: false }] })} className="mt-3 inline-flex h-10 items-center gap-1.5 rounded-full border border-border px-4 text-sm font-bold hover:border-primary/50"><Plus className="h-4 w-4" /> Add a plan</button>
 
         <div className="mt-5 grid gap-3 sm:grid-cols-3">
           <label className="text-sm font-semibold">Reveal price<input className={field} type="number" min={0} value={pr.revealPrice} onChange={(e) => setPr({ ...pr, revealPrice: Number(e.target.value) })} /><span className="text-[11px] font-normal text-muted-foreground">Per reveal. 0 = free.</span></label>
