@@ -88,6 +88,7 @@ const AdminOutlineSync = lazy(() => import("./pages/AdminOutlineSync"));
 const Review = lazy(() => import("./pages/Review"));
 const AdminMonetise = lazy(() => import("./pages/AdminMonetise"));
 const AdminAnalytics = lazy(() => import("./pages/AdminAnalytics"));
+const AdminIntelligence = lazy(() => import("./pages/AdminIntelligence"));
 const AdminTools = lazy(() => import("./pages/AdminTools"));
 const AdminContentHealth = lazy(() => import("./pages/AdminContentHealth"));
 const AdminPolish = lazy(() => import("./pages/AdminPolish"));
@@ -355,6 +356,7 @@ const AnimatedRoutes = () => {
             <Route path="/review" element={<SignedInRoute><Review /></SignedInRoute>} />
             <Route path="/admin/monetise" element={<AdminPage><AdminMonetise /></AdminPage>} />
             <Route path="/admin/analytics" element={<AdminPage><AdminAnalytics /></AdminPage>} />
+            <Route path="/admin/intelligence" element={<AdminPage><AdminIntelligence /></AdminPage>} />
             <Route path="/admin/tools" element={<AdminPage><AdminTools /></AdminPage>} />
             <Route path="/admin/content-health" element={<AdminPage><AdminContentHealth /></AdminPage>} />
             <Route path="/admin/duplicates" element={<AdminPage><AdminDuplicates /></AdminPage>} />
