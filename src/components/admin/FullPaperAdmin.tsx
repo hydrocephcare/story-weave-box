@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ArrowLeft, Loader2, RotateCcw, Sparkles, Eye, Save, Trash2 } from "lucide-react";
+import { ArrowLeft, Loader2, RotateCcw, Sparkles, Save, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -72,7 +72,7 @@ export function FullPaperAdmin() {
 
   const refresh = async () => {
     setLoading(true);
-    const { data, error } = await supabase.from("full_papers").select("*").is("deleted_at", null).order("created_at", { ascending: false }).limit(100);
+    const { data, error } = await (supabase as any).from("full_papers").select("*").is("deleted_at", null).order("created_at", { ascending: false }).limit(100);
     if (error) toast({ title: "Could not load full papers", description: error.message, variant: "destructive" });
     setRows((data || []) as FullPaper[]);
     setLoading(false);
