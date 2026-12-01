@@ -88,7 +88,7 @@ export function Paywall({
   }, [phone, countryCode]);
   const [state, setState] = useState<"idle" | "sending" | "waiting" | "error">("idle");
   const [message, setMessage] = useState("");
-  const [mode, setMode] = useState<"buy" | "code">("code");
+  const [mode, setMode] = useState<"buy" | "code">("buy");
   const [code, setCode] = useState("");
   const [issued, setIssued] = useState<AccessPass | null>(null);
   const [customCode, setCustomCode] = useState("");
@@ -111,7 +111,10 @@ export function Paywall({
   const [signingIn, setSigningIn] = useState(false);
   const [paystackEnabled, setPaystackEnabled] = useState(false);
 
-  useEffect(() => { let active = true; void getSetting("paystack_enabled").then((value) => { if (active) { const enabled = value === "true"; setPaystackEnabled(enabled); setMode(enabled ? "buy" : "code"); } }); return () => { active = false; }; }, []);
+  useEffect(() => { let active = true; void getSetting("paystack_enabled").then((value) => { if (active) setPaystackEnabled(value === "true"); }); return () => { active = false; }; }, []);
+
+  const [hostedCheckoutEnabled, setHostedCheckoutEnabled] = useState(false);
+  useEffect(() => { let active = true; void getSetting("paystack_hosted_checkout_enabled").then((value) => { if (active) setHostedCheckoutEnabled(value === "true"); }); return () => { active = false; }; }, []);
 
   const startGoogle = async () => {
     setSigningIn(true);
@@ -336,7 +339,7 @@ export function Paywall({
               <button type="button" role="tab" aria-selected={mode === "buy"} onClick={() => setMode("buy")} className={`relative z-10 min-h-10 rounded-md px-3 text-sm font-semibold transition-colors duration-300 ${mode === "buy" ? "text-background" : "text-muted-foreground"}`}>Pay securely</button>
               <button type="button" role="tab" aria-selected={mode === "code"} onClick={() => setMode("code")} className={`relative z-10 min-h-10 rounded-md px-3 text-sm font-semibold transition-colors duration-300 ${mode === "code" ? "text-background" : "text-muted-foreground"}`}>I have a code</button>
             </div>
-            {mode === "buy" && paystackEnabled && <div className="paywall-slide-in">
+            {mode === "buy" && <div className="paywall-slide-in">
             <div className="mt-6">
               <div className="flex items-center justify-between gap-3"><h3 className="text-sm font-semibold text-foreground">Choose your subscription</h3><span className="text-xs text-muted-foreground">Select one plan</span></div>
               <div className="mt-3 divide-y divide-border rounded-xl border border-border" role="radiogroup" aria-label="Choose a plan">
@@ -356,9 +359,9 @@ export function Paywall({
                 {!paystackEnabled&&<p role="status" className="rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-xs text-amber-700 dark:text-amber-300">Online payments are temporarily unavailable. Please use an existing pass code or try again later.</p>}
                 <button type="button" onClick={()=>startPaystackPayment(false)} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||!detectCountry(phone)||phone.replace(/\D/g,"").length<9} className="flex min-h-14 w-full items-center justify-center rounded-lg bg-primary px-5 py-4 text-base font-semibold text-primary-foreground transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-50">{busy?(state==="waiting"?"Waiting for payment confirmation…":"Starting payment…"):selectedMethod==="mpesa"?"Continue with M-Pesa":selectedMethod==="airtel"?"Continue with Airtel Money":"Continue with card"}</button>
                 <p className="text-center text-xs leading-5 text-muted-foreground">{selectedMethod==="card"?"Secure card checkout.":"A payment prompt will be sent to your phone."}</p>
-                <div className="relative py-1"><div className="absolute inset-0 flex items-center"><span className="w-full border-t border-border"/></div><div className="relative flex justify-center"><span className="bg-card px-3 text-xs font-medium text-muted-foreground">OR</span></div></div>
+                {hostedCheckoutEnabled && <><div className="relative py-1"><div className="absolute inset-0 flex items-center"><span className="w-full border-t border-border"/></div><div className="relative flex justify-center"><span className="bg-card px-3 text-xs font-medium text-muted-foreground">OR</span></div></div>
                 <button type="button" onClick={()=>startPaystackPayment(true)} disabled={busy||!user||!pricingCountryReady||!paystackEnabled||!detectCountry(phone)||phone.replace(/\D/g,"").length<9} className="flex min-h-14 w-full items-center justify-center gap-2 rounded-lg border border-border bg-background px-5 py-4 text-base font-semibold text-foreground transition hover:bg-muted/50 disabled:cursor-not-allowed disabled:opacity-50">{busy?"Opening Paystack checkout…":"Pay with Paystack"}</button>
-                <p className="text-center text-xs leading-5 text-muted-foreground">Choose from the payment methods available on Paystack’s secure checkout.</p>
+                <p className="text-center text-xs leading-5 text-muted-foreground">Choose from the payment methods available on Paystack’s secure checkout.</p></>}
               </div>
             </div>
             {busy&&<div className="mt-4 rounded-lg border border-border bg-muted/30 p-4 text-sm text-muted-foreground"><span className="inline-flex items-center gap-2 font-semibold text-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Payment in progress</span><p className="mt-2">Keep this page open while we confirm your payment. Your access will unlock automatically.</p></div>}
@@ -366,7 +369,7 @@ export function Paywall({
             <p className="mt-5 text-xs leading-5 text-muted-foreground">Payments are processed securely by our payment provider. Your premium access is activated only after successful payment verification. Your subscription covers premium content and features across OmpathStudy for the selected period. <Link to="/account" className="font-medium text-primary underline underline-offset-4">Manage your subscription</Link>.</p>
             </div>}
           </section>
-          {mode === "buy" && paystackEnabled && <aside className="border-t border-border bg-muted/25 p-5 sm:p-8 xl:sticky xl:top-0 xl:self-start xl:border-l xl:border-t-0"><p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">Order summary</p><div className="mt-5 border-b border-border pb-5"><p className="text-sm font-semibold text-foreground">{plan.label||duration(plan.days)} subscription</p><p className="mt-1 text-xs leading-5 text-muted-foreground">Access across OmpathStudy for {duration(plan.days).toLowerCase()}.</p></div><div className="flex items-center justify-between gap-3 py-5"><span className="text-sm text-muted-foreground">Total due</span><span className="text-xl font-semibold tabular-nums text-foreground">{formatPlanAmount(plan)}</span></div><div className="rounded-lg border border-border bg-background p-4"><p className="text-sm font-semibold text-foreground">Included with your plan</p><ul className="mt-3 space-y-2 text-xs leading-5 text-muted-foreground">
+          {mode === "buy" && <aside className="border-t border-border bg-muted/25 p-5 sm:p-8 xl:sticky xl:top-0 xl:self-start xl:border-l xl:border-t-0"><p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">Order summary</p><div className="mt-5 border-b border-border pb-5"><p className="text-sm font-semibold text-foreground">{plan.label||duration(plan.days)} subscription</p><p className="mt-1 text-xs leading-5 text-muted-foreground">Access across OmpathStudy for {duration(plan.days).toLowerCase()}.</p></div><div className="flex items-center justify-between gap-3 py-5"><span className="text-sm text-muted-foreground">Total due</span><span className="text-xl font-semibold tabular-nums text-foreground">{formatPlanAmount(plan)}</span></div><div className="rounded-lg border border-border bg-background p-4"><p className="text-sm font-semibold text-foreground">Included with your plan</p><ul className="mt-3 space-y-2 text-xs leading-5 text-muted-foreground">
                 <li>Full access to premium content and learning features across OmpathStudy.</li>
                 <li>MCQ banks, answer keys, worked explanations and revision questions.</li>
                 <li>Medical notes, topic guides, clinical cases and structured learning resources.</li>
@@ -379,7 +382,7 @@ export function Paywall({
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-5 py-3 text-xs text-muted-foreground sm:px-8"><span>OMPATHSTUDY</span><span>Secure checkout · Support available through your account</span></div>
       </div>
-      {mode==="code"&&<div className="paywall-slide-in mx-auto mt-4 max-w-xl rounded-xl border border-border bg-card p-5"><div className="flex items-center justify-between gap-3"><h3 className="text-base font-semibold text-foreground">Redeem an access code</h3>{paystackEnabled && <button type="button" onClick={()=>setMode("buy")} className="text-xs font-medium text-primary underline underline-offset-4">Back to payment</button>}</div><label htmlFor="pass-code" className="mt-4 block text-sm font-medium text-foreground">Pass code</label><input id="pass-code" value={code} onChange={(e)=>setCode(normalizePassCode(e.target.value))} placeholder="OM-XXXXXXXX" className="mt-2 min-h-12 w-full rounded-lg border border-border bg-background px-3 font-mono text-base text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"/><button type="button" onClick={redeem} disabled={state==="sending"||!code.trim()} className="mt-3 min-h-12 w-full rounded-lg bg-foreground px-4 py-3 text-sm font-semibold text-background disabled:opacity-60">{state==="sending"?"Checking code…":"Unlock with code"}</button>{message&&<p role="status" className={`mt-3 rounded-lg px-3 py-2 text-sm ${state==="error"?"bg-destructive/10 text-destructive":"bg-primary/10 text-foreground"}`}>{message}</p>}</div>}
+      {mode==="code"&&<div className="paywall-slide-in mx-auto mt-4 max-w-xl rounded-xl border border-border bg-card p-5"><div className="flex items-center justify-between gap-3"><h3 className="text-base font-semibold text-foreground">Redeem an access code</h3><button type="button" onClick={()=>setMode("buy")} className="text-xs font-medium text-primary underline underline-offset-4">Back to payment</button></div><label htmlFor="pass-code" className="mt-4 block text-sm font-medium text-foreground">Pass code</label><input id="pass-code" value={code} onChange={(e)=>setCode(normalizePassCode(e.target.value))} placeholder="OM-XXXXXXXX" className="mt-2 min-h-12 w-full rounded-lg border border-border bg-background px-3 font-mono text-base text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"/><button type="button" onClick={redeem} disabled={state==="sending"||!code.trim()} className="mt-3 min-h-12 w-full rounded-lg bg-foreground px-4 py-3 text-sm font-semibold text-background disabled:opacity-60">{state==="sending"?"Checking code…":"Unlock with code"}</button>{message&&<p role="status" className={`mt-3 rounded-lg px-3 py-2 text-sm ${state==="error"?"bg-destructive/10 text-destructive":"bg-primary/10 text-foreground"}`}>{message}</p>}</div>}
     </div>
   );
 }
