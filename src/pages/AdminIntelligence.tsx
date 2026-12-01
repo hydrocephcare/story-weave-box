@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 
 type Intelligence = {
   since: string;
+  totals: { pageViews: number; searches: number; activeStudents: number; navClicks: number };
   topPages: { path: string; views: number }[];
   topSearches: { query: string; searches: number; zero_results: number }[];
   academicYears: { study_year: number; accounts: number; active_users: number; events: number; resource_opens: number; mcq_answers: number }[];
@@ -50,10 +51,10 @@ export default function AdminIntelligence() {
   useEffect(() => { void load(); }, [load]);
 
   const totals = useMemo(() => ({
-    pageViews: data?.topPages.reduce((s, x) => s + Number(x.views || 0), 0) ?? 0,
-    searches: data?.topSearches.reduce((s, x) => s + Number(x.searches || 0), 0) ?? 0,
-    activeStudents: data?.academicYears.reduce((s, x) => s + Number(x.active_users || 0), 0) ?? 0,
-    navClicks: data?.navigation.reduce((s, x) => s + Number(x.clicks || 0), 0) ?? 0,
+    pageViews: Number(data?.totals?.pageViews ?? 0),
+    searches: Number(data?.totals?.searches ?? 0),
+    activeStudents: Number(data?.totals?.activeStudents ?? 0),
+    navClicks: Number(data?.totals?.navClicks ?? 0),
   }), [data]);
 
   return <main className="mx-auto min-w-0 max-w-6xl px-4 py-5 sm:px-6 sm:py-9">
