@@ -742,7 +742,7 @@ async function fetchEssayByIdOrSlug(param: string) {
 
 async function fetchFullPaperBySlug(slug: string) {
   const decoded = decodeURIComponent(slug).trim();
-  const cols = "id,title,slug,category,university,school,unit,exam_type,exam_year,exam_date,duration_minutes,instructions,introduction,mcqs,essay_questions,short_answer_questions,long_answer_questions,meta_title,meta_description,created_at,updated_at";
+  const cols = "id,title,slug,category,university,school,unit,academic_year,exam_type,exam_year,exam_date,duration_minutes,instructions,introduction,mcqs,essay_questions,short_answer_questions,long_answer_questions,meta_title,meta_description,created_at,updated_at";
   const rows = await sbFetch("full_papers", `select=${cols}&slug=eq.${encodeURIComponent(decoded)}&published=eq.true&deleted_at=is.null&limit=1`);
   return rows?.[0] || null;
 }
@@ -1512,7 +1512,7 @@ ${explanationLine}
       const saqs = Array.isArray(paper.short_answer_questions) ? paper.short_answer_questions : [];
       const laqs = Array.isArray(paper.long_answer_questions) ? paper.long_answer_questions : [];
       title = toMetaTitle(String(paper.meta_title || ""), `${paper.title} | Full Examination Paper | Ompath Study`);
-      description = toMetaDescription(String(paper.meta_description || ""), `Complete ${paper.exam_type || "medical examination"} paper with ${mcqs.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`);
+      description = toMetaDescription(String(paper.meta_description || ""), `Complete ${paper.exam_type || "medical examination"} paper${paper.academic_year ? ` for MBChB Year ${paper.academic_year}` : ""} with ${mcqs.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`);
       ogImage = cardUrl(paper.title, paper.category, "Full Examination Paper");
       keywords = `OmpathStudy, medical past papers, full examination paper, ${paper.category || ""}, MCQs, essay questions, SAQ, LAQ, medical exams Kenya`;
       type = "article";
@@ -1522,7 +1522,7 @@ ${explanationLine}
         return `<li><strong>MCQ ${i + 1}.</strong> ${htmlEscape(String(q.question || ""))}<ol type="A">${options.map((option: unknown) => `<li>${htmlEscape(String(option))}</li>`).join("")}</ol>${answer ? `<p><strong>Correct answer:</strong> ${answer}</p>` : ""}${q.explanation ? `<p><strong>Explanation:</strong> ${htmlEscape(String(q.explanation))}</p>` : ""}</li>`;
       }).join("");
       const writtenHtml = (items: any[], label: string) => items.length ? `<section><h2>${htmlEscape(label)}</h2><ol>${items.map((q: any) => `<li><strong>${htmlEscape(String(q.question || ""))}</strong>${q.answer ? `<p><strong>Model answer:</strong> ${htmlEscape(String(q.answer))}</p>` : ""}</li>`).join("")}</ol></section>` : "";
-      bodyExtra = `<article><h1>${htmlEscape(paper.title)}</h1><p>${htmlEscape([paper.university, paper.school, paper.unit, paper.exam_type, paper.exam_year].filter(Boolean).join(" · "))}</p>${paper.instructions ? `<p><strong>Instructions:</strong> ${htmlEscape(String(paper.instructions))}</p>` : ""}${mcqHtml ? `<section><h2>Section A: Multiple-choice questions</h2><ol>${mcqHtml}</ol></section>` : ""}${writtenHtml(essays, "Section B: Essay questions")}${writtenHtml(saqs, "Section C: Short-answer questions")}${writtenHtml(laqs, "Section D: Long-answer questions")}</article>`;
+      bodyExtra = `<article><h1>${htmlEscape(paper.title)}</h1><p>${htmlEscape([paper.university, paper.school, paper.academic_year ? `Year ${paper.academic_year}` : null, paper.unit, paper.exam_type, paper.exam_year].filter(Boolean).join(" · "))}</p>${paper.instructions ? `<p><strong>Instructions:</strong> ${htmlEscape(String(paper.instructions))}</p>` : ""}${mcqHtml ? `<section><h2>Section A: Multiple-choice questions</h2><ol>${mcqHtml}</ol></section>` : ""}${writtenHtml(essays, "Section B: Essay questions")}${writtenHtml(saqs, "Section C: Short-answer questions")}${writtenHtml(laqs, "Section D: Long-answer questions")}</article>`;
       schemaJson = JSON.stringify({
         "@context": "https://schema.org", "@type": "LearningResource", name: title,
         description, url: absoluteUrl, datePublished: paper.created_at, dateModified: paper.updated_at || paper.created_at,
