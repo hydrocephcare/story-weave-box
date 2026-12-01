@@ -99,6 +99,8 @@ export interface McqSet {
   exam_type?: string;
   exam_year?: string;
   unit?: string;
+  source_type?: string | null;
+  source_reference?: string | null;
   publication_destinations?: string[];
 }
 
@@ -1081,6 +1083,8 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
   if (set.exam_type !== undefined) payload.exam_type = set.exam_type || null;
   if (set.exam_year !== undefined) payload.exam_year = set.exam_year || null;
   if (set.unit !== undefined) payload.unit = set.unit || null;
+  if (set.source_type !== undefined) payload.source_type = set.source_type || null;
+  if (set.source_reference !== undefined) payload.source_reference = set.source_reference || null;
 
   if (set.id) {
     const { data, error } = await supabase
