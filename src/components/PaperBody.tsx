@@ -55,7 +55,7 @@ function PaperQuestionCard({ item, onClick }: { item: SaqItem; onClick: React.Mo
             {locked ? "Reveal (subscribers)" : open ? "Hide answer" : "Reveal answer"}
             {!locked && <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />}
           </button>
-          {open && !locked && <div className="note-body paper-body mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3" onClick={onClick} dangerouslySetInnerHTML={{ __html: answerHtml }} />}
+          {open && !locked && <div className="note-body mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-[15px] leading-7" onClick={onClick} dangerouslySetInnerHTML={{ __html: answerHtml }} />}
         </div>
       )}
     </article>
