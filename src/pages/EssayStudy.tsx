@@ -1,14 +1,12 @@
 import { useState, useEffect } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Loader2, ChevronDown, ChevronUp, FileText, BookOpen, Lock, Eye } from "lucide-react";
+import { ArrowLeft, Loader2, FileText, BookOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { getArticleById, getCategoryDisplayName, buildBlogPath } from "@/lib/store";
-import { motion, AnimatePresence } from "framer-motion";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import SaqPractice from "@/components/SaqPractice";
-import { useAccess } from "@/lib/access";
-import { openSubscribePrompt } from "@/lib/subscribe-prompt";
+import PaperBody from "@/components/PaperBody";
 
 interface Essay {
   id: string;
@@ -25,10 +23,8 @@ export default function EssayStudy() {
   const location = useLocation();
   const navigate = useNavigate();
   const [essay, setEssay] = useState<Essay | null>(null);
-  const access = useAccess();
   const [loading, setLoading] = useState(true);
   const [openSaq, setOpenSaq] = useState<Set<number>>(new Set());
-  const [openLaq, setOpenLaq] = useState<Set<number>>(new Set());
   const [linkedArticlePath, setLinkedArticlePath] = useState<string | null>(null);
 
   useEffect(() => {
@@ -165,14 +161,6 @@ export default function EssayStudy() {
     });
   };
 
-  const toggleLaq = (i: number) => {
-    setOpenLaq((prev) => {
-      const n = new Set(prev);
-      n.has(i) ? n.delete(i) : n.add(i);
-      return n;
-    });
-  };
-
   if (loading) {
     return <div className="flex items-center justify-center py-20"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" /></div>;
   }
@@ -220,35 +208,12 @@ export default function EssayStudy() {
           <h2 className="mb-3 flex items-center gap-2 font-serif text-lg font-bold text-foreground">
             <FileText className="h-5 w-5 text-accent" /> Long Answer Questions ({essay.long_answer_questions.length})
           </h2>
-          <div className="space-y-2">
-            {essay.long_answer_questions.map((q, i) => {
-              const open = access.canReveal && openLaq.has(i);
-              return (
-                <article key={i} className="rounded-xl border border-border bg-card p-4 sm:p-5">
-                  <div className="flex items-start gap-3">
-                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">{i + 1}</span>
-                    <p className="min-w-0 flex-1 break-words text-[15px] font-semibold leading-relaxed text-foreground">{q.question}</p>
-                  </div>
-                  <button type="button" onClick={() => access.canReveal ? toggleLaq(i) : openSubscribePrompt("Subscribe or restore your pass to reveal this model answer.")} aria-expanded={open} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/5 px-3 py-1 text-xs font-bold text-emerald-700 hover:bg-emerald-500/10 dark:text-emerald-400">
-                    {access.canReveal ? <Eye className="h-3.5 w-3.5" /> : <Lock className="h-3.5 w-3.5" />}
-                    {access.canReveal ? (open ? "Hide answer" : "Reveal answer") : "Reveal (subscribers)"}
-                    {access.canReveal && (open ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />)}
-                  </button>
-                  <AnimatePresence>
-                    {open && (
-                      <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
-                        <div className="note-body mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-[15px] leading-7 text-foreground">
-                          <div className="whitespace-pre-wrap">{q.answer}</div>
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </article>
-              );
-            })}
-          </div>
+          <PaperBody
+            text={essay.long_answer_questions.map((q, i) => `## Question ${i + 1}. ${q.question}\\n\\n### Model answer\\n\\n${q.answer}`).join("\\n\\n")}
+            onClick={() => {}}
+          />
         </div>
-      )}
+      )})}
     </div>
   );
 }
