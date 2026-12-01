@@ -13,6 +13,7 @@ import PaperBody from "@/components/PaperBody";
 import { extractFullPaper } from "@/lib/adminWriter";
 import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
+import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -21,7 +22,7 @@ type FullPaper = {
   unit: string | null; academic_year: number | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
   duration_minutes: number | null; instructions: string; introduction: string; mcqs: Mcq[];
   essay_questions: Written[]; short_answer_questions: Written[]; long_answer_questions: Written[];
-  published: boolean; created_at: string; meta_title?: string | null; meta_description?: string | null;
+  published: boolean; created_at: string; meta_title?: string | null; meta_description?: string | null; publication_destinations?: PublicationDestination[];
 };
 
 const slugify = (value: string) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 90) || "full-paper";
@@ -72,6 +73,8 @@ export function FullPaperAdmin() {
   const [previewDevice, setPreviewDevice] = useState<"mobile" | "desktop">("desktop");
   const [editingId, setEditingId] = useState<string | null>(null);
   const [form, setForm] = useState(EMPTY);
+  const [destinationOpen, setDestinationOpen] = useState(false);
+  const [destinations, setDestinations] = useState<PublicationDestination[]>(["past_papers", "exam_center", "full_papers"]);
   const mcqs = useMemo(() => parseMcqs(form.mcqRaw), [form.mcqRaw]);
   const essays = useMemo(() => parseWritten(form.essayRaw), [form.essayRaw]);
   const saqs = useMemo(() => parseWritten(form.saqRaw), [form.saqRaw]);
@@ -90,6 +93,7 @@ export function FullPaperAdmin() {
 
   const edit = (paper: FullPaper) => {
     setEditingId(paper.id);
+    setDestinations(paper.publication_destinations || ["past_papers", "exam_center", "full_papers"]);
     const toRaw = (items: Written[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
     setForm({
       ...EMPTY, title: paper.title, university: paper.university || "Mount Kenya University", school: paper.school || "School of Medicine", category: paper.category || "", unit: paper.unit || "", academic_year: paper.academic_year ? String(paper.academic_year) : "",
@@ -102,7 +106,7 @@ export function FullPaperAdmin() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const save = async (publish: boolean) => {
+  const save = async (publish: boolean, selectedDestinations: PublicationDestination[] = destinations) => {
     if (!form.title.trim()) { toast({ title: "Enter the paper title first", variant: "destructive" }); return; }
     if (publish && !form.academic_year) { toast({ title: "Choose the academic year", description: "This places the paper under the correct year in Past Papers.", variant: "destructive" }); return; }
     if (publish && !form.category.trim()) { toast({ title: "Confirm the unit title", description: "This places the paper under the correct subject in Past Papers.", variant: "destructive" }); return; }
@@ -126,7 +130,7 @@ export function FullPaperAdmin() {
         academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
         mcqs: mcqs.questions, essay_questions: essays, short_answer_questions: saqs, long_answer_questions: laqs,
-        published: publish, meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
+        published: publish, publication_destinations: publish ? selectedDestinations : [], meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
         meta_description: `Complete ${form.exam_type || "examination"} paper: ${mcqs.questions.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`.slice(0, 155),
         updated_at: new Date().toISOString(),
       };
@@ -257,7 +261,7 @@ export function FullPaperAdmin() {
       <div className="flex flex-wrap gap-2">
         <Button variant="outline" onClick={() => setPreviewOpen((v) => !v)}><Eye className="mr-2 h-4 w-4" />{previewOpen ? "Hide preview" : "Preview paper"}</Button>
         <Button variant="outline" onClick={() => save(false)} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />Save draft</Button>
-        <Button onClick={() => save(true)} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
+        <Button onClick={() => { setDestinations(editingId ? destinations : ["past_papers", "exam_center", "full_papers"]); setDestinationOpen(true); }} disabled={saving || extractBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
         <Button variant="ghost" onClick={reset} disabled={saving}><RotateCcw className="mr-2 h-4 w-4" />Clear form</Button>
       </div>
 
@@ -281,6 +285,8 @@ export function FullPaperAdmin() {
           </div>
         </section>
       )}
+
+      <PublicationDestinationDialog open={destinationOpen} value={destinations} onChange={setDestinations} onCancel={() => setDestinationOpen(false)} onConfirm={() => { setDestinationOpen(false); void save(true, destinations); }} busy={saving} allowed={["past_papers", "exam_center", "full_papers", ...(mcqs.questions.length ? ["mcq_library" as const] : [])]} title="Where should this examination paper appear?" />
 
       <section className="rounded-2xl border border-border bg-muted/20 p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
