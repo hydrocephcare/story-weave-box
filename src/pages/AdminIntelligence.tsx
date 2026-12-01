@@ -2,7 +2,6 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { BarChart3, BookOpen, ExternalLink, GraduationCap, Globe2, MousePointerClick, RefreshCw, Search, Users, Activity, FileText } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 
-type Row = Record<string, string | number | null>;
 type Intelligence = {
   since: string;
   topPages: { path: string; views: number }[];
@@ -26,7 +25,7 @@ const tabs = [
 function Empty({ children }: { children: React.ReactNode }) {
   return <p className="py-7 text-center text-sm text-muted-foreground">{children}</p>;
 }
-function Rows({ rows, label, value }: { rows: { label: string; value: number }[]; label: string; value: string }) {
+function Rows({ rows }: { rows: { label: string; value: number }[]; label?: string; value?: string }) {
   const max = Math.max(1, ...rows.map((r) => r.value));
   if (!rows.length) return <Empty>No data yet. New activity will appear here after analytics is deployed.</Empty>;
   return <div className="mt-3 space-y-3">{rows.map((r) => <div key={r.label}>
