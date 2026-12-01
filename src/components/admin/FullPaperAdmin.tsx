@@ -81,7 +81,7 @@ export function FullPaperAdmin() {
   };
   useEffect(() => { void refresh(); }, []);
 
-  const reset = () => { setEditingId(null); setForm(EMPTY); };
+  const reset = () => { setEditingId(null); setForm(EMPTY); setPreviewOpen(false); };
 
   const edit = (paper: FullPaper) => {
     setEditingId(paper.id);
@@ -99,6 +99,7 @@ export function FullPaperAdmin() {
 
   const save = async (publish: boolean) => {
     if (!form.title.trim()) { toast({ title: "Enter the paper title first", variant: "destructive" }); return; }
+    if (form.academic_year && !/^[1-6]$/.test(form.academic_year.trim())) { toast({ title: "Choose an academic year from 1 to 6", variant: "destructive" }); return; }
     if (publish && (!mcqs.questions.length || !essays.length || !saqs.length || !laqs.length)) {
       toast({ title: "This is not a complete paper yet", description: "A published full paper must contain MCQs, essay questions, SAQs and LAQs, each with model answers.", variant: "destructive" });
       return;
