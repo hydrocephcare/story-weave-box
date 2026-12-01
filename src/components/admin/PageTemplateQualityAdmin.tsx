@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { AlertTriangle, CheckCircle2, Clock3, RefreshCw, Sparkles } from "lucide-react";
 import { getSetting } from "@/lib/store";
-import { PAGE_TEMPLATES, PAGE_TEMPLATE_AUDIT_VERSION, templateReportSettingKey } from "@/lib/pageQuality";
+import { PAGE_TEMPLATES, PAGE_TEMPLATE_AUDIT_VERSION, templateReportSettingKey, templateAuditStorageKey, type PageTemplateAudit } from "@/lib/pageQuality";
 import { Button } from "@/components/ui/button";
 
 interface Report {
@@ -15,6 +15,7 @@ interface Report {
 
 export default function PageTemplateQualityAdmin() {
   const [reports, setReports] = useState<Record<string, Report | null>>({});
+  const [localAudits, setLocalAudits] = useState<Record<string, PageTemplateAudit | null>>({});
   const [loading, setLoading] = useState(true);
 
   const load = useCallback(async () => {
@@ -27,6 +28,12 @@ export default function PageTemplateQualityAdmin() {
       } catch { return [template.id, null] as const; }
     }));
     setReports(Object.fromEntries(values));
+    const local: Record<string, PageTemplateAudit | null> = {};
+    for (const template of PAGE_TEMPLATES) {
+      try { const raw = localStorage.getItem(templateAuditStorageKey(template)); local[template.id] = raw ? JSON.parse(raw) as PageTemplateAudit : null; }
+      catch { local[template.id] = null; }
+    }
+    setLocalAudits(local);
     setLoading(false);
   }, []);
 
@@ -57,7 +64,7 @@ export default function PageTemplateQualityAdmin() {
               <section key={template.id} className="rounded-xl border border-border bg-card p-4">
                 <div className="flex items-start justify-between gap-3">
                   <div><h3 className="font-semibold text-foreground">{template.label}</h3><p className="mt-1 text-xs text-muted-foreground">{template.pattern}</p></div>
-                  {report ? <CheckCircle2 className="h-5 w-5 text-emerald-600" /> : <Clock3 className="h-5 w-5 text-muted-foreground" />}
+                  {report ? (report.status === "healthy" ? <CheckCircle2 className="h-5 w-5 text-emerald-600" /> : <AlertTriangle className="h-5 w-5 text-amber-600" />) : <Clock3 className="h-5 w-5 text-muted-foreground" />}
                 </div>
                 {report ? <>
                   <p className="mt-3 text-sm leading-6">{report.summary}</p>
@@ -70,6 +77,7 @@ export default function PageTemplateQualityAdmin() {
                     </li>
                   ))}</ul> : <p className="mt-3 text-sm text-emerald-700 dark:text-emerald-400">No template-level issues identified.</p>}
                 </> : <p className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Sparkles className="h-4 w-4" />Pending. Open a page using this template while signed in as an administrator to run its one-time review.</p>}
+                {localAudits[template.id] && <div className="mt-3 border-t border-border pt-3 text-xs text-muted-foreground"><p className="font-semibold text-foreground">Local background checks ({localAudits[template.id]!.viewport.mode} sample)</p><p className="mt-1">Question numbering: {localAudits[template.id]!.questionNumbers.count} detected · {localAudits[template.id]!.questionNumbers.duplicates.length} duplicate · {localAudits[template.id]!.questionNumbers.gaps.length} missing</p><p>Layout: {localAudits[template.id]!.horizontalOverflow ? "horizontal overflow detected" : "no horizontal overflow"} · {localAudits[template.id]!.imagesMissingAlt} images without alt text · {localAudits[template.id]!.unlabeledButtons} unlabeled buttons</p></div>}
               </section>
             );
           })}

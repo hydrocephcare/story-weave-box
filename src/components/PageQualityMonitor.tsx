@@ -1,8 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
-import { getSetting, saveSetting } from "@/lib/store";
-import { reviewPageTemplate } from "@/lib/ompathAi";
 import {
   collectPageTemplateAudit,
   getPageTemplate,
@@ -16,6 +14,7 @@ import {
 async function reviewTemplateOnce(template: PageTemplate, audit: PageTemplateAudit) {
   const settingKey = templateReportSettingKey(template);
   try {
+    const { getSetting, saveSetting } = await import("@/lib/store");
     const existing = await getSetting(settingKey);
     if (existing) {
       const report = JSON.parse(existing);
@@ -52,7 +51,9 @@ ${JSON.stringify({
       duplicateIds: audit.duplicateIds,
       horizontalOverflow: audit.horizontalOverflow,
       responsiveClassCount: audit.responsiveClassCount,
+      questionNumbering: { count: audit.questionNumbers.count, duplicateNumbers: audit.questionNumbers.duplicates, missingNumbers: audit.questionNumbers.gaps },
     })}`;
+    const { reviewPageTemplate } = await import("@/lib/ompathAi");
     const raw = await reviewPageTemplate(prompt);
     const jsonStart = raw.indexOf("{");
     const jsonEnd = raw.lastIndexOf("}");
