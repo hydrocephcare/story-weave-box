@@ -18,6 +18,17 @@ import { supabase } from "@/integrations/supabase/client";
 
 const LETTERS = "ABCDEF";
 const mixOrder = <T,>(a: T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+function renderSaqNotes(raw: string) {
+  const lines = raw.split(/\r?\n/).filter((line) => line.trim() && !/^##?\s*Section B:/i.test(line.trim()));
+  return lines.map((line, index) => {
+    const value = line.trim().replace(/^#{1,4}\s*/, "").replace(/^[-*]\s+/, "").replace(/^\d+\.\s+/, "").replace(/\*\*/g, "").replace(/\*/g, "");
+    if (/^SAQ\s*\d+/i.test(value)) return <h3 key={index} className="mt-6 font-serif text-lg font-bold text-foreground">{value}</h3>;
+    if (/^(Clinical note:)/i.test(value)) return <p key={index} className="mt-3 rounded-xl bg-muted/60 p-3 text-sm leading-relaxed text-muted-foreground">{value}</p>;
+    if (/^\d+\.\s+/.test(line.trim()) || /^[-*]\s+/.test(line.trim())) return <p key={index} className="ml-4 list-item list-decimal py-0.5 text-[15px] leading-relaxed text-foreground">{value}</p>;
+    return <p key={index} className="mt-2 text-[15px] leading-relaxed text-foreground">{value}</p>;
+  });
+}
+
 type PracticeSnapshot = {
   qs?: McqSetRow["questions"];
   first?: [number, number][];
@@ -459,6 +470,16 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
               );
             });
           })()}
+
+          {set.original_notes?.trim() && (
+            <section id="short-answer-questions" className="mt-10 border-t-2 border-primary/20 pt-8">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Section B</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">Short-answer questions (SAQs)</h2>
+              <div className="mt-4 rounded-2xl border border-border bg-card p-4 sm:p-6">
+                {renderSaqNotes(set.original_notes)}
+              </div>
+            </section>
+          )}
 
           {attemptFinished && (
             <section className="border-t border-border pt-8 text-center">
