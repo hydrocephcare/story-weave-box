@@ -1,0 +1,313 @@
+import { useEffect, useMemo, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
+import { ArrowLeft, Loader2, RotateCcw, Sparkles, Eye, Save, Trash2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
+import { parseMcqText } from "@/lib/mcqParse";
+import { parseSaq } from "@/lib/essayPaper";
+import PaperBody from "@/components/PaperBody";
+
+type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
+type Written = { question: string; answer: string; marks?: number };
+type FullPaper = {
+  id: string; title: string; slug: string; category: string; university: string; school: string;
+  unit: string | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
+  duration_minutes: number | null; instructions: string; introduction: string; mcqs: Mcq[];
+  essay_questions: Written[]; short_answer_questions: Written[]; long_answer_questions: Written[];
+  published: boolean; created_at: string;
+};
+
+const slugify = (value: string) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 90) || "full-paper";
+
+function parseMcqs(raw: string): { questions: Mcq[]; skipped: string[] } {
+  const input = raw.trim();
+  if (!input) return { questions: [], skipped: [] };
+  try {
+    const json = JSON.parse(input);
+    if (Array.isArray(json)) {
+      const questions = json.map((q: any) => {
+        const options = Array.isArray(q.options) ? q.options.map((v: unknown) => String(v).trim()).filter(Boolean) : [];
+        const correct = Number.isInteger(q.correct_answer) ? q.correct_answer : Number.isInteger(q.correctIndex) ? q.correctIndex : -1;
+        if (!q.question || options.length !== 4 || correct < 0 || correct > 3) return null;
+        return { question: String(q.question).trim(), options, correct_answer: correct, explanation: q.explanation ? String(q.explanation).trim() : "" };
+      }).filter(Boolean) as Mcq[];
+      return { questions, skipped: questions.length === json.length ? [] : ["Some JSON MCQs are missing a question, four options, or a valid answer index."] };
+    }
+  } catch { /* use the text parser below */ }
+  const result = parseMcqText(input);
+  return { questions: result.questions.map((q: any) => ({ question: q.question, options: q.options, correct_answer: q.correct_answer, explanation: q.explanation || "" })), skipped: result.skipped.map((q: any) => `Q${q.n}: ${q.why}`) };
+}
+
+function parseWritten(raw: string): Written[] {
+  if (!raw.trim()) return [];
+  const parsed = parseSaq(raw);
+  return parsed?.items.map((q) => ({ question: q.stem, answer: q.answer, marks: 0 })) || [];
+}
+
+function toWrittenMarkdown(title: string, questions: Written[]) {
+  return [`## ${title}`, ...questions.flatMap((q, i) => [`## Question ${i + 1}. ${q.question.replace(/\n/g, " ")}`, "", "### Model answer", "", q.answer, ""])].join("\n");
+}
+
+const EMPTY = {
+  title: "", category: "", unit: "", exam_type: "Main Examination", exam_year: "", exam_date: "",
+  duration_minutes: "", instructions: "", introduction: "", mcqRaw: "", essayRaw: "", saqRaw: "", laqRaw: "",
+};
+
+export function FullPaperAdmin() {
+  const { toast } = useToast();
+  const [rows, setRows] = useState<FullPaper[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [saving, setSaving] = useState(false);
+  const [aiBusy, setAiBusy] = useState(false);
+  const [editingId, setEditingId] = useState<string | null>(null);
+  const [form, setForm] = useState(EMPTY);
+  const mcqs = useMemo(() => parseMcqs(form.mcqRaw), [form.mcqRaw]);
+  const essays = useMemo(() => parseWritten(form.essayRaw), [form.essayRaw]);
+  const saqs = useMemo(() => parseWritten(form.saqRaw), [form.saqRaw]);
+  const laqs = useMemo(() => parseWritten(form.laqRaw), [form.laqRaw]);
+
+  const refresh = async () => {
+    setLoading(true);
+    const { data, error } = await supabase.from("full_papers").select("*").is("deleted_at", null).order("created_at", { ascending: false }).limit(100);
+    if (error) toast({ title: "Could not load full papers", description: error.message, variant: "destructive" });
+    setRows((data || []) as FullPaper[]);
+    setLoading(false);
+  };
+  useEffect(() => { void refresh(); }, []);
+
+  const reset = () => { setEditingId(null); setForm(EMPTY); };
+
+  const edit = (paper: FullPaper) => {
+    setEditingId(paper.id);
+    const toRaw = (items: Written[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
+    setForm({
+      ...EMPTY, title: paper.title, category: paper.category || "", unit: paper.unit || "",
+      exam_type: paper.exam_type || "Main Examination", exam_year: paper.exam_year || "",
+      exam_date: paper.exam_date || "", duration_minutes: paper.duration_minutes ? String(paper.duration_minutes) : "",
+      instructions: paper.instructions || "", introduction: paper.introduction || "",
+      mcqRaw: JSON.stringify(paper.mcqs || [], null, 2), essayRaw: toRaw(paper.essay_questions || []),
+      saqRaw: toRaw(paper.short_answer_questions || []), laqRaw: toRaw(paper.long_answer_questions || []),
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const save = async (publish: boolean) => {
+    if (!form.title.trim()) { toast({ title: "Enter the paper title first", variant: "destructive" }); return; }
+    if (publish && (!mcqs.questions.length || !essays.length || !saqs.length || !laqs.length)) {
+      toast({ title: "This is not a complete paper yet", description: "A published full paper must contain MCQs, essay questions, SAQs and LAQs, each with model answers.", variant: "destructive" });
+      return;
+    }
+    if (publish && mcqs.skipped.length) {
+      toast({ title: "Fix the MCQs before publishing", description: mcqs.skipped.slice(0, 3).join(" · "), variant: "destructive" }); return;
+    }
+    setSaving(true);
+    try {
+      let slug = slugify(form.title + (form.exam_year ? `-${form.exam_year}` : "") + (form.unit ? `-${form.unit}` : ""));
+      const { data: duplicate } = await supabase.from("full_papers").select("id").eq("slug", slug).is("deleted_at", null).maybeSingle();
+      if (duplicate?.id && duplicate.id !== editingId) slug = `${slug}-${form.exam_type.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+      const payload = {
+        title: form.title.trim(), slug, category: form.category.trim() || "Uncategorized",
+        university: "Mount Kenya University", school: "School of Medicine", unit: form.unit.trim() || null,
+        exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
+        exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
+        instructions: form.instructions.trim(), introduction: form.introduction.trim(),
+        mcqs: mcqs.questions, essay_questions: essays, short_answer_questions: saqs, long_answer_questions: laqs,
+        published: publish, meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
+        meta_description: `Complete ${form.exam_type || "examination"} paper: ${mcqs.questions.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`.slice(0, 155),
+        updated_at: new Date().toISOString(),
+      };
+      const query = editingId
+        ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
+        : await supabase.from("full_papers").insert(payload).select("id,slug").single();
+      if (query.error) throw query.error;
+      toast({ title: publish ? "Full paper published" : "Draft saved", description: publish ? `Open /full-papers/${query.data.slug}` : "You can continue editing this paper." });
+      reset();
+      await refresh();
+    } catch (error: any) {
+      toast({ title: "Save failed", description: error?.message || "Could not save this paper.", variant: "destructive" });
+    } finally { setSaving(false); }
+  };
+
+  const aiFormatWritten = async () => {
+    if (![form.essayRaw, form.saqRaw, form.laqRaw].some((v) => v.trim())) {
+      toast({ title: "Add written questions first", variant: "destructive" }); return;
+    }
+    setAiBusy(true);
+    try {
+      const fields = [
+        { key: "essayRaw" as const, value: form.essayRaw },
+        { key: "saqRaw" as const, value: form.saqRaw },
+        { key: "laqRaw" as const, value: form.laqRaw },
+      ];
+      const updated = { ...form };
+      let changed = 0;
+      for (const field of fields) {
+        if (!field.value.trim()) continue;
+        const before = parseWritten(field.value);
+        const { data, error } = await supabase.functions.invoke("generate-content", {
+          body: { type: "publish-format", title: form.title, notes: field.value },
+        });
+        if (error || data?.error || !data?.content) continue;
+        const after = parseWritten(String(data.content));
+        if (after.length === before.length && after.every((q) => q.question && q.answer)) {
+          updated[field.key] = String(data.content);
+          changed++;
+        }
+      }
+      setForm(updated);
+      toast({ title: changed ? "AI formatting review complete" : "No safe formatting changes found", description: changed ? `${changed} written section(s) were tidied without changing the number of questions.` : "Your original question text has been preserved." });
+    } catch (error: any) {
+      toast({ title: "AI formatting failed", description: error?.message || "Try again later.", variant: "destructive" });
+    } finally { setAiBusy(false); }
+  };
+
+  const remove = async (paper: FullPaper) => {
+    if (!window.confirm(`Move “${paper.title}” to the recycle bin?`)) return;
+    const { error } = await supabase.from("full_papers").update({ deleted_at: new Date().toISOString(), published: false }).eq("id", paper.id);
+    if (error) toast({ title: "Could not remove paper", description: error.message, variant: "destructive" });
+    else { toast({ title: "Moved to recycle bin" }); await refresh(); }
+  };
+
+  const writtenPreview = (label: string, items: Written[]) => items.length ? (
+    <section className="mt-6">
+      <h3 className="mb-3 font-serif text-xl font-bold">{label} <span className="text-sm font-sans font-medium text-muted-foreground">({items.length})</span></h3>
+      <PaperBody text={toWrittenMarkdown(label, items)} onClick={() => {}} />
+    </section>
+  ) : null;
+
+  if (loading) return <div className="flex items-center gap-2 py-10 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading full papers…</div>;
+
+  return (
+    <div className="space-y-6">
+      <header>
+        <p className="text-xs font-bold uppercase tracking-widest text-primary">Admin · Publishing</p>
+        <h2 className="mt-1 font-serif text-2xl font-bold">Full paper publisher</h2>
+        <p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">Create one complete examination paper with four distinct sections. MCQs use the practice-bank question structure; written questions use the standard reveal-answer cards.</p>
+      </header>
+
+      <div className="rounded-2xl border border-border bg-card p-4 sm:p-6">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <label className="text-sm font-semibold">Paper title<Input value={form.title} onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))} placeholder="e.g. Paediatrics Main Examination 2026" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Unit / category<Input value={form.category} onChange={(e) => setForm((f) => ({ ...f, category: e.target.value }))} placeholder="Paediatrics and Child Health" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Unit code / name<Input value={form.unit} onChange={(e) => setForm((f) => ({ ...f, unit: e.target.value }))} placeholder="MBPE 4300" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Exam type<Input value={form.exam_type} onChange={(e) => setForm((f) => ({ ...f, exam_type: e.target.value }))} placeholder="Main Examination / CAT" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Exam year<Input value={form.exam_year} onChange={(e) => setForm((f) => ({ ...f, exam_year: e.target.value }))} placeholder="2026" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Exam date<Input type="date" value={form.exam_date} onChange={(e) => setForm((f) => ({ ...f, exam_date: e.target.value }))} className="mt-1" /></label>
+          <label className="text-sm font-semibold">Duration (minutes)<Input type="number" min="1" value={form.duration_minutes} onChange={(e) => setForm((f) => ({ ...f, duration_minutes: e.target.value }))} placeholder="180" className="mt-1" /></label>
+        </div>
+        <label className="mt-4 block text-sm font-semibold">Candidate instructions<Textarea value={form.instructions} onChange={(e) => setForm((f) => ({ ...f, instructions: e.target.value }))} rows={2} placeholder="Answer all questions. Choose the single best answer…" className="mt-1" /></label>
+        <label className="mt-4 block text-sm font-semibold">Paper introduction (optional)<Textarea value={form.introduction} onChange={(e) => setForm((f) => ({ ...f, introduction: e.target.value }))} rows={2} placeholder="Institutional heading, course details, or introductory notes…" className="mt-1" /></label>
+      </div>
+
+      <div className="grid gap-4 xl:grid-cols-2">
+        <section className="rounded-2xl border border-border bg-card p-4">
+          <div className="flex items-center justify-between gap-2"><h3 className="font-serif text-lg font-bold">1. MCQs</h3><span className="text-xs font-bold text-muted-foreground">{mcqs.questions.length} parsed</span></div>
+          <p className="mt-1 text-xs text-muted-foreground">Paste MCQ JSON or numbered questions with four options and an answer key.</p>
+          <Textarea value={form.mcqRaw} onChange={(e) => setForm((f) => ({ ...f, mcqRaw: e.target.value }))} rows={12} className="mt-3 font-mono text-xs" placeholder={'Q1. Question stem\nA) Option one\nB) Option two\nC) Option three\nD) Option four\nAnswer: B\nExplanation: …'} />
+          {mcqs.skipped.length > 0 && <p className="mt-2 text-xs text-destructive">{mcqs.skipped.slice(0, 2).join(" · ")}</p>}
+        </section>
+        <section className="rounded-2xl border border-border bg-card p-4">
+          <div className="flex items-center justify-between gap-2"><h3 className="font-serif text-lg font-bold">2. Essay questions</h3><span className="text-xs font-bold text-muted-foreground">{essays.length} parsed</span></div>
+          <p className="mt-1 text-xs text-muted-foreground">Each question needs a model answer or marking guide.</p>
+          <Textarea value={form.essayRaw} onChange={(e) => setForm((f) => ({ ...f, essayRaw: e.target.value }))} rows={12} className="mt-3 font-mono text-xs" placeholder={'## Question 1. Discuss …\n\n### Model answer\n\n- Point one\n- Point two'} />
+        </section>
+        <section className="rounded-2xl border border-border bg-card p-4">
+          <div className="flex items-center justify-between gap-2"><h3 className="font-serif text-lg font-bold">3. Short-answer questions (SAQs)</h3><span className="text-xs font-bold text-muted-foreground">{saqs.length} parsed</span></div>
+          <p className="mt-1 text-xs text-muted-foreground">Use numbered question headings followed by “Model answer”.</p>
+          <Textarea value={form.saqRaw} onChange={(e) => setForm((f) => ({ ...f, saqRaw: e.target.value }))} rows={12} className="mt-3 font-mono text-xs" placeholder={'## Question 1. List four causes of …\n\n### Model answer\n\n1. …\n2. …'} />
+        </section>
+        <section className="rounded-2xl border border-border bg-card p-4">
+          <div className="flex items-center justify-between gap-2"><h3 className="font-serif text-lg font-bold">4. Long-answer questions (LAQs)</h3><span className="text-xs font-bold text-muted-foreground">{laqs.length} parsed</span></div>
+          <p className="mt-1 text-xs text-muted-foreground">Long structured answers are displayed in the same expandable cards as the reference page.</p>
+          <Textarea value={form.laqRaw} onChange={(e) => setForm((f) => ({ ...f, laqRaw: e.target.value }))} rows={12} className="mt-3 font-mono text-xs" placeholder={'## Question 1. Discuss the management of …\n\n### Model answer\n\n### Initial assessment\n- …'} />
+        </section>
+      </div>
+
+      <div className="flex flex-wrap gap-2">
+        <Button variant="outline" onClick={aiFormatWritten} disabled={aiBusy || saving}><Sparkles className="mr-2 h-4 w-4" />{aiBusy ? "AI checking format…" : "AI format written sections"}</Button>
+        <Button variant="outline" onClick={() => save(false)} disabled={saving || aiBusy}><Save className="mr-2 h-4 w-4" />Save draft</Button>
+        <Button onClick={() => save(true)} disabled={saving || aiBusy}><Save className="mr-2 h-4 w-4" />{saving ? "Saving…" : "Publish complete paper"}</Button>
+        <Button variant="ghost" onClick={reset} disabled={saving}><RotateCcw className="mr-2 h-4 w-4" />Clear form</Button>
+      </div>
+
+      <section className="rounded-2xl border border-border bg-muted/20 p-4 sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div><h3 className="font-serif text-xl font-bold">Saved full papers</h3><p className="text-sm text-muted-foreground">Edit, publish or move a paper to the recycle bin.</p></div>
+          <Button variant="outline" size="sm" onClick={() => void refresh()}>Refresh list</Button>
+        </div>
+        {rows.length === 0 ? <p className="py-8 text-sm text-muted-foreground">No full papers have been created yet.</p> : <ul className="mt-4 divide-y divide-border">
+          {rows.map((paper) => <li key={paper.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
+            <div className="min-w-0 flex-1"><p className="truncate font-semibold">{paper.title}</p><p className="mt-0.5 text-xs text-muted-foreground">{paper.category} · {paper.exam_year || "Undated"} · {paper.mcqs?.length || 0} MCQs · {(paper.essay_questions?.length || 0) + (paper.short_answer_questions?.length || 0) + (paper.long_answer_questions?.length || 0)} written</p></div>
+            <div className="flex items-center gap-2"><span className={paper.published ? "text-xs font-bold text-emerald-600" : "text-xs font-bold text-muted-foreground"}>{paper.published ? "Published" : "Draft"}</span>{paper.published && <Link to={`/full-papers/${paper.slug}`} target="_blank" className="text-xs font-bold text-primary hover:underline">View</Link>}<Button size="sm" variant="outline" onClick={() => edit(paper)}>Edit</Button><Button size="icon" variant="ghost" aria-label="Move to recycle bin" onClick={() => void remove(paper)}><Trash2 className="h-4 w-4" /></Button></div>
+          </li>)}
+        </ul>}
+      </section>
+    </div>
+  );
+}
+
+function McqSection({ questions }: { questions: Mcq[] }) {
+  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [revealed, setRevealed] = useState<number[]>([]);
+  const answered = Object.keys(answers).length;
+  const correct = Object.entries(answers).filter(([i, v]) => questions[Number(i)]?.correct_answer === v).length;
+  return (
+    <section className="mt-8">
+      <div className="mb-4 flex flex-wrap items-end justify-between gap-3"><div><h2 className="font-serif text-2xl font-bold">Section A · Multiple-choice questions</h2><p className="text-sm text-muted-foreground">{questions.length} questions · {answered} attempted</p></div><div className="text-sm font-bold tabular-nums">{correct}/{answered} correct</div></div>
+      <div className="mb-5 h-2 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${questions.length ? 100 * answered / questions.length : 0}%` }} /></div>
+      <ol className="space-y-4">{questions.map((q, i) => {
+        const picked = answers[i]; const show = revealed.includes(i) || picked !== undefined; const isCorrect = picked === q.correct_answer;
+        return <li id={`full-q${i + 1}`} key={i} className="scroll-mt-24 rounded-2xl border border-border bg-card p-4 sm:p-5">
+          <div className="flex items-start gap-3"><span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">{i + 1}</span><p className="min-w-0 flex-1 text-[15px] font-semibold leading-relaxed">{q.question}</p></div>
+          <div className="mt-3 grid gap-2">{q.options.map((option, oi) => {
+            const selected = picked === oi; const correctOption = show && oi === q.correct_answer;
+            return <button key={oi} type="button" disabled={picked !== undefined} onClick={() => setAnswers((a) => ({ ...a, [i]: oi }))} className={`flex w-full items-start gap-3 rounded-xl border p-3 text-left text-sm transition-colors ${correctOption ? "border-emerald-500 bg-emerald-500/10" : selected ? "border-rose-500 bg-rose-500/10" : "border-border bg-background hover:border-primary/50"}`}><span className="font-bold text-muted-foreground">{String.fromCharCode(65 + oi)}.</span><span className="flex-1">{option}</span></button>;
+          })}</div>
+          {picked !== undefined && <p className={`mt-3 text-sm font-bold ${isCorrect ? "text-emerald-600" : "text-rose-600"}`}>{isCorrect ? "Correct" : `Not quite. Correct answer: ${String.fromCharCode(65 + q.correct_answer)}`}</p>}
+          {q.explanation && show && <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3 text-sm leading-relaxed"><strong>Explanation:</strong> {q.explanation}</div>}
+          {picked === undefined && !revealed.includes(i) && <button type="button" onClick={() => setRevealed((v) => [...v, i])} className="mt-3 text-xs font-bold text-primary hover:underline">Reveal answer</button>}
+          {revealed.includes(i) && picked === undefined && <p className="mt-3 text-sm font-bold text-emerald-600">Correct answer: {String.fromCharCode(65 + q.correct_answer)}</p>}
+        </li>;
+      })}</ol>
+      <div className="mt-4 flex justify-end"><Button size="sm" variant="outline" onClick={() => { setAnswers({}); setRevealed([]); }}>Reset MCQ answers</Button></div>
+    </section>
+  );
+}
+
+export default function FullPaperPage() {
+  const { slug } = useParams();
+  const [paper, setPaper] = useState<FullPaper | null | undefined>(undefined);
+  useEffect(() => {
+    let active = true;
+    if (!slug) return;
+    supabase.from("full_papers").select("*").eq("slug", slug).eq("published", true).is("deleted_at", null).maybeSingle()
+      .then(({ data, error }) => { if (active) setPaper(error ? null : data as FullPaper | null); });
+    return () => { active = false; };
+  }, [slug]);
+  if (paper === undefined) return <div className="flex min-h-[50vh] items-center justify-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-5 w-5 animate-spin" /> Loading examination paper…</div>;
+  if (!paper) return <main className="mx-auto max-w-3xl px-4 py-16"><Link to="/papers" className="text-sm font-bold text-primary">← Back to past papers</Link><h1 className="mt-5 font-serif text-3xl font-bold">Paper not found</h1></main>;
+  const section = (label: string, items: Written[]) => items.length ? <section className="mt-9"><h2 className="mb-4 font-serif text-2xl font-bold">{label}</h2><PaperBody text={toWrittenMarkdown(label, items)} onClick={() => {}} /></section> : null;
+  return (
+    <main className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-6 sm:py-10">
+      <Helmet><title>{paper.meta_title || paper.title}</title><meta name="description" content={paper.meta_description || `Complete examination paper with ${paper.mcqs.length} MCQs and written questions with model answers.`} /><link rel="canonical" href={`https://www.ompathstudy.com/full-papers/${paper.slug}`} /></Helmet>
+      <Link to="/papers" className="inline-flex items-center gap-2 text-sm font-semibold text-muted-foreground hover:text-primary"><ArrowLeft className="h-4 w-4" /> Past papers</Link>
+      <header className="mt-5 rounded-2xl border border-border bg-card p-5 sm:p-8">
+        <p className="text-xs font-bold uppercase tracking-widest text-primary">{paper.university} · {paper.school}</p>
+        <h1 className="mt-2 font-serif text-2xl font-bold leading-tight sm:text-4xl">{paper.title}</h1>
+        <p className="mt-2 text-sm text-muted-foreground">{[paper.unit, paper.category, paper.exam_type, paper.exam_year, paper.exam_date].filter(Boolean).join(" · ")}</p>
+        {paper.duration_minutes && <p className="mt-2 text-sm font-semibold">Duration: {paper.duration_minutes} minutes</p>}
+        {paper.instructions && <div className="mt-4 rounded-xl bg-muted/60 p-3 text-sm leading-relaxed"><strong>Instructions:</strong> {paper.instructions}</div>}
+        {paper.introduction && <p className="mt-4 text-sm leading-relaxed">{paper.introduction}</p>}
+      </header>
+      <McqSection questions={paper.mcqs || []} />
+      {section("Section B · Essay questions", paper.essay_questions || [])}
+      {section("Section C · Short-answer questions", paper.short_answer_questions || [])}
+      {section("Section D · Long-answer questions", paper.long_answer_questions || [])}
+      <div className="mt-10 border-t border-border pt-5 text-xs text-muted-foreground">OmpathStudy · Full examination paper · Written model answers are provided for revision.</div>
+    </main>
+  );
+}
