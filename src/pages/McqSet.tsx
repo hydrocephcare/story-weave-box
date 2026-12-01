@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Link, Navigate, useParams, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { ChevronRight, Eye, EyeOff, Loader2, RotateCcw, Lock, Clock, Pause, Play } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
@@ -8,7 +8,7 @@ import { Helmet } from "react-helmet-async";
 import { trackAnswer } from "@/lib/answer-tracker";
 import { trackEngagement } from "@/lib/analytics";
 import { openAI } from "@/lib/aiEvents";
-import { resolveMcqSet, shuffleOptions, type McqSetRow } from "@/lib/mcqSet";
+import { isExamLike, resolveMcqSet, shuffleOptions, type McqSetRow } from "@/lib/mcqSet";
 import { examUnit, examYear, shortTitle } from "@/lib/examMeta";
 import { resourceSeoTitle } from "@/lib/resourceSeoTitle";
 import { getSetting } from "@/lib/store";
@@ -466,8 +466,6 @@ function Bank({ set }: { set: McqSetRow }) {
 /** /mcqs/:id : a practice bank. Timed exams are handed to the exam page. */
 export default function McqSet() {
   const { id, questionNumber } = useParams();
-  const [searchParams] = useSearchParams();
-  const forcePractice = searchParams.get("practice") === "1";
   const [set, setSet] = useState<McqSetRow | null | undefined>(undefined);
   useEffect(() => { let live = true; setSet(undefined); if (id) resolveMcqSet(id).then((s) => live && setSet(s)); return () => { live = false; }; }, [id]);
   useEffect(() => {
@@ -480,7 +478,7 @@ export default function McqSet() {
   const title = useMemo(() => (set ? shortTitle(set.title, set.category) : ""), [set]);
   if (set === undefined) return <div className="flex justify-center py-24"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" aria-label="Loading" /></div>;
   if (!set) return <Navigate to="/mcqs" replace />;
-  if (id && set.slug && id !== set.slug && !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return <Navigate to={`/mcqs/${set.slug}${forcePractice ? "?practice=1" : ""}`} replace />;
+  if (isExamLike(set)) return <Navigate to={`/exams/${(set.slug || set.id)}/start`} replace />;
   return (
     <div className="min-h-screen bg-background">
       <Helmet><title>{resourceSeoTitle(set.title, set.slug, set.category, "MCQs")}</title><meta name="description" content={`${set.questions.length} practice questions with explanations: ${title}.`} /></Helmet>
