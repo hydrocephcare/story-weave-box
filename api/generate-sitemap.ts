@@ -167,13 +167,14 @@ export default async function handler(req, res) {
     const siteUrlRows = await sql.query("SELECT value FROM public.app_settings WHERE key = $1 LIMIT 1", ["site_url"]);
     const baseUrl = normalizeBaseUrl(siteUrlRows?.[0]?.value);
 
-    const [articles, mcqs, flashcards, stories, essays, contests] = await Promise.all([
+    const [articles, mcqs, flashcards, stories, essays, contests, fullPapers] = await Promise.all([
       fetchAllPublished(sql, "articles", "id, title, slug, created_at, updated_at, category, og_image_url, featured_image", "updated_at", true, true),
       fetchAllPublished(sql, "mcq_sets", "id, title, slug, og_image_url, created_at, updated_at, category, source_type, exam_year", "updated_at", true, true),
       fetchAllPublished(sql, "flashcard_sets", "id, title, slug, created_at, updated_at, category", "updated_at", true, true),
       fetchAllPublished(sql, "stories", "id, title, slug, created_at, category, cover_image_url", "created_at", true, true),
       fetchAllPublished(sql, "essays", "id, title, slug, created_at, updated_at, category"),
       fetchAllPublished(sql, "contests", "id, slug, title, subtitle, starts_at, published, updated_at, created_at", "updated_at", false),
+      fetchAllPublished(sql, "full_papers", "id, title, slug, created_at, updated_at, category, exam_year"),
     ]);
 
     const years = new Set<number>([1, 2, 3, 4, 5, 6]);
@@ -211,6 +212,7 @@ export default async function handler(req, res) {
         ["/mcqs", "0.8", "daily"],
         ["/essays", "0.8", "weekly"],
         ["/exams", "0.8", "weekly"],
+        ["/papers", "0.8", "weekly"],
         ["/contests", "0.8", "weekly"],
       ].forEach(([path, priority, changefreq]) => {
         emittedPaths.add(path);
@@ -335,6 +337,19 @@ ${lm ? `    <lastmod>${lm}</lastmod>
       xml += `  <url>\n    <loc>${baseUrl}${path}</loc>\n`;
       if (lastmod) xml += `    <lastmod>${lastmod}</lastmod>\n`;
       xml += `    <priority>0.6</priority>\n    <changefreq>weekly</changefreq>\n  </url>\n`;
+    }
+
+    // Full examination papers (MCQs + essays + SAQs + LAQs) live under /papers.
+    for (const p of (fullPapers || []) as any[]) {
+      if (!includeExams) continue;
+      const paperSlug = cleanPublicSlug(p.slug, p.title, "paper");
+      const path = `/papers/${paperSlug}`;
+      if (emittedPaths.has(path) || EXCLUDED_PATHS.has(path)) continue;
+      emittedPaths.add(path);
+      const lastmod = (p.updated_at || p.created_at) ? new Date(p.updated_at || p.created_at).toISOString().split("T")[0] : "";
+      xml += `  <url>\\n    <loc>${baseUrl}${path}</loc>\\n`;
+      if (lastmod) xml += `    <lastmod>${lastmod}</lastmod>\\n`;
+      xml += `    <priority>0.8</priority>\\n    <changefreq>weekly</changefreq>\\n  </url>\\n`;
     }
 
     // Essays
