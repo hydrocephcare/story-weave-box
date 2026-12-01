@@ -31,10 +31,11 @@ import GoogleDriveImportAdmin from "@/components/GoogleDriveImportAdmin";
 import { autoIndexUrls, SITE_URL, slugifyText } from "@/lib/seo";
 import { Helmet } from "react-helmet-async";
 import AdminWorkspace from "@/components/admin/AdminWorkspace";
+import { FullPaperAdmin } from "@/components/admin/FullPaperAdmin";
 import { useAuth } from "@/hooks/useAuth";
 import { ARTICLE_COLUMNS } from "@/lib/article-columns";
 
-type Tab = "create" | "unedited" | "articles" | "flashcards" | "mcqs" | "stories" | "raw" | "exams" | "settings" | "institutions" | "upgrade" | "import" | "cleanup" | "seo" | "categories" | "editor" | "meta-manager" | "corrections" | "payments" | "notifications" | "students" | "google-drive" | "site-manager" | "ai-health" | "note-quality" | "ai-questions" | "answer-positions";
+type Tab = "create" | "unedited" | "articles" | "flashcards" | "mcqs" | "full-papers" | "stories" | "raw" | "exams" | "settings" | "institutions" | "upgrade" | "import" | "cleanup" | "seo" | "categories" | "editor" | "meta-manager" | "corrections" | "payments" | "notifications" | "students" | "google-drive" | "site-manager" | "ai-health" | "note-quality" | "ai-questions" | "answer-positions";
 type DirectType = "article" | "mcqs" | "flashcards";
 
 export default function Admin() {
@@ -70,7 +71,7 @@ export default function Admin() {
 
   // Persist tab in URL hash for refresh resilience
   const hashTab = location.hash.replace("#", "") as Tab;
-  const [tab, setTab] = useState<Tab>(hashTab && ["create","articles","flashcards","mcqs","stories","raw","exams","recycle","settings","institutions","upgrade","import","cleanup","seo","categories","editor","meta-manager","corrections","payments","notifications","students","google-drive","site-manager"].includes(hashTab) ? hashTab : "create");
+  const [tab, setTab] = useState<Tab>(hashTab && ["create","articles","flashcards","mcqs","full-papers","stories","raw","exams","recycle","settings","institutions","upgrade","import","cleanup","seo","categories","editor","meta-manager","corrections","payments","notifications","students","google-drive","site-manager"].includes(hashTab) ? hashTab : "create");
   
   const setTabAndHash = (t: Tab) => {
     setTab(t);
@@ -425,6 +426,7 @@ export default function Admin() {
     { id: "categories", label: "Categories", icon: Layers },
     { id: "flashcards", label: "Flashcards", icon: Layers },
     { id: "mcqs", label: "MCQs", icon: ListChecks },
+    { id: "full-papers", label: "Full papers", icon: FileText },
     { id: "stories", label: "Stories", icon: BookOpen },
     { id: "exams", label: "Exam Results", icon: ListChecks },
     { id: "corrections", label: "Corrections", icon: Pencil },
@@ -462,7 +464,7 @@ export default function Admin() {
   ];
   const tabGroups = [
     { label: "Open next", items: pageLinks as unknown as typeof tabs },
-    { label: "Content", items: tabs.filter(t => ["create","unedited","editor","articles","categories","flashcards","mcqs","stories","exams","corrections"].includes(t.id)) },
+    { label: "Content", items: tabs.filter(t => ["create","unedited","editor","articles","categories","flashcards","mcqs","full-papers","stories","exams","corrections"].includes(t.id)) },
     { label: "Tools", items: tabs.filter(t => ["seo","note-quality","ai-questions","answer-positions"].includes(t.id)) },
     { label: "Data", items: tabs.filter(t => ["import"].includes(t.id)) },
     { label: "System", items: tabs.filter(t => ["institutions","payments","notifications","students","google-drive","ai-health","site-manager","settings"].includes(t.id)) },
@@ -763,6 +765,7 @@ export default function Admin() {
       {tab === "categories" && <CategoriesTab />}
       {tab === "flashcards" && <FlashcardsList />}
       {tab === "mcqs" && <McqsList />}
+      {tab === "full-papers" && <FullPaperAdmin />}
       {tab === "stories" && <StoriesTab />}
       {tab === "exams" && <ExamResultsTab />}
       {tab === "meta-manager" && <MetaManagerTab />}
