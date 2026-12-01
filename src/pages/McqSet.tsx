@@ -466,6 +466,8 @@ function Bank({ set }: { set: McqSetRow }) {
 /** /mcqs/:id : a practice bank. Timed exams are handed to the exam page. */
 export default function McqSet() {
   const { id, questionNumber } = useParams();
+  const [searchParams] = useSearchParams();
+  const forcePractice = searchParams.get("practice") === "1";
   const [set, setSet] = useState<McqSetRow | null | undefined>(undefined);
   useEffect(() => { let live = true; setSet(undefined); if (id) resolveMcqSet(id).then((s) => live && setSet(s)); return () => { live = false; }; }, [id]);
   useEffect(() => {
@@ -478,7 +480,7 @@ export default function McqSet() {
   const title = useMemo(() => (set ? shortTitle(set.title, set.category) : ""), [set]);
   if (set === undefined) return <div className="flex justify-center py-24"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" aria-label="Loading" /></div>;
   if (!set) return <Navigate to="/mcqs" replace />;
-  if (isExamLike(set)) return <Navigate to={`/exams/${(set.slug || set.id)}/start`} replace />;
+  if (isExamLike(set) && !forcePractice) return <Navigate to={`/exams/${(set.slug || set.id)}/start`} replace />;
   return (
     <div className="min-h-screen bg-background">
       <Helmet><title>{resourceSeoTitle(set.title, set.slug, set.category, "MCQs")}</title><meta name="description" content={`${set.questions.length} practice questions with explanations: ${title}.`} /></Helmet>
