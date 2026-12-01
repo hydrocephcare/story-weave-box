@@ -28,7 +28,7 @@ Check the connection with `claude mcp list`, then ask Claude Code to inspect the
 
 ## ChatGPT
 
-On ChatGPT web, add a custom MCP server from the Apps / Plugins connection interface where custom MCP connections are available. Use the endpoint above and configure bearer-token authentication. Account, plan and workspace permissions determine whether custom write-capable MCP connections are available.
+ChatGPT custom MCP access is plan- and workspace-gated. Current OpenAI documentation limits full write-capable MCP access to Business / Enterprise / Edu; Pro connections are read/fetch only, and Free accounts may not expose custom MCP connections. This connector needs write access to create drafts, so use Claude Code or another MCP client if your ChatGPT account cannot run write tools.
 
 ## Other clients
 
