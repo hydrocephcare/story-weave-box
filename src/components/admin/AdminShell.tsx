@@ -13,6 +13,7 @@ const GROUPS: AdminNavGroup[] = [
     tab("route:/admin/autopilot", "Autopilot", Bot),
     tab("route:/admin/activity", "Activity & AI keys", Search),
     tab("route:/admin/analytics", "Visitors", BarChart3),
+    tab("route:/admin/intelligence", "Intelligence", Sparkles),
     tab("route:/admin/access", "Book access rules", KeyRound),
     tab("route:/admin/drafts", "AI notes to approve", Sparkles),
     tab("route:/admin/paper-fixes", "Written papers (AI)", FileText),
