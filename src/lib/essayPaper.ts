@@ -2,7 +2,7 @@ export type SaqItem = { n: string; stem: string; answer: string };
 
 export function parseSaq(content: string): { intro: string; items: SaqItem[] } | null {
   const lines = content.replace(/\r\n/g, "\n").split("\n");
-  const questionHeading = /^#{1,6}\s+Question\s+(\d+)\s*(?:[.．—-]\s*(.+?))?\s*$/i;
+  const questionHeading = /^#{1,6}\s+(?:(?:Short\s+Answer|Long\s+Answer|Essay)\s+Question|Question|SAQ|LAQ)\s+(\d+)\s*(?:[:：.．—–-]\s*(.+?))?\s*$/i;
   const answerHeading = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*(?:[—-]\s*.+)?\s*[:：]?\s*$/i;
   const answerLabel = /^(?:#{1,6}\s*)?(?:\*{1,2}|__)?(?:Model answer|Suggested answer|Answer|Marking scheme)(?:\*{1,2}|__)?\s*[:：]?\s*/i;
   const paperHeadings = lines.map((line, index) => {
@@ -10,9 +10,9 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
     return match ? { index, n: match[1], title: (match[2] || "").trim() } : null;
   }).filter(Boolean) as { index: number; n: string; title: string }[];
 
-  // Structured Markdown and HTML-converted papers use "## Question N — title",
-  // followed by a Question section and a Model answer section. Keep each
-  // complete question and its rich answer together in one reveal card.
+  // Structured Markdown and HTML-converted papers use headings such as
+  // "## Question N", "## SAQ N", or "## Long Answer Question N", followed
+  // by a question and model-answer section. Keep each complete item together.
   if (paperHeadings.length >= 3) {
     const items: SaqItem[] = paperHeadings.map((heading, position) => {
       const end = paperHeadings[position + 1]?.index ?? lines.length;
@@ -29,7 +29,7 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
         answer: answerLines.join("\n").trim(),
       };
     }).filter((item): item is SaqItem => Boolean(item && item.answer));
-    if (items.length >= 3) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
+    if (items.length >= 1) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
   }
 
   // Backwards-compatible format: "**N. question**" followed by an explicit
