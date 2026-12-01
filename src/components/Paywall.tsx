@@ -69,7 +69,6 @@ export function Paywall({
   const savedCountryCode = String(savedPaymentDetails.countryCode || "").toUpperCase();
   // Older builds could save "+254…" as OTHER because the country detector used an
   // incorrectly escaped digit regex. Recover the country from the actual number.
-  const hasSavedCountry = !!countryData[savedCountryCode] || !!savedPhoneCountry;
   const initialCountry = countryData[savedCountryCode] ? savedCountryCode : (savedPhoneCountry || "KE");
   const [phone, setPhone] = useState(() => savedPaymentDetails.phone || "");
   const [countryCode, setCountryCode] = useState(() => initialCountry);
