@@ -102,6 +102,8 @@ export function FullPaperAdmin() {
 
   const save = async (publish: boolean) => {
     if (!form.title.trim()) { toast({ title: "Enter the paper title first", variant: "destructive" }); return; }
+    if (publish && !form.academic_year) { toast({ title: "Choose the academic year", description: "This places the paper under the correct year in Past Papers.", variant: "destructive" }); return; }
+    if (publish && !form.category.trim()) { toast({ title: "Confirm the unit title", description: "This places the paper under the correct subject in Past Papers.", variant: "destructive" }); return; }
     if (form.academic_year && !/^[1-6]$/.test(form.academic_year.trim())) { toast({ title: "Choose an academic year from 1 to 6", variant: "destructive" }); return; }
     if (publish && (!mcqs.questions.length || !(essays.length + saqs.length + laqs.length))) {
       toast({ title: "The paper is incomplete", description: "A published full paper needs MCQs and at least one written-question section, with model answers.", variant: "destructive" });
@@ -195,6 +197,14 @@ export function FullPaperAdmin() {
           <span className="text-xs text-muted-foreground">{rawPaper.length.toLocaleString()} / 60,000 characters · one AI extraction request</span>
         </div>
         {extractWarnings.length > 0 && <div className="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3"><p className="text-sm font-bold">Please check these items</p><ul className="mt-1 list-disc space-y-1 pl-5 text-xs leading-relaxed">{extractWarnings.map((w, i) => <li key={i}>{w}</li>)}</ul></div>}
+        {extractWarnings.some((w) => w.includes("Academic year")) && <label className="mt-4 block max-w-xs text-sm font-semibold">Which academic year should this paper appear under?
+          <select value={form.academic_year} onChange={(e) => setForm((f) => ({ ...f, academic_year: e.target.value }))} className="mt-1 h-10 w-full rounded-md border border-input bg-background px-3 text-sm">
+            <option value="">Select year</option>{[1,2,3,4,5,6].map((y) => <option key={y} value={String(y)}>Year {y}</option>)}
+          </select>
+        </label>}
+        {extractWarnings.some((w) => w.includes("Unit title")) && <label className="mt-4 block max-w-xl text-sm font-semibold">Confirm the unit / subject title
+          <Input value={form.category} onChange={(e) => setForm((f) => ({ ...f, category: e.target.value }))} placeholder="e.g. Junior Clerkship in Paediatrics and Child Health" className="mt-1"/>
+        </label>}
       </div>
 
       <details className="rounded-2xl border border-border bg-card p-4 sm:p-6">
