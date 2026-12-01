@@ -41,7 +41,7 @@ export async function savePrices(p: Partial<Prices>): Promise<void> {
   if (p.accessPrice !== undefined) await saveSetting("access_price_kes", String(Math.max(0, Math.round(p.accessPrice))));
   if (p.freePercent !== undefined) await saveSetting("paywall_free_ratio", String(Math.min(0.9, Math.max(0.05, p.freePercent / 100))));
   if (p.downloads !== undefined) await saveSetting("pdf_download_enabled", p.downloads ? "true" : "false");
-  if (p.plans !== undefined) await saveSetting("access_plans", JSON.stringify(p.plans.filter((x) => x.label.trim() && x.price >= 0 && x.days >= 1).map((x) => ({ id: x.id, label: x.label.trim(), price: Math.round(x.price), internationalPrice: Math.round(num(x.internationalPrice, 21)), days: Math.round(x.days), download: x.download !== false }))));
+  if (p.plans !== undefined) await saveSetting("access_plans", JSON.stringify(p.plans.filter((x) => x.label.trim() && x.price >= 0 && x.days >= 1).map((x) => ({ id: x.id, label: x.label.trim(), price: Math.round(x.price), internationalPrice: Math.round(num(x.internationalPrice, 21) * 100) / 100, days: Math.round(x.days), download: x.download !== false }))));
   if (p.examPrice !== undefined) await saveSetting("exam_price", String(Math.max(0, Math.round(p.examPrice))));
   if (p.mcqPrice !== undefined) await saveSetting("mcq_price", String(Math.max(0, Math.round(p.mcqPrice))));
   if (p.mcqFreeLimit !== undefined) await saveSetting("mcq_free_limit", String(Math.max(0, Math.round(p.mcqFreeLimit))));
