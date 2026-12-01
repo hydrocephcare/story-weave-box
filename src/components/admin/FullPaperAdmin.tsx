@@ -15,7 +15,7 @@ type Mcq = { question: string; options: string[]; correct_answer: number; explan
 type Written = { question: string; answer: string; marks?: number };
 type FullPaper = {
   id: string; title: string; slug: string; category: string; university: string; school: string;
-  unit: string | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
+  unit: string | null; academic_year: number | null; exam_type: string | null; exam_year: string | null; exam_date: string | null;
   duration_minutes: number | null; instructions: string; introduction: string; mcqs: Mcq[];
   essay_questions: Written[]; short_answer_questions: Written[]; long_answer_questions: Written[];
   published: boolean; created_at: string; meta_title?: string | null; meta_description?: string | null;
@@ -53,7 +53,7 @@ function toWrittenMarkdown(questions: Written[]) {
 }
 
 const EMPTY = {
-  title: "", category: "", unit: "", exam_type: "Main Examination", exam_year: "", exam_date: "",
+  title: "", category: "", unit: "", academic_year: "", exam_type: "Main Examination", exam_year: "", exam_date: "",
   duration_minutes: "", instructions: "", introduction: "", mcqRaw: "", essayRaw: "", saqRaw: "", laqRaw: "",
 };
 
@@ -87,7 +87,7 @@ export function FullPaperAdmin() {
     setEditingId(paper.id);
     const toRaw = (items: Written[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
     setForm({
-      ...EMPTY, title: paper.title, category: paper.category || "", unit: paper.unit || "",
+      ...EMPTY, title: paper.title, category: paper.category || "", unit: paper.unit || "", academic_year: paper.academic_year ? String(paper.academic_year) : "",
       exam_type: paper.exam_type || "Main Examination", exam_year: paper.exam_year || "",
       exam_date: paper.exam_date || "", duration_minutes: paper.duration_minutes ? String(paper.duration_minutes) : "",
       instructions: paper.instructions || "", introduction: paper.introduction || "",
@@ -108,14 +108,14 @@ export function FullPaperAdmin() {
     }
     setSaving(true);
     try {
-      let slug = slugify(form.title + (form.exam_year ? `-${form.exam_year}` : "") + (form.unit ? `-${form.unit}` : ""));
+      let slug = slugify(form.title + (form.academic_year ? `-year-${form.academic_year}` : "") + (form.exam_year ? `-${form.exam_year}` : "") + (form.unit ? `-${form.unit}` : ""));
       const { data: duplicate } = await supabase.from("full_papers").select("id").eq("slug", slug).is("deleted_at", null).maybeSingle();
       if (duplicate?.id && duplicate.id !== editingId) slug = `${slug}-${form.exam_type.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
       const payload = {
         title: form.title.trim(), slug, category: form.category.trim() || "Uncategorized",
         university: "Mount Kenya University", school: "School of Medicine", unit: form.unit.trim() || null,
         exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
-        exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
+        academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
         mcqs: mcqs.questions, essay_questions: essays, short_answer_questions: saqs, long_answer_questions: laqs,
         published: publish, meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
@@ -189,6 +189,7 @@ export function FullPaperAdmin() {
           <label className="text-sm font-semibold">Paper title<Input value={form.title} onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))} placeholder="e.g. Paediatrics Main Examination 2026" className="mt-1" /></label>
           <label className="text-sm font-semibold">Unit / category<Input value={form.category} onChange={(e) => setForm((f) => ({ ...f, category: e.target.value }))} placeholder="Paediatrics and Child Health" className="mt-1" /></label>
           <label className="text-sm font-semibold">Unit code / name<Input value={form.unit} onChange={(e) => setForm((f) => ({ ...f, unit: e.target.value }))} placeholder="MBPE 4300" className="mt-1" /></label>
+          <label className="text-sm font-semibold">Academic year (1–6)<Input type="number" min="1" max="6" value={form.academic_year} onChange={(e) => setForm((f) => ({ ...f, academic_year: e.target.value }))} placeholder="4" className="mt-1" /></label>
           <label className="text-sm font-semibold">Exam type<Input value={form.exam_type} onChange={(e) => setForm((f) => ({ ...f, exam_type: e.target.value }))} placeholder="Main Examination / CAT" className="mt-1" /></label>
           <label className="text-sm font-semibold">Exam year<Input value={form.exam_year} onChange={(e) => setForm((f) => ({ ...f, exam_year: e.target.value }))} placeholder="2026" className="mt-1" /></label>
           <label className="text-sm font-semibold">Exam date<Input type="date" value={form.exam_date} onChange={(e) => setForm((f) => ({ ...f, exam_date: e.target.value }))} className="mt-1" /></label>
@@ -240,7 +241,7 @@ export function FullPaperAdmin() {
             <header className="rounded-2xl border border-border bg-card p-4 sm:p-6">
               <p className="text-[10px] font-bold uppercase tracking-widest text-primary">Mount Kenya University · School of Medicine</p>
               <h2 className="mt-2 font-serif text-xl font-bold leading-tight sm:text-3xl">{form.title || "Untitled examination paper"}</h2>
-              <p className="mt-2 text-xs text-muted-foreground">{[form.unit, form.category, form.exam_type, form.exam_year, form.exam_date].filter(Boolean).join(" · ")}</p>
+              <p className="mt-2 text-xs text-muted-foreground">{[form.academic_year ? `Year ${form.academic_year}` : null, form.unit, form.category, form.exam_type, form.exam_year, form.exam_date].filter(Boolean).join(" · ")}</p>
               {form.instructions && <p className="mt-3 rounded-xl bg-muted/60 p-3 text-sm">{form.instructions}</p>}
             </header>
             {mcqs.questions.length > 0 && <McqSection questions={mcqs.questions} />}
@@ -331,7 +332,7 @@ export default function FullPaperPage() {
       <header className="mt-5 rounded-2xl border border-border bg-card p-5 sm:p-8">
         <p className="text-xs font-bold uppercase tracking-widest text-primary">{paper.university} · {paper.school}</p>
         <h1 className="mt-2 font-serif text-2xl font-bold leading-tight sm:text-4xl">{paper.title}</h1>
-        <p className="mt-2 text-sm text-muted-foreground">{[paper.unit, paper.category, paper.exam_type, paper.exam_year, paper.exam_date].filter(Boolean).join(" · ")}</p>
+        <p className="mt-2 text-sm text-muted-foreground">{[paper.academic_year ? `Year ${paper.academic_year}` : null, paper.unit, paper.category, paper.exam_type, paper.exam_year, paper.exam_date].filter(Boolean).join(" · ")}</p>
         {paper.duration_minutes && <p className="mt-2 text-sm font-semibold">Duration: {paper.duration_minutes} minutes</p>}
         {paper.instructions && <div className="mt-4 rounded-xl bg-muted/60 p-3 text-sm leading-relaxed"><strong>Instructions:</strong> {paper.instructions}</div>}
         {paper.introduction && <p className="mt-4 text-sm leading-relaxed">{paper.introduction}</p>}
