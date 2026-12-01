@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowLeft, Loader2, RotateCcw, Sparkles, Save, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
