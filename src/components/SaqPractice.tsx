@@ -87,7 +87,7 @@ export default function SaqPractice({ id, questions }: { id: string; questions: 
               />
 
               {!open && (
-                <button type="button" onClick={() => reveal(i)} className="mt-3 inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground hover:opacity-90">
+                <button type="button" onClick={() => reveal(i)} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/5 px-3 py-1 text-xs font-bold text-emerald-700 hover:bg-emerald-500/10 dark:text-emerald-400">
                   {access.canReveal ? <Eye className="h-4 w-4" aria-hidden /> : <Lock className="h-4 w-4" aria-hidden />} {access.canReveal ? "Reveal marking key" : "Reveal marking key (subscription)"}
                 </button>
               )}
