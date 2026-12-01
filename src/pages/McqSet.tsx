@@ -478,6 +478,7 @@ export default function McqSet() {
   const title = useMemo(() => (set ? shortTitle(set.title, set.category) : ""), [set]);
   if (set === undefined) return <div className="flex justify-center py-24"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" aria-label="Loading" /></div>;
   if (!set) return <Navigate to="/mcqs" replace />;
+  if (id && set.slug && id !== set.slug && !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return <Navigate to={`/mcqs/${set.slug}`} replace />;
   if (isExamLike(set)) return <Navigate to={`/exams/${(set.slug || set.id)}/start`} replace />;
   return (
     <div className="min-h-screen bg-background">
