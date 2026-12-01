@@ -174,7 +174,7 @@ export default async function handler(req, res) {
       fetchAllPublished(sql, "stories", "id, title, slug, created_at, category, cover_image_url", "created_at", true, true),
       fetchAllPublished(sql, "essays", "id, title, slug, created_at, updated_at, category"),
       fetchAllPublished(sql, "contests", "id, slug, title, subtitle, starts_at, published, updated_at, created_at", "updated_at", false),
-      fetchAllPublished(sql, "full_papers", "id, title, slug, created_at, updated_at, category, exam_year"),
+      fetchAllPublished(sql, "full_papers", "id, title, slug, created_at, updated_at, category, exam_year, academic_year"),
     ]);
 
     const years = new Set<number>([1, 2, 3, 4, 5, 6]);
@@ -342,6 +342,7 @@ ${lm ? `    <lastmod>${lm}</lastmod>
     // Full examination papers (MCQs + essays + SAQs + LAQs) live under /papers.
     for (const p of (fullPapers || []) as any[]) {
       if (!includeExams) continue;
+      if (filter.year && (filter.year === "other" ? p.academic_year != null : Number(p.academic_year) !== Number(filter.year))) continue;
       const paperSlug = cleanPublicSlug(p.slug, p.title, "paper");
       const path = `/papers/${paperSlug}`;
       if (emittedPaths.has(path) || EXCLUDED_PATHS.has(path)) continue;
