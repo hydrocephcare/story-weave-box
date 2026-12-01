@@ -37,6 +37,7 @@ import LearnerProfileGate from "@/components/LearnerProfileGate";
 import AccessibilityTools from "@/components/AccessibilityTools";
 import TopicPeekHost from "@/components/TopicPeek";
 import PageHelpers from "@/components/PageHelpers";
+import PageQualityMonitor from "@/components/PageQualityMonitor";
 import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRoute";
 import AdminShell from "@/components/admin/AdminShell";
 import MaintenanceGate from "@/components/MaintenanceGate";
@@ -442,6 +443,7 @@ const App = () => {
             <AccessibilityTools />
             <TopicPeekHost />
             <PageHelpers />
+            <PageQualityMonitor />
             <AnnouncementBar />
             <ContestStrip />
             <SearchGate />

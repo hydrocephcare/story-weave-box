@@ -353,6 +353,39 @@ serve(async (req) => {
 
     const safeNotes = clipNotesForModel(notes);
 
+    if (type === "page-template-review") {
+      const messages = [
+        {
+          role: "system",
+          content: `You are OmpathStudy's page-template quality reviewer. Review ONLY the reusable page-template structure and responsive UX evidence supplied. This is not an individual article/content review.
+Return ONLY valid JSON:
+{"status":"healthy"|"needs_attention","summary":"...","findings":[{"severity":"critical"|"warning"|"suggestion","area":"numbering"|"layout"|"responsive"|"accessibility"|"semantics"|"performance","issue":"...","recommendation":"..."}]}
+Rules:
+- Do not invent defects. Use only evidence in the supplied DOM audit.
+- Focus on question numbering, heading hierarchy, missing image alt text, broken images, accessible controls, duplicate IDs, horizontal overflow, and responsive layout evidence.
+- Prioritise fixes that improve mobile and desktop without increasing page load work.
+- Maximum 5 findings. If the evidence is insufficient for a category, do not guess.
+- Do not recommend loading AI or large scripts on every page view. The review itself is cached per page template version.`,
+        },
+        { role: "user", content: safeNotes.slice(0, 12000) },
+      ];
+      const raw = await callAI(messages, geminiKey, allKeys);
+      const match = raw.match(/\\{[\\s\\S]*\\}/);
+      if (!match) throw new Error("Page-template review returned invalid JSON");
+      const report = JSON.parse(match[0]);
+      if (!Array.isArray(report.findings)) throw new Error("Page-template review did not include findings");
+      return new Response(JSON.stringify({
+        status: report.status === "healthy" ? "healthy" : "needs_attention",
+        summary: String(report.summary || "Template review completed").slice(0, 500),
+        findings: report.findings.slice(0, 5).map((f: any) => ({
+          severity: ["critical", "warning", "suggestion"].includes(f?.severity) ? f.severity : "suggestion",
+          area: String(f?.area || "layout").slice(0, 40),
+          issue: String(f?.issue || "").slice(0, 300),
+          recommendation: String(f?.recommendation || "").slice(0, 400),
+        })),
+      }), { headers: { ...corsHeaders, "Content-Type": "application/json" } });
+    }
+
     if (type === "categorize") {
       const catList = `Available unit categories:\n${UNIT_CATEGORIES.join("\n")}`;
       const messages = [

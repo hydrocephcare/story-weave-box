@@ -32,10 +32,11 @@ import { autoIndexUrls, SITE_URL, slugifyText } from "@/lib/seo";
 import { Helmet } from "react-helmet-async";
 import AdminWorkspace from "@/components/admin/AdminWorkspace";
 import { FullPaperAdmin } from "@/components/admin/FullPaperAdmin";
+import PageTemplateQualityAdmin from "@/components/admin/PageTemplateQualityAdmin";
 import { useAuth } from "@/hooks/useAuth";
 import { ARTICLE_COLUMNS } from "@/lib/article-columns";
 
-type Tab = "create" | "unedited" | "articles" | "flashcards" | "mcqs" | "full-papers" | "stories" | "raw" | "exams" | "settings" | "institutions" | "upgrade" | "import" | "cleanup" | "seo" | "categories" | "editor" | "meta-manager" | "corrections" | "payments" | "notifications" | "students" | "google-drive" | "site-manager" | "ai-health" | "note-quality" | "ai-questions" | "answer-positions";
+type Tab = "create" | "unedited" | "articles" | "flashcards" | "mcqs" | "full-papers" | "stories" | "raw" | "exams" | "settings" | "institutions" | "upgrade" | "import" | "cleanup" | "seo" | "categories" | "editor" | "meta-manager" | "corrections" | "payments" | "notifications" | "students" | "google-drive" | "site-manager" | "ai-health" | "note-quality" | "page-quality" | "ai-questions" | "answer-positions";
 type DirectType = "article" | "mcqs" | "flashcards";
 
 export default function Admin() {
@@ -71,7 +72,7 @@ export default function Admin() {
 
   // Persist tab in URL hash for refresh resilience
   const hashTab = location.hash.replace("#", "") as Tab;
-  const [tab, setTab] = useState<Tab>(hashTab && ["create","articles","flashcards","mcqs","full-papers","stories","raw","exams","recycle","settings","institutions","upgrade","import","cleanup","seo","categories","editor","meta-manager","corrections","payments","notifications","students","google-drive","site-manager"].includes(hashTab) ? hashTab : "create");
+  const [tab, setTab] = useState<Tab>(hashTab && ["create","articles","flashcards","mcqs","full-papers","stories","raw","exams","recycle","settings","institutions","upgrade","import","cleanup","seo","categories","editor","meta-manager","corrections","payments","notifications","students","google-drive","site-manager","page-quality"].includes(hashTab) ? hashTab : "create");
   
   const setTabAndHash = (t: Tab) => {
     setTab(t);
@@ -442,6 +443,7 @@ export default function Admin() {
     { id: "students", label: "MKU students", icon: Check },
     { id: "google-drive", label: "Google Drive", icon: HardDrive },
     { id: "note-quality", label: "Note quality", icon: Sparkles },
+    { id: "page-quality", label: "Page quality", icon: Eye },
     { id: "ai-questions", label: "What students ask", icon: Search },
     { id: "answer-positions", label: "Answer positions", icon: ListChecks },
     { id: "ai-health", label: "AI health", icon: AlertTriangle },
@@ -465,7 +467,7 @@ export default function Admin() {
   const tabGroups = [
     { label: "Open next", items: pageLinks as unknown as typeof tabs },
     { label: "Content", items: tabs.filter(t => ["create","unedited","editor","articles","categories","flashcards","mcqs","full-papers","stories","exams","corrections"].includes(t.id)) },
-    { label: "Tools", items: tabs.filter(t => ["seo","note-quality","ai-questions","answer-positions"].includes(t.id)) },
+    { label: "Tools", items: tabs.filter(t => ["seo","note-quality","page-quality","ai-questions","answer-positions"].includes(t.id)) },
     { label: "Data", items: tabs.filter(t => ["import"].includes(t.id)) },
     { label: "System", items: tabs.filter(t => ["institutions","payments","notifications","students","google-drive","ai-health","site-manager","settings"].includes(t.id)) },
   ];
@@ -503,6 +505,7 @@ export default function Admin() {
       {tab === "site-manager" && <SiteManagerAdmin />}
       {tab === "ai-health" && <AiHealthAdmin />}
       {tab === "note-quality" && <NoteQualityAdmin />}
+      {tab === "page-quality" && <PageTemplateQualityAdmin />}
       {tab === "ai-questions" && <AiQuestionsAdmin />}
       {tab === "answer-positions" && <AnswerPositionsAdmin />}
       {tab === "google-drive" && <GoogleDriveImportAdmin />}
