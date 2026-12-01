@@ -244,29 +244,45 @@ export function FullPaperAdmin() {
 }
 
 function McqSection({ questions }: { questions: Mcq[] }) {
-  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [first, setFirst] = useState<Record<number, number>>({});
+  const [wrong, setWrong] = useState<Record<number, number[]>>({});
+  const [solved, setSolved] = useState<number[]>([]);
   const [revealed, setRevealed] = useState<number[]>([]);
-  const answered = Object.keys(answers).length;
-  const correct = Object.entries(answers).filter(([i, v]) => questions[Number(i)]?.correct_answer === v).length;
+  const answered = solved.length + revealed.length;
+  const tried = Object.keys(first).length;
+  const correct = Object.entries(first).filter(([i, choice]) => questions[Number(i)]?.correct_answer === choice).length;
+  const done = (i: number) => solved.includes(i) || revealed.includes(i);
+  const reset = () => { setFirst({}); setWrong({}); setSolved([]); setRevealed([]); };
   return (
     <section className="mt-8">
-      <div className="mb-4 flex flex-wrap items-end justify-between gap-3"><div><h2 className="font-serif text-2xl font-bold">Section A · Multiple-choice questions</h2><p className="text-sm text-muted-foreground">{questions.length} questions · {answered} attempted</p></div><div className="text-sm font-bold tabular-nums">{correct}/{answered} correct</div></div>
+      <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+        <div><h2 className="font-serif text-2xl font-bold">Section A · Multiple-choice questions</h2><p className="text-sm text-muted-foreground">{questions.length} questions · {answered} completed</p></div>
+        <div className="text-right"><p className="text-sm font-bold tabular-nums">{correct}/{tried} correct first time</p><p className="text-xs text-muted-foreground">{tried ? Math.round(correct / tried * 100) : 0}% score</p></div>
+      </div>
       <div className="mb-5 h-2 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${questions.length ? 100 * answered / questions.length : 0}%` }} /></div>
       <ol className="space-y-4">{questions.map((q, i) => {
-        const picked = answers[i]; const show = revealed.includes(i) || picked !== undefined; const isCorrect = picked === q.correct_answer;
+        const firstChoice = first[i];
+        const wrongChoices = wrong[i] || [];
+        const show = done(i);
         return <li id={`full-q${i + 1}`} key={i} className="scroll-mt-24 rounded-2xl border border-border bg-card p-4 sm:p-5">
           <div className="flex items-start gap-3"><span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">{i + 1}</span><p className="min-w-0 flex-1 text-[15px] font-semibold leading-relaxed">{q.question}</p></div>
           <div className="mt-3 grid gap-2">{q.options.map((option, oi) => {
-            const selected = picked === oi; const correctOption = show && oi === q.correct_answer;
-            return <button key={oi} type="button" disabled={picked !== undefined} onClick={() => setAnswers((a) => ({ ...a, [i]: oi }))} className={`flex w-full items-start gap-3 rounded-xl border p-3 text-left text-sm transition-colors ${correctOption ? "border-emerald-500 bg-emerald-500/10" : selected ? "border-rose-500 bg-rose-500/10" : "border-border bg-background hover:border-primary/50"}`}><span className="font-bold text-muted-foreground">{String.fromCharCode(65 + oi)}.</span><span className="flex-1">{option}</span></button>;
+            const correctOption = show && oi === q.correct_answer;
+            const wrongOption = wrongChoices.includes(oi);
+            const disabled = show || wrongOption;
+            return <button key={oi} type="button" disabled={disabled} onClick={() => {
+              if (firstChoice === undefined) setFirst((v) => ({ ...v, [i]: oi }));
+              if (oi === q.correct_answer) setSolved((v) => [...v, i]);
+              else setWrong((v) => ({ ...v, [i]: [...(v[i] || []), oi] }));
+            }} className={`flex w-full items-start gap-3 rounded-xl border p-3 text-left text-sm transition-colors disabled:cursor-default ${correctOption ? "border-emerald-500 bg-emerald-500/10" : wrongOption ? "border-rose-500/40 bg-rose-500/5 text-rose-700 dark:text-rose-300" : "border-border bg-background hover:border-primary/50"}`}><span className="font-bold text-muted-foreground">{String.fromCharCode(65 + oi)}.</span><span className="flex-1">{option}</span></button>;
           })}</div>
-          {picked !== undefined && <p className={`mt-3 text-sm font-bold ${isCorrect ? "text-emerald-600" : "text-rose-600"}`}>{isCorrect ? "Correct" : `Not quite. Correct answer: ${String.fromCharCode(65 + q.correct_answer)}`}</p>}
-          {q.explanation && show && <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3 text-sm leading-relaxed"><strong>Explanation:</strong> {q.explanation}</div>}
-          {picked === undefined && !revealed.includes(i) && <button type="button" onClick={() => setRevealed((v) => [...v, i])} className="mt-3 text-xs font-bold text-primary hover:underline">Reveal answer</button>}
-          {revealed.includes(i) && picked === undefined && <p className="mt-3 text-sm font-bold text-emerald-600">Correct answer: {String.fromCharCode(65 + q.correct_answer)}</p>}
+          {show && <p className="mt-3 text-sm font-bold text-emerald-600">Correct answer: {String.fromCharCode(65 + q.correct_answer)}</p>}
+          {!show && wrongChoices.length > 0 && <p className="mt-2 text-xs font-semibold text-rose-600">That option is incorrect. Try another option.</p>}
+          {!show && <button type="button" onClick={() => setRevealed((v) => [...v, i])} className="mt-3 text-xs font-bold text-primary hover:underline">Show answer</button>}
+          {show && q.explanation && <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3 text-sm leading-relaxed"><strong>Explanation:</strong> {q.explanation}</div>}
         </li>;
       })}</ol>
-      <div className="mt-4 flex justify-end"><Button size="sm" variant="outline" onClick={() => { setAnswers({}); setRevealed([]); }}>Reset MCQ answers</Button></div>
+      <div className="mt-4 flex justify-end"><Button size="sm" variant="outline" onClick={reset}><RotateCcw className="mr-2 h-3.5 w-3.5" />Reset MCQ answers</Button></div>
     </section>
   );
 }
