@@ -63,7 +63,7 @@ function PaperQuestionCard({ item, onClick }: { item: SaqItem; onClick: React.Mo
 }
 
 /** A past paper: every question is always visible, every answer sits behind Reveal. */
-export default function PaperBody({ text, onClick }: { text: string; onClick: React.MouseEventHandler }) {
+export default function PaperBody({ text, onClick, showSubscribeModal = true }: { text: string; onClick: React.MouseEventHandler; showSubscribeModal?: boolean }) {
   const structured = useMemo(() => parseSaq(text), [text]);
   const parts = useMemo(
     () => splitPaper(text).map((s, i) => {
@@ -76,7 +76,7 @@ export default function PaperBody({ text, onClick }: { text: string; onClick: Re
   return (
     <>
       {/* Reveal asks for the subscribe prompt through a global event; something must be mounted to show it. */}
-      <SubscribeModal settings={access.settings} loading={access.loading} onUnlocked={access.applyPass} />
+      {showSubscribeModal && <SubscribeModal settings={access.settings} loading={access.loading} onUnlocked={access.applyPass} />}
       {structured ? (() => {
         let nextSection = "";
         let outro = "";
