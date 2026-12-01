@@ -100,7 +100,7 @@ export default function AdminBilling() {
         </div>
         <p className="mt-3 text-xs text-muted-foreground">Paystack minimums for this Kenyan merchant account: KES 3.00 and USD 2.00. A USD 0.10 card charge will be rejected by Paystack. Kenyan cards are charged in KES at the same local plan price as Kenyan mobile money.</p>
         <button type="button" onClick={() => void save({ plans: pr.plans, revealPrice: pr.revealPrice, examPrice: pr.examPrice, mcqPrice: pr.mcqPrice, mcqFreeLimit: pr.mcqFreeLimit, freePercent: pr.freePercent, downloads: pr.downloads })} className="mt-4 h-11 rounded-full bg-primary px-7 text-sm font-bold text-primary-foreground">Save prices</button>
-        <p className="mt-3 text-xs text-muted-foreground">Answers payment pop-up for past papers: <Link to="/admin/paywall" className="font-bold text-primary hover:underline">open its settings</Link>. M-Pesa payments run through PalPluss; its keys are stored in Supabase secrets (<code>PALPLUSS_API_KEY</code>, <code>PALPLUSS_CHANNEL_ID</code>).</p>
+        <p className="mt-3 text-xs text-muted-foreground">Answers payment pop-up for past papers: <Link to="/admin/paywall" className="font-bold text-primary hover:underline">open its settings</Link>. Subscription payments for cards, M-Pesa and Airtel Money are processed through Paystack. The server key is stored as the Cloudflare Pages secret <code>PAYSTACK_SECRET_KEY</code>.</p>
       </section>
 
       <section className={card} aria-label="Access passes">
