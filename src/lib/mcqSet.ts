@@ -18,6 +18,10 @@ export async function resolveMcqSet(param: string): Promise<McqSetRow | null> {
   if (UUID.test(key)) row = (await q().eq("id", key).maybeSingle()).data;
   if (!row) row = (await q().eq("slug", key).maybeSingle()).data;
   if (!row) {
+    const alias = await (supabase as any).from("mcq_set_slug_aliases").select("mcq_set_id").eq("alias", key).maybeSingle();
+    if (alias.data?.mcq_set_id) row = (await q().eq("id", alias.data.mcq_set_id).maybeSingle()).data;
+  }
+  if (!row) {
     const alt = await q().ilike("slug", `${key.replace(/[%_]/g, "")}-%`).order("created_at", { ascending: false }).limit(5);
     row = (alt.data || []).find((r: any) => /^[0-9a-f]{6,12}$/i.test(String(r.slug).slice(key.length + 1))) ?? null;
   }
