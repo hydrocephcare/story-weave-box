@@ -674,7 +674,12 @@ async function resolveCanonicalDetailPath(section: string, param: string): Promi
       const mcq = await fetchMcqSetBySlugOrId(param);
       return mcq ? `/mcqs/${cleanPublicSlug(mcq.slug, mcq.title, "quiz")}` : "/mcqs";
     }
-    if (section === "flashcards") {
+    if (section === "papers") {
+    const rows = (await sbFetch("full_papers", "select=id,title,slug,category,exam_year&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
+    const links = rows.map((row: Record<string, string>) => link(`/papers/${cleanPublicSlug(row.slug, row.title, "paper")}`, row.title, [row.category, row.exam_year].filter(Boolean).join(" · ")));
+    return links.length ? `<section><h2>Complete examination papers</h2><ul>${links.join("\\n")}</ul></section>` : "";
+  }
+  if (section === "flashcards") {
       const set = await fetchFlashcardSetBySlugOrId(param);
       return set ? `/flashcards/${cleanPublicSlug(set.slug, set.title, "flashcards")}` : "/flashcards";
     }
@@ -1159,6 +1164,7 @@ export default async function handler(req: Request): Promise<Response> {
       type = "website";
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
       bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
+      if (pathKey === "/papers") bodyExtra += await buildLiveIndexLinks("papers");
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams", "papers"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
         blog: {
