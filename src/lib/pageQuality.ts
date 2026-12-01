@@ -20,18 +20,18 @@ export const PAGE_TEMPLATES: PageTemplate[] = [
 ];
 
 export function getPageTemplate(pathname: string): PageTemplate | null {
-  const path = pathname.replace(/\\/+$/, "") || "/";
+  const path = pathname.replace(/\/+$/, "") || "/";
   if (path === "/") return PAGE_TEMPLATES[0];
   if (path === "/papers") return PAGE_TEMPLATES.find((x) => x.id === "paper-index")!;
   const rules: Array<[RegExp, string]> = [
-    [/^\\/blog\\/[^/]+$/, "article"],
-    [/^\\/notes\\/[^/]+$/, "notes"],
-    [/^\\/mcqs\\/[^/]+$/, "mcq"],
-    [/^\\/essays\\/[^/]+$/, "essay"],
-    [/^\\/papers\\/[^/]+$/, "full-paper"],
-    [/^\\/flashcards\\/[^/]+$/, "flashcards"],
-    [/^\\/exams\\/[^/]+(?:\\/start)?$/, "exam"],
-    [/^\\/topic\\/[^/]+$/, "topic"],
+    [/^\/blog\/[^/]+$/, "article"],
+    [/^\/notes\/[^/]+$/, "notes"],
+    [/^\/mcqs\/[^/]+$/, "mcq"],
+    [/^\/essays\/[^/]+$/, "essay"],
+    [/^\/papers\/[^/]+$/, "full-paper"],
+    [/^\/flashcards\/[^/]+$/, "flashcards"],
+    [/^\/exams\/[^/]+(?:\/start)?$/, "exam"],
+    [/^\/topic\/[^/]+$/, "topic"],
   ];
   const match = rules.find(([pattern]) => pattern.test(path));
   return match ? PAGE_TEMPLATES.find((x) => x.id === match[1]) || null : null;
@@ -62,7 +62,7 @@ export function collectPageTemplateAudit(template: PageTemplate): PageTemplateAu
   const headingNodes = [...root.querySelectorAll("h1,h2,h3,h4,h5,h6")];
   const headings = headingNodes.slice(0, 40).map((node) => ({
     level: Number(node.tagName.slice(1)),
-    text: (node.textContent || "").replace(/\\s+/g, " ").trim().slice(0, 100),
+    text: (node.textContent || "").replace(/\s+/g, " ").trim().slice(0, 100),
   }));
   const headingSkips: string[] = [];
   for (let i = 1; i < headings.length; i++) {
@@ -79,7 +79,7 @@ export function collectPageTemplateAudit(template: PageTemplate): PageTemplateAu
     idCounts.set(id, (idCounts.get(id) || 0) + 1);
   });
   const text = (root.textContent || "").slice(0, 30000);
-  const numbers = [...text.matchAll(/\\b(?:Question|Q)\\s*#?\\s*(\\d{1,3})\\b/gi)].map((m) => Number(m[1]));
+  const numbers = [...text.matchAll(/\b(?:Question|Q)\s*#?\s*(\d{1,3})\b/gi)].map((m) => Number(m[1]));
   const duplicates = numbers.filter((n, i) => numbers.indexOf(n) !== i);
   const unique = [...new Set(numbers)];
   const gaps: number[] = [];
@@ -91,7 +91,7 @@ export function collectPageTemplateAudit(template: PageTemplate): PageTemplateAu
   const viewportWidth = window.innerWidth;
   const responsiveClassCount = [...root.querySelectorAll("[class]")].reduce((count, node) => {
     const classes = typeof node.className === "string" ? node.className : "";
-    return count + (/(?:^|\\s)(?:sm|md|lg|xl|2xl):/.test(classes) ? 1 : 0);
+    return count + (/(?:^|\s)(?:sm|md|lg|xl|2xl):/.test(classes) ? 1 : 0);
   }, 0);
   return {
     templateId: template.id,
