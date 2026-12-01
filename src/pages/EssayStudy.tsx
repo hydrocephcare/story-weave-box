@@ -221,28 +221,31 @@ export default function EssayStudy() {
             <FileText className="h-5 w-5 text-accent" /> Long Answer Questions ({essay.long_answer_questions.length})
           </h2>
           <div className="space-y-2">
-            {essay.long_answer_questions.map((q, i) => (
-              <div key={i} className="overflow-hidden rounded-xl border border-border bg-card">
-                <button onClick={() => access.canReveal ? toggleLaq(i) : openSubscribePrompt("Subscribe or restore your pass to reveal this model answer.")} aria-expanded={access.canReveal && openLaq.has(i)} className="flex w-full items-start justify-between gap-3 p-4 text-left">
-                  <div className="flex min-w-0 flex-1 items-start gap-2">
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs font-bold text-accent-foreground">{i + 1}</span>
-                    <p className="break-words text-sm font-medium text-foreground">{q.question}</p>
+            {essay.long_answer_questions.map((q, i) => {
+              const open = access.canReveal && openLaq.has(i);
+              return (
+                <article key={i} className="rounded-xl border border-border bg-card p-4 sm:p-5">
+                  <div className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">{i + 1}</span>
+                    <p className="min-w-0 flex-1 break-words text-[15px] font-semibold leading-relaxed text-foreground">{q.question}</p>
                   </div>
-                  <span className="mt-1 inline-flex shrink-0 items-center gap-1.5 text-xs font-bold text-primary">{access.canReveal ? <Eye className="h-4 w-4" /> : <Lock className="h-4 w-4" />}{access.canReveal ? (openLaq.has(i) ? "Hide answer" : "Reveal answer") : "Reveal (subscription)"}{access.canReveal && (openLaq.has(i) ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />)}</span>
-                </button>
-                <AnimatePresence>
-                  {access.canReveal && openLaq.has(i) && (
-                    <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
-                      <div className="px-4 pb-4 pl-12">
-                        <div className="rounded-lg border border-blue-500/20 bg-blue-500/5 p-3">
-                          <p className="whitespace-pre-wrap text-sm leading-relaxed text-foreground">{q.answer}</p>
+                  <button type="button" onClick={() => access.canReveal ? toggleLaq(i) : openSubscribePrompt("Subscribe or restore your pass to reveal this model answer.")} aria-expanded={open} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/5 px-3 py-1 text-xs font-bold text-emerald-700 hover:bg-emerald-500/10 dark:text-emerald-400">
+                    {access.canReveal ? <Eye className="h-3.5 w-3.5" /> : <Lock className="h-3.5 w-3.5" />}
+                    {access.canReveal ? (open ? "Hide answer" : "Reveal answer") : "Reveal (subscribers)"}
+                    {access.canReveal && (open ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />)}
+                  </button>
+                  <AnimatePresence>
+                    {open && (
+                      <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden">
+                        <div className="note-body mt-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-[15px] leading-7 text-foreground">
+                          <div className="whitespace-pre-wrap">{q.answer}</div>
                         </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-            ))}
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </article>
+              );
+            })}
           </div>
         </div>
       )}
