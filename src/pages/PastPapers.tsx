@@ -79,6 +79,8 @@ export default function PastPapers() {
       .then(({ data, error }) => { if (active && !error) setFullPapers(data || []); });
     return () => { active = false; };
   }, []);
+  const view = params.get("view") === "coverage" ? "coverage" : "papers";
+  const yr = [1, 2, 3, 4, 5, 6].includes(Number(params.get("year"))) ? Number(params.get("year")) : 4;
   const fullPaperTypes = useMemo(() => [...new Set(fullPapers.map((p) => String(p.exam_type || "").trim()).filter(Boolean))].sort(), [fullPapers]);
   const fullPaperUniversities = useMemo(() => [...new Set(fullPapers.map((p) => String(p.university || "").trim()).filter(Boolean))].sort(), [fullPapers]);
   const visibleFullPapers = useMemo(() => {
@@ -90,8 +92,6 @@ export default function PastPapers() {
       (!term || `${p.title || ""} ${p.category || ""} ${p.unit || ""} ${p.exam_type || ""} ${p.exam_year || ""} ${p.university || ""}`.toLowerCase().includes(term))
     );
   }, [fullPapers, yr, fullPaperExamType, fullPaperUniversity, fullPaperSearch]);
-  const view = params.get("view") === "coverage" ? "coverage" : "papers";
-  const yr = [1, 2, 3, 4, 5, 6].includes(Number(params.get("year"))) ? Number(params.get("year")) : 4;
   const here = useMemo(() => PAPER_NOTES.filter((p) => p.year === yr), [yr]);
   const now = trimesterOf(new Date());
   const trimParam = params.get("trim");
