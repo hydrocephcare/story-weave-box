@@ -138,7 +138,14 @@ export default function GlobalSearch() {
   }, [q, year, contentType]);
   // the quick answer is asked when the search is submitted, or after a pause in typing: never on every key
   useEffect(() => { const t = setTimeout(() => setAsked(q.trim()), 2500); return () => clearTimeout(t); }, [q]);
-  const onSubmit = (e?: FormEvent) => { e?.preventDefault(); const term = q.trim(); setAsked(term); if (term.length >= 2) void trackEngagement("search"); };
+  const onSubmit = (e?: FormEvent) => { e?.preventDefault(); const term = q.trim(); setAsked(term); };
+  const lastTrackedSearch = useRef("");
+  useEffect(() => {
+    const term = asked.trim();
+    if (!term || term.length < 2 || !searched || loading || deferredQuery.trim() !== term || lastTrackedSearch.current === term) return;
+    lastTrackedSearch.current = term;
+    void trackEngagement("search", { query: term, results_count: hits.length });
+  }, [asked, searched, loading, deferredQuery, hits.length]);
   const hasFilters = year || contentType;
   const chip = (on: boolean) => cn("h-9 shrink-0 rounded-full border px-4 text-sm font-semibold transition", on ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/60");
   return (
