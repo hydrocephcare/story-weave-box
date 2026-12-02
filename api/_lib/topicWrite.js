@@ -24,13 +24,13 @@ async function findTopicVisuals(name) {
   try {
     const api = "https://commons.wikimedia.org/w/api.php";
     const search = new URLSearchParams({ action: "query", format: "json", origin: "*", list: "search", srnamespace: "6", srsearch: name + " medical", srlimit: "24" });
-    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(4000), headers: { "User-Agent": "OmpathStudy/1.0 (https://ompathstudy.com)" } });
+    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(2500), headers: { "User-Agent": "OmpathStudy/1.0 (https://ompathstudy.com)" } });
     if (!foundResponse.ok) return [];
     const found = await foundResponse.json();
     const titles = (found?.query?.search || []).map((item) => item.title).filter((title) => !/logo|icon|flag|map|poster|cover|book|journal|group|building|portrait|military/i.test(title)).slice(0, 24);
     if (!titles.length) return [];
     const infoQuery = new URLSearchParams({ action: "query", format: "json", origin: "*", titles: titles.join("|"), prop: "imageinfo", iiprop: "url|extmetadata|size|mime", iiurlwidth: "900", iiextmetadatafilter: "LicenseShortName|Artist|ImageDescription" });
-    const infoResponse = await fetch(api + "?" + infoQuery, { signal: AbortSignal.timeout(7000) });
+    const infoResponse = await fetch(api + "?" + infoQuery, { signal: AbortSignal.timeout(3500) });
     if (!infoResponse.ok) return [];
     const info = await infoResponse.json();
     const visuals = [];
@@ -108,7 +108,7 @@ function safeTopicPage(page) {
     || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
   const serial = JSON.stringify(textPage);
-  return serial.length <= 60000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
+  return serial.length <= 95000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
     || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
 function safeDeep(deep) {
