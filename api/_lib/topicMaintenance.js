@@ -627,8 +627,8 @@ PAGE TEXT:
     return res.status(400).json({ error: "Unknown maintenance task." });
   } catch (error) {
     const message = String(error instanceof Error ? error.message : error);
-    const detail = message.replace(/Bearer\\s+\\S+/gi, "Bearer [redacted]")
-      .replace(/\\b(?:gsk_|AIza|sk-)[A-Za-z0-9_-]{12,}\\b/g, "[redacted]").slice(0, 220);
+    const detail = message.replace(/Bearer\s+\S+/gi, "Bearer [redacted]")
+      .replace(/\b(?:gsk_|AIza|sk-)[A-Za-z0-9_-]{12,}\b/g, "[redacted]").slice(0, 220);
     console.error("[topic-maintenance]", task || "unknown", detail);
     const upstreamStatus = Number(error?.status);
     const status = [408, 425, 429, 500, 502, 503, 504].includes(upstreamStatus) ? 503 : 502;
