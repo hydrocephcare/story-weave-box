@@ -181,6 +181,22 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const token = bearer(req);
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
+  if (body.mode === "status") {
+    const slug = String(body.slug || "").trim();
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ status: "invalid" });
+    try {
+      const rows = await getDb()`SELECT status, content, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+      const row = rows[0];
+      if (row?.status === "published" && safeTopicPage(row.content)) return res.status(200).json({ status: "published", page: row.content, saved: true, slug, name: row.name || slug });
+      if (row?.status === "generating") return res.status(202).json({ status: "generating", slug });
+      if (row?.status === "rejected") return res.status(404).json({ status: "rejected" });
+      if (row?.status === "failed") return res.status(503).json({ status: "failed" });
+      return res.status(404).json({ status: "missing" });
+    } catch (error) {
+      console.error("[topic-write] status lookup failed:", String(error?.message || error).slice(0, 160));
+      return res.status(503).json({ status: "busy" });
+    }
+  }
   const name = String(body.name ?? "").trim();
   if (name.length < 3 || name.length > 100) return res.status(400).json({ status: "invalid" });
 
