@@ -135,7 +135,7 @@ export async function loadTopic(slug: string): Promise<Topic | null> {
 
 /** Find an already-published article when no dedicated topic page exists, so Topics AI never duplicates a normal site article. */
 export async function findPublishedTopicArticle(input: string): Promise<{ id: string; title: string; slug: string | null } | null> {
-  const words = input.toLowerCase().replace(/[^a-z0-9\\s]/g, " ").split(/\\s+/).filter((word) => word.length >= 3).slice(0, 4);
+  const words = input.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((word) => word.length >= 3).slice(0, 4);
   if (!words.length) return null;
   try {
     const filter = words.map((word) => `title.ilike.%${word}%`).join(",");
