@@ -504,7 +504,7 @@ export default function TopicPage() {
     ];
   }, [topic, page, slug, name, summary]);
 
-  if (redirectTo) return <Navigate to={topicPath(redirectTo)} replace />;
+  if (redirectTo) return <Navigate to={redirectTo.startsWith("/") ? redirectTo : topicPath(redirectTo)} replace />;
 
   if (phase === "loading") return <main className="mx-auto max-w-4xl px-5 py-16"><div className="h-10 w-2/3 animate-pulse rounded bg-muted" /><div className="mt-4 h-5 w-1/2 animate-pulse rounded bg-muted" /><div className="mt-8 h-40 animate-pulse rounded-2xl bg-muted" /></main>;
 
