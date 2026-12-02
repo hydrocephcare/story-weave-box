@@ -20,11 +20,11 @@ export default function AggregateEngagement() {
   useEffect(() => { void load(); }, [load]);
   return <section className="mt-8 rounded-xl border border-border p-4 sm:p-5" aria-label="Aggregate study engagement">
     <div className="flex flex-wrap items-center justify-between gap-2">
-      <div><h2 className="font-serif text-xl font-bold">Study engagement · aggregate only</h2><p className="mt-1 text-xs text-muted-foreground">Last 30 days. No individual student activity is available here.</p></div>
+      <div><h2 className="font-serif text-xl font-bold">Study engagement · aggregate only</h2><p className="mt-1 text-xs text-muted-foreground">Last 30 days · raw recorded events, not unique people. Source: Neon aggregate counters.</p></div>
       <button type="button" onClick={() => void load()} disabled={loading} className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-2 text-sm font-semibold"><RefreshCw className={loading ? "h-4 w-4 animate-spin" : "h-4 w-4"}/> Refresh</button>
     </div>
     {error && <p role="alert" className="mt-3 text-sm text-destructive">{error}</p>}
-    {data && <>
+    {data && <>\n      <p className="mt-2 text-xs text-muted-foreground">Period starts {data.since || "unavailable"}{data.generatedAt ? ` · updated ${new Date(data.generatedAt).toLocaleString()}` : ""}</p>
       <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {[
           ["Searches",data.counts.searches],["Course opens",data.counts.courseOpens],["Resource opens",data.counts.resourceOpens],
