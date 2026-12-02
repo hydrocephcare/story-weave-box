@@ -29,6 +29,7 @@ function collect(nodes: LibraryNode[], needles: string[], trail: string[], out: 
 /** Matches from the Drive course-work library, shown above the article results when searching the notes. */
 export default function LibrarySearchHits({ query, year }: { query: string; year?: number | null }) {
   const [hits, setHits] = useState<Hit[]>([]);
+  const [selected, setSelected] = useState<Hit | null>(null);
   const q = query.trim();
 
   useEffect(() => {
