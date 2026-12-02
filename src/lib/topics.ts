@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { writeTopicPage, looksLikeBot } from "@/lib/topicWriter";
+import { matchTopicIndex } from "@/lib/topicSearchMatch";
 
 export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
@@ -74,24 +75,30 @@ async function getJson<T>(url: string): Promise<T> {
  * Every topic page: the ones built with the site, plus the ones written since (read live from the database), so a page that was just
  * published shows up in search, in the A-Z list and as a highlighted word in notes without waiting for the next deploy.
  */
-export function loadTopicIndex(): Promise<TopicIndexItem[]> {
+export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
+  // A permanently cached index made newly published pages invisible until the next visit/deploy.
+  if (force || (indexPromise && Date.now() - indexLoadedAt > 60_000)) indexPromise = null;
   indexPromise ??= (async () => {
-    const built = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+    const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+    const built = Array.isArray(loaded) ? loaded : [];
     try {
-      const { data } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
+      const { data, error } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
+      if (error) return built;
       const have = new Set(built.map((t) => t.s));
       const fresh = ((data ?? []) as { slug: string; name: string; category: string | null }[])
         .filter((r) => r.slug && r.name && !have.has(r.slug))
         .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
       return [...built, ...fresh];
     } catch { return built; }
-  })().then((list) => { if (!list.length) indexPromise = null; return list; });
+  })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
 }
 
 /** A page that has just been written is added to the list at once, for this reader, without waiting for the database round trip. */
 export function addToTopicIndex(item: { s: string; n: string; c?: string }) {
-  void loadTopicIndex().then((list) => { if (!list.some((t) => t.s === item.s)) list.push({ s: item.s, n: item.n, c: item.c && DOMAIN_STYLE[item.c] ? item.c : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }); });
+  void loadTopicIndex().then((list) => {
+    if (!list.some((t) => t.s === item.s)) list.push({ s: item.s, n: item.n, c: item.c && DOMAIN_STYLE[item.c] ? item.c : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 });
+  });
 }
 export function loadTopicAliases(): Promise<Record<string, string>> {
   aliasPromise ??= getJson<Record<string, string>>("/topics/aliases.json").catch(() => { aliasPromise = null; return {}; });
@@ -100,10 +107,20 @@ export function loadTopicAliases(): Promise<Record<string, string>> {
 
 /** Resolves "odd", "ODD" or "oppositional-defiant-disorder" to the page that exists, or null. */
 export async function resolveTopicSlug(input: string): Promise<string | null> {
-  const key = decodeURIComponent(input).trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  let decoded = input;
+  try { decoded = decodeURIComponent(input); } catch { /* use the original search text */ }
+  const key = decoded.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   if (!key) return null;
   const aliases = await loadTopicAliases();
-  return aliases[key] ?? aliases[key.replace(/-/g, "")] ?? null;
+  const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
+  if (direct) return direct;
+  // Resolve against the complete published topic index as well as the build-time aliases.
+  // This catches abbreviations, appended abbreviations ("Systemic Lupus Erythematosus SLE"),
+  // and pages published since the last static build.
+  const index = await loadTopicIndex();
+  if (!Array.isArray(index) || !index.length) return null;
+  const match = matchTopicIndex(decoded, index, 1)[0];
+  return match?.s ?? null;
 }
 
 export async function loadTopic(slug: string): Promise<Topic | null> {
