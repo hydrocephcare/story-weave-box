@@ -119,9 +119,10 @@ export default function AdminAnalytics() {
       {stats && !error && (
         <>
           <section className="mt-8" aria-label="Online now">
-            <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><span className="relative flex h-2.5 w-2.5"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" /><span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" /></span> Online now</p>
+            <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><span className="h-2.5 w-2.5 rounded-full bg-emerald-500" /> Recently active browser IDs</p>
             <p className="mt-2 font-serif text-5xl font-bold leading-none sm:text-6xl">{n(stats.online.total)}</p>
-            <p className="mt-2 text-[15px] text-muted-foreground sm:text-[16px]">{n(stats.online.members)} signed in · {n(stats.online.total - stats.online.members)} guests · seen in the last 5 minutes</p>
+            <p className="mt-2 text-[15px] text-muted-foreground sm:text-[16px]">{n(stats.online.members)} signed in · {n(stats.online.total - stats.online.members)} guests · active within the last 2 minutes</p>
+            <p className="mt-1 text-xs text-muted-foreground">This is a 2-minute activity window, not a verified count of people currently viewing the site.</p>
           </section>
 
 
@@ -134,12 +135,12 @@ export default function AdminAnalytics() {
 
           <section className="mt-6 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-3 lg:grid-cols-6 sm:gap-x-6 sm:gap-y-6" aria-label="Visitor breakdown">
             {[
-              ["Unique identities", stats.totals.visitors],
-              ["First-time identities", stats.newVisitors ?? Math.max(0, stats.totals.visitors - stats.returning)],
-              ["Returning identities", stats.returning],
+              ["Browser identities", stats.totals.visitors],
+              ["New in period", stats.newVisitors ?? Math.max(0, stats.totals.visitors - stats.returning)],
+              ["Returning from before period", stats.returning],
               ["Signed-in accounts", stats.totals.members],
-              ["Guest browsers", Math.max(0, stats.totals.visitors - stats.totals.members)],
-              ["Page views", stats.totals.views],
+              ["Guest browser identities", Math.max(0, stats.totals.visitors - stats.totals.members)],
+              ["Recorded page views", stats.totals.views],
             ].map(([label, value]) => (
               <div key={label as string}>
                 <p className="font-serif text-3xl font-bold sm:text-4xl">{n(value as number)}</p>
@@ -148,14 +149,14 @@ export default function AdminAnalytics() {
               </div>
             ))}
           </section>
-          {stats.accounts && <p className="mt-3 text-sm text-muted-foreground">{n(stats.accounts.active)} of {n(stats.accounts.total)} accounts signed in during this period. Signed-in students are deduplicated by account across their devices.</p>}
-          <p className="mt-2 text-xs text-muted-foreground">Guest visitors are counted by browser identity, not verified human identity. A guest using multiple browsers or devices may be counted more than once; clearing browser storage can also create a new visitor identity.</p>
+          {stats.accounts && <p className="mt-3 text-sm text-muted-foreground">{n(stats.accounts.active)} of {n(stats.accounts.total)} Neon Auth accounts had recorded visits during this period. Authenticated students are deduplicated by account across their devices.</p>}
+          <p className="mt-2 text-xs text-muted-foreground">Guest counts are browser identities, not verified people. Automated traffic may be included because bot filtering is currently based mainly on browser signals. Different browsers/devices and cleared storage create separate identities.</p>
           {stats.since < "2026-10-29" && <p className="mt-2 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-muted-foreground">Counts before 29 October are approximate: older records merged some guests on shared networks. New signed-in visitors are counted by account; new guests are counted by browser.</p>}
-          <p className="mt-3 text-sm text-muted-foreground">Today: {n(stats.today.visitors)} unique visitor identities, {n(stats.today.members)} signed-in accounts, {n(stats.today.views)} page views.</p>
-          <p className="mt-1 text-sm text-muted-foreground">Selected period: {n(stats.newVisitors ?? Math.max(0, stats.totals.visitors - stats.returning))} first-time visitors · {n(stats.returning)} returning visitors · {(stats.returningRate ?? (stats.totals.visitors ? stats.returning / stats.totals.visitors * 100 : 0)).toFixed(1)}% returning rate.</p>
+          <p className="mt-3 text-sm text-muted-foreground">Today: {n(stats.today.visitors)} browser/account identities, {n(stats.today.members)} authenticated accounts, {n(stats.today.views)} recorded page views.</p>
+          <p className="mt-1 text-sm text-muted-foreground">Selected period: {n(stats.newVisitors ?? Math.max(0, stats.totals.visitors - stats.returning))} new identities · {n(stats.returning)} identities seen before the period · {(stats.returningRate ?? (stats.totals.visitors ? stats.returning / stats.totals.visitors * 100 : 0)).toFixed(1)}% returning rate.</p>
           <section className="mt-6 rounded-xl border border-border p-4 sm:p-5" aria-label="Session behaviour">
             <h2 className="font-serif text-xl font-bold">Repeat visits and sessions</h2>
-            <p className="mt-1 text-sm text-muted-foreground">Sessions are estimated using a 30-minute period of inactivity between visits.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Sessions are estimated using a 30-minute period of inactivity between recorded page visits.</p>
             <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
               <div><p className="font-serif text-2xl font-bold">{n(stats.sessions ?? 0)}</p><p className="text-sm text-muted-foreground">Sessions</p></div>
               <div><p className="font-serif text-2xl font-bold">{n(stats.repeatSessionVisitors ?? 0)}</p><p className="text-sm text-muted-foreground">Visitors with multiple sessions</p></div>
@@ -177,7 +178,7 @@ export default function AdminAnalytics() {
 
           <section className="mt-12" aria-label="Pictures to share">
             <h2 className="font-serif text-2xl font-bold">Pictures to share</h2>
-            <p className="mt-1 text-[15px] text-muted-foreground">One for today, this week, this month and this year, made from the live numbers. Download one, or send it straight to WhatsApp.</p>
+            <p className="mt-1 text-[15px] text-muted-foreground">One for today, this week, this month and this year, made from recorded browser-identity counts. Download one, or send it straight to WhatsApp.</p>
             <div className="mt-5 grid gap-8 sm:grid-cols-2">
               {PERIODS.map((p) => <ShareCard key={p.k} period={p} />)}
             </div>
