@@ -64,7 +64,7 @@ function ShareCard({ period }: { period: (typeof PERIODS)[number] }) {
   );
 }
 
-/** Admin: who is on the site now, how many used it each day, and a picture of the numbers to share. */
+/** Admin: recent browser identities, authenticated accounts, and aggregate activity. */
 export default function AdminAnalytics() {
   const [period, setPeriod] = useState<(typeof PERIODS)[number]>(PERIODS[0]);
   const [stats, setStats] = useState<Stats | null>(null);
@@ -118,7 +118,7 @@ export default function AdminAnalytics() {
 
       {stats && !error && (
         <>
-          <section className="mt-8" aria-label="Online now">
+          <section className="mt-8" aria-label="Recently active browser IDs">
             <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><span className="h-2.5 w-2.5 rounded-full bg-emerald-500" /> Recently active browser IDs</p>
             <p className="mt-2 font-serif text-5xl font-bold leading-none sm:text-6xl">{n(stats.online.total)}</p>
             <p className="mt-2 text-[15px] text-muted-foreground sm:text-[16px]">{n(stats.online.members)} signed in · {n(stats.online.total - stats.online.members)} guests · active within the last 2 minutes</p>
@@ -145,7 +145,7 @@ export default function AdminAnalytics() {
               <div key={label as string}>
                 <p className="font-serif text-3xl font-bold sm:text-4xl">{n(value as number)}</p>
                 <p className="text-sm text-muted-foreground">{label}</p>
-                {label === "Returning from before period" && <p className="mt-1 text-xs text-muted-foreground">{(stats.returningRate ?? (stats.totals.visitors ? stats.returning / stats.totals.visitors * 100 : 0)).toFixed(1)}% of visitors</p>}
+                {label === "Returning from before period" && <p className="mt-1 text-xs text-muted-foreground">{(stats.returningRate ?? (stats.totals.visitors ? stats.returning / stats.totals.visitors * 100 : 0)).toFixed(1)}% of identities</p>}
               </div>
             ))}
           </section>
@@ -168,9 +168,9 @@ export default function AdminAnalytics() {
           <section className="mt-10" aria-label="Each day">
             <h2 className="font-serif text-xl font-bold sm:text-2xl">Each day</h2>
             {stats.daily.length === 0 ? <p className="mt-3 text-muted-foreground">No visits counted yet.</p> : (
-              stats.daily.length === 1 ? <p className="mt-3 text-[15px] text-muted-foreground">{n(stats.daily[0].visitors)} visitors today. Pick “This week” to see each day side by side.</p> : (
-              <div className="mt-4 flex h-44 items-end justify-center gap-1 sm:gap-[3px]" role="img" aria-label="Visitors per day">
-                {stats.daily.map((d) => <div key={d.day} title={`${d.day}: ${d.visitors} visitors`} className="flex h-full max-w-14 flex-1 flex-col justify-end"><span className="mb-1 text-center text-[10px] font-semibold text-muted-foreground">{stats.daily.length <= 14 ? d.visitors : ""}</span><div className="min-w-[3px] rounded-t bg-primary/80 hover:bg-primary" style={{ height: `${Math.max(3, (d.visitors / maxDay) * 85)}%` }} /></div>)}
+              stats.daily.length === 1 ? <p className="mt-3 text-[15px] text-muted-foreground">{n(stats.daily[0].visitors)} browser identities today. Pick “This week” to see each day side by side.</p> : (
+              <div className="mt-4 flex h-44 items-end justify-center gap-1 sm:gap-[3px]" role="img" aria-label="Browser identities per day">
+                {stats.daily.map((d) => <div key={d.day} title={`${d.day}: ${d.visitors} browser identities`} className="flex h-full max-w-14 flex-1 flex-col justify-end"><span className="mb-1 text-center text-[10px] font-semibold text-muted-foreground">{stats.daily.length <= 14 ? d.visitors : ""}</span><div className="min-w-[3px] rounded-t bg-primary/80 hover:bg-primary" style={{ height: `${Math.max(3, (d.visitors / maxDay) * 85)}%` }} /></div>)}
               </div>
               )
             )}
