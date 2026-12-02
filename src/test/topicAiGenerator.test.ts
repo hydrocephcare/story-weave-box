@@ -300,16 +300,15 @@ describe("Groq topic generation boundary", () => {
 });
 
 describe("topic validation and provider routing", () => {
-  it("counts whitespace-separated paragraph words instead of treating a paragraph as one word", () => {
+  it("rejects prose-only sections so generated topics retain clear headings and bullet structure", () => {
     const page = makePage("Asthma", "Medicine", 16);
     page.sections = page.sections.map(({ h, p }) => ({ h, p }));
-    const clean = sanitizePage(page, { name: "Asthma", category: "Medicine" });
-    expect(clean.sections).toHaveLength(16);
+    expect(() => sanitizePage(page, { name: "Asthma", category: "Medicine" })).toThrow("formatting check");
   });
 
-  it("continues to reject genuinely thin sections", () => {
+  it("continues to reject sections whose bullets are too thin to teach the topic", () => {
     const page = makePage("Asthma", "Medicine", 16);
-    page.sections = page.sections.map(({ h }) => ({ h, p: "Too short." }));
+    page.sections = page.sections.map(({ h }) => ({ h, b: ["Short point one", "Short point two", "Short point three"] }));
     expect(() => sanitizePage(page, { name: "Asthma", category: "Medicine" })).toThrow("thin sections");
   });
 
