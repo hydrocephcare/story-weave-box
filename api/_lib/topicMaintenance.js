@@ -89,7 +89,7 @@ function dedupeNoteMcqs(items, existing=[]) {
   const seen=new Set(existing.map(q=>String(q.question||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().slice(0,60)));
   return items.filter(q=>{const key=q.question.toLowerCase().replace(/[^a-z0-9]+/g," ").trim().slice(0,60);if(seen.has(key))return false;seen.add(key);return true;});
 }
-async function generateNoteMcqs(article, env, count=24, avoid=[]) {
+async function generateNoteMcqs(article, env, count=16, avoid=[]) {
   const text=cleanStudyNote(article.content);
   const prompt=`Write exactly ${count} challenging single-best-answer MCQs for medical students from this study note.
 At least two thirds should be short clinical vignettes. Each question must have exactly four plausible options, one best answer, a 0-based correct_answer index, and a concise explanation.
@@ -338,17 +338,17 @@ ${context}`;
         const src=await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid LIMIT 1",[set.source_reference]);
         const article=src[0]; if(!article) return res.status(200).json({success:true,status:"no source"});
         const have=Array.isArray(set.questions)?set.questions:[];
-        const needed=Math.max(0,Math.min(30,Math.round(cleanStudyNote(article.content).length/250))-have.length);
+        const needed=Math.max(0,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))-have.length);
         if(needed<4){await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"already enough"})]);return res.status(200).json({success:true,status:"already enough"});}
-        const extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,18),have.map(q=>q.question));
-        const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})].slice(0,36);
+        const extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,16),have.map(q=>q.question));
+        const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})].slice(0,24);
         await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)})]);
         await getDb().query("DELETE FROM public.mcq_review_log WHERE set_id=$1::uuid",[set.id]);
         return res.status(200).json({success:true,status:"topped up",title:set.title,questions:merged.length});
       }
       const rows=await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
       const article=rows[0]; if(!article)return res.status(404).json({error:"Published study note not found."});
-      const questionsResult=await generateNoteMcqs(article,aiEnv,Math.max(12,Math.min(30,Math.round(cleanStudyNote(article.content).length/250))));
+      const questionsResult=await generateNoteMcqs(article,aiEnv,Math.max(10,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))));
       const title=`${cleanTopicTitle(article.title)}: MCQs`;
       const slug=`${title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70)}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
       await getDb().query("INSERT INTO public.mcq_sets(title,slug,category,questions,published,source_reference,source_type,meta_description,original_notes,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,now())",[title,slug,article.category,JSON.stringify(questionsResult.questions),String(article.id),`${questionsResult.questions.length} practice MCQs with explanations on ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`,JSON.stringify({type:"note_mcqs",article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_model:questionsResult.review.model||null})]);
@@ -626,7 +626,12 @@ PAGE TEXT:
 
     return res.status(400).json({ error: "Unknown maintenance task." });
   } catch (error) {
-    console.error("[topic-maintenance]", error instanceof Error ? error.message : String(error));
-    return res.status(502).json({ error: "Topic maintenance could not complete this task." });
+    const message = String(error instanceof Error ? error.message : error);
+    const detail = message.replace(/Bearer\\s+\\S+/gi, "Bearer [redacted]")
+      .replace(/\\b(?:gsk_|AIza|sk-)[A-Za-z0-9_-]{12,}\\b/g, "[redacted]").slice(0, 220);
+    console.error("[topic-maintenance]", task || "unknown", detail);
+    const upstreamStatus = Number(error?.status);
+    const status = [408, 425, 429, 500, 502, 503, 504].includes(upstreamStatus) ? 503 : 502;
+    return res.status(status).json({ error: "Topic maintenance could not complete this task.", task: task || "unknown", code: "TASK_FAILED", detail });
   }
 }
