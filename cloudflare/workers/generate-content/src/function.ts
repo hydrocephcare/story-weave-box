@@ -187,7 +187,15 @@ function parseAndNormalizeMcqs(raw: string, expectedCount: number) {
       const correct_answer = Number.isInteger(item.correct_answer) ? Math.min(Math.max(item.correct_answer, 0), options.length - 1) : 0;
       const explanation = item.explanation ? compactWhitespace(String(item.explanation)) : "";
       if (!question) return null;
-      const balanced = options.map((opt: string) => opt.replace(/\s+—\s+related\s+(?:option|finding)$/i, "").slice(0, 140));
+      const balanced = options.map((opt: string) => opt.replace(/\s+—\s+related\s+(?:option|finding)$/i, "").slice(0, 180));
+      // Reject answer-length giveaways before a bank can be saved. The correct option
+      // should not be a clear word-count outlier compared with the distractors.
+      const wordCounts = balanced.map((opt: string) => (opt.match(/\b[\w'-]+\b/g) || []).length).sort((a: number, b: number) => a - b);
+      const medianWords = wordCounts[Math.floor(wordCounts.length / 2)] || 1;
+      const correctWords = (balanced[correct_answer].match(/\b[\w'-]+\b/g) || []).length;
+      if (correctWords > Math.max(medianWords * 1.35, medianWords + 2)) {
+        throw new Error(`MCQ option-length check failed: question ${cleaned.length + 1} has an unusually long correct option. Rewrite all options to comparable length and parallel structure.`);
+      }
       return {
         question,
         options: balanced,
@@ -518,9 +526,10 @@ Output ONLY valid JSON array:
 [{"question":"...","options":["A","B","C","D"],"correct_answer":0,"explanation":"..."}]
 
 Rules:
-- exactly 4 options each
+- exactly 5 options each
 - convert answers to 0-based index
-- all options must be comparable length; no correct answer should be obviously longest or most detailed
+- all five options must be comparable in word count, specificity and grammatical structure
+- keep the correct option within roughly 35% of the median option word count; never make it the longest detailed explanation
 - keep explanations separate, never inside options
 - preserve meaning
 - return up to ${cardCount} questions`,
@@ -730,9 +739,9 @@ STRICT FORMAT:
       systemPrompt = `You are a senior medical exam writer. Create EXACTLY ${cardCount} clinically-oriented MCQs.
 
 CRITICAL RULES:
-1. The correct answers MUST be evenly distributed across A, B, C, D. NO TWO consecutive questions may share the same correct letter. Vary the correct letter for every single question.
-2. ALL FOUR options for each question must have SIMILAR LENGTH (within 25% of each other in word count). Never make the correct option obviously longer or shorter than the distractors. Distractors must be plausible, of comparable specificity, and the same grammatical form as the correct answer.
-3. Each option must read as a complete answer to the stem - not "All of the above" or "None of the above".
+1. Use exactly FIVE options (A–E). The shared position algorithm will distribute correct answers evenly across the whole bank; do not force a repeating letter pattern.
+2. All five options must be comparable in word count, specificity and grammatical structure. Keep the correct option within roughly 35% of the median option word count; never make it the longest detailed explanation.
+3. Distractors must be clinically plausible and parallel in form to the correct answer. Each option must answer the stem directly; do not use "All of the above" or "None of the above".
 
 Return ONLY valid JSON array with schema:
 {"question":"...","options":["A","B","C","D"],"correct_answer":0,"explanation":"..."}`;
