@@ -2,7 +2,7 @@
 // The files are built from the notes, MCQs and essays by scripts/topics/build-topics.mjs and served from /topics/.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import { writeTopicPage, looksLikeBot } from "@/lib/topicWriter";
+import { writeTopicPage, topicWriteStatus, looksLikeBot } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 
 export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
@@ -283,27 +283,35 @@ export function useTopicPage(slug: string) {
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
         if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
-        if (res.status === "generating") { setPhase("writing"); await new Promise((r) => setTimeout(r, 4000)); continue; }
-        if (res.status === "busy") {
-          // A gateway timeout can be returned while the original generation is still
-          // completing and saving. Do not launch another paid generation request here.
-          // Poll the persisted page first; the original request may finish in the background.
+        if (res.status === "generating" || res.status === "busy") {
+          // Poll the Neon-backed publication status; never POST another generation request
+          // while the first writer may still be running.
           setPhase("writing");
-          let recovered: AiPage | null = null;
-          for (let poll = 0; poll < 36 && on; poll++) {
-            await new Promise((r) => setTimeout(r, 5000));
+          for (let poll = 0; poll < 30 && on; poll++) {
+            await new Promise((r) => setTimeout(r, 3000));
             if (!on) return;
-            recovered = await loadStoredPage(slug);
-            if (recovered) break;
+            const status = await topicWriteStatus(slug);
+            if (status.status === "published") {
+              setPage(status.page);
+              setPhase("ready");
+              setFresh(Boolean(t));
+              void loadTopicIndex(true);
+              return;
+            }
+            if (status.status === "rejected") {
+              setPhase(t ? "ready" : "rejected");
+              return;
+            }
+            if (status.status === "failed") break;
           }
           if (!on) return;
+          const recovered = await loadStoredPage(slug);
           if (recovered) {
             setPage(recovered);
             setPhase("ready");
             setFresh(Boolean(t));
-            return;
-          }
-          setPhase("busy");
+            void loadTopicIndex(true);
+          } else setPhase(t ? "ready" : "busy");
           return;
         }
         if (res.status === "limit") { setPhase("limit"); return; }
