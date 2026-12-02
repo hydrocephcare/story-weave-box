@@ -1,7 +1,7 @@
 import { maintenanceRequest } from "./maintenance-client.mjs";
 
 const mode = process.argv[2] === "flashcards" ? "flashcards" : "mcqs";
-const count = Math.max(1, Math.min(20, Number(process.env[mode === "mcqs" ? "NOTE_MCQ_COUNT" : "NOTE_FLASHCARD_COUNT"] || 4)));
+const count = Math.max(1, Math.min(4, Number(process.env[mode === "mcqs" ? "NOTE_MCQ_COUNT" : "NOTE_FLASHCARD_COUNT"] || 2)));
 const task = mode === "mcqs" ? "note-mcqs" : "note-flashcards";
 let completed = 0, failed = 0;
 for (let i = 0; i < count; i++) {
