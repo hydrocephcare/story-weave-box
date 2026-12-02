@@ -13,27 +13,27 @@ on:
       review:
         description: "How many legacy topic pages to regenerate and Groq-review (Gemini fallback)"
         required: false
-        default: "40"
+        default: "5"
       deep:
         description: "How many live topic pages to receive deep exam notes"
         required: false
-        default: "40"
+        default: "5"
       check:
         description: "How many library notes to cross-check"
         required: false
-        default: "40"
+        default: "10"
       mcqs:
         description: "How many note-based MCQ banks to generate"
         required: false
-        default: "4"
+        default: "2"
       flashcards:
         description: "How many note-based flashcard decks to generate"
         required: false
-        default: "4"
+        default: "2"
       year_units:
         description: "How many missing Year 5 and Year 6 unit guides to create"
         required: false
-        default: "4"
+        default: "2"
 permissions:
   contents: write
   id-token: write
@@ -74,7 +74,7 @@ jobs:
       - name: Generate, Groq-first independently review (Gemini fallback), and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
-        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event_name == 'push' && '4') || '50' }} --parallel=3
+        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event_name == 'push' && '4') || '50' }} --parallel=2
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
         continue-on-error: true
@@ -148,7 +148,7 @@ jobs:
         id: summaries
         continue-on-error: true
         timeout-minutes: 15
-        run: node scripts/summaries/fill.mjs 25 --parallel=2
+        run: node scripts/summaries/fill.mjs 10 --parallel=2
       - name: Save generated topic and review data
         if: always()
         run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml
