@@ -25,7 +25,7 @@ export function drawStatsCard(canvas: HTMLCanvasElement, s: StatsCardInput) {
   c.fillStyle = "#9fd2c9"; c.font = `400 30px ${sans}`; c.fillText(s.range, 80, 280);
 
   c.fillStyle = "#ffffff"; c.font = `700 190px ${serif}`; c.fillText(fmt(s.visitors), 74, 500);
-  c.fillStyle = "#cfe8e4"; c.font = `500 40px ${sans}`; c.fillText("people used the site", 80, 560);
+  c.fillStyle = "#cfe8e4"; c.font = `500 40px ${sans}`; c.fillText("browser identities recorded", 80, 560);
 
   const stat = (x: number, label: string, v: number) => {
     c.fillStyle = "#ffffff"; c.font = `700 72px ${serif}`; c.fillText(fmt(v), x, 700);
@@ -55,7 +55,7 @@ export function drawStatsCard(canvas: HTMLCanvasElement, s: StatsCardInput) {
   c.textAlign = "right"; c.fillText(label(days[days.length - 1]), x1, y0 + 46);
   c.textAlign = "left";
   c.fillStyle = "#cfe8e4"; c.font = `500 30px ${sans}`;
-  c.fillText(`${fmt(s.returning)} came back more than once`, 80, 1226);
+  c.fillText(`${fmt(s.returning)} were seen before this period`, 80, 1226);
 
   c.fillStyle = "#ffffff"; c.font = `700 40px ${sans}`; c.fillText("ompathstudy.com", 80, 1296);
   c.textAlign = "right"; c.fillStyle = "#9fd2c9"; c.font = `400 26px ${sans}`; c.fillText("Free medical notes, past papers and MCQs", W - 80, 1296); c.textAlign = "left";
