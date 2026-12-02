@@ -192,5 +192,423 @@
   "reviewedAt": "2026-11-16",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "For patients and students: Evaluating liver disease combines careful questioning about exposures like alcohol or traditional remedies with a physical exam checking for signs like yellow eyes or fluid in the belly. Clinically, this requires a systematic approach to identify chronic liver disease, portal hypertension, and decompensation.",
+    "b": [
+     "Ask about alcohol intake, sharing needles, blood transfusions, herbal or traditional medications, and schistosomiasis exposure in endemic rural water bodies.",
+     "Inquire about constitutional symptoms: fatigue, unintentional weight loss, pruritus, dark urine, and pale stools.",
+     "Screen for encephalopathy symptoms: daytime somnolence, confusion, inverted sleep cycle, and asterixis.",
+     "General inspection: look for jaundice, palmar erythema, spider angiomata on the upper trunk, leukonychia, and muscle wasting.",
+     "Abdominal inspection and palpation: assess for distension, caput medusae, umbilical displacement, and measure liver span or feel for a nodular edge.",
+     "Auscultation: listen for a hepatic bruit over vascular lesions or a friction rub over perihepatitis.",
+     "Elicit shifting dullness: percuss from the midline to the flank until dullness is heard, keep your finger there, have the patient roll to the opposite side, and wait 30 seconds; if the area becomes resonant, free peritoneal fluid is present.",
+     "Bedside limitations: a physical exam cannot reliably grade fibrosis severity, determine histological aetiology, or quantify exact portal pressure gradients without invasive measurements."
+    ],
+    "t": [
+     {
+      "a": "Asterixis (Flapping tremor)",
+      "b": "Asked with arms outstretched and wrists dorsiflexed; a positive test shows a brief, irregular loss of posture indicating hepatic encephalopathy."
+     },
+     {
+      "a": "Fluid thrill (Ascites tap)",
+      "b": "Tapping one flank while feeling the opposite flank with a blocking hand on the midline; a positive wave indicates a large volume of ascites."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "For patients and students: Blood tests measure proteins made by the liver and enzymes released when liver cells are injured. In low-resource settings where advanced imaging or viral panels may be absent, basic panels and targeted ultrasound guide critical management.",
+    "b": [
+     "Prothrombin time (PT) or INR measures synthetic function; a prolonged INR reflects failing hepatic synthesis of vitamin K-dependent clotting factors.",
+     "Serum albumin assesses synthetic function; hypoalbuminemia reflects chronic synthesis failure or protein-losing states.",
+     "Aminotransferases (ALT and AST) reflect hepatocellular injury; an AST to ALT ratio greater than 2:1 strongly suggests alcoholic liver disease.",
+     "Alkaline phosphatase (ALP) and gamma-glutamyl transferase (GGT) evaluate biliary tract integrity and cholestasis; GGT confirms the hepatic origin of an elevated ALP.",
+     "Bilirubin fractionation distinguishes unconjugated (hemolysis, Gilbert syndrome) from conjugated (cholestasis, biliary obstruction) hyperbilirubinemia.",
+     "Complete blood count checks for thrombocytopenia, a sensitive early indicator of hypersplenism secondary to portal hypertension.",
+     "When advanced diagnostics or viral serologies are unavailable, rely on clinical scoring models, low-cost ultrasound, and basic laboratory trends to manage complications."
+    ],
+    "t": [
+     {
+      "a": "Hepatocellular pattern",
+      "b": "Characterized by disproportionately elevated ALT and AST compared to ALP, indicating acute or chronic inflammation of liver parenchyma."
+     },
+     {
+      "a": "Cholestatic pattern",
+      "b": "Characterized by disproportionately elevated ALP and total bilirubin compared to aminotransferases, pointing toward biliary obstruction or intrahepatic cholestasis."
+     },
+     {
+      "a": "Gamma-glutamyl transferase (GGT)",
+      "b": "Used to confirm that an isolated elevation of alkaline phosphatase originates from the hepatobiliary system rather than bone or placenta."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "For patients and students: Staging liver disease helps doctors predict outcomes and decide whether a patient needs outpatient follow-up, medical therapy, or urgent referral. Systems like Child-Pugh and MELD quantify risk using clinical signs and routine blood tests.",
+    "b": [
+     "The Child-Pugh score grades cirrhosis severity using encephalopathy, ascites, bilirubin, albumin, and prothrombin time/INR into classes A, B, and C.",
+     "The MELD (Model for End-Stage Liver Disease) score uses serum bilirubin, creatinine, and INR to predict short-term mortality and prioritize patients for liver transplantation.",
+     "Amebic liver abscesses typically present with a single right-lobe lesion containing necrotic debris described as anchovy-paste pus, treated with tissue amebicides and drainage when indicated.",
+     "Non-alcoholic fatty liver disease (NAFLD) spectrum ranges from simple steatosis to non-alcoholic steatohepatitis (NASH), driven by metabolic syndrome, insulin resistance, and lipotoxicity.",
+     "In parenchymal liver disease, synthetic markers such as serum albumin and clotting factors decrease, reflecting the loss of functional hepatocyte mass.",
+     "In pure extrahepatic obstructive liver disease, synthetic tests like albumin and PT often remain initially normal while cholestatic enzymes and conjugated bilirubin rise."
+    ],
+    "t": [
+     {
+      "a": "Child-Pugh Class C",
+      "b": "Indicates decompensated end-stage liver disease with high short-term mortality, requiring evaluation for definitive care or palliative support."
+     },
+     {
+      "a": "MELD score utility",
+      "b": "Objectively calculates 90-day waitlist mortality in advanced liver disease to allocate scarce transplant organs fairly."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "For patients suffering from liver disease or hepatic abscesses in resource-constrained environments, structured management balances rapid resuscitation with targeted anti-microbial or anti-inflammatory therapy. Clinically, this requires stabilizing vitals, administering precise medical therapy, and avoiding hepatotoxic agents.",
+    "b": [
+     "First things first: Resuscitate unstable patients with intravenous crystalloids, secure airway and breathing, and correct profound coagulopathy using fresh frozen plasma or vitamin K where available.",
+     "Definitively treat amebic liver abscesses with nitroimidazoles followed by luminal agents to eliminate intestinal cysts, avoiding immediate invasive drainage unless rupture is imminent.",
+     "Manage ascites and fluid retention through strict sodium restriction and spironolactone combined with loop diuretics, monitoring renal function closely to prevent hepatorenal syndrome.",
+     "Avoid hepatotoxic drugs such as non-steroidal anti-inflammatory drugs and high-dose paracetamol, which precipitate acute liver failure or worsen underlying chronic damage.",
+     "Monitor treatment response via daily clinical exams, serial ultrasound for abscess reduction, and trending liver function tests alongside international normalized ratio.",
+     "Escalate or refer to a regional centre equipped with surgical or interventional radiology when an abscess fails medical therapy, shows signs of impending rupture, or develops complications."
+    ],
+    "t": [
+     {
+      "a": "Nitroimidazoles",
+      "b": "First-line antimicrobial for anaerobic and protozoal infections like amebic liver abscess."
+     },
+     {
+      "a": "Spironolactone",
+      "b": "Potassium-sparing diuretic used as first-line therapy for cirrhotic ascites."
+     },
+     {
+      "a": "Vitamin K",
+      "b": "Used to partially correct coagulopathy caused by synthetic liver failure or obstructive jaundice."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Medications used in hepatology carry significant adverse effect profiles due to altered hepatic metabolism and clearance. Clinicians must recognize these complications early to adjust therapies and prevent permanent organ damage.",
+    "b": [
+     "Diuretics can precipitate severe electrolyte imbalances and pre-renal azotemia; monitor serum urea, creatinine, and electrolytes daily during dose adjustments.",
+     "Beta-blockers used for portal hypertension reduction can cause severe hypotension or bradycardia; hold the drug if systolic blood pressure drops significantly or heart rate falls below baseline limits.",
+     "Lactulose used for hepatic encephalopathy causes significant diarrhea and cramping; titrate the dose to achieve two to three soft stools daily rather than inducing severe dehydration.",
+     "Antitubercular drugs frequently cause drug-induced liver injury; monitor for worsening jaundice and discontinue offending agents if serum transaminases spike markedly above baseline.",
+     "Opioids and sedatives can precipitate hepatic encephalopathy in cirrhotic patients by depressing central nervous system drive; avoid or use with extreme caution."
+    ],
+    "t": [
+     {
+      "a": "Lactulose",
+      "b": "Reduces ammonia absorption by acidifying the gut; adjust dose based on stool frequency."
+     },
+     {
+      "a": "Beta-blockers",
+      "b": "Lower portal pressure; monitor blood pressure and heart rate to avoid hypoperfusion."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Advanced liver disease frequently leads to life-threatening systemic complications that require immediate recognition and urgent escalation of care. Delaying intervention in acute deterioration significantly worsens patient survival.",
+    "b": [
+     "Spontaneous bacterial peritonitis presents with fever and abdominal pain in cirrhotic ascites; perform diagnostic paracentesis and start broad-spectrum antibiotics if ascites neutrophil count is elevated.",
+     "Variceal hemorrhage presents with hematemesis or melena; resuscitate, correct clotting factors, and apply vasoactive drugs before urgent endoscopic band ligation.",
+     "Hepatic encephalopathy requires immediate identification of precipitating factors such as infection or gastrointestinal bleeding, alongside lactulose administration.",
+     "Hepatorenal syndrome involves functional renal failure in advanced cirrhosis; expand intravascular volume cautiously and discontinue all nephrotoxic agents and diuretics.",
+     "Escalate care to an intensive care unit or surgical center immediately upon detecting clinical deterioration, refractory shock, signs of peritoneal rupture, or failure of medical stabilization."
+    ],
+    "t": [
+     {
+      "a": "Diagnostic Paracentesis",
+      "b": "Essential procedure to rule out spontaneous bacterial peritonitis in ascites."
+     },
+     {
+      "a": "Endoscopic Ligation",
+      "b": "Definitive intervention for bleeding esophageal varices."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Coexisting systemic conditions, infectious diseases, and metabolic disorders modify the clinical presentation, investigation interpretation, and therapeutic response of liver pathologies, especially in tropical environments.",
+    "b": [
+     "HIV coinfection accelerates the fibrosis progression of chronic viral hepatitis B and C, requiring early consideration of antiretroviral therapy integration.",
+     "Tuberculosis can involve the liver as part of miliary dissemination, mimicking granulomatous hepatitis or presenting with elevated alkaline phosphatase out of proportion to transaminases.",
+     "Malnutrition and protein-deficiency states confound physical examination findings, altering muscle mass, masking true degrees of sarcopenia, and impairing drug metabolism.",
+     "Pregnancy alters physiological liver parameters, with normal transaminases but elevated alkaline phosphatase due to placental isoenzymes; pathologic conditions like pre-eclampsia mimic acute liver injury.",
+     "Concomitant alcohol use accelerates fibrogenesis and synergistically worsens metabolic dysfunction-associated steatotic liver disease and viral hepatitis outcomes."
+    ],
+    "t": [
+     {
+      "a": "HIV Coinfection",
+      "b": "Accelerates liver fibrosis; requires coordinated antiretroviral and hepatotoxic drug management."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Alters baseline lab values; severe syndromes require prompt delivery to save maternal and fetal life."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Vulnerable populations present unique physiological and pharmacological challenges that demand tailored approaches to diagnosis, dosing, and supportive care in both general and low-resource settings.",
+    "b": [
+     "Children exhibit different etiologies for jaundice and hepatomegaly, including biliary atresia, congenital metabolic disorders, and severe malaria-associated hepatopathy.",
+     "The elderly experience altered drug pharmacokinetics due to reduced baseline hepatic blood flow and decreased clearance capacity, necessitating conservative dosing strategies.",
+     "Pregnant patients presenting with severe right upper quadrant pain and jaundice must be evaluated urgently for acute fatty liver of pregnancy or HELLP syndrome.",
+     "Patients in low-resource settings rely heavily on clinical examination, bedside ultrasound, and affordable laboratory testing like complete blood counts and basic chemistry panels.",
+     "Individuals with chronic hepatitis in rural areas face barriers to long-term monitoring; community-based health worker education supports adherence and early complication detection."
+    ],
+    "t": [
+     {
+      "a": "Elderly Patients",
+      "b": "Reduced hepatic reserve requires cautious drug initiation and close clinical monitoring."
+     },
+     {
+      "a": "Resource-Limited Settings",
+      "b": "Prioritize clinical signs, portable ultrasound, and syndromic management when advanced imaging is unavailable."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "Liver mass is approximately 60 percent right lobe and 40 percent left lobe.",
+   "Dual blood supply comprises 75 to 80 percent portal vein and 20 to 25 percent hepatic artery.",
+   "Normal adult liver weight is 1.2 to 1.5 kilograms, which can enlarge up to 2 kilograms in hepatomegaly.",
+   "Child-Pugh score integrates five variables: total bilirubin, serum albumin, prothrombin time or INR, ascites, and hepatic encephalopathy.",
+   "Albumin synthesis occurs exclusively in the hepatocytes, possessing a half-life of roughly 20 days.",
+   "Gamma-glutamyl transferase is a sensitive microsomal enzyme elevated in biliary obstruction and alcohol ingestion.",
+   "Leukonychia (white nail discoloration) reflects hypoalbuminemia in chronic liver disease.",
+   "Couinaud classification divides the liver into 8 functionally independent segments based on vascular inflow and biliary drainage."
+  ],
+  "mnemonics": [
+   {
+    "n": "VAPE",
+    "t": "Child-Pugh score components: Vitamin K (PT/INR), Ascites, Protein (Albumin), Encephalopathy."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A traveller has a single right-lobe liver abscess with \"anchovy-paste\" pus. Treatment?",
+    "a": "This is an amoebic liver abscess caused by Entamoeba histolytica. Treatment requires tissue-acting amoebicides such as metronidazole, followed by a luminal agent to clear intestinal cysts.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "The most correct statement regarding the Child-Pugh score for liver disease is that",
+    "a": "It stratifies chronic liver disease severity and prognosis using clinical variables (ascites, encephalopathy) and laboratory markers (bilirubin, albumin, INR) into classes A, B, and C.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "In parenchymal liver disease, which one of the following tests of liver function likely will be decreased from normal?",
+    "a": "Serum albumin will be decreased because damaged hepatocytes fail to synthesize adequate protein.",
+    "past": true
+   },
+   {
+    "q": "In obstructive liver disease, which one of the following tests of liver function likely remains normal?",
+    "a": "Serum albumin or prothrombin time typically remains normal in acute extrahepatic obstruction because synthetic function is initially preserved.",
+    "past": true
+   },
+   {
+    "q": "Identify the odd one out concerning liver cirrhosis:",
+    "a": "Hepatocellular carcinoma markers like decreased alpha-fetoprotein; the odd one is incorrect because alpha-fetoprotein is elevated, not decreased.",
+    "past": true
+   },
+   {
+    "q": "All the following factors are known to modulate the evolution of non alcoholic fatty liver disease EXCEPT one:",
+    "a": "Dietary fiber intake is protective, whereas specific genetic polymorphisms, insulin resistance, and visceral adiposity promote progression.",
+    "past": true
+   },
+   {
+    "q": "The following statements are true of liver function tests. Which one is NOT?",
+    "a": "Transaminases (ALT and AST) measure functional synthetic capacity; this is false because they measure hepatocellular injury, not synthetic function.",
+    "past": true
+   },
+   {
+    "q": "One of the following statements is true of liver disease.",
+    "a": "Prolonged prothrombin time unresponsive to parenteral vitamin K indicates severe hepatocellular synthetic failure.",
+    "past": true
+   },
+   {
+    "q": "Discuss the pharmacological classes used in gastrointestinal and liver disease, detailing their mechanisms, clinical applications, and important adverse effects or precautions.",
+    "a": "Classes include diuretics for ascites, non-selective beta-blockers for portal hypertension, and lactulose for hepatic encephalopathy. Adverse effects include electrolyte imbalance and hypotension.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "List and briefly explain five major functions of the liver.",
+    "a": "1. Synthesis of plasma proteins (albumin, clotting factors). 2. Metabolism and detoxification of endogenous and exogenous toxins. 3. Bile production and excretion for lipid digestion. 4. Storage of glycogen, vitamins, and minerals. 5. Immunological filtering via Kupffer cells.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Outline the key biochemical differences between a hepatocellular and a cholestatic pattern of liver injury based on LFTs.",
+    "a": "Hepatocellular injury shows a disproportionate elevation of transaminases (ALT/AST) relative to alkaline phosphatase. Cholestatic injury shows a disproportionate elevation of alkaline phosphatase and GGT relative to transaminases.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Explain the utility of Gamma-glutamyl transferase (GGT) in the interpretation of Liver Function Tests (LFTs).",
+    "a": "GGT confirms the hepatic origin of an isolated elevation in alkaline phosphatase, as GGT is elevated in biliary disease and alcohol induction but remains normal in bone disorders.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What is the physiological consequence of portal hypertension on the systemic circulation?",
+    "a": "Increased resistance to portal flow causes splanchnic vasodilation, effective arterial underfilling, and activation of the renin-angiotensin-aldosterone system leading to sodium and water retention."
+   },
+   {
+    "q": "How do you clinically differentiate between spider telangiectasias and simple vascular nevi?",
+    "a": "Spider telangiectasias have a central arteriole with radiating small vessels that blanch when pressure is applied to the central hub."
+   },
+   {
+    "q": "Why is INR preferred over prothrombin time in clinical scoring systems?",
+    "a": "INR standardizes prothrombin time results across different laboratories by accounting for the International Sensitivity Index of the specific thromboplastin reagent used."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A traveller returning from a rural endemic area presents with fever, right upper quadrant pain, and a solitary liver lesion containing thick brownish-red fluid resembling anchovy paste. What is the definitive management?",
+    "o": [
+     "Praziquantel and supportive care",
+     "Immediate open surgical resection",
+     "Diagnostic percutaneous drainage alone without antibiotics",
+     "Metronidazole followed by a luminal amoebicide"
+    ],
+    "a": 3,
+    "e": "Amoebic liver abscess responds primarily to tissue amoebicides like metronidazole followed by a luminal agent.",
+    "past": true
+   },
+   {
+    "q": "Which of the following scoring systems is most commonly used to assess the prognosis and surgical risk of patients with cirrhosis?",
+    "o": [
+     "Child-Pugh score",
+     "APRI score",
+     "Glasgow Coma Scale",
+     "MELD-Na score"
+    ],
+    "a": 0,
+    "e": "The Child-Pugh score is the classic grading system utilizing clinical and biochemical parameters to stage cirrhosis.",
+    "past": true
+   },
+   {
+    "q": "In a patient with obstructive jaundice due to a choledochal stone, which biochemical parameter is characteristically elevated out of proportion to transaminases?",
+    "o": [
+     "Alanine aminotransferase",
+     "Alkaline phosphatase",
+     "Serum albumin",
+     "Blood urea nitrogen"
+    ],
+    "a": 1,
+    "e": "Alkaline phosphatase and GGT are markers of biliary tract obstruction and are markedly elevated in cholestasis.",
+    "past": true
+   },
+   {
+    "q": "Which laboratory test assesses the liver's synthetic capacity and is most useful in determining acute hepatic failure severity?",
+    "o": [
+     "Serum GGT",
+     "Serum ALT",
+     "Prothrombin time / INR",
+     "Total bilirubin"
+    ],
+    "a": 2,
+    "e": "Prothrombin time measures coagulation factors synthesized by the liver, reflecting real-time synthetic function.",
+    "past": true
+   },
+   {
+    "q": "What is the primary mechanism of action of lactulose in the management of hepatic encephalopathy?",
+    "o": [
+     "Increasing systemic blood pressure to improve renal clearance",
+     "Direct inhibition of urease-producing gut bacteria",
+     "Blocking GABA receptors in the central nervous system",
+     "Acidifying the colonic lumen to trap ammonia as ammonium ions"
+    ],
+    "a": 3,
+    "e": "Lactulose is metabolized by colonic bacteria into organic acids, lowering pH and converting neurotoxic ammonia to non-absorbable ammonium."
+   },
+   {
+    "q": "Which anatomical structure separates the left anatomical lobe from the caudate and quadrate lobes on the visceral liver surface?",
+    "o": [
+     "Falciform ligament",
+     "Porta hepatis",
+     "Coronary ligament",
+     "Ligamentum venosum"
+    ],
+    "a": 1,
+    "e": "The porta hepatis serves as the central transverse fissure on the visceral surface bounding the caudate and quadrate lobes."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 45-year-old male with a long-term history of heavy alcohol intake presents with abdominal distension, yellowish discoloration of the eyes, and confusion over the past two days. Examination reveals jaundice, leuconychia, bilateral parotid enlargement, shifting dullness, and asterixis.",
+    "qs": [
+     {
+      "q": "What clinical syndrome has this patient developed?",
+      "a": "Decompensated liver cirrhosis complicated by hepatic encephalopathy and ascites."
+     },
+     {
+      "q": "Why is lactulose indicated in this management?",
+      "a": "It lowers colonic pH, converting neurotoxic ammonia into unabsorbable ammonium ions for excretion."
+     },
+     {
+      "q": "What nail finding points to chronic liver disease?",
+      "a": "Leukonychia, reflecting hypoalbuminemia and altered nail bed vascularity."
+     }
+    ]
+   },
+   {
+    "v": "A 32-year-old female presents with acute right upper quadrant pain, high fever, and rigors. She has tender hepatomegaly. Ultrasound reveals a 6 cm solitary hypoechoic cavity in the right hepatic lobe. A diagnostic aspiration yields thick brownish pus.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Amoebic liver abscess."
+     },
+     {
+      "q": "What is the primary medical treatment?",
+      "a": "Tissue amoebicide therapy using metronidazole."
+     },
+     {
+      "q": "What is the classic description of the aspirated pus?",
+      "a": "Anchovy-paste pus."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Spelling leukonychia as leuconychia in examinations.",
+   "Confusing the hepatocellular pattern (high transaminases) with the cholestatic pattern (high alkaline phosphatase).",
+   "Stating that ALT measures synthetic function instead of hepatocellular injury.",
+   "Forgetting that prothrombin time measures clotting factors and reflects synthetic capacity.",
+   "Confusing the anatomical lobes with Couinaud functional segments.",
+   "Assuming serum albumin drops immediately in acute liver injury, ignoring its 20-day half-life."
+  ],
+  "exam": [
+   "A traveller has a single right-lobe liver abscess with \"anchovy-paste\" pus. Treatment? — This is an amoebic liver abscess caused by Entamoeba histolytica. Treatment requires tissue-acting amoebicides such as metronidazole, followed by a luminal agent to clear intestinal cysts.",
+   "The most correct statement regarding the Child-Pugh score for liver disease is that — It stratifies chronic liver disease severity and prognosis using clinical variables (ascites, encephalopathy) and laboratory markers (bilirubin, albumin, INR) into classes A, B, and C.",
+   "In parenchymal liver disease, which one of the following tests of liver function likely will be decreased from normal? — Serum albumin will be decreased because damaged hepatocytes fail to synthesize adequate protein.",
+   "In obstructive liver disease, which one of the following tests of liver function likely remains normal? — Serum albumin or prothrombin time typically remains normal in acute extrahepatic obstruction because synthetic function is initially preserved.",
+   "Identify the odd one out concerning liver cirrhosis: — Hepatocellular carcinoma markers like decreased alpha-fetoprotein; the odd one is incorrect because alpha-fetoprotein is elevated, not decreased.",
+   "All the following factors are known to modulate the evolution of non alcoholic fatty liver disease EXCEPT one: — Dietary fiber intake is protective, whereas specific genetic polymorphisms, insulin resistance, and visceral adiposity promote progression.",
+   "The following statements are true of liver function tests. Which one is NOT? — Transaminases (ALT and AST) measure functional synthetic capacity; this is false because they measure hepatocellular injury, not synthetic function.",
+   "One of the following statements is true of liver disease. — Prolonged prothrombin time unresponsive to parenteral vitamin K indicates severe hepatocellular synthetic failure.",
+   "Discuss the pharmacological classes used in gastrointestinal and liver disease, detailing their mechanisms, clinical applications, and important adverse effects or precautions. — Classes include diuretics for ascites, non-selective beta-blockers for portal hypertension, and lactulose for hepatic encephalopathy. Adverse effects include electrolyte imbalance and hypotension.",
+   "List and briefly explain five major functions of the liver. — 1. Synthesis of plasma proteins (albumin, clotting factors). 2. Metabolism and detoxification of endogenous and exogenous toxins. 3. Bile production and excretion for lipid digestion. 4. Storage of glycogen, vitamins, and minerals. 5. Immunological filtering via Kupffer cells.",
+   "Outline the key biochemical differences between a hepatocellular and a cholestatic pattern of liver injury based on LFTs. — Hepatocellular injury shows a disproportionate elevation of transaminases (ALT/AST) relative to alkaline phosphatase. Cholestatic injury shows a disproportionate elevation of alkaline phosphatase and GGT relative to transaminases.",
+   "Explain the utility of Gamma-glutamyl transferase (GGT) in the interpretation of Liver Function Tests (LFTs). — GGT confirms the hepatic origin of an isolated elevation in alkaline phosphatase, as GGT is elevated in biliary disease and alcohol induction but remains normal in bone disorders.",
+   "What is the physiological consequence of portal hypertension on the systemic circulation? — Increased resistance to portal flow causes splanchnic vasodilation, effective arterial underfilling, and activation of the renin-angiotensin-aldosterone system leading to sodium and water retention.",
+   "How do you clinically differentiate between spider telangiectasias and simple vascular nevi? — Spider telangiectasias have a central arteriole with radiating small vessels that blanch when pressure is applied to the central hub."
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "generatedAt": "2026-12-02",
+  "checked": "2026-12-02"
+ }
 }
