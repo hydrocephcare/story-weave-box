@@ -896,7 +896,8 @@ export default function TopicPage() {
 
 /** While a topic page cannot be built, the notes on this site that are about the same thing, so the reader is never left with an error alone. */
 function NotesAbout({ name }: { name: string }) {
-  const [rows, setRows] = useState<{ id: string; title: string; slug: string | null; category: string }[] | null>(null);\n  const [selected, setSelected] = useState<{ id: string; title: string; slug: string | null; category: string } | null>(null);
+  const [rows, setRows] = useState<{ id: string; title: string; slug: string | null; category: string }[] | null>(null);
+  const [selected, setSelected] = useState<{ id: string; title: string; slug: string | null; category: string } | null>(null);
   useEffect(() => {
     let on = true;
     const words = name.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3).slice(0, 3);
