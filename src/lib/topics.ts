@@ -136,6 +136,10 @@ export async function loadTopic(slug: string): Promise<Topic | null> {
 /** Find an already-published article when no dedicated topic page exists, so Topics AI never duplicates a normal site article. */
 export async function findPublishedTopicArticle(input: string): Promise<{ id: string; title: string; slug: string | null } | null> {
   const words = input.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((word) => word.length >= 3).slice(0, 4);
+  if (words.length > 2) {
+    const initials = words.slice(0, -1).map((word) => word[0]).join("");
+    if (words[words.length - 1] === initials) words.pop();
+  }
   if (!words.length) return null;
   try {
     const filter = words.map((word) => `title.ilike.%${word}%`).join(",");
@@ -158,7 +162,7 @@ export async function findPublishedTopicArticle(input: string): Promise<{ id: st
         const score = title === query ? 1 : title.startsWith(query) ? 0.98 : overlap;
         return { row, score };
       })
-      .filter((item: any) => item.score >= 0.75)
+      .filter((item: any) => item.score >= 0.85)
       .sort((a: any, b: any) => b.score - a.score || a.row.title.length - b.row.title.length);
     const match = ranked[0]?.row;
     return match ? { id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : null } : null;
