@@ -17,7 +17,7 @@ export async function maintenanceRequest(task, fields = {}) {
   const timeout = task === "deep-topic" || task === "deep-static" || task === "year-unit-note" ? 260000 : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000 : 58000;
   const retryable = new Set([408, 425, 429, 500, 502, 503, 504]);
   let lastError;
-  const maxAttempts = task === "generate-publish" ? 1 : 2;
+  const maxAttempts = task === "generate-publish" ? 1 : (task === "note-mcqs" || task === "note-flashcards" ? 3 : 2);
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
       // Refresh the short-lived OIDC identity on each retry.
@@ -30,7 +30,8 @@ export async function maintenanceRequest(task, fields = {}) {
       });
       const result = await response.json().catch(() => ({}));
       if (response.ok) return result;
-      lastError = new Error(result.error || `Topic maintenance API returned HTTP ${response.status}`);
+      const detail = result.detail ? `: ${String(result.detail).slice(0, 180)}` : "";
+      lastError = new Error((result.error || `Topic maintenance API returned HTTP ${response.status}`) + detail);
       if (!retryable.has(response.status) || attempt === maxAttempts - 1) throw lastError;
       console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}`);
     } catch (error) {
