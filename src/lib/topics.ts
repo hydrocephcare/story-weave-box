@@ -302,12 +302,13 @@ export function useTopicPage(slug: string) {
       setTopic(t);
       const stored = await loadStoredPage(slug);
       if (!on) return;
-      if (!t && !stored) {
+      const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
+      // If there is no dedicated topic material, route to an existing published article instead of generating a duplicate.
+      if (!stored && !hasLibraryMaterial) {
         const article = await findPublishedTopicArticle(deslug(slug));
         if (!on) return;
-        if (article) { setRedirectTo(`/blog/${article.slug || slugFromName(article.title)}`); return; }
+        if (article) { setRedirectTo("/blog/" + (article.slug || slugFromName(article.title))); return; }
       }
-      const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
       const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
       const storedHasPreferredStructure = Boolean(stored?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
       const builtPageHasPreferredStructure = Boolean(t?.ai?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
