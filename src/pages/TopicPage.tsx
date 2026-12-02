@@ -1,4 +1,5 @@
 import { isJunkTopic, topicTitle } from "@/lib/topicMeta";
+import "@/styles/topic-editorial.css";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useReadLog } from "@/lib/readLog";
 import SaveTopicButton from "@/components/SaveTopicButton";
@@ -37,9 +38,9 @@ const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replac
 /** One section of the article: a large serif heading and text that flows. No boxes, no rules, no colour bars: space and type do the work. */
 function Section({ id, title, children, first, deep }: { id: string; title: string; children: ReactNode; first?: boolean; deep?: boolean }) {
   return (
-    <section id={id} data-deep={deep ? "1" : undefined} className={cn("scroll-mt-28", first ? "pt-1" : "mt-14 sm:mt-20")}>
-      <h2 className="font-serif text-[1.85rem] font-bold leading-[1.15] tracking-tight text-foreground sm:text-[2.35rem]">{title}</h2>
-      <div className="flow mt-5 max-w-[68ch] space-y-4 text-[17px] leading-[1.75] text-foreground/80 sm:space-y-5 sm:text-[19px] sm:leading-[1.8] [&_strong]:font-semibold [&_strong]:text-foreground">{children}</div>
+    <section id={id} data-deep={deep ? "1" : undefined} className={cn("topic-section scroll-mt-28", first ? "pt-1" : "mt-14 sm:mt-20")}>
+      <div className="topic-section-heading"><span className="topic-section-mark" aria-hidden /><h2>{title}</h2></div>
+      <div className="topic-prose flow mt-5 max-w-[70ch] space-y-4 text-[16px] leading-[1.78] text-foreground/85 sm:space-y-5 sm:text-[18px] sm:leading-[1.82] [&_strong]:font-semibold [&_strong]:text-foreground">{children}</div>
     </section>
   );
 }
@@ -88,7 +89,7 @@ function Paras({ text, self = "" }: { text: string; self?: string }) {
 
 function Bullets({ items, self = "" }: { items: string[]; self?: string }) {
   return (
-    <ul className="my-2 list-disc space-y-3 pl-6 marker:text-primary">
+    <ul className="topic-bullets my-3 list-disc space-y-2.5 pl-6 marker:text-primary">
       {items.map((b, i) => (
         <li key={i} className="pl-1.5 leading-relaxed"><Linked text={b} self={self} /></li>
       ))}
@@ -98,7 +99,7 @@ function Bullets({ items, self = "" }: { items: string[]; self?: string }) {
 
 function TestTable({ rows }: { rows: { a: string; b: string }[] }) {
   return (
-    <dl className="space-y-5">
+    <dl className="topic-facts space-y-4">
       {rows.map((r, i) => (
         <div key={i}><dt className="font-semibold text-foreground">{r.a}</dt><dd className="mt-1 text-foreground/80">{r.b}</dd></div>
       ))}
@@ -596,19 +597,19 @@ export default function TopicPage() {
         {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
       </Helmet>
 
-      <header className="relative isolate overflow-hidden border-b border-border/60">
+      <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
         <HeroAurora about={subject || name} />
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-12 pt-8 sm:pb-16 sm:pt-12 md:grid-cols-[minmax(0,1fr)_21rem]">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 pb-10 pt-7 sm:gap-12 sm:pb-14 sm:pt-10 md:grid-cols-[minmax(0,1fr)_22rem] lg:px-8">
           <div className="min-w-0">
-            <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-sm text-muted-foreground"><button type="button" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/topics"))} className="mr-2 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-bold text-foreground/80 hover:border-primary/60"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Back</button><Link to="/topics" className="hover:text-primary hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5" /><span>{style.label}</span></nav>
+            <nav aria-label="Breadcrumb" className="topic-breadcrumb flex items-center gap-1.5 text-sm text-muted-foreground"><button type="button" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/topics"))} className="mr-2 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-bold text-foreground/80 hover:border-primary/60"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Back</button><Link to="/topics" className="hover:text-primary hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5" /><span>{style.label}</span></nav>
             <h1 className={cn("mt-5 font-serif font-bold leading-[1.05] tracking-tight text-foreground [overflow-wrap:anywhere]", Math.max(...name.split(/\s+/).map((w) => w.length)) > 12 ? "text-[2.15rem] sm:text-6xl lg:text-7xl" : "text-5xl sm:text-6xl lg:text-7xl")}>{name}</h1>
             {aka.length > 0 && <p className="mt-3 text-lg text-muted-foreground">Also called {aka.join(", ")}</p>}
             {(page as any)?.aiReview?.status === "passed" && <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-3 py-1.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300">AI cross-checked by Gemini · not clinician-reviewed</p>}
             {summary ? <p className="mt-6 max-w-2xl text-xl leading-[1.65] text-foreground/85 sm:text-[1.4rem] sm:leading-[1.65]">{summary}</p> : writing ? <div className="mt-6 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-foreground/10" /><div className="h-5 w-11/12 animate-pulse rounded bg-foreground/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-foreground/10" /></div> : null}
             <OutlineLine title={name} className="mt-5 max-w-2xl" />
-            {(summary || aiSections.length > 0) && <StudyTools className="mt-6 max-w-2xl" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((s) => [s.h, s.p, ...(s.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
-            <div className="mt-7 flex flex-wrap gap-2.5 sm:gap-3">
-              {topic && topic.qs.length > 0 && <a href="#practice" className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-[15px] font-bold transition active:scale-[.97] bg-primary text-primary-foreground shadow-md shadow-primary/25 hover:brightness-110"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
+            {(summary || aiSections.length > 0) && <div className="topic-tools mt-6 max-w-2xl"><p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">Study tools</p><StudyTools className="max-w-2xl" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((s) => [s.h, s.p, ...(s.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} /></div>}
+            <div className="topic-actions mt-6 flex flex-wrap gap-2 sm:gap-2.5">
+              {topic && topic.qs.length > 0 && <a href="#practice" className="inline-flex h-10 items-center gap-2 rounded-full px-4 text-[14px] font-bold transition active:scale-[.97] bg-primary text-primary-foreground shadow-md shadow-primary/25 hover:brightness-110"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
               <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-[15px] font-bold transition active:scale-[.97] border border-primary/40 bg-primary/10 text-foreground hover:bg-primary/15"><Sparkles className="h-4 w-4 text-primary" aria-hidden /> Ask Ompath AI</button>
               {manage && <a href={`#${anchor(manage.h)}`} className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-[15px] font-bold transition active:scale-[.97] border border-border/70 bg-background/85 hover:border-primary/60 hover:bg-background"><Stethoscope className="h-4 w-4" aria-hidden /> Management</a>}
               <button type="button" onClick={async () => {
@@ -621,9 +622,9 @@ export default function TopicPage() {
             </div>
           </div>
           {media?.hero && (
-            <figure className="-mt-2 md:mt-0 md:justify-self-end">
-              <button type="button" onClick={() => setHeroZoom(true)} aria-label={`Enlarge the picture of ${name}`} className="block w-full overflow-hidden rounded-2xl bg-white p-2 shadow-md ring-1 ring-black/5 md:rounded-3xl md:p-3">
-                <img src={media.hero.u} alt={name} loading="eager" decoding="async" className="mx-auto h-44 w-full rounded-xl bg-white object-contain sm:h-52 md:aspect-[4/3] md:h-auto" />
+            <figure className="topic-hero-figure -mt-2 md:mt-0 md:justify-self-end">
+              <button type="button" onClick={() => setHeroZoom(true)} aria-label={`Enlarge the picture of ${name}`} className="topic-hero-image block w-full overflow-hidden rounded-2xl bg-white p-2 shadow-md ring-1 ring-black/5 md:rounded-3xl md:p-3">
+                <img src={media.hero.u} alt={name} loading="eager" decoding="async" className="mx-auto aspect-[4/3] h-auto max-h-72 w-full rounded-xl bg-white object-contain sm:max-h-80 md:max-h-[22rem]" />
               </button>
               <figcaption className="mt-2 text-right text-[10px] text-muted-foreground"><a href={media.hero.page} target="_blank" rel="noreferrer" className="hover:underline">{media.hero.credit} · {media.hero.licence}</a></figcaption>
               <Dialog open={heroZoom} onOpenChange={setHeroZoom}>
@@ -639,7 +640,7 @@ export default function TopicPage() {
         </div>
       </header>
 
-      <div data-ad-anchor className="mx-auto grid max-w-6xl gap-12 px-5 pt-10 lg:grid-cols-[13.5rem_minmax(0,52rem)]">
+      <div data-ad-anchor className="topic-layout mx-auto grid max-w-7xl gap-8 px-5 pt-8 sm:gap-10 sm:pt-10 lg:grid-cols-[13rem_minmax(0,1fr)] lg:px-8">
         <SideAds title={name} />
         <TopicRail toc={toc} />
 
@@ -653,7 +654,7 @@ export default function TopicPage() {
             </div>
           )}
 
-          <div className="mt-8 space-y-4">
+          <div className="topic-content-start mt-6 space-y-4">
             {writing && <Writing name={name} />}
             {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !intro.length && (
               <div className="py-6">
@@ -691,11 +692,11 @@ export default function TopicPage() {
                   {s.b && s.b.length > 0 && <Bullets items={s.b} self={slug} />}
                 </Section>
                 {media?.more[i] && (
-                  <figure className="my-7 overflow-hidden rounded-2xl border border-border bg-card">
+                  <figure className="topic-figure my-8 overflow-hidden rounded-2xl border border-border bg-card">
                     <a href={media.more[i].page} target="_blank" rel="noreferrer" className="block w-full bg-white p-2">
-                      <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="mx-auto max-h-[28rem] w-full object-contain" />
+                      <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="topic-figure-image mx-auto max-h-[30rem] w-full object-contain" />
                     </a>
-                    <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-3 py-2 text-xs text-muted-foreground">
+                    <figcaption className="topic-figure-caption flex flex-wrap items-center justify-between gap-2 border-t border-border px-4 py-3 text-xs text-muted-foreground">
                       <span>{media.more[i].title}</span>
                       <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
                     </figcaption>
@@ -720,7 +721,7 @@ export default function TopicPage() {
                 </Section>
                 {media?.more[i] && (
                   <figure className="my-7 overflow-hidden rounded-2xl border border-border bg-card">
-                    <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="mx-auto max-h-[28rem] w-full bg-white object-contain p-2" />
+                    <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="topic-figure-image mx-auto max-h-[30rem] w-full bg-white object-contain p-2" />
                     <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-3 py-2 text-xs text-muted-foreground">
                       <span>{media.more[i].title}</span>
                       <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
