@@ -158,6 +158,8 @@ export async function topicWriteStatus(slug: string): Promise<WriteResult> {
     }
     if (result?.status === "generating" || response.status === 202) return { status: "generating" };
     if (result?.status === "rejected") return { status: "rejected" };
+    if (result?.status === "failed") return { status: "failed" };
+    if (result?.status === "missing" || response.status === 404) return { status: "generating" };
     if (result?.status === "busy" || response.status === 503) return { status: "busy" };
     return { status: "failed" };
   } catch {
