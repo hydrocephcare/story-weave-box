@@ -4,7 +4,8 @@ import { matchTopicIndex } from "@/lib/topicSearchMatch";
 const topics = [
   { s: "rheumatoid-arthritis", n: "Rheumatoid Arthritis", a: ["RA"], ai: 1, d: 2 },
   { s: "rheumatic-heart-disease", n: "Rheumatic Heart Disease", a: [], ai: 1, d: 3 },
-  { s: "hypertension", n: "Hypertension", a: ["HTN", "High blood pressure"], ai: 1, d: 4 },\n  { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: [], ai: 1, d: 12 },
+  { s: "hypertension", n: "Hypertension", a: ["HTN", "High blood pressure"], ai: 1, d: 4 },
+  { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: [], ai: 1, d: 12 },
 ];
 
 describe("medical topic search matching", () => {
