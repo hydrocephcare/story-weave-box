@@ -22,6 +22,10 @@ function distance(a: string, b: string): number {
   return row[b.length];
 }
 
+function acronym(label: string): string {
+  return label.split(" ").filter((word) => word.length > 0).map((word) => word[0]).join("");
+}
+
 function tokenScore(query: string, candidate: string): number {
   if (query === candidate) return 1;
   if (query.length < 5 || candidate.length < 5) return 0;
