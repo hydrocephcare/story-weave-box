@@ -133,6 +133,40 @@ export async function loadTopic(slug: string): Promise<Topic | null> {
   try { return await getJson<Topic>(`/topics/${encodeURIComponent(slug)}.json`); } catch { return null; }
 }
 
+/** Find an already-published article when no dedicated topic page exists, so Topics AI never duplicates a normal site article. */
+export async function findPublishedTopicArticle(input: string): Promise<{ id: string; title: string; slug: string | null } | null> {
+  const words = input.toLowerCase().replace(/[^a-z0-9\\s]/g, " ").split(/\\s+/).filter((word) => word.length >= 3).slice(0, 4);
+  if (!words.length) return null;
+  try {
+    const filter = words.map((word) => `title.ilike.%${word}%`).join(",");
+    const { data, error } = await (supabase as any).from("articles")
+      .select("id,title,slug")
+      .eq("published", true)
+      .is("deleted_at", null)
+      .eq("password_protected", false)
+      .or("scheduled_at.is.null,scheduled_at.lte." + new Date().toISOString())
+      .or(filter)
+      .limit(40);
+    if (error || !Array.isArray(data)) return null;
+    const normalized = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const query = normalized(input);
+    const ranked = data
+      .filter((row: any) => row?.id && row?.title && !/mcq|question bank|past paper|exam paper|quiz bank/i.test(row.title))
+      .map((row: any) => {
+        const title = normalized(row.title);
+        const overlap = words.filter((word) => title.split(" ").includes(word)).length / words.length;
+        const score = title === query ? 1 : title.startsWith(query) ? 0.98 : overlap;
+        return { row, score };
+      })
+      .filter((item: any) => item.score >= 0.75)
+      .sort((a: any, b: any) => b.score - a.score || a.row.title.length - b.row.title.length);
+    const match = ranked[0]?.row;
+    return match ? { id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : null } : null;
+  } catch {
+    return null;
+  }
+}
+
 export function useTopicIndex(): TopicIndexItem[] | null {
   const [items, setItems] = useState<TopicIndexItem[] | null>(null);
   useEffect(() => { let on = true; void loadTopicIndex().then((i) => on && setItems(i)); return () => { on = false; }; }, []);
@@ -266,6 +300,11 @@ export function useTopicPage(slug: string) {
       setTopic(t);
       const stored = await loadStoredPage(slug);
       if (!on) return;
+      if (!t && !stored) {
+        const article = await findPublishedTopicArticle(deslug(slug));
+        if (!on) return;
+        if (article) { setRedirectTo(`/blog/${article.slug || slugFromName(article.title)}`); return; }
+      }
       const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
       const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
       const storedHasPreferredStructure = Boolean(stored?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
