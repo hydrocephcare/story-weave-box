@@ -31,8 +31,8 @@ export function drawStatsCard(canvas: HTMLCanvasElement, s: StatsCardInput) {
     c.fillStyle = "#ffffff"; c.font = `700 72px ${serif}`; c.fillText(fmt(v), x, 700);
     c.fillStyle = "#9fd2c9"; c.font = `500 28px ${sans}`; c.fillText(label, x, 744);
   };
-  stat(80, "signed-in students", s.members);
-  stat(420, "guests", Math.max(0, s.visitors - s.members));
+  stat(80, "signed-in accounts", s.members);
+  stat(420, "guest browser IDs", Math.max(0, s.visitors - s.members));
   stat(690, "pages opened", s.views);
 
   // the daily line
