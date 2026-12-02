@@ -24,7 +24,7 @@ const json = (body, status = 200, origin = "") => new Response(JSON.stringify(bo
 
 const text = (value, max = 500) => String(value ?? "").trim().slice(0, max);
 const slugify = (value) => value.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80) || "exam-paper";
-const sha256 = async (value: string) => {
+const sha256 = async (value) => {
   const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
   return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
 };
