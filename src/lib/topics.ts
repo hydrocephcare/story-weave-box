@@ -260,6 +260,7 @@ export async function ensureTopicPage(rawName: string): Promise<void> {
     if (name.length < 4 || name.length > 60 || name.split(" ").length > 6 || !/^[A-Za-z][A-Za-z0-9 '’()\-,./&]+$/.test(name)) return;
     const slug = slugFromName(name);
     if (slug.length < 4 || (await resolveTopicSlug(slug))) return;
+    if (await findPublishedTopicArticle(name)) return;
     const index = await loadTopicIndex();
     if (index.some((t) => t.s === slug)) return;
     if (await loadStoredPage(slug)) return;
