@@ -3,6 +3,9 @@ import { RefreshCw } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 
 type Engagement = {
+  since?: string;
+  generatedAt?: string;
+  source?: string;
   counts: { searches: number; courseOpens: number; resourceOpens: number; mcqAnswers: number; flashcardReviews: number; examStarts: number; examCompletes: number };
 };
 
@@ -24,7 +27,8 @@ export default function AggregateEngagement() {
       <button type="button" onClick={() => void load()} disabled={loading} className="inline-flex items-center gap-2 rounded-full border border-border px-3 py-2 text-sm font-semibold"><RefreshCw className={loading ? "h-4 w-4 animate-spin" : "h-4 w-4"}/> Refresh</button>
     </div>
     {error && <p role="alert" className="mt-3 text-sm text-destructive">{error}</p>}
-    {data && <>\n      <p className="mt-2 text-xs text-muted-foreground">Period starts {data.since || "unavailable"}{data.generatedAt ? ` · updated ${new Date(data.generatedAt).toLocaleString()}` : ""}</p>
+    {data && <>
+      <p className="mt-2 text-xs text-muted-foreground">Period starts {data.since || "unavailable"}{data.generatedAt ? ` · updated ${new Date(data.generatedAt).toLocaleString()}` : ""}</p>
       <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {[
           ["Searches",data.counts.searches],["Course opens",data.counts.courseOpens],["Resource opens",data.counts.resourceOpens],
