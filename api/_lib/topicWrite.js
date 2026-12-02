@@ -106,10 +106,12 @@ function safeTopicPage(page) {
     && Array.isArray(page?.saqs) && page.saqs.length >= 3
     && Array.isArray(page?.essays) && page.essays.length >= 1;
   const preferredLegacyHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
-  const hasPreferredLegacyLayout = Array.isArray(page?.sections) && page.sections.some((section) => preferredLegacyHeadings.has(section?.h));
+  const preferredHeadingCount = Array.isArray(page?.sections) ? page.sections.filter((section) => preferredLegacyHeadings.has(section?.h)).length : 0;
+  const hasPreferredLegacyLayout = preferredHeadingCount >= 7;
+  const minimumExamQuestions = hasPreferredLegacyLayout ? 3 : 8;
   if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
     || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 9
-    || !Array.isArray(page.exam) || page.exam.length < 8 || String(page.summary || "").length < 100
+    || !Array.isArray(page.exam) || page.exam.length < minimumExamQuestions || String(page.summary || "").length < 100
     || (!questionBankComplete && !hasPreferredLegacyLayout)
     || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
