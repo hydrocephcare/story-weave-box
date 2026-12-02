@@ -127,7 +127,7 @@ export async function writeTopicPage({
   if (writesToday() >= PER_VISITOR_PER_DAY) return { status: "limit" };
 
   const result = await viaServer(name, category, context, choices, keepSlug, signal);
-  if (!result) return { status: "failed" };
+  if (!result) return { status: "busy" };
   if (result.status !== "published") return result;
   if (!result.saved) return { status: "failed" };
 
@@ -139,6 +139,30 @@ export async function writeTopicPage({
     slug: result.slug || slugOf(name),
     name: result.name || name,
   };
+}
+
+/** Read publication state without submitting another generation request. */
+export async function topicWriteStatus(slug: string): Promise<WriteResult> {
+  try {
+    const response = await fetch("/api/ai?task=topic", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "status", slug }),
+      cache: "no-store",
+    });
+    const result = await response.json().catch(() => null) as {
+      status?: string; page?: AiPage & { subject?: string }; saved?: boolean; slug?: string; name?: string;
+    } | null;
+    if (result?.status === "published" && result.page && result.saved) {
+      return { status: "published", page: result.page, saved: true, slug: result.slug, name: result.name };
+    }
+    if (result?.status === "generating" || response.status === 202) return { status: "generating" };
+    if (result?.status === "rejected") return { status: "rejected" };
+    if (result?.status === "busy" || response.status === 503) return { status: "busy" };
+    return { status: "failed" };
+  } catch {
+    return { status: "busy" };
+  }
 }
 
 /** Shared Ompath AI text helper used by Friend Zone to generate its clearly labelled AI questions. */
