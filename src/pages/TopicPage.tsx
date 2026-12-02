@@ -88,9 +88,9 @@ function Paras({ text, self = "" }: { text: string; self?: string }) {
 
 function Bullets({ items, self = "" }: { items: string[]; self?: string }) {
   return (
-    <ul className="space-y-3">
+    <ul className="my-2 list-disc space-y-3 pl-6 marker:text-primary">
       {items.map((b, i) => (
-        <li key={i} className="flex gap-3.5"><span className="mt-[0.8rem] h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden /><span className="min-w-0 flex-1"><Linked text={b} self={self} /></span></li>
+        <li key={i} className="pl-1.5 leading-relaxed"><Linked text={b} self={self} /></li>
       ))}
     </ul>
   );
