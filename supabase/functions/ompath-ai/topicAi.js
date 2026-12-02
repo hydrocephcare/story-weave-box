@@ -147,6 +147,7 @@ export function sanitizePage(raw, options = {}) {
     answer: okText(q?.answer, 3500),
   })).filter((q) => q.q.length >= 12 && q.answer.length >= 60).slice(0, 8);
   const saqs = written(raw.saqs), essays = written(raw.essays);
+  if (full && (mcqs.length < 8 || saqs.length < 3 || essays.length < 1)) throw new Error("complete topic page requires at least 8 MCQs, 3 SAQs and 1 essay with model answers");
   const title = clip(raw.title, 80).replace(/[<>]/g, "");
   return { medical: true, clinicalScope: clip(raw.clinicalScope, 240) || summary.split(/[.!?]/)[0].trim(), ...(/^[A-Za-z][A-Za-z0-9 '’()\-,./&:]{3,79}$/.test(title) ? { title } : {}), subject: clip(raw.subject, 40), summary, aka: list(raw.aka, 6, 60), sections, whenToSeekHelp: list(raw.whenToSeekHelp, 7, 240), faq, exam: list(raw.exam, 12, 480), mcqs, saqs, essays, related: list(raw.related, 8, 60) };
 }
