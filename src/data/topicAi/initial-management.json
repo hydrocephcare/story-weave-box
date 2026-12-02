@@ -1,633 +1,306 @@
 {
  "medical": true,
- "title": "Initial Management in Surgical Patients",
+ "clinicalScope": "Initial management of the acute surgical abdomen in children and adults presenting to low‑resource East African hospitals",
+ "title": "Initial Management of Acute Surgical Abdomen",
  "subject": "Surgery",
- "summary": "A step‑by‑step approach to stabilising a surgical patient in low‑resource settings, focusing on ABCs, fluid resuscitation, analgesia, and early decision‑making when investigations are limited.",
+ "summary": "When a patient arrives with sudden severe abdominal pain, the first steps are to keep the airway safe, give oxygen, start fluids and obtain a quick diagnosis. In low‑resource settings clinicians must use simple bedside tools and treat life‑threatening causes while arranging definitive surgery.",
  "aka": [
-  "Initial Surgical Care",
-  "Pre‑operative Stabilisation"
+  "Acute abdomen initial care",
+  "Emergency surgical assessment"
  ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "Initial management refers to the first hour of care after a surgical patient presents, aimed at preserving life, preventing deterioration and preparing for definitive treatment.",
+   "p": "The acute surgical abdomen is a sudden, severe abdominal pain that suggests intra‑abdominal pathology requiring urgent operative or procedural intervention. Diagnosis rests on a focused history, targeted examination and bedside investigations, recognising that imaging may be limited.",
    "b": [
-    "Identify life‑threatening problems before the exact diagnosis.",
-    "Use bedside assessment when imaging or labs are unavailable."
+    "Pain onset < 24 h, often maximal at the site of pathology",
+    "Signs of peritonitis: guarding, rigidity, rebound tenderness",
+    "Systemic features: fever, tachycardia, hypotension, altered mental status",
+    "Red‑flag symptoms: vomiting of blood, inability to pass stool or flatus, obstetric pain"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is judged by physiological derangement rather than anatomical extent. Common bedside scores: Shock Index (>0.9), qSOFA (≥2), and the WHO Surgical Safety Checklist for urgency.",
+   "p": "Severity is graded by physiologic derangement (stable, unstable, septic shock) and by the presence of organ failure. Staging guides urgency of surgery and the intensity of resuscitation.",
    "b": [
-    "Mild: stable vitals, no organ dysfunction.",
-    "Moderate: tachycardia, borderline BP, mild lactate rise.",
-    "Severe: hypotension, altered mental status, lactate >2 mmol/L."
+    "Stable: normal BP, urine output >0.5 mL/kg/h, no lactate rise",
+    "Unstable: SBP <90 mmHg, tachycardia >120 bpm, urine output <0.5 mL/kg/h",
+    "Septic shock: hypotension despite 30 mL/kg fluid, lactate ≥2 mmol/L",
+    "Perforated viscus: free air on plain X‑ray or ultrasound, peritoneal signs"
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "In low‑resource East African hospitals, the most frequent surgical emergencies are:",
+   "p": "In East African hospitals the common surgical causes differ from high‑income settings because of infectious disease burden and limited screening.",
    "b": [
-    "Perforated peptic ulcer (often H. pylori‑related).",
-    "Obstructed hernia (incarcerated inguinal/femoral).",
-    "Acute appendicitis with perforation.",
-    "Traumatic intra‑abdominal bleed.",
-    "Obstetric emergencies (ruptured ectopic, uterine rupture).",
-    "Infection‑related emergencies (TB abdomen, schistosomal colitis)."
+    "Perforated peptic ulcer (H. pylori, NSAID use)",
+    "Acute appendicitis (often perforated at presentation)",
+    "Typhoid intestinal perforation",
+    "Obstetric emergencies: ruptured ectopic pregnancy, uterine rupture",
+    "Intestinal obstruction from adhesions, hernias, or volvulus",
+    "Traumatic hollow‑viscus injury"
    ]
   },
   {
    "h": "How it presents",
-   "p": "Typical features include sudden severe pain, abdominal distension, vomiting, fever, and signs of systemic compromise.",
+   "p": "Presentation varies with the organ involved but follows a predictable pattern of evolving pain, systemic response and physical signs.",
    "b": [
-    "Pain out of proportion to exam suggests ischemia.",
-    "Absent bowel sounds may indicate paralytic ileus.",
-    "Guarding or rigidity points to peritonitis."
+    "Early visceral pain: vague, poorly localized, often periumbilical",
+    "Later parietal pain: sharp, localized, worsens with movement",
+    "Nausea/vomiting (often bilious or feculent in perforation)",
+    "Fever or hypothermia, tachypnea, tachycardia indicating systemic inflammation"
    ]
   },
   {
    "h": "Investigations",
+   "p": "Investigations are chosen to confirm a surgical cause, assess physiologic status and guide resuscitation, keeping in mind that CT may be unavailable.",
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "Is the patient oxygenating? < 94 % triggers supplemental O₂."
+     "a": "Focused bedside ultrasound (FAST)",
+     "b": "Detect free fluid or free air when perforation is suspected; a positive scan prompts urgent surgery"
     },
     {
-     "a": "Capillary blood glucose",
-     "b": "Detect hypoglycaemia, especially in children or malnourished adults."
+     "a": "Plain abdominal X‑ray (erect & supine)",
+     "b": "Shows air‑fluid levels, dilated loops, or free air; helps differentiate obstruction from perforation"
     },
     {
-     "a": "Point‑of‑care lactate (if available)",
-     "b": "Screen for tissue hypoperfusion; >2 mmol/L suggests shock."
+     "a": "Full blood count & electrolytes",
+     "b": "Identify leukocytosis, anemia, renal impairment; guide fluid and antibiotic choices"
     },
     {
-     "a": "Focused ultrasound (FAST)",
-     "b": "Detect free intra‑abdominal fluid when CT is not accessible."
+     "a": "Serum lactate",
+     "b": "Screen for tissue hypoperfusion; ≥2 mmol/L suggests shock and need for aggressive resuscitation"
     },
     {
-     "a": "Full blood count",
-     "b": "Leukocytosis supports infection; anaemia may indicate bleed."
-    },
-    {
-     "a": "Serum electrolytes & renal function",
-     "b": "Guide fluid choice; correct severe derangements before surgery."
+     "a": "Pregnancy test (urine)",
+     "b": "Rule out ectopic pregnancy in women of reproductive age; positive test mandates obstetric review"
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Recognise early signs that demand urgent escalation.",
+   "p": "Early recognition of complications prevents mortality. In low‑resource settings, delayed surgery is a common cause of poor outcome.",
    "b": [
-    "Persistent hypotension despite 30 mL/kg fluids.",
-    "Altered mental status or GCS < 13.",
-    "Uncontrolled massive haemorrhage.",
-    "Severe metabolic acidosis (pH < 7.2).",
-    "Signs of compartment syndrome (pain out of proportion, tense abdomen)."
+    "Progressive hypotension despite fluids → septic or hemorrhagic shock",
+    "Increasing abdominal distension with absent bowel sounds → evolving peritonitis",
+    "Persistent metabolic acidosis or rising lactate → ongoing hypoperfusion",
+    "Multi‑organ failure: oliguria, altered mental status, respiratory distress"
    ]
   },
   {
    "h": "Management",
-   "p": "A systematic ABC‑focused protocol works even when diagnostics are scarce.",
+   "p": "Initial management follows the ABCDE framework, early source control, and targeted resuscitation while arranging definitive surgery.",
    "b": [
-    "Airway: clear obstruction, place a simple oral airway, consider nasopharyngeal airway if unconscious.",
-    "Breathing: give supplemental O₂ via nasal cannula or face mask to keep SpO₂ ≥ 94 %.",
-    "Circulation: obtain large‑bore IV (14‑16 G); give isotonic crystalloid 30 mL/kg rapidly, reassess BP and urine output.",
-    "If hypotension persists, repeat 15 mL/kg bolus; start norepinephrine infusion if available, otherwise dopamine.",
-    "Control pain with IV paracetamol or low‑dose morphine; avoid NSAIDs if renal impairment suspected.",
-    "Give broad‑spectrum antibiotics (e.g., ceftriaxone + metronidazole) after cultures only if it will not delay resuscitation.",
-    "Withhold oral intake until obstruction is ruled out; insert nasogastric tube for decompression if vomiting or distension.",
-    "Arrange urgent surgical review; if transfer is needed, stabilise and document vitals, fluids given, and labs performed."
+    "Airway & breathing: position patient semi‑recumbent, give supplemental O₂ to keep SpO₂ > 90 % (or 94‑98 % in children).",
+    "Circulation: obtain large‑bore IV (14‑16 G adult, 22‑24 G paediatric), give isotonic crystalloid 20 mL/kg bolus; repeat if MAP < 65 mmHg or urine output < 0.5 mL/kg/h.",
+    "Antibiotics: give broad‑spectrum IV antibiotics (e.g., ceftriaxone + metronidazole) within 1 h of diagnosis, unless a specific pathogen is known.",
+    "Source control: arrange urgent surgical review; if perforated ulcer, consider bedside peritoneal tap for free fluid analysis when imaging unavailable.",
+    "Monitoring: continuous pulse oximetry, heart rate, blood pressure, urine output, and repeat lactate after 2 h."
    ]
   },
   {
    "h": "Follow‑up and prevention",
-   "p": "After stabilisation, monitor trends and plan definitive care.",
+   "p": "After stabilisation, patients need postoperative care, risk‑factor modification and community education to reduce recurrence.",
    "b": [
-    "Re‑measure vitals every 15 min until stable, then hourly.",
-    "Track urine output; aim for > 0.5 mL/kg/h.",
-    "Repeat lactate after 2 h; falling trend indicates adequate perfusion.",
-    "Educate on early presentation for abdominal pain, especially in high‑risk groups (e.g., chronic NSAID users, HIV‑positive patients)."
+    "Post‑op monitoring for wound infection, anastomotic leak, and renal function.",
+    "Vaccination against hepatitis B and H. pylori eradication where ulcer disease is common.",
+    "Health education on early presentation for abdominal pain, safe NSAID use, and family planning to avoid obstetric emergencies.",
+    "Strengthen referral pathways: clear criteria for transfer to higher‑level centres when imaging or specialist surgery is lacking."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Conditions that mimic surgical emergencies:",
+   "p": "Several non‑surgical conditions mimic an acute abdomen; distinguishing them avoids unnecessary surgery.",
    "b": [
-    "Acute pancreatitis – pain radiates to back, serum amylase/lipase rise.",
-    "Severe malaria with abdominal pain – consider travel history, malaria smear.",
-    "Gynecologic torsion – pelvic pain, adnexal mass on bedside ultrasound."
+    "Acute pancreatitis – presents with epigastric pain radiating to back, elevated serum amylase/lipase; no peritoneal signs unless necrotizing.",
+    "Severe gastroenteritis – diffuse pain, watery diarrhea, no guarding; dehydration dominates.",
+    "Renal colic – flank pain radiating to groin, hematuria, no abdominal rigidity.",
+    "Pelvic inflammatory disease – lower quadrant pain in women, cervical motion tenderness, often no free air."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Pitfalls in low‑resource settings:",
+   "p": "In low‑resource settings, some investigations may be falsely reassuring.",
    "b": [
-    "Normal haemoglobin may mask acute bleed if chronic anaemia exists.",
-    "Lactate can be falsely low in patients on beta‑blockers.",
-    "FAST may miss retro‑peritoneal bleed; keep clinical suspicion high."
+    "Normal white cell count does not exclude perforation; rely on clinical peritonitis.",
+    "Negative FAST may miss small amounts of free fluid; combine with exam findings.",
+    "Serum lactate can be normal early in shock; monitor trends and urine output.",
+    "Urine pregnancy test false‑negative in early gestation; maintain high suspicion in reproductive‑age women."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Unresponsive patient, GCS < 8.",
-  "Systolic BP < 90 mmHg after two fluid boluses.",
-  "Severe uncontrolled haemorrhage.",
-  "Rapidly rising abdominal girth with tense abdomen."
+  "Persistent hypotension despite two fluid boluses",
+  "Sudden loss of consciousness",
+  "Profuse vomiting of blood or coffee‑ground material",
+  "Absent bowel sounds with a rigid abdomen"
  ],
  "faq": [
   {
    "q": "Why give antibiotics before surgery?",
-   "a": "They reduce bacterial load, lower risk of postoperative infection, and are lifesaving in septic patients."
+   "a": "Early antibiotics reduce bacterial load, limit peritoneal contamination and lower postoperative infection rates, especially when surgery will be delayed."
   },
   {
-   "q": "Can I give fluids to a patient with suspected bowel perforation?",
-   "a": "Yes, but limit to 30 mL/kg initially; excess fluids worsen oedema and may precipitate abdominal compartment syndrome."
+   "q": "Can I give fluids to a patient with suspected bowel obstruction?",
+   "a": "Yes, give cautious boluses to maintain perfusion, but avoid large volumes that may worsen edema and respiratory compromise."
   },
   {
-   "q": "What if I have no vasopressor available?",
-   "a": "Give a second fluid bolus, consider low‑dose dopamine if cardiac output is low, and expedite transfer to a higher‑level centre."
+   "q": "What if I have no ultrasound?",
+   "a": "Rely on erect chest X‑ray for free air, careful physical exam, and early surgical consultation based on clinical peritonitis."
   }
  ],
  "exam": [
-  "What are the first three actions you take for a patient with a suspected perforated ulcer presenting in shock? — ABCs, 30 mL/kg crystalloid, nasogastric decompression, early broad‑spectrum antibiotics.",
-  "How does the Shock Index help you decide on fluid resuscitation? — SI = HR/BP; >0.9 signals inadequate perfusion and need for aggressive fluids/vasopressors.",
-  "A patient with an incarcerated inguinal hernia is tachycardic but normotensive; what is your next step? — Give a fluid bolus, assess for evolving shock, and arrange urgent surgical review.",
-  "Why is it important to withhold oral intake before confirming obstruction? — Prevents vomiting, aspiration, and worsens distension; allows safe NG tube placement.",
-  "When is norepinephrine preferred over dopamine in septic shock? — In adults with persistent hypotension after fluids, norepinephrine achieves target MAP with fewer arrhythmias.",
-  "What bedside sign distinguishes peritonitis from simple ileus? — Guarding or rebound tenderness on palpation indicates peritoneal irritation.",
-  "How would you modify management if point‑of‑care lactate is unavailable? — Rely on clinical signs (cold extremities, delayed capillary refill) and urine output to gauge perfusion.",
-  "Explain why NSAIDs are avoided in a patient with suspected intra‑abdominal bleed. — They impair platelet function and can worsen bleeding."
+  "A 25‑year‑old woman presents with sudden lower‑abdominal pain, guarding and a positive urine pregnancy test. What is the next immediate step and why? — Obtain urgent obstetric‑surgical review for suspected ruptured ectopic pregnancy; time‑critical to prevent hemorrhagic shock.",
+  "A child with severe abdominal pain has SpO₂ 85 % on room air. What oxygen target should you aim for and what device is most feasible? — Target SpO₂ > 90 % using a simple nasal cannula or simple face mask; high‑flow devices may be unavailable.",
+  "After 30 mL/kg crystalloid the patient remains hypotensive with MAP 58 mmHg. What is the recommended next intervention? — Initiate norepinephrine infusion (or dopamine if norepinephrine unavailable) to maintain MAP ≥ 65 mmHg.",
+  "Why is a plain erect chest X‑ray useful in a suspected perforated ulcer when CT is not available? — It can demonstrate free sub‑diaphragmatic air (Rigler’s sign), confirming perforation and prompting surgery.",
+  "A patient with suspected appendicitis has a normal white cell count but marked guarding. How should you proceed? — Base decision on clinical peritonitis; arrange urgent surgical exploration despite normal labs.",
+  "Explain the rationale for giving ceftriaxone plus metronidazole as empirical therapy in the acute abdomen. — Ceftriaxone covers Gram‑negative bacilli; metronidazole adds anaerobic coverage, together addressing most intra‑abdominal flora.",
+  "What are the dangers of giving excessive IV fluids in a patient with peritonitis? — Fluid overload can worsen third‑spacing, cause pulmonary edema, and increase intra‑abdominal pressure, compromising organ perfusion.",
+  "How does lactate guide resuscitation in septic shock from a perforated viscus? — Lactate ≥2 mmol/L indicates tissue hypoperfusion; serial measurements help assess response to fluids and vasopressors.",
+  "A patient with a traumatic hollow‑viscus injury is hemodynamically stable. What imaging is preferred if available? — Focused abdominal CT with contrast, but if unavailable, repeat FAST and monitor clinically.",
+  "What postoperative complication should be monitored for in the first 48 h after emergency laparotomy for perforation? — Anastomotic leak or wound infection; watch for increasing pain, fever, tachycardia, and abdominal distension."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is the most appropriate initial fluid for a septic patient with acute abdomen in a low‑resource setting?",
+   "o": [
+    "5% dextrose",
+    "0.9% saline",
+    "Ringer's lactate",
+    "Albumin 5%",
+    "Blood transfusion"
+   ],
+   "a": 2,
+   "e": "Ringer's lactate provides a more physiologic electrolyte composition and buffers lactate; it is preferred when available. Normal saline can be used if lactate solution is unavailable."
+  },
+  {
+   "q": "A 40‑year‑old man with a perforated duodenal ulcer is hypotensive after 30 mL/kg fluids. Which vasopressor is first‑line according to most guidelines?",
+   "o": [
+    "Phenylephrine",
+    "Norepinephrine",
+    "Epinephrine",
+    "Dopamine",
+    "Vasopressin"
+   ],
+   "a": 1,
+   "e": "Norepinephrine is the recommended first‑line agent to raise MAP while preserving cardiac output; dopamine is reserved when norepinephrine is unavailable."
+  },
+  {
+   "q": "Which bedside sign is most specific for peritonitis?",
+   "o": [
+    "Rebound tenderness",
+    "Guarding",
+    "Rigidity",
+    "All of the above",
+    "None of the above"
+   ],
+   "a": 3,
+   "e": "All three (rebound tenderness, guarding, rigidity) are classic signs of peritoneal irritation; their presence together strongly suggests peritonitis."
+  },
+  {
+   "q": "In a pregnant woman with acute abdomen, which investigation is safest and most informative when CT is not available?",
+   "o": [
+    "MRI without gadolinium",
+    "Abdominal ultrasound",
+    "Contrast‑enhanced CT",
+    "Plain abdominal X‑ray",
+    "Diagnostic laparoscopy"
+   ],
+   "a": 1,
+   "e": "Abdominal ultrasound is safe in pregnancy and can detect free fluid, gallstones, and obstetric pathology; it is the first‑line imaging modality."
+  },
+  {
+   "q": "Which antibiotic combination provides the best coverage for intra‑abdominal gram‑negative and anaerobic organisms?",
+   "o": [
+    "Ceftriaxone + metronidazole",
+    "Ciprofloxacin + amoxicillin",
+    "Gentamicin + clindamycin",
+    "Azithromycin + cefazolin",
+    "Vancomycin + meropenem"
+   ],
+   "a": 0,
+   "e": "Ceftriaxone covers most gram‑negative bacilli; metronidazole adds anaerobic coverage, matching typical intra‑abdominal flora."
+  },
+  {
+   "q": "A child with acute abdomen has a serum lactate of 1.8 mmol/L. Which statement is correct?",
+   "o": [
+    "Lactate is normal; no shock",
+    "Lactate may be early and still requires monitoring",
+    "Lactate >2 mmol/L is required for shock diagnosis",
+    "Lactate is irrelevant in children",
+    "Lactate should be ignored if urine output is adequate"
+   ],
+   "a": 1,
+   "e": "Lactate can be normal early in shock; trends and clinical assessment remain essential."
+  },
+  {
+   "q": "Which of the following is NOT a typical cause of acute surgical abdomen in East Africa?",
+   "o": [
+    "Typhoid perforation",
+    "Appendicitis",
+    "Diverticulitis",
+    "Obstetric rupture",
+    "Intestinal volvulus"
+   ],
+   "a": 2,
+   "e": "Diverticulitis is uncommon in younger African populations; the other options are frequent causes."
+  },
+  {
+   "q": "When is it appropriate to give a proton‑pump inhibitor (PPI) before surgery for a perforated ulcer?",
+   "o": [
+    "Never; PPIs delay healing",
+    "Only after surgery",
+    "Immediately to reduce gastric acidity",
+    "Only if the patient is allergic to antibiotics",
+    "Only in chronic ulcer disease"
+   ],
+   "a": 2,
+   "e": "Early IV PPI reduces gastric acid secretion, limiting further peritoneal irritation before definitive repair."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the step‑by‑step initial management of a patient with suspected perforated peptic ulcer presenting in shock. (5 marks)",
+   "marks": 5,
+   "answer": "1. ABC – secure airway, give O₂ to keep SpO₂ > 90 %; 2. Two large‑bore IV lines, give 20 mL/kg crystalloid bolus; repeat if MAP < 65 mmHg; 3. Draw blood for lactate, CBC, electrolytes; 4. Give broad‑spectrum IV antibiotics (ceftriaxone + metronidazole) within 1 h; 5. Obtain erect chest X‑ray or bedside ultrasound for free air, call surgical team for urgent laparotomy; consider IV PPI after antibiotics."
+  },
+  {
+   "q": "Describe how you would differentiate between acute appendicitis and typhoid intestinal perforation in a resource‑limited setting. (5 marks)",
+   "marks": 5,
+   "answer": "1. History – appendicitis: pain migrates from periumbilical to RLQ, anorexia, low‑grade fever; typhoid: prolonged fever, diarrhoea, recent exposure; 2. Examination – localized RLQ tenderness with rebound in appendicitis; diffuse peritonitis, guarding, possible palpable mass in typhoid; 3. Simple labs – leukocytosis common in both, but typhoid may show relative lymphocytosis; 4. Imaging – erect chest X‑ray may show free air in perforation; ultrasound may show inflamed appendix vs. thickened bowel loops; 5. Response – appendicitis often progresses rapidly to perforation, whereas typhoid perforation may follow weeks of illness."
+  },
+  {
+   "q": "List the key monitoring parameters during the first hour of resuscitation for an acute abdomen patient and explain their relevance. (5 marks)",
+   "marks": 5,
+   "answer": "1. Blood pressure & MAP – assess perfusion, guide fluid/vasopressor therapy; 2. Heart rate – detect tachycardia from pain or shock; 3. SpO₂ – ensure adequate oxygenation, target >90 %; 4. Urine output (via catheter) – early sign of renal perfusion, aim >0.5 mL/kg/h; 5. Serum lactate – marker of tissue hypoxia, trend guides adequacy of resuscitation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the challenges and adaptations required for the initial management of the acute surgical abdomen in low‑resource East African hospitals, covering resuscitation, diagnosis, antimicrobial therapy and referral pathways. (20 marks)",
+   "marks": 20,
+   "answer": "1. Resuscitation – limited IV fluids; use isotonic crystalloids (Ringer’s lactate) with careful monitoring to avoid overload; oxygen may be limited to nasal cannulaes; use clinical signs (capillary refill, urine output) when monitors unavailable. 2. Diagnosis – imaging scarcity; rely on thorough history, focused abdominal exam, bedside ultrasound (if available) and plain X‑ray; erect chest X‑ray for free air; use diagnostic peritoneal tap when imaging absent. 3. Antimicrobial therapy – broad‑spectrum agents (ceftriaxone + metronidazole) chosen for coverage of gram‑negative and anaerobes; dosing based on weight; avoid delays even if cultures not possible; prioritize early administration. 4. Referral – clear criteria for transfer (unstable despite fluids, inability to operate, need for CT); establish communication with regional centres; use ambulance or motorbike transport; document vitals and interventions. 5. Human resources – train nurses and junior doctors in ABCDE, FAST, and early surgical sign recognition; use checklists to standardise care. 6. Contextual factors – high prevalence of HIV, TB, malaria; consider drug interactions (e.g., rifampicin reduces antibiotic levels) and immunosuppression increasing infection risk. 7. Prevention – community education on early presentation, safe NSAID use, H. pylori testing/treatment, family planning to reduce obstetric emergencies. 8. Outcome monitoring – audit time to surgery, mortality, and infection rates to identify system gaps."
+  }
  ],
  "related": [
+  "Acute Appendicitis",
+  "Perforated Peptic Ulcer",
+  "Typhoid Intestinal Perforation",
+  "Ectopic Pregnancy",
   "Septic Shock Management",
-  "Trauma Resuscitation",
-  "Acute Abdomen Differential Diagnosis",
-  "Peri‑operative Antibiotic Prophylaxis",
-  "Fluid Management in Resource‑Limited Settings"
+  "Focused Assessment with Sonography for Trauma (FAST)",
+  "Intra‑abdominal Infections"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-09",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic abdominal exam allow rapid identification of life‑threatening pathology when imaging is delayed or unavailable.",
-    "b": [
-     "Onset: sudden vs gradual; exact time of pain start.",
-     "Pain character: colicky, constant, tearing, or out of proportion to exam.",
-     "Location and radiation: epigastric, periumbilical, RLQ, flank.",
-     "Associated symptoms: vomiting (bilious vs non‑bilious), obstipation, haematemesis, melena, fever, chills.",
-     "Past surgical or obstetric history: previous laparotomy, hernia repair, obstetric complications.",
-     "Risk factors: HIV, TB, schistosomiasis, alcohol, NSAID use, pregnancy, trauma.",
-     "Medication and substance use: anticoagulants, antiplatelets, herbal remedies."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Looks for distension, surgical scars, visible peristalsis, bruising; a tense, distended abdomen suggests obstruction or intra‑abdominal bleed."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Bowel sounds: hyperactive early obstruction, absent in ileus or peritonitis; high‑pitched squeaks may indicate early obstruction."
-     },
-     {
-      "a": "Percussion",
-      "b": "Tympany over gas‑filled loops; dullness suggests fluid, mass, or organomegaly; shifting dullness helps detect ascites but cannot quantify volume."
-     },
-     {
-      "a": "Palpation – guarding",
-      "b": "Voluntary guarding is protective; involuntary rigidity indicates peritonitis and warrants urgent escalation."
-     },
-     {
-      "a": "Palpation – rebound tenderness",
-      "b": "Pain on release of pressure suggests peritoneal irritation; a positive sign does not differentiate source."
-     },
-     {
-      "a": "Palpation – Murphy’s sign",
-      "b": "Pain on deep inspiration with RUQ palpation indicates gallbladder inflammation; a negative test does not exclude other causes of RUQ pain."
-     },
-     {
-      "a": "Palpation – Carnett’s sign",
-      "b": "Increased pain when tensing abdominal wall points to abdominal wall pathology; a negative sign suggests intra‑abdominal source."
-     },
-     {
-      "a": "Palpation – psoas sign",
-      "b": "Pain on passive extension of the hip suggests retroperitoneal irritation (e.g., appendicitis); a negative test does not rule it out."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer the key clinical questions; interpret results with locally relevant thresholds and have alternatives when resources are limited.",
-    "b": [
-     "What is the haemodynamic status? – bedside vitals, capillary refill, lactate if POCT available.",
-     "Is there intra‑abdominal infection? – white cell count, CRP, bedside ultrasound for free fluid.",
-     "Is there obstruction or perforation? – plain abdominal X‑ray, focused ultrasound, if CT unavailable.",
-     "Is there organ dysfunction? – creatinine, bilirubin, urine output, mental status."
-    ],
-    "t": [
-     {
-      "a": "Point‑of‑care lactate",
-      "b": "Answers whether tissue hypoperfusion persists after 30 mL/kg fluids; >2 mmol/L after adequate fluids signals ongoing shock and prompts vasopressor consideration."
-     },
-     {
-      "a": "Full blood count",
-      "b": "Detects leukocytosis (>12 ×10⁹/L) suggesting infection; neutrophil left shift supports bacterial cause; anaemia may indicate chronic bleed."
-     },
-     {
-      "a": "Serum creatinine",
-      "b": "Rises from baseline indicate acute kidney injury; interpret relative to pre‑illness value, not a fixed cut‑off."
-     },
-     {
-      "a": "Abdominal plain radiograph",
-      "b": "Shows air‑fluid levels, dilated loops (>3 cm), free air under diaphragm; absence of air does not exclude perforation."
-     },
-     {
-      "a": "Focused abdominal ultrasound (FAST)",
-      "b": "Detects free intraperitoneal fluid, gallbladder wall thickening, hydronephrosis; a negative FAST cannot rule out retroperitoneal bleed."
-     },
-     {
-      "a": "Serum electrolytes and ABG",
-      "b": "Acidosis (pH <7.2, base excess ≤‑6 mmol/L) indicates severe metabolic derangement; hyperkalaemia may signal renal failure."
-     },
-     {
-      "a": "Pregnancy test (urine hCG)",
-      "b": "Essential in women of reproductive age; positive test changes imaging choice and medication safety."
-     },
-     {
-      "a": "HIV rapid test",
-      "b": "Identifies immunosuppression that may alter infection presentation and antibiotic choice."
-     },
-     {
-      "a": "When a test is unavailable",
-      "b": "Rely on clinical scoring (e.g., Shock Index >0.9) and bedside ultrasound; repeat clinical assessment frequently."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine bedside findings with investigations to assign a working diagnosis and grade physiological derangement, which drives immediate management.",
-    "b": [
-     "Diagnosis is based on the dominant clinical syndrome: perforated viscus, obstructed hernia, intra‑abdominal bleed, or obstetric catastrophe.",
-     "Severity grading uses physiological parameters: mild (stable vitals, lactate ≤2 mmol/L), moderate (tachycardia >100 bpm, SBP 90‑100 mmHg, lactate 2‑4 mmol/L), severe (SBP <90 mmHg, lactate >2 mmol/L after fluids, altered mental status).",
-     "Shock Index >0.9 supports significant shock but does not replace blood pressure assessment.",
-     "Organ dysfunction criteria: creatinine rise ≥0.3 mg/dL from baseline, urine output <0.5 mL/kg/h, GCS <13, or need for vasopressors.",
-     "For intra‑abdominal infection, the Sepsis‑3 definition applies: suspected infection plus SOFA increase ≥2."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several non‑surgical or alternative surgical pathologies mimic the common emergencies; systematic comparison prevents mis‑triage.",
-    "b": [
-     "Acute pancreatitis vs perforated ulcer – serum amylase/lipase high in pancreatitis; free air on X‑ray favors perforation.",
-     "Mesenteric ischemia vs simple obstruction – pain out of proportion, lactate >2 mmol/L, normal bowel sounds early; CT angiography confirms if available.",
-     "Ectopic pregnancy vs ruptured ovarian cyst – positive hCG, adnexal mass, free fluid on ultrasound; cyst rupture lacks intra‑uterine gestational sac.",
-     "Tuberculous peritonitis vs bacterial peritonitis – chronic low‑grade fever, ascitic fluid high protein, lymphocyte predominance; response to anti‑TB therapy differs."
-    ],
-    "t": [
-     {
-      "a": "Acute pancreatitis",
-      "b": "Pain radiates to back, serum amylase/lipase >3× ULN; absence of free air on imaging helps separate from perforation."
-     },
-     {
-      "a": "Mesenteric ischemia",
-      "b": "Severe pain with minimal exam findings, lactate >2 mmol/L, risk factors (AF, atherosclerosis); CTA is definitive when available."
-     },
-     {
-      "a": "Ectopic pregnancy",
-      "b": "Positive urine hCG, adnexal mass on ultrasound, free pelvic fluid; absence of intra‑uterine sac distinguishes from miscarriage."
-     },
-     {
-      "a": "Tuberculous peritonitis",
-      "b": "Chronic abdominal distension, ascitic fluid SAAG low, lymphocyte‑rich; PCR for Mycobacterium tuberculosis confirms."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Initial management of any acute surgical emergency follows a rapid, reproducible ladder that secures the airway, circulatory stability, and pain control before definitive operative or non‑operative therapy.",
-    "b": [
-     "1. Assess airway, breathing, circulation; give high‑flow oxygen and protect airway if GCS < 13 or vomiting risk.",
-     "2. Obtain two large‑bore IV lines; give 30 mL/kg crystalloid bolus while monitoring pulse, BP, mental status.",
-     "3. Re‑measure vitals after fluid; if MAP < 65 mmHg or persistent tachycardia despite fluids, start norepinephrine (or phenylephrine if tachyarrhythmia) and consider early vasopressor infusion.",
-     "4. Give broad‑spectrum IV antibiotics covering gram‑negative, gram‑positive and anaerobes (e.g., ceftriaxone + metronidazole or piperacillin‑tazobactam) unless contraindicated.",
-     "5. Provide analgesia with opioid titration; avoid NSAIDs if bleeding risk or renal impairment.",
-     "6. Insert nasogastric tube for decompression if obstruction or perforation suspected; keep patient nil per os.",
-     "7. Arrange definitive treatment: emergency laparotomy, percutaneous drainage, or obstetric delivery as indicated.",
-     "8. Continuous monitoring: vitals q5 min, urine output, lactate, mental status; escalate to ICU or surgical referral if worsening."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding the common adverse effects of the drugs used in the first hour prevents iatrogenic harm and guides rapid corrective actions.",
-    "b": [
-     "Beta‑lactam antibiotics may cause allergic rash or anaphylaxis – stop drug, give antihistamine and epinephrine if needed.",
-     "Metronidazole can precipitate a disulfiram‑like reaction with alcohol – advise strict abstinence from alcohol during therapy.",
-     "Norepinephrine raises systemic vascular resistance; watch for peripheral ischemia – reduce dose or switch to vasopressin if signs appear.",
-     "Opioids depress respiration and may worsen CO₂ retention in COPD – monitor SpO₂, provide naloxone if severe depression occurs.",
-     "Crystalloid overload can cause pulmonary edema in patients with cardiac failure – limit to 20 mL/kg if signs of fluid overload appear."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early recognition of physiological deterioration triggers escalation to higher‑level care or operative intervention.",
-    "b": [
-     "Persistent hypotension (SBP < 90 mmHg) after 30 mL/kg fluids and norepinephrine → transfer to ICU or operating theatre.",
-     "Lactate > 2 mmol/L after initial resuscitation and rising trend → consider source control failure, add vasopressors, repeat imaging.",
-     "New onset oliguria (< 0.5 mL/kg/h) or rising creatinine from baseline → start renal protective measures, consider nephrology input.",
-     "GCS falling below 13 or new confusion → secure airway, consider intracranial cause, notify senior.",
-     "Severe metabolic acidosis (pH < 7.2, base excess ≤ ‑6 mmol/L) → increase perfusion, consider bicarbonate only if refractory."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities common in East African settings modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV infection may blunt fever and leukocytosis; CD4 count guides prophylactic antibiotics and opportunistic infection risk.",
-     "Active TB peritonitis presents with chronic ascites; GeneXpert on fluid if available, otherwise treat empirically for TB.",
-     "Severe malnutrition reduces albumin, exaggerating third‑space loss; give cautious fluid bolus and consider early albumin if available.",
-     "Pregnancy masks peritoneal signs and limits radiography; use bedside ultrasound, avoid teratogenic drugs, choose cefazolin + metronidazole for intra‑abdominal infection.",
-     "Diabetes predisposes to fungal infection and delayed wound healing; monitor glucose, avoid high‑dose steroids unless essential.",
-     "Chronic alcohol use raises risk of pancreatitis and coagulopathy; correct coagulopathy with fresh frozen plasma before surgery.",
-     "Renal failure limits use of nephrotoxic antibiotics (e.g., aminoglycosides) and requires dose adjustment of all renally cleared drugs.",
-     "Advanced age reduces physiological reserve; lower fluid thresholds, monitor for delirium, and avoid anticholinergic meds."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring the first‑hour protocol to vulnerable populations ensures safety while preserving the core resuscitation principles.",
-    "b": [
-     "Children: use weight‑based fluid bolus (20 mL/kg isotonic saline), avoid adult vasopressor doses, consider intra‑osseous access if IV fails.",
-     "Pregnant women: left lateral tilt, give crystalloid bolus, use cefazolin + metronidazole for intra‑abdominal infection, avoid teratogenic drugs, plan for possible emergency cesarean if obstetric cause.",
-     "Elderly: start with 15 mL/kg fluid, monitor for fluid overload, use norepinephrine as first vasopressor, assess for delirium, adjust antibiotics for renal function.",
-     "People with HIV: screen for opportunistic intra‑abdominal infections, use broader antimicrobial coverage, avoid high‑dose steroids, consider drug‑drug interactions with antiretrovirals.",
-     "Low‑resource settings: if lactate meter unavailable, use capillary refill, mental status and urine output as surrogates; use oral antibiotics when IV unavailable after initial bolus; rely on bedside ultrasound for free fluid."
-    ],
-    "t": [
-     {
-      "a": "What bedside history questions identify a perforated viscus?",
-      "b": "Onset, character, radiation of pain; vomiting (bilious); last bowel movement; fever; risk factors (NSAID use, H. pylori)."
-     },
-     {
-      "a": "How do you elicit guarding and what does a positive sign indicate?",
-      "b": "Palpate abdomen gently then deeper; involuntary muscle spasm = peritoneal irritation, suggests perforation or severe inflammation."
-     },
-     {
-      "a": "If point‑of‑care lactate is unavailable, what surrogate guides resuscitation?",
-      "b": "Use capillary refill > 3 seconds, altered mental status, urine output < 0.5 mL/kg/h, and persistent tachycardia."
-     },
-     {
-      "a": "When is norepinephrine preferred over dopamine in septic shock?",
-      "b": "When tachyarrhythmia is present or MAP cannot be achieved with fluids; norepinephrine has lower arrhythmogenic risk."
-     },
-     {
-      "a": "What is the first step for an incarcerated inguinal hernia with tachycardia but normal BP?",
-      "b": "Give 30 mL/kg crystalloid, monitor vitals, start broad‑spectrum antibiotics, arrange urgent surgical reduction."
-     },
-     {
-      "a": "How does pregnancy alter interpretation of serum creatinine?",
-      "b": "Physiological GFR rise lowers baseline; a creatinine > 1.1 mg/dL may already indicate renal hypoperfusion."
-     },
-     {
-      "a": "What antibiotic regimen covers gram‑positive, gram‑negative and anaerobes for a perforated ulcer in pregnancy?",
-      "b": "Cefazolin plus metronidazole; cefazolin covers gram‑positive, metronidazole covers anaerobes, and both are safe in pregnancy."
-     },
-     {
-      "a": "When should a secondary spontaneous pneumothorax in COPD be intervened upon?",
-      "b": "If rim > 2 cm or patient symptomatic; perform needle aspiration or small‑bore chest drain promptly."
-     },
-     {
-      "a": "What monitoring parameter signals need for vasopressor escalation despite fluids?",
-      "b": "Persistent MAP < 65 mmHg after 30 mL/kg crystalloid with rising lactate > 2 mmol/L."
-     },
-     {
-      "a": "How does severe malnutrition affect fluid resuscitation?",
-      "b": "Low oncotic pressure predisposes to pulmonary edema; give smaller fluid aliquots and reassess frequently."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Shock Index (HR/SBP) >0.9 suggests significant circulatory compromise.",
-   "Lactate >2 mmol/L after 30 mL/kg fluid challenge signals ongoing tissue hypoperfusion.",
-   "Persistent SBP <90 mmHg despite fluids mandates vasopressor initiation.",
-   "GCS <13 is a red‑flag for altered mental status in acute surgical shock.",
-   "Base excess ≤‑6 mmol/L with pH <7.2 indicates severe metabolic acidosis.",
-   "Point‑of‑care ultrasound (FAST) can detect free intra‑abdominal fluid in trauma.",
-   "Broad‑spectrum intra‑abdominal sepsis coverage: ceftriaxone + metronidazole (adds gram‑positive coverage with ampicillin if needed).",
-   "Tranexamic acid is indicated only for major trauma bleeding within 3 h of injury.",
-   "In pregnant patients with suspected perforated ulcer, give cefazolin + metronidazole (covers gram‑positive, gram‑negative, anaerobes).",
-   "Needle aspiration or small‑bore chest drain is first‑line for a secondary spontaneous pneumothorax ≥2 cm in COPD."
-  ],
-  "mnemonics": [
-   {
-    "n": "FAST",
-    "t": "Focused Assessment with Sonography for Trauma – screens for free fluid in perihepatic, perisplenic, pelvic, and pericardial spaces."
-   },
-   {
-    "n": "ABCDE",
-    "t": "Airway, Breathing, Circulation, Disability, Exposure – systematic initial assessment in any surgical emergency."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "What are the first three actions for a patient with a suspected perforated peptic ulcer?",
-    "a": "1) Secure airway and give high‑flow oxygen. 2) Insert large‑bore IV and give 30 mL/kg crystalloid bolus. 3) Obtain bedside upright chest/abdominal X‑ray or FAST to look for free air or fluid.",
-    "hot": true
-   },
-   {
-    "q": "How does the Shock Index guide fluid resuscitation?",
-    "a": "A SI >0.9 indicates inadequate stroke volume; after an initial 30 mL/kg bolus, if SI remains >0.9, consider early vasopressor rather than repeated fluids.",
-    "hot": true
-   },
-   {
-    "q": "A patient with an incarcerated inguinal hernia is tachycardic but normotensive. What is your next step?",
-    "a": "Give 30 mL/kg crystalloid, reassess vitals and SI; if SI >0.9 or lactate >2 mmol/L, prepare for urgent surgical reduction and consider vasopressor support.",
-    "hot": true
-   },
-   {
-    "q": "Why must oral intake be withheld in a suspected bowel obstruction?",
-    "a": "Oral intake can increase intraluminal pressure, risk of perforation, and vomiting; NPO status reduces aspiration risk and allows accurate assessment of nasogastric output.",
-    "hot": true
-   },
-   {
-    "q": "When is norepinephrine preferred over dopamine in septic shock?",
-    "a": "Norepinephrine is first‑line for septic shock because it raises MAP with less tachyarrhythmia; dopamine is reserved for bradycardic patients or when renal perfusion is a priority.",
-    "hot": true
-   },
-   {
-    "q": "What bedside sign distinguishes peritonitis from simple ileus?",
-    "a": "Rebound tenderness (Blumberg sign) with guarding indicates peritonitis; ileus shows absent or hypoactive bowel sounds without localized tenderness."
-   },
-   {
-    "q": "How would you modify management if point‑of‑care lactate is unavailable?",
-    "a": "Rely on clinical markers: persistent hypotension, altered mental status, capillary refill >2 s, and urine output <0.5 mL/kg/h to decide on vasopressor initiation."
-   },
-   {
-    "q": "Explain why NSAIDs are avoided in a patient with suspected intra‑abdominal bleed.",
-    "a": "NSAIDs inhibit platelet aggregation and can worsen bleeding; they also impair renal perfusion in hypovolaemic states."
-   },
-   {
-    "q": "A 30‑year‑old woman with heavy menstrual bleeding, Hb 9 g/dL, iron deficiency – which medical therapy is most appropriate initially?",
-    "a": "Tranexamic acid during menses reduces blood loss and is first‑line for acute heavy menstrual bleeding when anemia is present.",
-    "past": true
-   },
-   {
-    "q": "Newborn with right‑sided full‑thickness abdominal wall defect, exposed bowel, no membrane – what is the most appropriate immediate management?",
-    "a": "Cover the exposed bowel with sterile, moist, non‑adhesive dressing, start broad‑spectrum antibiotics, and arrange urgent surgical repair (omphalocele vs gastroschisis distinction).",
-    "past": true
-   },
-   {
-    "q": "31‑year‑old primigravida at 34 weeks reports fetal movements reduced from 10 to 2 per hour – next step?",
-    "a": "Perform immediate bedside cardiotocography; if non‑reassuring, arrange urgent obstetric review and possible emergency delivery.",
-    "past": true
-   },
-   {
-    "q": "62‑year‑old post‑distal pancreatectomy day 3 with mild nausea, early satiety, soft abdomen, active sounds – initial management strategy?",
-    "a": "Advance diet slowly (clear fluids to soft diet), ensure adequate analgesia, monitor for delayed gastric emptying, and check electrolytes; no imaging needed unless symptoms worsen.",
-    "past": true
-   },
-   {
-    "q": "58‑year‑old man with prior appendectomy presents with colicky pain, vomiting, obstipation, X‑ray shows dilated small bowel loops – next step?",
-    "a": "Insert nasogastric tube, give 30 mL/kg crystalloid, obtain electrolytes, and arrange urgent surgical review for possible adhesive small‑bowel obstruction.",
-    "past": true
-   },
-   {
-    "q": "40‑year‑old woman with 5 cm pericolic abscess, no free air – what is the most appropriate initial management?",
-    "a": "Start broad‑spectrum IV antibiotics covering gram‑negative, gram‑positive and anaerobes; arrange percutaneous drainage if feasible; defer surgery unless clinical deterioration.",
-    "past": true
-   },
-   {
-    "q": "75‑year‑old man with decompensated heart failure and small pleural effusion – most appropriate initial management?",
-    "a": "Optimize heart failure with diuretics and oxygen; perform bedside ultrasound to confirm effusion size; if symptomatic, consider thoracentesis, but treat HF first.",
-    "past": true
-   },
-   {
-    "q": "Outline comprehensive initial management of sepsis (Hour‑1 bundle).",
-    "a": "1) Measure lactate; 2) Obtain blood cultures before antibiotics; 3) Give broad‑spectrum antibiotics within 1 h; 4) Begin 30 mL/kg crystalloid bolus; 5) Apply vasopressors if MAP <65 mmHg after fluids.",
-    "past": true
-   },
-   {
-    "q": "Outline initial management principles for a patient presenting with jaundice.",
-    "a": "Assess for haemolysis, obstruction, hepatitis; obtain LFTs, bilirubin fractions, ultrasound; start vitamin K if coagulopathy; treat underlying cause; avoid hepatotoxic drugs."
-   },
-   {
-    "q": "First 5‑15 minutes for a child in shock according to goal‑directed algorithm?",
-    "a": "1) Airway with chin‑lift, suction; 2) Give 20 mL/kg isotonic fluid bolus; 3) Re‑assess perfusion (cap refill, pulses, mental status); 4) If still shocked, repeat bolus once; 5) Start inotrope if MAP remains low."
-   },
-   {
-    "q": "Clinical signs and initial management of neonatal Respiratory Distress Syndrome (RDS).",
-    "a": "Signs: tachypnoea, nasal flaring, grunting, ground‑glass X‑ray. Management: CPAP or nasal ventilation, early surfactant via endotracheal tube, maintain temperature, monitor blood gases."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which bedside test is most reliable for detecting free intra‑abdominal fluid in a trauma patient when CT is unavailable?",
-    "o": [
-     "Abdominal X‑ray",
-     "Physical exam for rigidity",
-     "Diagnostic peritoneal lavage",
-     "Focused Assessment with Sonography for Trauma (FAST)"
-    ],
-    "a": 3,
-    "e": "FAST is rapid, non‑invasive, and detects fluid in peritoneal spaces."
-   },
-   {
-    "q": "A pregnant woman at 30 weeks presents with a perforated ulcer. Which antibiotic regimen is appropriate?",
-    "o": [
-     "Cefazolin alone",
-     "Ceftriaxone + metronidazole",
-     "Cefazolin + metronidazole",
-     "Ampicillin + gentamicin"
-    ],
-    "a": 2,
-    "e": "Cefazolin covers gram‑positive organisms; metronidazole adds anaerobic coverage needed for intra‑abdominal infection."
-   },
-   {
-    "q": "In a patient with suspected small‑bowel obstruction, which finding most strongly suggests strangulation?",
-    "o": [
-     "Absent bowel sounds",
-     "Vomiting of bile",
-     "Severe abdominal pain out of proportion to exam",
-     "Distended abdomen"
-    ],
-    "a": 2,
-    "e": "Pain out of proportion indicates ischemia/strangulation, a surgical emergency."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old male presents with sudden severe epigastric pain radiating to the back, rigid abdomen, and hypotension (BP 80/55). No imaging available.",
-    "qs": [
-     {
-      "q": "What are the immediate priorities?",
-      "a": "Airway with high‑flow O₂, large‑bore IV, 30 mL/kg crystalloid, bedside FAST or upright chest X‑ray to look for free air, and early broad‑spectrum antibiotics."
-     },
-     {
-      "q": "Which bedside sign helps differentiate perforated ulcer from pancreatitis?",
-      "a": "Rigidity with rebound tenderness suggests peritonitis from perforation; pancreatitis often has diffuse tenderness without guarding."
-     },
-     {
-      "q": "If lactate is 3 mmol/L after fluids, what is the next step?",
-      "a": "Start norepinephrine infusion to maintain MAP ≥65 mmHg while arranging definitive surgical repair."
-     }
-    ]
-   },
-   {
-    "v": "A 62‑year‑old woman, 3 days post‑distal pancreatectomy, reports nausea, early satiety, and reduced oral intake. Abdomen is soft, bowel sounds present.",
-    "qs": [
-     {
-      "q": "What is the most likely cause of her symptoms?",
-      "a": "Delayed gastric emptying (post‑operative gastroparesis) is common after pancreatic surgery."
-     },
-     {
-      "q": "Initial management steps?",
-      "a": "Advance diet gradually, provide anti‑emetics, ensure adequate analgesia, monitor electrolytes and fluid balance, and reassess for obstruction if symptoms persist."
-     },
-     {
-      "q": "When should imaging be obtained?",
-      "a": "If nausea worsens, abdominal distension develops, or vitals become unstable, obtain an abdominal X‑ray or ultrasound to rule out anastomotic leak or obstruction."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Repeating fluid boluses despite a Shock Index >0.9 instead of starting vasopressors.",
-   "Using lactate >2 mmol/L alone as a trigger for vasopressors without confirming hypotension.",
-   "Prescribing tranexamic acid for any bleeding; it is limited to major trauma or obstetric hemorrhage.",
-   "Choosing cefazolin alone for intra‑abdominal infection in pregnancy, missing anaerobic coverage.",
-   "Assuming a small secondary pneumothorax in COPD can be observed; guidelines require aspiration or drainage.",
-   "Interpreting a base excess >‑6 mmol/L as severe acidosis; the correct threshold is ≤‑6 mmol/L.",
-   "Relying on a single bedside sign to rule out peritonitis; combine guarding, rebound, and systemic signs.",
-   "Neglecting to cover gram‑positive organisms when using ceftriaxone + metronidazole for intra‑abdominal sepsis."
-  ],
-  "exam": [
-   "What are the first three actions for a patient with a suspected perforated peptic ulcer? — 1) Secure airway and give high‑flow oxygen. 2) Insert large‑bore IV and give 30 mL/kg crystalloid bolus. 3) Obtain bedside upright chest/abdominal X‑ray or FAST to look for free air or fluid.",
-   "How does the Shock Index guide fluid resuscitation? — A SI >0.9 indicates inadequate stroke volume; after an initial 30 mL/kg bolus, if SI remains >0.9, consider early vasopressor rather than repeated fluids.",
-   "A patient with an incarcerated inguinal hernia is tachycardic but normotensive. What is your next step? — Give 30 mL/kg crystalloid, reassess vitals and SI; if SI >0.9 or lactate >2 mmol/L, prepare for urgent surgical reduction and consider vasopressor support.",
-   "Why must oral intake be withheld in a suspected bowel obstruction? — Oral intake can increase intraluminal pressure, risk of perforation, and vomiting; NPO status reduces aspiration risk and allows accurate assessment of nasogastric output.",
-   "When is norepinephrine preferred over dopamine in septic shock? — Norepinephrine is first‑line for septic shock because it raises MAP with less tachyarrhythmia; dopamine is reserved for bradycardic patients or when renal perfusion is a priority.",
-   "What bedside sign distinguishes peritonitis from simple ileus? — Rebound tenderness (Blumberg sign) with guarding indicates peritonitis; ileus shows absent or hypoactive bowel sounds without localized tenderness.",
-   "How would you modify management if point‑of‑care lactate is unavailable? — Rely on clinical markers: persistent hypotension, altered mental status, capillary refill >2 s, and urine output <0.5 mL/kg/h to decide on vasopressor initiation.",
-   "Explain why NSAIDs are avoided in a patient with suspected intra‑abdominal bleed. — NSAIDs inhibit platelet aggregation and can worsen bleeding; they also impair renal perfusion in hypovolaemic states.",
-   "A 30‑year‑old woman with heavy menstrual bleeding, Hb 9 g/dL, iron deficiency – which medical therapy is most appropriate initially? — Tranexamic acid during menses reduces blood loss and is first‑line for acute heavy menstrual bleeding when anemia is present.",
-   "Newborn with right‑sided full‑thickness abdominal wall defect, exposed bowel, no membrane – what is the most appropriate immediate management? — Cover the exposed bowel with sterile, moist, non‑adhesive dressing, start broad‑spectrum antibiotics, and arrange urgent surgical repair (omphalocele vs gastroschisis distinction).",
-   "31‑year‑old primigravida at 34 weeks reports fetal movements reduced from 10 to 2 per hour – next step? — Perform immediate bedside cardiotocography; if non‑reassuring, arrange urgent obstetric review and possible emergency delivery.",
-   "62‑year‑old post‑distal pancreatectomy day 3 with mild nausea, early satiety, soft abdomen, active sounds – initial management strategy? — Advance diet slowly (clear fluids to soft diet), ensure adequate analgesia, monitor for delayed gastric emptying, and check electrolytes; no imaging needed unless symptoms worsen.",
-   "58‑year‑old man with prior appendectomy presents with colicky pain, vomiting, obstipation, X‑ray shows dilated small bowel loops – next step? — Insert nasogastric tube, give 30 mL/kg crystalloid, obtain electrolytes, and arrange urgent surgical review for possible adhesive small‑bowel obstruction.",
-   "40‑year‑old woman with 5 cm pericolic abscess, no free air – what is the most appropriate initial management? — Start broad‑spectrum IV antibiotics covering gram‑negative, gram‑positive and anaerobes; arrange percutaneous drainage if feasible; defer surgery unless clinical deterioration."
-  ],
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-09",
-  "checked": "2026-11-09",
-  "trimmed": 3
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

@@ -1,582 +1,332 @@
 {
  "medical": true,
- "subject": "Surgery",
- "summary": "A hernia is the protrusion of an organ or tissue through a defect in its containing wall. Diagnosis relies on history and focused exam, with imaging when the presentation is unclear.",
+ "clinicalScope": "Acquired and congenital abdominal wall hernias in children and adults presenting to low‑resource hospitals in East Africa",
+ "title": "Abdominal Wall Hernia",
+ "subject": "Medicine",
+ "summary": "A hernia is a bulge where an organ or tissue pushes through a weakness in the abdominal wall. It can be harmless or become an emergency if the bowel is trapped and loses its blood supply.",
  "aka": [
-  "Hernial protrusion",
-  "Prolapse"
+  "ventral hernia",
+  "inguinal hernia",
+  "umbilical hernia"
  ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "A hernia occurs when a structure (usually bowel) pushes through a weakness or opening in the abdominal wall or related fascia. Diagnosis is clinical: a palpable, often reducible bulge that enlarges with strain and may be tender if incarcerated.",
+   "p": "A hernia is the protrusion of intra‑abdominal contents through a defect in the fascial or muscular wall. Diagnosis rests on a focused history and physical exam; imaging is used when the anatomy is unclear or complications are suspected.",
    "b": [
-    "Irreducible bulge, pain, or signs of obstruction suggest incarceration.",
-    "Visible or palpable defect with cough impulse supports diagnosis."
+    "Irreducible bulge, pain, or cough impulse suggests a true hernia.",
+    "Visible defect with a palpable ring is classic for inguinal hernia.",
+    "Ultrasound can confirm a sac and differentiate lipoma or abscess.",
+    "CT scan (if available) delineates size, contents, and signs of strangulation."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Hernias are staged by reducibility and complications: reducible, incarcerated (cannot be reduced), and strangulated (vascular compromise). Strangulation is a surgical emergency.",
+   "p": "Staging guides urgency of surgery and informs prognosis. Three clinical stages are recognised, each with distinct management pathways.",
    "b": [
-    "Reducible – can be pushed back, no acute symptoms.",
-    "Incarcerated – trapped, may cause obstruction.",
-    "Strangulated – ischemia, risk of necrosis, requires urgent surgery."
+    "Reducible – the sac can be pushed back easily, no obstruction; elective repair is appropriate.",
+    "Incarcerated – the sac is trapped, cannot be reduced, may cause partial obstruction; urgent assessment and possible surgery.",
+    "Strangulated – signs of ischemia (pain out of proportion, hard tender mass, systemic toxicity); surgical emergency to prevent necrosis."
+   ],
+   "t": [
+    {
+     "a": "Clinical assessment of reducibility",
+     "b": "Distinguishes reducible from incarcerated/strangulated; inability to reduce signals urgent intervention."
+    },
+    {
+     "a": "Serum lactate (if available)",
+     "b": "Elevated (>2 mmol/L) suggests bowel ischemia in strangulation; normal does not exclude early strangulation."
+    }
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "Most hernias arise from a combination of congenital weakness and acquired stressors. In low‑resource settings, chronic cough (TB), heavy lifting, and malnutrition increase risk.",
+   "p": "In low‑resource settings, both congenital and acquired factors are common. Understanding the hierarchy helps target prevention.",
    "b": [
-    "Congenital fascial defects (e.g., indirect inguinal).",
-    "Increased intra‑abdominal pressure (chronic cough, constipation, pregnancy).",
-    "Previous surgery or trauma causing fascial disruption.",
-    "Infections that weaken tissue (TB, schistosomiasis)."
+    "Congenital fascial defects – indirect inguinal (patent processus vaginalis) and umbilical hernias present at birth.",
+    "Chronic increased intra‑abdominal pressure – heavy manual labour, chronic cough (TB, COPD), constipation, pregnancy.",
+    "Prior abdominal surgery or trauma – creates iatrogenic or traumatic fascial gaps.",
+    "Infections that weaken tissue – abdominal TB, schistosomiasis, chronic wound infection."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Patients notice a bulge that may enlarge with coughing, standing, or straining. Pain is usually mild unless incarceration or strangulation occurs, which adds tenderness, nausea, vomiting, and obstipation.",
+   "p": "Presentation varies with size, location, and whether complications have developed.",
    "b": [
-    "Bulge that reduces when supine.",
-    "Painful, firm, non‑reducible mass → possible incarceration.",
-    "Systemic signs (fever, tachycardia) → possible strangulation."
+    "Bulge that enlarges with standing or coughing and reduces when supine.",
+    "Painful, firm, non‑reducible mass → incarceration.",
+    "Severe, constant pain, vomiting, obstipation, fever → strangulation.",
+    "In children, a painless umbilical swelling that may enlarge over months."
    ]
   },
   {
    "h": "Investigations",
-   "p": "Imaging confirms the diagnosis when the exam is equivocal or to assess complications.",
+   "p": "Investigations are chosen to confirm diagnosis, assess contents, and detect complications, especially when clinical signs are equivocal.",
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "Is the mass a hernia and is it reducible? → Shows fascial defect and contents; dynamic exam can demonstrate reducibility."
+     "a": "Focused abdominal ultrasound",
+     "b": "Answers: Is there a sac? What organ is inside? What is the wall thickness? → Shows hernia sac, bowel loops, and signs of compromised perfusion (absent peristalsis, thickened wall)."
     },
     {
-     "a": "CT abdomen with contrast",
-     "b": "Is there bowel obstruction or strangulation? → Shows dilated loops, wall thickening, reduced enhancement; guides urgency of surgery."
+     "a": "Plain abdominal X‑ray (AP supine)",
+     "b": "Answers: Is there bowel obstruction? → Dilated loops with air‑fluid levels suggest obstruction from incarcerated hernia."
     },
     {
-     "a": "Plain abdominal X‑ray",
-     "b": "Is there obstruction? → Dilated loops with air‑fluid levels; may be normal if hernia is not obstructed."
+     "a": "CT abdomen with contrast (if available)",
+     "b": "Answers: Exact size, neck width, and signs of strangulation (mesenteric fat stranding, lack of enhancement)."
+    },
+    {
+     "a": "Serum white cell count & lactate",
+     "b": "Answers: Is there systemic inflammation or ischemia? → Leukocytosis >12 ×10⁹/L or lactate >2 mmol/L supports strangulation."
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Complications arise from loss of blood supply or bowel obstruction, leading to sepsis and death if untreated.",
+   "p": "Prompt recognition of complications prevents morbidity and mortality.",
    "b": [
-    "Severe, constant pain with a hard, tender mass.",
-    "Vomiting, obstipation, or abdominal distension.",
-    "Fever, tachycardia, leukocytosis indicating strangulation."
+    "Severe, unrelenting pain with a hard, tender mass – suspect strangulation.",
+    "Vomiting, obstipation, abdominal distension – obstruction.",
+    "Fever, tachycardia, leukocytosis – evolving necrosis or perforation.",
+    "Skin changes (erythema, discharge) – possible incarcerated hernia with overlying cellulitis or abscess."
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the underlying cause, relieve obstruction, and repair the defect. Non‑operative reduction may be attempted for some reducible hernias, but definitive repair is surgical.",
+   "p": "Management follows a stepwise algorithm: stabilise, treat complications, then definitive repair.",
    "b": [
-    "Analgesia and anti‑emetics for symptom control.",
-    "Broad‑spectrum antibiotics if strangulation suspected (cover gram‑negative and anaerobes).",
-    "Elective herniorrhaphy: mesh repair for most adult inguinal/ventral hernias; tissue repair for contaminated fields."
+    "Resuscitation – IV fluids, analgesia, anti‑emetics; give broad‑spectrum antibiotics (e.g., ampicillin‑sulbactam) if strangulation suspected.",
+    "Urgent surgery for strangulated or rapidly deteriorating incarcerated hernias – open herniorrhaphy with mesh avoided in contaminated fields.",
+    "Elective repair for reducible hernias – tension‑free mesh repair is standard for inguinal and ventral hernias; tissue repair (Bassini, Shouldice) when mesh unavailable.",
+    "In low‑resource settings, use locally sourced polypropylene mesh; sterilise appropriately."
    ]
   },
   {
    "h": "Follow‑up and prevention",
-   "p": "Post‑operative wound care and activity modification reduce recurrence. Address risk factors such as chronic cough, constipation, and heavy lifting.",
+   "p": "After repair, patients need guidance to avoid recurrence and to monitor for late complications.",
    "b": [
-    "Encourage gradual return to activity; avoid lifting >10 kg for 4–6 weeks.",
-    "Treat chronic cough (TB, COPD) and constipation.",
-    "Weight control and smoking cessation."
+    "Wound inspection at 1 week and 4 weeks; educate on signs of infection or recurrence.",
+    "Avoid heavy lifting (>10 kg) for 4–6 weeks; gradual return to activity.",
+    "Treat chronic cough, constipation, and obesity – key modifiable risk factors.",
+    "Smoking cessation and nutrition optimisation reduce recurrence risk."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Other abdominal wall swellings can mimic hernias.",
+   "p": "Several palpable abdominal wall lesions mimic hernias but differ in management.",
    "b": [
-    "Lipoma – soft, mobile, no cough impulse.",
-    "Femoral hernia – below inguinal ligament, higher strangulation risk.",
-    "Abdominal wall abscess – tender, erythematous, may have fluctuance."
+    "Lipoma – soft, mobile, no cough impulse; ultrasound shows homogeneous fat.",
+    "Femoral hernia – appears below the inguinal ligament, more common in women, higher strangulation risk.",
+    "Abdominal wall abscess – tender, erythematous, may have fluctuance; pus on aspiration.",
+    "Spigelian hernia – located along the lateral edge of the rectus sheath; often hidden, requires imaging."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Imaging may miss a small defect or underestimate strangulation.",
+   "p": "Certain investigations may give false reassurance if interpreted without clinical context.",
    "b": [
-    "Ultrasound may be operator‑dependent; a negative study does not exclude a hernia.",
-    "CT can show a reducible hernia that later becomes incarcerated; clinical assessment remains paramount."
+    "Normal white cell count does not exclude early strangulation; rely on pain severity and lactate.",
+    "Ultrasound may miss a small incarcerated loop if operator inexperienced; consider CT if doubt persists.",
+    "Plain X‑ray can be normal in early obstruction; clinical signs take precedence.",
+    "Serum lactate may be normal in patients on beta‑blockers; monitor serial examinations."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe, constant abdominal pain with a hard, non‑reducible bulge",
-  "Vomiting, inability to pass stool or gas, abdominal distension",
-  "Fever, rapid heart rate, or signs of sepsis"
+  "Sudden severe abdominal pain with a hard, tender mass",
+  "Vomiting, inability to pass stool or flatus, and abdominal distension",
+  "Fever, tachycardia, or rapidly rising white cell count"
  ],
  "faq": [
   {
-   "q": "Can a hernia be treated without surgery?",
-   "a": "Small, reducible hernias may be observed, but definitive repair is recommended to prevent incarceration; non‑surgical reduction is only temporary."
+   "q": "Can a hernia heal without surgery?",
+   "a": "Small congenital umbilical hernias often close spontaneously in infants, but most adult hernias require repair to prevent complications."
   },
   {
-   "q": "Why is mesh preferred for most adult repairs?",
-   "a": "Mesh provides tension‑free reinforcement, lowering recurrence compared with tissue‑only repair."
+   "q": "Why is mesh avoided in contaminated fields?",
+   "a": "Mesh can become infected, leading to chronic infection and need for removal; tissue repair is safer when contamination is present."
   },
   {
-   "q": "What makes a femoral hernia more dangerous than an inguinal hernia?",
-   "a": "Its narrow canal predisposes to rapid strangulation, so urgent repair is advised."
+   "q": "What is the difference between indirect and direct inguinal hernias?",
+   "a": "Indirect hernias follow the inguinal canal lateral to the inferior epigastric vessels (through the deep ring); direct hernias protrude medially through Hesselbach’s triangle."
   }
  ],
  "exam": [
-  "Describe the clinical features that differentiate a reducible from a strangulated inguinal hernia.",
-  "Explain the role of imaging in evaluating a suspected incarcerated hernia and its limitations.",
-  "Outline the management steps for a patient presenting with a strangulated ventral hernia."
+  "A 45‑year‑old farmer presents with a painful right groin bulge that does not reduce; what is the next immediate step? — Assess for signs of strangulation (pain out of proportion, fever, tachycardia) and arrange urgent surgical review.",
+  "Explain why a cough impulse is useful in distinguishing a true hernia from a lipoma. — A cough raises intra‑abdominal pressure, causing a hernia sac to bulge; lipomas do not change size.",
+  "A patient with a known ventral hernia develops fever and a tender, erythematous overlying skin. Which complication is most likely? — Incarcerated hernia with secondary cellulitis or abscess formation.",
+  "What imaging modality is preferred when the diagnosis is uncertain and CT is unavailable? — Focused abdominal ultrasound, because it is portable, inexpensive, and can identify sac contents.",
+  "Describe the three clinical stages of hernia severity and the management priority for each. — Reducible (elective repair), incarcerated (urgent assessment, possible surgery), strangulated (emergency surgery).",
+  "Why is mesh repair contraindicated in a strangulated hernia with perforation? — Contamination increases risk of mesh infection; tissue repair reduces that risk.",
+  "List two modifiable risk factors that increase intra‑abdominal pressure in East African communities. — Chronic cough from untreated TB and heavy manual labour without proper lifting technique.",
+  "A child presents with an umbilical swelling present since birth that is soft and reducible. What is the most appropriate management? — Observe; most close spontaneously by age 2‑3 years, intervene only if it enlarges or becomes symptomatic.",
+  "How does serum lactate help in assessing a suspected strangulated hernia? — Elevated lactate indicates tissue hypoxia and supports the diagnosis of ischemia.",
+  "What postoperative advice reduces recurrence after mesh herniorrhaphy? — Avoid heavy lifting for 4–6 weeks, treat cough/constipation, maintain healthy weight, and quit smoking."
+ ],
+ "mcqs": [
+  {
+   "q": "A 60‑year‑old man with a long‑standing left inguinal bulge now has severe pain, a hard mass, and leukocytosis. Which finding most strongly suggests strangulation?",
+   "o": [
+    "Reducibility with gentle pressure",
+    "Positive cough impulse",
+    "Elevated serum lactate",
+    "Normal bowel sounds",
+    "Absence of fever"
+   ],
+   "a": 2,
+   "e": "Elevated lactate reflects bowel ischemia; the other options are either non‑specific or point away from strangulation."
+  },
+  {
+   "q": "In a low‑resource hospital, which is the best initial imaging for a suspected incarcerated femoral hernia?",
+   "o": [
+    "CT abdomen",
+    "MRI pelvis",
+    "Plain X‑ray",
+    "Focused ultrasound",
+    "No imaging needed"
+   ],
+   "a": 3,
+   "e": "Ultrasound is portable, inexpensive, and can visualise the femoral canal; CT/MRI are often unavailable."
+  },
+  {
+   "q": "Which of the following is NOT a typical cause of acquired ventral hernia in East Africa?",
+   "o": [
+    "Previous caesarean section",
+    "Chronic constipation",
+    "Congenital patent processus vaginalis",
+    "Heavy manual labour",
+    "Tuberculous peritonitis"
+   ],
+   "a": 2,
+   "e": "A patent processus vaginalis is a congenital cause of indirect inguinal hernia, not an acquired ventral hernia."
+  },
+  {
+   "q": "A 2‑month‑old infant has a 2 cm umbilical swelling that is soft and reducible. What is the recommended management?",
+   "o": [
+    "Immediate surgical repair",
+    "Observation until 3 years",
+    "Apply a compression bandage",
+    "Give prophylactic antibiotics",
+    "Refer for CT scan"
+   ],
+   "a": 1,
+   "e": "Most congenital umbilical hernias close spontaneously; surgery is reserved for large or symptomatic defects."
+  },
+  {
+   "q": "Which antibiotic regimen is most appropriate for a strangulated hernia with suspected intra‑abdominal contamination?",
+   "o": [
+    "Ceftriaxone alone",
+    "Ampicillin‑sulbactam",
+    "Metronidazole alone",
+    "Vancomycin alone",
+    "No antibiotics needed"
+   ],
+   "a": 1,
+   "e": "Ampicillin‑sulbactam provides coverage for gram‑negative and anaerobic organisms typical of gut flora."
+  },
+  {
+   "q": "During examination, a bulge appears when the patient coughs and disappears when supine. This finding indicates:",
+   "o": [
+    "Lipoma",
+    "Femoral hernia",
+    "Inguinal hernia",
+    "Spigelian hernia",
+    "Abdominal wall abscess"
+   ],
+   "a": 2,
+   "e": "A cough impulse is characteristic of an inguinal (or ventral) hernia; lipomas and abscesses do not change with coughing."
+  },
+  {
+   "q": "Which factor most increases the risk of recurrence after mesh repair?",
+   "o": [
+    "Smoking",
+    "Age over 70",
+    "Female gender",
+    "Use of absorbable sutures",
+    "Short operative time"
+   ],
+   "a": 0,
+   "e": "Smoking impairs wound healing and increases recurrence; the other factors have less impact."
+  },
+  {
+   "q": "A patient with a known ventral hernia presents with sudden vomiting but no abdominal pain. Which diagnosis is most likely?",
+   "o": [
+    "Strangulation",
+    "Obstruction",
+    "Perforation",
+    "Irritable bowel syndrome",
+    "Gastritis"
+   ],
+   "a": 1,
+   "e": "Vomiting without pain suggests obstruction; strangulation would be painful and systemic signs would be present."
+  },
+  {
+   "q": "Which statement about indirect inguinal hernia is correct?",
+   "o": [
+    "Passes medial to inferior epigastric vessels",
+    "Occurs through Hesselbach’s triangle",
+    "More common in females",
+    "Never associated with a patent processus vaginalis",
+    "Often presents after age 50"
+   ],
+   "a": 0,
+   "e": "Indirect hernias travel lateral to the inferior epigastric vessels via the deep ring and are related to a patent processus vaginalis."
+  },
+  {
+   "q": "In a patient with a large incarcerated umbilical hernia and overlying cellulitis, the safest surgical approach is:",
+   "o": [
+    "Mesh repair",
+    "Laparoscopic repair",
+    "Tissue repair without mesh",
+    "No surgery, only antibiotics",
+    "Immediate amputation"
+   ],
+   "a": 2,
+   "e": "Contamination from cellulitis contraindicates mesh; tissue repair reduces infection risk."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the bedside assessment of a patient with a suspected incarcerated abdominal wall hernia (5 marks).",
+   "marks": 5,
+   "answer": "1. History – onset, pain character, vomiting, obstipation, prior surgeries, cough/straining history. 2. Inspection – visible bulge, location, skin changes, cough impulse. 3. Palpation – assess size, reducibility, tenderness, firmness, signs of incarceration. 4. Auscultation – bowel sounds (hyperactive vs absent). 5. Systemic review – fever, tachycardia, blood pressure to gauge severity."
+  },
+  {
+   "q": "Discuss the principles of hernia repair in a low‑resource setting, including choice of technique and peri‑operative considerations (5 marks).",
+   "marks": 5,
+   "answer": "1. Choose technique based on contamination: mesh repair for clean elective cases, tissue repair for contaminated/strangulated cases. 2. Use locally sterilised polypropylene mesh when available; otherwise perform tension‑free tissue repair (Bassini/Shouldice). 3. Provide broad‑spectrum antibiotics if strangulation or infection suspected. 4. Ensure adequate fluid resuscitation and analgesia before surgery. 5. Post‑op: wound care, early mobilisation, counsel on lifting restrictions and treat risk factors (cough, constipation)."
+  },
+  {
+   "q": "Explain why serum lactate is a useful adjunct in evaluating a suspected strangulated hernia and its limitations (5 marks).",
+   "marks": 5,
+   "answer": "1. Lactate rises when tissue hypoxia impairs aerobic metabolism, indicating possible bowel ischemia. 2. A level >2 mmol/L supports strangulation and prompts urgent surgery. 3. It is rapid and inexpensive, useful where imaging is limited. 4. Limitations: early strangulation may have normal lactate; beta‑blockers or liver disease can alter levels. 5. Must be interpreted with clinical signs, not in isolation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive essay on the management of abdominal wall hernias in low‑resource hospitals, covering epidemiology, diagnosis, staging, investigation, operative and non‑operative strategies, complications, and preventive measures (20 marks).",
+   "marks": 20,
+   "answer": "1. Epidemiology – high prevalence due to manual labour, chronic cough (TB), obstetric strain; congenital hernias common in children. 2. Diagnosis – history of bulge, pain, reducibility; physical exam with cough impulse; ultrasound as first imaging, CT if available. 3. Staging – reducible (elective repair), incarcerated (urgent assessment), strangulated (emergency surgery). 4. Investigations – bedside assessment, ultrasound, plain X‑ray for obstruction, lactate and WCC for ischemia; adapt when tests unavailable (rely on clinical signs). 5. Non‑operative – analgesia, anti‑emetics, bowel rest, antibiotics for suspected infection; resuscitation for strangulation. 6. Operative – mesh repair for clean elective cases (tension‑free), tissue repair (Bassini, Shouldice) for contaminated fields; open approach preferred where laparoscopy unavailable; use locally sterilised polypropylene mesh. 7. Peri‑operative care – fluid resuscitation, broad‑spectrum antibiotics, prophylaxis for DVT, postoperative wound monitoring. 8. Complications – recurrence, infection, chronic pain, bowel obstruction, mesh infection; early recognition of red flags essential. 9. Prevention – treat chronic cough (TB, COPD), manage constipation, weight control, smoking cessation, educate on safe lifting, early repair of small congenital defects. 10. Follow‑up – wound check at 1 and 4 weeks, advise on activity restriction, monitor for recurrence, reinforce risk‑factor modification. Conclude with emphasis on adapting evidence‑based principles to resource constraints while maintaining patient safety."
+  }
  ],
  "related": [
-  "Inguinal hernia",
-  "Femoral hernia",
-  "Umbilical hernia",
-  "Incisional hernia",
-  "Bowel obstruction",
-  "Abdominal wall infection",
-  "Mesh repair techniques"
+  "Inguinal Hernia",
+  "Femoral Hernia",
+  "Umbilical Hernia",
+  "Incisional Hernia",
+  "Abdominal Wall Abscess",
+  "Bowel Obstruction",
+  "Strangulated Hernia"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions: onset, duration, location, size, reducibility, pain, associated symptoms (nausea, vomiting, constipation, fever), previous episodes, previous surgery, and risk factors (cough, heavy lifting, pregnancy).",
-     "In children, ask about irritability, feeding difficulties, and vomiting.",
-     "In elderly, consider frailty and comorbidities.",
-     "In pregnancy, differentiate from physiological changes.",
-     "In HIV/malnourished patients, consider weakened tissues and potential for infection.",
-     "In TB endemic areas, consider abdominal TB as a cause of ascites and potential hernia formation.",
-     "In schistosomiasis endemic areas, consider its role in chronic inflammation and tissue weakening.",
-     "In low-resource settings, consider limited access to surgical care and potential for advanced complications."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for a visible bulge, especially when the patient stands or coughs. May be absent when supine or if incarcerated. Cannot assess reducibility or internal contents."
-     },
-     {
-      "a": "Palpation",
-      "b": "Feel for a bulge, its size, consistency, tenderness, and reducibility. Assess for cough impulse (positive if bulge enlarges with cough). Cannot definitively assess bowel viability or internal anatomy."
-     },
-     {
-      "a": "Reducibility assessment",
-      "b": "Gently attempt to push the bulge back into the abdomen. If successful, it's reducible. If not, it's irreducible (incarcerated). Cannot assess the cause of irreducibility or viability of contents."
-     },
-     {
-      "a": "Percussion",
-      "b": "Percuss the bulge; tympanic if bowel is present, dull if solid or fluid-filled. Cannot differentiate bowel contents or assess viability."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Listen for bowel sounds over the bulge; present if bowel is involved. Absent bowel sounds may suggest obstruction or strangulation. Cannot confirm strangulation or obstruction definitively."
-     },
-     {
-      "a": "Cough impulse",
-      "b": "Ask the patient to cough while you occlude the external inguinal ring (for inguinal hernias) or palpate the bulge. A sudden increase in bulge size or a palpable impulse suggests a patent processus vaginalis or fascial defect. May be absent in ventral hernias with small defects or significant omental contents."
-     },
-     {
-      "a": "Bedside tests cannot tell you",
-      "b": "Bowel viability, the exact contents of the hernia sac (bowel, omentum, fluid), the presence or absence of obstruction, or the precise cause of irreducibility."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Ultrasound (US)",
-      "b": "Confirms diagnosis, assesses contents (bowel, omentum), and evaluates for complications like bowel wall thickening (>4 mm suggests strangulation), free fluid, or abscess. Useful when physical exam is equivocal or in children. Availability may be limited in low-resource settings."
-     },
-     {
-      "a": "Plain abdominal X-ray",
-      "b": "May show dilated loops of bowel with air-fluid levels if obstruction is present. Limited role in diagnosing uncomplicated hernias. Useful for assessing complications like perforation (free air)."
-     },
-     {
-      "a": "CT scan",
-      "b": "Provides detailed anatomical information, confirms diagnosis, identifies contents, and assesses for complications like strangulation, ischemia, or perforation. Best for complex or recurrent hernias, or when US is inconclusive. Availability is a major limitation in low-resource settings."
-     },
-     {
-      "a": "Barium studies (e.g., small bowel enema)",
-      "b": "Rarely used now for hernia diagnosis. Can show obstruction or intraluminal pathology if present. Not useful for assessing viability or strangulation."
-     },
-     {
-      "a": "Laboratory tests (FBC, U&Es, CRP)",
-      "b": "Elevated white cell count and CRP suggest inflammation or infection (e.g., strangulation). Electrolyte disturbances (hyponatremia, hypokalemia) and renal impairment may occur with obstruction. Useful for assessing systemic response and guiding management."
-     },
-     {
-      "a": "What to do when tests are unavailable",
-      "b": "Rely heavily on clinical assessment. Incarceration and strangulation are clinical diagnoses. If obstruction is suspected, nasogastric tube decompression is crucial. Management decisions must be made based on clinical signs and symptoms, prioritizing urgent surgical intervention for suspected strangulation."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Hernias are staged based on reducibility and complications: Reducible, Incarcerated, Strangulated.",
-     "Reducible hernia: bulge is present and can be pushed back into the abdomen, asymptomatic or mild discomfort.",
-     "Incarcerated hernia: bulge cannot be reduced; may cause pain and signs of bowel obstruction (nausea, vomiting, constipation).",
-     "Strangulated hernia: incarceration with compromised blood supply to the herniated contents, leading to ischemia and potential necrosis. Presents with severe, constant pain, tenderness, systemic signs (fever, tachycardia, leukocytosis), and signs of peritonitis or sepsis.",
-     "A thickened bowel wall (>4 mm) on ultrasound is a key indicator of strangulation.",
-     "Congenital hernias (e.g., indirect inguinal) are common in infants and children due to failure of processus vaginalis closure.",
-     "Acquired hernias are more common in adults, often multifactorial (weakness + increased intra-abdominal pressure).",
-     "Risk factors for increased intra-abdominal pressure include chronic cough (e.g., TB, COPD), chronic constipation, heavy lifting, obesity, and pregnancy.",
-     "Infections like TB and schistosomiasis can weaken abdominal wall tissues, predisposing to hernias, especially in low-resource settings.",
-     "Previous surgery can create fascial defects, leading to incisional or ventral hernias."
-    ]
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Hydrocele",
-      "b": "A fluid-filled sac within the scrotum. Points to it: Smooth, cystic swelling, transilluminates, usually painless, not reducible. Separate by: Transillumination is positive in hydrocele, negative in hernia. Palpable cough impulse is absent in hydrocele. Hernia may reduce into the abdomen."
-     },
-     {
-      "a": "Undescended testis (cryptorchidism)",
-      "b": "Testis not in the scrotum. Points to it: Palpable mass in the inguinal canal or scrotum, often firm. Separate by: Hernia contents are usually reducible or irreducible bowel/omentum; testis is a firm, non-reducible gonad. Hernia may be associated with an undescended testis."
-     },
-     {
-      "a": "Femoral lymphadenopathy",
-      "b": "Enlarged lymph nodes in the femoral triangle. Points to it: Tender, firm mass in the groin, often associated with infection or malignancy. Separate by: Lymph nodes are usually discrete and mobile, not typically reducible into the abdomen. Hernia is a bulge from the abdomen, often reducible or irreducible."
-     },
-     {
-      "a": "Saphena varix",
-      "b": "Dilatation of the saphenous vein near the saphenofemoral junction. Points to it: Soft, compressible swelling in the upper medial thigh/groin, may disappear when patient lies down and leg is elevated, may have a palpable thrill or bruit. Separate by: Usually compressible and disappears with leg elevation. Hernia is typi"
-     },
-     {
-      "a": "Abscess (e.g., psoas abscess)",
-      "b": "Collection of pus. Points to it: Localised swelling, tenderness, fever, signs of infection. Separate by: Abscess is usually fixed, tender, and associated with systemic signs of infection. Hernia is a bulge related to abdominal contents, often reducible or irreducible."
-     },
-     {
-      "a": "Hematoma",
-      "b": "Collection of blood. Points to it: Swelling, bruising, history of trauma or surgery. Separate by: Hematoma is usually tender, ecchymotic, and not reducible. Hernia is a bulge from the abdomen."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "Initial assessment and stabilization: Prioritize airway, breathing, and circulation (ABCs). Assess for signs of shock (tachycardia, hypotension, altered mental status) and initiate fluid resuscitation with intravenous crystalloids if present.",
-     "Pain control: Administer analgesia (e.g., intravenous opioids) to alleviate pain, which can also help with muscle relaxation and facilitate reduction attempts. Anti-emetics (e.g., ondansetron) are crucial for nausea and vomiting.",
-     "Non-operative reduction (taxis): For reducible or acutely incarcerated hernias without signs of strangulation, gentle manual reduction can be attempted. Position the patient supine with hips flexed, apply steady, gentle pressure towards the abdominal cavity. This should be attempted only once or twice by an experienced clinician and is contraindicated if strangulation is suspec",
-     "Fluid and electrolyte management: Correct any fluid deficits or electrolyte imbalances, especially in patients with prolonged vomiting or bowel obstruction. Monitor urine output and electrolyte levels.",
-     "Antibiotics: If strangulation is suspected or confirmed, initiate broad-spectrum intravenous antibiotics immediately. A β-lactam/β-lactamase inhibitor (e.g., ampicillin-sulbactam) is a good choice; for severe penicillin allergy, consider alternatives like metronidazole plus a fluoroquinolone or aztreonam.",
-     "Surgical consultation and definitive repair: All incarcerated or strangulated hernias require urgent surgical consultation. Definitive treatment involves surgical repair of the fascial defect. For strangulated hernias, this includes assessment of bowel viability and resection of necrotic segments.",
-     "Post-operative care: Monitor for complications such as wound infection, recurrence, or bowel dysfunction. Provide adequate pain control and gradually advance diet as tolerated. Prophylactic antibiotics are recommended for contaminated cases or patients with high risk factors (e.g., diabetes, HIV, malnutrition)."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "Opioid analgesics (e.g., morphine, pethidine): Can cause respiratory depression, constipation, nausea, and vomiting. Monitor respiratory rate and oxygen saturation. Administer anti-emetics concurrently. Naloxone should be available for reversal of severe respiratory depression.",
-     "Anti-emetics (e.g., ondansetron, metoclopramide): Ondansetron can prolong the QT interval; use with caution in patients with cardiac conditions. Metoclopramide can cause extrapyramidal symptoms, especially in children and the elderly; discontinue if these occur.",
-     "Antibiotics (e.g., ampicillin-sulbactam, metronidazole, fluoroquinolones): Ampicillin-sulbactam can cause allergic reactions (rash, anaphylaxis); always check for penicillin allergy. Metronidazole can cause nausea, metallic taste, and peripheral neuropathy with prolonged use. Fluoroquinolones can cause tendon rupture and QT prolongation; avoid in children and pregnant women if ",
-     "Local anesthetics (e.g., lidocaine, bupivacaine): Used for local infiltration or regional blocks during surgery. Can cause systemic toxicity (CNS excitation followed by depression, cardiovascular collapse) if absorbed rapidly or administered in high doses. Monitor for signs of toxicity and have resuscitation equipment ready."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "Incarceration: The hernia contents become trapped and cannot be reduced. This causes increasing pain and may lead to bowel obstruction. Escalate to urgent surgical consultation if manual reduction fails or if there are signs of obstruction.",
-     "Strangulation: Loss of blood supply to the incarcerated contents, leading to ischemia, necrosis, and perforation. This is a surgical emergency. Signs include severe, constant pain, tenderness over the hernia, fever, tachycardia, leukocytosis, and signs of peritonitis. Escalate immediately for emergency surgery.",
-     "Bowel obstruction: Occurs when a loop of bowel is trapped and compressed, preventing passage of contents. Presents with abdominal pain, distension, vomiting, and obstipation. Confirm with imaging (abdominal X-ray, ultrasound) and escalate for surgical intervention.",
-     "Perforation and peritonitis: If strangulated bowel becomes necrotic and perforates, intestinal contents leak into the peritoneal cavity, causing peritonitis and sepsis. This is life-threatening. Signs include generalized abdominal tenderness, rigidity, rebound tenderness, fever, and hemodynamic instability. Requires immediate surgical exploration.",
-     "Sepsis and septic shock: Can result from strangulation, perforation, or severe infection. Characterized by systemic inflammatory response syndrome (SIRS) criteria plus a suspected source of infection. Progresses to septic shock with persistent hypotension despite fluid resuscitation. Requires aggressive resuscitation, broad-spectrum antibiotics, and source control (surgery)."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "HIV/AIDS: Patients with HIV may have weakened connective tissue due to chronic illness or specific drug therapies, increasing hernia risk and recurrence. Immunosuppression increases the risk of post-operative infection. Prophylactic antibiotics are recommended for contaminated cases or patients with high risk factors.",
-     "Tuberculosis (TB): Abdominal TB can cause tissue destruction and weakening of the abdominal wall, predisposing to hernias. Chronic cough associated with pulmonary TB increases intra-abdominal pressure, contributing to hernia formation or enlargement. Diagnosis can be challenging as symptoms may overlap.",
-     "Malnutrition: Protein-energy malnutrition impairs wound healing and reduces tissue strength, increasing the risk of hernia formation, incarceration, and recurrence. It also increases susceptibility to post-operative infections. Nutritional optimization pre-operatively is crucial where possible.",
-     "Pregnancy: Increased intra-abdominal pressure from the gravid uterus can exacerbate existing hernias or cause new ones. Surgical repair is generally deferred until after delivery unless there are signs of incarceration or strangulation, which would necessitate urgent surgery.",
-     "Diabetes Mellitus: Poorly controlled diabetes impairs wound healing, increases the risk of surgical site infections, and can lead to neuropathy affecting bowel function. Strict glycemic control is essential pre- and post-operatively to minimize complications.",
-     "Elderly patients: May have multiple co-morbidities (cardiac, respiratory) that increase surgical risk. Reduced tissue elasticity and muscle tone contribute to hernia formation. Careful pre-operative assessment and optimization of co-morbidities are vital.",
-     "Low-resource settings: Limited access to diagnostic imaging (ultrasound, CT), surgical expertise, and appropriate anesthetic care can delay diagnosis and treatment, leading to higher rates of complications like strangulation and mortality. Emphasis on clinical diagnosis and early referral is critical."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "Children: Indirect inguinal hernias are common due to a patent processus vaginalis. Incarceration is more frequent in infants. Management involves early repair to prevent incarceration; repair hernias with high ligation of the patent processus vaginalis. Hydroceles are often associated and are excised or fenestrated. Mesh repair is generally not standard practice in children.",
-     "Pregnancy: Hernias are often managed conservatively during pregnancy unless incarcerated or strangulated. If surgery is unavoidable, it is ideally performed in the second trimester to minimize risks to the fetus. Laparoscopic repair may be considered in selected cases.",
-     "The Elderly: Co-morbidities are common, requiring thorough pre-operative assessment and optimization. Risk of complications like strangulation is higher. Open repair is often preferred over laparoscopic due to potential for adhesions from previous surgeries or larger defects. Post-operative delirium is a concern.",
-     "People with HIV: Increased risk of hernia recurrence and post-operative wound infection due to immunosuppression and altered tissue integrity. Prophylactic antibiotics are recommended for contaminated cases or patients with high risk factors. Careful attention to wound care is essential.",
-     "Low-resource settings: Delayed presentation with higher rates of complicated hernias (incarceration, strangulation). Limited access to advanced imaging means greater reliance on clinical examination. Surgical capacity may be strained, leading to prioritization of emergency cases. Training in basic hernia repair techniques is crucial to reduce morbidity and mortality."
-    ]
-   }
-  ],
-  "facts": [
-   "Bowel wall thickness > 4 mm on ultrasound suggests strangulation.",
-   "Indirect inguinal hernias are the most common type in children.",
-   "Femoral hernias are more common in women and have a higher risk of strangulation.",
-   "A positive cough impulse supports the diagnosis of inguinal or umbilical hernias.",
-   "The conjoint tendon is formed by the aponeurotic fibers of the internal oblique and transversus abdominis muscles.",
-   "Congenital diaphragmatic hernias can cause severe respiratory distress in newborns.",
-   "Indirect inguinal hernias arise from failure of the processus vaginalis to close.",
-   "Broad-spectrum IV β-lactam/β-lactamase inhibitor (e.g., ampicillin-sulbactam) is recommended for suspected strangulation, watching for allergies.",
-   "Post-operative wound infection risk is higher in patients with diabetes, HIV, or malnutrition; prophylactic antibiotics are recommended for contaminated repairs.",
-   "Urgent surgical reduction is indicated for incarcerated hernias in children; tissue repair is preferred over mesh."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Describe the clinical features that differentiate a reducible from a strangulated inguinal hernia.",
-    "a": "A reducible hernia presents as a soft, asymptomatic bulge that disappears when the patient lies down. A strangulated hernia is a hard, tender, irreducible bulge, often associated with severe pain, vomiting, and signs of systemic toxicity like fever and tachycardia.",
-    "hot": true
-   },
-   {
-    "q": "Explain the role of imaging in evaluating a suspected incarcerated hernia and its limitations.",
-    "a": "Ultrasound can confirm the diagnosis, assess for bowel wall thickening (>4mm suggesting strangulation), and identify fluid. CT scan is more sensitive for bowel obstruction and strangulation. Limitations include operator dependence (ultrasound) and availability in low-resource settings. It cannot definitively rule out ischemia in all cases.",
-    "hot": true
-   },
-   {
-    "q": "Outline the management steps for a patient presenting with a strangulated ventral hernia.",
-    "a": "Immediate resuscitation with IV fluids and broad-spectrum antibiotics (e.g., ampicillin-sulbactam). Analgesia and anti-emetics for symptom control. Urgent surgical exploration (laparotomy) to reduce the hernia, assess bowel viability, resect necrotic bowel if present, and repair the fascial defect using tissue repair (avoid mesh in contaminated cases).",
-    "hot": true
-   },
-   {
-    "q": "In a newborn with severe respiratory distress, which investigation is most useful to confirm a congenital diaphragmatic hernia?",
-    "a": "A chest X-ray is most useful. It will typically show bowel loops in the chest and mediastinal shift, with absent lung markings on the affected side.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A term newborn with a posterolateral Bochdalek hernia has been stabilized with an NG tube for gastric decompression and gentle mechanical ventilation. What is the next essential phase of management before definitive surgery?",
-    "a": "Optimisation of cardiorespiratory status. This includes maintaining adequate oxygenation and ventilation, circulatory support, and ensuring metabolic stability (e.g., temperature, glucose) to prepare the infant for surgery.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "An irreducible right inguinal hernia presents with abdominal pain and vomiting. Which complication is most immediately life-threatening?",
-    "a": "Strangulation. This implies compromised blood supply to the herniated bowel, leading to ischemia, necrosis, perforation, peritonitis, and sepsis, which can be rapidly fatal.",
-    "past": true
-   },
-   {
-    "q": "A 68-year-old man with an incarcerated hernia presents with severe localized abdominal tenderness, fever, and tachycardia. Intraoperative findings confirm a strangulated loop of small intestine. Which pathophysiologic mechanism is most prominent?",
-    "a": "Vascular compromise. The incarcerated bowel is compressed at the hernial orifice, leading to venous congestion, oedema, and eventually arterial occlusion, resulting in ischaemia and necrosis of the bowel segment.",
-    "past": true
-   },
-   {
-    "q": "A 55-year-old man with an incarcerated femoral hernia presents with severe localized pain, fever and tachycardia. Which intra-operative finding is most likely?",
-    "a": "A non-viable (necrotic or gangrenous) segment of bowel or omentum. The tight constriction of the femoral ring leads to rapid ischaemia and necrosis of the incarcerated contents.",
-    "past": true
-   },
-   {
-    "q": "A patient with an incarcerated hernia develops increasing abdominal pain and signs of systemic toxicity. The most likely complication is:",
-    "a": "Bowel strangulation leading to ischaemia and necrosis.",
-    "past": true
-   },
-   {
-    "q": "During an open repair of an inguinal hernia, a surgeon identifies the conjoint tendon (falx inguinalis) reinforcing the posterior wall of the inguinal canal. The aponeurotic fibers of which two muscles form this structure?",
-    "a": "The conjoint tendon is formed by the fusion of the aponeurotic fibers of the internal oblique and transversus abdominis muscles.",
-    "past": true
-   },
-   {
-    "q": "Discuss the embryology of testicular descent and the origin of indirect inguinal hernias in children.",
-    "a": "The testes descend from the abdomen through the inguinal canal into the scrotum, guided by the gubernaculum. The inguinal canal is formed by an outpouching of peritoneum called the processus vaginalis. Failure of the processus vaginalis to obliterate after testicular descent leaves a potential space for bowel to herniate, causing an indirect inguinal hernia.",
-    "past": true
-   },
-   {
-    "q": "List and explain the key clinical differences between an inguinal hernia and a hydrocele in children.",
-    "a": "An inguinal hernia is a bulge containing bowel or omentum, often reducible, and may cause symptoms of obstruction. A hydrocele is a collection of serous fluid within the tunica vaginalis or processus vaginalis, presenting as a smooth, non-reducible, cystic swelling in the scrotum that transilluminates. Hernias may increase in size with crying or straining.",
-    "past": true
-   },
-   {
-    "q": "Outline the management of an incarcerated inguinal hernia in a child.",
-    "a": "Immediate surgical reduction. If the hernia is reducible, proceed with elective repair using tissue repair (high ligation of the processus vaginalis). If irreducible or signs of strangulation are present, urgent surgical exploration (often laparotomy) is required to assess bowel viability and perform resection if necessary.",
-    "past": true
-   },
-   {
-    "q": "Describe the surgical treatment principles for pediatric inguinal hernias and hydroceles.",
-    "a": "Pediatric inguinal hernias are repaired by high ligation of the patent processus vaginalis, often through a small incision. Mesh is generally avoided. Hydroceles are managed by excision or fenestration of the sac, again typically without mesh.",
-    "past": true
-   },
-   {
-    "q": "What are the key history questions for a patient presenting with a groin bulge?",
-    "a": "Onset, duration, and progression of the bulge. Is it painful? Does it disappear when lying down (reducible)? Any associated symptoms like nausea, vomiting, or change in bowel habit (suggesting obstruction or strangulation)? Any previous surgery or trauma?"
-   },
-   {
-    "q": "Describe how to elicit a cough impulse in a patient with a suspected inguinal hernia.",
-    "a": "With the patient standing, palpate the inguinal canal. Ask the patient to cough or perform a Valsalva manoeuvre. A sudden increase in pressure or a palpable impulse against your finger indicates a hernia."
-   },
-   {
-    "q": "What is the significance of a palpable defect in the abdominal wall with a cough impulse in the context of a hernia?",
-    "a": "A palpable defect, especially when associated with a cough impulse, strongly supports the diagnosis of a hernia. It indicates a weakness or opening in the abdominal wall through which abdominal contents can protrude under increased intra-abdominal pressure."
-   },
-   {
-    "q": "Why is a femoral hernia considered more dangerous than an inguinal hernia?",
-    "a": "Femoral hernias have a narrow, rigid opening (femoral ring) and are more prone to incarceration and strangulation. They are also more common in women, who have a wider pelvis, but the ring itself is tight."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 60-year-old man presents with a painful, irreducible bulge in his right groin for 12 hours. He has also developed nausea and vomiting. Which of the following is the most immediate life-threatening complication?",
-    "o": [
-     "Incarceration",
-     "Strangulation",
-     "Hernia recurrence",
-     "Inguinal lymphadenopathy"
-    ],
-    "a": 1,
-    "e": "Strangulation implies compromised blood supply to the herniated contents, leading to ischaemia and potential necrosis, which is a surgical emergency."
-   },
-   {
-    "q": "A 3-month-old infant has a bulge in the right groin that appears when crying and disappears when calm. The bulge is soft and easily reducible. Which of the following is the most appropriate initial management?",
-    "o": [
-     "Urgent surgical repair",
-     "Observation and parental advice",
-     "Trial of conservative management with a truss",
-     "Ultrasound to confirm diagnosis"
-    ],
-    "a": 0,
-    "e": "Infants with symptomatic inguinal hernias require early surgical repair to prevent incarceration, even if currently reducible."
-   },
-   {
-    "q": "A 70-year-old woman with a history of multiple abdominal surgeries presents with a midline bulge that is tender and cannot be reduced. She has developed abdominal distension and obstipation. Which investigation is most likely to confirm bowel obstruction and assess for strangulation?",
-    "o": [
-     "Abdominal X-ray",
-     "Ultrasound of the bulge",
-     "Barium enema",
-     "CT scan of the abdomen and pelvis"
-    ],
-    "a": 3,
-    "e": "A CT scan provides detailed anatomical information, is excellent for assessing bowel viability, and can confirm obstruction and strangulation."
-   },
-   {
-    "q": "Which of the following factors increases the risk of hernia incarceration and strangulation?",
-    "o": [
-     "Regular exercise",
-     "Low intra-abdominal pressure",
-     "Chronic cough",
-     "Previous hernia repair"
-    ],
-    "a": 2,
-    "e": "Chronic cough leads to increased intra-abdominal pressure, which can force abdominal contents through a fascial defect, increasing the risk of incarceration.",
-    "past": true
-   },
-   {
-    "q": "A 45-year-old woman undergoes an elective total abdominal hysterectomy. During closure of the midline abdominal fascia, the surgeon requires an absorbable suture that maintains high tensile strength for several weeks to support the repair. Which suture material is most appropriate?",
-    "o": [
-     "Chromic catgut",
-     "Polyglyconate (Maxon)",
-     "Plain catgut",
-     "Silk"
-    ],
-    "a": 1,
-    "e": "Polyglyconate (Maxon) is a synthetic absorbable suture that provides prolonged tensile strength for several weeks, suitable for fascial closure.",
-    "past": true
-   },
-   {
-    "q": "A 2-day-old neonate presents with cyanosis and respiratory distress. A chest X-ray reveals bowel loops in the left hemithorax. This is most consistent with which condition?",
-    "o": [
-     "Omphalocele",
-     "Esophageal atresia",
-     "Tracheoesophageal fistula",
-     "Congenital diaphragmatic hernia"
-    ],
-    "a": 3,
-    "e": "Bowel loops in the chest on X-ray in a neonate with respiratory distress are classic findings of a congenital diaphragmatic hernia.",
-    "past": true
-   },
-   {
-    "q": "A patient with an incarcerated hernia develops increasing abdominal pain and signs of systemic toxicity. The most likely complication is:",
-    "o": [
-     "Bowel strangulation",
-     "Wound infection",
-     "Hernia recurrence",
-     "Seroma formation"
-    ],
-    "a": 0,
-    "e": "Systemic toxicity and severe pain in an incarcerated hernia strongly suggest strangulation, leading to bowel ischaemia.",
-    "past": true
-   },
-   {
-    "q": "A 55-year-old man with an incarcerated femoral hernia presents with severe localized pain, fever and tachycardia. Which intra-operative finding is most likely?",
-    "o": [
-     "Omentum trapped",
-     "Reducible bowel",
-     "Gangrenous bowel",
-     "Small bowel obstruction"
-    ],
-    "a": 2,
-    "e": "The tight femoral ring leads to rapid vascular compromise, often resulting in gangrenous changes in the incarcerated bowel.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 75-year-old man presents to the surgical outpatient clinic with a bulge in his right groin that has been present for several years. It is only noticeable when he stands or coughs and disappears when he lies down. He denies any pain or bowel symptoms.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Right inguinal hernia, likely a direct or indirect type, which is currently reducible."
-     },
-     {
-      "q": "What are the key examination steps to confirm this diagnosis?",
-      "a": "Inspect for a bulge, palpate the inguinal canal for a defect, and elicit a cough impulse by asking the patient to cough while palpating. Assess reducibility by asking the patient to lie down and attempting to push the bulge back into the abdomen."
-     },
-     {
-      "q": "What advice would you give this patient regarding management?",
-      "a": "Given his age and asymptomatic nature, conservative management with advice to seek review if the bulge becomes painful, irreducible, or associated with vomiting is appropriate. Elective repair may be considered if symptoms develop or if he is very active."
-     }
-    ]
-   },
-   {
-    "v": "A 40-year-old woman presents to the emergency department with a sudden onset of severe right groin pain. She has a tender, irreducible bulge in the right femoral region. She has vomited twice and has not opened her bowels for 24 hours.",
-    "qs": [
-     {
-      "q": "What is the most concerning complication suggested by her presentation?",
-      "a": "Strangulated femoral hernia. The severe pain, irreducible bulge, vomiting, and obstipation are classic signs of compromised blood supply to the herniated bowel."
-     },
-     {
-      "q": "What immediate investigations and management steps should be initiated?",
-      "a": "Immediate IV access, fluid resuscitation, analgesia, anti-emetics, and broad-spectrum IV antibiotics (e.g., ampicillin-sulbactam). Urgent surgical consultation for emergency operative intervention (likely laparotomy or exploration of the femoral region)."
-     },
-     {
-      "q": "Why is a femoral hernia at higher risk of strangulation compared to an inguinal hernia?",
-      "a": "The femoral canal is narrow and rigid, offering little room for expansion. The tight constriction at the femoral ring leads to rapid venous congestion and arterial occlusion of the herniated contents."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all groin bulges in children are hernias, neglecting to differentiate from hydroceles or undescended testes.",
-   "Delaying surgical intervention for an incarcerated hernia in a child, hoping for spontaneous reduction.",
-   "Using mesh for primary repair of inguinal hernias in children, which is not standard practice and increases complication risk.",
-   "Failing to consider strangulation in a patient with an irreducible hernia and systemic symptoms (fever, tachycardia, vomiting).",
-   "Prescribing inappropriate antibiotics for suspected strangulation, e.g., monotherapy with ceftriaxone in a penicillin-allergic patient.",
-   "Performing a simple hernia repair without addressing the underlying cause of increased intra-abdominal pressure (e.g., chronic cough, constipation).",
-   "Not considering HIV or TB as causes of weakened abdominal wall tissues leading to hernias in endemic areas.",
-   "Over-reliance on imaging when a clear clinical diagnosis of reducible hernia is made, delaying definitive treatment."
-  ],
-  "exam": [
-   "Describe the clinical features that differentiate a reducible from a strangulated inguinal hernia. — A reducible hernia presents as a soft, asymptomatic bulge that disappears when the patient lies down. A strangulated hernia is a hard, tender, irreducible bulge, often associated with severe pain, vomiting, and signs of systemic toxicity like fever and tachycardia.",
-   "Explain the role of imaging in evaluating a suspected incarcerated hernia and its limitations. — Ultrasound can confirm the diagnosis, assess for bowel wall thickening (>4mm suggesting strangulation), and identify fluid. CT scan is more sensitive for bowel obstruction and strangulation. Limitations include operator dependence (ultrasound) and availability in low-resource settings. It cannot definitively rule out ischemia in all cases.",
-   "Outline the management steps for a patient presenting with a strangulated ventral hernia. — Immediate resuscitation with IV fluids and broad-spectrum antibiotics (e.g., ampicillin-sulbactam). Analgesia and anti-emetics for symptom control. Urgent surgical exploration (laparotomy) to reduce the hernia, assess bowel viability, resect necrotic bowel if present, and repair the fascial defect using tissue repair (avoid mesh in contaminated cases).",
-   "In a newborn with severe respiratory distress, which investigation is most useful to confirm a congenital diaphragmatic hernia? — A chest X-ray is most useful. It will typically show bowel loops in the chest and mediastinal shift, with absent lung markings on the affected side.",
-   "A term newborn with a posterolateral Bochdalek hernia has been stabilized with an NG tube for gastric decompression and gentle mechanical ventilation. What is the next essential phase of management before definitive surgery? — Optimisation of cardiorespiratory status. This includes maintaining adequate oxygenation and ventilation, circulatory support, and ensuring metabolic stability (e.g., temperature, glucose) to prepare the infant for surgery.",
-   "An irreducible right inguinal hernia presents with abdominal pain and vomiting. Which complication is most immediately life-threatening? — Strangulation. This implies compromised blood supply to the herniated bowel, leading to ischemia, necrosis, perforation, peritonitis, and sepsis, which can be rapidly fatal.",
-   "A 68-year-old man with an incarcerated hernia presents with severe localized abdominal tenderness, fever, and tachycardia. Intraoperative findings confirm a strangulated loop of small intestine. Which pathophysiologic mechanism is most prominent? — Vascular compromise. The incarcerated bowel is compressed at the hernial orifice, leading to venous congestion, oedema, and eventually arterial occlusion, resulting in ischaemia and necrosis of the bowel segment.",
-   "A 55-year-old man with an incarcerated femoral hernia presents with severe localized pain, fever and tachycardia. Which intra-operative finding is most likely? — A non-viable (necrotic or gangrenous) segment of bowel or omentum. The tight constriction of the femoral ring leads to rapid ischaemia and necrosis of the incarcerated contents.",
-   "A patient with an incarcerated hernia develops increasing abdominal pain and signs of systemic toxicity. The most likely complication is: — Bowel strangulation leading to ischaemia and necrosis.",
-   "During an open repair of an inguinal hernia, a surgeon identifies the conjoint tendon (falx inguinalis) reinforcing the posterior wall of the inguinal canal. The aponeurotic fibers of which two muscles form this structure? — The conjoint tendon is formed by the fusion of the aponeurotic fibers of the internal oblique and transversus abdominis muscles.",
-   "Discuss the embryology of testicular descent and the origin of indirect inguinal hernias in children. — The testes descend from the abdomen through the inguinal canal into the scrotum, guided by the gubernaculum. The inguinal canal is formed by an outpouching of peritoneum called the processus vaginalis. Failure of the processus vaginalis to obliterate after testicular descent leaves a potential space for bowel to herniate, causing an indirect inguinal hernia.",
-   "List and explain the key clinical differences between an inguinal hernia and a hydrocele in children. — An inguinal hernia is a bulge containing bowel or omentum, often reducible, and may cause symptoms of obstruction. A hydrocele is a collection of serous fluid within the tunica vaginalis or processus vaginalis, presenting as a smooth, non-reducible, cystic swelling in the scrotum that transilluminates. Hernias may increase in size with crying or straining.",
-   "Outline the management of an incarcerated inguinal hernia in a child. — Immediate surgical reduction. If the hernia is reducible, proceed with elective repair using tissue repair (high ligation of the processus vaginalis). If irreducible or signs of strangulation are present, urgent surgical exploration (often laparotomy) is required to assess bowel viability and perform resection if necessary.",
-   "Describe the surgical treatment principles for pediatric inguinal hernias and hydroceles. — Pediatric inguinal hernias are repaired by high ligation of the patent processus vaginalis, often through a small incision. Mesh is generally avoided. Hydroceles are managed by excision or fenestration of the sac, again typically without mesh."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-04",
-  "checked": "2026-11-04"
- }
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

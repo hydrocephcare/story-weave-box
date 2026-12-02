@@ -1,541 +1,348 @@
 {
  "medical": true,
- "title": "Alkaline Phosphatase in Clinical Practice",
+ "clinicalScope": "Interpretation of serum alkaline phosphatase (ALP) elevation in patients of all ages presenting to low‑resource East African hospitals, focusing on common hepatic and bone causes.",
+ "title": "Alkaline Phosphatase Elevation",
  "subject": "Pathology",
- "summary": "Alkaline phosphatase (ALP) is an enzyme from liver, bone and other tissues. Elevated ALP signals hepatobiliary or bone disease; interpretation depends on clinical context and accompanying labs.",
+ "summary": "Alkaline phosphatase (ALP) is an enzyme that rises when the liver, bile ducts, bone, placenta or gut are damaged. In East African settings the most frequent reasons are viral hepatitis, obstructive gallstone disease, schistosomal peri‑portal fibrosis, vitamin‑D deficiency rickets and sickle‑cell bone infarcts.",
  "aka": [
-  "Serum alkaline phosphatase"
+  "Serum alkaline phosphatase",
+  "Liver‑bone enzyme"
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ALP is a membrane‑bound enzyme released into serum from liver, bile ducts, bone, placenta and gut. It is measured by a colorimetric assay; normal adult range is ≤200 IU/dL.",
+   "h": "Definition and classification",
+   "p": "Serum alkaline phosphatase (ALP) is an ecto‑enzyme attached to the outer surface of cells in liver, bone, placenta and the gastrointestinal tract. Clinically it is reported as an activity (IU/dL) and is used as a surrogate marker of hepatobiliary or skeletal turnover. ALP elevation is classified by source (hepatic vs. bone) and by magnitude (mild 200‑400, moderate 400‑800, severe >800 IU/dL).",
    "b": [
-    "High ALP = liver/biliary or bone pathology until proven otherwise",
-    "Low ALP is rare, seen in severe malnutrition or hypophosphatasia"
+    "Normal adult range: <200 IU/dL; paediatric range higher due to growth plates.",
+    "Hepatic ALP rises with cholestasis; bone ALP rises with increased osteoblastic activity.",
+    "Isoenzyme electrophoresis or heat inactivation can separate hepatic from bone fractions when available.",
+    "Low ALP is rare and suggests hypophosphatasia or severe malnutrition."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "ALP itself is not staged, but the underlying disease is. Use disease‑specific scores (e.g., Child‑Pugh for cholestasis, WHO criteria for bone metastases).",
+   "h": "Aetiology and risk factors",
+   "p": "In low‑resource East Africa the leading drivers of raised ALP are infections, nutritional deficiencies and hereditary haemoglobinopathies. Understanding local epidemiology guides the differential.",
    "b": [
-    "Mild: 200‑400 IU/dL, often asymptomatic",
-    "Moderate: 400‑800 IU/dL, may have jaundice or bone pain",
-    "Severe: >800 IU/dL, suggests obstructive jaundice, extensive bone disease or infiltrative liver disease"
+    "Viral hepatitis B/C (common in HIV co‑infection).",
+    "Obstructive biliary disease: gallstones, schistosomal peri‑portal fibrosis, HIV‑related cholangiopathy.",
+    "Bone disease: vitamin‑D deficiency rickets/osteomalacia, sickle‑cell bone infarcts, Paget disease (rare), metastatic bone disease.",
+    "Pregnancy (third trimester physiological rise) and intestinal infection with severe diarrhoea (minor rise)."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, common causes are grouped by organ system.",
+   "h": "Pathogenesis step by step",
+   "p": "ALP is released from damaged hepatocyte canalicular membranes or activated osteoblasts. In cholestasis bile acids accumulate, stretching the canalicular membrane and stimulating ALP synthesis. In bone, low vitamin D or hypoxia triggers osteoblast proliferation, increasing ALP synthesis to remodel bone matrix.",
    "b": [
-    "Liver/biliary: viral hepatitis B/C, obstructive gallstone disease, schistosomal peri‑portal fibrosis, HIV‑related cholangiopathy",
-    "Bone: vitamin D deficiency rickets/osteomalacia, sickle‑cell bone infarcts, Paget disease (rare), metastatic prostate or breast cancer",
-    "Pregnancy/placenta: third‑trimester physiological rise",
-    "Gut: intestinal infection with severe diarrhoea (minor rise)",
-    "Medications/herbals: traditional remedies containing phosphates, antiepileptics (e.g., phenytoin) causing bone turnover"
+    "Hepatic: obstruction → ↑ bile pressure → membrane disruption → ALP spill into serum.",
+    "Bone: low 25‑OH vitamin D → secondary hyperparathyroidism → ↑ osteoblastic activity → ALP release.",
+    "Sickle‑cell: vaso‑occlusive infarcts → local bone necrosis → reparative osteoblast surge.",
+    "Schistosomiasis: peri‑portal fibrosis compresses bile ducts, mimicking mechanical obstruction."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic, or present with signs related to the source organ.",
+   "h": "Gross morphology",
+   "p": "ALP itself is a soluble protein; the term ‘gross morphology’ refers to the macroscopic appearance of organs that produce it when disease is present. In cholestatic liver disease the gallbladder may be distended and the bile ducts appear thickened. In rickets the growth plates are widened and the metaphysis shows cupping on radiographs.",
    "b": [
-    "Liver: jaundice, pruritus, right upper quadrant pain, dark urine",
-    "Bone: bone pain, fractures, bowing of legs in children, muscle weakness",
-    "Systemic: fatigue, weight loss, fever in infection"
+    "Obstructive jaundice: palpable gallbladder (Courvoisier sign) if cystic duct patent.",
+    "Schistosomal peri‑portal fibrosis: firm, nodular liver on palpation.",
+    "Rickets: bowing of long bones, frontal bossing, and widened wrists.",
+    "Paget disease: enlarged, deformed skull or pelvis on inspection."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "When imaging is unavailable, rely on clinical pattern and basic labs; consider referral for ultrasound if possible.",
+   "h": "Microscopic morphology",
+   "p": "Histology reveals the tissue‑specific changes that drive ALP release. In the liver, cholangiocyte proliferation and bile duct plugging are seen; in bone, increased osteoid seams and active osteoblasts dominate.",
+   "b": [
+    "Liver biopsy (when available): bile duct proliferation, portal fibrosis, inflammatory infiltrates.",
+    "Bone biopsy (rare): thickened osteoid seams, numerous cuboidal osteoblasts, reduced mineralisation front.",
+    "Placental tissue (pregnancy): syncytiotrophoblasts with abundant ALP granules.",
+    "Intestinal mucosa in severe diarrhoea: villous blunting without specific ALP changes."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms reflect the organ of origin. Hepatic ALP rise presents with jaundice, pruritus and right upper‑quadrant discomfort; bone ALP rise presents with bone pain, deformities, or fractures. Systemic features such as fatigue or weight loss may accompany both.",
+   "b": [
+    "Hepatic: yellow sclerae, dark urine, pale stools, itching, RUQ tenderness.",
+    "Bone: leg pain, difficulty walking, bowing of legs in children, pathological fractures.",
+    "Pregnancy: usually asymptomatic; ALP rise noted incidentally.",
+    "Severe elevation (>800 IU/dL) often heralds obstructive jaundice or extensive bone disease."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Interpretation hinges on pattern recognition and selective testing. In low‑resource settings, a limited panel can still differentiate hepatic from bone sources.",
    "t": [
     {
-     "a": "Serum ALP level",
-     "b": "Is the enzyme elevated? – Confirms a biochemical abnormality; magnitude guides urgency"
+     "a": "Serum ALP activity",
+     "b": "Is ALP elevated? – Confirms the presence of hepatobiliary or skeletal turnover."
     },
     {
-     "a": "GGT (gamma‑glutamyl transferase)",
-     "b": "Is the source hepatic? – High GGT with high ALP points to liver/biliary origin; normal GGT suggests bone"
+     "a": "Gamma‑glutamyl transferase (GGT)",
+     "b": "Is the source hepatic? – Elevated GGT supports hepatic origin; normal GGT suggests bone."
     },
     {
      "a": "Serum calcium, phosphate, PTH, 25‑OH vitamin D",
-     "b": "Are bone metabolism abnormalities present? – Low calcium/phosphate with high ALP suggests vitamin D deficiency or rickets"
+     "b": "Is bone turnover driven by vitamin‑D deficiency? – Low vitamin D with low/normal calcium and low phosphate points to rickets/osteomalacia."
     },
     {
-     "a": "Liver function panel (ALT, AST, bilirubin, albumin)",
-     "b": "Is there concurrent hepatocellular injury? – Isolated ALP rise with normal transaminases favors cholestasis"
+     "a": "Abdominal ultrasound (or bedside ultrasound)",
+     "b": "Is there biliary obstruction? – Dilated intra‑hepatic ducts or gallstones confirm hepatic cause."
     },
     {
-     "a": "Abdominal ultrasound (or bedside ultrasound if CT unavailable)",
-     "b": "Is there biliary obstruction or liver lesion? – Detects gallstones, dilated ducts, focal masses"
-    },
-    {
-     "a": "X‑ray of affected bones or bedside radiograph",
-     "b": "Is there bone disease? – Shows looser zones, fractures, Paget changes"
-    },
-    {
-     "a": "Leukocyte alkaline phosphatase (LAP) if leukocytosis present",
-     "b": "Is leukocytosis reactive? – High LAP suggests leukemoid reaction; low LAP raises suspicion for CML (rare locally)"
+     "a": "Radiographs of long bones",
+     "b": "Is bone disease present? – Looser’s zones, metaphyseal cupping, or osteolytic lesions indicate skeletal origin."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unchecked cholestasis can lead to cirrhosis; severe bone disease can cause pathological fractures.",
+   "h": "Grading and staging",
+   "p": "Severity is graded by ALP magnitude and by organ‑specific complications. No universal staging system exists, but clinicians use pragmatic categories.",
    "b": [
-    "Progressive jaundice, encephalopathy → urgent hepatology referral",
-    "Severe bone pain with deformities → risk of fractures, need orthopedic input",
-    "Persistent ALP >800 IU/dL without explanation → consider malignancy"
+    "Mild (200‑400 IU/dL): usually asymptomatic; monitor and seek cause.",
+    "Moderate (400‑800 IU/dL): may have jaundice or bone pain; start targeted therapy.",
+    "Severe (>800 IU/dL): high risk of obstructive jaundice, cholangitis, or pathological fractures; urgent referral.",
+    "Complication‑based staging: hepatic (Child‑Pugh for cirrhosis) or bone (fracture risk scores)."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause; supportive measures address symptoms and prevent complications.",
+   "h": "Complications and prognosis",
+   "p": "Unaddressed causes of ALP elevation can lead to organ failure. Prognosis depends on underlying disease rather than the enzyme level alone.",
    "b": [
-    "Viral hepatitis: antiviral therapy (e.g., tenofovir for HBV) – reduces hepatic inflammation",
-    "Obstructive biliary disease: endoscopic stone removal or surgical drainage – relieves cholestasis",
-    "Vitamin D deficiency rickets: high‑dose vitamin D3 and calcium supplementation – normalises bone turnover",
-    "Sickle‑cell bone crisis: analgesia, hydration, transfusion if severe – lowers bone ALP",
-    "Avoid drugs that further raise ALP without indication (e.g., unnecessary phenytoin) – prevents iatrogenic bone loss"
+    "Obstructive jaundice → cholangitis, hepatic failure, mortality if untreated.",
+    "Severe rickets → growth retardation, permanent deformities, hypocalcaemic seizures.",
+    "Sickle‑cell bone crisis → avascular necrosis, chronic pain, reduced mobility.",
+    "Persistent unexplained ALP >800 IU/dL → consider malignancy; prognosis varies widely."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Repeat ALP and relevant panels after 4‑6 weeks of therapy to gauge response.",
+   "h": "Treatment principles",
+   "p": "Management targets the underlying aetiology, supports organ function, and monitors ALP trends. In low‑resource settings, inexpensive interventions are prioritized.",
    "b": [
-    "Monitor GGT and bilirubin for liver disease resolution",
-    "Check calcium, phosphate, vitamin D for bone recovery",
-    "Educate patients on safe herbal use and nutrition"
+    "Hepatic cholestasis: treat underlying infection (e.g., tenofovir for HBV), relieve obstruction (ERCP if available, otherwise surgical drainage).",
+    "Vitamin‑D deficiency rickets: high‑dose oral vitamin D3 (cholecalciferol) plus calcium supplementation; re‑measure ALP after 4‑6 weeks.",
+    "Sickle‑cell bone crisis: analgesia, hydration, blood transfusion if severe; hydroxyurea long‑term to reduce crises.",
+    "Avoid drugs that increase bone turnover (phenytoin, high‑dose vitamin A) unless indicated."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other enzymes or conditions that raise similar labs.",
+   "h": "Clinical‑pathological correlations",
+   "p": "Linking lab patterns to tissue changes improves diagnostic confidence. A high ALP with normal GGT and low vitamin D points to bone disease, whereas a high ALP with raised GGT and dilated ducts on ultrasound indicates hepatic cholestasis.",
    "b": [
-    "Gamma‑glutamyl transferase – also rises in cholestasis but not in bone disease",
-    "Serum aminotransferases – indicate hepatocellular injury, not cholestasis",
-    "Serum creatine kinase – rises in muscle injury, not liver/bone"
+    "Hepatic ALP ↑ + GGT ↑ + bilirubin ↑ → cholestasis.",
+    "Bone ALP ↑ + GGT normal + low vitamin D → rickets/osteomalacia.",
+    "ALP ↑ + leukocyte alkaline phosphatase (LAP) ↑ → reactive leukocytosis, not CML.",
+    "Persistent severe ALP ↑ despite treatment → consider metastatic bone disease."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource settings.",
+   "h": "Exam approach",
+   "p": "When faced with an elevated ALP on a ward round, follow a systematic algorithm: confirm elevation, categorize source, order focused tests, and initiate condition‑specific therapy while arranging referral if severe.",
    "b": [
-    "High ALP with normal GGT may still be hepatic if GGT assay unavailable",
-    "Pregnancy‑related ALP rise can be mistaken for pathology",
-    "Hemolysis or sample mishandling can falsely elevate ALP"
+    "Step 1: Repeat ALP to exclude lab error.",
+    "Step 2: Check GGT or AST/ALT to differentiate hepatic vs bone.",
+    "Step 3: Assess calcium, phosphate, vitamin D, PTH for bone aetiology.",
+    "Step 4: Perform bedside ultrasound for biliary dilation if hepatic suspected.",
+    "Step 5: Start empiric therapy (e.g., vitamin D for deficiency, antibiotics for cholangitis) while awaiting results."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Progressive jaundice, altered mental status, or coagulopathy",
-  "Severe bone pain with inability to bear weight",
-  "ALP >800 IU/dL without clear cause"
+  "Progressive jaundice, encephalopathy, or fever → possible cholangitis.",
+  "Severe bone pain with deformity or inability to bear weight → risk of fracture.",
+  "ALP >800 IU/dL without clear cause → urgent specialist evaluation."
  ],
  "faq": [
   {
-   "q": "Why is GGT measured with ALP?",
-   "a": "GGT helps differentiate hepatic from bone sources; both rise in cholestasis, only bone ALP rises alone."
+   "q": "Can a normal ALP rule out liver disease?",
+   "a": "No; early hepatitis may have normal ALP. Look at transaminases and clinical picture."
   },
   {
-   "q": "Can malaria cause high ALP?",
-   "a": "Severe malaria may mildly raise ALP via hepatic involvement, but marked elevations usually point to other causes."
+   "q": "Why is GGT useful in low‑resource settings?",
+   "a": "GGT is cheap and rises with hepatic ALP but not with bone ALP, helping source identification."
   },
   {
    "q": "Is a high ALP always dangerous?",
-   "a": "Not alone; the danger lies in the underlying disease. Mild, isolated rises often need observation rather than urgent treatment."
+   "a": "It signals disease activity; severity depends on the underlying cause, not the enzyme itself."
   }
  ],
  "exam": [
-  "A 35‑year‑old man with sickle‑cell disease presents with leg pain and ALP 650 IU/dL. – Identify the likely source, required investigations, and immediate management steps.",
-  "A pregnant woman in her third trimester has ALP 300 IU/dL, normal GGT, and mild pruritus. – Explain why this is physiologic and when to investigate further.",
-  "A child with rickets has ALP 900 IU/dL, low calcium, low phosphate, and low vitamin D. – Outline the treatment hierarchy and monitoring plan.",
-  "A patient with known hepatitis B shows ALP 750 IU/dL, bilirubin 5 mg/dL, and GGT 200 IU/L. – Discuss the significance, next diagnostic test, and urgency of referral.",
-  "In a rural clinic, only ALP and bilirubin are available. ALP is 850 IU/dL, bilirubin normal. – How would you decide if the problem is hepatic or bone without GGT?",
-  "A 60‑year‑old man with weight loss has ALP 1200 IU/dL, normal calcium, and normal GGT. – What red‑flag diagnoses must you consider and what imaging would you request?",
-  "Why is leukocyte alkaline phosphatase useful in a patient with high white count and elevated ALP? – Explain interpretation and clinical impact.",
-  "A patient on long‑term phenytoin develops ALP 500 IU/dL. – Discuss why the drug may be responsible and alternative anticonvulsants."
+  "A 7‑year‑old child from a rural clinic has bowed legs, low calcium and an ALP of 650 IU/dL. What is the most likely diagnosis and first‑line treatment? — Vitamin‑D deficiency rickets; give high‑dose vitamin D3 and calcium, monitor ALP for decline.",
+  "A 45‑year‑old man with known hepatitis B presents with jaundice and ALP 900 IU/dL. GGT is also markedly raised. What is the next best step? — Assess for obstructive cholangiopathy (ultrasound); if stones or strictures found, arrange ERCP or surgical drainage.",
+  "In a patient with sickle‑cell disease, ALP is 720 IU/dL and GGT is normal. What does this pattern suggest? — Bone‑derived ALP from a vaso‑occlusive bone crisis; manage pain, hydration, consider transfusion.",
+  "Why might leukocyte alkaline phosphatase be high in a patient with a white‑cell count of 80 ×10⁹/L? — Reactive leukocytosis (leukemoid reaction); low LAP would suggest chronic myeloid leukaemia.",
+  "A pregnant woman in her third trimester has an ALP of 210 IU/dL, GGT normal, and no symptoms. How should this be interpreted? — Physiological placental ALP rise; no further work‑up needed.",
+  "What laboratory test can you use when GGT is unavailable to differentiate hepatic from bone ALP? — Compare AST/ALT ratio; disproportionate ALP with normal transaminases points to bone origin.",
+  "A patient with severe malaria has an ALP of 380 IU/dL and mild transaminase rise. What is the most likely cause of the ALP elevation? — Minor hepatic involvement due to malaria‑related cholestasis; treat malaria and re‑check after recovery.",
+  "How does schistosomal peri‑portal fibrosis cause ALP elevation? — Fibrosis compresses intra‑hepatic bile ducts, producing cholestasis and hepatic ALP release.",
+  "When is an ALP level considered ‘severe’ and what urgent action does it trigger? — >800 IU/dL; prompts urgent imaging and specialist referral for possible obstructive jaundice or aggressive bone disease.",
+  "Explain why low vitamin D leads to high ALP in the context of calcium‑phosphate homeostasis. — Vitamin D deficiency reduces intestinal calcium absorption, causing secondary hyperparathyroidism; PTH stimulates osteoblasts, raising ALP."
+ ],
+ "mcqs": [
+  {
+   "q": "A 30‑year‑old woman presents with pruritus, jaundice and an ALP of 720 IU/dL. GGT is normal. Which is the most likely explanation?",
+   "o": [
+    "Obstructive gallstone disease",
+    "Pregnancy‑related placental ALP",
+    "Vitamin‑D deficiency rickets",
+    "Hepatic metastasis",
+    "Acute viral hepatitis"
+   ],
+   "a": 2,
+   "e": "Normal GGT makes a hepatic source unlikely; high ALP with normal calcium/phosphate suggests bone origin, most common in this setting is vitamin‑D deficiency rickets."
+  },
+  {
+   "q": "In a child with sickle‑cell disease, ALP is markedly raised but GGT is normal. Which additional finding supports a bone‑derived ALP?",
+   "o": [
+    "Elevated bilirubin",
+    "Low serum phosphate",
+    "Elevated serum calcium",
+    "Radiographic metaphyseal cupping",
+    "Elevated serum amylase"
+   ],
+   "a": 3,
+   "e": "Metaphyseal cupping on X‑ray is classic for bone turnover in sickle‑cell bone infarcts; other options point to hepatic or pancreatic pathology."
+  },
+  {
+   "q": "Which of the following is the most cost‑effective initial test to differentiate hepatic from bone ALP in a district hospital without isoenzyme electrophoresis?",
+   "o": [
+    "Serum calcium",
+    "Serum GGT",
+    "Serum albumin",
+    "Serum bilirubin",
+    "Serum alkaline phosphatase isoenzyme assay"
+   ],
+   "a": 1,
+   "e": "GGT rises with hepatic ALP but not with bone ALP, making it the cheapest and most informative test."
+  },
+  {
+   "q": "A patient with known chronic hepatitis B has an ALP of 850 IU/dL and a bilirubin of 12 mg/dL. Ultrasound shows dilated intra‑hepatic ducts. What is the most appropriate next step?",
+   "o": [
+    "Start high‑dose vitamin D",
+    "Arrange ERCP for stone removal",
+    "Prescribe phenytoin",
+    "Observe and repeat labs in 2 weeks",
+    "Give oral antibiotics only"
+   ],
+   "a": 1,
+   "e": "Dilated ducts indicate obstructive cholangiopathy; ERCP (or surgical drainage if unavailable) is required to relieve obstruction."
+  },
+  {
+   "q": "Which condition is least likely to cause a severe (>800 IU/dL) ALP elevation in an East African adult?",
+   "o": [
+    "Paget disease of bone",
+    "Obstructive gallstone disease",
+    "Vitamin‑D deficiency rickets",
+    "Schistosomal peri‑portal fibrosis",
+    "Metastatic prostate cancer"
+   ],
+   "a": 2,
+   "e": "Vitamin‑D deficiency usually causes moderate rises; severe elevations are typical of obstructive biliary disease or high‑turnover bone disease like Paget or metastasis."
+  },
+  {
+   "q": "Leukocyte alkaline phosphatase (LAP) is high in which scenario?",
+   "o": [
+    "Chronic myeloid leukaemia",
+    "Leukemoid reaction",
+    "Acute lymphoblastic leukaemia",
+    "Essential thrombocythemia",
+    "Polycythaemia vera"
+   ],
+   "a": 1,
+   "e": "LAP is elevated in reactive leukocytosis (leukemoid reaction) and low in CML; the other disorders do not characteristically affect LAP."
+  },
+  {
+   "q": "A pregnant woman at 34 weeks gestation has an ALP of 190 IU/dL, GGT normal, no symptoms. What is the correct management?",
+   "o": [
+    "Order liver biopsy",
+    "Start ursodeoxycholic acid",
+    "Reassure and repeat in 4 weeks",
+    "Begin high‑dose vitamin D",
+    "Refer for obstetric cholestasis work‑up"
+   ],
+   "a": 2,
+   "e": "Physiological placental ALP rise is expected; no intervention needed unless other cholestasis signs appear."
+  },
+  {
+   "q": "Which of the following drugs can falsely raise serum ALP by increasing bone turnover?",
+   "o": [
+    "Atenolol",
+    "Phenytoin",
+    "Metformin",
+    "Ceftriaxone",
+    "Rifampicin"
+   ],
+   "a": 1,
+   "e": "Phenytoin induces hepatic enzymes and increases bone turnover, leading to higher bone ALP."
+  },
+  {
+   "q": "In a patient with severe malaria, ALP is 380 IU/dL, GGT 45 IU/dL, bilirubin 3 mg/dL. Which statement is true?",
+   "o": [
+    "ALP rise is due to hemolysis",
+    "ALP rise is primarily hepatic",
+    "ALP rise indicates bone fracture",
+    "ALP rise is unrelated to malaria",
+    "ALP rise mandates immediate liver biopsy"
+   ],
+   "a": 1,
+   "e": "Mild ALP elevation with modest GGT rise suggests hepatic involvement from malaria‑induced cholestasis."
+  },
+  {
+   "q": "Which imaging modality is most useful to confirm biliary obstruction when ultrasound is unavailable?",
+   "o": [
+    "CT abdomen",
+    "MRI cholangiography",
+    "Plain abdominal X‑ray",
+    "Chest X‑ray",
+    "Bone scan"
+   ],
+   "a": 1,
+   "e": "MRI cholangiography (MRCP) visualises the biliary tree without contrast; CT is less specific for ductal dilation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how you would differentiate hepatic from bone alkaline phosphatase elevation in a patient presenting to a district hospital with limited laboratory resources. (5 marks)",
+   "marks": 5,
+   "answer": "1. Confirm ALP elevation with repeat test (1). 2. Order serum GGT – if raised, hepatic source; if normal, bone source (1). 3. Look at transaminases – disproportionate ALP with normal AST/ALT supports bone (1). 4. Check calcium, phosphate, vitamin D, PTH – low vitamin D with low/normal calcium and low phosphate points to bone disease (1). 5. Use bedside ultrasound for biliary dilation if hepatic source suspected; if unavailable, rely on clinical signs (Courvoisier) and bilirubin level (1)."
+  },
+  {
+   "q": "A 10‑year‑old child from a malaria‑endemic area has ALP 720 IU/dL, calcium 8.5 mg/dL, phosphate 2.8 mg/dL, vitamin D 12 ng/mL, and no jaundice. Outline the management plan, including investigations, treatment and follow‑up. (5 marks)",
+   "marks": 5,
+   "answer": "1. Diagnose vitamin‑D deficiency rickets (low vitamin D, low/normal calcium, low phosphate, high ALP) (1). 2. Start high‑dose oral vitamin D3 (cholecalciferol) and calcium supplementation (1). 3. Counsel on sunlight exposure and diet rich in calcium (1). 4. Re‑measure ALP, calcium, phosphate, vitamin D after 4‑6 weeks; expect >50 % fall in ALP (1). 5. Arrange follow‑up with growth monitoring and repeat radiographs if deformities persist (1)."
+  },
+  {
+   "q": "Discuss the pathophysiological link between schistosomal peri‑portal fibrosis and alkaline phosphatase elevation, and how this influences clinical decision‑making. (5 marks)",
+   "marks": 5,
+   "answer": "1. Schistosome eggs deposit in peri‑portal spaces causing granulomatous inflammation and fibrosis (1). 2. Fibrosis compresses intra‑hepatic bile ducts, leading to cholestasis (1). 3. Cholestasis increases canalicular membrane stress, stimulating hepatic ALP synthesis and release (1). 4. Elevated ALP with raised GGT and bilirubin suggests schistosomal cholangiopathy; guides need for anti‑schistosomal therapy (praziquantel) and possible biliary drainage (1). 5. Recognising this mechanism avoids mislabeling the rise as bone disease and prompts appropriate referral (1)."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive essay on the evaluation and management of severe alkaline phosphatase elevation (>800 IU/dL) in an adult patient in a low‑resource East African hospital. Include epidemiology, differential diagnosis, investigative algorithm, treatment priorities, and follow‑up strategies. (20 marks)",
+   "marks": 20,
+   "answer": "1. Introduction (2 marks): Define ALP, normal range, significance of severe elevation, relevance to East African epidemiology (viral hepatitis, schistosomiasis, vitamin‑D deficiency, sickle‑cell disease). 2. Epidemiology & common causes (3 marks): Discuss prevalence of HBV/HCV, gallstone disease, schistosomal peri‑portal fibrosis, bone disorders (rickets, sickle‑cell), pregnancy, and malignancy. 3. Differential diagnosis (3 marks): List hepatic (obstructive cholangitis, viral hepatitis, schistosomiasis, drug‑induced cholestasis) vs. bone (severe rickets, Paget, metastasis, sickle‑cell crisis). Include “often confused with” table (e.g., CML with low LAP). 4. Investigative algorithm (5 marks): a. Repeat ALP, obtain GGT, AST/ALT, bilirubin. b. If GGT ↑ → hepatic; order bedside ultrasound for ductal dilation; if unavailable, assess for Courvoisier sign and bilirubin >3 mg/dL. c. If GGT normal → bone; check calcium, phosphate, PTH, 25‑OH vitamin D; obtain plain radiographs of long bones. d. Additional tests: viral hepatitis serology, HIV test, stool for schistosome ova, full blood count with LAP, pregnancy test in women. e. When imaging unavailable, use clinical clues and refer. 5. Immediate management (4 marks): a. Stabilise patient – IV fluids, analgesia, anti‑emetics. b. Treat suspected cholangitis (IV ceftriaxone, urgent drainage). c. Start vitamin D and calcium if bone deficiency suspected. d. Initiate anti‑HBV therapy (tenofovir) if HBV active. 6. Definitive treatment (2 marks): a. ERCP or surgical biliary drainage for obstruction. b. Orthopaedic referral for fractures or severe rickets. c. Chemotherapy or hormonal therapy for metastatic disease if identified. 7. Follow‑up (1 mark): Monitor ALP weekly until trend down, repeat liver panel or bone panel, assess clinical response, arrange specialist referral if no improvement. 8. Prevention (1 mark): Vaccination against hepatitis B, mass de‑worming for schistosomiasis, nutrition programmes for vitamin D, sickle‑cell screening. 9. Conclusion (1 mark): Emphasise that ALP is a flag for serious hepatic or skeletal disease; systematic approach enables timely, cost‑effective care even in low‑resource settings."
+  }
  ],
  "related": [
-  "Gamma‑glutamyl transferase",
   "Liver function tests",
-  "Bone turnover markers",
   "Vitamin D deficiency",
+  "Sickle‑cell disease bone crisis",
+  "Schistosomiasis hepatobiliary disease",
+  "Hyperparathyroidism",
+  "Paget disease of bone",
   "Obstructive jaundice",
-  "Sickle‑cell disease bone complications"
+  "Rickets"
  ],
- "kind": "disease",
+ "kind": "pathology",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam can often point to the organ system responsible for an isolated ALP rise, even when imaging is unavailable.",
-    "b": [
-     "Onset and duration of ALP elevation (acute vs chronic).",
-     "Recent pregnancy, trimester, and any pruritus or bile‑acid testing.",
-     "History of liver disease: viral hepatitis exposure, alcohol use, HIV, schistosomiasis, gallstone pain, jaundice, dark urine, pale stools.",
-     "Bone‑related history: fractures, bone pain, bowing of legs, rickets/osteomalacia risk factors, sickle‑cell crises, long‑term steroids or anticonvulsants.",
-     "Gastro‑intestinal symptoms: chronic diarrhoea, malabsorption, weight loss, fever.",
-     "Medication and herbal use: phenytoin, carbamazepine, traditional phosphate‑rich remedies.",
-     "Systemic clues: fatigue, fever, weight loss, night sweats (infection or malignancy)."
-    ],
-    "t": [
-     {
-      "a": "Inspection for jaundice or scleral icterus",
-      "b": "Detects hyperbilirubinemia; positive result suggests hepatobiliary cause, not bone."
-     },
-     {
-      "a": "Palpation of liver edge",
-      "b": "Enlarged, tender liver points to hepatic inflammation or cholestasis; cannot differentiate obstructive vs infiltrative."
-     },
-     {
-      "a": "Percussion for liver span",
-      "b": "Increased span (>15 cm) supports hepatomegaly; normal span does not rule out biliary obstruction."
-     },
-     {
-      "a": "Assessment of bone tenderness and deformities",
-      "b": "Localized tenderness, bowing, or fractures suggest bone turnover; bedside cannot quantify ALP source."
-     },
-     {
-      "a": "Shifting dullness for ascites",
-      "b": "Positive indicates portal hypertension or severe liver disease; does not explain isolated ALP rise."
-     },
-     {
-      "a": "Capillary refill and peripheral pulses",
-      "b": "Assess perfusion; poor perfusion may affect liver enzymes but not specific for ALP source."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a stepwise algorithm: confirm ALP elevation, differentiate hepatic vs bone origin, then investigate the likely organ system.",
-    "b": [
-     "Repeat ALP with same assay to exclude lab error.",
-     "GGT (or 5′‑nucleotidase) – high with hepatic ALP, normal with bone ALP.",
-     "Serum calcium, phosphate, vitamin D, PTH – low calcium/phosphate with high ALP suggests bone disease.",
-     "Liver panel (ALT, AST, bilirubin, albumin, PT) – cholestasis pattern supports hepatic source.",
-     "Bone turnover markers (P1NP, CTX) if available – elevated in high bone ALP.",
-     "Abdominal ultrasound – first imaging for biliary obstruction; look for dilated ducts.",
-     "X‑ray or bone scan – for suspected Paget, metastases, or rickets.",
-     "If imaging unavailable, use clinical pattern plus GGT and calcium/phosphate to guide management."
-    ],
-    "t": [
-     {
-      "a": "Gamma‑glutamyl transferase (GGT)",
-      "b": "Elevated GGT with high ALP indicates hepatic origin; normal GGT suggests bone source."
-     },
-     {
-      "a": "Serum calcium",
-      "b": "Low calcium with high ALP points to bone disease; normal/high calcium favors hepatic cause."
-     },
-     {
-      "a": "Serum phosphate",
-      "b": "Low phosphate with high ALP supports rickets/osteomalacia; high phosphate may be seen in renal osteodystrophy."
-     },
-     {
-      "a": "25‑OH vitamin D",
-      "b": "Deficiency (<20 ng/mL) plus high ALP indicates nutritional bone disease."
-     },
-     {
-      "a": "ALT/AST",
-      "b": "Markedly raised transaminases (>5× ULN) suggest hepatocellular injury; mild rise with high ALP leans toward cholestasis."
-     },
-     {
-      "a": "Bilirubin",
-      "b": "Elevated bilirubin with high ALP and GGT indicates obstructive jaundice; normal bilirubin does not exclude early cholestasis."
-     },
-     {
-      "a": "Prothrombin time/INR",
-      "b": "Prolonged PT with high ALP suggests advanced liver dysfunction; normal PT argues against severe hepatic failure."
-     },
-     {
-      "a": "Abdominal ultrasound",
-      "b": "Detects biliary dilation, gallstones, liver texture; if unavailable, refer for imaging when GGT is high."
-     },
-     {
-      "a": "Bone scintigraphy (if available)",
-      "b": "Shows focal increased uptake in Paget or metastases; negative scan with high ALP and high GGT points to liver."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification depends on the underlying disease rather than the ALP level itself; however, ALP thresholds help prioritize urgency.",
-    "b": [
-     "Mild elevation: 200‑400 IU/dL – usually incidental; monitor and repeat in 4‑6 weeks.",
-     "Moderate elevation: 400‑800 IU/dL – warrants targeted organ investigation; consider imaging if GGT high.",
-     "Severe elevation: >800 IU/dL – urgent assessment for obstructive cholestasis, extensive bone disease, or infiltrative malignancy.",
-     "Staging follows disease‑specific scores: Child‑Pugh for cirrhosis, WHO bone disease grading for Paget, WHO rickets severity for children.",
-     "Red‑flag thresholds: ALP >800 IU/dL with bilirubin >3 mg/dL → immediate imaging; ALP >800 IU/dL with bone pain limiting ambulation → orthopaedic referral."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic isolated ALP rise; systematic comparison of clinical and laboratory clues separates them.",
-    "t": [
-     {
-      "a": "Intra‑hepatic cholestasis of pregnancy (ICP)",
-      "b": "Pruritus, normal GGT, elevated bile acids (>10 µmol/L); ALP usually <800 IU/dL. Distinguish by bile‑acid assay."
-     },
-     {
-      "a": "Leukocyte alkaline phosphatase elevation (leukemoid reaction)",
-      "b": "High white count with elevated LAP score; ALP normal. Peripheral smear and LAP assay differentiate."
-     },
-     {
-      "a": "Hypophosphatasia",
-      "b": "Low ALP (<30 IU/dL) with premature tooth loss, fractures; genetic testing confirms."
-     },
-     {
-      "a": "Paget disease of bone",
-      "b": "Severe ALP >800 IU/dL, normal GGT, localized bone pain, skull enlargement; bone scan shows mosaic pattern."
-     },
-     {
-      "a": "Metastatic bone disease",
-      "b": "Very high ALP >800 IU/dL, normal GGT, known primary cancer; bone scan or PET identifies lesions."
-     },
-     {
-      "a": "Obstructive biliary disease (gallstones, stricture)",
-      "b": "ALP >800 IU/dL, GGT markedly raised, bilirubin elevated, ultrasound shows ductal dilation."
-     },
-     {
-      "a": "Vitamin D deficiency rickets/osteomalacia",
-      "b": "ALP >800 IU/dL, low calcium/phosphate, low vitamin D, clinical bowing; radiographs show metaphyseal cupping."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "Approach ALP elevation by first confirming the source, then treating the underlying disease while monitoring trends and organ function, and escalating to specialist care when thresholds are crossed or complications arise.",
-    "b": [
-     "1. Verify laboratory quality and repeat ALP with GGT, bilirubin, calcium, phosphate, and albumin.",
-     "2. Use bedside pattern (jaundice, bone pain, pregnancy) to narrow source before imaging.",
-     "3. Order targeted imaging: ultrasound for hepatobiliary obstruction; X‑ray or bone scan for skeletal disease; MRI if malignancy suspected.",
-     "4. Initiate disease‑specific therapy: antivirals for hepatitis B/C, vitamin D and calcium for rickets/osteomalacia, bisphosphonates for Paget, antibiotics for cholangitis.",
-     "5. Monitor ALP weekly for the first month, then monthly; watch for rising bilirubin, PT prolongation, or worsening bone pain.",
-     "6. Escalate if ALP >800 IU/dL with rising bilirubin, PT > 1.5 × control, new encephalopathy, or pathologic fracture.",
-     "7. Refer: hepatology for obstructive jaundice or cirrhosis; orthopaedics for fractures or severe bone disease; oncology for metastatic bone lesions."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Many medications alter ALP by affecting liver or bone turnover; recognise adverse patterns and adjust therapy promptly.",
-    "b": [
-     "Phenytoin, phenobarbital, carbamazepine → hepatic enzyme induction, modest ALP rise; switch to non‑inducing antiepileptic if liver enzymes also rise.",
-     "Vitamin D excess → hypercalcemia, ALP may fall; stop supplementation and hydrate.",
-     "Bisphosphonates → transient ALP surge from bone remodeling; reassure, continue unless pain worsens.",
-     "Herbal remedies containing phosphates → high ALP, possible nephrocalcinosis; discontinue and monitor renal function."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Uncontrolled disease can progress to organ failure; predefined clinical and laboratory triggers dictate urgent referral.",
-    "b": [
-     "Progressive cholestasis → bilirubin > 5 mg/dL, PT > 1.5 × control, pruritus severe; order urgent ultrasound and refer to hepatology.",
-     "Severe osteomalacia → bone pain limiting ambulation, ALP > 800 IU/dL despite supplementation; refer to orthopaedics for possible surgical correction.",
-     "Metastatic bone disease → ALP > 1200 IU/dL with unexplained weight loss; obtain bone scintigraphy or CT, refer to oncology.",
-     "Acute liver failure signs (encephalopathy, ascites) with high ALP; immediate transfer to tertiary centre.",
-     "Pathologic fracture in a child with rickets; immobilise, give high‑dose vitamin D, arrange orthopaedic review."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and physiologic states modify ALP interpretation; adjust diagnostic thresholds and therapeutic choices accordingly.",
-    "b": [
-     "HIV infection → cholestatic hepatitis, opportunistic infections; ALP rise may be drug‑related; include CD4 count and viral load in work‑up.",
-     "TB of the spine (Pott disease) → bone ALP elevation; obtain MRI if back pain present.",
-     "Severe malnutrition → low ALP; treat with nutritional rehabilitation before interpreting trends.",
-     "Pregnancy – third trimester physiological ALP 300‑500 IU/dL; investigate only if > 800 IU/dL or with pruritus and abnormal LFTs.",
-     "Diabetes mellitus – non‑alcoholic fatty liver disease can cause modest ALP rise; assess fasting glucose and ultrasound.",
-     "Alcoholic liver disease – ALP modest, GGT markedly raised; use GGT to differentiate.",
-     "Renal failure – secondary hyperparathyroidism raises bone ALP; check PTH and phosphate.",
-     "Elderly – reduced hepatic reserve, higher risk of cholestasis; lower threshold for imaging."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor evaluation and treatment to age, pregnancy status, HIV, and resource limitations.",
-    "b": [
-     "Pregnancy – avoid ionising imaging; rely on ultrasound and maternal serum bile acids; treat intra‑hepatic cholestasis with ursodeoxycholic acid if indicated.",
-     "Elderly – screen for cholangiocarcinoma and metastatic disease; consider frailty when choosing invasive investigations.",
-     "People with HIV – review antiretroviral regimen for hepatotoxicity; prophylaxis for opportunistic infections may affect liver.",
-     "Low‑resource settings – when imaging unavailable, use clinical pattern plus basic labs (ALP, GGT, bilirubin, calcium); refer for ultrasound if ALP > 800 IU/dL or clinical jaundice."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam‑style questions",
-    "p": "Sample questions to test mastery of ALP evaluation, interpretation, and management.",
-    "b": [
-     "1. A 28‑year‑old woman in her 32nd week of pregnancy has ALP 420 IU/dL, normal GGT, and mild pruritus. What is the next step?",
-     "2. A child with rickets presents with ALP 950 IU/dL, calcium 7 mg/dL, phosphate 2.5 mg/dL. Outline the management plan.",
-     "3. In a rural clinic only ALP and bilirubin are available; ALP 860 IU/dL, bilirubin 0.8 mg/dL. How do you proceed?",
-     "4. A patient on long‑term phenytoin develops ALP 520 IU/dL and ALT 45 IU/dL. What drug‑related action is indicated?",
-     "5. Explain how GGT helps differentiate hepatic from bone sources of ALP elevation.",
-     "6. A 60‑year‑male with known hepatitis B has ALP 750 IU/dL, bilirubin 6 mg/dL, PT 18 sec. What imaging is mandatory before antiviral escalation?",
-     "7. List bedside signs that suggest cholestasis versus bone disease and how to elicit each.",
-     "9. A patient with HIV on protease inhibitors shows ALP 680 IU/dL and GGT 300 IU/L. What is the most likely cause?",
-     "10. When should a patient with isolated high ALP be referred for liver biopsy?",
-     "12. In a dialysis child, low ALP is noted. Which bone disorder does this suggest and why?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Normal adult ALP 30‑120 IU/dL (lab‑specific reference).",
-   "Mild elevation 200‑400 IU/dL – usually incidental.",
-   "Moderate elevation 400‑800 IU/dL – suggests hepatic or bone disease.",
-   "Severe elevation >800 IU/dL – points to obstructive jaundice, extensive bone turnover or infiltrative liver disease.",
-   "Pregnancy physiological third‑trimester ALP rise 300‑500 IU/dL with normal GGT.",
-   "Investigate pregnant woman only if ALP >800 IU/dL or if pruritus with abnormal LFTs.",
-   "Escalate rickets/osteomalacia when ALP >800 IU/dL despite supplementation or bone pain limits ambulation.",
-   "Leukocyte alkaline phosphatase is high in benign neutrophilia, low in CML – helps differentiate causes of leukocytosis."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What are the three major tissue sources of serum alkaline phosphatase?",
-    "a": "Liver (including bile ducts), bone, and placenta; gut and kidney contribute minimally.",
-    "hot": true
-   },
-   {
-    "q": "How does measuring GGT alongside ALP help localise the source of elevation?",
-    "a": "GGT is induced in hepatobiliary disease; a high GGT with high ALP points to liver/biliary origin, whereas normal GGT suggests bone origin.",
-    "hot": true
-   },
-   {
-    "q": "Why is ultrasound preferred before starting antiviral therapy in a hepatitis B patient with marked cholestasis?",
-    "a": "Ultrasound rules out mechanical obstruction (gallstones, biliary stricture) that requires drainage; treating only the virus would miss a surgically correctable cause.",
-    "hot": true
-   },
-   {
-    "q": "What is the diagnostic utility of leukocyte alkaline phosphatase in a patient with leukocytosis and high serum ALP?",
-    "a": "High leukocyte ALP supports a reactive neutrophilia (e.g., infection, inflammation); low levels suggest a myeloproliferative disorder such as CML.",
-    "hot": true
-   },
-   {
-    "q": "A 60‑year‑old man with metastatic renal cell carcinoma has bone pain and ALP 1200 IU/dL. Which imaging modality should be ordered next?",
-    "a": "Bone scintigraphy (technetium‑99m bone scan) to assess skeletal metastases.",
-    "past": true
-   },
-   {
-    "q": "What condition should be strongly suspected in an 81‑year‑old woman with isolated ALP 200 IU/dL and unexplained weight loss?",
-    "a": "Primary biliary cholangitis (formerly primary biliary cirrhosis) – early disease may show isolated mild ALP rise.",
-    "past": true
-   },
-   {
-    "q": "What is the primary diagnostic purpose of measuring GGT alongside ALP?",
-    "a": "To differentiate hepatobiliary from bone sources of ALP elevation; GGT rises in cholestasis but not in bone disease.",
-    "past": true
-   },
-   {
-    "q": "Which enzyme is the most sensitive marker for chronic alcohol use and also helps differentiate liver from bone ALP elevation?",
-    "a": "Gamma‑glutamyl transferase (GGT).",
-    "past": true
-   },
-   {
-    "q": "Which bone disease in pediatric dialysis patients shows low ALP, hypercalcemia and suppressed PTH?",
-    "a": "Adynamic bone disease (low‑turnover renal osteodystrophy).",
-    "past": true
-   },
-   {
-    "q": "When ALP is elevated, which accompanying test best distinguishes bone from liver origin?",
-    "a": "Serum GGT – elevated GGT indicates hepatic/biliary source; normal GGT points to bone.",
-    "past": true
-   },
-   {
-    "q": "In a chronic fatigue patient with high ALP and GGT but normal transaminases, what tissue is most likely involved?",
-    "a": "The hepatobiliary system – cholestatic pattern without hepatocellular injury.",
-    "past": true
-   },
-   {
-    "q": "Outline the diagnostic approach to isolated ALP elevation with prolonged PT and low albumin.",
-    "a": "Interpret as advanced liver disease: obtain ultrasound to assess biliary tree, calculate Child‑Pugh score, and arrange referral for hepatology; bone disease unlikely with synthetic dysfunction.",
-    "past": true
-   },
-   {
-    "q": "What bedside examination steps help identify a hepatic source of ALP elevation?",
-    "a": "Inspect for jaundice, palpate for hepatomegaly, assess for right upper quadrant tenderness, look for spider naevi and ascites; these suggest liver involvement."
-   },
-   {
-    "q": "Why is ALP measurement unreliable in severe malnutrition?",
-    "a": "Malnutrition can cause low ALP due to deficient zinc and protein, masking underlying bone disease."
-   },
-   {
-    "q": "How does HIV infection modify the interpretation of an elevated ALP?",
-    "a": "HIV patients may have cholestatic drug reactions, opportunistic infections, or HIV‑associated bone disease; correlate with CD4 count, medication history, and imaging."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following patterns best describes intrahepatic cholestasis of pregnancy?",
-    "o": [
-     "Elevated ALP, high GGT, normal bile acids",
-     "Low ALP, high transaminases",
-     "Normal ALP, high GGT, low bilirubin",
-     "Elevated ALP, normal GGT, raised serum bile acids"
-    ],
-    "a": 3,
-    "e": "ICP shows normal GGT and markedly raised bile acids; ALP may be modestly elevated."
-   },
-   {
-    "q": "Which test is most useful to differentiate between hepatic and bone sources of an isolated ALP rise when GGT is unavailable?",
-    "o": [
-     "Serum phosphate",
-     "Serum calcium",
-     "Serum 25‑OH vitamin D",
-     "Serum osteocalcin"
-    ],
-    "a": 1,
-    "e": "Hypercalcemia with high ALP suggests bone disease; normal calcium leans toward hepatic source."
-   },
-   {
-    "q": "A 70‑year‑old woman with known primary biliary cholangitis has ALP 300 IU/dL, GGT 250 IU/L, and normal transaminases. What does this pattern indicate?",
-    "o": [
-     "Acute viral hepatitis",
-     "Renal failure",
-     "Bone metastasis",
-     "Progressive cholestasis"
-    ],
-    "a": 3,
-    "e": "Elevated ALP with high GGT and normal transaminases reflects ongoing cholestatic injury."
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Assuming a normal GGT rules out liver disease; GGT can be normal in early cholestasis or intrahepatic cholestasis of pregnancy.",
-   "Using IU/L for ALP thresholds while the rest of the notes use IU/dL, leading to inconsistent cut‑offs.",
-   "Investigating every mild ALP rise in pregnancy; only ALP >800 IU/dL or associated symptoms warrant work‑up.",
-   "Failing to order biliary imaging before starting antiviral therapy in hepatitis B with high ALP and bilirubin.",
-   "Confusing low ALP as always normal; severe malnutrition or hypophosphatasia can cause low values.",
-   "Relying solely on calcium to differentiate bone from liver sources; calcium may be normal in bone disease."
-  ],
-  "exam": [
-   "What are the three major tissue sources of serum alkaline phosphatase? — Liver (including bile ducts), bone, and placenta; gut and kidney contribute minimally.",
-   "How does measuring GGT alongside ALP help localise the source of elevation? — GGT is induced in hepatobiliary disease; a high GGT with high ALP points to liver/biliary origin, whereas normal GGT suggests bone origin.",
-   "Why is ultrasound preferred before starting antiviral therapy in a hepatitis B patient with marked cholestasis? — Ultrasound rules out mechanical obstruction (gallstones, biliary stricture) that requires drainage; treating only the virus would miss a surgically correctable cause.",
-   "What is the diagnostic utility of leukocyte alkaline phosphatase in a patient with leukocytosis and high serum ALP? — High leukocyte ALP supports a reactive neutrophilia (e.g., infection, inflammation); low levels suggest a myeloproliferative disorder such as CML.",
-   "A 60‑year‑old man with metastatic renal cell carcinoma has bone pain and ALP 1200 IU/dL. Which imaging modality should be ordered next? — Bone scintigraphy (technetium‑99m bone scan) to assess skeletal metastases.",
-   "What condition should be strongly suspected in an 81‑year‑old woman with isolated ALP 200 IU/dL and unexplained weight loss? — Primary biliary cholangitis (formerly primary biliary cirrhosis) – early disease may show isolated mild ALP rise.",
-   "What is the primary diagnostic purpose of measuring GGT alongside ALP? — To differentiate hepatobiliary from bone sources of ALP elevation; GGT rises in cholestasis but not in bone disease.",
-   "Which enzyme is the most sensitive marker for chronic alcohol use and also helps differentiate liver from bone ALP elevation? — Gamma‑glutamyl transferase (GGT).",
-   "Which bone disease in pediatric dialysis patients shows low ALP, hypercalcemia and suppressed PTH? — Adynamic bone disease (low‑turnover renal osteodystrophy).",
-   "When ALP is elevated, which accompanying test best distinguishes bone from liver origin? — Serum GGT – elevated GGT indicates hepatic/biliary source; normal GGT points to bone.",
-   "In a chronic fatigue patient with high ALP and GGT but normal transaminases, what tissue is most likely involved? — The hepatobiliary system – cholestatic pattern without hepatocellular injury.",
-   "Outline the diagnostic approach to isolated ALP elevation with prolonged PT and low albumin. — Interpret as advanced liver disease: obtain ultrasound to assess biliary tree, calculate Child‑Pugh score, and arrange referral for hepatology; bone disease unlikely with synthetic dysfunction.",
-   "What bedside examination steps help identify a hepatic source of ALP elevation? — Inspect for jaundice, palpate for hepatomegaly, assess for right upper quadrant tenderness, look for spider naevi and ascites; these suggest liver involvement.",
-   "Why is ALP measurement unreliable in severe malnutrition? — Malnutrition can cause low ALP due to deficient zinc and protein, masking underlying bone disease."
-  ],
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-30",
-  "checked": "2026-10-30",
-  "trimmed": 13
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

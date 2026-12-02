@@ -1,627 +1,326 @@
 {
  "medical": true,
- "title": "Clinical Significance in Microbiology",
+ "clinicalScope": "Miliary tuberculosis in adults presenting to East African and other low‑resource hospitals",
+ "title": "Miliary Tuberculosis",
  "subject": "Microbiology & immunology",
- "summary": "Clinicians must link laboratory findings to patient management, prioritising local disease burden and resource constraints. This page guides ward‑round reasoning and exam preparation.",
+ "summary": "Miliary TB is a form of disseminated tuberculosis where tiny nodules spread through the bloodstream to many organs. It can cause fever, weight loss, and organ‑specific symptoms, and is life‑threatening if not recognised quickly, especially where diagnostic tools are limited.",
  "aka": [
-  "Clinical relevance"
+  "Disseminated TB",
+  "Tuberculous miliary disease"
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Clinical significance is the bridge between a test result and its impact on patient care. In low‑resource settings, the focus is on tests that change management and diseases that are common and potentially fatal.",
+   "h": "Classification and overview",
+   "p": "Miliary tuberculosis is the hematogenous spread of Mycobacterium tuberculosis resulting in innumerable 1–2 mm granulomas in multiple organs. It represents the severe end of the TB disease spectrum and is a medical emergency in low‑resource settings.",
    "b": [
-    "Interpret results in context",
-    "Prioritise tests that alter treatment",
-    "Consider local epidemiology"
+    "Occurs in immunocompromised (HIV, malnutrition) and immunocompetent hosts.",
+    "Incidence higher in regions with >200 TB cases/100 000 population, e.g., East Africa.",
+    "Often follows primary pulmonary TB or re‑activation with a burst of bacilli into the bloodstream.",
+    "Terminology: \"miliary\" refers to millet‑seed appearance on imaging, not to a specific pathogen."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Microbial tests are interpreted by understanding the organism’s biology, resistance patterns and typical host response. In East Africa, malaria, TB, HIV, and bacterial sepsis dominate.",
+   "h": "Morphology and structure",
+   "p": "The causative organism, Mycobacterium tuberculosis, is a non‑motile, acid‑fast bacillus with a thick, lipid‑rich cell wall that confers resistance to desiccation and many antibiotics.",
    "b": [
-    "Know endemic pathogens",
-    "Recognise resistance trends",
-    "Assess host immunity"
+    "Gram‑negative‑appearing but stains acid‑fast due to mycolic acids.",
+    "Cell wall contains lipoarabinomannan, a key virulence factor.",
+    "Grows slowly (doubling time ~18‑24 h) on Lowenstein‑Jensen medium.",
+    "In tissue, forms caseating granulomas with central necrosis."
+   ]
+  },
+  {
+   "h": "Virulence factors",
+   "p": "M. tuberculosis evades host immunity through several mechanisms that enable hematogenous dissemination.",
+   "b": [
+    "Cord factor (trehalose‑6,6′‑dimycolate) inhibits phagosome‑lysosome fusion.",
+    "ESX‑1 secretion system delivers ESAT‑6/CFP‑10 proteins, causing host cell necrosis.",
+    "Lipoarabinomannan suppresses macrophage cytokine production.",
+    "Ability to persist in a dormant state within granulomas for years."
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Transmission is airborne; however, miliary disease results from secondary spread after primary infection.",
+   "b": [
+    "Close contact with an infectious TB case is the main risk factor.",
+    "HIV prevalence >5 % in many East African hospitals markedly raises miliary TB risk.",
+    "Malnutrition, diabetes, and silicosis increase susceptibility.",
+    "Seasonal peaks often follow periods of increased indoor crowding."
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "After inhalation, bacilli reach alveoli, are taken up by macrophages, and may enter the bloodstream, seeding distant organs.",
+   "b": [
+    "Hematogenous spread creates innumerable micro‑granulomas (the \"miliary\" pattern).",
+    "Cell‑mediated immunity (Th1 response, IFN‑γ) is essential for containment.",
+    "In HIV or severe malnutrition, the Th1 response is blunted, allowing uncontrolled dissemination.",
+    "Cytokine storm can cause systemic symptoms: fever, night sweats, weight loss."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms are often nonspecific, making diagnosis challenging in low‑resource settings.",
+   "b": [
+    "Persistent fever >38 °C, often low‑grade, with night sweats.",
+    "Weight loss and anorexia over weeks to months.",
+    "Organ‑specific signs: cough with minimal sputum (lung), hepatosplenomegaly (liver/spleen), back pain (vertebral involvement), meningismus (CNS).",
+    "Laboratory: anemia, lymphopenia, elevated ESR/CRP; sometimes mild hyponatraemia."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "b": [
+    "If radiology unavailable, rely on clinical scoring (fever + weight loss + organomegaly).",
+    "When GeneXpert not available, use sputum smear plus clinical picture to start treatment."
    ],
    "t": [
     {
-     "a": "Peripheral smear",
-     "b": "Positive indicates Plasmodium falciparum or vivax; negative does not rule out early infection"
+     "a": "Chest X‑ray",
+     "b": "Does the image show diffuse millet‑seed nodules? → Presence supports miliary TB; absence does not rule it out."
     },
     {
-     "a": "GeneXpert MTB/RIF",
-     "b": "Positive = start ATT; rifampicin resistance = add second‑line drugs"
-    }
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "Understanding transmission informs infection control and public health measures. For example, schistosomiasis requires snail control, while HIV needs condom promotion.",
-   "b": [
-    "Vector control",
-    "Barrier methods",
-    "Environmental sanitation"
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "The clinical significance of a pathogen is judged by morbidity, mortality and treatment complexity. Severe sepsis, meningitis, and drug‑resistant TB are high‑priority.",
-   "b": [
-    "Severe sepsis – high mortality",
-    "Meningitis – risk of neurological sequelae",
-    "Drug‑resistant TB – prolonged treatment"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Diagnostic criteria combine clinical features, laboratory tests and imaging. In resource‑poor settings, algorithms rely on simple, affordable tests.",
-   "b": [
-    "Use WHO guidelines",
-    "Apply clinical scoring systems",
-    "Rely on point‑of‑care tests"
-   ],
-   "t": [
-    {
-     "a": "Rapid diagnostic test (RDT) for malaria",
-     "b": "Positive = treat with artemisinin‑based combination; negative + fever = consider bacterial sepsis"
-    }
-   ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "Management starts with treating the underlying cause, followed by supportive care. Drug choice reflects efficacy, safety, and local resistance.",
-   "b": [
-    "First‑line antimalarials: artemisinin‑based combos",
-    "Second‑line for TB: fluoroquinolones",
-    "Supportive: fluids, oxygen"
-   ],
-   "t": [
-    {
-     "a": "Artemisinin‑based combination therapy (ACT)",
-     "b": "Avoids monotherapy to prevent resistance"
+     "a": "Sputum smear microscopy (Ziehl‑Neelsen)",
+     "b": "Is acid‑fast bacilli seen? → Positive confirms TB; negative does not exclude disseminated disease."
     },
     {
-     "a": "Isoniazid + Rifampicin",
-     "b": "Avoids when resistance suspected"
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Examiners test reasoning: what to do next, why a drug is chosen, and how to recognise complications. Focus on bedside decision‑making.",
-   "b": [
-    "Ask about travel history",
-    "Check for signs of shock",
-    "Use WHO danger signs"
-   ],
-   "t": [
+     "a": "GeneXpert MTB/RIF (if available)",
+     "b": "Detects MTB DNA and rifampicin resistance. Positive → rapid confirmation; negative → consider other specimens."
+    },
     {
-     "a": "Shock index (HR/SBP)",
-     "b": "Shock index >0.9 = urgent fluid therapy"
+     "a": "Blood culture for mycobacteria (MGIT)",
+     "b": "Growth of MTB in blood confirms disseminated infection; takes weeks, so treat empirically if suspicion high."
+    },
+    {
+     "a": "CSF analysis (if meningitis suspected)",
+     "b": "Elevated protein, low glucose, lymphocytic pleocytosis; acid‑fast bacilli or GeneXpert positive → TB meningitis."
     }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential diagnosis is crucial. For example, malaria can mimic typhoid fever; bacterial meningitis can resemble viral meningitis.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Standard first‑line regimen is used, but treatment duration is extended to 12 months for disseminated disease.",
    "b": [
-    "Malaria vs typhoid",
-    "Bacterial vs viral meningitis"
+    "Isoniazid, rifampicin, pyrazinamide, ethambutol (HRZE) for 2 months intensive phase.",
+    "Continuation phase: isoniazid + rifampicin for 10 months.",
+    "Adjunctive corticosteroids for TB meningitis or pericarditis to reduce inflammation.",
+    "Monitor liver function; avoid hepatotoxic drugs in patients with pre‑existing liver disease."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests have false negatives or positives. Malaria RDTs may miss low parasitaemia; CRP can be elevated in non‑infectious inflammation.",
+   "h": "Resistance",
+   "p": "Multidrug‑resistant TB (MDR‑TB) is a growing problem in East Africa, especially in retreatment cases.",
    "b": [
-    "Low parasitaemia – negative RDT",
-    "CRP in autoimmune disease – false positive"
+    "MDR‑TB: resistance to at least isoniazid and rifampicin.",
+    "If GeneXpert shows rifampicin resistance, switch to second‑line regimen (fluoroquinolone, injectable, etc.).",
+    "In settings without DST, treat as MDR‑TB if patient fails to improve after 2 months of HRZE.",
+    "Infection control: isolate patient, use N95 respirators for staff."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Control relies on early detection of pulmonary TB, vaccination, and addressing risk factors.",
+   "b": [
+    "BCG vaccination at birth reduces severe disseminated TB in children; limited effect in adults.",
+    "Active case finding and contact tracing in high‑prevalence communities.",
+    "HIV testing and antiretroviral therapy dramatically lower miliary TB incidence.",
+    "Nutritional support and diabetes control as adjunct preventive measures."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "If untreated, miliary TB can lead to organ failure and death.",
+   "b": [
+    "TB meningitis → hydrocephalus, seizures, permanent neurologic deficit.",
+    "Pott disease (spinal TB) → vertebral collapse, paraplegia.",
+    "Hepatic failure from extensive granulomatous infiltration.",
+    "Septic shock from overwhelming cytokine release."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners test ability to recognise a vague systemic illness as miliary TB, decide investigations, and start appropriate therapy.",
+   "b": [
+    "History: chronic fever, weight loss, night sweats, exposure history.",
+    "Examination: hepatosplenomegaly, lymphadenopathy, subtle respiratory findings.",
+    "Prioritise chest X‑ray and sputum smear; if unavailable, start empirical therapy based on clinical score.",
+    "Know when to add steroids (meningitis, pericarditis) and when to suspect MDR‑TB."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe sepsis with hypotension",
-  "Uncontrolled bleeding",
-  "Unresponsive to initial therapy"
+  "Persistent fever >38 °C for >2 weeks with weight loss",
+  "New neurological signs (headache, neck stiffness, seizures)",
+  "Acute respiratory distress or hypoxia",
+  "Signs of liver failure (jaundice, encephalopathy) in a TB patient"
  ],
  "faq": [
   {
-   "q": "Why is a negative malaria RDT not always reassuring?",
-   "a": "Low parasitaemia or early infection can give false negatives; repeat testing or microscopy is needed."
+   "q": "Why is miliary TB called \"miliary\"?",
+   "a": "Because the tiny granulomas resemble millet seeds on chest radiographs."
   },
   {
-   "q": "What is the significance of a high CRP in a febrile patient?",
-   "a": "It suggests bacterial infection and supports starting antibiotics, but must be interpreted with clinical context."
+   "q": "Can a normal chest X‑ray rule out miliary TB?",
+   "a": "No; early disease may be radiographically silent, especially in HIV‑positive patients."
   },
   {
-   "q": "When should I suspect drug‑resistant TB?",
-   "a": "History of previous TB treatment, poor adherence, or a positive GeneXpert with rifampicin resistance."
+   "q": "When are steroids indicated?",
+   "a": "In TB meningitis, pericardial effusion, or severe inflammatory reactions to reduce mortality and sequelae."
   }
  ],
  "exam": [
-  "A 5‑year‑old presents with fever and splenomegaly – what is the next step? — Obtain a peripheral smear for malaria; if negative, consider typhoid or malaria relapse.",
-  "A patient with suspected sepsis has a shock index of 1.2 – what is the immediate management? — Start fluid resuscitation and broad‑spectrum antibiotics.",
-  "Why is artemisinin‑based combination therapy preferred over chloroquine in East Africa? — High chloroquine resistance; ACTs are effective and reduce mortality.",
-  "A patient on rifampicin develops a rash – what is the likely cause and management? — Drug‑induced hypersensitivity; discontinue rifampicin and start alternative ATT.",
-  "What is the clinical significance of a positive GeneXpert MTB/RIF with rifampicin resistance? — Indicates multidrug‑resistant TB; requires second‑line drugs and longer treatment.",
-  "Why is a high CRP not sufficient to diagnose bacterial meningitis? — CRP can be elevated in viral infections; lumbar puncture is required for definitive diagnosis.",
-  "A patient with HIV presents with fever and weight loss – what is the first diagnostic test? — Start with a CD4 count and viral load; consider TB and opportunistic infections."
+  "A 32‑year‑old HIV‑positive man presents with 3 weeks of fever, weight loss, and mild cough. Chest X‑ray is unavailable. What is your next step? — Start empirical HRZE while arranging sputum smear; the clinical picture strongly suggests miliary TB.",
+  "Which laboratory finding most strongly supports disseminated TB in a patient with normal sputum smear? — Positive blood culture for Mycobacterium tuberculosis; confirms hematogenous spread.",
+  "Explain why rifampicin resistance on GeneXpert changes management. — It indicates MDR‑TB; regimen must be switched to second‑line drugs and infection control heightened.",
+  "A patient on HRZE develops rising transaminases. How do you proceed? — Pause hepatotoxic drugs, assess severity, consider substituting ethambutol and continue isoniazid/rifampicin if possible; monitor liver function.",
+  "What are the key differences between miliary TB and pulmonary TB on imaging? — Miliary shows diffuse 1–2 mm nodules throughout both lungs; pulmonary TB shows cavitary lesions or infiltrates localized to upper lobes.",
+  "Why is BCG less protective against adult miliary TB? — BCG primarily prevents severe childhood TB (meningitis, miliary) but wanes in efficacy after infancy.",
+  "List three host factors that predispose to miliary TB. — HIV infection, malnutrition, and diabetes mellitus.",
+  "A patient with suspected TB meningitis is started on HRZE. Should steroids be added? Why? — Yes; steroids reduce inflammatory damage in the subarachnoid space, lowering mortality and neurologic sequelae.",
+  "How would you manage a suspected miliary TB case when GeneXpert is unavailable? — Use clinical scoring, obtain sputum smear, start HRZE empirically, arrange referral for further testing.",
+  "What infection‑control measures are essential for a patient with miliary TB? — Place patient in a well‑ventilated isolation area, staff wear N95 respirators, and ensure cough etiquette."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is the most sensitive initial test for detecting miliary TB in a resource‑limited setting?",
+   "o": [
+    "Chest X‑ray",
+    "Sputum smear microscopy",
+    "Blood culture for MTB",
+    "Mantoux tuberculin skin test",
+    "Serum ESR"
+   ],
+   "a": 0,
+   "e": "Chest X‑ray shows the characteristic millet‑seed pattern and is widely available; sputum smear may be negative in disseminated disease."
+  },
+  {
+   "q": "A 45‑year‑old man with HIV presents with fever, hepatosplenomegaly, and a normal chest X‑ray. Which finding would most strongly confirm miliary TB?",
+   "o": [
+    "Positive Mantoux test",
+    "Elevated serum ferritin",
+    "Positive blood culture for MTB",
+    "Low CD4 count",
+    "Elevated alkaline phosphatase"
+   ],
+   "a": 2,
+   "e": "Blood culture growth of MTB directly demonstrates hematogenous spread, confirming miliary TB."
+  },
+  {
+   "q": "Which drug should be avoided in a patient with miliary TB who also has severe visual impairment?",
+   "o": [
+    "Isoniazid",
+    "Rifampicin",
+    "Pyrazinamide",
+    "Ethambutol",
+    "Streptomycin"
+   ],
+   "a": 3,
+   "e": "Ethambutol can cause optic neuritis; it is contraindicated in pre‑existing visual loss."
+  },
+  {
+   "q": "In TB meningitis, adjunctive corticosteroid therapy reduces mortality because it:",
+   "o": [
+    "Increases CSF drug concentrations",
+    "Reduces bacterial load",
+    "Suppresses inflammatory cytokines",
+    "Enhances rifampicin activity",
+    "Prevents drug resistance"
+   ],
+   "a": 2,
+   "e": "Steroids dampen the intense inflammatory response in the subarachnoid space, limiting cerebral edema and sequelae."
+  },
+  {
+   "q": "Which of the following is NOT a typical risk factor for miliary TB?",
+   "o": [
+    "HIV infection",
+    "Silicosis",
+    "Chronic obstructive pulmonary disease",
+    "Malnutrition",
+    "Diabetes mellitus"
+   ],
+   "a": 2,
+   "e": "COPD is a risk for pulmonary TB but not specifically for hematogenous dissemination."
+  },
+  {
+   "q": "If GeneXpert detects rifampicin resistance, the next appropriate step is:",
+   "o": [
+    "Add a fluoroquinolone to HRZE",
+    "Switch to a second‑line MDR‑TB regimen",
+    "Continue HRZE and monitor",
+    "Start only isoniazid and ethambutol",
+    "Discontinue treatment until DST results"
+   ],
+   "a": 1,
+   "e": "Rifampicin resistance defines MDR‑TB; a second‑line regimen is required."
+  },
+  {
+   "q": "Which clinical sign, when present, most strongly suggests central nervous system involvement in miliary TB?",
+   "o": [
+    "Peripheral lymphadenopathy",
+    "Meningeal signs",
+    "Pleural effusion",
+    "Abdominal tenderness",
+    "Joint swelling"
+   ],
+   "a": 1,
+   "e": "Meningeal signs (neck stiffness, photophobia) point to TB meningitis, a severe CNS manifestation."
+  },
+  {
+   "q": "During the intensive phase of therapy, which laboratory parameter must be monitored weekly in most patients?",
+   "o": [
+    "Serum potassium",
+    "Liver transaminases",
+    "Serum calcium",
+    "Complete blood count",
+    "Urine protein"
+   ],
+   "a": 1,
+   "e": "HRZE is hepatotoxic; weekly ALT/AST monitoring detects early liver injury."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline a bedside approach to a patient suspected of having miliary tuberculosis, including history, examination, and immediate investigations. (5 marks)",
+   "marks": 5,
+   "answer": "1. History – chronic fever, night sweats, weight loss, cough, exposure to TB, HIV status, diabetes, malnutrition. 2. Examination – vitals, hepatosplenomegaly, lymphadenopathy, subtle respiratory findings, meningeal signs if CNS involvement. 3. Immediate investigations – chest X‑ray (look for millet‑seed nodules), sputum smear (Ziehl‑Neelsen), HIV test, full blood count, ESR/CRP, liver function. 4. If X‑ray unavailable, use clinical scoring (fever + weight loss + organomegaly) to start empirical HRZE. 5. Arrange GeneXpert or blood culture if possible; isolate patient."
+  },
+  {
+   "q": "Discuss the rationale for extending the continuation phase of therapy to 10 months in miliary TB. (5 marks)",
+   "marks": 5,
+   "answer": "1. Disseminated disease has a larger bacterial burden than localized pulmonary TB. 2. Bacilli may reside in poorly vascularised sites (bone marrow, CNS) where drug penetration is limited. 3. Longer therapy reduces relapse risk, which is high in disseminated infection. 4. Evidence from WHO guidelines shows 12‑month total treatment lowers mortality. 5. Extending allows time for immune reconstitution, especially in HIV‑positive patients."
+  },
+  {
+   "q": "Explain how HIV infection modifies the clinical presentation and diagnostic yield of miliary TB. (5 marks)",
+   "marks": 5,
+   "answer": "1. HIV impairs Th1 immunity, leading to atypical, less granulomatous responses. 2. Fever may be higher and cough less productive. 3. Chest X‑ray may be normal or show diffuse infiltrates without classic nodules. 4. Sputum smear sensitivity falls because bacilli are fewer in airways. 5. Blood cultures and GeneXpert on extrapulmonary specimens become more important for diagnosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive answer on the clinical significance of miliary tuberculosis, covering epidemiology, pathogenesis, diagnosis, management, complications, and public‑health implications in low‑resource settings. (20 marks)",
+   "marks": 20,
+   "answer": "1. Epidemiology – high burden in sub‑Saharan Africa; incidence correlates with TB prevalence (>200/100 000) and HIV prevalence. 2. Pathogenesis – hematogenous spread of MTB after primary infection; virulence factors (cord factor, ESX‑1) enable survival in macrophages and dissemination. 3. Clinical significance – represents severe, life‑threatening TB with multi‑organ involvement; mortality >30 % if untreated. 4. Presentation – nonspecific systemic symptoms (fever, weight loss), organ‑specific signs (hepatosplenomegaly, meningitis). 5. Diagnosis – chest X‑ray (millet‑seed pattern), sputum smear, GeneXpert, blood culture, CSF analysis; reliance on clinical scoring when tests unavailable. 6. Management – standard HRZE for 2 months then HR for 10 months; steroids for CNS/pericardial disease; monitor liver function; address MDR‑TB with second‑line regimen. 7. Complications – TB meningitis, Pott disease, hepatic failure, septic shock. 8. Public‑health – need for active case finding, contact tracing, BCG vaccination, HIV testing and ART, nutrition programs; infection‑control measures to prevent nosocomial spread. 9. Resource‑limited considerations – use point‑of‑care X‑ray, prioritize GeneXpert if available, start empirical therapy based on clinical picture, and ensure follow‑up through community health workers. 10. Summary – early recognition and prompt, appropriate therapy are crucial to reduce mortality and long‑term disability in settings where diagnostic capacity is limited."
+  }
  ],
  "related": [
-  "Malaria",
-  "Tuberculosis",
-  "Sepsis",
-  "Bacterial meningitis",
-  "Drug‑resistant infections",
-  "Point‑of‑care diagnostics",
-  "Infection control",
-  "Antimicrobial stewardship"
+  "Pulmonary tuberculosis",
+  "TB meningitis",
+  "HIV‑associated opportunistic infections",
+  "Multidrug‑resistant TB",
+  "BCG vaccination",
+  "Sepsis in low‑resource hospitals",
+  "Diagnostic algorithms for extrapulmonary TB"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-18",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic examination reveal the pathogen’s clinical relevance and guide immediate management in low‑resource settings.",
-    "b": [
-     "Onset, duration and pattern of fever (continuous, intermittent, night sweats).",
-     "Recent travel, water contact, animal exposure, insect bites, or known outbreaks.",
-     "HIV status, diabetes, malnutrition, pregnancy, or immunosuppressive therapy.",
-     "Previous antimicrobial use, adherence, and known drug allergies.",
-     "Associated symptoms: cough, diarrhoea, rash, joint pain, weight loss, neurologic signs."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for pallor, jaundice, lymphadenopathy, rash or edema; a positive finding suggests systemic infection or organ involvement but cannot identify the organism."
-     },
-     {
-      "a": "Temperature pattern",
-      "b": "Measure axillary or oral temperature; persistent >38 °C supports infection, but viral or inflammatory causes also raise temperature."
-     },
-     {
-      "a": "Abdominal examination – shifting dullness",
-      "b": "Patient supine, percuss flanks; fluid shifts to dependent side, making that area dull. Positive indicates ascites, but cannot differentiate cause (TB vs. cirrhosis)."
-     },
-     {
-      "a": "Lung auscultation",
-      "b": "Identify crackles, bronchial breath sounds, or pleural rub; suggests pneumonia or TB, yet normal exam does not exclude early disease."
-     },
-     {
-      "a": "Neurologic exam – Kernig/Brudzinski",
-      "b": "Flex neck or extend leg; resistance indicates meningeal irritation. Positive supports meningitis but cannot tell bacterial vs. viral."
-     },
-     {
-      "a": "Peripheral smear (if malaria endemic)",
-      "b": "Thin smear examined for parasites; presence confirms malaria, but low‑parasitaemia may be missed without microscopy."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer the key clinical question; interpret results with local epidemiology and resource constraints.",
-    "b": [
-     "Complete blood count – leukocytosis with left shift suggests bacterial infection; eosinophilia points to helminths.",
-     "Rapid diagnostic test (RDT) for malaria – detects HRP‑2; positive = malaria, but false‑negatives occur with HRP‑2 deletions.",
-     "GeneXpert MTB/RIF – answers presence of Mycobacterium tuberculosis and rifampicin resistance; a positive rifampicin‑resistant result mandates MDR‑TB regimen.",
-     "Serum‑ascites albumin gradient (SAAG) – SAAG = serum albumin – ascitic albumin; ≥1.1 g/dL indicates portal hypertension, <1.1 g/dL suggests infection or malignancy."
-    ],
-    "t": [
-     {
-      "a": "Blood culture",
-      "b": "Detects bacteremia; growth of organism confirms infection and guides therapy. If unavailable, treat empirically based on syndrome and local resistance patterns."
-     },
-     {
-      "a": "Urine dipstick for leukocyte esterase and nitrite",
-      "b": "Positive leukocyte esterase and nitrite indicate likely urinary tract infection; false‑negatives in low‑bacterial load, false‑positives with contamination."
-     },
-     {
-      "a": "Chest X‑ray (portable if needed)",
-      "b": "Identifies infiltrates, effusions, or cavitation; a lobar infiltrate supports bacterial pneumonia, while upper‑lobe cavitation suggests TB."
-     },
-     {
-      "a": "Serology for HIV (rapid test)",
-      "b": "Positive result defines immunosuppression, altering disease spectrum and drug choices; confirm with second assay if possible."
-     },
-     {
-      "a": "Full malaria panel (PCR, if available)",
-      "b": "Confirms species and parasite density; essential when RDT is negative but clinical suspicion remains high."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical picture with investigations to assign a disease category that drives treatment intensity.",
-    "b": [
-     "Severe malaria – parasitaemia ≥ 5 % or any level with impaired consciousness, respiratory distress, or renal failure.",
-     "Pulmonary TB – compatible chest X‑ray plus GeneXpert positive; classify as new, relapse, or MDR‑TB based on resistance profile.",
-     "Bacterial sepsis – qSOFA ≥ 2 (respiratory rate ≥ 22, altered mentation, systolic BP ≤ 100 mmHg); mandates urgent broad‑spectrum antibiotics.",
-     "Meningitis – CSF leukocytes > 100 cells/µL, glucose < 40 % of serum, protein > 100 mg/dL; bacterial if neutrophil‑predominant."
-    ],
-    "t": [
-     {
-      "a": "WHO severe malaria criteria",
-      "b": "Parasitaemia ≥ 5 % or any parasitaemia with organ dysfunction; triggers IV artesunate and intensive monitoring."
-     },
-     {
-      "a": "MDR‑TB definition",
-      "b": "Resistance to at least isoniazid and rifampicin; requires second‑line regimen and infection‑control isolation."
-     },
-     {
-      "a": "qSOFA score",
-      "b": "Score ≥ 2 predicts high mortality; guides early goal‑directed therapy and possible ICU transfer."
-     },
-     {
-      "a": "CSF Gram stain and culture",
-      "b": "Positive Gram stain confirms bacterial meningitis; culture provides susceptibility, but treatment must start before results."
-     }
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic each other clinically; key discriminators help avoid misdiagnosis.",
-    "t": [
-     {
-      "a": "Malaria vs. viral fever (e.g., dengue)",
-      "b": "History of mosquito exposure, cyclic fever, and positive malaria RDT favour malaria; thrombocytopenia < 100 × 10⁹/L and rash point to dengue."
-     },
-     {
-      "a": "Pulmonary TB vs. bacterial pneumonia",
-      "b": "Chronic cough > 2 weeks, weight loss, upper‑lobe cavitation, and positive GeneXpert suggest TB; acute onset, lobar consolidation, and high CRP favour bacterial pneumonia."
-     },
-     {
-      "a": "Septic arthritis vs. gouty arthritis",
-      "b": "Joint warmth, erythema, and elevated synovial WBC > 50 000 cells/µL with neutrophil predominance indicate septic arthritis; needle‑shaped crystals on microscopy point to gout."
-     },
-     {
-      "a": "HIV‑related lymphadenopathy vs. lymphoma",
-      "b": "Generalised, painless nodes with stable size over months suggest HIV; rapidly enlarging, firm, or B‑symptom nodes warrant biopsy for lymphoma."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Follow a clear ladder from immediate stabilization to definitive therapy, monitoring, and escalation. Each step is tailored to low‑resource settings while maintaining evidence‑based standards.",
-    "b": [
-     "1. Immediate resuscitation – airway, breathing, circulation, oxygen, IV access",
-     "2. Rapid diagnostic confirmation – point‑of‑care tests (rapid malaria, GeneXpert MTB/RIF, CRP)",
-     "3. Empiric therapy – first‑line antimicrobials based on local resistance patterns (e.g., artemisinin‑based combination for malaria, fluoroquinolone‑containing regimen for rifampicin‑resistant TB)",
-     "4. Supportive care – fluids, electrolytes, oxygen, antipyretics",
-     "5. Monitoring – clinical signs (temperature, pulse, respiratory rate), simple labs (full blood count, CRP, renal function)",
-     "6. Escalation – refer to higher centre if shock, organ failure, or lack of response within 24–48 h"
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Know the key adverse effects, interactions, and how to manage them to avoid treatment failure or harm.",
-    "b": [
-     "Antimalarials – nausea, visual disturbances; avoid in pregnancy (except chloroquine for P. vivax)",
-     "Fluoroquinolones – tendinopathy, QT prolongation; avoid in children and pregnancy",
-     "Rifampicin – hepatotoxicity, drug interactions (warfarin, anticonvulsants); monitor LFTs",
-     "Azithromycin – QT prolongation, diarrhea; avoid in prolonged QT",
-     "Supportive drugs – avoid NSAIDs in renal impairment, avoid opioids in severe respiratory depression"
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early recognition of complications allows timely escalation and prevents morbidity and mortality.",
-    "b": [
-     "Severe sepsis – persistent hypotension despite fluids, high lactate; refer urgently",
-     "Drug toxicity – rising LFTs, rash, eosinophilia; stop offending drug",
-     "Treatment failure – persistent fever, rising CRP; consider resistance, alternative diagnosis",
-     "Organ failure – acute kidney injury, hypoxia; transfer to ICU if available",
-     "Adverse drug reactions – arrhythmias, seizures; manage per protocol"
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "These factors alter presentation, test accuracy, and treatment choice.",
-    "b": [
-     "HIV – higher risk of opportunistic infections, altered drug metabolism, consider drug‑drug interactions with antiretrovirals",
-     "TB – co‑infection increases drug burden, risk of hepatotoxicity",
-     "Malnutrition – impaired immunity, altered pharmacokinetics, avoid high‑dose steroids",
-     "Pregnancy – avoid teratogenic drugs, use safe antimalarials, adjust dosing",
-     "Diabetes – increased infection risk, monitor glucose, avoid nephrotoxic drugs",
-     "Herbal remedies – possible hepatotoxicity, drug interactions",
-     "Alcohol – hepatotoxicity, impaired drug metabolism",
-     "Renal or liver failure – dose adjustments, avoid nephrotoxic or hepatotoxic agents",
-     "Age extremes – altered pharmacodynamics, increased sensitivity to side effects"
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor management to the unique needs of vulnerable populations.",
-    "b": [
-     "Children – use weight‑based dosing, avoid fluoroquinolones, monitor for growth suppression",
-     "Pregnancy – use WHO‑recommended safe drugs, monitor fetal wellbeing",
-     "Elderly – polypharmacy, increased sensitivity to QT prolongation, monitor renal function",
-     "People with HIV – consider drug interactions, monitor viral load, use ART concurrently",
-     "Low‑resource settings – prioritize affordable diagnostics, use WHO guidelines, leverage community health workers"
-    ]
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside skills, interpretation, management, complications, and special considerations.",
-    "b": [
-     "1. What bedside sign confirms ascites and how is it elicited?",
-     "2. How would you interpret a GeneXpert MTB/RIF result showing rifampicin resistance?",
-     "3. Which antimalarial is preferred in East Africa and why?",
-     "4. What is the first step in managing a patient with suspected severe sepsis in a district hospital?",
-     "5. How does HIV infection alter the interpretation of a positive malaria rapid test?",
-     "6. What adverse effect would you monitor for in a patient on rifampicin and azithromycin?",
-     "7. When should a child with malaria be referred to a higher centre?",
-     "8. How does pregnancy affect the choice of antimalarial therapy?",
-     "9. What is the clinical significance of a high CRP in a patient with suspected bacterial meningitis?",
-     "10. How would you manage a patient with drug‑resistant TB who develops a rash?"
-    ]
-   }
-  ],
-  "facts": [
-   "Positive GeneXpert MTB/RIF with rifampicin resistance predicts multidrug‑resistant TB and mandates second‑line regimen.",
-   "Artemisinin‑based combination therapy (ACT) is first‑line for uncomplicated falciparum malaria in East Africa.",
-   "WHO severe sepsis criteria: qSOFA ≥2 (RR ≥ 22, SBP ≤ 100 mmHg, altered mentation).",
-   "CD4 count <200 cells/µL in HIV increases risk of opportunistic infections like cryptococcal meningitis.",
-   "Serum‑ascites albumin gradient (SAAG) ≥1.1 g/dL indicates portal hypertension‑related ascites.",
-   "Mid‑upper arm circumference <115 mm in children 6‑59 months signals severe acute malnutrition.",
-   "Rifampicin‑induced rash is usually a hypersensitivity reaction; stop drug and switch to alternative TB regimen.",
-   "Positive malaria rapid diagnostic test (RDT) with HRP2 band may persist for weeks after treatment.",
-   "Blood culture positivity within 48 h in septic patients predicts higher mortality and need for early escalation."
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line TB drugs; remember for standard regimen."
-   },
-   {
-    "n": "ACT",
-    "t": "Artemisinin‑based Combination Therapy – preferred for falciparum malaria; prevents resistance."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "What is the clinical significance of a positive GeneXpert MTB/RIF showing rifampicin resistance?",
-    "a": "It indicates multidrug‑resistant TB, requiring a second‑line regimen and infection‑control isolation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Why is a high CRP alone insufficient to diagnose bacterial meningitis?",
-    "a": "CRP rises in many inflammatory states; lumbar puncture is needed for definitive diagnosis.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 5‑year‑old with fever and splenomegaly in Kenya – next diagnostic step?",
-    "a": "Perform a rapid malaria test; if negative, order a malaria smear and consider visceral leishmaniasis serology.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test distinguishes ascites from pleural effusion?",
-    "a": "Percussion: dullness moves laterally with patient turning; shifting dullness indicates free fluid in abdomen."
-   },
-   {
-    "q": "Interpret a SAAG of 1.3 g/dL in a cirrhotic patient with ascites.",
-    "a": "High SAAG indicates portal hypertension‑related ascites; manage with diuretics and sodium restriction."
-   },
-   {
-    "q": "Why avoid chloroquine for falciparum malaria in East Africa?",
-    "a": "Widespread chloroquine resistance renders it ineffective; ACT provides reliable parasite clearance.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the first test for HIV‑positive patient with fever and weight loss?",
-    "a": "Do a serum cryptococcal antigen test; if positive, start antifungal therapy promptly.",
-    "past": true
-   },
-   {
-    "q": "Explain the significance of a MUAC of 11.0 cm in a 30‑month‑old child.",
-    "a": "MUAC <115 mm defines severe acute malnutrition, requiring therapeutic feeding and close monitoring."
-   },
-   {
-    "q": "What is the clinical implication of a normal PaCO₂ in a patient with severe asthma attack?",
-    "a": "Normal PaCO₂ suggests impending respiratory failure; immediate aggressive bronchodilation and possible intubation are needed.",
-    "hot": true
-   },
-   {
-    "q": "How does HIV infection alter the interpretation of a positive TB sputum smear?",
-    "a": "HIV patients may have lower bacillary load; a smear may be false‑negative, so GeneXpert or culture is recommended."
-   },
-   {
-    "q": "When is a second‑line anti‑malarial (e.g., quinine) indicated?",
-    "a": "In severe malaria with organ dysfunction or when ACT is contraindicated or unavailable."
-   },
-   {
-    "q": "What are the key components of managing drug‑resistant TB in a low‑resource setting?",
-    "a": "Use WHO‑recommended shorter regimen, ensure adherence, monitor sputum conversion, and provide infection‑control measures."
-   },
-   {
-    "q": "Why is a rash after starting rifampicin concerning?",
-    "a": "It may herald hypersensitivity; stop rifampicin and substitute with a fluoroquinolone to avoid severe reaction.",
-    "past": true
-   },
-   {
-    "q": "What bedside sign helps differentiate meningitis from viral encephalitis?",
-    "a": "Kernig’s and Brudzinski’s signs are more specific for meningitis; their absence does not rule it out."
-   },
-   {
-    "q": "What is the clinical significance of a qSOFA score of 2 in a febrile patient?",
-    "a": "Indicates high risk of sepsis; initiate early antibiotics, fluids, and consider ICU transfer.",
-    "hot": true
-   },
-   {
-    "q": "How does malnutrition affect the accuracy of a malaria rapid diagnostic test?",
-    "a": "Severe malnutrition may lower parasite density, leading to false‑negative RDT; confirm with microscopy if suspicion remains."
-   },
-   {
-    "q": "What is the significance of a positive blood culture within 24 h in septic shock?",
-    "a": "Early positivity predicts higher mortality and guides targeted antimicrobial therapy."
-   },
-   {
-    "q": "When should you refer a patient with suspected drug‑resistant TB to a tertiary centre?",
-    "a": "If sputum remains positive after 2 months of second‑line therapy or if severe adverse drug reactions occur."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old man presents with fever, chills, and a positive malaria RDT for HRP2. He was treated 10 days ago and feels better. Which is the most appropriate next step?",
-    "o": [
-     "Repeat the RDT to confirm clearance",
-     "Start a second course of ACT",
-     "Perform a thick smear to assess parasite density",
-     "Observe without further testing"
-    ],
-    "a": 2,
-    "e": "HRP2 antigen can persist; microscopy determines if parasites remain."
-   },
-   {
-    "q": "A child in a rural clinic has MUAC 112 mm, cough, and weight loss. Which intervention is priority?",
-    "o": [
-     "Start first‑line TB therapy immediately",
-     "Prescribe broad‑spectrum antibiotics",
-     "Give therapeutic ready‑to‑use therapeutic food (RUTF)",
-     "Refer for surgical evaluation"
-    ],
-    "a": 2,
-    "e": "MUAC <115 mm defines severe acute malnutrition; RUTF is first‑line treatment."
-   },
-   {
-    "q": "Which of the following is NOT a WHO‑recommended component of severe sepsis management in low‑resource settings?",
-    "o": [
-     "Routine central venous pressure monitoring",
-     "Broad‑spectrum antibiotics within 1 hour",
-     "Early goal‑directed fluid resuscitation of 30 mL/kg",
-     "Source control of infection"
-    ],
-    "a": 0,
-    "e": "CVP monitoring is often unavailable and not required for initial management."
-   },
-   {
-    "q": "A pregnant woman in her second trimester is diagnosed with uncomplicated falciparum malaria. Which regimen is safest?",
-    "o": [
-     "Quinine plus clindamycin",
-     "Artemether‑lumefantrine (ACT)",
-     "Chloroquine",
-     "Mefloquine monotherapy"
-    ],
-    "a": 1,
-    "e": "ACT is safe in second trimester and preferred over quinine."
-   },
-   {
-    "q": "In a patient with HIV (CD4 150) and new fever, which test should be performed first?",
-    "o": [
-     "Urine microscopy",
-     "Chest X‑ray",
-     "Blood culture",
-     "Serum cryptococcal antigen"
-    ],
-    "a": 3,
-    "e": "Cryptococcal antigen screens for life‑threatening meningitis in CD4 <200.",
-    "past": true
-   },
-   {
-    "q": "A 45‑year‑old with acute asthma has normal PaCO₂ on ABG. What does this indicate?",
-    "o": [
-     "Impending respiratory failure",
-     "Adequate ventilation",
-     "Mild asthma exacerbation",
-     "Hyperventilation"
-    ],
-    "a": 0,
-    "e": "Normal PaCO₂ in severe asthma suggests fatigue and impending failure.",
-    "past": true
-   },
-   {
-    "q": "Which SAAG value indicates portal hypertension as the cause of ascites?",
-    "o": [
-     "0.5 g/dL",
-     "0.9 g/dL",
-     "1.1 g/dL",
-     "2.0 g/dL"
-    ],
-    "a": 2,
-    "e": "SAAG ≥1.1 g/dL denotes portal hypertension."
-   },
-   {
-    "q": "A patient on rifampicin develops a maculopapular rash after 2 weeks. What is the best next step?",
-    "o": [
-     "Continue rifampicin and add antihistamine",
-     "Observe as rash will resolve",
-     "Reduce rifampicin dose",
-     "Stop rifampicin and switch to a fluoroquinolone"
-    ],
-    "a": 3,
-    "e": "Rash suggests hypersensitivity; drug must be stopped and replaced.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 7‑year‑old boy from a malaria‑endemic area presents with fever, headache, and a tender enlarged spleen. RDT is negative, smear shows 2 % parasitaemia of Plasmodium falciparum.",
-    "qs": [
-     {
-      "q": "What is the immediate management?",
-      "a": "Start ACT promptly; monitor for severe features and treat fever."
-     },
-     {
-      "q": "Which bedside sign helps assess severity of malaria?",
-      "a": "Altered mental status or respiratory distress indicates severe malaria."
-     },
-     {
-      "q": "If the child later develops a rash after starting rifampicin for latent TB, what should you do?",
-      "a": "Discontinue rifampicin, substitute with a fluoroquinolone, and report the reaction."
-     }
-    ]
-   },
-   {
-    "v": "A 62‑year‑old HIV‑positive woman (CD4 180) presents with low‑grade fever, night sweats, and weight loss. Chest X‑ray is normal. Sputum GeneXpert is negative.",
-    "qs": [
-     {
-      "q": "What is the most appropriate next diagnostic test?",
-      "a": "Serum cryptococcal antigen to rule out cryptococcal meningitis."
-     },
-     {
-      "q": "If the antigen is positive, what is the first‑line treatment?",
-      "a": "Induction with amphotericin B plus flucytosine, followed by fluconazole consolidation."
-     },
-     {
-      "q": "How does malnutrition affect interpretation of her sputum results?",
-      "a": "Low immunity may produce paucibacillary disease, increasing false‑negative risk; consider culture or repeat GeneXpert."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming a normal PaCO₂ rules out respiratory failure in severe asthma.",
-   "Relying solely on HRP2‑based RDT after treatment without microscopy.",
-   "Using chloroquine for falciparum malaria despite known resistance.",
-   "Interpreting a high CRP as definitive proof of bacterial meningitis.",
-   "Failing to consider HIV‑related atypical presentations of TB.",
-   "Not switching rifampicin when a rash appears, risking severe hypersensitivity.",
-   "Ignoring SAAG values and treating all ascites as infection.",
-   "Neglecting MUAC measurement in children with fever, missing severe malnutrition."
-  ],
-  "exam": [
-   "What is the clinical significance of a positive GeneXpert MTB/RIF showing rifampicin resistance? — It indicates multidrug‑resistant TB, requiring a second‑line regimen and infection‑control isolation.",
-   "Why is a high CRP alone insufficient to diagnose bacterial meningitis? — CRP rises in many inflammatory states; lumbar puncture is needed for definitive diagnosis.",
-   "A 5‑year‑old with fever and splenomegaly in Kenya – next diagnostic step? — Perform a rapid malaria test; if negative, order a malaria smear and consider visceral leishmaniasis serology.",
-   "What bedside test distinguishes ascites from pleural effusion? — Percussion: dullness moves laterally with patient turning; shifting dullness indicates free fluid in abdomen.",
-   "Interpret a SAAG of 1.3 g/dL in a cirrhotic patient with ascites. — High SAAG indicates portal hypertension‑related ascites; manage with diuretics and sodium restriction.",
-   "Why avoid chloroquine for falciparum malaria in East Africa? — Widespread chloroquine resistance renders it ineffective; ACT provides reliable parasite clearance.",
-   "What is the first test for HIV‑positive patient with fever and weight loss? — Do a serum cryptococcal antigen test; if positive, start antifungal therapy promptly.",
-   "Explain the significance of a MUAC of 11.0 cm in a 30‑month‑old child. — MUAC <115 mm defines severe acute malnutrition, requiring therapeutic feeding and close monitoring.",
-   "What is the clinical implication of a normal PaCO₂ in a patient with severe asthma attack? — Normal PaCO₂ suggests impending respiratory failure; immediate aggressive bronchodilation and possible intubation are needed.",
-   "How does HIV infection alter the interpretation of a positive TB sputum smear? — HIV patients may have lower bacillary load; a smear may be false‑negative, so GeneXpert or culture is recommended.",
-   "When is a second‑line anti‑malarial (e.g., quinine) indicated? — In severe malaria with organ dysfunction or when ACT is contraindicated or unavailable.",
-   "What are the key components of managing drug‑resistant TB in a low‑resource setting? — Use WHO‑recommended shorter regimen, ensure adherence, monitor sputum conversion, and provide infection‑control measures.",
-   "Why is a rash after starting rifampicin concerning? — It may herald hypersensitivity; stop rifampicin and substitute with a fluoroquinolone to avoid severe reaction.",
-   "What bedside sign helps differentiate meningitis from viral encephalitis? — Kernig’s and Brudzinski’s signs are more specific for meningitis; their absence does not rule it out."
-  ],
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-31",
-  "checked": "2026-10-31"
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

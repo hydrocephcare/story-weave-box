@@ -1,601 +1,334 @@
 {
  "medical": true,
+ "clinicalScope": "Hepatomegaly in children and adults presenting to low‑resource East African hospitals, focusing on common infectious, cardiac and metabolic causes.",
+ "title": "Hepatomegaly",
  "subject": "Medicine",
- "summary": "Hepatomegaly is an enlarged liver seen in many infections, metabolic and cardiac conditions. Clinicians must link history, exam and simple tests to identify the underlying cause and avoid life‑threatening complications.",
+ "summary": "Hepatomegaly means an enlarged liver that can be felt below the right rib cage. It may result from infections, heart problems, or metabolic disease, and doctors must combine history, exam and simple tests to find the cause and prevent serious complications.",
  "aka": [
-  "Liver enlargement"
+  "enlarged liver",
+  "liver enlargement"
  ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "Hepatomegaly is a palpable liver edge below the costal margin. In low‑resource settings, a simple abdominal palpation and percussion are the mainstays.",
+   "p": "Hepatomegaly is the clinical finding of a liver that extends more than 2 cm below the right costal margin on full expiration. Diagnosis relies on percussion (normally dull) and palpation of the liver edge, supported by bedside ultrasound when available.",
    "b": [
-    "Right‑sided dullness on percussion",
-    "Palpable edge >2 cm below costal margin"
-   ],
-   "t": [
-    {
-     "a": "Liver span by ultrasound",
-     "b": "Measures actual size; normal <15 cm in adults"
-    },
-    {
-     "a": "LFTs (AST, ALT, ALP, GGT, bilirubin)",
-     "b": "Identify hepatocellular injury, cholestasis or biliary obstruction"
-    },
-    {
-     "a": "CBC",
-     "b": "Detect anaemia, thrombocytopenia indicating hypersplenism or portal hypertension"
-    }
+    "Right‑sided dullness on percussion confirms liver tissue.",
+    "Palpable liver edge >2 cm below costal margin is abnormal.",
+    "In low‑resource settings, a simple tape measure can document size.",
+    "Differential includes splenomegaly, which is felt in the left upper quadrant."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by size and associated symptoms. In resource‑poor settings, clinical staging (mild, moderate, severe) guides urgency.",
+   "p": "Staging helps decide urgency and need for referral. The most used clinical scale grades size, pain and presence of complications such as ascites or encephalopathy.",
    "b": [
-    "Mild: 1–2 cm below margin, no symptoms",
-    "Moderate: 3–5 cm, mild pain, early ascites",
-    "Severe: >5 cm, marked pain, ascites, encephalopathy"
+    "Mild: 1–2 cm below margin, no pain, no ascites.",
+    "Moderate: 3–5 cm below margin, mild RUQ discomfort, early ascites possible.",
+    "Severe: >5 cm below margin, marked pain, tense ascites, hepatic encephalopathy.",
+    "Any rapid increase (>2 cm in 48 h) upgrades to severe regardless of baseline."
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "In East Africa, infections dominate. Causes are grouped by organ system and epidemiology.",
+   "p": "In East Africa the most frequent aetiologies are infectious, cardiac and metabolic. The order reflects prevalence in low‑resource hospitals.",
    "b": [
-    "Infectious: malaria (hepatomegaly with splenomegaly), schistosomiasis, HIV hepatitis B/C, tuberculosis",
-    "Metabolic: sickle cell disease, glycogen storage disease",
-    "Cardiac: right‑heart failure, cor pulmonale",
-    "Malignancy: hepatocellular carcinoma, lymphoma",
-    "Toxic: herbal remedies, alcohol",
-    "Congestive: cirrhosis, portal hypertension"
-   ],
-   "t": [
-    {
-     "a": "Peripheral blood smear",
-     "b": "Detect malaria parasites or sickle cells"
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Screen for HIV infection"
-    },
-    {
-     "a": "Serology for hepatitis B surface antigen",
-     "b": "Identify chronic hepatitis B"
-    }
+    "Infectious: malaria, schistosomiasis, HIV‑related hepatitis B/C, disseminated TB.",
+    "Cardiac: right‑sided heart failure from rheumatic valvular disease or cor pulmonale due to chronic bronchitis.",
+    "Metabolic/haematologic: sickle‑cell disease, glycogen storage diseases, haemolytic crises.",
+    "Malignancy: hepatocellular carcinoma (often secondary to hepatitis B) and lymphoma.",
+    "Toxic/herbal: unregulated traditional medicines causing hepatocellular injury."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Patients may be asymptomatic or have pain, nausea, jaundice, or systemic signs of infection.",
+   "p": "Presentation varies with the underlying cause but always includes a palpable liver. Associated symptoms guide the clinician toward the aetiology.",
    "b": [
-    "Right upper quadrant pain, nausea, vomiting",
-    "Jaundice, spider naevi, palmar erythema",
-    "Ascites, pedal oedema, raised JVP in cardiac causes"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for jaundice, spider naevi, ascites, peripheral oedema"
-    }
+    "Right upper‑quadrant (RUQ) fullness or pain, worse after meals.",
+    "Nausea, vomiting, early satiety – common in congestive causes.",
+    "Jaundice, spider naevi, palmar erythema – suggest chronic liver disease or alcohol‑related injury.",
+    "Peripheral oedema, raised jugular venous pressure – point to right‑heart failure.",
+    "Fever, chills, weight loss – raise suspicion for infection or malignancy."
    ]
   },
   {
    "h": "Investigations",
-   "p": "Prioritize tests that are affordable and available. When unavailable, clinical judgment must guide management.",
-   "b": [
-    "Peripheral smear",
-    "Ultrasound if available"
-   ],
+   "p": "Investigations are chosen to confirm size, identify the cause and assess complications. In low‑resource settings, prioritize tests that change management.",
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "Normal <15 cm; >15 cm indicates hepatomegaly"
+     "a": "Abdominal ultrasound",
+     "b": "What is the liver size, texture and presence of ascites? → Confirms hepatomegaly, detects focal lesions, guides need for referral."
     },
     {
-     "a": "Serum albumin",
-     "b": "Low albumin suggests chronic liver disease"
+     "a": "Full blood count (FBC)",
+     "b": "Is there anaemia, leukocytosis or thrombocytopenia? → Helps identify malaria, TB, lymphoma or hypersplenism."
     },
     {
-     "a": "Coagulation profile",
-     "b": "Prolonged PT/INR indicates synthetic dysfunction"
+     "a": "Liver function tests (ALT, AST, ALP, bilirubin, albumin, INR)",
+     "b": "Are hepatocytes injured or synthetic function impaired? → Guides urgency; INR >1.5 signals coagulopathy."
+    },
+    {
+     "a": "Serology for hepatitis B/C, HIV rapid test",
+     "b": "Is viral hepatitis or HIV present? → Determines antiviral therapy need."
+    },
+    {
+     "a": "Chest X‑ray",
+     "b": "Is there cardiomegaly or pulmonary congestion? → Supports cardiac cause of hepatomegaly."
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Certain features mandate urgent referral or admission.",
+   "p": "Recognising danger signs early prevents mortality. Complications arise from the underlying disease and from the enlarged liver itself.",
    "b": [
-    "Rapidly enlarging liver >5 cm",
-    "Severe pain, vomiting blood",
-    "Jaundice with encephalopathy signs (confusion, seizures)",
-    "Ascites with tense abdomen",
-    "Coagulopathy (INR >1.5)"
-   ],
-   "t": [
-    {
-     "a": "Coagulation profile",
-     "b": "INR >1.5 indicates bleeding risk"
-    }
+    "Rapidly enlarging liver (>5 cm increase in 48 h) – suggests hemorrhage or aggressive infection.",
+    "Severe RUQ pain with vomiting of blood – possible hepatic rupture or variceal bleed.",
+    "Encephalopathy (confusion, asterixis) with INR >1.5 – indicates decompensated liver failure.",
+    "Tense ascites with fever – raises concern for spontaneous bacterial peritonitis.",
+    "Persistent jaundice with coagulopathy – risk of bleeding and need for urgent referral."
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the underlying cause first, then support organ function. Drug choices consider local availability and safety.",
+   "p": "Management is cause‑directed, with supportive measures to protect the liver and monitor complications. In low‑resource settings, oral agents and simple interventions are emphasized.",
    "b": [
-    "Infections: antimalarials, anti‑TB therapy, antiretrovirals, hepatitis B therapy (tenofovir)",
-    "Cardiac: diuretics (furosemide), ACE inhibitors",
-    "Cirrhosis: lactulose for encephalopathy, beta‑blockers for varices",
-    "Malignancy: referral for oncology, palliative care"
-   ],
-   "t": [
-    {
-     "a": "Diuretics",
-     "b": "Avoid NSAIDs due to renal risk"
-    },
-    {
-     "a": "Antimalarials",
-     "b": "Treat malaria‑related hepatomegaly"
-    },
-    {
-     "a": "Tenofovir",
-     "b": "First‑line for chronic hepatitis B"
-    }
+    "Infectious: give artesunate for malaria, anti‑TB regimen (rifampicin‑based) for disseminated TB, tenofovir for chronic hepatitis B, antiretrovirals for HIV.",
+    "Cardiac: loop diuretic (e.g., furosemide) to reduce congestion, ACE inhibitor if hypertension present; avoid NSAIDs which worsen renal perfusion.",
+    "Cirrhosis: lactulose for encephalopathy, non‑selective beta‑blocker (propranolol) for variceal bleed prophylaxis, avoid alcohol and hepatotoxic herbs.",
+    "Malignancy: arrange referral for oncology; palliative analgesia with oral morphine if pain severe.",
+    "General supportive: nutritional counselling, vaccination against hepatitis A/B, safe water, malaria prophylaxis during travel."
    ]
   },
   {
    "h": "Follow‑up and prevention",
-   "p": "Regular monitoring of liver size, function tests and symptom progression is essential. Prevention focuses on infection control and safe practices.",
+   "p": "Regular monitoring prevents progression and detects early complications. Prevention focuses on vaccination, vector control and safe traditional practices.",
    "b": [
-    "Annual LFTs in chronic disease",
-    "Vaccination for hepatitis B",
-    "Screening for malaria in endemic areas",
-    "Avoid hepatotoxic herbs"
-   ],
-   "t": [
-    {
-     "a": "LFT trend",
-     "b": "Improvement or worsening guides therapy"
-    }
+    "Schedule LFTs every 3–6 months for chronic liver disease.",
+    "Vaccinate against hepatitis B (3‑dose schedule) and hepatitis A where endemic.",
+    "Provide insecticide‑treated nets and intermittent preventive treatment for malaria in children.",
+    "Educate patients to avoid unregulated herbal remedies and excessive alcohol.",
+    "Screen household contacts for hepatitis B and HIV where prevalence is high."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Several conditions mimic hepatomegaly; distinguishing them is key.",
+   "p": "Hepatomegaly is frequently mistaken for splenomegaly or for a palpable mass from the colon. Distinguishing features are anatomical location, percussion quality and associated systemic signs.",
    "b": [
-    "Splenomegaly (palpable left upper quadrant)",
-    "Right pleural effusion (dullness on left side)",
-    "Abdominal aortic aneurysm (palpable pulsation)"
-   ],
-   "t": [
-    {
-     "a": "Abdominal palpation",
-     "b": "Differentiate by location and consistency"
-    }
+    "Splenomegaly: felt in left upper quadrant, dullness shifts with respiration, often accompanied by thrombocytopenia.",
+    "Renal enlargement: flank tenderness, dullness higher than liver, may have hematuria.",
+    "Abdominal wall hernia: reducible bulge, increases with Valsalva, not associated with liver function abnormalities.",
+    "Ascites alone: fluid wave positive, shifting dullness, but liver edge may be normal."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal or abnormal in low‑resource settings.",
+   "p": "Certain investigations may give false‑negative or misleading information, especially when equipment is limited.",
    "b": [
-    "Serum bilirubin may be normal in early hepatitis",
-    "Ultrasound may miss small lesions if operator inexperienced"
-   ],
-   "t": [
-    {
-     "a": "Serum bilirubin",
-     "b": "Normal in early hepatitis B/C"
-    }
+    "Normal ALT/AST does not exclude early viral hepatitis; synthetic function (albumin, INR) is more reliable for chronic disease.",
+    "Ultrasound may miss small focal lesions in a fatty liver; consider CT/MRI if suspicion remains high.",
+    "Peripheral smear can miss low‑density malaria parasites; repeat smear if clinical suspicion persists.",
+    "Chest X‑ray may underestimate right‑heart strain in early cor pulmonale; clinical assessment of JVP remains essential."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly enlarging liver, severe pain, vomiting blood, jaundice with confusion, tense ascites, INR >1.5"
+  "Sudden severe abdominal pain with vomiting of blood",
+  "Rapid increase in liver size >5 cm in 48 h",
+  "Altered mental status with jaundice (hepatic encephalopathy)",
+  "Tense ascites with fever (possible peritonitis)",
+  "Signs of severe coagulopathy (INR >1.5, bleeding gums)"
  ],
  "faq": [
   {
-   "q": "What is the most common infectious cause of hepatomegaly in East Africa?",
-   "a": "Malaria, especially in children, often presents with hepatomegaly and splenomegaly."
+   "q": "Can a child with heart failure have hepatomegaly?",
+   "a": "Yes, but it is less common than pulmonary congestion; look for tachypnoea and hepatomegaly before peripheral oedema."
   },
   {
-   "q": "How do you differentiate hepatomegaly from splenomegaly on exam?",
-   "a": "Hepatomegaly is felt below the right costal margin; splenomegaly is felt in the left upper quadrant, often with a palpable splenic tip."
+   "q": "Why is malaria a leading cause of hepatomegaly in East Africa?",
+   "a": "Plasmodium parasites replicate in hepatocytes, causing inflammation and enlargement, often together with splenomegaly."
   },
   {
-   "q": "Why is ultrasound not always available, and what can you do instead?",
-   "a": "Ultrasound requires equipment and trained staff; in its absence, rely on clinical exam, basic labs and symptom history."
+   "q": "Is a normal ultrasound enough to rule out liver cancer?",
+   "a": "No; early HCC can be missed on basic ultrasound, especially in a cirrhotic liver. Persistent suspicion warrants referral for advanced imaging."
   }
  ],
  "exam": [
-  "A 7‑year‑old boy from a malaria‑endemic area presents with fever, abdominal pain and a palpable liver edge 4 cm below the costal margin. What is the first investigation? — Peripheral blood smear for malaria parasites.",
-  "A 45‑year‑old woman with chronic hepatitis B has a liver span of 18 cm and mild ascites. What is the next step in management? — Start tenofovir and monitor LFTs.",
-  "A patient with right‑heart failure shows hepatomegaly and pedal oedema. Which drug should be avoided and why? — NSAIDs, because they worsen renal function and fluid retention.",
-  "A child with hepatomegaly and jaundice has a normal bilirubin level. What could explain this? — Early hepatitis B/C infection before bilirubin rises.",
-  "An elderly man has a dull percussion note over the right flank and a palpable liver edge 6 cm below the margin. What is the most likely diagnosis? — Cirrhosis with portal hypertension.",
-  "A patient presents with sudden severe abdominal pain and a rapidly enlarging liver. What is the red flag? — Rapid enlargement >5 cm and pain suggests hepatic rupture or infarction."
+  "A 7‑year‑old boy from a malaria‑endemic area presents with fever, RUQ pain and a liver edge 4 cm below the costal margin. What is the most likely diagnosis and next step? — Malaria‑induced hepatomegaly; obtain rapid malaria test and start artesunate.",
+  "A 45‑year‑old woman with known rheumatic mitral stenosis develops hepatomegaly, raised JVP and peripheral oedema. Which finding would most strongly support right‑heart failure as the cause? — Elevated jugular venous pressure with a prominent V wave.",
+  "In a patient with chronic hepatitis B, the liver is 6 cm below the margin but LFTs are only mildly elevated. How do you stage severity and what management is indicated? — Severe size qualifies as advanced disease; start tenofovir and arrange regular LFT monitoring.",
+  "A teenager with sickle‑cell disease presents with sudden hepatomegaly and abdominal pain after a vaso‑occlusive crisis. Which complication should be ruled out urgently? — Acute hepatic sequestration; obtain CBC and ultrasound, give transfusion if indicated.",
+  "Why is INR >1.5 a red flag in a patient with hepatomegaly? — It indicates impaired synthetic function and high bleeding risk, requiring vitamin K or plasma and urgent specialist review.",
+  "A patient with suspected schistosomiasis has hepatomegaly but normal ALT. How do you interpret this? — Schistosomal peri‑portal fibrosis enlarges the liver without hepatocellular injury; focus on ultrasound and anti‑helminthic therapy.",
+  "What bedside maneuver helps differentiate hepatomegaly from ascites? — Percuss the right costal margin; a dull note suggests liver, while shifting dullness indicates fluid.",
+  "When is beta‑blocker therapy indicated in a patient with hepatomegaly? — In cirrhosis with portal hypertension to prevent variceal bleeding, provided no severe asthma or bradycardia.",
+  "A pregnant woman in her second trimester has a liver edge 3 cm below the margin and mild RUQ discomfort. What is the most likely cause and safe management? — Physiological hepatomegaly of pregnancy; reassurance and monitoring, avoid hepatotoxic drugs.",
+  "How does chronic bronchitis lead to hepatomegaly and why does it predict higher mortality? — Persistent hypoxia causes pulmonary hypertension, right‑ventricular overload and hepatic congestion; hepatic enlargement reflects advanced cor pulmonale."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is the most common infectious cause of hepatomegaly in East African children?",
+   "o": [
+    "Tuberculosis",
+    "Schistosomiasis",
+    "Malaria",
+    "Hepatitis C",
+    "Typhoid fever"
+   ],
+   "a": 2,
+   "e": "Malaria parasites replicate in hepatocytes and commonly cause hepatomegaly with splenomegaly in children. TB and schistosomiasis are less frequent in this age group."
+  },
+  {
+   "q": "A patient with known rheumatic heart disease presents with hepatomegaly, ascites and a loud P2. Which mechanism best explains the liver enlargement?",
+   "o": [
+    "Left‑sided congestion",
+    "Portal hypertension from cirrhosis",
+    "Right‑ventricular failure",
+    "Hepatic venous outflow obstruction",
+    "Biliary obstruction"
+   ],
+   "a": 2,
+   "e": "Rheumatic mitral disease leads to pulmonary hypertension and right‑ventricular overload, causing hepatic congestion and enlargement."
+  },
+  {
+   "q": "Which laboratory abnormality is most specific for decompensated liver disease in a patient with hepatomegaly?",
+   "o": [
+    "ALT >200 U/L",
+    "AST/ALT ratio >2",
+    "INR >1.5",
+    "Alkaline phosphatase >300 U/L",
+    "Bilirubin >2 mg/dL"
+   ],
+   "a": 2,
+   "e": "An INR >1.5 reflects impaired synthetic function and is a key marker of decompensation; transaminases may be only mildly raised."
+  },
+  {
+   "q": "In a child with sickle‑cell disease and sudden hepatomegaly, which finding would confirm hepatic sequestration?",
+   "o": [
+    "Elevated serum amylase",
+    "Thrombocytopenia",
+    "Rapid fall in hemoglobin >2 g/dL",
+    "Hyperbilirubinemia >5 mg/dL",
+    "Elevated creatinine"
+   ],
+   "a": 2,
+   "e": "Acute sequestration causes sudden pooling of blood in the liver, leading to a rapid drop in hemoglobin."
+  },
+  {
+   "q": "Which of the following is NOT a recommended preventive measure for hepatomegaly due to viral hepatitis in this setting?",
+   "o": [
+    "Hepatitis B vaccination",
+    "Insecticide‑treated bed nets",
+    "Safe injection practices",
+    "Screening blood donors",
+    "Avoiding unregulated herbal medicines"
+   ],
+   "a": 1,
+   "e": "Bed nets prevent malaria, not viral hepatitis; the other measures directly reduce hepatitis transmission."
+  },
+  {
+   "q": "A 30‑year‑old woman with chronic hepatitis B has a liver edge 6 cm below the margin but normal albumin. Which next step is most appropriate?",
+   "o": [
+    "Start interferon therapy",
+    "Observe only",
+    "Begin tenofovir",
+    "Prescribe ursodeoxycholic acid",
+    "Refer for liver transplant"
+   ],
+   "a": 2,
+   "e": "Tenofovir is first‑line oral therapy for chronic HBV with evidence of disease activity; interferon is less used in low‑resource settings."
+  },
+  {
+   "q": "Which clinical sign helps differentiate hepatomegaly from splenomegaly?",
+   "o": [
+    "Dullness on percussion in the left upper quadrant",
+    "Tenderness in the right flank",
+    "Palpable edge below the right costal margin",
+    "Shifting dullness on percussion",
+    "Presence of a bruit"
+   ],
+   "a": 2,
+   "e": "Hepatomegaly is identified by a palpable edge below the right costal margin; splenomegaly is felt in the left upper quadrant."
+  },
+  {
+   "q": "In a patient with suspected hepatic congestion, which bedside finding is most supportive?",
+   "o": [
+    "Elevated JVP with a prominent V wave",
+    "Peripheral cyanosis",
+    "Hyperactive bowel sounds",
+    "Positive Murphy’s sign",
+    "Capillary refill >3 seconds"
+   ],
+   "a": 0,
+   "e": "Elevated JVP with a V wave reflects right‑atrial pressure overload, typical of hepatic congestion."
+  },
+  {
+   "q": "Which imaging modality is most useful to detect early focal lesions in a cirrhotic liver when ultrasound is unavailable?",
+   "o": [
+    "Plain abdominal X‑ray",
+    "CT scan",
+    "MRI",
+    "FibroScan",
+    "Contrast‑enhanced ultrasound"
+   ],
+   "a": 1,
+   "e": "CT scan can identify small lesions missed on basic ultrasound; MRI is superior but less available."
+  },
+  {
+   "q": "A pregnant woman with mild hepatomegaly and RUQ discomfort should be managed with:",
+   "o": [
+    "Immediate liver biopsy",
+    "High‑dose acetaminophen",
+    "Reassurance and monitoring",
+    "Empirical antimalarial therapy",
+    "Beta‑blocker therapy"
+   ],
+   "a": 2,
+   "e": "Physiological hepatomegaly of pregnancy is common; reassurance and monitoring are appropriate, avoiding invasive or hepatotoxic interventions."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the step‑by‑step bedside approach to a patient with suspected hepatomegaly in a low‑resource setting (5 marks).",
+   "marks": 5,
+   "answer": "1. Observe for abdominal distension and jaundice. 2. Percuss the right costal margin – dullness suggests liver tissue. 3. Palpate the liver edge on full expiration; measure distance below the margin. 4. Look for associated signs (JVP, peripheral oedema, splenomegaly, ascites). 5. Record vital signs and obtain rapid malaria test, HIV test and bedside ultrasound if available."
+  },
+  {
+   "q": "Discuss how right‑heart failure leads to hepatomegaly and the clinical clues that differentiate it from infectious causes (5 marks).",
+   "marks": 5,
+   "answer": "1. Chronic pulmonary hypertension causes right‑ventricular overload. 2. Elevated right‑atrial pressure backs up into hepatic veins → congestion and liver enlargement. 3. Clinical clues: raised JVP, peripheral oedema, clear lungs early, absence of fever. 4. Infectious causes present with fever, chills, splenomegaly, positive malaria smear or TB signs. 5. Imaging shows congested hepatic veins versus inflammatory changes in infection."
+  },
+  {
+   "q": "Outline a management plan for a patient with hepatomegaly secondary to chronic hepatitis B in a district hospital (5 marks).",
+   "marks": 5,
+   "answer": "1. Confirm HBV with rapid HBsAg test. 2. Assess disease activity: ALT, AST, INR, ultrasound for fibrosis. 3. Initiate oral tenofovir (first‑line, low toxicity). 4. Counsel on avoidance of alcohol, hepatotoxic herbs and safe sex. 5. Arrange 3‑monthly LFT monitoring and referral to tertiary centre if decompensation develops."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive essay on hepatomegaly covering epidemiology, pathophysiology, differential diagnosis, investigative strategy, management and prevention in low‑resource East African hospitals (20 marks).",
+   "marks": 20,
+   "answer": "Introduction (2 marks): Define hepatomegaly and its clinical relevance. Epidemiology (3 marks): Discuss prevalence of malaria, schistosomiasis, hepatitis B, rheumatic heart disease and sickle‑cell disease as leading causes in East Africa. Pathophysiology (4 marks): Explain hepatic enlargement mechanisms – inflammatory infiltration (malaria, hepatitis), congestion (right‑heart failure, cor pulmonale), storage (glycogen diseases), neoplastic growth. Differential diagnosis (3 marks): List splenomegaly, renal enlargement, abdominal wall hernia, ascites alone and key distinguishing features. Investigative strategy (4 marks): Outline bedside assessment, rapid malaria test, FBC, LFTs, INR, hepatitis serology, HIV test, ultrasound (size, texture, focal lesions), chest X‑ray; discuss alternatives when tests unavailable. Management (4 marks): Cause‑directed therapy (antimalarials, anti‑TB, tenofovir, diuretics), supportive care (nutrition, lactulose, beta‑blocker), avoidance of hepatotoxins, referral pathways for cirrhosis or cancer. Prevention (2 marks): Vaccination, vector control, safe injection practices, health education on herbal medicines, screening programs. Conclusion (1 mark): Emphasise integrated approach and importance of early detection to reduce morbidity and mortality."
+  }
  ],
  "related": [
-  "Malaria and hepatic involvement",
-  "Hepatitis B management",
-  "Right‑heart failure and hepatic congestion",
-  "Schistosomiasis and portal hypertension",
-  "Sickle cell disease and hepatic sequestration",
-  "Liver ultrasound techniques",
-  "Coagulopathy in chronic liver disease",
-  "Herbal hepatotoxicity"
+  "Malaria",
+  "Schistosomiasis",
+  "Right‑heart failure",
+  "Cirrhosis",
+  "Hepatitis B",
+  "Sickle‑cell disease",
+  "Liver ultrasound",
+  "Portal hypertension"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam allow you to differentiate infectious, metabolic, cardiac and malignant causes of hepatomegaly in low‑resource settings.",
-    "b": [
-     "Onset and duration of liver enlargement – acute (<2 weeks) suggests infection, drug injury or congestion; chronic (>2 weeks) suggests metabolic, cardiac or neoplastic disease.",
-     "Associated systemic symptoms – fever, night sweats, weight loss point to infection or malignancy; fatigue, dyspnoea, peripheral oedema suggest right‑heart failure.",
-     "Risk exposures – recent malaria, schistosomiasis exposure, HIV status, alcohol use, herbal medicines, hepatitis B/C risk factors, family history of glycogen storage disease.",
-     "Pregnancy or recent delivery – consider acute fatty liver of pregnancy or HELLP syndrome.",
-     "Medication history – isoniazid, rifampicin, antiretrovirals, acetaminophen, NSAIDs, antitubercular drugs.",
-     "Dietary history – high carbohydrate intake, malnutrition, fasting episodes in children.",
-     "Past liver disease – known cirrhosis, prior hepatitis, prior splenectomy."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for abdominal distension, visible veins, spider naevi, jaundice, cachexia; presence suggests chronic liver disease or portal hypertension."
-     },
-     {
-      "a": "Percussion – right‑flank dullness",
-      "b": "Dullness below the right costal margin confirms organomegaly; shifting dullness indicates free fluid (ascites) – cannot quantify volume."
-     },
-     {
-      "a": "Tenderness assessment",
-      "b": "Deep tenderness over liver suggests hepatitis, congestion or infiltrative disease; absence does not exclude pathology."
-     },
-     {
-      "a": "Signs of chronic congestion – ‘nutmeg’ liver palpation",
-      "b": "Firm, rubbery liver with a smooth surface may indicate chronic right‑heart failure; bedside cannot confirm histology."
-     },
-     {
-      "a": "Ascites tests – fluid wave, shifting dullness",
-      "b": "Positive fluid wave or shifting dullness confirms ascites but cannot determine etiology; further paracentesis needed."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise affordable, locally available tests; use clinical algorithms when a test is missing.",
-    "b": [
-     "Full blood count – anemia, leukocytosis, eosinophilia (schistosomiasis), thrombocytopenia (portal hypertension).",
-     "Liver function panel – ALT/AST, ALP, GGT, bilirubin, albumin, INR; ALT/AST >500 U/L suggests acute viral hepatitis; ALP >2×ULN with normal transaminases suggests cholestasis or infiltrative disease.",
-     "Serology – HBsAg, anti‑HBc, anti‑HCV; positive indicates viral hepatitis; treat accordingly.",
-     "Malaria rapid test or thick smear – positive in endemic areas with fever and hepatomegaly.",
-     "Schistosoma serology or stool ova – positive in chronic hepatosplenic disease.",
-     "HIV rapid test – positive alters drug choices and prognosis.",
-     "Ultrasound (if available) – liver size, echotexture, focal lesions, portal vein diameter, ascites; ‘nutmeg’ pattern suggests congestion; hyperechoic nodules suggest fatty change or fibrosis.",
-     "Serum‑ascites albumin gradient (SAAG) – calculate (ascitic albumin – serum albumin). SAAG ≥11 g/L indicates portal hypertension; <11 g/L suggests peritoneal disease.",
-     "Full metabolic panel – fasting glucose, lactate, ammonia when metabolic disease suspected; elevated lactate with hypoglycaemia points to glycogen storage disease.",
-     "Peripheral smear – sickle cells, malaria parasites, atypical lymphocytes; guides infectious or haematologic causes."
-    ],
-    "t": [
-     {
-      "a": "When INR unavailable",
-      "b": "Use clinical signs of coagulopathy (easy bruising, bleeding) plus albumin; if synthetic failure suspected, refer."
-     },
-     {
-      "a": "When serology unavailable",
-      "b": "Empiric treatment for malaria or hepatitis B based on epidemiology; monitor response."
-     },
-     {
-      "a": "When SAAG cannot be measured",
-      "b": "Use clinical context: ascites with splenomegaly, varices, or portal hypertension signs likely high SAAG; low SAAG considered with peritoneal TB or malignancy."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical size, symptom burden and objective markers to classify hepatomegaly for management decisions.",
-    "b": [
-     "Complicated hepatomegaly – presence of hepatic encephalopathy, variceal bleeding, or rapid increase (>2 cm in <2 weeks) mandates urgent referral."
-    ],
-    "t": [
-     {
-      "a": "Look‑alike conditions",
-      "b": "Condition – congestive hepatopathy; points – right‑heart failure signs, jugular venous distension, pedal oedema; separation – ultrasound shows ‘nutmeg’ liver, normal transaminases, high SAAG ascites. Condition – fatty infiltration; points – obesity, diabetes, alcohol; separation – ultrasound bright liver, ALT/AST <500 "
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A pragmatic ladder that can be followed in low‑resource hospitals, beginning with stabilisation, moving to cause‑directed therapy, and ending with monitoring and referral.",
-    "b": [
-     "1. Stabilise airway, breathing, circulation; give IV crystalloid if hypotensive or dehydrated.",
-     "2. Identify and treat the most likely aetiology based on epidemiology (malaria, schistosomiasis, HIV, TB, heart failure).",
-     "3. Start empiric anti‑malarial (artesunate) if fever and malaria endemic and rapid test unavailable.",
-     "4. If cardiac cause suspected, begin diuretics (loop) and ACE‑inhibitor; avoid NSAIDs that worsen congestion.",
-     "5. For suspected viral hepatitis, give supportive care, avoid hepatotoxic drugs, and start antiviral (tenofovir/entecavir) if HBV confirmed.",
-     "6. Monitor liver size, bilirubin, INR, albumin, and mental status daily; repeat bedside exam for ascites or encephalopathy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse reactions of medicines used for the common causes of hepatomegaly and the immediate actions required.",
-    "b": [
-     "Artemisinin derivatives – rare hemolysis in G6PD deficiency; stop drug, give supportive care, switch to quinine if needed.",
-     "Praziquantel – transient abdominal pain and headache; reassure, give analgesic, continue full course.",
-     "Tenofovir/Entecavir – can cause renal tubular dysfunction; monitor creatinine, stop if creatinine rises >50 % from baseline.",
-     "Loop diuretics – electrolyte loss, ototoxicity; check K⁺ and Na⁺, replace if low, avoid high‑dose IV bolus.",
-     "ACE‑inhibitors – cough, angioedema, rise in creatinine; stop if angioedema, switch to ARB if cough persists.",
-     "Nucleoside reverse‑transcriptase inhibitors – hepatic steatosis; monitor ALT/AST, consider regimen change if >5 × ULN.",
-     "Herbal hepatotoxins (e.g., kava, traditional bark extracts) – unpredictable necrosis; discontinue immediately, provide supportive care."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications of prolonged hepatomegaly that signal transition to decompensation and mandate urgent referral.",
-    "b": [
-     "Ascites with tense abdomen or fluid‑wave – perform diagnostic paracentesis; if SAAG ≥11 g/L, refer for portal hypertension management.",
-     "Hepatic encephalopathy – asterixis, altered mental status; start lactulose, consider rifaximin, and refer to higher‑level care.",
-     "Coagulopathy – INR >1.5 or platelets <50 ×10⁹/L; give vitamin K, fresh frozen plasma if bleeding, and arrange specialist input.",
-     "Spontaneous bacterial peritonitis – fever, abdominal pain, neutrophils >250 cells/µL in ascitic fluid; give cefotaxime and admit."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that modify presentation, laboratory interpretation, or therapeutic choices for hepatomegaly in low‑resource settings.",
-    "b": [
-     "HIV – may mask fever, cause opportunistic infections; CD4 count guides prophylaxis, but ART should continue regardless of liver enzymes.",
-     "TB – hepatic involvement can mimic viral hepatitis; use GeneXpert if available, stop all hepatotoxic anti‑TB drugs if ALT/AST >5 × ULN with symptoms.",
-     "Diabetes – predisposes to fatty liver; control glucose, avoid thiazolidinediones if liver enzymes >3 × ULN.",
-     "Alcohol – synergistic hepatotoxicity with anti‑TB and ART; counsel cessation, use abstinence support.",
-     "Renal failure – alters drug clearance; reduce dose of tenofovir, avoid NSAIDs, monitor electrolytes closely.",
-     "Age extremes – neonates have different enzyme patterns; elderly have reduced hepatic reserve, lower threshold for referral."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approach for children, pregnant women, the elderly, people living with HIV, and settings where investigations are limited.",
-    "b": [
-     "Children – use weight‑based dosing, consider congenital infections (CMV, TORCH) and glycogen storage diseases; ultrasound is first imaging if available.",
-     "Pregnancy – limit radiation; rely on bedside exam, ultrasound, and safe anti‑malarials; monitor for AFLP and pre‑eclampsia‑related liver enlargement.",
-     "Elderly – higher prevalence of cardiac hepatomegaly and drug‑induced injury; start low‑dose diuretics, watch for orthostatic hypotension.",
-     "People with HIV – prioritize viral suppression, screen for hepatitis B/C co‑infection, avoid nevirapine in active hepatitis, use tenofovir‑based regimens."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Mild hepatomegaly: 1–2 cm below margin, no systemic symptoms.",
-   "Moderate hepatomegaly: 3–5 cm below margin, mild pain or early ascites.",
-   "Severe hepatomegaly: >5 cm below margin, marked pain, ascites, encephalopathy.",
-   "SAAG ≥11 g/L indicates portal hypertension as cause of ascites.",
-   "Acute fatty liver of pregnancy: transaminases usually <500 U/L, platelets low, bilirubin high.",
-   "In malaria‑endemic areas, hepatomegaly with splenomegaly is common; treat malaria first.",
-   "Herbal hepatotoxins (e.g., kava, cassava) are frequent causes of toxic hepatomegaly in low‑resource settings."
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line TB drugs; stop all if transaminases >3×ULN with symptoms."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "What are the three key history questions for a patient with hepatomegaly in East Africa?",
-    "a": "Recent fever or malaria exposure, alcohol/herbal use, and symptoms of right‑heart failure (edema, dyspnea).",
-    "hot": true
-   },
-   {
-    "q": "Describe the step‑by‑step abdominal exam for suspected hepatomegaly.",
-    "a": "Inspect for distension, percussion for dullness, percussion of liver span, palpate liver edge with patient supine, assess for shifting dullness and fluid thrill for ascites; each sign localises size or fluid.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate congestive hepatomegaly from infectious hepatomegaly on exam?",
-    "a": "Congestive: pulsatile liver, hepatojugular reflux, peripheral edema; infectious: fever, splenomegaly, tender liver, no pulsation.",
-    "hot": true
-   },
-   {
-    "q": "When is urgent referral indicated for a patient with hepatomegaly?",
-    "a": "Rapid increase >5 cm, severe pain, vomiting blood, hepatic encephalopathy, INR >1.5, or ascites with SAAG ≥11 g/L.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a serum‑ascites albumin gradient of 13 g/L in a patient with ascites.",
-    "a": "High SAAG (>11 g/L) indicates portal hypertension, most likely due to cirrhosis or right‑heart failure."
-   },
-   {
-    "q": "Why must all hepatotoxic anti‑TB drugs be stopped if transaminases rise >3×ULN with symptoms?",
-    "a": "Continuing any hepatotoxic agent risks severe liver injury; re‑challenge only after enzymes normalize."
-   },
-   {
-    "q": "What is the classic histology of acute fatty liver of pregnancy?",
-    "a": "Microvesicular fatty change without inflammation; transaminases usually <500 U/L."
-   },
-   {
-    "q": "A neonate with fasting hypoglycaemia, hepatomegaly, high lactate and deficiency of cytosolic fructose‑1,6‑bisphosphatase – what disease?",
-    "a": "Fructose‑1,6‑bisphosphatase deficiency, a rare cause of severe fasting hypoglycaemia.",
-    "past": true
-   },
-   {
-    "q": "A patient with normal glycogen structure but inability to release glucose – which enzyme is missing?",
-    "a": "Glucose‑6‑phosphatase deficiency (von Gierke disease).",
-    "past": true
-   },
-   {
-    "q": "In a neonate with tense fontanelle, mild hepatomegaly – which finding is most characteristic?",
-    "a": "Elevated intracranial pressure signs (bulging fontanelle) point to neonatal meningitis rather than liver disease.",
-    "past": true
-   },
-   {
-    "q": "What hepatic finding characterises chronic massive splenomegaly and cachexia in TB?",
-    "a": "Granulomatous hepatitis with caseating granulomas.",
-    "past": true
-   },
-   {
-    "q": "Child with oedema, protruding belly, sparse reddish hair – likely diagnosis?",
-    "a": "Kwashiorkor (protein‑energy malnutrition) causing fatty liver and hepatomegaly.",
-    "past": true
-   },
-   {
-    "q": "Which drug should be avoided in right‑heart failure with hepatomegaly?",
-    "a": "Non‑selective beta‑blockers that may worsen cardiac output; use selective agents only if indicated.",
-    "past": true
-   },
-   {
-    "q": "Explain the ‘nutmeg liver’ appearance.",
-    "a": "Centrilobular congestion and fibrosis from chronic passive congestion in right‑sided heart failure."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old woman with chronic hepatitis B has a liver span of 18 cm, mild ascites, albumin 22 g/L, INR 1.7. What is the next best step?",
-    "o": [
-     "Start oral antiviral therapy",
-     "Refer for liver transplant evaluation",
-     "Begin diuretics and monitor",
-     "Observe and repeat labs in 2 weeks"
-    ],
-    "a": 1,
-    "e": "Synthetic failure (albumin <25 g/L, INR >1.5) with decompensation warrants transplant referral.",
-    "past": true
-   },
-   {
-    "q": "A child from a malaria‑endemic area presents with fever, RUQ pain, palpable liver 4 cm below margin, splenomegaly. Which is the most likely primary diagnosis?",
-    "o": [
-     "Malaria‑associated hepatosplenomegaly",
-     "Viral hepatitis B",
-     "Schistosomiasis",
-     "Congestive heart failure"
-    ],
-    "a": 0,
-    "e": "Malaria commonly causes hepatomegaly with splenomegaly in this setting.",
-    "past": true
-   },
-   {
-    "q": "Which of the following laboratory patterns best fits acute fatty liver of pregnancy?",
-    "o": [
-     "AST 800 U/L, ALT 750 U/L, platelets 150 ×10⁹/L",
-     "AST 300 U/L, ALT 280 U/L, platelets 90 ×10⁹/L",
-     "AST 120 U/L, ALT 100 U/L, platelets 80 ×10⁹/L",
-     "AST 450 U/L, ALT 420 U/L, platelets 70 ×10⁹/L"
-    ],
-    "a": 1,
-    "e": "Transaminases <500 U/L with low platelets fits AFLP."
-   },
-   {
-    "q": "Which drug regimen should be stopped entirely when a patient on TB therapy develops symptomatic transaminase rise >3×ULN?",
-    "o": [
-     "All four first‑line drugs",
-     "Isoniazid only",
-     "Rifampicin only",
-     "Only pyrazinamide"
-    ],
-    "a": 0,
-    "e": "All hepatotoxic TB drugs must be stopped; re‑challenge later."
-   },
-   {
-    "q": "In a HIV‑positive patient with CD4 250 cells/µL and ALT 250 U/L, which action is appropriate?",
-    "o": [
-     "Withhold all ART",
-     "Give high‑dose vitamin K",
-     "Start steroids",
-     "Switch to non‑hepatotoxic ART after liver work‑up"
-    ],
-    "a": 3,
-    "e": "ART should continue; choose regimens with minimal hepatic metabolism after evaluation."
-   },
-   {
-    "q": "A 7‑day‑old neonate has lethargy, jaundice, tense fontanelle, mild hepatomegaly. Which finding best distinguishes meningitis from metabolic liver disease?",
-    "o": [
-     "Elevated serum bilirubin",
-     "Low blood glucose",
-     "Positive CSF culture",
-     "High lactate"
-    ],
-    "a": 2,
-    "e": "CSF culture confirms meningitis, the key distinguishing test."
-   },
-   {
-    "q": "Which sign is NOT reliable for differentiating ascites from a large liver?",
-    "o": [
-     "Shifting dullness",
-     "Fluid thrill",
-     "Percussion dullness over liver span",
-     "Palpable liver edge"
-    ],
-    "a": 2,
-    "e": "Percussion dullness over the liver cannot differentiate fluid from organ enlargement."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 30‑year‑old male farmer presents with 3 weeks of low‑grade fever, weight loss, RUQ fullness, and a liver edge 6 cm below the costal margin. No jaundice. Exam shows splenomegaly and mild peripheral edema. Labs: Hb 9 g/dL, ESR 80 mm/h, ALT 120 U/L, AST 130 U/L, albumin 28 g/L, INR 1.3. Ultrasound unavailable.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Chronic visceral leishmaniasis (kala‑azar) causing hepatosplenomegaly in East Africa."
-     },
-     {
-      "q": "Which bedside test would help confirm hepatic congestion versus infiltrative disease?",
-      "a": "Assess for hepatojugular reflux and pulsatile liver; presence favors congestive cause."
-     },
-     {
-      "q": "What is the initial management in this low‑resource setting?",
-      "a": "Start empirical antimonial therapy after confirming with rK39 if possible; treat anemia and provide nutritional support."
-     }
-    ]
-   },
-   {
-    "v": "A 22‑week pregnant woman presents with nausea, right‑upper‑quadrant discomfort, mild jaundice, platelets 90 ×10⁹/L, AST 320 U/L, ALT 300 U/L, bilirubin 45 µmol/L, albumin 30 g/L. No hypertension.",
-    "qs": [
-     {
-      "q": "What is the most likely hepatic disorder?",
-      "a": "Acute fatty liver of pregnancy."
-     },
-     {
-      "q": "Which laboratory feature helps differentiate it from viral hepatitis?",
-      "a": "Transaminases remain <500 U/L despite significant liver dysfunction."
-     },
-     {
-      "q": "What is the definitive management?",
-      "a": "Immediate delivery of the fetus and supportive intensive care for the mother."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Measuring liver span from the right mid‑clavicular line and quoting >16 cm as normal – the correct cut‑off for hepatomegaly is >16 cm.",
-   "Using albumin <30 g/L as the sole trigger for referral – synthetic failure requires <25 g/L or INR >1.5.",
-   "Stopping only isoniazid and pyrazinamide for TB‑related hepatotoxicity – all hepatotoxic drugs must be halted.",
-   "Interpreting SAAG in g/dL instead of g/L – the correct threshold is ≥11 g/L.",
-   "Assuming ART must be withheld when CD4 <200 cells/µL with liver enzyme rise – ART should continue with appropriate regimen.",
-   "Believing transaminases >300 U/L exclude acute fatty liver of pregnancy – the cut‑off is <500 U/L."
-  ],
-  "exam": [
-   "What are the three key history questions for a patient with hepatomegaly in East Africa? — Recent fever or malaria exposure, alcohol/herbal use, and symptoms of right‑heart failure (edema, dyspnea).",
-   "Describe the step‑by‑step abdominal exam for suspected hepatomegaly. — Inspect for distension, percussion for dullness, percussion of liver span, palpate liver edge with patient supine, assess for shifting dullness and fluid thrill for ascites; each sign localises size or fluid.",
-   "How do you differentiate congestive hepatomegaly from infectious hepatomegaly on exam? — Congestive: pulsatile liver, hepatojugular reflux, peripheral edema; infectious: fever, splenomegaly, tender liver, no pulsation.",
-   "When is urgent referral indicated for a patient with hepatomegaly? — Rapid increase >5 cm, severe pain, vomiting blood, hepatic encephalopathy, INR >1.5, or ascites with SAAG ≥11 g/L.",
-   "Interpret a serum‑ascites albumin gradient of 13 g/L in a patient with ascites. — High SAAG (>11 g/L) indicates portal hypertension, most likely due to cirrhosis or right‑heart failure.",
-   "Why must all hepatotoxic anti‑TB drugs be stopped if transaminases rise >3×ULN with symptoms? — Continuing any hepatotoxic agent risks severe liver injury; re‑challenge only after enzymes normalize.",
-   "What is the classic histology of acute fatty liver of pregnancy? — Microvesicular fatty change without inflammation; transaminases usually <500 U/L.",
-   "A neonate with fasting hypoglycaemia, hepatomegaly, high lactate and deficiency of cytosolic fructose‑1,6‑bisphosphatase – what disease? — Fructose‑1,6‑bisphosphatase deficiency, a rare cause of severe fasting hypoglycaemia.",
-   "A patient with normal glycogen structure but inability to release glucose – which enzyme is missing? — Glucose‑6‑phosphatase deficiency (von Gierke disease).",
-   "In a neonate with tense fontanelle, mild hepatomegaly – which finding is most characteristic? — Elevated intracranial pressure signs (bulging fontanelle) point to neonatal meningitis rather than liver disease.",
-   "What hepatic finding characterises chronic massive splenomegaly and cachexia in TB? — Granulomatous hepatitis with caseating granulomas.",
-   "Child with oedema, protruding belly, sparse reddish hair – likely diagnosis? — Kwashiorkor (protein‑energy malnutrition) causing fatty liver and hepatomegaly.",
-   "Which drug should be avoided in right‑heart failure with hepatomegaly? — Non‑selective beta‑blockers that may worsen cardiac output; use selective agents only if indicated.",
-   "Explain the ‘nutmeg liver’ appearance. — Centrilobular congestion and fibrosis from chronic passive congestion in right‑sided heart failure."
-  ],
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-02",
-  "checked": "2026-11-02",
-  "trimmed": 19
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

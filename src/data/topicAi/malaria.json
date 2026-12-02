@@ -1,497 +1,310 @@
 {
  "medical": true,
- "summary": "Malaria is a life-threatening febrile illness caused by *Plasmodium* parasites transmitted through the bites of infected female *Anopheles* mosquitoes. *Plasmodium falciparum* is the most virulent species and the leading cause of severe malaria and mortality in Kenya.",
- "aka": [],
+ "clinicalScope": "Plasmodium falciparum malaria in children and adults presenting to low‑resource East African hospitals, including pregnant women.",
+ "title": "Plasmodium falciparum Malaria",
+ "subject": "Medicine",
+ "summary": "Malaria is a fever‑causing infection spread by Anopheles mosquitoes. In East Africa, Plasmodium falciparum is the most dangerous species, leading to severe disease and death if not recognised and treated promptly.",
+ "aka": [
+  "Falciparum malaria",
+  "Severe malaria",
+  "Blackwater fever (complication)"
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Malaria is a life-threatening febrile illness caused by *Plasmodium* parasites transmitted through the bites of infected female *Anopheles* mosquitoes. *Plasmodium falciparum* is the most virulent species and the leading cause of severe malaria and mortality in Kenya."
-  },
-  {
-   "h": "Pathophysiology",
-   "p": "The lifecycle involves a hepatic phase (exo-erythrocytic) and an erythrocytic phase. *P. falciparum* causes disease primarily through the sequestration of infected erythrocytes in microvasculature, leading to tissue ischemia and end-organ dysfunction."
-  },
-  {
-   "h": "Clinical Presentation",
+   "h": "Definition and diagnosis",
+   "p": "Malaria is a parasitic infection of red blood cells caused by Plasmodium species; P. falciparum produces the most severe clinical picture. Diagnosis relies on detecting parasites in blood.",
    "b": [
-    "Uncomplicated Malaria: Fever, chills, headache, myalgia, and malaise.",
-    "Severe Malaria: Characterized by impaired consciousness (cerebral malaria), respiratory distress (deep acidotic breathing), severe anemia, hypoglycemia, acute kidney injury, and hemoglobinuria (Blackwater fever)."
+    "Gold‑standard: thick blood film for screening, thin film for species ID and parasite density.",
+    "Rapid diagnostic test (RDT) detecting HRP‑2 antigen when microscopy unavailable.",
+    "A positive test plus compatible fever in a malaria‑endemic area confirms malaria.",
+    "Rule out other febrile illnesses (e.g., bacterial sepsis, viral infections) when the test is negative but suspicion remains."
    ]
   },
   {
-   "h": "Diagnosis",
+   "h": "Causes, most likely first",
+   "p": "In low‑resource East African settings, the overwhelming cause of febrile illness is P. falciparum transmitted by Anopheles gambiae complex mosquitoes.",
    "b": [
-    "Gold Standard: Blood film for malaria parasites (thick smear for screening, thin smear for species identification and parasite density).",
-    "Rapid Diagnostic Tests (RDTs): Detect parasite-specific antigens (e.g., HRP-2)."
+    "Recent bite from a night‑active Anopheles mosquito (peak biting 10 pm–4 am).",
+    "Living in or traveling to high‑transmission zones (coastal Kenya, Lake Victoria basin).",
+    "Pregnancy (especially second and third trimester) increases susceptibility.",
+    "Co‑infection with HIV or malnutrition heightens risk of severe disease."
    ]
   },
   {
-   "h": "Management and Prevention",
+   "h": "How it presents",
+   "p": "The clinical picture evolves from an uncomplicated febrile illness to life‑threatening organ dysfunction.",
    "b": [
-    "Treatment: First-line treatment for uncomplicated malaria usually involves Artemisinin-based Combination Therapy (ACT). Severe malaria requires intravenous artesunate.",
-    "Pregnancy: Screening and Intermittent Preventive Treatment (IPTp) are critical components of antenatal care.",
-    "Prevention: Insecticide-treated nets (ITNs), indoor residual spraying, and prompt case management."
+    "Uncomplicated: cyclic fever, chills, headache, myalgia, anorexia, mild splenomegaly.",
+    "Severe features (any one qualifies as severe malaria): impaired consciousness/cerebral malaria, deep acidotic breathing, severe anaemia (Hb < 5 g/dL), hypoglycaemia (< 2.2 mmol/L), acute kidney injury (creatinine > 265 µmol/L), hemoglobinuria (blackwater fever).",
+    "Pregnant women may present with fever and anaemia without classic chills.",
+    "Children often show poor feeding, lethargy, and respiratory distress before overt fever."
    ]
   },
   {
-   "h": "Red flags and complications",
+   "h": "Investigations",
+   "t": [
+    {
+     "a": "Thick and thin blood smear",
+     "b": "Confirms presence and species of Plasmodium; parasite density guides severity assessment."
+    },
+    {
+     "a": "HRP‑2 rapid diagnostic test",
+     "b": "Provides quick bedside confirmation when microscopy unavailable."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Detects anaemia, thrombocytopaenia, leukocytosis."
+    },
+    {
+     "a": "Blood glucose (finger‑stick)",
+     "b": "Screens for hypoglycaemia, a red‑flag in severe malaria."
+    },
+    {
+     "a": "Renal function (creatinine, urine output)",
+     "b": "Assesses acute kidney injury."
+    },
+    {
+     "a": "Arterial blood gas (if available)",
+     "b": "Detects metabolic acidosis, the commonest severe feature in children."
+    }
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "The WHO criteria define severe malaria when any one of several organ‑specific thresholds is met; staging guides treatment intensity.",
    "b": [
-    "Impaired consciousness or seizures suggesting cerebral malaria and brain swelling.",
-    "Severe anemia or jaundice indicating massive breakdown of red blood cells.",
-    "Hypoglycemia, which can cause sudden collapse, especially in children and pregnant women.",
-    "Acute kidney injury marked by significantly reduced urine output or dark-colored urine.",
-    "Respiratory distress or pulmonary edema, making it very difficult for the patient to breathe."
+    "Cerebral malaria: Glasgow Coma Scale ≤ 11 or seizures.",
+    "Severe anaemia: Hb < 5 g/dL (children) or < 7 g/dL (adults).",
+    "Respiratory distress: deep acidotic breathing with PaCO₂ < 30 mmHg.",
+    "Renal failure: creatinine > 265 µmol/L or urine output < 0.5 mL/kg/h.",
+    "Hypoglycaemia: capillary glucose < 2.2 mmol/L.",
+    "Hemoglobinuria (blackwater fever): dark urine with positive urine dipstick for blood but no RBCs on microscopy."
    ]
   },
   {
    "h": "Management",
-   "p": "The primary goal is to rapidly eliminate the parasite from the bloodstream while stabilizing vital functions and preventing organ failure through careful fluid and metabolic monitoring.",
+   "p": "Treatment follows a two‑step algorithm: rapid parasite clearance with parenteral artesunate for severe disease, then ACT for uncomplicated infection.",
    "b": [
-    "Use Artemisinin-based Combination Therapy (ACT) for uncomplicated malaria to kill parasites rapidly and prevent drug resistance.",
-    "Administer intravenous Artesunate for severe malaria because it acts faster than oral meds to reduce the parasite load.",
-    "Provide Quinine as an alternative if artesunate is unavailable, though it requires closer heart monitoring for side effects.",
-    "Give intravenous fluids and glucose to correct dehydration and prevent dangerous drops in blood sugar.",
-    "Refer to intensive care if the patient shows signs of organ failure, coma, or persistent respiratory distress."
+    "If artesunate unavailable → IV quinine (requires cardiac monitoring) as second line.",
+    "Adjunctive care: correct hypoglycaemia with 50 % dextrose, give blood transfusion for Hb < 5 g/dL, manage seizures with diazepam, monitor fluid balance to avoid pulmonary oedema.",
+    "Uncomplicated malaria → ACT (e.g., artemether‑lumefantrine) for 3 days; ensures rapid parasite clearance and reduces resistance.",
+    "Pregnant women (any trimester) receive ACT (except lumefantrine in first trimester) or quinine + clindamycin if ACT contraindicated."
    ]
   },
   {
-   "h": "Follow-up and prevention",
+   "h": "Red flags and complications",
+   "p": "Early recognition of organ dysfunction prevents mortality.",
    "b": [
-    "Monitor hemoglobin levels and parasite clearance via blood smears for several days after treatment.",
-    "Encourage the use of insecticide-treated bed nets to prevent further mosquito bites and transmission.",
-    "Advise on indoor residual spraying and clearing stagnant water to reduce local mosquito populations.",
-    "Recommend intermittent preventive treatment for high-risk groups like pregnant women in endemic areas."
+    "Altered mental status or seizures → cerebral malaria; requires ICU and possible mannitol.",
+    "Rapidly falling Hb or dark urine → blackwater fever; monitor renal function and consider haemodialysis.",
+    "Persistent metabolic acidosis despite fluids → consider severe sepsis or co‑infection.",
+    "Rebound fever after 48 h of ACT → possible drug resistance; repeat smear and consider alternative regimen."
+   ]
+  },
+  {
+   "h": "Follow‑up and prevention",
+   "p": "After acute treatment, patients need monitoring for recrudescence and education on vector control.",
+   "b": [
+    "Repeat blood smear 48 h after starting therapy; ensure parasite clearance.",
+    "Educate on insecticide‑treated nets, indoor residual spraying, and prophylactic intermittent preventive treatment in pregnancy (IPTp).",
+    "Screen household contacts in high‑transmission settings; treat asymptomatic carriers if feasible.",
+    "Vaccination with RTS,S/AS01 (Mosquirix) where available for children 5–17 months."
    ]
   },
   {
    "h": "Often confused with",
+   "p": "Other febrile illnesses in East Africa can mimic malaria but differ in key features.",
    "b": [
-    "Typhoid fever: Distinguished by more prominent gastrointestinal symptoms and step-ladder fever patterns.",
-    "Meningitis: Both present with fever and altered sensorium; lumbar puncture is essential to differentiate from cerebral malaria.",
-    "Influenza/Viral prodromes: Shared myalgia and headache, but malaria requires parasitological confirmation via blood smear or RDT."
+    "Typhoid fever – sustained stepwise fever, abdominal tenderness, positive Widal; no parasite on smear.",
+    "Viral hepatitis – jaundice, elevated transaminases, no haemolysis; malaria may cause mild jaundice but with haemoglobinuria.",
+    "Bacterial sepsis – hypotension, leukocytosis, source focus; malaria often shows thrombocytopaenia and high parasite density.",
+    "Dengue – rash, severe myalgia, thrombocytopaenia; negative malaria smear and positive NS1 antigen."
    ]
   },
   {
    "h": "Where results can mislead",
+   "p": "Certain laboratory findings may be falsely reassuring or abnormal.",
    "b": [
-    "Partial immunity: Semi-immune individuals may have detectable parasitemia without malaria being the primary cause of their current illness.",
-    "Sequestration: Peripheral blood smears may be negative in severe cases because parasites are trapped in deep tissue capillaries.",
-    "Recent treatment: Rapid Diagnostic Tests (RDTs) detecting HRP2 can remain positive for weeks after parasites have been cleared."
+    "HRP‑2 RDT can remain positive for weeks after parasite clearance → do not rely on RDT to declare cure.",
+    "Low parasite density (< 0.1 %) may be missed on thick smear in early infection → repeat testing if suspicion persists.",
+    "Hyperglycaemia can appear in severe malaria due to stress response; do not assume diabetes without repeat fasting glucose.",
+    "Elevated bilirubin may reflect hemolysis (malaria) or hepatic dysfunction; differentiate with haptoglobin and liver enzymes."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Altered consciousness or coma (Cerebral Malaria)",
-  "Severe respiratory distress or deep breathing",
-  "Jaundice or evidence of vital organ dysfunction",
-  "Persistent vomiting and inability to tolerate oral fluids",
-  "Extreme pallor or clinical signs of severe anemia"
+  "Impaired consciousness or seizures",
+  "Severe anaemia with Hb < 5 g/dL",
+  "Persistent vomiting preventing oral medication",
+  "Signs of acute kidney injury (oliguria, dark urine)",
+  "Rapid respiratory distress or deep acidotic breathing"
  ],
  "faq": [
   {
-   "q": "Why is P. falciparum considered the most dangerous species?",
-   "a": "It causes infected erythrocytes to sequestrate in microvasculature, leading to organ ischemia, cerebral malaria, and severe anemia."
+   "q": "Why is artesunate preferred over quinine for severe malaria?",
+   "a": "Artesunate clears parasites faster, reduces mortality, and has fewer cardiac and hypoglycaemic side‑effects than quinine."
   },
   {
-   "q": "What is the mechanism of relapse in P. vivax infections?",
-   "a": "Dormant liver stages called hypnozoites can reactivate months or years after the initial infection, causing clinical recurrence."
+   "q": "Can malaria be diagnosed without a microscope?",
+   "a": "Yes, HRP‑2 rapid diagnostic tests are reliable for screening, but microscopy remains the gold standard for species identification and parasite quantification."
   },
   {
-   "q": "How does G6PD deficiency relate to malaria treatment?",
-   "a": "Primaquine, used to clear hypnozoites, can trigger acute hemolysis in G6PD-deficient patients; screening is required before administration."
+   "q": "What is blackwater fever?",
+   "a": "A severe complication where massive intravascular haemolysis releases free haemoglobin into urine, giving it a dark colour; it signals severe malaria and possible renal injury."
   }
  ],
  "exam": [
-  "Discuss the pathogenesis of sequestration in severe malaria.",
-  "Explain the physiological basis of the cyclical fever paroxysms.",
-  "List the WHO criteria for defining severe malaria."
+  "A 7‑year‑old from a rural Kenyan village presents with fever, deep acidotic breathing and Hb 4.8 g/dL. What is the next immediate management step? — Start IV artesunate promptly; correct hypoglycaemia and consider blood transfusion.",
+  "A pregnant woman in her second trimester has a positive malaria RDT but a negative thick smear. How should you proceed? — Treat as malaria (RDT is highly sensitive); give ACT safe in pregnancy (e.g., artemether‑lumefantrine) and arrange repeat smear.",
+  "Explain why a patient with a parasite density of 3 % is classified as severe malaria in a child but not in an adult. — WHO thresholds are lower in children (< 5 %); higher parasite loads cause more rapid haemolysis and metabolic derangement in paediatric patients.",
+  "A patient on quinine therapy develops tinnitus and visual disturbances. What does this indicate and what should you do? — Signs of quinine toxicity; switch to IV artesunate if available and monitor cardiac rhythm.",
+  "How does metabolic acidosis develop in severe malaria and what bedside sign suggests it? — Accumulation of lactate from tissue hypoxia; deep acidotic breathing (Kussmaul respirations) is the clinical clue.",
+  "Differentiate cerebral malaria from bacterial meningitis in a comatose child in a malaria‑endemic area. — Cerebral malaria: positive malaria smear, no meningeal signs, often with severe anaemia; meningitis: neck stiffness, CSF pleocytosis, smear negative.",
+  "Why can HRP‑2 based RDT remain positive after successful treatment, and how does this affect follow‑up? — HRP‑2 antigen persists for weeks; rely on repeat microscopy to confirm parasite clearance.",
+  "List three preventive measures for malaria in a pregnant woman attending antenatal care. — Insecticide‑treated net use, intermittent preventive treatment with sulfadoxine‑pyrimethamine, and indoor residual spraying.",
+  "What laboratory result would prompt you to give a blood transfusion in severe malaria? — Haemoglobin < 5 g/dL or clinical signs of shock despite fluid resuscitation.",
+  "A child with malaria develops dark urine but the urine microscopy shows no red cells. What is the likely diagnosis and next step? — Blackwater fever; assess renal function, give IV artesunate, and consider renal replacement therapy if AKI develops."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is NOT a WHO criterion for severe malaria?",
+   "o": [
+    "Cerebral involvement",
+    "Severe anaemia",
+    "Parasite density > 10 %",
+    "Hypoglycaemia",
+    "Acute kidney injury"
+   ],
+   "a": 2,
+   "e": "Parasite density alone is not a severity criterion; thresholds are < 5 % (children) or < 2 % (adults). The other options are WHO severe malaria signs."
+  },
+  {
+   "q": "A 30‑year‑old male with fever and a positive HRP‑2 test is started on ACT. Six hours later he becomes confused and has a seizure. Which complication is most likely?",
+   "o": [
+    "Drug reaction",
+    "Cerebral malaria",
+    "Hypoglycaemia",
+    "Acute liver failure",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "New neurological deterioration after treatment suggests cerebral malaria; seizures are a hallmark. Hypoglycaemia can also cause seizures but would be identified by low glucose measurement."
+  },
+  {
+   "q": "Which adjunctive therapy is essential in a child with severe malaria and a blood glucose of 1.8 mmol/L?",
+   "o": [
+    "IV normal saline",
+    "IV 50 % dextrose",
+    "Oral glucose tablets",
+    "Mannitol",
+    "Albumin"
+   ],
+   "a": 1,
+   "e": "Immediate correction of hypoglycaemia with IV 50 % dextrose is required; oral glucose is unsafe in an unconscious child."
+  },
+  {
+   "q": "In a malaria‑endemic area, a patient with fever has a negative thick smear but a positive HRP‑2 RDT. The most appropriate next step is:",
+   "o": [
+    "Discharge with analgesia",
+    "Start empirical antibiotics",
+    "Repeat smear after 12 h",
+    "Treat for malaria",
+    "Order blood cultures only"
+   ],
+   "a": 3,
+   "e": "HRP‑2 RDT has high sensitivity; a negative smear can be false early. Treat for malaria while arranging repeat microscopy."
+  },
+  {
+   "q": "Which of the following statements about blackwater fever is true?",
+   "o": [
+    "It is caused by P. vivax only",
+    "It presents with hemoglobinuria",
+    "It is prevented by quinine",
+    "It always requires dialysis",
+    "It is a mild form of malaria"
+   ],
+   "a": 1,
+   "e": "Blackwater fever is characterised by hemoglobinuria due to massive haemolysis, most often in P. falciparum infection."
+  },
+  {
+   "q": "A pregnant woman in her first trimester presents with uncomplicated malaria. Which regimen is recommended?",
+   "o": [
+    "Artemether‑lumefantrine",
+    "Quinine plus clindamycin",
+    "Mefloquine alone",
+    "Doxycycline",
+    "Chloroquine"
+   ],
+   "a": 1,
+   "e": "Quinine plus clindamycin is safe in the first trimester; ACTs containing lumefantrine are avoided early in pregnancy."
+  },
+  {
+   "q": "Which laboratory finding is most specific for severe malaria?",
+   "o": [
+    "Thrombocytopaenia",
+    "Elevated CRP",
+    "Parasite density > 5 %",
+    "Metabolic acidosis",
+    "Leukocytosis"
+   ],
+   "a": 3,
+   "e": "Metabolic acidosis (low bicarbonate, high lactate) is a specific marker of severe disease and predicts mortality."
+  },
+  {
+   "q": "In a child with severe malaria, which fluid management principle is most important?",
+   "o": [
+    "Aggressive 30 mL/kg bolus",
+    "Restrictive fluids to avoid pulmonary oedema",
+    "No fluids, only glucose",
+    "Only oral rehydration",
+    "Hypertonic saline"
+   ],
+   "a": 1,
+   "e": "Fluid overload can precipitate pulmonary oedema; careful, limited boluses with close monitoring are recommended."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the bedside approach to a patient suspected of severe malaria, including history, examination and immediate investigations. (5 marks)",
+   "marks": 5,
+   "answer": "1. History: recent travel or residence in endemic area, mosquito exposure, fever pattern, vomiting, seizures, pregnancy status, HIV or sickle‑cell disease. 2. Examination: temperature, level of consciousness (GCS), respiratory pattern (deep acidotic breathing), pallor, jaundice, splenomegaly, signs of dehydration, urine colour. 3. Immediate investigations: thick/thin smear, HRP‑2 RDT, finger‑stick glucose, full blood count, renal function, arterial blood gas if possible. 4. Recognise red‑flags (coma, severe anaemia, hypoglycaemia, renal failure). 5. Initiate IV artesunate and supportive care while awaiting results."
+  },
+  {
+   "q": "Discuss the pharmacological rationale for using intravenous artesunate in severe malaria and why quinine is a second‑line option. (5 marks)",
+   "marks": 5,
+   "answer": "1. Artesunate rapidly reduces parasite biomass by generating free radicals that damage parasite proteins. 2. It has a short half‑life, leading to quick parasite clearance and lower mortality. 3. Fewer cardiac and hypoglycaemic side‑effects than quinine. 4. Quinine acts slower, requires loading dose, and can cause cinchonism, arrhythmias, and hypoglycaemia, thus reserved when artesunate unavailable. 5. Both drugs are given intravenously for severe disease, but artesunate is WHO‑recommended first line."
+  },
+  {
+   "q": "Explain the pathophysiology of cerebral malaria and how it guides management. (5 marks)",
+   "marks": 5,
+   "answer": "1. Infected erythrocytes adhere to cerebral microvascular endothelium (sequestration) causing obstruction. 2. Inflammatory cytokines increase blood‑brain barrier permeability, leading to cerebral oedema. 3. Resulting impaired consciousness and seizures define cerebral malaria. 4. Management focuses on rapid parasite clearance with IV artesunate, control of seizures (diazepam), and monitoring intracranial pressure; avoid fluid overload. 5. Adjuncts such as mannitol are used only if raised ICP is evident."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive essay on the diagnosis, severity assessment and management of Plasmodium falciparum malaria in low‑resource settings, including special considerations for children, pregnant women and patients with co‑morbidities. (20 marks)",
+   "marks": 20,
+   "answer": "1. Introduction (2 marks): Brief overview of malaria burden in East Africa and the predominance of P. falciparum. 2. Diagnosis (4 marks): Gold‑standard microscopy (thick/thin smear), HRP‑2 RDTs, interpretation of parasite density, role of repeat testing when initial smear negative. 3. Severity assessment (4 marks): WHO criteria – cerebral involvement, severe anaemia, respiratory distress, hypoglycaemia, renal failure, hemoglobinuria, metabolic acidosis. Use of thresholds (Hb < 5 g/dL, glucose < 2.2 mmol/L, creatinine > 265 µmol/L, parasite density > 5 % in children). Importance of bedside signs (deep acidotic breathing, seizures, dark urine). 4. Immediate management (6 marks): IV artesunate regimen, adjunctive glucose, blood transfusion, seizure control, fluid management, monitoring for complications, alternative quinine when artesunate unavailable, special dosing considerations for pregnancy (quinine + clindamycin in 1st trimester) and children (weight‑based dosing, avoid fluid overload). 5. Special populations (2 marks): Pregnant women – IPTp, safe ACTs; children – higher risk of severe anaemia and acidosis; HIV‑positive – increased severity, drug‑interaction vigilance. 6. Follow‑up (2 marks): Repeat smear at 48 h, ensure parasite clearance, educate on ITNs, IPTp, and possible RTS,S vaccination. 7. Prevention and public health (2 marks): Vector control, community education, surveillance, integration with antenatal services. 8. Conclusion (1 mark): Emphasise rapid diagnosis and artesunate as cornerstone, tailored care for vulnerable groups, and the need for robust health‑system support in low‑resource settings."
+  }
  ],
  "related": [
-  "Typhoid Fever",
-  "Dengue Fever",
-  "Leishmaniasis",
-  "Yellow Fever",
-  "Sickle Cell Trait",
-  "African Trypanosomiasis"
+  "Severe Anaemia",
+  "Cerebral Malaria",
+  "Pregnancy‑Associated Malaria",
+  "Rapid Diagnostic Tests",
+  "Artemisinin Resistance",
+  "Insecticide‑Treated Nets",
+  "Intermittent Preventive Treatment in Pregnancy"
  ],
- "subject": "Microbiology & immunology",
  "kind": "disease",
- "model": "gemini",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic examination allow rapid differentiation of uncomplicated from severe malaria and identification of organ‑specific complications.",
-    "b": [
-     "Recent travel or residence in malaria‑endemic area (last 2 weeks – 2 months).",
-     "Use of preventive measures (ITN, chemoprophylaxis, indoor spraying).",
-     "Onset, pattern and duration of fever (tertian, quartan, irregular).",
-     "Associated symptoms: chills, sweats, headache, myalgia, nausea, vomiting, diarrhoea, cough, dyspnoea, dark urine, jaundice, abdominal pain.",
-     "Pregnancy status, gestational age, and antenatal malaria prophylaxis.",
-     "Co‑morbidities: HIV, TB, malnutrition, diabetes, chronic kidney or liver disease, sickle‑cell disease.",
-     "Medication history: antimalarials, quinine, artemisinin, herbal remedies, recent antibiotics.",
-     "Recent blood transfusion or invasive procedures (risk of transfusion‑transmitted malaria)."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for pallor, jaundice, cyanosis, diaphoresis, altered mental status; positive findings suggest anaemia, hemolysis, hypoxia or cerebral malaria. Cannot quantify haemoglobin or bilirubin."
-     },
-     {
-      "a": "Temperature pattern",
-      "b": "Ask patient to describe fever spikes; tertian pattern suggests P. falciparum or vivax, quartan pattern suggests P. malariae. Not definitive for species."
-     },
-     {
-      "a": "Neurological exam (Glasgow Coma Scale, focal deficits, seizures)",
-      "b": "Assess consciousness, focal signs, meningeal irritation; GCS < 11 indicates severe malaria with cerebral involvement. Cannot differentiate malaria from other encephalopathies without labs."
-     },
-     {
-      "a": "Respiratory assessment (rate, effort, auscultation)",
-      "b": "Detect tachypnoea, crackles, bronchial breath sounds; suggests respiratory distress or pulmonary oedema. Bedside cannot measure PaO₂."
-     },
-     {
-      "a": "Cardiovascular exam (pulse, blood pressure, capillary refill)",
-      "b": "Identify hypotension, tachycardia, prolonged capillary refill; markers of shock or severe anaemia. Cannot quantify cardiac output."
-     },
-     {
-      "a": "Abdominal exam (palpation, percussion, shifting dullness)",
-      "b": "Detect hepatomegaly, splenomegaly, ascites; positive hepatomegaly suggests sequestration or haemolysis, splenomegaly indicates chronic exposure. Shifting dullness confirms fluid but not its protein content."
-     },
-     {
-      "a": "Peripheral perfusion (skin colour, temperature, mottling)",
-      "b": "Cold, clammy skin indicates circulatory collapse; cannot differentiate cause (hypovolaemia vs. severe anaemia)."
-     },
-     {
-      "a": "Urine colour and output (visual inspection, bladder scan if available)",
-      "b": "Dark urine suggests haemoglobinuria or severe haemolysis; oliguria (< 0.5 mL/kg/h) signals acute kidney injury. Bedside cannot measure creatinine."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and point‑of‑care tests confirm diagnosis, define species, quantify parasite burden and identify severe‑malaria criteria.",
-    "b": [
-     "Thick blood film – screening for parasites; count parasites per 200 WBCs, multiply by 40 (assuming 8 000 WBC/µL) to obtain parasites/µL.",
-     "Thin blood film – species identification, parasite stage, and density verification.",
-     "Rapid Diagnostic Test (RDT) – HRP‑2 for P. falciparum, pLDH for non‑falciparum; positive indicates infection but cannot give density.",
-     "Full blood count – haemoglobin, haematocrit, platelet count; Hb < 7 g/dL (adults) or < 5 g/dL (children) defines severe anaemia.",
-     "Serum creatinine and urine output – AKI defined by urine < 0.5 mL/kg/h or creatinine rise > 2 × baseline.",
-     "Arterial blood gas – base excess < ‑8 mmol/L defines severe metabolic acidosis; lactate > 5 mmol/L supports same.",
-     "Chest X‑ray (if available) – bilateral infiltrates suggest pulmonary oedema; cannot differentiate from pneumonia without clinical correlation."
-    ],
-    "t": [
-     {
-      "a": "Thick smear parasite density",
-      "b": "Answers: Is malaria present? How heavy is the burden? Multiply parasites/200 WBCs × 40 → parasites/µL. Density > 100 000/µL often correlates with severe disease. If smear unavailable, rely on RDT and clinical severity."
-     },
-     {
-      "a": "Thin smear species identification",
-      "b": "Answers: Which Plasmodium species? Detects P. falciparum, vivax, ovale, malariae, knowlesi. Species guides treatment (e.g., primaquine for hypnozoites). If unavailable, treat as P. falciparum in severe cases."
-     },
-     {
-      "a": "RDT result",
-      "b": "Answers: Rapid confirmation of infection. HRP‑2 positive → likely P. falciparum; pLDH positive → non‑falciparum. Negative RDT does not exclude low‑density infection; repeat smear if suspicion high."
-     },
-     {
-      "a": "Haemoglobin level",
-      "b": "Answers: Is severe anaemia present? Hb < 7 g/dL in adults or < 5 g/dL in children defines severe malaria anaemia. If haemoglobin unavailable, use clinical pallor and haematocrit if possible."
-     },
-     {
-      "a": "Blood glucose",
-      "b": "Answers: Is hypoglycaemia present? Glucose < 2.2 mmol/L (children) or < 2.5 mmol/L (adults) requires immediate dextrose. If glucometer unavailable, treat empirically with 10 % dextrose if unconscious."
-     },
-     {
-      "a": "Serum creatinine/urine output",
-      "b": "Answers: Is renal failure present? Urine < 0.5 mL/kg/h or creatinine > 2 × baseline indicates severe malaria AKI. If labs unavailable, monitor urine output and fluid balance closely."
-     },
-     {
-      "a": "Arterial blood gas (ABG)",
-      "b": "Answers: Is metabolic acidosis severe? Base excess < ‑8 mmol/L or lactate > 5 mmol/L confirms severe acidosis, prompting aggressive fluid and artesunate therapy. If ABG unavailable, use clinical signs (deep breathing, Kussmaul)."
-     },
-     {
-      "a": "Chest radiograph",
-      "b": "Answers: Is pulmonary oedema present? Bilateral fluffy infiltrates with normal cardiac size suggest malaria‑related oedema. If X‑ray unavailable, rely on respiratory rate > 30/min, crackles, and oxygen saturation < 90 %."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "WHO criteria separate uncomplicated from severe malaria and provide a staging framework for treatment escalation.",
-    "b": [
-     "Uncomplicated malaria: positive parasitaemia, fever or history of fever, no WHO severe‑malaria criteria.",
-     "Severe malaria – any one of: impaired consciousness (GCS < 11), seizures, severe anaemia (Hb < 5 g/dL children or < 7 g/dL adults), respiratory distress (deep breathing, SpO₂ < 90 %), circulatory shock (SBP < 80 mmHg adults, MAP < 60 mmHg children), hypoglycaemia, renal failure (creatinine > 2 × baseline or urine < 0.5 mL/kg/h), hepatic dysfunction (bilirubin > 50 µmol/L), seve",
-     "Cerebral malaria: P. falciparum infection with GCS < 11 after exclusion of other causes of encephalopathy.",
-     "Severe malarial anaemia: Hb < 5 g/dL in children < 12 years or Hb < 7 g/dL in adults.",
-     "Stage I (uncomplicated) – oral ACT; Stage II (severe) – IV artesunate, supportive care; Stage III (critical) – ICU, mechanical ventilation, renal replacement if needed."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several infectious and non‑infectious diseases mimic malaria’s fever pattern and organ dysfunction; careful history, exam and targeted tests separate them.",
-    "t": [
-     {
-      "a": "Typhoid fever",
-      "b": "Points: Stepwise fever, abdominal pain, rose spots, recent contaminated food/water. Separate by blood culture, Widal test low specificity, and absence of parasite on smear."
-     },
-     {
-      "a": "Dengue hemorrhagic fever",
-      "b": "Points: Severe myalgia, retro‑orbital pain, thrombocytopenia, plasma leakage. Distinguish by NS1 antigen/RDT, platelet count < 100 × 10⁹/L, and negative malaria smear."
-     },
-     {
-      "a": "Leptospirosis",
-      "b": "Points: Exposure to contaminated water, conjunctival suffusion, renal failure. Separate by MAT serology, elevated bilirubin with normal transaminases, and negative malaria smear."
-     },
-     {
-      "a": "Viral hepatitis (A/E)",
-      "b": "Points: Jaundice, elevated transaminases, recent travel to endemic area. Distinguish by hepatitis serology, normal parasite density, and absence of fever spikes."
-     },
-     {
-      "a": "Septicemia (Gram‑negative)",
-      "b": "Points: High fever, hypotension, leukocytosis, source infection. Separate by blood cultures, procalcitonin elevation, and lack of malaria parasites on smear."
-     },
-     {
-      "a": "Acute hemolytic crisis (sickle cell, G6PD deficiency)",
-      "b": "Points: Dark urine, jaundice, anemia after drug exposure. Distinguish by sickle cell test, G6PD assay, and negative malaria smear."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach ensures rapid parasite clearance while protecting vital organ function and preventing deterioration.",
-    "b": [
-     "1. Immediate assessment: airway, breathing, circulation; give oxygen if SpO2 < 94% and correct hypoglycaemia with IV dextrose.",
-     "2. Confirm diagnosis with rapid test or microscopy; if unavailable, treat empirically in high‑risk patients.",
-     "3. Uncomplicated malaria: start an artemisinin‑based combination therapy (ACT) promptly; avoid monotherapy to prevent resistance.",
-     "4. Severe malaria: give intravenous artesunate as first‑line; if artesunate unavailable, use quinine with cardiac monitoring.",
-     "5. Adjunctive care: give IV fluids judiciously, correct anaemia with transfusion if Hb < 5 g/dL (children) or < 7 g/dL (adults), treat seizures with benzodiazepines.",
-     "6. Monitoring: repeat thick/thin smears every 12 h until two consecutive negatives; track vital signs, urine output, glucose, and haemoglobin.",
-     "7. Escalation: transfer to intensive care if coma persists > 1 h, respiratory distress with PaO2/FiO2 < 200, or renal failure (urine < 0.5 mL/kg/h)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse reactions and drug interactions allows timely mitigation and continuation of effective therapy.",
-    "b": [
-     "Artesunate: rare delayed haemolysis 7‑14 days after treatment; monitor haemoglobin and LDH, consider transfusion if severe.",
-     "Artemether‑lumefantrine (ACT): may cause QT‑prolongation; avoid co‑administration with other QT‑prolonging drugs and correct electrolyte disturbances.",
-     "Quinine: can precipitate hypoglycaemia and cinchonism (tinnitus, headache); give regular glucose checks and treat symptoms with analgesia.",
-     "Quinine + doxycycline (for chloroquine‑resistant vivax): doxycycline may cause photosensitivity; advise sun protection.",
-     "Renal impairment: avoid high‑dose quinine bolus; adjust fluid balance and monitor creatinine."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early detection of organ dysfunction guides timely referral to higher‑level care.",
-    "b": [
-     "Cerebral malaria: impaired consciousness, seizures, or decorticate posturing; intubate and refer if Glasgow Coma Scale ≤ 8.",
-     "Severe anaemia: Hb < 5 g/dL in children or < 7 g/dL in adults; transfuse and consider ICU if haemodynamic instability.",
-     "Metabolic acidosis: base excess < -8 mmol/L or lactate > 5 mmol/L; give IV bicarbonate cautiously and refer for ventilatory support.",
-     "Respiratory distress/pulmonary oedema: respiratory rate > 30/min with crackles; give CPAP or mechanical ventilation as needed."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV: lower CD4 counts increase parasite density and risk of severe disease; use ACTs but monitor for drug‑drug interactions with antiretrovirals.",
-     "TB co‑infection: rifampicin induces hepatic enzymes, reducing artemisinin levels; consider dose adjustment or alternative ACT.",
-     "Malnutrition: hypoalbuminaemia exaggerates drug‑binding changes; monitor for quinine‑induced hypoglycaemia.",
-     "Diabetes: hyperglycaemia worsens cerebral malaria outcomes; check glucose every 4 h and treat accordingly.",
-     "Herbal remedies: St. John’s wort induces CYP450, lowering artemisinin exposure; advise patients to discontinue before therapy.",
-     "Alcohol misuse: predisposes to hypoglycaemia with quinine; give glucose prophylactically.",
-     "Renal or hepatic failure: avoid quinine bolus; use artesunate and adjust fluid therapy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored strategies address the unique physiological and logistical challenges of vulnerable populations.",
-    "b": [
-     "Children (<5 years): weight‑based ACT dosing, monitor for delayed haemolysis, treat severe anaemia aggressively, use rectal artesunate if oral route unavailable.",
-     "Pregnancy: quinine plus clindamycin in first trimester; ACTs (artesunate‑amodiaquine or artemether‑lumefantrine) safe in second/third trimesters; provide insecticide‑treated nets.",
-     "Elderly: higher risk of cardiac toxicity with quinine; prefer artesunate, watch for renal insufficiency and polypharmacy interactions.",
-     "People with HIV: screen for drug interactions with protease inhibitors; ensure adherence to both antiretroviral and antimalarial regimens.",
-     "Low‑resource settings: rely on rapid diagnostic tests, use rectal artesunate for pre‑referral, employ community health workers for follow‑up smears."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Severe malarial anaemia: Hb < 7 g/dL adults, Hb < 5 g/dL children <12 years.",
-   "Parasite density = (parasites per 200 WBCs) × 40 assuming 8,000 WBC/µL.",
-   "Severe metabolic acidosis: base excess < –8 mmol/L.",
-   "WHO severe malaria criteria: impaired consciousness, severe anaemia, hypoglycaemia, acidosis, renal failure, pulmonary oedema, jaundice, shock, haemoglobinuria, parasitaemia > 10%.",
-   "IV artesunate is preferred for severe malaria; quinine only if artesunate unavailable.",
-   "IV fluids and glucose are mandatory for hypoglycaemic or dehydrated patients.",
-   "Use RDTs for rapid screening; confirm with thick/thin smear for species and density.",
-   "Pregnancy: IPTp with sulphadoxine‑pyrimethamine every 4 weeks after 16 weeks gestation."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Which species causes quartan fever every 72 hours?",
-    "a": "Plasmodium malariae.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which species is responsible for capillary plugging and sequestration in the CNS?",
-    "a": "Plasmodium falciparum.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which species can remain latent as hypnozoites in hepatocytes?",
-    "a": "Plasmodium vivax and Plasmodium ovale.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the primary mechanism of the hot stage paroxysm in malaria?",
-    "a": "Release of merozoites from ruptured erythrocytes causing sudden fever spikes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the gold standard diagnostic method for malaria?",
-    "a": "Microscopy of thick and thin blood smears for species, density and treatment monitoring.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Define severe normocytic anaemia in malaria.",
-    "a": "Hb < 7 g/dL adults, Hb < 5 g/dL children <12 years.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which form of malaria transmission can occur congenitally across the placenta?",
-    "a": "Transplacental transmission of P. falciparum and P. vivax.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Where does the sexual stage of the parasite occur to produce sporozoites?",
-    "a": "In the mosquito midgut after ingestion of gametocytes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the first step in managing a patient with suspected severe malaria?",
-    "a": "Rapid assessment of airway, breathing, circulation; give IV artesunate and glucose if hypoglycaemic.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate cerebral malaria from other causes of altered consciousness?",
-    "a": "Look for fever, parasite density >10%, seizures, and absence of focal neurological signs."
-   },
-   {
-    "q": "What bedside sign indicates severe anaemia in a child?",
-    "a": "Pallor, tachycardia, weak pulses, and reduced capillary refill."
-   },
-   {
-    "q": "When should a patient with severe malaria be referred to ICU?",
-    "a": "If they have coma, refractory shock, severe acidosis, or respiratory failure."
-   },
-   {
-    "q": "What is the significance of a base excess < –8 mmol/L in malaria?",
-    "a": "It indicates severe metabolic acidosis requiring urgent correction."
-   },
-   {
-    "q": "Why is RDT negative but smear positive a possible scenario?",
-    "a": "Low parasitaemia, HRP‑2 gene deletion, or recent treatment can give false negatives on RDT."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following is NOT a WHO criterion for severe malaria?",
-    "o": [
-     "Severe jaundice",
-     "Severe pulmonary oedema",
-     "Severe hypertension",
-     "Severe haemoglobinuria"
-    ],
-    "a": 2,
-    "e": "Hypertension is not a WHO severe malaria criterion."
-   },
-   {
-    "q": "A patient has a base excess of –9 mmol/L. What is the correct interpretation?",
-    "o": [
-     "Mild acidosis",
-     "Moderate acidosis",
-     "Severe acidosis",
-     "No acidosis"
-    ],
-    "a": 2,
-    "e": "Base excess < –8 mmol/L defines severe acidosis."
-   },
-   {
-    "q": "Which drug is contraindicated in pregnancy beyond the first trimester?",
-    "o": [
-     "Artemisinin‑based combination therapy",
-     "Quinine",
-     "Doxycycline",
-     "Chloroquine"
-    ],
-    "a": 2,
-    "e": "Doxycycline is teratogenic."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 7‑year‑old boy presents with fever, headache, and vomiting. Examination shows pallor, tachycardia, and a positive rapid diagnostic test for malaria. Parasite density is 15% on smear.",
-    "qs": [
-     {
-      "q": "What is the next immediate management step?",
-      "a": "Give IV artesunate and correct hypoglycaemia if present."
-     },
-     {
-      "q": "Which WHO criterion for severe malaria does he meet?",
-      "a": "Severe anaemia (parasitaemia >10%) and possible cerebral involvement if altered consciousness."
-     },
-     {
-      "q": "What monitoring is essential in the first 24 hours?",
-      "a": "Vital signs, urine output, parasite clearance by repeat smear, and blood glucose."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming P. falciparum causes quartan fever; it causes irregular fever.",
-   "Using 5 g/dL as severe anaemia cut‑off for all ages; children <12 require <5 g/dL, adults <7 g/dL.",
-   "Calculating parasite density by multiplying by 8 µL instead of 40.",
-   "Defining severe metabolic acidosis as base excess ≤ –5 mmol/L; correct is < –8 mmol/L.",
-   "Treating first‑trimester pregnancy with ACTs; quinine is preferred.",
-   "Overlooking the need for IV glucose in hypoglycaemic malaria patients.",
-   "Misinterpreting a negative RDT as malaria negative when parasitaemia is low or HRP‑2 deletion is present.",
-   "Failing to refer to ICU when patient shows signs of cerebral malaria or shock."
-  ],
-  "exam": [
-   "Which species causes quartan fever every 72 hours? — Plasmodium malariae.",
-   "Which species is responsible for capillary plugging and sequestration in the CNS? — Plasmodium falciparum.",
-   "Which species can remain latent as hypnozoites in hepatocytes? — Plasmodium vivax and Plasmodium ovale.",
-   "What is the primary mechanism of the hot stage paroxysm in malaria? — Release of merozoites from ruptured erythrocytes causing sudden fever spikes.",
-   "What is the gold standard diagnostic method for malaria? — Microscopy of thick and thin blood smears for species, density and treatment monitoring.",
-   "Define severe normocytic anaemia in malaria. — Hb < 7 g/dL adults, Hb < 5 g/dL children <12 years.",
-   "Which form of malaria transmission can occur congenitally across the placenta? — Transplacental transmission of P. falciparum and P. vivax.",
-   "Where does the sexual stage of the parasite occur to produce sporozoites? — In the mosquito midgut after ingestion of gametocytes.",
-   "What is the first step in managing a patient with suspected severe malaria? — Rapid assessment of airway, breathing, circulation; give IV artesunate and glucose if hypoglycaemic.",
-   "How do you differentiate cerebral malaria from other causes of altered consciousness? — Look for fever, parasite density >10%, seizures, and absence of focal neurological signs.",
-   "What bedside sign indicates severe anaemia in a child? — Pallor, tachycardia, weak pulses, and reduced capillary refill.",
-   "When should a patient with severe malaria be referred to ICU? — If they have coma, refractory shock, severe acidosis, or respiratory failure.",
-   "What is the significance of a base excess < –8 mmol/L in malaria? — It indicates severe metabolic acidosis requiring urgent correction.",
-   "Why is RDT negative but smear positive a possible scenario? — Low parasitaemia, HRP‑2 gene deletion, or recent treatment can give false negatives on RDT."
-  ],
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-19",
-  "checked": "2026-10-19",
-  "trimmed": 13
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

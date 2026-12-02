@@ -1,537 +1,319 @@
 {
  "medical": true,
+ "clinicalScope": "Acute glomerulonephritis in children and adults presenting to low‑resource hospitals in East Africa, with emphasis on post‑streptococcal, malaria‑related, HIV‑associated and herbal‑remedy‑induced forms.",
+ "title": "Acute Glomerulonephritis",
  "subject": "Medicine",
- "summary": "Glomerulonephritis is inflammation of the glomeruli, the kidney's filtering units. It can cause blood and protein in urine, swelling, and high blood pressure. Causes range from infections to autoimmune diseases, requiring prompt diagnosis and management to prevent kidney failure.",
- "aka": [],
+ "summary": "Glomerulonephritis is inflammation of the kidney’s filtering units that causes blood and protein in the urine, swelling and high blood pressure. In East Africa the most common triggers are recent streptococcal infections, malaria, HIV and herbal medicines.",
+ "aka": [
+  "Acute nephritic syndrome"
+ ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "Glomerulonephritis (GN) is inflammation of the glomeruli, the tiny filters in the kidneys. Diagnosis is suspected with findings like red blood cells (especially dysmorphic) and protein in the urine, often accompanied by swelling and hypertension. A kidney biopsy is the definitive diagnostic tool.",
+   "p": "Acute glomerulonephritis (AGN) is a rapid‑onset inflammatory injury of the glomeruli that impairs filtration, leading to hematuria, proteinuria, oliguria and hypertension. Diagnosis rests on clinical syndrome plus laboratory confirmation of glomerular bleeding.",
    "b": [
-    "Dysmorphic red blood cells in urine indicate glomerular damage.",
-    "Proteinuria suggests a problem with the kidney's filtration barrier."
-   ],
-   "t": [
-    {
-     "a": "Urinalysis",
-     "b": "Detects red blood cells, protein, and casts in urine. Indicates glomerular damage when dysmorphic RBCs or significant proteinuria are present."
-    },
-    {
-     "a": "Kidney Biopsy",
-     "b": "Identifies the specific type and cause of glomerulonephritis. Essential for definitive diagnosis and guiding treatment."
-    }
+    "Dysmorphic red blood cells or red cell casts in urine → glomerular source.",
+    "Proteinuria usually <3.5 g/day (nephritic range).",
+    "Serum creatinine rise ≥0.3 mg/dL within 48 h or ≥50 % from baseline defines AKI.",
+    "Complement C3 low in post‑streptococcal and some membranoproliferative GN."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is often assessed by the degree of kidney function impairment (e.g., GFR), proteinuria level, and presence of systemic symptoms. Acute GN can rapidly lead to kidney failure, while chronic forms may progress slowly over years.",
+   "p": "Staging follows the KDIGO AKI criteria and the International Society of Nephrology (ISN) histologic classes when biopsy is available. In low‑resource settings, severity is gauged by creatinine rise, urine output, and presence of complications such as pulmonary edema or hypertensive encephalopathy.",
    "b": [
-    "Acute Kidney Injury (AKI) indicates rapid loss of kidney function.",
-    "Nephrotic syndrome (heavy proteinuria, hypoalbuminemia, edema, hyperlipidemia) signifies severe glomerular damage."
+    "Stage 1 AKI: creatinine ↑0.3 mg/dL or 1.5‑1.9 × baseline; urine <0.5 mL/kg/h for 6 h.",
+    "Stage 2 AKI: creatinine 2.0‑2.9 × baseline; urine <0.5 mL/kg/h for 12 h.",
+    "Stage 3 AKI: creatinine ≥3.0 × baseline or ≥4.0 mg/dL; oliguria <0.3 mL/kg/h for ≥24 h or anuria ≥12 h.",
+    "Histologic ISN classes (I‑IV) guide long‑term prognosis when biopsy is possible."
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "Causes are diverse, including infections (post-streptococcal, hepatitis B/C, HIV), autoimmune diseases (lupus, vasculitis), and genetic factors. In low-resource settings, consider infections like malaria (blackwater fever), schistosomiasis, and reactions to herbal remedies.",
+   "p": "In East Africa the hierarchy of likelihood reflects local infection patterns, HIV prevalence and use of traditional medicines.",
    "b": [
-    "Post-infectious GN (e.g., post-streptococcal) is common after throat or skin infections.",
-    "Autoimmune GN includes lupus nephritis and anti-GBM disease (Goodpasture's syndrome).",
-    "HIV-associated nephropathy is a significant cause in affected populations.",
-    "Toxins like certain drugs or herbal remedies can cause interstitial nephritis or ATN."
+    "Post‑streptococcal GN (PSGN) – throat or skin infection 1‑3 weeks prior.",
+    "Malaria‑associated GN – especially Plasmodium falciparum severe malaria.",
+    "HIV‑associated nephropathy (HIVAN) – collapsing focal segmental glomerulosclerosis.",
+    "Herbal or over‑the‑counter nephrotoxins – e.g., aristolochic acid, traditional analgesics.",
+    "Lupus nephritis – less common but important in women of child‑bearing age."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Patients may present with cola-colored urine (hematuria), foamy urine (proteinuria), swelling (edema), high blood pressure (hypertension), and fatigue. Some may have systemic symptoms related to the underlying cause, like joint pain or rash.",
+   "p": "The classic nephritic picture combines urinary, systemic and hemodynamic signs.",
    "b": [
-    "Hematuria, especially macroscopic (cola-colored), is a hallmark.",
-    "Edema, particularly around the eyes and in the legs, suggests fluid retention.",
-    "Hypertension can be severe and lead to complications like hypertensive encephalopathy."
+    "Cola‑coloured (gross) hematuria or microscopic hematuria with dysmorphic RBCs.",
+    "Mild to moderate proteinuria (often 1‑2 g/day).",
+    "Periorbital and peripheral edema, worse in the morning.",
+    "New‑onset hypertension; severe cases may develop hypertensive encephalopathy or pulmonary edema.",
+    "Low‑grade fever may accompany post‑infectious forms."
    ]
   },
   {
    "h": "Investigations",
-   "p": "Key investigations include urinalysis for blood and protein, blood tests for kidney function (creatinine, urea, eGFR), and serology for infections or autoimmune markers. A kidney biopsy is often required for definitive diagnosis.",
    "t": [
     {
-     "a": "Serum Creatinine and eGFR",
-     "b": "Assesses overall kidney function. Elevated creatinine and low eGFR indicate impaired filtration."
+     "a": "Urine microscopy",
+     "b": "Does the urine contain dysmorphic RBCs or casts? → Presence confirms glomerular bleeding; absence suggests lower‑tract source."
     },
     {
-     "a": "Urinary Protein-to-Creatinine Ratio (UPCR)",
-     "b": "Quantifies proteinuria. A high ratio indicates significant protein loss, suggesting glomerular damage."
+     "a": "Serum creatinine & eGFR",
+     "b": "What is the current kidney function? → Determines AKI stage; guides urgency of renal replacement."
     },
     {
-     "a": "Complement levels (C3, C4)",
-     "b": "Helps differentiate causes; low levels suggest immune complex deposition (e.g., post-infectious GN, lupus nephritis)."
+     "a": "Complement C3 level",
+     "b": "Is C3 low? → Low C3 supports PSGN or MPGN; normal C3 points toward IgA or lupus."
     },
     {
-     "a": "ANCA, Anti-GBM antibodies",
-     "b": "Detects specific autoantibodies in vasculitis and anti-GBM disease. Positive results guide specific treatments."
+     "a": "Anti‑GBM antibody (if available)",
+     "b": "Is anti‑GBM positive? → Positive indicates Goodpasture’s syndrome; requires plasmapheresis."
     },
     {
-     "a": "Hepatitis B/C, HIV serology",
-     "b": "Identifies infections that can cause secondary GN. Positive tests prompt specific antiviral therapy."
+     "a": "ASO titre / anti‑DNAse B",
+     "b": "Evidence of recent streptococcal infection? → Elevated titres support PSGN."
+    },
+    {
+     "a": "Renal ultrasound (basic)",
+     "b": "Are kidneys enlarged or echogenic? → Enlarged kidneys favour acute inflammatory GN; small kidneys suggest chronic disease."
+    },
+    {
+     "a": "Kidney biopsy (when feasible)",
+     "b": "What histologic pattern is present? → Guides specific immunosuppression (e.g., crescentic GN)."
+    },
+    {
+     "a": "If biopsy unavailable",
+     "b": "How to proceed? → Use clinical pattern, serology and response to therapy to infer likely pathology."
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Urgent medical attention is needed for rapidly declining kidney function (acute kidney injury), severe hypertension causing neurological symptoms (encephalopathy), or significant fluid overload leading to respiratory distress. Complications include chronic kidney disease and end-stage renal disease."
-  },
-  {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause (e.g., antibiotics for infection, immunosuppressants for autoimmune disease) and supportive care. This includes blood pressure control, fluid management, and dietary modifications. Dialysis may be needed for severe kidney failure.",
+   "p": "Complications arise from uncontrolled inflammation, fluid overload and severe hypertension. Prompt recognition prevents irreversible renal loss and systemic catastrophe.",
    "b": [
-    "Blood pressure control with ACE inhibitors or ARBs is crucial.",
-    "Immunosuppression (e.g., corticosteroids, cyclophosphamide) is used for autoimmune GN.",
-    "Supportive care includes managing edema and electrolyte imbalances."
+    "Rapid rise in creatinine >3 × baseline (Stage 3 AKI) → risk of needing dialysis.",
+    "Pulmonary edema or severe hypertension (>180/110 mmHg) → life‑threatening, requires urgent control.",
+    "Hypertensive encephalopathy or seizures → indicates malignant hypertension.",
+    "Persistent nephrotic‑range proteinuria (>3.5 g/day) → suggests transition to chronic kidney disease.",
+    "Infection of indwelling catheters or dialysis access → sepsis risk."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of blood pressure, kidney function, and proteinuria is essential. Preventing GN involves managing underlying conditions like diabetes, hypertension, and infections. Prompt treatment of streptococcal infections can help prevent post-streptococcal GN.",
+   "h": "Management",
+   "p": "Therapy is three‑pronged: treat the inciting cause, control inflammation, and support renal function.",
    "b": [
-    "Adherence to prescribed medications and lifestyle changes is vital.",
-    "Early detection and management of risk factors reduce progression."
+    "Antibiotics for streptococcal infection (penicillin) if within 9 days of throat infection; otherwise supportive.",
+    "Corticosteroids (e.g., prednisolone) for immune‑mediated GN (lupus, IgA, crescentic) when benefits outweigh infection risk.",
+    "Cyclophosphamide or mycophenolate for severe proliferative or crescentic GN; avoid in active TB or severe hepatitis.",
+    "ACE inhibitor or ARB for blood‑pressure control and proteinuria reduction; monitor potassium and creatinine.",
+    "Loop diuretics for volume overload; consider sodium restriction (≤2 g/day).",
+    "Renal replacement (dialysis) when refractory hyperkalaemia, fluid overload, or uremic symptoms develop."
+   ]
+  },
+  {
+   "h": "Follow‑up and prevention",
+   "p": "Long‑term monitoring focuses on renal function, blood pressure and proteinuria. Primary prevention targets the common triggers.",
+   "b": [
+    "Monthly creatinine and urine protein for 3 months, then quarterly for a year.",
+    "Blood‑pressure target <130/80 mmHg; adjust ACE‑I/ARB dose accordingly.",
+    "Vaccination against streptococcal infections (where available) and malaria prophylaxis.",
+    "Education on avoiding nephrotoxic herbal remedies and unregulated over‑the‑counter drugs.",
+    "HIV screening and antiretroviral therapy adherence to reduce HIVAN incidence."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Glomerulonephritis can be confused with other causes of kidney dysfunction, such as acute tubular necrosis (ATN), interstitial nephritis, and urinary tract infections causing hematuria. Nephrotic syndrome can mimic other causes of edema.",
+   "p": "Several renal conditions mimic AGN but differ in pathophysiology and management. Recognising distinguishing features avoids mis‑treatment.",
    "b": [
-    "Acute Tubular Necrosis (ATN): Often due to ischemia or toxins, typically lacks dysmorphic RBCs.",
-    "Interstitial Nephritis: Usually drug-induced, may present with rash and eosinophilia.",
-    "Urinary Tract Infection (UTI): Typically causes dysuria and frequency, less likely to cause significant proteinuria or dysmorphic RBCs."
+    "Acute tubular necrosis (ATN) – typically follows ischemia or nephrotoxins, shows granular casts, normal urine sediment for RBCs, and no complement consumption.",
+    "Acute interstitial nephritis – drug‑related, presents with fever, rash, eosinophilia, and white‑cell casts rather than red‑cell casts.",
+    "Urinary tract infection – dysuria, frequency, and pyuria dominate; hematuria is usually microscopic and no systemic hypertension.",
+    "Nephrotic syndrome – heavy proteinuria (>3.5 g/day), hypoalbuminemia, and edema without significant hematuria; complements are normal."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Urine dipstick tests can be falsely positive for protein due to contamination or certain medications. Kidney function tests may appear normal early in chronic disease. Hematuria can be present in conditions other than GN.",
+   "p": "In low‑resource settings, certain laboratory findings may be falsely reassuring or alarming; clinicians must interpret them in context.",
    "b": [
-    "A normal creatinine does not exclude significant underlying glomerular disease.",
-    "Urine dipstick for blood can be positive with myoglobinuria (rhabdomyolysis)."
+    "Serum creatinine may be normal early in GN despite significant injury; rely on urine output and sediment.",
+    "Complement C3 can normalize within weeks of PSGN, so a normal level does not exclude recent infection.",
+    "Rapid malaria tests are highly sensitive but do not quantify parasite load; heavy parasitaemia can still cause GN despite a negative test if performed after treatment.",
+    "Urine dipstick protein may miss low‑grade proteinuria; a spot urine protein‑creatinine ratio is more accurate when available."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Sudden rise in blood pressure >180/110 mmHg",
+  "Oliguria <0.3 mL/kg/h for >12 h",
+  "Pulmonary edema with breathlessness",
+  "Seizures or altered mental status"
+ ],
  "faq": [
   {
-   "q": "What is the most common cause of glomerulonephritis?",
-   "a": "The most common causes vary by age and region, but post-infectious GN (especially post-streptococcal) and IgA nephropathy are frequent globally. Autoimmune diseases are also significant causes."
+   "q": "Why is complement C3 low in post‑streptococcal GN?",
+   "a": "Immune complexes activate the classical complement pathway, consuming C3 and lowering its serum level."
   },
   {
-   "q": "Can glomerulonephritis be cured?",
-   "a": "Many forms of glomerulonephritis can be treated effectively, especially if diagnosed early. Some causes are curable, while others require long-term management to control inflammation and preserve kidney function."
+   "q": "Can herbal medicines cause glomerulonephritis?",
+   "a": "Yes; many traditional remedies contain nephrotoxic compounds that trigger immune‑mediated or direct tubular injury."
   },
   {
-   "q": "What is the role of a kidney biopsy?",
-   "a": "A kidney biopsy is crucial for identifying the specific type of glomerulonephritis, determining its severity, and guiding the most appropriate treatment strategy."
+   "q": "When is a kidney biopsy essential?",
+   "a": "When the clinical picture is atypical, rapidly progressive, or when immunosuppression decisions depend on histology."
   }
  ],
  "exam": [
-  "Describe the key clinical features and initial investigations for a patient presenting with cola-colored urine and edema.",
-  "How would you differentiate between post-streptococcal glomerulonephritis and rapidly progressive glomerulonephritis based on clinical presentation and initial tests?",
-  "What are the potential complications of severe hypertension in the context of glomerulonephritis, and how are they managed?"
+  "A 12‑year‑old presents with cola‑coloured urine and hypertension 2 weeks after a sore throat. What is the most likely diagnosis and which test confirms it? — Post‑streptococcal GN; low C3 and elevated ASO/anti‑DNAse B support the diagnosis.",
+  "A patient with HIV develops rapidly rising creatinine and heavy proteinuria. Which GN subtype is most probable and what is the first‑line therapy? — HIV‑associated nephropathy (collapsing FSGS); start ACE‑I/ARB and optimise antiretroviral therapy.",
+  "You suspect Goodpasture’s syndrome but anti‑GBM testing is unavailable. Which clinical clue would most strongly point toward this disease? — Simultaneous pulmonary hemorrhage (hemoptysis) with GN.",
+  "A child with malaria presents with hematuria and edema. How does malaria‑associated GN differ from PSGN in complement levels? — Complement C3 is usually normal in malaria‑related GN, whereas it is low in PSGN.",
+  "What are the KDIGO criteria for Stage 2 AKI and why does staging matter for management? — Creatinine 2.0‑2.9 × baseline or urine <0.5 mL/kg/h for 12 h; staging guides urgency of renal replacement and monitoring intensity.",
+  "Why should cyclophosphamide be avoided in a patient with active pulmonary tuberculosis? — Cyclophosphamide causes profound immunosuppression, worsening TB and increasing mortality.",
+  "A patient with suspected GN cannot have a biopsy. List three alternative investigations that help classify the disease. — Urine microscopy for red‑cell casts, complement C3 level, ASO/anti‑DNAse B titres, anti‑GBM antibodies if available.",
+  "Explain why ACE inhibitors are preferred for blood‑pressure control in GN. — They reduce intraglomerular pressure, lower proteinuria, and slow progression of renal scarring.",
+  "What is the significance of red‑cell casts versus white‑cell casts in urine sediment? — Red‑cell casts indicate glomerular bleeding; white‑cell casts suggest tubulointerstitial inflammation.",
+  "A patient develops pulmonary edema after receiving high‑dose steroids for GN. How should you manage fluid overload while maintaining immunosuppression? — Use loop diuretics and sodium restriction; continue steroids at the lowest effective dose and monitor electrolytes."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is the most common cause of acute GN in East African children?",
+   "o": [
+    "IgA nephropathy",
+    "Post‑streptococcal infection",
+    "Lupus nephritis",
+    "Goodpasture’s syndrome",
+    "Diabetic nephropathy"
+   ],
+   "a": 1,
+   "e": "Post‑streptococcal infection follows throat or skin infections and is the leading cause of AGN in this age group."
+  },
+  {
+   "q": "A 30‑year‑old HIV‑positive man presents with nephrotic‑range proteinuria and rapidly rising creatinine. Which histologic pattern is most characteristic?",
+   "o": [
+    "Membranous nephropathy",
+    "Crescentic GN",
+    "Collapsing focal segmental glomerulosclerosis",
+    "IgA nephropathy",
+    "Minimal change disease"
+   ],
+   "a": 2,
+   "e": "HIV‑associated nephropathy typically shows collapsing FSGS, which presents with heavy proteinuria and rapid decline."
+  },
+  {
+   "q": "Which laboratory finding best distinguishes post‑streptococcal GN from IgA nephropathy?",
+   "o": [
+    "Low serum C3",
+    "Elevated serum IgA",
+    "Positive anti‑GBM antibodies",
+    "Eosinophilia",
+    "High urine sodium"
+   ],
+   "a": 0,
+   "e": "Low C3 is typical of PSGN; IgA nephropathy usually has normal complement."
+  },
+  {
+   "q": "In a patient with suspected GN, a urine dipstick shows 2+ protein and 3+ blood, but microscopy reveals no dysmorphic RBCs. What is the most likely diagnosis?",
+   "o": [
+    "Acute interstitial nephritis",
+    "Acute tubular necrosis",
+    "Glomerulonephritis",
+    "Urinary tract infection",
+    "Nephrolithiasis"
+   ],
+   "a": 3,
+   "e": "UTI can cause dipstick blood and protein but lacks dysmorphic RBCs; GN would show red‑cell casts."
+  },
+  {
+   "q": "Which of the following is a contraindication to high‑dose steroids in GN?",
+   "o": [
+    "Controlled hypertension",
+    "Mild anemia",
+    "Active untreated tuberculosis",
+    "Proteinuria <1 g/day",
+    "Stable HIV on ART"
+   ],
+   "a": 2,
+   "e": "Steroids suppress immunity and can exacerbate active TB, making it a contraindication."
+  },
+  {
+   "q": "A child with PSGN has a serum creatinine of 1.8 mg/dL (baseline 0.6 mg/dL). According to KDIGO, what stage of AKI does this represent?",
+   "o": [
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "No AKI",
+    "Chronic kidney disease"
+   ],
+   "a": 1,
+   "e": "Creatinine rise is 3‑fold, fitting Stage 2 (2.0‑2.9 × baseline)."
+  },
+  {
+   "q": "Which medication class is most useful for reducing proteinuria in GN while also controlling blood pressure?",
+   "o": [
+    "Beta‑blockers",
+    "Calcium channel blockers",
+    "ACE inhibitors/ARBs",
+    "Loop diuretics",
+    "Thiazide diuretics"
+   ],
+   "a": 2,
+   "e": "ACE‑I/ARBs lower intraglomerular pressure and proteinuria."
+  },
+  {
+   "q": "When renal biopsy is not feasible, which combination of tests best approximates the diagnosis of post‑streptococcal GN?",
+   "o": [
+    "ASO titre, low C3, urine red‑cell casts",
+    "Anti‑GBM, ANA, urine white‑cell casts",
+    "HIV PCR, high C4, proteinuria >3.5 g/day",
+    "Urine culture, eosinophils, normal C3",
+    "Serum albumin, cholesterol, urine glucose"
+   ],
+   "a": 0,
+   "e": "Elevated ASO/anti‑DNAse B, low C3, and red‑cell casts strongly suggest PSGN."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the bedside approach to a patient suspected of acute glomerulonephritis, including history, examination and immediate investigations. (5 marks)",
+   "marks": 5,
+   "answer": "1. History: recent infections (pharyngitis, skin), malaria exposure, HIV status, drug/herbal use, onset of hematuria, edema, hypertension, urine colour, systemic symptoms (fever, rash). 2. Examination: vital signs (BP, pulse), assess for edema (periorbital, peripheral), lung auscultation for crackles, cardiac exam for murmurs, abdominal exam for flank tenderness, neurological exam for encephalopathy. 3. Urine dipstick and microscopy (protein, blood, red‑cell casts). 4. Serum creatinine, electrolytes, eGFR, CBC. 5. Complement C3, ASO/anti‑DNAse B, HIV test if risk, malaria rapid test if endemic. 6. Blood pressure measurement and urine output charting. Immediate actions: control BP, start diuretics if volume overloaded, arrange for renal ultrasound if available."
+  },
+  {
+   "q": "Explain why complement C3 is low in post‑streptococcal GN but normal in IgA nephropathy, and how this influences management. (5 marks)",
+   "marks": 5,
+   "answer": "1. PSGN: immune complexes containing streptococcal antigens activate the classical complement pathway, consuming C3 → low serum C3. 2. IgA nephropathy: deposits are primarily IgA in the mesangium, activating the alternative pathway minimally, so C3 remains normal. 3. Low C3 supports a post‑infectious etiology, prompting supportive care and antibiotics if infection still active. 4. Normal C3 directs attention to other causes (IgA, lupus) and may lead to earlier immunosuppression if indicated. 5. Monitoring C3 trend helps assess resolution; normalization suggests recovery in PSGN."
+  },
+  {
+   "q": "Discuss the indications, benefits and major risks of using cyclophosphamide in severe proliferative GN in a low‑resource setting. (5 marks)",
+   "marks": 5,
+   "answer": "1. Indications: rapidly progressive GN with crescents, lupus nephritis class III/IV, ANCA‑associated vasculitis, or severe IgA nephropathy unresponsive to steroids. 2. Benefits: suppresses immune-mediated glomerular injury, reduces crescent formation, improves renal survival. 3. Risks: bone‑marrow suppression (leukopenia, anemia), hemorrhagic cystitis, increased infection risk, infertility. 4. In low‑resource settings, need baseline CBC, urine microscopy for hematuria, and close monitoring; lack of labs may limit safe use. 5. Mitigation: use lowest effective dose, provide hydration, consider mesna if available, and avoid in active TB or uncontrolled infections."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive essay on the pathophysiology, clinical presentation, diagnostic work‑up and management of acute glomerulonephritis in East African hospitals, highlighting challenges unique to low‑resource environments. (20 marks)",
+   "marks": 20,
+   "answer": "1. Pathophysiology: Immune complex deposition (post‑streptococcal, malaria, HIV) or anti‑GBM antibodies trigger complement activation, attracting neutrophils and causing glomerular capillary wall injury. This disrupts the filtration barrier, leading to hematuria, protein leakage, and reduced GFR. 2. Clinical presentation: Sudden cola‑coloured urine, mild‑to‑moderate proteinuria, periorbital edema, new hypertension, possible fever. Severe cases develop pulmonary edema, hypertensive encephalopathy, oliguria. 3. Diagnostic work‑up: History of recent infection, HIV, herbal use; physical exam for edema and BP; urine dipstick and microscopy (red‑cell casts, dysmorphic RBCs); serum creatinine/eGFR; complement C3; ASO/anti‑DNAse B; malaria rapid test; HIV test; basic renal ultrasound. When available, anti‑GBM antibodies and renal biopsy guide specific therapy. In settings without biopsy, combine clinical pattern with serology. 4. Management: a) Treat inciting cause – penicillin for streptococcal infection, antimalarials for malaria, ART for HIV. b) Control inflammation – corticosteroids for immune‑mediated GN; cyclophosphamide or mycophenolate for severe proliferative disease, avoiding in active infections. c) Support renal function – ACE‑I/ARB for BP and proteinuria, loop diuretics for volume overload, careful fluid balance, dialysis when indicated. d) Monitor – daily urine output, creatinine, electrolytes, BP; adjust therapy accordingly. 5. Low‑resource challenges: limited access to complement testing, serology, and biopsy; reliance on clinical judgment and basic labs; need for alternative strategies when tests unavailable (e.g., treat presumptively for PSGN if recent sore throat and low C3 unavailable). Drug availability may restrict use of immunosuppressants; cost of dialysis is prohibitive, emphasizing early detection and prevention. 6. Prevention: public health measures – streptococcal infection control, malaria prophylaxis, safe herbal practices, HIV testing and treatment, vaccination where feasible. 7. Follow‑up: regular creatinine and urine protein checks, BP control, patient education on medication adherence and avoidance of nephrotoxins. The essay integrates pathophysiology with practical bedside steps, addressing the realities of East African hospitals."
+  }
  ],
  "related": [
-  "Nephrotic Syndrome",
-  "Acute Kidney Injury",
-  "Chronic Kidney Disease",
-  "Hypertension",
-  "Systemic Lupus Erythematosus",
-  "IgA Nephropathy",
-  "Post-Streptococcal Glomerulonephritis",
-  "Anti-GBM Disease"
+  "Nephritic syndrome",
+  "Post‑streptococcal glomerulonephritis",
+  "Goodpasture’s syndrome",
+  "HIV‑associated nephropathy",
+  "Malaria‑related kidney disease",
+  "Acute tubular necrosis",
+  "Renal biopsy"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam reveal the pattern of glomerular injury, its timing, and clues to underlying aetiology, while also identifying volume status and extra‑renal manifestations.",
-    "b": [
-     "Onset: sudden (hours‑days) vs. sub‑acute (weeks); ask about recent sore throat, impetigo, skin infection, or systemic illness.",
-     "Recent infections: streptococcal pharyngitis, impetigo, hepatitis B/C, HIV exposure, malaria, or TB.",
-     "Autoimmune clues: malar rash, photosensitivity, arthralgia, oral ulcers, Raynaud’s, joint swelling, or known SLE, vasculitis, scleroderma.",
-     "Drug/herbal exposure: NSAIDs, penicillins, gold salts, traditional medicines, or recent chemotherapy.",
-     "Urine changes: cola‑coloured urine, foamy urine, frequency, dysuria, or nocturia.",
-     "Edema distribution: periorbital morning swelling, leg swelling, ascites, or pulmonary crackles.",
-     "Hypertension history: new‑onset, severity, headaches, visual changes, or seizures.",
-     "Systemic symptoms: fever, weight loss, rash, neuropathy, or joint pain."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for pallor, jaundice, facial or peripheral edema; presence suggests volume overload or anaemia, but cannot quantify fluid excess."
-     },
-     {
-      "a": "Blood pressure measurement (both arms)",
-      "b": "Identify hypertension (>140/90 mmHg) or malignant range (>180/120 mmHg); a single reading cannot differentiate chronic from acute rise."
-     },
-     {
-      "a": "Peripheral pulses and capillary refill",
-      "b": "Assess perfusion; delayed refill may indicate severe volume overload, but does not specify renal cause."
-     },
-     {
-      "a": "Cardiac auscultation",
-      "b": "S3 or murmurs suggest volume overload or underlying cardiac disease; cannot differentiate glomerular from cardiac origin of edema."
-     },
-     {
-      "a": "Lung examination",
-      "b": "Crackles indicate pulmonary oedema; presence supports severe hypertension or fluid overload, but not specific to GN."
-     },
-     {
-      "a": "Abdominal exam for ascites",
-      "b": "Shifting dullness or fluid thrill confirms fluid in peritoneal cavity; bedside test cannot grade severity of renal dysfunction."
-     },
-     {
-      "a": "Peripheral edema grading",
-      "b": "pitting edema (grade 1‑4) shows fluid retention; does not tell whether due to GN or heart failure."
-     },
-     {
-      "a": "Neurological exam",
-      "b": "Look for papilledema or encephalopathy indicating malignant hypertension; bedside exam cannot replace fundoscopic imaging."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging studies answer specific diagnostic questions, quantify severity, and guide therapy. When a test is unavailable, use clinical surrogates or alternative assays.",
-    "b": [
-     "Urinalysis with microscopy – detects dysmorphic RBCs, RBC casts, proteinuria; >3+ protein or >1 g/day suggests nephrotic range, while RBC casts confirm glomerular bleeding.",
-     "Spot urine protein‑to‑creatinine ratio – estimates 24‑hour protein; >0.3 g/g = significant proteinuria, >3.5 g/g = nephrotic range.",
-     "Serum creatinine & eGFR (CKD‑EPI) – assesses kidney function; AKI defined by rise ≥0.3 mg/dL within 48 h or ≥1.5× baseline.",
-     "Serum complement C3 – low in post‑streptococcal GN, lupus, MPGN; normal C3 after 6‑8 weeks suggests resolving post‑infectious GN.",
-     "ASO titre / anti‑DNAse B – evidence of recent streptococcal infection; high titre supports post‑streptococcal GN.",
-     "ANA, anti‑dsDNA, anti‑GBM, ANCA – identify autoimmune GN; positive anti‑GBM points to Goodpasture’s, PR3‑ANCA to granulomatosis with polyangiitis.",
-     "HIV, hepatitis B/C serology – detect infection‑related GN; positive HIV suggests HIV‑associated nephropathy.",
-     "Renal ultrasound – evaluates kidney size, obstruction, and echogenicity; small kidneys imply chronic disease, but cannot replace biopsy.",
-     "Kidney biopsy (when available) – gold standard for classification; immunofluorescence pattern (IgG, C3, IgA) and EM deposits define type.",
-     "Serum albumin – low (<3.0 g/dL) indicates nephrotic syndrome; helps assess severity of protein loss."
-    ],
-    "t": [
-     {
-      "a": "Urine microscopy",
-      "b": "Confirms glomerular hematuria; dysmorphic RBCs >80% or RBC casts = positive. If unavailable, rely on dipstick blood + protein and clinical picture."
-     },
-     {
-      "a": "Serum C3 level",
-      "b": "Low C3 (<70 mg/dL) suggests complement‑mediated GN (post‑streptococcal, lupus, MPGN). Normal C3 does not exclude GN. If not measurable, use CH50 or clinical context."
-     },
-     {
-      "a": "ANCA testing",
-      "b": "Positive PR3‑ANCA indicates granulomatosis with polyangiitis; MPO‑ANCA points to microscopic polyangiitis. Negative ANCA makes ANCA‑associated GN less likely."
-     },
-     {
-      "a": "Kidney biopsy immunofluorescence",
-      "b": "Granular IgG+C3 = post‑infectious GN; linear IgG = anti‑GBM disease; mesangial IgA = IgA nephropathy. If biopsy unavailable, combine serology and clinical pattern."
-     },
-     {
-      "a": "Serum albumin",
-      "b": "<3.0 g/dL indicates nephrotic syndrome; guides need for diuretics and anticoagulation. If lab unavailable, assess for edema severity and cholesterol."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates clinical presentation, laboratory patterns, and, when possible, histology to stratify risk and direct therapy.",
-    "b": [
-     "Acute GN: rapid rise in creatinine, hematuria with RBC casts, proteinuria <3.5 g/day, often low C3, recent infection or immune trigger.",
-     "Rapidly progressive GN (RPGN): crescents on biopsy, creatinine rise >0.5 mg/dL/day, proteinuria often >1 g/day, may have normal or low complement.",
-     "Nephrotic‑range GN: proteinuria ≥3.5 g/day, serum albumin <3.0 g/dL, edema, hyperlipidaemia; may coexist with hematuria.",
-     "Staging by KDIGO: Stage 1 (eGFR ≥90), Stage 2 (eGFR 60‑89), Stage 3a (eGFR 45‑59), Stage 3b (eGFR 30‑44), Stage 4 (eGFR 15‑29), Stage 5 (eGFR <15).",
-     "Severity markers: serum creatinine >2 mg/dL, proteinuria >1 g/day, hypertension >160/100 mmHg, or rapid eGFR decline >5 mL/min/yr.",
-     "Histologic classification (when biopsy done): Type I (anti‑GBM), Type II (immune‑complex), Type III (pauci‑immune). Guides immunosuppression intensity."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several non‑glomerular disorders mimic GN; careful history, targeted tests, and bedside clues separate them.",
-    "t": [
-     {
-      "a": "Urinary tract infection (UTI)",
-      "b": "Dysuria, frequency, nitrites positive; urine shows leukocyte esterase, no dysmorphic RBCs, no RBC casts. Absence of complement consumption helps differentiate."
-     },
-     {
-      "a": "Acute interstitial nephritis (AIN)",
-      "b": "Recent drug exposure, eosinophiluria, fever, rash; urine may have white cells but lacks RBC casts; renal ultrasound often normal. Lack of low C3 distinguishes from GN."
-     },
-     {
-      "a": "Hypertensive emergency with papilledema",
-      "b": "Severe BP, headache, visual changes, but urine may show mild proteinuria without RBC casts; complement normal. Fundoscopy essential."
-     },
-     {
-      "a": "Vasculitic skin purpura without renal involvement",
-      "b": "Palpable purpura, ANCA positive, but normal creatinine and urinalysis; renal biopsy (if done) shows no glomerular lesions."
-     },
-     {
-      "a": "Nephrolithiasis with obstructive uropathy",
-      "b": "Flank pain, hematuria, but urine microscopy shows intact RBCs, no casts; imaging shows stones. No complement consumption."
-     },
-     {
-      "a": "Scleroderma renal crisis",
-      "b": "Sudden severe hypertension, microangiopathic hemolysis, normal complement, high renin; urine may have mild proteinuria but no RBC casts. ANA positive, anti‑Scl‑70 supportive."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures rapid control of inflammation, protection of renal function and prevention of complications while adapting to resource constraints.",
-    "b": [
-     "1. Stabilise airway, breathing, circulation; correct severe hypertension (>180/110 mmHg) with IV labetalol or nicardipine.",
-     "2. Identify and treat the underlying cause: antibiotics for post‑infectious GN, antiretroviral optimisation for HIV‑associated GN, discontinue offending drugs/herbals.",
-     "3. Initiate renin‑angiotensin‑aldosterone system blockade (ACE‑I or ARB) to reduce proteinuria and glomerular pressure.",
-     "4. Start immunosuppression when indicated (corticosteroids for proliferative lupus, cyclophosphamide or mycophenolate for rapidly progressive GN).",
-     "5. Provide supportive care: loop diuretics for edema, sodium restriction, potassium monitoring, and treat electrolyte disturbances.",
-     "6. Monitor daily creatinine, urine output, proteinuria, blood pressure and signs of infection; adjust therapy accordingly.",
-     "7. Escalate to nephrology referral if creatinine rises >30 % in 48 h, persistent nephrotic‑range proteinuria, uncontrolled hypertension, or pulmonary‑renal syndrome develops."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse effects early prevents iatrogenic injury and guides safe continuation of therapy.",
-    "b": [
-     "Corticosteroids: hyperglycaemia, hypertension, infection risk – monitor glucose, BP, and treat infections promptly; taper slowly to avoid adrenal insufficiency.",
-     "Cyclophosphamide: bone‑marrow suppression, haemorrhagic cystitis – obtain weekly CBC, ensure adequate hydration, give mesna if available.",
-     "Mycophenolate mofetil: diarrhoea, leucopenia – monitor CBC and renal function; hold drug if neutrophils <1.0 ×10⁹/L.",
-     "ACE‑I/ARB: rise in serum creatinine >30 % or hyperkalaemia >5.5 mmol/L – re‑check labs within 1 week, reduce dose or switch class if persistent.",
-     "Loop diuretics: ototoxicity at high doses, electrolyte loss – monitor Na⁺, K⁺, Mg²⁺; replace deficits and avoid concurrent NSAIDs.",
-     "Antibiotics (penicillins for streptococcal infection): rash, interstitial nephritis – stop drug if rash with eosinophilia, consider alternative agent."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications often herald disease progression and dictate urgent referral or change in therapy.",
-    "b": [
-     "Rapidly progressive GN (crescentic disease): creatinine rise >30 % in 48 h, oliguria <400 mL/24 h – start high‑dose IV methylprednisolone and arrange plasma exchange if anti‑GBM positive.",
-     "Nephrotic‑range proteinuria (>3.5 g/24 h) with hypoalbuminaemia <25 g/L: risk of thromboembolism – consider prophylactic low‑molecular‑weight heparin.",
-     "Severe hypertension (>180/110 mmHg) with papilledema: hypertensive emergency – add IV nitroprusside or labetalol, admit to ICU.",
-     "Pulmonary‑renal syndrome (hemoptysis + GN): suspect anti‑GBM or ANCA vasculitis – start plasma exchange and immunosuppression, refer urgently.",
-     "Infection on immunosuppression: fever, new infiltrates – hold immunosuppressants, start broad‑spectrum antibiotics, obtain cultures."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV: may cause collapsing FSGS; CD4 count <200 cells/µL increases infection risk – use less aggressive immunosuppression, optimise ART.",
-     "TB: can mimic GN with haematuria; interferon‑γ release assay positive – avoid high‑dose steroids until TB ruled out, treat TB first.",
-     "Malnutrition: low serum albumin may exaggerate oedema; dosing of drugs based on lean body weight – monitor for electrolyte shifts.",
-     "Pregnancy: physiological proteinuria and GFR rise; avoid ACE‑I/ARB and cyclophosphamide – use steroids, azathioprine if needed.",
-     "Diabetes: baseline proteinuria; steroids worsen hyperglycaemia – tighten glucose control, consider insulin.",
-     "Herbal remedies (e.g., aristolochic acid): cause interstitial nephritis mimicking GN – obtain thorough medication history, discontinue herb.",
-     "Alcohol excess: can precipitate hypertension and liver disease, affecting drug metabolism – counsel cessation, adjust doses of hepatically cleared drugs.",
-     "Advanced liver disease: reduced synthesis of clotting factors, altered drug clearance – avoid NSAIDs, use cautious dosing of renally excreted agents."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to vulnerable populations maximises benefit while minimising harm.",
-    "b": [
-     "Children: presentation often with periorbital oedema; use weight‑based dosing of steroids; avoid cyclophosphamide unless life‑threatening disease.",
-     "Pregnancy: prioritize maternal survival; use steroids and azathioprine; avoid ACE‑I/ARB, cyclophosphamide, mycophenolate; monitor fetal growth.",
-     "Elderly: higher baseline CKD, polypharmacy; start ACE‑I/ARB at low dose, monitor potassium; prefer low‑dose steroids, watch for delirium.",
-     "People with HIV: coordinate with infectious disease team; prefer mycophenolate over cyclophosphamide; monitor CD4 and viral load.",
-     "Low‑resource settings: if complement levels unavailable, rely on clinical pattern (post‑streptococcal vs lupus); use generic ACE‑I, prednisolone, and diuretics; arrange referral for plasma exchange only when absolutely necessary."
-    ]
-   }
-  ],
-  "facts": [
-   "Acute kidney injury definition (KDIGO): rise in serum creatinine ≥0.3 mg/dL within 48 h or ≥1.5× baseline within 7 days.",
-   "Low complement C3 in post‑streptococcal GN: <70 mg/dL, normalises by 6–8 weeks.",
-   "Rapidly progressive GN (RPGN) requires ≥50 % crescents on light microscopy.",
-   "Hypertension in GN: systolic ≥140 mmHg or diastolic ≥90 mmHg, often >160/100 mmHg in scleroderma renal crisis.",
-   "Urine sediment: dysmorphic RBCs >10 % of total RBCs suggests glomerular origin.",
-   "ACE‑I/ARB target: reduce proteinuria by ≥30 % and control BP <130/80 mmHg.",
-   "Goodpasture's syndrome: anti‑GBM antibodies positive, linear IgG on IF, pulmonary hemorrhage may coexist."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define rapidly progressive glomerulonephritis and its histologic hallmark.",
-    "a": "RPGN is a syndrome of quickly declining renal function with >50 % crescents on light microscopy, indicating severe glomerular injury.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test distinguishes glomerular from non‑glomerular hematuria?",
-    "a": "Microscopic urine analysis for dysmorphic RBCs; >10 % dysmorphic cells indicates glomerular source.",
-    "hot": true
-   },
-   {
-    "q": "Why is a renal biopsy contraindicated in uncontrolled hypertension?",
-    "a": "Severe hypertension raises risk of bleeding and loss of renal tissue; control BP <140/90 mmHg first.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a low C3 that normalises in 6 weeks in a child with hematuria and edema.",
-    "a": "Typical of post‑streptococcal GN; transient complement consumption reflects immune complex clearance.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Explain the ‘starry‑sky’ electron microscopy pattern in post‑streptococcal GN.",
-    "a": "Subepithelial immune complex humps appear as bright spots on EM, giving a starry‑sky appearance.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Differentiate anti‑GBM disease from lupus nephritis on immunofluorescence.",
-    "a": "Anti‑GBM shows linear IgG along basement membrane; lupus shows granular “full house” pattern (IgG, IgA, IgM, C3, C1q).",
-    "past": true
-   },
-   {
-    "q": "What is the first‑line blood pressure agent in GN and why?",
-    "a": "ACE inhibitor or ARB; they reduce intraglomerular pressure, proteinuria and slow progression."
-   },
-   {
-    "q": "List three key history questions for a patient with suspected GN.",
-    "a": "Onset and colour of urine, recent infections (skin/throat), systemic symptoms (rash, arthralgia, respiratory)."
-   },
-   {
-    "q": "Describe how to elicit peripheral edema and its significance in GN.",
-    "a": "Inspect for swelling, press dorsum of foot for pitting; >2 mm pits indicate fluid overload common in nephritic/nephrotic states."
-   },
-   {
-    "q": "What laboratory finding supports scleroderma renal crisis over GN?",
-    "a": "Markedly elevated serum creatinine with normal complement and absent active urinary sediment; often thrombocytopenia and high LDH.",
-    "past": true
-   },
-   {
-    "q": "Why are high‑dose steroids avoided in uncontrolled infection‑related GN?",
-    "a": "They suppress immunity, risking worsening infection; treat infection first, then consider immunosuppression."
-   },
-   {
-    "q": "When is plasma exchange indicated in GN?",
-    "a": "In anti‑GBM disease, severe ANCA‑associated vasculitis with pulmonary hemorrhage, or refractory RPGN."
-   },
-   {
-    "q": "How does HIV infection modify the presentation of GN?",
-    "a": "Often presents as collapsing focal segmental glomerulosclerosis with heavy proteinuria and rapid decline, requiring ART and supportive care."
-   },
-   {
-    "q": "What are the red‑flag signs of intrinsic AKI in GN?",
-    "a": "Rapid rise in creatinine, oliguria <400 mL/24 h, severe hypertension, pulmonary edema, refractory hyperkalemia."
-   },
-   {
-    "q": "Explain why complement levels are normal in IgA nephropathy.",
-    "a": "IgA nephropathy is a mesangial immune complex disease without classical pathway activation, so C3/C4 remain normal."
-   },
-   {
-    "q": "What is the significance of a ‘full house’ IF pattern?",
-    "a": "Presence of IgG, IgA, IgM, C3, C1q indicates lupus nephritis, guiding immunosuppressive therapy.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 12‑year‑old boy presents with cola‑coloured urine, periorbital edema, and a serum creatinine of 1.8 mg/dL. Complement C3 is 55 mg/dL. Which is the most likely diagnosis?",
-    "o": [
-     "IgA nephropathy",
-     "Post‑streptococcal GN",
-     "Membranous nephropathy",
-     "ANCA‑associated vasculitis"
-    ],
-    "a": 1,
-    "e": "Low C3 with recent infection points to post‑streptococcal GN.",
-    "past": true
-   },
-   {
-    "q": "Which finding on renal biopsy is diagnostic of anti‑GBM disease?",
-    "o": [
-     "Linear IgG along basement membrane",
-     "Granular IgG deposits",
-     "Subepithelial humps",
-     "Mesangial IgA deposits"
-    ],
-    "a": 0,
-    "e": "Anti‑GBM shows linear IgG staining on IF.",
-    "past": true
-   },
-   {
-    "q": "A pregnant woman with SLE develops new proteinuria 1 g/24 h and rising creatinine. Which medication is safest to start?",
-    "o": [
-     "Cyclophosphamide",
-     "Mycophenolate mofetil",
-     "Methotrexate",
-     "Azathioprine"
-    ],
-    "a": 3,
-    "e": "Azathioprine is considered safe in pregnancy; others are teratogenic."
-   },
-   {
-    "q": "In a patient with rapidly progressive GN, which of the following is an indication for urgent plasma exchange?",
-    "o": [
-     "Positive anti‑GBM antibodies",
-     "Low C3 only",
-     "Mild proteinuria",
-     "Normal renal biopsy"
-    ],
-    "a": 0,
-    "e": "Anti‑GBM positivity mandates plasma exchange to remove pathogenic antibodies."
-   },
-   {
-    "q": "Which of the following best describes the urine sediment in IgA nephropathy?",
-    "o": [
-     "No abnormal cells",
-     "Predominantly white cells",
-     "Waxy casts only",
-     "Numerous dysmorphic RBCs with RBC casts"
-    ],
-    "a": 3,
-    "e": "IgA nephropathy shows glomerular hematuria with dysmorphic RBCs and RBC casts."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 16‑year‑old male presents with a 2‑week history of sore throat, followed by dark urine, facial swelling and hypertension 160/100 mmHg. Labs: serum creatinine 1.6 mg/dL, C3 58 mg/dL, urinalysis shows 3+ blood, 2+ protein, dysmorphic RBCs.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Post‑streptococcal acute glomerulonephritis."
-     },
-     {
-      "q": "What is the next immediate management step?",
-      "a": "Control blood pressure with an ACE‑I/ARB and start a low‑salt diet; monitor renal function and urine output."
-     },
-     {
-      "q": "When can complement levels be expected to return to normal?",
-      "a": "Typically within 6–8 weeks after onset."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing low C3 in post‑streptococcal GN with low C4 in lupus; remember C4 is usually normal in PSGN.",
-   "Prescribing high‑dose steroids before confirming infection control in post‑infectious GN.",
-   "Using diuretics alone without ACE‑I/ARB to control proteinuria; ACE‑I/ARB are essential.",
-   "Assuming all hematuria is glomerular; failure to examine urine sediment for dysmorphic cells leads to misclassification.",
-   "Neglecting to monitor complement levels serially, missing the expected rise in PSGN.",
-   "Starting plasma exchange in ANCA‑negative RPGN without anti‑GBM antibodies; not indicated.",
-   "Overlooking the need for pregnancy‑safe immunosuppression in lupus nephritis, risking fetal harm.",
-   "Failing to adjust antihypertensives in scleroderma renal crisis, delaying ACE‑I initiation."
-  ],
-  "exam": [
-   "Define rapidly progressive glomerulonephritis and its histologic hallmark. — RPGN is a syndrome of quickly declining renal function with >50 % crescents on light microscopy, indicating severe glomerular injury.",
-   "What bedside test distinguishes glomerular from non‑glomerular hematuria? — Microscopic urine analysis for dysmorphic RBCs; >10 % dysmorphic cells indicates glomerular source.",
-   "Why is a renal biopsy contraindicated in uncontrolled hypertension? — Severe hypertension raises risk of bleeding and loss of renal tissue; control BP <140/90 mmHg first.",
-   "Interpret a low C3 that normalises in 6 weeks in a child with hematuria and edema. — Typical of post‑streptococcal GN; transient complement consumption reflects immune complex clearance.",
-   "Explain the ‘starry‑sky’ electron microscopy pattern in post‑streptococcal GN. — Subepithelial immune complex humps appear as bright spots on EM, giving a starry‑sky appearance.",
-   "Differentiate anti‑GBM disease from lupus nephritis on immunofluorescence. — Anti‑GBM shows linear IgG along basement membrane; lupus shows granular “full house” pattern (IgG, IgA, IgM, C3, C1q).",
-   "What is the first‑line blood pressure agent in GN and why? — ACE inhibitor or ARB; they reduce intraglomerular pressure, proteinuria and slow progression.",
-   "List three key history questions for a patient with suspected GN. — Onset and colour of urine, recent infections (skin/throat), systemic symptoms (rash, arthralgia, respiratory).",
-   "Describe how to elicit peripheral edema and its significance in GN. — Inspect for swelling, press dorsum of foot for pitting; >2 mm pits indicate fluid overload common in nephritic/nephrotic states.",
-   "What laboratory finding supports scleroderma renal crisis over GN? — Markedly elevated serum creatinine with normal complement and absent active urinary sediment; often thrombocytopenia and high LDH.",
-   "Why are high‑dose steroids avoided in uncontrolled infection‑related GN? — They suppress immunity, risking worsening infection; treat infection first, then consider immunosuppression.",
-   "When is plasma exchange indicated in GN? — In anti‑GBM disease, severe ANCA‑associated vasculitis with pulmonary hemorrhage, or refractory RPGN.",
-   "How does HIV infection modify the presentation of GN? — Often presents as collapsing focal segmental glomerulosclerosis with heavy proteinuria and rapid decline, requiring ART and supportive care.",
-   "What are the red‑flag signs of intrinsic AKI in GN? — Rapid rise in creatinine, oliguria <400 mL/24 h, severe hypertension, pulmonary edema, refractory hyperkalemia."
-  ],
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-02",
-  "checked": "2026-11-02"
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }

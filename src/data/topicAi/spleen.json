@@ -1,581 +1,302 @@
 {
  "medical": true,
- "summary": "The spleen is a lymphoid organ in the upper left abdomen, filtering blood and housing immune cells. It plays a role in fighting infections and removing old red blood cells. Injury can cause severe bleeding, and enlargement can indicate various systemic diseases.",
+ "clinicalScope": "The page covers the normal spleen and its common clinical problems (splenomegaly, rupture, infectious and haematologic causes) in adult patients seen on East African and other low‑resource hospital wards.",
+ "subject": "Anatomy",
+ "summary": "The spleen is a left‑upper‑quadrant organ that filters blood, removes old red cells and helps fight infection. In low‑resource settings it frequently enlarges or ruptures, and clinicians must recognise the signs, order the right tests and manage complications without always having advanced imaging.",
  "aka": [
-  "Lien"
+  "splenic organ",
+  "splenic tissue"
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The spleen is the largest organ of the lymphatic system, acting as a filter for blood and a site for immune responses. It's crucial for removing old or damaged red blood cells and for fighting certain types of infections.",
+   "h": "Definition and anatomical overview",
    "b": [
-    "Part of the immune system.",
-    "Filters blood.",
-    "Removes old red blood cells."
+    "Location: LUQ, between diaphragm and left colic flexure",
+    "Relations: posterior pancreas tail, anterior stomach fundus, inferior left colic flexure",
+    "Capsule: fibroelastic, protects but can tear in trauma",
+    "Parenchymal division: red pulp (filtering) and white pulp (immune)"
    ]
   },
   {
-   "h": "Location and structure",
-   "p": "Located in the left upper quadrant of the abdomen, posterior to the stomach and inferior to the diaphragm. It's a soft, friable, purplish organ, typically about 12 cm long, enclosed in a capsule. Its internal structure includes red pulp (for filtering blood) and white pulp (for immune functions).",
+   "h": "Embryological development",
+   "p": "The spleen arises from mesenchymal condensations in the dorsal mesogastrium during the fifth week of gestation. It is not a true lymph node; it develops independently of the thymus and lymphatic system. Failure of rotation or fusion can produce accessory spleens, which are clinically relevant when the main organ is removed.",
    "b": [
-    "Left upper quadrant.",
-    "Posterior to stomach.",
-    "Inferior to diaphragm.",
-    "Capsule-enclosed.",
-    "Red and white pulp."
+    "Origin: mesenchyme of dorsal mesogastrium (5 wk gestation)",
+    "Not derived from endoderm like gut‑associated lymphoid tissue",
+    "Accessory spleens occur in 10‑15 % of people",
+    "Congenital agenesis is rare but may accompany polysplenia syndrome"
    ]
   },
   {
-   "h": "Relations",
-   "p": "The spleen lies close to several key structures. It is related to the tail of the pancreas posteriorly, the fundus of the stomach anteriorly, and the left colic flexure inferiorly. The diaphragm separates it from the left lung and pleura.",
+   "h": "Gross anatomy and relations",
+   "p": "The spleen is wedge‑shaped with a smooth convex diaphragmatic surface and a concave visceral surface that faces the stomach. The hilum on the visceral surface contains the splenic artery, vein, and lymphatics. Posteriorly it contacts the tail of the pancreas; inferiorly it lies near the left colic flexure and the left kidney’s upper pole.",
    "b": [
-    "Posterior: Pancreatic tail.",
-    "Anterior: Gastric fundus.",
-    "Inferior: Left colic flexure.",
-    "Superior: Diaphragm."
+    "Diaphragmatic surface: convex, contacts diaphragm",
+    "Visceral surface: concave, contains hilum (artery, vein, nerves)",
+    "Posterior relation: pancreatic tail",
+    "Inferior relation: left colic flexure, left kidney upper pole"
    ]
   },
   {
    "h": "Blood supply",
-   "p": "The spleen receives its blood supply from the splenic artery, a branch of the celiac trunk. Blood leaves the spleen via the splenic vein, which joins the superior mesenteric vein to form the portal vein.",
+   "p": "The splenic artery, a branch of the celiac trunk, follows a tortuous course along the superior pancreas before reaching the hilum. It divides into trabecular, central and capsular branches. Venous drainage is via the splenic vein, which joins the superior mesenteric vein to form the portal vein. In low‑resource settings, arterial occlusion may present as left‑sided abdominal pain and splenic infarction.",
    "b": [
-    "Splenic artery (from celiac trunk).",
-    "Splenic vein (drains to portal vein)."
+    "Artery: celiac trunk → splenic artery → trabecular/central branches",
+    "Vein: splenic vein → portal vein",
+    "Arterial occlusion → splenic infarct, left flank pain",
+    "Collateral flow via short gastric arteries"
    ]
   },
   {
-   "h": "Nerve supply",
-   "p": "The spleen is innervated by sympathetic and parasympathetic fibers from the celiac plexus. The nerve supply primarily influences blood flow and the contraction of smooth muscle within the splenic capsule and trabeculae.",
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "Autonomic fibers from the celiac plexus (sympathetic) and vagus nerve (parasympathetic) accompany the splenic vessels, modulating splenic blood flow and immune activity. Lymph from the white pulp drains to perisplenic lymph nodes and then to the celiac nodes. In HIV or TB, lymphatic obstruction can contribute to splenomegaly.",
    "b": [
-    "Celiac plexus.",
-    "Sympathetic and parasympathetic fibers.",
-    "Influences blood flow."
+    "Sympathetic: thoracic splanchnic nerves via celiac plexus",
+    "Parasympathetic: vagus nerve fibers",
+    "Lymphatics: white pulp → perisplenic → celiac nodes",
+    "Obstruction (TB, HIV) → chronic enlargement"
    ]
   },
   {
-   "h": "Function",
-   "p": "The spleen filters blood, removing old or damaged red blood cells and pathogens. Its white pulp contains lymphocytes and macrophages that mount immune responses against blood-borne infections. It also stores platelets and some red blood cells.",
+   "h": "Histology and microanatomy",
+   "p": "Red pulp consists of splenic cords (Billroth) and venous sinusoids lined by reticular cells and macrophages that phagocytose senescent erythrocytes. White pulp is organised around central arterioles, forming peri‑arteriolar lymphoid sheaths (PALS) rich in T‑cells, and adjacent lymphoid follicles (B‑cell zones). In malaria or leishmaniasis, macrophages become packed with organisms (e.g., Leishmania‑donovan bodies).",
    "b": [
-    "Filters blood.",
-    "Removes old/damaged RBCs.",
-    "Immune surveillance.",
-    "Stores platelets."
+    "Red pulp: cords, sinusoids, macrophages – mechanical filtration",
+    "White pulp: PALS (T‑cells) + follicles (B‑cells) – adaptive immunity",
+    "Reticular framework supports cells, produces cytokines",
+    "Infection: macrophages may contain parasites (e.g., Leishmania)"
    ]
   },
   {
-   "h": "Clinical relevance and injuries",
-   "p": "Splenic enlargement (splenomegaly) can indicate infections (malaria, HIV, TB), liver disease, blood disorders, or cancers. Traumatic rupture is a surgical emergency due to severe bleeding, potentially leading to hemorrhagic shock. A 'colloid shift' on scans means uptake moves from liver to spleen/marrow.",
+   "h": "Functions and biomechanics",
    "b": [
-    "Splenomegaly causes: infection, liver disease, blood disorders.",
-    "Rupture causes shock.",
-    "Colloid shift indicates uptake changes."
+    "Mechanical filtration of rigid/old RBCs",
+    "Platelet reservoir released in shock",
+    "IgM memory B‑cell generation",
+    "Colloid shift on imaging indicates increased splenic uptake (malaria, TB, HIV)"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "When examining the abdomen, the spleen is usually not palpable. If enlarged, it may be felt as a firm mass descending from the left upper quadrant with inspiration. Its consistency (soft vs. firm) and tenderness can offer diagnostic clues.",
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Because the spleen is loosely attached, blunt trauma can cause capsular rupture with massive intra‑abdominal hemorrhage. In chronic infections (malaria, schistosomiasis, HIV) or haematologic disorders (sickle cell, thalassaemia), the organ enlarges, becoming palpable and tender. A left‑sided pleural effusion may be misinterpreted as splenomegaly; percussion over Traube’s space helps differentiate.",
    "b": [
-    "Normally impalpable.",
-    "Enlarged spleen moves with inspiration.",
-    "Assess consistency and tenderness."
+    "Rupture → hypovolemic shock, need urgent laparotomy or splenectomy",
+    "Infection‑related enlargement common in tropical regions",
+    "Traube’s space percussion: dullness suggests splenomegaly",
+    "Accessory spleens may sustain immune function after splenectomy"
+   ]
+  },
+  {
+   "h": "Common injuries and pathology",
+   "p": "Traumatic rupture is the most lethal splenic injury; mortality rises if diagnosis is delayed. Non‑traumatic splenomegaly occurs with malaria, visceral leishmaniasis, HIV, TB, chronic liver disease, and haematologic diseases (sickle cell, thalassaemia). In low‑resource settings, splenic infarction may follow sickle cell vaso‑occlusion, presenting with left‑upper‑quadrant pain and fever. Auto‑immune haemolytic anaemia leads to hyperactive red‑pulp macrophages and splenic enlargement.",
+   "b": [
+    "Traumatic rupture → intra‑abdominal bleeding, shock",
+    "Infectious causes: malaria, leishmaniasis, HIV, TB",
+    "Haematologic: sickle cell, thalassaemia, AIHA",
+    "Splenic infarct: sickle cell crisis, presents with LUQ pain"
+   ]
+  },
+  {
+   "h": "Imaging and examination",
+   "p": "Physical exam: spleen is normally impalpable; a firm, non‑tender mass >2 cm below the costal margin suggests splenomegaly. Percussion of Traube’s space (left of the 9th rib) yields dullness. Ultrasound (widely available) measures length; >13 cm indicates enlargement. When ultrasound is unavailable, bedside clinical assessment and chest X‑ray (elevated left hemidiaphragm) help. Scintigraphy shows colloid shift to spleen and marrow in TB/HIV; if unavailable, rely on CBC (pancytopenia) and clinical context.",
+   "b": [
+    "Exam: palpation below costal margin, Traube’s dullness, shifting dullness for ascites",
+    "US: splenic length >13 cm = splenomegaly; assess echotexture",
+    "X‑ray: left diaphragmatic elevation may hint at massive spleen",
+    "Scintigraphy: colloid shift indicates infiltrative disease; substitute with CBC when not available"
+   ]
+  },
+  {
+   "h": "Variations and congenital anomalies",
+   "p": "Accessory spleens (splenunculi) are found in up to 15 % of individuals, usually near the splenic hilum or pancreatic tail. They are clinically silent but can cause persistent cytopenia after splenectomy if not removed. Congenital asplenia (rare) predisposes to overwhelming post‑splenectomy infection (OPSI); prophylactic vaccines are essential.",
+   "b": [
+    "Accessory spleen: 5‑15 mm nodules, may require removal in haematologic disease",
+    "Polysplenia: multiple small spleens, often with cardiac anomalies",
+    "Asplenia: high risk of OPSI, need pneumococcal/meningococcal vaccination",
+    "Wandering spleen: lax ligaments, risk of torsion"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "When a patient presents with left‑upper‑quadrant pain, first assess vitals for shock. Perform focused abdominal exam: inspect, auscultate, percussion of Traube’s space, palpate for splenic tip. If trauma is suspected, obtain FAST (Focused Assessment with Sonography for Trauma) to look for free fluid. In non‑traumatic cases, order a bedside ultrasound; if splenomegaly is confirmed, add CBC, malaria smear, HIV test, and consider TB work‑up. Management decisions hinge on haemodynamic stability and underlying cause.",
+   "b": [
+    "ABCDE, check for hypotension/ tachycardia",
+    "Trauma: FAST exam for intra‑abdominal fluid",
+    "Non‑trauma: bedside US, CBC, malaria smear, HIV/TB screening",
+    "Stabilise first, then treat underlying disease"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden, severe abdominal pain, especially after trauma.",
-  "Signs of shock (dizziness, rapid heart rate, low blood pressure)."
+  "Sudden severe left‑upper‑quadrant pain with hypotension or tachycardia (possible splenic rupture)",
+  "Rapidly enlarging spleen with fever and pancytopenia (risk of sepsis)",
+  "New onset left‑sided pleuritic chest pain with shoulder radiation (possible splenic infarct)"
  ],
  "faq": [
   {
+   "q": "Why is the spleen often enlarged in malaria?",
+   "a": "Parasitised red cells become rigid and accumulate in the red pulp, stimulating macrophage proliferation and causing congestion."
+  },
+  {
    "q": "Can a person live without a spleen?",
-   "a": "Yes, people can live without a spleen, but they have an increased risk of certain bacterial infections."
+   "a": "Yes, but they need lifelong vaccination against encapsulated bacteria and prompt antibiotics for fever."
   },
   {
-   "q": "What causes a spleen to become enlarged?",
-   "a": "Enlargement can be caused by infections like malaria or HIV, liver disease, blood cancers, or sickle cell disease."
-  },
-  {
-   "q": "What is a 'colloid shift' related to the spleen?",
-   "a": "It refers to a change in how imaging agents are taken up, shifting from the liver to the spleen and bone marrow, often seen in certain conditions."
+   "q": "What is a colloid shift on scintigraphy?",
+   "a": "It is increased radiotracer uptake by the spleen and bone marrow, indicating infiltrative disease such as TB or HIV."
   }
  ],
  "exam": [
-  "Where is the spleen located and what are its key relations?",
-  "What are the main functions of the spleen?",
-  "What are the immediate dangers of a ruptured spleen?"
+  "A 28‑year‑old man with sickle cell disease presents with left‑upper‑quadrant pain and fever. What is the most likely splenic complication and how does it guide immediate management? — Likely splenic infarction; obtain bedside US, give analgesia, monitor for hemorrhage, start antibiotics if infection suspected.",
+  "During a FAST exam in a road‑traffic accident, free fluid is seen in the left upper quadrant. Which organ injury is most probable and why? — Splenic rupture; it is the most commonly injured solid organ in blunt abdominal trauma and lies directly under the left rib cage.",
+  "A patient with untreated HIV presents with massive splenomegaly and pancytopenia. Which investigation would confirm the suspected underlying process when scintigraphy is unavailable? — CBC showing pancytopenia plus peripheral smear for atypical lymphocytes; consider bone‑marrow biopsy if resources allow.",
+  "You palpate a firm mass 4 cm below the left costal margin in a child with malaria. Which bedside sign helps differentiate splenomegaly from left pleural effusion? — Dullness on percussion of Traube’s space that does not shift with respiration.",
+  "In a low‑resource hospital, a patient with suspected splenic rupture cannot get CT. What is the next best step? — Perform FAST ultrasound; if positive for fluid and the patient is unstable, proceed to emergency laparotomy.",
+  "A patient with chronic liver disease has a soft, enlarged spleen. What haematologic abnormality is most likely and why? — Thrombocytopenia due to splenic sequestration of platelets (hypersplenism).",
+  "Why are accessory spleens clinically important after a splenectomy for hereditary spherocytosis? — They can continue to destroy abnormal red cells, leading to persistent anaemia; they may need removal.",
+  "What is the significance of a left‑sided pleural effusion on chest X‑ray in a patient with massive splenomegaly? — The effusion may be reactive (sub‑diaphragmatic) and can mask splenic size; clinical correlation is required.",
+  "During a malaria epidemic, a child presents with splenomegaly and severe anaemia. Which drug class should be avoided if the spleen is ruptured? — Anticoagulants (e.g., heparin) because they increase bleeding risk."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is the most common cause of non‑traumatic splenomegaly in East Africa?",
+   "o": [
+    "Auto‑immune haemolytic anaemia",
+    "Chronic hepatitis B",
+    "Malaria",
+    "Primary splenic lymphoma",
+    "Celiac disease"
+   ],
+   "a": 2,
+   "e": "Malaria is endemic and frequently causes splenic congestion and enlargement. Auto‑immune haemolysis and lymphoma are less common; hepatitis B causes liver disease rather than primary splenomegaly."
+  },
+  {
+   "q": "A 45‑year‑old woman with portal hypertension has an enlarged spleen. Which laboratory pattern best reflects hypersplenism?",
+   "o": [
+    "Leukocytosis with neutrophilia",
+    "Thrombocytosis",
+    "Pancytopenia",
+    "Elevated ESR only",
+    "Isolated anaemia with high reticulocyte count"
+   ],
+   "a": 2,
+   "e": "Hypersplenism sequesters all blood cell lines, producing pancytopenia. Isolated changes are more typical of other processes."
+  },
+  {
+   "q": "Which imaging finding is characteristic of a colloid shift on a liver‑spleen scan?",
+   "o": [
+    "Decreased hepatic uptake, increased splenic uptake",
+    "Increased hepatic uptake, normal splenic uptake",
+    "Uniform uptake in liver and spleen",
+    "Absent uptake in both organs",
+    "Increased renal uptake only"
+   ],
+   "a": 0,
+   "e": "Colloid shift denotes reduced liver uptake with compensatory increased uptake by spleen and bone marrow, seen in TB, HIV, or infiltrative disease."
+  },
+  {
+   "q": "During a FAST exam, free fluid is detected in Morison’s pouch and the left subphrenic space. Which organ is most likely injured?",
+   "o": [
+    "Stomach",
+    "Spleen",
+    "Kidney",
+    "Pancreas",
+    "Colon"
+   ],
+   "a": 1,
+   "e": "Fluid in the left subphrenic space commonly originates from splenic injury; Morison’s pouch fluid suggests concomitant hepatic injury."
+  },
+  {
+   "q": "Which of the following best explains the mechanism of platelet release from the spleen during acute haemorrhage?",
+   "o": [
+    "Parasympathetic activation causing vasodilation",
+    "Sympathetic contraction of splenic capsule",
+    "Renin‑angiotensin system activation",
+    "Increased hepatic synthesis of thrombopoietin",
+    "Bone‑marrow megakaryocyte proliferation"
+   ],
+   "a": 1,
+   "e": "Sympathetic stimulation contracts the splenic capsule, expelling stored platelets into circulation."
+  },
+  {
+   "q": "A patient with sickle cell disease presents with left‑upper‑quadrant pain. Which bedside test helps confirm splenic infarction?",
+   "o": [
+    "Percussion of Traube’s space",
+    "Auscultation for bowel sounds",
+    "Palpation for splenic tenderness",
+    "Measurement of serum LDH",
+    "Urine dipstick for blood"
+   ],
+   "a": 2,
+   "e": "Tenderness over the splenic tip is a key bedside clue; other options are not specific."
+  },
+  {
+   "q": "Which of the following statements about accessory spleens is true?",
+   "o": [
+    "They are always symptomatic",
+    "They are removed routinely during splenectomy",
+    "They can maintain immune function after splenectomy",
+    "They occur only in the hilum",
+    "They are contraindicated in malaria"
+   ],
+   "a": 2,
+   "e": "Accessory spleens can preserve splenic immune function; they are not always removed unless they cause disease."
+  },
+  {
+   "q": "In a patient with suspected splenic rupture but no CT, which laboratory result most strongly suggests ongoing bleeding?",
+   "o": [
+    "Platelet count 250 ×10⁹/L",
+    "Hemoglobin 13 g/dL",
+    "Serum lactate 2 mmol/L",
+    "Base deficit >6 mmol/L",
+    "White cell count 8 ×10⁹/L"
+   ],
+   "a": 3,
+   "e": "A large base deficit indicates metabolic acidosis from hypoperfusion, supporting ongoing hemorrhage."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the step‑by‑step clinical assessment of a patient with suspected splenic injury after blunt abdominal trauma. (5 marks)",
+   "marks": 5,
+   "answer": "1. Primary survey (ABCs) – assess airway, breathing, circulation; look for hypotension/tachycardia. 2. Focused abdominal exam – inspect, auscultate, percuss (Traube’s space), palpate for splenic tip tenderness or rigidity. 3. FAST ultrasound – look for free fluid in left upper quadrant and Morison’s pouch. 4. If FAST positive and patient unstable → immediate surgical consultation for laparotomy or splenorrhaphy. 5. If stable – obtain CT if available; otherwise monitor vitals, repeat US, and arrange blood transfusion as needed."
+  },
+  {
+   "q": "Explain why patients without a spleen are at risk of overwhelming post‑splenectomy infection (OPSI) and outline preventive measures suitable for low‑resource settings. (5 marks)",
+   "marks": 5,
+   "answer": "1. The spleen removes encapsulated bacteria (Streptococcus pneumoniae, Haemophilus influenzae, Neisseria meningitidis) via opsonisation and phagocytosis. 2. Without it, patients cannot clear these organisms, leading to rapid sepsis. 3. Preventive vaccination against pneumococcus, Hib, and meningococcus is essential; give at least 2 weeks post‑op. 4. Provide patient education to seek immediate care for fever. 5. In low‑resource settings, use available polysaccharide vaccines and ensure community health workers remind patients of booster schedules."
+  },
+  {
+   "q": "Discuss the pathophysiological basis of ‘colloid shift’ on a liver‑spleen scan and its clinical relevance in HIV‑positive patients. (5 marks)",
+   "marks": 5,
+   "answer": "1. Colloid (technetium‑99m‑sulfur colloid) is normally taken up by Kupffer cells in the liver. 2. In chronic infections (TB, HIV) or infiltrative disease, hepatic reticuloendothelial function is suppressed, reducing liver uptake. 3. The spleen and bone marrow compensate by increasing uptake, visible as a ‘shift’. 4. In HIV, this reflects opportunistic infections or lymphoma involving the spleen. 5. Clinically, a shift prompts investigation for underlying disease when other imaging is unavailable."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive answer on the evaluation and management of massive splenomegaly in an adult patient in a low‑resource East African hospital. Include differential diagnosis, investigations, treatment principles, and follow‑up. (20 marks)",
+   "marks": 20,
+   "answer": "1. Definition – spleen >13 cm or palpable >2 cm below costal margin. 2. History – endemic infections (malaria, leishmaniasis, HIV, TB), liver disease, haematologic disorders (sickle cell, thalassaemia, AIHA). 3. Examination – assess size, consistency, tenderness, signs of portal hypertension, ascites. 4. Initial investigations – bedside ultrasound (size, texture), CBC (look for pancytopenia), malaria rapid test, HIV rapid test, hepatitis B screen, peripheral smear for parasites. 5. If ultrasound shows heterogeneous echotexture or focal lesions, consider TB or lymphoma; arrange referral for biopsy if possible. 6. Management – treat underlying cause: antimalarials for malaria, antiretroviral therapy for HIV, anti‑TB regimen for TB, disease‑specific therapy for sickle cell (hydroxyurea) or AIHA (steroids). 7. Supportive care – transfuse packed RBCs if severe anaemia, platelet transfusion if thrombocytopenia with bleeding, monitor for infection. 8. Complications – hypersplenism (cytopenias), splenic rupture (urgent surgery), portal hypertension (variceal prophylaxis). 9. Follow‑up – repeat ultrasound every 3‑6 months, CBC monitoring, ensure adherence to disease‑specific therapy, vaccinate against encapsulated organisms if splenectomy becomes necessary. 10. Patient education – recognise fever, abdominal pain, signs of bleeding; seek care promptly."
+  }
  ],
  "related": [
-  "Lymphatic System",
-  "Immune System",
-  "Abdominal Anatomy",
-  "Hepatomegaly",
-  "Malaria",
-  "Sickle Cell Disease",
-  "Trauma"
+  "Splenic rupture",
+  "Hypersplenism",
+  "Malaria and splenomegaly",
+  "Portal hypertension",
+  "Accessory spleen",
+  "Overwhelming post‑splenectomy infection",
+  "Leishmaniasis"
  ],
  "kind": "anatomy",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic abdominal exam are essential to detect splenic pathology, differentiate acute rupture from chronic enlargement, and identify associated injuries or systemic disease.",
-    "b": [
-     "Onset, severity and radiation of left‑upper‑quadrant pain; any referred shoulder pain (Kehr's sign).",
-     "History of trauma, recent falls, motor‑vehicle crash, or blunt abdominal injury.",
-     "Recent infections (malaria, mononucleosis, EBV), sickle‑cell disease, haemolytic anaemia, or known haematological malignancy.",
-     "Vaccination status, especially pneumococcal, meningococcal and Hib; prior splenectomy or functional hyposplenism.",
-     "Symptoms of systemic infection (fever, chills), fatigue, easy bruising, or recent unexplained weight loss.",
-     "Medication history: anticoagulants, antiplatelet agents, NSAIDs, or herbal agents affecting coagulation."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for abdominal distension, visible bruising (e.g., Cullen’s sign) or flank ecchymosis (Grey‑Turner sign). Positive flank ecchymosis suggests retroperitoneal bleed, not isolated splenic rupture."
-     },
-     {
-      "a": "Palpation – splenic tip",
-      "b": "Gentle bimanual palpation in the left costal margin; a tender, enlarged tip indicates splenomegaly. Cannot reliably measure size; imaging required for exact dimensions."
-     },
-     {
-      "a": "Percussion – Traube’s space",
-      "b": "Percuss the left lower thorax (mid‑axillary line, 6th‑8th ribs). Dullness may suggest splenomegaly but there is no fixed cm threshold; interpretation must consider body habitus."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Listen for splenic rub (rare) or bowel sounds that may be diminished in massive splenic bleed. Absence of bowel sounds does not confirm splenic injury."
-     },
-     {
-      "a": "Assessment of referred shoulder pain (Kehr’s sign)",
-      "b": "Ask patient to raise left arm; diaphragmatic irritation may cause left shoulder pain. Positive sign raises suspicion for intra‑abdominal bleed but is not specific to spleen."
-     },
-     {
-      "a": "Bedside ultrasound (FAST)",
-      "b": "Detect free fluid in left upper quadrant (splenorenal recess). Positive fluid suggests intra‑abdominal bleed; cannot differentiate source without further imaging."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Investigations confirm the presence, extent and cause of splenic pathology, guide resuscitation, and help stage systemic disease.",
-    "b": [
-     "Complete blood count – assesses anaemia, leukocytosis, thrombocytopenia; falling haemoglobin suggests ongoing bleed.",
-     "Serum lactate – marker of hypoperfusion; >2 mmol/L indicates significant blood loss.",
-     "Coagulation profile – PT/INR, aPTT; abnormal results may worsen bleeding and affect operative planning.",
-     "Contrast‑enhanced CT abdomen – gold standard for grading splenic injury (AAST grades I‑V). Look for laceration depth, vascular blush, hemoperitoneum.",
-     "Abdominal ultrasound (FAST) – rapid bedside screen for free fluid; limited for parenchymal injury.",
-     "Serology for malaria, EBV, HIV – identifies infectious causes of splenomegaly.",
-     "Peripheral blood smear – evaluates for sickle cells, blasts, or malaria parasites."
-    ],
-    "t": [
-     {
-      "a": "CT grade",
-      "b": "Answers: severity of splenic injury. Grade I–II (minor) often managed non‑operatively; Grade III–V usually need operative or angiographic control."
-     },
-     {
-      "a": "Hemoglobin trend",
-      "b": "Answers: ongoing hemorrhage. Drop ≥2 g/dL within 6 h signals active bleed; trigger massive transfusion protocol."
-     },
-     {
-      "a": "Serum lactate",
-      "b": "Answers: tissue hypoxia. >2 mmol/L warrants aggressive resuscitation and early operative consideration."
-     },
-     {
-      "a": "Peripheral smear for sickle cells",
-      "b": "Answers: sickle‑cell splenic sequestration. Presence of sickled erythrocytes with reticulocytosis supports diagnosis."
-     },
-     {
-      "a": "Malaria rapid test or thick smear",
-      "b": "Answers: malaria‑related splenomegaly. Positive result directs antimalarial therapy; parasite density guides severity."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates mechanism, imaging grade, haemodynamic status and underlying disease to decide management.",
-    "b": [
-     "AAST splenic injury grading I‑V based on depth of laceration, capsular tear size, vascular involvement and hemoperitoneum volume.",
-     "Hemodynamic status: stable (SBP ≥ 90 mmHg, HR ≤ 100 bpm), transient responder, or unstable (persistent hypotension despite fluids).",
-     "Sickle‑cell sequestration: acute drop in Hb >2 g/dL, splenomegaly, reticulocytosis >5 %; stage based on size and respiratory compromise.",
-     "Malaria‑related splenomegaly: classified by spleen size (palpable >5 cm below costal margin) and parasitaemia >5 % for severe disease.",
-     "Hematologic malignancy involvement: WHO criteria for splenic marginal zone lymphoma or CML blast phase; staging follows disease‑specific systems."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic splenic enlargement or acute left‑upper‑quadrant pain; careful history, targeted exam and selective testing separate them.",
-    "t": [
-     {
-      "a": "Left renal colic / renal infarct",
-      "b": "Points: flank pain radiating to groin, hematuria, hypertension. CT urography or renal Doppler distinguishes from splenic bleed."
-     },
-     {
-      "a": "Pancreatic tail injury",
-      "b": "Points: epigastric pain, elevated amylase/lipase, CT shows pancreatic laceration. Fluid in left paracolic gutter may be pancreatic, not splenic."
-     },
-     {
-      "a": "Left lower lobe pneumonia",
-      "b": "Points: cough, fever, pleuritic chest pain, dullness on percussion of lower lung field. Chest X‑ray confirms pulmonary cause."
-     },
-     {
-      "a": "Left hepatic lobe abscess",
-      "b": "Points: right‑upper‑quadrant pain, fever, leukocytosis; ultrasound/CT shows hypoechoic lesion in left liver lobe."
-     },
-     {
-      "a": "Gastric ulcer perforation",
-      "b": "Points: sudden epigastric pain, free air under diaphragm on erect X‑ray; not associated with splenomegaly."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach to splenic injury and splenic disease ensures timely resuscitation, appropriate imaging, definitive therapy and safe monitoring, with clear triggers for escalation or referral.",
-    "b": [
-     "1. Immediate ABCs; give oxygen, establish large‑bore IV, control external bleeding.",
-     "2. Rapid bedside FAST (focused assessment with sonography for trauma) to detect free fluid in left upper quadrant (splenorenal recess).",
-     "3. If haemodynamically unstable with positive FAST, activate massive transfusion protocol and prepare for emergent splenectomy or splenic salvage surgery.",
-     "4. If stable, obtain contrast‑enhanced CT abdomen to grade splenic injury and assess other injuries.",
-     "5. Non‑operative management for grade I‑III injuries: admit to monitored bed, serial haemoglobin, repeat FAST/ultrasound, and restrict activity.",
-     "6. Indications for operative or interventional radiology (angiographic embolisation): ongoing bleed, grade IV‑V injury, haemodynamic deterioration, or failure of non‑operative management.",
-     "7. Post‑procedure monitoring: vital signs, urine output, serial haematocrit, and watch for signs of re‑bleed (new abdominal pain, tachycardia, falling haemoglobin).",
-     "8. Escalate to senior surgical team or transfer to higher‑level centre if resources for embolisation or intensive monitoring are lacking."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Pharmacologic adjuncts are used for infection prophylaxis, pain control and prevention of thrombotic complications; awareness of adverse effects guides safe prescribing.",
-    "b": [
-     "Vaccines (pneumococcal, meningococcal, Haemophilus influenzae type b) given at least 2 weeks before elective splenectomy or as soon as possible after emergency splenectomy; avoid live vaccines in severely immunosuppressed HIV patients.",
-     "Broad‑spectrum IV antibiotics (e.g., ceftriaxone plus metronidazole) for suspected intra‑abdominal infection; monitor for Clostridioides difficile and renal dosing adjustments.",
-     "Analgesics: paracetamol first line; avoid NSAIDs in renal failure or active bleeding; opioid use with caution in elderly due to respiratory depression."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognising early signs of deterioration prevents mortality; specific complications dictate urgent interventions.",
-    "b": [
-     "Re‑bleeding: new or worsening left‑upper‑quadrant pain, tachycardia, falling haemoglobin >2 g/dL in 6 h; trigger repeat FAST/CT and consider embolisation or surgery.",
-     "Infection: fever, leukocytosis, left‑sided pleural effusion; start broad‑spectrum antibiotics and obtain cultures.",
-     "Post‑splenectomy sepsis: sudden high fever, hypotension, rigors; give IV ceftriaxone and consider ICU admission.",
-     "Thromboembolic events: calf swelling, dyspnoea; initiate prophylactic low‑molecular‑weight heparin unless contraindicated.",
-     "Pancreatic tail injury: rising serum amylase/lipase, epigastric pain; obtain CT and involve surgical team for possible distal pancreatectomy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, laboratory interpretation and therapeutic choices for splenic pathology.",
-    "b": [
-     "HIV: lower CD4 counts increase risk of overwhelming post‑splenectomy infection; ensure lifelong penicillin and up‑to‑date vaccinations.",
-     "Tuberculosis: may cause splenic granulomas mimicking trauma on imaging; obtain acid‑fast stain if fever and weight loss present.",
-     "Malnutrition: hypoalbuminaemia worsens ascites and haemodynamic instability; correct with albumin infusions when indicated.",
-     "Pregnancy: physiological splenic enlargement; avoid radiation—use ultrasound first, MRI without gadolinium if CT unavailable.",
-     "Diabetes: hyperglycaemia impairs wound healing; monitor glucose and adjust insulin peri‑operatively.",
-     "Herbal remedies (e.g., garlic, ginkgo): may potentiate bleeding; ask specifically and hold before surgery.",
-     "Alcohol use disorder: coagulopathy and liver disease raise bleeding risk; correct INR with vitamin K or plasma.",
-     "Renal failure: adjust dosing of antibiotics and tranexamic acid; avoid nephrotoxic NSAIDs."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored strategies are required for children, pregnant women, the elderly and resource‑limited settings.",
-    "b": [
-     "Children: prioritize splenic preservation to maintain immune function; use weight‑adjusted penicillin prophylaxis and schedule pneumococcal conjugate vaccine series.",
-     "Pregnancy: position patient left lateral to improve venous return; use ultrasound for bedside assessment; if surgery needed, perform in second trimester when possible.",
-     "Elderly: higher baseline comorbidity; lower threshold for operative management; careful fluid balance to avoid cardiac overload.",
-     "People with HIV: CD4‑guided vaccine schedule; lifelong penicillin for those with CD4 < 200; monitor for opportunistic infections.",
-     "Low‑resource settings: rely on clinical exam and bedside ultrasound; if CT unavailable, grade injury by haemodynamic response and repeat FAST; arrange transfer for embolisation if local capacity lacking."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "List the first three steps in managing a haemodynamically unstable patient with suspected splenic rupture."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Explain how a positive splenorenal FAST finding alters management compared with a negative study."
-     },
-     {
-      "a": "Exam question 3",
-      "b": "Describe the vaccination schedule for a child after splenectomy."
-     },
-     {
-      "a": "Exam question 4",
-      "b": "Identify the laboratory abnormalities that suggest re‑bleeding after non‑operative management."
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Discuss why tranexamic acid is contraindicated in severe renal failure."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "Outline modifications to splenic injury management in a pregnant woman at 28 weeks."
-     },
-     {
-      "a": "Exam question 7",
-      "b": "What are the key bedside signs to differentiate splenomegaly from left‑sided pleural effusion?"
-     },
-     {
-      "a": "Exam question 8",
-      "b": "How does HIV infection change prophylactic antibiotic choice after splenectomy?"
-     },
-     {
-      "a": "Exam question 9",
-      "b": "When should a patient with a grade III splenic injury be escalated to angiographic embolisation?"
-     },
-     {
-      "a": "Exam question 10",
-      "b": "Interpret a CT finding of contrast blush in the spleen and its clinical implication."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Splenic injury grading (AAST): Grade I – subcapsular hematoma <10% surface area; Grade V – shattered spleen or hilar vascular injury.",
-   "Splenic artery arises from celiac trunk; splenic vein joins superior mesenteric vein to form portal vein.",
-   "Post‑splenectomy sepsis risk persists lifelong; most common organisms are encapsulated bacteria (Streptococcus pneumoniae, Haemophilus influenzae, Neisseria meningitidis).",
-   "Trauma mortality peaks: 0‑6 h (immediate), 24‑48 h (early), >7 days (late). Early deaths include splenic rupture.",
-   "Sickle cell splenic sequestration: sudden drop in hemoglobin >2 g/dL, reticulocytosis, splenomegaly, and circulatory collapse.",
-   "Ann Arbor staging: Stage III – disease on both sides of diaphragm; substage ‘E’ when spleen is involved.",
-   "Malaria endemicity (WHO 2022): hypo‑endemic <10% PfPR2‑10, meso‑endemic 10‑50%, hyper‑endemic >50%, holo‑endemic >75% in children 2‑9 y.",
-   "Neonatal lymphoid tissue: B‑cell precursors predominate; neutrophil numbers are not deficient.",
-   "Tranexamic acid contraindications: active intravascular clotting, severe renal impairment (dose adjustment), seizure risk in high doses."
-  ],
-  "mnemonics": [
-   {
-    "n": "AAST",
-    "t": "American Association for the Surgery of Trauma splenic injury grades; guides operative vs non‑operative management."
-   },
-   {
-    "n": "PCV13‑PPSV23‑Hib‑MenACWY‑MenB",
-    "t": "Sequence of vaccines after splenectomy; covers major encapsulated organisms."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define the AAST grading system for splenic injury and its clinical relevance.",
-    "a": "Grades I‑V describe extent of capsular tear, hematoma size, and vascular injury; low grades (I‑III) often managed non‑operatively, high grades (IV‑V) usually need surgery.",
-    "hot": true
-   },
-   {
-    "q": "What are the immediate bedside steps for a patient with suspected splenic rupture?",
-    "a": "Assess airway, breathing, circulation; obtain rapid IV access; give type‑specific blood; monitor vitals; FAST ultrasound focusing on left upper quadrant (splenorenal recess).",
-    "hot": true
-   },
-   {
-    "q": "Interpret a positive left‑sided FAST (fluid in splenorenal recess) in a trauma patient.",
-    "a": "Suggests intra‑abdominal bleeding, likely splenic; prompts urgent surgical or interventional radiology consultation depending on hemodynamics and injury grade."
-   },
-   {
-    "q": "Why is tranexamic acid used cautiously in splenic trauma?",
-    "a": "It reduces fibrinolysis but may increase thrombotic risk; avoid in active clotting or severe renal failure; give within 3 h of injury per CRASH‑2."
-   },
-   {
-    "q": "What distinguishes splenic sequestration from aplastic crisis in sickle cell disease?",
-    "a": "Sequestration shows enlarged spleen, acute anemia, high reticulocyte count; aplastic crisis has low reticulocytes and normal spleen size.",
-    "hot": true
-   },
-   {
-    "q": "An unconscious 40‑year‑old man with a ruptured spleen lacks decision‑making capacity. What is the correct immediate management?",
-    "a": "Proceed with life‑saving treatment (emergency laparotomy or angio‑embolisation) under implied consent for emergency care.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "According to the trimodal distribution of trauma deaths, which time frame includes deaths from splenic rupture that can be mitigated by good early care?",
-    "a": "The early death window, 0‑6 hours after injury, when hemorrhage control can prevent mortality.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient shows circulating myeloblasts, myelocytes and granulocytes with marrow and splenic myeloid proliferation. What is the fundamental nature of these findings?",
-    "a": "They represent a myeloproliferative neoplasm, most commonly chronic myeloid leukemia (CML).",
-    "past": true
-   },
-   {
-    "q": "An infant with sickle cell disease presents with sudden severe anemia, splenomegaly and high reticulocytes. Diagnosis?",
-    "a": "Acute splenic sequestration crisis.",
-    "past": true
-   },
-   {
-    "q": "How is malaria endemicity classified traditionally using parasitaemia or palpable‑spleen rates in children 2‑9 years?",
-    "a": "By parasite prevalence (PfPR2‑10): hypo‑ (<10%), meso‑ (10‑50%), hyper‑ (>50%) and holo‑endemic (>75%).",
-    "past": true
-   },
-   {
-    "q": "Which cell type is most deficient in number in neonatal lungs, liver and spleen?",
-    "a": "The question is flawed; neonates have high neutrophil counts; no specific deficiency is typical.",
-    "past": true
-   },
-   {
-    "q": "Describe the classic physical‑exam triad in acquired aplastic anaemia.",
-    "a": "Pancytopenia with a soft, non‑tender abdomen (no splenomegaly), and absent lymphadenopathy.",
-    "past": true
-   },
-   {
-    "q": "What is the significance of the ‘hepato‑splenic phase’ in certain infections?",
-    "a": "It denotes proliferation of infected macrophages in liver, spleen and lymph nodes, typical of visceral leishmaniasis."
-   },
-   {
-    "q": "List the key history questions when evaluating possible splenic pathology.",
-    "a": "Onset and nature of pain, trauma history, sickle cell status, recent infections, vaccination history, bleeding tendencies, and travel to malaria‑endemic areas."
-   },
-   {
-    "q": "Explain why Morison’s pouch is not examined for splenic bleed.",
-    "a": "Morison’s pouch is the right subphrenic space; splenic fluid accumulates in the left splenorenal recess, so left‑sided FAST is relevant."
-   },
-   {
-    "q": "When is lifelong penicillin prophylaxis after splenectomy indicated?",
-    "a": "For children, immunocompromised patients (including HIV with CD4 < 200), and those with functional asplenia; healthy adults may receive limited duration based on risk assessment."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which vaccine is NOT part of the standard post‑splenectomy immunisation schedule?",
-    "o": [
-     "Pneumococcal conjugate (PCV13)",
-     "Varicella",
-     "Influenza (inactivated)",
-     "Meningococcal B (MenB)"
-    ],
-    "a": 1,
-    "e": "Varicella is a live vaccine and not routinely required after splenectomy."
-   },
-   {
-    "q": "A 6‑month‑old with sickle cell disease develops sudden pallor, abdominal distension and a palpable spleen 5 cm below the costal margin. Which laboratory finding supports splenic sequestration?",
-    "o": [
-     "Low reticulocyte count",
-     "Elevated LDH",
-     "High reticulocyte count",
-     "Normal hemoglobin"
-    ],
-    "a": 2,
-    "e": "Splenic sequestration causes acute anemia with a compensatory rise in reticulocytes."
-   },
-   {
-    "q": "In the Ann Arbor staging system, disease limited to cervical nodes and spleen without mediastinal involvement is classified as:",
-    "o": [
-     "Stage I",
-     "Stage II",
-     "Stage III",
-     "Stage IV"
-    ],
-    "a": 2,
-    "e": "Stage III denotes involvement on both sides of the diaphragm; spleen counts as extranodal (E)."
-   },
-   {
-    "q": "Which of the following is a contraindication to the use of tranexamic acid in trauma?",
-    "o": [
-     "Hypotension",
-     "Isolated splenic injury",
-     "Renal failure with eGFR < 30 ml/min",
-     "Age > 65 years"
-    ],
-    "a": 2,
-    "e": "Severe renal impairment requires dose adjustment and increases seizure risk; it is a relative contraindication."
-   },
-   {
-    "q": "A patient from a malaria‑endemic region presents with massive splenomegaly, pancytopenia and low-grade fever. Which disease is most likely?",
-    "o": [
-     "Acute malaria",
-     "Visceral leishmaniasis",
-     "Chronic hepatitis B",
-     "Tuberculous peritonitis"
-    ],
-    "a": 1,
-    "e": "Visceral leishmaniasis classically causes hepatosplenomegaly and pancytopenia."
-   },
-   {
-    "q": "Which sign is unreliable for detecting splenomegaly in a thin adult?",
-    "o": [
-     "Traube’s space dullness",
-     "Palpation of the tip below the costal margin",
-     "Abdominal girth measurement",
-     "Percussion of the left iliac fossa"
-    ],
-    "a": 3,
-    "e": "Percussion of the left iliac fossa does not assess spleen size; it is not a recognized sign."
-   },
-   {
-    "q": "In a low‑resource setting without CT, what is the best imaging modality to assess a suspected splenic injury?",
-    "o": [
-     "MRI",
-     "Contrast‑enhanced fluoroscopy",
-     "X‑ray abdomen",
-     "Ultrasound (FAST)"
-    ],
-    "a": 3,
-    "e": "FAST ultrasound is rapid, bedside, and detects intra‑abdominal fluid, guiding management."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 30‑year‑old male farmer is brought to the emergency department after a fall from a tree. He is alert but tachycardic (120 bpm), BP 100/60 mmHg, and has left‑upper‑quadrant tenderness. FAST shows fluid in the left splenorenal recess.",
-    "qs": [
-     {
-      "q": "What is the immediate management priority?",
-      "a": "Stabilise airway, breathing, circulation; obtain large‑bore IV access, type‑specific blood, and arrange urgent CT angiography if haemodynamically stable."
-     },
-     {
-      "q": "If the patient becomes hypotensive despite fluids, what is the next step?",
-      "a": "Proceed to emergency splenectomy or damage‑control surgery as definitive haemorrhage control."
-     }
-    ]
-   },
-   {
-    "v": "A 9‑month‑old infant with known sickle cell disease presents with sudden pallor, abdominal distension and a palpable spleen extending 6 cm below the left costal margin. Hemoglobin 5 g/dL, reticulocyte count 12 %.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Acute splenic sequestration crisis."
-     },
-     {
-      "q": "Initial emergency treatment?",
-      "a": "Rapid blood transfusion to raise hemoglobin, fluid resuscitation, and close monitoring for hypovolaemic shock."
-     },
-     {
-      "q": "Long‑term preventive strategy?",
-      "a": "Educate caregivers on early signs, consider chronic transfusion program, and ensure up‑to‑date vaccinations and penicillin prophylaxis if functional asplenia develops."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming a fixed ‘2 cm dullness’ threshold in Traube’s space for splenomegaly; percussion is qualitative.",
-   "Limiting post‑splenectomy sepsis risk to the first few weeks; it can occur years later.",
-   "Prescribing lifelong penicillin for all adults after splenectomy without risk stratification.",
-   "Confusing Morison’s pouch (right) with the splenorenal recess (left) when interpreting FAST.",
-   "Using tranexamic acid indiscriminately without checking renal function or timing of injury.",
-   "Failing to vaccinate against meningococcal B, assuming PCV13 and PPSV23 are sufficient.",
-   "Mistaking splenic sequestration for aplastic crisis by overlooking splenomegaly and reticulocyte count.",
-   "Relying solely on ultrasound in unstable patients; missing active arterial bleeding that needs angiography."
-  ],
-  "exam": [
-   "Define the AAST grading system for splenic injury and its clinical relevance. — Grades I‑V describe extent of capsular tear, hematoma size, and vascular injury; low grades (I‑III) often managed non‑operatively, high grades (IV‑V) usually need surgery.",
-   "What are the immediate bedside steps for a patient with suspected splenic rupture? — Assess airway, breathing, circulation; obtain rapid IV access; give type‑specific blood; monitor vitals; FAST ultrasound focusing on left upper quadrant (splenorenal recess).",
-   "Interpret a positive left‑sided FAST (fluid in splenorenal recess) in a trauma patient. — Suggests intra‑abdominal bleeding, likely splenic; prompts urgent surgical or interventional radiology consultation depending on hemodynamics and injury grade.",
-   "Why is tranexamic acid used cautiously in splenic trauma? — It reduces fibrinolysis but may increase thrombotic risk; avoid in active clotting or severe renal failure; give within 3 h of injury per CRASH‑2.",
-   "What distinguishes splenic sequestration from aplastic crisis in sickle cell disease? — Sequestration shows enlarged spleen, acute anemia, high reticulocyte count; aplastic crisis has low reticulocytes and normal spleen size.",
-   "An unconscious 40‑year‑old man with a ruptured spleen lacks decision‑making capacity. What is the correct immediate management? — Proceed with life‑saving treatment (emergency laparotomy or angio‑embolisation) under implied consent for emergency care.",
-   "According to the trimodal distribution of trauma deaths, which time frame includes deaths from splenic rupture that can be mitigated by good early care? — The early death window, 0‑6 hours after injury, when hemorrhage control can prevent mortality.",
-   "A patient shows circulating myeloblasts, myelocytes and granulocytes with marrow and splenic myeloid proliferation. What is the fundamental nature of these findings? — They represent a myeloproliferative neoplasm, most commonly chronic myeloid leukemia (CML).",
-   "An infant with sickle cell disease presents with sudden severe anemia, splenomegaly and high reticulocytes. Diagnosis? — Acute splenic sequestration crisis.",
-   "How is malaria endemicity classified traditionally using parasitaemia or palpable‑spleen rates in children 2‑9 years? — By parasite prevalence (PfPR2‑10): hypo‑ (<10%), meso‑ (10‑50%), hyper‑ (>50%) and holo‑endemic (>75%).",
-   "Which cell type is most deficient in number in neonatal lungs, liver and spleen? — The question is flawed; neonates have high neutrophil counts; no specific deficiency is typical.",
-   "Describe the classic physical‑exam triad in acquired aplastic anaemia. — Pancytopenia with a soft, non‑tender abdomen (no splenomegaly), and absent lymphadenopathy.",
-   "What is the significance of the ‘hepato‑splenic phase’ in certain infections? — It denotes proliferation of infected macrophages in liver, spleen and lymph nodes, typical of visceral leishmaniasis.",
-   "List the key history questions when evaluating possible splenic pathology. — Onset and nature of pain, trauma history, sickle cell status, recent infections, vaccination history, bleeding tendencies, and travel to malaria‑endemic areas."
-  ],
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-02",
+ "aiReview": {
+  "status": "passed",
   "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-29",
-  "checked": "2026-10-29",
-  "trimmed": 5
- }
+  "provider": "groq",
+  "reviewedAt": "2026-12-02",
+  "fixRounds": 1
+ },
+ "reviewed": false
 }
