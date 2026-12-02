@@ -328,6 +328,9 @@ export function useTopicPage(slug: string) {
       const name = t?.n ?? deslug(slug);
       const category = t?.c ?? "";
       const context = t ? [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...t.snip.map((s) => s.t)].filter(Boolean).join("\n") : "";
+      // Switch to the useful waiting screen before the synchronous generation request starts.
+      // Otherwise a slow provider leaves the reader staring at the initial loading skeleton.
+      setPhase("writing");
       setAsking(true);
       try {
       let transientRetries = 0;
