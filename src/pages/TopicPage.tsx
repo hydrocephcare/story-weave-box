@@ -896,7 +896,7 @@ export default function TopicPage() {
 
 /** While a topic page cannot be built, the notes on this site that are about the same thing, so the reader is never left with an error alone. */
 function NotesAbout({ name }: { name: string }) {
-  const [rows, setRows] = useState<{ id: string; title: string; slug: string | null; category: string }[] | null>(null);
+  const [rows, setRows] = useState<{ id: string; title: string; slug: string | null; category: string }[] | null>(null);\n  const [selected, setSelected] = useState<{ id: string; title: string; slug: string | null; category: string } | null>(null);
   useEffect(() => {
     let on = true;
     const words = name.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3).slice(0, 3);
@@ -914,8 +914,15 @@ function NotesAbout({ name }: { name: string }) {
     <section className="mt-8" aria-label={`Notes about ${name}`}>
       <h2 className="font-serif text-lg font-bold">Notes on this site about “{name}”</h2>
       <ul className="mt-1 divide-y divide-border border-y border-border text-left">
-        {rows.map((r) => <li key={r.id}><Link to={buildBlogPath(r)} className="block py-2.5 text-[15px] font-semibold text-foreground hover:text-primary">{r.title}<span className="block text-xs font-normal text-muted-foreground">{r.category}</span></Link></li>)}
+        {rows.map((r) => <li key={r.id}><button type="button" onClick={() => setSelected(r)} className="block w-full py-2.5 text-left text-[15px] font-semibold text-foreground hover:text-primary">{r.title}<span className="block text-xs font-normal text-muted-foreground">{r.category}</span></button></li>)}
       </ul>
+      <Dialog open={Boolean(selected)} onOpenChange={(open) => !open && setSelected(null)}>
+        <DialogContent className="flex h-[88dvh] max-h-[88dvh] flex-col overflow-hidden sm:max-w-5xl">
+          <DialogTitle className="pr-7 text-base">{selected?.title ?? "Study note"}</DialogTitle>
+          <DialogDescription className="text-xs">{selected?.category ?? "Published OmpathStudy resource"}</DialogDescription>
+          {selected && <iframe title={selected.title} src={buildBlogPath(selected)} className="min-h-0 flex-1 rounded-lg border border-border bg-background" />}
+        </DialogContent>
+      </Dialog>
     </section>
   );
 }
