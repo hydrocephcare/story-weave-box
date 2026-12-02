@@ -313,8 +313,12 @@ export function useTopicPage(slug: string) {
         if (article) { setRedirectTo("/blog/" + (article.slug || slugFromName(article.title))); return; }
       }
       const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
-      const storedHasPreferredStructure = Boolean(stored?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
-      const builtPageHasPreferredStructure = Boolean(t?.ai?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
+      const hasPreferredClinicalStructure = (candidate: AiPage | null | undefined) => {
+        const headings = new Set(candidate?.sections?.map((section) => section.h) ?? []);
+        return [...preferredDiseaseHeadings].filter((heading) => headings.has(heading)).length >= 7;
+      };
+      const storedHasPreferredStructure = hasPreferredClinicalStructure(stored);
+      const builtPageHasPreferredStructure = hasPreferredClinicalStructure(t?.ai);
       // Preserve the original comprehensive clinical page when a generic rewrite is already stored.
       const have = storedHasPreferredStructure ? stored : builtPageHasPreferredStructure ? t?.ai ?? null : hasLibraryMaterial ? null : stored ?? t?.ai ?? null;
       if (have) { setPage(have); setPhase("ready"); return; }
