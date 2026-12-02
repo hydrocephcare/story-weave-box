@@ -20,8 +20,11 @@ const page = {
   medical: true,
   title: "Nephrotic syndrome",
   summary: "Nephrotic syndrome is a clinical condition characterised by heavy proteinuria and its systemic consequences. This summary is sufficiently detailed for validation.",
-  sections: [{ h: "Definition" }, { h: "Pathophysiology" }, { h: "Clinical features" }],
+  sections: Array.from({ length: 10 }, (_, i) => ({ h: "Clinical section " + (i + 1), p: "A substantive explanation of the clinical topic, its mechanisms, diagnosis, management and implications for patient care." })),
   exam: Array.from({ length: 8 }, (_, i) => "Clinical question " + (i + 1)),
+  mcqs: Array.from({ length: 8 }, (_, i) => ({ q: "Clinical question " + (i + 1), o: ["A", "B", "C", "D", "E"], a: i % 5, e: "This is the correct answer because it follows the established clinical evidence and mechanism." })),
+  saqs: Array.from({ length: 3 }, (_, i) => ({ q: "Short-answer question " + (i + 1), marks: 5, answer: "A structured model answer explaining the key clinical principles, diagnostic approach and management." })),
+  essays: [{ q: "Discuss nephrotic syndrome.", marks: 20, answer: "A comprehensive model essay covering definition, causes, pathophysiology, clinical features, investigations, management, complications and follow-up." }],
   aiReview: { status: "passed", model: "gemini-review" },
   model: "groq-generation",
 };
