@@ -4,7 +4,7 @@ import { matchTopicIndex } from "@/lib/topicSearchMatch";
 const topics = [
   { s: "rheumatoid-arthritis", n: "Rheumatoid Arthritis", a: ["RA"], ai: 1, d: 2 },
   { s: "rheumatic-heart-disease", n: "Rheumatic Heart Disease", a: [], ai: 1, d: 3 },
-  { s: "hypertension", n: "Hypertension", a: ["HTN", "High blood pressure"], ai: 1, d: 4 },
+  { s: "hypertension", n: "Hypertension", a: ["HTN", "High blood pressure"], ai: 1, d: 4 },\n  { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: [], ai: 1, d: 12 },
 ];
 
 describe("medical topic search matching", () => {
@@ -14,6 +14,14 @@ describe("medical topic search matching", () => {
 
   it("finds an approved abbreviation", () => {
     expect(matchTopicIndex("HTN", topics)[0]?.s).toBe("hypertension");
+  });
+
+  it("resolves a disease by its initialism even when the alias list is incomplete", () => {
+    expect(matchTopicIndex("SLE", topics)[0]?.s).toBe("systemic-lupus-erythematosus");
+  });
+
+  it("resolves a full disease name followed by its abbreviation", () => {
+    expect(matchTopicIndex("Systemic Lupus Erythematosus SLE", topics)[0]?.s).toBe("systemic-lupus-erythematosus");
   });
 
   it("corrects a close spelling error without requiring a manual alias", () => {
