@@ -251,21 +251,25 @@ export function useTopicPage(slug: string) {
     setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null);
     void (async () => {
       try { const to = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug]; if (to && to !== slug) { setRedirectTo(to); return; } } catch { /* ignore */ }
-      let t = await loadTopic(slug);
+      // Resolve aliases and near-exact published titles before attempting any AI generation.
+      const target = await resolveTopicSlug(slug);
       if (!on) return;
-      if (!t) {
-        const target = await resolveTopicSlug(slug);
-        if (!on) return;
-        if (target && target !== slug) { setRedirectTo(target); return; }
-      }
+      if (target && target !== slug) { setRedirectTo(target); return; }
+      const t = await loadTopic(slug);
+      if (!on) return;
       setTopic(t);
       const stored = await loadStoredPage(slug);
       if (!on) return;
-      const have = stored ?? t?.ai ?? null;
+      const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
+      const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
+      const storedHasPreferredStructure = Boolean(stored?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
+      // If a comprehensive library topic already exists, do not replace it with a thin generic AI rewrite.
+      // A stored AI page is used only when it follows the preferred clinical structure or the library has no material.
+      const have = stored && (!hasLibraryMaterial || storedHasPreferredStructure) ? stored : t?.ai ?? null;
       if (have) { setPage(have); setPhase("ready"); return; }
+      if (hasLibraryMaterial) { setPhase("ready"); return; }
 
-      // nothing written yet: show what the site has straight away, and write the revision page in the background
-      setPhase(t ? "ready" : "writing");
+      // No suitable published page exists: show the quick answer and existing resources while generating.
       if (attempt === 0 && recentlyTried(slug)) { setPhase(t ? "ready" : "failed"); return; }
       markTried(slug);
       const name = t?.n ?? deslug(slug);
@@ -274,7 +278,7 @@ export function useTopicPage(slug: string) {
       setAsking(true);
       try {
       let transientRetries = 0;
-      for (let i = 0; i < 45 && on; i++) {
+      for (let i = 0; i < 1 && on; i++) {
         const res = await askServer(slug, name, category, context);
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
