@@ -83,7 +83,7 @@ async function authenticate(request, env) {
   if (!token || token.length < 24 || !env.DATABASE_URL) return false;
   const hash = await sha256(token);
   const db = neon(env.DATABASE_URL);
-  const rows = await db.query("SELECT value FROM public.app_settings WHERE key = $1 LIMIT 1", ["mcp_publishing_token_hash"]) as { value: string }[];
+  const rows = await db.query("SELECT value FROM public.app_settings WHERE key = $1 LIMIT 1", ["mcp_publishing_token_hash"]);
   return Boolean(rows[0]?.value && rows[0].value === hash);
 }
 
