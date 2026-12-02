@@ -30,6 +30,7 @@ export const DEEP_KINDS = {
 export function kindOf(category = "", name = "") {
   const c = `${category} ${name}`.toLowerCase();
   if (/anatom|embryolog|histolog/.test(c)) return "anatomy";
+  if (/autoimmune|lupus|erythematosus|vasculitis|nephritis|glomerulonephritis|arrhythmia|fibrillation|cardiomyopathy|arthritis|arthropathy|thrombosis|embolism|aneurysm|infarct|failure|ulcer|fracture|cancer|infection/.test(c)) return "disease";
   if (/pharmac|drug class|pharmacokinetic|pharmacodynamic/.test(c)) return "pharmacology";
   if (/patholog|histopath|morpholog/.test(c)) return "pathology";
   if (/microbio|parasit|bacteri|virus|virolog|mycolog|entomolog/.test(c)) return "microbe";
