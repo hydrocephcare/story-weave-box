@@ -276,9 +276,6 @@ export async function pageForPeek(slug: string, name: string, category: string):
   return r.status === "published" ? r.page : null;
 }
 
-const TRIED = "ompath_topic_tried";
-const recentlyTried = (slug: string) => { try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; return Date.now() - (m[slug] ?? 0) < 4 * 60_000; } catch { return false; } };
-const markTried = (slug: string) => { try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; m[slug] = Date.now(); sessionStorage.setItem(TRIED, JSON.stringify(m)); } catch { /* storage blocked */ } };
 
 /** Everything a topic page needs. `fresh` turns true when the full write-up arrives while the reader is already looking at the page. */
 export function useTopicPage(slug: string) {
@@ -324,8 +321,6 @@ export function useTopicPage(slug: string) {
       if (hasLibraryMaterial) { setPhase("ready"); return; }
 
       // No suitable published page exists: show the quick answer and existing resources while generating.
-      if (attempt === 0 && recentlyTried(slug)) { setPhase(t ? "ready" : "failed"); return; }
-      markTried(slug);
       const name = t?.n ?? deslug(slug);
       const category = t?.c ?? "";
       const context = t ? [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...t.snip.map((s) => s.t)].filter(Boolean).join("\n") : "";
@@ -380,7 +375,7 @@ export function useTopicPage(slug: string) {
     return () => { on = false; };
   }, [slug, attempt]);
 
-  const retry = useCallback(() => { clearRejected(slug); try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; delete m[slug]; sessionStorage.setItem(TRIED, JSON.stringify(m)); } catch { /* ignore */ } setAttempt((a) => a + 1); }, [slug]);
+  const retry = useCallback(() => { clearRejected(slug); setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
   return { topic, page, phase, fresh, redirectTo, retry, writing, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
 }
