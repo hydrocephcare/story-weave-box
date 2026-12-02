@@ -72,6 +72,35 @@ describe("public guest topic generation", () => {
     expect(options.env.OMPATH_SUPABASE_AI_TOKEN).toBeUndefined();
   });
 
+  it("recognises a complete legacy clinical layout while new pages require full practice banks", async () => {
+    const legacyPage = {
+      ...page,
+      sections: [
+        "Definition and diagnosis", "Severity and staging", "Causes, most likely first",
+        "How it presents", "Investigations", "Red flags and complications", "Management",
+        "Follow-up and prevention", "Often confused with", "Where results can mislead",
+      ].map((h) => ({ h, p: "A substantive clinical explanation of this section and its relevance to diagnosis and management." })),
+      exam: ["Question one", "Question two", "Question three"],
+      mcqs: [], saqs: [], essays: [],
+    };
+    mocks.sql.mockImplementation((strings: TemplateStringsArray) => {
+      const query = strings.join(" ");
+      if (query.includes("SELECT status, content")) return Promise.resolve([{
+        status: "published", content: legacyPage, updated_at: new Date().toISOString(), name: "Nephrotic syndrome",
+      }]);
+      return Promise.resolve([]);
+    });
+    const res = responseRecorder();
+    await handler({
+      method: "POST",
+      headers: { "cf-connecting-ip": "198.51.100.13" },
+      body: { name: "Nephrotic syndrome" },
+    } as any, res as any);
+    expect(res.statusCode).toBe(200);
+    expect(res.body).toMatchObject({ status: "published", existing: true });
+    expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
+  });
+
   it("keeps deep-note generation protected for guests", async () => {
     const res = responseRecorder();
     await handler({
