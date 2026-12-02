@@ -644,7 +644,7 @@ export default function TopicPage() {
         <SideAds title={name} />
         <TopicRail toc={toc} />
 
-        <div className="min-w-0">
+        <div className="topic-article min-w-0">
           {isAdmin && page && (
             <div className="mb-4 flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-primary/50 bg-primary/5 px-3 py-2 text-xs font-semibold">
               <span className="text-primary">Admin</span>
@@ -720,9 +720,9 @@ export default function TopicPage() {
                   {w.p.map((p, j) => <Paras key={j} text={p} self={slug} />)}
                 </Section>
                 {media?.more[i] && (
-                  <figure className="my-7 overflow-hidden rounded-2xl border border-border bg-card">
+                  <figure className="topic-figure my-8 overflow-hidden rounded-2xl border border-border bg-card">
                     <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="topic-figure-image mx-auto max-h-[30rem] w-full bg-white object-contain p-2" />
-                    <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-border px-3 py-2 text-xs text-muted-foreground">
+                    <figcaption className="topic-figure-caption flex flex-wrap items-center justify-between gap-2 border-t border-border px-4 py-3 text-xs text-muted-foreground">
                       <span>{media.more[i].title}</span>
                       <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
                     </figcaption>
