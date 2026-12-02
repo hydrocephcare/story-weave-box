@@ -84,7 +84,8 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
   if (force || (indexPromise && Date.now() - indexLoadedAt > 60_000)) indexPromise = null;
   indexPromise ??= (async () => {
     const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
-    const built = Array.isArray(loaded) ? loaded : [];
+    if (!Array.isArray(loaded)) return [];
+    const built = loaded;
     try {
       const { data, error } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
       if (error) return built;
