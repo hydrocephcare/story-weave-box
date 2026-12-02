@@ -105,7 +105,7 @@ jobs:
         id: static_deep
         continue-on-error: true
         timeout-minutes: 45
-        run: node scripts/topics/deep-fill.mjs ${{ inputs.deep || (github.event_name == 'push' && '4') || '40' }}
+        run: node scripts/topics/deep-fill.mjs ${{ inputs.deep || (github.event_name == 'push' && '4') || '5' }}
       - name: Merge generated deep exam notes into the static topic pages
         id: merge_deep
         continue-on-error: true
