@@ -26,6 +26,14 @@ function acronym(label: string): string {
   return label.split(" ").filter((word) => word.length > 0).map((word) => word[0]).join("");
 }
 
+function stripRedundantAcronym(label: string): string {
+  const words = label.split(" ").filter(Boolean);
+  if (words.length < 3) return label;
+  const suffix = words[words.length - 1];
+  const base = words.slice(0, -1).join(" ");
+  return suffix.length >= 2 && suffix === acronym(base) ? base : label;
+}
+
 function tokenScore(query: string, candidate: string): number {
   if (query === candidate) return 1;
   if (query.length < 5 || candidate.length < 5) return 0;
@@ -43,7 +51,7 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
   if (q.length < 2) return [];
   const queryTokens = q.split(" ").filter(Boolean);
   const ranked = index.map((topic) => {
-    const labels = [topic.n, ...(topic.a ?? [])].map(normalize).filter(Boolean);
+    const labels = [topic.n, ...(topic.a ?? [])].map(normalize).map(stripRedundantAcronym).filter(Boolean);
     let score = 0;
     for (const label of labels) {
       const initials = acronym(label);
@@ -66,7 +74,7 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
   }).filter((item) => item.score >= 0.78);
 
   return ranked
-    .sort((a, b) => b.score - a.score || Number(b.topic.ai) - Number(a.topic.ai) || Number(b.topic.d) - Number(a.topic.d))
+    .sort((a, b) => b.score - a.score || Number(b.topic.d) - Number(a.topic.d) || a.topic.s.length - b.topic.s.length || Number(b.topic.ai) - Number(a.topic.ai))
     .slice(0, limit)
     .map((item) => item.topic);
 }
