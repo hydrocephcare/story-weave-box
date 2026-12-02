@@ -359,6 +359,13 @@ function Writing({ name }: { name: string }) {
   const pics = [media?.hero, ...(media?.more ?? [])].filter(Boolean).slice(0, 3) as { u: string; title: string; credit: string; licence: string }[];
   return (
     <div role="status" aria-live="polite" aria-label={`Loading ${name}`} className="space-y-8">
+      {media?.extract && (
+        <section className="rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Quick answer about ${name}`}>
+          <h2 className="font-serif text-lg font-bold">Quick answer</h2>
+          <p className="mt-2 text-[15px] leading-relaxed text-foreground/85">{media.extract}</p>
+          <p className="mt-2 text-xs text-muted-foreground">A brief introduction while the complete OmpathStudy topic page is prepared.</p>
+        </section>
+      )}
       {pics.length > 0 && (
         <div className="flex gap-3 overflow-x-auto pb-1">
           {pics.map((p) => <figure key={p.u} className="w-56 shrink-0"><img src={p.u} alt={p.title} loading="lazy" className="h-36 w-full rounded-xl object-cover" /><figcaption className="mt-1 line-clamp-2 text-[11px] leading-snug text-muted-foreground">{p.title} · {p.credit}, {p.licence}</figcaption></figure>)}
