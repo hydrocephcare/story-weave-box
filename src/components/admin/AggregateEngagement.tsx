@@ -20,7 +20,11 @@ export default function AggregateEngagement() {
     else setData(result as Engagement);
     setLoading(false);
   }, []);
-  useEffect(() => { void load(); }, [load]);
+  useEffect(() => {
+    void load();
+    const timer = window.setInterval(() => void load(), 60_000);
+    return () => window.clearInterval(timer);
+  }, [load]);
   return <section className="mt-8 rounded-xl border border-border p-4 sm:p-5" aria-label="Aggregate study engagement">
     <div className="flex flex-wrap items-center justify-between gap-2">
       <div><h2 className="font-serif text-xl font-bold">Study engagement · aggregate only</h2><p className="mt-1 text-xs text-muted-foreground">Last 30 days · raw recorded events, not unique people. Source: Neon aggregate counters.</p></div>
