@@ -290,11 +290,13 @@ export function useTopicPage(slug: string) {
     let on = true;
     setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null);
     void (async () => {
-      try { const to = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug]; if (to && to !== slug) { setRedirectTo(to); return; } } catch { /* ignore */ }
-      // Resolve aliases and near-exact published titles before attempting any AI generation.
+      let localAlias: string | null = null;
+      try { localAlias = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug] ?? null; } catch { /* ignore */ }
+      // Canonical published index always outranks a stale per-device alias left by an older duplicate generation.
       const target = await resolveTopicSlug(slug);
       if (!on) return;
       if (target && target !== slug) { setRedirectTo(target); return; }
+      if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
       const t = await loadTopic(slug);
       if (!on) return;
       setTopic(t);
