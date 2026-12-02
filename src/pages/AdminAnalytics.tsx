@@ -112,7 +112,7 @@ export default function AdminAnalytics() {
       {error === "setup" ? (
         <div className="mt-8 max-w-2xl text-[16px] leading-relaxed text-foreground/85">
           <p className="font-serif text-2xl font-bold">One step to switch this on</p>
-          <p className="mt-3">Counting needs a few tables in the database. Open the Supabase SQL editor, paste the contents of <strong>supabase/migrations/20261013170000_site_analytics_and_voice.sql</strong> from the project, and run it once. Visits are counted from that moment, and this page fills in.</p>
+          <p className="mt-3">Counting needs a few tables in the database. The required analytics functions are missing from the Neon production branch. Check the Neon production database deployment before relying on these figures.</p>
         </div>
       ) : error ? <p className="mt-6 text-destructive">{error}</p> : null}
 
@@ -145,7 +145,7 @@ export default function AdminAnalytics() {
               <div key={label as string}>
                 <p className="font-serif text-3xl font-bold sm:text-4xl">{n(value as number)}</p>
                 <p className="text-sm text-muted-foreground">{label}</p>
-                {label === "Returning identities" && <p className="mt-1 text-xs text-muted-foreground">{(stats.returningRate ?? (stats.totals.visitors ? stats.returning / stats.totals.visitors * 100 : 0)).toFixed(1)}% of visitors</p>}
+                {label === "Returning from before period" && <p className="mt-1 text-xs text-muted-foreground">{(stats.returningRate ?? (stats.totals.visitors ? stats.returning / stats.totals.visitors * 100 : 0)).toFixed(1)}% of visitors</p>}
               </div>
             ))}
           </section>
@@ -159,7 +159,7 @@ export default function AdminAnalytics() {
             <p className="mt-1 text-sm text-muted-foreground">Sessions are estimated using a 30-minute period of inactivity between recorded page visits.</p>
             <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
               <div><p className="font-serif text-2xl font-bold">{n(stats.sessions ?? 0)}</p><p className="text-sm text-muted-foreground">Sessions</p></div>
-              <div><p className="font-serif text-2xl font-bold">{n(stats.repeatSessionVisitors ?? 0)}</p><p className="text-sm text-muted-foreground">Visitors with multiple sessions</p></div>
+              <div><p className="font-serif text-2xl font-bold">{n(stats.repeatSessionVisitors ?? 0)}</p><p className="text-sm text-muted-foreground">Browser identities with multiple sessions</p></div>
               <div><p className="font-serif text-2xl font-bold">{(stats.repeatSessionRate ?? 0).toFixed(1)}%</p><p className="text-sm text-muted-foreground">Multiple-session rate</p></div>
               <div><p className="font-serif text-2xl font-bold">{(stats.avgPagesPerVisitor ?? (stats.totals.visitors ? stats.totals.views / stats.totals.visitors : 0)).toFixed(2)}</p><p className="text-sm text-muted-foreground">Pages per visitor</p></div>
             </div>
