@@ -19,6 +19,9 @@ export interface AiPage {
   aka?: string[];
   sections: { h: string; p?: string; b?: string[]; t?: { a: string; b: string }[] }[];
   exam?: string[];
+  mcqs?: { q: string; o: string[]; a: number; e: string }[];
+  saqs?: { q: string; marks: number | null; answer: string }[];
+  essays?: { q: string; marks: number | null; answer: string }[];
   whenToSeekHelp?: string[];
   faq?: { q: string; a: string }[];
   related?: string[];
@@ -63,6 +66,7 @@ export function rememberTopic(s: string, n: string) {
 }
 
 let indexPromise: Promise<TopicIndexItem[]> | null = null;
+let indexLoadedAt = 0;
 let aliasPromise: Promise<Record<string, string>> | null = null;
 
 async function getJson<T>(url: string): Promise<T> {
@@ -96,7 +100,8 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
 
 /** A page that has just been written is added to the list at once, for this reader, without waiting for the database round trip. */
 export function addToTopicIndex(item: { s: string; n: string; c?: string }) {
-  void loadTopicIndex().then((list) => {
+  indexLoadedAt = 0;
+  void loadTopicIndex(true).then((list) => {
     if (!list.some((t) => t.s === item.s)) list.push({ s: item.s, n: item.n, c: item.c && DOMAIN_STYLE[item.c] ? item.c : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 });
   });
 }
@@ -263,9 +268,9 @@ export function useTopicPage(slug: string) {
       const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
       const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
       const storedHasPreferredStructure = Boolean(stored?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
-      // If a comprehensive library topic already exists, do not replace it with a thin generic AI rewrite.
-      // A stored AI page is used only when it follows the preferred clinical structure or the library has no material.
-      const have = stored && (!hasLibraryMaterial || storedHasPreferredStructure) ? stored : t?.ai ?? null;
+      const builtPageHasPreferredStructure = Boolean(t?.ai?.sections?.some((section) => preferredDiseaseHeadings.has(section.h)));
+      // Preserve the original comprehensive clinical page when a generic rewrite is already stored.
+      const have = storedHasPreferredStructure ? stored : builtPageHasPreferredStructure ? t?.ai ?? null : hasLibraryMaterial ? null : stored ?? t?.ai ?? null;
       if (have) { setPage(have); setPhase("ready"); return; }
       if (hasLibraryMaterial) { setPhase("ready"); return; }
 
