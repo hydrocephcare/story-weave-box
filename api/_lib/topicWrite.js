@@ -103,8 +103,11 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
 }
 function safeTopicPage(page) {
   if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-    || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 3
+    || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 9
     || !Array.isArray(page.exam) || page.exam.length < 8 || String(page.summary || "").length < 100
+    || !Array.isArray(page.mcqs) || page.mcqs.length < 8
+    || !Array.isArray(page.saqs) || page.saqs.length < 3
+    || !Array.isArray(page.essays) || page.essays.length < 1
     || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
   const serial = JSON.stringify(textPage);
