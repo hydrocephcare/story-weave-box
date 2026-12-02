@@ -17,7 +17,7 @@ export const KINDS = {
   general: ["Overview", "Key concepts", "Mechanisms and processes", "Clinical relevance", "Applications", "Common mistakes", "Exam pearls"],
 };
 export const DEEP_KINDS = {
-  disease: DEEP_DISEASE,
+  disease: KINDS.disease,
   anatomy: ["Definition and anatomical overview", "Embryological development", "Gross anatomy and relations", "Blood supply", "Nerve supply and lymphatic drainage", "Histology and microanatomy", "Functions and biomechanics", "Applied anatomy and clinical correlations", "Common injuries and pathology", "Imaging and examination", "Variations and congenital anomalies", "Exam approach"],
   physiology: ["Overview and homeostasis", "Normal physiology step by step", "Cellular and molecular mechanisms", "Regulation and feedback", "Integration across organ systems", "Factors affecting normal function", "Pathophysiology: what goes wrong", "Clinical manifestations", "Investigations and interpretation", "Clinical applications", "Common misconceptions", "Exam approach"],
   pharmacology: ["Drug class and classification", "Prototypes and structure-activity relationships", "Mechanism of action", "Pharmacokinetics", "Pharmacodynamics", "Indications and clinical selection", "Contraindications and precautions", "Adverse effects and toxicity", "Interactions", "Monitoring and special populations", "Resistance and stewardship", "Exam approach"],
@@ -36,7 +36,7 @@ export function kindOf(category = "", name = "") {
   if (/biochem|molecular|genetic|metabolic pathway/.test(c)) return "biochemistry";
   if (/public health|epidemiolog|community health|health promotion/.test(c)) return "publicHealth";
   if (/physiolog|homeostasis|physiological/.test(c)) return "physiology";
-  if (/medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical|arthritis|arthropathy|itis\b|osis\b|(?:a?emia)\b|opathy\b|algia\b|oma\b|cancer|infection|infarct|failure|ulcer|fracture|thrombosis|embolism|aneurysm|neoplasm|carcinoma|tumou?r/.test(c)) return "disease";
+  if (/medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical|autoimmune|lupus|erythematosus|vasculitis|nephritis|glomerulonephritis|arrhythmia|fibrillation|cardiomyopathy|arthritis|arthropathy|itis\b|osis\b|(?:a?emia)\b|opathy\b|algia\b|oma\b|cancer|infection|infarct|failure|ulcer|fracture|thrombosis|embolism|aneurysm|neoplasm|carcinoma|tumou?r/.test(c)) return "disease";
   return "general";
 }
 
