@@ -23,6 +23,9 @@ const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry
       { q: "What is the first management principle?", a: "Use evidence-based psychosocial support and address coexisting needs." },
     ],
     exam: Array.from({ length: 10 }, (_, i) => "Examiner question " + (i + 1) + " — explain the reasoning, investigation and management implications."),
+    mcqs: Array.from({ length: 8 }, (_, i) => ({ q: "Clinical single-best-answer question " + (i + 1) + " about " + title, o: ["Option A", "Option B", "Option C", "Option D", "Option E"], a: i % 5, e: "This is the correct answer because it follows the established clinical mechanism and evidence." })),
+    saqs: Array.from({ length: 3 }, (_, i) => ({ q: "Short-answer question " + (i + 1) + " about " + title, marks: 5, answer: "A structured model answer explaining the definition, relevant mechanism, clinical features and appropriate management in sufficient detail." })),
+    essays: [{ q: "Discuss " + title + " comprehensively.", marks: 20, answer: "A comprehensive model essay covering definition, epidemiology, causes, mechanisms, clinical presentation, investigations, management, complications and follow-up." }],
     related: ["Conduct disorder", "ADHD"],
   };
 };

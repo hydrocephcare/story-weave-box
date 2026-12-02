@@ -2,7 +2,9 @@
 // The files are built from the notes, MCQs and essays by scripts/topics/build-topics.mjs and served from /topics/.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import { writeTopicPage, looksLikeBot } from "@/lib/topicWriter";
+import { buildBlogPath } from "@/lib/store";
+import { writeTopicPage, topicWriteStatus, looksLikeBot } from "@/lib/topicWriter";
+import { matchTopicIndex } from "@/lib/topicSearchMatch";
 
 export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
@@ -18,6 +20,9 @@ export interface AiPage {
   aka?: string[];
   sections: { h: string; p?: string; b?: string[]; t?: { a: string; b: string }[] }[];
   exam?: string[];
+  mcqs?: { q: string; o: string[]; a: number; e: string }[];
+  saqs?: { q: string; marks: number | null; answer: string }[];
+  essays?: { q: string; marks: number | null; answer: string }[];
   whenToSeekHelp?: string[];
   faq?: { q: string; a: string }[];
   related?: string[];
@@ -62,6 +67,7 @@ export function rememberTopic(s: string, n: string) {
 }
 
 let indexPromise: Promise<TopicIndexItem[]> | null = null;
+let indexLoadedAt = 0;
 let aliasPromise: Promise<Record<string, string>> | null = null;
 
 async function getJson<T>(url: string): Promise<T> {
@@ -74,24 +80,32 @@ async function getJson<T>(url: string): Promise<T> {
  * Every topic page: the ones built with the site, plus the ones written since (read live from the database), so a page that was just
  * published shows up in search, in the A-Z list and as a highlighted word in notes without waiting for the next deploy.
  */
-export function loadTopicIndex(): Promise<TopicIndexItem[]> {
+export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
+  // A permanently cached index made newly published pages invisible until the next visit/deploy.
+  if (force || (indexPromise && Date.now() - indexLoadedAt > 60_000)) indexPromise = null;
   indexPromise ??= (async () => {
-    const built = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+    const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+    if (!Array.isArray(loaded)) return [];
+    const built = loaded;
     try {
-      const { data } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
+      const { data, error } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
+      if (error) return built;
       const have = new Set(built.map((t) => t.s));
       const fresh = ((data ?? []) as { slug: string; name: string; category: string | null }[])
         .filter((r) => r.slug && r.name && !have.has(r.slug))
         .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
       return [...built, ...fresh];
     } catch { return built; }
-  })().then((list) => { if (!list.length) indexPromise = null; return list; });
+  })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
 }
 
 /** A page that has just been written is added to the list at once, for this reader, without waiting for the database round trip. */
 export function addToTopicIndex(item: { s: string; n: string; c?: string }) {
-  void loadTopicIndex().then((list) => { if (!list.some((t) => t.s === item.s)) list.push({ s: item.s, n: item.n, c: item.c && DOMAIN_STYLE[item.c] ? item.c : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }); });
+  indexLoadedAt = 0;
+  void loadTopicIndex(true).then((list) => {
+    if (!list.some((t) => t.s === item.s)) list.push({ s: item.s, n: item.n, c: item.c && DOMAIN_STYLE[item.c] ? item.c : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 });
+  });
 }
 export function loadTopicAliases(): Promise<Record<string, string>> {
   aliasPromise ??= getJson<Record<string, string>>("/topics/aliases.json").catch(() => { aliasPromise = null; return {}; });
@@ -100,14 +114,62 @@ export function loadTopicAliases(): Promise<Record<string, string>> {
 
 /** Resolves "odd", "ODD" or "oppositional-defiant-disorder" to the page that exists, or null. */
 export async function resolveTopicSlug(input: string): Promise<string | null> {
-  const key = decodeURIComponent(input).trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  let decoded = input;
+  try { decoded = decodeURIComponent(input); } catch { /* use the original search text */ }
+  const key = decoded.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   if (!key) return null;
   const aliases = await loadTopicAliases();
-  return aliases[key] ?? aliases[key.replace(/-/g, "")] ?? null;
+  const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
+  // Prefer the canonical published title over a redundant generated slug such as
+  // "systemic-lupus-erythematosus-sle" even if that duplicate appears in aliases.json.
+  const index = await loadTopicIndex();
+  if (Array.isArray(index) && index.length) {
+    const match = matchTopicIndex(decoded, index, 1)[0];
+    if (match?.s) return match.s;
+  }
+  return direct ?? null;
 }
 
 export async function loadTopic(slug: string): Promise<Topic | null> {
   try { return await getJson<Topic>(`/topics/${encodeURIComponent(slug)}.json`); } catch { return null; }
+}
+
+/** Find an already-published article when no dedicated topic page exists, so Topics AI never duplicates a normal site article. */
+export async function findPublishedTopicArticle(input: string): Promise<{ id: string; title: string; slug: string | null; path: string } | null> {
+  const words = input.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((word) => word.length >= 3).slice(0, 4);
+  if (words.length > 2) {
+    const initials = words.slice(0, -1).map((word) => word[0]).join("");
+    if (words[words.length - 1] === initials) words.pop();
+  }
+  if (!words.length) return null;
+  try {
+    const filter = words.map((word) => `title.ilike.%${word}%`).join(",");
+    const { data, error } = await (supabase as any).from("articles")
+      .select("id,title,slug")
+      .eq("published", true)
+      .is("deleted_at", null)
+      .eq("password_protected", false)
+      .or("scheduled_at.is.null,scheduled_at.lte." + new Date().toISOString())
+      .or(filter)
+      .limit(40);
+    if (error || !Array.isArray(data)) return null;
+    const normalized = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const query = normalized(input);
+    const ranked = data
+      .filter((row: any) => row?.id && row?.title && !/mcq|question bank|past paper|exam paper|quiz bank/i.test(row.title))
+      .map((row: any) => {
+        const title = normalized(row.title);
+        const overlap = words.filter((word) => title.split(" ").includes(word)).length / words.length;
+        const score = title === query ? 1 : title.startsWith(query) ? 0.98 : overlap;
+        return { row, score };
+      })
+      .filter((item: any) => item.score >= 0.85)
+      .sort((a: any, b: any) => b.score - a.score || a.row.title.length - b.row.title.length);
+    const match = ranked[0]?.row;
+    return match ? { id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : null, path: buildBlogPath({ id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : undefined }) } : null;
+  } catch {
+    return null;
+  }
 }
 
 export function useTopicIndex(): TopicIndexItem[] | null {
@@ -198,6 +260,7 @@ export async function ensureTopicPage(rawName: string): Promise<void> {
     if (name.length < 4 || name.length > 60 || name.split(" ").length > 6 || !/^[A-Za-z][A-Za-z0-9 '’()\-,./&]+$/.test(name)) return;
     const slug = slugFromName(name);
     if (slug.length < 4 || (await resolveTopicSlug(slug))) return;
+    if (await findPublishedTopicArticle(name)) return;
     const index = await loadTopicIndex();
     if (index.some((t) => t.s === slug)) return;
     if (await loadStoredPage(slug)) return;
@@ -213,9 +276,6 @@ export async function pageForPeek(slug: string, name: string, category: string):
   return r.status === "published" ? r.page : null;
 }
 
-const TRIED = "ompath_topic_tried";
-const recentlyTried = (slug: string) => { try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; return Date.now() - (m[slug] ?? 0) < 4 * 60_000; } catch { return false; } };
-const markTried = (slug: string) => { try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; m[slug] = Date.now(); sessionStorage.setItem(TRIED, JSON.stringify(m)); } catch { /* storage blocked */ } };
 
 /** Everything a topic page needs. `fresh` turns true when the full write-up arrives while the reader is already looking at the page. */
 export function useTopicPage(slug: string) {
@@ -233,56 +293,81 @@ export function useTopicPage(slug: string) {
     let on = true;
     setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null);
     void (async () => {
-      try { const to = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug]; if (to && to !== slug) { setRedirectTo(to); return; } } catch { /* ignore */ }
-      let t = await loadTopic(slug);
+      let localAlias: string | null = null;
+      try { localAlias = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug] ?? null; } catch { /* ignore */ }
+      // Canonical published index always outranks a stale per-device alias left by an older duplicate generation.
+      const target = await resolveTopicSlug(slug);
       if (!on) return;
-      if (!t) {
-        const target = await resolveTopicSlug(slug);
-        if (!on) return;
-        if (target && target !== slug) { setRedirectTo(target); return; }
-      }
+      if (target && target !== slug) { setRedirectTo(target); return; }
+      if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
+      const t = await loadTopic(slug);
+      if (!on) return;
       setTopic(t);
       const stored = await loadStoredPage(slug);
       if (!on) return;
-      const have = stored ?? t?.ai ?? null;
+      const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
+      // If there is no dedicated topic material, route to an existing published article instead of generating a duplicate.
+      if (!stored && !hasLibraryMaterial) {
+        const article = await findPublishedTopicArticle(deslug(slug));
+        if (!on) return;
+        if (article) { setRedirectTo("/blog/" + (article.slug || slugFromName(article.title))); return; }
+      }
+      const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
+      const hasPreferredClinicalStructure = (candidate: AiPage | null | undefined) => {
+        const headings = new Set(candidate?.sections?.map((section) => section.h) ?? []);
+        return [...preferredDiseaseHeadings].filter((heading) => headings.has(heading)).length >= 7;
+      };
+      const storedHasPreferredStructure = hasPreferredClinicalStructure(stored);
+      const builtPageHasPreferredStructure = hasPreferredClinicalStructure(t?.ai);
+      // Preserve the original comprehensive clinical page when a generic rewrite is already stored.
+      const have = storedHasPreferredStructure ? stored : builtPageHasPreferredStructure ? t?.ai ?? null : hasLibraryMaterial ? null : stored ?? t?.ai ?? null;
       if (have) { setPage(have); setPhase("ready"); return; }
+      if (hasLibraryMaterial) { setPhase("ready"); return; }
 
-      // nothing written yet: show what the site has straight away, and write the revision page in the background
-      setPhase(t ? "ready" : "writing");
-      if (attempt === 0 && recentlyTried(slug)) { setPhase(t ? "ready" : "failed"); return; }
-      markTried(slug);
+      // No suitable published page exists: show the quick answer and existing resources while generating.
       const name = t?.n ?? deslug(slug);
       const category = t?.c ?? "";
       const context = t ? [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...t.snip.map((s) => s.t)].filter(Boolean).join("\n") : "";
+      // Switch to the useful waiting screen before the synchronous generation request starts.
+      // Otherwise a slow provider leaves the reader staring at the initial loading skeleton.
+      setPhase("writing");
       setAsking(true);
       try {
       let transientRetries = 0;
-      for (let i = 0; i < 45 && on; i++) {
+      for (let i = 0; i < 1 && on; i++) {
         const res = await askServer(slug, name, category, context);
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
         if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
-        if (res.status === "generating") { setPhase("writing"); await new Promise((r) => setTimeout(r, 4000)); continue; }
-        if (res.status === "busy") {
-          // A gateway timeout can be returned while the original generation is still
-          // completing and saving. Do not launch another paid generation request here.
-          // Poll the persisted page first; the original request may finish in the background.
+        if (res.status === "generating" || res.status === "busy") {
+          // Poll the Neon-backed publication status; never POST another generation request
+          // while the first writer may still be running.
           setPhase("writing");
-          let recovered: AiPage | null = null;
-          for (let poll = 0; poll < 36 && on; poll++) {
-            await new Promise((r) => setTimeout(r, 5000));
+          for (let poll = 0; poll < 30 && on; poll++) {
+            await new Promise((r) => setTimeout(r, 3000));
             if (!on) return;
-            recovered = await loadStoredPage(slug);
-            if (recovered) break;
+            const status = await topicWriteStatus(slug);
+            if (status.status === "published") {
+              setPage(status.page);
+              setPhase("ready");
+              setFresh(Boolean(t));
+              void loadTopicIndex(true);
+              return;
+            }
+            if (status.status === "rejected") {
+              setPhase(t ? "ready" : "rejected");
+              return;
+            }
+            if (status.status === "failed") break;
           }
           if (!on) return;
+          const recovered = await loadStoredPage(slug);
           if (recovered) {
             setPage(recovered);
             setPhase("ready");
             setFresh(Boolean(t));
-            return;
-          }
-          setPhase("busy");
+            void loadTopicIndex(true);
+          } else setPhase(t ? "ready" : "busy");
           return;
         }
         if (res.status === "limit") { setPhase("limit"); return; }
@@ -297,7 +382,7 @@ export function useTopicPage(slug: string) {
     return () => { on = false; };
   }, [slug, attempt]);
 
-  const retry = useCallback(() => { clearRejected(slug); try { const m = JSON.parse(sessionStorage.getItem(TRIED) ?? "{}") as Record<string, number>; delete m[slug]; sessionStorage.setItem(TRIED, JSON.stringify(m)); } catch { /* ignore */ } setAttempt((a) => a + 1); }, [slug]);
+  const retry = useCallback(() => { clearRejected(slug); setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
   return { topic, page, phase, fresh, redirectTo, retry, writing, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
 }

@@ -24,13 +24,13 @@ async function findTopicVisuals(name) {
   try {
     const api = "https://commons.wikimedia.org/w/api.php";
     const search = new URLSearchParams({ action: "query", format: "json", origin: "*", list: "search", srnamespace: "6", srsearch: name + " medical", srlimit: "24" });
-    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(4000), headers: { "User-Agent": "OmpathStudy/1.0 (https://ompathstudy.com)" } });
+    const foundResponse = await fetch(api + "?" + search, { signal: AbortSignal.timeout(2500), headers: { "User-Agent": "OmpathStudy/1.0 (https://ompathstudy.com)" } });
     if (!foundResponse.ok) return [];
     const found = await foundResponse.json();
     const titles = (found?.query?.search || []).map((item) => item.title).filter((title) => !/logo|icon|flag|map|poster|cover|book|journal|group|building|portrait|military/i.test(title)).slice(0, 24);
     if (!titles.length) return [];
     const infoQuery = new URLSearchParams({ action: "query", format: "json", origin: "*", titles: titles.join("|"), prop: "imageinfo", iiprop: "url|extmetadata|size|mime", iiurlwidth: "900", iiextmetadatafilter: "LicenseShortName|Artist|ImageDescription" });
-    const infoResponse = await fetch(api + "?" + infoQuery, { signal: AbortSignal.timeout(7000) });
+    const infoResponse = await fetch(api + "?" + infoQuery, { signal: AbortSignal.timeout(3500) });
     if (!infoResponse.ok) return [];
     const info = await infoResponse.json();
     const visuals = [];
@@ -102,13 +102,21 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
   }
 }
 function safeTopicPage(page) {
+  const questionBankComplete = Array.isArray(page?.mcqs) && page.mcqs.length >= 8
+    && Array.isArray(page?.saqs) && page.saqs.length >= 3
+    && Array.isArray(page?.essays) && page.essays.length >= 1;
+  const preferredLegacyHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
+  const preferredHeadingCount = Array.isArray(page?.sections) ? page.sections.filter((section) => preferredLegacyHeadings.has(section?.h)).length : 0;
+  const hasPreferredLegacyLayout = preferredHeadingCount >= 7;
+  const minimumExamQuestions = hasPreferredLegacyLayout ? 3 : 8;
   if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-    || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 3
-    || !Array.isArray(page.exam) || page.exam.length < 8 || String(page.summary || "").length < 100
+    || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 9
+    || !Array.isArray(page.exam) || page.exam.length < minimumExamQuestions || String(page.summary || "").length < 100
+    || (!questionBankComplete && !hasPreferredLegacyLayout)
     || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
   const serial = JSON.stringify(textPage);
-  return serial.length <= 60000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
+  return serial.length <= 95000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
     || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
 function safeDeep(deep) {
@@ -181,6 +189,22 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ status: "invalid" });
   const token = bearer(req);
   const body = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
+  if (body.mode === "status") {
+    const slug = String(body.slug || "").trim();
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ status: "invalid" });
+    try {
+      const rows = await getDb()`SELECT status, content, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+      const row = rows[0];
+      if (row?.status === "published" && safeTopicPage(row.content)) return res.status(200).json({ status: "published", page: row.content, saved: true, slug, name: row.name || slug });
+      if (row?.status === "generating") return res.status(202).json({ status: "generating", slug });
+      if (row?.status === "rejected") return res.status(404).json({ status: "rejected" });
+      if (row?.status === "failed") return res.status(503).json({ status: "failed" });
+      return res.status(404).json({ status: "missing" });
+    } catch (error) {
+      console.error("[topic-write] status lookup failed:", String(error?.message || error).slice(0, 160));
+      return res.status(503).json({ status: "busy" });
+    }
+  }
   const name = String(body.name ?? "").trim();
   if (name.length < 3 || name.length > 100) return res.status(400).json({ status: "invalid" });
 

@@ -15,9 +15,20 @@ describe("topic pages", () => {
   });
 
   it("finds the page for an abbreviation, whatever its case", async () => {
-    vi.stubGlobal("fetch", vi.fn(async () => ({ ok: true, json: async () => ({ odd: "oppositional-defiant-disorder", humerus: "humerus" }) })));
+    vi.stubGlobal("fetch", vi.fn(async (url: string) => ({
+      ok: true,
+      json: async () => String(url).includes("aliases")
+        ? { odd: "oppositional-defiant-disorder", humerus: "humerus", sle: "systemic-lupus-erythematosus-sle", "systemic-lupus-erythematosus-sle": "systemic-lupus-erythematosus-sle" }
+        : [
+            { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: [], ai: 1, d: 12 },
+            { s: "systemic-lupus-erythematosus-sle", n: "Systemic Lupus Erythematosus SLE", a: [], ai: 1, d: 0 },
+            { s: "humerus", n: "Humerus", a: [], ai: 1, d: 8 },
+          ],
+    })));
     await expect(resolveTopicSlug("ODD")).resolves.toBe("oppositional-defiant-disorder");
     await expect(resolveTopicSlug("humerus")).resolves.toBe("humerus");
+    await expect(resolveTopicSlug("SLE")).resolves.toBe("systemic-lupus-erythematosus");
+    await expect(resolveTopicSlug("systemic-lupus-erythematosus-sle")).resolves.toBe("systemic-lupus-erythematosus");
     await expect(resolveTopicSlug("not-a-topic")).resolves.toBeNull();
     vi.unstubAllGlobals();
   });

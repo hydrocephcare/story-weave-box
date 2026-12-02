@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, FolderOpen } from "lucide-react";
+import { ArrowRight, FolderOpen, ExternalLink } from "lucide-react";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import registry from "@/data/libraries.json";
 import { loadLibrary, type LibraryNode } from "@/lib/libraryData";
 import { loadSiteConfig } from "@/lib/siteConfig";
 import { libraryPath, prettyTitle } from "@/lib/libraryMeta";
 import FileThumb, { KIND_LABEL } from "@/components/FileThumb";
-import type { DriveFile } from "@/components/DriveFileViewer";
+import { canPreview, previewUrl, type DriveFile } from "@/components/DriveFileViewer";
 
 type Hit = { file: DriveFile; where: string; href: string; yearLabel: string };
 const LIMIT = 8;
@@ -28,6 +29,7 @@ function collect(nodes: LibraryNode[], needles: string[], trail: string[], out: 
 /** Matches from the Drive course-work library, shown above the article results when searching the notes. */
 export default function LibrarySearchHits({ query, year }: { query: string; year?: number | null }) {
   const [hits, setHits] = useState<Hit[]>([]);
+  const [selected, setSelected] = useState<Hit | null>(null);
   const q = query.trim();
 
   useEffect(() => {
@@ -58,14 +60,24 @@ export default function LibrarySearchHits({ query, year }: { query: string; year
       <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         {hits.map((h) => (
           <li key={h.file[0]}>
-            <Link to={h.href} className="flex items-center gap-2.5 rounded-xl border border-border bg-card p-2 transition-colors hover:border-primary/50">
+            <button type="button" onClick={() => setSelected(h)} className="flex w-full items-center gap-2.5 rounded-xl border border-border bg-card p-2 text-left transition-colors hover:border-primary/50">
               <FileThumb id={h.file[0]} kind={h.file[2]} />
-              <span className="min-w-0"><span className="block truncate text-sm font-semibold text-foreground">{prettyTitle(h.file[1])}</span><span className="block truncate text-[11px] text-muted-foreground">{KIND_LABEL[h.file[2]]} · {h.yearLabel} › {h.where}</span></span>
-            </Link>
+              <span className="min-w-0 flex-1"><span className="block truncate text-sm font-semibold text-foreground">{prettyTitle(h.file[1])}</span><span className="block truncate text-[11px] text-muted-foreground">{KIND_LABEL[h.file[2]]} · {h.yearLabel} › {h.where}</span></span>
+              <ExternalLink className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
+            </button>
           </li>
         ))}
       </ul>
-      {first && <Link to={`${libraryPath(first)}?q=${encodeURIComponent(q)}`} className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline">See every match <ArrowRight className="h-3 w-3" /></Link>}
+      {first && <Link to={libraryPath(first) + "?q=" + encodeURIComponent(q)} className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline">See every match <ArrowRight className="h-3 w-3" /></Link>}
+      <Dialog open={Boolean(selected)} onOpenChange={(open) => !open && setSelected(null)}>
+        <DialogContent className="flex h-[88dvh] max-h-[88dvh] flex-col overflow-hidden sm:max-w-5xl">
+          <div className="flex items-start justify-between gap-3 pr-7">
+            <div className="min-w-0"><DialogTitle className="truncate text-base">{selected ? prettyTitle(selected.file[1]) : "Study resource"}</DialogTitle><DialogDescription className="mt-1 text-xs">{selected ? selected.yearLabel + " · " + selected.where : ""}</DialogDescription></div>
+            {selected && <a href={selected.href} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-primary hover:underline">Open page <ExternalLink className="h-3 w-3" /></a>}
+          </div>
+          {selected && canPreview(selected.file[2]) ? <iframe title={prettyTitle(selected.file[1])} src={previewUrl(selected.file[0])} className="min-h-0 flex-1 rounded-lg border border-border bg-background" allow="autoplay" /> : <div className="flex flex-1 items-center justify-center text-sm text-muted-foreground">This file type cannot be previewed here. Use “Open page” to access it in the course library.</div>}
+        </DialogContent>
+      </Dialog>
     </section>
   );
 }

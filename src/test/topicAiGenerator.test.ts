@@ -11,6 +11,9 @@ const makePage = (title: string, subject: string, count = 16) => {
     whenToSeekHelp: ["Seek urgent clinical assessment when severe or rapidly worsening symptoms occur."],
     faq: [{ q: "What is the central point?", a: "Understand the mechanism, clinical features and evidence-based management." }, { q: "How is it assessed?", a: "Use history, examination and appropriately selected investigations." }, { q: "What should be remembered?", a: "Interpret each finding in its clinical context." }],
     exam: Array.from({ length: 10 }, (_, i) => "Examiner question " + (i + 1) + " — explain the reasoning, interpretation and management implications."),
+    mcqs: Array.from({ length: 8 }, (_, i) => ({ q: "Clinical single-best-answer question " + (i + 1) + " about " + title, o: ["Option A", "Option B", "Option C", "Option D", "Option E"], a: i % 5, e: "This is the correct answer because it follows the established clinical mechanism and evidence." })),
+    saqs: Array.from({ length: 3 }, (_, i) => ({ q: "Short-answer question " + (i + 1) + " about " + title, marks: 5, answer: "A structured model answer explaining the definition, relevant mechanism, clinical features and appropriate management in sufficient detail." })),
+    essays: [{ q: "Discuss " + title + " comprehensively.", marks: 20, answer: "A comprehensive model essay covering definition, epidemiology, causes, mechanisms, clinical presentation, investigations, management, complications and follow-up." }],
     related: ["Related clinical topic", "Relevant physiology"],
   };
 };

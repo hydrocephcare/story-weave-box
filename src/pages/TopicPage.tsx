@@ -359,6 +359,13 @@ function Writing({ name }: { name: string }) {
   const pics = [media?.hero, ...(media?.more ?? [])].filter(Boolean).slice(0, 3) as { u: string; title: string; credit: string; licence: string }[];
   return (
     <div role="status" aria-live="polite" aria-label={`Loading ${name}`} className="space-y-8">
+      {media?.extract && (
+        <section className="rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Quick answer about ${name}`}>
+          <h2 className="font-serif text-lg font-bold">Quick answer</h2>
+          <p className="mt-2 text-[15px] leading-relaxed text-foreground/85">{media.extract}</p>
+          <p className="mt-2 text-xs text-muted-foreground">A brief introduction while the complete OmpathStudy topic page is prepared.</p>
+        </section>
+      )}
       {pics.length > 0 && (
         <div className="flex gap-3 overflow-x-auto pb-1">
           {pics.map((p) => <figure key={p.u} className="w-56 shrink-0"><img src={p.u} alt={p.title} loading="lazy" className="h-36 w-full rounded-xl object-cover" /><figcaption className="mt-1 line-clamp-2 text-[11px] leading-snug text-muted-foreground">{p.title} · {p.credit}, {p.licence}</figcaption></figure>)}
@@ -497,7 +504,7 @@ export default function TopicPage() {
     ];
   }, [topic, page, slug, name, summary]);
 
-  if (redirectTo) return <Navigate to={topicPath(redirectTo)} replace />;
+  if (redirectTo) return <Navigate to={redirectTo.startsWith("/") ? redirectTo : topicPath(redirectTo)} replace />;
 
   if (phase === "loading") return <main className="mx-auto max-w-4xl px-5 py-16"><div className="h-10 w-2/3 animate-pulse rounded bg-muted" /><div className="mt-4 h-5 w-1/2 animate-pulse rounded bg-muted" /><div className="mt-8 h-40 animate-pulse rounded-2xl bg-muted" /></main>;
 
@@ -564,14 +571,14 @@ export default function TopicPage() {
     ...(page?.whenToSeekHelp?.length ? [{ id: "seek-help", t: "When to seek help" }] : []),
     ...(media?.more.length ? [{ id: "web-images", t: "Pictures" }] : []),
     ...(topic?.sec?.length ? [{ id: "notes-say", t: "In our notes" }] : []),
-    ...(topic && (topic.qs.length || topic.es.length) ? [{ id: "practice", t: "Test yourself" }] : []),
+    ...((topic && (topic.qs.length || topic.es.length)) || (page?.mcqs?.length || page?.saqs?.length || page?.essays?.length) ? [{ id: "practice", t: "Test yourself" }] : []),
     ...(page?.faq?.length ? [{ id: "faq", t: "Common questions" }] : []),
     ...(hasStudy ? [{ id: "material", t: "Study material" }] : []),
     ...(related.length ? [{ id: "related", t: "Related topics" }] : []),
   ];
   const title = topicTitle(name, topic?.c);
   // a page that has no written overview yet, or a phrase that is not a subject, is kept out of search results until it has real content
-  const indexable = !!page && !isJunkTopic(name);
+  const indexable = (!!page || hasStudy) && !isJunkTopic(name);
   const desc = (summary || `Everything on ${name} from Ompath Study: notes, images, practice questions and related topics.`).slice(0, 155);
   const aka = [...new Set([...(topic?.a ?? []), ...(page?.aka ?? [])])].slice(0, 6);
   const firstNote = topic?.src[0];
@@ -783,10 +790,24 @@ export default function TopicPage() {
               </Section>
             )}
 
-            {topic && (topic.qs.length > 0 || topic.es.length > 0) && (
+            {((topic && (topic.qs.length > 0 || topic.es.length > 0)) || (page?.mcqs?.length || page?.saqs?.length || page?.essays?.length)) && (
               <Section id="practice" title={`Test yourself on ${name}`}>
-                <p className="text-base text-muted-foreground">Questions from past papers and MCQ sets on this site. Pick an answer to see why.</p>
-                <div className="space-y-10">{qs.map((q, i) => <Mcq key={q.q} q={q} n={i + 1} />)}{topic.es.map((e) => <Written key={e.q} {...e} />)}</div>
+                <p className="text-base text-muted-foreground">Questions from OmpathStudy past papers, MCQ sets and the topic revision bank. Choose an answer or reveal a model answer.</p>
+                <div className="space-y-10">
+                  {qs.map((q, i) => <Mcq key={q.q} q={q} n={i + 1} />)}
+                  {(topic?.es ?? []).map((e) => <Written key={e.q} {...e} />)}
+                  {(page?.mcqs ?? []).map((q, i) => <Mcq key={`generated-${i}-${q.q}`} n={qs.length + i + 1} q={{ q: q.q, o: q.o, a: q.a, e: q.e, u: "", s: "OmpathStudy topic revision" }} />)}
+                  {[...(page?.saqs ?? []), ...(page?.essays ?? [])].map((q, i) => (
+                    <article key={`written-${i}-${q.q}`} className="py-1">
+                      <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{i < (page?.saqs?.length ?? 0) ? "Short-answer question" : "Essay question"}{q.marks ? ` · ${q.marks} marks` : ""}</p>
+                      <h3 className="mt-1.5 text-[17px] font-semibold leading-snug">{q.q}</h3>
+                      <details className="mt-3">
+                        <summary className="inline-flex cursor-pointer list-none rounded-full border border-border px-4 py-1.5 text-sm font-bold hover:border-primary/60">Show model answer</summary>
+                        <div className="mt-3 rounded-xl bg-muted/50 p-4 text-[15px] leading-relaxed"><Answer text={prettyAnswer(q.answer)} /></div>
+                      </details>
+                    </article>
+                  ))}
+                </div>
               </Section>
             )}
 
@@ -876,6 +897,7 @@ export default function TopicPage() {
 /** While a topic page cannot be built, the notes on this site that are about the same thing, so the reader is never left with an error alone. */
 function NotesAbout({ name }: { name: string }) {
   const [rows, setRows] = useState<{ id: string; title: string; slug: string | null; category: string }[] | null>(null);
+  const [selected, setSelected] = useState<{ id: string; title: string; slug: string | null; category: string } | null>(null);
   useEffect(() => {
     let on = true;
     const words = name.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3).slice(0, 3);
@@ -893,8 +915,15 @@ function NotesAbout({ name }: { name: string }) {
     <section className="mt-8" aria-label={`Notes about ${name}`}>
       <h2 className="font-serif text-lg font-bold">Notes on this site about “{name}”</h2>
       <ul className="mt-1 divide-y divide-border border-y border-border text-left">
-        {rows.map((r) => <li key={r.id}><Link to={buildBlogPath(r)} className="block py-2.5 text-[15px] font-semibold text-foreground hover:text-primary">{r.title}<span className="block text-xs font-normal text-muted-foreground">{r.category}</span></Link></li>)}
+        {rows.map((r) => <li key={r.id}><button type="button" onClick={() => setSelected(r)} className="block w-full py-2.5 text-left text-[15px] font-semibold text-foreground hover:text-primary">{r.title}<span className="block text-xs font-normal text-muted-foreground">{r.category}</span></button></li>)}
       </ul>
+      <Dialog open={Boolean(selected)} onOpenChange={(open) => !open && setSelected(null)}>
+        <DialogContent className="flex h-[88dvh] max-h-[88dvh] flex-col overflow-hidden sm:max-w-5xl">
+          <DialogTitle className="pr-7 text-base">{selected?.title ?? "Study note"}</DialogTitle>
+          <DialogDescription className="text-xs">{selected?.category ?? "Published OmpathStudy resource"}</DialogDescription>
+          {selected && <iframe title={selected.title} src={buildBlogPath(selected)} className="min-h-0 flex-1 rounded-lg border border-border bg-background" />}
+        </DialogContent>
+      </Dialog>
     </section>
   );
 }
