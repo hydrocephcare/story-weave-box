@@ -119,14 +119,14 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   if (!key) return null;
   const aliases = await loadTopicAliases();
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
-  if (direct) return direct;
-  // Resolve against the complete published topic index as well as the build-time aliases.
-  // This catches abbreviations, appended abbreviations ("Systemic Lupus Erythematosus SLE"),
-  // and pages published since the last static build.
+  // Prefer the canonical published title over a redundant generated slug such as
+  // "systemic-lupus-erythematosus-sle" even if that duplicate appears in aliases.json.
   const index = await loadTopicIndex();
-  if (!Array.isArray(index) || !index.length) return null;
-  const match = matchTopicIndex(decoded, index, 1)[0];
-  return match?.s ?? null;
+  if (Array.isArray(index) && index.length) {
+    const match = matchTopicIndex(decoded, index, 1)[0];
+    if (match?.s) return match.s;
+  }
+  return direct ?? null;
 }
 
 export async function loadTopic(slug: string): Promise<Topic | null> {
