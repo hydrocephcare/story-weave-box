@@ -2,6 +2,7 @@
 // The files are built from the notes, MCQs and essays by scripts/topics/build-topics.mjs and served from /topics/.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import { buildBlogPath } from "@/lib/store";
 import { writeTopicPage, topicWriteStatus, looksLikeBot } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 
@@ -134,7 +135,7 @@ export async function loadTopic(slug: string): Promise<Topic | null> {
 }
 
 /** Find an already-published article when no dedicated topic page exists, so Topics AI never duplicates a normal site article. */
-export async function findPublishedTopicArticle(input: string): Promise<{ id: string; title: string; slug: string | null } | null> {
+export async function findPublishedTopicArticle(input: string): Promise<{ id: string; title: string; slug: string | null; path: string } | null> {
   const words = input.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((word) => word.length >= 3).slice(0, 4);
   if (words.length > 2) {
     const initials = words.slice(0, -1).map((word) => word[0]).join("");
@@ -165,7 +166,7 @@ export async function findPublishedTopicArticle(input: string): Promise<{ id: st
       .filter((item: any) => item.score >= 0.85)
       .sort((a: any, b: any) => b.score - a.score || a.row.title.length - b.row.title.length);
     const match = ranked[0]?.row;
-    return match ? { id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : null } : null;
+    return match ? { id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : null, path: buildBlogPath({ id: String(match.id), title: String(match.title), slug: match.slug ? String(match.slug) : undefined }) } : null;
   } catch {
     return null;
   }
