@@ -17,7 +17,9 @@ describe("topic pages", () => {
   it("finds the page for an abbreviation, whatever its case", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => ({ ok: true, json: async () => ({ odd: "oppositional-defiant-disorder", humerus: "humerus", sle: "systemic-lupus-erythematosus", "systemic-lupus-erythematosus-sle": "systemic-lupus-erythematosus" }) })));
     await expect(resolveTopicSlug("ODD")).resolves.toBe("oppositional-defiant-disorder");
-    await expect(resolveTopicSlug("humerus")).resolves.toBe("humerus");\n    await expect(resolveTopicSlug("SLE")).resolves.toBe("systemic-lupus-erythematosus");\n    await expect(resolveTopicSlug("systemic-lupus-erythematosus-sle")).resolves.toBe("systemic-lupus-erythematosus");
+    await expect(resolveTopicSlug("humerus")).resolves.toBe("humerus");
+    await expect(resolveTopicSlug("SLE")).resolves.toBe("systemic-lupus-erythematosus");
+    await expect(resolveTopicSlug("systemic-lupus-erythematosus-sle")).resolves.toBe("systemic-lupus-erythematosus");
     await expect(resolveTopicSlug("not-a-topic")).resolves.toBeNull();
     vi.unstubAllGlobals();
   });
