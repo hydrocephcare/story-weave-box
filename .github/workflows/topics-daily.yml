@@ -91,14 +91,14 @@ jobs:
         continue-on-error: true
         timeout-minutes: 30
         env:
-          TOPIC_REVIEW_COUNT: ${{ inputs.review || (github.event_name == 'push' && '4') || '40' }}
+          TOPIC_REVIEW_COUNT: ${{ inputs.review || (github.event_name == 'push' && '4') || '5' }}
         run: node scripts/topics/review-database-pages.mjs
       - name: Generate comprehensive deep exam notes for live topic pages
         id: live_deep
         continue-on-error: true
         timeout-minutes: 60
         env:
-          TOPIC_DEEP_DB_COUNT: ${{ inputs.deep || (github.event_name == 'push' && '4') || '40' }}
+          TOPIC_DEEP_DB_COUNT: ${{ inputs.deep || (github.event_name == 'push' && '4') || '5' }}
           TOPIC_DEEP_DB_PARALLEL: "2"
         run: node scripts/topics/deep-fill-database.mjs
       - name: Fill the static topic corpus deep-note queue
@@ -118,27 +118,27 @@ jobs:
         id: note_check
         continue-on-error: true
         timeout-minutes: 30
-        run: node scripts/imed/validate-notes.mjs ${{ inputs.check || (github.event_name == 'push' && '4') || '40' }}
+        run: node scripts/imed/validate-notes.mjs ${{ inputs.check || (github.event_name == 'push' && '4') || '10' }}
       - name: Fill missing Year 5 and Year 6 unit guides (Groq draft, Gemini clinical review)
         id: year_units
         continue-on-error: true
         timeout-minutes: 35
         env:
-          YEAR_UNITS: ${{ inputs.year_units || '4' }}
+          YEAR_UNITS: ${{ inputs.year_units || '2' }}
         run: node scripts/topics/generate-year-unit-notes.mjs
       - name: Generate note-based MCQ banks through Supabase AI and save them to Neon
         id: note_mcqs
         continue-on-error: true
         timeout-minutes: 45
         env:
-          NOTE_MCQ_COUNT: ${{ inputs.mcqs || '4' }}
+          NOTE_MCQ_COUNT: ${{ inputs.mcqs || '2' }}
         run: node scripts/topics/generate-note-banks.mjs mcqs
       - name: Generate note-based flashcard decks through Supabase AI and save them to Neon
         id: note_flashcards
         continue-on-error: true
         timeout-minutes: 45
         env:
-          NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '4' }}
+          NOTE_FLASHCARD_COUNT: ${{ inputs.flashcards || '2' }}
         run: node scripts/topics/generate-note-banks.mjs flashcards
       - name: Verify that all six academic years have published content
         id: year_coverage
