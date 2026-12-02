@@ -46,7 +46,12 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
     const labels = [topic.n, ...(topic.a ?? [])].map(normalize).filter(Boolean);
     let score = 0;
     for (const label of labels) {
+      const initials = acronym(label);
+      const queryWithoutInitials = queryTokens.length > 1 && queryTokens[queryTokens.length - 1] === initials
+        ? queryTokens.slice(0, -1).join(" ") : "";
       if (label === q) score = Math.max(score, 1);
+      else if (queryWithoutInitials === label) score = Math.max(score, 0.995);
+      else if (initials === q && q.length >= 2) score = Math.max(score, 0.99);
       else if (label.startsWith(q) && q.length >= 3) score = Math.max(score, 0.96);
       else if (q.startsWith(label) && label.length >= 4) score = Math.max(score, 0.94);
       else {
