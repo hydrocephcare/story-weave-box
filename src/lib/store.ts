@@ -549,7 +549,7 @@ function toArticlePreview(row: any): Article {
 
 // ─── Cache ────────────────────────────────────────────────────────────────────
 const SUMMARY_CACHE_KEY = "article_summaries_cache_v4";
-const SUMMARY_CACHE_TTL = 5 * 60 * 1000; // 5 minutes — avoids repeated full-list reloads on a large site
+const SUMMARY_CACHE_TTL = 10 * 60 * 1000; // 10 minutes — avoid re-downloading thousands of article summaries during normal navigation
 
 let memorySummaryCache: { data: Article[]; ts: number } | null = null;
 
@@ -1140,39 +1140,57 @@ export async function getRelatedContent(category: string, excludeArticleId?: str
   };
 }
 
-export async function getAllCategories(): Promise<{ name: string; articles: number; flashcards: number; mcqs: number }[]> {
-  // Aggregate in the database — the browser used to download every published
-  // row's category just to count them, which dominated homepage load time.
-  const rpc = await (supabase as any).rpc("category_counts");
-  if (!rpc.error && Array.isArray(rpc.data)) {
-    return (rpc.data as any[]).map((r) => ({
-      name: r.name as string,
-      articles: Number(r.articles) || 0,
-      flashcards: Number(r.flashcards) || 0,
-      mcqs: Number(r.mcqs) || 0,
-    }));
+type CategoryCounts = { name: string; articles: number; flashcards: number; mcqs: number };
+let categoryCountsCache: { data: CategoryCounts[]; expiresAt: number } | null = null;
+let categoryCountsRequest: Promise<CategoryCounts[]> | null = null;
+
+export async function getAllCategories(): Promise<CategoryCounts[]> {
+  if (categoryCountsCache && categoryCountsCache.expiresAt > Date.now()) return categoryCountsCache.data;
+  if (categoryCountsRequest) return categoryCountsRequest;
+  const request = (async (): Promise<CategoryCounts[]> => {
+      // Aggregate in the database — the browser used to download every published
+      // row's category just to count them, which dominated homepage load time.
+      const rpc = await (supabase as any).rpc("category_counts");
+      if (!rpc.error && Array.isArray(rpc.data)) {
+        return (rpc.data as any[]).map((r) => ({
+          name: r.name as string,
+          articles: Number(r.articles) || 0,
+          flashcards: Number(r.flashcards) || 0,
+          mcqs: Number(r.mcqs) || 0,
+        }));
+      }
+      const [{ data: articles }, { data: flashcards }, { data: mcqs }] = await Promise.all([
+        supabase.from("articles").select("category, updated_at, created_at").eq("published", true),
+        supabase.from("flashcard_sets").select("category, updated_at, created_at").eq("published", true),
+        supabase.from("mcq_sets").select("category, updated_at, created_at").eq("published", true),
+      ]);
+    
+      const cats: Record<string, { articles: number; flashcards: number; mcqs: number; latest: number }> = {};
+      const bump = (c: string, key: "articles" | "flashcards" | "mcqs", ts: string | null | undefined) => {
+        if (!cats[c]) cats[c] = { articles: 0, flashcards: 0, mcqs: 0, latest: 0 };
+        cats[c][key]++;
+        const t = ts ? new Date(ts).getTime() : 0;
+        if (t > cats[c].latest) cats[c].latest = t;
+      };
+      (articles || []).forEach((a: any) => bump(a.category || "Uncategorized", "articles", a.updated_at || a.created_at));
+      (flashcards || []).forEach((f: any) => bump(f.category || "Uncategorized", "flashcards", f.updated_at || f.created_at));
+      (mcqs || []).forEach((m: any) => bump(m.category || "Uncategorized", "mcqs", m.updated_at || m.created_at));
+    
+      return Object.entries(cats)
+        .filter(([name]) => name !== "Uncategorized")
+        .map(([name, c]) => ({ name, articles: c.articles, flashcards: c.flashcards, mcqs: c.mcqs }))
+        .sort((a, b) => (cats[b.name].latest - cats[a.name].latest) || a.name.localeCompare(b.name));
+    }
+    
+  })();
+  categoryCountsRequest = request;
+  try {
+    const data = await request;
+    categoryCountsCache = { data, expiresAt: Date.now() + 10 * 60 * 1000 };
+    return data;
+  } finally {
+    if (categoryCountsRequest === request) categoryCountsRequest = null;
   }
-  const [{ data: articles }, { data: flashcards }, { data: mcqs }] = await Promise.all([
-    supabase.from("articles").select("category, updated_at, created_at").eq("published", true),
-    supabase.from("flashcard_sets").select("category, updated_at, created_at").eq("published", true),
-    supabase.from("mcq_sets").select("category, updated_at, created_at").eq("published", true),
-  ]);
-
-  const cats: Record<string, { articles: number; flashcards: number; mcqs: number; latest: number }> = {};
-  const bump = (c: string, key: "articles" | "flashcards" | "mcqs", ts: string | null | undefined) => {
-    if (!cats[c]) cats[c] = { articles: 0, flashcards: 0, mcqs: 0, latest: 0 };
-    cats[c][key]++;
-    const t = ts ? new Date(ts).getTime() : 0;
-    if (t > cats[c].latest) cats[c].latest = t;
-  };
-  (articles || []).forEach((a: any) => bump(a.category || "Uncategorized", "articles", a.updated_at || a.created_at));
-  (flashcards || []).forEach((f: any) => bump(f.category || "Uncategorized", "flashcards", f.updated_at || f.created_at));
-  (mcqs || []).forEach((m: any) => bump(m.category || "Uncategorized", "mcqs", m.updated_at || m.created_at));
-
-  return Object.entries(cats)
-    .filter(([name]) => name !== "Uncategorized")
-    .map(([name, c]) => ({ name, articles: c.articles, flashcards: c.flashcards, mcqs: c.mcqs }))
-    .sort((a, b) => (cats[b.name].latest - cats[a.name].latest) || a.name.localeCompare(b.name));
 }
 
 export async function getCategories(): Promise<{ name: string; count: number }[]> {
