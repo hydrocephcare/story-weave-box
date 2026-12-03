@@ -17,6 +17,7 @@ export interface TopicEssay { q: string; m: string; k: number | null; u: string;
 /** A full write-up of a topic: written by AI from the site's own notes plus standard medical knowledge, saved once, shown to everyone. */
 export interface TopicVisual { u: string; full: string; title: string; credit: string; licence: string; page: string }
 export interface AiPage {
+  medical?: boolean;
   summary: string;
   clinicalScope?: string;
   aiReview?: { status: string; model?: string; provider?: string; reviewedAt?: string; issues?: { severity: string; where?: string; problem?: string; fix?: string }[] };
