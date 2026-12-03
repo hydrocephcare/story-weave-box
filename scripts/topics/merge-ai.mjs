@@ -1,6 +1,6 @@
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 // Merge committed Groq/Gemini topic pages into the static topic corpus without querying Supabase.
-// This runs during Vercel builds, where the daily GitHub workflow has already committed the corpus.
+// This runs during Cloudflare Pages builds, where the daily GitHub workflow has already committed the corpus.
 import fs from "node:fs";
 import path from "node:path";
 
