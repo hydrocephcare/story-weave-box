@@ -8,6 +8,7 @@ const PARALLEL = Math.max(1, Math.min(3, Number(process.env.TOPIC_REVIEW_PARALLE
 const ready = (p) => isComprehensiveTopicPage(p);
 
 const rows = await loadPublishedTopicPages();
+const incomplete = rows.filter((row) => row.ai_review_status !== "passed" || !ready(row.content)).length;
 const queue = rows.filter((row) => row.ai_review_status !== "passed" || !ready(row.content)).slice(0, COUNT);
 console.log("Published topic pages: " + rows.length + "; reviewing " + queue.length + " legacy pages.");
 
@@ -26,5 +27,5 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: Math.min(PARALLEL, queue.length) }, worker));
-console.log("Neon topic review: " + passed + " passed; " + failed + " held; " + (rows.length - passed) + " remain pending.");
+console.log("Neon topic review: " + passed + " repaired; " + failed + " held; " + Math.max(0, incomplete - passed) + " incomplete pages remain in the queue.");
 if (failed) process.exitCode = 1;
