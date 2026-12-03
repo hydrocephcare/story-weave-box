@@ -9,6 +9,7 @@ function completePage() {
       "A distinct mechanism or defining feature is explained with its clinical relevance.",
       "A second important point is described and linked to interpretation or practical application.",
       "A third point explains a relevant limitation, complication or decision in context.",
+      "A fourth point links the topic to a practical clinical decision, monitoring requirement or important safety consideration.",
     ],
   });
   return {
