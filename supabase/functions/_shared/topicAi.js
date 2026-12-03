@@ -1,3 +1,4 @@
+import { assessTopicPage } from "../../src/lib/topicQuality.js";
 // Writes and checks a full topic page with a Gemini model. Used by the topic-ai edge function (on demand, when someone opens a topic the site
 // has little on) and by scripts/topics/ai-fill.mjs (a few a day in the background). Plain JS with no Deno or Node APIs, so both can import it.
 // Nothing here is clinical advice: the page says so, and every page is saved as "not reviewed" until a person marks it reviewed.
@@ -545,16 +546,12 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
       continue;
     }
     if (!page.medical) return { page, review: { status: "not_applicable", rounds: round } };
-    const pageText = [
-      page.summary,
-      ...(page.sections ?? []).flatMap((x) => [x.h, x.p, ...(x.b ?? []), ...(x.t ?? []).flatMap((r) => [r.a, r.b])]),
-      ...(page.exam ?? []),
-      ...(page.faq ?? []).flatMap((x) => [x.q, x.a]),
-    ].filter(Boolean).join(" ");
-    const pageWords = pageText.trim().split(/\s+/).filter(Boolean).length;
-    if ((page.sections?.length || 0) < 9 || (page.exam?.length || 0) < 8 || (page.faq?.length || 0) < 3 || String(page.summary || "").length < 100 || pageWords < 700) {
+    // Question banks, FAQs, references and images are useful extras, but do not count as teaching.
+    const teachingText = [page.summary, ...(page.sections ?? []).flatMap((x) => [x.h, x.p, ...(x.b ?? []), ...(x.t ?? []).flatMap((r) => [r.a, r.b])])].filter(Boolean).join(" ");
+    const teachingWords = teachingText.trim().split(/\s+/).filter(Boolean).length;
+    if ((page.sections?.length || 0) < 9 || (page.exam?.length || 0) < 8 || (page.faq?.length || 0) < 3 || String(page.summary || "").length < 100 || teachingWords < 700) {
       if (round < rounds) {
-        fixes.push("The draft is too thin. Write at least nine substantive topic-specific sections, at least 700 meaningful words, eight examiner questions and three FAQs. Include the relevant physiology, mechanisms, types/classification, clinical application, investigations and interpretation, management and pharmacology where applicable. Do not pad or invent facts.");
+        fixes.push("The draft is too thin. Write at least nine substantive topic-specific sections containing at least 700 teaching words before counting FAQs or question banks, eight examiner questions and three FAQs. Also provide at least eight valid MCQs, three model-answer SAQs and one model-answer essay. Include the relevant discipline-specific mechanisms, applications, investigations and management where applicable. Do not pad or invent facts.");
         continue;
       }
       throw new Error("Topic page did not meet the minimum comprehensive-note standard after the correction round.");
@@ -615,7 +612,17 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
     if (parsed.verdict === "issues" && issues.length === 0) throw new Error("Gemini returned malformed clinical findings; page held back.");
     review = { status: issues.length ? "issues" : "passed", model: result.model, provider: reviewerProvider, rounds: round, issues };
     if (!issues.length) {
-      return { page: { ...page, aiReview: { status: "passed", model: result.model, provider: reviewerProvider, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round } }, review };
+      const reviewedPage = { ...page, aiReview: { status: "passed", model: result.model, provider: reviewerProvider, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round, issues: [] } };
+      const quality = assessTopicPage(reviewedPage);
+      if (!quality.ok) {
+        const reason = quality.issues.join(", ");
+        if (round < rounds) {
+          fixes.push("The independent review passed the facts, but the publication completeness gate failed: " + reason + ". Add substantive topic-specific teaching content and all required applied learning materials. Do not count links, images, references or question banks towards the 700 teaching words.");
+          continue;
+        }
+        throw new Error("thin topic page: publication completeness gate failed: " + reason);
+      }
+      return { page: reviewedPage, review };
     }
     if (round === rounds) break;
     fixes.push(...issues.map((x) => `[${x.severity}] ${x.where}: ${x.problem}. Correct statement: ${x.fix}`));
