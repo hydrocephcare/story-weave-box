@@ -419,10 +419,10 @@ ${context}`;
       if (!generatedPage) return res.status(422).json({ ok: false, reason: "no_page" });
       if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
       const page = { ...generatedPage, subject: pickSubject(generatedPage.subject, `${name} ${category}`) };
-      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 95000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(422).json({ ok: false, reason: "review_or_structure" });
       }
-      const rows = await getDb()`SELECT public.publish_topic_page_system(
+      const rows = await getDb()`SELECT public.publish_topic_page(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${page.model || "groq"}
       ) AS result`;
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
@@ -439,11 +439,11 @@ ${context}`;
         return res.status(400).json({ error: "Invalid topic identity." });
       }
       if (!isComprehensiveTopicPage(page)
-          || JSON.stringify(page).length > 95000
+          || JSON.stringify(page).length > 60000
           || (/https?:|javascript:|data:text/i.test(JSON.stringify(page)) || JSON.stringify(page).toLowerCase().includes("www.") || /<[a-z/!]/i.test(JSON.stringify(page)) || /(?:onerror|onload) *=/i.test(JSON.stringify(page)))) {
         return res.status(400).json({ error: "Topic did not pass the publication safeguards." });
       }
-      const rows = await getDb()`SELECT public.publish_topic_page_system(
+      const rows = await getDb()`SELECT public.publish_topic_page(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${page.model || "groq"}
       ) AS result`;
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
@@ -549,7 +549,7 @@ PAGE TEXT:
       }, { env: aiEnv, maxFixRounds: 1, timeoutMs: 55000 });
       if (!result.page?.medical || result.review?.status !== "passed") return res.status(422).json({ status: "held", slug, reason: "independent_review_failed" });
       const page = { ...result.page, aiReview: { ...(result.page.aiReview || {}), status: "passed", model: result.review.model, rounds: result.review.rounds || 0 } };
-      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 95000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(422).json({ status: "held", slug, reason: "structure_check_failed" });
       }
       const saved = await getDb()`UPDATE public.topic_pages
@@ -586,7 +586,7 @@ PAGE TEXT:
       const slug = String(body.slug || "");
       const page = body.page;
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) return res.status(400).json({ error: "Invalid topic slug." });
-      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 95000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(400).json({ error: "Topic review payload did not pass the required structure checks." });
       }
       const saved = await getDb()`UPDATE public.topic_pages
