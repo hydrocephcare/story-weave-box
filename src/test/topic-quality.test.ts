@@ -47,7 +47,7 @@ describe("shared comprehensive topic-page quality gate", () => {
   });
 
   it("rejects missing model-answer questions even if the page has many images or links", () => {
-    const page = completePage();
+    const page: any = completePage();
     page.saqs = [];
     page.visuals = Array.from({ length: 10 }, () => ({ title: "Image", credit: "Author", licence: "CC BY" }));
     expect(assessTopicPage(page).issues).toContain("fewer_than_3_model_answer_saqs");
