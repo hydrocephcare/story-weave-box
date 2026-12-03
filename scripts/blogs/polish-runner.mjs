@@ -37,7 +37,9 @@ for(const article of articles) {
   for(let attempt=0;attempt<35&&Date.now()<deadline;attempt++) {
     try {
       const {response,data}=await post("/api/ai-polish",{id:article.id});
-      if(response.status===401) {\n        finished=true;failed++;console.error("publishing identity rejected despite refreshing the OIDC token: "+article.title.slice(0,70));break;\n      }\n      if(response.status===429||response.status===503) {
+      if(response.status===401) {
+        finished=true;failed++;console.error("publishing identity rejected despite refreshing the OIDC token: "+article.title.slice(0,70));break;
+      }\n      if(response.status===429||response.status===503) {
         console.log("waiting for provider capacity: "+article.title.slice(0,60));
         await pause(15000);
         continue;
