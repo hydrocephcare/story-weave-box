@@ -11,7 +11,7 @@ const jwks = createRemoteJWKSet(new URL("https://token.actions.githubusercontent
 const json = (res, status, body) => res.status(status).json(body);
 
 async function trustedWorkflow(req) {
-  const token = String(req.headers.authorization || "").replace(/^Bearer\\s+/i, "").trim();
+  const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
   if (!token) return false;
   try {
     const { payload } = await jwtVerify(token, jwks, {
