@@ -1,8 +1,10 @@
 name: Polish and verify published articles
 on:
   schedule:
-    # Daily at 09:00 East Africa Time (06:00 UTC), after notes, games and weekly exams.
+    # Three incremental article-review runs in East Africa Time: 09:00, 14:00 and 19:00.
     - cron: "0 6 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 16 * * *"
   workflow_dispatch:
     inputs:
       count:
