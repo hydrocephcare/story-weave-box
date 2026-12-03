@@ -83,7 +83,7 @@ jobs:
         id: image_sitemap
         continue-on-error: true
         run: node scripts/seo/image-sitemap.mjs
-      - name: Generate, Groq-first independently review (Gemini fallback), and publish topic pages to Neon
+      - name: Generate through Supabase, independently review with Gemini, and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
         run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event.schedule == '0 2 * * *' && '10') || '4' }} --parallel=2
