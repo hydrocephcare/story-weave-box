@@ -248,7 +248,7 @@ export default function YearHub() {
 
       <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6"><FriendZoneTeaser blurb="Play on what you are studying this year: quizzes, Word Catch and more, alone or against friends." /></div>
 
-      {parsedYear !== 3 && parsedYear !== 2 && (
+      {(
         <section className="mt-8" aria-label={`Units in ${yearLabel}`}>
           <h2 className="font-serif text-2xl font-bold text-foreground">Units</h2>
           <p className="mt-0.5 text-sm text-muted-foreground">Open a unit for its notes, question banks, flashcards and past papers.</p>
