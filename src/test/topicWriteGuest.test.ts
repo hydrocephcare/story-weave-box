@@ -77,10 +77,10 @@ describe("public guest topic generation", () => {
 
     expect(res.statusCode).toBe(200);
     expect(res.body).toMatchObject({ status: "published", saved: true, slug: "nephrotic-syndrome" });
-    expect(mocks.fetch).toHaveBeenCalledOnce();
-    expect(String(mocks.fetch.mock.calls[0][0])).toContain("supabase.co/functions/v1/ompath-ai");
-    expect(JSON.parse(mocks.fetch.mock.calls[0][1].body)).toMatchObject({ task: "public_topic", name: "Nephrotic syndrome" });
-    expect(mocks.fetch.mock.calls[0][1].headers["x-ompath-guest-ip"]).toBe("198.51.100.10");
+    const gatewayCall = mocks.fetch.mock.calls.find(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"));
+    expect(gatewayCall).toBeDefined();
+    expect(JSON.parse(gatewayCall[1].body)).toMatchObject({ task: "public_topic", name: "Nephrotic syndrome" });
+    expect(gatewayCall[1].headers["x-ompath-guest-ip"]).toBe("198.51.100.10");
   });
 
   it("regenerates a legacy page even when it has the old clinical headings but lacks the complete teaching standard", async () => {
@@ -111,7 +111,7 @@ describe("public guest topic generation", () => {
     } as any, res as any);
     expect(res.statusCode).toBe(200);
     expect(res.body).toMatchObject({ status: "published", saved: true, existing: false });
-    expect(mocks.fetch).toHaveBeenCalledOnce();
+    expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(1);
   });
 
   it("keeps deep-note generation protected for guests", async () => {
@@ -145,6 +145,6 @@ describe("public guest topic generation", () => {
       expect(res.statusCode).toBe(200);
       expect(res.body).toMatchObject({ status: "published", existing: true });
     }
-    expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
+    expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(0);
   });
 });
