@@ -1,16 +1,14 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
-const { consumeEntitlement, askModel, askGeminiModel, findExistingGeneratedDeck, publishGeneratedFlashcardDeck } = vi.hoisted(() => ({
-  consumeEntitlement: vi.fn(),
+const { askModel, askGeminiModel, findExistingGeneratedDeck, publishGeneratedFlashcardDeck } = vi.hoisted(() => ({
   askModel: vi.fn(),
   askGeminiModel: vi.fn(),
   findExistingGeneratedDeck: vi.fn(),
   publishGeneratedFlashcardDeck: vi.fn(),
 }));
 
-vi.mock("../../api/_lib/entitlements.js", () => ({ consumeEntitlement }));
 vi.mock("../../api/_lib/supabaseAiEnv.js", () => ({
-  supabaseAiEnv: () => ({ GROQ_API_KEY: "test-key", OMPATH_SUPABASE_AI_TOKEN: "test-token" }),
+  supabaseAiEnv: (_req: unknown, options: any = {}) => ({ OMPATH_SUPABASE_AI_REQUIRED: "true", OMPATH_AI_FEATURE: options.feature || "", OMPATH_SUPABASE_AI_TOKEN: "test-token" }),
 }));
 vi.mock("../../supabase/functions/_shared/topicAi.js", () => ({ askModel, askGeminiModel }));
 vi.mock("../../api/_lib/generatedFlashcards.js", () => ({ findExistingGeneratedDeck, publishGeneratedFlashcardDeck }));
@@ -51,14 +49,11 @@ describe("page-study Premium entitlement enforcement", () => {
     ["quiz", "ai_mcq_generation"],
     ["essays", "ai_essay_generation"],
   ] as const)("blocks %s generation when its central allowance is exhausted", async (mode, feature) => {
-    consumeEntitlement.mockResolvedValue({
-      allowed: false,
+    const quotaError = Object.assign(new Error("limit"), {
       status: 402,
-      reason: "quota_exhausted",
-      remaining: 0,
-      limit: 2,
-      period: "week",
+      responseData: { upgrade_required: true, quota: { reason: "quota_exhausted", remaining: 0, limit: 2, period: "week" } },
     });
+    askModel.mockRejectedValue(quotaError);
     const res = response();
 
     await handler({
@@ -67,9 +62,8 @@ describe("page-study Premium entitlement enforcement", () => {
       body: bodyFor(mode),
     } as any, res as any);
 
-    expect(consumeEntitlement).toHaveBeenCalledWith(expect.objectContaining({
-      headers: { authorization: "Bearer valid-neon-token" },
-    }), feature);
+    expect(askModel).toHaveBeenCalledOnce();
+    expect(askModel.mock.calls[0][1].OMPATH_AI_FEATURE).toBe(feature);
     expect(res.result.statusCode).toBe(402);
     expect((res.result.body as any).upgrade_required).toBe(true);
     expect(askModel).not.toHaveBeenCalled();
@@ -94,12 +88,10 @@ describe("page-study Premium entitlement enforcement", () => {
 
     expect(res.result.statusCode).toBe(200);
     expect((res.result.body as any).deck.slug).toBe("acute-kidney-injury-flashcards");
-    expect(consumeEntitlement).not.toHaveBeenCalled();
     expect(askModel).not.toHaveBeenCalled();
   });
 
   it("publishes only independently checked flashcards to the shared library", async () => {
-    consumeEntitlement.mockResolvedValue({ allowed: true, status: 200 });
     const cards = [
       { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
       { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion, such as hypovolaemia." },
@@ -118,7 +110,6 @@ describe("page-study Premium entitlement enforcement", () => {
       body: bodyFor("cards"),
     } as any, res as any);
 
-    expect(consumeEntitlement).toHaveBeenCalledWith(expect.any(Object), "ai_flashcard_generation");
     expect(askGeminiModel).toHaveBeenCalledTimes(1);
     expect(publishGeneratedFlashcardDeck).toHaveBeenCalledWith(expect.objectContaining({
       sourceReference: "/topic/acute-kidney-injury",
@@ -160,7 +151,6 @@ describe("page-study Premium entitlement enforcement", () => {
       body: bodyFor("spell"),
     } as any, res as any);
 
-    expect(consumeEntitlement).not.toHaveBeenCalled();
     expect(res.result.statusCode).toBe(200);
     expect((res.result.body as any).suggestions).toEqual(["hepatitis"]);
   });
