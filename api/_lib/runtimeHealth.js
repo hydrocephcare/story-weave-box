@@ -2,6 +2,7 @@ import { isAdmin } from "./adminAgent.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 import { verifyNeonToken } from "./neonAdmin.js";
 import { askGeminiModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { supabaseAiEnv } from "./supabaseAiEnv.js";
 
 const DEFAULT_JWKS = "https://ep-dry-haze-benks3ew.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/.well-known/jwks.json";
 const DEFAULT_DATA_API = "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1";
@@ -29,6 +30,7 @@ export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).json({ error: "GET only." });
   if (!(await isAdmin(bearer(req)))) return res.status(403).json({ error: "Administrator access required." });
 
+  const aiEnv = supabaseAiEnv(req);
   const result = {
     unportedFunctions: { ok: true, ready: false, functions: ["Public on-demand blog polishing still uses the Cloudflare provider route; scheduled blog polishing uses Supabase AI."] },
   };
@@ -213,7 +215,7 @@ export default async function handler(req, res) {
 
   if (deepAI) {
     result.groqGeneration = await check("groq-generation", async () => {
-      const out = await askGroqModel("Reply with the single word OK.", { env: process.env, timeoutMs: 15000, maxTokens: 8 });
+      const out = await askGroqModel("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
       return { ready: Boolean(out?.text?.trim()), model: out?.model || null };
     });
     result.geminiGeneration = await check("gemini-generation", async () => {
