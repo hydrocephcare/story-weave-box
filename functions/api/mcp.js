@@ -92,7 +92,7 @@ const TOOLS = [
       properties: {
         id: { type: "string", description: "UUID returned by create_full_paper_draft." },
         confirm_publish: { type: "boolean", const: true, description: "Explicitly confirm immediate public publication." },
-        destinations: { type: "array", items: { type: "string", enum: ["past_papers", "exam_center", "full_papers", "mcq_library"] }, minItems: 1, uniqueItems: true, description: "Optional public catalogues. Defaults to past_papers, exam_center and full_papers." }
+        destinations: { type: "array", items: { type: "string", enum: ["past_papers", "exam_center", "full_papers"] }, minItems: 1, uniqueItems: true, description: "Optional public catalogues. Defaults to past_papers, exam_center and full_papers." }
       }, additionalProperties: false
     }
   },
@@ -200,7 +200,7 @@ async function callTool(name, args, env) {
       if (!text(q?.question,4000) || !Array.isArray(q?.options) || q.options.length < 2 || q.options.length > 6 || q.options.some(o => !text(o,1000)) || !Number.isInteger(q.correct_answer) || q.correct_answer<0 || q.correct_answer>=q.options.length) throw new Error("MCQ " + (index+1) + " is incomplete or has no valid answer index.");
     }
     if (written.some(q => !text(q?.question,3000) || !text(q?.answer,12000))) throw new Error("Every written question must include its model answer.");
-    const allowed = new Set(["past_papers","exam_center","full_papers","mcq_library"]);
+    const allowed = new Set(["past_papers","exam_center","full_papers"]);
     const requested = Array.isArray(args.destinations) && args.destinations.length ? args.destinations : ["past_papers","exam_center","full_papers"];
     if (requested.some(d => !allowed.has(d))) throw new Error("One or more publication destinations are invalid.");
     const destinations = [...new Set(requested)];
