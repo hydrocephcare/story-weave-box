@@ -1,3 +1,4 @@
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 // Groq drafts topic pages; Gemini independently reviews them before they are saved.
 // Keys: GROQ_API_KEYS for generation and GEMINI_API_KEYS for independent review (local key files are never committed).
 // Pages go to src/data/topicAi/<slug>.json and are folded into the static pages by build-topics.mjs.
@@ -20,13 +21,11 @@ fs.mkdirSync(DIR, { recursive: true });
 const index = JSON.parse(fs.readFileSync("public/topics/index.json", "utf8"));
 const todo = index.filter((t) => {
   const file = path.join(DIR, `${t.s}.json`);
-  if (!fs.existsSync(file)) return !t.ai;
-  try {
-    const p = JSON.parse(fs.readFileSync(file, "utf8"));
-    if (p.medical === false) return false;
-    const ready = p.aiReview?.status === "passed" && String(p.summary || "").length >= 100 && (p.sections?.length || 0) >= 9 && (p.exam?.length || 0) >= 8 && (p.faq?.length || 0) >= 3 && JSON.stringify(p).split(/\s+/).length >= 700;
-    return !ready;
-  } catch { return true; }
+  const staticFile = path.join("public/topics", `${t.s}.json`);
+  const staticPage = fs.existsSync(staticFile) ? JSON.parse(fs.readFileSync(staticFile, "utf8")) : {};
+  const localPage = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+  if (localPage?.medical === false || staticPage?.ai?.medical === false) return false;
+  return !isComprehensiveTopicPage(localPage) && !isComprehensiveTopicPage(staticPage?.ai);
 }).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).slice(0, COUNT);
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
