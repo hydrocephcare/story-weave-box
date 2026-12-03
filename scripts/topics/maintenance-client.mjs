@@ -14,7 +14,13 @@ async function getWorkflowToken() {
 }
 
 export async function maintenanceRequest(task, fields = {}) {
-  const timeout = task === "deep-topic" || task === "deep-static" || task === "year-unit-note" ? 260000 : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000 : 58000;
+  // Topic generation performs a Groq draft plus an independent review; allow it
+  // to finish inside the API's 120-second execution window instead of cutting it
+  // off at 58 seconds. The caller still retries transient failures.
+  const timeout = task === "generate-publish" ? 110000
+    : task === "deep-topic" || task === "deep-static" || task === "year-unit-note" ? 260000
+    : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000
+    : 58000;
   const retryable = new Set([408, 425, 429, 500, 502, 503, 504]);
   let lastError;
   const maxAttempts = task === "generate-publish" ? 1 : (task === "note-mcqs" || task === "note-flashcards" ? 3 : 2);
