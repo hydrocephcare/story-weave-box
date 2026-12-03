@@ -1,3 +1,4 @@
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 // Merge committed Groq/Gemini topic pages into the static topic corpus without querying Supabase.
 // This runs during Vercel builds, where the daily GitHub workflow has already committed the corpus.
 import fs from "node:fs";
@@ -16,11 +17,7 @@ const publicRevision = (p) => {
   delete revision.deep;
   return revision;
 };
-const ready = (p) => {
-  const revision = publicRevision(p);
-  return Boolean(revision?.medical !== false && revision?.aiReview?.status === "passed" && String(revision?.summary || "").length >= 100 &&
-    (revision?.sections?.length || 0) >= 9 && (revision?.exam?.length || 0) >= 8 && (revision?.faq?.length || 0) >= 3 && JSON.stringify(revision).split(/\s+/).length >= 700);
-};
+const ready = (p) => isComprehensiveTopicPage(publicRevision(p));
 let merged = 0, indexable = 0;
 for (const item of index) {
   const file = path.join(DIR, item.s + ".json");
