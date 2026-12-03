@@ -6,6 +6,8 @@ const ALLOWED_ORIGINS = new Set([
   "https://chatgpt.com",
   "https://chat.openai.com",
   "https://claude.ai",
+  "https://arena.ai",
+  "https://www.arena.ai",
   "http://localhost:3000",
   "http://localhost:5173",
 ]);
