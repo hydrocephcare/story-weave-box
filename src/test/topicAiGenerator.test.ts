@@ -166,6 +166,24 @@ describe("Groq topic generation boundary", () => {
     );
   });
 
+  it("never calls provider APIs directly when Supabase is required", async () => {
+    const fetchImpl = vi.fn(async () => new Response(JSON.stringify({ error: "provider_unavailable" }), { status: 503 }));
+    await expect(askGroqModel("Write a topic page", {
+      env: {
+        OMPATH_SUPABASE_AI_REQUIRED: "true",
+        OMPATH_SUPABASE_AI_URL: "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai",
+        OMPATH_SUPABASE_AI_TOKEN: "workflow-token",
+        OMPATH_SUPABASE_AI_AUTH_KIND: "github",
+        OMPATH_SUPABASE_AI_PUBLISHABLE_KEY: "publishable-test",
+        GROQ_API_KEYS: "must-not-be-used",
+        GEMINI_API_KEYS: "must-not-be-used",
+      },
+      fetchImpl,
+    })).rejects.toThrow("Supabase AI gateway could not complete");
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(fetchImpl.mock.calls.every(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toBe(true);
+  });
+
   it("sends generation requests only to Groq and returns the model used", async () => {
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
       new Response(JSON.stringify({
