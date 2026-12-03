@@ -193,7 +193,15 @@ const questions = new Map(topics.map((t) => [t.slug, []]));
 const essays = new Map(topics.map((t) => [t.slug, []]));
 const KIND_RANK = { note: 0, article: 1, essay: 2, mcq: 3 };
 const defRe = /\b(is|are|refers to|means|defined as|characteri[sz]ed by|results from|caused by|occurs when)\b/i;
-
+function isContrastMention(text, topicName) {
+  const sentence = text.toLowerCase();
+  const term = topicName.toLowerCase();
+  return sentence.includes("from " + term) ||
+    sentence.includes("from the " + term) ||
+    sentence.includes("unlike " + term) ||
+    sentence.includes("rather than " + term) ||
+    sentence.includes("as opposed to " + term);
+}
 docs.forEach((d, idx) => {
   if (d.kind === "mcq" || d.kind === "essay") return;
   const seenPerTopic = new Map();
@@ -334,7 +342,7 @@ topics.forEach((t, i) => {
   const acr = [...t.c.acronyms];
   const body = {
     s: t.slug, n: t.name, c: domain, y: years, a: acr, docs: t.nd,
-    lead: snip.find((x) => defRe.test(x.t)) || snip[0] || null,
+    lead: snip.find((x) => defRe.test(x.t) && !isContrastMention(x.t, t.name)) || snip.find((x) => !isContrastMention(x.t, t.name)) || null,
     sec: sections.get(t.slug).sort((a, b) => a.rank - b.rank || b.len - a.len).slice(0, 4).map((x) => ({ h: x.h, b: x.b, u: x.u, s: x.s })),
     src: sources, sets, snip, imgs, qs, es, rel,
     rx: cond ? { id: cond.id, name: cond.name, first: cond.first.slice(0, 3) } : null,
