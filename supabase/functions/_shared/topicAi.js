@@ -616,6 +616,7 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
       reviewerProvider = result.providerUsed || "gemini";
       parsed = extractJson(result.text);
     } catch (geminiError) {
+      reviewerProvider = "groq";
       if (!providerKeys(env, "GROQ").length) throw geminiError;
     }
     // If Gemini returns malformed structured output, request a fresh review
