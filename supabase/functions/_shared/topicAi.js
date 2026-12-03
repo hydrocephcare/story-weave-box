@@ -1,4 +1,4 @@
-import { assessTopicPage } from "../../../src/lib/topicQuality.js";
+import { assessTopicPage } from "./topicQuality.js";
 // Writes and checks a full topic page with a Gemini model. Used by the topic-ai edge function (on demand, when someone opens a topic the site
 // has little on) and by scripts/topics/ai-fill.mjs (a few a day in the background). Plain JS with no Deno or Node APIs, so both can import it.
 // Nothing here is clinical advice: the page says so, and every page is saved as "not reviewed" until a person marks it reviewed.
