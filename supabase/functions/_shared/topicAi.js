@@ -264,8 +264,23 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  // Cloudflare callers try the Supabase gateway first. If that gateway is
-  // unavailable, continue with the configured local provider keys as a second route.
+  // In production Cloudflare routes, Supabase is the only permitted model
+  // execution boundary. The Edge Function's own runtime leaves this flag unset.
+  if (env.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    try {
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+      if (remote) return remote;
+      throw new Error("Supabase AI gateway URL or request identity is missing.");
+    } catch (error) {
+      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
+      const unavailable = new Error("Supabase AI gateway is unavailable: " + String(error?.message || error).slice(0, 180));
+      unavailable.status = Number(error?.status) || 503;
+      unavailable.responseData = error?.responseData || null;
+      throw unavailable;
+    }
+  }
+
+  // The gateway runtime itself executes provider calls locally inside Supabase.
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
   try {
     const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
