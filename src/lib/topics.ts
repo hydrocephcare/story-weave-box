@@ -316,7 +316,8 @@ export function useTopicPage(slug: string) {
       if (target && target !== slug) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
       setTopic(t);
-      // Source links, document counts, snippets and question-bank matches are supporting resources, not a readable topic write-up.\n      // Only actual authored topic sections should suppress full-page generation when no saved AI page exists.\n      const hasLibraryMaterial = Boolean(t?.sec?.length);
+      // Source links, document counts, snippets and question-bank matches are supporting resources, not a readable topic write-up.
+      // Only actual authored topic sections should suppress full-page generation when no saved AI page exists.\n      const hasLibraryMaterial = Boolean(t?.sec?.length);
       // If there is no dedicated topic material, route to an existing published article instead of generating a duplicate.
       if (!stored && !hasLibraryMaterial) {
         const article = await findPublishedTopicArticle(deslug(slug));
