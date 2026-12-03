@@ -17,7 +17,8 @@ type NeonClient = ReturnType<typeof createClient<Database>>;
  // Retry one read once; never automatically retry writes or RPC POSTs because
  // the server may have committed them before a gateway timeout was returned.
 const retryTransientRead: typeof fetch = async (input, init) => {
-  const method = String(init?.method || "GET").toUpperCase();
+  const requestMethod = typeof Request !== "undefined" && input instanceof Request ? input.method : "GET";
+  const method = String(init?.method || requestMethod).toUpperCase();
   const response = await fetch(input, init);
   if (method !== "GET" || ![502, 503, 504].includes(response.status)) return response;
   await new Promise((resolve) => setTimeout(resolve, 350));
