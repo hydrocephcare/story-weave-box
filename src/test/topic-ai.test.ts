@@ -90,10 +90,10 @@ describe("topic page writer", () => {
     expect(validName("a")).toBe(false);
   });
 
-  it("uses Groq for generation and Groq for independent review", async () => {
+  it("uses Groq for generation and Gemini for independent review", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }) });
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) });
     const page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
     expect(page.medical).toBe(true);
     expect(page.kind).toBe("disease");
@@ -102,7 +102,7 @@ describe("topic page writer", () => {
     const groqBody = JSON.parse(String(fetchImpl.mock.calls[0][1].body));
     expect(groqBody.messages[0].content.toLowerCase()).toContain("json");
     expect(groqBody.response_format).toEqual({ type: "json_object" });
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("uses Groq for the clinical review when Gemini is unavailable", async () => {
