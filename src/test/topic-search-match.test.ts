@@ -51,5 +51,6 @@ describe("medical topic search relevance", () => {
   it("does not expose fuzzy matches as safe AI navigation targets", () => {
     expect(findExactTopicMatch("rheumatiod arthritis", topics)).toBeNull();
     expect(findExactTopicMatch("Rheumatoid Arthritis", topics)?.s).toBe("rheumatoid-arthritis");
+    expect(findExactTopicMatch("Systemic Lupus Erythematosus SLE", topics)?.s).toBe("systemic-lupus-erythematosus");
   });
 });
