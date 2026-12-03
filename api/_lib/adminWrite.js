@@ -50,7 +50,7 @@ const ARTICLE = (cats, titleHint, categoryHint, topicText) => {
   const topicHint = String(titleHint || topicText || "").split(/\r?\n/).map((line) => line.trim()).find(Boolean) || "Medical study topic";
   const blueprint = getArticleBlueprint(topicHint, categoryHint);
   const wordRange = blueprint.scope === "focused" ? "350 to 700" : blueprint.scope === "standard" ? "600 to 1,100" : "900 to 1,600";
-  return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. This is the initial Groq-authored draft; Gemini independently reviews and improves published articles in the background.
+  return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. Groq writes the initial draft; Gemini independently refines and clinically verifies it before the admin can save it. The scheduled article workflow repeats checks on published articles.
 First identify the exact discipline and topic. Use the following subject-aware blueprint as the minimum coverage plan, adapting it to the actual topic and combining overlapping areas naturally. Do not force irrelevant headings or add filler.
 ${formatArticleBlueprint(blueprint)}
 Do not force disease headings onto anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics.
