@@ -88,6 +88,7 @@ export default async function handler(req, res) {
         VALUES (${run.id}, 'high', ${workflow + " failed"}, ${"Run #" + runId + " failed. " + failedSteps + " workflow stage(s) failed. Open the run report for details."})
         ON CONFLICT (run_id) DO UPDATE SET
           message = EXCLUDED.message,
+          read_at = NULL,
           resolved_at = NULL
       `;
     } else if (status === "success") {
