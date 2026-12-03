@@ -203,7 +203,7 @@ describe("Groq topic generation boundary", () => {
     expect(result.fallbackFrom).toBe("groq");
   });
 
-  it("publishes only after Groq approves the generated page", async () => {
+  it("publishes only after Gemini independently approves the generated page", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
@@ -216,7 +216,7 @@ describe("Groq topic generation boundary", () => {
 
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.review.status).toBe("passed");
   });
@@ -249,7 +249,7 @@ describe("Groq topic generation boundary", () => {
 
     expect(fetchImpl).toHaveBeenCalledTimes(4);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
     expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[2][1]?.body)).toContain("appropriate guideline-based safety qualification");
     expect(result.page.aiReview.fixRounds).toBe(1);
@@ -331,7 +331,7 @@ describe("topic validation and provider routing", () => {
 
     expect(fetchImpl).toHaveBeenCalledTimes(3);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
     expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.page.aiReview.fixRounds).toBe(1);
