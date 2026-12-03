@@ -66,13 +66,13 @@ export default function PublishingConnectorAdmin() {
       <span className="rounded-xl bg-primary/10 p-2 text-primary"><KeyRound className="h-5 w-5"/></span>
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-2"><h3 className="font-serif text-xl font-bold">AI publishing connector</h3><span className={active ? "rounded-full bg-emerald-500/10 px-2 py-1 text-[11px] font-bold text-emerald-700" : "rounded-full bg-muted px-2 py-1 text-[11px] font-bold text-muted-foreground"}>{active ? "Token active" : "Not connected"}</span></div>
-        <p className="mt-1 text-sm leading-6 text-muted-foreground">Connect compatible AI clients to OmpathStudy using the Model Context Protocol (MCP). The connector can create full-paper and standalone MCQ drafts, list drafts and check publishing status.</p>
+        <p className="mt-1 text-sm leading-6 text-muted-foreground">Connect compatible AI agents to OmpathStudy using the Model Context Protocol (MCP). The connector can create drafts, publish approved MCQ banks and complete full examination papers, list drafts and check publishing status. Publishing is an explicit tool action and requires the agent to confirm the user's instruction.</p>
       </div>
     </div>
     <div className="mt-4 rounded-xl border border-border bg-muted/30 p-3 sm:p-4">
       <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">MCP server URL</p>
       <div className="mt-2 flex flex-wrap items-center gap-2"><code className="min-w-0 flex-1 break-all text-sm">{ENDPOINT}</code><Button size="sm" variant="outline" onClick={() => void copy(ENDPOINT)}><Copy className="mr-1.5 h-3.5 w-3.5"/>Copy URL</Button></div>
-      <p className="mt-3 flex items-start gap-2 text-xs leading-5 text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0"/>AI-created content is always saved as an unpublished draft. An administrator must check question wording, answer keys, metadata and destinations, then publish from this dashboard.</p>
+      <p className="mt-3 flex items-start gap-2 text-xs leading-5 text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0"/>AI agents can publish content directly when explicitly instructed. The connector validates structure and category before publishing; it does not independently verify medical accuracy or answer keys. Review the agent's work and only provide the token to trusted agents.</p>
     </div>
     {token && <div className="mt-4 rounded-xl border border-amber-500/40 bg-amber-500/5 p-3 sm:p-4">
       <p className="text-sm font-bold">Copy this token now — it is shown only once</p>
