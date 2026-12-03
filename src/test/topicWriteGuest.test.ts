@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const mocks = vi.hoisted(() => ({
-  generateReviewedTopicPage: vi.fn(),
+  fetch: vi.fn(),
   sql: vi.fn(),
   neon: vi.fn(),
 }));
@@ -9,9 +9,7 @@ const mocks = vi.hoisted(() => ({
 vi.mock("@neondatabase/serverless", () => ({
   neon: mocks.neon,
 }));
-vi.mock("../../supabase/functions/_shared/topicAi.js", () => ({
-  generateReviewedTopicPage: mocks.generateReviewedTopicPage,
-}));
+vi.stubGlobal("fetch", mocks.fetch);
 
 vi.stubEnv("DATABASE_URL", "postgres://guest-topic-test");
 const { default: handler } = await import("../../api/_lib/topicWrite.js");
@@ -56,7 +54,7 @@ describe("public guest topic generation", () => {
   beforeEach(() => {
     vi.clearAllMocks();
     mocks.neon.mockReturnValue(mocks.sql);
-    mocks.generateReviewedTopicPage.mockResolvedValue({ page });
+    mocks.fetch.mockResolvedValue({ ok: true, status: 200, json: async () => ({ status: "generated", page }) });
     mocks.sql.mockImplementation((strings: TemplateStringsArray) => {
       const query = strings.join(" ");
       if (query.includes("SELECT status, content")) return Promise.resolve([]);
@@ -79,10 +77,9 @@ describe("public guest topic generation", () => {
 
     expect(res.statusCode).toBe(200);
     expect(res.body).toMatchObject({ status: "published", saved: true, slug: "nephrotic-syndrome" });
-    expect(mocks.generateReviewedTopicPage).toHaveBeenCalledOnce();
-    const options = mocks.generateReviewedTopicPage.mock.calls[0][1];
-    expect(options.env.OMPATH_SUPABASE_AI_URL).toBeUndefined();
-    expect(options.env.OMPATH_SUPABASE_AI_TOKEN).toBeUndefined();
+    expect(mocks.fetch).toHaveBeenCalledOnce();
+    expect(String(mocks.fetch.mock.calls[0][0])).toContain("supabase.co/functions/v1/ompath-ai");
+    expect(JSON.parse(mocks.fetch.mock.calls[0][1].body)).toMatchObject({ task: "public_topic", name: "Nephrotic syndrome" });
   });
 
   it("regenerates a legacy page even when it has the old clinical headings but lacks the complete teaching standard", async () => {
@@ -113,7 +110,7 @@ describe("public guest topic generation", () => {
     } as any, res as any);
     expect(res.statusCode).toBe(200);
     expect(res.body).toMatchObject({ status: "published", saved: true, existing: false });
-    expect(mocks.generateReviewedTopicPage).toHaveBeenCalledOnce();
+    expect(mocks.fetch).toHaveBeenCalledOnce();
   });
 
   it("keeps deep-note generation protected for guests", async () => {
@@ -126,7 +123,7 @@ describe("public guest topic generation", () => {
 
     expect(res.statusCode).toBe(401);
     expect(res.body).toMatchObject({ status: "rejected", reason: "login_required" });
-    expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
+    expect(mocks.fetch).not.toHaveBeenCalled();
   });
 
   it("returns an existing published topic without spending another generation", async () => {
