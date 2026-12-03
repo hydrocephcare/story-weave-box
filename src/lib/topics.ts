@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
 import { writeTopicPage, topicWriteStatus, looksLikeBot } from "@/lib/topicWriter";
-import { matchTopicIndex } from "@/lib/topicSearchMatch";
+import { findExactTopicMatch } from "@/lib/topicSearchMatch";
 
 export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
@@ -129,10 +129,10 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   // them together so canonical resolution does not add two serial waits.
   const [aliases, index] = await Promise.all([loadTopicAliases(), loadTopicIndex()]);
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
-  // Prefer the canonical published title over a redundant generated slug such as
-  // "systemic-lupus-erythematosus-sle" even if that duplicate appears in aliases.json.
+  // Resolve only exact published titles or approved aliases here. Fuzzy matches belong
+  // in search suggestions, never in automatic URL redirects.
   if (Array.isArray(index) && index.length) {
-    const match = matchTopicIndex(decoded, index, 1)[0];
+    const match = findExactTopicMatch(decoded, index);
     if (match?.s) return match.s;
   }
   return direct ?? null;
