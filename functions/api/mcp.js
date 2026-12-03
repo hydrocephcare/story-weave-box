@@ -72,6 +72,29 @@ const TOOLS = [
     },
   },
   {
+    name: "publish_mcq_draft",
+    description: "Publish an existing OmpathStudy MCQ draft to the public MCQ library. Requires confirm_publish=true. Validates the draft and refuses duplicates or incomplete questions. This action makes the content public immediately.",
+    inputSchema: {
+      type: "object", required: ["id", "confirm_publish"],
+      properties: {
+        id: { type: "string", description: "UUID returned by create_mcq_draft." },
+        confirm_publish: { type: "boolean", const: true, description: "Explicitly confirm immediate public publication." }
+      }, additionalProperties: false
+    }
+  },
+  {
+    name: "publish_full_paper_draft",
+    description: "Publish an existing OmpathStudy full examination paper draft to the selected public catalogues. Requires confirm_publish=true, academic year, category, complete MCQs and at least one written question with a model answer. This action makes the paper public immediately.",
+    inputSchema: {
+      type: "object", required: ["id", "confirm_publish"],
+      properties: {
+        id: { type: "string", description: "UUID returned by create_full_paper_draft." },
+        confirm_publish: { type: "boolean", const: true, description: "Explicitly confirm immediate public publication." },
+        destinations: { type: "array", items: { type: "string", enum: ["past_papers", "exam_center", "full_papers", "mcq_library"] }, minItems: 1, uniqueItems: true, description: "Optional public catalogues. Defaults to past_papers, exam_center and full_papers." }
+      }, additionalProperties: false
+    }
+  },
+  {
     name: "get_draft",
     description: "Retrieve one unpublished OmpathStudy draft by its ID. Set kind to full_paper or mcq.",
     inputSchema: { type: "object", required: ["id", "kind"], properties: { id: { type: "string" }, kind: { type: "string", enum: ["full_paper", "mcq"] } }, additionalProperties: false },
@@ -141,6 +164,48 @@ async function callTool(name, args, env) {
     );
     return toolText({ ...rows[0], status: "draft_created", published: false, administrator_review_required: true, next_step: "Open Admin → MCQs, verify the answer key and publish from the admin page." });
   }
+  if (name === "publish_mcq_draft") {
+    const id = text(args.id,80);
+    if (args.confirm_publish !== true) throw new Error("Publication not confirmed. Call again with confirm_publish=true only after the user explicitly asks to publish.");
+    if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("Provide a valid draft ID.");
+    const rows = await db.query("SELECT id,title,slug,category,questions,exam_year,published,deleted_at FROM public.mcq_sets WHERE id=$1::uuid LIMIT 1", [id]);
+    const row = rows[0];
+    if (!row || row.deleted_at) throw new Error("MCQ draft not found or deleted.");
+    if (row.published) return toolText({ id: row.id, title: row.title, slug: row.slug, status: "already_published", url: "https://www.ompathstudy.com/mcqs/" + row.slug });
+    const questions = Array.isArray(row.questions) ? row.questions : [];
+    if (!text(row.title,240) || !text(row.category,180) || !questions.length || questions.length > 300) throw new Error("The MCQ draft needs a title, category and 1–300 questions before publication.");
+    for (const [index,q] of questions.entries()) {
+      if (!text(q?.question,4000) || !Array.isArray(q?.options) || q.options.length < 2 || q.options.length > 6 || q.options.some(o => !text(o,1000))) throw new Error("Question " + (index+1) + " is incomplete.");
+      if (q.correct_answer !== undefined && (!Number.isInteger(q.correct_answer) || q.correct_answer < 0 || q.correct_answer >= q.options.length)) throw new Error("Question " + (index+1) + " has an invalid answer index.");
+    }
+    const updated = await db.query("UPDATE public.mcq_sets SET published=true, source_type='mcq_bank', publication_destinations='[\\"mcq_library\\"]'::jsonb, updated_at=now() WHERE id=$1::uuid AND published=false AND deleted_at IS NULL RETURNING id,title,slug,category,created_at", [id]);
+    if (!updated.length) throw new Error("The draft could not be published; refresh its status and try again.");
+    return toolText({ ...updated[0], status: "published", published: true, destination: "mcq_library", answer_key_status: "Still requires independent answer-key verification if not already checked.", url: "https://www.ompathstudy.com/mcqs/" + updated[0].slug });
+  }
+  if (name === "publish_full_paper_draft") {
+    const id = text(args.id,80);
+    if (args.confirm_publish !== true) throw new Error("Publication not confirmed. Call again with confirm_publish=true only after the user explicitly asks to publish.");
+    if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("Provide a valid draft ID.");
+    const rows = await db.query("SELECT id,title,slug,category,academic_year,mcqs,essay_questions,short_answer_questions,long_answer_questions,published,deleted_at FROM public.full_papers WHERE id=$1::uuid LIMIT 1", [id]);
+    const row = rows[0];
+    if (!row || row.deleted_at) throw new Error("Full-paper draft not found or deleted.");
+    if (row.published) return toolText({ id: row.id, title: row.title, slug: row.slug, status: "already_published", url: "https://www.ompathstudy.com/papers/" + row.slug });
+    const mcqs = Array.isArray(row.mcqs) ? row.mcqs : [];
+    const written = [...(Array.isArray(row.essay_questions)?row.essay_questions:[]),...(Array.isArray(row.short_answer_questions)?row.short_answer_questions:[]),...(Array.isArray(row.long_answer_questions)?row.long_answer_questions:[])];
+    if (!text(row.title,240) || !text(row.category,180) || !Number.isInteger(Number(row.academic_year)) || Number(row.academic_year)<1 || Number(row.academic_year)>6) throw new Error("A full paper needs a title, unit category and academic year (1–6).");
+    if (!mcqs.length || !written.length) throw new Error("A published full paper must contain MCQs and at least one written question.");
+    for (const [index,q] of mcqs.entries()) {
+      if (!text(q?.question,4000) || !Array.isArray(q?.options) || q.options.length < 2 || q.options.length > 6 || q.options.some(o => !text(o,1000)) || !Number.isInteger(q.correct_answer) || q.correct_answer<0 || q.correct_answer>=q.options.length) throw new Error("MCQ " + (index+1) + " is incomplete or has no valid answer index.");
+    }
+    if (written.some(q => !text(q?.question,3000) || !text(q?.answer,12000))) throw new Error("Every written question must include its model answer.");
+    const allowed = new Set(["past_papers","exam_center","full_papers","mcq_library"]);
+    const requested = Array.isArray(args.destinations) && args.destinations.length ? args.destinations : ["past_papers","exam_center","full_papers"];
+    if (requested.some(d => !allowed.has(d))) throw new Error("One or more publication destinations are invalid.");
+    const destinations = [...new Set(requested)];
+    const updated = await db.query("UPDATE public.full_papers SET published=true, publication_destinations=$2::jsonb, updated_at=now() WHERE id=$1::uuid AND published=false AND deleted_at IS NULL RETURNING id,title,slug,category,academic_year,created_at", [id, JSON.stringify(destinations)]);
+    if (!updated.length) throw new Error("The full paper could not be published; refresh its status and try again.");
+    return toolText({ ...updated[0], status: "published", published: true, destinations, url: "https://www.ompathstudy.com/papers/" + updated[0].slug });
+  }
   if (name === "get_draft") {
     const id = text(args.id,80);
     if (!/^[0-9a-f-]{36}$/i.test(id)) throw new Error("Provide a valid draft ID.");
@@ -170,7 +235,7 @@ export const onRequest = async ({ request, env }) => {
     const id = body?.id ?? null;
     const method = body?.method;
     if (method === "notifications/initialized") return new Response(null, { status: 202 });
-    if (method === "initialize") return json({ jsonrpc: "2.0", id, result: { protocolVersion: "2025-11-25", capabilities: { tools: {} }, serverInfo: { name: "ompathstudy-publishing", version: "1.0.0" }, instructions: "Use this connector to prepare OmpathStudy full-paper and MCQ drafts. Preserve source wording. All created content remains unpublished until an administrator reviews and publishes it." } }, 200, origin);
+    if (method === "initialize") return json({ jsonrpc: "2.0", id, result: { protocolVersion: "2025-11-25", capabilities: { tools: {} }, serverInfo: { name: "ompathstudy-publishing", version: "1.0.0" }, instructions: "Use this connector to create, inspect and publish OmpathStudy MCQ banks and full examination papers. Preserve source wording. Publishing tools make content public immediately and require confirm_publish=true; only publish when the user explicitly instructs you to do so. Verify answer keys and source fidelity." } }, 200, origin);
     if (method === "ping") return json({ jsonrpc: "2.0", id, result: {} }, 200, origin);
     if (method === "tools/list") return json({ jsonrpc: "2.0", id, result: { tools: TOOLS } }, 200, origin);
     if (method === "tools/call") {
