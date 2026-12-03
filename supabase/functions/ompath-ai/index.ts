@@ -20,6 +20,7 @@ const split=(v:unknown)=>[...new Set(String(v??"").split(/[\s,]+/).map(k=>k.trim
 let turn=0;
 const cooldown=new Map<string,number>();
 const publicAssistHits=new Map<string,number[]>();
+const publicTopicHits=new Map<string,number[]>();
 const publicTranscribeHits=new Map<string,number[]>();
 // Coalesce simultaneous requests for the same topic within this warm edge-function isolate.
 const activeTopicWrites=new Map<string,number>();
@@ -193,6 +194,37 @@ Deno.serve(async(req:Request)=>{
     } catch(e) {
       console.warn("Public story-assist unavailable",String(e).slice(0,160));
       return reply({error:"assist_unavailable",message:"The writing helper is temporarily unavailable. Please try again."},503,origin);
+    }
+  }
+  if(body.task==="public_topic") {
+    const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    const now=Date.now(),recent=(publicTopicHits.get(ip)||[]).filter(t=>now-t<86400000);
+    if(recent.filter(t=>now-t<3600000).length>=4||recent.length>=12)
+      return reply({status:"busy",reason:"public_topic_rate_limit",retryAfterMs:3600000},429,origin);
+    const name=String(body.name??"").trim();
+    const category=String(body.category??"").slice(0,60);
+    const context=String(body.context??"").slice(0,3000);
+    if(!validName(name))return reply({status:"invalid"},400,origin);
+    const slug=slugOf(name);
+    if(activeTopicWrites.has(slug))return reply({status:"generating",slug,name},202,origin);
+    publicTopicHits.set(ip,[...recent,now]);
+    if(publicTopicHits.size>5000)publicTopicHits.clear();
+    activeTopicWrites.set(slug,now);
+    try {
+      const generated=await generateReviewedTopicPage(
+        {name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},
+        {env,fetchImpl:fetch,timeoutMs:75000,maxFixRounds:1}
+      );
+      const page=generated.page;
+      if(!page?.medical)return reply({status:"rejected"},422,origin);
+      if(page.aiReview?.status!=="passed"||!page.aiReview?.model)
+        return reply({status:"failed",reason:"review"},502,origin);
+      return reply({status:"generated",page,slug,name},200,origin);
+    } catch(e) {
+      console.warn("Public topic generation failed",String(e).slice(0,260));
+      return reply({status:"busy",reason:"ai_unavailable",retryAfterMs:15000},503,origin);
+    } finally {
+      activeTopicWrites.delete(slug);
     }
   }
   const workflowAuthenticated=body.task==="provider_call" ? await authenticateWorkflow(req) : false;
