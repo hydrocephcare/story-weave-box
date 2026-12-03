@@ -367,12 +367,13 @@ export function classifyContentType(r: UnitResource): ContentType {
   if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "MCQ Bank";
   if (r.kind === "flashcard") return "Flashcards";
   if (r.kind === "essay") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : /past paper|examination|\bexam\b/.test(title) ? "Past Paper" : "SAQ Practice";
-  if (explicit && (CONTENT_TYPES as readonly string[]).includes(explicit)) return explicit as ContentType;
+  if (explicit && explicit !== "Notes" && (CONTENT_TYPES as readonly string[]).includes(explicit)) return explicit as ContentType;
   if (/course outline/.test(title)) return "Course Outline";
   if (/\bcat\b|continuous assessment/.test(title)) return "CAT";
   if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam|\bexam(?:ination)?\b/.test(title)) return "Past Paper";
   if (/timed exam|weekly exam/.test(title)) return "Timed Exam";
   if (/mcq bank|question bank/.test(title)) return "MCQ Bank";
   if (/revision guide|study guide/.test(title)) return "Revision Guide";
+  if (explicit === "Notes") return "Notes";
   return "Notes";
 }
