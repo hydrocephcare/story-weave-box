@@ -41,7 +41,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith((async () => {
       const cache = await caches.open(API_CACHE);
       const authorization = event.request.headers.get("authorization") || "";
-      const signedIn = /^Bearer\\s+eyJ/i.test(authorization);
+      const signedIn = /^Bearer\s+eyJ/i.test(authorization);
       const cached = signedIn ? null : await cache.match(event.request);
       const age = cached ? (Date.now() - Date.parse(cached.headers.get("date") || "")) / 1000 : Infinity;
 
