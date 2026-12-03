@@ -84,18 +84,26 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
   // A permanently cached index made newly published pages invisible until the next visit/deploy.
   if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) indexPromise = null;
   indexPromise ??= (async () => {
-    const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+    const liveRead = (async () => {
+      try {
+        return await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
+      } catch {
+        return null;
+      }
+    })();
+    const [loaded, live] = await Promise.all([
+      getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]),
+      liveRead,
+    ]);
     if (!Array.isArray(loaded)) return [];
     const built = loaded;
-    try {
-      const { data, error } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
-      if (error) return built;
-      const have = new Set(built.map((t) => t.s));
-      const fresh = ((data ?? []) as { slug: string; name: string; category: string | null }[])
-        .filter((r) => r.slug && r.name && !have.has(r.slug))
-        .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
-      return [...built, ...fresh];
-    } catch { return built; }
+    if (!live || live.error) return built;
+    const have = new Set(built.map((t) => t.s));
+    const fresh = ((live.data ?? []) as { slug: string; name: string; category: string | null }[])
+      .filter((r) => r.slug && r.name && !have.has(r.slug))
+      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
+    return [...built, ...fresh];
+  })()
   })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
 }
