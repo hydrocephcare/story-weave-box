@@ -65,6 +65,7 @@ begin
        or jsonb_array_length(item->'o') <> 5
        or coalesce(item->>'a','') !~ '^[0-4]$'
        or length(trim(coalesce(item->>'e',''))) < 20
+       or exists (select 1 from jsonb_array_elements_text(item->'o') opt(value) where length(trim(opt.value)) = 0)
   ) then
     return false;
   end if;
@@ -85,6 +86,7 @@ begin
 
   teaching_text := coalesce(p_content->>'summary','');
   for section in select value from jsonb_array_elements(p_content->'sections') loop
+    if length(trim(coalesce(section->>'h',''))) < 3 then return false; end if;
     select count(*) into bullet_count
       from jsonb_array_elements_text(coalesce(section->'b','[]'::jsonb)) bullet(value)
       where length(trim(bullet.value)) >= 8;
