@@ -15,14 +15,16 @@ for (const item of index) {
   const published = built.ai;
   const publishedReady = isComprehensiveTopicPage(published);
   const sourceReady = isComprehensiveTopicPage(source);
-  const assessment = assessTopicPage(publishedReady ? published : source);
+  const publishedAssessment = assessTopicPage(published);
+  const sourceAssessment = assessTopicPage(source);
   staticRows.push({
     slug: item.s,
     name: item.n,
     publishedReady,
     sourceReady,
-    issues: publishedReady ? [] : assessment.issues,
-    metrics: assessment.metrics,
+    issues: publishedAssessment.issues,
+    sourceIssues: sourceAssessment.issues,
+    metrics: publishedAssessment.metrics,
   });
 }
 
@@ -51,9 +53,9 @@ const report = {
   neonPublishedTopics: summarize(databaseAudit, "complete"),
 };
 report.overall = {
-  publishedTopicPages: report.staticTopics.total + report.neonPublishedTopics.total,
-  complete: report.staticTopics.complete + report.neonPublishedTopics.complete,
-  incomplete: report.staticTopics.incomplete + report.neonPublishedTopics.incomplete,
+  publishedTopicRecords: report.staticTopics.total + report.neonPublishedTopics.total,
+  completeRecords: report.staticTopics.complete + report.neonPublishedTopics.complete,
+  incompleteRecords: report.staticTopics.incomplete + report.neonPublishedTopics.incomplete,
 };
 fs.mkdirSync("public", { recursive: true });
 fs.writeFileSync("public/topic-completeness.json", JSON.stringify(report, null, 2) + "\n");
