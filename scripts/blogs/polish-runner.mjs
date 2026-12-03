@@ -8,13 +8,23 @@ url.searchParams.set("audience",audience);
 const tokenResponse=await fetch(url,{headers:{Authorization:"Bearer "+requestToken}});
 const tokenBody=await tokenResponse.json().catch(()=>({}));
 if(!tokenResponse.ok||!tokenBody.value) throw new Error("Could not obtain the publishing workflow identity token.");
-const token=tokenBody.value;
 const count=Math.max(1,Math.min(100,Number(process.env.COUNT)||40));
 const year=Math.max(0,Math.min(6,Number(process.env.YEAR)||0));
 const deadline=Date.now()+Math.max(1,Math.min(50,Number(process.env.MINUTES)||50))*60_000;
-const headers={"Content-Type":"application/json",Authorization:"Bearer "+token};
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+
+// GitHub OIDC tokens are short-lived. The queue request may finish quickly, but
+// a 40-article run can outlive that token. Obtain a fresh, correctly-scoped
+// identity token for every backend request rather than reusing an expired one.
+async function getWorkflowToken() {
+  const tokenResponse=await fetch(url,{headers:{Authorization:"Bearer "+requestToken}});
+  const tokenBody=await tokenResponse.json().catch(()=>({}));
+  if(!tokenResponse.ok||!tokenBody.value) throw new Error("Could not obtain a fresh publishing workflow identity token.");
+  return tokenBody.value;
+}
 async function post(path,body,timeout=55_000) {
+  const token=await getWorkflowToken();
+  const headers={"Content-Type":"application/json",Authorization:"Bearer "+token};
   const response=await fetch(base+path,{method:"POST",headers,body:JSON.stringify(body),signal:AbortSignal.timeout(timeout)});
   const data=await response.json().catch(()=>({}));
   return {response,data};
@@ -30,7 +40,7 @@ for(const article of articles) {
   for(let attempt=0;attempt<35&&Date.now()<deadline;attempt++) {
     try {
       const {response,data}=await post("/api/ai-polish",{id:article.id});
-      if(response.status===429||response.status===503) {
+      if(response.status===401) {\n        finished=true;failed++;console.error("publishing identity rejected despite refreshing the OIDC token: "+article.title.slice(0,70));break;\n      }\n      if(response.status===429||response.status===503) {
         console.log("waiting for provider capacity: "+article.title.slice(0,60));
         await pause(15000);
         continue;
