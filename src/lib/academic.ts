@@ -353,21 +353,24 @@ export function classifyContentType(r: UnitResource): ContentType {
   const title = (r.title || "").toLowerCase();
   const examType = (r.exam_type || "").toLowerCase();
   const explicit = (r.content_type || "").trim();
-  // Exam metadata takes precedence over the generic "Notes" default.
+  const contentKind = (r.content_kind || "").toLowerCase();
+  // Exam metadata takes precedence over generic MCQ/Notes labels.
   if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
-  if (/past paper|main examination|end[- ]of[- ]semester|end[- ]of[- ]year|supplementary examination/.test(examType)) return "Past Paper";
+  if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam/.test(examType)) return "Past Paper";
+  if (/weekly/.test(examType)) return "Timed Exam";
   if (explicit === "CAT" || /continuous assessment/.test(explicit.toLowerCase())) return "CAT";
   if (explicit === "Past Paper") return "Past Paper";
   if (explicit === "MCQ Bank") return "MCQ Bank";
   if (explicit === "Timed Exam") return "Timed Exam";
   if (r.kind === "paper") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "Past Paper";
+  if (/mcq|question/.test(contentKind) && !/past (paper|examination)|main exam|\bexam(?:ination)?\b/.test(title)) return "MCQ Bank";
   if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "MCQ Bank";
   if (r.kind === "flashcard") return "Flashcards";
   if (r.kind === "essay") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : /past paper|examination|\bexam\b/.test(title) ? "Past Paper" : "SAQ Practice";
   if (explicit && (CONTENT_TYPES as readonly string[]).includes(explicit)) return explicit as ContentType;
   if (/course outline/.test(title)) return "Course Outline";
   if (/\bcat\b|continuous assessment/.test(title)) return "CAT";
-  if (/past paper|main examination|end[- ]of[- ]semester|end[- ]of[- ]year|supplementary examination|\bexam(?:ination)?\b/.test(title)) return "Past Paper";
+  if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam|\bexam(?:ination)?\b/.test(title)) return "Past Paper";
   if (/timed exam|weekly exam/.test(title)) return "Timed Exam";
   if (/mcq bank|question bank/.test(title)) return "MCQ Bank";
   if (/revision guide|study guide/.test(title)) return "Revision Guide";
