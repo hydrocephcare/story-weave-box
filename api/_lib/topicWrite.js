@@ -232,6 +232,9 @@ export default async function handler(req, res) {
   if (token && !deepMode) {
     const rows = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
     const existing = rows[0];
+    if (existing?.content && !safeTopicPage(existing.content)) {
+      payload.context = [String(payload.context || ""), "Prior incomplete page to improve (not independently complete): " + JSON.stringify(existing.content).slice(0, 1800)].filter(Boolean).join("\n").slice(0, 3000);
+    }
     if (existing?.status === "published" && safeTopicPage(existing.content)) {
       return res.status(200).json({ status: "published", page: existing.content, saved: true, slug, name: existing.name || name, existing: true });
     }
