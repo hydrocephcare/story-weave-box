@@ -43,8 +43,9 @@ function tokenScore(query: string, candidate: string): number {
 
 /**
  * Resolve exact topic names and aliases first, then conservative spelling matches.
- * Every query word must have a close match; this avoids turning unrelated words
- * into arbitrary medical topics.
+ * Prefix and acronym matching is deliberately single-token only: a short alias
+ * such as PALM must never capture a longer, unrelated phrase such as
+ * "palma aponeurosis". Multi-word searches must be supported by their words.
  */
 export function matchTopicIndex<T extends SearchableTopic>(query: string, index: T[], limit = 3): T[] {
   const q = normalize(query);
@@ -54,20 +55,37 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
     const labels = [topic.n, ...(topic.a ?? [])].map(normalize).map(stripRedundantAcronym).filter(Boolean);
     let score = 0;
     for (const label of labels) {
+      const labelTokens = label.split(" ");
       const initials = acronym(label);
-      const queryWithoutInitials = queryTokens.length > 1 && queryTokens[queryTokens.length - 1] === initials
-        ? queryTokens.slice(0, -1).join(" ") : "";
-      if (label === q) score = Math.max(score, 1);
-      else if (queryWithoutInitials === label) score = Math.max(score, 0.995);
-      else if (initials === q && q.length >= 2) score = Math.max(score, 0.99);
-      else if (label.startsWith(q) && q.length >= 3) score = Math.max(score, 0.96);
-      else if (q.startsWith(label) && label.length >= 4) score = Math.max(score, 0.94);
-      else {
-        const candidateTokens = label.split(" ");
-        const scores = queryTokens.map((word) => Math.max(0, ...candidateTokens.map((candidate) => tokenScore(word, candidate))));
-        if (scores.every((value) => value >= 0.78)) {
-          score = Math.max(score, scores.reduce((sum, value) => sum + value, 0) / scores.length);
-        }
+      if (label === q) {
+        score = Math.max(score, 1);
+        continue;
+      }
+      if (queryTokens.length === 1) {
+        if (initials === q && q.length >= 2) score = Math.max(score, 0.99);
+        else if (label.startsWith(q) && q.length >= 3) score = Math.max(score, 0.96);
+        else if (q.startsWith(label) && label.length >= 4) score = Math.max(score, 0.94);
+      }
+
+      const queryScores = queryTokens.map((word) =>
+        Math.max(0, ...labelTokens.map((candidate) => tokenScore(word, candidate)))
+      );
+      if (queryScores.every((value) => value >= 0.78)) {
+        score = Math.max(score, queryScores.reduce((sum, value) => sum + value, 0) / queryScores.length);
+        continue;
+      }
+
+      // A specific phrase may include a modifier that is not part of the
+      // published page title ("palmar aponeurosis"). Permit that only when
+      // every title token is represented and at least one is an exact word.
+      const labelScores = labelTokens.map((word) =>
+        Math.max(0, ...queryTokens.map((candidate) => tokenScore(candidate, word)))
+      );
+      const hasExactCoreWord = labelTokens.some((word) => queryTokens.includes(word));
+      if (hasExactCoreWord && labelScores.every((value) => value >= 0.78)) {
+        const coverage = labelScores.reduce((sum, value) => sum + value, 0) / labelScores.length;
+        const modifierPenalty = labelTokens.length / queryTokens.length;
+        score = Math.max(score, coverage * (0.82 + 0.18 * modifierPenalty));
       }
     }
     return { topic, score };
