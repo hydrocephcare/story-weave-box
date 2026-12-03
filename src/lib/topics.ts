@@ -104,7 +104,7 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
     const have = new Set(built.map((t) => t.s));
     const fresh = ((live.data ?? []) as { slug: string; name: string; category: string | null }[])
       .filter((r) => r.slug && r.name && !have.has(r.slug))
-      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
+      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 0 }));
     return [...built, ...fresh];
   })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
