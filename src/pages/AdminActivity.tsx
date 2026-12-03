@@ -9,7 +9,7 @@ type WorkflowRun = { id: string; github_run_id: number; workflow_name: string; s
 type WorkflowNotification = { id: string; run_id: string; title: string; message: string; created_at: string };
 const MILESTONES = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000];
 const passed = (n: number) => [...MILESTONES].reverse().find((m) => n >= m) ?? 0;
-interface Key { provider: string; ok: boolean; status: number; tail: string }
+interface Key { provider: string; ok: boolean; status: number; configuredKeys: number }
 
 /** /admin/activity: aggregate usage counts, AI key health and content queues. No individual student activity is shown. */
 export default function AdminActivity() {
@@ -84,14 +84,29 @@ export default function AdminActivity() {
   }, [db]);
 
   const checkKeys = async () => {
-    setKeyMsg("Checking…");
-    const { data } = await db.from("polish_secret").select("secret").maybeSingle();
-    if (!data?.secret) { setKeyMsg("Make the polish key first on /admin/polish."); return; }
+    setKeyMsg("Checking Supabase AI providers…");
     try {
-      const r = await fetch("/api/ai?task=health", { headers: { "x-polish-key": data.secret } });
-      if (!r.ok) { setKeyMsg("The server did not accept the key. Is POLISH_WRITE_KEY in the Cloudflare Pages production environment the same value?"); return; }
-      setKeys(((await r.json()) as { keys: Key[] }).keys); setKeyMsg("");
-    } catch { setKeyMsg("Could not reach the server."); }
+      const { data: { session }, error } = await supabase.auth.getSession();
+      if (error || !session?.access_token) { setKeyMsg("Sign in with an administrator account first."); return; }
+      const r = await fetch("https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP",
+          Authorization: `Bearer ${session.access_token}`,
+        },
+        body: JSON.stringify({ task: "provider_status" }),
+        cache: "no-store",
+      });
+      const result = await r.json().catch(() => ({}));
+      if (!r.ok || !result.providers) { setKeyMsg(result.error || "Supabase provider status could not be checked."); return; }
+      setKeys([
+        { provider: "Grok", ok: result.providers.grok.configured, status: result.providers.grok.configured ? 200 : 0, configuredKeys: result.providers.grok.configuredKeys },
+        { provider: "Groq", ok: result.providers.groq.configured, status: result.providers.groq.configured ? 200 : 0, configuredKeys: result.providers.groq.configuredKeys },
+        { provider: "Gemini", ok: result.providers.gemini.configured, status: result.providers.gemini.configured ? 200 : 0, configuredKeys: result.providers.gemini.configuredKeys },
+      ]);
+      setKeyMsg("Provider configuration read from Supabase.");
+    } catch { setKeyMsg("Could not reach the Supabase AI gateway."); }
   };
 
   return (
@@ -192,7 +207,7 @@ export default function AdminActivity() {
         <p className="text-sm text-muted-foreground">Checks each key the live site uses without spending any of the AI quota.</p>
         <button type="button" onClick={() => void checkKeys()} className="mt-3 h-11 rounded-full bg-primary px-6 font-bold text-primary-foreground">Check the keys</button>
         {keyMsg && <p className="mt-2 text-sm text-muted-foreground" role="status">{keyMsg}</p>}
-        {keys && <ul className="mt-3 space-y-1.5">{keys.map((k, i) => <li key={i} className="flex items-center gap-3 text-sm"><span className={`h-2.5 w-2.5 rounded-full ${k.ok ? "bg-emerald-500" : "bg-destructive"}`} aria-hidden /><b>{k.provider}</b> …{k.tail}<span className="text-muted-foreground">{k.ok ? "works" : `not working (${k.status || "no answer"})`}</span></li>)}{keys.length === 0 && <li className="text-sm text-destructive">No AI keys are set on the server.</li>}</ul>}
+        {keys && <ul className="mt-3 space-y-1.5">{keys.map((k, i) => <li key={i} className="flex items-center gap-3 text-sm"><span className={`h-2.5 w-2.5 rounded-full ${k.ok ? "bg-emerald-500" : "bg-destructive"}`} aria-hidden /><b>{k.provider}</b><span className="text-muted-foreground">{k.configuredKeys} configured keys</span><span className="text-muted-foreground">{k.ok ? "configured in Supabase" : "not configured"}</span></li>)}{keys.length === 0 && <li className="text-sm text-destructive">No AI keys are set on the server.</li>}</ul>}
       </section>
     </main>
   );
