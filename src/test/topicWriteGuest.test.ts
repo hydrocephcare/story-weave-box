@@ -101,6 +101,8 @@ describe("public guest topic generation", () => {
       if (query.includes("SELECT status, content")) return Promise.resolve([{
         status: "published", content: legacyPage, updated_at: new Date().toISOString(), name: "Nephrotic syndrome",
       }]);
+      if (query.includes("UPDATE public.topic_pages SET status = 'generating'")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
+      if (query.includes("SELECT public.publish_topic_page")) return Promise.resolve([{ result: { ok: true, existing: false } }]);
       return Promise.resolve([]);
     });
     const res = responseRecorder();
