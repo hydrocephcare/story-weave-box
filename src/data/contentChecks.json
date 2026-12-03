@@ -1360,16 +1360,16 @@
    "lastAttempt": "2026-11-18T10:05:49.698Z"
   },
   "megaloblastic": {
-   "hash": "c63c2046939d",
+   "hash": "083afd711747",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-02",
-   "repairStatus": "auto-repaired",
+   "model": "openai/gpt-oss-20b",
+   "at": "2026-12-03",
+   "repairStatus": "clean",
    "repairAttempts": 11,
-   "lastAttempt": "2026-12-02T20:57:20.203Z"
+   "lastAttempt": "2026-12-03T15:49:52.087Z"
   },
   "ckd": {
    "hash": "c0a17b6c9c65",
@@ -1516,16 +1516,23 @@
    "lastAttempt": "2026-11-18T10:12:32.220Z"
   },
   "transfusion": {
-   "hash": "42d62eaed965",
-   "validated": true,
-   "high": 0,
+   "hash": "02b18ad9efb5",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-02",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 11,
-   "lastAttempt": "2026-12-02T20:58:18.907Z"
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Complication table – “Acute renal failure (AHTR)”",
+     "problem": "AHTR stands for acute hemolytic transfusion reaction, not acute renal failure.",
+     "fix": "Rename the complication to “Acute hemolytic transfusion reaction (AHTR)” and describe renal failure as a possible consequence."
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "at": "2026-12-03",
+   "repairStatus": "held",
+   "repairAttempts": 12,
+   "lastAttempt": "2026-12-03T15:50:07.407Z"
   },
   "diabetes": {
    "hash": "be59d63c843a",
@@ -1660,23 +1667,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "c378002c08ae",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2 answer: Autonomic dysreflexia",
-     "problem": "Labile blood pressure and orthostatic changes in GBS represent autonomic instability/dysfunction, not autonomic dysreflexia (which is seen in spinal cord injuries above T6).",
-     "fix": "Change the answer and explanation to reflect autonomic instability or dysfunction rather than autonomic dysreflexia."
-    }
-   ],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-02",
-   "repairStatus": "held",
-   "repairAttempts": 11,
-   "lastAttempt": "2026-12-02T20:59:09.478Z"
+   "issues": [],
+   "model": "openai/gpt-oss-20b",
+   "at": "2026-12-03",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 12,
+   "lastAttempt": "2026-12-03T15:50:23.344Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,16 +1715,23 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "bc3746d2ad7d",
-   "validated": true,
+   "hash": "22407a99b2c3",
+   "validated": false,
    "high": 0,
-   "medium": 0,
-   "issues": [],
+   "medium": 1,
+   "issues": [
+    {
+     "severity": "medium",
+     "where": "Empirical therapy answer",
+     "problem": "The recommended empirical regimen omits coverage for Listeria monocytogenes, which is indicated in HIV‑positive patients with CD4 < 200 cells/µL.",
+     "fix": "Add ampicillin to the empirical regimen: ceftriaxone + vancomycin + ampicillin, plus dexamethasone for bacterial meningitis; consider RIPE therapy if TB meningitis is suspected."
+    }
+   ],
    "model": "openai/gpt-oss-120b",
    "at": "2026-12-03",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 11,
-   "lastAttempt": "2026-12-03T15:32:05.591Z"
+   "repairStatus": "held",
+   "repairAttempts": 12,
+   "lastAttempt": "2026-12-03T15:50:32.378Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,32 +1848,7 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
-   "high": 1,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Section 10.1 – efavirenz dosing",
-     "problem": "The note states that efavirenz should be increased to 800 mg once daily in patients weighing >50 kg, which is not recommended by WHO or Kenyan guidelines; 600 mg once daily is adequate.",
-     "fix": "In patients weighing >50 kg, continue efavirenz 600 mg once daily; dose adjustment is not required."
-    },
-    {
-     "severity": "medium",
-     "where": "Section 10.1 – PI use with rifampicin",
-     "problem": "It claims that a double‑dose lopinavir/ritonavir regimen is required when a PI must be used with rifampicin, which is not standard practice and may mislead clinicians.",
-     "fix": "When rifampicin is used, avoid PI‑based regimens; if a PI is unavoidable, use a non‑rifampicin‑induced regimen or switch to an efavirenz‑based ART."
-    }
-   ],
-   "model": "openai/gpt-oss-20b",
-   "at": "2026-12-03",
-   "repairStatus": "held",
-   "repairAttempts": 11,
-   "lastAttempt": "2026-12-03T15:32:23.315Z"
-  },
-  "geriatrics": {
-   "hash": "31fff53c6ea4",
+   "hash": "9a9608ee8f30",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1874,8 +1856,33 @@
    "model": "openai/gpt-oss-20b",
    "at": "2026-12-03",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 11,
-   "lastAttempt": "2026-12-03T15:32:43.396Z"
+   "repairAttempts": 12,
+   "lastAttempt": "2026-12-03T15:50:43.097Z"
+  },
+  "geriatrics": {
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 1,
+   "medium": 1,
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Stage according to organ involvement – Renal – eGFR > 60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
+     "problem": "The eGFR staging is incorrect; stage 1 is >90, stage 2 is 60‑89, stage 3 is 30‑59 mL/min/1.73 m²",
+     "fix": "Renal staging: eGFR > 90 mL/min/1.73 m² = stage 1, 60‑89 = stage 2, 30‑59 = stage 3, 15‑29 = stage 4, <15 = stage 5"
+    },
+    {
+     "severity": "medium",
+     "where": "Chronic heart failure first‑line therapy table",
+     "problem": "The regimen omits an ACE‑inhibitor or ARB, which is a guideline‑recommended first‑line agent for heart failure with reduced ejection fraction.",
+     "fix": "Add an ACE‑inhibitor or ARB (e.g., lisinopril 5–10 mg daily) to the first‑line CHF regimen alongside loop diuretic, beta‑blocker, and aldosterone antagonist."
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "at": "2026-12-03",
+   "repairStatus": "held",
+   "repairAttempts": 12,
+   "lastAttempt": "2026-12-03T15:50:56.787Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
@@ -1901,27 +1908,33 @@
   "nutrition": {
    "hash": "62860315fb62",
    "validated": false,
-   "high": 1,
+   "high": 2,
    "medium": 1,
    "issues": [
     {
      "severity": "high",
-     "where": "Investigations section – thiamine testing",
-     "problem": "No safety caveat that thiamine must be given before glucose in patients at risk of Wernicke’s encephalopathy.",
-     "fix": "Add a safety note: In patients with suspected thiamine deficiency, administer thiamine before giving glucose to prevent precipitating Wernicke’s encephalopathy."
+     "where": "Section 8.1 PEM severity grading – BMI threshold",
+     "problem": "The severe acute malnutrition BMI cut‑off is listed as <14 kg/m², which is far below the WHO/MoH standard of <16 kg/m².",
+     "fix": "Use BMI < 16 kg/m² to define severe acute malnutrition (moderate is 16–16.9 kg/m²)."
+    },
+    {
+     "severity": "high",
+     "where": "Vitamin A dosing table – \"200 000 IU PO/IM on day 1, repeat after 2 weeks if needed\"",
+     "problem": "WHO recommends a single 200 000 IU dose; repeating after 2 weeks is unnecessary and may increase toxicity.",
+     "fix": "200 000 IU PO/IM on day 1 only; repeat only if deficiency persists after 4–6 weeks"
     },
     {
      "severity": "medium",
-     "where": "Re‑feeding strategy table",
-     "problem": "The guideline to increase calories by ~5 % per day is lower than WHO’s recommended 10 % per day for severe acute malnutrition.",
-     "fix": "Increase calories by ~10 % of the target daily calories each day until the target is reached."
+     "where": "Re‑feeding monitoring – \"Phosphate, potassium, magnesium every 24 h for first 5 days\"",
+     "problem": "WHO recommends monitoring these electrolytes every 12 h during the first 72 h of re‑feeding.",
+     "fix": "Monitor phosphate, potassium, and magnesium every 12 h for the first 72 h, then as clinically indicated"
     }
    ],
-   "model": "openai/gpt-oss-120b",
+   "model": "openai/gpt-oss-20b",
    "at": "2026-12-03",
    "repairStatus": "held",
-   "repairAttempts": 11,
-   "lastAttempt": "2026-12-03T15:33:05.907Z"
+   "repairAttempts": 12,
+   "lastAttempt": "2026-12-03T15:51:20.549Z"
   },
   "lymphomas": {
    "hash": "cc7ddde80f04",
