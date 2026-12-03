@@ -274,7 +274,9 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     "Year 4: Pediatrics and Child Health": ["Year 4: Paediatrics"],
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
-  const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`), `unit.eq.${unit.name}`].join(",");
+  const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
+  const articleFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
+  const mcqFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
   const paperFilter = [...cats.map((c) => `category.eq.${c}`), `unit.eq.${unit.name}`].join(",");
 
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
@@ -283,7 +285,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .select("id, title, slug, category, content_type, content_kind, exam_type, unit, created_at, updated_at, verification_status, completeness_status, exam_year")
       .eq("published", true)
       .is("deleted_at", null)
-      .or(filter)
+      .or(articleFilter)
       .order("created_at", { ascending: false })
       .limit(300),
     supabase
@@ -291,7 +293,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .select("id, title, slug, category, content_type, created_at, updated_at")
       .eq("published", true)
       .is("deleted_at", null)
-      .or(filter)
+      .or(mcqFilter)
       .order("created_at", { ascending: false })
       .limit(150),
     supabase
