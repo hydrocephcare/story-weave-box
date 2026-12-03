@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState, useEffect, useRef } from "react";
+import { lazy, Suspense, useState, useEffect, useRef, type ReactNode } from "react";
 const TaughtThisWeek = lazy(() => import("@/components/TaughtThisWeek"));
 import { useScopedYear as useHomeYear } from "@/hooks/useMyYear";
 import { Link, useNavigate } from "react-router-dom";
@@ -29,7 +29,7 @@ import { notesForYear } from "@/data/staticNotes";
 /** Mount lower-page home modules only shortly before they enter the viewport.
  * Their code chunks and database requests are therefore not part of the initial
  * homepage load. Browsers without IntersectionObserver fall back to eager mount. */
-function DeferredHomeSection({ children, minHeight = 120 }: { children: React.ReactNode; minHeight?: number }) {
+function DeferredHomeSection({ children, minHeight = 120 }: { children: ReactNode; minHeight?: number }) {
   const host = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
   useEffect(() => {
