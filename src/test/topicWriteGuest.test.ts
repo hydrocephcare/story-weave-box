@@ -80,6 +80,7 @@ describe("public guest topic generation", () => {
     expect(mocks.fetch).toHaveBeenCalledOnce();
     expect(String(mocks.fetch.mock.calls[0][0])).toContain("supabase.co/functions/v1/ompath-ai");
     expect(JSON.parse(mocks.fetch.mock.calls[0][1].body)).toMatchObject({ task: "public_topic", name: "Nephrotic syndrome" });
+    expect(mocks.fetch.mock.calls[0][1].headers["x-ompath-guest-ip"]).toBe("198.51.100.10");
   });
 
   it("regenerates a legacy page even when it has the old clinical headings but lacks the complete teaching standard", async () => {
