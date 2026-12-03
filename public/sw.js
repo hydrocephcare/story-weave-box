@@ -57,7 +57,7 @@ self.addEventListener("fetch", (event) => {
           if (response.ok && !signedIn) {
             const copy = response.clone();
             void copy.text().then((body) => {
-              if (body && body !== "[]" && body !== "null") return cache.put(event.request, new Response(body, { status: response.status, statusText: response.statusText, headers: response.headers }));
+              if (body && body !== "[]" && body !== "null") return cache.put(event.request, response.clone());
             }).catch(() => undefined);
           }
           return response;
