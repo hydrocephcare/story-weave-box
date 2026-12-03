@@ -234,7 +234,7 @@ describe("Groq topic generation boundary", () => {
     )).rejects.toThrow();
   });
 
-  it("performs a targeted Groq rewrite when the Groq reviewer identifies a clinical issue", async () => {
+  it("performs a targeted Groq rewrite when Gemini identifies a clinical issue", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
