@@ -1,7 +1,7 @@
 import { assessTopicPage } from "./topicQuality.js";
-// Writes and checks a full topic page with a Gemini model. Used by the topic-ai edge function (on demand, when someone opens a topic the site
-// has little on) and by scripts/topics/ai-fill.mjs (a few a day in the background). Plain JS with no Deno or Node APIs, so both can import it.
-// Nothing here is clinical advice: the page says so, and every page is saved as "not reviewed" until a person marks it reviewed.
+// Canonical topic writer shared by scheduled publishing, manual admin generation and search-triggered page creation.
+// Groq drafts the page; Gemini independently checks clinical accuracy and completeness before publication.
+// AI review does not claim human clinician review: the human-reviewed flag remains false until a person marks it reviewed.
 import { placeNewQuestions, seededRandom } from "./mcqPositions.js";
 
 export const DEEP_DISEASE = ["Definition and epidemiology", "Causes and risk factors, most likely first", "How it develops (pathophysiology)", "How it presents", "Bedside: history and how to examine", "Differential diagnosis", "Investigations and how to read them", "Severity and staging", "Complicating and confounding factors", "Management, step by step", "Complications and red flags", "Special groups", "Prognosis, follow-up and prevention", "Where results can mislead"];
