@@ -89,14 +89,14 @@ begin
       from jsonb_array_elements_text(coalesce(section->'b','[]'::jsonb)) bullet(value)
       where length(trim(bullet.value)) >= 8;
     select count(*) into row_count
-      from jsonb_array_elements(coalesce(section->'t','[]'::jsonb)) row(value)
-      where length(trim(coalesce(row.value->>'a',''))) >= 2
-        and length(trim(coalesce(row.value->>'b',''))) >= 12;
+      from jsonb_array_elements(coalesce(section->'t','[]'::jsonb)) tbl(value)
+      where length(trim(coalesce(tbl.value->>'a',''))) >= 2
+        and length(trim(coalesce(tbl.value->>'b',''))) >= 12;
     select count(*) into structured_words
       from regexp_split_to_table(trim(concat_ws(' ',
         (select string_agg(value,' ') from jsonb_array_elements_text(coalesce(section->'b','[]'::jsonb)) bullet(value)),
-        (select string_agg(concat_ws(' ',row.value->>'a',row.value->>'b'),' ')
-          from jsonb_array_elements(coalesce(section->'t','[]'::jsonb)) row(value))
+        (select string_agg(concat_ws(' ',tbl.value->>'a',tbl.value->>'b'),' ')
+          from jsonb_array_elements(coalesce(section->'t','[]'::jsonb)) tbl(value))
       )), '\s+') token(value)
       where token.value <> '';
     select count(*) into paragraph_words
@@ -108,8 +108,8 @@ begin
 
     select concat_ws(' ', section->>'h', section->>'p',
       (select string_agg(value,' ') from jsonb_array_elements_text(coalesce(section->'b','[]'::jsonb)) bullet(value)),
-      (select string_agg(concat_ws(' ',row.value->>'a',row.value->>'b'),' ')
-        from jsonb_array_elements(coalesce(section->'t','[]'::jsonb)) row(value))
+      (select string_agg(concat_ws(' ',tbl.value->>'a',tbl.value->>'b'),' ')
+        from jsonb_array_elements(coalesce(section->'t','[]'::jsonb)) tbl(value))
     ) into section_text;
     teaching_text := teaching_text || ' ' || coalesce(section_text,'');
   end loop;
