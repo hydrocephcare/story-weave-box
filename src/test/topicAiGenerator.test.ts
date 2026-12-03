@@ -368,8 +368,8 @@ describe("topic validation and provider routing", () => {
 
     expect(fetchImpl).toHaveBeenCalledTimes(3);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("generativelanguage.googleapis.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.page.aiReview.fixRounds).toBe(1);
   });
