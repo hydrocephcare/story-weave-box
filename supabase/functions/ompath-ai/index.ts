@@ -158,7 +158,7 @@ Deno.serve(async(req:Request)=>{
     return reply({error:lastStatus===400?"That recording could not be read.":"The voice service is temporarily unavailable. Please try again."},lastStatus===400?400:502,origin);
   }
   if(body.task==="public_assist") {
-    const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    const ip=req.headers.get("x-ompath-guest-ip")||req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
     const now=Date.now(),recent=(publicAssistHits.get(ip)||[]).filter(t=>now-t<3600000);
     if(recent.length>=20)return reply({error:"rate_limited",message:"You have used the writing helper a lot this hour. Please try again later."},429,origin);
     recent.push(now);publicAssistHits.set(ip,recent);if(publicAssistHits.size>5000)publicAssistHits.clear();
