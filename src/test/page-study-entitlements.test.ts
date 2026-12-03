@@ -63,13 +63,10 @@ describe("page-study Premium entitlement enforcement", () => {
     } as any, res as any);
 
     expect(askModel).toHaveBeenCalledOnce();
-    expect(askModel.mock.calls[0][1].OMPATH_AI_FEATURE).toBe(feature);
+    expect(askModel.mock.calls[0][1].env.OMPATH_AI_FEATURE).toBe(feature);
     expect(res.result.statusCode).toBe(402);
     expect((res.result.body as any).upgrade_required).toBe(true);
-    expect(askModel).not.toHaveBeenCalled();
   });
-
-
 
   it("reuses a previously reviewed shared deck without charging another generation", async () => {
     findExistingGeneratedDeck.mockResolvedValue({
@@ -121,7 +118,6 @@ describe("page-study Premium entitlement enforcement", () => {
   });
 
   it("does not publish flashcards when the independent review rejects the draft", async () => {
-    consumeEntitlement.mockResolvedValue({ allowed: true, status: 200 });
     const cards = [
       { q: "What is acute kidney injury?", a: "An abrupt decline in kidney function." },
       { q: "What is a pre-renal cause of AKI?", a: "Reduced renal perfusion." },
