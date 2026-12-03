@@ -15,6 +15,6 @@ export async function isTrustedBlogWorkflow(value) {
     return payload.repository==="hydrocephcare/story-weave-box"
       && WORKFLOW_REFS.has(String(payload.workflow_ref||""))
       && payload.ref==="refs/heads/main"
-      && ["schedule","workflow_dispatch"].includes(String(payload.event_name||""));
+      && ["schedule","workflow_dispatch","push","workflow_run"].includes(String(payload.event_name||""));
   } catch { return false; }
 }
