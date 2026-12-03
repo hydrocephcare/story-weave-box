@@ -52,9 +52,9 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
   if (q.length < 2) return [];
   const queryTokens = q.split(" ").filter(Boolean);
   const ranked = index.map((topic) => {
-    const labels = [topic.n, ...(topic.a ?? [])].map(normalize).map(stripRedundantAcronym).filter(Boolean);
+    const labels = [topic.n, ...(topic.a ?? [])].map((raw) => ({ label: stripRedundantAcronym(normalize(raw)), acronymAlias: /^[A-Z]{2,6}$/.test(raw.trim()) })).filter((item) => item.label);
     let score = 0;
-    for (const label of labels) {
+    for (const { label, acronymAlias } of labels) {
       const labelTokens = label.split(" ");
       const initials = acronym(label);
       if (label === q) {
@@ -82,7 +82,7 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
         Math.max(0, ...queryTokens.map((candidate) => tokenScore(candidate, word)))
       );
       const hasExactCoreWord = labelTokens.some((word) => queryTokens.includes(word));
-      if (hasExactCoreWord && labelScores.every((value) => value >= 0.78)) {
+      if (!acronymAlias && hasExactCoreWord && labelScores.every((value) => value >= 0.78)) {
         const coverage = labelScores.reduce((sum, value) => sum + value, 0) / labelScores.length;
         const modifierPenalty = labelTokens.length / queryTokens.length;
         score = Math.max(score, coverage * (0.82 + 0.18 * modifierPenalty));
