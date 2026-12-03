@@ -180,7 +180,7 @@ async function callTool(name, args, env) {
       if (!text(q?.question,4000) || !Array.isArray(q?.options) || q.options.length < 2 || q.options.length > 6 || q.options.some(o => !text(o,1000))) throw new Error("Question " + (index+1) + " is incomplete.");
       if (q.correct_answer !== undefined && (!Number.isInteger(q.correct_answer) || q.correct_answer < 0 || q.correct_answer >= q.options.length)) throw new Error("Question " + (index+1) + " has an invalid answer index.");
     }
-    const updated = await db.query("UPDATE public.mcq_sets SET published=true, source_type='mcq_bank', publication_destinations='[\\"mcq_library\\"]'::jsonb, updated_at=now() WHERE id=$1::uuid AND published=false AND deleted_at IS NULL RETURNING id,title,slug,category,created_at", [id]);
+    const updated = await db.query("UPDATE public.mcq_sets SET published=true, source_type='mcq_bank', publication_destinations=$2::jsonb, updated_at=now() WHERE id=$1::uuid AND published=false AND deleted_at IS NULL RETURNING id,title,slug,category,created_at", [id, JSON.stringify(["mcq_library"])]);
     if (!updated.length) throw new Error("The draft could not be published; refresh its status and try again.");
     return toolText({ ...updated[0], status: "published", published: true, destination: "mcq_library", answer_key_status: "Still requires independent answer-key verification if not already checked.", url: "https://www.ompathstudy.com/mcqs/" + updated[0].slug });
   }
