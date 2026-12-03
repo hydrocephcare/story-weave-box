@@ -228,10 +228,35 @@ export default async function handler(req, res) {
     : { task: "topic", name, category, context: String(body.context ?? "").slice(0, 3000),
         choices: body.choices && typeof body.choices === "object" ? body.choices : undefined };
 
+  let claimedIncompletePublished = false;
+  if (token && !deepMode) {
+    const rows = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+    const existing = rows[0];
+    if (existing?.status === "published" && safeTopicPage(existing.content)) {
+      return res.status(200).json({ status: "published", page: existing.content, saved: true, slug, name: existing.name || name, existing: true });
+    }
+    const age = existing ? Date.now() - Date.parse(existing.updated_at || 0) : Infinity;
+    if (existing?.status === "generating" && age < 3 * 60_000) {
+      return res.status(202).json({ status: "generating", slug, name });
+    }
+    if (existing?.status === "failed" && age < 45_000) {
+      return res.status(503).json({ status: "busy", retryAfterMs: 5000 });
+    }
+    if (existing?.status === "published" && !safeTopicPage(existing.content)) {
+      const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
+        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
+        RETURNING slug`;
+      if (!claimed.length) return res.status(202).json({ status: "generating", slug, name });
+      claimedIncompletePublished = true;
+    }
+  }
   const result = token
     ? await invokeGateway(token, payload, 90000)
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
-  if (result.status < 200 || result.status >= 300) return res.status(result.status).json(result.data);
+  if (result.status < 200 || result.status >= 300) {
+    if (claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+    return res.status(result.status).json(result.data);
+  }
   const data = result.data || {};
   // Another request may already be generating this topic. Preserve the 202
   // response so the browser can poll instead of treating it as validation failure.
