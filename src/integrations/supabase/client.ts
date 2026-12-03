@@ -13,12 +13,22 @@ import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
 // work before a request exists, which Cloudflare rejects. Defer client creation
 // until the first real application access instead.
 type NeonClient = ReturnType<typeof createClient<Database>>;
+// Neon Data API GETs occasionally return transient 502/503/504 responses.
+ // Retry one read once; never automatically retry writes or RPC POSTs because
+ // the server may have committed them before a gateway timeout was returned.
+const retryTransientRead: typeof fetch = async (input, init) => {
+  const method = String(init?.method || "GET").toUpperCase();
+  const response = await fetch(input, init);
+  if (method !== "GET" || ![502, 503, 504].includes(response.status)) return response;
+  await new Promise((resolve) => setTimeout(resolve, 350));
+  return fetch(input, init);
+};
 let neonClient: NeonClient | undefined;
 const getNeonClient = (): NeonClient => {
   if (!neonClient) {
     neonClient = createClient<Database>({
       auth: { adapter: SupabaseAuthAdapter(), url: NEON_AUTH_URL, allowAnonymous: true },
-      dataApi: { url: NEON_DATA_API_URL },
+      dataApi: { url: NEON_DATA_API_URL, options: { global: { fetch: retryTransientRead } } },
     });
   }
   return neonClient;
