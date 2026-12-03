@@ -82,7 +82,7 @@ async function getJson<T>(url: string): Promise<T> {
  */
 export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
   // A permanently cached index made newly published pages invisible until the next visit/deploy.
-  if (force || (indexPromise && Date.now() - indexLoadedAt > 60_000)) indexPromise = null;
+  if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) indexPromise = null;
   indexPromise ??= (async () => {
     const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
     if (!Array.isArray(loaded)) return [];
@@ -296,15 +296,18 @@ export function useTopicPage(slug: string) {
       let localAlias: string | null = null;
       try { localAlias = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug] ?? null; } catch { /* ignore */ }
       // Canonical published index always outranks a stale per-device alias left by an older duplicate generation.
-      const target = await resolveTopicSlug(slug);
+      // These reads are independent: start the canonical lookup, static
+      // topic payload and saved article together instead of serialising three
+      // network round-trips before the page can render.
+      const [target, t, stored] = await Promise.all([
+        resolveTopicSlug(slug),
+        loadTopic(slug),
+        loadStoredPage(slug),
+      ]);
       if (!on) return;
       if (target && target !== slug) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
-      const t = await loadTopic(slug);
-      if (!on) return;
       setTopic(t);
-      const stored = await loadStoredPage(slug);
-      if (!on) return;
       const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
       // If there is no dedicated topic material, route to an existing published article instead of generating a duplicate.
       if (!stored && !hasLibraryMaterial) {
