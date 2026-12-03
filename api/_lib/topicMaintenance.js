@@ -400,16 +400,18 @@ ${context}`;
       if (existing?.status === "published" && isComprehensiveTopicPage(existing.content)) {
         return res.status(200).json({ ok: true, existing: true, slug, name, page: existing.content });
       }
+      if (!existing) {
+        const dailyRows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE created_at > now() - interval '1 day'`;
+        if (Number(dailyRows[0]?.count || 0) >= 150) {
+          return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 new pages per rolling day has been reached." });
+        }
+      }
       if (existing?.status === "published" && !isComprehensiveTopicPage(existing.content)) {
         // The same queue must repair legacy thin pages, not count them as successful publications.
         const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
           WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
           RETURNING slug`;
         if (!claimed.length) return res.status(202).json({ ok: false, reason: "already_generating" });
-      }
-      const dailyRows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE created_at > now() - interval '1 day'`;
-      if (Number(dailyRows[0]?.count || 0) >= 150) {
-        return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 pages per rolling day has been reached." });
       }
       const env = aiEnv;
       const generated = await generateReviewedTopicPage({ name, category, context }, { env });
