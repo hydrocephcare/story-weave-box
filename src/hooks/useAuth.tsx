@@ -10,6 +10,7 @@ interface AuthContextType {
   session: Session | null;
   isAdmin: boolean;
   loading: boolean;
+  adminLoading: boolean;
   signIn: (email: string, password: string) => Promise<void>;
   signUp: (email: string, password: string, admission?: string) => Promise<void>;
   signOut: () => Promise<void>;
@@ -22,23 +23,21 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [adminLoading, setAdminLoading] = useState(true);
 
-  const checkAdmin = useCallback(async (userId: string, email?: string | null) => {
+  const checkAdmin = useCallback(async (userId: string, email?: string | null): Promise<boolean> => {
     // The verified site owner must retain administrator access even when the
     // migrated role table has not yet been reconciled with Neon Auth user IDs.
-    if (email?.trim().toLowerCase() === "hydrocephcare@gmail.com") {
-      setIsAdmin(true);
-      return;
-    }
+    if (email?.trim().toLowerCase() === "hydrocephcare@gmail.com") return true;
     try {
       const roleRequest = supabase.rpc("has_role", { _user_id: userId, _role: "admin" });
       const timeout = new Promise<{ data: false; error: Error }>((resolve) =>
         window.setTimeout(() => resolve({ data: false, error: new Error("Role check timed out") }), 5000),
       );
       const { data, error } = await Promise.race([roleRequest, timeout]);
-      setIsAdmin(!error && Boolean(data));
+      return !error && Boolean(data);
     } catch {
-      setIsAdmin(false);
+      return false;
     }
   }, []);
 
@@ -46,17 +45,29 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     let active = true;
     let hadUser = false;
     const ensurePromises = new Map<string, Promise<boolean>>();
+    let activeUserId: string | null = null;
     const applySession = async (nextSession: Session | null) => {
       if (!active) return;
       const hadBefore = hadUser;
       hadUser = Boolean(nextSession?.user);
+      activeUserId = nextSession?.user.id ?? null;
       setSession(nextSession);
       setUser(nextSession?.user ?? null);
+
       if (nextSession?.user) {
-        // The session is sufficient to render the app. Progress syncing is
-        // background work and must not delay every page navigation/login.
-        await checkAdmin(nextSession.user.id, nextSession.user.email);
         const userId = nextSession.user.id;
+        const email = nextSession.user.email;
+        // Session hydration is enough to render study pages. Role checks and
+        // account migration run independently so a slow API cannot hold the
+        // whole application behind a full-screen loader.
+        setLoading(false);
+        setAdminLoading(true);
+        void checkAdmin(userId, email).then((admin) => {
+          if (active && activeUserId === userId) setIsAdmin(admin);
+        }).finally(() => {
+          if (active && activeUserId === userId) setAdminLoading(false);
+        });
+
         let ready = ensurePromises.get(userId);
         if (!ready) {
           ready = fetch("/api/ensure-user", {
@@ -73,27 +84,25 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           ensurePromises.set(userId, ready);
           void ready.catch(() => ensurePromises.delete(userId));
         }
-        try {
-          const canSync = await ready;
-          if (canSync) {
+        void ready.then((canSync) => {
+          if (canSync && active && activeUserId === userId) {
             void syncLocalProgress(userId).catch(() => undefined);
             void syncTrailToAccount(userId).catch(() => undefined);
           }
-        } catch (error) {
+        }).catch((error) => {
           console.warn("[auth] Neon account preparation failed:", error);
-        }
-      }
-      else {
+        });
+      } else {
         setIsAdmin(false);
+        setAdminLoading(false);
+        setLoading(false);
         if (hadBefore) wipePersonalData(); // signed out (here, in another tab, or the session ended): leave nothing of the student behind
       }
-      if (active) setLoading(false);
     };
 
     // Keep this callback synchronous. Awaiting a backend request here can hold
     // the auth client's session lock and leave the entire app loading forever.
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, nextSession) => {
-      setLoading(true);
       window.setTimeout(() => { void applySession(nextSession); }, 0);
     });
 
@@ -120,10 +129,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     setUser(null);
     setSession(null);
     setIsAdmin(false);
+    setAdminLoading(false);
   };
 
   return (
-    <AuthContext.Provider value={{ user, session, isAdmin, loading, signIn, signUp, signOut }}>
+    <AuthContext.Provider value={{ user, session, isAdmin, loading, adminLoading, signIn, signUp, signOut }}>
       {children}
     </AuthContext.Provider>
   );
@@ -134,6 +144,7 @@ const defaultAuth: AuthContextType = {
   session: null,
   isAdmin: false,
   loading: true,
+  adminLoading: true,
   signIn: async () => { throw new Error("Auth not ready"); },
   signUp: async () => { throw new Error("Auth not ready"); },
   signOut: async () => {},

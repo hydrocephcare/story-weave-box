@@ -12,21 +12,21 @@ import { Helmet } from "react-helmet-async";
  * administrators can always enter to turn maintenance off again.
  */
 export default function MaintenanceGate({ children }: { children: ReactNode }) {
-  const { user, isAdmin, loading, signOut } = useAuth();
+  const { user, isAdmin, loading, adminLoading, signOut } = useAuth();
   const config = useSiteConfig();
   const location = useLocation();
   const authRoute = location.pathname === "/login" || location.pathname === "/auth/callback";
   const authorised = isAdmin;
 
-  if (loading) {
+  if (!config.maintenanceEnabled || authorised || authRoute) return <>{children}</>;
+
+  if (loading || adminLoading) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-background text-foreground">
         <Loader2 className="h-7 w-7 animate-spin text-muted-foreground" />
       </div>
     );
   }
-
-  if (!config.maintenanceEnabled || authorised || authRoute) return <>{children}</>;
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-background px-5 py-12 text-foreground">

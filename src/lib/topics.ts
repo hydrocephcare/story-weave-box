@@ -82,20 +82,27 @@ async function getJson<T>(url: string): Promise<T> {
  */
 export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
   // A permanently cached index made newly published pages invisible until the next visit/deploy.
-  if (force || (indexPromise && Date.now() - indexLoadedAt > 60_000)) indexPromise = null;
+  if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) indexPromise = null;
   indexPromise ??= (async () => {
-    const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+    const liveRead = (async () => {
+      try {
+        return await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
+      } catch {
+        return null;
+      }
+    })();
+    const [loaded, live] = await Promise.all([
+      getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]),
+      liveRead,
+    ]);
     if (!Array.isArray(loaded)) return [];
     const built = loaded;
-    try {
-      const { data, error } = await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
-      if (error) return built;
-      const have = new Set(built.map((t) => t.s));
-      const fresh = ((data ?? []) as { slug: string; name: string; category: string | null }[])
-        .filter((r) => r.slug && r.name && !have.has(r.slug))
-        .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
-      return [...built, ...fresh];
-    } catch { return built; }
+    if (!live || live.error) return built;
+    const have = new Set(built.map((t) => t.s));
+    const fresh = ((live.data ?? []) as { slug: string; name: string; category: string | null }[])
+      .filter((r) => r.slug && r.name && !have.has(r.slug))
+      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
+    return [...built, ...fresh];
   })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
 }
@@ -118,11 +125,12 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   try { decoded = decodeURIComponent(input); } catch { /* use the original search text */ }
   const key = decoded.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   if (!key) return null;
-  const aliases = await loadTopicAliases();
+  // The alias map and live/static topic index are independent reads; fetch
+  // them together so canonical resolution does not add two serial waits.
+  const [aliases, index] = await Promise.all([loadTopicAliases(), loadTopicIndex()]);
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
   // Prefer the canonical published title over a redundant generated slug such as
   // "systemic-lupus-erythematosus-sle" even if that duplicate appears in aliases.json.
-  const index = await loadTopicIndex();
   if (Array.isArray(index) && index.length) {
     const match = matchTopicIndex(decoded, index, 1)[0];
     if (match?.s) return match.s;
@@ -296,15 +304,18 @@ export function useTopicPage(slug: string) {
       let localAlias: string | null = null;
       try { localAlias = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug] ?? null; } catch { /* ignore */ }
       // Canonical published index always outranks a stale per-device alias left by an older duplicate generation.
-      const target = await resolveTopicSlug(slug);
+      // These reads are independent: start the canonical lookup, static
+      // topic payload and saved article together instead of serialising three
+      // network round-trips before the page can render.
+      const [target, t, stored] = await Promise.all([
+        resolveTopicSlug(slug),
+        loadTopic(slug),
+        loadStoredPage(slug),
+      ]);
       if (!on) return;
       if (target && target !== slug) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
-      const t = await loadTopic(slug);
-      if (!on) return;
       setTopic(t);
-      const stored = await loadStoredPage(slug);
-      if (!on) return;
       const hasLibraryMaterial = Boolean(t && (t.docs > 0 || t.sec?.length || t.src.length || t.sets.length || t.qs.length || t.es.length));
       // If there is no dedicated topic material, route to an existing published article instead of generating a duplicate.
       if (!stored && !hasLibraryMaterial) {

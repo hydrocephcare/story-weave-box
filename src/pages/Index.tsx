@@ -1,5 +1,5 @@
-import { useState, useEffect, useRef } from "react";
-import TaughtThisWeek from "@/components/TaughtThisWeek";
+import { lazy, Suspense, useState, useEffect, useRef, type ReactNode } from "react";
+const TaughtThisWeek = lazy(() => import("@/components/TaughtThisWeek"));
 import { useScopedYear as useHomeYear } from "@/hooks/useMyYear";
 import { Link, useNavigate } from "react-router-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
@@ -10,21 +10,47 @@ import {
 import { getAllCategories, getCategoryDisplayName, getYearFromCategory, YEAR_CATEGORIES } from "@/lib/store";
 import { updateMetaTags } from "@/lib/seo";
 import { supabase } from "@/integrations/supabase/client";
-import ContinueReading from "@/components/ContinueReading";
-import YourUnits from "@/components/YourUnits";
-import MyDecksCard from "@/components/MyDecksCard";
-import DrugOfTheDay from "@/components/DrugOfTheDay";
-import QuestionOfTheDay from "@/components/QuestionOfTheDay";
+const ContinueReading = lazy(() => import("@/components/ContinueReading"));
+const YourUnits = lazy(() => import("@/components/YourUnits"));
+const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
+const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
+const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 import { getSubjectKey, subjectColor } from "@/components/subjectTheme";
 import { useAuth } from "@/hooks/useAuth";
-import SemesterDashboard from "@/components/SemesterDashboard";
-import FriendZoneTeaser from "@/components/FriendZoneTeaser";
-import RecentNotes from "@/components/RecentNotes";
-import RecentlyPublished from "@/components/RecentlyPublished";
-import HomeStories from "@/components/HomeStories";
-import ContestPromo from "@/components/ContestPromo";
-import CoursePicker from "@/components/CoursePicker";
+const SemesterDashboard = lazy(() => import("@/components/SemesterDashboard"));
+const FriendZoneTeaser = lazy(() => import("@/components/FriendZoneTeaser"));
+const RecentNotes = lazy(() => import("@/components/RecentNotes"));
+const RecentlyPublished = lazy(() => import("@/components/RecentlyPublished"));
+const HomeStories = lazy(() => import("@/components/HomeStories"));
+const ContestPromo = lazy(() => import("@/components/ContestPromo"));
+const CoursePicker = lazy(() => import("@/components/CoursePicker"));
 import { notesForYear } from "@/data/staticNotes";
+
+/** Mount lower-page home modules only shortly before they enter the viewport.
+ * Their code chunks and database requests are therefore not part of the initial
+ * homepage load. Browsers without IntersectionObserver fall back to eager mount. */
+function DeferredHomeSection({ children, minHeight = 120 }: { children: ReactNode; minHeight?: number }) {
+  const host = useRef<HTMLDivElement>(null);
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const node = host.current;
+    if (!node) return;
+    if (!("IntersectionObserver" in window)) { setReady(true); return; }
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setReady(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: "250px 0px" });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+  return (
+    <div ref={host} style={ready ? undefined : { minHeight }}>
+      {ready ? <Suspense fallback={<div aria-hidden className="min-h-24 animate-pulse rounded-xl bg-muted/30" />}>{children}</Suspense> : null}
+    </div>
+  );
+}
 
 /** Units that have notes shipped with the site, so a year is never shown as empty when it has notes. */
 const staticUnitsFor = (yearLabel: string) => [...new Set(notesForYear(Number(yearLabel.replace(/\D/g, ""))).map((n) => n.unit))];
@@ -214,17 +240,17 @@ export default function Index() {
         </motion.div>
       </section>
 
-      {!user && <CoursePicker />}
+      {!user && <DeferredHomeSection minHeight={160}><CoursePicker /></DeferredHomeSection>}
 
-      <ContestPromo />
+      <DeferredHomeSection minHeight={120}><ContestPromo /></DeferredHomeSection>
 
-      <div className="mx-auto max-w-6xl px-5 pt-8"><FriendZoneTeaser title="Friend Zone: play to remember" blurb="Race a friend on any topic, play Word Catch, or open a game anyone can join. Games are made from this site's notes and your year." /></div>
+      <DeferredHomeSection minHeight={140}><div className="mx-auto max-w-6xl px-5 pt-8"><FriendZoneTeaser title="Friend Zone: play to remember" blurb="Race a friend on any topic, play Word Catch, or open a game anyone can join. Games are made from this site's notes and your year." /></div></DeferredHomeSection>
 
-      <SemesterDashboard />
+      <DeferredHomeSection minHeight={180}><SemesterDashboard /></DeferredHomeSection>
 
-      <RecentlyPublished className="pt-10" limit={8} year={homeYear ?? undefined} directNavigation />
+      <DeferredHomeSection minHeight={280}><RecentlyPublished className="pt-10" limit={8} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
 
-      {!homeYear && <RecentNotes />}
+      {!homeYear && <DeferredHomeSection minHeight={240}><RecentNotes /></DeferredHomeSection>}
 
       {/* ── Resource tiles ── */}
       <section className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
@@ -302,12 +328,12 @@ export default function Index() {
       <section className="band-surface">
       <div className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
         {/* Continue reading: follows the account across devices */}
-        <ContinueReading className="mb-10" />
-        <MyDecksCard className="mb-10" />
-        <QuestionOfTheDay className="mb-10" />
-        <DrugOfTheDay className="mb-10" />
+        <DeferredHomeSection minHeight={80}><ContinueReading className="mb-10" /></DeferredHomeSection>
+        <DeferredHomeSection minHeight={100}><MyDecksCard className="mb-10" /></DeferredHomeSection>
+        <DeferredHomeSection minHeight={150}><QuestionOfTheDay className="mb-10" /></DeferredHomeSection>
+        <DeferredHomeSection minHeight={150}><DrugOfTheDay className="mb-10" /></DeferredHomeSection>
 
-        {homeYear ? <YourUnits year={homeYear} className="mb-10" /> : (
+        {homeYear ? <DeferredHomeSection minHeight={220}><YourUnits year={homeYear} className="mb-10" /></DeferredHomeSection> : (
           <>
         {/* Browse by Year */}
         <motion.div
@@ -383,11 +409,11 @@ export default function Index() {
         )}
 
         {/* New in the student's own year (the site-wide list is the one at the top) */}
-        {homeYear && <TaughtThisWeek year={homeYear} className="mb-10" />}
+        {homeYear && <DeferredHomeSection minHeight={180}><TaughtThisWeek year={homeYear} className="mb-10" /></DeferredHomeSection>}
       </div>
       </section>
 
-      <HomeStories />
+      <DeferredHomeSection minHeight={180}><HomeStories /></DeferredHomeSection>
 
       {/* Footer */}
       <footer className="border-t border-border bg-background">
