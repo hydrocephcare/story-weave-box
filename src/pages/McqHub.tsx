@@ -10,6 +10,22 @@ import { useScopedYear } from "@/hooks/useMyYear";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
 
+let mcqCatalogCache: { rows: CatalogRow[]; expiresAt: number } | null = null;
+let mcqCatalogRequest: Promise<CatalogRow[]> | null = null;
+
+function loadMcqCatalog(): Promise<CatalogRow[]> {
+  if (mcqCatalogCache && mcqCatalogCache.expiresAt > Date.now()) return Promise.resolve(mcqCatalogCache.rows);
+  if (mcqCatalogRequest) return mcqCatalogRequest;
+  const request = (supabase as any).rpc("exam_catalog", undefined, { get: true }).then(({ data, error }: { data: CatalogRow[] | null; error: unknown }) => {
+    if (error) throw error;
+    const rows = (data || []).filter(isPublicMcqSet).filter((r) => r.kind === "bank" && r.question_count > 0);
+    mcqCatalogCache = { rows, expiresAt: Date.now() + 5 * 60 * 1000 };
+    return rows;
+  }).finally(() => { if (mcqCatalogRequest === request) mcqCatalogRequest = null; });
+  mcqCatalogRequest = request;
+  return request;
+}
+
 /** One naming rule for banks: "Topic: MCQs". The list shows the topic, sorted A to Z within its unit. */
 const topicOf = (title: string, category: string) => shortTitle(title, category).replace(/\s*[:—–-]?\s*MCQs?$/i, "").trim();
 const done = (id: string): number | null => {
@@ -29,7 +45,7 @@ export default function McqHub() {
   useEffect(() => {
     updateMetaTags({ title: "MCQ Library", description: "Practice multiple-choice questions by year and unit for Kenyan medical and health-science students, with an explanation for every answer." });
     let live = true;
-    (supabase as any).rpc("exam_catalog", undefined, { get: true }).then(({ data }: { data: CatalogRow[] | null }) => { if (live) setRows((data || []).filter(isPublicMcqSet).filter((r) => r.kind === "bank" && r.question_count > 0)); });
+    void loadMcqCatalog().then((data) => { if (live) setRows(data); }).catch(() => { if (live) setRows([]); });
     return () => { live = false; };
   }, []);
 
