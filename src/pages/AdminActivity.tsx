@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Loader2, RefreshCw, CheckCircle2, AlertTriangle, Clock3, ExternalLink, Bell, Check } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -24,7 +24,7 @@ export default function AdminActivity() {
   const [workflowNotifications, setWorkflowNotifications] = useState<WorkflowNotification[]>([]);
   const [workflowError, setWorkflowError] = useState("");
   const [workflowBusy, setWorkflowBusy] = useState(false);
-  const loadWorkflowActivity = async (quiet = false) => {
+  const loadWorkflowActivity = useCallback(async (quiet = false) => {
     if (!quiet) setWorkflowBusy(true);
     setWorkflowError("");
     const since = new Date(Date.now() - 7 * 86_400_000).toISOString();
@@ -36,7 +36,7 @@ export default function AdminActivity() {
     else setWorkflowRuns((runs.data || []) as WorkflowRun[]);
     if (!notifications.error) setWorkflowNotifications((notifications.data || []) as WorkflowNotification[]);
     if (!quiet) setWorkflowBusy(false);
-  };
+  }, [db]);
   useEffect(() => {
     (async () => {
       const { data: stats } = await db.rpc("admin_site_stats", { p_days: 7 });
@@ -63,7 +63,7 @@ export default function AdminActivity() {
     void loadWorkflowActivity();
     const timer = window.setInterval(() => void loadWorkflowActivity(true), 60000);
     return () => window.clearInterval(timer);
-  }, [db]);
+  }, [loadWorkflowActivity]);
 
   useEffect(() => {
     (async () => {
