@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Loader2 } from "lucide-react";
+import { Loader2, RefreshCw, CheckCircle2, AlertTriangle, Clock3, ExternalLink, Bell, Check } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import AdminErrors from "@/components/AdminErrors";
 
 type Db = { from: (t: string) => any; rpc: (f: string, a?: Record<string, unknown>) => Promise<{ data: any; error: unknown }> };
+type WorkflowRun = { id: string; github_run_id: number; workflow_name: string; status: string; started_at: string; completed_at: string | null; success_steps: number; failed_steps: number; run_url: string | null; summary: Record<string, string> };
+type WorkflowNotification = { id: string; run_id: string; title: string; message: string; created_at: string };
 const MILESTONES = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000];
 const passed = (n: number) => [...MILESTONES].reverse().find((m) => n >= m) ?? 0;
 interface Key { provider: string; ok: boolean; status: number; tail: string }
@@ -18,6 +20,23 @@ export default function AdminActivity() {
   const [keyMsg, setKeyMsg] = useState("");
   const [growth, setGrowth] = useState<{ accounts: number; newWeek: number; visitors: number; online: number } | null>(null);
   const [party, setParty] = useState<string[]>([]);
+  const [workflowRuns, setWorkflowRuns] = useState<WorkflowRun[] | null>(null);
+  const [workflowNotifications, setWorkflowNotifications] = useState<WorkflowNotification[]>([]);
+  const [workflowError, setWorkflowError] = useState("");
+  const [workflowBusy, setWorkflowBusy] = useState(false);
+  const loadWorkflowActivity = async (quiet = false) => {
+    if (!quiet) setWorkflowBusy(true);
+    setWorkflowError("");
+    const since = new Date(Date.now() - 7 * 86_400_000).toISOString();
+    const [runs, notifications] = await Promise.all([
+      db.from("admin_workflow_runs").select("id,github_run_id,workflow_name,status,started_at,completed_at,success_steps,failed_steps,run_url,summary").gte("started_at", since).order("started_at", { ascending: false }).limit(100),
+      db.from("admin_workflow_notifications").select("id,run_id,title,message,created_at").is("read_at", null).is("resolved_at", null).order("created_at", { ascending: false }).limit(10),
+    ]);
+    if (runs.error) setWorkflowError("Workflow history could not be loaded. Check the Neon workflow activity migration and Data API access.");
+    else setWorkflowRuns((runs.data || []) as WorkflowRun[]);
+    if (!notifications.error) setWorkflowNotifications((notifications.data || []) as WorkflowNotification[]);
+    if (!quiet) setWorkflowBusy(false);
+  };
   useEffect(() => {
     (async () => {
       const { data: stats } = await db.rpc("admin_site_stats", { p_days: 7 });
@@ -38,6 +57,12 @@ export default function AdminActivity() {
         setParty(notes);
       } catch { /* storage blocked */ }
     })();
+  }, [db]);
+
+  useEffect(() => {
+    void loadWorkflowActivity();
+    const timer = window.setInterval(() => void loadWorkflowActivity(true), 60000);
+    return () => window.clearInterval(timer);
   }, [db]);
 
   useEffect(() => {
@@ -64,7 +89,7 @@ export default function AdminActivity() {
     if (!data?.secret) { setKeyMsg("Make the polish key first on /admin/polish."); return; }
     try {
       const r = await fetch("/api/ai?task=health", { headers: { "x-polish-key": data.secret } });
-      if (!r.ok) { setKeyMsg("The server did not accept the key. Is POLISH_WRITE_KEY in Vercel the same value?"); return; }
+      if (!r.ok) { setKeyMsg("The server did not accept the key. Is POLISH_WRITE_KEY in the Cloudflare Pages production environment the same value?"); return; }
       setKeys(((await r.json()) as { keys: Key[] }).keys); setKeyMsg("");
     } catch { setKeyMsg("Could not reach the server."); }
   };
@@ -97,6 +122,70 @@ export default function AdminActivity() {
 
         </>
       )}
+
+      <section className="mt-10 space-y-4" aria-label="Automated workflow activity">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="font-serif text-2xl font-bold">Automated workflow activity</h2>
+            <p className="text-sm text-muted-foreground">Successful, failed and currently running publishing jobs across the last seven days. Refreshes automatically every minute.</p>
+          </div>
+          <button type="button" onClick={() => void loadWorkflowActivity()} disabled={workflowBusy} className="inline-flex h-9 items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold hover:border-primary disabled:opacity-60">
+            <RefreshCw className={\`h-4 w-4 \${workflowBusy ? "animate-spin" : ""}\`} /> Refresh
+          </button>
+        </div>
+        {workflowNotifications.length > 0 && (
+          <div className="space-y-2">
+            {workflowNotifications.map((notice) => (
+              <div key={notice.id} role="alert" className="flex items-start gap-3 rounded-xl border border-destructive/30 bg-destructive/5 p-3">
+                <Bell className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-bold">{notice.title}</p>
+                  <p className="mt-1 text-sm text-muted-foreground">{notice.message}</p>
+                  <p className="mt-1 text-[11px] text-muted-foreground">{new Date(notice.created_at).toLocaleString()}</p>
+                </div>
+                <button type="button" aria-label="Mark notification as read" className="rounded-full p-2 hover:bg-background" onClick={async () => {
+                  const { error } = await db.from("admin_workflow_notifications").update({ read_at: new Date().toISOString() }).eq("id", notice.id);
+                  if (!error) setWorkflowNotifications((current) => current.filter((item) => item.id !== notice.id));
+                }}><Check className="h-4 w-4" /></button>
+              </div>
+            ))}
+          </div>
+        )}
+        {workflowError && <p className="rounded-lg border border-destructive/30 p-3 text-sm text-destructive">{workflowError}</p>}
+        {workflowRuns && (() => {
+          const successful = workflowRuns.filter((run) => run.status === "success").length;
+          const failed = workflowRuns.filter((run) => run.status === "failure").length;
+          const running = workflowRuns.filter((run) => run.status === "in_progress" || run.status === "queued").length;
+          return <>
+            <div className="grid gap-3 sm:grid-cols-3">
+              <div className="rounded-xl border border-border p-4"><p className="text-3xl font-bold text-emerald-600">{successful}</p><p className="text-sm text-muted-foreground">successful runs · 7 days</p></div>
+              <div className="rounded-xl border border-border p-4"><p className="text-3xl font-bold text-destructive">{failed}</p><p className="text-sm text-muted-foreground">failed runs · 7 days</p></div>
+              <div className="rounded-xl border border-border p-4"><p className="text-3xl font-bold text-primary">{running}</p><p className="text-sm text-muted-foreground">currently running</p></div>
+            </div>
+            <div className="overflow-hidden rounded-xl border border-border">
+              <div className="border-b border-border px-4 py-3 text-sm font-bold">Recent workflow runs</div>
+              {workflowRuns.length === 0 ? <p className="p-4 text-sm text-muted-foreground">No workflow reports have been received yet. New runs will appear here once reporting is active.</p> : (
+                <div className="divide-y divide-border">
+                  {workflowRuns.slice(0, 12).map((run) => {
+                    const ok = run.status === "success";
+                    const failedRun = run.status === "failure";
+                    return <div key={run.id} className="flex flex-wrap items-center gap-3 px-4 py-3">
+                      {ok ? <CheckCircle2 className="h-4 w-4 text-emerald-600" /> : failedRun ? <AlertTriangle className="h-4 w-4 text-destructive" /> : <Clock3 className="h-4 w-4 text-primary" />}
+                      <div className="min-w-0 flex-1">
+                        <p className="truncate text-sm font-semibold">{run.workflow_name}</p>
+                        <p className="text-xs text-muted-foreground">{new Date(run.started_at).toLocaleString()} · Run #{run.github_run_id}</p>
+                      </div>
+                      <span className={\`text-xs font-semibold \${ok ? "text-emerald-600" : failedRun ? "text-destructive" : "text-primary"}\`}>{run.status.replace("_", " ")}</span>
+                      <span className="text-xs text-muted-foreground">{run.success_steps} passed · {run.failed_steps} failed stages</span>
+                      {run.run_url && <a href={run.run_url} target="_blank" rel="noreferrer" aria-label="Open GitHub workflow run" className="rounded-full p-2 hover:bg-muted"><ExternalLink className="h-4 w-4" /></a>}
+                    </div>;
+                  })}
+                </div>
+              )}
+            </div>
+          </>;
+        })()}
+      </section>
 
       <section className="mt-10" aria-label="AI keys">
         <h2 className="font-serif text-2xl font-bold">AI keys</h2>
