@@ -1,646 +1,312 @@
 {
  "medical": true,
- "clinicalScope": "Adult skin (integument) anatomy, physiology and common clinical conditions encountered on ward rounds in low‑resource East African hospitals",
+ "clinicalScope": "Human integumentary system (skin) in patients of all ages presenting to East African and other low‑resource hospitals",
  "subject": "Anatomy",
- "summary": "The skin is the body’s largest organ, acting as a barrier, thermometer and sensory surface. This page reviews its development, structure and how common tropical and low‑resource conditions affect it, guiding bedside reasoning for students.",
+ "summary": "The skin is the body's largest organ, protecting against infection, regulating temperature and providing sensation. This page explains its development, structure and how common low‑resource conditions affect it, guiding bedside reasoning for students.",
  "aka": [
   "integument",
-  "cutaneous system"
+  "cutaneous organ"
  ],
  "sections": [
   {
    "h": "Definition and anatomical overview",
-   "p": "The skin (integument) comprises three layers – epidermis, dermis and subcutaneous tissue – covering the whole body and providing protection, thermoregulation and sensation.",
+   "p": "The skin comprises three layers: epidermis, dermis and subcutis, each with distinct cells and functions.",
    "b": [
-    "Epidermis: avascular stratified squamous epithelium, 5 layers in thick skin, 4 in thin skin.",
-    "Dermis: connective tissue with collagen, elastin, vessels, nerves and appendages.",
-    "Subcutaneous (hypodermis): loose fat and larger vessels, insulates and stores energy.",
-    "Surface area ≈ 1.5–2 m² in adults; varies with BMI."
+    "Epidermis – avascular stratified squamous epithelium; five layers in thick skin, four in thin skin.",
+    "Dermis – dense connective tissue with collagen, elastin, vessels, nerves and appendages.",
+    "Subcutis (hypodermis) – loose connective tissue and fat storing energy and cushioning.",
+    "Surface area in adults ≈1.8 m²; varies with body habitus."
    ]
   },
   {
    "h": "Embryological development",
-   "p": "Skin originates from ectoderm (epidermis) and mesoderm (dermis, subcutis) during the 4th–8th week of gestation.",
+   "p": "Skin originates from ectoderm (epidermis) and mesoderm (dermis, subcutis) during the first trimester.",
    "b": [
-    "Epidermal placodes give rise to hair follicles, sweat glands and nails.",
-    "Dermal fibroblasts derive from mesenchyme; vascular pattern set by angiogenesis.",
-    "Neural crest cells contribute melanocytes to the basal layer.",
-    "Disruption can cause congenital nevi, aplasia cutis or ectodermal dysplasia."
+    "Epidermal placodes form hair follicles and sweat glands by week 12.",
+    "Dermal fibroblasts differentiate from mesenchymal cells migrating into the epidermal basal layer.",
+    "Neural crest cells contribute melanocytes to the basal epidermis.",
+    "Abnormal migration can cause congenital nevi or pigmentary disorders."
    ]
   },
   {
    "h": "Gross anatomy and relations",
-   "p": "The skin follows the contour of underlying muscles and bones, forming distinct regional patterns.",
+   "p": "The skin covers the entire body, forming a continuous protective envelope.",
    "b": [
-    "Scalp: thick epidermis, abundant hair follicles, rich vascular plexus.",
-    "Palms/soles: thick stratum corneum, no hair, dense sensory corpuscles.",
-    "Flexor surfaces: thinner epidermis, more eccrine glands.",
-    "Back and limbs: dermis anchored to fascia via retinacula."
+    "Thick skin (palms, soles) lacks hair follicles and has a thicker stratum corneum.",
+    "Thin skin contains hair follicles, sebaceous and apocrine glands.",
+    "Dermal‑subcutaneous junction attaches to underlying fascia, muscle and bone.",
+    "Regional variations (e.g., scalp rich in sebaceous glands) affect disease patterns."
    ]
   },
   {
    "h": "Blood supply",
-   "p": "Arterial inflow follows the major muscular arteries; venous drainage mirrors arterial routes via superficial and deep veins.",
+   "p": "Cutaneous perfusion follows a segmental arterial pattern derived from major limb and trunk vessels.",
    "b": [
-    "Dermal plexus receives branches from perforating arteries (e.g., dorsal penile, lateral thoracic).",
-    "Subcutaneous veins form the superficial venous system (e.g., great saphenous).",
-    "In low‑resource settings, peripheral arterial disease may present as delayed capillary refill.",
-    "Ischemic skin lesions often follow watershed zones (e.g., lower leg)."
+    "Arterial branches enter the dermis as papillary arterioles, forming a superficial plexus.",
+    "A deeper plexus supplies the subcutis and communicates with muscular perforators.",
+    "Venous drainage mirrors arterial territories, emptying into superficial veins (e.g., cephalic, saphenous).",
+    "Ischemia risk in low‑resource settings: peripheral arterial disease, sickle‑cell vaso‑occlusion."
    ]
   },
   {
    "h": "Nerve supply and lymphatic drainage",
-   "p": "Cutaneous innervation is segmental, providing touch, pain, temperature and proprioception.",
+   "p": "Sensory innervation and lymphatics are essential for protection and immune surveillance.",
    "b": [
-    "Dermatomal pattern: spinal nerves C2‑T1 (head/neck), T2‑L2 (trunk), L3‑S5 (lower limb).",
-    "Free nerve endings detect pain/temperature; Meissner’s corpuscles detect light touch.",
-    "Lymphatics drain to regional nodes (axillary, inguinal); important for cellulitis spread.",
-    "In HIV‑positive patients, lymphatic obstruction can cause lymphedema of the lower limb."
+    "Free nerve endings detect pain, temperature and itch; Meissner's corpuscles sense light touch.",
+    "Lymphatic capillaries drain interstitial fluid to regional nodes (e.g., axillary, inguinal).",
+    "Impaired lymphatics predispose to cellulitis and lymphedema, common after filarial infection.",
+    "Neuropathy (diabetic, HIV) reduces protective sensation, increasing ulcer risk."
    ]
   },
   {
    "h": "Histology and microanatomy",
-   "p": "Microscopically the skin shows a layered organization with specialized cells.",
+   "p": "Microscopic layers reveal functional specialisation.",
    "b": [
-    "Basal layer (stratum basale): proliferative keratinocytes, melanocytes, Merkel cells.",
-    "Stratum spinosum: desmosomes give ‘spiny’ appearance, keratinocyte maturation.",
-    "Stratum granulosum: keratohyalin granules, lipid barrier formation.",
-    "Stratum corneum: dead keratinocytes (corneocytes) packed with keratin and lipids.",
-    "Dermis: papillary (thin, vascular) and reticular (dense collagen) layers."
+    "Stratum basale – proliferative keratinocytes, melanocytes, Merkel cells.",
+    "Stratum spinosum – desmosomal connections, keratin intermediate filaments.",
+    "Stratum granulosum – keratohyalin granules, lipid barrier formation.",
+    "Stratum corneum – dead keratinised cells, water‑tight barrier.",
+    "Dermal papillae – capillary loops, sensory receptors."
    ]
   },
   {
    "h": "Functions and biomechanics",
    "p": "The skin maintains homeostasis through barrier, thermoregulatory and sensory roles.",
    "b": [
-    "Barrier: prevents microbial entry, fluid loss; stratum corneum lipids act as a ‘brick‑and‑mortar’.",
-    "Thermoregulation: eccrine sweating and vasodilation/vasoconstriction.",
-    "Sensation: mechanoreceptors (Meissner, Pacinian), nociceptors, thermoreceptors.",
+    "Barrier: prevents microbial entry; lipid matrix in stratum corneum is key.",
+    "Thermoregulation: vasodilation/vasoconstriction and sweating adjust heat loss.",
+    "Sensation: detects mechanical, thermal and chemical stimuli for protective reflexes.",
     "Vitamin D synthesis: UV‑B converts 7‑dehydrocholesterol in epidermis to cholecalciferol."
    ]
   },
   {
    "h": "Applied anatomy and clinical correlations",
-   "p": "Understanding skin layers guides procedures and interpretation of common lesions.",
+   "p": "Understanding skin layers guides procedures and diagnosis in low‑resource settings.",
    "b": [
-    "Biopsy depth: punch (dermis) vs shave (epidermis only).",
-    "Intravenous cannulation: avoid areas with poor dermal support (e.g., over joints).",
-    "Burn depth classification: superficial (epidermis only) vs deep partial (dermis) vs full‑thickness (subcutis).",
-    "Skin graft donor sites: usually thigh or buttock, harvested from thick skin."
+    "Intramuscular injection: needle must pass through subcutis into muscle; avoid superficial placement to prevent abscess.",
+    "Skin graft donor site: usually thigh thin skin for split‑thickness grafts.",
+    "Pressure ulcer risk: prolonged pressure over bony prominences compromises dermal perfusion.",
+    "Dermatologic signs (pallor, jaundice, cyanosis) provide rapid clues to systemic disease."
    ]
   },
   {
    "h": "Common injuries and pathology",
-   "p": "In East African hospitals, the most frequent skin problems are infections, trauma and inflammatory dermatoses.",
+   "p": "In tropical, low‑resource hospitals, certain skin conditions predominate.",
    "b": [
-    "Bacterial cellulitis: often Staphylococcus aureus or Streptococcus pyogenes; presents with erythema, warmth, tender swelling.",
-    "Tropical ulcer (acute ulcerative lesion): polymicrobial (Fusobacterium, spirochetes) in malnourished patients.",
-    "Scabies infestation: Sarcoptes scabiei; intense nocturnal pruritus, burrows in web spaces.",
-    "Burns: thermal injuries from cooking fires; assess depth and TBSA (rule of nines).",
-    "Chronic wounds (venous stasis ulcer, diabetic foot ulcer): poor perfusion, neuropathy, infection risk."
+    "Bacterial cellulitis – often Staphylococcus aureus or Streptococcus pyogenes; presents with warmth, swelling, pain.",
+    "Buruli ulcer (Mycobacterium ulcerans) – painless necrotic ulcer, common near rivers.",
+    "Scabies – Sarcoptes scabiei infestation; intense nocturnal itching, burrows in web spaces.",
+    "Tropical ulcer – polymicrobial (Fusobacterium, spirochetes) chronic ulcer with undermined edges.",
+    "Diabetic foot ulcer – neuropathic, often on plantar surface; high risk of osteomyelitis."
    ]
   },
   {
    "h": "Imaging and examination",
-   "p": "Physical exam remains primary; imaging is limited in low‑resource settings.",
-   "b": [
-    "Inspection: colour, lesions, distribution; note any satellite lesions (e.g., impetigo).",
-    "Palpation: temperature, induration, tenderness, turgor (hydration).",
-    "Wood’s lamp (UV) can highlight fungal infections (e.g., tinea).",
-    "Point‑of‑care ultrasound: assess depth of abscesses before incision‑drainage.",
-    "When radiography unavailable, clinical criteria (e.g., “hard‑to‑touch” vs “fluctuant”) guide management."
+   "p": "Physical exam remains primary; imaging is adjunctive when available.",
+   "t": [
+    {
+     "a": "Dermatoscopy",
+     "b": "Does the lesion have specific vascular or pigment patterns? → Helps differentiate melanoma from benign nevus; if unavailable, rely on ABCDE criteria."
+    },
+    {
+     "a": "Ultrasound (high‑frequency probe)",
+     "b": "Is there a fluid collection or abscess? → Hypoechoic collection with posterior enhancement suggests abscess; guides needle aspiration."
+    },
+    {
+     "a": "X‑ray",
+     "b": "Is underlying bone involved? → Detects osteomyelitis or foreign bodies; not always accessible."
+    }
    ]
   },
   {
    "h": "Variations and congenital anomalies",
-   "p": "Normal variation influences clinical interpretation.",
+   "p": "Normal variants can mimic disease and affect procedural planning.",
    "b": [
-    "Skin colour: melanin content varies; erythema may be less obvious in dark skin.",
-    "Hair density: African hair is tightly curled, affecting wound healing and infection risk.",
-    "Nevus flammeus (port‑wine stain): capillary malformation, may require laser in later life.",
-    "Aplasia cutis congenita: localized absence of skin, often on scalp."
+    "Nevus flammeus (port‑wine stain) – capillary malformation, may require laser therapy.",
+    "Epidermal nevus – linear hyperkeratotic plaque, can be associated with spinal dysraphism.",
+    "Accessory nipples – ectopic mammary tissue along milk line; may be mistaken for skin tags.",
+    "Dermatoglyphic patterns – variations in fingerprints, irrelevant clinically but useful in forensic identification."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "A systematic bedside method ensures no key sign is missed.",
+   "p": "A systematic bedside skin exam maximises diagnostic yield.",
    "b": [
-    "A – Ask about onset, exposure (water, chemicals), pruritus, pain, systemic symptoms.",
-    "B – Brief inspection of entire body, noting distribution patterns.",
-    "C – Check for secondary signs: fever, lymphadenopathy, joint pain.",
-    "D – Determine depth: surface (epidermal), dermal (blister, ulcer), subcutaneous (abscess).",
-    "E – Evaluate risk factors: diabetes, HIV, malnutrition, trauma."
+    "Inspect whole body in good light; note colour, texture, lesions, distribution.",
+    "Palpate for temperature, tenderness, induration, turgor, and edema.",
+    "Assess specific signs: pallor (palms, conjunctiva), jaundice (sclera), cyanosis (tongue, fingertips).",
+    "Document lesion morphology using the “ABCDE” rule for pigmented lesions."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly spreading erythema with systemic toxicity (possible necrotizing fasciitis)",
-  "Severe burns >15 % TBSA or inhalation injury",
-  "Uncontrolled pain, fever >38.5 °C, or purulent discharge from a wound"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does cellulitis look redder on light‑skinned people?",
-   "a": "Erythema is due to increased blood flow; melanin masks the colour change in darker skin, so warmth and swelling are more reliable."
+   "q": "Why is skin turgor important in low‑resource settings?",
+   "a": "It provides a quick estimate of hydration when laboratory tests are unavailable."
   },
   {
-   "q": "Can a skin ulcer heal without antibiotics?",
-   "a": "If there is no sign of infection (no pus, no fever, clean base) and perfusion is adequate, local wound care alone may be sufficient."
+   "q": "How does peripheral neuropathy increase ulcer risk?",
+   "a": "Loss of protective sensation leads to unnoticed trauma and delayed wound care."
   },
   {
-   "q": "What is the difference between a burn and a scald?",
-   "a": "Both are thermal injuries; ‘burn’ is generic, ‘scald’ specifically refers to injury from hot liquids or steam."
+   "q": "What is the first step in managing suspected cellulitis?",
+   "a": "Obtain a focused history, assess severity, and start empiric antibiotics promptly."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer with a painful, expanding red arm and fever – what is the next immediate step and why? — Assess for necrotizing fasciitis; obtain urgent surgical consult and start broad‑spectrum IV antibiotics.",
-  "Explain how you would differentiate cellulitis from a tropical ulcer on exam alone. — Cellulitis: diffuse, warm, tender, no necrotic base; tropical ulcer: punched‑out ulcer with undermined edges, foul smell, often on lower leg.",
-  "A patient with HIV presents with pruritic papules in the web spaces – what is the most likely diagnosis and first‑line treatment? — Scabies; topical permethrin 5 % applied overnight to entire body.",
-  "Describe the layers you would sample with a 4‑mm punch biopsy and why this is preferred for suspected psoriasis. — Epidermis and superficial dermis; captures epidermal hyperplasia and dermal inflammatory infiltrate.",
-  "In a low‑resource clinic, a diabetic foot ulcer cannot be cultured. What clinical criteria guide empiric antibiotic choice? — Look for signs of infection (purulence, erythema >2 cm, systemic signs); start oral amoxicillin‑clavulanate if no MRSA risk, otherwise clindamycin.",
-  "How does skin turgor assessment differ in a dehydrated child versus an elderly adult? — In children, skin over the abdomen is pinched; in the elderly, skin over the forearm or back of hand is used due to loss of elasticity.",
-  "What anatomical feature explains why burns on the palm heal slower than on the forearm? — The palm has a thick stratum corneum and dense dermal collagen, leading to deeper injury and slower re‑epithelialization.",
-  "A patient with a large, well‑demarcated hypopigmented patch on the trunk – what investigations are needed to rule out vitiligo versus leprosy? — Wood’s lamp (accentuated fluorescence in vitiligo) and skin smear for acid‑fast bacilli if sensory loss is present.",
-  "Why is the dorsum of the foot a common site for pressure ulcers in bedridden patients? — It lies over the thin subcutaneous tissue and bony prominence of the metatarsal heads, with limited padding.",
-  "List three systemic conditions that predispose to poor wound healing and how they affect the skin’s physiology. — Diabetes (microvascular disease, neuropathy), HIV (immune suppression), malnutrition (reduced collagen synthesis)."
+  "A 45‑year‑old farmer presents with a painless ulcer on the lower leg near a river; what is the most likely diagnosis and next investigation? — Buruli ulcer; perform PCR or Ziehl‑Neelsen stain for Mycobacterium ulcerans; if unavailable, send tissue for histology.",
+  "A child with sickle‑cell disease has a painful foot ulcer; which factor most predisposes to poor healing? — Neuropathy and microvascular occlusion.",
+  "During a routine exam you note pallor of the conjunctivae and tongue; what systemic condition should you consider first? — Iron‑deficiency anemia; order CBC and ferritin.",
+  "You need to give an intramuscular injection in the deltoid of a malnourished adult; how deep should the needle be to avoid subcutaneous deposition? — Insert needle 1‑1.5 cm to reach muscle, considering reduced subcutis thickness.",
+  "A patient with HIV presents with diffuse pruritic papules; which skin sign suggests opportunistic infection? — Papular pruritic eruption (PPE) often due to eosinophilic folliculitis; confirm with skin scrapings.",
+  "What is the key distinguishing feature between cellulitis and erysipelas? — Erysipelas has well‑defined, raised borders and involves superficial dermal lymphatics.",
+  "In a low‑resource clinic you cannot perform dermatoscopy; how would you assess a suspicious pigmented lesion? — Use ABCDE criteria: Asymmetry, Border irregularity, Color variation, Diameter >6 mm, Evolution.",
+  "A diabetic patient presents with a plantar ulcer; what is the most important initial management step? — Off‑load pressure (e.g., total contact cast) before debridement.",
+  "Which lymphatic drainage pathway would be examined for a lesion on the lateral thigh? — Superficial inguinal nodes.",
+  "How does severe dehydration affect skin examination findings? — Skin becomes dry, loss of turgor, and may appear wrinkled when pinched."
+ ],
+ "mcqs": [
+  {
+   "q": "Which layer of the epidermis contains melanocytes?",
+   "o": [
+    "Stratum corneum",
+    "Stratum granulosum",
+    "Stratum basale",
+    "Stratum spinosum",
+    "Stratum lucidum"
+   ],
+   "a": 2,
+   "e": "Melanocytes reside in the stratum basale; other layers lack pigment‑producing cells."
+  },
+  {
+   "q": "The primary function of the dermal papillae is to:",
+   "o": [
+    "Produce keratin",
+    "House hair follicles",
+    "Increase surface area for nutrient exchange",
+    "Regulate sweat production",
+    "Provide sensory innervation"
+   ],
+   "a": 2,
+   "e": "Dermal papillae interdigitate with epidermis, enlarging surface area for diffusion of nutrients and oxygen."
+  },
+  {
+   "q": "In a patient with suspected Buruli ulcer, the most reliable bedside test is:",
+   "o": [
+    "Gram stain",
+    "KOH preparation",
+    "Ziehl‑Neelsen stain",
+    "Rapid antigen test",
+    "Clinical appearance alone"
+   ],
+   "a": 2,
+   "e": "Buruli ulcer is caused by Mycobacterium ulcerans, best visualised with Ziehl‑Neelsen staining for acid‑fast bacilli."
+  },
+  {
+   "q": "Which sign distinguishes erysipelas from cellulitis?",
+   "o": [
+    "Sharp demarcation of erythema",
+    "Presence of pus",
+    "Deep tissue necrosis",
+    "Systemic hypotension",
+    "Absence of fever"
+   ],
+   "a": 0,
+   "e": "Erysipelas shows a raised, well‑defined border due to superficial lymphatic involvement."
+  },
+  {
+   "q": "A patient with severe burns shows loss of skin turgor; this indicates:",
+   "o": [
+    "Hypernatremia",
+    "Hypovolemia",
+    "Hypervolemia",
+    "Acidosis",
+    "Hypertension"
+   ],
+   "a": 1,
+   "e": "Reduced turgor reflects fluid loss and hypovolemia; important for resuscitation."
+  },
+  {
+   "q": "Which of the following is NOT a typical component of the skin’s barrier function?",
+   "o": [
+    "Lipid matrix",
+    "Tight junctions",
+    "Keratin filaments",
+    "Melanin",
+    "Desmosomes"
+   ],
+   "a": 3,
+   "e": "Melanin provides pigment protection, not barrier integrity; the other structures contribute to barrier."
+  },
+  {
+   "q": "In diabetic foot ulcer management, the most effective method to reduce pressure is:",
+   "o": [
+    "Topical antibiotics",
+    "Regular dressing changes",
+    "Total contact cast",
+    "Systemic steroids",
+    "Hyperbaric oxygen"
+   ],
+   "a": 2,
+   "e": "Total contact casts redistribute pressure and promote healing; other options address infection or inflammation."
+  },
+  {
+   "q": "Which lymph nodes drain the lateral aspect of the forearm?",
+   "o": [
+    "Axillary",
+    "Inguinal",
+    "Cervical",
+    "Popliteal",
+    "Supraclavicular"
+   ],
+   "a": 0,
+   "e": "The lateral forearm drains to the axillary nodes via the superficial lymphatic channels."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the steps of a systematic skin examination and why each step is clinically important. (5 marks)",
+   "marks": 5,
+   "answer": "1. Inspection in good lighting – detects colour changes, lesions, distribution (1). 2. Palpation – assesses temperature, tenderness, induration, turgor, edema (1). 3. Specific sign assessment – pallor, jaundice, cyanosis, clubbing (1). 4. Lesion description using ABCDE for pigmented lesions – guides malignancy risk (1). 5. Documentation of location and size – essential for monitoring progression or response to treatment (1)."
+  },
+  {
+   "q": "Discuss how peripheral arterial disease and diabetic neuropathy interact to increase the risk of lower‑limb ulceration. (5 marks)",
+   "marks": 5,
+   "answer": "1. Arterial disease reduces blood flow, impairing oxygen and nutrient delivery (1). 2. Neuropathy removes protective sensation, so minor trauma goes unnoticed (1). 3. Combined, tissue viability is compromised and wounds develop (1). 4. Poor perfusion delays healing and predisposes to infection (1). 5. Management must address both revascularisation and pressure off‑loading (1)."
+  },
+  {
+   "q": "Outline the management pathway for a patient with suspected cellulitis in a low‑resource setting, including when to refer. (5 marks)",
+   "marks": 5,
+   "answer": "1. Rapid bedside assessment – check for systemic signs, extent of erythema, pain (1). 2. Start empiric oral antibiotics covering Staph aureus and Strep pyogenes (e.g., amoxicillin‑clavulanate) (1). 3. Elevate limb, apply warm compresses, monitor for improvement within 24‑48 h (1). 4. If no response, worsening, or signs of necrotizing infection (pain out of proportion, bullae, hypotension) – arrange referral for IV therapy and possible surgical debridement (1). 5. Educate on wound care and follow‑up to prevent recurrence (1)."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the structure and function of the skin, and explain how common tropical conditions such as Buruli ulcer, scabies and diabetic foot ulcers exploit weaknesses in skin anatomy and physiology. (20 marks)",
+   "marks": 20,
+   "answer": "1. Structure – three layers (epidermis, dermis, subcutis) with specific cell types and appendages; epidermis provides barrier, dermis supplies vascular and sensory support, subcutis stores fat and connects to deeper structures (5). 2. Function – barrier to microbes, thermoregulation via vasomotor control and sweat, sensation via free nerve endings and corpuscles, vitamin D synthesis (4). 3. Buruli ulcer – exploits the skin’s thin dermal barrier; Mycobacterium ulcerans produces mycolactone causing necrosis, often after minor trauma near water sources where the barrier is breached (3). 4. Scabies – mite burrows into stratum corneum, using the epidermal surface for nutrition; immune response causes intense itch, highlighting the epidermis as a portal for ectoparasites (3). 5. Diabetic foot ulcer – neuropathy removes protective sensation, while peripheral arterial disease compromises dermal perfusion; loss of skin integrity on weight‑bearing areas leads to chronic ulceration, demonstrating how vascular and neural components of skin are essential for integrity (5). 6. Integration – each condition demonstrates a failure of one or more skin functions (barrier, vascular supply, sensation) and underscores the need for holistic assessment in low‑resource settings (3)."
+  }
  ],
  "related": [
-  "Burns",
-  "Cellulitis",
-  "Scabies",
-  "Diabetic foot ulcer",
-  "Skin grafting",
-  "Dermatology in tropical medicine",
-  "Wound infection",
-  "Lymphatic drainage of the limb"
+  "Dermatology",
+  "Wound healing",
+  "Peripheral vascular disease",
+  "Diabetes mellitus complications",
+  "Infectious skin diseases",
+  "Burn management",
+  "Lymphatic drainage",
+  "Skin grafting"
  ],
  "kind": "anatomy",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-24",
+ "generatedAt": "2026-12-03",
  "aiReview": {
   "status": "passed",
-  "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-24",
-  "fixRounds": 0
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "reviewedAt": "2026-12-03",
+  "fixRounds": 1
  },
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "From a public perspective, assessing skin health is like checking the paint and weatherproofing of a house, where changes in texture, color, or integrity reflect deeper systemic issues. For the medical student, a systematic clinical examination involves evaluating specific anatomical landmarks, tension lines, and regional variations in thickness and vascularity.",
-    "b": [
-     "Ask about the chronological progression of lesions, exact onset, associated pruritus, pain, and constitutional symptoms like fever or weight loss.",
-     "Inquire about occupational exposures, travel history, contact with livestock, and previous treatments applied to the skin.",
-     "Perform inspection under adequate lighting, noting distribution, configuration (e.g., annular, linear, clustered), and primary versus secondary lesions.",
-     "Assess skin turgor: pinch the skin on the volar forearm or abdomen; slow recoil indicates dehydration, though less reliable in the elderly due to loss of elastic tissue.",
-     "Test for Langer's lines (relaxed skin tension lines) by observing natural skin creases; incisions parallel to these lines minimize scar tension and improve cosmetic outcomes.",
-     "Evaluate capillary refill time by pressing the nail bed or skin for five seconds; normal return of color occurs within two seconds, and prolonged refill suggests poor peripheral perfusion."
-    ],
-    "t": [
-     {
-      "a": "Auspitz sign",
-      "b": "Answers if scaling plaque is psoriasis; gentle scraping reveals pinpoint bleeding from elongated dermal papillae."
-     },
-     {
-      "a": "Nikolsky sign",
-      "b": "Answers if intraepidermal blister disease (e.g., pemphigus vulgaris) is present; lateral pressure on skin causes epidermal shearing."
-     },
-     {
-      "a": "Diascopy",
-      "b": "Answers if a lesion is vascular or purpuric; pressing a glass slide against the lesion determines if it blanches (erythema) or remains red (purpura)."
-     },
-     {
-      "a": "Skin scratch test (Dermographism)",
-      "b": "Answers if physical urticaria is present; firm stroking leads to a linear wheal within minutes."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Patients often view diagnostic tests as hidden windows into their body's chemistry, while clinicians use them to confirm microscopic structure, underlying pathogens, or metabolic drivers of cutaneous disease.",
-    "b": [
-     "Punch biopsy requires local anesthesia, a 3 to 4 mm cylindrical blade extending into the subcutaneous fat to capture all skin layers for histopathology.",
-     "Skin scraping with a potassium hydroxide (KOH) preparation dissolves keratin, allowing visualization of fungal hyphae or yeast under light microscopy.",
-     "Slit-skin smear involves making a small incision in the dermis, scraping tissue fluid, and staining with Ziehl-Neelsen to detect acid-fast bacilli in leprosy.",
-     "Wood's lamp examination uses ultraviolet light (365 nm) in a dark room; coral-red fluorescence indicates erythrasma, while bright green suggests Pseudomonas."
-    ],
-    "t": [
-     {
-      "a": "Potassium Hydroxide (KOH) Prep",
-      "b": "Identifies fungal dermatophytes or yeast; positive result shows branching hyphae or spores under microscopy."
-     },
-     {
-      "a": "Skin Punch Biopsy",
-      "b": "Evaluates inflammatory dermatoses or malignancy; histology confirms architectural changes, depth of invasion, or specific cellular infiltrates."
-     },
-     {
-      "a": "Tzanck Smear",
-      "b": "Detects herpesvirus infection; scraping the base of a fresh blister reveals multinucleated giant cells on Giemsa stain."
-     },
-     {
-      "a": "Patch Testing",
-      "b": "Identifies delayed-type hypersensitivity contact allergens; positive reading shows erythema, edema, and vesicles at 48 to 96 hours."
-     },
-     {
-      "a": "Slit-Skin Smear",
-      "b": "Diagnoses leprosy; high bacterial index or positive acid-fast bacilli confirm multibacillary disease."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "To the public, grading a skin condition means understanding how widespread or dangerous a problem is, whereas clinicians rely on validated scoring systems to guide aggressive therapies and predict prognosis.",
-    "b": [
-     "Rule of Nines estimates total body surface area burned in adults; head and each upper limb represent 9 percent, each lower limb 18 percent, anterior and posterior trunk 18 percent each, and perineum 1 percent.",
-     "Lund and Browder chart adjusts body surface area estimates for age, providing greater accuracy in pediatric burn assessment.",
-     "Fitzpatrick skin phototype classification ranges from Type I (always burns, never tans) to Type VI (never burns, deeply pigmented), determining UV sensitivity and skin cancer risk.",
-     "Aseptic abscess or soft tissue infection staging relies on depth, involvement of deep fascia, presence of systemic toxicity, and tissue necrosis requiring surgical debridement.",
-     "Ulcer staging follows depth progression: Stage 1 involves non-blanchable erythema of intact skin, while Stage 4 extends to exposed bone, tendon, or muscle."
-    ],
-    "t": [
-     {
-      "a": "Rule of Nines",
-      "b": "Estimates percentage of body surface area burned; guides fluid resuscitation volume using formulas like the Parkland formula."
-     },
-     {
-      "a": "Fitzpatrick Scale",
-      "b": "Categorizes skin reaction to solar radiation from Type I to VI; predicts risk for photoaging and cutaneous malignancies."
-     },
-     {
-      "a": "Pressure Ulcer Staging",
-      "b": "Grades tissue destruction from Stage 1 (non-blanchable erythema) to Stage 4 (full-thickness tissue loss with exposed bone)."
-     },
-     {
-      "a": "Breslow Thickness",
-      "b": "Measures vertical tumor thickness in melanoma using an ocular micrometer; correlates directly with metastatic risk and survival."
-     }
-    ]
-   },
-   {
-    "h": "Look-alike conditions",
-    "p": "Laypersons frequently confuse similar-looking rashes or skin marks, whereas clinicians use subtle structural clues, distributions, and diagnostic tests to separate benign mimics from dangerous pathologies.",
-    "b": [
-     "Distinguish cellulitis from stasis dermatitis: cellulitis is typically unilateral, painful, and accompanied by fever, whereas stasis dermatitis is bilateral, chronic, associated with venous insufficiency, and non-puritic initially.",
-     "Differentiate a tropical ulcer from cutaneous leishmaniasis: tropical ulcers are painful, rapidly expanding, foul-smelling ulcers in lower limbs, while leishmaniasis presents as painless, slow-growing papules evolving into crateriform ulcers after sandfly bites.",
-     "Separate vitiligo from post-inflammatory hypopigmentation: vitiligo shows complete absence of melanocytes with stark, chalk-white macules and well-defined borders, whereas post-inflammatory changes retain faint pigment and follow prior injury sites.",
-     "Distinguish a benign melanocytic nevus from nodular melanoma using the ABCDE criteria: asymmetry, border irregularity, color variation, diameter greater than 6 mm, and evolving nature favor malignancy."
-    ],
-    "t": [
-     {
-      "a": "Cellulitis vs Stasis Dermatitis",
-      "b": "Cellulitis is unilateral, hot, and tender with systemic signs; stasis dermatitis is bilateral with chronic edema, scaling, and haemosiderin deposition."
-     },
-     {
-      "a": "Tropical Ulcer vs Cutaneous Leishmaniasis",
-      "b": "Tropical ulcer is painful with fusospirochaetal infection; leishmaniasis is typically painless with amastigotes visible on slit-skin smear."
-     },
-     {
-      "a": "Vitiligo vs Pityriasis Versicolor",
-      "b": "Vitiligo has complete depigmentation and Wood's lamp blue-white glow; pityriasis versicolor shows fine scaling and spaghetti-and-meatballs fungal morphology on KOH."
-     },
-     {
-      "a": "Basal Cell Carcinoma vs Squamous Cell Carcinoma",
-      "b": "BCC presents as a pearly papule with telangiectasia and rolled borders; SCC presents as a hyperkeratotic, scaly plaque or ulcer with a hard base."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Skin conditions and surgical procedures require a systematic approach, starting with preparation and sterile technique through to definitive therapy and ongoing monitoring.",
-    "b": [
-     "Ensure correct preoperative surgical scrub, gowning, and gloving to maintain an aseptic field before any skin incision.",
-     "Perform skin preparation using appropriate antiseptic solutions, allowing adequate contact time before draping.",
-     "Make surgical incisions parallel to relaxed skin tension lines to minimize scar formation and tension.",
-     "Handle tissue gently using fine instruments to preserve vascularity and prevent necrosis of skin edges.",
-     "Select appropriate suture materials and techniques based on anatomical location and tension requirements.",
-     "Monitor wound healing daily for signs of infection, dehiscence, or ischemia, escalating care or removing sutures early if complications arise."
-    ],
-    "t": [
-     {
-      "a": "Surgical Scrub",
-      "b": "Reduces transient and resident skin flora to prevent surgical site infections."
-     },
-     {
-      "a": "Relaxed Skin Tension Lines",
-      "b": "Lines of minimal skin tension corresponding to collagen fiber orientation in the dermis."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Topical and systemic treatments for skin disorders require careful monitoring for adverse effects and drug interactions.",
-    "b": [
-     "Watch for local irritation, allergic contact dermatitis, or systemic absorption when applying potent topical therapies.",
-     "Monitor for signs of secondary bacterial or fungal infections during prolonged use of topical anti-inflammatory agents.",
-     "Adjust systemic medications based on renal and hepatic function to prevent accumulation and toxicity.",
-     "Provide clear patient education on application frequency, expected timelines, and warning signs requiring prompt medical review."
-    ],
-    "t": [
-     {
-      "a": "Topical Anti-inflammatories",
-      "b": "May cause skin atrophy, striae, and hypopigmentation with prolonged, unsupervised use."
-     },
-     {
-      "a": "Systemic Antimicrobials",
-      "b": "Monitor for gastrointestinal upset, hypersensitivity reactions, and development of resistance."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognizing early warning signs of worsening cutaneous disease or surgical site complications prevents severe morbidity.",
-    "b": [
-     "Escalate care immediately if spreading erythema, systemic fever, or rapidly progressive pain suggests necrotizing fasciitis.",
-     "Re-evaluate wounds showing signs of dehiscence, purulent discharge, or flap necrosis for urgent debridement.",
-     "Monitor patients with chronic skin breakdown for osteomyelitis or systemic sepsis requiring broad-spectrum intravenous therapy.",
-     "Refer complex lesions, large congenital nevi, or suspected malignancies for specialist dermatological or surgical review."
-    ],
-    "t": [
-     {
-      "a": "Spreading Cellulitis",
-      "b": "Requires prompt escalation to systemic intravenous antibiotics and surgical assessment."
-     },
-     {
-      "a": "Wound Dehiscence",
-      "b": "Indicates structural failure requiring wound breakdown management or secondary suture."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Coexisting systemic conditions, environmental exposures, and physiological states significantly alter skin presentation and healing.",
-    "b": [
-     "Recognize that malnutrition and severe vitamin deficiencies impair collagen synthesis and delay wound healing across all age groups.",
-     "Account for altered pharmacokinetics and diminished skin turgor in elderly patients when assessing hydration and topical absorption.",
-     "Manage chronic infections and immunosuppression, such as HIV, which alter the presentation of common dermatoses.",
-     "Consider tropical diseases and environmental exposures when evaluating atypical skin ulcers or chronic inflammatory lesions."
-    ],
-    "t": [
-     {
-      "a": "Malnutrition",
-      "b": "Impairs tissue regeneration, immune response, and tensile strength of healing wounds."
-     },
-     {
-      "a": "Immunosuppression",
-      "b": "Increases susceptibility to atypical infections, rapid disease progression, and atypical presentations."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Vulnerable populations such as children, pregnant women, the elderly, and patients in low-resource settings require tailored clinical management.",
-    "b": [
-     "Adjust fluid resuscitation and electrolyte monitoring carefully in pediatric patients presenting with acute skin barrier loss.",
-     "Exercise caution with systemic medications during pregnancy, prioritizing agents with established safety profiles.",
-     "In low-resource settings, utilize clinical criteria and affordable diagnostics for empirical treatment when advanced cultures are unavailable.",
-     "Protect fragile skin in the elderly and neonates by minimizing pressure, friction, and harsh chemical exposures."
-    ],
-    "t": [
-     {
-      "a": "Pediatric Patients",
-      "b": "Higher surface area-to-mass ratio increases systemic absorption of topical agents and fluid losses."
-     },
-     {
-      "a": "Low-Resource Settings",
-      "b": "Rely on thorough clinical examination and standardized empirical algorithms when laboratory support is limited."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "An incision made across the relaxed skin tension lines typically causes increased wound tension and wider scar formation.",
-   "Skin sutures on the back are left longest, usually for 14 days, due to high skin tension.",
-   "Doughy skin in a child with acute dehydrating diarrhea is associated with hypernatremic dehydration.",
-   "The thick skin section with a keratinised surface belongs to keratinised stratified squamous epithelium.",
-   "Addison disease classically presents with fatigue, weight loss, and hyperpigmentation of palmar creases and scars due to elevated ACTH.",
-   "Vitamin A deficiency causes night blindness and cutaneous hyperkeratosis (phrynoderma or dry skin).",
-   "Post-streptococcal glomerulonephritis follows skin infections (impetigo) more commonly than pharyngitis due to nephritogenic strains.",
-   "Spina bifida occulta is frequently marked by cutaneous stigmata such as a tuft of hair, hemangioma, or dermal sinus over the lumbosacral region.",
-   "Nucleotide excision repair defects result in Xeroderma Pigmentosum, causing extreme UV sensitivity and multiple early skin cancers.",
-   "Staphylococcal and streptococcal skin abscesses require incision and drainage as the definitive management, often combined with warm compresses."
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol - first-line drugs for tuberculosis affecting skin or other organs."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "An incision made across the relaxed skin tension lines typically causes what? Explain the biomechanical rationale.",
-    "a": "It causes excessive wound tension, gaping of the wound edges, and a wider, hypertrophic scar. Incisions should be parallel to Langer lines to minimize tension.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Skin sutures at which anatomical site are left the longest, and why?",
-    "a": "The back and lower extremities are left longest, typically 10 to 14 days, because these areas experience high mechanical tension and slower healing compared to the face.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What does doughy skin texture in a dehydrated infant strongly suggest?",
-    "a": "It suggests hypernatremic dehydration, where water shifts from the intracellular to the extracellular space, giving the subcutaneous tissue a characteristic doughy consistency.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 28-year-old woman presents with fatigue, weight loss, darkening of palms, and hyponatremia. What is the diagnosis?",
-    "a": "Primary adrenal insufficiency (Addison disease). The hyperpigmentation is due to elevated adrenocorticotropic hormone (ACTH) stimulating melanocytes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "The thick skin section with a keratinised surface belongs to which type of epithelium?",
-    "a": "Keratinised stratified squamous epithelium, found on the palms and soles.",
-    "past": true
-   },
-   {
-    "q": "A patient with chronic pancreatitis develops night blindness and dry skin. Which vitamin deficiency is responsible?",
-    "a": "Vitamin A deficiency, caused by fat malabsorption secondary to exocrine pancreatic insufficiency.",
-    "past": true
-   },
-   {
-    "q": "Why is acute glomerulonephritis sometimes preceded by a skin infection rather than a sore throat?",
-    "a": "Certain nephritogenic strains of Streptococcus pyogenes preferentially infect the skin (impetigo/pyoderma) and trigger immune complex deposition in glomeruli.",
-    "past": true
-   },
-   {
-    "q": "Discuss the principles of surgical incision aims.",
-    "a": "Incision aims include minimizing tension by following relaxed skin tension lines, optimizing blood supply, ensuring adequate exposure, and avoiding major neurovascular bundles.",
-    "past": true
-   },
-   {
-    "q": "What are the core management principles for a cutaneous skin abscess?",
-    "a": "Definitive management is incision and drainage. Antibiotics are reserved for patients with systemic toxicity, extensive surrounding cellulitis, or immunosuppression.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is spina bifida occulta and what is the significance of overlying skin markers?",
-    "a": "It is a neural tube defect where vertebral arches fail to fuse without neural tissue exposure. Overlying skin markers like hair tufts or dimples indicate underlying spinal dysraphism.",
-    "past": true
-   },
-   {
-    "q": "Explain the role of nucleotide excision repair and the consequence of its deficiency.",
-    "a": "Nucleotide excision repair fixes bulky DNA lesions caused by UV radiation. Deficiency causes Xeroderma Pigmentosum, leading to extreme photosensitivity and multiple early skin cancers.",
-    "past": true
-   },
-   {
-    "q": "How do you differentiate cellulitis from a tropical ulcer clinically?",
-    "a": "Cellulitis presents as an ill-defined, spreading area of erythema, warmth, and tenderness without a distinct punched-out crater. Tropical ulcers are painful, punched-out chronic ulcers with a foul-smelling exudate."
-   },
-   {
-    "q": "What anatomical feature explains why burns on the palm heal slower or scar differently than the forearm?",
-    "a": "The palm has thick stratum corneum, tightly bound dermis without loose subcutaneous fat, and dense sensory innervation, making it prone to contractures and hypertrophic scarring."
-   },
-   {
-    "q": "What immediate bedside steps should be taken for a patient with a painful expanding red arm and fever?",
-    "a": "Assess airway, breathing, and circulation, mark the border of erythema with a pen to monitor progression, start broad-spectrum intravenous antibiotics, and check for signs of necrotizing fasciitis.",
-    "hot": true
-   },
-   {
-    "q": "Why is needle aspiration discouraged as primary treatment for a mature skin abscess?",
-    "a": "Needle aspiration often fails to completely evacuate thick pus and necrotic debris, leading to high recurrence rates compared to proper incision and cavity packing."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "An incision made directly across the relaxed skin tension lines on the anterior chest wall will most likely result in:",
-    "o": [
-     "A thin, cosmetically acceptable linear scar",
-     "A wide, stretched hypertrophic scar due to increased wound tension",
-     "Rapid primary intention healing with minimal fibrosis",
-     "Complete failure of epithelialization"
-    ],
-    "a": 1,
-    "e": "Incisions across relaxed skin tension lines experience high biomechanical pull, resulting in widened, prominent scars.",
-    "past": true
-   },
-   {
-    "q": "Skin sutures placed on which of the following body regions are typically left in place for the longest duration (10 to 14 days)?",
-    "o": [
-     "Back",
-     "Forehead",
-     "Eyelids",
-     "Ventral forearm"
-    ],
-    "a": 0,
-    "e": "High-tension areas like the back require longer suture retention to ensure adequate tensile strength before removal.",
-    "past": true
-   },
-   {
-    "q": "A 1-year-old child presents with acute watery diarrhea and severe dehydration. Physical examination reveals a doughy skin consistency. This finding is characteristic of:",
-    "o": [
-     "Isotonic dehydration",
-     "Hypotonic dehydration",
-     "Hypernatremic dehydration",
-     "Severe protein-energy malnutrition"
-    ],
-    "a": 2,
-    "e": "Hypernatremic dehydration causes fluid to shift from intracellular to extracellular compartments, producing doughy skin.",
-    "past": true
-   },
-   {
-    "q": "A patient with chronic fat malabsorption presents with night blindness and dry, scaly skin. Which vitamin deficiency is the underlying cause?",
-    "o": [
-     "Vitamin A",
-     "Vitamin C",
-     "Vitamin D",
-     "Vitamin K"
-    ],
-    "a": 0,
-    "e": "Vitamin A is essential for epithelial integrity and visual pigment formation; deficiency leads to night blindness and phrynoderma.",
-    "past": true
-   },
-   {
-    "q": "Which DNA repair mechanism is primarily responsible for removing pyrimidine dimers induced by ultraviolet radiation, and is deficient in Xeroderma Pigmentosum?",
-    "o": [
-     "Mismatch repair",
-     "Homologous recombination",
-     "Non-homologous end joining",
-     "Nucleotide excision repair"
-    ],
-    "a": 3,
-    "e": "Nucleotide excision repair corrects bulky helix-distorting lesions such as UV-induced thymine dimers.",
-    "past": true
-   },
-   {
-    "q": "What is the definitive surgical management for a fluctuant, localized cutaneous abscess?",
-    "o": [
-     "Empiric high-dose oral antibiotics alone",
-     "Warm saline compresses until spontaneous rupture",
-     "Fine-needle aspiration with steroid injection",
-     "Incision and drainage"
-    ],
-    "a": 3,
-    "e": "Incision and drainage relieves pressure and removes infected necrotic material, which antibiotics alone cannot achieve.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 34-year-old female presents with a 4-month history of progressive fatigue, anorexia, weight loss, and noticeable darkening of her skin creases, palmar lines, and recent scars. She reports dizziness upon standing. Laboratory tests show serum sodium of 128 mmol/L and serum potassium of 5.4 mmol/L.",
-    "qs": [
-     {
-      "q": "What is the most likely clinical diagnosis?",
-      "a": "Primary adrenal insufficiency (Addison disease)."
-     },
-     {
-      "q": "What mechanism explains the cutaneous hyperpigmentation?",
-      "a": "Low cortisol levels remove negative feedback on the hypothalamus and pituitary, increasing POMC cleavage into ACTH and melanocyte-stimulating hormone, which darkens the skin."
-     },
-     {
-      "q": "What electrolyte abnormalities are present and why do they occur?",
-      "a": "Hyponatremia and hyperkalemia occur due to aldosterone deficiency, leading to renal sodium wasting and potassium retention."
-     }
-    ]
-   },
-   {
-    "v": "A 2-year-old child is brought to the rural clinic with a 3-day history of watery diarrhea. On examination, the child is lethargic, with sunken eyes, cool extremities, and a remarkably doughy skin turgor when pinched.",
-    "qs": [
-     {
-      "q": "What type of dehydration is suggested by the doughy skin texture?",
-      "a": "Hypernatremic dehydration."
-     },
-     {
-      "q": "Why does this specific texture occur in the skin?",
-      "a": "Extracellular fluid hyperosmolality draws water out of intracellular spaces into the interstitium, creating a semi-solid, doughy tissue feel."
-     },
-     {
-      "q": "What is the primary danger when correcting this type of dehydration too rapidly?",
-      "a": "Rapid rehydration with hypotonic fluids can cause cerebral edema as water rushes into brain cells adapted to high extracellular osmolarity."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Failing to place surgical incisions parallel to relaxed skin tension lines, leading to unsightly hypertrophic scars.",
-   "Removing skin sutures too early over high-tension areas such as the back, resulting in wound dehiscence.",
-   "Prescribing antibiotics alone as definitive treatment for a mature, fluctuant skin abscess without performing incision and drainage.",
-   "Confusing the skin findings of hypernatremic dehydration (doughy skin) with standard decreased skin turgor seen in isotonic dehydration.",
-   "Overlooking cutaneous stigmata like hair tufts or dimples over the lower spine, missing occult spinal dysraphism.",
-   "Mistaking Addisonian hyperpigmentation for normal racial pigmentation or sun exposure, delaying life-saving hormone replacement."
-  ],
-  "exam": [
-   "An incision made across the relaxed skin tension lines typically causes what? Explain the biomechanical rationale. — It causes excessive wound tension, gaping of the wound edges, and a wider, hypertrophic scar. Incisions should be parallel to Langer lines to minimize tension.",
-   "Skin sutures at which anatomical site are left the longest, and why? — The back and lower extremities are left longest, typically 10 to 14 days, because these areas experience high mechanical tension and slower healing compared to the face.",
-   "What does doughy skin texture in a dehydrated infant strongly suggest? — It suggests hypernatremic dehydration, where water shifts from the intracellular to the extracellular space, giving the subcutaneous tissue a characteristic doughy consistency.",
-   "A 28-year-old woman presents with fatigue, weight loss, darkening of palms, and hyponatremia. What is the diagnosis? — Primary adrenal insufficiency (Addison disease). The hyperpigmentation is due to elevated adrenocorticotropic hormone (ACTH) stimulating melanocytes.",
-   "The thick skin section with a keratinised surface belongs to which type of epithelium? — Keratinised stratified squamous epithelium, found on the palms and soles.",
-   "A patient with chronic pancreatitis develops night blindness and dry skin. Which vitamin deficiency is responsible? — Vitamin A deficiency, caused by fat malabsorption secondary to exocrine pancreatic insufficiency.",
-   "Why is acute glomerulonephritis sometimes preceded by a skin infection rather than a sore throat? — Certain nephritogenic strains of Streptococcus pyogenes preferentially infect the skin (impetigo/pyoderma) and trigger immune complex deposition in glomeruli.",
-   "Discuss the principles of surgical incision aims. — Incision aims include minimizing tension by following relaxed skin tension lines, optimizing blood supply, ensuring adequate exposure, and avoiding major neurovascular bundles.",
-   "What are the core management principles for a cutaneous skin abscess? — Definitive management is incision and drainage. Antibiotics are reserved for patients with systemic toxicity, extensive surrounding cellulitis, or immunosuppression.",
-   "What is spina bifida occulta and what is the significance of overlying skin markers? — It is a neural tube defect where vertebral arches fail to fuse without neural tissue exposure. Overlying skin markers like hair tufts or dimples indicate underlying spinal dysraphism.",
-   "Explain the role of nucleotide excision repair and the consequence of its deficiency. — Nucleotide excision repair fixes bulky DNA lesions caused by UV radiation. Deficiency causes Xeroderma Pigmentosum, leading to extreme photosensitivity and multiple early skin cancers.",
-   "How do you differentiate cellulitis from a tropical ulcer clinically? — Cellulitis presents as an ill-defined, spreading area of erythema, warmth, and tenderness without a distinct punched-out crater. Tropical ulcers are painful, punched-out chronic ulcers with a foul-smelling exudate.",
-   "What anatomical feature explains why burns on the palm heal slower or scar differently than the forearm? — The palm has thick stratum corneum, tightly bound dermis without loose subcutaneous fat, and dense sensory innervation, making it prone to contractures and hypertrophic scarring.",
-   "What immediate bedside steps should be taken for a patient with a painful expanding red arm and fever? — Assess airway, breathing, and circulation, mark the border of erythema with a pen to monitor progression, start broad-spectrum intravenous antibiotics, and check for signs of necrotizing fasciitis."
-  ],
-  "model": "gemini-3.5-flash-lite",
-  "generatedAt": "2026-12-02",
-  "checked": "2026-12-02"
- }
+ "reviewed": false
 }

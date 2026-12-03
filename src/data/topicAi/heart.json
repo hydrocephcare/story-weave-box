@@ -1,541 +1,338 @@
 {
  "medical": true,
- "clinicalScope": "Anatomical and clinical overview of the human heart for adult patients in low‑resource East African hospitals",
+ "clinicalScope": "Anatomical and clinical overview of the adult human heart for Year‑4 medical students working in East African low‑resource hospitals.",
  "subject": "Anatomy",
- "summary": "The heart is a four‑chambered muscular pump that sits in the middle mediastinum and drives blood circulation. This page explains its development, structure, relations and how anatomy guides bedside assessment and common low‑resource investigations.",
+ "summary": "The heart is a four‑chambered muscular pump that drives blood around the body. This page explains its development, structure, relations and how anatomy guides bedside assessment and common low‑resource investigations.",
  "aka": [
-  "Cardiac anatomy",
-  "Heart structure"
+  "Cardiac organ",
+  "Myocardial pump"
  ],
  "sections": [
   {
    "h": "Definition and anatomical overview",
-   "p": "The heart is a cone‑shaped organ composed of two atria and two ventricles that functions as the central circulatory pump.",
+   "p": "The heart is a thoracic organ that functions as a double pump, delivering oxygenated blood to the systemic circulation and deoxygenated blood to the lungs.",
    "b": [
-    "Four chambers: right atrium, right ventricle, left atrium, left ventricle.",
-    "Three wall layers: epicardium (visceral pericardium), myocardium (contractile muscle), endocardium (inner lining).",
+    "Four chambers: right atrium (RA), right ventricle (RV), left atrium (LA), left ventricle (LV).",
+    "Three layers: epicardium (visceral pericardium), myocardium (contractile muscle), endocardium (inner lining).",
     "Two valve systems: atrioventricular (tricuspid, mitral) and semilunar (pulmonary, aortic).",
-    "Located in the middle mediastinum, between the lungs, with the apex pointing to the left 5th intercostal space."
+    "Located in the middle mediastinum; apex points to the left 5th intercostal space at the mid‑clavicular line."
    ]
   },
   {
    "h": "Embryological development",
-   "p": "The heart forms from the mesodermal cardiogenic plate and undergoes looping, septation and valve formation between weeks 3‑8 of gestation.",
+   "p": "The heart forms from a linear tube that loops and septates to create the mature four‑chambered organ.",
    "b": [
-    "Cardiac tube elongates and folds (D‑loop) establishing left‑right orientation.",
-    "Atrial and ventricular septa develop from endocardial cushions and muscular growth.",
-    "Failure of septation leads to congenital defects such as atrial septal defect (ASD).",
-    "Key signalling pathways: NKX2‑5, TBX5, NOTCH."
+    "Day 15–22: formation of the primitive cardiac tube.",
+    "D‑looping (weeks 3‑4) establishes left‑right orientation; failure produces situs inversus.",
+    "Septation: atrial septum (septum primum & secundum) and ventricular septum (muscular + membranous).",
+    "Key transcription factors: NKX2‑5, TBX5, NOTCH; mutations link to congenital defects."
    ]
   },
   {
    "h": "Gross anatomy and relations",
-   "p": "Understanding surface landmarks and neighbouring structures aids physical examination and imaging interpretation.",
+   "p": "Surface anatomy guides percussion, auscultation and imaging in the bedside setting.",
    "b": [
-    "Anterior (sternocostal) surface: right ventricle dominates; left ventricle forms left border.",
-    "Inferior (diaphragmatic) surface: left ventricle forms most of the surface; right ventricle wraps around.",
-    "Base faces posteriorly toward the left atrium and the pulmonary veins.",
+    "Anterior (sternocostal) surface: RV dominates; LV forms left border.",
+    "Inferior (diaphragmatic) surface: LV forms most of the surface; RV wraps around.",
+    "Base faces posteriorly toward the left atrium and pulmonary veins.",
     "Relations: esophagus posterior, lungs laterally, diaphragm inferiorly, great vessels superiorly."
    ]
   },
   {
    "h": "Blood supply",
-   "p": "Coronary arteries arise from the aortic sinuses and deliver oxygenated blood to the myocardium.",
+   "p": "Coronary arteries arise from the aortic sinuses and follow predictable courses that are crucial for interpreting ECG changes.",
    "b": [
-    "Right coronary artery (RCA) supplies right atrium, right ventricle, SA node (≈60%) and AV node (≈80%).",
-    "Left coronary artery (LCA) bifurcates into left anterior descending (LAD) and circumflex (LCx).",
-    "LAD supplies anterior septum and apex; LCx supplies lateral left ventricle and left atrium.",
-    "Coronary venous drainage follows the cardiac veins into the coronary sinus."
+    "Right coronary artery (RCA) supplies RA, RV, AV node (~60% of population) and part of the posterior LV.",
+    "Left main coronary artery bifurcates into left anterior descending (LAD) and circumflex (LCx).",
+    "LAD supplies anterior LV wall and interventricular septum; LCx supplies lateral LV wall.",
+    "Coronary dominance: RCA dominant in ~85% of people, LCx dominant in ~15%."
    ]
   },
   {
    "h": "Nerve supply and lymphatic drainage",
-   "p": "Autonomic innervation modulates heart rate and contractility; lymphatics maintain interstitial fluid balance.",
+   "p": "Autonomic innervation modulates heart rate and contractility; lymphatics clear interstitial fluid.",
    "b": [
     "Sympathetic fibers (cervical & thoracic ganglia) increase rate and force via β1‑adrenergic receptors.",
-    "Parasympathetic (vagus nerve) slows rate via muscarinic receptors.",
-    "Cardiac plexus lies anterior to the aortic arch; fibers converge on the sino‑atrial (SA) and atrio‑ventricular (AV) nodes.",
-    "Lymphatics follow coronary arteries to the tracheobronchial nodes."
+    "Parasympathetic (vagus nerve) decreases rate via muscarinic receptors; AV node is richly vagal.",
+    "Cardiac plexus (superior & inferior) integrates sympathetic and parasympathetic inputs.",
+    "Lymph drains to tracheobronchial nodes via epicardial lymphatic vessels."
    ]
   },
   {
    "h": "Histology and microanatomy",
-   "p": "Microscopic layers explain functional properties and disease susceptibility.",
+   "p": "Microscopic structure explains the heart’s contractile and conductive properties.",
    "b": [
-    "Epicardium: mesothelial cells over connective tissue; site of coronary artery origin.",
-    "Myocardium: striated cardiac muscle with intercalated discs (desmosomes, gap junctions).",
-    "Endocardium: simple squamous endothelium over a thin subendothelial layer.",
-    "Valvular tissue: dense collagenous core covered by endothelium."
+    "Epicardium: mesothelial layer with fat and coronary vessels.",
+    "Myocardium: striated cardiac muscle cells (cardiomyocytes) linked by intercalated discs (desmosomes, gap junctions).",
+    "Endocardium: endothelial lining continuous with great vessels; contains subendocardial connective tissue.",
+    "Conduction system: SA node, AV node, bundle of His, Purkinje fibers – specialized myocardium with fast Na⁺ channels."
    ]
   },
   {
    "h": "Functions and biomechanics",
-   "p": "The heart’s pump action follows a precise sequence of electrical and mechanical events.",
+   "p": "The heart’s mechanical cycle converts electrical depolarisation into pressure generation.",
    "b": [
-    "Systole: ventricular contraction ejects blood into pulmonary artery and aorta.",
-    "Diastole: relaxation allows ventricular filling; atrial contraction contributes ~15% of ventricular volume.",
-    "Stroke volume = end‑diastolic volume – end‑systolic volume; cardiac output = stroke volume × heart rate.",
+    "Systole: ventricular contraction raises systolic pressure (≈120 mmHg left, 25 mmHg right).",
+    "Diastole: ventricular relaxation allows filling; coronary perfusion occurs mainly in diastole.",
     "Frank‑Starling law: increased preload stretches myocardium, enhancing contractility."
    ]
   },
   {
    "h": "Applied anatomy and clinical correlations",
-   "p": "Anatomical knowledge directs bedside maneuvers, procedural safety and interpretation of common investigations.",
+   "p": "Anatomical landmarks direct physical examination and procedural safety.",
    "b": [
-    "Apex beat palpated at the 5th left intercostal space, mid‑clavicular line – guides assessment of left ventricular size.",
-    "Carotid pulse assessment reflects left ventricular output; diminished pulse may suggest LV failure.",
-    "Pericardial tamponade signs (Beck’s triad) arise from fluid compressing the low‑pressure right chambers.",
-    "Coronary artery dominance (RCA vs LCA) influences infarct patterns and surgical planning."
+    "Apex beat location (5th intercostal, mid‑clavicular) guides assessment of LV size.",
+    "Right sternal border auscultation best for aortic and pulmonic murmurs.",
+    "Left lower sternal border for tricuspid murmurs; apex for mitral murmurs.",
+    "Pericardiocentesis entry point: subxiphoid, 1‑2 cm above the diaphragm, avoiding liver."
    ]
   },
   {
    "h": "Common injuries and pathology",
-   "p": "Trauma and disease often target specific anatomic zones.",
+   "p": "Trauma and disease often target specific cardiac structures.",
    "b": [
-    "Blunt chest trauma can cause myocardial contusion, most often in the right ventricle (anterior location).",
-    "Rheumatic heart disease frequently damages the mitral valve leaflets, leading to stenosis or regurgitation.",
-    "Ischemic injury follows coronary distribution; LAD occlusion produces anterior wall MI.",
-    "Pericardial effusion accumulates in the pericardial cavity, limiting diastolic filling."
+    "Blunt chest trauma → myocardial contusion, especially RV free wall.",
+    "Penetrating injury → tamponade if pericardium breached; rapid pericardiocentesis required.",
+    "Rheumatic heart disease (common in East Africa) → mitral valve stenosis, atrial enlargement.",
+    "Ischaemic injury (coronary artery disease) → infarction of LAD territory → anterior wall MI."
    ]
   },
   {
    "h": "Imaging and examination",
-   "p": "Physical exam and low‑resource imaging complement each other in diagnosing cardiac conditions.",
-   "b": [
-    "Auscultation: S1 (closure of AV valves) and S2 (closure of semilunar valves); murmurs localise valve lesions.",
-    "Palpation: displaced apex suggests cardiomegaly; a thrill indicates turbulent flow.",
-    "Chest X‑ray (available in most district hospitals): assesses cardiac silhouette, pulmonary congestion, and aortic arch width.",
-    "Echocardiography (if available): evaluates chamber size, wall motion, valve morphology, and pericardial fluid."
-   ],
+   "p": "Low‑resource settings rely on focused ultrasound and basic radiography.",
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "What is the cardiac silhouette size? – Cardiomegaly if cardiothoracic ratio >0.5 on PA film; suggests chronic volume overload."
+     "a": "Focused cardiac ultrasound (FoCUS)",
+     "b": "Does the heart have gross chamber enlargement, pericardial effusion, or reduced contractility? → Visualisation of LV dilation suggests volume overload; effusion appears as anechoic space around heart."
+    },
+    {
+     "a": "Chest X‑ray (PA view)",
+     "b": "Is there cardiomegaly or pulmonary congestion? → Cardiac silhouette >50 % of thoracic width indicates enlargement; Kerley B lines suggest interstitial oedema."
     },
     {
      "a": "Electrocardiogram (ECG)",
-     "b": "Is there evidence of ischemia or chamber enlargement? – ST‑segment changes indicate acute MI; QRS axis shift suggests ventricular hypertrophy."
+     "b": "Are there rhythm disturbances or ischaemic changes? → ST‑elevation in leads V1‑V4 indicates anterior MI; QRS widening suggests bundle branch block."
     }
    ]
   },
   {
    "h": "Variations and congenital anomalies",
-   "p": "Anatomical variants influence clinical decision‑making, especially in surgery and interventional cardiology.",
+   "p": "Anatomical variants influence clinical decision‑making.",
    "b": [
-    "Coronary dominance: 85% right‑dominant (RCA supplies posterior descending artery).",
-    "Persistent left superior vena cava may be encountered during central line placement.",
-    "Bicuspid aortic valve (≈1% prevalence) predisposes to early stenosis.",
-    "Atrial septal defect (ostium secundum) often asymptomatic but can cause right‑sided volume overload."
+    "Persistent left superior vena cava – may complicate central line placement.",
+    "Coronary artery anomalies (e.g., anomalous origin of RCA from left sinus) – risk of sudden cardiac death in young athletes.",
+    "Bicuspid aortic valve – predisposes to early stenosis or regurgitation.",
+    "Eustachian valve remnants – can be mistaken for thrombus on echo."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "A systematic bedside assessment integrates anatomy with physiology to generate a focused differential.",
+   "p": "A systematic bedside assessment integrates anatomy with physiology.",
    "b": [
-    "Inspect: chest wall deformities, scars, visible pulsations.",
-    "Palpate: apex beat location, heave, thrills, peripheral pulses.",
-    "Auscultate: heart sounds in the four standard positions (aortic, pulmonic, tricuspid, mitral).",
-    "Assess JVP: height above the sternal angle reflects right atrial pressure."
+    "Inspection: look for scars, pulsations, visible apex beat.",
+    "Palpation: locate apex beat, assess point of maximal impulse (PMI) displacement.",
+    "Auscultation: listen at aortic, pulmonic, tricuspid, and mitral areas; note timing and quality of murmurs.",
+    "Peripheral signs: assess JVP, peripheral oedema, and capillary refill."
    ]
   }
  ],
  "whenToSeekHelp": [
   "Sudden chest pain with diaphoresis or syncope",
-  "New onset severe dyspnoea with orthopnoea",
-  "Rapidly rising JVP with muffled heart sounds (possible tamponade)",
-  "Unexplained hypotension with cool extremities"
+  "Severe dyspnoea with cyanosis",
+  "Rapidly worsening peripheral oedema or JVP elevation",
+  "New onset arrhythmia with haemodynamic instability"
  ],
  "faq": [
   {
-   "q": "Why is the apex beat used to estimate left ventricular size?",
-   "a": "The left ventricle forms the apex; enlargement pushes the point laterally and inferiorly, making it palpable outside the normal 5th intercostal space."
+   "q": "Why is the apex beat important in cardiac examination?",
+   "a": "It marks the point of maximal LV contraction; displacement indicates LV enlargement or hypertrophy."
   },
   {
-   "q": "What does a displaced point of maximal impulse indicate?",
-   "a": "A laterally displaced PMI suggests left ventricular dilation or hypertrophy, common in chronic hypertension or valvular disease."
+   "q": "What is the most common coronary dominance pattern?",
+   "a": "RCA dominance, present in about 85 % of individuals."
   },
   {
-   "q": "How can I differentiate a pericardial friction rub from a pleural rub?",
-   "a": "A pericardial rub is heard best with the patient leaning forward, varies with respiration, and is heard over the left lower sternal border; a pleural rub follows the respiratory cycle and is louder at the lung bases."
+   "q": "How can you differentiate a pericardial effusion from a pleural effusion on ultrasound?",
+   "a": "Pericardial effusion surrounds the heart in all views and does not change with respiration, whereas pleural effusion shifts with patient position and appears lateral to the lung."
   }
  ],
  "exam": [
-  "A 45‑year‑old man presents with a laterally displaced apex beat and a systolic murmur at the apex – what is the most likely anatomic lesion and why? — Likely mitral regurgitation; displaced apex reflects LV enlargement, holosystolic murmur radiates to axilla.",
-  "During a trauma survey you find a new left‑sided sternal tenderness and a paradoxical pulse – which cardiac structure is most likely injured and what immediate step is required? — Possible right ventricular contusion; monitor for arrhythmia and obtain bedside echocardiography.",
-  "A patient with known rheumatic fever develops a diastolic murmur best heard at the apex – which valve is affected and what anatomical change produces the murmur? — Mitral stenosis; thickened leaflets and reduced orifice cause turbulent flow during diastole.",
-  "Explain how coronary artery dominance influences the area of infarction in an LAD occlusion – which myocardial region is jeopardised? — In left‑dominant hearts the LAD supplies a larger portion of the posterior wall; occlusion leads to extensive anterior‑posterior infarction.",
-  "You have only a stethoscope and a sphygmomanometer; how would you assess for possible cardiac tamponade? — Look for Beck’s triad (hypotension, muffled heart sounds, JVP elevation) and assess pulsus paradoxus by measuring BP during inspiration.",
-  "A newborn is found to have a harsh systolic murmur at the left sternal border; what congenital anomaly should you suspect and what anatomic feature explains it? — Ventricular septal defect; left‑to‑right shunt across the interventricular septum creates turbulence.",
-  "Why is the right coronary artery more commonly the dominant vessel, and how does this affect surgical planning for aortic valve replacement? — RCA supplies the posterior descending artery in most people; dominance determines which coronary ostium must be protected during cross‑clamping.",
-  "A patient with hypertension shows a sustained left ventricular heave; which anatomical change does this reflect and what is its clinical significance? — Concentric LV hypertrophy; indicates pressure overload and predicts future heart failure.",
-  "How does the Frank‑Starling mechanism relate to the physical finding of a ‘full’ versus ‘empty’ jugular venous pulse? — Increased preload stretches myocardial fibers, enhancing stroke volume; a ‘full’ JVP reflects high preload, while an ‘empty’ JVP suggests low preload.",
-  "In a low‑resource setting without echocardiography, what combination of bedside signs can reliably suggest severe aortic stenosis? — Ejection systolic murmur radiating to the carotids, weak delayed carotid upstroke, and a narrow pulse pressure."
+  "A 45‑year‑old man with rheumatic mitral stenosis presents with dyspnoea on exertion – which auscultatory finding best confirms the diagnosis? — Presence of an opening snap followed by a low‑pitched rumbling diastolic murmur at the apex.",
+  "You perform FoCUS on a patient with suspected heart failure and see a collapsed IVC with >50 % respiratory variation. What does this indicate? — Low right‑atrial pressure, suggesting hypovolaemia rather than fluid overload.",
+  "A trauma patient has a muffled heart sound and hypotension. Which anatomical landmark guides emergency pericardiocentesis? — Subxiphoid entry 1‑2 cm above the diaphragm, directed toward the left shoulder.",
+  "During ECG interpretation, ST‑elevation is seen in leads II, III, aVF. Which coronary artery is most likely occluded? — The right coronary artery (inferior wall infarction).",
+  "A newborn is found to have a continuous murmur best heard at the left infraclavicular area. Which congenital cardiac anomaly should you suspect? — Patent ductus arteriosus (PDA).",
+  "In a low‑resource clinic, only a stethoscope and a chest X‑ray are available. How would you differentiate between left‑sided heart failure and severe asthma in a dyspnoeic patient? — Look for cardiomegaly, Kerley B lines, and pulmonary venous congestion on X‑ray; asthma shows hyperinflation without cardiac enlargement.",
+  "A patient with hypertension develops a new systolic murmur radiating to the carotids. Which anatomical structure is most likely involved? — The aortic valve (aortic stenosis).",
+  "Explain why the right coronary artery supplies the AV node in most individuals and the clinical relevance of this supply.",
+  "What anatomical feature makes the left ventricle more resistant to ischaemia than the right ventricle? — Higher myocardial mass and better collateral flow from the left coronary system.",
+  "During a bedside exam you note a laterally displaced PMI. What chronic condition does this suggest and why? — Dilated cardiomyopathy or chronic volume overload causing LV enlargement, shifting the apex laterally."
+ ],
+ "mcqs": [
+  {
+   "q": "Which coronary artery most commonly supplies the atrioventricular (AV) node?",
+   "o": [
+    "Left anterior descending",
+    "Right coronary artery",
+    "Left circumflex",
+    "Posterior descending artery",
+    "Posterior left ventricular branch"
+   ],
+   "a": 1,
+   "e": "In ~80‑90 % of people the AV node receives its blood from the RCA via the AV nodal branch; in left‑dominant hearts the LCx may supply it."
+  },
+  {
+   "q": "A 60‑year‑old woman presents with a harsh systolic murmur best heard at the right upper sternal border that radiates to the carotids. Which anatomical abnormality does this most likely represent?",
+   "o": [
+    "Mitral regurgitation",
+    "Aortic stenosis",
+    "Pulmonary stenosis",
+    "Tricuspid regurgitation",
+    "Hypertrophic cardiomyopathy"
+   ],
+   "a": 1,
+   "e": "Aortic stenosis produces a crescendo‑decrescendo systolic ejection murmur at the right upper sternal border with carotid radiation."
+  },
+  {
+   "q": "In a patient with blunt chest trauma, which cardiac structure is most vulnerable to contusion?",
+   "o": [
+    "Left atrium",
+    "Right ventricle",
+    "Interventricular septum",
+    "Aortic valve",
+    "Left coronary artery"
+   ],
+   "a": 1,
+   "e": "The RV free wall lies directly beneath the sternum and is most exposed to compressive forces."
+  },
+  {
+   "q": "Which of the following best describes the Frank‑Starling mechanism?",
+   "o": [
+    "Increased heart rate raises cardiac output",
+    "Greater preload stretches myocardial fibers, increasing stroke volume",
+    "Sympathetic stimulation shortens action potential duration",
+    "Parasympathetic activity raises contractility",
+    "Coronary flow is maximal during systole"
+   ],
+   "a": 1,
+   "e": "The Frank‑Starling law states that increased end‑diastolic volume (preload) stretches cardiomyocytes, enhancing contractile force and stroke volume."
+  },
+  {
+   "q": "A patient in a rural clinic has a chest X‑ray showing a cardiac silhouette occupying 60 % of the thoracic width. What is the most likely interpretation?",
+   "o": [
+    "Normal heart size",
+    "Mild cardiomegaly",
+    "Moderate cardiomegaly",
+    "Severe cardiomegaly",
+    "Pulmonary embolism"
+   ],
+   "a": 2,
+   "e": "A cardiac width >50 % of the thoracic diameter on a PA film indicates cardiomegaly; 60 % falls into the moderate range."
+  },
+  {
+   "q": "Which anatomical landmark is used to locate the second heart sound (S2) during auscultation?",
+   "o": [
+    "5th intercostal space, mid‑clavicular line",
+    "2nd intercostal space, right sternal border",
+    "3rd intercostal space, left sternal border",
+    "4th intercostal space, mid‑axillary line",
+    "1st intercostal space, left parasternal line"
+   ],
+   "a": 1,
+   "e": "S2 is best heard at the aortic (right 2nd intercostal) and pulmonic (left 2nd intercostal) areas."
+  },
+  {
+   "q": "In a patient with suspected pericardial tamponade, which physical sign is most specific?",
+   "o": [
+    "Elevated JVP",
+    "Pulsus paradoxus >10 mmHg",
+    "Muffled heart sounds",
+    "Hypotension",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "While all are part of Beck’s triad, pulsus paradoxus >10 mmHg is the most specific bedside indicator of tamponade."
+  },
+  {
+   "q": "Which valve is most commonly affected by rheumatic heart disease in East Africa?",
+   "o": [
+    "Aortic valve",
+    "Mitral valve",
+    "Tricuspid valve",
+    "Pulmonary valve",
+    "Both aortic and mitral equally"
+   ],
+   "a": 1,
+   "e": "Rheumatic fever preferentially damages the mitral valve, leading to stenosis or regurgitation."
+  },
+  {
+   "q": "During a focused cardiac ultrasound, you see a thickened, hyperechoic pericardial line with a small anechoic space posterior to it. What does this represent?",
+   "o": [
+    "Pericardial effusion",
+    "Epicardial fat",
+    "Left ventricular thrombus",
+    "Pleural effusion",
+    "Myocardial hypertrophy"
+   ],
+   "a": 1,
+   "e": "A thin anechoic space between the pericardium and epicardium is a pericardial effusion; epicardial fat appears more echogenic without a fluid layer."
+  },
+  {
+   "q": "Which anatomical structure forms the posterior boundary of the left atrium?",
+   "o": [
+    "Aortic root",
+    "Esophagus",
+    "Right pulmonary artery",
+    "Left ventricle",
+    "Superior vena cava"
+   ],
+   "a": 1,
+   "e": "The esophagus lies directly posterior to the left atrium, a key consideration for atrial ablation procedures."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the step‑by‑step anatomical pathway of blood flow through the heart, highlighting the role of each valve.",
+   "marks": 5,
+   "answer": "1. Deoxygenated blood enters the right atrium via the superior and inferior vena cava. 2. Passes through the tricuspid valve into the right ventricle. 3. Is pumped through the pulmonary valve into the pulmonary artery to the lungs. 4. Oxygenated blood returns to the left atrium via the pulmonary veins. 5. Crosses the mitral valve into the left ventricle. 6. Is ejected through the aortic valve into the aorta for systemic circulation. Each valve ensures unidirectional flow and prevents back‑flow."
+  },
+  {
+   "q": "Explain how the anatomical position of the apex beat assists in diagnosing left‑ventricular enlargement.",
+   "marks": 5,
+   "answer": "The apex beat normally lies at the 5th intercostal space, mid‑clavicular line. In LV enlargement the chamber dilates, moving the point of maximal impulse laterally and inferiorly (often to the 6th‑7th intercostal space or mid‑axillary line). Palpating a displaced, sustained apex beat suggests volume overload or dilated cardiomyopathy."
+  },
+  {
+   "q": "Outline the anatomical considerations and steps for performing a safe subxiphoid pericardiocentesis in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Position patient supine with head elevated 30°. 2. Identify the xiphoid process and mark a point 1‑2 cm above it, lateral to the midline. 3. Insert a 16‑18 G needle at a 30‑45° angle, aiming toward the left shoulder while aspirating. 4. Advance until fluid is obtained; avoid the liver (stay above the diaphragm) and the RV (stay posterior to the sternum). 5. Attach a syringe, withdraw fluid, and monitor haemodynamics."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical importance of coronary artery dominance, including its embryological basis, common variants, and implications for myocardial infarction presentation and management in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "1. Definition: Coronary dominance refers to which artery supplies the posterior descending artery (PDA) and AV nodal branch. 2. Embryology: The coronary buds arise from the aortic sinuses; the RCA and LCx compete for the PDA territory. 3. Variants: RCA‑dominant (~85 %), LCx‑dominant (~15 %), balanced. 4. Clinical relevance: In RCA‑dominant hearts, an RCA occlusion can cause inferior MI, AV nodal ischemia, and bradyarrhythmias; in LCx‑dominant hearts, LCx occlusion may produce lateral MI and AV node involvement is less common. 5. Diagnostic clues: ECG leads II, III, aVF (RCA) vs V5‑V6 (LCx). 6. Management implications: In low‑resource settings, recognizing dominance helps prioritize limited reperfusion resources (e.g., thrombolysis) and anticipate complications such as heart block. 7. Prognosis: RCA‑dominant infarctions may have higher risk of conduction disturbances; LCx‑dominant may have larger LV territory at risk. 8. Summary: Understanding dominance guides interpretation of ECG, selection of thrombolytic agents, and monitoring for arrhythmias when advanced cath labs are unavailable."
+  }
  ],
  "related": [
+  "Pericardium",
   "Coronary artery disease",
   "Rheumatic heart disease",
-  "Pericardial effusion",
-  "Congenital heart defects",
   "Cardiac tamponade",
   "Heart failure",
   "Electrocardiography",
-  "Chest radiography"
+  "FoCUS (Focused cardiac ultrasound)",
+  "Congenital heart defects"
  ],
  "kind": "anatomy",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-16",
+ "generatedAt": "2026-12-03",
  "aiReview": {
   "status": "passed",
-  "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-16",
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "reviewedAt": "2026-12-03",
   "fixRounds": 0
  },
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect key symptoms, then perform a focused cardiac exam. A clear history guides which signs to look for and what a positive finding implies.",
-    "b": [
-     "History: • Chest pain (character, radiation, triggers) • Dyspnoea (on exertion, orthopnoea) • Palpitations (irregularity, frequency) • Swelling (legs, abdomen) • Syncope or near‑syncope episodes",
-     "History: • Past cardiac disease, rheumatic fever, hypertension, diabetes, smoking, family history",
-     "Examination: • Inspection – jugular venous distension, peripheral oedema, cyanosis",
-     "Examination: • Palpation – apex beat location, heave, thrill, displaced point of maximal impulse",
-     "Examination: • Percussion – cardiac dullness, displaced heart border",
-     "Examination: • Auscultation – S1/S2 quality, murmurs (location, timing, radiation), gallops (S3/S4), rubs",
-     "Examination: • Special tests – Korotkoff phases for blood pressure, hand‑grip test for LV hypertrophy",
-     "Bedside test limits – cannot quantify ejection fraction, cannot detect silent ischemia, cannot differentiate valve pathology without imaging"
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a structured table to match each test with its clinical question, interpretation, and action when unavailable.",
-    "t": [
-     {
-      "a": "12‑lead ECG",
-      "b": "Detects arrhythmias, ischemia, infarction, conduction blocks; look for ST‑segment changes, Q waves, T‑wave inversion, axis deviation. If unavailable, use handheld ECG or pulse oximetry for rhythm assessment."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Assesses cardiac size, pulmonary congestion, pleural effusion. Cardiomegaly > 50% of thoracic width suggests LV hypertrophy or failure. If not available, use bedside ultrasound for size."
-     },
-     {
-      "a": "Transthoracic echocardiography (TTE)",
-      "b": "Measures EF, valve morphology, wall thickness, pericardial effusion. EF < 40% = HFrEF. If TTE unavailable, use point‑of‑care ultrasound or Doppler."
-     },
-     {
-      "a": "BNP/NT‑proBNP",
-      "b": "Biomarker for heart failure; > 400 pg/mL (age‑adjusted) indicates decompensation. If assay unavailable, rely on clinical signs and imaging."
-     },
-     {
-      "a": "Coronary angiography",
-      "b": "Defines coronary anatomy, occlusion sites, dominance. If not available, use CT coronary angiography or fractional flow reserve."
-     },
-     {
-      "a": "Cardiac MRI",
-      "b": "Gold standard for fibrosis, viability, RV function. If unavailable, use TTE with contrast."
-     },
-     {
-      "a": "Holter monitor",
-      "b": "Detects paroxysmal arrhythmias; > 30 premature beats/min suggests atrial fibrillation risk. If not available, use event recorder or bedside ECG."
-     },
-     {
-      "a": "Laboratory panel (CBC, electrolytes, renal function)",
-      "b": "Identifies anemia, electrolyte imbalance, renal dysfunction affecting cardiac function. If unavailable, use clinical assessment of hydration and perfusion."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach ensures timely treatment, safe monitoring and appropriate escalation for cardiac conditions in low‑resource settings.",
-    "b": [
-     "Initial assessment: ABCs, oxygen, rapid bedside ECG, and focused history to identify life‑threatening arrhythmia or ischemia.",
-     "First‑line pharmacology: beta‑blocker (e.g., propranolol) for tachyarrhythmia, ACE inhibitor for heart failure, and diuretic (furosemide) for volume overload; avoid NSAIDs in heart failure.",
-     "Definitive therapy: reperfusion (thrombolysis if PCI unavailable), valve surgery for severe regurgitation, or device implantation for refractory arrhythmia.",
-     "Monitoring: repeat ECG, vitals every 15 min initially, urine output, and daily weight; watch for signs of decompensation.",
-     "Escalation criteria: persistent hypotension, worsening chest pain, new pulmonary edema, or arrhythmia unresponsive to drugs – refer for higher‑level care.",
-     "Discharge planning: education on medication adherence, lifestyle, and follow‑up schedule; arrange community health worker visits if possible."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse reactions and interactions helps prevent iatrogenic harm, especially where laboratory monitoring is limited.",
-    "b": [
-     "Beta‑blockers may cause bradycardia and bronchospasm – stop if heart rate <50 bpm or wheeze develops; consider cardioselective agent.",
-     "ACE inhibitors can precipitate renal impairment – check creatinine if possible; hold drug if rise >30 % or potassium >5.5 mmol/L.",
-     "Loop diuretics cause electrolyte loss – supplement potassium orally if serum K⁺ falls below 3.5 mmol/L; monitor for dehydration.",
-     "Aspirin increases bleeding risk – avoid in active gastrointestinal ulcer or severe thrombocytopenia; use proton‑pump inhibitor if ulcer risk high.",
-     "Digoxin toxicity presents with nausea, visual halos, and arrhythmia – stop drug and give activated charcoal if recent ingestion; monitor serum level when feasible.",
-     "Thrombolytics may cause intracranial hemorrhage – contraindicated in recent head trauma or uncontrolled hypertension; observe for severe headache or neurological change."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Prompt recognition of complications guides timely referral to tertiary centres.",
-    "b": [
-     "Cardiogenic shock: systolic BP <90 mmHg, cool extremities, oliguria – start inotropes, consider intra‑aortic balloon pump, refer urgently.",
-     "Acute pulmonary edema: severe dyspnea, crackles, pink frothy sputum – give high‑flow oxygen, IV furosemide, and consider non‑invasive ventilation; transfer if no improvement.",
-     "Ventricular arrhythmia (VT/VF): loss of pulse or unstable rhythm – immediate defibrillation, amiodarone infusion, and rapid transfer.",
-     "Pericardial tamponade: muffled heart sounds, JVD, hypotension (Beck's triad) – perform emergency pericardiocentesis; arrange surgical drainage.",
-     "Stroke secondary to atrial fibrillation: new focal deficit – start anticoagulation if no contraindication, arrange neuro‑imaging and specialist input."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, investigations and therapeutic choices.",
-    "b": [
-     "HIV infection: higher risk of myocarditis and pericardial effusion; avoid nephrotoxic drugs if on tenofovir; monitor for drug‑drug interactions with protease inhibitors.",
-     "Tuberculosis: pericardial TB can mimic effusion; obtain pericardial fluid for acid‑fast stain; treat with standard anti‑TB regimen before steroids.",
-     "Malnutrition: low albumin worsens drug binding and edema; use lower diuretic doses and monitor electrolytes closely.",
-     "Pregnancy: avoid ACE inhibitors and warfarin; use heparin for anticoagulation and beta‑blockers that are pregnancy‑safe.",
-     "Diabetes: beta‑blockers may mask hypoglycaemia symptoms; choose agents with less effect on glucose and monitor blood sugar.",
-     "Alcohol abuse: predisposes to dilated cardiomyopathy; counsel cessation and avoid binge‑drinking before surgery.",
-     "Renal failure: limit ACE inhibitor dose, avoid contrast‑enhanced imaging, and adjust diuretic regimen.",
-     "Liver disease: coagulopathy affects anticoagulation decisions; use low‑molecular‑weight heparin with careful monitoring."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring care to vulnerable populations improves outcomes where resources are scarce.",
-    "b": [
-     "Children: use weight‑based dosing, prefer echocardiography over CT, and consider congenital lesions first; avoid adult‑dose ACE inhibitors.",
-     "Pregnant women: prioritize non‑teratogenic drugs, use low‑dose aspirin for prophylaxis, and plan delivery in a centre with cardiac anaesthesia.",
-     "Elderly: start all drugs at half the usual dose, watch for orthostatic hypotension, and prefer once‑daily regimens for adherence.",
-     "People with HIV: screen for drug interactions with antiretrovirals, use echocardiography to detect early cardiomyopathy, and vaccinate against pneumococcus.",
-     "Low‑resource settings: rely on clinical scoring (e.g., Killip class), use streptokinase if PCI unavailable, and train community health workers for follow‑up."
-    ]
-   }
-  ],
-  "facts": [
-   "Apex beat normally located at the left 5th intercostal space, mid‑clavicular line.",
-   "Normal sinus rhythm: 60–100 bpm; bradycardia <60 bpm, tachycardia >100 bpm.",
-   "Coronary dominance: right dominant in ~85 % of people, left dominant ~8 %, balanced ~7 %.",
-   "Cardiac output = stroke volume × heart rate; normal 4.5–5.5 L/min.",
-   "S3 gallop indicates rapid ventricular filling; common in heart failure with EF < 40 %.",
-   "Mitral valve area <1.5 cm² defines severe mitral stenosis.",
-   "Aortic stenosis severity: peak velocity >4 m/s, mean gradient >40 mmHg, valve area <1.0 cm².",
-   "Jugular venous pressure >3 cm above sternal angle suggests elevated right atrial pressure.",
-   "Pericardial tamponade: pulsus paradoxus >10 mmHg drop in systolic BP on inspiration."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the most common congenital heart defect causing a harsh systolic murmur at the left sternal border in a newborn?",
-    "a": "Ventricular septal defect; a left‑to‑right shunt producing a harsh holosystolic murmur best heard at the left lower sternal border.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which valve is most frequently involved in rheumatic heart disease?",
-    "a": "The mitral valve, typically presenting with mitral regurgitation early and mitral stenosis later.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 70‑year‑old heart‑transplant recipient has fever, pulmonary infiltrates and a KOH prep showing budding yeast. Which antifungal mechanism is first‑line?",
-    "a": "Inhibition of fungal cell membrane ergosterol synthesis (e.g., azole class).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What does the presence of oval budding yeast with pseudohyphae on KOH indicate in a transplant patient?",
-    "a": "Candida species infection; suggests invasive candidiasis requiring systemic antifungal therapy.",
-    "past": true
-   },
-   {
-    "q": "A drug blocks muscarinic receptors in the heart. What is the expected effect on heart rate?",
-    "a": "Increase in heart rate (tachycardia) because vagal slowing is removed.",
-    "past": true
-   },
-   {
-    "q": "Which behavioural intervention is most appropriate for a patient with health anxiety repeatedly seeking reassurance for cardiac symptoms?",
-    "a": "Cognitive‑behavioural therapy focusing on health anxiety and reassurance avoidance.",
-    "past": true
-   },
-   {
-    "q": "During a public presentation, a student experiences rapid heart rate and dry mouth. Which autonomic division mediates these signs?",
-    "a": "Sympathetic division – releases norepinephrine causing tachycardia and reduces salivation.",
-    "past": true
-   },
-   {
-    "q": "What is the primary molecular mechanism of doxorubicin‑induced cardiotoxicity?",
-    "a": "Generation of free radicals causing oxidative damage to myocardial cell membranes and mitochondrial DNA.",
-    "past": true
-   },
-   {
-    "q": "In chronic heart failure with EF 30 %, what compensatory mechanism worsens pulmonary congestion?",
-    "a": "Activation of the renin‑angiotensin‑aldosterone system leading to sodium and water retention and increased preload.",
-    "past": true
-   },
-   {
-    "q": "How do you differentiate a pericardial friction rub from a pleural rub on auscultation?",
-    "a": "Pericardial rub is heard best with the patient leaning forward, has three components (two systolic, one diastolic), and does not vary with respiration; pleural rub varies with breathing."
-   },
-   {
-    "q": "Why is a high‑flow oxygen mask avoided in a patient with known COPD exacerbation and CO₂ retention?",
-    "a": "Excessive oxygen can suppress hypoxic drive, worsening hypercapnia."
-   },
-   {
-    "q": "What clinical sign indicates cardiac tamponade on blood pressure measurement?",
-    "a": "Pulsus paradoxus – >10 mmHg drop in systolic pressure during inspiration."
-   },
-   {
-    "q": "Explain how right coronary artery dominance influences the area of infarction in an LAD occlusion.",
-    "a": "In right‑dominant hearts, the posterior descending artery arises from the RCA; LAD occlusion spares the inferior wall, which is supplied by the RCA."
-   },
-   {
-    "q": "What is the bedside maneuver to assess for a left‑sided sternal fracture after trauma?",
-    "a": "Palpate the sternum for step deformity and crepitus; ask the patient to cough and note localized tenderness."
-   },
-   {
-    "q": "How would you assess for cardiac tamponade using only a stethoscope and sphygmomanometer?",
-    "a": "Listen for muffled heart sounds and measure for pulsus paradoxus; a >10 mmHg inspiratory drop suggests tamponade."
-   },
-   {
-    "q": "What is the significance of a laterally displaced apex beat with a systolic murmur at the apex?",
-    "a": "Suggests left ventricular enlargement (e.g., dilated cardiomyopathy) with mitral regurgitation."
-   },
-   {
-    "q": "Why is the left coronary artery less often dominant?",
-    "a": "Embryologically, the right coronary artery persists as the primary source for the posterior descending artery in most individuals."
-   },
-   {
-    "q": "What is the key difference between atrial septal defect and patent foramen ovale on echocardiography?",
-    "a": "ASD shows a true anatomical opening with left‑to‑right shunt; PFO is a flap‑like opening that may only open with transient right‑to‑left pressure reversal."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 55‑year‑old man presents with exertional dyspnoea, a harsh systolic murmur at the left lower sternal border, and a thrill. Which lesion is most likely?",
-    "o": [
-     "Aortic stenosis",
-     "Pulmonary stenosis",
-     "Mitral regurgitation",
-     "Ventricular septal defect"
-    ],
-    "a": 3,
-    "e": "VSD produces a harsh holosystolic murmur with a palpable thrill at the left lower sternal border."
-   },
-   {
-    "q": "Which ECG finding is most specific for acute pericarditis?",
-    "o": [
-     "Diffuse concave ST elevation with PR depression",
-     "ST elevation in leads V1‑V3",
-     "Tall peaked T waves",
-     "Q waves in leads II, III, aVF"
-    ],
-    "a": 0,
-    "e": "Diffuse concave ST elevation with PR depression is classic for pericarditis."
-   },
-   {
-    "q": "A patient with right‑dominant coronary anatomy suffers an inferior myocardial infarction. Which artery is occluded?",
-    "o": [
-     "Left anterior descending",
-     "Right coronary artery",
-     "Left circumflex",
-     "Posterior descending artery"
-    ],
-    "a": 1,
-    "e": "In right‑dominant hearts the RCA gives rise to the posterior descending artery supplying the inferior wall."
-   },
-   {
-    "q": "Which of the following is a contraindication to beta‑blocker use in acute decompensated heart failure?",
-    "o": [
-     "Atrial fibrillation with rapid ventricular response",
-     "Stable angina",
-     "Mild asthma",
-     "Severe bradycardia (<50 bpm)"
-    ],
-    "a": 3,
-    "e": "Severe bradycardia can be worsened by beta‑blockers and is a contraindication."
-   },
-   {
-    "q": "In a low‑resource setting, which bedside test best estimates left ventricular systolic function?",
-    "o": [
-     "Jugular venous pressure",
-     "Measurement of blood pressure",
-     "Palpation of apex beat",
-     "Peripheral edema assessment"
-    ],
-    "a": 2,
-    "e": "A sustained, displaced apex beat suggests left ventricular hypertrophy or dilatation, hinting at reduced function."
-   },
-   {
-    "q": "Which sign distinguishes cardiac from hepatic ascites on physical exam?",
-    "o": [
-     "Shifting dullness",
-     "Fluid wave",
-     "Positive hepato‑jugular reflux",
-     "Bulging flanks"
-    ],
-    "a": 2,
-    "e": "Positive hepato‑jugular reflux indicates elevated right‑sided pressures, favouring cardiac ascites."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old woman presents with sudden onset chest pain radiating to the back, hypotension (BP 90/60 mmHg), muffled heart sounds and jugular venous distension.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Cardiac tamponade, likely due to aortic dissection rupture into the pericardium."
-     },
-     {
-      "q": "Which bedside maneuver confirms the diagnosis with limited equipment?",
-      "a": "Measure pulsus paradoxus with a sphygmomanometer; a drop >10 mmHg on inspiration supports tamponade."
-     },
-     {
-      "q": "What is the immediate management step?",
-      "a": "Urgent pericardiocentesis under echocardiographic guidance, followed by surgical repair of the underlying cause."
-     }
-    ]
-   },
-   {
-    "v": "A 3‑month‑old infant is brought for a routine check‑up. On auscultation a grade 3/6 holosystolic murmur is heard at the left lower sternal border. The infant is thriving, with no cyanosis.",
-    "qs": [
-     {
-      "q": "What is the most probable cardiac lesion?",
-      "a": "Small ventricular septal defect (VSD) with left‑to‑right shunt."
-     },
-     {
-      "q": "What investigation would you order to confirm the diagnosis?",
-      "a": "Echocardiography with colour Doppler to visualise the defect and assess shunt size."
-     },
-     {
-      "q": "What is the typical management for a small VSD in this age group?",
-      "a": "Observation and regular follow‑up; most small VSDs close spontaneously without intervention."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing a VSD murmur (holosystolic) with a mitral regurgitation murmur (also holosystolic but best heard at the apex).",
-   "Assuming all patients with tamponade have pulsus paradoxus; it may be absent in early stages.",
-   "Using the term ‘right‑dominant’ to imply better prognosis; dominance only affects infarct distribution.",
-   "Prescribing beta‑blockers in acute decompensated heart failure without checking for severe bradycardia or hypotension.",
-   "Over‑relying on chest X‑ray for diagnosing pericardial effusion; bedside ultrasound is far more sensitive.",
-   "Mistaking a pericardial friction rub for a pleural rub by not noting its independence from respiration.",
-   "Failing to differentiate a patent foramen ovale from an atrial septal defect on echo, leading to inappropriate closure decisions.",
-   "Neglecting to assess for pulsus paradoxus when only a stethoscope and sphygmomanometer are available."
-  ],
-  "exam": [
-   "What is the most common congenital heart defect causing a harsh systolic murmur at the left sternal border in a newborn? — Ventricular septal defect; a left‑to‑right shunt producing a harsh holosystolic murmur best heard at the left lower sternal border.",
-   "Which valve is most frequently involved in rheumatic heart disease? — The mitral valve, typically presenting with mitral regurgitation early and mitral stenosis later.",
-   "A 70‑year‑old heart‑transplant recipient has fever, pulmonary infiltrates and a KOH prep showing budding yeast. Which antifungal mechanism is first‑line? — Inhibition of fungal cell membrane ergosterol synthesis (e.g., azole class).",
-   "What does the presence of oval budding yeast with pseudohyphae on KOH indicate in a transplant patient? — Candida species infection; suggests invasive candidiasis requiring systemic antifungal therapy.",
-   "A drug blocks muscarinic receptors in the heart. What is the expected effect on heart rate? — Increase in heart rate (tachycardia) because vagal slowing is removed.",
-   "Which behavioural intervention is most appropriate for a patient with health anxiety repeatedly seeking reassurance for cardiac symptoms? — Cognitive‑behavioural therapy focusing on health anxiety and reassurance avoidance.",
-   "During a public presentation, a student experiences rapid heart rate and dry mouth. Which autonomic division mediates these signs? — Sympathetic division – releases norepinephrine causing tachycardia and reduces salivation.",
-   "What is the primary molecular mechanism of doxorubicin‑induced cardiotoxicity? — Generation of free radicals causing oxidative damage to myocardial cell membranes and mitochondrial DNA.",
-   "In chronic heart failure with EF 30 %, what compensatory mechanism worsens pulmonary congestion? — Activation of the renin‑angiotensin‑aldosterone system leading to sodium and water retention and increased preload.",
-   "How do you differentiate a pericardial friction rub from a pleural rub on auscultation? — Pericardial rub is heard best with the patient leaning forward, has three components (two systolic, one diastolic), and does not vary with respiration; pleural rub varies with breathing.",
-   "Why is a high‑flow oxygen mask avoided in a patient with known COPD exacerbation and CO₂ retention? — Excessive oxygen can suppress hypoxic drive, worsening hypercapnia.",
-   "What clinical sign indicates cardiac tamponade on blood pressure measurement? — Pulsus paradoxus – >10 mmHg drop in systolic pressure during inspiration.",
-   "Explain how right coronary artery dominance influences the area of infarction in an LAD occlusion. — In right‑dominant hearts, the posterior descending artery arises from the RCA; LAD occlusion spares the inferior wall, which is supplied by the RCA.",
-   "What is the bedside maneuver to assess for a left‑sided sternal fracture after trauma? — Palpate the sternum for step deformity and crepitus; ask the patient to cough and note localized tenderness."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-19",
-  "checked": "2026-11-19"
- }
+ "reviewed": false
 }
