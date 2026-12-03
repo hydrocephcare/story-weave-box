@@ -612,6 +612,24 @@ async function readInPages<T>(query: any, pageSize = 500): Promise<T[]> {
   return rows;
 }
 
+/** Fetch catalogue pages in small parallel batches. The query factory is
+ * deliberate: PostgREST builders are mutable, so each range needs a fresh one. */
+async function readInParallelPages<T>(makeQuery: () => any, pageSize = 500, concurrency = 4): Promise<T[]> {
+  const rows: T[] = [];
+  for (let batchOffset = 0; batchOffset < 100_000; batchOffset += pageSize * concurrency) {
+    const pages = await Promise.all(Array.from({ length: concurrency }, (_, pageIndex) => {
+      const offset = batchOffset + pageIndex * pageSize;
+      return makeQuery().range(offset, offset + pageSize - 1);
+    }));
+    for (const { data, error } of pages) {
+      if (error) throw error;
+      rows.push(...((data || []) as T[]));
+    }
+    if (pages.some(({ data }) => (data || []).length < pageSize)) break;
+  }
+  return rows;
+}
+
 export async function getArticles(): Promise<Article[]> {
   const query = supabase
     .from("articles")
@@ -648,21 +666,24 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
   if (pending) return pending;
 
   const request = (async () => {
-    let query = supabase
-      .from("articles")
-      .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, semester_number")
-      .eq("published", true)
-      .or("is_raw.is.null,is_raw.eq.false")
-      .is("deleted_at", null)
-      .order("updated_at", { ascending: false });
+    const makeQuery = () => {
+      let query = supabase
+        .from("articles")
+        .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, semester_number")
+        .eq("published", true)
+        .or("is_raw.is.null,is_raw.eq.false")
+        .is("deleted_at", null)
+        .order("updated_at", { ascending: false });
 
-    if (year && /^Year [1-6]$/.test(year)) {
-      query = year === "Year 2"
-        ? query.or("category.like.Year 2:%,category.like.Year 1: Aponeurosis%")
-        : query.like("category", `${year}:%`);
-    }
+      if (year && /^Year [1-6]$/.test(year)) {
+        query = year === "Year 2"
+          ? query.or("category.like.Year 2:%,category.like.Year 1: Aponeurosis%")
+          : query.like("category", `${year}:%`);
+      }
+      return query;
+    };
 
-    const data = await readInPages<any>(query);
+    const data = await readInParallelPages<any>(makeQuery);
     const result = data.map((row) => toArticlePreview(row)).filter(isPublicStudyArticle);
     if (!year) setCachedSummaries(result);
     else if (result.length) yearSummaryCache.set(cacheKey, { data: result, expiresAt: Date.now() + SUMMARY_CACHE_TTL });
