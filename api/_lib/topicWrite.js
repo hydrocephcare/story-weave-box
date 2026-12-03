@@ -1,5 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
@@ -102,18 +103,7 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
   }
 }
 function safeTopicPage(page) {
-  const questionBankComplete = Array.isArray(page?.mcqs) && page.mcqs.length >= 8
-    && Array.isArray(page?.saqs) && page.saqs.length >= 3
-    && Array.isArray(page?.essays) && page.essays.length >= 1;
-  const preferredLegacyHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
-  const preferredHeadingCount = Array.isArray(page?.sections) ? page.sections.filter((section) => preferredLegacyHeadings.has(section?.h)).length : 0;
-  const hasPreferredLegacyLayout = preferredHeadingCount >= 7;
-  const minimumExamQuestions = hasPreferredLegacyLayout ? 3 : 8;
-  if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-    || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 9
-    || !Array.isArray(page.exam) || page.exam.length < minimumExamQuestions || String(page.summary || "").length < 100
-    || (!questionBankComplete && !hasPreferredLegacyLayout)
-    || !safeTopicVisuals(page.visuals)) return false;
+  if (!isComprehensiveTopicPage(page) || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
   const serial = JSON.stringify(textPage);
   return serial.length <= 95000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
@@ -151,13 +141,21 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
   const count = await getDb()`SELECT count(*)::int AS total FROM public.topic_pages WHERE created_at >= now() - interval '24 hours'`;
   if (Number(count[0]?.total || 0) >= cap) return { status: 429, data: { status: "busy", reason: "daily_topic_cap" } };
 
-  const claimed = await getDb()`INSERT INTO public.topic_pages (slug, name, category, status, updated_at)
-    VALUES (${slug}, ${name}, ${category || null}, 'generating', now())
-    ON CONFLICT (slug) DO UPDATE
-      SET name = EXCLUDED.name, category = EXCLUDED.category, status = 'generating', updated_at = now()
-      WHERE topic_pages.status <> 'published'
-        AND (topic_pages.status <> 'generating' OR topic_pages.updated_at < now() - interval '3 minutes')
-    RETURNING slug`;
+  let claimed;
+  if (row?.status === "published" && !safeTopicPage(row.content)) {
+    // Legacy published rows that fail the same daily-workflow completeness gate must be eligible for repair.
+    claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
+      WHERE slug = ${slug} AND status = 'published' AND updated_at = ${row.updated_at}
+      RETURNING slug`;
+  } else {
+    claimed = await getDb()`INSERT INTO public.topic_pages (slug, name, category, status, updated_at)
+      VALUES (${slug}, ${name}, ${category || null}, 'generating', now())
+      ON CONFLICT (slug) DO UPDATE
+        SET name = EXCLUDED.name, category = EXCLUDED.category, status = 'generating', updated_at = now()
+        WHERE topic_pages.status <> 'published'
+          AND (topic_pages.status <> 'generating' OR topic_pages.updated_at < now() - interval '3 minutes')
+      RETURNING slug`;
+  }
   if (!claimed.length) return { status: 202, data: { status: "generating", slug, name } };
 
   try {
@@ -169,7 +167,7 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
     delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
     delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
     const generated = await generateReviewedTopicPage(
-      { name, category, context: String(context || "").slice(0, 3000), choices },
+      { name, category, context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000), choices },
       { env, fetchImpl: fetch, timeoutMs: 85000 },
     );
     if (!generated?.page?.medical) {
