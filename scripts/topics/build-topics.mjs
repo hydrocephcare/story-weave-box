@@ -194,11 +194,14 @@ const essays = new Map(topics.map((t) => [t.slug, []]));
 const KIND_RANK = { note: 0, article: 1, essay: 2, mcq: 3 };
 const defRe = /\b(is|are|refers to|means|defined as|characteri[sz]ed by|results from|caused by|occurs when)\b/i;
 function isContrastMention(text, topicName) {
-  const term = topicName.trim().split(/\s+/).map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\const defRe = /\b(is|are|refers to|means|defined as|characteri[sz]ed by|results from|caused by|occurs when)\b/i;")).join("\\s+");
-  if (!term) return false;
-  return new RegExp("\\b(?:from|unlike|rather than|as opposed to|distinguishing(?:\\s+it)?\\s+from|distinguishes(?:\\s+it)?\\s+from)\\s+(?:the\\s+)?"+term+"\\b", "i").test(text);
+  const sentence = text.toLowerCase();
+  const term = topicName.toLowerCase();
+  return sentence.includes("from " + term) ||
+    sentence.includes("from the " + term) ||
+    sentence.includes("unlike " + term) ||
+    sentence.includes("rather than " + term) ||
+    sentence.includes("as opposed to " + term);
 }
-
 docs.forEach((d, idx) => {
   if (d.kind === "mcq" || d.kind === "essay") return;
   const seenPerTopic = new Map();
