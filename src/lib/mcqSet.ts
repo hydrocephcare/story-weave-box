@@ -30,9 +30,11 @@ export async function resolveMcqSet(param: string): Promise<McqSetRow | null> {
   return questions.length ? { ...row, questions: shuffleOptions(questions, row.id) } : null;
 }
 
-/** Timed exams (weekly, unit exams, past papers) are taken on the exam page; everything else is a practice bank. */
+/** Explicit MCQ-library classification takes precedence over exam-like title/year metadata.
+ * This lets historical papers be practised question-by-question when they are published to the MCQ library. */
 export const isExamLike = (row: Pick<McqSetRow, "title" | "category" | "exam_year" | "source_type">): boolean =>
-  isWeekly(row.title, row.category) || /exam/i.test(row.title) || row.source_type === "past_paper" || !!row.exam_year;
+  row.source_type === "mcq_bank" ? false :
+    isWeekly(row.title, row.category) || /exam/i.test(row.title) || row.source_type === "past_paper" || !!row.exam_year;
 
 /** Mixes the order of each question's options (the answer key moves with them), the same way every time for the same set so a saved session still lines up.
  * Questions whose option order means something keep it (see orderSensitive in supabase/functions/_shared/mcqPositions.js). */
