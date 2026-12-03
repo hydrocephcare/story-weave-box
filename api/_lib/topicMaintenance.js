@@ -7,6 +7,7 @@ import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
@@ -408,10 +409,7 @@ ${context}`;
       if (!generatedPage) return res.status(422).json({ ok: false, reason: "no_page" });
       if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
       const page = { ...generatedPage, subject: pickSubject(generatedPage.subject, `${name} ${category}`) };
-      if (page.aiReview?.status !== "passed" || !String(page.aiReview?.model || "").trim()
-          || !Array.isArray(page.sections) || page.sections.length < 3
-          || !Array.isArray(page.exam) || page.exam.length < 8
-          || String(page.summary || "").length < 100 || JSON.stringify(page).length > 60000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 95000) {
         return res.status(422).json({ ok: false, reason: "review_or_structure" });
       }
       const rows = await getDb()`SELECT public.publish_topic_page_system(
@@ -430,10 +428,8 @@ ${context}`;
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || !name || name.length > 80) {
         return res.status(400).json({ error: "Invalid topic identity." });
       }
-      if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-          || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 3
-          || !Array.isArray(page.exam) || page.exam.length < 8 || String(page.summary || "").length < 100
-          || JSON.stringify(page).length > 60000
+      if (!isComprehensiveTopicPage(page)
+          || JSON.stringify(page).length > 95000
           || (/https?:|javascript:|data:text/i.test(JSON.stringify(page)) || JSON.stringify(page).toLowerCase().includes("www.") || /<[a-z/!]/i.test(JSON.stringify(page)) || /(?:onerror|onload) *=/i.test(JSON.stringify(page)))) {
         return res.status(400).json({ error: "Topic did not pass the publication safeguards." });
       }
@@ -532,9 +528,7 @@ PAGE TEXT:
       const rows = await getDb()`SELECT slug,name,category,content,updated_at,ai_review_status FROM public.topic_pages WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
       const row = rows[0];
       if (!row) return res.status(404).json({ error: "Published topic not found." });
-      if (row.ai_review_status === "passed" && row.content?.aiReview?.status === "passed"
-          && (row.content?.sections?.length || 0) >= 9 && (row.content?.exam?.length || 0) >= 8
-          && (row.content?.faq?.length || 0) >= 3 && JSON.stringify(row.content).split(/\s+/).length >= 700) {
+      if (row.ai_review_status === "passed" && isComprehensiveTopicPage(row.content)) {
         return res.status(200).json({ status: "existing", slug });
       }
       const prior = row.content || {};
@@ -545,8 +539,7 @@ PAGE TEXT:
       }, { env: aiEnv, maxFixRounds: 1, timeoutMs: 55000 });
       if (!result.page?.medical || result.review?.status !== "passed") return res.status(422).json({ status: "held", slug, reason: "independent_review_failed" });
       const page = { ...result.page, aiReview: { ...(result.page.aiReview || {}), status: "passed", model: result.review.model, rounds: result.review.rounds || 0 } };
-      if ((page.sections?.length || 0) < 9 || (page.exam?.length || 0) < 8 || (page.faq?.length || 0) < 3
-          || String(page.summary || "").length < 100 || JSON.stringify(page).length > 60000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 95000) {
         return res.status(422).json({ status: "held", slug, reason: "structure_check_failed" });
       }
       const saved = await getDb()`UPDATE public.topic_pages
@@ -583,9 +576,7 @@ PAGE TEXT:
       const slug = String(body.slug || "");
       const page = body.page;
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) return res.status(400).json({ error: "Invalid topic slug." });
-      if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-          || !Array.isArray(page.sections) || page.sections.length < 9 || !Array.isArray(page.exam) || page.exam.length < 8
-          || JSON.stringify(page).length > 60000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 95000) {
         return res.status(400).json({ error: "Topic review payload did not pass the required structure checks." });
       }
       const saved = await getDb()`UPDATE public.topic_pages
