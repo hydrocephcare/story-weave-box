@@ -183,7 +183,7 @@ describe("topic-ai flow", () => {
       const prompt = String(body.messages?.[0]?.content || "");
       return prompt.includes("independent senior clinical and scientific reviewer") ? reviewReply : groqReply;
     }
-    if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; return geminiReply; }
+    if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; return reviewReply; }
     const u = new URL(url);
     if (init.method === "POST" || init.method === "PATCH") {
       const b = JSON.parse(init.body);
