@@ -260,7 +260,7 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   if (authKind === "x-neon-authorization") headers["authorization"] = "Bearer " + bearer;
   const response = await fetchImpl(url, { method: "POST", headers, signal: AbortSignal.timeout(timeoutMs + 1500), body: JSON.stringify({ task: "provider_call", provider, prompt: remotePrompt.slice(0, 26000), plain, temperature, maxTokens, timeoutMs, feature: String(env.OMPATH_AI_FEATURE || "") }) });
   const data = await response.json().catch(() => ({}));
-  if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; throw error; }
+  if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; error.responseData = data; throw error; }
   return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
@@ -482,17 +482,20 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
       throw new Error("Supabase AI gateway URL or request identity is missing.");
     } catch (error) {
       primaryError = error;
-      if ([400, 413, 422].includes(Number(error?.status))) throw error;
+      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
     }
     try {
       const remote = await remoteProviderCall(secondary, prompt, options);
       if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
       throw new Error("Supabase AI gateway URL or request identity is missing.");
     } catch (fallbackError) {
-      if ([400, 413, 422].includes(Number(fallbackError?.status))) throw fallbackError;
-      throw new Error("Supabase AI gateway could not complete the request. " +
+      if ([400, 401, 402, 403, 413, 422].includes(Number(fallbackError?.status))) throw fallbackError;
+      const combined = new Error("Supabase AI gateway could not complete the request. " +
         primary + ": " + String(primaryError?.message || primaryError).slice(0, 150) +
         "; " + secondary + ": " + String(fallbackError?.message || fallbackError).slice(0, 150));
+      combined.status = Number(primaryError?.status || fallbackError?.status) || 503;
+      combined.responseData = primaryError?.responseData || fallbackError?.responseData || null;
+      throw combined;
     }
   }
 
