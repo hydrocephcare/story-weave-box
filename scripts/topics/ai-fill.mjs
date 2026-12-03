@@ -1,3 +1,4 @@
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 // Writes a full page for topics that do not have one yet, a few each day (the same writer the site uses when a reader opens a thin topic).
 // Run by .github/workflows/topics-daily.yml. Pages are saved in src/data/topicAi/<slug>.json and shown on the topic page.
 //
