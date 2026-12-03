@@ -1180,8 +1180,6 @@ export async function getAllCategories(): Promise<CategoryCounts[]> {
         .filter(([name]) => name !== "Uncategorized")
         .map(([name, c]) => ({ name, articles: c.articles, flashcards: c.flashcards, mcqs: c.mcqs }))
         .sort((a, b) => (cats[b.name].latest - cats[a.name].latest) || a.name.localeCompare(b.name));
-    }
-    
   })();
   categoryCountsRequest = request;
   try {
