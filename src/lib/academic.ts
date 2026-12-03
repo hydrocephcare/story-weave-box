@@ -2,7 +2,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { dedupeResourceSummaries, isPublicMcqSet, isPublicStudyTitle } from "@/lib/content-policy";
 import { buildMcqPath, buildBlogPath, buildFlashcardPath } from "@/lib/store";
 
-export type ResourceType = "article" | "mcq" | "flashcard" | "exam" | "story" | "essay";
+export type ResourceType = "article" | "mcq" | "flashcard" | "exam" | "paper" | "story" | "essay";
 
 export const CONTENT_TYPES = [
   "Notes",
@@ -66,6 +66,10 @@ export interface UnitResource {
   verification_status?: string | null;
   completeness_status?: string | null;
   exam_year?: string | null;
+  exam_type?: string | null;
+  content_kind?: string | null;
+  unit?: string | null;
+  academic_year?: number | null;
   kind: ResourceType;
 }
 
@@ -271,24 +275,27 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
+  const articleFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
+  const mcqFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
+  const paperFilter = [...cats.map((c) => `category.eq.${c}`), `unit.eq.${unit.name}`].join(",");
 
-  const [articles, mcqs, flashcards, essays] = await Promise.all([
+  const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
     supabase
       .from("articles")
-      .select("id, title, slug, category, content_type, created_at, updated_at, verification_status, completeness_status, exam_year")
+      .select("id, title, slug, category, content_type, content_kind, exam_type, unit, created_at, updated_at, verification_status, completeness_status, exam_year")
       .eq("published", true)
       .is("deleted_at", null)
-      .or(filter)
+      .or(articleFilter)
       .order("created_at", { ascending: false })
-      .limit(200),
+      .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, created_at, updated_at")
+      .select("id, title, slug, category, content_type, exam_type, created_at, updated_at")
       .eq("published", true)
       .is("deleted_at", null)
-      .or(filter)
+      .or(mcqFilter)
       .order("created_at", { ascending: false })
-      .limit(100),
+      .limit(150),
     supabase
       .from("flashcard_sets")
       .select("id, title, slug, category, content_type, created_at, updated_at")
@@ -296,19 +303,39 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .is("deleted_at", null)
       .or(filter)
       .order("created_at", { ascending: false })
-      .limit(100),
-    // short-answer practice sets belong to a unit by category (they have no unit_id)
+      .limit(150),
+    // Short-answer practice sets belong to a unit by category (they have no unit_id).
     cats.length
-      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("created_at", { ascending: false }).limit(100)
+      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("created_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
+    // Complete papers live in their own table and were previously invisible on unit pages.
+    paperFilter
+      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("created_at", { ascending: false }).limit(150)
+      : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string | null; exam_type: string | null; exam_year: string | null; academic_year: number | null; unit: string | null; created_at: string; updated_at: string | null }[] }),
   ]);
 
-  return [
-    ...(articles.data || []).filter((r) => isPublicStudyTitle(r.title)).map((r) => ({ ...r, kind: "article" as const })),
+  // Prefer the dedicated full-paper record if the same slug is also exposed as a blog article.
+  const combined: UnitResource[] = [
+    ...(articles.data || []).filter((r) => isPublicStudyTitle(r.title)).map((r) => ({ ...r, category: r.category || category || "", kind: "article" as const })),
     ...dedupeResourceSummaries((mcqs.data || []).filter(isPublicMcqSet)).map((r) => ({ ...r, kind: "mcq" as const })),
     ...(flashcards.data || []).map((r) => ({ ...r, kind: "flashcard" as const })),
     ...(essays.data || []).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
+    ...(papers.data || []).map((r) => ({ ...r, category: r.category || category || "", kind: "paper" as const })),
   ];
+  const priority: Record<ResourceType, number> = { paper: 5, mcq: 4, essay: 3, flashcard: 2, article: 1, exam: 1, story: 1 };
+  const bySlug = new Map<string, UnitResource>();
+  const byId = new Map<string, UnitResource>();
+  for (const resource of combined) {
+    const key = resource.slug?.trim().toLowerCase();
+    const existing = key ? bySlug.get(key) : byId.get(resource.id);
+    if (!existing || priority[resource.kind] > priority[existing.kind]) {
+      if (key) bySlug.set(key, resource);
+      else byId.set(resource.id, resource);
+    }
+  }
+  return [...bySlug.values(), ...byId.values()].sort((a, b) =>
+    new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime()
+  );
 }
 
 export function resourcePath(r: UnitResource): string {
@@ -318,19 +345,35 @@ export function resourcePath(r: UnitResource): string {
   if (r.kind === "mcq") return buildMcqPath(r);
   if (r.kind === "flashcard") return buildFlashcardPath(r);
   if (r.kind === "essay") return `/essays/${r.slug || r.id}`;
+  if (r.kind === "paper") return `/papers/${r.slug || r.id}`;
   return buildBlogPath(r);
 }
 
 export function classifyContentType(r: UnitResource): ContentType {
-  if (r.content_type && (CONTENT_TYPES as readonly string[]).includes(r.content_type)) {
-    return r.content_type as ContentType;
-  }
-  if (r.kind === "mcq") return "MCQ Bank";
+  const title = (r.title || "").toLowerCase();
+  const examType = (r.exam_type || "").toLowerCase();
+  const explicit = (r.content_type || "").trim();
+  const contentKind = (r.content_kind || "").toLowerCase();
+  // Exam metadata takes precedence over generic MCQ/Notes labels.
+  if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
+  if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam/.test(examType)) return "Past Paper";
+  if (/weekly/.test(examType)) return "Timed Exam";
+  if (explicit === "CAT" || /continuous assessment/.test(explicit.toLowerCase())) return "CAT";
+  if (explicit === "Past Paper") return "Past Paper";
+  if (explicit === "MCQ Bank") return "MCQ Bank";
+  if (explicit === "Timed Exam") return "Timed Exam";
+  if (r.kind === "paper") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "Past Paper";
+  if (/mcq|question/.test(contentKind) && !/past (paper|examination)|main exam|\bexam(?:ination)?\b/.test(title)) return "MCQ Bank";
+  if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "MCQ Bank";
   if (r.kind === "flashcard") return "Flashcards";
-  const t = r.title.toLowerCase();
-  if (/course outline/.test(t)) return "Course Outline";
-  if (/\bcat\b|continuous assessment/.test(t)) return "CAT";
-  if (/past paper|end of year|eoy|mid semester|exam 20/.test(t)) return "Past Paper";
-  if (/revision guide|study guide/.test(t)) return "Revision Guide";
+  if (r.kind === "essay") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : /past paper|examination|\bexam\b/.test(title) ? "Past Paper" : "SAQ Practice";
+  if (explicit && explicit !== "Notes" && (CONTENT_TYPES as readonly string[]).includes(explicit)) return explicit as ContentType;
+  if (/course outline/.test(title)) return "Course Outline";
+  if (/\bcat\b|continuous assessment/.test(title)) return "CAT";
+  if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam|\bexam(?:ination)?\b/.test(title)) return "Past Paper";
+  if (/timed exam|weekly exam/.test(title)) return "Timed Exam";
+  if (/mcq bank|question bank/.test(title)) return "MCQ Bank";
+  if (/revision guide|study guide/.test(title)) return "Revision Guide";
+  if (explicit === "Notes") return "Notes";
   return "Notes";
 }

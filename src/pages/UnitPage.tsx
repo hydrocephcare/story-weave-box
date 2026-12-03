@@ -169,6 +169,7 @@ export default function UnitPage() {
     { label: "MCQ banks", value: (byType["MCQ Bank"] || []).length, icon: ListChecks },
     { label: "CATs", value: (byType["CAT"] || []).length, icon: ClipboardList },
     { label: "Past papers", value: (byType["Past Paper"] || []).length, icon: FileText },
+    { label: "Timed exams", value: (byType["Timed Exam"] || []).length, icon: Trophy },
     { label: "Flashcards", value: (byType["Flashcards"] || []).length, icon: GraduationCap },
     { label: "SAQ practice", value: (byType["SAQ Practice"] || []).length, icon: FileText },
   ];
@@ -222,7 +223,7 @@ export default function UnitPage() {
         <h1 className="mt-1 font-serif text-3xl font-bold text-foreground">{unit.name}</h1>
         {unit.description && <p className="mt-2 max-w-2xl text-sm text-muted-foreground">{unit.description}</p>}
 
-        <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-3 lg:grid-cols-6">
+        <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4 lg:grid-cols-7">
           {counts.map((c) => (
             <div key={c.label} className="border-l-[3px] border-primary/40 pl-3">
               <dt className="flex items-center gap-1.5 text-[11px] font-medium text-muted-foreground">
