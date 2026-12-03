@@ -19,7 +19,7 @@ async function report(event) {
   try { summary = JSON.parse(process.env.SUMMARY_JSON || "{}"); } catch { /* empty summary is safe */ }
   const outcomes = Object.values(summary).filter((value) => typeof value === "string");
   const successSteps = outcomes.filter((value) => value === "success").length;
-  const failedSteps = outcomes.filter((value) === "failure").length;
+  const failedSteps = outcomes.filter((value) => value === "failure").length;
   const status = event === "started" ? "in_progress"
     : process.env.JOB_STATUS === "cancelled" ? "cancelled"
       : process.env.JOB_STATUS === "failure" || failedSteps > 0 ? "failure" : "success";
