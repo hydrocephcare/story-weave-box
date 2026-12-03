@@ -139,7 +139,7 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
 
   const cap = Number(process.env.TOPIC_AI_DAILY_CAP || 60);
   const count = await getDb()`SELECT count(*)::int AS total FROM public.topic_pages WHERE created_at >= now() - interval '24 hours'`;
-  if (Number(count[0]?.total || 0) >= cap) return { status: 429, data: { status: "busy", reason: "daily_topic_cap" } };
+  if (!row && Number(count[0]?.total || 0) >= cap) return { status: 429, data: { status: "busy", reason: "daily_topic_cap" } };
 
   let claimed;
   if (row?.status === "published" && !safeTopicPage(row.content)) {
