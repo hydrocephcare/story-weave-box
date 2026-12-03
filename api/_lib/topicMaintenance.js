@@ -422,7 +422,7 @@ ${context}`;
       if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(422).json({ ok: false, reason: "review_or_structure" });
       }
-      const rows = await getDb()`SELECT public.publish_topic_page(
+      const rows = await getDb()`SELECT public.publish_topic_page_system(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${page.model || "groq"}
       ) AS result`;
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
