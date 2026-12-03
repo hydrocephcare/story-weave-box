@@ -23,6 +23,8 @@ describe("topic pages", () => {
             { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: [], ai: 1, d: 12 },
             { s: "systemic-lupus-erythematosus-sle", n: "Systemic Lupus Erythematosus SLE", a: [], ai: 1, d: 0 },
             { s: "humerus", n: "Humerus", a: [], ai: 1, d: 8 },
+            { s: "structural-causes", n: "Structural Causes", a: ["PALM"], ai: 0, d: 20 },
+            { s: "aponeurosis", n: "Aponeurosis", a: [], ai: 0, d: 28 },
           ],
     })));
     await expect(resolveTopicSlug("ODD")).resolves.toBe("oppositional-defiant-disorder");
@@ -30,6 +32,8 @@ describe("topic pages", () => {
     await expect(resolveTopicSlug("SLE")).resolves.toBe("systemic-lupus-erythematosus");
     await expect(resolveTopicSlug("systemic-lupus-erythematosus-sle")).resolves.toBe("systemic-lupus-erythematosus");
     await expect(resolveTopicSlug("not-a-topic")).resolves.toBeNull();
+    await expect(resolveTopicSlug("Palma aponeurosis")).resolves.toBeNull();
+    await expect(resolveTopicSlug("PALM aponeurosis")).resolves.toBeNull();
     vi.unstubAllGlobals();
   });
 });
