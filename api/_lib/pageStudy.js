@@ -58,7 +58,7 @@ export default async function handler(req, res) {
   const requestedMode = body.mode === "quiz" ? "quiz" : body.mode === "essays" ? "essays" : body.mode === "spell" ? "spell" : "cards";
   const feature = requestedMode === "cards" ? "ai_flashcard_generation"
     : requestedMode === "quiz" ? "ai_mcq_generation"
-    : requestedMode === "essays" ? "ai_essay_generation" : "search_prediction";
+    : requestedMode === "essays" ? "ai_essay_generation" : "ai_spell_suggestions";
   const env = supabaseAiEnv(req, { feature });
   if (body.mode === "spell") {
     // a misspelt medical term: the correctly spelt terms the student most likely meant
