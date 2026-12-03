@@ -130,7 +130,7 @@ export default function AdminActivity() {
             <p className="text-sm text-muted-foreground">Successful, failed and currently running publishing jobs across the last seven days. Refreshes automatically every minute.</p>
           </div>
           <button type="button" onClick={() => void loadWorkflowActivity()} disabled={workflowBusy} className="inline-flex h-9 items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold hover:border-primary disabled:opacity-60">
-            <RefreshCw className={\`h-4 w-4 \${workflowBusy ? "animate-spin" : ""}\`} /> Refresh
+            <RefreshCw className={`h-4 w-4 ${workflowBusy ? "animate-spin" : ""}`} /> Refresh
           </button>
         </div>
         {workflowNotifications.length > 0 && (
@@ -175,7 +175,7 @@ export default function AdminActivity() {
                         <p className="truncate text-sm font-semibold">{run.workflow_name}</p>
                         <p className="text-xs text-muted-foreground">{new Date(run.started_at).toLocaleString()} · Run #{run.github_run_id}</p>
                       </div>
-                      <span className={\`text-xs font-semibold \${ok ? "text-emerald-600" : failedRun ? "text-destructive" : "text-primary"}\`}>{run.status.replace("_", " ")}</span>
+                      <span className={`text-xs font-semibold ${ok ? "text-emerald-600" : failedRun ? "text-destructive" : "text-primary"}`}>{run.status.replace("_", " ")}</span>
                       <span className="text-xs text-muted-foreground">{run.success_steps} passed · {run.failed_steps} failed stages</span>
                       {run.run_url && <a href={run.run_url} target="_blank" rel="noreferrer" aria-label="Open GitHub workflow run" className="rounded-full p-2 hover:bg-muted"><ExternalLink className="h-4 w-4" /></a>}
                     </div>;
