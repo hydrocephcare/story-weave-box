@@ -56,9 +56,9 @@ self.addEventListener("fetch", (event) => {
           clearTimeout(timeoutId);
           if (response.ok && !signedIn) {
             const copy = response.clone();
-            event.waitUntil(copy.text().then((body) => {
+            void copy.text().then((body) => {
               if (body && body !== "[]" && body !== "null") return cache.put(event.request, new Response(body, { status: response.status, statusText: response.statusText, headers: response.headers }));
-            }).catch(() => undefined));
+            }).catch(() => undefined);
           }
           return response;
         })
