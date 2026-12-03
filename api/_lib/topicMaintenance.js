@@ -173,7 +173,7 @@ export default async function handler(req, res) {
                 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)'
               ))
           )
-        ORDER BY ay.year_number DESC,u.display_order,u.name
+        ORDER BY ay.year_number ASC,u.display_order,u.name
         LIMIT 1`;
       const unit = units[0];
       if (!unit) return res.status(200).json({ success: true, done: true });
@@ -329,7 +329,7 @@ ${context}`;
       // Put this queue first so repeated daily calls progressively cover the full library.
       if (!body.article_id) {
         const extra = await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_reference=a.id::text AND m.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_type='note_generated' AND m.deleted_at IS NULL AND m.published=true AND m.category=a.category AND m.title=left(a.title,80) || ': MCQs') ORDER BY a.created_at ASC LIMIT 1");
-        candidate.unshift(...extra);
+        candidate.push(...extra);
       }
       if (!candidate.length) {
         const top = body.set_id ? [{ id: String(body.set_id) }] : await getDb().query("SELECT id FROM public.note_mcq_topup_candidates(1)");
