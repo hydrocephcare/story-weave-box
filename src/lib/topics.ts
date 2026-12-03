@@ -103,7 +103,6 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
       .filter((r) => r.slug && r.name && !have.has(r.slug))
       .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
     return [...built, ...fresh];
-  })()
   })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
 }
