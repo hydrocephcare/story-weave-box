@@ -470,9 +470,35 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   const secondary = primary === "groq" ? "gemini" : "groq";
   const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
   const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
+
+  // Cloudflare application routes set this flag: provider secrets must never
+  // be used outside the Supabase Edge Function. Supabase itself leaves it unset
+  // and executes the provider calls inside its own isolated runtime.
+  if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    let primaryError;
+    try {
+      const remote = await remoteProviderCall(primary, prompt, options);
+      if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
+      throw new Error("Supabase AI gateway URL or request identity is missing.");
+    } catch (error) {
+      primaryError = error;
+      if ([400, 413, 422].includes(Number(error?.status))) throw error;
+    }
+    try {
+      const remote = await remoteProviderCall(secondary, prompt, options);
+      if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
+      throw new Error("Supabase AI gateway URL or request identity is missing.");
+    } catch (fallbackError) {
+      if ([400, 413, 422].includes(Number(fallbackError?.status))) throw fallbackError;
+      throw new Error("Supabase AI gateway could not complete the request. " +
+        primary + ": " + String(primaryError?.message || primaryError).slice(0, 150) +
+        "; " + secondary + ": " + String(fallbackError?.message || fallbackError).slice(0, 150));
+    }
+  }
+
+  // Inside Supabase Edge Functions, provider calls run here. This local branch
+  // is not used by Cloudflare API routes when the required-gateway flag is set.
   let primaryError = null;
-  // First use the central Supabase gateway, then the same provider's local
-  // Cloudflare-side keys if the gateway itself cannot be reached.
   try {
     const remote = await remoteProviderCall(primary, prompt, options);
     if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
