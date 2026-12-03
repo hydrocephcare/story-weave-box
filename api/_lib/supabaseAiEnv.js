@@ -14,5 +14,6 @@ export function supabaseAiEnv(req, { feature = "", workflow = false, base = proc
     OMPATH_SUPABASE_AI_TOKEN: token,
     OMPATH_SUPABASE_AI_AUTH_KIND: workflow ? "github" : "neon",
     OMPATH_AI_FEATURE: feature,
+    OMPATH_SUPABASE_AI_REQUIRED: "true",
   };
 }
