@@ -2,7 +2,6 @@
 // Groq first, Gemini as the backup (keys take turns), the same as the rest of the site's AI.
 import { askModel, askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { consumeEntitlement } from "./entitlements.js";
 import { findExistingGeneratedDeck, publishGeneratedFlashcardDeck } from "./generatedFlashcards.js";
 
 const hits = new Map();
@@ -59,7 +58,7 @@ export default async function handler(req, res) {
   const requestedMode = body.mode === "quiz" ? "quiz" : body.mode === "essays" ? "essays" : body.mode === "spell" ? "spell" : "cards";
   const feature = requestedMode === "cards" ? "ai_flashcard_generation"
     : requestedMode === "quiz" ? "ai_mcq_generation"
-    : requestedMode === "essays" ? "ai_essay_generation" : "search_prediction";
+    : requestedMode === "essays" ? "ai_essay_generation" : "ai_spell_suggestions";
   const env = supabaseAiEnv(req, { feature });
   if (body.mode === "spell") {
     // a misspelt medical term: the correctly spelt terms the student most likely meant
@@ -105,30 +104,7 @@ export default async function handler(req, res) {
     }
   }
 
-  // AI flashcards, generated MCQs and essay practice all use the same atomic
-  // Neon entitlement ledger as Ompath AI and deep-note generation. Spell
-  // correction is a lightweight search helper, not a premium generation.
-  if (requestedMode !== "spell") {
-    const allowance = await consumeEntitlement(req, feature);
-    if (!allowance.allowed) {
-      const status = Number(allowance.status) || 402;
-      const message = status === 401
-        ? "Sign in to generate study materials."
-        : status === 503
-          ? "We could not verify your Premium allowance. Please try again."
-          : "Your free generation allowance has been used. Unlock Premium to generate more study materials.";
-      return res.status(status).json({
-        error: message,
-        upgrade_required: status === 402,
-        quota: {
-          reason: allowance.reason,
-          remaining: allowance.remaining,
-          limit: allowance.limit,
-          period: allowance.period,
-        },
-      });
-    }
-  }
+  // Supabase performs the single authoritative entitlement check for each AI request.
 
   try {
     const { text: out } = await ask(PROMPTS[mode](title, text), env, mode === "essays" ? 3400 : mode === "cards" ? 3600 : 1800);
@@ -185,7 +161,18 @@ export default async function handler(req, res) {
       .filter((x) => x.q.length > 10 && x.options.length === 4 && x.options.every(Boolean) && Number.isInteger(x.answer) && x.answer >= 0 && x.answer <= 3).slice(0, 6);
     if (questions.length < 3) throw new Error("few");
     return res.status(200).json({ questions });
-  } catch {
+  } catch (error) {
+    const status = Number(error?.status) || 502;
+    if ([401, 402, 403, 429, 503].includes(status)) {
+      const data = error?.responseData || {};
+      return res.status(status).json({
+        error: status === 402 ? "Your free generation allowance has been used. Unlock Premium to generate more study materials."
+          : status === 401 ? "Sign in to generate study materials."
+          : "Ompath AI is temporarily unavailable. Please try again shortly.",
+        upgrade_required: Boolean(data.upgrade_required || status === 402),
+        quota: data.quota || undefined,
+      });
+    }
     return res.status(502).json({ error: "Ompath AI could not make these just now. Please try again in a moment." });
   }
 }

@@ -90,10 +90,10 @@ describe("topic page writer", () => {
     expect(validName("a")).toBe(false);
   });
 
-  it("uses Groq for generation and Groq for independent review", async () => {
+  it("uses Groq for generation and Gemini for independent review", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
-      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }) });
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) });
     const page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
     expect(page.medical).toBe(true);
     expect(page.kind).toBe("disease");
@@ -102,7 +102,7 @@ describe("topic page writer", () => {
     const groqBody = JSON.parse(String(fetchImpl.mock.calls[0][1].body));
     expect(groqBody.messages[0].content.toLowerCase()).toContain("json");
     expect(groqBody.response_format).toEqual({ type: "json_object" });
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("uses Groq for the clinical review when Gemini is unavailable", async () => {
@@ -125,16 +125,16 @@ describe("topic page writer", () => {
     expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
   });
 
-  it("falls back to Gemini when Groq returns malformed clinical-review JSON", async () => {
+  it("falls back to Groq when Gemini returns malformed clinical-review JSON", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({
         choices: [{ message: { content: JSON.stringify(deepPage) } }],
       }), { status: 200 }))
       .mockResolvedValueOnce(new Response(JSON.stringify({
-        choices: [{ message: { content: "not valid review JSON" } }],
+        candidates: [{ content: { parts: [{ text: "not valid review JSON" }] } }],
       }), { status: 200 }))
       .mockResolvedValueOnce(new Response(JSON.stringify({
-        candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
+        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
       }), { status: 200 }));
     const page = await generateTopicPage({
       name: "Oppositional defiant disorder",
@@ -143,9 +143,10 @@ describe("topic page writer", () => {
       fetchImpl,
     });
     expect(page.aiReview.status).toBe("passed");
-    expect(page.aiReview.provider).toBe("gemini");
+    expect(page.aiReview.provider).toBe("groq");
     expect(fetchImpl).toHaveBeenCalledTimes(3);
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
   });
 
   it("uses Gemini as the writer fallback when Groq is not configured", async () => {
@@ -182,7 +183,7 @@ describe("topic-ai flow", () => {
       const prompt = String(body.messages?.[0]?.content || "");
       return prompt.includes("independent senior clinical and scientific reviewer") ? reviewReply : groqReply;
     }
-    if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; return geminiReply; }
+    if (String(url).includes("generativelanguage.googleapis.com")) { modelCalls++; const body = JSON.parse(String(init.body || "{}")); const prompt = String(body.contents?.[0]?.parts?.[0]?.text || ""); return prompt.includes("independent senior clinical and scientific reviewer") ? reviewReply : geminiReply; }
     const u = new URL(url);
     if (init.method === "POST" || init.method === "PATCH") {
       const b = JSON.parse(init.body);
@@ -198,7 +199,7 @@ describe("topic-ai flow", () => {
     rows = {};
     modelCalls = 0;
     groqReply = { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: JSON.stringify(deepPage) } }] }) };
-    reviewReply = { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }) };
+    reviewReply = { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) };
     geminiReply = { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: JSON.stringify(deepPage) }] } }] }) };
   });
 

@@ -7,6 +7,7 @@ import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
@@ -172,7 +173,7 @@ export default async function handler(req, res) {
                 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)'
               ))
           )
-        ORDER BY ay.year_number DESC,u.display_order,u.name
+        ORDER BY ay.year_number ASC,u.display_order,u.name
         LIMIT 1`;
       const unit = units[0];
       if (!unit) return res.status(200).json({ success: true, done: true });
@@ -328,7 +329,7 @@ ${context}`;
       // Put this queue first so repeated daily calls progressively cover the full library.
       if (!body.article_id) {
         const extra = await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category !~* '^(stories|test me|news|announcements?|community|contests?)$' AND NOT (a.category ~ '^Year [0-9]') AND length(a.content) BETWEEN 2500 AND 150000 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)' AND a.content !~* '(multiple choice|short answer questions)' AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_reference=a.id::text AND m.deleted_at IS NULL) AND NOT EXISTS (SELECT 1 FROM public.mcq_sets m WHERE m.source_type='note_generated' AND m.deleted_at IS NULL AND m.published=true AND m.category=a.category AND m.title=left(a.title,80) || ': MCQs') ORDER BY a.created_at ASC LIMIT 1");
-        candidate.unshift(...extra);
+        candidate.push(...extra);
       }
       if (!candidate.length) {
         const top = body.set_id ? [{ id: String(body.set_id) }] : await getDb().query("SELECT id FROM public.note_mcq_topup_candidates(1)");
@@ -394,13 +395,23 @@ ${context}`;
       const requestedSlug = String(body.slug || "");
       const slug = requestedSlug || name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80).replace(/-+$/g, "");
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ error: "Invalid topic slug." });
-      const existingRows = await getDb()`SELECT status,content FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
-      if (existingRows[0]?.status === "published" && existingRows[0]?.content) {
-        return res.status(200).json({ ok: true, existing: true, slug, name, page: existingRows[0].content });
+      const existingRows = await getDb()`SELECT status,content,updated_at FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+      const existing = existingRows[0];
+      if (existing?.status === "published" && isComprehensiveTopicPage(existing.content)) {
+        return res.status(200).json({ ok: true, existing: true, slug, name, page: existing.content });
       }
-      const dailyRows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE created_at > now() - interval '1 day'`;
-      if (Number(dailyRows[0]?.count || 0) >= 150) {
-        return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 pages per rolling day has been reached." });
+      if (!existing) {
+        const dailyRows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE created_at > now() - interval '1 day'`;
+        if (Number(dailyRows[0]?.count || 0) >= 150) {
+          return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 new pages per rolling day has been reached." });
+        }
+      }
+      if (existing?.status === "published" && !isComprehensiveTopicPage(existing.content)) {
+        // The same queue must repair legacy thin pages, not count them as successful publications.
+        const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
+          WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
+          RETURNING slug`;
+        if (!claimed.length) return res.status(202).json({ ok: false, reason: "already_generating" });
       }
       const env = aiEnv;
       const generated = await generateReviewedTopicPage({ name, category, context }, { env });
@@ -408,10 +419,7 @@ ${context}`;
       if (!generatedPage) return res.status(422).json({ ok: false, reason: "no_page" });
       if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
       const page = { ...generatedPage, subject: pickSubject(generatedPage.subject, `${name} ${category}`) };
-      if (page.aiReview?.status !== "passed" || !String(page.aiReview?.model || "").trim()
-          || !Array.isArray(page.sections) || page.sections.length < 3
-          || !Array.isArray(page.exam) || page.exam.length < 8
-          || String(page.summary || "").length < 100 || JSON.stringify(page).length > 60000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(422).json({ ok: false, reason: "review_or_structure" });
       }
       const rows = await getDb()`SELECT public.publish_topic_page_system(
@@ -430,14 +438,12 @@ ${context}`;
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || !name || name.length > 80) {
         return res.status(400).json({ error: "Invalid topic identity." });
       }
-      if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-          || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 3
-          || !Array.isArray(page.exam) || page.exam.length < 8 || String(page.summary || "").length < 100
+      if (!isComprehensiveTopicPage(page)
           || JSON.stringify(page).length > 60000
           || (/https?:|javascript:|data:text/i.test(JSON.stringify(page)) || JSON.stringify(page).toLowerCase().includes("www.") || /<[a-z/!]/i.test(JSON.stringify(page)) || /(?:onerror|onload) *=/i.test(JSON.stringify(page)))) {
         return res.status(400).json({ error: "Topic did not pass the publication safeguards." });
       }
-      const rows = await getDb()`SELECT public.publish_topic_page_system(
+      const rows = await getDb()`SELECT public.publish_topic_page(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${page.model || "groq"}
       ) AS result`;
       const result = rows[0]?.result || { ok: false, reason: "empty_result" };
@@ -532,9 +538,7 @@ PAGE TEXT:
       const rows = await getDb()`SELECT slug,name,category,content,updated_at,ai_review_status FROM public.topic_pages WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
       const row = rows[0];
       if (!row) return res.status(404).json({ error: "Published topic not found." });
-      if (row.ai_review_status === "passed" && row.content?.aiReview?.status === "passed"
-          && (row.content?.sections?.length || 0) >= 9 && (row.content?.exam?.length || 0) >= 8
-          && (row.content?.faq?.length || 0) >= 3 && JSON.stringify(row.content).split(/\s+/).length >= 700) {
+      if (row.ai_review_status === "passed" && isComprehensiveTopicPage(row.content)) {
         return res.status(200).json({ status: "existing", slug });
       }
       const prior = row.content || {};
@@ -545,8 +549,7 @@ PAGE TEXT:
       }, { env: aiEnv, maxFixRounds: 1, timeoutMs: 55000 });
       if (!result.page?.medical || result.review?.status !== "passed") return res.status(422).json({ status: "held", slug, reason: "independent_review_failed" });
       const page = { ...result.page, aiReview: { ...(result.page.aiReview || {}), status: "passed", model: result.review.model, rounds: result.review.rounds || 0 } };
-      if ((page.sections?.length || 0) < 9 || (page.exam?.length || 0) < 8 || (page.faq?.length || 0) < 3
-          || String(page.summary || "").length < 100 || JSON.stringify(page).length > 60000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(422).json({ status: "held", slug, reason: "structure_check_failed" });
       }
       const saved = await getDb()`UPDATE public.topic_pages
@@ -583,9 +586,7 @@ PAGE TEXT:
       const slug = String(body.slug || "");
       const page = body.page;
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) return res.status(400).json({ error: "Invalid topic slug." });
-      if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-          || !Array.isArray(page.sections) || page.sections.length < 9 || !Array.isArray(page.exam) || page.exam.length < 8
-          || JSON.stringify(page).length > 60000) {
+      if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
         return res.status(400).json({ error: "Topic review payload did not pass the required structure checks." });
       }
       const saved = await getDb()`UPDATE public.topic_pages

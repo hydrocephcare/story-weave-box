@@ -18,12 +18,13 @@ export async function maintenanceRequest(task, fields = {}) {
   // to finish inside the API's 120-second execution window instead of cutting it
   // off at 58 seconds. The caller still retries transient failures.
   const timeout = task === "generate-publish" ? 110000
-    : task === "deep-topic" || task === "deep-static" || task === "year-unit-note" ? 260000
-    : task === "check-note" || task === "zone-write" || task === "note-mcqs" || task === "note-flashcards" ? 180000
+    : task === "deep-topic" || task === "deep-static" ? 260000
+    : task === "year-unit-note" || task === "check-note" || task === "zone-write" ? 105000
+    : task === "note-mcqs" || task === "note-flashcards" ? 108000
     : 58000;
   const retryable = new Set([408, 425, 429, 500, 502, 503, 504]);
   let lastError;
-  const maxAttempts = task === "generate-publish" ? 1 : (task === "note-mcqs" || task === "note-flashcards" ? 3 : 2);
+  const maxAttempts = task === "generate-publish" ? 1 : (task === "note-mcqs" || task === "note-flashcards" ? 5 : 3);
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
       // Refresh the short-lived OIDC identity on each retry.
@@ -45,7 +46,8 @@ export async function maintenanceRequest(task, fields = {}) {
       if (attempt === maxAttempts - 1 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422/.test(lastError.message)) throw lastError;
       console.warn(`[topic-maintenance] ${task} transient failure; retry ${attempt + 1}/${maxAttempts - 1}: ${lastError.message.slice(0, 160)}`);
     }
-    await new Promise((resolve) => setTimeout(resolve, 2500 * (attempt + 1)));
+    const backoff = Math.min(30000, 4000 * (2 ** attempt));
+    await new Promise((resolve) => setTimeout(resolve, backoff));
   }
   throw lastError || new Error("Topic maintenance API failed after retries.");
 }

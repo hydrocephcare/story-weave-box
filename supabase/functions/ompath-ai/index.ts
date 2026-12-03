@@ -20,6 +20,7 @@ const split=(v:unknown)=>[...new Set(String(v??"").split(/[\s,]+/).map(k=>k.trim
 let turn=0;
 const cooldown=new Map<string,number>();
 const publicAssistHits=new Map<string,number[]>();
+const publicTopicHits=new Map<string,number[]>();
 const publicTranscribeHits=new Map<string,number[]>();
 // Coalesce simultaneous requests for the same topic within this warm edge-function isolate.
 const activeTopicWrites=new Map<string,number>();
@@ -157,7 +158,7 @@ Deno.serve(async(req:Request)=>{
     return reply({error:lastStatus===400?"That recording could not be read.":"The voice service is temporarily unavailable. Please try again."},lastStatus===400?400:502,origin);
   }
   if(body.task==="public_assist") {
-    const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    const ip=req.headers.get("x-ompath-guest-ip")||req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
     const now=Date.now(),recent=(publicAssistHits.get(ip)||[]).filter(t=>now-t<3600000);
     if(recent.length>=20)return reply({error:"rate_limited",message:"You have used the writing helper a lot this hour. Please try again later."},429,origin);
     recent.push(now);publicAssistHits.set(ip,recent);if(publicAssistHits.size>5000)publicAssistHits.clear();
@@ -195,6 +196,37 @@ Deno.serve(async(req:Request)=>{
       return reply({error:"assist_unavailable",message:"The writing helper is temporarily unavailable. Please try again."},503,origin);
     }
   }
+  if(body.task==="public_topic") {
+    const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    const now=Date.now(),recent=(publicTopicHits.get(ip)||[]).filter(t=>now-t<86400000);
+    if(recent.filter(t=>now-t<3600000).length>=4||recent.length>=12)
+      return reply({status:"busy",reason:"public_topic_rate_limit",retryAfterMs:3600000},429,origin);
+    const name=String(body.name??"").trim();
+    const category=String(body.category??"").slice(0,60);
+    const context=String(body.context??"").slice(0,3000);
+    if(!validName(name))return reply({status:"invalid"},400,origin);
+    const slug=slugOf(name);
+    if(activeTopicWrites.has(slug))return reply({status:"generating",slug,name},202,origin);
+    publicTopicHits.set(ip,[...recent,now]);
+    if(publicTopicHits.size>5000)publicTopicHits.clear();
+    activeTopicWrites.set(slug,now);
+    try {
+      const generated=await generateReviewedTopicPage(
+        {name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},
+        {env,fetchImpl:fetch,timeoutMs:75000,maxFixRounds:1}
+      );
+      const page=generated.page;
+      if(!page?.medical)return reply({status:"rejected"},422,origin);
+      if(page.aiReview?.status!=="passed"||!page.aiReview?.model)
+        return reply({status:"failed",reason:"review"},502,origin);
+      return reply({status:"generated",page,slug,name},200,origin);
+    } catch(e) {
+      console.warn("Public topic generation failed",String(e).slice(0,260));
+      return reply({status:"busy",reason:"ai_unavailable",retryAfterMs:15000},503,origin);
+    } finally {
+      activeTopicWrites.delete(slug);
+    }
+  }
   const workflowAuthenticated=body.task==="provider_call" ? await authenticateWorkflow(req) : false;
   const token=await authenticate(req);
   if(!token&&!workflowAuthenticated)return reply({error:"login_required"},401,origin);
@@ -206,10 +238,12 @@ Deno.serve(async(req:Request)=>{
       if(!token)return reply({error:"login_required"},401,origin);
       const feature=String(body.feature||"").trim();
       if(feature) {
-        if(!["ai_flashcard_generation","ai_mcq_generation","ai_note_generation","ai_page_fix","search_prediction","ompath_ai_questions"].includes(feature))
+        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","ai_page_fix","search_prediction","ai_spell_suggestions","ompath_ai_questions"].includes(feature))
           return reply({error:"feature_not_allowed"},403,origin);
-        const quota=await entitlement(token,feature);
-        if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+        if(feature!=="ai_spell_suggestions") {
+          const quota=await entitlement(token,feature);
+          if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+        }
       } else if(!await hasAdminRole(token)) {
         return reply({error:"admin_required"},403,origin);
       }

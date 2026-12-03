@@ -1264,16 +1264,19 @@ export async function getSetting(key: string): Promise<string> {
   if (pending) return pending;
 
   const request = (async () => {
-    const { data, error } = await supabase
-      .from("app_settings")
-      .select("value")
-      .eq("key", key)
-      .maybeSingle();
-    if (error) {
-      console.error(`Failed to load setting "${key}":`, error.message);
-      return "";
+    const read = () => supabase.from("app_settings").select("value").eq("key", key).maybeSingle();
+    let result = await read();
+    const status = Number((result.error as any)?.status || (result.error as any)?.code);
+    if (result.error && [502, 503, 504].includes(status)) {
+      await new Promise((resolve) => setTimeout(resolve, 450));
+      result = await read();
     }
-    const value = data?.value || "";
+    if (result.error) {
+      const stale = settingsCache.get(key);
+      console.warn(`Setting "${key}" could not be refreshed (HTTP ${status || "network"}); ${stale ? "using the last known value" : "will retry on the next read"}.`);
+      return stale?.value || "";
+    }
+    const value = result.data?.value || "";
     settingsCache.set(key, { value, expiresAt: Date.now() + SETTINGS_CACHE_TTL_MS });
     return value;
   })();

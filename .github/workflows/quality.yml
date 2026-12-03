@@ -34,12 +34,20 @@ jobs:
           node --check scripts/topics/merge-ai.mjs
           node --check scripts/topics/deep-fill-database.mjs
           node --check scripts/topics/review-database-pages.mjs
+          node --check scripts/topics/ai-fill.mjs
+          node --check scripts/topics/audit-completeness.mjs
+          node --check scripts/workflows/report-run.mjs
+          node --check api/_lib/workflowReport.js
           node --check scripts/seo/audit-production.mjs
           node --check scripts/seo/image-sitemap.mjs
           node --check scripts/topics/build-topics.mjs
           node --check scripts/library/prerender.mjs
           node --check scripts/git/commit-generated.mjs
           node --check api/_lib/topicWrite.js
+          node --check api/_lib/adminWrite.js
+          node --check supabase/functions/_shared/topicAi.js
+          node --check supabase/functions/_shared/topicQuality.js
+          node --check supabase/functions/ompath-ai/topicAi.js
           node --check api/_lib/curriculumPlan.js
           node --check api/_lib/curriculumPlans.js
           node --check api/_lib/adminAgent.js

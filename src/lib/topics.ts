@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
 import { writeTopicPage, topicWriteStatus, looksLikeBot } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
+import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 
 export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
@@ -16,7 +17,10 @@ export interface TopicEssay { q: string; m: string; k: number | null; u: string;
 /** A full write-up of a topic: written by AI from the site's own notes plus standard medical knowledge, saved once, shown to everyone. */
 export interface TopicVisual { u: string; full: string; title: string; credit: string; licence: string; page: string }
 export interface AiPage {
+  medical?: boolean;
   summary: string;
+  clinicalScope?: string;
+  aiReview?: { status: string; model?: string; provider?: string; reviewedAt?: string; issues?: { severity: string; where?: string; problem?: string; fix?: string }[] };
   aka?: string[];
   sections: { h: string; p?: string; b?: string[]; t?: { a: string; b: string }[] }[];
   exam?: string[];
@@ -101,7 +105,7 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
     const have = new Set(built.map((t) => t.s));
     const fresh = ((live.data ?? []) as { slug: string; name: string; category: string | null }[])
       .filter((r) => r.slug && r.name && !have.has(r.slug))
-      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 1 }));
+      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 0 }));
     return [...built, ...fresh];
   })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
   return indexPromise;
@@ -316,26 +320,16 @@ export function useTopicPage(slug: string) {
       if (target && target !== slug) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
       setTopic(t);
-      // Source links, document counts, snippets and question-bank matches are supporting resources, not a readable topic write-up.
-      // Only actual authored topic sections should suppress full-page generation when no saved AI page exists.
-      const hasLibraryMaterial = Boolean(t?.sec?.length);
-      // If there is no dedicated topic material, route to an existing published article instead of generating a duplicate.
-      if (!stored && !hasLibraryMaterial) {
+      // References, images, snippets and question banks are supporting resources.
+      // Only a page that passes the same comprehensive gate as the daily workflow is complete.
+      const hasSupportingMaterial = Boolean(t?.sec?.length || t?.src?.length || t?.sets?.length || t?.qs?.length || t?.es?.length || t?.imgs?.length || t?.snip?.length);
+      if (!stored && !hasSupportingMaterial) {
         const article = await findPublishedTopicArticle(deslug(slug));
         if (!on) return;
         if (article) { setRedirectTo("/blog/" + (article.slug || slugFromName(article.title))); return; }
       }
-      const preferredDiseaseHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
-      const hasPreferredClinicalStructure = (candidate: AiPage | null | undefined) => {
-        const headings = new Set(candidate?.sections?.map((section) => section.h) ?? []);
-        return [...preferredDiseaseHeadings].filter((heading) => headings.has(heading)).length >= 7;
-      };
-      const storedHasPreferredStructure = hasPreferredClinicalStructure(stored);
-      const builtPageHasPreferredStructure = hasPreferredClinicalStructure(t?.ai);
-      // Preserve the original comprehensive clinical page when a generic rewrite is already stored.
-      const have = storedHasPreferredStructure ? stored : builtPageHasPreferredStructure ? t?.ai ?? null : hasLibraryMaterial ? null : stored ?? t?.ai ?? null;
+      const have = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai) ? t.ai : null;
       if (have) { setPage(have); setPhase("ready"); return; }
-      if (hasLibraryMaterial) { setPhase("ready"); return; }
 
       // No suitable published page exists: show the quick answer and existing resources while generating.
       const name = t?.n ?? deslug(slug);

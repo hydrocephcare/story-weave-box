@@ -5,6 +5,7 @@ import { askJson } from "./llm.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
+import { verifyBlogContent } from "./blogPolishVerify.js";
 const list = (v) => [...new Set(String(v ?? "").split(/[\s,]+/).map((k) => k.trim()).filter(Boolean))];
 
 const ENRICH = `
@@ -49,7 +50,7 @@ const ARTICLE = (cats, titleHint, categoryHint, topicText) => {
   const topicHint = String(titleHint || topicText || "").split(/\r?\n/).map((line) => line.trim()).find(Boolean) || "Medical study topic";
   const blueprint = getArticleBlueprint(topicHint, categoryHint);
   const wordRange = blueprint.scope === "focused" ? "350 to 700" : blueprint.scope === "standard" ? "600 to 1,100" : "900 to 1,600";
-  return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. This is the initial Groq-authored draft; Gemini independently reviews and improves published articles in the background.
+  return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. Groq writes the initial draft; Gemini independently refines and clinically verifies it before the admin can save it. The scheduled article workflow repeats checks on published articles.
 First identify the exact discipline and topic. Use the following subject-aware blueprint as the minimum coverage plan, adapting it to the actual topic and combining overlapping areas naturally. Do not force irrelevant headings or add filler.
 ${formatArticleBlueprint(blueprint)}
 Do not force disease headings onto anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics.
@@ -148,14 +149,28 @@ ${text}`;
   // pictures that came with the paste (links from ChatGPT or another site) expire or are not ours to show: only the site's own picture hosts stay.
   // Relevant, licensed clinical visuals are added by the article/topic display pipeline rather than trusted from model output.
   const OWN = /^https:\/\/(upload\.wikimedia\.org|commons\.wikimedia\.org|res\.cloudinary\.com|cdn\.ompathstudy\.com)\//;
-  const content = String(out.content ?? "").replace(/^!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)[ \t]*$/gm, (m, url) => (OWN.test(url) ? m : "")).replace(/\n{3,}/g, "\n\n").trim();
+  let content = String(out.content ?? "").replace(/^!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)[ \t]*$/gm, (m, url) => (OWN.test(url) ? m : "")).replace(/\n{3,}/g, "\n\n").trim();
   // a search description ends at a word, not in the middle of one
   const clip = (t, n) => { const s = String(t ?? "").trim(); if (s.length <= n) return s; const cut = s.slice(0, n); const at = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(" ")); return (at > n * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,;:]+$/, "") + (at > n * 0.6 && cut.lastIndexOf(". ") === at ? "." : ""); };
   if (content.length < 80) return res.status(502).json({ error: "The writer returned too little. Try again." });
   if (mode === "revise") return res.status(200).json({ content, meta_description: clip(out.meta_description, 160) });
   const category = cats.includes(String(out.category)) ? String(out.category) : "";
+  const title = String(out.title ?? "").trim().slice(0, 100);
+  if (mode === "article") {
+    // Manual/admin drafts use the same Gemini refinement and independent clinical
+    // verification as the scheduled published-article workflow before they can be saved.
+    const review = await verifyBlogContent({ title, category, content }, content, aiEnv, { allowRepair: true, timeoutMs: 22000 });
+    if (review.status !== "passed" || !review.content) {
+      return res.status(422).json({
+        error: "The article was not cleared by the independent clinical review, so it has not been returned for publication.",
+        reviewStatus: review.status,
+        issues: (review.issues || []).slice(0, 8),
+      });
+    }
+    content = review.content;
+  }
   return res.status(200).json({
-    title: String(out.title ?? "").trim().slice(0, 100), category, year: Number.isInteger(Number(out.year)) ? Number(out.year) : null,
+    title, category, year: Number.isInteger(Number(out.year)) ? Number(out.year) : null,
     meta_title: clip(out.meta_title, 60), meta_description: clip(out.meta_description, 160),
     tags: (Array.isArray(out.tags) ? out.tags : []).map((t) => String(t).toLowerCase().trim()).filter(Boolean).slice(0, 8), content,
   });

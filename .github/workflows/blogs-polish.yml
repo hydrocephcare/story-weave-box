@@ -1,8 +1,13 @@
 name: Polish and verify published articles
 on:
   schedule:
-    # Daily at 09:00 East Africa Time (06:00 UTC), after notes, games and weekly exams.
+    # Three incremental article-review runs in East Africa Time: 09:00, 14:00 and 19:00.
     - cron: "0 6 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 16 * * *"
+  workflow_run:
+    workflows: ["Daily topic pages and AI overviews"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       count:
@@ -21,6 +26,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   polish:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -30,9 +36,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Record workflow start in the admin dashboard
+        run: node scripts/workflows/report-run.mjs started
       - name: Polish and verify published articles through the Cloudflare backend
+        id: polish
         env:
           COUNT: ${{ github.event.inputs.count || '40' }}
           YEAR: ${{ github.event.inputs.year }}
           MINUTES: "50"
         run: node scripts/blogs/polish-runner.mjs
+      - name: Notify admins and record workflow outcome
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          SUMMARY_JSON: '{"polish":"${{ steps.polish.outcome }}"}'
+        run: node scripts/workflows/report-run.mjs completed

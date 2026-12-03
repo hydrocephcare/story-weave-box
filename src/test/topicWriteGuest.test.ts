@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const mocks = vi.hoisted(() => ({
-  generateReviewedTopicPage: vi.fn(),
+  fetch: vi.fn(),
   sql: vi.fn(),
   neon: vi.fn(),
 }));
@@ -9,23 +9,33 @@ const mocks = vi.hoisted(() => ({
 vi.mock("@neondatabase/serverless", () => ({
   neon: mocks.neon,
 }));
-vi.mock("../../supabase/functions/_shared/topicAi.js", () => ({
-  generateReviewedTopicPage: mocks.generateReviewedTopicPage,
-}));
+vi.stubGlobal("fetch", mocks.fetch);
 
 vi.stubEnv("DATABASE_URL", "postgres://guest-topic-test");
 const { default: handler } = await import("../../api/_lib/topicWrite.js");
 
+const section = (n: number) => ({
+  h: "Clinical section " + n,
+  p: "This explanatory paragraph establishes the clinical or scientific concept and explains its relevance to the topic in a clear and accurate way.",
+  b: [
+    "A distinct mechanism or defining feature is explained with its clinical relevance.",
+    "A second important point is described and linked to interpretation or practical application.",
+    "A third point explains a relevant limitation, complication or decision in context.",
+    "A fourth point links the topic to a practical clinical decision, monitoring requirement or important safety consideration.",
+  ],
+});
 const page = {
   medical: true,
   title: "Nephrotic syndrome",
-  summary: "Nephrotic syndrome is a clinical condition characterised by heavy proteinuria and its systemic consequences. This summary is sufficiently detailed for validation.",
-  sections: Array.from({ length: 10 }, (_, i) => ({ h: "Clinical section " + (i + 1), p: "A substantive explanation of the clinical topic, its mechanisms, diagnosis, management and implications for patient care." })),
-  exam: Array.from({ length: 8 }, (_, i) => "Clinical question " + (i + 1)),
-  mcqs: Array.from({ length: 8 }, (_, i) => ({ q: "Clinical question " + (i + 1), o: ["A", "B", "C", "D", "E"], a: i % 5, e: "This is the correct answer because it follows the established clinical evidence and mechanism." })),
-  saqs: Array.from({ length: 3 }, (_, i) => ({ q: "Short-answer question " + (i + 1), marks: 5, answer: "A structured model answer explaining the key clinical principles, diagnostic approach and management." })),
+  clinicalScope: "Nephrotic syndrome in adults and children, with clinical assessment and management principles.",
+  summary: "Nephrotic syndrome is a clinical condition characterised by heavy proteinuria and its systemic consequences. This summary introduces the disease and its diagnostic and management implications.",
+  sections: Array.from({ length: 10 }, (_, i) => section(i + 1)),
+  exam: Array.from({ length: 8 }, (_, i) => "Clinical question " + (i + 1) + " — explain the reasoning and model answer."),
+  faq: Array.from({ length: 3 }, (_, i) => ({ q: "Useful clinical question " + (i + 1) + "?", a: "A substantive answer explaining the concept, its clinical relevance and the important management implications." })),
+  mcqs: Array.from({ length: 8 }, (_, i) => ({ q: "Clinical question " + (i + 1) + " about nephrotic syndrome", o: ["A", "B", "C", "D", "E"], a: i % 5, e: "This is the correct answer because it follows the established clinical evidence and mechanism." })),
+  saqs: Array.from({ length: 3 }, (_, i) => ({ q: "Short-answer question " + (i + 1), marks: 5, answer: "A structured model answer explaining the key clinical principles, diagnostic approach and management in sufficient detail." })),
   essays: [{ q: "Discuss nephrotic syndrome.", marks: 20, answer: "A comprehensive model essay covering definition, causes, pathophysiology, clinical features, investigations, management, complications and follow-up." }],
-  aiReview: { status: "passed", model: "gemini-review" },
+  aiReview: { status: "passed", model: "gemini-review", issues: [] },
   model: "groq-generation",
 };
 
@@ -44,13 +54,14 @@ describe("public guest topic generation", () => {
   beforeEach(() => {
     vi.clearAllMocks();
     mocks.neon.mockReturnValue(mocks.sql);
-    mocks.generateReviewedTopicPage.mockResolvedValue({ page });
+    mocks.fetch.mockResolvedValue({ ok: true, status: 200, json: async () => ({ status: "generated", page }) });
     mocks.sql.mockImplementation((strings: TemplateStringsArray) => {
       const query = strings.join(" ");
       if (query.includes("SELECT status, content")) return Promise.resolve([]);
       if (query.includes("SELECT count(*)")) return Promise.resolve([{ total: 0 }]);
       if (query.includes("INSERT INTO public.topic_pages")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("SELECT public.publish_topic_page")) return Promise.resolve([{ result: { ok: true, existing: false } }]);
+      if (query.includes("UPDATE public.topic_pages SET status = 'generating'")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("UPDATE public.topic_pages")) return Promise.resolve([]);
       return Promise.resolve([]);
     });
@@ -66,13 +77,13 @@ describe("public guest topic generation", () => {
 
     expect(res.statusCode).toBe(200);
     expect(res.body).toMatchObject({ status: "published", saved: true, slug: "nephrotic-syndrome" });
-    expect(mocks.generateReviewedTopicPage).toHaveBeenCalledOnce();
-    const options = mocks.generateReviewedTopicPage.mock.calls[0][1];
-    expect(options.env.OMPATH_SUPABASE_AI_URL).toBeUndefined();
-    expect(options.env.OMPATH_SUPABASE_AI_TOKEN).toBeUndefined();
+    const gatewayCall = mocks.fetch.mock.calls.find(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"));
+    expect(gatewayCall).toBeDefined();
+    expect(JSON.parse(gatewayCall[1].body)).toMatchObject({ task: "public_topic", name: "Nephrotic syndrome" });
+    expect(gatewayCall[1].headers["x-ompath-guest-ip"]).toBe("198.51.100.10");
   });
 
-  it("recognises a complete legacy clinical layout while new pages require full practice banks", async () => {
+  it("regenerates a legacy page even when it has the old clinical headings but lacks the complete teaching standard", async () => {
     const legacyPage = {
       ...page,
       sections: [
@@ -88,6 +99,8 @@ describe("public guest topic generation", () => {
       if (query.includes("SELECT status, content")) return Promise.resolve([{
         status: "published", content: legacyPage, updated_at: new Date().toISOString(), name: "Nephrotic syndrome",
       }]);
+      if (query.includes("UPDATE public.topic_pages SET status = 'generating'")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
+      if (query.includes("SELECT public.publish_topic_page")) return Promise.resolve([{ result: { ok: true, existing: false } }]);
       return Promise.resolve([]);
     });
     const res = responseRecorder();
@@ -97,8 +110,8 @@ describe("public guest topic generation", () => {
       body: { name: "Nephrotic syndrome" },
     } as any, res as any);
     expect(res.statusCode).toBe(200);
-    expect(res.body).toMatchObject({ status: "published", existing: true });
-    expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
+    expect(res.body).toMatchObject({ status: "published", saved: true, existing: false });
+    expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(1);
   });
 
   it("keeps deep-note generation protected for guests", async () => {
@@ -111,7 +124,7 @@ describe("public guest topic generation", () => {
 
     expect(res.statusCode).toBe(401);
     expect(res.body).toMatchObject({ status: "rejected", reason: "login_required" });
-    expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
+    expect(mocks.fetch).not.toHaveBeenCalled();
   });
 
   it("returns an existing published topic without spending another generation", async () => {
@@ -132,6 +145,6 @@ describe("public guest topic generation", () => {
       expect(res.statusCode).toBe(200);
       expect(res.body).toMatchObject({ status: "published", existing: true });
     }
-    expect(mocks.generateReviewedTopicPage).not.toHaveBeenCalled();
+    expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(0);
   });
 });

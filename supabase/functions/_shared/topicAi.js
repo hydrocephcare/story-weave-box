@@ -1,6 +1,7 @@
-// Writes and checks a full topic page with a Gemini model. Used by the topic-ai edge function (on demand, when someone opens a topic the site
-// has little on) and by scripts/topics/ai-fill.mjs (a few a day in the background). Plain JS with no Deno or Node APIs, so both can import it.
-// Nothing here is clinical advice: the page says so, and every page is saved as "not reviewed" until a person marks it reviewed.
+import { assessTopicPage } from "./topicQuality.js";
+// Canonical topic writer shared by scheduled publishing, manual admin generation and search-triggered page creation.
+// Groq drafts the page; Gemini independently checks clinical accuracy and completeness before publication.
+// AI review does not claim human clinician review: the human-reviewed flag remains false until a person marks it reviewed.
 import { placeNewQuestions, seededRandom } from "./mcqPositions.js";
 
 export const DEEP_DISEASE = ["Definition and epidemiology", "Causes and risk factors, most likely first", "How it develops (pathophysiology)", "How it presents", "Bedside: history and how to examine", "Differential diagnosis", "Investigations and how to read them", "Severity and staging", "Complicating and confounding factors", "Management, step by step", "Complications and red flags", "Special groups", "Prognosis, follow-up and prevention", "Where results can mislead"];
@@ -259,12 +260,27 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   if (authKind === "x-neon-authorization") headers["authorization"] = "Bearer " + bearer;
   const response = await fetchImpl(url, { method: "POST", headers, signal: AbortSignal.timeout(timeoutMs + 1500), body: JSON.stringify({ task: "provider_call", provider, prompt: remotePrompt.slice(0, 26000), plain, temperature, maxTokens, timeoutMs, feature: String(env.OMPATH_AI_FEATURE || "") }) });
   const data = await response.json().catch(() => ({}));
-  if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; throw error; }
+  if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; error.responseData = data; throw error; }
   return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  // Cloudflare callers try the Supabase gateway first. If that gateway is
-  // unavailable, continue with the configured local provider keys as a second route.
+  // In production Cloudflare routes, Supabase is the only permitted model
+  // execution boundary. The Edge Function's own runtime leaves this flag unset.
+  if (env.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    try {
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+      if (remote) return remote;
+      throw new Error("Supabase AI gateway URL or request identity is missing.");
+    } catch (error) {
+      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
+      const unavailable = new Error("Supabase AI gateway is unavailable: " + String(error?.message || error).slice(0, 180));
+      unavailable.status = Number(error?.status) || 503;
+      unavailable.responseData = error?.responseData || null;
+      throw unavailable;
+    }
+  }
+
+  // The gateway runtime itself executes provider calls locally inside Supabase.
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
   try {
     const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
@@ -469,9 +485,38 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   const secondary = primary === "groq" ? "gemini" : "groq";
   const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
   const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
+
+  // Cloudflare application routes set this flag: provider secrets must never
+  // be used outside the Supabase Edge Function. Supabase itself leaves it unset
+  // and executes the provider calls inside its own isolated runtime.
+  if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    let primaryError;
+    try {
+      const remote = await remoteProviderCall(primary, prompt, options);
+      if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
+      throw new Error("Supabase AI gateway URL or request identity is missing.");
+    } catch (error) {
+      primaryError = error;
+      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
+    }
+    try {
+      const remote = await remoteProviderCall(secondary, prompt, options);
+      if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
+      throw new Error("Supabase AI gateway URL or request identity is missing.");
+    } catch (fallbackError) {
+      if ([400, 401, 402, 403, 413, 422].includes(Number(fallbackError?.status))) throw fallbackError;
+      const combined = new Error("Supabase AI gateway could not complete the request. " +
+        primary + ": " + String(primaryError?.message || primaryError).slice(0, 150) +
+        "; " + secondary + ": " + String(fallbackError?.message || fallbackError).slice(0, 150));
+      combined.status = Number(primaryError?.status || fallbackError?.status) || 503;
+      combined.responseData = primaryError?.responseData || fallbackError?.responseData || null;
+      throw combined;
+    }
+  }
+
+  // Inside Supabase Edge Functions, provider calls run here. This local branch
+  // is not used by Cloudflare API routes when the required-gateway flag is set.
   let primaryError = null;
-  // First use the central Supabase gateway, then the same provider's local
-  // Cloudflare-side keys if the gateway itself cannot be reached.
   try {
     const remote = await remoteProviderCall(primary, prompt, options);
     if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
@@ -545,16 +590,12 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
       continue;
     }
     if (!page.medical) return { page, review: { status: "not_applicable", rounds: round } };
-    const pageText = [
-      page.summary,
-      ...(page.sections ?? []).flatMap((x) => [x.h, x.p, ...(x.b ?? []), ...(x.t ?? []).flatMap((r) => [r.a, r.b])]),
-      ...(page.exam ?? []),
-      ...(page.faq ?? []).flatMap((x) => [x.q, x.a]),
-    ].filter(Boolean).join(" ");
-    const pageWords = pageText.trim().split(/\s+/).filter(Boolean).length;
-    if ((page.sections?.length || 0) < 9 || (page.exam?.length || 0) < 8 || (page.faq?.length || 0) < 3 || String(page.summary || "").length < 100 || pageWords < 700) {
+    // Question banks, FAQs, references and images are useful extras, but do not count as teaching.
+    const teachingText = [page.summary, ...(page.sections ?? []).flatMap((x) => [x.h, x.p, ...(x.b ?? []), ...(x.t ?? []).flatMap((r) => [r.a, r.b])])].filter(Boolean).join(" ");
+    const teachingWords = teachingText.trim().split(/\s+/).filter(Boolean).length;
+    if ((page.sections?.length || 0) < 9 || (page.exam?.length || 0) < 8 || (page.faq?.length || 0) < 3 || String(page.summary || "").length < 100 || teachingWords < 700) {
       if (round < rounds) {
-        fixes.push("The draft is too thin. Write at least nine substantive topic-specific sections, at least 700 meaningful words, eight examiner questions and three FAQs. Include the relevant physiology, mechanisms, types/classification, clinical application, investigations and interpretation, management and pharmacology where applicable. Do not pad or invent facts.");
+        fixes.push("The draft is too thin. Write at least nine substantive topic-specific sections containing at least 700 teaching words before counting FAQs or question banks, eight examiner questions and three FAQs. Also provide at least eight valid MCQs, three model-answer SAQs and one model-answer essay. Include the relevant discipline-specific mechanisms, applications, investigations and management where applicable. Do not pad or invent facts.");
         continue;
       }
       throw new Error("Topic page did not meet the minimum comprehensive-note standard after the correction round.");
@@ -573,34 +614,34 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
       publicHealth: "epidemiology, determinants, surveillance, prevention, screening, implementation, health-system considerations, equity and evaluation",
       general: "the core concepts, mechanisms, types, practical applications, examples, limitations and common misconceptions",
     })[reviewKind];
-    const reviewPrompt = `You are an independent senior clinical and scientific reviewer for a public-facing health education site and medical students in Kenya. Review the complete page for accuracy, accessibility AND completeness. Do not demand disease-only sections from anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics. You MUST: (1) verify the selected clinical entity against the topic name, category and context; flag mixed entities, especially causes/features/management borrowed from a different population or condition; (2) verify that the first summary sentence and clinicalScope identify the selected entity; (3) flag any section whose content does not match its heading (for example investigations placed under Clinical relevance); (4) perform a topic-type missing-sections and minimum-depth check. Expected section headings: ${reviewHeadings.join("; ")}. At least ${reviewMinimumSections} substantive sections and 700 meaningful words are required; flag a page that is substantially shorter or omits any of these topic-specific essentials: ${reviewRequirements}; (5) check incorrect diagnostic criteria or thresholds, wrong drug or management advice, unsafe omissions, inaccurate examination signs, contradictory facts and incorrect exam answers. Do not flag optional additions. Also verify presentation: every section must have a clear heading and either a short lead paragraph plus at least 3 useful bullets, or a meaningful table with at least 2 rows. Flag prose-only sections and long uninterrupted paragraphs. Do not pass a page just because the prose is fluent. Be conservative about clinical claims, but strict about missing core content. If none, return exactly {"verdict":"ok","issues":[]}. Otherwise return {"verdict":"issues","issues":[{"severity":"high|medium","where":"section and short exact quote","problem":"specific error or omission","fix":"clinically correct replacement or specific missing content to add"}]}.
+    const reviewPrompt = `You are an independent senior clinical and scientific reviewer for a public-facing health education site and medical students in Kenya. Review the complete page for accuracy, accessibility AND completeness. Do not demand disease-only sections from anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics. You MUST: (1) verify the selected clinical entity against the topic name, category and context; flag mixed entities, especially causes/features/management borrowed from a different population or condition; (2) verify that the first summary sentence and clinicalScope identify the selected entity; (3) flag any section whose content does not match its heading (for example investigations placed under Clinical relevance); (4) perform a topic-type missing-sections and minimum-depth check. Expected section headings: ${reviewHeadings.join("; ")}. At least ${reviewMinimumSections} substantive sections and 700 meaningful words in the summary and teaching sections are required; do not count examiner questions, FAQs, MCQs, SAQs, essays, references, images or links towards that total. Flag a page that is substantially shorter or omits any of these topic-specific essentials: ${reviewRequirements}; (5) check incorrect diagnostic criteria or thresholds, wrong drug or management advice, unsafe omissions, inaccurate examination signs, contradictory facts and incorrect exam answers. Do not flag optional additions. Also verify presentation: every section must have a clear heading and either a short lead paragraph plus at least 3 useful bullets, or a meaningful table with at least 2 rows. Flag prose-only sections and long uninterrupted paragraphs. Do not pass a page just because the prose is fluent. Be conservative about clinical claims, but strict about missing core content. If none, return exactly {"verdict":"ok","issues":[]}. Otherwise return {"verdict":"issues","issues":[{"severity":"high|medium","where":"section and short exact quote","problem":"specific error or omission","fix":"clinically correct replacement or specific missing content to add"}]}.
 TITLE: ${input.name}
 CATEGORY: ${input.category ?? "unspecified"}
 SELECTED SCOPE: ${page.clinicalScope ?? "not stated"}
 PAGE:
 ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary: page.summary, sections: page.sections, whenToSeekHelp: page.whenToSeekHelp, faq: page.faq, exam: page.exam }).slice(0, 24000)}`;
     let result;
-    let reviewerProvider = "groq";
+    let reviewerProvider = "gemini";
     let parsed;
     const validReview = (value) => value && Array.isArray(value.issues) &&
       ["ok", "issues"].includes(value.verdict) &&
       !(value.verdict === "issues" && value.issues.length === 0) &&
       !(value.verdict === "ok" && value.issues.length !== 0);
-    // Groq is the primary independent reviewer. askGroqModel exhausts every
-    // configured Groq key (including numbered keys) before its Gemini fallback.
-    // This gives the nine-key Groq pool the same review responsibility as Gemini.
+    // Gemini is the independent clinical reviewer. Its configured key pool is
+    // exhausted before the provider router falls back to Groq.
     try {
+      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      reviewerProvider = result.providerUsed || "gemini";
+      parsed = extractJson(result.text);
+    } catch (geminiError) {
+      reviewerProvider = "groq";
+      if (!providerKeys(env, "GROQ").length) throw geminiError;
+    }
+    // If Gemini returns malformed structured output, request a fresh review
+    // from Groq rather than accepting malformed or incomplete findings.
+    if (!validReview(parsed) && reviewerProvider === "gemini" && providerKeys(env, "GROQ").length) {
       result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
       reviewerProvider = result.providerUsed || "groq";
-      parsed = extractJson(result.text);
-    } catch (groqError) {
-      if (!providerKeys(env, "GEMINI").length) throw groqError;
-    }
-    // If Groq returned malformed structured output rather than a valid review,
-    // try a direct Gemini review before holding the page back.
-    if (!validReview(parsed) && reviewerProvider === "groq" && providerKeys(env, "GEMINI").length) {
-      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
-      reviewerProvider = result.providerUsed || "gemini";
       parsed = extractJson(result.text);
     }
     if (!validReview(parsed)) {
@@ -615,7 +656,17 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
     if (parsed.verdict === "issues" && issues.length === 0) throw new Error("Gemini returned malformed clinical findings; page held back.");
     review = { status: issues.length ? "issues" : "passed", model: result.model, provider: reviewerProvider, rounds: round, issues };
     if (!issues.length) {
-      return { page: { ...page, aiReview: { status: "passed", model: result.model, provider: reviewerProvider, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round } }, review };
+      const reviewedPage = { ...page, aiReview: { status: "passed", model: result.model, provider: reviewerProvider, reviewedAt: new Date().toISOString().slice(0, 10), fixRounds: round, issues: [] } };
+      const quality = assessTopicPage(reviewedPage);
+      if (!quality.ok) {
+        const reason = quality.issues.join(", ");
+        if (round < rounds) {
+          fixes.push("The independent review passed the facts, but the publication completeness gate failed: " + reason + ". Add substantive topic-specific teaching content and all required applied learning materials. Do not count links, images, references or question banks towards the 700 teaching words.");
+          continue;
+        }
+        throw new Error("thin topic page: publication completeness gate failed: " + reason);
+      }
+      return { page: reviewedPage, review };
     }
     if (round === rounds) break;
     fixes.push(...issues.map((x) => `[${x.severity}] ${x.where}: ${x.problem}. Correct statement: ${x.fix}`));

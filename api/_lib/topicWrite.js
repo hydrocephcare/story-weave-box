@@ -1,5 +1,5 @@
 import { neon } from "@neondatabase/serverless";
-import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
+import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
@@ -101,22 +101,27 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable" } };
   }
 }
+async function invokePublicGateway(payload, guestIp, timeoutMs = 90000) {
+  try {
+    const response = await fetch(AI_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: AI_PUBLISHABLE_KEY, "x-ompath-guest-ip": String(guestIp || "unknown").slice(0, 80) },
+      body: JSON.stringify({ task: "public_topic", ...payload }),
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+    const data = await response.json().catch(() => ({}));
+    return { status: response.status, data };
+  } catch (error) {
+    console.error("[topic-write] Supabase public AI gateway unavailable:", String(error?.message || error).slice(0, 180));
+    return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable", retryAfterMs: 15000 } };
+  }
+}
+
 function safeTopicPage(page) {
-  const questionBankComplete = Array.isArray(page?.mcqs) && page.mcqs.length >= 8
-    && Array.isArray(page?.saqs) && page.saqs.length >= 3
-    && Array.isArray(page?.essays) && page.essays.length >= 1;
-  const preferredLegacyHeadings = new Set(["Definition and diagnosis", "Severity and staging", "Causes, most likely first", "How it presents", "Investigations", "Red flags and complications", "Management", "Follow-up and prevention", "Often confused with", "Where results can mislead"]);
-  const preferredHeadingCount = Array.isArray(page?.sections) ? page.sections.filter((section) => preferredLegacyHeadings.has(section?.h)).length : 0;
-  const hasPreferredLegacyLayout = preferredHeadingCount >= 7;
-  const minimumExamQuestions = hasPreferredLegacyLayout ? 3 : 8;
-  if (!page || typeof page !== "object" || page.medical !== true || page.aiReview?.status !== "passed"
-    || !String(page.aiReview?.model || "").trim() || !Array.isArray(page.sections) || page.sections.length < 9
-    || !Array.isArray(page.exam) || page.exam.length < minimumExamQuestions || String(page.summary || "").length < 100
-    || (!questionBankComplete && !hasPreferredLegacyLayout)
-    || !safeTopicVisuals(page.visuals)) return false;
+  if (!isComprehensiveTopicPage(page) || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
   const serial = JSON.stringify(textPage);
-  return serial.length <= 95000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
+  return serial.length <= 60000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
     || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
 function safeDeep(deep) {
@@ -149,34 +154,41 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
 
   const cap = Number(process.env.TOPIC_AI_DAILY_CAP || 60);
   const count = await getDb()`SELECT count(*)::int AS total FROM public.topic_pages WHERE created_at >= now() - interval '24 hours'`;
-  if (Number(count[0]?.total || 0) >= cap) return { status: 429, data: { status: "busy", reason: "daily_topic_cap" } };
+  if (!row && Number(count[0]?.total || 0) >= cap) return { status: 429, data: { status: "busy", reason: "daily_topic_cap" } };
 
-  const claimed = await getDb()`INSERT INTO public.topic_pages (slug, name, category, status, updated_at)
-    VALUES (${slug}, ${name}, ${category || null}, 'generating', now())
-    ON CONFLICT (slug) DO UPDATE
-      SET name = EXCLUDED.name, category = EXCLUDED.category, status = 'generating', updated_at = now()
-      WHERE topic_pages.status <> 'published'
-        AND (topic_pages.status <> 'generating' OR topic_pages.updated_at < now() - interval '3 minutes')
-    RETURNING slug`;
+  let claimed;
+  if (row?.status === "published" && !safeTopicPage(row.content)) {
+    // Legacy published rows that fail the same daily-workflow completeness gate must be eligible for repair.
+    claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
+      WHERE slug = ${slug} AND status = 'published' AND updated_at = ${row.updated_at}
+      RETURNING slug`;
+  } else {
+    claimed = await getDb()`INSERT INTO public.topic_pages (slug, name, category, status, updated_at)
+      VALUES (${slug}, ${name}, ${category || null}, 'generating', now())
+      ON CONFLICT (slug) DO UPDATE
+        SET name = EXCLUDED.name, category = EXCLUDED.category, status = 'generating', updated_at = now()
+        WHERE topic_pages.status <> 'published'
+          AND (topic_pages.status <> 'generating' OR topic_pages.updated_at < now() - interval '3 minutes')
+      RETURNING slug`;
+  }
   if (!claimed.length) return { status: 202, data: { status: "generating", slug, name } };
 
   try {
-    const env = { ...process.env };
-    // Guest requests use Cloudflare's server-side provider keys and the same
-    // Groq-generation/Gemini-review pipeline, without requiring a user JWT.
-    delete env.OMPATH_SUPABASE_AI_URL;
-    delete env.OMPATH_SUPABASE_AI_TOKEN;
-    delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
-    delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
-    const generated = await generateReviewedTopicPage(
-      { name, category, context: String(context || "").slice(0, 3000), choices },
-      { env, fetchImpl: fetch, timeoutMs: 85000 },
-    );
-    if (!generated?.page?.medical) {
+    const generated = await invokePublicGateway({
+      name,
+      category,
+      context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000),
+      choices,
+    }, ip, 85000);
+    if (generated.status < 200 || generated.status >= 300) {
+      throw new Error("Supabase public AI gateway returned HTTP " + generated.status + ": " + String(generated.data?.reason || generated.data?.error || "generation unavailable"));
+    }
+    if (generated.data?.status === "generating") return { status: 202, data: generated.data };
+    if (generated.data?.status !== "generated" || !generated.data?.page?.medical) {
       await getDb()`UPDATE public.topic_pages SET status = 'rejected', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return { status: 404, data: { status: "rejected" } };
     }
-    return { status: 200, data: { status: "generated", page: generated.page } };
+    return { status: 200, data: generated.data };
   } catch (error) {
     console.error("[topic-write] Guest topic generation failed:", String(error?.message || error).slice(0, 180));
     try { await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`; } catch { /* retain the original provider error */ }
@@ -230,10 +242,38 @@ export default async function handler(req, res) {
     : { task: "topic", name, category, context: String(body.context ?? "").slice(0, 3000),
         choices: body.choices && typeof body.choices === "object" ? body.choices : undefined };
 
+  let claimedIncompletePublished = false;
+  if (token && !deepMode) {
+    const rows = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+    const existing = rows[0];
+    if (existing?.content && !safeTopicPage(existing.content)) {
+      payload.context = [String(payload.context || ""), "Prior incomplete page to improve (not independently complete): " + JSON.stringify(existing.content).slice(0, 1800)].filter(Boolean).join("\n").slice(0, 3000);
+    }
+    if (existing?.status === "published" && safeTopicPage(existing.content)) {
+      return res.status(200).json({ status: "published", page: existing.content, saved: true, slug, name: existing.name || name, existing: true });
+    }
+    const age = existing ? Date.now() - Date.parse(existing.updated_at || 0) : Infinity;
+    if (existing?.status === "generating" && age < 3 * 60_000) {
+      return res.status(202).json({ status: "generating", slug, name });
+    }
+    if (existing?.status === "failed" && age < 45_000) {
+      return res.status(503).json({ status: "busy", retryAfterMs: 5000 });
+    }
+    if (existing?.status === "published" && !safeTopicPage(existing.content)) {
+      const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
+        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
+        RETURNING slug`;
+      if (!claimed.length) return res.status(202).json({ status: "generating", slug, name });
+      claimedIncompletePublished = true;
+    }
+  }
   const result = token
     ? await invokeGateway(token, payload, 90000)
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
-  if (result.status < 200 || result.status >= 300) return res.status(result.status).json(result.data);
+  if (result.status < 200 || result.status >= 300) {
+    if (claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+    return res.status(result.status).json(result.data);
+  }
   const data = result.data || {};
   // Another request may already be generating this topic. Preserve the 202
   // response so the browser can poll instead of treating it as validation failure.
@@ -256,14 +296,14 @@ export default async function handler(req, res) {
 
     if (data.status === "published" && data.saved) return res.status(200).json(data);
     if (data.status !== "generated" || !data.page || data.page.medical !== true) {
-      if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(502).json({ status: "failed", reason: "topic_validation" });
     }
     // Attach licensed visual references before persistence; lookup failures never block publication.
     const visuals = await findTopicVisuals(name);
     if (visuals.length) data.page.visuals = visuals;
     if (!safeTopicPage(data.page)) {
-      if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(502).json({ status: "failed", reason: "topic_validation" });
     }
     const rows = await getDb()`SELECT public.publish_topic_page(
@@ -271,13 +311,13 @@ export default async function handler(req, res) {
     ) AS result`;
     const saved = rows[0]?.result;
     if (!saved?.ok) {
-      if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(saved?.reason === "busy" ? 429 : 502).json({ status: "failed", reason: saved?.reason || "persistence" });
     }
     return res.status(200).json({ status: "published", page: data.page, saved: true, slug, name, quota: data.quota, existing: saved.existing === true });
   } catch (error) {
     console.error("[topic-write] Neon persistence failed:", String(error?.message || error).slice(0, 220));
-    if (!token) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
+    if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
     return res.status(503).json({ status: "failed", reason: "persistence_unavailable" });
   }
 }

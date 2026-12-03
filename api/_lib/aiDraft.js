@@ -1,6 +1,6 @@
 // POST /api/ai?task=draft: saves strong, unanswered Ompath AI study notes as drafts for admin approval.
 // GET /api/ai?task=health: checks provider keys for the admin Activity page.
-import { getPolishSql, hasPolishWriteKey, verifyPolishWriteKey } from "./neonPolishStore.js";
+import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 
 const MAX_PENDING = 200;
 const hits = new Map();
@@ -45,16 +45,9 @@ export async function draft(req, res) {
 
 export async function health(req, res) {
   res.setHeader("Cache-Control", "no-store");
-  const sent = String(req.headers["x-polish-key"] || "");
-  if (!(await verifyPolishWriteKey(sent))) return res.status(403).json({ error: "no" });
-  const test = async (name, url, key, header) => {
-    try { const r = await fetch(url, { headers: header(key), signal: AbortSignal.timeout(8000) }); return { provider: name, ok: r.ok, status: r.status }; }
-    catch { return { provider: name, ok: false, status: 0 }; }
-  };
-  const list = (v) => String(v || "").split(/[ ,\s]+/).filter(Boolean);
-  const out = [];
-  for (const k of list(process.env.XAI_API_KEYS || process.env.XAI_API_KEY)) out.push({ ...(await test("Grok", "https://api.x.ai/v1/models", k, (x) => ({ Authorization: `Bearer ${x}` }))), tail: k.slice(-4) });
-  for (const k of list(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY)) out.push({ ...(await test("Groq", "https://api.groq.com/openai/v1/models", k, (x) => ({ Authorization: `Bearer ${x}` }))), tail: k.slice(-4) });
-  for (const k of list(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY)) out.push({ ...(await test("Gemini", `https://generativelanguage.googleapis.com/v1beta/models?key=${k}`, k, () => ({}))), tail: k.slice(-4) });
-  return res.status(200).json({ keys: out, writeKey: true });
+  return res.status(410).json({
+    error: "Provider health has moved to the authenticated Supabase AI gateway.",
+    endpoint: "POST https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai",
+    task: "provider_status",
+  });
 }

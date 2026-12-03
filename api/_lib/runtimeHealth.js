@@ -2,6 +2,7 @@ import { isAdmin } from "./adminAgent.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 import { verifyNeonToken } from "./neonAdmin.js";
 import { askGeminiModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { supabaseAiEnv } from "./supabaseAiEnv.js";
 
 const DEFAULT_JWKS = "https://ep-dry-haze-benks3ew.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/.well-known/jwks.json";
 const DEFAULT_DATA_API = "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1";
@@ -29,8 +30,9 @@ export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).json({ error: "GET only." });
   if (!(await isAdmin(bearer(req)))) return res.status(403).json({ error: "Administrator access required." });
 
+  const aiEnv = supabaseAiEnv(req);
   const result = {
-    unportedFunctions: { ok: true, ready: false, functions: ["Public on-demand blog polishing still uses the Cloudflare provider route; scheduled blog polishing uses Supabase AI."] },
+    unportedFunctions: { ok: true, ready: true, functions: [] },
   };
   const deepAI = new URL(req.url, "https://www.ompathstudy.com").searchParams.get("deep") === "1";
   result.neonDatabase = await check("neon-database", async () => {
@@ -173,51 +175,40 @@ export default async function handler(req, res) {
     return { ready: response.ok && allowed === true, status: response.status };
   });
 
-  result.groq = await check("groq", async () => {
-    const providerKeys = keys(process.env.GROQ_API_KEYS, process.env.GROQ_API_KEY,
-      ...Array.from({ length: 20 }, (_, i) => process.env["GROQ_API_KEY_" + (i + 2)]));
-    if (!providerKeys.length) return { configured: false, reachable: false, configuredKeyCount: 0 };
-    const checks = await Promise.all(providerKeys.map(async (key) => {
-      const response = await fetch("https://api.groq.com/openai/v1/models", {
-        headers: { Authorization: "Bearer " + key, Accept: "application/json" },
-        signal: AbortSignal.timeout(10000),
-      });
-      return { ok: response.ok, status: response.status };
-    }));
-    return { configured: true, reachable: checks.some((item) => item.ok),
-      configuredKeyCount: checks.length, healthyKeyCount: checks.filter((item) => item.ok).length,
-      statuses: checks.map((item) => item.status) };
+  result.aiGateway = await check("supabase-ai-gateway", async () => {
+    const response = await fetch(aiEnv.OMPATH_SUPABASE_AI_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: aiEnv.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY,
+        Authorization: "Bearer " + aiEnv.OMPATH_SUPABASE_AI_TOKEN,
+      },
+      body: JSON.stringify({ task: "provider_status" }),
+      signal: AbortSignal.timeout(12000),
+    });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok || !data.providers) throw new Error(data.error || "Supabase provider status unavailable.");
+    return { ready: true, providers: data.providers };
   });
-
-  result.gemini = await check("gemini", async () => {
-    const providerKeys = keys(process.env.GEMINI_API_KEYS, process.env.GEMINI_API_KEY,
-      ...Array.from({ length: 20 }, (_, i) => process.env["GEMINI_API_KEY_" + (i + 2)]));
-    if (!providerKeys.length) return { configured: false, reachable: false, configuredKeyCount: 0 };
-    const checks = await Promise.all(providerKeys.map(async (key) => {
-      const response = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=100", {
-        headers: { "x-goog-api-key": key, Accept: "application/json" },
-        signal: AbortSignal.timeout(10000),
-      });
-      const data = await response.json().catch(() => ({}));
-      const modelNames = Array.isArray(data.models) ? data.models.map((model) => String(model.name || "").replace(/^models\//, "")) : [];
-      return { ok: response.ok, status: response.status, models: modelNames.length,
-        hasCurrentFlash: modelNames.includes("gemini-3.8-flash"),
-        hasCurrentFlashLite: modelNames.includes("gemini-3.5-flash-lite") };
-    }));
-    return { configured: true, reachable: checks.some((item) => item.ok),
-      configuredKeyCount: checks.length, healthyKeyCount: checks.filter((item) => item.ok).length,
-      statuses: checks.map((item) => item.status),
-      currentFlashAvailable: checks.some((item) => item.ok && item.hasCurrentFlash),
-      currentFlashLiteAvailable: checks.some((item) => item.ok && item.hasCurrentFlashLite) };
-  });
+  const configuredProviders = result.aiGateway?.providers || {};
+  result.groq = {
+    configured: Boolean(configuredProviders.groq?.configured),
+    reachable: null,
+    configuredKeyCount: Number(configuredProviders.groq?.configuredKeys || 0),
+  };
+  result.gemini = {
+    configured: Boolean(configuredProviders.gemini?.configured),
+    reachable: null,
+    configuredKeyCount: Number(configuredProviders.gemini?.configuredKeys || 0),
+  };
 
   if (deepAI) {
     result.groqGeneration = await check("groq-generation", async () => {
-      const out = await askGroqModel("Reply with the single word OK.", { env: process.env, timeoutMs: 15000, maxTokens: 8 });
+      const out = await askGroqModel("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
       return { ready: Boolean(out?.text?.trim()), model: out?.model || null };
     });
     result.geminiGeneration = await check("gemini-generation", async () => {
-      const out = await askGeminiModel("Reply with the single word OK.", { env: process.env, timeoutMs: 15000, maxTokens: 8 });
+      const out = await askGeminiModel("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
       return { ready: Boolean(out?.text?.trim()), model: out?.model || null };
     });
   }
@@ -304,7 +295,7 @@ export default async function handler(req, res) {
 
   result.polish = await check("polish", async () => ({
     databaseSecretMatchesRuntime: await hasPolishWriteKey(),
-    aiKeysConfigured: Boolean(keys(process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY).length && keys(process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY).length),
+    aiKeysConfigured: Boolean(result.groq?.configured && result.gemini?.configured),
   }));
 
   result.payments = await check("payments", async () => {
