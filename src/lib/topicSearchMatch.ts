@@ -131,6 +131,7 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
 
 /** Only exact titles and explicitly approved aliases are safe for AI-generated navigation. */
 export function findExactTopicMatch<T extends SearchableTopic>(query: string, index: T[]): T | null {
-  const exact = rankTopicMatches(query, index, index.length).find((match) => match.score >= 0.995);
+  const canonicalQuery = stripRedundantAcronym(normalize(query));
+  const exact = rankTopicMatches(canonicalQuery, index, index.length).find((match) => match.score >= 0.995);
   return exact?.topic ?? null;
 }
