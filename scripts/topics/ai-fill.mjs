@@ -21,7 +21,7 @@ fs.mkdirSync(DIR, { recursive: true });
 
 const index = JSON.parse(fs.readFileSync("public/topics/index.json", "utf8"));
 // the most-used topics without a page come first; topics with practice questions or images are worth more to a student
-const todo = index.filter((t) => !fs.existsSync(path.join(DIR, `${t.s}.json`))).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).slice(0, PER_RUN);
+const todo = index.filter((t) => { const file = path.join(DIR, `${t.s}.json`); if (!fs.existsSync(file)) return true; try { const page = JSON.parse(fs.readFileSync(file, "utf8")); return page.medical !== false && !isComprehensiveTopicPage(page); } catch { return true; } }).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).slice(0, PER_RUN);
 console.log(`${todo.length} topic(s) to write today.`);
 
 const contextOf = (t) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...t.snip.map((s) => s.t), ...t.qs.filter((q) => q.e).slice(0, 3).map((q) => `${q.q} ${q.o[q.a]}. ${q.e}`)].filter(Boolean).join("\n");
