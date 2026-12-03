@@ -15,7 +15,7 @@ describe("full topic-page search navigation", () => {
     expect(search).not.toContain("slugFromName(parsed.topic)");
     expect(search).toContain("matchedTopic={topicHits[0] ?? null}");
     expect(search).toContain("findExactTopicMatch(intent.topic, topicIndex)");
-    expect(search).toContain("const targetTopic = matchedTopic ?? (!intent.notMedical ? aiValidatedTopic : null)");
+    expect(search).toContain("const targetTopic = exactQueryTopic ?? (!intent.notMedical ? matchedTopic ?? aiValidatedTopic : null)");
     expect(search).not.toContain('Read about “{q.trim().slice(0, 50)}”');
     expect(search).toContain('data-no-peek={h.href.startsWith("/topic/") ? "" : undefined}');
     expect(peek).toContain('a.closest("nav, header, footer, [data-no-peek]")');
