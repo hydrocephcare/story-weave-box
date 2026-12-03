@@ -1,5 +1,4 @@
 import { neon } from "@neondatabase/serverless";
-import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
@@ -102,6 +101,22 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable" } };
   }
 }
+async function invokePublicGateway(payload, timeoutMs = 90000) {
+  try {
+    const response = await fetch(AI_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: AI_PUBLISHABLE_KEY },
+      body: JSON.stringify({ task: "public_topic", ...payload }),
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+    const data = await response.json().catch(() => ({}));
+    return { status: response.status, data };
+  } catch (error) {
+    console.error("[topic-write] Supabase public AI gateway unavailable:", String(error?.message || error).slice(0, 180));
+    return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable", retryAfterMs: 15000 } };
+  }
+}
+
 function safeTopicPage(page) {
   if (!isComprehensiveTopicPage(page) || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
@@ -159,22 +174,21 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
   if (!claimed.length) return { status: 202, data: { status: "generating", slug, name } };
 
   try {
-    const env = { ...process.env };
-    // Guest requests use Cloudflare's server-side provider keys and the same
-    // Groq-generation/Gemini-review pipeline, without requiring a user JWT.
-    delete env.OMPATH_SUPABASE_AI_URL;
-    delete env.OMPATH_SUPABASE_AI_TOKEN;
-    delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
-    delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
-    const generated = await generateReviewedTopicPage(
-      { name, category, context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000), choices },
-      { env, fetchImpl: fetch, timeoutMs: 85000 },
-    );
-    if (!generated?.page?.medical) {
+    const generated = await invokePublicGateway({
+      name,
+      category,
+      context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000),
+      choices,
+    }, 85000);
+    if (generated.status < 200 || generated.status >= 300) {
+      throw new Error("Supabase public AI gateway returned HTTP " + generated.status + ": " + String(generated.data?.reason || generated.data?.error || "generation unavailable"));
+    }
+    if (generated.data?.status === "generating") return { status: 202, data: generated.data };
+    if (generated.data?.status !== "generated" || !generated.data?.page?.medical) {
       await getDb()`UPDATE public.topic_pages SET status = 'rejected', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return { status: 404, data: { status: "rejected" } };
     }
-    return { status: 200, data: { status: "generated", page: generated.page } };
+    return { status: 200, data: generated.data };
   } catch (error) {
     console.error("[topic-write] Guest topic generation failed:", String(error?.message || error).slice(0, 180));
     try { await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`; } catch { /* retain the original provider error */ }
