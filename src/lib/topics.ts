@@ -118,11 +118,12 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   try { decoded = decodeURIComponent(input); } catch { /* use the original search text */ }
   const key = decoded.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   if (!key) return null;
-  const aliases = await loadTopicAliases();
+  // The alias map and live/static topic index are independent reads; fetch
+  // them together so canonical resolution does not add two serial waits.
+  const [aliases, index] = await Promise.all([loadTopicAliases(), loadTopicIndex()]);
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
   // Prefer the canonical published title over a redundant generated slug such as
   // "systemic-lupus-erythematosus-sle" even if that duplicate appears in aliases.json.
-  const index = await loadTopicIndex();
   if (Array.isArray(index) && index.length) {
     const match = matchTopicIndex(decoded, index, 1)[0];
     if (match?.s) return match.s;
