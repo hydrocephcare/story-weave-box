@@ -79,7 +79,7 @@ function QuickAnswer({ q, hits, ready, matchedTopic }: { q: string; hits: SiteHi
   if (state === "idle" || state === "off") return null;
   const intent = parseTopicIntentAnswer(text);
   // AI may explain a query, but only a published-index match can become a destination.
-  const targetTopic = !intent.notMedical ? matchedTopic : null;
+  const targetTopic = !intent.notMedical && intent.topic?.trim().toLocaleLowerCase() === matchedTopic?.n.toLocaleLowerCase() ? matchedTopic : null;
   return (
     <section aria-label="Quick answer" className="mt-8">
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
