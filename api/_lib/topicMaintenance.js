@@ -395,9 +395,17 @@ ${context}`;
       const requestedSlug = String(body.slug || "");
       const slug = requestedSlug || name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80).replace(/-+$/g, "");
       if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 80) return res.status(400).json({ error: "Invalid topic slug." });
-      const existingRows = await getDb()`SELECT status,content FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
-      if (existingRows[0]?.status === "published" && existingRows[0]?.content) {
-        return res.status(200).json({ ok: true, existing: true, slug, name, page: existingRows[0].content });
+      const existingRows = await getDb()`SELECT status,content,updated_at FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
+      const existing = existingRows[0];
+      if (existing?.status === "published" && isComprehensiveTopicPage(existing.content)) {
+        return res.status(200).json({ ok: true, existing: true, slug, name, page: existing.content });
+      }
+      if (existing?.status === "published" && !isComprehensiveTopicPage(existing.content)) {
+        // The same queue must repair legacy thin pages, not count them as successful publications.
+        const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
+          WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
+          RETURNING slug`;
+        if (!claimed.length) return res.status(202).json({ ok: false, reason: "already_generating" });
       }
       const dailyRows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE created_at > now() - interval '1 day'`;
       if (Number(dailyRows[0]?.count || 0) >= 150) {
