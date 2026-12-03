@@ -101,11 +101,11 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable" } };
   }
 }
-async function invokePublicGateway(payload, timeoutMs = 90000) {
+async function invokePublicGateway(payload, guestIp, timeoutMs = 90000) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
-      headers: { "Content-Type": "application/json", apikey: AI_PUBLISHABLE_KEY },
+      headers: { "Content-Type": "application/json", apikey: AI_PUBLISHABLE_KEY, "x-ompath-guest-ip": String(guestIp || "unknown").slice(0, 80) },
       body: JSON.stringify({ task: "public_topic", ...payload }),
       signal: AbortSignal.timeout(timeoutMs),
     });
@@ -179,7 +179,7 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
       category,
       context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000),
       choices,
-    }, 85000);
+    }, ip, 85000);
     if (generated.status < 200 || generated.status >= 300) {
       throw new Error("Supabase public AI gateway returned HTTP " + generated.status + ": " + String(generated.data?.reason || generated.data?.error || "generation unavailable"));
     }
