@@ -6,6 +6,14 @@ on:
     - cron: "0 10 * * *"
     - cron: "0 15 * * *"
   # Use workflow_dispatch after a controlled Cloudflare release; scheduled runs keep publishing daily.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/topics-daily.yml'
+      - 'scripts/topics/**'
+      - 'scripts/workflows/**'
+      - 'api/_lib/topicMaintenance.js'
+      - 'api/neon-functions.js'
   workflow_dispatch:
     inputs:
       count:
@@ -57,6 +65,8 @@ jobs:
           node-version: 22
       - name: Install
         run: npm install --legacy-peer-deps --no-audit --no-fund
+      - name: Record workflow start in the admin dashboard
+        run: node scripts/workflows/report-run.mjs started
       - name: Verify Ompath topic maintenance API
         run: node scripts/topics/verify-maintenance.mjs
       - name: Restore yesterday's reading of the library
@@ -132,14 +142,14 @@ jobs:
         env:
           YEAR_UNITS: ${{ inputs.year_units || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
         run: node scripts/topics/generate-year-unit-notes.mjs
-      - name: Generate note-based MCQ banks through Supabase AI and save them to Neon
+      - name: Generate note-based MCQ banks through the AI gateway and save them to Neon
         id: note_mcqs
         continue-on-error: true
         timeout-minutes: 45
         env:
           NOTE_MCQ_COUNT: ${{ inputs.mcqs || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
         run: node scripts/topics/generate-note-banks.mjs mcqs
-      - name: Generate note-based flashcard decks through Supabase AI and save them to Neon
+      - name: Generate note-based flashcard decks through the AI gateway and save them to Neon
         id: note_flashcards
         continue-on-error: true
         timeout-minutes: 45
@@ -185,3 +195,10 @@ jobs:
             if [ "$value" != "success" ]; then failed=1; fi
           done
           exit "$failed"
+      - name: Notify admins and record workflow outcome
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          SUMMARY_JSON: >-
+            {"rebuild":"${{ steps.rebuild.outcome }}","topics":"${{ steps.topic_pages.outcome }}","legacy_review":"${{ steps.legacy_review.outcome }}","live_deep":"${{ steps.live_deep.outcome }}","static_deep":"${{ steps.static_deep.outcome }}","note_check":"${{ steps.note_check.outcome }}","year_units":"${{ steps.year_units.outcome }}","year_coverage":"${{ steps.year_coverage.outcome }}","note_mcqs":"${{ steps.note_mcqs.outcome }}","note_flashcards":"${{ steps.note_flashcards.outcome }}","merge_new":"${{ steps.merge_new_topics.outcome }}","merge_deep":"${{ steps.merge_deep.outcome }}","image_initial":"${{ steps.image_sitemap.outcome }}","image_new":"${{ steps.image_sitemap_after_topics.outcome }}","image_final":"${{ steps.final_image_sitemap.outcome }}","summaries":"${{ steps.summaries.outcome }}"}
+        run: node scripts/workflows/report-run.mjs completed
