@@ -290,7 +290,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, created_at, updated_at")
+      .select("id, title, slug, category, content_type, exam_type, created_at, updated_at")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
