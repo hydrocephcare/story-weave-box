@@ -116,6 +116,10 @@ jobs:
         id: final_image_sitemap
         continue-on-error: true
         run: node scripts/seo/image-sitemap.mjs
+      - name: Audit completeness across static and Neon topic pages
+        id: topic_audit
+        continue-on-error: true
+        run: node scripts/topics/audit-completeness.mjs
       - name: Cross-check library notes
         id: note_check
         continue-on-error: true
@@ -153,7 +157,7 @@ jobs:
         run: node scripts/summaries/fill.mjs ${{ github.event.schedule == '0 2 * * *' && '10' || '5' }} --parallel=2
       - name: Save generated topic and review data
         if: always()
-        run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml
+        run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml public/topic-completeness.json
       - name: Report incomplete automation stages
         if: always()
         env:
@@ -170,12 +174,13 @@ jobs:
           IMAGE_INITIAL: ${{ steps.image_sitemap.outcome }}
           IMAGE_NEW: ${{ steps.image_sitemap_after_topics.outcome }}
           IMAGE_FINAL: ${{ steps.final_image_sitemap.outcome }}
+          TOPIC_AUDIT: ${{ steps.topic_audit.outcome }}
           SUMMARIES: ${{ steps.summaries.outcome }}
           NOTE_MCQS: ${{ steps.note_mcqs.outcome }}
           NOTE_FLASHCARDS: ${{ steps.note_flashcards.outcome }}
         run: |
           failed=0
-          for value in "$REBUILD" "$TOPICS" "$LEGACY_REVIEW" "$LIVE_DEEP" "$STATIC_DEEP" "$NOTE_CHECK" "$YEAR_UNITS" "$YEAR_COVERAGE" "$NOTE_MCQS" "$NOTE_FLASHCARDS" "$MERGE_NEW" "$MERGE_DEEP" "$IMAGE_INITIAL" "$IMAGE_NEW" "$IMAGE_FINAL" "$SUMMARIES"; do
+          for value in "$REBUILD" "$TOPICS" "$LEGACY_REVIEW" "$LIVE_DEEP" "$STATIC_DEEP" "$NOTE_CHECK" "$YEAR_UNITS" "$YEAR_COVERAGE" "$NOTE_MCQS" "$NOTE_FLASHCARDS" "$MERGE_NEW" "$MERGE_DEEP" "$IMAGE_INITIAL" "$IMAGE_NEW" "$IMAGE_FINAL" "$TOPIC_AUDIT" "$SUMMARIES"; do
             echo "$value"
             if [ "$value" != "success" ]; then failed=1; fi
           done
