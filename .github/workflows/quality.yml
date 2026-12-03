@@ -36,6 +36,8 @@ jobs:
           node --check scripts/topics/review-database-pages.mjs
           node --check scripts/topics/ai-fill.mjs
           node --check scripts/topics/audit-completeness.mjs
+          node --check scripts/workflows/report-run.mjs
+          node --check api/_lib/workflowReport.js
           node --check scripts/seo/audit-production.mjs
           node --check scripts/seo/image-sitemap.mjs
           node --check scripts/topics/build-topics.mjs
