@@ -238,10 +238,12 @@ Deno.serve(async(req:Request)=>{
       if(!token)return reply({error:"login_required"},401,origin);
       const feature=String(body.feature||"").trim();
       if(feature) {
-        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","ai_page_fix","search_prediction","ompath_ai_questions"].includes(feature))
+        if(!["ai_flashcard_generation","ai_mcq_generation","ai_essay_generation","ai_note_generation","ai_page_fix","search_prediction","ai_spell_suggestions","ompath_ai_questions"].includes(feature))
           return reply({error:"feature_not_allowed"},403,origin);
-        const quota=await entitlement(token,feature);
-        if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+        if(feature!=="ai_spell_suggestions") {
+          const quota=await entitlement(token,feature);
+          if(!quota.ok)return reply({error:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
+        }
       } else if(!await hasAdminRole(token)) {
         return reply({error:"admin_required"},403,origin);
       }
