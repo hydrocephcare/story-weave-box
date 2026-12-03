@@ -603,27 +603,26 @@ SELECTED SCOPE: ${page.clinicalScope ?? "not stated"}
 PAGE:
 ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary: page.summary, sections: page.sections, whenToSeekHelp: page.whenToSeekHelp, faq: page.faq, exam: page.exam }).slice(0, 24000)}`;
     let result;
-    let reviewerProvider = "groq";
+    let reviewerProvider = "gemini";
     let parsed;
     const validReview = (value) => value && Array.isArray(value.issues) &&
       ["ok", "issues"].includes(value.verdict) &&
       !(value.verdict === "issues" && value.issues.length === 0) &&
       !(value.verdict === "ok" && value.issues.length !== 0);
-    // Groq is the primary independent reviewer. askGroqModel exhausts every
-    // configured Groq key (including numbered keys) before its Gemini fallback.
-    // This gives the nine-key Groq pool the same review responsibility as Gemini.
+    // Gemini is the independent clinical reviewer. Its configured key pool is
+    // exhausted before the provider router falls back to Groq.
     try {
+      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      reviewerProvider = result.providerUsed || "gemini";
+      parsed = extractJson(result.text);
+    } catch (geminiError) {
+      if (!providerKeys(env, "GROQ").length) throw geminiError;
+    }
+    // If Gemini returns malformed structured output, request a fresh review
+    // from Groq rather than accepting malformed or incomplete findings.
+    if (!validReview(parsed) && reviewerProvider === "gemini" && providerKeys(env, "GROQ").length) {
       result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
       reviewerProvider = result.providerUsed || "groq";
-      parsed = extractJson(result.text);
-    } catch (groqError) {
-      if (!providerKeys(env, "GEMINI").length) throw groqError;
-    }
-    // If Groq returned malformed structured output rather than a valid review,
-    // try a direct Gemini review before holding the page back.
-    if (!validReview(parsed) && reviewerProvider === "groq" && providerKeys(env, "GEMINI").length) {
-      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200 });
-      reviewerProvider = result.providerUsed || "gemini";
       parsed = extractJson(result.text);
     }
     if (!validReview(parsed)) {
