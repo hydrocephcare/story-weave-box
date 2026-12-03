@@ -10,12 +10,14 @@ import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 import fs from "fs";
 import path from "path";
 import { buildPrompt, generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
+import { maintenanceRequest } from "./maintenance-client.mjs";
 
 const DIR = "src/data/topicAi";
 const PER_RUN = Number(process.env.AI_TOPICS_PER_RUN || 5);
 const dry = process.argv.includes("--dry");
 const env = { GROQ_API_KEYS: process.env.GROQ_API_KEYS || process.env.GROQ_API_KEY || "", GEMINI_API_KEYS: process.env.GEMINI_API_KEYS || process.env.GEMINI_API_KEY || "" };
-if (!dry && (!env.GROQ_API_KEYS || !env.GEMINI_API_KEYS)) { console.log("Both GROQ_API_KEYS and GEMINI_API_KEYS are required."); process.exit(0); }
+const inGitHubActions = process.env.GITHUB_ACTIONS === "true";
+if (!dry && !inGitHubActions && (!env.GROQ_API_KEYS || !env.GEMINI_API_KEYS)) { console.log("Both GROQ_API_KEYS and GEMINI_API_KEYS are required for local generation."); process.exit(1); }
 if (!fs.existsSync("public/topics/index.json")) { console.error("Run scripts/topics/build-topics.mjs first."); process.exit(1); }
 fs.mkdirSync(DIR, { recursive: true });
 
@@ -31,7 +33,9 @@ for (const it of todo) {
   const t = JSON.parse(fs.readFileSync(path.join("public/topics", `${it.s}.json`), "utf8"));
   if (dry) { console.log(`--- ${t.n}\n${buildPrompt({ name: t.n, category: t.c, context: contextOf(t) })}\n`); break; }
   try {
-    const { page } = await generateReviewedTopicPage({ name: t.n, category: t.c, context: contextOf(t) }, { env });
+    const page = inGitHubActions
+      ? (await maintenanceRequest("generate-publish", { slug: it.s, name: t.n, category: t.c, context: contextOf(t) })).page
+      : (await generateReviewedTopicPage({ name: t.n, category: t.c, context: contextOf(t) }, { env })).page;
     if (!page.medical) { console.log(`skip ${t.n}: the model says it is not a medical topic`); continue; }
     fs.writeFileSync(path.join(DIR, `${t.s}.json`), JSON.stringify({ ...page, reviewed: false }, null, 2) + "\n");
     written++;
