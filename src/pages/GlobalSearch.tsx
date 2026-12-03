@@ -16,7 +16,7 @@ import { HitIcon } from "@/components/HitIcon";
 import HeroAurora from "@/components/HeroAurora";
 import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
-import { matchTopicIndex } from "@/lib/topicSearchMatch";
+import { findExactTopicMatch, matchTopicIndex } from "@/lib/topicSearchMatch";
 import { parseTopicIntentAnswer } from "@/lib/topicIntentAnswer";
 import { useWebMedia } from "@/lib/webMedia";
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -51,7 +51,7 @@ function VisualTopicSearchResult({ item, revisionHref }: { item: { s: string; n:
 }
 
 /** A short answer to what was searched, written from the site's own results first. Asked once per search, remembered for the session. */
-function QuickAnswer({ q, hits, ready, matchedTopic }: { q: string; hits: SiteHit[]; ready: boolean; matchedTopic: { s: string; n: string; c: string } | null }) {
+function QuickAnswer({ q, hits, ready, matchedTopic, topicIndex }: { q: string; hits: SiteHit[]; ready: boolean; matchedTopic: { s: string; n: string; c: string } | null; topicIndex: { s: string; n: string; c: string; a?: string[] }[] | null }) {
   const { hasPass } = useAccess();
   const [text, setText] = useState("");
   const [state, setState] = useState<"idle" | "busy" | "done" | "limit" | "off">("idle");
@@ -78,8 +78,9 @@ function QuickAnswer({ q, hits, ready, matchedTopic }: { q: string; hits: SiteHi
   }, [q, ready]);
   if (state === "idle" || state === "off") return null;
   const intent = parseTopicIntentAnswer(text);
-  // AI may explain a query, but only a published-index match can become a destination.
-  const targetTopic = !intent.notMedical && intent.topic?.trim().toLocaleLowerCase() === matchedTopic?.n.toLocaleLowerCase() ? matchedTopic : null;
+  // Deterministic matches always win. AI may only supply a fallback when its canonical topic exactly matches a published title or approved alias.
+  const aiValidatedTopic = intent.topic && topicIndex ? findExactTopicMatch(intent.topic, topicIndex) : null;
+  const targetTopic = matchedTopic ?? (!intent.notMedical ? aiValidatedTopic : null);
   return (
     <section aria-label="Quick answer" className="mt-8">
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
@@ -185,7 +186,7 @@ export default function GlobalSearch() {
         {parsed && searched && (parsed.topic && parsed.topic.toLowerCase() !== q.trim().toLowerCase() || parsed.year) && (
           <p className="mt-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
         )}
-        <QuickAnswer q={asked} hits={hits} ready={searched && !loading} matchedTopic={topicHits[0] ?? null} />
+        <QuickAnswer q={asked} hits={hits} ready={searched && !loading} matchedTopic={topicHits[0] ?? null} topicIndex={topicIndex} />
         {topicHits.length > 0 && (
           <section className="mt-8" aria-label="Topic pages">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Best matching published topics</p>
