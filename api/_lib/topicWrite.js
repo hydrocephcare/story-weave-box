@@ -106,7 +106,7 @@ function safeTopicPage(page) {
   if (!isComprehensiveTopicPage(page) || !safeTopicVisuals(page.visuals)) return false;
   const { visuals: _visuals, ...textPage } = page;
   const serial = JSON.stringify(textPage);
-  return serial.length <= 95000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
+  return serial.length <= 60000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
     || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
 function safeDeep(deep) {
