@@ -79,8 +79,9 @@ function QuickAnswer({ q, hits, ready, matchedTopic, topicIndex }: { q: string; 
   if (state === "idle" || state === "off") return null;
   const intent = parseTopicIntentAnswer(text);
   // Deterministic matches always win. AI may only supply a fallback when its canonical topic exactly matches a published title or approved alias.
+  const exactQueryTopic = topicIndex ? findExactTopicMatch(q, topicIndex) : null;
   const aiValidatedTopic = intent.topic && topicIndex ? findExactTopicMatch(intent.topic, topicIndex) : null;
-  const targetTopic = matchedTopic ?? (!intent.notMedical ? aiValidatedTopic : null);
+  const targetTopic = exactQueryTopic ?? (!intent.notMedical ? matchedTopic ?? aiValidatedTopic : null);
   return (
     <section aria-label="Quick answer" className="mt-8">
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
