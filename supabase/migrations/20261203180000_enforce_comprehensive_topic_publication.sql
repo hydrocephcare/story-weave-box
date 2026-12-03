@@ -22,17 +22,17 @@ begin
      or length(trim(coalesce(p_content->'aiReview'->>'model',''))) = 0
      or length(trim(coalesce(p_content->>'clinicalScope',''))) < 20
      or length(trim(coalesce(p_content->>'summary',''))) < 100
-     or jsonb_typeof(p_content->'sections') <> 'array'
+     or coalesce(jsonb_typeof(p_content->'sections'),'') <> 'array'
      or jsonb_array_length(p_content->'sections') < 9
-     or jsonb_typeof(p_content->'exam') <> 'array'
+     or coalesce(jsonb_typeof(p_content->'exam'),'') <> 'array'
      or jsonb_array_length(p_content->'exam') < 8
-     or jsonb_typeof(p_content->'faq') <> 'array'
+     or coalesce(jsonb_typeof(p_content->'faq'),'') <> 'array'
      or jsonb_array_length(p_content->'faq') < 3
-     or jsonb_typeof(p_content->'mcqs') <> 'array'
+     or coalesce(jsonb_typeof(p_content->'mcqs'),'') <> 'array'
      or jsonb_array_length(p_content->'mcqs') < 8
-     or jsonb_typeof(p_content->'saqs') <> 'array'
+     or coalesce(jsonb_typeof(p_content->'saqs'),'') <> 'array'
      or jsonb_array_length(p_content->'saqs') < 3
-     or jsonb_typeof(p_content->'essays') <> 'array'
+     or coalesce(jsonb_typeof(p_content->'essays'),'') <> 'array'
      or jsonb_array_length(p_content->'essays') < 1 then
     return false;
   end if;
@@ -61,7 +61,7 @@ begin
   if exists (
     select 1 from jsonb_array_elements(p_content->'mcqs') item
     where length(trim(coalesce(item->>'q',''))) < 12
-       or jsonb_typeof(item->'o') <> 'array'
+       or coalesce(jsonb_typeof(item->'o'),'') <> 'array'
        or jsonb_array_length(item->'o') <> 5
        or coalesce(item->>'a','') !~ '^[0-4]$'
        or length(trim(coalesce(item->>'e',''))) < 20
