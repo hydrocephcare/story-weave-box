@@ -150,8 +150,19 @@ async function askSupabaseAI(msgs, opt) {
   return data.text;
 }
 export async function askJson(msgs, opt = {}) {
-  // Prefer the Supabase gateway when authenticated; if it is unavailable, use
-  // the Cloudflare-side key lists as a second route.
+  // Production application requests must use Supabase only. Never fall back
+  // to provider keys mounted in Cloudflare when the gateway is unavailable.
+  if (opt.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    if (!opt.authToken) return { error: "A valid session is required to use the Supabase AI gateway." };
+    try {
+      const text = await askSupabaseAI(msgs, opt);
+      return text ? { text, provider: "supabase" } : { error: "Supabase AI gateway returned an empty response." };
+    } catch (error) {
+      return { error: "Supabase AI gateway unavailable: " + String(error?.message || error).slice(0, 180) };
+    }
+  }
+  // Local development can retain the provider-key fallback when no production
+  // gateway requirement is configured.
   const why = [];
   if (opt.authToken) {
     try {
