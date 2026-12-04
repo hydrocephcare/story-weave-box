@@ -74,7 +74,7 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
       </button>
       {label === "A" && (!correctLabel || !access.canReveal || selection?.solved || (selection?.wrong.length ?? 0) > 0) && (
         <div className="pl-10">
-          <TopicRevisionAction question={questionText} options={options} correctAnswer={correctLabel} category={topic || category} compact />
+          <TopicRevisionAction question={questionText} options={options} correctAnswer={correctLabel} category={topic || category} parentTopic={topic || undefined} compact />
         </div>
       )}
     </div>
