@@ -8,8 +8,9 @@ import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategor
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 import { looksLikeScan } from "@/lib/blogImage";
+import { classifyAssessmentKind, type AssessmentKind } from "@/lib/assessment-kind";
 
-type Kind = "CAT" | "Timed exam" | "Past paper" | "MCQ bank" | "Written practice";
+type Kind = AssessmentKind;
 type Source = "article" | "mcq" | "essay" | "full-paper";
 interface ExamResource {
   key: string; title: string; href: string; kind: Kind; source: Source; year: number | null;
@@ -51,16 +52,8 @@ const curriculumSemester = (map: Map<string, number>, year: number | null, unit:
   if (year === 4 && [unit, category].some((v) => normalKey(v) === "surgery")) return map.get("4:general surgery") || null;
   return null;
 };
-const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind => {
-  const text = `${title} ${examType} ${contentType} ${contentKind}`.toLowerCase().replace(/[_-]+/g, " ");
-  if (/\bcat\b|continuous assessment/.test(text)) return "CAT";
-  if (/weekly exam|timed exam|spot exam/.test(text)) return "Timed exam";
-  if (/past paper|main exam|main examination|end[- ]of[- ](year|semester)|supplementary exam|final examination/.test(text)) return "Past paper";
-  if (source === "mcq") return "MCQ bank";
-  if (source === "full-paper") return "Past paper";
-  if (/\bexam(?:ination)?\b|assessment/.test(text)) return "Timed exam";
-  return "Written practice";
-};
+const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind =>
+  classifyAssessmentKind(title, examType, contentType, contentKind, source);
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
   try {
     let q = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
@@ -80,7 +73,7 @@ function Photo({ resource }: { resource: ExamResource }) {
   </div>;
 }
 function Card({ resource, showImage = true }: { resource: ExamResource; showImage?: boolean }) {
-  const icon = resource.kind === "MCQ bank" ? FileQuestion : resource.kind === "Written practice" ? BookOpen : ClipboardList;
+  const icon = ["MCQ bank", "MCQ paper"].includes(resource.kind) ? FileQuestion : ["SAQ", "LAQ", "Written practice"].includes(resource.kind) ? BookOpen : ClipboardList;
   const Icon = icon;
   return <article className="group flex min-w-0 flex-col rounded-xl border border-border bg-card p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
     {showImage && <Photo resource={resource} />}
@@ -189,7 +182,7 @@ export default function PapersLibrary() {
       (!q || `${r.title} ${r.unit} ${r.kind} ${r.examYear}`.toLowerCase().includes(q)));
   }, [yearRows, kind, semester, unit, query]);
   const counts = useMemo(() => {
-    const types: ("all" | Kind)[] = ["all", "CAT", "Timed exam", "Past paper", "MCQ bank", "Written practice"];
+    const types: ("all" | Kind)[] = ["all", "CAT", "End-semester exam", "Timed exam", "Past paper", "MCQ paper", "MCQ bank", "SAQ", "LAQ", "Written practice"];
     return types.map((t) => ({ type: t, count: t === "all" ? yearRows.length : yearRows.filter((r) => r.kind === t).length }));
   }, [yearRows]);
   const pageSize = 24;
