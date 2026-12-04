@@ -561,6 +561,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     fetchImpl,
     timeoutMs: timeoutMs ?? (deep ? 40000 : 35000),
     maxTokens: deep ? 8500 : 4500,
+    allowFallback: false,
   });
   const json = extractJson(text);
   if (!json) throw new Error("Groq returned no valid JSON.");
@@ -569,9 +570,9 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
 }
 
 /**
- * Groq is the preferred drafter; Gemini is the preferred independent reviewer.
- * Each provider exhausts its configured keys before falling back to the other.
- * Any unresolved clinical issue still holds the page back.
+ * Groq drafts; Gemini independently reviews. Neither provider substitutes for
+ * the other in this safety-critical workflow. Any unavailable or unresolved
+ * clinical review holds the page back.
  */
 export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch, maxFixRounds = 1, timeoutMs } = {}) {
   const rounds = Math.max(0, Math.min(2, Number(maxFixRounds) || 0));
