@@ -264,33 +264,37 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  // In production Cloudflare routes, Supabase is the only permitted model
-  // execution boundary. The Edge Function's own runtime leaves this flag unset.
+  // Supabase is the preferred production AI execution boundary. If it has a
+  // transient outage, use the configured server-side provider keys as a backup.
+  // Authentication, entitlement and request-validation errors never fall back.
+  let lastErr = new Error("No working Groq or Gemini provider is configured.");
+  const deadline = Date.now() + Math.min(Math.max(5000, Number(timeoutMs) || 35000), 35000);
+  const gatewayTimeout = Math.min(Number(timeoutMs) || 35000, 20000);
   if (env.OMPATH_SUPABASE_AI_REQUIRED === "true") {
     try {
-      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs: gatewayTimeout, maxTokens, plain, temperature });
       if (remote) return remote;
-      throw new Error("Supabase AI gateway URL or request identity is missing.");
+      lastErr = new Error("Supabase AI gateway URL or request identity is missing.");
+      lastErr.status = 503;
     } catch (error) {
       if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
-      const unavailable = new Error("Supabase AI gateway is unavailable: " + String(error?.message || error).slice(0, 180));
-      unavailable.status = Number(error?.status) || 503;
-      unavailable.responseData = error?.responseData || null;
-      throw unavailable;
+      lastErr = error instanceof Error ? error : new Error(String(error));
+    }
+  } else {
+    // Inside the Supabase Edge Function this code runs locally; the remote
+    // gateway is optional, then Groq/Gemini keys configured on Supabase are used.
+    try {
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs: gatewayTimeout, maxTokens, plain, temperature });
+      if (remote) return remote;
+    } catch (error) {
+      lastErr = error instanceof Error ? error : new Error(String(error));
     }
   }
-
-  // The gateway runtime itself executes provider calls locally inside Supabase.
-  let lastErr = new Error("No working Groq or Gemini provider is configured.");
-  try {
-    const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-    if (remote) return remote;
-  } catch (error) {
-    lastErr = error instanceof Error ? error : new Error(String(error));
-  }
   const timed = async (fn) => {
+    const remaining = deadline - Date.now();
+    if (remaining <= 0) throw new Error("AI provider time budget exhausted.");
     const ctl = new AbortController();
-    const timer = setTimeout(() => ctl.abort(), timeoutMs);
+    const timer = setTimeout(() => ctl.abort(), Math.min(10000, remaining));
     try { return await fn(ctl.signal); } finally { clearTimeout(timer); }
   };
 
@@ -298,10 +302,13 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   const groqKeys = providerKeys(env, "GROQ");
   const groqModels = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   const gStart = groqKeys.length ? turn++ % groqKeys.length : 0;
+  groqAttempts:
   for (let i = 0; i < groqKeys.length; i++) {
+    if (Date.now() >= deadline) break;
     const key = groqKeys[(gStart + i) % groqKeys.length];
     if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
+      if (Date.now() >= deadline) break groqAttempts;
       if (deadModels.has(key + model)) continue;
       try {
         const text = await timed(async (signal) => {
@@ -330,12 +337,15 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
   // Gemini is the independent fallback when Groq is unavailable.
   const geminiKeys = providerKeys(env, "GEMINI");
-  const geminiModels = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
+  const geminiModels = [...new Set([...String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean), "gemini-2.5-flash", "gemini-2.5-flash-lite"])];
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
+  geminiAttempts:
   for (let i = 0; i < geminiKeys.length; i++) {
+    if (Date.now() >= deadline) break;
     const key = geminiKeys[(mStart + i) % geminiKeys.length];
     if (deadKeys.has(key) || keyIsCooling("gemini", key)) continue;
     for (const model of geminiModels) {
+      if (Date.now() >= deadline) break geminiAttempts;
       if (deadModels.has(key + model)) continue;
       try {
         const text = await timed(async (signal) => {
@@ -375,19 +385,23 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
 
 
-  const models = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((model) => model.trim()).filter(Boolean);
+  const models = [...new Set([...String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((model) => model.trim()).filter(Boolean), "gemini-2.5-flash", "gemini-2.5-flash-lite"])];
   if (!keys.length) throw new Error("Gemini review is not configured (GEMINI_API_KEYS).");
   if (!models.length) throw new Error("No Gemini review model is configured.");
 
   const start = turn++ % keys.length;
   let lastError = new Error("All Gemini review attempts failed.");
+  const deadline = Date.now() + Math.min(Math.max(5000, Number(timeoutMs) || 30000), 30000);
+  attempts:
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("gemini", key)) continue;
     for (const model of models) {
       if (modelIsCooling("gemini", key, model)) continue;
+      const remaining = deadline - Date.now();
+      if (remaining <= 0) break attempts;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      const timer = setTimeout(() => controller.abort(), Math.min(12000, remaining));
       try {
         const response = await fetchImpl(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
           method: "POST",
@@ -435,13 +449,17 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
 
   const start = turn++ % keys.length;
   let lastError = new Error("All Groq generation attempts failed.");
+  const deadline = Date.now() + Math.min(Math.max(5000, Number(timeoutMs) || 30000), 30000);
+  attempts:
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
       if (modelIsCooling("groq", key, model)) continue;
+      const remaining = deadline - Date.now();
+      if (remaining <= 0) break attempts;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      const timer = setTimeout(() => controller.abort(), Math.min(12000, remaining));
       try {
         const response = await fetchImpl("https://api.groq.com/openai/v1/chat/completions", {
           method: "POST",
@@ -486,30 +504,49 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
   const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
 
-  // Cloudflare application routes set this flag: provider secrets must never
-  // be used outside the Supabase Edge Function. Supabase itself leaves it unset
-  // and executes the provider calls inside its own isolated runtime.
+  // Cloudflare application routes set this flag. Supabase is attempted first;
+  // only transient gateway/provider failures may use the server-side backup keys.
+  // Authentication, quota and entitlement errors are never bypassed.
   if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
-    let primaryError;
+    let gatewayError;
+    const gatewayOptions = {
+      ...options,
+      // Supabase gets the first attempt, but a stalled gateway must not hold
+      // an entire publishing workflow indefinitely.
+      timeoutMs: Math.min(Number(options.timeoutMs) || 50000, 55000),
+    };
     try {
-      const remote = await remoteProviderCall(primary, prompt, options);
+      const remote = await remoteProviderCall(primary, prompt, gatewayOptions);
       if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
       throw new Error("Supabase AI gateway URL or request identity is missing.");
     } catch (error) {
+      const message = String(error?.message || error);
+      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status)) ||
+          /quota exceeded|entitlement|subscription required|payment required/i.test(message)) throw error;
+      gatewayError = error;
+    }
+
+    // Supabase remains primary. Only after a transient gateway/provider failure
+    // do we use the server-side backup keys, matching the previous resilient
+    // workflow without bypassing login, quota or entitlement responses.
+    const backupOptions = { ...options, timeoutMs: Math.min(Number(options.timeoutMs) || 30000, 30000) };
+    let primaryError;
+    try {
+      const backup = await direct(prompt, backupOptions);
+      return { ...backup, providerUsed: primary, fallbackFrom: "supabase" };
+    } catch (error) {
       primaryError = error;
-      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
     }
     try {
-      const remote = await remoteProviderCall(secondary, prompt, options);
-      if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
-      throw new Error("Supabase AI gateway URL or request identity is missing.");
-    } catch (fallbackError) {
-      if ([400, 401, 402, 403, 413, 422].includes(Number(fallbackError?.status))) throw fallbackError;
-      const combined = new Error("Supabase AI gateway could not complete the request. " +
-        primary + ": " + String(primaryError?.message || primaryError).slice(0, 150) +
-        "; " + secondary + ": " + String(fallbackError?.message || fallbackError).slice(0, 150));
-      combined.status = Number(primaryError?.status || fallbackError?.status) || 503;
-      combined.responseData = primaryError?.responseData || fallbackError?.responseData || null;
+      const backup = await fallbackDirect(prompt, backupOptions);
+      return { ...backup, providerUsed: secondary, fallbackFrom: primary };
+    } catch (secondaryError) {
+      const combined = new Error("Supabase AI and the configured backup providers are temporarily unavailable. " +
+        String(gatewayError?.message || gatewayError).slice(0, 140) + "; " +
+        String(primaryError?.message || primaryError).slice(0, 100) + "; " +
+        String(secondaryError?.message || secondaryError).slice(0, 100));
+      combined.status = Number(gatewayError?.status || secondaryError?.status || primaryError?.status) || 503;
+      combined.responseData = gatewayError?.responseData || secondaryError?.responseData || primaryError?.responseData || null;
       throw combined;
     }
   }
