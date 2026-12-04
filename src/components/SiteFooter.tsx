@@ -56,14 +56,21 @@ export default function SiteFooter() {
       const [articles, mcqs] = await Promise.all([
         supabase.from("articles").select("id,title,slug,category,created_at,updated_at")
           .eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(24),
-        supabase.from("mcq_sets").select("id,title,slug,category,created_at,updated_at")
+        supabase.from("mcq_sets").select("id,title,slug,category,created_at,updated_at,source_type,exam_year,owner_id")
           .eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(24),
       ]);
       if (!on) return;
+      const mcqRows = ((mcqs.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null; source_type: string | null; exam_year: string | null; owner_id: string | null }[])
+        .sort((a, b) => Date.parse(b.updated_at || b.created_at) - Date.parse(a.updated_at || a.created_at));
+      const uniqueMcqs = new Map<string, typeof mcqRows[number]>();
+      for (const row of mcqRows) {
+        const key = `${row.category.toLowerCase()}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}:${row.source_type || "default"}:${row.exam_year || "undated"}:${row.owner_id || "public"}`;
+        if (!uniqueMcqs.has(key)) uniqueMcqs.set(key, row);
+      }
       const live = [
         ...((articles.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null }[])
           .map((r) => ({ slug: `article:${r.id}`, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildBlogPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.updated_at || r.created_at) })),
-        ...((mcqs.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null }[])
+        ...[...uniqueMcqs.values()]
           .map((r) => ({ slug: `mcq:${r.id}`, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildMcqPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.updated_at || r.created_at) })),
       ].filter((x) => x.year > 0 && Number.isFinite(x.at));
       const unique = new Map<string, typeof live[number]>();
