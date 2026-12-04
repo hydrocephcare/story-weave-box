@@ -413,7 +413,13 @@ export function classifyContentType(r: UnitResource): ContentType {
   const examType = (r.exam_type || "").toLowerCase();
   const explicit = (r.content_type || "").trim();
   const contentKind = (r.content_kind || "").toLowerCase();
-  // Exam metadata takes precedence over generic MCQ/Notes labels.
+  // An MCQ set remains an MCQ resource even when its title or metadata mentions an exam.
+  if (r.kind === "mcq") {
+    if (/\bcat\b|continuous assessment/.test(examType + " " + title)) return "CAT";
+    if (/past (paper|examination)|main exam/.test(examType + " " + title)) return "Past Paper";
+    return "MCQ Bank";
+  }
+  // Exam metadata takes precedence for full-paper records and other non-MCQ resources.
   if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
   if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam/.test(examType)) return "Past Paper";
   if (/weekly/.test(examType)) return "Timed Exam";
