@@ -76,6 +76,7 @@ export interface UnitResource {
   content_kind?: string | null;
   unit?: string | null;
   academic_year?: number | null;
+  publication_destinations?: string[] | null;
   kind: ResourceType;
 }
 
@@ -273,6 +274,8 @@ export async function getTopicsForUnit(unitId: string): Promise<SyllabusTopic[]>
 /** Resource lists for a unit. Only summary columns are fetched. */
 export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const category = unit.legacy_category;
+  const academicYears = await getAcademicYears();
+  const academicYearNumber = academicYears.find((item) => item.id === unit.academic_year_id)?.year_number;
   // The editor and the admin AI file General Surgery under the shorter "Year 4: Surgery";
   // match it too so anything created there shows on the unit page.
   const aliases: Record<string, string[]> = {
@@ -281,9 +284,13 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
-  const articleFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
-  const mcqFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
-  const paperFilter = [...cats.map((c) => `category.eq.${c}`), `unit.eq.${unit.name}`].join(",");
+  const articleFilter = filter;
+  const mcqFilter = filter;
+  // A unit name alone is not unique across academic years. Full papers have no unit_id,
+  // so require both academic_year and unit when matching by their display fields.
+  const paperFilters = [...cats.map((c) => `category.eq.${c}`)];
+  if (academicYearNumber) paperFilters.push(`and(academic_year.eq.${academicYearNumber},unit.eq.${unit.name})`);
+  const paperFilter = paperFilters.join(",");
 
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
     supabase
@@ -297,7 +304,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
+      .select("id, title, slug, category, content_type, exam_type, exam_year, source_type, owner_id, semester_number, publication_destinations, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
