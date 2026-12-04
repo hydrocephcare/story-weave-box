@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { catalogRowMatchesYear, examUnit, examYear, sameExamUnit, shortTitle, type CatalogRow } from "@/lib/examMeta";
+import { catalogRowMatchesYear, examUnit, examYear, preferredMcqCatalogRow, sameExamUnit, shortTitle, type CatalogRow } from "@/lib/examMeta";
 import { useScopedYear } from "@/hooks/useMyYear";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -21,7 +21,7 @@ function loadMcqCatalog(): Promise<CatalogRow[]> {
     if (error) throw error;
     const eligible = (data || []).filter(isPublicMcqSet).filter((r) => r.question_count > 0);
     const unique = new Map<string, CatalogRow>();
-    for (const row of eligible) { const prior = unique.get(row.id); if (!prior || row.kind === "bank") unique.set(row.id, row); }
+    for (const row of eligible) unique.set(row.id, preferredMcqCatalogRow(unique.get(row.id), row));
     const rows = [...unique.values()];
     mcqCatalogCache = { rows, expiresAt: Date.now() + 5 * 60 * 1000 };
     return rows;
