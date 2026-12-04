@@ -59,6 +59,8 @@ const QUICK_LINKS = [
 const MORE_LINKS = [
   { to: "/clinical", label: "Clinical cases", detail: "Apply knowledge to patient scenarios", icon: Stethoscope },
   { to: "/clinical/osce", label: "OSCE practice", detail: "Stations, examinations and clinical skills", icon: BriefcaseMedical },
+  { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "Past stations with clinical images, ECGs and model answers", icon: ClipboardList },
+  { to: "/clinical/osce-stations", label: "Image and imaging OSCE stations", detail: "Practise clinical photographs and radiology interpretation", icon: Microscope },
   { to: "/pharmacology", label: "Pharmacology", detail: "Drug cards, mechanisms and quizzes", icon: Pill },
   { to: "/daily", label: "Daily learning", detail: "Daily dose and weekly review", icon: CalendarDays },
   { to: "/research", label: "Research hub", detail: "Research methods and academic support", icon: FlaskConical },
