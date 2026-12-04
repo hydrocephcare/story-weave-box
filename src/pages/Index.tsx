@@ -260,7 +260,7 @@ export default function Index() {
               <input
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Search notes, topics, questions or drugs"
+                placeholder={user ? "Search notes, topics, questions or drugs" : "Search published study notes"}
                 aria-label="Search learning resources"
                 className="min-w-0 flex-1 bg-transparent px-3 py-3.5 text-[15px] text-slate-900 placeholder:text-slate-500 focus:outline-none"
               />
@@ -508,7 +508,7 @@ export default function Index() {
             <h2 id="clinical-osce" className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-3xl">Clinical cases, OSCEs and image stations</h2>
             <p className="mt-1 max-w-3xl text-sm leading-relaxed text-muted-foreground">These resources are easy to miss in the main navigation. They include case-based reasoning, timed stations and image interpretation.</p>
           </div>
-          <Link to="/clinical" className="text-sm font-semibold text-primary hover:underline">Open clinical hub <ArrowRight className="ml-1 inline h-4 w-4" /></Link>
+          <Link to="/clinical" className="text-sm font-semibold text-primary hover:underline">{user ? "Open clinical hub" : "Sign in for clinical practice"} <ArrowRight className="ml-1 inline h-4 w-4" /></Link>
         </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {CLINICAL_LINKS.map((item) => (
