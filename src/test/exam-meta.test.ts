@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { catalogRowMatchesYear, examUnit, examYear, isSpotExam, metaLine, sameExamUnit, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
+import { catalogRowMatchesYear, examUnit, examYear, isSpotExam, isTimedExamKind, metaLine, sameExamUnit, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
 
 describe("exam titles", () => {
   it("turns a weekly exam title into its unit and date", () => {
@@ -57,5 +57,14 @@ describe("option shuffling", () => {
     expect(shuffleOptions([q], "x")).toEqual(shuffleOptions([q], "x"));
     const k = { question: "q", options: ["a1", "b1", "c1", "All of the above"], correct_answer: 3 };
     expect(shuffleOptions([k], "x")[0]).toEqual(k);
+  });
+});
+
+describe("timed exam eligibility", () => {
+  it("requires explicit Exam Center publication", () => {
+    expect(isTimedExamKind("exam")).toBe(true);
+    expect(isTimedExamKind("bank")).toBe(false);
+    expect(isTimedExamKind("past_paper")).toBe(false);
+    expect(isTimedExamKind(undefined)).toBe(false);
   });
 });
