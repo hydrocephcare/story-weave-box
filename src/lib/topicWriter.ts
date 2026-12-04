@@ -68,7 +68,7 @@ async function viaServer(
 
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
-      signal: signal ?? AbortSignal.timeout(100000),
+      signal: signal ?? AbortSignal.timeout(160000),
       headers: {
         "Content-Type": "application/json",
         apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP",
