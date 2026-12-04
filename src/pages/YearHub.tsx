@@ -90,6 +90,8 @@ export default function YearHub() {
   useEffect(() => {
     if (!isValidYear) return;
     let on = true;
+    setCategoryUnits([]);
+    setUnitStats(new Map());
     void Promise.all([getAllCategories().catch(() => []), loadTrail(user?.id ?? null, 300).catch(() => [])]).then(([cats, trail]) => {
       if (!on) return;
       const m = new Map<string, { total: number; read: number }>();
@@ -128,6 +130,7 @@ export default function YearHub() {
   useEffect(() => {
     if (!isValidYear) { setUnitsLoading(false); return; }
     let alive = true;
+    setCanonicalUnits([]);
     setUnitsLoading(true);
     getUnitsForYear(parsedYear).then((list) => {
       if (!alive) return;
