@@ -189,8 +189,8 @@ export default async function handler(req,res) {
       const blueprint=getArticleBlueprint(titleHint,category);
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
       const rolePrompt=type==="article"
-        ? "Groq is the initial article writer. The full Groq key pool will independently check the draft and make necessary corrections; Gemini is the fallback when all Groq keys are exhausted."
-        : "Groq is the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Gemini is the fallback when all Groq keys are exhausted.";
+        ? "Groq is the sole initial article writer. Do not claim to have independently reviewed the article. A separate Gemini clinical review will check the completed draft before it can be returned."
+        : "Groq is the sole editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim independent clinical approval; Gemini reviews the completed draft separately.";
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
         rolePrompt,
