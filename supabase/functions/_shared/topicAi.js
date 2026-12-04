@@ -263,6 +263,36 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   if (!response.ok || typeof data.text !== "string" || !data.text.trim()) { const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 240)); error.status = response.status; error.responseData = data; throw error; }
   return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
+/** Strict Groq drafting boundary. Cloudflare must call the Supabase gateway with provider=groq; only the Edge Function may call Groq directly. */
+export async function askGroqDraft(prompt, options = {}) {
+  if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    const remote = await remoteProviderCall("groq", prompt, options);
+    if (!remote) throw new Error("Supabase AI gateway URL or request identity is missing for Groq drafting.");
+    if (remote.providerUsed !== "groq") {
+      const error = new Error("Supabase AI gateway did not use Groq for the draft.");
+      error.status = 503;
+      throw error;
+    }
+    return { ...remote, providerUsed: "groq" };
+  }
+  return { ...(await askGroqDirect(prompt, options)), providerUsed: "groq" };
+}
+
+/** Strict Gemini review boundary. Cloudflare must call the Supabase gateway with provider=gemini; only the Edge Function may call Gemini directly. */
+export async function askGeminiReview(prompt, options = {}) {
+  if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+    const remote = await remoteProviderCall("gemini", prompt, options);
+    if (!remote) throw new Error("Supabase AI gateway URL or request identity is missing for Gemini review.");
+    if (remote.providerUsed !== "gemini") {
+      const error = new Error("Supabase AI gateway did not use Gemini for independent review.");
+      error.status = 503;
+      throw error;
+    }
+    return { ...remote, providerUsed: "gemini" };
+  }
+  return { ...(await askGeminiDirect(prompt, options)), providerUsed: "gemini" };
+}
+
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   // In production Cloudflare routes, Supabase is the only permitted model
   // execution boundary. The Edge Function's own runtime leaves this flag unset.
@@ -370,7 +400,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
  * Direct Gemini attempts. The exported wrapper falls back to Groq only after
  * every configured Gemini key has been tried.
  */
-async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
+export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
   const keys = providerKeys(env, "GEMINI");
 
 
@@ -427,7 +457,7 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
  * Direct Groq attempts. The exported wrapper falls back to Gemini only after
  * every configured Groq key has been tried.
  */
-async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+export async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = providerKeys(env, "GROQ");
   const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");
@@ -554,7 +584,7 @@ export async function askGeminiModel(prompt, options = {}) {
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const deep = cleanChoices(choices).depth === "full";
-  const { text, model } = await askGroqDirect(buildPrompt({ name, category, context, choices, fixes }), {
+  const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes }), {
     env,
     fetchImpl,
     timeoutMs: timeoutMs ?? (deep ? 40000 : 35000),
@@ -630,7 +660,7 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
     // Clinical publication review is Gemini-only. Never substitute the drafter
     // (Groq) for the independent reviewer, even when Gemini is rate-limited or unavailable.
     try {
-      result = await askGeminiDirect(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      result = await askGeminiReview(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
       reviewerProvider = "gemini";
       parsed = extractJson(result.text);
     } catch (geminiError) {
@@ -770,7 +800,7 @@ export function sanitizeDeep(parts, name = "this topic") {
 
 export async function generateDeepNotes({ name, category, base, past = [], fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const run = async (part) => {
-    const { text, model } = await askModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
+    const { text, model } = await askGroqDraft(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
     const json = extractJson(text);
     if (!json) throw new Error("no JSON in the reply");
     return { json, model };
@@ -779,11 +809,10 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
   return { ...sanitizeDeep(done.map((d) => d.json), name), model: done[0].model, generatedAt: new Date().toISOString().slice(0, 10) };
 }
 
-/** Deep-note generation prefers Groq, then uses every Gemini key if Groq is exhausted. */
+/** Deep-note generation is Groq-only; Gemini is reserved for independent review. */
 export async function generateDeepWithFallback(input, env) {
   const groqKeys = providerKeys(env, "GROQ");
-  const geminiKeys = providerKeys(env, "GEMINI");
-  if (!groqKeys.length && !geminiKeys.length) throw new Error("No Groq or Gemini API keys are configured for deep-note generation.");
+  if (!groqKeys.length) throw new Error("Groq drafting is not configured for deep-note generation.");
   return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
