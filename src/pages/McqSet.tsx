@@ -518,7 +518,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                   {!open ? (
                     <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 px-3 text-sm">
                       {tries.length > 0 && <span className="font-semibold text-rose-600 dark:text-rose-300">Not quite. Try again.</span>}
-                      {tries.length > 0 && <TopicRevisionAction question={q.question} options={q.options} category={set.category} parentTopic={title} compact />}
+                      {tries.length > 0 && <TopicRevisionAction question={q.question} options={q.options} category={set.category} parentTopic={!isExamLike(set) ? title : undefined} parentEvidence={!isExamLike(set) ? [set.original_notes?.slice(0, 1200) ?? "", ...set.questions.filter((item) => item.question !== q.question).slice(0, 8).map((item, ri) => `Related question ${ri + 1}: ${item.question}\nOptions: ${item.options.join(" | ")}\nAnswer: ${item.options[item.correct_answer] ?? "Not supplied"}\nRationale: ${item.explanation ?? "Not supplied"}`)].filter(Boolean).join("\n\n") : undefined} compact />}
                       <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
@@ -526,7 +526,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                       <p className={`text-sm font-bold ${first.get(i) === q.correct_answer ? "text-emerald-600 dark:text-emerald-300" : "text-foreground"}`}>{first.get(i) === q.correct_answer ? "Correct first time." : solved.has(i) ? `Correct${tries.length ? ` after ${tries.length} ${tries.length === 1 ? "try" : "tries"}` : ""}.` : "Answer revealed."} The answer is {LETTERS[q.correct_answer]}.</p>
                       {q.explanation && <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">{q.explanation}</p>}
                       <button type="button" onClick={() => openAI(`Explain this question like I am a medical student and tell me what the examiner wants:\n${q.question}\nOptions: ${q.options.map((o, k) => `${LETTERS[k]}. ${o}`).join(" | ")}\nAnswer: ${LETTERS[q.correct_answer]}`)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain this with Ompath AI</button>
-                      <TopicRevisionAction question={q.question} options={q.options} explanation={q.explanation} correctAnswer={q.options[q.correct_answer]} category={set.category} parentTopic={title} compact />
+                      <TopicRevisionAction question={q.question} options={q.options} explanation={q.explanation} correctAnswer={q.options[q.correct_answer]} category={set.category} parentTopic={!isExamLike(set) ? title : undefined} parentEvidence={!isExamLike(set) ? [set.original_notes?.slice(0, 1200) ?? "", ...set.questions.filter((item) => item.question !== q.question).slice(0, 8).map((item, ri) => `Related question ${ri + 1}: ${item.question}\nOptions: ${item.options.join(" | ")}\nAnswer: ${item.options[item.correct_answer] ?? "Not supplied"}\nRationale: ${item.explanation ?? "Not supplied"}`)].filter(Boolean).join("\n\n") : undefined} compact />
                     </div>
                   )}
                 </article>
