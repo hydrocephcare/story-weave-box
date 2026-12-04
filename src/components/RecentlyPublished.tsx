@@ -5,11 +5,12 @@ import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath, buildExamPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { buildStoryPath } from "@/lib/seo";
+import { topicPath } from "@/lib/topics";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
 
-export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE";
+export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE" | "Topic guide";
 export interface ResourceRow {
   key: string; title: string; to: string; kind: ResourceKind; year: number | null; unit: string;
   at: number; image: string | null; description?: string | null; semester: number | null; mergeKey?: string; isMcq?: boolean; examTo?: string;
@@ -50,14 +51,15 @@ let memo: { promise: Promise<ResourceRow[]>; expires: number } | null = null;
 export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
   if (!force && memo && memo.expires > Date.now()) return memo.promise;
   const promise = (async () => {
-    const [articles, mcqs, flashcards, papers, essays, stories, cases] = await Promise.all([
+    const [articles, mcqs, flashcards, papers, essays, stories, cases, topics] = await Promise.all([
       safeRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,publication_destinations,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
-      safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
+      safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,created_at,updated_at,meta_description", "updated_at"),
       safeRows("essays", "id,title,slug,category,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
       (supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
+      (supabase as any).from("topic_pages").select("slug,name,category,created_at,updated_at,featured_image,og_image_url,meta_description").eq("status", "published").order("updated_at", { ascending: false, nullsFirst: false }).limit(120).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
     ]);
     const rows: ResourceRow[] = [];
     for (const r of articles as any[]) {
@@ -81,6 +83,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
+    for (const r of topics as any[]) rows.push({ key: "t:" + r.slug, title: r.name, to: topicPath(r.slug), kind: "Topic guide", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Clinical medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.name, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     const unique = new Map<string, ResourceRow>();
     for (const row of rows.filter((r) => r.title && r.to && r.at > 0).sort((a, b) => b.at - a.at)) {
       const key = row.mergeKey || row.to;
@@ -101,13 +104,13 @@ const ago = (at: number) => {
 const kindIcon: Record<ResourceKind, typeof BookOpen> = {
   "Study note": BookOpen, "MCQ bank": FileQuestion, CAT: ClipboardList, "Timed exam": ClipboardList,
   "Past paper": ClipboardList, "Essay / SAQ": BookOpen, Flashcards: Layers, "Clinical case": Stethoscope,
-  "Student story": BookOpen, OSCE: Stethoscope,
+  "Student story": BookOpen, OSCE: Stethoscope, "Topic guide": Layers,
 };
 const TYPE_FILTERS: { value: "all" | ResourceKind; label: string }[] = [
   { value: "all", label: "All resources" }, { value: "Study note", label: "Notes" }, { value: "MCQ bank", label: "MCQs" },
   { value: "CAT", label: "CATs" }, { value: "Timed exam", label: "Timed exams" }, { value: "Past paper", label: "Past papers" },
   { value: "Essay / SAQ", label: "Essays & SAQs" }, { value: "Flashcards", label: "Flashcards" },
-  { value: "Clinical case", label: "Clinical cases" }, { value: "OSCE", label: "OSCEs" },
+  { value: "Clinical case", label: "Clinical cases" }, { value: "OSCE", label: "OSCEs" }, { value: "Topic guide", label: "Topics" },
 ];
 
 function RealImage({ row, className }: { row: ResourceRow; className?: string }) {
@@ -126,10 +129,11 @@ function ResourceCard({ row, compact = false, showImage = true }: { row: Resourc
       {!compact && showImage && <RealImage row={row} className="aspect-[16/9] w-full" />}
       <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
         <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
-          <span className="text-primary">{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
+          <span className="inline-flex items-center gap-1 text-primary"><Icon className="h-3 w-3" />{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
           {row.semester && <><span>·</span><span>Semester {row.semester}</span></>}
         </span>
         <span className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-foreground">{row.title}</span>
+        <span className="mt-2 text-[10px] font-bold text-primary">{row.isMcq ? "Practise MCQs" : "Open resource"} <ArrowRight className="ml-0.5 inline h-3 w-3" /></span>
         <span className="mt-1 flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
           <span className="truncate">{row.unit}</span><span className="shrink-0">{ago(row.at)}</span>
         </span>
