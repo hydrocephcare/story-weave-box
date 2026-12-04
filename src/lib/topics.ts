@@ -85,7 +85,7 @@ function within<T>(promise: Promise<T>, ms: number, fallback: T): Promise<T> {
 
 async function getJson<T>(url: string): Promise<T> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 7000);
+  const timer = setTimeout(() => controller.abort(), 4000);
   try {
     const r = await fetch(url, { signal: controller.signal });
     if (!r.ok) throw new Error(String(r.status));
@@ -282,7 +282,7 @@ export async function loadStoredPage(slug: string): Promise<AiPage | null> {
       (supabase as unknown as {
         rpc: (name: string, args: Record<string, unknown>) => Promise<{ data: any; error: unknown }>;
       }).rpc("get_topic_page", { p_slug: slug }),
-      4500,
+      4000,
       { data: null, error: new Error("Topic data request timed out") },
     );
     const { data, error } = result;
