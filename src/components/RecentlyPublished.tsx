@@ -79,12 +79,12 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       if (!isPublicMcqSet(r)) continue;
       const text = String(r.title || "") + " " + String(r.exam_type || "") + " " + String(r.category || "");
       const destinations = Array.isArray(r.publication_destinations) ? r.publication_destinations : [];
-      const kind: ResourceKind = /\bcat\b|continuous assessment/i.test(text) ? "CAT" : destinations.includes("exam_center") ? "Timed exam" : destinations.includes("past_papers") ? "Past paper" : "MCQ bank";
+      const kind: ResourceKind = /\bcat\b|continuous assessment/i.test(text) ? "CAT" : destinations.includes("past_papers") ? "Past paper" : "MCQ bank";
       const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
       rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
     }
     for (const r of flashcards as any[]) rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
-    for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + r.slug, kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
+    for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + (r.slug || r.id), kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
     for (const r of essays as any[]) {
       if (!hasEssayContent(r)) continue;
       const kind = kindFrom(r.title, r.category);
