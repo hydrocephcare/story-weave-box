@@ -283,7 +283,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const academicYears = await getAcademicYears();
-  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? (Number(/^Year\\s*([1-6])\\s*:/i.exec(category || "")?.[1]) || null);
+  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? (Number(/^Year\s*([1-6])\s*:/i.exec(category || "")?.[1]) || null);
   const belongsToThisUnit = (resource: any) => Boolean(yearNumber && resourceBelongsToAcademicUnit(resource, {
     id: unit.id, name: unit.name, yearNumber, categories: cats,
   }));
