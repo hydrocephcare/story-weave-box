@@ -65,6 +65,8 @@ export interface UnitResource {
   updated_at: string | null;
   featured_image?: string | null;
   og_image_url?: string | null;
+  owner_id?: string | null;
+  source_type?: string | null;
   verification_status?: string | null;
   completeness_status?: string | null;
   exam_year?: string | null;
@@ -300,7 +302,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(150),
     supabase
       .from("flashcard_sets")
-      .select("id, title, slug, category, content_type, created_at, updated_at")
+      .select("id, title, slug, category, content_type, created_at, updated_at, owner_id, source_type")
       .eq("published", true)
       .is("deleted_at", null)
       .or(filter)
@@ -353,7 +355,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       keepSeparate.push(resource);
       continue;
     }
-    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}`;
+    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}:${resource.kind === "flashcard" ? `${resource.owner_id || "public"}:${resource.source_type || "default"}` : ""}`;
     const existing = mergedViews.get(key);
     if (!existing) {
       mergedViews.set(key, resource.kind === "essay" ? { ...resource, slug: slugifyTitle(resource.title) } : resource);
