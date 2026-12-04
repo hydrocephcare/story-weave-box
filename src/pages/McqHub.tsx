@@ -67,7 +67,7 @@ export default function McqHub() {
     return [...m.entries()].sort((a, b) => b[1].questions - a[1].questions);
   }, [typed]);
   const needles = q.toLowerCase().split(/\s+/).filter(Boolean);
-  const list = useMemo(() => typed.filter((r) => (needles.length || unit) && (!unit || examUnit(r.category) === unit) && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [typed, unit, q]);
+  const list = useMemo(() => typed.filter((r) => (needles.length > 0 || !!unit || kindFilter !== "all") && (!unit || examUnit(r.category) === unit) && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [typed, unit, q]);
   const yearCount = (y: number) => all.filter((r) => examYear(r.category, r.title) === y).length;
   const loading = rows === null;
   const showList = needles.length > 0 || !!unit || kindFilter !== "all";
