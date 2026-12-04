@@ -1160,7 +1160,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
           if (explanationMatch?.[2]) pushBullet(explanationMatch[2].trim(), `essay-pt-exp-${i}-${n}`);
           return;
         }
-        els.push(<ArticleMcqOption key={`mcqopt-combo-${i}-${n}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
+        els.push(<ArticleMcqOption key={`mcqopt-combo-${i}-${n}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={combinedOpts.map((option) => (option[2] || "").replace(/^\*+|\*+$/g, "").trim())} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
         if (explanationMatch?.[2]) {
           els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
         }
@@ -1203,7 +1203,10 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       }
       if (label === "A") choicesLabel(`choices-${i}`);
       else pendingChoicesLabel = false;
-      els.push(<ArticleMcqOption key={`mcqopt-${i}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
+      const nextQuestion = lines.slice(i + 1).findIndex((line) => /^(?:question\s+\d+|q\s*\d+)[\s:.)-]/i.test(line.trim()));
+      const optionWindow = lines.slice(i, nextQuestion >= 0 ? i + 1 + nextQuestion : lines.length);
+      const questionOptions = optionWindow.map((line) => line.match(/^\*{0,2}\s*([A-E])\s*[.)]\s*\*{0,2}\s*(.+?)\s*\*{0,2}\s*$/i)?.[2]?.trim()).filter((value): value is string => Boolean(value));
+      els.push(<ArticleMcqOption key={`mcqopt-${i}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={questionOptions} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
       if (explanationMatch?.[2]) {
         els.push(<McqAnswerBlock key={`mcqopt-exp-${i}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
       }
