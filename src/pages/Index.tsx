@@ -173,6 +173,56 @@ export default function Index() {
         </div>
       </section>
 
+      {/* Year selection changes academic relevance, not assumed university affiliation. */}
+      {homeYear && (
+        <section className="mx-auto max-w-6xl px-5 py-10 sm:py-12" aria-labelledby="year-focus">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Selected academic year</p>
+              <h2 id="year-focus" className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-3xl">Year {homeYear} resources</h2>
+              <p className="mt-1 text-sm text-muted-foreground">Subjects and published learning materials for this year.</p>
+            </div>
+            <Link to={"/year/" + homeYear} className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground hover:opacity-90">All Year {homeYear} units <ArrowRight className="h-4 w-4" /></Link>
+          </div>
+
+          {(homeYear === 1 || homeYear === 2) && (
+            <Link to={"/blog?year=Year%20" + homeYear + "&unit=" + encodeURIComponent("Year " + homeYear + ": Aponeurosis - Anatomy")} className="mt-6 flex items-center gap-4 rounded-xl border border-primary/30 bg-primary/5 p-4 transition-colors hover:bg-primary/10 sm:p-5">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground"><BookMarked className="h-5 w-5" /></span>
+              <span className="min-w-0 flex-1"><span className="block text-xs font-bold uppercase tracking-wider text-primary">Featured anatomy resource</span><span className="mt-0.5 block font-semibold text-foreground">Aponeurosis image spot bank</span><span className="mt-0.5 block text-sm text-muted-foreground">Image-based revision with labelled structures and answers.</span></span>
+              <ArrowRight className="h-4 w-4 shrink-0 text-primary" />
+            </Link>
+          )}
+
+          {homeYear === 3 && (
+            <div className="mt-6 rounded-xl border border-primary/25 bg-primary/5 p-4 sm:p-5">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary"><Microscope className="h-4 w-4" /> Year 3 focus</div>
+              <p className="mt-1 font-serif text-xl font-bold text-foreground">Pathology, microbiology and pharmacology</p>
+              <p className="mt-1 text-sm text-muted-foreground">Open the relevant subject collections and revision materials below.</p>
+            </div>
+          )}
+
+          {loadingCategories ? (
+            <div className="mt-5 h-28 animate-pulse rounded-xl bg-muted/40" />
+          ) : selectedYearCategories.length > 0 ? (
+            <div className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+              {selectedYearCategories.slice(0, 9).map((category) => (
+                <Link key={category.name} to={"/blog?year=" + encodeURIComponent("Year " + homeYear) + "&unit=" + encodeURIComponent(category.name)} className="rounded-lg border border-border bg-card px-4 py-3 transition-colors hover:border-primary/50 hover:bg-muted/40">
+                  <span className="block font-semibold text-foreground">{getCategoryDisplayName(category.name)}</span>
+                  <span className="mt-1 block text-xs text-muted-foreground">{category.articles} notes · {category.mcqs} MCQ sets · {category.flashcards} flashcard sets</span>
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <p className="mt-5 rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">The year hub contains the available units and resources for this year.</p>
+          )}
+          <div className="mt-5 flex flex-wrap gap-4 text-sm">
+            <Link to={"/mcqs?year=Year%20" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} MCQs</Link>
+            <Link to={"/papers?year=" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} past papers</Link>
+            <Link to={"/flashcards?year=Year%20" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} flashcards</Link>
+          </div>
+        </section>
+      )}
+
       {/* Six primary study destinations. */}
       <section className="mx-auto max-w-6xl px-5 py-9 sm:py-12" aria-labelledby="start-studying">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
@@ -221,56 +271,6 @@ export default function Index() {
               <Link to="/must-knows" className="font-semibold text-foreground hover:text-primary">Must-knows</Link>
               <Link to="/revision-pack" className="font-semibold text-foreground hover:text-primary">Revision pack</Link>
             </div>
-          </div>
-        </section>
-      )}
-
-      {/* Year selection changes academic relevance, not assumed university affiliation. */}
-      {homeYear && (
-        <section className="mx-auto max-w-6xl px-5 py-10 sm:py-12" aria-labelledby="year-focus">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Selected academic year</p>
-              <h2 id="year-focus" className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-3xl">Year {homeYear} resources</h2>
-              <p className="mt-1 text-sm text-muted-foreground">Subjects and published learning materials for this year.</p>
-            </div>
-            <Link to={"/year/" + homeYear} className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground hover:opacity-90">All Year {homeYear} units <ArrowRight className="h-4 w-4" /></Link>
-          </div>
-
-          {(homeYear === 1 || homeYear === 2) && (
-            <Link to={"/blog?year=Year%20" + homeYear + "&unit=" + encodeURIComponent("Year " + homeYear + ": Aponeurosis - Anatomy")} className="mt-6 flex items-center gap-4 rounded-xl border border-primary/30 bg-primary/5 p-4 transition-colors hover:bg-primary/10 sm:p-5">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground"><BookMarked className="h-5 w-5" /></span>
-              <span className="min-w-0 flex-1"><span className="block text-xs font-bold uppercase tracking-wider text-primary">Featured anatomy resource</span><span className="mt-0.5 block font-semibold text-foreground">Aponeurosis image spot bank</span><span className="mt-0.5 block text-sm text-muted-foreground">Image-based revision with labelled structures and answers.</span></span>
-              <ArrowRight className="h-4 w-4 shrink-0 text-primary" />
-            </Link>
-          )}
-
-          {homeYear === 3 && (
-            <div className="mt-6 rounded-xl border border-primary/25 bg-primary/5 p-4 sm:p-5">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary"><Microscope className="h-4 w-4" /> Year 3 focus</div>
-              <p className="mt-1 font-serif text-xl font-bold text-foreground">Pathology, microbiology and pharmacology</p>
-              <p className="mt-1 text-sm text-muted-foreground">Open the relevant subject collections and revision materials below.</p>
-            </div>
-          )}
-
-          {loadingCategories ? (
-            <div className="mt-5 h-28 animate-pulse rounded-xl bg-muted/40" />
-          ) : selectedYearCategories.length > 0 ? (
-            <div className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-              {selectedYearCategories.slice(0, 9).map((category) => (
-                <Link key={category.name} to={"/blog?year=" + encodeURIComponent("Year " + homeYear) + "&unit=" + encodeURIComponent(category.name)} className="rounded-lg border border-border bg-card px-4 py-3 transition-colors hover:border-primary/50 hover:bg-muted/40">
-                  <span className="block font-semibold text-foreground">{getCategoryDisplayName(category.name)}</span>
-                  <span className="mt-1 block text-xs text-muted-foreground">{category.articles} notes · {category.mcqs} MCQ sets · {category.flashcards} flashcard sets</span>
-                </Link>
-              ))}
-            </div>
-          ) : (
-            <p className="mt-5 rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">The year hub contains the available units and resources for this year.</p>
-          )}
-          <div className="mt-5 flex flex-wrap gap-4 text-sm">
-            <Link to={"/mcqs?year=Year%20" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} MCQs</Link>
-            <Link to={"/papers?year=" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} past papers</Link>
-            <Link to={"/flashcards?year=Year%20" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} flashcards</Link>
           </div>
         </section>
       )}
