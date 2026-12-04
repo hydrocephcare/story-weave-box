@@ -310,23 +310,6 @@ export default async function handler(req, res) {
     ? await invokeGateway(token, payload, 90000)
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
 
-  // Preserve the previous resilience: authenticated topic generation prefers
-  // Supabase, but a transient 5xx/provider outage can use the server-side
-  // provider backup. Never bypass 401/402/403 or the deep-notes entitlement.
-  if (token && !deepMode && transientGatewayFailure(result)) {
-    try {
-      console.warn("[topic-write] Authenticated Supabase topic request failed transiently; trying backup providers.");
-      const page = await generateWithLocalBackup({
-        name,
-        category,
-        context: String(body.context ?? "").slice(0, 3000),
-        choices: payload.choices,
-      });
-      if (page) result = { status: 200, data: { status: "generated", page, fallback: true } };
-    } catch (fallbackError) {
-      console.error("[topic-write] Authenticated backup topic generation failed:", String(fallbackError?.message || fallbackError).slice(0, 180));
-    }
-  }
   if (result.status < 200 || result.status >= 300) {
     if (claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
     return res.status(result.status).json(result.data);
