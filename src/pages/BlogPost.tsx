@@ -1222,7 +1222,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
         }
         els.push(<ArticleMcqOption key={`mcqopt-combo-${i}-${n}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={combinedOpts.map((option) => (option[2] || "").replace(/^\*+|\*+$/g, "").trim())} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
         if (explanationMatch?.[2]) {
-          els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
+          els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />);
         }
       });
       continue;
