@@ -7,7 +7,7 @@ import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 
 type Selection = { wrong: string[]; solved: boolean; correct: string; firstAttempt?: boolean };
 
-export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, options, children }: {
+export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, children }: {
   articleId: string; questionKey: string; questionText: string; category: string; topic?: string;
   label: string; text: string; correctLabel?: string; options?: string[]; children: React.ReactNode;
 }) {
@@ -58,9 +58,6 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
   const isCorrect = Boolean(selection?.solved && label === selection.correct);
   const isWrong = transientWrong === label;
   const isChosen = isCorrect || isWrong;
-  // The revision action belongs after the complete answer-choice group, never
-  // underneath option A. All article MCQ render paths supply the full choices.
-  const lastOptionLabel = options?.length ? String.fromCharCode(64 + options.length) : null;
   return (
     <div className="not-prose">
       <button type="button" onClick={choose} disabled={!correctLabel || Boolean(selection?.solved) || isWrong}
@@ -74,11 +71,6 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
         <span className="min-w-0 flex-1 self-center text-[15px] leading-6 text-foreground">{children}</span>
         {isChosen && <span className={`text-xs font-bold ${isCorrect ? "text-emerald-700 dark:text-emerald-400" : "text-red-700 dark:text-red-400"}`}>{isCorrect ? "Correct" : "Try again"}</span>}
       </button>
-      {label === lastOptionLabel && (!correctLabel || !access.canReveal || selection?.solved || (selection?.wrong.length ?? 0) > 0) && (
-        <div className="pl-10">
-          <TopicRevisionAction question={questionText} options={options} correctAnswer={correctLabel} category={topic || category} parentTopic={topic || undefined} compact />
-        </div>
-      )}
     </div>
   );
 }
