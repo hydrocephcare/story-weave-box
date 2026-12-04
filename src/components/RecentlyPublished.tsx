@@ -11,13 +11,21 @@ import { cn } from "@/lib/utils";
 interface Row { key: string; title: string; to: string; kind: "Note" | "Past paper" | "Topic" | "Blog" | "MCQ bank"; year: number | null; unit: string; at: number }
 
 let dbMemo: { promise: Promise<Row[]>; expiresAt: number } | null = null;
+
+function within<T>(promise: Promise<T>, ms: number, fallback: T): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  return Promise.race([
+    promise,
+    new Promise<T>((resolve) => { timer = setTimeout(() => resolve(fallback), ms); }),
+  ]).finally(() => clearTimeout(timer!));
+}
 function loadDb(): Promise<Row[]> {
   if (dbMemo && dbMemo.expiresAt > Date.now()) return dbMemo.promise;
   const promise = (async () => {
     const [a, t, m] = await Promise.all([
-      Promise.resolve(supabase.from("articles").select("id,title,slug,category,created_at").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(24)).catch(() => ({ data: null })),
-      Promise.resolve((supabase as unknown as { from: (x: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(18)).catch(() => ({ data: null })),
-      Promise.resolve((supabase as unknown as { from: (x: string) => any }).from("mcq_sets").select("id,title,slug,category,created_at,updated_at").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(18)).catch(() => ({ data: null })),
+      within(Promise.resolve().then(() => supabase.from("articles").select("id,title,slug,category,created_at").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(24)), 2500, { data: null } as any).catch(() => ({ data: null })),
+      within(Promise.resolve().then(() => (supabase as unknown as { from: (x: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(18)), 2500, { data: null } as any).catch(() => ({ data: null })),
+      within(Promise.resolve().then(() => (supabase as unknown as { from: (x: string) => any }).from("mcq_sets").select("id,title,slug,category,created_at,updated_at").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(18)), 2500, { data: null } as any).catch(() => ({ data: null })),
     ]);
     const rows: Row[] = [];
     for (const r of (a.data ?? []) as { id: string; title: string; slug: string | null; category: string; created_at: string }[]) {
@@ -72,7 +80,6 @@ export default function RecentlyPublished({ year, limit = 8, className, directNa
       .slice(0, limit);
   }, [db, year, limit]);
 
-  if (loading) return <section aria-label="Recently published" className={cn("mx-auto max-w-6xl px-5", className)}><div className="h-7 w-56 animate-pulse rounded bg-muted" /><div className="mt-5 space-y-3">{Array.from({ length: 4 }, (_, i) => <div key={i} className="h-12 animate-pulse rounded-lg bg-muted/60" />)}</div></section>;
   if (!rows.length) return null;
   return (
     <section aria-label="Recently published" className={cn("mx-auto max-w-6xl px-5", className)}>
@@ -80,6 +87,7 @@ export default function RecentlyPublished({ year, limit = 8, className, directNa
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">{year ? "For your year" : "Fresh on the site"}</p>
           <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{year ? `New in Year ${year}` : "Recently published"}</h2>
+          {loading && <p className="mt-1 text-xs text-muted-foreground">Updating the latest resources…</p>}
         </div>
         <Link to={year ? `/recent?year=${year}` : "/recent"} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">See all new <ArrowRight className="h-4 w-4" aria-hidden /></Link>
       </div>
