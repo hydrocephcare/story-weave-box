@@ -29,7 +29,7 @@ const GROUPS: AdminNavGroup[] = [
   ] },
   { label: "Content", items: [
     tab("create", "Create", FileText), tab("route:/admin/editor", "Editor", Edit3), tab("articles", "Articles", FileText), tab("route:/admin/categories", "Categories", Layers),
-    tab("flashcards", "Flashcards", Layers), tab("mcqs", "MCQs", ListChecks), tab("stories", "Stories", BookOpen), tab("exams", "Exam Results", ListChecks),
+    tab("flashcards", "Flashcards", Layers), tab("mcqs", "MCQs", ListChecks), tab("full-papers", "Full papers & past papers", ClipboardList), tab("stories", "Stories", BookOpen), tab("exams", "Exam Results", ListChecks),
   ] },
   { label: "System", items: [
     tab("institutions", "Institutions", Building2), tab("payments", "Payments", Settings), tab("notifications", "Notifications", Bell), tab("students", "MKU students", Check),
