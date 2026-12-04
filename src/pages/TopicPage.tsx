@@ -508,22 +508,43 @@ export default function TopicPage() {
 
   if (redirectTo) return <Navigate to={redirectTo.startsWith("/") ? redirectTo : topicPath(redirectTo)} replace />;
 
-  if (phase === "loading") return <main className="mx-auto max-w-4xl px-5 py-16"><div className="h-10 w-2/3 animate-pulse rounded bg-muted" /><div className="mt-4 h-5 w-1/2 animate-pulse rounded bg-muted" /><div className="mt-8 h-40 animate-pulse rounded-2xl bg-muted" /></main>;
+  if (phase === "loading") return (
+    <main className="mx-auto max-w-6xl px-5 py-10 lg:py-14">
+      <h1 className="font-serif text-3xl font-bold text-foreground sm:text-4xl">{name}</h1>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
+        <p className="text-sm text-muted-foreground">Opening the published notes and related study material.</p>
+        <button type="button" onClick={() => openAI(`Give me a concise clinical overview of ${name}, including its definition, key features and the most important examination points.`)} className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-bold text-foreground hover:bg-primary/15">
+          <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
+        </button>
+      </div>
+      <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className="h-56 animate-pulse rounded-2xl bg-muted/60" />
+        <div className="h-56 animate-pulse rounded-2xl bg-muted/60" />
+      </div>
+    </main>
+  );
 
   if (!topic && !page) {
     return (
-      <main className="mx-auto max-w-xl px-5 py-16">
+      <main className="mx-auto max-w-6xl px-5 py-12 lg:py-16">
         <Helmet><title>{name} | Ompath Study</title><meta name="robots" content="noindex" /></Helmet>
         {phase === "writing" && (
           <div className="space-y-6">
-            <div>
-              <h1 className="font-serif text-2xl font-bold">Preparing your medical topic: {name}</h1>
-              <p className="mt-2 text-sm text-muted-foreground">You can keep learning while the full page is prepared. We are checking OmpathStudy notes and course resources related to this term.</p>
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div className="max-w-3xl">
+                <h1 className="font-serif text-2xl font-bold sm:text-3xl">Preparing your medical topic: {name}</h1>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">The full revision page is being prepared. You do not need to wait on an empty screen: use the existing notes and related questions below, or open a Quick Answer now.</p>
+              </div>
+              <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate MBChB-level overview of ${name}. Explain the definition, mechanism, key clinical features, initial investigations and first-line management in concise steps.`)} className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2.5 text-sm font-bold text-foreground hover:bg-primary/15">
+                <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
+              </button>
             </div>
             <Writing name={name} />
-            <LibrarySearchHits query={name} />
-            <NotesAbout name={name} />
-            <p className="text-xs text-muted-foreground">Related resources are existing study materials, not a substitute for the completed topic page.</p>
+            <div className="grid gap-6 lg:grid-cols-2">
+              <LibrarySearchHits query={name} />
+              <NotesAbout name={name} />
+            </div>
+            <p className="text-xs text-muted-foreground">These are existing OmpathStudy resources while the complete topic page is generated.</p>
           </div>
         )}
         {phase === "limit" && (
@@ -641,7 +662,7 @@ export default function TopicPage() {
         </div>
       </header>
 
-      <div data-ad-anchor className="topic-layout mx-auto grid max-w-7xl gap-8 px-5 pt-8 sm:gap-10 sm:pt-10 lg:grid-cols-[13rem_minmax(0,1fr)] lg:px-8">
+      <div data-ad-anchor className="topic-layout mx-auto grid max-w-[96rem] gap-8 px-5 pt-8 sm:gap-10 sm:pt-10 lg:grid-cols-[13rem_minmax(0,1fr)] lg:px-10">
         <SideAds title={name} />
         <TopicRail toc={toc} />
 
@@ -656,7 +677,13 @@ export default function TopicPage() {
           )}
 
           <div className="topic-content-start mt-6 space-y-4">
-            {writing && <Writing name={name} />}
+            {writing && (
+              <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-primary/20 bg-primary/[0.04] px-4 py-3">
+                <div className="min-w-0 flex-1"><p className="font-semibold text-foreground">Completing the full topic revision</p><p className="mt-1 text-sm text-muted-foreground">Your available notes remain readable. This page will update automatically when the complete version is saved.</p></div>
+                <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate MBChB-level explanation of ${name}, with the key facts I should know while the full topic notes are loading.`)} className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background px-3 py-2 text-sm font-bold text-primary hover:bg-primary/5"><Sparkles className="h-4 w-4" /> Quick Answer</button>
+                <div className="w-full"><Writing name={name} /></div>
+              </div>
+            )}
             {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !intro.length && (
               <div className="py-6">
                 <p className="font-serif text-2xl font-bold">This page is taking a moment</p>
