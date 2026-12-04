@@ -9,6 +9,8 @@ export interface TopicRevisionContext {
   explanation?: string;
   correctAnswer?: string;
   category?: string;
+  /** Complete MCQ answer choices, retained so the revision sheet teaches the tested distinction. */
+  options?: string[];
 }
 type Listener = (slug: string | null) => void;
 type RevisionListener = (context: TopicRevisionContext | null) => void;
