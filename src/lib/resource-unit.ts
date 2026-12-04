@@ -3,6 +3,7 @@ export interface AcademicUnitIdentity {
   name: string;
   yearNumber: number;
   categories: string[];
+  allowUnitNameFallback?: boolean;
 }
 
 export interface ResourceUnitIdentity {
@@ -18,7 +19,8 @@ export function resourceBelongsToAcademicUnit(resource: ResourceUnitIdentity, ta
   const resourceYear = Number(resource.academic_year);
   if (resource.academic_year != null && resource.academic_year !== "" && resourceYear !== target.yearNumber) return false;
   if (resource.category && target.categories.includes(resource.category)) return true;
-  if (!Number.isInteger(resourceYear) || resourceYear !== target.yearNumber) return false;
   const normalise = (value: string) => value.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
-  return Boolean(resource.unit && normalise(resource.unit) === normalise(target.name));
+  if (!resource.unit || normalise(resource.unit) !== normalise(target.name)) return false;
+  if (resource.academic_year != null && resource.academic_year !== "") return Number.isInteger(resourceYear) && resourceYear === target.yearNumber;
+  return Boolean(target.allowUnitNameFallback);
 }
