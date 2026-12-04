@@ -117,8 +117,8 @@ export function FullPaperAdmin() {
     if (publish && !form.academic_year) { toast({ title: "Choose the academic year", description: "This places the paper under the correct year in Past Papers.", variant: "destructive" }); return; }
     if (publish && !form.category.trim()) { toast({ title: "Confirm the unit title", description: "This places the paper under the correct subject in Past Papers.", variant: "destructive" }); return; }
     if (form.academic_year && !/^[1-6]$/.test(form.academic_year.trim())) { toast({ title: "Choose an academic year from 1 to 6", variant: "destructive" }); return; }
-    if (publish && (!mcqs.questions.length || !(essays.length + saqs.length + laqs.length))) {
-      toast({ title: "The paper is incomplete", description: "A published full paper needs MCQs and at least one written-question section, with model answers.", variant: "destructive" });
+    if (publish && !(mcqs.questions.length + essays.length + saqs.length + laqs.length)) {
+      toast({ title: "The paper is empty", description: "Add at least one MCQ, essay, SAQ or LAQ before publishing. MCQ-only and written-only papers are both supported.", variant: "destructive" });
       return;
     }
     if (publish && mcqs.skipped.length) {
