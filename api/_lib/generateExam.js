@@ -3,6 +3,7 @@ import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
 import { askGroqDraft, askGeminiReview } from "../../supabase/functions/_shared/topicAi.js";
+import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
@@ -563,6 +564,17 @@ export default async function handler(req, res) {
       let essays = { saqs: [], laqs: [] };
       try { essays = parseEssays(await generateText(essayPrompt, 4500, aiEnv)); } catch {}
       if (essays.saqs.length < 4 || essays.laqs.length < 1) { skipped.push(unit + ": written paper did not pass format validation."); continue; }
+      let essayReview;
+      try {
+        essayReview = await checkContent({ title: unit + " weekly SAQ/LAQ paper", kind: "medical written examination questions and model answers", text: JSON.stringify(essays), env: aiEnv, timeoutMs: 45000 });
+      } catch {
+        skipped.push(unit + ": independent Gemini review of the written paper is unavailable; nothing was published.");
+        continue;
+      }
+      if (!essayReview.validated) {
+        skipped.push(unit + ": written paper did not pass independent Gemini clinical review.");
+        continue;
+      }
 
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;
@@ -579,7 +591,7 @@ export default async function handler(req, res) {
           [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({
             type: "weekly_exam", unit, unit_id: group.unit.id, layout, generation_key: generationKey,
             academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
-            review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
+            review: "Independent Gemini review passed", written_review: { provider: "gemini", model: essayReview.model || "Gemini", reviewed_at: essayReview.at }, generated_at: new Date().toISOString(),
             source_article_ids: sourceArticleIds, source_mcq_set_ids: sourceMcqIds,
           }), category, password, group.unit.id, unit, String(group.unit.yearNumber), sourceArticleIds[0] || sourceMcqIds[0] || null, generationKey],
         );
