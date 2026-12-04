@@ -127,7 +127,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         if (!planId) {
           const { data: created, error: createError } = await supabase.from("revision_plans").insert({
             user_id: user.id, title: "My topic revision queue", unit_ids: [], rest_days: [],
-            activity_types: ["topic_revision"], daily_minutes: 30, study_days: 30, active: true,
+            activity_types: ["read", "practice"], daily_minutes: 30, study_days: 30, active: true,
           }).select("id").single();
           if (createError || !created) throw createError || new Error("Could not create a revision plan");
           planId = created.id;
