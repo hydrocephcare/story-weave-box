@@ -110,7 +110,7 @@ function safeTopicVisuals(visuals) {
 function bearer(req) {
   return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
 }
-async function invokeGateway(token, payload, timeoutMs = 90000) {
+async function invokeGateway(token, payload, timeoutMs = 150000) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
@@ -130,7 +130,7 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable" } };
   }
 }
-async function invokePublicGateway(payload, guestIp, timeoutMs = 90000) {
+async function invokePublicGateway(payload, guestIp, timeoutMs = 150000) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
@@ -209,7 +209,7 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
       context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000),
       choices,
     };
-    let generated = await invokePublicGateway(generationInput, ip, 85000);
+    let generated = await invokePublicGateway(generationInput, ip, 150000);
     if (transientGatewayFailure(generated)) {
       try {
         console.warn("[topic-write] Supabase AI temporarily unavailable; using the configured server-side backup providers.");
