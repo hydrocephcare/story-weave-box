@@ -79,20 +79,22 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   if (!source) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "high", where: "article", problem: "No article text was available to verify.", fix: "Retry after the article text is available." }] };
   if (source.length > 90000) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article exceeds the safe multi-part refinement limit.", fix: "Split the article into smaller, coherent sections before reviewing." }] };
 
-  // Gemini actively refines every Pro-requested or scheduled review. Long articles are divided at headings and refined in parallel.
+  // Groq drafts each refinement section; Gemini independently verifies the completed article. Process sections sequentially to avoid provider bursts.
   const parts = chunkText(source, 12000);
   if (parts.length > 8) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article needs more than eight refinement sections in one background run.", fix: "Review the article in smaller access-triggered batches." }] };
-  const refinedParts = await Promise.all(parts.map(async (part, index) => {
+  const refinedParts = [];
+  for (let index = 0; index < parts.length; index++) {
+    const part = parts[index];
     const result = await askGroqDraft(refinementPrompt(article, part, index + 1, parts.length), {
-      env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.2,
-    });
-    const refined = String(result.text || "").trim();
-    if (!refined || refined.length < Math.min(450, part.length * 0.7)) {
-      throw new Error("Gemini returned an incomplete article section.");
-    }
-    if (missingImages(part, refined).length) throw new Error("Gemini omitted an original embedded image.");
-    return { text: refined, model: result.model };
-  }));
+          env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.2,
+        });
+        const refined = String(result.text || "").trim();
+        if (!refined || refined.length < Math.min(450, part.length * 0.7)) {
+          throw new Error("Groq returned an incomplete article section.");
+        }
+        if (missingImages(part, refined).length) throw new Error("Groq omitted an original embedded image.");
+    refinedParts.push({ text: refined, model: result.model });
+  }
   let refined = refinedParts.map((part) => part.text).join("\n\n");
   if (missingImages(source, refined).length) {
     return { status: "held", content: null, model: refinedParts[0]?.model, at: at(), issues: [{ severity: "high", where: "embedded images", problem: "The refinement omitted one or more original embedded image lines.", fix: "Restore every original image line and URL exactly before saving." }] };
@@ -105,22 +107,24 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   }
   if (!allowRepair) return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: issues.slice(0, 12) };
 
-  const repairedParts = await Promise.all(refinedParts.map(async (part, index) => {
+  const repairedParts = [];
+  for (let index = 0; index < refinedParts.length; index++) {
+    const part = refinedParts[index];
     const local = issues.filter((issue) => {
-      if (issue.where === "overall structure") return index === refinedParts.length - 1;
-      const where = String(issue.where || "").toLowerCase();
-      return where.length >= 8 && part.text.toLowerCase().includes(where);
-    });
-    if (!local.length) return part.text;
-    const result = await askGroqDraft(repairPrompt(article, part.text, local, index + 1, refinedParts.length), {
-      env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.1,
-    });
-    const corrected = String(result.text || "").trim();
-    if (!corrected || corrected.length < Math.min(450, part.text.length * 0.7) || missingImages(part.text, corrected).length) {
-      throw new Error("Gemini returned an incomplete correction.");
-    }
-    return corrected;
-  }));
+          if (issue.where === "overall structure") return index === refinedParts.length - 1;
+          const where = String(issue.where || "").toLowerCase();
+          return where.length >= 8 && part.text.toLowerCase().includes(where);
+        });
+        if (!local.length) { repairedParts.push(part.text); continue; }
+        const result = await askGroqDraft(repairPrompt(article, part.text, local, index + 1, refinedParts.length), {
+          env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.1,
+        });
+        const corrected = String(result.text || "").trim();
+        if (!corrected || corrected.length < Math.min(450, part.text.length * 0.7) || missingImages(part.text, corrected).length) {
+          throw new Error("Groq returned an incomplete correction.");
+        }
+    repairedParts.push(corrected);
+  }
   const corrected = repairedParts.join("\n\n");
   if (missingImages(source, corrected).length) {
     return { status: "held", content: null, model: review.model || refinedParts[0]?.model, at: at(), issues: issues.slice(0, 12) };

@@ -6,14 +6,6 @@ on:
     - cron: "0 10 * * *"
     - cron: "0 15 * * *"
   # Use workflow_dispatch after a controlled Cloudflare release; scheduled runs keep publishing daily.
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/topics-daily.yml'
-      - 'scripts/topics/**'
-      - 'scripts/workflows/**'
-      - 'api/_lib/topicMaintenance.js'
-      - 'api/neon-functions.js'
   workflow_dispatch:
     inputs:
       count:
@@ -86,7 +78,7 @@ jobs:
       - name: Generate through Supabase, independently review with Gemini, and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
-        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event.schedule == '0 2 * * *' && '10') || '4' }} --parallel=2
+        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event.schedule == '0 2 * * *' && '10') || '4' }} --parallel=1
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
         continue-on-error: true
@@ -104,6 +96,7 @@ jobs:
         timeout-minutes: 30
         env:
           TOPIC_REVIEW_COUNT: ${{ inputs.review || (github.event.schedule == '0 2 * * *' && '4') || '3' }}
+          TOPIC_REVIEW_PARALLEL: "1"
         run: node scripts/topics/review-database-pages.mjs
       - name: Generate comprehensive deep exam notes for live topic pages
         id: live_deep
@@ -111,7 +104,7 @@ jobs:
         timeout-minutes: 60
         env:
           TOPIC_DEEP_DB_COUNT: ${{ inputs.deep || (github.event.schedule == '0 2 * * *' && '4') || '3' }}
-          TOPIC_DEEP_DB_PARALLEL: "2"
+          TOPIC_DEEP_DB_PARALLEL: "1"
         run: node scripts/topics/deep-fill-database.mjs
       - name: Fill the static topic corpus deep-note queue
         id: static_deep
@@ -164,7 +157,7 @@ jobs:
         id: summaries
         continue-on-error: true
         timeout-minutes: 15
-        run: node scripts/summaries/fill.mjs ${{ github.event.schedule == '0 2 * * *' && '10' || '5' }} --parallel=2
+        run: node scripts/summaries/fill.mjs ${{ github.event.schedule == '0 2 * * *' && '10' || '5' }} --parallel=1
       - name: Save generated topic and review data
         if: always()
         run: node scripts/git/commit-generated.mjs "Daily AI topic and note updates" public/topics src/data/topicAi src/data/pageSummaries.json src/data/contentChecks.json src/data/contentMarks.json public/image-sitemap.xml public/topic-completeness.json

@@ -77,17 +77,18 @@ export function chunkText(text, max = 14000) {
 export async function checkContent({ title, kind = "note", text, env, fetchImpl = fetch, timeoutMs = 50000, coveragePlan = "" }) {
   let model = "";
   const pieces = chunkText(text).filter((p) => p.trim());
-  const results = await Promise.all(pieces.map(async (piece) => {
+  const results = [];
+  for (const piece of pieces) {
     const r = await askGeminiReview(buildCheckPrompt({ title, kind, text: piece, coveragePlan }), { env, fetchImpl, timeoutMs, maxTokens: 3500, temperature: 0.1 });
-    model = r.model;
-    const json = extractJson(r.text);
-    if (!json) throw new Error("no JSON in the reply");
-    const found = sanitizeCheck(json).issues.filter((x) => x.severity !== "low");
-    const omissions = found.filter((x) => /^missing coverage:/i.test(x.where));
-    const factual = found.filter((x) => !/^missing coverage:/i.test(x.where));
-    const verified = await verifyIssues({ text: piece, issues: factual, env, fetchImpl, timeoutMs });
-    return [...verified, ...omissions];
-  }));
+        model = r.model;
+        const json = extractJson(r.text);
+        if (!json) throw new Error("no JSON in the reply");
+        const found = sanitizeCheck(json).issues.filter((x) => x.severity !== "low");
+        const omissions = found.filter((x) => /^missing coverage:/i.test(x.where));
+        const factual = found.filter((x) => !/^missing coverage:/i.test(x.where));
+        const verified = await verifyIssues({ text: piece, issues: factual, env, fetchImpl, timeoutMs });
+        results.push([...verified, ...omissions]);
+  }
   return { ...sanitizeCheck({ issues: results.flat() }), model, provider: "gemini", at: new Date().toISOString().slice(0, 10) };
 }
 

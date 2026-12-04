@@ -805,7 +805,8 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
     if (!json) throw new Error("no JSON in the reply");
     return { json, model };
   };
-  const done = await Promise.all(["clinical", "management", "exam"].map(run));
+  const done = [];
+  for (const part of ["clinical", "management", "exam"]) done.push(await run(part));
   return { ...sanitizeDeep(done.map((d) => d.json), name), model: done[0].model, generatedAt: new Date().toISOString().slice(0, 10) };
 }
 
