@@ -329,6 +329,22 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
 
   const unit = examUnit(set.category), year = examYear(set.category, set.title), title = shortTitle(set.title, set.category);
   const reveal = (i: number) => { if (!sessionStartedAt) setSessionStartedAt(Date.now()); setShown((s) => new Set(s).add(i)); };
+  const explainMcqWithAi = (q: McqSetRow["questions"][number]) => {
+    const verified = set.answer_key_verified === true;
+    const options = q.options.map((option, index) => `${LETTERS[index]}. ${option}`).join("\\n");
+    const prompt = [
+      "You are Ompath AI, teaching an MBChB student.",
+      "Explain this MCQ from first principles, then show the clinical reasoning and the examination-relevant principle.",
+      "Discuss why the best option is correct and why the alternatives are less appropriate. Do not invent facts or option wording.",
+      `Question: ${q.question}`,
+      `Options:\\n${options}`,
+      verified
+        ? `Verified answer: ${LETTERS[q.correct_answer]} — ${q.options[q.correct_answer]}`
+        : "The imported answer key is NOT independently verified. Solve the question independently from the stem and options; do not assume any stored answer is correct. If the question is ambiguous, state that clearly.",
+      q.explanation ? `Published rationale${verified ? "" : " (unverified; assess critically)"}: ${q.explanation}` : "No published rationale is supplied.",
+    ].join("\\n\\n");
+    openAI(prompt);
+  };
   const allShown = shown.size === qs.length;
 
   const progress = (
@@ -426,6 +442,8 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
       </nav>
       <h1 className="mt-3 font-serif text-3xl font-bold leading-tight sm:text-4xl">{title}</h1>
       <p className="mt-2 text-[15px] text-muted-foreground">{qs.length} questions · pick an answer; retry wrong choices · optional practice timer</p>
+      {set.completeness_status === "partial" && <p className="mt-3 rounded-xl border border-amber-500/30 bg-amber-500/5 px-4 py-3 text-sm leading-relaxed text-amber-800 dark:text-amber-300">This is a partial question set. Only {qs.length} questions are currently available in this published record.</p>}
+      {set.answer_key_verified === false && <p className="mt-2 rounded-xl border border-sky-500/25 bg-sky-500/5 px-4 py-3 text-sm leading-relaxed text-sky-800 dark:text-sky-300">The imported answer key has not yet been independently verified. Ompath AI can assess the question and options independently; check the reasoning before relying on the stored key.</p>}
 
       <div className="mt-6 grid gap-8 lg:grid-cols-[200px_1fr]">
         <aside className="hidden lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain lg:pb-4 lg:self-start">
@@ -518,16 +536,16 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                   {!open ? (
                     <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 px-3 text-sm">
                       {tries.length > 0 && <span className="font-semibold text-rose-600 dark:text-rose-300">Not quite. Try again.</span>}
-                      {tries.length > 0 && <TopicRevisionAction question={q.question} explanation={access.canReveal ? q.explanation : undefined} correctAnswer={access.canReveal ? q.options[q.correct_answer] : undefined} category={set.category} compact />}
-                      {access.canReveal && <button type="button" onClick={() => openAI(`Explain this question from first principles for a medical student. Explain the clinical reasoning, why the correct answer is right, and the key distinction from the other options.\nQuestion: ${q.question}\nOptions: ${q.options.map((o, k) => `${LETTERS[k]}. ${o}`).join(" | ")}\nCorrect answer: ${LETTERS[q.correct_answer]} — ${q.options[q.correct_answer]}\nPublished explanation: ${q.explanation || "Not supplied"}`)} className="inline-flex items-center gap-1.5 font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain with Ompath AI</button>}
+                      {tries.length > 0 && <TopicRevisionAction question={q.question} explanation={access.canReveal && set.answer_key_verified === true ? q.explanation : undefined} correctAnswer={access.canReveal && set.answer_key_verified === true ? q.options[q.correct_answer] : undefined} category={set.category} compact />}
+                      {access.canReveal && <button type="button" onClick={() => explainMcqWithAi(q)} className="inline-flex items-center gap-1.5 font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain with Ompath AI</button>}
                       <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
                     <div className="mt-3 border-l-[3px] border-primary/60 px-4 py-1">
                       <p className={`text-sm font-bold ${first.get(i) === q.correct_answer ? "text-emerald-600 dark:text-emerald-300" : "text-foreground"}`}>{first.get(i) === q.correct_answer ? "Correct first time." : solved.has(i) ? `Correct${tries.length ? ` after ${tries.length} ${tries.length === 1 ? "try" : "tries"}` : ""}.` : "Answer revealed."} The answer is {LETTERS[q.correct_answer]}.</p>
                       {q.explanation && <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">{q.explanation}</p>}
-                      <button type="button" onClick={() => openAI(`Explain this question like I am a medical student and tell me what the examiner wants:\n${q.question}\nOptions: ${q.options.map((o, k) => `${LETTERS[k]}. ${o}`).join(" | ")}\nAnswer: ${LETTERS[q.correct_answer]}`)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain this with Ompath AI</button>
-                      <TopicRevisionAction question={q.question} explanation={access.canReveal ? q.explanation : undefined} correctAnswer={access.canReveal ? q.options[q.correct_answer] : undefined} category={set.category} compact />
+                      <button type="button" onClick={() => explainMcqWithAi(q)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain this with Ompath AI</button>
+                      <TopicRevisionAction question={q.question} explanation={access.canReveal && set.answer_key_verified === true ? q.explanation : undefined} correctAnswer={access.canReveal && set.answer_key_verified === true ? q.options[q.correct_answer] : undefined} category={set.category} compact />
                     </div>
                   )}
                 </article>
