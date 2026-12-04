@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Check, X, Lightbulb, Clock, AlertTriangle, LogOut, Lock, CheckCircle, Phone, Loader2, Flag, ArrowLeft, ArrowRight, Grid3x3 } from "lucide-react";
 import OmpathMark from "@/components/ai/OmpathMark";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 import { openAI } from "@/lib/aiEvents";
 import { shortTitle } from "@/lib/examMeta";
 import { Button } from "@/components/ui/button";
@@ -555,6 +556,7 @@ export default function ExamMode({
                   {!ok && (
                     <button type="button" onClick={() => openAI(`Teach me this exam question from absolute zero. Assume I do not yet understand the disease or the medical terms. First explain what the condition/concept is in ordinary language, define the key terms, and explain the normal physiology needed. Then build the abnormal mechanism step by step, tell me exactly what the examiner is testing, identify why the correct answer is right, and briefly explain why each other option is wrong. Do not jump straight to jargon or investigations/management before teaching the basic concept.\nQuestion: ${q.question}\nOptions: ${q.options.map((o, i) => `${String.fromCharCode(65 + i)}. ${o}`).join("; ")}\nCorrect answer: ${String.fromCharCode(65 + q.correct_answer)}`)} className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline sm:ml-11"><OmpathMark className="h-5 w-5" /> Explain with Ompath AI</button>
                   )}
+                  <div className="sm:ml-11"><TopicRevisionAction question={q.question} explanation={q.explanation} correctAnswer={q.options[q.correct_answer]} category={q.discipline || unitName || title} compact /></div>
                 </article>
               );
             })}
