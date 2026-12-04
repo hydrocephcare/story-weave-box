@@ -341,9 +341,9 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   }
 
   const rows = [...bySlug.values(), ...byId.values()];
-  const normalise = (value: string) => value.toLowerCase().replace(/\\s+/g, " ").trim();
+  const normalise = (value: string) => value.toLowerCase().replace(/\s+/g, " ").trim();
   const slugifyTitle = (value: string) => value.toLowerCase().trim().replace(/&/g, " and ")
-    .replace(/[^a-z0-9\\s-]/g, "").replace(/\\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+    .replace(/[^a-z0-9\s-]/g, "").replace(/\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 
   // EssayStudy already combines every published essay record with the same
   // cleaned title into one question page. Present that merged page once here.
