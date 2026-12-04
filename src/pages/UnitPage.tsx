@@ -87,7 +87,7 @@ export default function UnitPage() {
           getTopicsForUnit(found.id),
           getUnitResources(found),
           getTopicProgress(user?.id ?? null),
-          getSemestersForYear(year),
+          getSemestersForYear(year).catch(() => []),
         ]);
         if (!alive) return;
         const currentSemester = semesters.find((item) => item.id === found.semester_id);
