@@ -370,7 +370,12 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     ...(articles.data || []).filter((r) => belongsToThisUnit(r) && isPublicStudyTitle(r.title)).map((r) => ({ ...r, category: r.category || category || "", kind: "article" as const })),
     ...dedupeResourceSummaries((mcqs.data || []).filter((r) => belongsToThisUnit(r) && isPublicMcqSet(r))).map((r) => ({ ...r, kind: "mcq" as const })),
     ...(flashcards.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, kind: "flashcard" as const })),
-    ...[...allEssays.values()].filter(belongsToThisEssay).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
+    ...[...allEssays.values()].filter(belongsToThisEssay).map((r) => ({
+      ...r,
+      content_type: Array.isArray(r.long_answer_questions) && r.long_answer_questions.length > 0 &&
+        !(Array.isArray(r.short_answer_questions) && r.short_answer_questions.length > 0) ? "LAQ Practice" : "SAQ Practice",
+      kind: "essay" as const,
+    })),
     ...(papers.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, category: r.category || category || "", kind: "paper" as const })),
   ];
   const priority: Record<ResourceType, number> = { paper: 5, mcq: 4, essay: 3, flashcard: 2, article: 1, exam: 1, story: 1 };
@@ -448,7 +453,9 @@ export function classifyContentType(r: UnitResource): ContentType {
   if (explicit === "CAT" || /continuous assessment/.test(explicit.toLowerCase())) return "CAT";
   if (explicit === "Past Paper") return "Past Paper";
   if (explicit === "MCQ Bank") return "MCQ Bank";
+  if (explicit === "MCQ Paper") return "MCQ Paper";
   if (explicit === "Timed Exam") return "Timed Exam";
+  if (/mcq paper|multiple choice paper/.test(examType + " " + title)) return "MCQ Paper";
   if (r.kind === "paper") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "Past Paper";
   if (/mcq|question/.test(contentKind) && !/past (paper|examination)|main exam|\bexam(?:ination)?\b/.test(title)) return "MCQ Bank";
   if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : "MCQ Bank";
