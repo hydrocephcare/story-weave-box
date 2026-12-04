@@ -16,7 +16,6 @@ import StudyTools from "@/components/StudyTools";
 import PageSummary from "@/components/PageSummary";
 import OutlineLine from "@/components/OutlineLine";
 import { yearOfCategory } from "@/hooks/useMyYear";
-import HeroAurora from "@/components/HeroAurora";
 import { mdToHtml } from "@/lib/miniMarkdown";
 import { parseSaq, type SaqItem } from "@/lib/essayPaper";
 import ConnectedLearning from "@/components/ConnectedLearning";
@@ -524,7 +523,7 @@ function ClassicHeroInner({
 
   return (
     <header className={band ? "relative isolate overflow-hidden border-b border-border/60" : "relative isolate -mx-4 mb-10 overflow-hidden border-b border-border/60 px-4 pb-8 pt-6 sm:mx-0 sm:rounded-3xl sm:border sm:px-10 sm:pb-12 sm:pt-12"}>
-      <HeroAurora about={`${category ?? ""} ${title}`} />
+      
       <div className={band ? "mx-auto grid max-w-[76rem] items-center gap-10 px-5 pb-8 pt-6 sm:px-6 sm:pb-10 sm:pt-8 md:grid-cols-[minmax(0,1fr)_22rem]" : ""}>
       <div className="min-w-0">
         {unit && <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{unit}</p>}

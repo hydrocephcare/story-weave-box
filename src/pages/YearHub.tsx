@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import TaughtThisWeek from "@/components/TaughtThisWeek";
-import HeroAurora from "@/components/HeroAurora";
 import ContinueReading from "@/components/ContinueReading";
 import { loadTrail } from "@/lib/readingTrail";
 import { getAllCategories } from "@/lib/store";
@@ -257,7 +256,7 @@ export default function YearHub() {
       </nav>
 
       <header className="relative isolate overflow-hidden rounded-3xl p-5 sm:p-8">
-        <HeroAurora about="" year={Number(String(yearLabel).replace(/\D/g, "")) || undefined} />
+        
         <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Your year</p>
         <h1 className="mt-1 font-serif text-4xl font-bold text-foreground sm:text-5xl">{yearLabel}</h1>
         <p className="mt-2 text-[15px] text-muted-foreground">Notes, past papers, questions and files for {yearLabel}, all in one place.</p>

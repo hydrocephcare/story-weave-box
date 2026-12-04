@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { examUnit, examYear, isSpotExam, metaLine, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
+import { catalogRowMatchesYear, examUnit, examYear, isSpotExam, isTimedExamKind, metaLine, sameExamUnit, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
 
 describe("exam titles", () => {
   it("turns a weekly exam title into its unit and date", () => {
@@ -18,6 +18,17 @@ describe("exam titles", () => {
     expect(examYear("Weekly Exam: Pathology")).toBeNull();
     expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("Surgery · Year 4 · 30 questions");
   });
+  it("keeps year-scoped MCQ catalogues strictly within the selected year", () => {
+    expect(catalogRowMatchesYear({ category: "Year 4: Surgery", title: "Surgery CAT 1" }, 4)).toBe(true);
+    expect(catalogRowMatchesYear({ category: "Weekly Exam: Year 1: Aponeurosis - Anatomy", title: "Weekly Anatomy Exam" }, 4)).toBe(false);
+    expect(catalogRowMatchesYear({ category: "Year 3: Pathology", title: "Pathology CAT" }, 4)).toBe(false);
+    expect(catalogRowMatchesYear({ category: "Uncategorised", title: "General MCQs" }, 4)).toBe(false);
+  });
+  it("matches canonical unit-name variants without crossing units", () => {
+    expect(sameExamUnit("Surgery", "General Surgery")).toBe(true);
+    expect(sameExamUnit("Pediatrics", "Paediatrics")).toBe(true);
+    expect(sameExamUnit("Pathology", "Surgery")).toBe(false);
+  });
   it("recognises year-specific image spot exams", () => {
     const category = "Spot Exam: Year 1: Aponeurosis - Histology";
     expect(isSpotExam("Year 1: Aponeurosis - Histology Image Spot Exam", category)).toBe(true);
@@ -28,6 +39,7 @@ describe("exam titles", () => {
   it("sends banks to practice and exams to the timed page", () => {
     expect(setPath({ id: "1", slug: "a-b", kind: "bank", title: "t" })).toBe("/mcqs/a-b");
     expect(setPath({ id: "1", slug: null, kind: "exam", title: "t" })).toBe("/exams/1/start");
+    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/mcqs/past-paper-mcqs");
   });
 });
 
@@ -45,5 +57,14 @@ describe("option shuffling", () => {
     expect(shuffleOptions([q], "x")).toEqual(shuffleOptions([q], "x"));
     const k = { question: "q", options: ["a1", "b1", "c1", "All of the above"], correct_answer: 3 };
     expect(shuffleOptions([k], "x")[0]).toEqual(k);
+  });
+});
+
+describe("timed exam eligibility", () => {
+  it("requires explicit Exam Center publication", () => {
+    expect(isTimedExamKind("exam")).toBe(true);
+    expect(isTimedExamKind("bank")).toBe(false);
+    expect(isTimedExamKind("past_paper")).toBe(false);
+    expect(isTimedExamKind(undefined)).toBe(false);
   });
 });

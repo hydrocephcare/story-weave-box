@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
-import { useScopedYear, yearOfCategory } from "@/hooks/useMyYear";
-import { supabase } from "@/integrations/supabase/client";
-import { buildBlogPath } from "@/lib/store";
+import { useScopedYear } from "@/hooks/useMyYear";
+import { loadPublishedResources } from "@/components/RecentlyPublished";
 import { useTrack } from "@/lib/courseTrack";
 
 const STUDY = [
@@ -44,21 +43,16 @@ export default function SiteFooter() {
   const [recent, setRecent] = useState<{ slug: string; year: number; title: string; to: string; at: number }[]>([]);
   useEffect(() => {
     let on = true;
-    void import("@/data/staticNotes").then((m) => {
+    void loadPublishedResources().then((rows) => {
       if (!on) return;
-      const fixed = m.STATIC_NOTES.filter((n) => !n.paper).map((n, i) => ({ n, at: Date.parse(n.updated) + i * 1000 })).filter((x) => Number.isFinite(x.at)).map((x) => ({ slug: x.n.slug, year: x.n.year, title: x.n.title, to: `/notes/${x.n.slug}`, at: x.at }));
-      setRecent(fixed.sort((a, b) => b.at - a.at).slice(0, 5));
-      // notes added through the editor or the admin AI live in the database; merge the newest in
-      void Promise.resolve(supabase.rpc("home_recent", { limit_n: 12 })).then(({ data }) => {
-        if (!on || !data) return;
-        const live = (data as { id: string; title: string; category: string; created_at: string; slug: string | null; kind: string }[])
-          .filter((r) => r.kind === "article").map((r) => ({ slug: r.id, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildBlogPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.created_at) }))
-          .filter((x) => x.year > 0 && Number.isFinite(x.at));
-        setRecent([...fixed, ...live].sort((a, b) => b.at - a.at).slice(0, 12));
-      }, () => {});
-    });
+      const live = rows.filter((row) => row.year && row.year >= 1 && row.year <= 6)
+        .map((row) => ({ slug: row.key, year: row.year as number, title: row.title, to: row.to, at: row.at }));
+      const unique = new Map<string, typeof live[number]>();
+      for (const item of live.sort((a, b) => b.at - a.at)) if (!unique.has(item.to)) unique.set(item.to, item);
+      setRecent([...unique.values()].slice(0, 12));
+    }).catch(() => { if (on) setRecent([]); });
     return () => { on = false; };
-  }, []);
+  }, [location.pathname]);
   if (/^\/exams\/[^/]+\/start/.test(location.pathname)) return null;
 
   const icon = "flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-background text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary";
@@ -88,7 +82,7 @@ export default function SiteFooter() {
         </nav>
 
         {!dental && <div className="order-4 col-span-2 lg:order-none lg:col-span-1">
-          <p className={head}>Recently added</p>
+          <p className={head}>Recently updated</p>
           <ul className="mt-3 space-y-0.5">
             {recent.filter((n) => !myYearFooter || n.year === myYearFooter).slice(0, 5).map((n, i) => (
               <li key={n.slug} className={i >= 3 ? "hidden sm:block" : undefined}><Link to={n.to} className="group flex items-baseline gap-2 py-1 text-[15px] leading-snug text-muted-foreground hover:text-primary"><span className="shrink-0 rounded bg-primary/10 px-1.5 py-0.5 text-[10px] font-bold text-primary">Y{n.year}</span><span className="min-w-0 truncate">{n.title}</span></Link></li>

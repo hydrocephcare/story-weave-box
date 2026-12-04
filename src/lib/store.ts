@@ -41,6 +41,7 @@ export interface Article {
   /** Where the note came from: google_drive_* for lecturers' files imported from Drive, authored for notes written on the site. */
   source_type?: string;
   semester_number?: number;
+  unit_id?: string | null;
 }
 
 export interface ArticleCategory {
@@ -66,6 +67,7 @@ export interface FlashcardSet {
   owner_id?: string | null;
   source_reference?: string | null;
   source_type?: string | null;
+  unit_id?: string | null;
 }
 
 export interface McqSet {
@@ -102,6 +104,8 @@ export interface McqSet {
   source_type?: string | null;
   source_reference?: string | null;
   publication_destinations?: string[];
+  unit_id?: string | null;
+  semester_number?: number;
 }
 
 export interface Story {
@@ -477,7 +481,7 @@ export function buildBlogPath(article: Pick<Article, "id" | "title"> & { slug?: 
 
 // Keep article reads lean. `select("*")` also transfers source/OCR/admin fields
 // that can be much larger than the rendered article itself.
-const ARTICLE_DETAIL_COLUMNS = "id,title,content,created_at,updated_at,published,category,is_raw,meta_title,meta_description,og_image_url,slug,countdown,html_embed,password_protected,access_password,tags,featured_image,reading_time_minutes,toc_enabled,comments_enabled,university,school,lecturer,exam_type,exam_year,unit,content_kind";
+const ARTICLE_DETAIL_COLUMNS = "id,title,content,created_at,updated_at,published,category,is_raw,meta_title,meta_description,og_image_url,slug,countdown,html_embed,password_protected,access_password,tags,featured_image,reading_time_minutes,toc_enabled,comments_enabled,university,school,lecturer,exam_type,exam_year,unit,content_kind,source_type";
 
 const isQueuedScanPlaceholder = (content: string | null | undefined) =>
   String(content || "").trim().length < 500 && /(?:original paper scans are available|transcription is (?:being generated|queued))/i.test(String(content || ""));
@@ -493,6 +497,49 @@ async function hydrateLegacySource<T extends Record<string, any> | null>(article
   const source = String(data!.original_notes);
   const content = queued ? source : mergeVisualSourceImages(String(article.content || ""), source);
   return { ...article, original_notes: source, content } as T;
+}
+
+/** Consolidate same-title, same-unit article versions into one canonical reader without discarding unique material. */
+async function mergePublishedArticleVersions(article: Article | null): Promise<Article | null> {
+  if (!article || !article.title || !article.category) return article;
+  try {
+    let query = supabase.from("articles").select(ARTICLE_DETAIL_COLUMNS)
+      .eq("published", true).is("deleted_at", null)
+      .eq("title", article.title).eq("category", article.category)
+      .order("created_at", { ascending: true }).limit(30);
+    query = article.unit ? query.eq("unit", article.unit) : query.is("unit", null);
+    query = article.exam_year ? query.eq("exam_year", article.exam_year) : query.is("exam_year", null);
+    query = article.exam_type ? query.eq("exam_type", article.exam_type) : query.is("exam_type", null);
+    query = article.content_kind ? query.eq("content_kind", article.content_kind) : query.is("content_kind", null);
+    query = article.source_type ? query.eq("source_type", article.source_type) : query.is("source_type", null);
+    const { data, error } = await query;
+    if (error || !data || data.length < 2) return article;
+    const normalTitle = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const versions = (data as Article[]).filter((row) => normalTitle(row.title) === normalTitle(article.title));
+    if (versions.length < 2) return article;
+    const hydrated = await Promise.all(versions.map((row) => hydrateLegacySource(row)));
+    const seen = new Set<string>();
+    const blocks: string[] = [];
+    for (const version of hydrated) {
+      for (const block of String(version.content || "").split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean)) {
+        const key = block.replace(/\s+/g, " ").toLowerCase();
+        if (key.length > 60 && seen.has(key)) continue;
+        if (key.length > 60) seen.add(key);
+        blocks.push(block);
+      }
+    }
+    const canonical = hydrated[0];
+    const latest = hydrated.reduce((value, row) => Math.max(value, Date.parse(row.updated_at || row.created_at) || 0), 0);
+    return {
+      ...canonical,
+      content: blocks.join("\n\n"),
+      updated_at: latest ? new Date(latest).toISOString() : canonical.updated_at,
+      featured_image: canonical.featured_image || hydrated.find((row) => row.featured_image)?.featured_image,
+      og_image_url: canonical.og_image_url || hydrated.find((row) => row.og_image_url)?.og_image_url,
+    };
+  } catch {
+    return article;
+  }
 }
 
 export function buildEssayPath(essay: { id: string; title: string; slug?: string | null }): string {
@@ -542,6 +589,9 @@ function toArticlePreview(row: any): Article {
     featured_image: row.featured_image ?? undefined,
     content_kind: row.content_kind ?? undefined,
     content_type: row.content_type ?? undefined,
+    exam_year: row.exam_year ?? undefined,
+    exam_type: row.exam_type ?? undefined,
+    unit: row.unit ?? undefined,
     source_type: row.source_type ?? undefined,
     semester_number: row.semester_number ?? undefined,
   };
@@ -653,6 +703,17 @@ export async function getPublishedArticles(): Promise<Article[]> {
 const articleSummaryInflight = new Map<string, Promise<Article[]>>();
 const yearSummaryCache = new Map<string, { data: Article[]; expiresAt: number }>();
 
+function dedupeArticleSummaryVersions(rows: Article[]): Article[] {
+  const normal = (value: unknown) => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const ordered = [...rows].sort((a, b) => (Date.parse(a.created_at || "") || 0) - (Date.parse(b.created_at || "") || 0));
+  const unique = new Map<string, Article>();
+  for (const row of ordered) {
+    const key = [normal(row.title), normal(row.category), normal(row.unit), normal(row.exam_year), normal(row.exam_type), normal(row.content_kind), normal(row.source_type)].join("|");
+    if (!unique.has(key)) unique.set(key, row);
+  }
+  return [...unique.values()].sort((a, b) => (Date.parse(b.updated_at || b.created_at || "") || 0) - (Date.parse(a.updated_at || a.created_at || "") || 0));
+}
+
 export async function getPublishedArticleSummaries(year?: string): Promise<Article[]> {
   const cacheKey = year || "__all__";
   if (!year) {
@@ -684,7 +745,7 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
     };
 
     const data = await readInParallelPages<any>(makeQuery);
-    const result = data.map((row) => toArticlePreview(row)).filter(isPublicStudyArticle);
+    const result = dedupeArticleSummaryVersions(data.map((row) => toArticlePreview(row)).filter(isPublicStudyArticle));
     if (!year) setCachedSummaries(result);
     else if (result.length) yearSummaryCache.set(cacheKey, { data: result, expiresAt: Date.now() + SUMMARY_CACHE_TTL });
     return result;
@@ -703,7 +764,7 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
   const tsQuery = safeQ.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 1).slice(0, 6).join(" & ");
   let query = supabase
     .from("articles")
-    .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type")
+    .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, exam_year, exam_type, unit")
     .eq("published", true)
     .or("is_raw.is.null,is_raw.eq.false")
     .is("deleted_at", null)
@@ -722,12 +783,12 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
   const { data, error } = await query;
   if (error) throw error;
 
-  return (data || []).map((row) =>
+  return dedupeArticleSummaryVersions((data || []).map((row) =>
     toArticlePreview({
       ...row,
       content: row.meta_description || "",
     }),
-  ).filter(isPublicStudyArticle);
+  ).filter(isPublicStudyArticle));
 }
 
 export async function getArticleById(id: string): Promise<Article | null> {
@@ -756,7 +817,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
       .is("deleted_at", null)
       .maybeSingle();
     if (error) throw error;
-    return hydrateLegacySource(data as Article | null);
+    return mergePublishedArticleVersions(await hydrateLegacySource(data as Article | null));
   }
 
   const { data: slugMatches, error: slugError } = await supabase
@@ -770,7 +831,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
   if (slugError) throw slugError;
 
   const slugMatch = slugMatches?.[0];
-  if (slugMatch) return hydrateLegacySource(slugMatch as unknown as Article);
+  if (slugMatch) return mergePublishedArticleVersions(await hydrateLegacySource(slugMatch as unknown as Article));
 
   // Some imported Year 4 links were created before the final uniqueness suffix
   // was added to the canonical slug. Resolve the stable slug prefix as well.
@@ -784,7 +845,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
     .limit(1);
   if (slugPrefixError) throw slugPrefixError;
   const slugPrefixMatch = slugPrefixMatches?.[0];
-  if (slugPrefixMatch) return hydrateLegacySource(slugPrefixMatch as unknown as Article);
+  if (slugPrefixMatch) return mergePublishedArticleVersions(await hydrateLegacySource(slugPrefixMatch as unknown as Article));
 
   // Year 4 Google Drive ingestion may temporarily expose the source/file ID
   // in a generated link before the canonical Ompath slug is assigned. Resolve
@@ -800,7 +861,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
     .limit(1);
   if (sourceError) throw sourceError;
   const sourceMatch = sourceMatches?.[0];
-  if (sourceMatch) return hydrateLegacySource(sourceMatch as unknown as Article);
+  if (sourceMatch) return mergePublishedArticleVersions(await hydrateLegacySource(sourceMatch as unknown as Article));
 
   const { data, error } = await supabase
     .from("articles")
@@ -815,7 +876,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
   const startsWithMatch = exactMatch || (data || []).find((row: any) => slugifyTitle(row.title).startsWith(normalizedParam));
   if (!startsWithMatch) return null;
 
-  return getArticleById(startsWithMatch.id);
+  return mergePublishedArticleVersions(await getArticleById(startsWithMatch.id));
 }
 
 const articleDetailCache = new Map<string, Article | null>();
@@ -915,6 +976,8 @@ export async function saveArticle(article: Omit<Article, "id"> & { id?: string }
   if (article.exam_type !== undefined) payload.exam_type = article.exam_type || null;
   if (article.exam_year !== undefined) payload.exam_year = article.exam_year || null;
   if (article.unit !== undefined) payload.unit = article.unit || null;
+  if (article.unit_id !== undefined) payload.unit_id = article.unit_id || null;
+  if (article.semester_number !== undefined) payload.semester_number = article.semester_number || null;
 
   let saved: Article;
 
@@ -990,11 +1053,51 @@ export async function getFlashcardSetById(id: string): Promise<FlashcardSet | nu
   return data as unknown as FlashcardSet | null;
 }
 
+async function mergeFlashcardVersions(seed: FlashcardSet): Promise<FlashcardSet> {
+  let query = supabase
+    .from("flashcard_sets")
+    .select(FLASHCARD_DETAIL_COLUMNS)
+    .eq("published", true)
+    .is("deleted_at", null)
+    .ilike("title", seed.title)
+    .ilike("category", seed.category);
+  query = seed.owner_id ? query.eq("owner_id", seed.owner_id) : query.is("owner_id", null);
+  query = seed.source_type ? query.eq("source_type", seed.source_type) : query.is("source_type", null);
+  const { data, error } = await query.order("created_at", { ascending: true }).limit(100);
+  if (error) throw error;
+  const rows = (data || []) as unknown as FlashcardSet[];
+  if (rows.length < 2) return seed;
+
+  const seen = new Set<string>();
+  const cards: FlashcardSet["cards"] = [];
+  for (const row of rows) {
+    for (const card of Array.isArray(row.cards) ? row.cards : []) {
+      const question = String(card?.question || "").replace(/\s+/g, " ").trim();
+      const answer = String(card?.answer || "").replace(/\s+/g, " ").trim();
+      if (!question || !answer) continue;
+      const key = `${question.toLowerCase()}|${answer.toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      cards.push(card);
+    }
+  }
+  const canonical = rows[0];
+  return {
+    ...canonical,
+    slug: canonical.slug || seed.slug,
+    cards,
+    updated_at: rows.reduce((latest, row) => (row.updated_at || row.created_at) > latest ? (row.updated_at || row.created_at) : latest, canonical.updated_at || canonical.created_at),
+  };
+}
+
 export async function getFlashcardSetBySlugOrId(param: string): Promise<FlashcardSet | null> {
   const v = decodeURIComponent(String(param || "")).trim();
   if (!v) return null;
   const id = extractIdFromParam(v);
-  if (id) return getFlashcardSetById(id);
+  if (id) {
+    const row = await getFlashcardSetById(id);
+    return row ? mergeFlashcardVersions(row) : null;
+  }
   const { data } = await supabase
     .from("flashcard_sets")
     .select(FLASHCARD_DETAIL_COLUMNS)
@@ -1002,17 +1105,18 @@ export async function getFlashcardSetBySlugOrId(param: string): Promise<Flashcar
     .eq("published", true)
     .is("deleted_at", null)
     .maybeSingle();
-  if (data) return data as unknown as FlashcardSet;
-  const titlePart = v.replace(/-[0-9a-f]{6}$/, "");
+  if (data) return mergeFlashcardVersions(data as unknown as FlashcardSet);
+  const titlePart = v.replace(/-[0-9a-f]{6,12}$/i, "").replace(/-+/g, "-");
   const { data: list } = await supabase
     .from("flashcard_sets")
     .select(FLASHCARD_DETAIL_COLUMNS)
     .or(`slug.ilike.${titlePart}%,slug.ilike.%${titlePart}%`)
     .eq("published", true)
     .is("deleted_at", null)
-    .limit(1);
-  if (list && list[0]) return list[0] as unknown as FlashcardSet;
-  return null;
+    .order("created_at", { ascending: true })
+    .limit(20);
+  const seed = (list || []).find((row: any) => String(row.slug || "").toLowerCase().startsWith(titlePart.toLowerCase()));
+  return seed ? mergeFlashcardVersions(seed as unknown as FlashcardSet) : null;
 }
 
 export async function saveFlashcardSet(set: Omit<FlashcardSet, "id"> & { id?: string }): Promise<FlashcardSet> {
@@ -1024,6 +1128,7 @@ export async function saveFlashcardSet(set: Omit<FlashcardSet, "id"> & { id?: st
     category: set.category,
     is_raw: set.is_raw ?? false,
     slug: (set.slug && set.slug.trim()) || slugifyTitle(set.title) || null,
+    ...(set.unit_id !== undefined ? { unit_id: set.unit_id || null } : {}),
   };
 
   if (set.id) {
@@ -1104,6 +1209,8 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
   if (set.exam_type !== undefined) payload.exam_type = set.exam_type || null;
   if (set.exam_year !== undefined) payload.exam_year = set.exam_year || null;
   if (set.unit !== undefined) payload.unit = set.unit || null;
+  if (set.unit_id !== undefined) payload.unit_id = set.unit_id || null;
+  if (set.semester_number !== undefined) payload.semester_number = set.semester_number || null;
   if (set.source_type !== undefined) payload.source_type = set.source_type || null;
   if (set.source_reference !== undefined) payload.source_reference = set.source_reference || null;
 

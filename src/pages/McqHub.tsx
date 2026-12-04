@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { examUnit, examYear, shortTitle, type CatalogRow } from "@/lib/examMeta";
+import { catalogRowMatchesYear, examUnit, examYear, sameExamUnit, shortTitle, type CatalogRow } from "@/lib/examMeta";
 import { useScopedYear } from "@/hooks/useMyYear";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -19,9 +19,13 @@ function loadMcqCatalog(): Promise<CatalogRow[]> {
   if (mcqCatalogRequest) return mcqCatalogRequest;
   const request = (supabase as any).rpc("exam_catalog", undefined, { get: true }).then(({ data, error }: { data: CatalogRow[] | null; error: unknown }) => {
     if (error) throw error;
-    const eligible = (data || []).filter(isPublicMcqSet).filter((r) => (r.kind === "bank" || r.kind === "past_paper") && r.question_count > 0);
+    const eligible = (data || []).filter(isPublicMcqSet).filter((r) => r.question_count > 0);
     const unique = new Map<string, CatalogRow>();
-    for (const row of eligible) { const prior = unique.get(row.id); if (!prior || row.kind === "bank") unique.set(row.id, row); }
+    for (const row of eligible) {
+      const prior = unique.get(row.id);
+      const priority = (kind: string) => kind === "past_paper" ? 2 : 1;
+      if (!prior || priority(row.kind) > priority(prior.kind)) unique.set(row.id, row);
+    }
     const rows = [...unique.values()];
     mcqCatalogCache = { rows, expiresAt: Date.now() + 5 * 60 * 1000 };
     return rows;
@@ -62,10 +66,10 @@ export default function McqHub() {
   };
 
   const all = rows || [];
-  const inYear = useMemo(() => (year ? all.filter((r) => { const y = examYear(r.category, r.title); return myYear && year === myYear ? y === null || y <= year : y === year; }) : all), [all, year]);
+  const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
-  const inUnit = useMemo(() => unit ? inYear.filter((r) => examUnit(r.category) === unit) : inYear, [inYear, unit]);
-  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind === "bank" && !isCat(r));
+  const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
+  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind !== "past_paper" && !isCat(r));
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();

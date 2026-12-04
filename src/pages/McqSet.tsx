@@ -561,7 +561,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   );
 }
 
-/** /mcqs/:id : a practice bank. Timed exams are handed to the exam page. */
+/** /mcqs/:id is always self-paced practice. Timed attempts are started explicitly from the Exam Center. */
 export default function McqSet() {
   const { id, questionNumber } = useParams();
   const [searchParams] = useSearchParams();
@@ -579,7 +579,6 @@ export default function McqSet() {
   if (set === undefined) return <div className="flex justify-center py-24"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" aria-label="Loading" /></div>;
   if (!set) return <Navigate to="/mcqs" replace />;
   if (id && set.slug && id !== set.slug && !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return <Navigate to={`/mcqs/${set.slug}${viewMcq ? "?view=mcq" : ""}`} replace />;
-  if (isExamLike(set) && !viewMcq) return <Navigate to={`/exams/${(set.slug || set.id)}/start`} replace />;
   return (
     <div className="min-h-screen bg-background">
       <Helmet><title>{resourceSeoTitle(set.title, set.slug, set.category, "MCQs")}</title><meta name="description" content={`${set.questions.length} practice questions with explanations: ${title}.`} /></Helmet>

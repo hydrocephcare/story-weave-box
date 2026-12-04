@@ -1,17 +1,18 @@
 import { useEffect, useMemo, useState } from "react";
-import HeroAurora from "@/components/HeroAurora";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import {
   BookOpen, Check, ClipboardList, FileText, GraduationCap, Info, ListChecks, Loader2, Target, Trophy,
 } from "lucide-react";
 import {
-  classifyContentType, getTopicsForUnit, getUnitBySlug, getUnitResources, resourcePath,
+  classifyContentType, getSemestersForYear, getTopicsForUnit, getUnitBySlug, getUnitResources, resourcePath,
   type SyllabusTopic, type Unit, type UnitResource,
 } from "@/lib/academic";
 import { getTopicProgress, setTopicProgress, type TopicProgress } from "@/lib/study";
 import { useAuth } from "@/hooks/useAuth";
 import { SITE_URL } from "@/lib/seo";
+import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
+import { looksLikeScan } from "@/lib/blogImage";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -22,21 +23,30 @@ import ContinueReading from "@/components/ContinueReading";
 
 const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers", "Flashcards", "Exams"] as const;
 
-function ResourceRow({ r }: { r: UnitResource }) {
+function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?: boolean }) {
   const type = classifyContentType(r);
+  const subject = String(r.unit || r.category || "").replace(/^(?:weekly exam|spot exam):\s*/i, "").replace(/^year\s*[1-6]:\s*/i, "");
+  const found = useTopicThumbnailInfo(r.title, subject, remoteImage, subject || undefined);
+  const ownImage = [r.featured_image, r.og_image_url].find((url) => Boolean(url && /^https?:\/\//i.test(url) && !looksLikeScan(url))) || null;
+  const thumbnail = ownImage || found?.url || null;
+  const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
   return (
-    <Link
-      to={resourcePath(r)}
-      className="flex items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 transition-colors hover:border-primary/40 hover:bg-primary/5"
-    >
-      <FileText className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+    <Link to={resourcePath(r)} className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+      {thumbnail ? (
+        <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
+          <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+          {found?.url === thumbnail && <span title={found.pageUrl} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia</span>}
+        </span>
+      ) : (
+        <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
+      )}
       <span className="min-w-0 flex-1">
-        <span className="block text-sm font-medium text-foreground">{r.title}</span>
-        <span className="mt-0.5 block text-[11px] text-muted-foreground">
-          {type}
-          {r.exam_year ? ` · ${r.exam_year}` : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
+        <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{r.title}</span>
+        <span className="mt-1 block text-[11px] text-muted-foreground">
+          {type}{r.exam_year ? " · " + r.exam_year : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
         </span>
       </span>
+      <span className="shrink-0 text-xs font-bold text-primary">Open →</span>
     </Link>
   );
 }
@@ -55,6 +65,8 @@ export default function UnitPage() {
   const { user } = useAuth();
   const [tab, setTab] = useState<string>("Overview");
   const [unit, setUnit] = useState<Unit | null>(null);
+  const [semesterLabel, setSemesterLabel] = useState<string | null>(null);
+  const unitPhoto = useTopicThumbnailInfo(unit?.name || "", unit?.legacy_category || "", Boolean(unit), unit?.name || undefined);
   const [topics, setTopics] = useState<SyllabusTopic[]>([]);
   const [resources, setResources] = useState<UnitResource[]>([]);
   const [topicProgress, setTopicProgressState] = useState<TopicProgress[]>([]);
@@ -71,12 +83,15 @@ export default function UnitPage() {
         if (!alive) return;
         setUnit(found);
         if (!found) { setLoading(false); return; }
-        const [t, r, tp] = await Promise.all([
+        const [t, r, tp, semesters] = await Promise.all([
           getTopicsForUnit(found.id),
           getUnitResources(found),
           getTopicProgress(user?.id ?? null),
+          getSemestersForYear(year).catch(() => []),
         ]);
         if (!alive) return;
+        const currentSemester = semesters.find((item) => item.id === found.semester_id);
+        setSemesterLabel(currentSemester?.title || (currentSemester ? "Semester " + currentSemester.semester_number : null));
         setTopics(t);
         setResources(r);
         setTopicProgressState(tp);
@@ -99,9 +114,9 @@ export default function UnitPage() {
   const featured = notes[0];
   const curriculumOutline = year === 4 && unit ? getCourseOutlineForUnit(year, unit) : null;
   const recent = useMemo(
-    () => [...(resources.some((r) => r.kind !== "mcq" && r.kind !== "flashcard") ? resources.filter((r) => r.kind !== "mcq" && r.kind !== "flashcard") : resources)].sort((a, b) =>
+    () => [...resources].sort((a, b) =>
       new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime(),
-    ).slice(0, 6),
+    ).slice(0, 8),
     [resources],
   );
 
@@ -215,13 +230,23 @@ export default function UnitPage() {
         <span className="text-foreground">{unit.name}</span>
       </nav>
 
-      <header className="relative isolate overflow-hidden rounded-3xl p-6 sm:p-8">
-        <HeroAurora about={String(unit.name ?? "")} year={Number(year) || undefined} />
-        <p className="text-xs font-semibold uppercase tracking-wide text-primary">
-          Year {year}{unit.course_code ? ` · ${unit.course_code}` : ""}
-        </p>
-        <h1 className="mt-1 font-serif text-3xl font-bold text-foreground">{unit.name}</h1>
-        {unit.description && <p className="mt-2 max-w-2xl text-sm text-muted-foreground">{unit.description}</p>}
+      <header className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-7">
+        <div className={unitPhoto ? "grid gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(220px,34%)] sm:items-center" : ""}>
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+              Year {year}{semesterLabel ? " · " + semesterLabel : ""}{unit.course_code ? " · " + unit.course_code : ""}
+            </p>
+            <h1 className="mt-1 font-serif text-3xl font-bold tracking-tight text-foreground">{unit.name}</h1>
+            {unit.description && <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{unit.description}</p>}
+          </div>
+          {unitPhoto && <figure className="overflow-hidden rounded-xl border border-border">
+            <img src={unitPhoto.url} alt={unit.name} loading="eager" decoding="async" className="aspect-[16/9] w-full object-cover" />
+            <figcaption className="flex items-center justify-between gap-2 px-2.5 py-1.5 text-[10px] text-muted-foreground">
+              <span className="truncate">Photo: {unitPhoto.credit}</span>
+              <a href={unitPhoto.pageUrl} target="_blank" rel="noreferrer" className="shrink-0 font-semibold text-primary hover:underline">Source</a>
+            </figcaption>
+          </figure>}
+        </div>
 
         <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4 lg:grid-cols-7">
           {counts.map((c) => (
@@ -298,11 +323,11 @@ export default function UnitPage() {
                 <h2 className="font-serif text-lg font-bold text-foreground">{label} <span className="text-sm font-semibold text-muted-foreground">· {list.length}</span></h2>
                 <button type="button" onClick={() => { setTab(target); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-xs font-bold text-primary hover:underline">See all {list.length} →</button>
               </div>
-              <ul className="mt-1 divide-y divide-border border-y border-border">
-                {[...list].sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: "base", numeric: true })).slice(0, 6).map((r) => (
-                  <li key={`${r.kind}-${r.id}`}><Link to={resourcePath(r)} className="flex items-center justify-between gap-3 py-2.5 text-[15px] font-medium text-foreground hover:text-primary"><span className="min-w-0 truncate">{r.title.replace(/\s*[:—–-]?\s*(MCQs?|Flashcards)$/i, "")}</span><span className="shrink-0 text-xs text-primary/70">Open →</span></Link></li>
-                ))}
-              </ul>
+              <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                {[...list].sort((a, b) =>
+                  new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime()
+                ).slice(0, 6).map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />)}
+              </div>
             </section>
           ))}
 
@@ -328,7 +353,7 @@ export default function UnitPage() {
           <section className="rounded-2xl border border-border bg-card p-5">
             <h2 className="font-serif text-lg font-bold text-foreground">Recently added</h2>
             <div className="mt-3 space-y-2">
-              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : <EmptyState label="Resources being prepared." />}
+              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} remoteImage />) : <EmptyState label="Resources being prepared." />}
             </div>
           </section>
         </TabsContent>

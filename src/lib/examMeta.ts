@@ -28,6 +28,20 @@ export function examYear(category: string, title = ""): number | null {
   return m ? Number(m[1]) : null;
 }
 
+/** A year-scoped catalogue must show only resources explicitly assigned to that year. */
+export function catalogRowMatchesYear(row: Pick<CatalogRow, "category" | "title">, year: number): boolean {
+  return examYear(row.category, row.title) === year;
+}
+
+/** Match common unit-name variants without allowing another academic unit through. */
+export function sameExamUnit(left: string, right: string): boolean {
+  const normalise = (value: string) => String(value || "").toLowerCase()
+    .replace(/&/g, " and ").replace(/\bpediatrics\b/g, "paediatrics")
+    .replace(/\bgeneral surgery\b/g, "surgery")
+    .replace(/[^a-z0-9]+/g, " ").trim();
+  return normalise(left) === normalise(right);
+}
+
 export function isSpotExam(title: string, category = ""): boolean {
   return /spot\s+exam/i.test(category) || /image\s+spot\s+exam/i.test(title);
 }
@@ -75,5 +89,10 @@ export function metaLine(row: Pick<CatalogRow, "category" | "title" | "question_
 /** Exam links go to the timed exam page, question banks to the practice page. */
 export function setPath(row: Pick<CatalogRow, "id" | "slug" | "kind" | "title">): string {
   const key = (row.slug || "").trim() || row.id;
-  return row.kind === "bank" ? `/mcqs/${key}` : `/exams/${key}/start`;
+  return row.kind === "exam" ? `/exams/${key}/start` : `/mcqs/${key}`;
+}
+
+/** Only records explicitly published to the Exam Center may start a timed attempt. */
+export function isTimedExamKind(kind: string | null | undefined): boolean {
+  return kind === "exam";
 }

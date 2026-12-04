@@ -7,7 +7,6 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Bookmark, Check, CheckCheck, ChevronRight, ClipboardCheck, Eye, EyeOff, FileText, Layers, Menu, Printer, Share2, Shuffle, Sparkles, Timer, X } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
-import HeroAurora from "@/components/HeroAurora";
 import DentalAnswer from "@/components/dental/DentalAnswer";
 import DentalCards from "@/components/dental/DentalCards";
 import DentalSimilar from "@/components/dental/DentalSimilar";
@@ -174,7 +173,7 @@ export default function DentalPaperPage() {
         <script type="application/ld+json">{JSON.stringify(ld)}</script>
       </Helmet>
       <header className="topic-hero relative isolate overflow-hidden border-b border-border/60 print:hidden">
-        <HeroAurora about={`${paper.unitTitle} ${paper.category ?? ""}`} />
+        
         <div className="mx-auto max-w-4xl px-5 pb-8 pt-8 sm:pb-12 sm:pt-12">
           <nav className="flex flex-wrap items-center gap-1 text-xs font-semibold text-muted-foreground" aria-label="Breadcrumb">
             <Link to={`/${S}`} className="hover:text-primary">{secName}</Link><ChevronRight className="h-3 w-3" />

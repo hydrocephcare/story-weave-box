@@ -13,7 +13,6 @@ import { Answer } from "@/components/ai/AnswerText";
 import { Skeleton } from "@/components/ui/skeleton";
 import Highlight from "@/components/Highlight";
 import { HitIcon } from "@/components/HitIcon";
-import HeroAurora from "@/components/HeroAurora";
 import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
@@ -151,7 +150,7 @@ export default function GlobalSearch() {
     <main>
       <Helmet><title>Search Medical Study Resources | Ompath Study</title><meta name="robots" content="noindex,follow" /></Helmet>
       <header className="relative isolate overflow-hidden">
-        <HeroAurora about={deferredQuery} year={year ? Number(year) : null} />
+        
         <div className="mx-auto max-w-3xl px-5 pb-9 pt-9 sm:pt-14">
           <h1 className="font-serif text-4xl font-bold leading-tight text-foreground sm:text-5xl">Search</h1>
           <p className="mt-2 text-[16px] text-foreground/70">Notes, the text inside them, library files, outline topics and topic pages.</p>

@@ -16,6 +16,7 @@ import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
 import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 import PublishingConnectorAdmin from "@/components/admin/PublishingConnectorAdmin";
+import { resolvePublicationUnit, yearScopedCategory } from "@/lib/publicationUnit";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -117,8 +118,8 @@ export function FullPaperAdmin() {
     if (publish && !form.academic_year) { toast({ title: "Choose the academic year", description: "This places the paper under the correct year in Past Papers.", variant: "destructive" }); return; }
     if (publish && !form.category.trim()) { toast({ title: "Confirm the unit title", description: "This places the paper under the correct subject in Past Papers.", variant: "destructive" }); return; }
     if (form.academic_year && !/^[1-6]$/.test(form.academic_year.trim())) { toast({ title: "Choose an academic year from 1 to 6", variant: "destructive" }); return; }
-    if (publish && (!mcqs.questions.length || !(essays.length + saqs.length + laqs.length))) {
-      toast({ title: "The paper is incomplete", description: "A published full paper needs MCQs and at least one written-question section, with model answers.", variant: "destructive" });
+    if (publish && !(mcqs.questions.length + essays.length + saqs.length + laqs.length)) {
+      toast({ title: "The paper is empty", description: "Add at least one MCQ, essay, SAQ or LAQ before publishing. MCQ-only and written-only papers are both supported.", variant: "destructive" });
       return;
     }
     if (publish && mcqs.skipped.length) {
@@ -133,9 +134,11 @@ export function FullPaperAdmin() {
       const finalDestinations: PublicationDestination[] = publish && mcqs.questions.length
         ? [...new Set([...selectedDestinations, "mcq_library" as const])]
         : selectedDestinations;
+      const scopedCategory = yearScopedCategory(form.category.trim(), Number(form.academic_year));
+      const publicationUnit = await resolvePublicationUnit(scopedCategory);
       const payload = {
-        title: form.title.trim(), slug, category: form.category.trim() || "Uncategorized",
-        university: form.university.trim() || "Mount Kenya University", school: form.school.trim() || "School of Medicine", unit: form.unit.trim() || null,
+        title: form.title.trim(), slug, category: scopedCategory || "Uncategorized",
+        university: form.university.trim() || "Mount Kenya University", school: form.school.trim() || "School of Medicine", unit: publicationUnit.unit || form.unit.trim() || null,
         exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
         academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
@@ -152,11 +155,11 @@ export function FullPaperAdmin() {
       if (publish && finalDestinations.includes("mcq_library") && mcqs.questions.length) {
           await saveMcqSet({
             ...(linkedBank?.id ? { id: linkedBank.id } : {}),
-            title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
+            title: `${form.title.trim()} — MCQs`, category: scopedCategory || "Uncategorized",
             questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
             access_password: "", is_raw: false, source_type: "full_paper_projection", source_reference: query.data.id,
             exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
-            unit: form.unit.trim() || null, publication_destinations: ["mcq_library"],
+            unit: publicationUnit.unit || form.unit.trim() || null, ...publicationUnit, publication_destinations: ["mcq_library"],
           } as any);
       } else if (linkedBank?.id) {
         const { error: hideError } = await (supabase as any).from("mcq_sets").update({ published: false, deleted_at: new Date().toISOString() }).eq("id", linkedBank.id);

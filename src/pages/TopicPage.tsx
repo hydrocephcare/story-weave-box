@@ -22,7 +22,6 @@ import { useFeatures } from "@/lib/features";
 import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 import { DOMAIN_STYLE, imageCaption, type DeepNotes, rememberTopic, slugFromName, topicPath, useTopicIndex, useTopicPage, type TopicIndexItem, type TopicQuestion } from "@/lib/topics";
 import { useWebMedia } from "@/lib/webMedia";
-import HeroAurora from "@/components/HeroAurora";
 import { Answer } from "@/components/ai/AnswerText";
 import { rebalanceMcqAnswerLetters } from "@/lib/store";
 import { useAuth } from "@/hooks/useAuth";
@@ -600,7 +599,7 @@ export default function TopicPage() {
       </Helmet>
 
       <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
-        <HeroAurora about={subject || name} />
+        
         <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 pb-10 pt-7 sm:gap-12 sm:pb-14 sm:pt-10 md:grid-cols-[minmax(0,1fr)_22rem] lg:px-8">
           <div className="min-w-0">
             <nav aria-label="Breadcrumb" className="topic-breadcrumb flex items-center gap-1.5 text-sm text-muted-foreground"><button type="button" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/topics"))} className="mr-2 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-bold text-foreground/80 hover:border-primary/60"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Back</button><Link to="/topics" className="hover:text-primary hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5" /><span>{style.label}</span></nav>

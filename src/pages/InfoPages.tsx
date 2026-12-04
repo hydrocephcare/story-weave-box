@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, Mail, MessageCircle, ShieldCheck } from "lucide-react";
 import { STATIC_NOTES } from "@/data/staticNotes";
-import HeroAurora from "@/components/HeroAurora";
 
 const SITE = "https://www.ompathstudy.com";
 const EMAIL = "ompathstudy@gmail.com";
@@ -21,7 +20,7 @@ function Shell({ title, description, path, eyebrow, heading, lead, hue = "Medici
         <meta property="og:image" content={`${SITE}/og-default.png`} />
       </Helmet>
       <header className="relative isolate overflow-hidden">
-        <HeroAurora about={hue} />
+        
         <div className="mx-auto max-w-3xl px-5 pb-12 pt-10 sm:pb-16 sm:pt-16">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">{eyebrow}</p>
           <h1 className="mt-2 font-serif text-4xl font-bold leading-[1.08] tracking-tight sm:text-6xl">{heading}</h1>

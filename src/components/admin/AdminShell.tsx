@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { AlertTriangle, Bot, BarChart3, Bell, BookOpen, Building2, Check, Edit3, FileText, Globe, HardDrive, KeyRound, Layers, ListChecks, Search, Settings, Sparkles, Upload, Wallet, Wrench } from "lucide-react";
+import { AlertTriangle, Bot, BarChart3, Bell, BookOpen, Building2, Check, ClipboardList, Edit3, FileText, Globe, HardDrive, KeyRound, Layers, ListChecks, Search, Settings, Sparkles, Upload, Wallet, Wrench } from "lucide-react";
 import AdminWorkspace, { type AdminNavGroup } from "@/components/admin/AdminWorkspace";
 
 /**
@@ -29,7 +29,7 @@ const GROUPS: AdminNavGroup[] = [
   ] },
   { label: "Content", items: [
     tab("create", "Create", FileText), tab("route:/admin/editor", "Editor", Edit3), tab("articles", "Articles", FileText), tab("route:/admin/categories", "Categories", Layers),
-    tab("flashcards", "Flashcards", Layers), tab("mcqs", "MCQs", ListChecks), tab("stories", "Stories", BookOpen), tab("exams", "Exam Results", ListChecks),
+    tab("flashcards", "Flashcards", Layers), tab("mcqs", "MCQs", ListChecks), tab("full-papers", "Full papers & past papers", ClipboardList), tab("stories", "Stories", BookOpen), tab("exams", "Exam Results", ListChecks),
   ] },
   { label: "System", items: [
     tab("institutions", "Institutions", Building2), tab("payments", "Payments", Settings), tab("notifications", "Notifications", Bell), tab("students", "MKU students", Check),
