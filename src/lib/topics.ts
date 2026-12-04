@@ -72,12 +72,27 @@ export function rememberTopic(s: string, n: string) {
 
 let indexPromise: Promise<TopicIndexItem[]> | null = null;
 let indexLoadedAt = 0;
+let indexRefreshPromise: Promise<void> | null = null;
 let aliasPromise: Promise<Record<string, string>> | null = null;
 
+function within<T>(promise: Promise<T>, ms: number, fallback: T): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  return Promise.race([
+    promise,
+    new Promise<T>((resolve) => { timer = setTimeout(() => resolve(fallback), ms); }),
+  ]).finally(() => clearTimeout(timer!));
+}
+
 async function getJson<T>(url: string): Promise<T> {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error(String(r.status));
-  return r.json() as Promise<T>;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4000);
+  try {
+    const r = await fetch(url, { signal: controller.signal });
+    if (!r.ok) throw new Error(String(r.status));
+    return await r.json() as T;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 /**
@@ -85,32 +100,59 @@ async function getJson<T>(url: string): Promise<T> {
  * published shows up in search, in the A-Z list and as a highlighted word in notes without waiting for the next deploy.
  */
 export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
-  // A permanently cached index made newly published pages invisible until the next visit/deploy.
-  if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) indexPromise = null;
-  indexPromise ??= (async () => {
-    const liveRead = (async () => {
-      try {
-        return await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
-      } catch {
-        return null;
+  // The static catalogue is the fast path. A slow Neon read must never hold a
+  // topic page, search box or MCQ revision popup behind a database round-trip.
+  if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) {
+    indexPromise = null;
+    indexRefreshPromise = null;
+  }
+  if (!indexPromise) {
+    let request: Promise<TopicIndexItem[]>;
+    request = (async () => {
+      const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+      const built = Array.isArray(loaded) ? loaded : [];
+
+      // Refresh the live catalogue in the background. New Neon-published pages
+      // become searchable when this finishes, without delaying the static list.
+      if (!indexRefreshPromise) {
+        let refresh: Promise<void>;
+        refresh = (async () => {
+          const live = await within(
+            Promise.resolve().then(() =>
+              (supabase as unknown as { from: (t: string) => any }).from("topic_pages")
+                .select("slug,name,category,updated_at")
+                .eq("status", "published")
+                .order("updated_at", { ascending: false })
+                .limit(1000),
+            ),
+            1800,
+            null as any,
+          ).catch(() => null);
+          if (!live || live.error || !Array.isArray(live.data)) return;
+          const have = new Set(built.map((t) => t.s));
+          const fresh = (live.data as { slug: string; name: string; category: string | null }[])
+            .filter((r) => r.slug && r.name && !have.has(r.slug))
+            .map((r): TopicIndexItem => ({
+              s: r.slug, n: r.name,
+              c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine",
+              y: [], d: 0, q: 0, i: 0, a: [], ai: 1,
+            }));
+          if (indexPromise === request) indexPromise = Promise.resolve([...built, ...fresh]);
+        })().catch(() => undefined).finally(() => {
+          if (indexRefreshPromise === refresh) indexRefreshPromise = null;
+        });
+        indexRefreshPromise = refresh;
       }
-    })();
-    const [loaded, live] = await Promise.all([
-      getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]),
-      liveRead,
-    ]);
-    if (!Array.isArray(loaded)) return [];
-    const built = loaded;
-    if (!live || live.error) return built;
-    const have = new Set(built.map((t) => t.s));
-    const fresh = ((live.data ?? []) as { slug: string; name: string; category: string | null }[])
-      .filter((r) => r.slug && r.name && !have.has(r.slug))
-      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 0 }));
-    return [...built, ...fresh];
-  })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
+      return built;
+    })().then((list) => {
+      indexLoadedAt = Date.now();
+      if (!list.length && !indexRefreshPromise && indexPromise === request) indexPromise = null;
+      return list;
+    });
+    indexPromise = request;
+  }
   return indexPromise;
 }
-
 /** A page that has just been written is added to the list at once, for this reader, without waiting for the database round trip. */
 export function addToTopicIndex(item: { s: string; n: string; c?: string }) {
   indexLoadedAt = 0;
@@ -139,7 +181,21 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
     const match = matchTopicIndex(decoded, index, 1)[0];
     if (match?.s) return match.s;
   }
-  return direct ?? null;
+  if (direct) return direct;
+  // Newly published pages may not be in the static build yet. A bounded exact
+  // Neon lookup keeps those pages resolvable without risking an indefinite wait.
+  const live = await within(
+    Promise.resolve().then(() =>
+      (supabase as unknown as { from: (t: string) => any }).from("topic_pages")
+        .select("slug,name")
+        .eq("status", "published")
+        .ilike("name", decoded)
+        .limit(1),
+    ),
+    1500,
+    null as any,
+  ).catch(() => null);
+  return live?.data?.[0]?.slug ? String(live.data[0].slug) : null;
 }
 
 export async function loadTopic(slug: string): Promise<Topic | null> {
@@ -223,9 +279,14 @@ export async function loadStoredPage(slug: string): Promise<AiPage | null> {
   try {
     // The database RPC returns the public revision page to everyone and adds
     // the nested Deep Exam Notes only when the current account is entitled.
-    const { data, error } = await (supabase as unknown as {
-      rpc: (name: string, args: Record<string, unknown>) => Promise<{ data: any; error: unknown }>;
-    }).rpc("get_topic_page", { p_slug: slug });
+    const result = await within(
+      (supabase as unknown as {
+        rpc: (name: string, args: Record<string, unknown>) => Promise<{ data: any; error: unknown }>;
+      }).rpc("get_topic_page", { p_slug: slug }),
+      4000,
+      { data: null, error: new Error("Topic data request timed out") },
+    );
+    const { data, error } = result;
     if (error || !data?.content) return null;
     return { ...(data.content as AiPage), reviewed: Boolean(data.reviewed) };
   } catch { return null; }
@@ -360,7 +421,7 @@ export function useTopicPage(slug: string) {
       // topic payload and saved article together instead of serialising three
       // network round-trips before the page can render.
       const [target, t, stored] = await Promise.all([
-        resolveTopicSlug(slug),
+        within(resolveTopicSlug(slug), 2500, null),
         loadTopic(slug),
         loadStoredPage(slug),
       ]);
@@ -368,11 +429,16 @@ export function useTopicPage(slug: string) {
       if (target && target !== slug) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
       setTopic(t);
+      // Keep any existing draft/partial page visible while a complete revision is
+      // being prepared. Never discard useful content just because it misses the
+      // final publication-quality gate.
+      const partial = stored ?? t?.ai ?? null;
+      if (partial) setPage(partial);
       // References, images, snippets and question banks are supporting resources.
       // Only a page that passes the same comprehensive gate as the daily workflow is complete.
       const hasSupportingMaterial = Boolean(t?.sec?.length || t?.src?.length || t?.sets?.length || t?.qs?.length || t?.es?.length || t?.imgs?.length || t?.snip?.length);
       if (!stored && !hasSupportingMaterial) {
-        const article = await findPublishedTopicArticle(deslug(slug));
+        const article = await within(findPublishedTopicArticle(deslug(slug)), 2500, null);
         if (!on) return;
         if (article) { setRedirectTo("/blog/" + (article.slug || slugFromName(article.title))); return; }
       }
@@ -388,50 +454,46 @@ export function useTopicPage(slug: string) {
       setPhase("writing");
       setAsking(true);
       try {
-      let transientRetries = 0;
-      for (let i = 0; i < 1 && on; i++) {
-        const res = await askServer(slug, name, category, context);
+      const res = await askServer(slug, name, category, context);
+      if (!on) return;
+      if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
+      if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
+      if (res.status === "limit") { setPhase("limit"); return; }
+      if (res.status === "rejected") { setPhase(t || partial ? "ready" : "rejected"); return; }
+
+      // A provider timeout can be reported before the Neon write becomes visible.
+      // Keep the useful page/resources on screen and check publication status in
+      // the background. When the row becomes published, React swaps in the full
+      // page automatically; the reader never has to refresh manually.
+      setPhase("writing");
+      const pollCount = res.status === "generating" || res.status === "busy" ? 30 : 24;
+      const pollDelay = res.status === "generating" || res.status === "busy" ? 3000 : 5000;
+      for (let poll = 0; poll < pollCount && on; poll++) {
+        await new Promise((r) => setTimeout(r, pollDelay));
         if (!on) return;
-        if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
-        if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
-        if (res.status === "generating" || res.status === "busy") {
-          // Poll the Neon-backed publication status; never POST another generation request
-          // while the first writer may still be running.
-          setPhase("writing");
-          for (let poll = 0; poll < 30 && on; poll++) {
-            await new Promise((r) => setTimeout(r, 3000));
-            if (!on) return;
-            const status = await topicWriteStatus(slug);
-            if (status.status === "published") {
-              setPage(status.page);
-              setPhase("ready");
-              setFresh(Boolean(t));
-              void loadTopicIndex(true);
-              return;
-            }
-            if (status.status === "rejected") {
-              setPhase(t ? "ready" : "rejected");
-              return;
-            }
-            if (status.status === "failed") break;
-          }
-          if (!on) return;
-          const recovered = await loadStoredPage(slug);
-          if (recovered) {
-            setPage(recovered);
-            setPhase("ready");
-            setFresh(Boolean(t));
-            void loadTopicIndex(true);
-          } else setPhase(t ? "ready" : "busy");
+        const status = await topicWriteStatus(slug);
+        if (status.status === "published") {
+          setPage(status.page);
+          setPhase("ready");
+          setFresh(Boolean(t));
+          void loadTopicIndex(true);
           return;
         }
-        if (res.status === "limit") { setPhase("limit"); return; }
-        if (res.status === "rejected") { setPhase(t ? "ready" : "rejected"); return; }
-        setPhase(t ? "ready" : res.status === "unavailable" ? "unavailable" : "failed");
-        if (t) setFresh(false);
-        return;
+        if (status.status === "rejected") {
+          setPhase(t || partial ? "ready" : "rejected");
+          return;
+        }
       }
-      setPhase(t ? "ready" : "failed");
+      if (!on) return;
+      const recovered = await loadStoredPage(slug);
+      if (recovered) {
+        setPage(recovered);
+        setPhase("ready");
+        setFresh(Boolean(t));
+        void loadTopicIndex(true);
+      } else {
+        setPhase(t || partial ? "ready" : "busy");
+      }
       } finally { if (on) setAsking(false); }
     })();
     return () => { on = false; };
