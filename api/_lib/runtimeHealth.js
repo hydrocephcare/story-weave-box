@@ -189,7 +189,7 @@ export default async function handler(req, res) {
     const data = await response.json().catch(() => ({}));
     if (!response.ok || !data.providers) throw new Error(data.error || "Supabase provider status unavailable.");
     const medicalPublishingReady = Boolean(data.providers.groq?.ok && data.providers.gemini?.ok);
-    return { ready: medicalPublishingReady, medicalPublishingReady, genericChatReady: Boolean(data.providers.grok?.ok), providers: data.providers };
+    return { ok: medicalPublishingReady, ready: medicalPublishingReady, medicalPublishingReady, genericChatReady: Boolean(data.providers.grok?.ok), providers: data.providers };
   });
   const configuredProviders = result.aiGateway?.providers || {};
   result.groq = {
