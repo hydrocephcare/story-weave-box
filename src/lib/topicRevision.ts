@@ -2,42 +2,64 @@ import { loadTopicIndex, resolveTopicSlug, slugFromName } from "@/lib/topics";
 import { topicPeek, type TopicRevisionContext } from "@/lib/topicPeek";
 
 const normalise = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const phraseIn = (text: string, phrase: string) => (" " + text + " ").includes(" " + phrase + " ");
 
-/** Opens the site's existing topic sheet for the best-supported clinical topic behind an MCQ. */
+/**
+ * Resolve the concept actually examined by an MCQ. The stem and rationale carry
+ * more weight than the department label; options are supporting evidence, not
+ * a substitute for reading the clinical question.
+ */
 export async function openTopicRevisionForMcq(context: TopicRevisionContext & { question: string }) {
   const index = await loadTopicIndex().catch(() => []);
   const questionText = normalise(context.question);
   const answerText = normalise(context.correctAnswer || "");
   const explanationText = normalise(context.explanation || "");
-  const haystack = [questionText, answerText, explanationText].join(" ");
+  const options = (context.options || []).map(normalise).filter(Boolean);
   const categoryText = normalise(context.category || "");
+
   const matches = index
     .flatMap((item) => [item.n, ...(item.a ?? [])].map((label) => ({ item, label: normalise(label) })))
-    .filter(({ label }) => label.length >= 4 && haystack.includes(label))
-    .sort((a, b) => {
-      const score = (x: typeof a) => (answerText.includes(x.label) ? 5 : 0) + (explanationText.includes(x.label) ? 3 : 0) + (questionText.includes(x.label) ? 1 : 0) + (categoryText && normalise(x.item.c || "").split(" ").some((w) => categoryText.includes(w)) ? 2 : 0);
-      return score(b) - score(a) || b.label.length - a.label.length || Number(b.item.d) - Number(a.item.d) || Number(b.item.ai) - Number(a.item.ai);
-    });
-  let slug = matches[0]?.item.s ?? null;
+    .filter(({ label }) => label.length >= 5)
+    .map((entry) => {
+      const { label, item } = entry;
+      const inStem = phraseIn(questionText, label);
+      const inAnswer = phraseIn(answerText, label);
+      const inExplanation = phraseIn(explanationText, label);
+      const optionHits = options.filter((option) => phraseIn(option, label)).length;
+      const score = (inStem ? 8 : 0) + (inExplanation ? 7 : 0) + (inAnswer ? 6 : 0) + Math.min(optionHits, 3) * 2;
+      const specificity = label.split(" ").length * 0.2 + Math.min(label.length, 50) / 100;
+      return { ...entry, score, rank: score + specificity, inStem, inAnswer, inExplanation, optionHits };
+    })
+    .filter((entry) => entry.score >= 6)
+    .sort((a, b) => b.rank - a.rank || Number(b.item.d) - Number(a.item.d) || Number(b.item.ai) - Number(a.item.ai));
 
-  // If the diagnosis is not named in the stem or explanation, ask the existing Ompath AI
-  // teaching service to identify the single primary topic. This is only a fallback.
-  if (!slug) {
+  let slug = matches[0]?.item.s ?? null;
+  // Ask Ompath AI when the clinical intent is implicit or multiple concepts
+  // compete. Include every option so the model can distinguish the learning
+  // objective from distractors and avoid defaulting to the department.
+  const ambiguous = matches.length > 1 && matches[0].score - matches[1].score < 3;
+  if (!slug || ambiguous) {
     try {
       const { askOmpathAi } = await import("@/lib/topicWriter");
       const prompt = [
-        "Identify the single primary medical topic being tested by this MCQ.",
-        "Return only the canonical topic name, 2 to 6 words, with no explanation or punctuation.",
-        "Do not return the department name unless the question genuinely tests a whole discipline.",
-        `Department/context: ${context.category || "Medical education"}`,
-        `Question: ${context.question}`,
+        "You are mapping a medical-school single-best-answer MCQ to the exact topic page that should open for revision.",
+        "Identify the primary clinical or scientific learning objective tested by the whole question. Read the stem and EVERY answer option together.",
+        "Do not choose a topic merely because it appears as a distractor. Do not return a broad department, course, or system when a specific mechanism, diagnosis, investigation, complication, drug action, or clinical distinction is tested.",
+        "Return ONLY the canonical topic name, 2 to 6 words. No explanation, prefix, punctuation, or markdown.",
+        `Department/context (weak supporting signal only): ${context.category || "Medical education"}`,
+        `Question stem: ${context.question}`,
+        `Answer choices:\n${options.length ? options.map((option, i) => String.fromCharCode(65 + i) + ". " + option).join("\n") : "Not supplied"}`,
         `Correct answer: ${context.correctAnswer || "Not supplied"}`,
-        `Explanation: ${context.explanation || "Not supplied"}`,
+        `Existing explanation: ${context.explanation || "Not supplied"}`,
       ].join("\n");
       const answer = await askOmpathAi(prompt, "", context.category || "", "");
       const candidate = answer.replace(/[`*_#]/g, "").split(/[\n.!?]/)[0].trim().replace(/^["']|["']$/g, "").slice(0, 80);
-      if (candidate) slug = await resolveTopicSlug(candidate).catch(() => null) ?? slugFromName(candidate);
-    } catch { /* fall back to the correct answer or course context */ }
+      if (candidate) {
+        const resolved = await resolveTopicSlug(candidate).catch(() => null);
+        if (resolved) slug = resolved;
+        else if (!slug) slug = slugFromName(candidate);
+      }
+    } catch { /* retain the strongest evidence-based match */ }
   }
 
   if (!slug) {
