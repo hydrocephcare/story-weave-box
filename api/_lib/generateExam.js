@@ -2,7 +2,7 @@ import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
-import { askGroqDraft } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft, askGeminiReview } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
@@ -73,9 +73,8 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
     let result = null;
     for (let attempt = 0; attempt < (strict ? 2 : 1); attempt++) {
       try {
-        // Groq is the primary reviewer; its wrapper rotates the full Groq key
-        // pool and falls back to Gemini only after all Groq routes fail.
-        const answer = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
+        // Gemini independently checks every generated MCQ; never use the Groq drafter as reviewer.
+        const answer = await askGeminiReview(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
         const match = answer.text.match(/\[[\s\S]*\]/);
         result = match ? JSON.parse(match[0]) : null;
         if (Array.isArray(result)) break;
@@ -305,7 +304,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     }
     const review = await reviewQuestions(questions, true, aiEnv);
     if (review.reviewerUnavailable) {
-      skipped.push(group.unit.name + ": independent review is temporarily unavailable from both Groq and Gemini.");
+      skipped.push(group.unit.name + ": independent Gemini review is temporarily unavailable.");
       continue;
     }
     questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + isoWeekKey() }).questions)
@@ -334,7 +333,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
       image_count: questions.length, source_image_count: sources.length,
       source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
-      review: "Groq-first independent review passed; Gemini is the fallback", generated_at: new Date().toISOString(),
+      review: "Groq draft, Gemini independent review passed", generated_at: new Date().toISOString(),
     });
     let examId = null;
     try {
