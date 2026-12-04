@@ -22,7 +22,7 @@ export async function maintenanceRequest(task, fields = {}) {
     : task === "year-unit-note" || task === "check-note" || task === "zone-write" ? 105000
     : task === "note-mcqs" || task === "note-flashcards" ? 108000
     : 58000;
-  const retryable = new Set([408, 425, 429, 500, 502, 503, 504]);
+  const retryable = new Set([408, 425, 500, 502, 503, 504]);
   let lastError;
   const maxAttempts = task === "generate-publish" ? 1 : (task === "note-mcqs" || task === "note-flashcards" ? 5 : 3);
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
@@ -43,7 +43,7 @@ export async function maintenanceRequest(task, fields = {}) {
       console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}`);
     } catch (error) {
       lastError = error instanceof Error ? error : new Error(String(error));
-      if (attempt === maxAttempts - 1 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422/.test(lastError.message)) throw lastError;
+      if (attempt === maxAttempts - 1 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|Gemini review failed \(429\)|Groq generation failed \(429\)/i.test(lastError.message)) throw lastError;
       console.warn(`[topic-maintenance] ${task} transient failure; retry ${attempt + 1}/${maxAttempts - 1}: ${lastError.message.slice(0, 160)}`);
     }
     const backoff = Math.min(30000, 4000 * (2 ** attempt));
