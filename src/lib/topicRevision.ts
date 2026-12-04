@@ -15,8 +15,13 @@ export function matchCurriculumEvidence(context: TopicRevisionContext) {
     const tag = Array.isArray(entry) ? entry[1] : section.title;
     const factTerms = [...terms(fact)];
     const overlap = factTerms.filter((word) => questionTerms.has(word));
-    const exactPhrase = normalise(context.question).includes(normalise(fact).slice(0, 28));
-    return { unit, fact, tag, score: overlap.length + (exactPhrase ? 3 : 0), overlap };
+    const factText = normalise(fact);
+    const stemText = normalise(context.question ?? "");
+    const exactPhrase = stemText.includes(factText.slice(0, 28));
+    const clinicalPhraseHits = ["fast breathing", "respiratory rate", "chest indrawing", "developmental regression", "head circumference", "gross motor", "fine motor", "speech delay", "family-centred", "strengths first"]
+      .filter((phrase) => stemText.includes(phrase) && factText.includes(phrase)).length;
+    const explicitTopicTag = Array.isArray(entry);
+    return { unit, fact, tag, score: overlap.length + (exactPhrase ? 3 : 0) + clinicalPhraseHits * 5 + (explicitTopicTag ? 2 : 0), overlap };
   }))).filter((hit) => hit.score >= 2 && hit.overlap.length >= 2)
     .sort((a, b) => b.score - a.score || b.fact.length - a.fact.length);
   const best = hits[0];
