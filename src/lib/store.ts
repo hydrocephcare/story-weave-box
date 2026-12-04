@@ -704,7 +704,7 @@ function dedupeArticleSummaryVersions(rows: Article[]): Article[] {
   const ordered = [...rows].sort((a, b) => (Date.parse(a.created_at || "") || 0) - (Date.parse(b.created_at || "") || 0));
   const unique = new Map<string, Article>();
   for (const row of ordered) {
-    const key = [normal(row.title), normal(row.category), normal(row.unit), normal(row.exam_year), normal(row.exam_type), normal(row.content_kind)].join("|");
+    const key = [normal(row.title), normal(row.category), normal(row.unit), normal(row.exam_year), normal(row.exam_type), normal(row.content_kind), normal(row.source_type)].join("|");
     if (!unique.has(key)) unique.set(key, row);
   }
   return [...unique.values()].sort((a, b) => (Date.parse(b.updated_at || b.created_at || "") || 0) - (Date.parse(a.updated_at || a.created_at || "") || 0));
