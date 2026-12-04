@@ -6,11 +6,18 @@ const normalise = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, 
 /** Opens the site's existing topic sheet for the best-supported clinical topic behind an MCQ. */
 export async function openTopicRevisionForMcq(context: TopicRevisionContext & { question: string }) {
   const index = await loadTopicIndex().catch(() => []);
-  const haystack = normalise([context.question, context.correctAnswer, context.explanation].filter(Boolean).join(" "));
+  const questionText = normalise(context.question);
+  const answerText = normalise(context.correctAnswer || "");
+  const explanationText = normalise(context.explanation || "");
+  const haystack = [questionText, answerText, explanationText].join(" ");
+  const categoryText = normalise(context.category || "");
   const matches = index
     .flatMap((item) => [item.n, ...(item.a ?? [])].map((label) => ({ item, label: normalise(label) })))
     .filter(({ label }) => label.length >= 4 && haystack.includes(label))
-    .sort((a, b) => b.label.length - a.label.length || Number(b.item.d) - Number(a.item.d) || Number(b.item.ai) - Number(a.item.ai));
+    .sort((a, b) => {
+      const score = (x: typeof a) => (answerText.includes(x.label) ? 5 : 0) + (explanationText.includes(x.label) ? 3 : 0) + (questionText.includes(x.label) ? 1 : 0) + (categoryText && normalise(x.item.c || "").split(" ").some((w) => categoryText.includes(w)) ? 2 : 0);
+      return score(b) - score(a) || b.label.length - a.label.length || Number(b.item.d) - Number(a.item.d) || Number(b.item.ai) - Number(a.item.ai);
+    });
   let slug = matches[0]?.item.s ?? null;
 
   // If the diagnosis is not named in the stem or explanation, ask the existing Ompath AI
