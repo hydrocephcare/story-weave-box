@@ -91,3 +91,8 @@ export function setPath(row: Pick<CatalogRow, "id" | "slug" | "kind" | "title">)
   const key = (row.slug || "").trim() || row.id;
   return row.kind === "exam" ? `/exams/${key}/start` : `/mcqs/${key}`;
 }
+
+/** Only records explicitly published to the Exam Center may start a timed attempt. */
+export function isTimedExamKind(kind: string | null | undefined): boolean {
+  return kind === "exam";
+}
