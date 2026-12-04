@@ -153,7 +153,7 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
     title: "Find the clinical and spot-case practice already on the site",
     description: "Use the shared clinical-practice resources alongside the material assigned by your own programme.",
     resources: [
-      { to: "/blog/year-4-radiology-spot-cases-5th-year-iv", label: "Radiology spot cases · 5th-year IV", detail: "A published spot-case pack with linked essay and MCQ practice", icon: ScanLine },
+      { to: "/blog/year-4-radiology-spot-cases-5th-year-iv", label: "Radiology spot cases · 5th-year IV", detail: "A published 5th-year IV spot-case pack with linked essay and MCQ practice; the site currently indexes it under Year 4", icon: ScanLine },
       { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "34 stations and 110 questions with images and model answers", icon: ClipboardCheck, access: "Sign-in required" },
       { to: "/clinical/osce-stations", label: "Photo and imaging stations", detail: "Seven stations and 27 questions", icon: Activity, access: "Sign-in required" },
       { to: "/clinical", label: "Clinical case simulator", detail: "Shared patient cases and ward-round practice", icon: Stethoscope, access: "Sign-in required" },
@@ -170,6 +170,7 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
       { to: "/papers?year=6", label: "Year 6 past-paper catalogue", detail: "Open the paper collection filtered to Year 6", icon: FileText, access: "Sign-in required" },
       { to: "/clinical/osce-2019", label: "Clinical OSCE practice", detail: "Shared Internal Medicine OSCE bank: 34 stations and 110 questions", icon: Stethoscope, access: "Sign-in required" },
     ],
+    note: "A dedicated Year 6 course-library catalogue is not currently registered. This section links to the published Paediatrics senior-clerkship outline and five indexed paper notes, alongside shared clinical practice tools.",
   },
 };
 
