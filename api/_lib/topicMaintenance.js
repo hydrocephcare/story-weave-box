@@ -146,7 +146,19 @@ export default async function handler(req, res) {
   try {
     if (task === "health") {
       const rows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE status = 'published'`;
-      return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0) });
+      const [groq, gemini] = await Promise.all([
+        askGroqDraft("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 }),
+        askGeminiReview("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 }),
+      ]);
+      return res.status(200).json({
+        ok: true,
+        publishedTopics: Number(rows[0]?.count || 0),
+        aiProviders: {
+          groq: { available: true, model: groq.model || null },
+          gemini: { available: true, model: gemini.model || null },
+          medicalPublishingReady: true,
+        },
+      });
     }
 
 
