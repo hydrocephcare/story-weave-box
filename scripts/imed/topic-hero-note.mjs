@@ -23,7 +23,7 @@ ${old}
         </>
       ) : (
         <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
-          <HeroAurora about={\`\${note.unit} \${note.title}\`} year={note.year} />
+          
           <div className="mx-auto max-w-6xl px-5 pb-10 pt-8 sm:pb-14 sm:pt-12">
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-xs font-semibold text-muted-foreground print:hidden">
               <Link to="/" className="hover:text-primary">Home</Link> ›
