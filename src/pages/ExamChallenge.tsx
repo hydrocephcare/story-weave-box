@@ -6,6 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { useMyYear } from "@/hooks/useMyYear";
 import { visibleToYear } from "@/lib/noteRank";
+import { isPublicMcqSet } from "@/lib/content-policy";
 import { toItems } from "@/components/QuizRunner";
 import { createRoom, newToken, saveNick, saveToken, shuffle, type ZoneQuestion } from "@/lib/zone";
 import { getCategoryDisplayName } from "@/lib/store";
@@ -37,7 +38,7 @@ export default function ExamChallenge() {
       .then(({ data, error: e }: { data: SetRow[] | null; error: unknown }) => {
         if (!live) return;
         if (e) { setError("The exam question catalogue could not be loaded."); setRows([]); return; }
-        setRows((data || []).filter((r) => visibleToYear(r.category || "", year) && toItems(r.id, r.category, r.questions).length >= 3));
+        setRows((data || []).filter((r) => isPublicMcqSet(r) && visibleToYear(r.category || "", year) && toItems(r.id, r.category, r.questions).length >= 3));
       }).catch(() => { if (live) { setRows([]); setError("The exam question catalogue could not be loaded."); } });
     return () => { live = false; };
   }, [year]);
