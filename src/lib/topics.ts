@@ -315,7 +315,7 @@ export async function pageForPeek(
     "Curriculum unit: " + (revisionContext.curriculumUnit ?? category ?? "Infer from the clinical context"),
     "Curriculum must-know: " + (revisionContext.curriculumFact ?? "No exact must-know match supplied"),
     "Curriculum topic tag: " + (revisionContext.curriculumTopic ?? name),
-    "Instruction: explicitly cover the precise tested distinction in the relevant full-topic section, then teach the complete topic and integrate the related site questions above.",
+    "Instruction: teach the complete parent topic from foundations through clinical assessment, investigations, management and complications. Nest the tested subtopic under the correct parent-topic section; do not turn it into the whole page. Finish with an Exam connections and related questions section that synthesises the sibling MCQ themes and source notes supplied above.",
   ].join("\n") : "";
   const context = [triggerEvidence, siteEvidence].filter(Boolean).join("\n\n").slice(0, 5500);
   const r = await askServer(slug, name, category || topic?.c || "", context);
