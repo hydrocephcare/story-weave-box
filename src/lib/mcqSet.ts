@@ -1,7 +1,6 @@
 import { supabase } from "@/integrations/supabase/client";
 import { sanitizeMcqQuestions } from "@/lib/mcq-normalization";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { isSpotExam, isWeekly } from "@/lib/examMeta";
 import { seededRandom, shuffleQuestionOptions } from "../../supabase/functions/_shared/mcqPositions.js";
 
 export interface McqQ { question: string; options: string[]; correct_answer: number; explanation?: string }
@@ -55,17 +54,8 @@ export async function resolveMcqSet(param: string, mergeVersions = true): Promis
   return questions.length ? { ...canonical, questions: shuffleOptions(questions, canonical.id) } : null;
 }
 
-/** Decide whether a question set belongs in the timed-exam experience.
- * Routing is based on explicit content type, not words such as "exam", "CAT",
- * or an exam_year value: those are common metadata on ordinary revision banks.
- * Only explicitly designated past/full papers and weekly/spot examinations
- * use the timed-exam route. Unclassified legacy MCQ sets default to practice. */
-export const isExamLike = (row: Pick<McqSetRow, "title" | "category" | "exam_year" | "source_type">): boolean => {
-  // /mcqs is always the self-paced question-bank reader. Timed entry is selected
-  // explicitly from the Exam Center, not inferred from a paper's provenance.
-  if (row.source_type === "mcq_bank" || row.source_type === "note_generated" || row.source_type === "past_paper" || row.source_type === "full_paper_projection") return false;
-  return isWeekly(row.title, row.category) || isSpotExam(row.title, row.category);
-}
+/** MCQ URLs are always self-paced practice. Timed mode is entered only through the Exam Center. */
+export const isExamLike = (_row: Pick<McqSetRow, "title" | "category" | "exam_year" | "source_type">): boolean => false;
 
 /** Mixes the order of each question's options (the answer key moves with them), the same way every time for the same set so a saved session still lines up.
  * Questions whose option order means something keep it (see orderSensitive in supabase/functions/_shared/mcqPositions.js). */
