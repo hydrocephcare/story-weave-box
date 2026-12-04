@@ -9,7 +9,6 @@ import {
 } from "lucide-react";
 import { getAllCategories, getCategoryDisplayName, getYearFromCategory, YEAR_CATEGORIES } from "@/lib/store";
 import { updateMetaTags } from "@/lib/seo";
-import { supabase } from "@/integrations/supabase/client";
 const ContinueReading = lazy(() => import("@/components/ContinueReading"));
 const YourUnits = lazy(() => import("@/components/YourUnits"));
 const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
@@ -62,7 +61,7 @@ const RESOURCES = [
   { to: "/mcqs", label: "MCQ Banks", desc: "Practise with instant answers", icon: ListChecks, subject: "physiology" },
   { to: "/exams", label: "Exam Center", desc: "A new timed exam every week", icon: Trophy, subject: "exam" },
   { to: "/flashcards", label: "Flashcards", desc: "Rapid recall before the ward", icon: GraduationCap, subject: "anatomy" },
-  { to: "/year-4-library", label: "Year 4 Library", desc: "Books, notes & slides to download by department", icon: FolderOpen, subject: "pharmacology" },
+  { to: "/library", label: "Course Library", desc: "Books, notes and lecture files", icon: FolderOpen, subject: "pharmacology" },
 ];
 
 const YEAR3_PRIORITY = [
@@ -120,13 +119,6 @@ export default function Index() {
   const [categories, setCategories] = useState<{ name: string; articles: number; flashcards: number; mcqs: number }[]>([]);
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
-  const [studyYear, setStudyYear] = useState<number | null>(null);
-
-  useEffect(() => {
-    if (!user) { setStudyYear(null); return; }
-    (supabase as any).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle()
-      .then(({ data }: { data: any }) => setStudyYear(data?.study_year ? Number(data.study_year) : null));
-  }, [user]);
 
   useEffect(() => {
     updateMetaTags({
@@ -138,6 +130,25 @@ export default function Index() {
     getAllCategories().then(setCategories).finally(() => setLoading(false));
 
   }, []);
+
+  const selectedYearCategories = homeYear
+    ? categories.filter((category) => getYearFromCategory(category.name) === `Year ${homeYear}`)
+        .sort((a, b) => (b.articles + b.mcqs + b.flashcards) - (a.articles + a.mcqs + a.flashcards))
+    : [];
+
+  const resourceTiles = homeYear ? [
+    ...selectedYearCategories.slice(0, 5).map((category) => ({
+      to: `/blog?year=${encodeURIComponent(`Year ${homeYear}`)}&unit=${encodeURIComponent(category.name)}`,
+      label: getCategoryDisplayName(category.name),
+      desc: `${category.articles} notes · ${category.mcqs} MCQ sets · ${category.flashcards} flashcard sets`,
+      icon: BookOpen,
+      subject: getCategoryDisplayName(category.name),
+    })),
+    { to: `/mcqs?year=${encodeURIComponent(`Year ${homeYear}`)}`, label: `Year ${homeYear} MCQs`, desc: "Question banks for your current year", icon: ListChecks, subject: "physiology" },
+    { to: `/papers?year=${homeYear}`, label: `Year ${homeYear} Past Papers`, desc: "CATs and examination papers", icon: Trophy, subject: "exam" },
+    { to: `/flashcards?year=${encodeURIComponent(`Year ${homeYear}`)}`, label: "Flashcards", desc: "Recall practice for your current year", icon: GraduationCap, subject: "anatomy" },
+    { to: `/year/${homeYear}`, label: `Year ${homeYear} Study Hub`, desc: "All units, notes, papers and course resources", icon: FolderOpen, subject: "pharmacology" },
+  ] : RESOURCES;
 
   const yearGroups = Object.keys(YEAR_CATEGORIES).map(year => {
     const yearCats = categories.filter(c => getYearFromCategory(c.name) === year);
@@ -270,10 +281,10 @@ export default function Index() {
           viewport={{ once: true, amount: 0.2 }}
           className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5"
           >
-          {(studyYear === 1 || studyYear === 2) && (
+          {(homeYear === 1 || homeYear === 2) && (
             <motion.div variants={tileReveal} className="col-span-2 h-full lg:col-span-4">
               <Link
-                to={`/blog?year=Year%20${studyYear}&unit=${encodeURIComponent(`Year ${studyYear}: Aponeurosis - Anatomy`)}`}
+                to={`/blog?year=Year%20${homeYear}&unit=${encodeURIComponent(`Year ${homeYear}: Aponeurosis - Anatomy`)}`}
                 className="group flex min-h-32 items-center gap-4 rounded-2xl border-2 border-primary/35 bg-primary/10 p-5 transition-all hover:-translate-y-0.5 hover:border-primary hover:shadow-[var(--shadow-elevated)] sm:p-6"
               >
                 <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-primary text-primary-foreground"><BookMarked className="h-7 w-7" /></span>
@@ -286,7 +297,7 @@ export default function Index() {
               </Link>
             </motion.div>
           )}
-          {studyYear === 3 && (
+          {homeYear === 3 && (
             <motion.div variants={tileReveal} className="col-span-2 lg:col-span-4">
               <div className="rounded-2xl border-2 border-primary/35 bg-primary/10 p-5 sm:p-6">
                 <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-primary">Your Year 3 priority revision</p>
@@ -300,7 +311,7 @@ export default function Index() {
               </div>
             </motion.div>
           )}
-          {RESOURCES.map((r) => {
+          {resourceTiles.map((r) => {
             const key = getSubjectKey(r.subject);
             return (
               <motion.div key={r.to} variants={tileReveal} className="h-full">
