@@ -72,9 +72,12 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       try { setScheduled(Boolean(localStorage.getItem(`ompath_topic_review_${slug}`))); } catch { setScheduled(false); }
       return () => { active = false; };
     }
-    void supabase.from("revision_plan_items").select("id").eq("user_id", user.id).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1).then(({ data }) => {
+    void (async () => {
+      const { data: plan } = await supabase.from("revision_plans").select("id").eq("user_id", user.id).eq("active", true).order("created_at", { ascending: false }).limit(1).maybeSingle();
+      if (!plan?.id) { if (active) setScheduled(false); return; }
+      const { data } = await supabase.from("revision_plan_items").select("id").eq("plan_id", plan.id).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1);
       if (active) setScheduled(Boolean(data?.length));
-    }).catch(() => { if (active) setScheduled(false); });
+    })().catch(() => { if (active) setScheduled(false); });
     return () => { active = false; };
   }, [slug, user?.id, name]);
 
