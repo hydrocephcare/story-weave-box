@@ -41,9 +41,9 @@ on:
         required: false
         default: "2"
       year_units:
-        description: "How many missing Year 5 and Year 6 unit guides to create"
+        description: "How many missing MBChB study guides to create across Years 1–6 (maximum 20 per run)"
         required: false
-        default: "2"
+        default: "20"
 permissions:
   contents: write
   id-token: write
@@ -135,12 +135,12 @@ jobs:
         continue-on-error: true
         timeout-minutes: 30
         run: node scripts/imed/validate-notes.mjs ${{ inputs.check || (github.event.schedule == '0 2 * * *' && '8') || '5' }}
-      - name: Fill missing Year 5 and Year 6 unit guides (Groq draft, Gemini clinical review)
+      - name: Fill missing Year 1–6 unit study guides (year-adapted draft, independent medical review)
         id: year_units
         continue-on-error: true
-        timeout-minutes: 35
+        timeout-minutes: 120
         env:
-          YEAR_UNITS: ${{ inputs.year_units || (github.event.schedule == '0 2 * * *' && '2') || '1' }}
+          YEAR_UNITS: ${{ inputs.year_units || '20' }}
         run: node scripts/topics/generate-year-unit-notes.mjs
       - name: Generate note-based MCQ banks through the AI gateway and save them to Neon
         id: note_mcqs
