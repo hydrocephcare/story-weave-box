@@ -48,7 +48,10 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         if (fallback) setPage(fallback);
         setGenerating(true);
         const generated = await pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "").catch(() => null);
-        if (active && generated) setPage(generated);
+        if (active && generated) {
+          setPage(generated);
+          if (!isComprehensiveTopicPage(generated)) setError("Only partial published notes are currently available for this topic. The linked resources remain available, and Ompath AI can still teach the missing concepts in the other learning modes.");
+        }
         if (active && !generated) setError("A full topic write-up is not available yet. The existing notes and resources are still shown below.");
         if (active) setGenerating(false);
       }
