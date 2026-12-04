@@ -6,6 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
+import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 import { looksLikeScan } from "@/lib/blogImage";
 
 type Kind = "CAT" | "Timed exam" | "Past paper" | "MCQ bank" | "Written practice";
@@ -36,6 +37,17 @@ const semesterOf = (semester?: number | null, examDate?: string | null, text = "
 const unitOf = (unit?: string | null, category?: string | null) => {
   const value = String(unit || category || "Unclassified").replace(/^(?:weekly exam|spot exam|past paper|question bank)\s*:\s*/i, "").replace(/^year\s*[1-6]\s*:\s*/i, "").trim();
   return getCategoryDisplayName(value || "Unclassified");
+};
+const normalKey = (value: string) => value.toLowerCase().replace(/^(?:weekly exam|spot exam|past paper|question bank)\s*:\s*/i, "").replace(/^year\s*[1-6]\s*:\s*/i, "").replace(/[^a-z0-9]+/g, " ").trim();
+const curriculumSemester = (map: Map<string, number>, year: number | null, unit: string, category: string) => {
+  if (!year) return null;
+  for (const value of [unit, category]) {
+    const key = normalKey(value);
+    const found = map.get(year + ":" + key);
+    if (found) return found;
+  }
+  if (year === 4 && [unit, category].some((v) => normalKey(v) === "surgery")) return map.get("4:general surgery") || null;
+  return null;
 };
 const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind => {
   const text = `${title} ${examType} ${contentType} ${contentKind}`.toLowerCase().replace(/[_-]+/g, " ");
@@ -94,18 +106,27 @@ export default function PapersLibrary() {
   useEffect(() => {
     let active = true;
     void (async () => {
-      const [articles, mcqs, essays, papers] = await Promise.all([
+      const [articles, mcqs, essays, papers, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
         queryRows("essays", "id,title,slug,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
+        Promise.all([1,2,3,4,5,6].map(async (y) => {
+          const [units, semesters] = await Promise.all([getUnitsForYear(y), getSemestersForYear(y)]);
+          return units.map((u) => ({ year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));
+        })),
       ]);
       if (!active) return;
+      const semesterMap = new Map<string, number>();
+      for (const group of curriculum) for (const u of group) if (u.semester) {
+        semesterMap.set(u.year + ":" + normalKey(u.unit), u.semester);
+        if (u.legacy) semesterMap.set(u.year + ":" + normalKey(u.legacy), u.semester);
+      }
       const next: ExamResource[] = [];
       for (const r of articles as any[]) {
         const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, r.content_kind, "article");
         if (kind === "Written practice" && !/\bmcq\b|\bsaq\b|\blaq\b|question bank|questions & answers/i.test(r.title)) continue;
-        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper" });
+        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper" });
       }
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
@@ -115,12 +136,12 @@ export default function PapersLibrary() {
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
         const kind = kindOf(r.title, r.category || "", "", "", "essay");
-        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category), unit: unitOf(null, r.category), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers" });
+        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(null, r.category), r.category || ""), unit: unitOf(null, r.category), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers" });
       }
       for (const r of papers as any[]) {
         const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
         const written = (r.essay_questions?.length || 0) + (r.short_answer_questions?.length || 0) + (r.long_answer_questions?.length || 0);
-        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
+        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
       }
       const unique = new Map<string, ExamResource>();
       for (const r of next.filter((x) => x.title && x.href && x.at > 0)) {
