@@ -19,7 +19,7 @@ function loadMcqCatalog(): Promise<CatalogRow[]> {
   if (mcqCatalogRequest) return mcqCatalogRequest;
   const request = (supabase as any).rpc("exam_catalog", undefined, { get: true }).then(({ data, error }: { data: CatalogRow[] | null; error: unknown }) => {
     if (error) throw error;
-    const eligible = (data || []).filter(isPublicMcqSet).filter((r) => (r.kind === "bank" || r.kind === "past_paper") && r.question_count > 0);
+    const eligible = (data || []).filter(isPublicMcqSet).filter((r) => r.question_count > 0);
     const unique = new Map<string, CatalogRow>();
     for (const row of eligible) { const prior = unique.get(row.id); if (!prior || row.kind === "bank") unique.set(row.id, row); }
     const rows = [...unique.values()];
