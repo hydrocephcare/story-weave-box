@@ -327,17 +327,27 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const priority: Record<ResourceType, number> = { paper: 5, mcq: 4, essay: 3, flashcard: 2, article: 1, exam: 1, story: 1 };
   const bySlug = new Map<string, UnitResource>();
   const byId = new Map<string, UnitResource>();
+  const updatedAt = (r: UnitResource) => new Date(r.updated_at || r.created_at).getTime() || 0;
   for (const resource of combined) {
     const key = resource.slug?.trim().toLowerCase();
     const existing = key ? bySlug.get(key) : byId.get(resource.id);
-    if (!existing || priority[resource.kind] > priority[existing.kind]) {
+    if (!existing || priority[resource.kind] > priority[existing.kind] ||
+      (priority[resource.kind] === priority[existing.kind] && updatedAt(resource) > updatedAt(existing))) {
       if (key) bySlug.set(key, resource);
       else byId.set(resource.id, resource);
     }
   }
-  return [...bySlug.values(), ...byId.values()].sort((a, b) =>
-    new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime()
-  );
+
+  // Separate imports sometimes create a second record with a different ID/slug
+  // but the same resource title in the same unit. Keep the newest copy per type;
+  // preserve intentional pairs such as a note and its matching flashcard set.
+  const unique = new Map<string, UnitResource>();
+  for (const resource of [...bySlug.values(), ...byId.values()].sort((a, b) => updatedAt(b) - updatedAt(a))) {
+    const normalise = (value: string) => value.toLowerCase().replace(/\\b(mcqs?|flashcards?|essay questions?)\\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}`;
+    if (!unique.has(key)) unique.set(key, resource);
+  }
+  return [...unique.values()].sort((a, b) => updatedAt(b) - updatedAt(a));
 }
 
 export function resourcePath(r: UnitResource): string {
