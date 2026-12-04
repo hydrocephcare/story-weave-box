@@ -6,6 +6,7 @@ const surgery = { id: "y4-surgery", name: "General Surgery", yearNumber: 4, cate
 describe("academic unit resource membership", () => {
   it("uses the canonical unit ID when one is present", () => {
     expect(resourceBelongsToAcademicUnit({ unit_id: "y4-surgery", category: "Year 1: Anatomy" }, surgery)).toBe(true);
+    expect(resourceBelongsToAcademicUnit({ unit_id: "y4-surgery", academic_year: 1 }, surgery)).toBe(false);
     expect(resourceBelongsToAcademicUnit({ unit_id: "y1-anatomy", category: "Year 4: Surgery" }, surgery)).toBe(false);
   });
 
