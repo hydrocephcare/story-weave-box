@@ -23,12 +23,23 @@ describe("OmpathStudy publishing automation coverage", () => {
     expect(generator).toContain("already_covered: alreadyCovered");
   });
 
-  it("generates missing senior-year notes and checks all-year coverage daily", () => {
+  it("generates up to 20 year-adapted study guides across all six academic years", () => {
     const workflow = read(".github/workflows/topics-daily.yml");
+    const maintenance = read("api/_lib/topicMaintenance.js");
+    const generator = read("scripts/topics/generate-year-unit-notes.mjs");
     expect(workflow).toContain("scripts/topics/generate-year-unit-notes.mjs");
+    expect(workflow).toContain("default: \"20\"");
+    expect(workflow).toContain("YEAR_UNITS: \${{ inputs.year_units || '20' }}");
+    expect(workflow).toContain("timeout-minutes: 120");
+    expect(generator).toContain("Math.min(20");
+    expect(maintenance).toContain('task === "year-unit-note"');
+    expect(maintenance).toContain("ay.year_number BETWEEN 1 AND 6");
+    expect(maintenance).toContain("FOUNDATIONAL YEARS");
+    expect(maintenance).toContain("TRANSITIONAL YEAR");
+    expect(maintenance).toContain("CORE CLINICAL YEAR");
+    expect(maintenance).toContain("ADVANCED CLINICAL YEARS");
+    expect(maintenance).toContain('task === "year-coverage"');
     expect(workflow).toContain("scripts/topics/check-year-coverage.mjs");
-    expect(read("api/_lib/topicMaintenance.js")).toContain('task === "year-unit-note"');
-    expect(read("api/_lib/topicMaintenance.js")).toContain('task === "year-coverage"');
   });
 
   it("sources daily games from the unit catalogue and rotates through Years 1–6", () => {
