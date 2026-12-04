@@ -28,7 +28,7 @@ export async function findExistingGeneratedDeck(sourceReference) {
   if (!sourceReference) return null;
   const sql = db();
   const rows = await sql.query(
-    `SELECT id, title, slug, cards
+    `SELECT id, title, slug, cards, unit_id
        FROM public.flashcard_sets
       WHERE source_reference = $1
         AND source_type = 'ai_generated'
@@ -54,8 +54,17 @@ export async function publishGeneratedFlashcardDeck({
   if (!sourceReference || String(sourceReference).length > 180) throw new Error("A valid study-page source is required.");
 
   const sql = db();
+  const sourceRows = /^[0-9a-f-]{36}$/i.test(String(sourceReference))
+    ? await sql.query("SELECT unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1", [sourceReference])
+    : [];
+  const unitId = sourceRows[0]?.unit_id || null;
   const existing = await findExistingGeneratedDeck(sourceReference);
-  if (existing) return { ...existing, existing: true, card_count: Array.isArray(existing.cards) ? existing.cards.length : 0 };
+  if (existing) {
+    if (unitId && !existing.unit_id) {
+      await sql.query("UPDATE public.flashcard_sets SET unit_id=$2::uuid, updated_at=now() WHERE id=$1::uuid AND unit_id IS NULL", [existing.id, unitId]);
+    }
+    return { ...existing, unit_id: existing.unit_id || unitId, existing: true, card_count: Array.isArray(existing.cards) ? existing.cards.length : 0 };
+  }
 
   const safeTitle = String(title || "Medical revision").replace(/[<>]/g, "").trim().slice(0, 120) || "Medical revision";
   const deckTitle = safeTitle.replace(/\s*[:—–-]?\s*Flashcards?$/i, "") + ": Flashcards";
@@ -81,8 +90,8 @@ export async function publishGeneratedFlashcardDeck({
   const description = `${cleanCards.length} AI-generated flashcards for ${safeTitle}, independently checked before publication.`;
   const inserted = await sql.query(
     `INSERT INTO public.flashcard_sets
-      (title, slug, category, cards, published, source_reference, source_type, meta_description, original_notes, is_raw)
-     VALUES ($1, $2, $3, $4::jsonb, true, $5, 'ai_generated', $6, $7, false)
+      (title, slug, category, cards, published, source_reference, source_type, meta_description, original_notes, is_raw, unit_id)
+     VALUES ($1, $2, $3, $4::jsonb, true, $5, 'ai_generated', $6, $7, false, $8::uuid)
      ON CONFLICT DO NOTHING
      RETURNING id, title, slug, cards`,
     [
@@ -93,6 +102,7 @@ export async function publishGeneratedFlashcardDeck({
       sourceReference,
       description,
       JSON.stringify(metadata),
+      unitId,
     ],
   );
   if (inserted[0]) return { ...inserted[0], existing: false, card_count: cleanCards.length };
