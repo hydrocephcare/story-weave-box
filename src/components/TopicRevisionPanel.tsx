@@ -239,7 +239,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule a review in your personal Revision Planner.</p></div>
         <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? "Review scheduled" : "Review tomorrow"}</button>
       </div>
-      {page?.reviewed === false && <p className="text-xs text-muted-foreground">AI-generated supplementary material: not yet independently clinician-reviewed. Check current local guidelines and your course references.</p>}
+      {page?.reviewed === false && <p className="text-xs text-muted-foreground">Clinical safety: verify drug doses, thresholds and treatment recommendations against current local guidelines and your course references.</p>}
     </section>
   );
 }
