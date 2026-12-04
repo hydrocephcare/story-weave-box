@@ -14,6 +14,8 @@ describe("exam titles", () => {
   });
   it("reads unit and year from the category", () => {
     expect(examUnit("Weekly Exam: Year 2: GIT Physiology")).toBe("GIT Physiology");
+    expect(examUnit("Weekly Exam: Year 4: Surgery")).toBe("General Surgery");
+    expect(examUnit("Year 4: Surgery")).toBe("General Surgery");
     expect(examYear("Weekly Exam: Year 2: GIT Physiology")).toBe(2);
     expect(examYear("Weekly Exam: Pathology")).toBeNull();
     expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("Surgery · Year 4 · 30 questions");
