@@ -23,10 +23,10 @@ import ContinueReading from "@/components/ContinueReading";
 
 const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers", "Flashcards", "Exams"] as const;
 
-function ResourceRow({ r }: { r: UnitResource }) {
+function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?: boolean }) {
   const type = classifyContentType(r);
   const subject = String(r.unit || r.category || "").replace(/^(?:weekly exam|spot exam):\s*/i, "").replace(/^year\s*[1-6]:\s*/i, "");
-  const found = useTopicThumbnailInfo(r.title, subject, true, subject || undefined);
+  const found = useTopicThumbnailInfo(r.title, subject, remoteImage, subject || undefined);
   const ownImage = [r.featured_image, r.og_image_url].find((url) => Boolean(url && /^https?:\/\//i.test(url) && !looksLikeScan(url))) || null;
   const thumbnail = ownImage || found?.url || null;
   const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
@@ -35,7 +35,7 @@ function ResourceRow({ r }: { r: UnitResource }) {
       {thumbnail ? (
         <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
           <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
-          {found?.url === thumbnail && <a href={found.pageUrl} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Source</a>}
+          {found?.url === thumbnail && <span title={found.pageUrl} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia</span>}
         </span>
       ) : (
         <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
@@ -353,7 +353,7 @@ export default function UnitPage() {
           <section className="rounded-2xl border border-border bg-card p-5">
             <h2 className="font-serif text-lg font-bold text-foreground">Recently added</h2>
             <div className="mt-3 space-y-2">
-              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : <EmptyState label="Resources being prepared." />}
+              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} remoteImage />) : <EmptyState label="Resources being prepared." />}
             </div>
           </section>
         </TabsContent>
