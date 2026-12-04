@@ -9,9 +9,9 @@ afterEach(() => {
 });
 
 describe("administrative AI provider fallback", () => {
-  it("does not bypass Supabase when the production gateway is unavailable", async () => {
-    vi.stubEnv("GROQ_API_KEYS", "cloudflare-groq-must-not-run");
-    vi.stubEnv("GEMINI_API_KEYS", "cloudflare-gemini-must-not-run");
+  it("uses server-side backup providers after a transient production gateway outage", async () => {
+    vi.stubEnv("GROQ_API_KEYS", "cloudflare-groq-backup");
+    vi.stubEnv("GEMINI_API_KEYS", "cloudflare-gemini-backup");
     const calls: string[] = [];
     vi.stubGlobal("fetch", vi.fn(async (input: string | URL) => {
       calls.push(String(input));
@@ -22,9 +22,10 @@ describe("administrative AI provider fallback", () => {
       authToken: "valid-neon-session",
       env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
     });
-    expect(result.error).toContain("Supabase AI gateway unavailable");
-    expect(calls).toHaveLength(1);
+    expect(result.error).toContain("The AI providers could not complete this request");
     expect(calls[0]).toContain("supabase.co/functions/v1/ompath-ai");
+    expect(calls.some((url) => url.includes("api.groq.com"))).toBe(true);
+    expect(calls.some((url) => url.includes("generativelanguage.googleapis.com"))).toBe(true);
   });
 
   it("tries every numbered Groq key before using Gemini", async () => {
