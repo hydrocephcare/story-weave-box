@@ -69,35 +69,38 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
   const openedContext: TopicRevisionContext = { ...enrichedContext, ...(parentMatch ? { parentTopic: parentMatch.n } : {}) };
   if (slug) topicPeek.openRevision(slug, openedContext);
 
-  try {
-    const { askOmpathAi } = await import("@/lib/topicWriter");
-    const prompt = [
-      "You are mapping a medical-school single-best-answer MCQ to the exact topic page that should open for revision.",
-      "Identify the primary clinical or scientific learning objective tested by the whole question. Read the stem and EVERY answer option together.",
-      "Do not choose a topic merely because it appears as a distractor. Do not return a broad department, course, or system when a specific mechanism, diagnosis, investigation, complication, drug action, or clinical distinction is tested.",
-      "Use supplied curriculum evidence to identify the correct academic unit and syllabus context, but still choose the precise medical concept being examined. A unit is not itself the topic page.",
-      ...(curriculum ? [`Matched curriculum unit: ${curriculum.unit}`, `Relevant curriculum must-know: ${curriculum.fact}`, `Curriculum topic tag: ${curriculum.tag}`] : ["No exact must-know curriculum anchor was found; infer the unit from the full clinical content and site evidence."]),
-      context.parentTopic ? `Main parent topic (keep this as the revision page): ${parentMatch?.n ?? context.parentTopic}. Identify the question's subtopic as a subsection within this parent, not as a replacement page.` : "No source parent topic was supplied; resolve the most appropriate canonical topic page.",
-      "Return ONLY the canonical topic name, 2 to 6 words. No explanation, prefix, punctuation, or markdown.",
-      `Department/context (weak supporting signal only): ${context.category || "Medical education"}`,
-      `Question stem: ${context.question}`,
-      `Answer choices:\n${options.length ? options.map((option, i) => String.fromCharCode(65 + i) + ". " + option).join("\n") : "Not supplied"}`,
-      `Correct answer: ${context.correctAnswer || "Not supplied"}`,
-      `Existing explanation: ${context.explanation || "Not supplied"}`,
-    ].join("\n");
-    const answer = await askOmpathAi(prompt, "", context.category || "", "");
-    const candidate = answer.replace(/[`*_#]/g, "").split(/[\n.!?]/)[0].trim().replace(/^["']|["']$/g, "").slice(0, 80);
-    if (candidate) {
-      const resolved = await resolveTopicSlug(candidate).catch(() => null);
-      if (resolved && topicPeek.isRevisionCurrent(openedContext)) {
-        if (context.parentTopic) {
-          // The MCQ's narrower learning objective belongs inside its source topic.
-          topicPeek.openRevision(slug!, { ...openedContext, parentTopic: parentMatch?.n ?? context.parentTopic, testedSubtopic: candidate });
-        } else if (resolved !== slug) {
-          slug = resolved;
-          topicPeek.openRevision(slug, { ...openedContext, testedSubtopic: candidate });
+  // Open the revision immediately. Refine the tested subtopic in the background so the button does not spin while AI thinks.
+  void (async () => {
+    try {
+      const { askOmpathAi } = await import("@/lib/topicWriter");
+      const prompt = [
+        "You are mapping a medical-school single-best-answer MCQ to the exact topic page that should open for revision.",
+        "Identify the primary clinical or scientific learning objective tested by the whole question. Read the stem and EVERY answer option together.",
+        "Do not choose a topic merely because it appears as a distractor. Do not return a broad department, course, or system when a specific mechanism, diagnosis, investigation, complication, drug action, or clinical distinction is tested.",
+        "Use supplied curriculum evidence to identify the correct academic unit and syllabus context, but still choose the precise medical concept being examined. A unit is not itself the topic page.",
+        ...(curriculum ? [`Matched curriculum unit: ${curriculum.unit}`, `Relevant curriculum must-know: ${curriculum.fact}`, `Curriculum topic tag: ${curriculum.tag}`] : ["No exact must-know curriculum anchor was found; infer the unit from the full clinical content and site evidence."]),
+        context.parentTopic ? `Main parent topic (keep this as the revision page): ${parentMatch?.n ?? context.parentTopic}. Identify the question's subtopic as a subsection within this parent, not as a replacement page.` : "No source parent topic was supplied; resolve the most appropriate canonical topic page.",
+        "Return ONLY the canonical topic name, 2 to 6 words. No explanation, prefix, punctuation, or markdown.",
+        `Department/context (weak supporting signal only): ${context.category || "Medical education"}`,
+        `Question stem: ${context.question}`,
+        `Answer choices:\n${options.length ? options.map((option, i) => String.fromCharCode(65 + i) + ". " + option).join("\n") : "Not supplied"}`,
+        `Correct answer: ${context.correctAnswer || "Not supplied"}`,
+        `Existing explanation: ${context.explanation || "Not supplied"}`,
+      ].join("\n");
+      const answer = await askOmpathAi(prompt, "", context.category || "", "");
+      const candidate = answer.replace(/[`*_#]/g, "").split(/[\n.!?]/)[0].trim().replace(/^["']|["']$/g, "").slice(0, 80);
+      if (candidate) {
+        const resolved = await resolveTopicSlug(candidate).catch(() => null);
+        if (resolved && topicPeek.isRevisionCurrent(openedContext)) {
+          if (context.parentTopic) {
+            // The MCQ's narrower learning objective belongs inside its source topic.
+            topicPeek.openRevision(slug!, { ...openedContext, parentTopic: parentMatch?.n ?? context.parentTopic, testedSubtopic: candidate });
+          } else if (resolved !== slug) {
+            slug = resolved;
+            topicPeek.openRevision(slug, { ...openedContext, testedSubtopic: candidate });
+          }
         }
       }
-    }
-  } catch { /* keep the immediate evidence-based match if the AI refinement is unavailable */ }
+    } catch { /* keep the immediate evidence-based match if AI refinement is unavailable */ }
+  })();
 }
