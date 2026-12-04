@@ -4,10 +4,10 @@ import { isPublicMcqSet } from "@/lib/content-policy";
 import { seededRandom, shuffleQuestionOptions } from "../../supabase/functions/_shared/mcqPositions.js";
 
 export interface McqQ { question: string; options: string[]; correct_answer: number; explanation?: string }
-export interface McqSetRow { id: string; title: string; slug: string | null; category: string; questions: McqQ[]; exam_year: string | null; source_type: string | null; original_notes: string | null; created_at?: string; owner_id?: string | null }
+export interface McqSetRow { id: string; title: string; slug: string | null; category: string; questions: McqQ[]; exam_year: string | null; source_type: string | null; original_notes: string | null; created_at?: string; owner_id?: string | null; answer_key_verified?: boolean | null; completeness_status?: string | null }
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const COLS = "id, title, slug, category, questions, exam_year, source_type, original_notes, created_at, owner_id";
+const COLS = "id, title, slug, category, questions, exam_year, source_type, original_notes, created_at, owner_id, answer_key_verified, completeness_status";
 
 /** Finds a published question set from a link: its id, its stored slug, or the clean public slug (the stored one minus the id suffix). */
 export async function resolveMcqSet(param: string, mergeVersions = true): Promise<McqSetRow | null> {
