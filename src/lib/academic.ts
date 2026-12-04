@@ -387,7 +387,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
 export function resourcePath(r: UnitResource): string {
   // MCQ sets always open in the self-paced practice reader. Timed mode is an explicit action in the Exam Center.
-  if (r.kind === "mcq") return r.publication_destinations?.includes("exam_center") ? "/exams/" + (r.slug || r.id) + "/start" : buildMcqPath(r);
+  if (r.kind === "mcq") return buildMcqPath(r);
   if (r.kind === "flashcard") return buildFlashcardPath(r);
   if (r.kind === "essay") return `/essays/${r.slug || r.id}`;
   if (r.kind === "paper") return `/papers/${r.slug || r.id}`;
@@ -399,11 +399,10 @@ export function classifyContentType(r: UnitResource): ContentType {
   const examType = (r.exam_type || "").toLowerCase();
   const explicit = (r.content_type || "").trim();
   const contentKind = (r.content_kind || "").toLowerCase();
-  // MCQ banks remain practice resources unless the admin explicitly selected an assessment destination.
+  // An MCQ set remains an MCQ resource even when it is also eligible for a separate Exam Center entry.
   if (r.kind === "mcq") {
     if (/\bcat\b|continuous assessment/.test(title + " " + examType)) return "CAT";
-    if (r.publication_destinations?.includes("past_papers")) return "Past Paper";
-    if (r.publication_destinations?.includes("exam_center")) return "Timed Exam";
+    if (/past (paper|examination)|main exam/.test(title + " " + examType)) return "Past Paper";
     return "MCQ Bank";
   }
   if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
