@@ -7,7 +7,7 @@ import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 
 type Selection = { wrong: string[]; solved: boolean; correct: string; firstAttempt?: boolean };
 
-export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, options, children }: {
+export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, children }: {
   articleId: string; questionKey: string; questionText: string; category: string; topic?: string;
   label: string; text: string; correctLabel?: string; options?: string[]; children: React.ReactNode;
 }) {
