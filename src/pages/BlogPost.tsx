@@ -443,7 +443,7 @@ function McqAnswerBlock({
       </AnimatePresence>
       {questionText && (
         <div className="mt-2">
-          <TopicRevisionAction question={questionText} explanation={explanation} correctAnswer={answerLine} category={topic || category} compact />
+          <TopicRevisionAction question={questionText} explanation={locked ? undefined : explanation} correctAnswer={locked ? undefined : answerLine} category={topic || category} compact />
         </div>
       )}
     </div>
