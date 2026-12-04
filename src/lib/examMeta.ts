@@ -91,10 +91,16 @@ export function metaLine(row: Pick<CatalogRow, "category" | "title" | "question_
 /** Exam links go to the timed exam page, question banks to the practice page. */
 export function setPath(row: Pick<CatalogRow, "id" | "slug" | "kind" | "title">): string {
   const key = (row.slug || "").trim() || row.id;
-  return row.kind === "bank" ? `/mcqs/${key}` : `/exams/${key}/start`;
+  return row.kind === "exam" ? `/exams/${key}/start` : `/mcqs/${key}`;
+}
+
+/** Prefer a past-paper label for the MCQ Library filter, but keep the resource self-paced. */
+export function preferredMcqCatalogRow(current: CatalogRow | undefined, candidate: CatalogRow): CatalogRow {
+  const priority: Record<SetKind, number> = { exam: 0, bank: 1, past_paper: 2 };
+  return !current || priority[candidate.kind] > priority[current.kind] ? candidate : current;
 }
 
 /** Only records explicitly published to the Exam Center may start a timed attempt. */
 export function isTimedExamKind(kind: string | null | undefined): boolean {
-  return kind === "exam" || kind === "past_paper";
+  return kind === "exam";
 }
