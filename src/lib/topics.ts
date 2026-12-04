@@ -281,13 +281,40 @@ export async function ensureTopicPage(rawName: string): Promise<void> {
 }
 
 /** For the quick-read panel: the full write-up for a topic, from storage or written now. Null when it cannot be had. */
-export async function pageForPeek(slug: string, name: string, category: string): Promise<AiPage | null> {
+export async function pageForPeek(
+  slug: string,
+  name: string,
+  category: string,
+  revisionContext?: { question?: string; options?: string[]; correctAnswer?: string; explanation?: string; curriculumUnit?: string; curriculumFact?: string; curriculumTopic?: string } | null,
+): Promise<AiPage | null> {
   const [stored, topic] = await Promise.all([loadStoredPage(slug), loadTopic(slug)]);
   if (isComprehensiveTopicPage(stored)) return stored;
   if (isComprehensiveTopicPage(topic?.ai ?? null)) return topic?.ai ?? null;
-  // A thin saved summary is useful while the comprehensive page is prepared,
-  // but it must not prevent the full topic writer from filling the missing sections.
-  const context = topic ? [topic.lead?.t, ...(topic.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(topic.snip ?? []).map((s) => s.t)].filter(Boolean).join("\n") : "";
+  // Build the write-up from the complete topic corpus, not only its short summary:
+  // include related MCQs, written questions, source notes and the exact triggering question.
+  const siteEvidence = topic ? [
+    topic.lead?.t,
+    ...(topic.sec ?? []).flatMap((section) => [section.h, ...section.b]),
+    ...(topic.snip ?? []).map((snippet) => snippet.t),
+    "Related site MCQs:",
+    ...(topic.qs ?? []).slice(0, 10).map((q, i) => "Q" + (i + 1) + ": " + q.q + "\nOptions: " + q.o.map((option, j) => String.fromCharCode(65 + j) + ". " + option).join("; ") + "\nAnswer: " + (q.o[q.a] ?? "Not supplied") + "\nRationale: " + q.e),
+    "Related site written questions:",
+    ...(topic.es ?? []).slice(0, 5).map((q) => q.q + "\nModel-answer extract: " + q.m.slice(0, 350)),
+    "Related source material:",
+    ...(topic.src ?? []).slice(0, 8).map((source) => source.t),
+  ].filter(Boolean).join("\n") : "";
+  const triggerEvidence = revisionContext?.question ? [
+    "EXACT MCQ THAT OPENED THIS REVISION SESSION:",
+    revisionContext.question,
+    "All answer options: " + (revisionContext.options ?? []).join(" | "),
+    "Correct answer: " + (revisionContext.correctAnswer ?? "Not supplied"),
+    "Existing explanation: " + (revisionContext.explanation ?? "Not supplied"),
+    "Curriculum unit: " + (revisionContext.curriculumUnit ?? category ?? "Infer from the clinical context"),
+    "Curriculum must-know: " + (revisionContext.curriculumFact ?? "No exact must-know match supplied"),
+    "Curriculum topic tag: " + (revisionContext.curriculumTopic ?? name),
+    "Instruction: explicitly cover the precise tested distinction in the relevant full-topic section, then teach the complete topic and integrate the related site questions above.",
+  ].join("\n") : "";
+  const context = [siteEvidence, triggerEvidence].filter(Boolean).join("\n\n").slice(0, 3000);
   const r = await askServer(slug, name, category || topic?.c || "", context);
   return r.status === "published" ? r.page : stored ?? topic?.ai ?? null;
 }
