@@ -124,7 +124,7 @@ export default function Index() {
   }), { notes: 0, mcqs: 0, flashcards: 0 });
 
   return (
-    <main className="min-h-dvh bg-background">
+    <div className="min-h-dvh bg-background">
       {/* Search-led introduction. No account name, institution or timetable assumptions. */}
       <section className="relative overflow-hidden bg-[hsl(var(--ink))] text-white">
         <div className="pointer-events-none absolute -right-28 -top-36 h-96 w-96 rounded-full bg-primary/25 blur-3xl" aria-hidden />
@@ -340,6 +340,6 @@ export default function Index() {
       {!user && <DeferredHomeSection minHeight={150}><CoursePicker /></DeferredHomeSection>}
       <DeferredHomeSection minHeight={160}><HomeStories /></DeferredHomeSection>
 
-    </main>
+    </div>
   );
 }
