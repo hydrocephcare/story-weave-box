@@ -97,7 +97,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       if (active) setQuestionTeaching("The focused explanation is temporarily unavailable. The full topic notes remain below.");
     }).finally(() => { if (active) setQuestionTeachingBusy(false); });
     return () => { active = false; };
-  }, [slug, context, topic?.n, topic?.c]);
+  }, [slug, context, name, category]);
 
   useEffect(() => {
     let active = true;
