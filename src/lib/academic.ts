@@ -60,6 +60,7 @@ export interface UnitResource {
   title: string;
   slug: string | null;
   category: string;
+  unit_id?: string | null;
   content_type: string | null;
   created_at: string;
   updated_at: string | null;
@@ -280,15 +281,21 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     "Year 4: Pediatrics and Child Health": ["Year 4: Paediatrics"],
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
+  // A unit name alone is not a safe join key: the same label can exist in several
+  // academic years. Prefer the canonical unit_id or a year-prefixed legacy category.
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
-  const articleFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
-  const mcqFilter = [filter, `unit.eq.${unit.name}`].filter(Boolean).join(",");
-  const paperFilter = [...cats.map((c) => `category.eq.${c}`), `unit.eq.${unit.name}`].join(",");
+  const articleFilter = filter;
+  const mcqFilter = filter;
+  const academicYears = await getAcademicYears();
+  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? null;
+  const paperFilters = [...cats.map((c) => `category.eq.${c}`)];
+  if (yearNumber) paperFilters.push(`and(academic_year.eq.${yearNumber},unit.eq.${unit.name})`);
+  const paperFilter = paperFilters.join(",");
 
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
     supabase
       .from("articles")
-      .select("id, title, slug, category, content_type, content_kind, exam_type, unit, semester_number, created_at, updated_at, featured_image, og_image_url, verification_status, completeness_status, exam_year")
+      .select("id, title, slug, category, unit_id, content_type, content_kind, exam_type, unit, semester_number, created_at, updated_at, featured_image, og_image_url, verification_status, completeness_status, exam_year")
       .eq("published", true)
       .is("deleted_at", null)
       .or(articleFilter)
@@ -296,7 +303,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
+      .select("id, title, slug, category, unit_id, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
@@ -304,7 +311,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(150),
     supabase
       .from("flashcard_sets")
-      .select("id, title, slug, category, content_type, created_at, updated_at, owner_id, source_type, featured_image, og_image_url")
+      .select("id, title, slug, category, unit_id, content_type, created_at, updated_at, owner_id, source_type, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(filter)
@@ -322,11 +329,11 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
   // Prefer the dedicated full-paper record if the same slug is also exposed as a blog article.
   const combined: UnitResource[] = [
-    ...(articles.data || []).filter((r) => isPublicStudyTitle(r.title)).map((r) => ({ ...r, category: r.category || category || "", kind: "article" as const })),
+    ...(articles.data || []).filter((r) => belongsToThisUnit(r) && isPublicStudyTitle(r.title)).map((r) => ({ ...r, category: r.category || category || "", kind: "article" as const })),
     ...dedupeResourceSummaries((mcqs.data || []).filter(isPublicMcqSet)).map((r) => ({ ...r, kind: "mcq" as const })),
-    ...(flashcards.data || []).map((r) => ({ ...r, kind: "flashcard" as const })),
-    ...(essays.data || []).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
-    ...(papers.data || []).map((r) => ({ ...r, category: r.category || category || "", kind: "paper" as const })),
+    ...(flashcards.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, kind: "flashcard" as const })),
+    ...(essays.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
+    ...(papers.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, category: r.category || category || "", kind: "paper" as const })),
   ];
   const priority: Record<ResourceType, number> = { paper: 5, mcq: 4, essay: 3, flashcard: 2, article: 1, exam: 1, story: 1 };
   const bySlug = new Map<string, UnitResource>();
@@ -344,6 +351,12 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
   const rows = [...bySlug.values(), ...byId.values()];
   const normalise = (value: string) => value.toLowerCase().replace(/\s+/g, " ").trim();
+  const belongsToThisUnit = (resource: any) => {
+    if (resource.unit_id) return resource.unit_id === unit.id;
+    if (resource.category && cats.includes(resource.category)) return true;
+    return Boolean(yearNumber && Number(resource.academic_year) === yearNumber &&
+      normalise(String(resource.unit || "")) === normalise(unit.name));
+  };
   const slugifyTitle = (value: string) => value.toLowerCase().trim().replace(/&/g, " and ")
     .replace(/[^a-z0-9\s-]/g, "").replace(/\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 
@@ -374,9 +387,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 }
 
 export function resourcePath(r: UnitResource): string {
-  // MCQ sets power the timed exam flow directly (see ExamStart.tsx, which
-  // resolves this same slug-or-id against the mcq_sets table) -- link there
-  // instead of a fuzzy title search on the blog.
+  // MCQ sets always open in the self-paced practice reader. Timed mode is an explicit action in the Exam Center.
   if (r.kind === "mcq") return buildMcqPath(r);
   if (r.kind === "flashcard") return buildFlashcardPath(r);
   if (r.kind === "essay") return `/essays/${r.slug || r.id}`;
