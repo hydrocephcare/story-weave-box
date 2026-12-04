@@ -6,6 +6,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import StoryEditor from "@/components/StoryEditor";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
+import { useMyYear } from "@/hooks/useMyYear";
 import { toast } from "@/hooks/use-toast";
 import { SITE_URL, buildStoryPath, storySlugBase } from "@/lib/seo";
 import { STORY_CRITERIA, STORY_MIN_CHARACTERS } from "@/lib/storyCriteria";
@@ -64,6 +65,7 @@ const readDraft = (): { title?: string; html?: string; category?: string; year?:
 
 export default function StoryComposer({ open, onClose, onPublished, editing, startYear }: { open: boolean; onClose: () => void; onPublished: () => void; editing?: EditableStory | null; startYear?: number }) {
   const { user } = useAuth();
+  const { year: currentStudyYear } = useMyYear();
   const [title, setTitle] = useState("");
   const [html, setHtml] = useState("");
   const [initialHtml, setInitialHtml] = useState("");
@@ -106,15 +108,14 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
     const d = readDraft();
     setCover("");
     setTitle(d.title ?? ""); setInitialHtml(d.html ?? ""); setHtml(d.html ?? ""); setCategory(d.category ?? "Experience");
-    let y = d.year ?? 0;
-    if (!y) { try { y = Number(localStorage.getItem("ompath_my_year")) || 0; } catch { /* ignore */ } }
+    let y = d.year ?? currentStudyYear ?? 0;
     if (startYear && startYear >= 1 && startYear <= 7) y = startYear; // a shared link such as /finalists opens the writer on that year
     setYear(y); setAnonymous(false); setAbout(d.about ?? ""); setUni(d.uni ?? "");
     { const md = (user?.user_metadata ?? {}) as { avatar_url?: string; bio?: string }; setPhoto(md.avatar_url ?? ""); setExtra(cleanExtra((md as { author_extra?: AuthorExtra }).author_extra ?? {})); if (!d.about && md.bio) setAbout(md.bio); }
     if (user && !d.uni) void (supabase as any).from("profiles").select("university").eq("user_id", user.id).maybeSingle().then(({ data }: { data: { university?: string } | null }) => { if (data?.university) setUni((u) => u || (data.university as string)); });
     setName(((user?.user_metadata?.full_name as string | undefined) ?? "").trim());
     setDocKey(key);
-  }, [open, user, editing]);
+  }, [open, user, editing, currentStudyYear]);
 
   // A new story's draft is kept on this device, so closing the window or losing signal never loses it.
   useEffect(() => {
