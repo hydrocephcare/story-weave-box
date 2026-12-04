@@ -35,7 +35,7 @@ const semesterFromDate = (value?: string | null): number | null => {
   return month >= 9 ? 1 : month <= 4 ? 2 : 3;
 };
 const kindFrom = (title: string, examType?: string | null, contentType?: string | null): ResourceKind => {
-  const text = `${title} ${examType || ""} ${contentType || ""}`.toLowerCase();
+  const text = `${title} ${examType || ""} ${contentType || ""}`.toLowerCase().replace(/[_-]+/g, " ");
   if (/\bosce\b|clinical station/.test(text)) return "OSCE";
   if (/\bcat\b|continuous assessment/.test(text)) return "CAT";
   if (/past paper|main examination|end[- ]of[- ](year|semester)|supplementary exam/.test(text)) return "Past paper";
