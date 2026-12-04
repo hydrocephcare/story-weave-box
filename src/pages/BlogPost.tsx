@@ -2136,6 +2136,7 @@ export default function BlogPost() {
     parts.push(hasModelAnswers ? "answers and explanations included" : "questions only");
     return parts.join(" · ");
   })();
+  const isPastPaperPage = /^(?:past paper|exam paper|question paper)$/i.test(String((article as any).content_type || "").trim()) || Boolean(paperLine);
   const hasRelated = related.flashcards.length > 0 || related.mcqs.length > 0;
   const articleEssay = related.essays?.[0];
   // stored practice questions that are really headings or plain statements (made badly from the notes) are not shown
@@ -2301,7 +2302,7 @@ export default function BlogPost() {
 
             {(article as any).toc_enabled && <ContentToc content={article.content} />}
 
-            {!slideDeck && pharm && (pharm.conds.length > 0 || pharm.ids.length >= 2) && (
+            {!slideDeck && !isPastPaperPage && pharm && (pharm.conds.length > 0 || pharm.ids.length >= 2) && (
               <PharmacologyConnections ids={pharm.ids} conditionIds={pharm.conds} leave={leaveToPharm} className="mb-5" />
             )}
 
@@ -2400,8 +2401,8 @@ export default function BlogPost() {
 
             <BooksForPage text={`${article.title} ${(article.content || "").slice(0, 4000)}`} className="mt-12" />
             <AdSlot />
-            <TopicGame title={article.title} category={article.category} content={article.content || ""} className="mt-10" />
-            <NoteTopics text={article.content || ""} title={article.title} className="mt-10" />
+            {!isPastPaperPage && <TopicGame title={article.title} category={article.category} content={article.content || ""} className="mt-10" />}
+            {!isPastPaperPage && <NoteTopics text={article.content || ""} title={article.title} className="mt-10" />}
             <SponsorLine className="mt-8" />
 
             {hasRelated && (
@@ -2458,7 +2459,7 @@ export default function BlogPost() {
 
             {!slideDeck && <ArticleNav id={article.id} category={article.category} createdAt={(article as any).created_at} />}
             {(article as any).comments_enabled !== false && <ArticleComments articleId={article.id} />}
-            {!slideDeck && (
+            {!slideDeck && !isPastPaperPage && (
               <div className="mt-14 grid gap-6 border-t border-border pt-8 lg:grid-cols-2">
                 <StudyPanel year={Number(/Years*([1-6])/i.exec(yearName || "")?.[1]) || null} />
                 <ConnectedLearning target={{ id: `note:${article.id}`, title: article.title, where: article.category, year: Number((yearName || "").match(/[1-6]/)?.[0]) || null }} />
