@@ -111,7 +111,7 @@ const Q_PLAIN = /^(?:Question\s*|Q)(\d{1,3})\s*[.):]\s*(.+?)\s*$/i;
 // "**1.** stem": only the number in bold, the way the Year 4 notes are written
 const Q_BOLDNUM = /^\*\*\s*(\d{1,3})\s*[.):]\s*\*\*\s+(.+?)\s*$/;
 const Q_NUM = /^(\d{1,3})[.)]\s+(.+?)\s*$/;
-const OPT = /^\\s*(?:[-*]\\s+)?\\(?([A-Ea-e])[.)]\\s+(.*?)\\s*$/;
+const OPT = /^\s*(?:[-*]\s+)?\(?([A-Ea-e])[.)]\s+(.*?)\s*$/;
 /** Options written on one line, "A. one · B. two · **C. three**": split into [letter, text] pairs, or null when the line is not like that. */
 export function inlineOptions(line) {
   const t = String(line ?? "").trim();
@@ -212,7 +212,8 @@ const CALLOUT = /^\*\*(core rule|remember|key point|key points|exam tip|high yie
 const CARD_HEADING = /^(key points?|learning objectives?|objectives?|at a glance|high[- ]yield( points)?|summary)$/i;
 
 // "### Question 3" on its own line, then the stem, the options (one per line) and the answer: read as the question "**3.** stem" so it becomes a card
-const QUESTION_HEADING = /^#{3,4}\\s+Question\\s+(\\d{1,3})\\s*$/i;\nconst NUMBERED_MCQ_HEADING = /^#{3,4}\\s+(\\d{1,3})[.)]\\s+(.+?)\\s*$/;
+const QUESTION_HEADING = /^#{3,4}\s+Question\s+(\d{1,3})\s*$/i;
+const NUMBERED_MCQ_HEADING = /^#{3,4}\s+(\d{1,3})[.)]\s+(.+?)\s*$/;
 function foldQuestionHeadings(lines) {
   const out = [];
   for (let i = 0; i < lines.length; i++) {
