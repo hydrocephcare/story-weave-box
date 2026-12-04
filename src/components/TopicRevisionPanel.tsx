@@ -209,7 +209,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
 
       {(mode === "basics" || mode === "clinical" || mode === "cases" || mode === "comparison") && (
         <div className="rounded-xl border border-border bg-card p-4">
-          <h3 className="font-serif text-lg font-bold">{mode === "basics" ? "Teach me from the foundations" : mode === "clinical" ? "Clinical application" : "Clinical case practice"}</h3>
+          <h3 className="font-serif text-lg font-bold">{mode === "basics" ? "Teach me from the foundations" : mode === "clinical" ? "Clinical application" : mode === "comparison" ? "Differential diagnosis comparison" : "Clinical case practice"}</h3>
           {aiBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Ompath AI is preparing this lesson…</div> : aiText ? <div className="mt-3"><TextBlock value={aiText}/></div> : <button type="button" onClick={() => void askMode(mode)} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">Generate with Ompath AI</button>}
           {!aiBusy && aiText && <button type="button" onClick={() => void askMode(mode)} className="mt-3 inline-flex items-center gap-2 text-xs font-bold text-primary"><RefreshCw className="h-3.5 w-3.5"/> Regenerate explanation</button>}
         </div>
