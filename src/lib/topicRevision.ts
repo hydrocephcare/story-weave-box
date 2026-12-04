@@ -6,7 +6,7 @@ const normalise = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, 
 const phraseIn = (text: string, phrase: string) => (" " + text + " ").includes(" " + phrase + " ");
 const STOP_WORDS = new Set(["about","after","again","among","also","and","are","been","being","before","between","both","can","could","does","from","have","having","into","more","most","not","only","other","over","should","some","such","than","that","their","them","then","there","these","they","this","those","through","under","very","what","when","where","which","while","with","would","your"]);
 const terms = (value: string) => new Set(normalise(value).split(" ").filter((word) => word.length > 2 && !STOP_WORDS.has(word)));
-function matchCurriculumEvidence(context: TopicRevisionContext) {
+export function matchCurriculumEvidence(context: TopicRevisionContext) {
   const questionTerms = terms([context.question, context.correctAnswer, context.explanation, ...(context.options ?? [])].filter(Boolean).join(" "));
   if (questionTerms.size < 2) return null;
   const hits = MUST_KNOWS.flatMap((unit) => unit.sections.flatMap((section) => section.items.map((entry) => {
