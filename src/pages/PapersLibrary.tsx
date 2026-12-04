@@ -38,7 +38,7 @@ const unitOf = (unit?: string | null, category?: string | null) => {
   return getCategoryDisplayName(value || "Unclassified");
 };
 const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind => {
-  const text = `${title} ${examType} ${contentType} ${contentKind}`.toLowerCase();
+  const text = `${title} ${examType} ${contentType} ${contentKind}`.toLowerCase().replace(/[_-]+/g, " ");
   if (/\bcat\b|continuous assessment/.test(text)) return "CAT";
   if (/weekly exam|timed exam|spot exam/.test(text)) return "Timed exam";
   if (/past paper|main exam|main examination|end[- ]of[- ](year|semester)|supplementary exam|final examination/.test(text)) return "Past paper";
@@ -96,7 +96,7 @@ export default function PapersLibrary() {
     void (async () => {
       const [articles, mcqs, essays, papers] = await Promise.all([
         queryRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,created_at,updated_at"),
-        queryRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id,questions"),
+        queryRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
         queryRows("essays", "id,title,slug,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
       ]);
@@ -110,7 +110,7 @@ export default function PapersLibrary() {
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
         const kind = kindOf(r.title, r.exam_type, r.content_type, "", "mcq");
-        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: Array.isArray(r.questions) ? `${r.questions.length} questions` : "MCQ practice" });
+        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice" });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
