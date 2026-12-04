@@ -537,14 +537,14 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                     <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 px-3 text-sm">
                       {tries.length > 0 && <span className="font-semibold text-rose-600 dark:text-rose-300">Not quite. Try again.</span>}
                       {tries.length > 0 && <TopicRevisionAction question={q.question} explanation={access.canReveal && set.answer_key_verified === true ? q.explanation : undefined} correctAnswer={access.canReveal && set.answer_key_verified === true ? q.options[q.correct_answer] : undefined} category={set.category} compact />}
-                      {access.canReveal && <button type="button" onClick={() => explainMcqWithAi(q)} className="inline-flex items-center gap-1.5 font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain with Ompath AI</button>}
+                      {access.canReveal && <button type="button" onClick={() => explainMcqWithAi(q)} className="inline-flex items-center gap-1.5 font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> {set.answer_key_verified === true ? "Explain with Ompath AI" : "Solve and explain with Ompath AI"}</button>}
                       <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
                     <div className="mt-3 border-l-[3px] border-primary/60 px-4 py-1">
                       <p className={`text-sm font-bold ${first.get(i) === q.correct_answer ? "text-emerald-600 dark:text-emerald-300" : "text-foreground"}`}>{first.get(i) === q.correct_answer ? "Correct first time." : solved.has(i) ? `Correct${tries.length ? ` after ${tries.length} ${tries.length === 1 ? "try" : "tries"}` : ""}.` : "Answer revealed."} The answer is {LETTERS[q.correct_answer]}.</p>
                       {q.explanation && <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">{q.explanation}</p>}
-                      <button type="button" onClick={() => explainMcqWithAi(q)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain this with Ompath AI</button>
+                      <button type="button" onClick={() => explainMcqWithAi(q)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> {set.answer_key_verified === true ? "Explain this with Ompath AI" : "Solve and explain with Ompath AI"}</button>
                       <TopicRevisionAction question={q.question} explanation={access.canReveal && set.answer_key_verified === true ? q.explanation : undefined} correctAnswer={access.canReveal && set.answer_key_verified === true ? q.options[q.correct_answer] : undefined} category={set.category} compact />
                     </div>
                   )}
