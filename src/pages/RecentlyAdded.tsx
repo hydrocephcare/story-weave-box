@@ -47,7 +47,7 @@ export default function RecentlyAdded() {
         .sort((a, b) => Date.parse(b.updated_at || b.created_at) - Date.parse(a.updated_at || a.created_at));
       const uniqueMcqs = new Map<string, typeof mcqRows[number]>();
       for (const row of mcqRows) {
-        const key = `${row.category.toLowerCase()}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}:${row.source_type || "default"}:${row.exam_year || "undated"}:${row.owner_id || "public"}`;
+        const key = `${row.category.toLowerCase()}:${row.title.toLowerCase().replace(/\s+/g, " ").trim()}:${row.source_type || "default"}:${row.exam_year || "undated"}:${row.owner_id || "public"}`;
         if (!uniqueMcqs.has(key)) uniqueMcqs.set(key, row);
       }
       const list: Item[] = [
