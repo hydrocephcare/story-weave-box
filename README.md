@@ -17,7 +17,6 @@ Useful checks:
 
 ```bash
 npm test
-npm run lint
 npm run build
 ```
 
