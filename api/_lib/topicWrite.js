@@ -307,7 +307,7 @@ export default async function handler(req, res) {
     }
   }
   let result = token
-    ? await invokeGateway(token, payload, 90000)
+    ? await invokeGateway(token, payload, 150000)
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
 
   if (result.status < 200 || result.status >= 300) {
