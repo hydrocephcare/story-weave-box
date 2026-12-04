@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { ArrowRight, BookOpen, CalendarDays, ClipboardList, FileQuestion, FileText, Layers, Search } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
-import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
+import { buildBlogPath, buildExamPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 import { looksLikeScan } from "@/lib/blogImage";
@@ -12,7 +12,7 @@ import { looksLikeScan } from "@/lib/blogImage";
 type Kind = "CAT" | "Timed exam" | "Past paper" | "MCQ bank" | "Written practice";
 type Source = "article" | "mcq" | "essay" | "full-paper";
 interface ExamResource {
-  key: string; title: string; href: string; kind: Kind; source: Source; year: number | null;
+  key: string; title: string; href: string; practiceHref?: string; kind: Kind; source: Source; year: number | null;
   semester: number | null; unit: string; examYear: string; at: number; detail: string; mergeKey?: string;
 }
 const dateOf = (...values: (string | null | undefined)[]) => {
@@ -31,7 +31,6 @@ const semesterOf = (semester?: number | null, examDate?: string | null, text = "
   if (n >= 1 && n <= 3) return n;
   const match = text.match(/\b(?:semester|sem|trimester|trim)\s*([1-3])\b/i);
   if (match) return Number(match[1]);
-  if (examDate) { const month = new Date(examDate).getMonth() + 1; return month >= 9 ? 1 : month <= 4 ? 2 : 3; }
   return null;
 };
 const unitOf = (unit?: string | null, category?: string | null, year?: number | null) => {
@@ -90,9 +89,12 @@ function Card({ resource, showImage = true }: { resource: ExamResource; showImag
     </div>
     <h3 className="mt-1.5 line-clamp-3 text-sm font-bold leading-snug text-foreground">{resource.title}</h3>
     <p className="mt-1 text-xs text-muted-foreground">{resource.unit}{resource.examYear ? ` · ${resource.examYear}` : ""}</p>
-    <div className="mt-auto flex items-center justify-between gap-2 pt-3">
+    <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3">
       <span className="text-[10px] text-muted-foreground">{resource.detail}</span>
-      <Link to={resource.href} className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-primary hover:underline">Open <ArrowRight className="h-3.5 w-3.5" /></Link>
+      <div className="flex flex-wrap items-center gap-3">
+        <Link to={resource.href} className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-primary hover:underline">{resource.kind === "Timed exam" ? "Start exam" : "Open"} <ArrowRight className="h-3.5 w-3.5" /></Link>
+        {resource.practiceHref && <Link to={resource.practiceHref} className="shrink-0 text-xs font-semibold text-muted-foreground hover:text-primary hover:underline">Practise MCQs</Link>}
+      </div>
     </div>
   </article>;
 }
@@ -125,7 +127,13 @@ export default function PapersLibrary() {
       ]);
       if (!active) return;
       const semesterMap = new Map<string, number>();
-      const catalogById = new Map<string, any>((catalogRows || []).map((row: any) => [String(row.id), row] as [string, any]));
+      const catalogKinds = new Map<string, Set<string>>();
+      for (const row of catalogRows || []) {
+        const key = String((row as any).id);
+        const kinds = catalogKinds.get(key) || new Set<string>();
+        kinds.add(String((row as any).kind));
+        catalogKinds.set(key, kinds);
+      }
       for (const group of curriculum) for (const u of group) if (u.semester) {
         semesterMap.set(u.year + ":" + normalKey(u.unit), u.semester);
         if (u.legacy) semesterMap.set(u.year + ":" + normalKey(u.legacy), u.semester);
@@ -139,9 +147,17 @@ export default function PapersLibrary() {
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
         const derivedKind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
-        const catalogKind = catalogById.get(r.id)?.kind;
-        const kind: Kind = catalogKind === "past_paper" ? "Past paper" : derivedKind === "CAT" || derivedKind === "Timed exam" ? derivedKind : catalogKind === "exam" ? "Timed exam" : "MCQ bank";
-        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category, yearOf(r.category)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+        const destinations = catalogKinds.get(String(r.id)) || new Set<string>();
+        // CAT identity takes precedence over the exam-year metadata used to identify old papers.
+        const kind: Kind = derivedKind === "CAT" ? "CAT"
+          : derivedKind === "Timed exam" || destinations.has("exam") ? "Timed exam"
+          : derivedKind === "Past paper" || destinations.has("past_paper") ? "Past paper" : "MCQ bank";
+        const timedEntry = kind === "Timed exam" && destinations.has("exam");
+        const yearNumber = yearOf(r.category);
+        const unitName = unitOf(r.unit, r.category, yearNumber);
+        const semesterNumber = semesterOf(r.semester_number, null, r.title + " " + r.category)
+          || curriculumSemester(semesterMap, yearNumber, unitName, r.category || "");
+        next.push({ key: "m:" + r.id, title: r.title, href: timedEntry ? buildExamPath(r) : buildMcqPath(r), practiceHref: timedEntry ? buildMcqPath(r) : undefined, kind, source: "mcq", year: yearNumber, semester: semesterNumber, unit: unitName, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
@@ -151,7 +167,7 @@ export default function PapersLibrary() {
       for (const r of papers as any[]) {
         const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
         const written = (r.essay_questions?.length || 0) + (r.short_answer_questions?.length || 0) + (r.long_answer_questions?.length || 0);
-        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(r.unit, r.category, yearOf(r.category, Number(r.academic_year) || null)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
+        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category, yearOf(r.category, Number(r.academic_year) || null)), r.category || "") || semesterOf(null, null, r.title), unit: unitOf(r.unit, r.category, yearOf(r.category, Number(r.academic_year) || null)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
       }
       const unique = new Map<string, ExamResource>();
       for (const r of next.filter((x) => x.title && x.href && x.at > 0).sort((a, b) => b.at - a.at)) {
