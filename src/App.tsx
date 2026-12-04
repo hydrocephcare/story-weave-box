@@ -1,6 +1,5 @@
 import { Suspense, lazy, useEffect, useState } from "react";
 import { useVisitCounter } from "@/lib/analytics";
-import RouteAurora from "@/components/RouteAurora";
 import RailLayout from "@/components/RailLayout";
 import SearchGate from "@/components/SearchGate";
 import UpdateNotifier from "@/components/UpdateNotifier";
@@ -248,7 +247,6 @@ const AnimatedRoutes = () => {
   return (
     <RouteErrorBoundary key={location.pathname}>
       <main className="relative isolate min-h-[100svh]">
-        <RouteAurora />
         <Suspense fallback={<RouteLoader />}>
           <Routes location={location}>
             <Route path="/" element={<Index />} />
