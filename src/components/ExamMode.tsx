@@ -322,30 +322,6 @@ export default function ExamMode({
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [filter, setFilter] = useState<"all" | "wrong" | "skipped" | "flagged">("all");
   const toggleFlag = (i: number) => setFlags((f) => { const n = new Set(f); if (n.has(i)) n.delete(i); else n.add(i); return n; });
-  useEffect(() => {
-    if (submitted) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (showExitConfirm || showSubmitConfirm || (e.target as HTMLElement)?.tagName === "INPUT") return;
-      const k = e.key.toLowerCase();
-      const oi = "abcd".indexOf(k);
-      if (k.length === 1 && oi >= 0 && oi < (questions[cur]?.options.length || 0)) selectAnswer(cur, oi);
-      else if (k === "arrowright") setCur((c) => Math.min(questions.length - 1, c + 1));
-      else if (k === "arrowleft") setCur((c) => Math.max(0, c - 1));
-      else if (k === "f") toggleFlag(cur);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [submitted, cur, questions, showExitConfirm, showSubmitConfirm]);
-
-  const answered = answers.size;
-  const total = questions.length;
-  const unanswered = total - answered;
-
-  const correctCount = savedScore ?? [...displayAnswers.entries()].filter(
-    ([qi, oi]) => questions[qi]?.correct_answer === oi
-  ).length;
-  const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
 
   const restartExam = () => {
     // A deliberate restart begins a clean attempt; never restore the submitted result.
@@ -370,6 +346,30 @@ export default function ExamMode({
     setShowExitConfirm(false);
     try { void document.documentElement.requestFullscreen?.().catch(() => undefined); } catch {}
   };
+  useEffect(() => {
+    if (submitted) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (showExitConfirm || showSubmitConfirm || (e.target as HTMLElement)?.tagName === "INPUT") return;
+      const k = e.key.toLowerCase();
+      const oi = "abcd".indexOf(k);
+      if (k.length === 1 && oi >= 0 && oi < (questions[cur]?.options.length || 0)) selectAnswer(cur, oi);
+      else if (k === "arrowright") setCur((c) => Math.min(questions.length - 1, c + 1));
+      else if (k === "arrowleft") setCur((c) => Math.max(0, c - 1));
+      else if (k === "f") toggleFlag(cur);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [submitted, cur, questions, showExitConfirm, showSubmitConfirm]);
+
+  const answered = answers.size;
+  const total = questions.length;
+  const unanswered = total - answered;
+
+  const correctCount = savedScore ?? [...displayAnswers.entries()].filter(
+    ([qi, oi]) => questions[qi]?.correct_answer === oi
+  ).length;
+  const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
 
   const handleExitWithSave = () => {
     saveSessionToStorage({
