@@ -128,7 +128,7 @@ function RealImage({ row, className }: { row: ResourceRow; className?: string })
   if (!src) return null;
   return <div className={cn("relative overflow-hidden bg-muted", className)}>
     <img src={src} alt={row.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-    {found?.url === src && <a href={found.pageUrl} target="_blank" rel="noreferrer" className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] font-medium text-white">Image source</a>}
+    {found?.url === src && <a href={found.pageUrl} target="_blank" rel="noreferrer" title={`${found.credit} · ${found.license}`} className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] font-medium text-white">Image source</a>}
   </div>;
 }
 function ResourceCard({ row, compact = false, showImage = true }: { row: ResourceRow; compact?: boolean; showImage?: boolean }) {
