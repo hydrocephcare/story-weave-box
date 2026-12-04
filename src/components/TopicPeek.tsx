@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Maximize2 } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { aiQuickPeek, enrichPeek, loadPeek, topicPeek, useTopicPeekSlug, useTopicPeekRevision, type Peek } from "@/lib/topicPeek";
 const TopicRevisionPanel = lazy(() => import("@/components/TopicRevisionPanel"));
 import { setNoteReturn } from "@/lib/noteReturn";
@@ -146,7 +147,7 @@ export default function TopicPeekHost() {
   };
 
   return (
-    <Sheet open={Boolean(raw)} onOpenChange={(o) => !o && closeHere()}>
+    <Sheet open={Boolean(raw) && !revisionContext} onOpenChange={(o) => !o && closeHere()}>
       <SheetContent side={wide ? "right" : "bottom"} className={wide ? "flex h-full w-[28rem] max-w-full flex-col gap-0 p-0 sm:max-w-md" : "flex h-[82dvh] flex-col gap-0 rounded-t-3xl p-0"}>
         <div className="min-h-0 flex-1 touch-pan-y overflow-y-auto overscroll-contain px-5 pb-4 pt-6 [-webkit-overflow-scrolling:touch]" data-peek-scroll ref={scroller} onScroll={onScroll} onTouchStart={onTouchStart} onTouchMove={onTouchMove} onWheel={onWheel}>
           <div className="pointer-events-none -mt-3 mb-3 flex flex-col items-center" aria-hidden><span className="h-1 w-10 rounded-full bg-foreground/20" /><span className={`mt-1 text-[11px] font-semibold transition-opacity ${atTop ? "text-muted-foreground opacity-100" : "opacity-0"}`}>Pull down to close</span></div>
@@ -169,8 +170,8 @@ export default function TopicPeekHost() {
               {!peek.summary && !peek.points.length && (filling
                 ? <div className="mt-5 space-y-3" role="status" aria-label="Loading" aria-live="polite">{[0, 1, 2, 3].map((i) => <div key={i} className="h-4 animate-pulse rounded bg-foreground/10" style={{ width: `${96 - i * 9}%` }} />)}<div className="h-20 animate-pulse rounded-xl bg-foreground/10" /></div>
                 : <><p className="mt-4 text-[15px] text-muted-foreground">Open the full page to read about {peek.name}.</p><PeekNotes name={peek.name} onPick={(path) => { topicPeek.close(); navigate(path); }} /></>)}
-              {!showRevision && slug && <button type="button" onClick={() => setShowRevision(true)} className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-3 text-sm font-bold text-primary hover:bg-primary/10"><Maximize2 className="h-4 w-4" aria-hidden /> Revise this topic comprehensively</button>}
-              {showRevision && slug && <Suspense fallback={<div className="mt-5 rounded-xl bg-muted/50 p-4 text-sm text-muted-foreground">Loading topic revision tools…</div>}><TopicRevisionPanel key={slug} slug={slug} context={revisionContext} /></Suspense>}
+              {!showRevision && slug && <button type="button" onClick={() => setShowRevision(true)} className="mt-5 inline-flex min-h-10 items-center gap-2 px-1 py-2 text-sm font-bold text-primary transition-colors hover:text-primary/80"><Maximize2 className="h-4 w-4" aria-hidden /> Revise</button>}
+
             </>
           ) : (
             <div aria-busy="true"><div className="h-4 w-24 animate-pulse rounded bg-muted" /><div className="mt-3 h-8 w-2/3 animate-pulse rounded bg-muted" /><div className="mt-6 h-24 animate-pulse rounded-2xl bg-muted" /><div className="mt-4 h-16 animate-pulse rounded-xl bg-muted" /></div>
@@ -181,6 +182,17 @@ export default function TopicPeekHost() {
         </div>
       </SheetContent>
     </Sheet>
+    <Dialog open={Boolean(raw && showRevision)} onOpenChange={(open) => { if (!open) { setShowRevision(false); if (revisionContext) topicPeek.close(); } }}>
+      <DialogContent className="flex h-[94dvh] max-h-[94dvh] w-[96vw] max-w-5xl flex-col gap-0 overflow-hidden p-0 sm:h-[90dvh] sm:max-h-[90dvh]">
+        <DialogHeader className="shrink-0 border-b border-border px-5 py-4 pr-14 text-left sm:px-7">
+          <DialogTitle className="font-serif text-xl">Topic revision</DialogTitle>
+          <DialogDescription className="text-xs">The complete topic, with the question-specific concept highlighted within it.</DialogDescription>
+        </DialogHeader>
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 sm:px-7" data-topic-revision-scroll>
+          {slug && <Suspense fallback={<div className="flex items-center gap-2 p-4 text-sm text-muted-foreground"><span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent"/>Loading revision…</div>}><TopicRevisionPanel key={slug} slug={slug} context={revisionContext} /></Suspense>}
+        </div>
+      </DialogContent>
+    </Dialog>
   );
 }
 
