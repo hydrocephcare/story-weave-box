@@ -302,7 +302,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     const key = groqKeys[(gStart + i) % groqKeys.length];
     if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
-      if (deadModels.has(key + model)) continue;
+      if (deadModels.has(key + model) || modelIsCooling("groq", key, model)) continue;
       try {
         const text = await timed(async (signal) => {
           const r = await fetchImpl("https://api.groq.com/openai/v1/chat/completions", {
@@ -312,9 +312,9 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
               ...(plain ? {} : { response_format: { type: "json_object" } }),
               messages: [{ role: "user", content: prompt }] }),
           });
-          if (r.status === 429) { coolProviderKey("groq", key, 60_000); throw new Error("groq 429"); }
+          if (r.status === 429) { coolProviderModel("groq", key, model, 60_000); throw new Error("groq 429"); }
           if (r.status === 401 || r.status === 403) { coolProviderKey("groq", key, 30 * 60_000); throw new Error("groq " + r.status); }
-          if (r.status === 503) { coolProviderKey("groq", key, 15_000); throw new Error("groq 503"); }
+          if (r.status === 503) { coolProviderModel("groq", key, model, 15_000); throw new Error("groq 503"); }
           if (r.status === 404) {
             deadModels.add(key + model);
             setTimeout(() => deadModels.delete(key + model), 45_000).unref?.();
@@ -336,7 +336,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     const key = geminiKeys[(mStart + i) % geminiKeys.length];
     if (deadKeys.has(key) || keyIsCooling("gemini", key)) continue;
     for (const model of geminiModels) {
-      if (deadModels.has(key + model)) continue;
+      if (deadModels.has(key + model) || modelIsCooling("gemini", key, model)) continue;
       try {
         const text = await timed(async (signal) => {
           const r = await fetchImpl(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
@@ -347,8 +347,8 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
                 ...(plain ? {} : { responseMimeType: "application/json" }),
                 ...(model.includes("2.5-flash") && !model.includes("lite") ? { thinkingConfig: { thinkingBudget: 0 } } : {}) } }),
           });
-          if (r.status === 429) { coolProviderKey("gemini", key, 60_000); throw new Error("gemini 429"); }
-          if (r.status === 503) { coolProviderKey("gemini", key, 15_000); throw new Error("gemini 503"); }
+          if (r.status === 429) { coolProviderModel("gemini", key, model, 60_000); throw new Error("gemini 429"); }
+          if (r.status === 503) { coolProviderModel("gemini", key, model, 15_000); throw new Error("gemini 503"); }
           if (r.status === 404) {
             deadModels.add(key + model);
             setTimeout(() => deadModels.delete(key + model), 45_000).unref?.();

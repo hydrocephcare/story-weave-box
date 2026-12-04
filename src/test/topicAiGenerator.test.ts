@@ -102,6 +102,29 @@ describe("AI provider key configuration", () => {
     expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model", "light-model"]);
   });
 
+  it("keeps alternate Groq models available after one model returns 429 in the shared router", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      const body = JSON.parse(String(init?.body));
+      seen.push(body.model);
+      if (seen.length === 1) return new Response("model rate limited", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }), { status: 200 });
+    });
+    const result = await askSharedModel("Write a short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-shared-model", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    });
+    expect(result.text).toBe("ready");
+    expect(seen).toEqual(["heavy-model", "light-model"]);
+    await askSharedModel("Write another short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-shared-model", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    });
+    expect(seen).toEqual(["heavy-model", "light-model", "light-model"]);
+  });
+
   it("rotates to the next Gemini key when the current key is rate-limited", async () => {
     const seen: string[] = [];
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
