@@ -123,11 +123,10 @@ function RealImage({ row, className }: { row: ResourceRow; className?: string })
     {found?.url === src && <a href={found.pageUrl} target="_blank" rel="noreferrer" className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] font-medium text-white">Image source</a>}
   </div>;
 }
-function ResourceCard({ row, compact = false }: { row: ResourceRow; compact?: boolean }) {
+function ResourceCard({ row, compact = false, showImage = true }: { row: ResourceRow; compact?: boolean; showImage?: boolean }) {
   const Icon = kindIcon[row.kind];
   return <Link to={row.to} className={cn("group flex min-w-0 overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", compact ? "gap-3 p-3" : "flex-col")}>
-    {!compact && <RealImage row={row} className="aspect-[16/9] w-full" />}
-    {compact && <RealImage row={row} className="h-20 w-24 shrink-0 rounded-lg" />}
+    {!compact && showImage && <RealImage row={row} className="aspect-[16/9] w-full" />}
     <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
       <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
         <span className="text-primary">{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
@@ -148,6 +147,8 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
   const [type, setType] = useState<"all" | ResourceKind>("all");
   const [unit, setUnit] = useState("");
   const [query, setQuery] = useState("");
+  const [page, setPage] = useState(1);
+  useEffect(() => { setPage(1); }, [year, type, unit, query]);
   useEffect(() => {
     let active = true;
     void loadPublishedResources().then((rows) => { if (active) setDb(rows); }).finally(() => { if (active) setLoading(false); });
@@ -167,6 +168,9 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
       .sort((a, b) => b.rows[0].at - a.rows[0].at).slice(0, limit);
   }, [inYear, limit]);
   const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? inYear.length : inYear.filter((r) => r.kind === f.value).length })), [inYear]);
+  const pageSize = 18;
+  const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const visibleRows = filtered.slice((page - 1) * pageSize, page * pageSize);
   const chip = (active: boolean) => cn("shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors", active ? "border-foreground bg-foreground text-background" : "border-border bg-background text-muted-foreground hover:border-primary hover:text-primary");
   if (loading) return <section className={cn("mx-auto max-w-6xl", className)}><div className="h-7 w-56 animate-pulse rounded bg-muted" /><div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({ length: 6 }, (_, i) => <div key={i} className="h-44 animate-pulse rounded-xl bg-muted/50" />)}</div></section>;
   if (!inYear.length) return null;
@@ -181,8 +185,12 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
       <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search titles, units or resource types…" className="h-10 rounded-lg border border-input bg-card px-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/15" aria-label="Search latest resources" />
       <select value={unit} onChange={(e) => setUnit(e.target.value)} className="h-10 rounded-lg border border-input bg-card px-3 text-sm" aria-label="Filter by unit"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>
     </div>
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{filtered.slice(0, 90).map((row) => <ResourceCard key={row.key} row={row} />)}</div>
-    {filtered.length > 90 && <p className="mt-4 text-center text-xs text-muted-foreground">Showing the 90 most recently updated resources in this filter.</p>}
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visibleRows.map((row, i) => <ResourceCard key={row.key} row={row} showImage={i < 6} />)}</div>
+    {pageCount > 1 && <div className="mt-6 flex items-center justify-center gap-3">
+      <button type="button" disabled={page === 1} onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Previous</button>
+      <span className="text-xs tabular-nums text-muted-foreground">Page {page} of {pageCount}</span>
+      <button type="button" disabled={page === pageCount} onClick={() => setPage((p) => Math.min(pageCount, p + 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Next</button>
+    </div>}
   </section>;
 
   return <section className={cn("mx-auto max-w-6xl", className)}>
