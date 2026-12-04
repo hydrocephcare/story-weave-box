@@ -990,11 +990,50 @@ export async function getFlashcardSetById(id: string): Promise<FlashcardSet | nu
   return data as unknown as FlashcardSet | null;
 }
 
+async function mergeFlashcardVersions(seed: FlashcardSet): Promise<FlashcardSet> {
+  const { data, error } = await supabase
+    .from("flashcard_sets")
+    .select(FLASHCARD_DETAIL_COLUMNS)
+    .eq("published", true)
+    .is("deleted_at", null)
+    .ilike("title", seed.title)
+    .ilike("category", seed.category)
+    .order("created_at", { ascending: true })
+    .limit(100);
+  if (error) throw error;
+  const rows = (data || []) as unknown as FlashcardSet[];
+  if (rows.length < 2) return seed;
+
+  const seen = new Set<string>();
+  const cards: FlashcardSet["cards"] = [];
+  for (const row of rows) {
+    for (const card of Array.isArray(row.cards) ? row.cards : []) {
+      const question = String(card?.question || "").replace(/\\s+/g, " ").trim();
+      const answer = String(card?.answer || "").replace(/\\s+/g, " ").trim();
+      if (!question || !answer) continue;
+      const key = `${question.toLowerCase()}|${answer.toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      cards.push(card);
+    }
+  }
+  const canonical = rows[0];
+  return {
+    ...canonical,
+    slug: canonical.slug || seed.slug,
+    cards,
+    updated_at: rows.reduce((latest, row) => (row.updated_at || row.created_at) > latest ? (row.updated_at || row.created_at) : latest, canonical.updated_at || canonical.created_at),
+  };
+}
+
 export async function getFlashcardSetBySlugOrId(param: string): Promise<FlashcardSet | null> {
   const v = decodeURIComponent(String(param || "")).trim();
   if (!v) return null;
   const id = extractIdFromParam(v);
-  if (id) return getFlashcardSetById(id);
+  if (id) {
+    const row = await getFlashcardSetById(id);
+    return row ? mergeFlashcardVersions(row) : null;
+  }
   const { data } = await supabase
     .from("flashcard_sets")
     .select(FLASHCARD_DETAIL_COLUMNS)
@@ -1002,17 +1041,18 @@ export async function getFlashcardSetBySlugOrId(param: string): Promise<Flashcar
     .eq("published", true)
     .is("deleted_at", null)
     .maybeSingle();
-  if (data) return data as unknown as FlashcardSet;
-  const titlePart = v.replace(/-[0-9a-f]{6}$/, "");
+  if (data) return mergeFlashcardVersions(data as unknown as FlashcardSet);
+  const titlePart = v.replace(/-[0-9a-f]{6,12}$/i, "").replace(/-+/g, "-");
   const { data: list } = await supabase
     .from("flashcard_sets")
     .select(FLASHCARD_DETAIL_COLUMNS)
     .or(`slug.ilike.${titlePart}%,slug.ilike.%${titlePart}%`)
     .eq("published", true)
     .is("deleted_at", null)
-    .limit(1);
-  if (list && list[0]) return list[0] as unknown as FlashcardSet;
-  return null;
+    .order("created_at", { ascending: true })
+    .limit(20);
+  const seed = (list || []).find((row: any) => String(row.slug || "").toLowerCase().startsWith(titlePart.toLowerCase()));
+  return seed ? mergeFlashcardVersions(seed as unknown as FlashcardSet) : null;
 }
 
 export async function saveFlashcardSet(set: Omit<FlashcardSet, "id"> & { id?: string }): Promise<FlashcardSet> {
