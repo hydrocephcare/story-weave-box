@@ -140,22 +140,23 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       return;
     }
     try {
-      const { data: existing } = await supabase.from("revision_plan_items").select("id").eq("user_id", user.id).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1).maybeSingle();
+      const { data: activePlan, error: planLookupError } = await supabase.from("revision_plans").select("id").eq("user_id", user.id).eq("active", true).order("created_at", { ascending: false }).limit(1).maybeSingle();
+      if (planLookupError) throw planLookupError;
+      let planId = activePlan?.id;
+      if (!planId) {
+        const { data: created, error: createError } = await supabase.from("revision_plans").insert({
+          user_id: user.id, title: "My topic revision queue", unit_ids: [], rest_days: [],
+          activity_types: ["read", "practice"], daily_minutes: 30, study_days: 30, active: true,
+        }).select("id").single();
+        if (createError || !created) throw createError || new Error("Could not create a revision plan");
+        planId = created.id;
+      }
+      const { data: existing, error: itemLookupError } = await supabase.from("revision_plan_items").select("id").eq("plan_id", planId).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1).maybeSingle();
+      if (itemLookupError) throw itemLookupError;
       if (existing?.id) {
         const { error: updateError } = await supabase.from("revision_plan_items").update({ scheduled_date: scheduledDate }).eq("id", existing.id).eq("user_id", user.id);
         if (updateError) throw updateError;
       } else {
-        const { data: plans, error: planError } = await supabase.from("revision_plans").select("id,exam_date").eq("user_id", user.id).eq("active", true).order("created_at", { ascending: false }).limit(1).maybeSingle();
-        if (planError) throw planError;
-        let planId = plans?.id;
-        if (!planId) {
-          const { data: created, error: createError } = await supabase.from("revision_plans").insert({
-            user_id: user.id, title: "My topic revision queue", unit_ids: [], rest_days: [],
-            activity_types: ["read", "practice"], daily_minutes: 30, study_days: 30, active: true,
-          }).select("id").single();
-          if (createError || !created) throw createError || new Error("Could not create a revision plan");
-          planId = created.id;
-        }
         const { error: itemError } = await supabase.from("revision_plan_items").insert({
           plan_id: planId, user_id: user.id, scheduled_date: scheduledDate,
           resource_type: "topic", resource_title: name, activity: "review notes",
@@ -163,8 +164,6 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         });
         if (itemError) throw itemError;
       }
-      // Keep the existing syllabus progress model in sync whenever this topic
-      // already has a syllabus mapping. Most topic pages are not mapped yet.
       const { data: syllabusTopic } = await supabase.from("syllabus_topics").select("id").eq("slug", slug).maybeSingle();
       if (syllabusTopic?.id) {
         const { data: progress } = await supabase.from("user_topic_progress").select("id").eq("user_id", user.id).eq("topic_id", syllabusTopic.id).maybeSingle();
@@ -181,7 +180,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       console.error("Could not schedule topic revision:", e);
       setError("Could not save this topic to your personal Revision Planner. Please try again.");
     }
-  };
+  };;
 
   return (
     <section className="mt-5 space-y-5" aria-label={`Comprehensive revision: ${name}`}>
