@@ -63,7 +63,6 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
         slug = resolved;
         topicPeek.openRevision(slug, context);
       }
-      }
     }
   } catch { /* keep the immediate evidence-based match if the AI refinement is unavailable */ }
 }
