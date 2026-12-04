@@ -282,7 +282,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
     supabase
       .from("articles")
-      .select("id, title, slug, category, content_type, content_kind, exam_type, unit, created_at, updated_at, verification_status, completeness_status, exam_year")
+      .select("id, title, slug, category, content_type, content_kind, exam_type, unit, created_at, updated_at, featured_image, og_image_url, verification_status, completeness_status, exam_year")
       .eq("published", true)
       .is("deleted_at", null)
       .or(articleFilter)
@@ -290,7 +290,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, exam_type, created_at, updated_at")
+      .select("id, title, slug, category, content_type, exam_type, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
@@ -306,7 +306,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(150),
     // Short-answer practice sets belong to a unit by category (they have no unit_id).
     cats.length
-      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("created_at", { ascending: false }).limit(150)
+      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("updated_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
     // Complete papers live in their own table and were previously invisible on unit pages.
     paperFilter
