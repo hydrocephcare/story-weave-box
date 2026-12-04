@@ -88,10 +88,14 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
     }
     for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + (r.slug || r.id), kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
+    const articleById = new Map((articles as any[]).map((article) => [String(article.id), article]));
     for (const r of essays as any[]) {
       if (!hasEssayContent(r)) continue;
-      const kind = kindFrom(r.title, r.category);
-      rows.push({ key: "e:" + r.id, title: r.title, to: "/essays/" + (r.slug || r.id), kind: kind === "Study note" ? "Essay / SAQ" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Written revision"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["essay", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()].join(":") });
+      const sourceArticle = r.article_id ? articleById.get(String(r.article_id)) : undefined;
+      const linked = sourceArticle?.unit_id ? unitById.get(String(sourceArticle.unit_id)) : undefined;
+      const category = sourceArticle?.category || r.category;
+      const kind = kindFrom(r.title, category);
+      rows.push({ key: "e:" + r.id, title: r.title, to: "/essays/" + (r.slug || r.id), kind: kind === "Study note" ? "Essay / SAQ" : kind, year: linked?.year ?? yearNumber(category), unit: linked?.unit ?? getCategoryDisplayName(sourceArticle?.unit || category || "Written revision"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.og_image_url), description: r.meta_description, semester: Number(sourceArticle?.semester_number) || null, mergeKey: ["essay", category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()].join(":") });
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
