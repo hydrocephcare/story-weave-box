@@ -136,8 +136,6 @@ export default function SemesterDashboard() {
 
   if (!user || !studyYear) return null;
 
-  const week = semesterWeek();
-  const weekDates = dateRangeForCurrentWeek();
   const staff = YEAR_TEACHING_STAFF[studyYear] || [];
   const semesterUnits = bundles;
   const year4 = studyYear === 4;
@@ -178,7 +176,7 @@ export default function SemesterDashboard() {
 
           {loading ? (
             <div className="mt-7 flex min-h-24 items-center justify-center rounded-2xl border border-dashed border-border text-muted-foreground">
-              <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Loading your semester map…
+              <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Loading your Year resources…
             </div>
           ) : (
             <>
