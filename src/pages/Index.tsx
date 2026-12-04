@@ -160,7 +160,7 @@ export default function Index() {
               </button>
             </form>
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/75">
-              <Link to="/blog" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Browse academic years</Link>
+              <a href="#browse-years" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Browse academic years</a>
               <Link to="/exams" className="hover:text-white">Try a timed exam</Link>
               <Link to="/topics" className="hover:text-white">Explore topics A–Z</Link>
             </div>
