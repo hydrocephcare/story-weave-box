@@ -69,7 +69,7 @@ function Photo({ resource }: { resource: ExamResource }) {
   if (!photo) return null;
   return <div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-muted">
     <img src={photo.url} alt={resource.unit} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-    <a href={photo.pageUrl} target="_blank" rel="noreferrer" className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] text-white">Image source</a>
+    <a href={photo.pageUrl} target="_blank" rel="noreferrer" title={`${photo.credit} · ${photo.license}`} aria-label={`Image source: ${photo.credit}, ${photo.license}`} className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] text-white">Image source</a>
   </div>;
 }
 function Card({ resource, showImage = true }: { resource: ExamResource; showImage?: boolean }) {
