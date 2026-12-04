@@ -228,12 +228,13 @@ export default function PapersLibrary() {
       <div className="mb-5 flex items-center justify-between gap-3"><h2 className="font-serif text-xl font-bold">{year ? `Year ${year} assessments` : "Assessments across all years"}</h2><span className="text-xs text-muted-foreground">{loading ? "Loading…" : `${filtered.length.toLocaleString()} resources`}</span></div>
       {loading ? <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({length:6},(_,i)=><div key={i} className="h-48 animate-pulse rounded-xl bg-muted/50" />)}</div>
       : grouped.length ? <div className="space-y-8">{grouped.map(([semesterName,list])=><section key={semesterName}><div className="mb-3 flex items-center justify-between border-b border-border pb-2"><h3 className="font-serif text-lg font-bold">{semesterName}</h3><span className="text-xs text-muted-foreground">{list.length} resources</span></div><div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{list.map((r,i)=><Card key={r.key} resource={r} showImage={i === 0} />)}</div></section>)}</div>
+
+      : <div className="rounded-xl border border-dashed border-border px-5 py-14 text-center"><FileText className="mx-auto h-8 w-8 text-muted-foreground" /><h3 className="mt-3 font-serif text-lg font-bold">No matching assessments</h3><p className="mt-1 text-sm text-muted-foreground">Try another year, semester, unit or resource type.</p><button onClick={()=>{setQuery("");setParams(new URLSearchParams());}} className="mt-4 rounded-lg border border-border px-4 py-2 text-xs font-semibold hover:border-primary">Clear filters</button></div>}
       {pageCount > 1 && <div className="mt-7 flex items-center justify-center gap-3">
         <button type="button" disabled={page === 1} onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Previous</button>
         <span className="text-xs tabular-nums text-muted-foreground">Page {page} of {pageCount}</span>
         <button type="button" disabled={page === pageCount} onClick={() => setPage((p) => Math.min(pageCount, p + 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Next</button>
       </div>}
-      : <div className="rounded-xl border border-dashed border-border px-5 py-14 text-center"><FileText className="mx-auto h-8 w-8 text-muted-foreground" /><h3 className="mt-3 font-serif text-lg font-bold">No matching assessments</h3><p className="mt-1 text-sm text-muted-foreground">Try another year, semester, unit or resource type.</p><button onClick={()=>{setQuery("");setParams(new URLSearchParams());}} className="mt-4 rounded-lg border border-border px-4 py-2 text-xs font-semibold hover:border-primary">Clear filters</button></div>}
     </div>
   </main>;
 }
