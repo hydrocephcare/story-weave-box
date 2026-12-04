@@ -58,7 +58,7 @@ const kindOf = (title: string, examType = "", contentType = "", contentKind = ""
   if (/past paper|main exam|main examination|end[- ]of[- ](year|semester)|supplementary exam|final examination/.test(text)) return "Past paper";
   if (source === "mcq") return "MCQ bank";
   if (source === "full-paper") return "Past paper";
-  if (/\\bexam(?:ination)?\\b|assessment/.test(text)) return "Timed exam";
+  if (/\bexam(?:ination)?\b|assessment/.test(text)) return "Timed exam";
   return "Written practice";
 };
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
