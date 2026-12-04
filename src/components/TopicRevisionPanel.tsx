@@ -67,7 +67,11 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       // Load open-licence images after the notes render so a slow image lookup
       // never delays the revision pop-up itself.
       const found = await loadWebMedia(names).catch(() => null);
-      if (active) setMedia(found);
+      if (active && found) setMedia((current) => ({
+        ...found,
+        hero: found.hero ?? current?.hero ?? null,
+        more: [...found.more, ...(current?.more ?? [])].filter((image, index, all) => all.findIndex((x) => x.u === image.u) === index).slice(0, 10),
+      }));
     })().catch(() => { if (active) { setError("Could not load the topic resources. Please try again."); setLoading(false); setGenerating(false); } });
     return () => { active = false; };
   }, [slug]);
