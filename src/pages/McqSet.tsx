@@ -331,18 +331,18 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   const reveal = (i: number) => { if (!sessionStartedAt) setSessionStartedAt(Date.now()); setShown((s) => new Set(s).add(i)); };
   const explainMcqWithAi = (q: McqSetRow["questions"][number]) => {
     const verified = set.answer_key_verified === true;
-    const options = q.options.map((option, index) => `${LETTERS[index]}. ${option}`).join("\\n");
+    const options = q.options.map((option, index) => `${LETTERS[index]}. ${option}`).join("\n");
     const prompt = [
       "You are Ompath AI, teaching an MBChB student.",
       "Explain this MCQ from first principles, then show the clinical reasoning and the examination-relevant principle.",
       "Discuss why the best option is correct and why the alternatives are less appropriate. Do not invent facts or option wording.",
       `Question: ${q.question}`,
-      `Options:\\n${options}`,
+      `Options:\n${options}`,
       verified
         ? `Verified answer: ${LETTERS[q.correct_answer]} — ${q.options[q.correct_answer]}`
         : "The imported answer key is NOT independently verified. Solve the question independently from the stem and options; do not assume any stored answer is correct. If the question is ambiguous, state that clearly.",
       q.explanation ? `Published rationale${verified ? "" : " (unverified; assess critically)"}: ${q.explanation}` : "No published rationale is supplied.",
-    ].join("\\n\\n");
+    ].join("\n\n");
     openAI(prompt);
   };
   const allShown = shown.size === qs.length;
