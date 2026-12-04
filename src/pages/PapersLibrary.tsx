@@ -128,7 +128,7 @@ export default function PapersLibrary() {
       const catalogById = new Map<string, any>();
       for (const row of catalogRows || []) {
         const prior = catalogById.get(String((row as any).id));
-        const priority = (kind: string) => kind === "exam" ? 3 : kind === "past_paper" ? 2 : 1;
+        const priority = (kind: string) => kind === "past_paper" ? 3 : kind === "exam" ? 2 : 1;
         if (!prior || priority((row as any).kind) > priority(prior.kind)) catalogById.set(String((row as any).id), row);
       }
       for (const group of curriculum) for (const u of group) if (u.semester) {
