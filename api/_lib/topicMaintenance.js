@@ -125,7 +125,7 @@ ${text}`;
   if(cards.length<8)throw new Error("Flashcard generation returned too few distinct usable cards.");
   const review=await checkContent({title:article.title,kind:"medical revision flashcards",text:JSON.stringify(cards),env,timeoutMs:45000});
   if(!review.validated)throw new Error("Flashcards failed independent medical review: "+(review.issues||[]).slice(0,3).map(x=>x.problem).join("; "));
-  return cards;
+  return { cards, review };
 }
 
 function deepReady(deep) {
@@ -352,8 +352,8 @@ ${context}`;
       const questionsResult=await generateNoteMcqs(article,aiEnv,Math.max(10,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))));
       const title=`${cleanTopicTitle(article.title)}: MCQs`;
       const slug=`${title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70)}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
-      await getDb().query("INSERT INTO public.mcq_sets(title,slug,category,questions,published,source_reference,source_type,meta_description,original_notes,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,now())",[title,slug,article.category,JSON.stringify(questionsResult.questions),String(article.id),`${questionsResult.questions.length} practice MCQs with explanations on ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`,JSON.stringify({type:"note_mcqs",article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_model:questionsResult.review.model||null})]);
-      return res.status(200).json({success:true,title:article.title,questions:questionsResult.questions.length,reviewed:true});
+      await getDb().query("INSERT INTO public.mcq_sets(title,slug,category,questions,published,source_reference,source_type,meta_description,original_notes,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,now())",[title,slug,article.category,JSON.stringify(questionsResult.questions),String(article.id),`${questionsResult.questions.length} practice MCQs with explanations on ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`,JSON.stringify({type:"note_mcqs",article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_provider:questionsResult.review.provider||"gemini",review_model:questionsResult.review.model||null,reviewed_at:questionsResult.review.at||new Date().toISOString()})]);
+      return res.status(200).json({success:true,title:article.title,questions:questionsResult.questions.length,reviewed:true,reviewProvider:questionsResult.review.provider||"gemini"});
     }
 
     if (task === "note-flashcards") {
@@ -371,9 +371,10 @@ ${context}`;
       if(!candidate.length)return res.status(200).json({success:true,done:true});
       const rows=await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
       const article=rows[0];if(!article)return res.status(404).json({error:"Published study note not found."});
-      const cards=await generateNoteFlashcards(article,aiEnv);
+      const cardsResult=await generateNoteFlashcards(article,aiEnv);
+      const cards=cardsResult.cards;
       const description=`${cards.length} flashcards to revise ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`;
-      const meta=JSON.stringify({type:"note_flashcards",v:2,article_id:article.id,generated_at:new Date().toISOString()});
+      const meta=JSON.stringify({type:"note_flashcards",v:2,article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_provider:cardsResult.review.provider||"gemini",review_model:cardsResult.review.model||null,reviewed_at:cardsResult.review.at||new Date().toISOString()});
       if(upgrade){
         await getDb().query("UPDATE public.flashcard_sets SET cards=$2::jsonb,original_notes=$3,meta_description=$4,updated_at=now() WHERE id=$1::uuid",[upgrade.id,JSON.stringify(cards),meta,description]);
         return res.status(200).json({success:true,title:article.title,cards:cards.length,upgraded:true});
@@ -382,7 +383,7 @@ ${context}`;
       const base=title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70);
       const slug=`${base}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
       await getDb().query("INSERT INTO public.flashcard_sets(title,slug,category,cards,published,source_reference,source_type,meta_description,original_notes,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,now())",[title,slug,article.category,JSON.stringify(cards),String(article.id),description,meta]);
-      return res.status(200).json({success:true,title:article.title,cards:cards.length});
+      return res.status(200).json({success:true,title:article.title,cards:cards.length,reviewed:true,reviewProvider:cardsResult.review.provider||"gemini"});
     }
 
     if (task === "generate-publish") {
