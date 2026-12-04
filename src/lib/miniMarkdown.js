@@ -111,7 +111,7 @@ const Q_PLAIN = /^(?:Question\s*|Q)(\d{1,3})\s*[.):]\s*(.+?)\s*$/i;
 // "**1.** stem": only the number in bold, the way the Year 4 notes are written
 const Q_BOLDNUM = /^\*\*\s*(\d{1,3})\s*[.):]\s*\*\*\s+(.+?)\s*$/;
 const Q_NUM = /^(\d{1,3})[.)]\s+(.+?)\s*$/;
-const OPT = /^\s*\(?([A-Ea-e])[.)]\s+(.*?)\s*$/;
+const OPT = /^\s*(?:[-*]\s+)?\(?([A-Ea-e])[.)]\s+(.*?)\s*$/;
 /** Options written on one line, "A. one · B. two · **C. three**": split into [letter, text] pairs, or null when the line is not like that. */
 export function inlineOptions(line) {
   const t = String(line ?? "").trim();
@@ -171,7 +171,7 @@ function mcqBlock(lines, i) {
   }
   const letters = opts.map((o) => o[0]);
   const reveal = letter && letters.includes(letter);
-  const optHtml = opts.map(([l, t]) => `<li class="qa-opt" data-l="${l}" role="button" tabindex="0"><span class="qa-l">${l}</span><span>${inline(t.replace(/\*\*/g, ""))}</span></li>`).join("");
+  const optHtml = opts.map(([l, t]) => `<li class="qa-opt" data-l="${l}"${reveal ? ` role="button" tabindex="0"` : ""}><span class="qa-l">${l}</span><span>${inline(t.replace(/\*\*/g, ""))}</span></li>`).join("");
   const right = reveal ? opts.find((o) => o[0] === letter)[1].replace(/\*\*/g, "") : "";
   const explain = why.join(" ").replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
   const ansHtml = reveal
@@ -213,9 +213,20 @@ const CARD_HEADING = /^(key points?|learning objectives?|objectives?|at a glance
 
 // "### Question 3" on its own line, then the stem, the options (one per line) and the answer: read as the question "**3.** stem" so it becomes a card
 const QUESTION_HEADING = /^#{3,4}\s+Question\s+(\d{1,3})\s*$/i;
+const NUMBERED_MCQ_HEADING = /^#{3,4}\s+(\d{1,3})[.)]\s+(.+?)\s*$/;
 function foldQuestionHeadings(lines) {
   const out = [];
   for (let i = 0; i < lines.length; i++) {
+    const numbered = lines[i].match(NUMBERED_MCQ_HEADING);
+    if (numbered) {
+      let optionAt = i + 1;
+      while (optionAt < lines.length && !lines[optionAt].trim()) optionAt++;
+      // Older papers use numbered headings followed by Markdown-bulleted A–E options.
+      if (optionAt < lines.length && OPT.test(lines[optionAt])) {
+        out.push("**" + numbered[1] + ".** " + numbered[2].trim());
+        continue;
+      }
+    }
     const m = lines[i].match(QUESTION_HEADING);
     if (!m) { out.push(lines[i]); continue; }
     let j = i + 1;

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import { mdToHtml } from "@/lib/miniMarkdown.js";
+import { splitPaper } from "@/lib/paperAnswers.js";
 
 const md = (s: string, o = {}) => mdToHtml(s, { skipTitle: true, questions: true, ...o }).html as string;
 
@@ -84,6 +85,17 @@ Then wash your hands.`;
     expect(mdToHtml("one  \ntwo").html).toContain("one<br />two");
     const plain = mdToHtml("**1. Q?**\n\nA. a\nB. b\n\n**Answer: A.** x").html as string;
     expect(plain).not.toContain("qa-mcq");
+  });
+
+  it("renders numbered past-paper MCQs as cards while keeping their answers behind Reveal", () => {
+    const source = fs.readFileSync("src/content/notes/papers-paediatrics-end-of-2nd-semester-5-october-2021.md", "utf8");
+    const parts = splitPaper(source);
+    const visible = parts.filter((part) => !part.hidden).map((part) => mdToHtml(part.text, { questions: true }).html).join("\\n");
+    const hidden = parts.filter((part) => part.hidden).map((part) => part.text).join("\\n");
+    expect((visible.match(/class="qa qa-mcq"/g) ?? []).length).toBe(50);
+    expect((visible.match(/class="qa-opt"/g) ?? []).length).toBeGreaterThanOrEqual(200);
+    expect(visible).not.toContain("Chest indrawing with inability to drink is");
+    expect(hidden).toContain("Chest indrawing with inability to drink is");
   });
 
   it("lays out the real paediatrics note: every MCQ is a card and nothing is merged", () => {

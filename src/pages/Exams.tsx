@@ -1,7 +1,7 @@
 import { useAllYears, useMyYear } from "@/hooks/useMyYear";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Clock, Flame, ListChecks, PlayCircle, Search, Timer, Trophy, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, Clock, Flame, ListChecks, PlayCircle, Search, Timer, Trophy, X, Swords } from "lucide-react";
 import LoadMoreButton from "@/components/LoadMoreButton";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
@@ -154,6 +154,8 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
           </div>
         </div>
       </section>
+
+      {!mcq && <section className="border-b border-border bg-primary/5"><div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between"><div><p className="flex items-center gap-2 text-sm font-bold"><Swords className="h-4 w-4 text-primary" /> Challenge a friend</p><p className="mt-1 text-xs text-muted-foreground">Build a live exam from MCQ banks or past-paper questions and invite a friend with a room code.</p></div><Link to="/exam-challenge" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground">Create competitive exam <Swords className="h-4 w-4" /></Link></div></section>}
 
       <section className="border-b border-border bg-background">
         <div className="mx-auto max-w-6xl space-y-3 px-4 py-3">

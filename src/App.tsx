@@ -68,6 +68,7 @@ const FlashcardStudy = lazy(() => import("./pages/FlashcardStudy"));
 const GeneratedFlashcardStudy = lazy(() => import("./pages/GeneratedFlashcardStudy"));
 const Exams = lazy(() => import("./pages/Exams"));
 const ExamStart = lazy(() => import("./pages/ExamStart"));
+const ExamChallenge = lazy(() => import("./pages/ExamChallenge"));
 const McqSet = lazy(() => import("./pages/McqSet"));
 const McqHub = lazy(() => import("./pages/McqHub"));
 const AdminEditor = lazy(() => import("./pages/AdminEditor"));
@@ -342,6 +343,7 @@ const AnimatedRoutes = () => {
             <Route path="/mcqs/:id/question/:questionNumber" element={<SignedInRoute><McqSet /></SignedInRoute>} />
             <Route path="/mcqs/:id" element={<SignedInRoute><McqSet /></SignedInRoute>} />
             <Route path="/exams" element={<SignedInRoute><RailLayout><Exams /></RailLayout></SignedInRoute>} />
+            <Route path="/exam-challenge" element={<SignedInRoute><RailLayout><ExamChallenge /></RailLayout></SignedInRoute>} />
             <Route path="/exams/:id" element={<SignedInRoute><ExamLinkRedirect /></SignedInRoute>} />
             <Route path="/exams/:id/start" element={<SignedInRoute><ExamStart /></SignedInRoute>} />
             <Route path="/contests" element={<RailLayout><Contests /></RailLayout>} />

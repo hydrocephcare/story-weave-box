@@ -62,16 +62,26 @@ function PaperQuestionCard({ item, onClick }: { item: SaqItem; onClick: React.Mo
   );
 }
 
+/** Render visible paper questions through the same structured Markdown question renderer used by study notes. */
+function PaperParts({ text, onClick, skipTitle = false }: { text: string; onClick: React.MouseEventHandler; skipTitle?: boolean }) {
+  const parts = useMemo(() => splitPaper(text), [text]);
+  return (
+    <>
+      {parts.map((part, index) => {
+        if (part.hidden) {
+          const html = linkDrugs(mdToHtml(part.text, { skipTitle: skipTitle && index === 0 }).html, DRUGS).html;
+          return <AnswerReveal key={index} html={html} onClick={onClick} />;
+        }
+        const html = mdToHtml(part.text, { skipTitle: skipTitle && index === 0, questions: true }).html;
+        return <article key={index} className="note-body paper-body mt-2" onClick={onClick} dangerouslySetInnerHTML={{ __html: html }} />;
+      })}
+    </>
+  );
+}
+
 /** A past paper: every question is always visible, every answer sits behind Reveal. */
 export default function PaperBody({ text, onClick, showSubscribeModal = true }: { text: string; onClick: React.MouseEventHandler; showSubscribeModal?: boolean }) {
   const structured = useMemo(() => parseSaq(text), [text]);
-  const parts = useMemo(
-    () => splitPaper(text).map((s, i) => {
-      const html = mdToHtml(s.text, { skipTitle: i === 0 && !s.hidden }).html;
-      return { hidden: s.hidden, html: s.hidden ? linkDrugs(html, DRUGS).html : html };
-    }),
-    [text],
-  );
   const access = useAccess();
   return (
     <>
@@ -90,11 +100,11 @@ export default function PaperBody({ text, onClick, showSubscribeModal = true }: 
           if (tail >= 0) { outro = answer.slice(tail).trim(); answer = answer.slice(0, tail).trim(); }
           return { ...item, answer, sectionBefore };
         });
-        const introHtml = structured.intro ? mdToHtml(structured.intro, { skipTitle: true }).html : "";
-        const outroHtml = outro ? mdToHtml(outro, { skipTitle: true }).html : "";
+        
+        
         return (
           <>
-            {introHtml && <article className="note-body paper-body mt-2" onClick={onClick} dangerouslySetInnerHTML={{ __html: introHtml }} />}
+            {structured.intro && <PaperParts text={structured.intro} onClick={onClick} skipTitle />}
             <div className="mt-6 space-y-4">
               {cards.map((item, i) => (
                 <div key={item.n + "-" + i}>
@@ -103,12 +113,10 @@ export default function PaperBody({ text, onClick, showSubscribeModal = true }: 
                 </div>
               ))}
             </div>
-            {outroHtml && <article className="note-body paper-body mt-8" onClick={onClick} dangerouslySetInnerHTML={{ __html: outroHtml }} />}
+            {outro && <div className="mt-8"><PaperParts text={outro} onClick={onClick} /></div>}
           </>
         );
-      })() : parts.map((p, i) => p.hidden
-        ? <AnswerReveal key={i} html={p.html} onClick={onClick} />
-        : <article key={i} className="note-body paper-body mt-2" onClick={onClick} dangerouslySetInnerHTML={{ __html: p.html }} />)}
+      })() : <PaperParts text={text} onClick={onClick} skipTitle />}
     </>
   );
 }

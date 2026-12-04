@@ -176,6 +176,8 @@ function StaticNoteView() {
     const card = opt?.closest(".qa-mcq") as HTMLElement | null;
     if (!opt || !card || card.classList.contains("done")) return false;
     const right = card.dataset.correct;
+    // Past-paper cards may keep the keyed answer behind the separate subscriber Reveal control.
+    if (!right) return false;
     card.classList.add("done");
     opt.classList.add(right && opt.dataset.l === right ? "is-right" : right ? "is-wrong" : "is-picked");
     if (right) { card.querySelector(`.qa-opt[data-l="${right}"]`)?.classList.add("is-right"); card.querySelector("details")?.setAttribute("open", ""); }

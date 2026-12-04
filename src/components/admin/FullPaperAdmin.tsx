@@ -79,7 +79,7 @@ export function FullPaperAdmin() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const [form, setForm] = useState(EMPTY);
   const [destinationOpen, setDestinationOpen] = useState(false);
-  const [destinations, setDestinations] = useState<PublicationDestination[]>(["past_papers", "exam_center", "full_papers"]);
+  const [destinations, setDestinations] = useState<PublicationDestination[]>(["mcq_library", "past_papers", "exam_center", "full_papers"]);
   const mcqs = useMemo(() => parseMcqs(form.mcqRaw), [form.mcqRaw]);
   const essays = useMemo(() => parseWritten(form.essayRaw), [form.essayRaw]);
   const saqs = useMemo(() => parseWritten(form.saqRaw), [form.saqRaw]);
@@ -99,7 +99,7 @@ export function FullPaperAdmin() {
 
   const edit = (paper: FullPaper) => {
     setEditingId(paper.id);
-    setDestinations(paper.publication_destinations || ["past_papers", "exam_center", "full_papers"]);
+    setDestinations(paper.publication_destinations || ["mcq_library", "past_papers", "exam_center", "full_papers"]);
     const toRaw = (items: Written[]) => items.map((q, i) => `## Question ${i + 1}. ${q.question}\n\n### Model answer\n\n${q.answer}`).join("\n\n");
     setForm({
       ...EMPTY, title: paper.title, university: paper.university || "Mount Kenya University", school: paper.school || "School of Medicine", category: paper.category || "", unit: paper.unit || "", academic_year: paper.academic_year ? String(paper.academic_year) : "",
@@ -129,6 +129,10 @@ export function FullPaperAdmin() {
       let slug = slugify(form.title + (form.academic_year ? `-year-${form.academic_year}` : "") + (form.exam_year ? `-${form.exam_year}` : "") + (form.unit ? `-${form.unit}` : ""));
       const { data: duplicate } = await supabase.from("full_papers").select("id").eq("slug", slug).is("deleted_at", null).maybeSingle();
       if (duplicate?.id && duplicate.id !== editingId) slug = `${slug}-${form.exam_type.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+      // Every published full paper containing MCQs also gets a self-paced MCQ-library entry.
+      const finalDestinations: PublicationDestination[] = publish && mcqs.questions.length
+        ? [...new Set([...selectedDestinations, "mcq_library" as const])]
+        : selectedDestinations;
       const payload = {
         title: form.title.trim(), slug, category: form.category.trim() || "Uncategorized",
         university: form.university.trim() || "Mount Kenya University", school: form.school.trim() || "School of Medicine", unit: form.unit.trim() || null,
@@ -136,7 +140,7 @@ export function FullPaperAdmin() {
         academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
         mcqs: mcqs.questions, essay_questions: essays, short_answer_questions: saqs, long_answer_questions: laqs,
-        published: publish, publication_destinations: publish ? selectedDestinations : [], meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
+        published: publish, publication_destinations: publish ? finalDestinations : [], meta_title: `${form.title.trim()} | Full Examination Paper`.slice(0, 60),
         meta_description: `Complete ${form.exam_type || "examination"} paper: ${mcqs.questions.length} MCQs, ${essays.length} essay questions, ${saqs.length} SAQs and ${laqs.length} LAQs with model answers.`.slice(0, 155),
         updated_at: new Date().toISOString(),
       };
@@ -145,7 +149,7 @@ export function FullPaperAdmin() {
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
       const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
-      if (publish && selectedDestinations.includes("mcq_library") && mcqs.questions.length) {
+      if (publish && finalDestinations.includes("mcq_library") && mcqs.questions.length) {
           await saveMcqSet({
             ...(linkedBank?.id ? { id: linkedBank.id } : {}),
             title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
