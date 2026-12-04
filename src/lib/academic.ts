@@ -272,6 +272,11 @@ export async function getTopicsForUnit(unitId: string): Promise<SyllabusTopic[]>
   return (data as SyllabusTopic[]) || [];
 }
 
+/** Parse a legacy year-prefixed category without guessing from unrelated text. */
+export function yearFromLegacyCategory(category: string | null | undefined): number | null {
+  return yearFromLegacyCategory(category);
+}
+
 /** Resource lists for a unit. Only summary columns are fetched. */
 export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const category = unit.legacy_category;
