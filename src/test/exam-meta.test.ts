@@ -39,7 +39,7 @@ describe("exam titles", () => {
   it("sends banks to practice and exams to the timed page", () => {
     expect(setPath({ id: "1", slug: "a-b", kind: "bank", title: "t" })).toBe("/mcqs/a-b");
     expect(setPath({ id: "1", slug: null, kind: "exam", title: "t" })).toBe("/exams/1/start");
-    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/mcqs/past-paper-mcqs");
+    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/exams/past-paper-mcqs/start");
   });
 });
 
