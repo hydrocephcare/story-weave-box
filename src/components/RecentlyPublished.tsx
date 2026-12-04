@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE";
 export interface ResourceRow {
   key: string; title: string; to: string; kind: ResourceKind; year: number | null; unit: string;
-  at: number; image: string | null; description?: string | null; semester: number | null;
+  at: number; image: string | null; description?: string | null; semester: number | null; mergeKey?: string;
 }
 const DAY = 86_400_000;
 const timestamp = (...values: (string | null | undefined)[]) => {
@@ -59,7 +59,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     const [articles, mcqs, flashcards, papers, essays, stories, cases] = await Promise.all([
       safeRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
-      safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,created_at,updated_at,featured_image,og_image_url,meta_description"),
+      safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
       safeRows("essays", "id,title,slug,category,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
@@ -68,27 +68,27 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     const rows: ResourceRow[] = [];
     for (const r of articles as any[]) {
       const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type || r.content_kind);
-      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null });
+      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || ""].join(":") });
     }
     for (const r of mcqs as any[]) {
       if (!isPublicMcqSet(r)) continue;
       const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type);
-      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind: kind === "Study note" ? "MCQ bank" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null });
+      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind: kind === "Study note" ? "MCQ bank" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
     }
-    for (const r of flashcards as any[]) rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
+    for (const r of flashcards as any[]) rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
     for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + r.slug, kind: kindFrom(r.title, r.exam_type), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
     for (const r of essays as any[]) {
       if (!hasEssayContent(r)) continue;
       const kind = kindFrom(r.title);
-      rows.push({ key: "e:" + r.id, title: r.title, to: "/essays/" + (r.slug || r.id), kind: kind === "Study note" ? "Essay / SAQ" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Written revision"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.og_image_url), description: r.meta_description, semester: null });
+      rows.push({ key: "e:" + r.id, title: r.title, to: "/essays/" + (r.slug || r.id), kind: kind === "Study note" ? "Essay / SAQ" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Written revision"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["essay", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()].join(":") });
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
     for (const n of STATIC_NOTES) rows.push({ key: "static:" + n.slug, title: n.title, to: "/notes/" + n.slug, kind: n.paper ? "Past paper" : "Study note", year: n.year, unit: n.unit, at: timestamp(n.updated), image: null, semester: null });
     const unique = new Map<string, ResourceRow>();
-    for (const row of rows.filter((r) => r.title && r.to && r.at > 0)) {
-      const old = unique.get(row.to);
-      if (!old || row.at > old.at) unique.set(row.to, row);
+    for (const row of rows.filter((r) => r.title && r.to && r.at > 0).sort((a, b) => b.at - a.at)) {
+      const key = row.mergeKey || row.to;
+      if (!unique.has(key)) unique.set(key, row);
     }
     return [...unique.values()].sort((a, b) => b.at - a.at);
   })().catch(() => []);
