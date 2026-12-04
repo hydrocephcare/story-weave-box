@@ -37,7 +37,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   const [scheduled, setScheduled] = useState(false);
   const [selectedVisual, setSelectedVisual] = useState<{ u: string; title: string; page: string; credit: string; licence: string } | null>(null);
   const { user } = useAuth();
-  const name = topic?.n ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
+  const name = topic?.n ?? context?.parentTopic ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
   const category = topic?.c ?? context?.category ?? "Medical revision";
 
   useEffect(() => {
@@ -90,7 +90,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       "Answer choices:\n" + (optionLines || "Not supplied"),
       "Correct answer: " + (context.correctAnswer || "Not supplied"),
       "Existing explanation: " + (context.explanation || "Not supplied"),
-      "Main topic page: " + name,
+      "Main topic page: " + (context.parentTopic || name),
       "Question subtopic (teach this inside the main topic): " + (context.testedSubtopic || context.curriculumTopic || "Identify from the stem and choices"),
       "Academic unit from curriculum: " + (context.curriculumUnit || category),
       "Relevant curriculum must-know: " + (context.curriculumFact || "Infer the relevant syllabus content from the question and topic."),
