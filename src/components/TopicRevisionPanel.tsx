@@ -92,7 +92,16 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
     const deeper = (page?.deep?.sections ?? []).filter((s) => !seen.has(s.h.trim().toLowerCase()));
     return [...base, ...deeper];
   }, [page, topic]);
-  const practiceQuestions = useMemo(() => [...(page?.mcqs ?? []), ...(page?.deep?.mcqs ?? [])], [page]);
+  const practiceQuestions = useMemo(() => {
+    const all = [...(topic?.qs ?? []), ...(page?.mcqs ?? []), ...(page?.deep?.mcqs ?? [])];
+    const seen = new Set<string>();
+    return all.filter((q) => {
+      const key = q.q.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }, [topic, page]);
   const visuals = useMemo(() => {
     const own = (topic?.imgs ?? []).map((x) => ({ u: x.u, title: x.a || name, page: x.p || x.s || "", credit: x.s || "OmpathStudy library", licence: "See source" }));
     const checked = (page?.visuals ?? []).map((x) => ({ u: x.u, title: x.title, page: x.page, credit: x.credit, licence: x.licence }));
@@ -237,9 +246,9 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
 
       {mode !== "flashcards" && visuals.length > 0 && <div><h3 className="mb-2 flex items-center gap-2 font-serif text-lg font-bold"><ImageIcon className="h-4 w-4 text-primary"/> Medical pictorials</h3><div className="grid grid-cols-2 gap-3">{visuals.slice(0,8).map((image,i)=><a key={image.u+i} href={image.page || image.u} target="_blank" rel="noreferrer" className="overflow-hidden rounded-xl border border-border bg-card"><img src={image.u} alt={image.title} loading="lazy" className="h-32 w-full bg-white object-contain"/><span className="block p-2 text-xs font-medium leading-snug">{image.title}</span><span className="block px-2 pb-2 text-[10px] leading-snug text-muted-foreground">{image.credit} · {image.licence}</span></a>)}</div></div>}
 
-      {mode !== "flashcards" && topic?.qs?.length ? <div className="space-y-3"><h3 className="font-serif text-lg font-bold">Related practice questions</h3>{topic.qs.slice(0,8).map((q,i)=><article key={i} className="rounded-xl border border-border p-3"><p className="text-sm font-semibold">{q.q}</p><div className="mt-2 space-y-1">{q.o.map((o,j)=><p key={j} className="text-sm text-muted-foreground">{String.fromCharCode(65+j)}. {o}</p>)}</div><button type="button" onClick={()=>setRevealed((v)=>({...v,[i]:!v[i]}))} className="mt-2 text-xs font-bold text-primary">{revealed[i]?"Hide answer":"Reveal answer"}</button>{revealed[i]&&<p className="mt-2 text-sm leading-relaxed"><strong>Answer: {String.fromCharCode(65+q.a)}.</strong> {q.o[q.a]} {q.e}</p>}</article>)}</div> : null}
+      {mode !== "flashcards" && practiceQuestions.length ? <div className="space-y-3"><h3 className="font-serif text-lg font-bold">Related practice questions</h3>{practiceQuestions.slice(0,12).map((q,i)=><article key={i} className="rounded-xl border border-border p-3"><p className="text-sm font-semibold">{q.q}</p><div className="mt-2 space-y-1">{q.o.map((o,j)=><p key={j} className="text-sm text-muted-foreground">{String.fromCharCode(65+j)}. {o}</p>)}</div><button type="button" onClick={()=>setRevealed((v)=>({...v,[i]:!v[i]}))} className="mt-2 text-xs font-bold text-primary">{revealed[i]?"Hide answer":"Reveal answer"}</button>{revealed[i]&&<p className="mt-2 text-sm leading-relaxed"><strong>Answer: {String.fromCharCode(65+q.a)}.</strong> {q.o[q.a]} {q.e}</p>}</article>)}</div> : null}
 
-      {mode !== "flashcards" && practiceQuestions.length ? <div className="space-y-3"><h3 className="font-serif text-lg font-bold">Additional topic MCQs</h3>{practiceQuestions.slice(0,12).map((q,i)=><article key={i} className="rounded-xl border border-border p-3"><p className="text-sm font-semibold">{q.q}</p><div className="mt-2 space-y-1">{q.o.map((o,j)=><p key={j} className="text-sm text-muted-foreground">{String.fromCharCode(65+j)}. {o}</p>)}</div><button type="button" onClick={()=>setRevealed((v)=>({...v,[100+i]:!v[100+i]}))} className="mt-2 text-xs font-bold text-primary">{revealed[100+i]?"Hide answer":"Reveal answer"}</button>{revealed[100+i]&&<p className="mt-2 text-sm leading-relaxed"><strong>Answer: {String.fromCharCode(65+q.a)}.</strong> {q.o[q.a]} {q.e}</p>}</article>)}</div> : null}
+      
 
       {mode !== "flashcards" && topic?.src?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">Existing OmpathStudy notes and articles</h3><div className="divide-y divide-border rounded-xl border border-border">{topic.src.slice(0,12).map((s,i)=><a key={s.u+i} href={s.u} className="flex items-center justify-between gap-3 p-3 text-sm hover:bg-muted/40"><span><span className="block font-semibold">{s.t}</span><span className="text-xs text-muted-foreground">{s.n || s.k}</span></span><ExternalLink className="h-4 w-4 shrink-0 text-muted-foreground"/></a>)}</div></div> : null}
 
