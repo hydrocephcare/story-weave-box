@@ -1,4 +1,4 @@
-import { askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft } from "../../supabase/functions/_shared/topicAi.js";
 import { checkContent, chunkText } from "../../supabase/functions/_shared/contentCheck.js";
 import { kindOf } from "./blogPolishCore.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
@@ -83,7 +83,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   const parts = chunkText(source, 12000);
   if (parts.length > 8) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article needs more than eight refinement sections in one background run.", fix: "Review the article in smaller access-triggered batches." }] };
   const refinedParts = await Promise.all(parts.map(async (part, index) => {
-    const result = await askGeminiModel(refinementPrompt(article, part, index + 1, parts.length), {
+    const result = await askGroqDraft(refinementPrompt(article, part, index + 1, parts.length), {
       env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.2,
     });
     const refined = String(result.text || "").trim();
@@ -112,7 +112,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
       return where.length >= 8 && part.text.toLowerCase().includes(where);
     });
     if (!local.length) return part.text;
-    const result = await askGeminiModel(repairPrompt(article, part.text, local, index + 1, refinedParts.length), {
+    const result = await askGroqDraft(repairPrompt(article, part.text, local, index + 1, refinedParts.length), {
       env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.1,
     });
     const corrected = String(result.text || "").trim();
