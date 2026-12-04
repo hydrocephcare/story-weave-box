@@ -146,25 +146,41 @@ async function askSupabaseAI(msgs, opt) {
     body: JSON.stringify({ task: "provider_call", provider: opt.prefer === "gemini" ? "gemini" : opt.prefer === "groq" || opt.prefer === "grok" ? "groq" : "auto", prompt, plain: false, temperature: opt.temperature ?? 0.3, maxTokens: opt.maxTokens ?? 4000, timeoutMs: opt.timeoutMs || (opt.fast ? 12000 : 60000) }),
   });
   const data = await response.json().catch(() => ({}));
-  if (!response.ok || typeof data.text !== "string" || !data.text.trim()) throw new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 220));
+  if (!response.ok || typeof data.text !== "string" || !data.text.trim()) {
+    const error = new Error(String(data.error || data.detail || ("Supabase AI request failed (" + response.status + ").")).slice(0, 220));
+    error.status = response.status || 502;
+    throw error;
+  }
   return data.text;
 }
 export async function askJson(msgs, opt = {}) {
-  // Production application requests must use Supabase only. Never fall back
-  // to provider keys mounted in Cloudflare when the gateway is unavailable.
-  if (opt.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+  const why = [];
+  const gatewayRequired = opt.env?.OMPATH_SUPABASE_AI_REQUIRED === "true";
+
+  // Supabase remains the primary production AI route. Only transient gateway or
+  // provider outages may use the configured server-side backup keys; auth,
+  // subscription, quota and entitlement failures are never bypassed.
+  if (gatewayRequired) {
     if (!opt.authToken) return { error: "A valid session is required to use the Supabase AI gateway." };
     try {
       const text = await askSupabaseAI(msgs, opt);
       return text ? { text, provider: "supabase" } : { error: "Supabase AI gateway returned an empty response." };
     } catch (error) {
-      return { error: "Supabase AI gateway unavailable: " + String(error?.message || error).slice(0, 180) };
+      const status = Number(error?.status) || 0;
+      const message = String(error?.message || error);
+      if ([401, 402, 403].includes(status) || /unauthori[sz]ed|subscription required|not entitled|payment required|quota exceeded/i.test(message)) {
+        return { error: "Supabase AI gateway rejected this request: " + message.slice(0, 180) };
+      }
+      const transient = [408, 425, 429, 500, 502, 503, 504].includes(status) ||
+        /timeout|timed out|abort|network|fetch failed|gateway unavailable|temporarily unavailable|high demand/i.test(message);
+      if (!transient) return { error: "Supabase AI gateway unavailable: " + message.slice(0, 180) };
+      why.push("Supabase AI temporarily unavailable; trying the configured backup providers: " + message.slice(0, 120));
     }
   }
-  // Local development can retain the provider-key fallback when no production
-  // gateway requirement is configured.
-  const why = [];
-  if (opt.authToken) {
+  // Local development can use provider keys directly when no production
+  // gateway requirement is configured. In production this path is reached only
+  // after a transient Supabase outage has been confirmed above.
+  if (!gatewayRequired && opt.authToken) {
     try {
       const text = await askSupabaseAI(msgs, opt);
       if (text) return { text, provider: "supabase" };
