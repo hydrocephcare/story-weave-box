@@ -53,21 +53,12 @@ export default function Admin() {
     "Manage OmpathStudy content, categories, settings, and indexing for the Kenyan medical education platform. Restricted admin access.";
   const keywords =
     "OmpathStudy, admin dashboard, medical education Kenya, content management, Supabase, SEO, categories";
-  const [geminiKey, setGeminiKey] = useState("");
-  const [geminiKeysAll, setGeminiKeysAll] = useState<string[]>([]);
   const [articleEditId, setArticleEditId] = useState<string | null>(null);
 
   useEffect(() => {
     if (!authLoading && !isAdmin) {
       navigate("/login");
     }
-    Promise.all([getSetting("gemini_api_key"), getSetting("gemini_api_keys")]).then(([key, multiRaw]) => {
-      setGeminiKey(key || "");
-      try {
-        const parsed = JSON.parse(multiRaw || "[]");
-        if (Array.isArray(parsed)) setGeminiKeysAll(parsed.filter(Boolean));
-      } catch { /* ignore */ }
-    });
   }, [navigate, isAdmin, authLoading]);
 
   // Persist tab in URL hash for refresh resilience
@@ -133,7 +124,7 @@ export default function Admin() {
 
   const generateArticle = async (notesInput: string, categoryHint: string = category): Promise<{ title: string; content: string; aiReview?: { status: string; generator: string; editor: string; reviewer: string; subject: string; scope: string; fixRounds: number } }> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: notesInput, type: 'article', category: categoryHint, geminiKey, geminiKeys: geminiKeysAll },
+      body: { notes: notesInput, type: 'article', category: categoryHint },
     });
     if (error) throw new Error(error.message || "Failed to generate article");
     if (data?.error) throw new Error(data.error);
@@ -142,7 +133,7 @@ export default function Admin() {
 
   const generateFlashcards = async (notesInput: string, count: number = 20): Promise<{ question: string; answer: string }[]> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: notesInput, type: 'flashcards', count, geminiKey, geminiKeys: geminiKeysAll },
+      body: { notes: notesInput, type: 'flashcards', count },
     });
     if (error) throw new Error(error.message || "Failed to generate flashcards");
     if (data?.error) throw new Error(data.error);
@@ -151,7 +142,7 @@ export default function Admin() {
 
   const generateMcqs = async (notesInput: string, count: number = 15): Promise<{ question: string; options: string[]; correct_answer: number; explanation?: string }[]> => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: notesInput, type: 'mcqs', count, geminiKey, geminiKeys: geminiKeysAll },
+      body: { notes: notesInput, type: 'mcqs', count },
     });
     if (error) throw new Error(error.message || "Failed to generate MCQs");
     if (data?.error) throw new Error(data.error);
@@ -162,7 +153,7 @@ export default function Admin() {
     const local = detectUnit(inferContentTitle(notesInput, ""), notesInput);
     if (local) { toast({ title: `Filed under ${local}`, description: "Picked from the note's own words. Change the category if that is wrong." }); return local; }
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: notesInput, type: 'categorize', geminiKey, geminiKeys: geminiKeysAll },
+      body: { notes: notesInput, type: 'categorize' },
     });
     if (error) return "Uncategorized";
     return data?.category || "Uncategorized";
@@ -297,14 +288,14 @@ export default function Admin() {
     setLoading(true); setLoadingType("direct");
     try {
       if (directType === "article") {
-        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-article', geminiKey, title: directTitle.trim(), category: directCategory } });
+        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-article', title: directTitle.trim(), category: directCategory } });
         if (error) throw new Error(error.message);
         if (data?.error) throw new Error(data.error);
         setDirectPreviewArticle({ title: data.title, content: data.content });
         setDirectPreviewCards(null); setDirectPreviewMcqs(null);
         toast({ title: "Article formatted by Gemini" });
       } else if (directType === "mcqs") {
-        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-mcqs', geminiKey, count: clampRequestedCount(directTargetCount) } });
+        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-mcqs', count: clampRequestedCount(directTargetCount) } });
         if (error) throw new Error(error.message);
         if (data?.error) throw new Error(data.error);
         if (!Array.isArray(data) || data.length === 0) {
@@ -316,7 +307,7 @@ export default function Admin() {
         setDirectPreviewArticle(null); setDirectPreviewCards(null);
         toast({ title: "Formatted MCQs via Gemini" });
       } else {
-        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-flashcards', geminiKey, count: clampRequestedCount(directTargetCount) } });
+        const { data, error } = await supabase.functions.invoke('generate-content', { body: { notes: directContent, type: 'direct-flashcards', count: clampRequestedCount(directTargetCount) } });
         if (error) throw new Error(error.message);
         if (data?.error) throw new Error(data.error);
         if (!Array.isArray(data) || data.length === 0) {
@@ -827,14 +818,14 @@ export default function Admin() {
       {tab === "stories" && <StoriesTab />}
       {tab === "exams" && <ExamResultsTab />}
       {tab === "meta-manager" && <MetaManagerTab />}
-      {tab === "raw" && <RawContentTab geminiKey={geminiKey} />}
+      {tab === "raw" && <RawContentTab />}
       
       {tab === "institutions" && <InstitutionsTab />}
       {tab === "upgrade" && <ContentUpgradeTab />}
       {tab === "cleanup" && <BulkCleanupTab onEditArticle={(id) => { setArticleEditId(id); setTabAndHash("articles"); }} />}
       {tab === "seo" && <SeoIndexingTab />}
       {tab === "import" && <ImportTab />}
-      {tab === "settings" && <SettingsPanel setGeminiKey={setGeminiKey} />}
+      {tab === "settings" && <SettingsPanel />}
       </AdminWorkspace>
     </>
   );
@@ -1009,7 +1000,7 @@ function CategoriesTab() {
 }
 
 // ===== RAW CONTENT TAB =====
-function RawContentTab({ geminiKey }: { geminiKey: string }) {
+function RawContentTab() {
   const { toast } = useToast();
   const { isAdmin, loading: authLoading } = useAuth();
   const [articles, setArticles] = useState<Article[]>([]);
@@ -1035,7 +1026,7 @@ function RawContentTab({ geminiKey }: { geminiKey: string }) {
 
   const formatArticleWithGemini = async (article: Article) => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: (article as any).original_notes || article.content, type: 'direct-article', geminiKey, title: article.title, category: article.category },
+      body: { notes: (article as any).original_notes || article.content, type: 'direct-article', title: article.title, category: article.category },
     });
     if (error) throw new Error(error.message);
     if (data?.error) throw new Error(data.error);
@@ -1044,7 +1035,7 @@ function RawContentTab({ geminiKey }: { geminiKey: string }) {
 
   const formatFlashcardsWithGemini = async (set: FlashcardSet) => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: (set as any).original_notes || JSON.stringify(set.cards), type: 'direct-flashcards', geminiKey, count: Math.max(set.cards.length, 10) },
+      body: { notes: (set as any).original_notes || JSON.stringify(set.cards), type: 'direct-flashcards', count: Math.max(set.cards.length, 10) },
     });
     if (error) throw new Error(error.message);
     if (data?.error) throw new Error(data.error);
@@ -1054,7 +1045,7 @@ function RawContentTab({ geminiKey }: { geminiKey: string }) {
 
   const formatMcqsWithGemini = async (set: McqSet) => {
     const { data, error } = await supabase.functions.invoke('generate-content', {
-      body: { notes: (set as any).original_notes || JSON.stringify(set.questions), type: 'direct-mcqs', geminiKey, count: Math.max(set.questions.length, 10) },
+      body: { notes: (set as any).original_notes || JSON.stringify(set.questions), type: 'direct-mcqs', count: Math.max(set.questions.length, 10) },
     });
     if (error) throw new Error(error.message);
     if (data?.error) throw new Error(data.error);
@@ -1825,7 +1816,7 @@ function McqsList() {
 }
 
 // ===== SETTINGS PANEL =====
-function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }) {
+function SettingsPanel() {
   const [geminiKeys, setGeminiKeys] = useState<string[]>([""]);
   const [examPassword, setExamPassword] = useState("");
   const [examPrice, setExamPrice] = useState("5");
@@ -1872,7 +1863,6 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
       // Also save the first key as primary for backward compatibility
       if (validKeys.length > 0) {
         await saveSetting("gemini_api_key", validKeys[0]);
-        setGeminiKey(validKeys[0]);
       }
       toast({ title: `${validKeys.length} API key(s) saved!`, description: "Keys will auto-rotate when quota is exceeded." });
     } catch (err: any) {
@@ -2030,6 +2020,8 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
     <div className="max-w-lg space-y-6">
       <div className="rounded-xl border border-border bg-card p-6">
         <h3 className="mb-2 font-serif text-lg font-bold text-foreground">Google Gemini API Keys</h3>
+        <p className="mb-3 text-xs text-muted-foreground">Legacy compatibility settings are retained here. Current Ompath AI generation uses server-side gateway credentials and does not forward these stored keys in request bodies.</p>
+        <p className="mb-3 text-xs text-muted-foreground">Legacy compatibility settings are retained here. Current Ompath AI generation uses server-side gateway credentials and does not forward these stored keys in request bodies.</p>
         <p className="mb-4 text-sm text-muted-foreground">Add multiple keys from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" className="text-primary underline">Google AI Studio</a>. When one key hits its quota, the system automatically switches to the next.</p>
         <div className="space-y-2 mb-3">
           {geminiKeys.map((key, i) => (
