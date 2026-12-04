@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Loader2, FileText, BookOpen } from "lucide-react";
+import { ArrowLeft, Loader2, FileText, BookOpen, CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { getArticleById, getCategoryDisplayName, buildBlogPath } from "@/lib/store";
@@ -12,9 +12,139 @@ interface Essay {
   slug: string;
   title: string;
   category: string;
-  short_answer_questions: { question: string; answer: string }[];
-  long_answer_questions: { question: string; answer: string }[];
+  short_answer_questions: { question: string; answer: string; marks?: number | null }[];
+  long_answer_questions: { question: string; answer: string; marks?: number | null }[];
   article_id: string | null;
+}
+
+type WrittenQuestion = { question: string; answer: string; marks?: number | null };
+
+function WrittenPracticeSection({
+  section,
+  title,
+  questions,
+  storageKey,
+  accent = "primary",
+}: {
+  section: "B" | "C";
+  title: string;
+  questions: WrittenQuestion[];
+  storageKey: string;
+  accent?: "primary" | "accent";
+}) {
+  const [current, setCurrent] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+  const [attempted, setAttempted] = useState<number[]>([]);
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+      if (Array.isArray(saved.attempted)) {
+        setAttempted(saved.attempted.filter((value: unknown) => Number.isInteger(value) && Number(value) >= 0 && Number(value) < questions.length));
+      }
+      if (Number.isInteger(saved.current)) {
+        setCurrent(Math.max(0, Math.min(Number(saved.current), Math.max(0, questions.length - 1))));
+      }
+    } catch {
+      // Progress storage is optional; practice remains usable when storage is unavailable.
+    }
+    setHydrated(true);
+  }, [storageKey, questions.length]);
+
+  useEffect(() => {
+    if (!hydrated) return;
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({ current, attempted, updatedAt: new Date().toISOString() }));
+    } catch {
+      // Private browsing or storage restrictions must not block practice.
+    }
+  }, [hydrated, storageKey, current, attempted]);
+
+  if (!questions.length) return null;
+  const question = questions[current];
+  const isAttempted = attempted.includes(current);
+  const progress = Math.round((attempted.length / questions.length) * 100);
+  const goTo = (index: number) => {
+    setCurrent(Math.max(0, Math.min(index, questions.length - 1)));
+    setRevealed(false);
+  };
+
+  return (
+    <section className="mb-9" aria-labelledby={`written-section-${section}`}>
+      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 id={`written-section-${section}`} className="flex items-center gap-2 font-serif text-lg font-bold text-foreground">
+            <FileText className={`h-5 w-5 ${accent === "accent" ? "text-accent" : "text-primary"}`} />
+            Section {section} · {title} ({questions.length})
+          </h2>
+          <p className="mt-1 text-xs text-muted-foreground">Attempt each question first, then reveal the model answer and mark your progress</p>
+        </div>
+        <span className="text-xs font-semibold tabular-nums text-muted-foreground">{attempted.length}/{questions.length} attempted</span>
+      </div>
+
+      <div className="mb-4 h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label={`Section ${section} progress`} aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={attempted.length}>
+        <div className="h-full rounded-full bg-primary transition-[width] duration-300" style={{ width: `${progress}%` }} />
+      </div>
+
+      <div className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary">Question {current + 1} of {questions.length}</span>
+          {Number.isFinite(Number(question.marks)) && Number(question.marks) > 0 && (
+            <span className="text-xs font-semibold text-muted-foreground">{question.marks} marks</span>
+          )}
+        </div>
+
+        <div className="mt-4 text-base font-semibold leading-relaxed text-foreground">
+          <PaperBody text={question.question} onClick={() => {}} />
+        </div>
+
+        {revealed && (
+          <div className="mt-5 border-t border-border pt-4">
+            <p className="mb-2 text-xs font-bold uppercase tracking-wider text-primary">Model answer</p>
+            {question.answer?.trim()
+              ? <PaperBody text={question.answer} onClick={() => {}} />
+              : <p className="text-sm text-muted-foreground">No model answer has been supplied for this question yet.</p>}
+          </div>
+        )}
+
+        <div className="mt-5 flex flex-wrap gap-2">
+          <Button variant="outline" onClick={() => setRevealed((value) => !value)}>
+            {revealed ? "Hide model answer" : "Reveal model answer"}
+          </Button>
+          <Button variant={isAttempted ? "secondary" : "outline"} onClick={() => setAttempted((previous) => isAttempted ? previous.filter((item) => item !== current) : [...previous, current])}>
+            {isAttempted ? "Undo attempt" : "Mark attempted"}
+          </Button>
+        </div>
+      </div>
+
+      <div className="mt-3 flex items-center justify-between gap-3">
+        <Button variant="outline" size="sm" disabled={current === 0} onClick={() => goTo(current - 1)}>
+          <ChevronLeft className="mr-1 h-4 w-4" /> Previous
+        </Button>
+        <span className="text-xs text-muted-foreground">Progress is saved on this device</span>
+        <Button variant="outline" size="sm" disabled={current === questions.length - 1} onClick={() => goTo(current + 1)}>
+          Next <ChevronRight className="ml-1 h-4 w-4" />
+        </Button>
+      </div>
+
+      <div className="mt-4 flex flex-wrap gap-2" aria-label={`Jump to a Section ${section} question`}>
+        {questions.map((_, index) => (
+          <button
+            key={index}
+            type="button"
+            onClick={() => goTo(index)}
+            aria-label={`Go to question ${index + 1}`}
+            aria-current={current === index ? "step" : undefined}
+            className={`flex h-8 min-w-8 items-center justify-center gap-1 rounded-lg border px-2 text-xs font-semibold transition-colors ${current === index ? "border-primary bg-primary text-primary-foreground" : attempted.includes(index) ? "border-primary/30 bg-primary/5 text-primary" : "border-border bg-background text-muted-foreground hover:border-primary/40"}`}
+          >
+            {index + 1}
+            {attempted.includes(index) && <CheckCircle2 className="h-3 w-3" />}
+          </button>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 export default function EssayStudy() {
@@ -184,26 +314,20 @@ export default function EssayStudy() {
         )}
       </div>
 
-      {essay.short_answer_questions.length > 0 && (
-        <div className="mb-8">
-          <h2 className="mb-3 flex items-center gap-2 font-serif text-lg font-bold text-foreground">
-            <FileText className="h-5 w-5 text-primary" /> Short Answer Questions ({essay.short_answer_questions.length})
-          </h2>
-          <PaperBody text={essay.short_answer_questions.map((q, i) => `## Question ${i + 1}. ${String(q.question).replace(/\n/g, " ")}\n\n### Model answer\n\n${q.answer}`).join("\n\n")} onClick={() => {}} />
-        </div>
-      )}
+      <WrittenPracticeSection
+        section="B"
+        title="Short Answer Questions"
+        questions={essay.short_answer_questions}
+        storageKey={`ompath-essay-practice:${essay.id}:section-b`}
+      />
 
-      {essay.long_answer_questions.length > 0 && (
-        <div>
-          <h2 className="mb-3 flex items-center gap-2 font-serif text-lg font-bold text-foreground">
-            <FileText className="h-5 w-5 text-accent" /> Long Answer Questions ({essay.long_answer_questions.length})
-          </h2>
-          <PaperBody
-            text={essay.long_answer_questions.map((q, i) => `## Question ${i + 1}. ${String(q.question).replace(/\n/g, " ")}\n\n### Model answer\n\n${q.answer}`).join("\n\n")}
-            onClick={() => {}}
-          />
-        </div>
-      )}
+      <WrittenPracticeSection
+        section="C"
+        title="Long Answer Questions"
+        questions={essay.long_answer_questions}
+        storageKey={`ompath-essay-practice:${essay.id}:section-c`}
+        accent="accent"
+      />
     </div>
   );
 }
