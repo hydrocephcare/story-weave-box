@@ -13,7 +13,8 @@ import { mdToHtml } from "@/lib/miniMarkdown";
 type Mode = "comprehensive" | "basics" | "clinical" | "comparison" | "cases" | "flashcards";
 
 function TextBlock({ value }: { value: string }) {
-  return <div className="whitespace-pre-wrap text-[14px] leading-7 text-foreground/85">{value}</div>;
+  const html = useMemo(() => mdToHtml(value).html, [value]);
+  return <div className="note-body text-[14px] leading-7 text-foreground/85" dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
 export default function TopicRevisionPanel({ slug, context }: { slug: string; context: TopicRevisionContext | null }) {
@@ -50,7 +51,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       else {
         if (fallback) setPage(fallback);
         setGenerating(true);
-        const generated = await pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "").catch(() => null);
+        const generated = await pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "", context).catch(() => null);
         if (active && generated) {
           setPage(generated);
           if (!isComprehensiveTopicPage(generated)) setError("Only partial published notes are currently available for this topic. The linked resources remain available, and Ompath AI can still teach the missing concepts in the other learning modes.");
@@ -88,8 +89,11 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       "Correct answer: " + (context.correctAnswer || "Not supplied"),
       "Existing explanation: " + (context.explanation || "Not supplied"),
       "Mapped topic page: " + name,
+      "Academic unit from curriculum: " + (context.curriculumUnit || category),
+      "Relevant curriculum must-know: " + (context.curriculumFact || "Infer the relevant syllabus content from the question and topic."),
+      "Curriculum topic tag: " + (context.curriculumTopic || name),
       "Department: " + category,
-      "Limit the clarification to about 300–500 words. Do not drift into unrelated sections of the broader topic."
+      "Limit the clarification to about 300–500 words. Do not drift into unrelated sections of the broader topic. The comprehensive topic notes below must still teach the whole topic, not just this MCQ."
     ].join("\n\n");
     void askOmpathAi(prompt, "", name, category).then((answer) => {
       if (active) setQuestionTeaching(answer || "A focused explanation is not available at the moment. The full topic notes remain below.");
