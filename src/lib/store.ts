@@ -1009,8 +1009,8 @@ async function mergeFlashcardVersions(seed: FlashcardSet): Promise<FlashcardSet>
   const cards: FlashcardSet["cards"] = [];
   for (const row of rows) {
     for (const card of Array.isArray(row.cards) ? row.cards : []) {
-      const question = String(card?.question || "").replace(/\\s+/g, " ").trim();
-      const answer = String(card?.answer || "").replace(/\\s+/g, " ").trim();
+      const question = String(card?.question || "").replace(/\s+/g, " ").trim();
+      const answer = String(card?.answer || "").replace(/\s+/g, " ").trim();
       if (!question || !answer) continue;
       const key = `${question.toLowerCase()}|${answer.toLowerCase()}`;
       if (seen.has(key)) continue;
