@@ -22,4 +22,11 @@ describe("academic unit resource membership", () => {
     expect(resourceBelongsToAcademicUnit({ unit: "General Surgery" }, surgery)).toBe(false);
     expect(resourceBelongsToAcademicUnit({ unit: "Anatomy", academic_year: 4 }, surgery)).toBe(false);
   });
+
+  it("allows a unit-name fallback only when the curriculum name is unique", () => {
+    expect(resourceBelongsToAcademicUnit({ unit: "General Surgery" }, { ...surgery, allowUnitNameFallback: true })).toBe(true);
+    expect(resourceBelongsToAcademicUnit({ unit: "General Surgery" }, surgery)).toBe(false);
+    expect(resourceBelongsToAcademicUnit({ unit: "General Surgery", academic_year: 6 }, { ...surgery, allowUnitNameFallback: true })).toBe(false);
+    expect(resourceBelongsToAcademicUnit({ unit: "Senior Clerkship in General Surgery" }, { ...surgery, allowUnitNameFallback: true })).toBe(false);
+  });
 });
