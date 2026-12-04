@@ -792,7 +792,7 @@ export async function getArticleById(id: string): Promise<Article | null> {
     .is("deleted_at", null)
     .maybeSingle();
   if (error) throw error;
-  return mergePublishedArticleVersions(await hydrateLegacySource(data as Article | null));
+  return hydrateLegacySource(data as Article | null);
 }
 
 async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null> {
