@@ -255,7 +255,8 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
     for (let k = 0; k < added.length; k++) {
       const it = added[k]; if (it.kind !== "draft") continue;
       const aiWritten = it.draft.type === "note" && !(it.draft as NoteDraft).raw;
-      await decide(base + k, aiWritten ? false : true, it.draft);
+      const destinations: PublicationDestination[] | undefined = it.draft.type === "mcq" ? ["mcq_library"] : undefined;
+      await decide(base + k, aiWritten ? false : true, it.draft, destinations);
     }
   }
 
@@ -324,7 +325,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
           <OmpathMark className="h-11 w-11 shrink-0 shadow-lg shadow-primary/30" />
           <div className="min-w-0">
             <h2 className="font-serif text-xl font-bold leading-tight">Ompath Admin AI</h2>
-            <p className="truncate text-[13px] text-muted-foreground">Ask. Check the preview. Approve. Done.</p>
+            <p className="truncate text-[13px] text-muted-foreground">Auto-publish supplied notes, MCQs and flashcards; new AI-written notes stay in drafts for review.</p>
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-2">
