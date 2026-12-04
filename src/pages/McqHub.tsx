@@ -65,7 +65,7 @@ export default function McqHub() {
   const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
   const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
-  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind === "bank" && !isCat(r));
+  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind !== "past_paper" && !isCat(r));
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();
