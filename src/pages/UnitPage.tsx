@@ -11,6 +11,7 @@ import {
 import { getTopicProgress, setTopicProgress, type TopicProgress } from "@/lib/study";
 import { useAuth } from "@/hooks/useAuth";
 import { SITE_URL } from "@/lib/seo";
+import { buildExamPath } from "@/lib/store";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { looksLikeScan } from "@/lib/blogImage";
 import { Button } from "@/components/ui/button";
@@ -30,25 +31,30 @@ function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?
   const ownImage = [r.featured_image, r.og_image_url].find((url) => Boolean(url && /^https?:\/\//i.test(url) && !looksLikeScan(url))) || null;
   const thumbnail = ownImage || found?.url || null;
   const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
+  const examTo = r.kind === "mcq" && Array.isArray(r.publication_destinations) && r.publication_destinations.includes("exam_center") ? buildExamPath(r) : null;
   return (
-    <Link to={resourcePath(r)} className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
-      {thumbnail ? (
-        <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
-          <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
-          {found?.url === thumbnail && <span title={found.pageUrl} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia</span>}
+    <article className="overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+      <Link to={resourcePath(r)} className="group flex items-center gap-3 p-2.5">
+        {thumbnail ? (
+          <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
+            <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+            {found?.url === thumbnail && <span title={found.pageUrl} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia</span>}
+          </span>
+        ) : (
+          <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
+        )}
+        <span className="min-w-0 flex-1">
+          <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{r.title}</span>
+          <span className="mt-1 block text-[11px] text-muted-foreground">
+            {type}{r.exam_year ? " · " + r.exam_year : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
+          </span>
         </span>
-      ) : (
-        <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
-      )}
-      <span className="min-w-0 flex-1">
-        <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{r.title}</span>
-        <span className="mt-1 block text-[11px] text-muted-foreground">
-          {type}{r.exam_year ? " · " + r.exam_year : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
-        </span>
-      </span>
-      <span className="shrink-0 text-xs font-bold text-primary">Open →</span>
-    </Link>
-  );
+        <span className="shrink-0 text-xs font-bold text-primary">Practise / open →</span>
+      </Link>
+      {examTo && <div className="flex justify-end border-t border-border px-3 py-2">
+        <Link to={examTo} className="text-[11px] font-bold text-primary hover:underline">Start timed exam <span aria-hidden>→</span></Link>
+      </div>}
+    </article>
 }
 
 function EmptyState({ label }: { label: string }) {
