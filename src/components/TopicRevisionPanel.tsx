@@ -238,6 +238,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   };
 
   return (
+    <>
     <section className="mt-5 space-y-5" aria-label={`Comprehensive revision: ${name}`}>
       <div className="rounded-2xl border border-primary/25 bg-primary/5 p-4">
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary"><BookOpen className="h-4 w-4" /> Comprehensive topic revision</div>
@@ -322,5 +323,6 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         {selectedVisual?.page && <a href={selectedVisual.page} target="_blank" rel="noreferrer" className="text-sm font-semibold text-primary hover:underline">Open image source</a>}
       </DialogContent>
     </Dialog>
+    </>
   );
 }
