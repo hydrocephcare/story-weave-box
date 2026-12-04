@@ -16,7 +16,7 @@ import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
 import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 import PublishingConnectorAdmin from "@/components/admin/PublishingConnectorAdmin";
-import { resolvePublicationUnit, yearScopedCategory } from "@/lib/publicationUnit";
+import { resolvePublicationUnit } from "@/lib/publicationUnit";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -134,11 +134,9 @@ export function FullPaperAdmin() {
       const finalDestinations: PublicationDestination[] = publish && mcqs.questions.length
         ? [...new Set([...selectedDestinations, "mcq_library" as const])]
         : selectedDestinations;
-      const scopedCategory = yearScopedCategory(form.category.trim(), Number(form.academic_year));
-      const publicationUnit = await resolvePublicationUnit(scopedCategory);
       const payload = {
-        title: form.title.trim(), slug, category: scopedCategory || "Uncategorized",
-        university: form.university.trim() || "Mount Kenya University", school: form.school.trim() || "School of Medicine", unit: publicationUnit.unit || form.unit.trim() || null,
+        title: form.title.trim(), slug, category: form.category.trim() || "Uncategorized",
+        university: form.university.trim() || "Mount Kenya University", school: form.school.trim() || "School of Medicine", unit: form.unit.trim() || null,
         exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
         academic_year: Number(form.academic_year) || null, exam_date: form.exam_date || null, duration_minutes: Number(form.duration_minutes) || null,
         instructions: form.instructions.trim(), introduction: form.introduction.trim(),
@@ -151,11 +149,12 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
+      const publicationUnit = await resolvePublicationUnit(form.category.trim());
       const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
       if (publish && finalDestinations.includes("mcq_library") && mcqs.questions.length) {
           await saveMcqSet({
             ...(linkedBank?.id ? { id: linkedBank.id } : {}),
-            title: `${form.title.trim()} — MCQs`, category: scopedCategory || "Uncategorized",
+            title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
             questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
             access_password: "", is_raw: false, source_type: "full_paper_projection", source_reference: query.data.id,
             exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
