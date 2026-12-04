@@ -106,7 +106,15 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
   }, [mcq]);
   useEffect(() => { setVisible(18); setUnit(null); setType("all"); }, [mcq, year]);
 
-  const pool = useMemo(() => (rows || []).filter((r) => (mcq ? r.kind === "bank" : r.kind !== "bank")), [rows, mcq]);
+  const pool = useMemo(() => {
+    const unique = new Map<string, typeof rows[number]>();
+    for (const row of rows || []) {
+      if (mcq ? row.kind !== "bank" : row.kind === "bank") continue;
+      const prior = unique.get(row.id);
+      if (!prior || (!mcq && row.kind === "exam") || (mcq && row.kind === "bank")) unique.set(row.id, row);
+    }
+    return [...unique.values()];
+  }, [rows, mcq]);
   const yearCounts = useMemo(() => { const c: Record<number, number> = {}; for (const r of pool) { const y = examYear(r.category, r.title); if (y) c[y] = (c[y] || 0) + 1; } return c; }, [pool]);
   const inYear = useMemo(() => (year ? pool.filter((r) => examYear(r.category, r.title) === year) : pool), [pool, year]);
   const units = useMemo(() => { const n = new Map<string, number>(); for (const r of inYear) { const u = examUnit(r.category); n.set(u, (n.get(u) || 0) + 1); } return [...n.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12); }, [inYear]);
