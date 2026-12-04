@@ -102,6 +102,29 @@ describe("AI provider key configuration", () => {
     expect(seen.map((x) => x.model)).toEqual(["heavy-model", "light-model", "light-model"]);
   });
 
+  it("keeps other models available when one Groq model is rate-limited", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
+      const body = JSON.parse(String(init?.body));
+      seen.push(body.model);
+      if (seen.length === 1) return new Response("model rate limited", { status: 429 });
+      return new Response(JSON.stringify({ choices: [{ message: { content: "ready" } }] }), { status: 200 });
+    });
+    const result = await askSharedModel("Write a short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-shared-model", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    });
+    expect(result.text).toBe("ready");
+    expect(seen).toEqual(["heavy-model", "light-model"]);
+    await askSharedModel("Write another short clinical explanation", {
+      env: { GROQ_API_KEY1: "groq-shared-model", GROQ_MODELS: "heavy-model,light-model" },
+      fetchImpl,
+      plain: true,
+    });
+    expect(seen).toEqual(["heavy-model", "light-model", "light-model"]);
+  });
+
   it("rotates to the next Gemini key when the current key is rate-limited", async () => {
     const seen: string[] = [];
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) => {
@@ -258,17 +281,33 @@ describe("Groq topic generation boundary", () => {
     expect(result.review.status).toBe("passed");
   });
 
-  it("holds a page back when both Groq and Gemini cannot review it", async () => {
+  it("holds a page back when Gemini is unavailable instead of asking Groq to review its own draft", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
-      .mockResolvedValueOnce(new Response("Groq review unavailable", { status: 503 }))
       .mockResolvedValueOnce(new Response("Gemini review unavailable", { status: 503 }));
 
     await expect(generateReviewedTopicPage(
       { name: "Asthma", category: "Medicine" },
       { env: { GROQ_API_KEYS: "groq-test-key", GEMINI_API_KEYS: "gemini-test-key" }, fetchImpl, maxFixRounds: 0 },
     )).rejects.toThrow();
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+  });
+
+  it("holds a page back when Gemini returns malformed review JSON without Groq substitution", async () => {
+    const page = makePage("Asthma", "Medicine", 16);
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: "not valid review JSON" }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
+
+    await expect(generateReviewedTopicPage(
+      { name: "Asthma", category: "Medicine" },
+      { env: { GROQ_API_KEYS: "groq-test-key", GEMINI_API_KEYS: "gemini-test-key" }, fetchImpl, maxFixRounds: 0 },
+    )).rejects.toThrow("invalid structured response");
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("performs a targeted Groq rewrite when Gemini identifies a clinical issue", async () => {
