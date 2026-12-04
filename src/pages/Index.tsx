@@ -252,6 +252,7 @@ export default function Index() {
           <DeferredHomeSection minHeight={0}><ContinueReading year={homeYear ?? undefined} /></DeferredHomeSection>
           {user && <DeferredHomeSection minHeight={0}><MyDecksCard /></DeferredHomeSection>}
         </div>
+      </section>
       {user && (
         <section className="mx-auto max-w-6xl px-5 pt-7" aria-label="Personal study tools">
           <div className="rounded-xl border border-border bg-card p-4 sm:p-5">
