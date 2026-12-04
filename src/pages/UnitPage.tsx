@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-import HeroAurora from "@/components/HeroAurora";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import {
@@ -24,20 +23,25 @@ const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers
 
 function ResourceRow({ r }: { r: UnitResource }) {
   const type = classifyContentType(r);
-  const thumbnail = r.featured_image || r.og_image_url;
+  const subject = String(r.unit || r.category || "").replace(/^(?:weekly exam|spot exam):\s*/i, "").replace(/^year\s*[1-6]:\s*/i, "");
+  const found = useTopicThumbnailInfo(r.title, subject, true, subject || undefined);
+  const ownImage = [r.featured_image, r.og_image_url].find((url) => Boolean(url && /^https?:\/\//i.test(url) && !looksLikeScan(url))) || null;
+  const thumbnail = ownImage || found?.url || null;
   const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
   return (
-    <Link
-      to={resourcePath(r)}
-      className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-primary/5 hover:shadow-sm"
-    >
-      <span className="relative h-[68px] w-[92px] shrink-0 overflow-hidden rounded-lg bg-gradient-to-br from-primary/15 via-muted to-primary/5">
-        {thumbnail ? <img src={thumbnail} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" /> : <span className="flex h-full w-full items-center justify-center text-primary"><Icon className="h-7 w-7" aria-hidden /></span>}
-      </span>
+    <Link to={resourcePath(r)} className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+      {thumbnail ? (
+        <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
+          <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+          {found?.url === thumbnail && <a href={found.pageUrl} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Source</a>}
+        </span>
+      ) : (
+        <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
+      )}
       <span className="min-w-0 flex-1">
-        <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground group-hover:text-primary">{r.title}</span>
+        <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{r.title}</span>
         <span className="mt-1 block text-[11px] text-muted-foreground">
-          {type}{r.exam_year ? ` · ${r.exam_year}` : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
+          {type}{r.exam_year ? " · " + r.exam_year : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
         </span>
       </span>
       <span className="shrink-0 text-xs font-bold text-primary">Open →</span>
@@ -59,6 +63,8 @@ export default function UnitPage() {
   const { user } = useAuth();
   const [tab, setTab] = useState<string>("Overview");
   const [unit, setUnit] = useState<Unit | null>(null);
+  const [semesterLabel, setSemesterLabel] = useState<string | null>(null);
+  const unitPhoto = useTopicThumbnailInfo(unit?.name || "", unit?.legacy_category || "", Boolean(unit), unit?.name || undefined);
   const [topics, setTopics] = useState<SyllabusTopic[]>([]);
   const [resources, setResources] = useState<UnitResource[]>([]);
   const [topicProgress, setTopicProgressState] = useState<TopicProgress[]>([]);
@@ -75,12 +81,15 @@ export default function UnitPage() {
         if (!alive) return;
         setUnit(found);
         if (!found) { setLoading(false); return; }
-        const [t, r, tp] = await Promise.all([
+        const [t, r, tp, semesters] = await Promise.all([
           getTopicsForUnit(found.id),
           getUnitResources(found),
           getTopicProgress(user?.id ?? null),
+          getSemestersForYear(year),
         ]);
         if (!alive) return;
+        const currentSemester = semesters.find((item) => item.id === found.semester_id);
+        setSemesterLabel(currentSemester?.title || (currentSemester ? "Semester " + currentSemester.semester_number : null));
         setTopics(t);
         setResources(r);
         setTopicProgressState(tp);
@@ -219,13 +228,23 @@ export default function UnitPage() {
         <span className="text-foreground">{unit.name}</span>
       </nav>
 
-      <header className="relative isolate overflow-hidden rounded-3xl p-6 sm:p-8">
-        <HeroAurora about={String(unit.name ?? "")} year={Number(year) || undefined} />
-        <p className="text-xs font-semibold uppercase tracking-wide text-primary">
-          Year {year}{unit.course_code ? ` · ${unit.course_code}` : ""}
-        </p>
-        <h1 className="mt-1 font-serif text-3xl font-bold text-foreground">{unit.name}</h1>
-        {unit.description && <p className="mt-2 max-w-2xl text-sm text-muted-foreground">{unit.description}</p>}
+      <header className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-7">
+        <div className={unitPhoto ? "grid gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(220px,34%)] sm:items-center" : ""}>
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+              Year {year}{semesterLabel ? " · " + semesterLabel : ""}{unit.course_code ? " · " + unit.course_code : ""}
+            </p>
+            <h1 className="mt-1 font-serif text-3xl font-bold tracking-tight text-foreground">{unit.name}</h1>
+            {unit.description && <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{unit.description}</p>}
+          </div>
+          {unitPhoto && <figure className="overflow-hidden rounded-xl border border-border">
+            <img src={unitPhoto.url} alt={unit.name} loading="eager" decoding="async" className="aspect-[16/9] w-full object-cover" />
+            <figcaption className="flex items-center justify-between gap-2 px-2.5 py-1.5 text-[10px] text-muted-foreground">
+              <span className="truncate">Photo: {unitPhoto.credit}</span>
+              <a href={unitPhoto.pageUrl} target="_blank" rel="noreferrer" className="shrink-0 font-semibold text-primary hover:underline">Source</a>
+            </figcaption>
+          </figure>}
+        </div>
 
         <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4 lg:grid-cols-7">
           {counts.map((c) => (
