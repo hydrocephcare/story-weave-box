@@ -3,16 +3,19 @@ import fs from "node:fs";
 
 const generator = fs.readFileSync("api/_lib/generateContent.js", "utf8");
 const contentReviewer = fs.readFileSync("supabase/functions/_shared/contentCheck.js", "utf8");
-const legacyWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
+const adminWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
 const adminPage = fs.readFileSync("src/pages/Admin.tsx", "utf8");
 
 describe("article publishing AI provider routing", () => {
-  it("uses Groq-only drafting while keeping generic chat fallback separate", () => {
+  it("uses Groq-only drafting and keeps Cloudflare execution inside Supabase", () => {
     expect(generator).toContain("askGroqDraft(base");
     expect(generator).toContain("askGroqDraft(repairPrompt");
     expect(generator).not.toContain("askGeminiModel");
-    expect(legacyWriter).toContain("const primary = opt.prefer === \"gemini\" ? viaGemini : viaGroq");
-    expect(legacyWriter).toContain("const secondary = primary === viaGroq ? viaGemini : viaGroq");
+    expect(adminWriter).toContain("functions/v1/ompath-ai");
+    expect(adminWriter).toContain('provider !== "auto" && used !== provider');
+    expect(adminWriter).not.toContain("api.groq.com");
+    expect(adminWriter).not.toContain("generativelanguage.googleapis.com");
+    expect(adminWriter).not.toContain("api.x.ai");
   });
 
   it("uses Gemini-only independent clinical review", () => {
