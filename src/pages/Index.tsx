@@ -248,7 +248,9 @@ export default function Index() {
             <form
               onSubmit={(event) => {
                 event.preventDefault();
-                navigate(query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search");
+                const term = query.trim();
+                if (user) navigate(term ? "/search?q=" + encodeURIComponent(term) : "/search");
+                else navigate(term ? "/blog?q=" + encodeURIComponent(term) : "/blog");
               }}
               role="search"
               className="mt-7 flex min-h-14 max-w-2xl overflow-hidden rounded-xl bg-white shadow-xl ring-1 ring-white/20 focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
@@ -267,7 +269,9 @@ export default function Index() {
             </form>
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/75">
               <a href="#browse-years" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">Browse academic years</a>
-              <Link to="/exams" className="hover:text-white">Try a timed exam</Link>
+              {user
+                ? <Link to="/exams" className="hover:text-white">Try a timed exam</Link>
+                : <Link to="/mcqs" className="hover:text-white">Browse MCQ banks</Link>}
               <Link to="/topics" className="hover:text-white">Explore topics A–Z</Link>
             </div>
           </div>
@@ -473,9 +477,11 @@ export default function Index() {
           <DeferredHomeSection minHeight={80}><DrugOfTheDay /></DeferredHomeSection>
         </div>
         <div className="mt-4 flex flex-wrap gap-4 text-sm">
-          <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
-          <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
-          <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
+          {user ? <>
+            <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
+            <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
+            <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
+          </> : <Link to="/login" className="inline-flex items-center gap-1 font-semibold text-primary hover:underline"><LockKeyhole className="h-3.5 w-3.5" /> Sign in for daily flashcards and smart practice</Link>}
         </div>
       </section>
 
@@ -486,7 +492,7 @@ export default function Index() {
             {MORE_LINKS.map((item) => (
               <Link key={item.to} to={item.to} className="flex items-center gap-3 rounded-lg border border-border bg-card p-3 transition-colors hover:border-primary/50">
                 <item.icon className="h-5 w-5 shrink-0 text-primary" aria-hidden />
-                <span className="min-w-0 flex-1"><span className="block text-sm font-semibold text-foreground">{item.label}</span><span className="block text-xs text-muted-foreground">{item.detail}</span></span>
+                <span className="min-w-0 flex-1"><span className="block text-sm font-semibold text-foreground">{item.label}</span><span className="block text-xs text-muted-foreground">{item.detail}</span>{item.access && <span className="mt-1 block text-[10px] font-bold text-muted-foreground">{item.access}</span>}</span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground" />
               </Link>
             ))}
