@@ -809,7 +809,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
       .is("deleted_at", null)
       .maybeSingle();
     if (error) throw error;
-    return hydrateLegacySource(data as Article | null);
+    return mergePublishedArticleVersions(await hydrateLegacySource(data as Article | null));
   }
 
   const { data: slugMatches, error: slugError } = await supabase
