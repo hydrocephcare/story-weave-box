@@ -314,7 +314,7 @@ export async function pageForPeek(
     "Curriculum topic tag: " + (revisionContext.curriculumTopic ?? name),
     "Instruction: explicitly cover the precise tested distinction in the relevant full-topic section, then teach the complete topic and integrate the related site questions above.",
   ].join("\n") : "";
-  const context = [siteEvidence, triggerEvidence].filter(Boolean).join("\n\n").slice(0, 3000);
+  const context = [triggerEvidence, siteEvidence].filter(Boolean).join("\n\n").slice(0, 3000);
   const r = await askServer(slug, name, category || topic?.c || "", context);
   return r.status === "published" ? r.page : stored ?? topic?.ai ?? null;
 }
