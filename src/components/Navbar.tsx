@@ -133,7 +133,7 @@ function HoverMenu({ group, isActive, last }: { group: Group; isActive: (to: str
 export default function Navbar() {
   const location = useLocation();
   const navigate = useNavigate();
-  const { isAdmin } = useAuth();
+  const { isAdmin, user } = useAuth();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [expandedYear, setExpandedYear] = useState<number | null>(null);
   const [hidden, setHidden] = useState(false);
@@ -202,12 +202,15 @@ export default function Navbar() {
   const selectYear = (yr: number | null) => {
     if (!yr) {
       sessionStorage.setItem(STORAGE_KEY, "All");
-      navigate("/");
+      setAllYears(true);
     } else {
       sessionStorage.setItem(STORAGE_KEY, `Year ${yr}`);
-      chooseYear(yr);
-      navigate(`/year/${yr}`);
+      setAllYears(false);
+      chooseYear(yr, user?.id);
     }
+    // The year selector changes the learner's homepage context. The dedicated
+    // year hub remains available from the year links and the homepage itself.
+    navigate("/");
   };
 
   const activeSection = useMemo(() => {

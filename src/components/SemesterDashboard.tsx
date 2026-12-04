@@ -6,16 +6,15 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import {
-  getUnitsForYearSemester,
+  getUnitsForYear,
   getUnitResources,
   type Unit,
   type UnitResource,
 } from "@/lib/academic";
 import { getProgress, type ResourceProgress } from "@/lib/study";
-import { supabase } from "@/integrations/supabase/client";
+import { useMyYear } from "@/hooks/useMyYear";
 import { buildMcqPath, buildBlogPath, buildFlashcardPath } from "@/lib/store";
 import {
-  MBCHB_2026_TRIMESTER_1,
   YEAR_TEACHING_STAFF,
   YEAR_4_ROTATION_GRIDS,
 } from "@/lib/timetable2026";
@@ -30,26 +29,6 @@ const YEAR4_CODES: Record<string, string> = {
   "Pediatrics and Child Health": "MBPE 4311 / 4312",
   "Clinical Pharmacology II": "MBPL 4411",
 };
-
-function semesterWeek() {
-  const start = new Date(`${MBCHB_2026_TRIMESTER_1.startDate}T00:00:00`);
-  const today = new Date();
-  const elapsed = Math.max(0, Math.floor((today.getTime() - start.getTime()) / 86400000));
-  return Math.floor(elapsed / 7) + 1;
-}
-
-function dateRangeForCurrentWeek() {
-  const start = new Date(`${MBCHB_2026_TRIMESTER_1.startDate}T00:00:00`);
-  const elapsed = Math.max(0, Math.floor((new Date().getTime() - start.getTime()) / 86400000));
-  const monday = new Date(start);
-  monday.setDate(start.getDate() + Math.floor(elapsed / 7) * 7);
-  const sunday = new Date(monday);
-  sunday.setDate(monday.getDate() + 6);
-  return {
-    start: monday.toLocaleDateString(undefined, { day: "numeric", month: "short" }),
-    end: sunday.toLocaleDateString(undefined, { day: "numeric", month: "short" }),
-  };
-}
 
 function shortResourceType(kind: UnitResource["kind"]) {
   if (kind === "article") return "Note";
@@ -93,68 +72,50 @@ function TimetableDay({ row }: { row: { day: string; group1: string; group2: str
 
 export default function SemesterDashboard() {
   const { user } = useAuth();
-  const [studyYear, setStudyYear] = useState<number | null>(null);
+  const { year: studyYear } = useMyYear();
   const [gridIdx, setGridIdx] = useState(0);
   const [wholeWeek, setWholeWeek] = useState(false);
-  const [displayName, setDisplayName] = useState("");
   const [bundles, setBundles] = useState<UnitBundle[]>([]);
   const [progress, setProgress] = useState<ResourceProgress[]>([]);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    if (!user) {
-      setStudyYear(null);
-      setDisplayName("");
+    if (!user?.id || !studyYear) {
+      setBundles([]);
+      setProgress([]);
+      setLoading(false);
       return;
     }
 
     let alive = true;
     setLoading(true);
+    setBundles([]);
+    setProgress([]);
 
-    (supabase as any)
-      .from("profiles")
-      .select("display_name,study_year")
-      .eq("user_id", user.id)
-      .maybeSingle()
-      .then(async ({ data }: { data: any }) => {
-        if (!alive) return;
-        const year = data?.study_year ? Number(data.study_year) : null;
-        setStudyYear(year);
-        setDisplayName(data?.display_name || String(user.user_metadata?.full_name || ""));
-
-        if (!year) {
-          setLoading(false);
-          return;
-        }
-
-        const [units, userProgress] = await Promise.all([
-          getUnitsForYearSemester(year, 1),
-          getProgress(user.id),
-        ]);
-
-        const loaded = await Promise.all(
-          units.map(async (unit) => ({ unit, resources: await getUnitResources(unit) })),
-        );
-
-        if (!alive) return;
-        setBundles(loaded);
-        setProgress(userProgress);
-        setLoading(false);
-      })
-      .catch(() => {
-        if (alive) setLoading(false);
-      });
+    Promise.all([
+      getUnitsForYear(studyYear),
+      getProgress(user.id),
+    ]).then(async ([units, userProgress]) => {
+      const loaded = await Promise.all(
+        units.map(async (unit) => ({ unit, resources: await getUnitResources(unit) })),
+      );
+      if (!alive) return;
+      setBundles(loaded);
+      setProgress(userProgress);
+      setLoading(false);
+    }).catch(() => {
+      if (alive) setLoading(false);
+    });
 
     return () => { alive = false; };
-  }, [user]);
+  }, [user?.id, studyYear]);
 
-  const progressMap = useMemo(
+    const progressMap = useMemo(
     () => new Map(progress.map((p) => [`${p.resource_type}:${p.resource_id}`, p])),
     [progress],
   );
 
   const allResources = useMemo(() => bundles.flatMap((b) => b.resources), [bundles]);
-  const completedCount = allResources.filter((r) => progressMap.get(`${r.kind}:${r.id}`)?.status === "completed").length;
   const startedCount = allResources.filter((r) => progressMap.has(`${r.kind}:${r.id}`)).length;
   // reading counts as it happens: a finished note is whole, a note you are part-way through counts for the part you got to
   const share = (r: { kind: string; id: string }) => { const p = progressMap.get(`${r.kind}:${r.id}`); return !p ? 0 : p.status === "completed" ? 1 : Math.min(0.95, Math.max(0.05, (p.progress_percent || 0) / 100)); };
@@ -174,8 +135,6 @@ export default function SemesterDashboard() {
 
   if (!user || !studyYear) return null;
 
-  const week = semesterWeek();
-  const weekDates = dateRangeForCurrentWeek();
   const staff = YEAR_TEACHING_STAFF[studyYear] || [];
   const semesterUnits = bundles;
   const year4 = studyYear === 4;
@@ -188,15 +147,13 @@ export default function SemesterDashboard() {
             <div>
               <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.15em] text-primary">
                 <CalendarDays className="h-4 w-4" />
-                Your semester
-                <span className="text-muted-foreground">·</span>
-                {MBCHB_2026_TRIMESTER_1.label}
+                Personalised study overview
               </div>
               <h2 className="mt-2 font-serif text-2xl font-bold text-foreground sm:text-3xl">
-                {displayName ? `Welcome back, ${displayName.split(" ")[0]}` : "Your study dashboard"}
+                {`Your Year ${studyYear} study dashboard`}
               </h2>
               <p className="mt-1 text-sm text-muted-foreground">
-                Year {studyYear} · Week {week} · {weekDates.start}–{weekDates.end}
+                All published units and tracked resources across your selected year.
               </p>
             </div>
 
@@ -218,7 +175,7 @@ export default function SemesterDashboard() {
 
           {loading ? (
             <div className="mt-7 flex min-h-24 items-center justify-center rounded-2xl border border-dashed border-border text-muted-foreground">
-              <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Loading your semester map…
+              <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Loading your Year resources…
             </div>
           ) : (
             <>
@@ -374,7 +331,7 @@ export default function SemesterDashboard() {
           <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-primary/5 px-4 py-3">
             <div className="flex items-center gap-2 text-xs text-muted-foreground">
               <GraduationCap className="h-4 w-4 text-primary" />
-              <span>Teaching period: 7 Sep–4 Dec 2026 · End-semester CAT: 8–12 Dec 2026.</span>
+              <span>Your progress is calculated from resources you have opened or completed in this year.</span>
             </div>
             <div className="flex flex-wrap items-center gap-4">
               <Link to="/timetable-2026" className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline">

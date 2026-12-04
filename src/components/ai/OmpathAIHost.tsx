@@ -19,6 +19,7 @@ import ReminderCard from "@/components/ai/ReminderCard";
 import PlanCard from "@/components/ai/PlanCard";
 import ReviewPanel from "@/components/ai/ReviewPanel";
 import { flowReply } from "@/lib/ompathAiFlows";
+import { chooseYear, useMyYear } from "@/hooks/useMyYear";
 import { unitsThisWeek } from "@/lib/ompathAiSuggest";
 import { activity, weakTopics, readBookmarks, toggleBookmark } from "@/lib/review";
 import EssayPractice from "@/components/ai/EssayPractice";
@@ -151,16 +152,10 @@ export default function OmpathAIHost() {
   const [uni, setUni] = useUniversity();
   const [changingUni, setChangingUni] = useState(false);
 
-  // Who is asking: the year comes from their profile, or from what they told Ompath AI before.
+  // Ompath AI uses the same selected year as the rest of the learner experience.
   const student = useStudentAccess();
   const siteCfg = useSiteConfig();
-  const [profileYear, setProfileYear] = useState<number | null>(null);
-  const [toldYear, setToldYear] = useState<number | null>(() => { try { const n = Number(localStorage.getItem("ompath_my_year")); return n >= 1 && n <= 6 ? n : null; } catch { return null; } });
-  useEffect(() => {
-    if (!user) { setProfileYear(null); return; }
-    (supabase as unknown as { from: (t: string) => any }).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle() // eslint-disable-line @typescript-eslint/no-explicit-any
-      .then(({ data }: { data: { study_year?: number | string } | null }) => setProfileYear(data?.study_year ? Number(data.study_year) : null), () => undefined);
-  }, [user]);
+  const { year: myYear } = useMyYear();
   useAiAccountSync(user?.id ?? null);
   // signing out closes the assistant and forgets the student: the next person on this device starts clean
   const wasSignedIn = useRef(false);
@@ -170,9 +165,8 @@ export default function OmpathAIHost() {
     if (!wasSignedIn.current) return;
     wasSignedIn.current = false;
     abort.current?.abort();
-    setOpen(false); setView("chat"); setQ(""); setBusy(false); setPreview(null); setToldYear(null); setProfileYear(null); setResume(false);
+    setOpen(false); setView("chat"); setQ(""); setBusy(false); setPreview(null);  setResume(false);
   }, [user, authLoading]);
-  const myYear = profileYear ?? toldYear;
   const myTimetable = useTimetable(myYear ?? 1);
   const used = questionsUsedToday();
   const deferredQuery = useDeferredValue(q);
@@ -292,7 +286,7 @@ export default function OmpathAIHost() {
     const weak = features.can("review") ? weakTopics(4).map((w) => w.topic) : [];
     const flow = opts.fresh ? null : flowReply(text, { year: myYear, units: unitsThisWeek(myYear ? myTimetable : [], unitNameMap(siteCfg), new Date()).slice(0, 6), weak, keyDates: siteCfg.keyDates, now: new Date(), canReminders: features.can("reminders") });
     if (flow) {
-      if (flow.setYear) { try { localStorage.setItem("ompath_my_year", String(flow.setYear)); } catch { /* storage blocked */ } setToldYear(flow.setYear); }
+      if (flow.setYear) chooseYear(flow.setYear, user?.id);
       aiStore.addTurn(sessionId, { id, q: text, answer: flow.answer, hits: [], grounded: true, followUps: flow.followUps, clarify: flow.clarify, reminder: flow.reminder, plan: flow.plan, locked: flow.locked, instant: "quick", at: Date.now() });
       aiStore.flush();
       return;
@@ -334,7 +328,7 @@ export default function OmpathAIHost() {
     });
     if (mine) {
       try {
-        if (mine.setYear) { localStorage.setItem("ompath_my_year", String(mine.setYear)); setToldYear(mine.setYear); }
+        if (mine.setYear) chooseYear(mine.setYear, user?.id);
         if (mine.setGroup && myYear) localStorage.setItem(`ompath_group_y${myYear}`, mine.setGroup);
       } catch { /* storage blocked */ }
       aiStore.addTurn(sessionId, { id, q: text, answer: mine.answer, hits: [], grounded: true, followUps: mine.followUps, links: mine.links, clarify: mine.clarify, instant: "quick", at: Date.now() });

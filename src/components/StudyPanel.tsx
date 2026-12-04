@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { BookOpen, CalendarDays, ClipboardList, Flame, ListChecks, Pill, Download, Network, Stethoscope, Target, FileQuestion, FolderOpen, GraduationCap, Hourglass, MapPin, PenLine, Star, Timer, Trophy } from "lucide-react";
 import registry from "@/data/libraries.json";
 import { useAuth } from "@/hooks/useAuth";
-import { supabase } from "@/integrations/supabase/client";
+import { chooseYear, useMyYear as useAcademicYear } from "@/hooks/useMyYear";
 import { buildBlogPath } from "@/lib/store";
 import { getRecentArticles, type RecentArticle } from "@/lib/progress-store";
 import { MBCHB_2026_TRIMESTER_1 } from "@/lib/timetable2026";
@@ -17,29 +17,22 @@ import FileThumb from "@/components/FileThumb";
 import { AnnouncementCard } from "@/components/YearHubPanel";
 
 const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-const MY_YEAR_KEY = "ompath_my_year";
 
 const safeGet = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
 const safeSet = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch { /* storage blocked */ } };
 
-/** The year the learner last chose, so the dashboard follows them between pages. */
+/** Backwards-compatible tuple API, delegated to the shared account-aware year context. */
 export function useMyYear(preferred?: number | null): [number, (y: number) => void] {
-  const [year, setYear] = useState<number>(() => {
-    const saved = Number(safeGet(MY_YEAR_KEY));
-    return preferred && preferred >= 1 && preferred <= 6 ? preferred : saved >= 1 && saved <= 6 ? saved : 1;
-  });
-  useEffect(() => { if (preferred && preferred >= 1 && preferred <= 6) { setYear(preferred); safeSet(MY_YEAR_KEY, String(preferred)); } }, [preferred]);
-  // after signing in, the desk follows the year on the learner's profile (once per account on this device; they can still switch it by hand)
   const { user } = useAuth();
+  const { year: activeYear } = useAcademicYear();
+  const preferredYear = preferred && preferred >= 1 && preferred <= 6 ? preferred : null;
   useEffect(() => {
-    if (!user || safeGet("ompath_year_synced") === user.id) return;
-    (supabase as any).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle().then(({ data }: { data: { study_year?: number | string } | null }) => {
-      const y = Number(data?.study_year);
-      safeSet("ompath_year_synced", user.id);
-      if (y >= 1 && y <= 6) { setYear(y); safeSet(MY_YEAR_KEY, String(y)); }
-    });
-  }, [user]);
-  return [year, (y) => { setYear(y); safeSet(MY_YEAR_KEY, String(y)); }];
+    if (preferredYear) chooseYear(preferredYear, user?.id);
+  }, [preferredYear, user?.id]);
+  return [
+    preferredYear ?? activeYear ?? 1,
+    (year) => chooseYear(year, user?.id),
+  ];
 }
 
 const startOfDay = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
