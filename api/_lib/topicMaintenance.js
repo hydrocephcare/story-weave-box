@@ -164,7 +164,7 @@ export default async function handler(req, res) {
       const units = await getDb()`SELECT u.id,u.name,u.slug,u.description,u.learning_objectives,u.legacy_category,ay.year_number
         FROM public.units u
         JOIN public.academic_years ay ON ay.id=u.academic_year_id
-        WHERE u.published=true AND ay.year_number IN (5,6)
+        WHERE u.published=true AND ay.year_number BETWEEN 1 AND 6
           AND NOT EXISTS (
             SELECT 1 FROM public.articles a
             WHERE a.published=true AND a.deleted_at IS NULL
@@ -173,11 +173,18 @@ export default async function handler(req, res) {
                 AND a.title !~* '(mcq|question|exam|paper|quiz|bank|saq|osce|past)'
               ))
           )
-        ORDER BY ay.year_number ASC,u.display_order,u.name
+        ORDER BY
+          (SELECT count(*)::int
+             FROM public.articles covered
+             JOIN public.units covered_unit ON covered_unit.id=covered.unit_id
+             JOIN public.academic_years covered_year ON covered_year.id=covered_unit.academic_year_id
+            WHERE covered.published=true AND covered.deleted_at IS NULL
+              AND covered_year.year_number=ay.year_number) ASC,
+          ay.year_number ASC,u.display_order,u.name
         LIMIT 1`;
       const unit = units[0];
       if (!unit) return res.status(200).json({ success: true, done: true });
-      const title = String(unit.name).trim() + ": Clinical Revision Guide";
+      const title = String(unit.name).trim() + ": Study & Revision Guide";
       const category = String(unit.legacy_category || ("Year " + unit.year_number + ": " + unit.name)).slice(0, 120);
       const context = [
         "Academic year: " + unit.year_number,
@@ -185,12 +192,21 @@ export default async function handler(req, res) {
         unit.description || "",
         unit.learning_objectives || "",
       ].filter(Boolean).join("\n").slice(0, 5000);
-      const prompt = `You are a senior medical educator writing a comprehensive clinical teaching article for OmpathStudy.
-Create a substantial, clinically accurate revision guide for the broad medical-school unit below.
-Do not claim this is an official or exhaustive university syllabus. Where detailed local learning objectives are absent, make clear that this is a general clinical revision guide aligned to the unit title, not a substitute for the learner's local curriculum.
-Use standard accepted medical knowledge. Explain mechanisms and clinical reasoning. Use British spelling.
-Do not invent Kenyan or institutional protocols, statistics, references, drug doses, or diagnostic thresholds. Where management depends on current local guidelines or patient factors, say so.
-Include relevant anatomy/physiology, classification, assessment, clinical presentation, differential diagnosis, investigations with interpretation, management principles, pharmacology and safety, complications, prevention/follow-up, and clinical cases as appropriate to the unit. Adapt headings to the subject; do not force irrelevant sections.
+      const year = Number(unit.year_number);
+      const levelGuidance = year <= 2
+        ? "FOUNDATIONAL YEARS: Prioritise anatomy, embryology, histology, physiology, biochemistry, genetics, microbiology and basic mechanisms as relevant. Explain normal structure and function before disease. Use simple-to-complex progression; do not force ward management or advanced clinical cases into a foundational unit."
+        : year === 3
+          ? "TRANSITIONAL YEAR: Bridge foundational science to clinical medicine. Emphasise clinical skills, history-taking, examination, interpretation of basic investigations, introductory differential diagnosis and safe initial management where relevant."
+          : year === 4
+            ? "CORE CLINICAL YEAR: Emphasise systematic clinical assessment, differential diagnosis, investigations and interpretation, evidence-based management principles, common emergencies and clerkship-level case reasoning."
+            : "ADVANCED CLINICAL YEARS: Emphasise integrated specialty-level clinical reasoning, prioritisation, complex differentials, investigations, management decisions, complications, procedures and preparation for supervised clinical practice.";
+      const prompt = `You are a medical educator writing a comprehensive MBChB teaching article for OmpathStudy.
+Create a substantial, accurate study and revision guide for this academic unit, pitched specifically at a Year ${year} MBChB student.
+${levelGuidance}
+Do not claim this is an official or exhaustive university syllabus. Where detailed local learning objectives are absent, make clear that this is a general study guide aligned to the unit title, not a substitute for the learner's local curriculum.
+Use standard accepted medical knowledge. Explain mechanisms and reasoning from first principles. Use British spelling.
+Do not invent Kenyan or institutional protocols, statistics, references, drug doses, or diagnostic thresholds. Where clinical management depends on current local guidelines or patient factors, say so.
+Cover the most relevant learning domains for this unit and year: definitions, core concepts, normal structure/function, mechanisms, classifications, assessment, clinical presentation, investigations and interpretation, management principles, pharmacology and safety, complications, prevention/follow-up, practical or clinical applications, and worked examples as appropriate. Adapt headings to the subject and academic year; do not force irrelevant sections.
 Write at least 1,400 useful words, at least 7 numbered level-two headings (## 1. ...), and at least 6 practice questions with answers and explanations (### Question 1, **Answer:**, **Explanation:**). Avoid filler and duplicate headings.
 Preserve accuracy over breadth. Output only the finished Markdown article, with no title line and no code fences.
 
@@ -218,7 +234,7 @@ ${context}`;
           metrics = quality(content);
           continue;
         }
-        review = await checkContent({ title, kind: "senior medical student clinical teaching article", text: content, env: aiEnv, timeoutMs: 45000 });
+        review = await checkContent({ title, kind: "MBChB Year " + year + " medical teaching article", text: content, env: aiEnv, timeoutMs: 45000 });
         if (review.validated === true && review.model) break;
         if (round === 1) throw new Error("Gemini clinical review did not pass; the unit guide was not published.");
         const findings = (review.issues || []).map((item, index) => (index + 1) + ". " + item.problem + " Correct: " + item.fix).join("\n");
@@ -227,8 +243,8 @@ ${context}`;
         metrics = quality(content);
       }
       if (!review?.validated || !review?.model) throw new Error("Independent Gemini clinical review was not completed.");
-      const slug = ("year-" + unit.year_number + "-" + String(unit.slug || unit.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-clinical-revision-guide").slice(0, 110).replace(/-+$/g, "");
-      const metaDescription = "Clinical revision guide covering assessment, investigations, management principles and practice questions for " + unit.name + ".";
+      const slug = ("year-" + unit.year_number + "-" + String(unit.slug || unit.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-study-revision-guide").slice(0, 110).replace(/-+$/g, "");
+      const metaDescription = "MBChB Year " + unit.year_number + " study and revision guide covering core concepts, key learning objectives and practice questions for " + unit.name + ".";
       const originalNotes = JSON.stringify({ source: "academic_unit", unit_id: unit.id, generator: draft.model || "AI", reviewer: review.model, reviewed_at: review.at || new Date().toISOString() });
       const saved = await getDb()`INSERT INTO public.articles
         (title,content,category,published,original_notes,slug,meta_title,meta_description,updated_at,
