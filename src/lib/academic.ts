@@ -292,7 +292,8 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .eq("published", true)
       .is("deleted_at", null)
       .or(articleFilter)
-      .order("updated_at", { ascending: false })
+      .order("updated_at", { ascending: false, nullsFirst: false })
+      .order("created_at", { ascending: false })
       .limit(300),
     supabase
       .from("mcq_sets")
@@ -300,7 +301,8 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
-      .order("updated_at", { ascending: false })
+      .order("updated_at", { ascending: false, nullsFirst: false })
+      .order("created_at", { ascending: false })
       .limit(150),
     supabase
       .from("flashcard_sets")
@@ -308,15 +310,18 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .eq("published", true)
       .is("deleted_at", null)
       .or(filter)
-      .order("updated_at", { ascending: false })
+      .order("updated_at", { ascending: false, nullsFirst: false })
+      .order("created_at", { ascending: false })
       .limit(150),
     // Short-answer practice sets belong to a unit by category (they have no unit_id).
     cats.length
-      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at, og_image_url").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("updated_at", { ascending: false }).limit(150)
+      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at, og_image_url").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("updated_at", { ascending: false, nullsFirst: false })
+      .order("created_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
     // Complete papers live in their own table and were previously invisible on unit pages.
     paperFilter
-      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, exam_date, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("updated_at", { ascending: false }).limit(150)
+      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, exam_date, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("updated_at", { ascending: false, nullsFirst: false })
+      .order("created_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string | null; exam_type: string | null; exam_year: string | null; academic_year: number | null; unit: string | null; created_at: string; updated_at: string | null }[] }),
   ]);
 
