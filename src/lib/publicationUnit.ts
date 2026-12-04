@@ -1,4 +1,4 @@
-import { getAcademicYears, getSemestersForYear, getUnitsForYear } from "@/lib/academic";
+import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 
 export interface PublicationUnitMetadata {
   unit_id?: string;
