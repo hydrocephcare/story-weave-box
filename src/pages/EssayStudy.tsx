@@ -189,7 +189,7 @@ export default function EssayStudy() {
           <h2 className="mb-3 flex items-center gap-2 font-serif text-lg font-bold text-foreground">
             <FileText className="h-5 w-5 text-primary" /> Short Answer Questions ({essay.short_answer_questions.length})
           </h2>
-          <PaperBody text={essay.short_answer_questions.map((q, i) => `## Question ${i + 1}. ${String(q.question).replace(/\\n/g, " ")}\\n\\n### Model answer\\n\\n${q.answer}`).join("\\n\\n")} onClick={() => {}} />
+          <PaperBody text={essay.short_answer_questions.map((q, i) => `## Question ${i + 1}. ${String(q.question).replace(/\n/g, " ")}\\n\\n### Model answer\\n\\n${q.answer}`).join("\n\n")} onClick={() => {}} />
         </div>
       )}
 
