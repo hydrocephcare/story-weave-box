@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { askGeminiModel, askGroqModel, askModel as askSharedModel, buildPrompt, generateReviewedTopicPage, providerKeys, sanitizePage, topicAiCore, kindOf } from "../../supabase/functions/_shared/topicAi.js";
+import { askGeminiModel, askGroqModel, askModel as askSharedModel, askGroqDraft, askGeminiReview, buildPrompt, generateReviewedTopicPage, providerKeys, sanitizePage, topicAiCore, kindOf } from "../../supabase/functions/_shared/topicAi.js";
 import { askModel as askGatewayModel, sanitizePage as sanitizeGatewayPage, kindOf as gatewayKindOf } from "../../supabase/functions/ompath-ai/topicAi.js";
 const sectionNames = ["Relevant anatomy, histology and physiology","Definition and classification","Causes and risk factors","Pathogenesis and molecular mechanisms","Pathology: gross and microscopic features","Clinical presentation","Bedside history and examination","Differential diagnosis","Investigations and interpretation","Severity and staging","Management principles","Pharmacology and systemic treatment","Complications and red flags","Follow-up and prevention","Special populations","Where results can mislead"];
 const makePage = (title: string, subject: string, count = 16) => {
@@ -117,6 +117,69 @@ describe("AI provider key configuration", () => {
     expect(result.text).toBe("reviewed");
     expect(seen).toHaveLength(2);
     expect(new Set(seen).size).toBe(2);
+  });
+});
+
+describe("strict provider role routing through the Supabase gateway", () => {
+  it("uses only Groq for drafting and only Gemini for review without direct provider calls from Cloudflare", async () => {
+    const page = makePage("Asthma", "Medicine", 16);
+    const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        text: JSON.stringify(page), model: "openai/gpt-oss-120b", providerUsed: "groq",
+      }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        text: '{"verdict":"ok","issues":[]}', model: "gemini-3.8-flash", providerUsed: "gemini",
+      }), { status: 200, headers: { "Content-Type": "application/json" } }));
+    const env = {
+      OMPATH_SUPABASE_AI_REQUIRED: "true",
+      OMPATH_SUPABASE_AI_URL: "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai",
+      OMPATH_SUPABASE_AI_TOKEN: "workflow-token",
+      OMPATH_SUPABASE_AI_AUTH_KIND: "github",
+      OMPATH_SUPABASE_AI_PUBLISHABLE_KEY: "publishable-test",
+      GROQ_API_KEYS: "must-not-be-used-in-cloudflare",
+      GEMINI_API_KEYS: "must-not-be-used-in-cloudflare",
+    };
+
+    const result = await generateReviewedTopicPage(
+      { name: "Asthma", category: "Medicine" },
+      { env, fetchImpl, maxFixRounds: 0 },
+    );
+
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(fetchImpl.mock.calls.every(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toBe(true);
+    expect(JSON.parse(String(fetchImpl.mock.calls[0][1].body)).provider).toBe("groq");
+    expect(JSON.parse(String(fetchImpl.mock.calls[1][1].body)).provider).toBe("gemini");
+    expect(result.review.provider).toBe("gemini");
+  });
+
+  it("rejects a gateway response that substituted Gemini for the required Groq draft", async () => {
+    const fetchImpl = vi.fn().mockResolvedValueOnce(new Response(JSON.stringify({
+      text: '{"medical":true}', model: "gemini-3.8-flash", providerUsed: "gemini",
+    }), { status: 200, headers: { "Content-Type": "application/json" } }));
+    await expect(askGroqDraft("Draft a medical topic", {
+      env: {
+        OMPATH_SUPABASE_AI_REQUIRED: "true",
+        OMPATH_SUPABASE_AI_URL: "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai",
+        OMPATH_SUPABASE_AI_TOKEN: "workflow-token",
+        OMPATH_SUPABASE_AI_AUTH_KIND: "github",
+      },
+      fetchImpl,
+    })).rejects.toThrow("did not use Groq for the draft");
+  });
+
+  it("rejects a gateway response that substituted Groq for the required Gemini review", async () => {
+    const fetchImpl = vi.fn().mockResolvedValueOnce(new Response(JSON.stringify({
+      text: '{"verdict":"ok","issues":[]}', model: "openai/gpt-oss-120b", providerUsed: "groq",
+    }), { status: 200, headers: { "Content-Type": "application/json" } }));
+    await expect(askGeminiReview("Review a medical topic", {
+      env: {
+        OMPATH_SUPABASE_AI_REQUIRED: "true",
+        OMPATH_SUPABASE_AI_URL: "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai",
+        OMPATH_SUPABASE_AI_TOKEN: "workflow-token",
+        OMPATH_SUPABASE_AI_AUTH_KIND: "github",
+      },
+      fetchImpl,
+    })).rejects.toThrow("did not use Gemini for independent review");
   });
 });
 
