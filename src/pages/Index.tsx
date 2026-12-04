@@ -235,7 +235,6 @@ export default function Index() {
     <div className="min-h-dvh bg-background">
       {/* Search-led introduction. No account name, institution or timetable assumptions. */}
       <section className="relative overflow-hidden bg-[hsl(var(--ink))] text-white">
-        <div className="pointer-events-none absolute -right-28 -top-36 h-96 w-96 rounded-full bg-primary/25 blur-3xl" aria-hidden />
         <div className="relative mx-auto max-w-6xl px-5 pb-10 pt-10 sm:pb-14 sm:pt-14 lg:pb-16 lg:pt-16">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-white/65">
