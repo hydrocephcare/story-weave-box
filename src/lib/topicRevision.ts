@@ -90,9 +90,9 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
     if (candidate) {
       const resolved = await resolveTopicSlug(candidate).catch(() => null);
       if (resolved && topicPeek.isRevisionCurrent(openedContext)) {
-        if (parentMatch) {
+        if (context.parentTopic) {
           // The MCQ's narrower learning objective belongs inside its source topic.
-          topicPeek.openRevision(slug!, { ...openedContext, testedSubtopic: candidate });
+          topicPeek.openRevision(slug!, { ...openedContext, parentTopic: parentMatch?.n ?? context.parentTopic, testedSubtopic: candidate });
         } else if (resolved !== slug) {
           slug = resolved;
           topicPeek.openRevision(slug, { ...openedContext, testedSubtopic: candidate });
