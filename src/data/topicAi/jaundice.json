@@ -1,231 +1,312 @@
 {
  "medical": true,
- "clinicalScope": "Neonatal and infant jaundice (term and preterm) presenting in low‑resource East African hospitals, focusing on common physiological, haemolytic and early obstructive causes.",
+ "clinicalScope": "Neonatal jaundice in term and preterm infants presenting to low‑resource East African hospitals",
  "title": "Neonatal Jaundice",
  "subject": "Paediatrics",
  "summary": "Jaundice is a yellow colour of the skin and eyes caused by excess bilirubin. In newborns it can be harmless or signal serious disease, so clinicians must quickly decide why it is happening and act to protect the baby’s brain.",
  "aka": [
-  "Icterus",
-  "Neonatal icterus"
+  "icterus",
+  "neonatal hyperbilirubinaemia"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Jaundice is visible yellowing of skin, sclerae and plasma when total serum bilirubin (TSB) exceeds the visual detection threshold (≈2 mg/dL in term infants, 3 mg/dL in preterm). It affects >60 % of term newborns in the first week, with higher rates in low‑resource settings due to delayed feeding, infections and genetic haemolysis.",
+   "h": "Definition and diagnosis",
+   "p": "Jaundice is visible yellow discoloration when serum bilirubin exceeds the visual threshold.",
    "b": [
-    "Visible jaundice appears when TSB ≥2 mg/dL (term) or ≥3 mg/dL (preterm).",
-    "Peak incidence of physiological jaundice: days 2‑5 of life.",
-    "Higher prevalence in African infants because of G6PD deficiency and sickle‑cell trait.",
-    "Mortality from severe unconjugated hyperbilirubinaemia (kernicterus) remains a concern where phototherapy is limited."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Causes are grouped by bilirubin metabolism site: pre‑hepatic (haemolysis), hepatic (impaired conjugation) and post‑hepatic (obstruction). In the first week, physiological immaturity is most common, but haemolysis must be ruled out early.",
-   "b": [
-    "Physiological: immature UDP‑glucuronosyltransferase (UGT1A1) activity.",
-    "Breast‑feeding jaundice: inadequate intake → dehydration, ↑ enterohepatic circulation.",
-    "G6PD deficiency: oxidative stress from infections or certain foods.",
-    "Sickle‑cell disease or thalassaemia: chronic haemolysis.",
-    "Early cholestasis: biliary atresia (usually after day 7), neonatal sepsis.",
-    "Maternal factors: ABO incompatibility, drug exposure (e.g., sulfonamides)."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Bilirubin is produced from haem breakdown, circulates bound to albumin, is taken up by hepatocytes, conjugated by UGT1A1, and excreted into bile. Immaturity or disruption at any step raises serum levels.",
-   "b": [
-    "Unconjugated bilirubin is lipophilic; high levels cross the blood‑brain barrier → kernicterus.",
-    "Entero‑hepatic recycling increases when gut motility is slow or stool is constipated.",
-    "In haemolysis, the rate of bilirubin production exceeds hepatic conjugation capacity.",
-    "Obstructive lesions prevent bile flow, raising conjugated bilirubin (>20 % of TSB)."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Jaundice begins in the face and spreads downwards as bilirubin rises. Associated signs help differentiate types.",
-   "b": [
-    "Facial → trunk → limbs progression suggests rising TSB.",
-    "Dark urine, pale stools → conjugated (obstructive) jaundice.",
-    "Rapid rise (>0.5 mg/dL per hour) or TSB >12 mg/dL in term infants is alarming.",
-    "Acute haemolysis: pallor, tachycardia, splenomegaly.",
-    "Kernicterus signs: high‑pitched cry, poor feeding, hypotonia, seizures."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and systematic exam quickly narrow the differential.",
-   "b": [
-    "Onset timing: <24 h suggests pathology; 2‑5 d typical for physiology.",
-    "Feeding pattern: poor intake, vomiting, or exclusive formula.",
-    "Maternal blood type, previous infant with jaundice, family haemolytic disorders.",
-    "Examination: scleral icterus, skin colour, check for hepatomegaly, splenomegaly, abdominal masses, stool colour.",
-    "Neurological screen for tone, reflexes, eye movements."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Distinguish between unconjugated, conjugated and mixed patterns, and consider non‑bilirubin causes of yellow skin.",
-   "b": [
-    "Physiological jaundice – normal rise, resolves by day 7.",
-    "Haemolytic jaundice – rapid rise, anaemia, positive Coombs, high LDH.",
-    "Biliary atresia – conjugated >20 % after day 7, acholic stools, hepatomegaly.",
-    "Neonatal sepsis – may cause cholestasis, fever, lethargy.",
-    "Drug‑induced (e.g., sulfonamides, antibiotics)."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Select tests that answer the key clinical questions; adapt when resources are limited.",
-   "t": [
-    {
-     "a": "Total serum bilirubin (TSB)",
-     "b": "What is the bilirubin level and trend? → Guides phototherapy threshold; >12 mg/dL in term infants requires treatment."
-    },
-    {
-     "a": "Direct (conjugated) bilirubin",
-     "b": "Is the jaundice conjugated? → Direct >1 mg/dL or >20 % of TSB suggests cholestasis."
-    },
-    {
-     "a": "Blood group and Coombs test",
-     "b": "Is there immune haemolysis? → Positive Coombs supports ABO or Rh incompatibility."
-    },
-    {
-     "a": "G6PD screening",
-     "b": "Is G6PD deficiency present? → Guides avoidance of oxidative drugs."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Is there biliary atresia or obstruction? → Gallbladder absent, triangular cord sign."
-    }
+    "Visible jaundice: total serum bilirubin (TSB) ≥2 mg/dL in term infants, ≥3 mg/dL in preterm infants.",
+    "Bilirubin types: unconjugated (indirect) – water‑insoluble, conjugated (direct) – water‑soluble.",
+    "Diagnosis: clinical inspection + transcutaneous bilirubinometer or serum bilirubin measurement.",
+    "Distinguish unconjugated vs conjugated by urine urobilinogen (present in haemolysis, absent in obstruction)."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Use age‑specific nomograms (Bhutani) to classify risk and decide treatment urgency.",
+   "p": "Severity guides urgency of treatment and need for phototherapy or exchange transfusion.",
    "b": [
-    "Low risk: TSB below 95th percentile for age – observe, ensure feeding.",
-    "Intermediate risk: 95‑99th percentile – consider phototherapy if rising.",
-    "High risk: >99th percentile – start phototherapy immediately; exchange transfusion if >20 mg/dL (term) or rapid rise >0.5 mg/dL/hr.",
-    "Conjugated jaundice: any direct >1 mg/dL warrants work‑up regardless of total level."
+    "Low risk (TSB <12 mg/dL term, <15 mg/dL preterm) – observation and feeding optimisation.",
+    "Intermediate risk (TSB 12‑15 mg/dL term, 15‑20 mg/dL preterm) – start phototherapy.",
+    "High risk (TSB >20 mg/dL term, >25 mg/dL preterm) – consider intensive phototherapy; exchange transfusion if >25 mg/dL or rapid rise >0.5 mg/dL per hour.",
+    "Kernicterus risk thresholds: >20 mg/dL in term, >25 mg/dL in preterm, or any rapid rise."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Factors that mask severity or accelerate bilirubin accumulation.",
+   "h": "Causes, most likely first",
+   "p": "In low‑resource settings the commonest causes follow a predictable order.",
    "b": [
-    "Prematurity – lower UGT activity, higher albumin binding capacity.",
-    "Hypoalbuminemia (e.g., sepsis) → more free bilirubin.",
-    "Acidosis and hypoxia increase bilirubin‑brain uptake.",
-    "Concurrent infections (malaria, HIV) raise haemolysis risk.",
-    "Traditional herbal remedies may contain oxidants."
+    "Physiological immaturity of UDP‑glucuronosyltransferase (UGT1A1) – peaks days 2‑5.",
+    "Breast‑feeding jaundice – inadequate intake → dehydration, ↑ enterohepatic circulation.",
+    "Hemolysis – G6PD deficiency (high prevalence in African infants), sickle‑cell disease, ABO incompatibility.",
+    "Infection‑related cholestasis – sepsis, malaria, HIV‑exposed infants.",
+    "Rare: congenital biliary atresia, hypothyroidism, metabolic disorders."
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the cause, provide phototherapy, monitor, and plan for escalation if needed.",
+   "h": "How it presents",
+   "p": "Presentation varies with bilirubin type and speed of rise.",
    "b": [
-    "Ensure adequate feeding: 8‑10 mL/kg every 2‑3 h; consider nasogastric feeds if poor suck.",
-    "Phototherapy: blue‑light (460 nm) devices; exchange if TSB >20 mg/dL or encephalopathy.",
-    "Treat underlying haemolysis: stop offending drugs, give folic acid, consider blood transfusion for severe anaemia.",
-    "If biliary atresia suspected, arrange early surgical referral (Kasai portoenterostomy).",
-    "Monitor TSB every 4‑6 h during treatment; watch for rebound after phototherapy."
+    "Unconjugated: yellow skin, sclera, no dark urine, normal stools, possible lethargy.",
+    "Conjugated: yellow skin, sclera, dark urine, pale (clay‑coloured) stools, hepatomegaly.",
+    "Kernicterus signs: high‑pitched cry, poor feeding, hypotonia, seizures, arching movements.",
+    "Associated symptoms: poor weight gain, dehydration, fever (if infection)."
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Recognise signs that demand urgent escalation.",
-   "b": [
-    "Kernicterus: lethargy, hypotonia, high‑pitched cry, seizures.",
-    "Rapid bilirubin rise >0.5 mg/dL per hour.",
-    "TSB >20 mg/dL (term) or >25 mg/dL (preterm).",
-    "Persistent conjugated bilirubin >14 days.",
-    "Signs of sepsis or shock accompanying jaundice."
+   "h": "Investigations",
+   "p": "Select tests that answer the key clinical questions; adapt when resources are limited.",
+   "t": [
+    {
+     "a": "Serum total bilirubin (TSB)",
+     "b": "Is the bilirubin level above the treatment threshold? – Guides need for phototherapy or exchange."
+    },
+    {
+     "a": "Direct (conjugated) bilirubin fraction",
+     "b": "Is the jaundice conjugated? – Direct >2 mg/dL suggests cholestasis, prompting liver imaging."
+    },
+    {
+     "a": "Blood group and Coombs test",
+     "b": "Is there immune hemolysis? – Positive test directs toward ABO/Rh incompatibility management."
+    },
+    {
+     "a": "G6PD screening (if available)",
+     "b": "Is enzymatic deficiency present? – Guides avoidance of oxidative drugs and counseling."
+    },
+    {
+     "a": "Ultrasound abdomen (if available)",
+     "b": "Is there biliary atresia or obstructive lesion? – Determines need for surgical referral."
+    },
+    {
+     "a": "If bilirubin testing unavailable",
+     "b": "Use transcutaneous bilirubinometer or visual assessment with age‑specific nomograms to decide on phototherapy."
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Tailor assessment for preterm infants, G6PD‑deficient children, and those with sickle‑cell disease.",
+   "h": "Red flags and complications",
+   "p": "Identify infants who need urgent escalation.",
    "b": [
-    "Preterm: lower phototherapy thresholds; watch for apnea.",
-    "G6PD deficiency: avoid sulfonamides, naphthalene, certain foods.",
-    "Sickle‑cell: chronic haemolysis; consider hydroxyurea later.",
-    "HIV‑exposed infants: higher risk of cholestasis; screen liver enzymes."
+    "Rapid bilirubin rise >0.5 mg/dL per hour in term, >0.3 mg/dL per hour in preterm.",
+    "Bilirubin >20 mg/dL (term) or >25 mg/dL (preterm) – risk of kernicterus.",
+    "Severe lethargy, seizures, hypotonia – possible acute bilirubin encephalopathy.",
+    "Persistent jaundice >2 weeks with dark urine/pale stools – consider cholestasis."
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most cases resolve with simple measures, but early detection prevents irreversible brain injury.",
+   "h": "Management",
+   "p": "Treat the underlying cause, then provide phototherapy and supportive care.",
    "b": [
-    "Physiological jaundice: resolves by day 7; no long‑term sequelae.",
-    "Kernicterus: permanent neuro‑developmental deficits.",
-    "Biliary atresia: early Kasai improves 5‑year survival to ~50 %.",
-    "Follow‑up: repeat bilirubin at 24‑h intervals until stable; monitor growth and neuro‑development.",
-    "Prevention: early and frequent feeding, educate mothers on warning signs, screen for G6PD in high‑risk populations."
+    "Optimize feeding: encourage frequent breastfeeding or expressed breast‑milk to improve hydration and stool output.",
+    "Phototherapy: use conventional blue‑light (460 nm) or LED units; ensure adequate eye protection.",
+    "Exchange transfusion: reserved for refractory high‑risk bilirubin or acute bilirubin encephalopathy; use compatible, screened blood.",
+    "Treat hemolysis: stop oxidative drugs, give folic acid, manage G6PD triggers.",
+    "If infection suspected: start empiric antibiotics (e.g., ampicillin + gentamicin) while awaiting cultures."
+   ]
+  },
+  {
+   "h": "Follow‑up and prevention",
+   "p": "Prevent recurrence and monitor for late sequelae.",
+   "b": [
+    "Daily bilirubin checks until levels fall below treatment threshold.",
+    "Educate mothers on feeding cues, weight monitoring, and signs of worsening jaundice.",
+    "Screen newborns for G6PD deficiency in high‑prevalence areas; provide counseling on triggers.",
+    "Schedule liver function tests at 2‑4 weeks if conjugated jaundice persisted.",
+    "Vaccinate against hepatitis B and ensure maternal screening to reduce neonatal infection‑related jaundice."
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Conditions that can mimic neonatal jaundice but have distinct mechanisms.",
+   "b": [
+    "Physiological pallor – yellow skin may be missed; check sclera and serum bilirubin.",
+    "Neonatal sepsis with mottled skin – fever, poor perfusion, and elevated CRP differentiate.",
+    "Cyanosis – bluish discoloration of lips and nail beds, not sclera.",
+    "Carotenemia – orange‑yellow skin from high carotene intake, sclera remain white."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Beware of false‑negative or misleading findings in low‑resource settings.",
+   "p": "Interpretation pitfalls common in low‑resource settings.",
    "b": [
-    "Transcutaneous bilirubin may underestimate in dark‑skinned infants – confirm with serum.",
-    "Urine dipstick for urobilinogen can be false‑negative if dilute.",
-    "Ultrasound may miss early biliary atresia; clinical suspicion should drive referral.",
-    "Coombs test may be unavailable; rely on clinical hemolysis clues."
+    "Transcutaneous bilirubin may underestimate in dark‑skinned infants – confirm with serum if high suspicion.",
+    "Urine dipstick for urobilinogen can be false‑negative in low urine output.",
+    "Hemolysis labs (LDH, haptoglobin) may be unavailable; rely on peripheral smear and clinical signs.",
+    "Blood group typing errors can occur with weak D antigens – repeat if incompatibility suspected."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Bilirubin rising >0.5 mg/dL per hour",
-  "Total bilirubin >20 mg/dL (term) or >25 mg/dL (preterm)",
-  "Signs of kernicterus (lethargy, seizures, poor feeding)",
-  "Persistent pale stools or dark urine beyond day 7",
-  "Acute deterioration: fever, hypotension, apnea"
+  "Bilirubin rising rapidly or exceeding high‑risk thresholds.",
+  "Signs of acute bilirubin encephalopathy (lethargy, seizures, hypotonia).",
+  "Persistent jaundice >2 weeks with dark urine or pale stools.",
+  "Any newborn with fever, poor feeding, and jaundice – consider sepsis."
  ],
  "faq": [
   {
-   "q": "Why does jaundice appear first on the face?",
-   "a": "Facial skin is thin and highly vascular, so bilirubin deposition is visible there before it spreads to the trunk."
+   "q": "Why does breast‑feeding jaundice occur?",
+   "a": "Inadequate milk intake leads to dehydration and increased enterohepatic recycling of bilirubin."
   },
   {
-   "q": "Can a baby with normal‑looking stool still have obstructive jaundice?",
-   "a": "Early obstruction may still produce some pigment; however, pale (acholic) stools are a strong clue and should prompt imaging."
+   "q": "What is the difference between unconjugated and conjugated jaundice?",
+   "a": "Unconjugated bilirubin is water‑insoluble and not excreted in urine; conjugated bilirubin is water‑soluble, appears in urine, and causes pale stools."
   },
   {
-   "q": "Is phototherapy safe for preterm infants?",
-   "a": "Yes, when appropriate filters and eye protection are used; it reduces bilirubin without harming the immature liver."
+   "q": "When is exchange transfusion indicated?",
+   "a": "When bilirubin exceeds 20 mg/dL in term or 25 mg/dL in preterm infants, or when there is acute bilirubin encephalopathy despite intensive phototherapy."
   }
  ],
  "exam": [
-  "A term infant on day 3 has TSB 13 mg/dL, rising 0.6 mg/dL/hr. What is the next step and why? — Start phototherapy immediately; the rapid rise places the infant in the high‑risk zone requiring treatment.",
-  "How does G6PD deficiency alter the work‑up of neonatal jaundice? — Look for triggers, avoid oxidative drugs, and prioritize haemolysis labs (LDH, peripheral smear) because unconjugated bilirubin may rise sharply.",
-  "A baby presents with yellow skin, dark urine and pale stools on day 10. Which investigation is most decisive and what finding confirms the diagnosis? — Abdominal ultrasound; absent gallbladder or triangular cord sign confirms biliary atresia.",
-  "Explain why kernicterus occurs at lower bilirubin levels in preterm infants. — Preterm infants have a more permeable blood‑brain barrier and lower albumin binding, allowing free bilirubin to enter the CNS earlier.",
-  "What are the phototherapy thresholds for a 38‑week infant at 48 h of life according to the Bhutani nomogram? — >95th percentile (≈12 mg/dL) warrants phototherapy; >99th percentile (≈15 mg/dL) mandates intensive phototherapy.",
-  "A mother reports her baby is feeding poorly and has yellow urine. Which cause is most likely and what immediate management is required? — Breast‑feeding jaundice; ensure adequate feeding, consider supplemental feeds, and monitor bilirubin.",
-  "Why is direct bilirubin >1 mg/dL considered abnormal in a newborn, and what does it indicate? — It reflects conjugated hyperbilirubinaemia, pointing to cholestasis or biliary obstruction rather than haemolysis.",
-  "List three red‑flag signs that would prompt urgent exchange transfusion. — TSB >20 mg/dL (term), rapid rise >0.5 mg/dL/hr, signs of kernicterus (lethargy, seizures).",
-  "In a low‑resource setting without serum bilirubin, how can a clinician estimate the need for phototherapy? — Use a transcutaneous bilirubinometer or visual assessment combined with age‑specific risk charts; if the infant is jaundiced beyond the face and trunk before day 5, treat presumptively.",
-  "Differentiate the management of haemolytic versus obstructive jaundice in the newborn. — Haemolytic: treat underlying cause, ensure hydration, consider transfusion; obstructive: urgent imaging, possible surgical referral (Kasai), and phototherapy for the conjugated component."
+  "A term infant on day 3 has TSB 14 mg/dL, good feeding, and no dark urine. What is the next best step? — Initiate phototherapy because the level exceeds the treatment threshold for a term baby on day 3.",
+  "A preterm infant (32 weeks) shows rising bilirubin from 13 mg/dL to 18 mg/dL over 6 hours. What does this trend indicate? — Rapid rise (>0.3 mg/dL/hr) signals high risk of kernicterus; intensify phototherapy and consider exchange.",
+  "How does G6PD deficiency predispose to neonatal jaundice? — Oxidative stress causes hemolysis, increasing unconjugated bilirubin production; avoidance of triggers is essential.",
+  "What clinical feature distinguishes obstructive from haemolytic jaundice? — Dark urine and pale stools point to conjugated (obstructive) jaundice; haemolytic jaundice has normal urine colour and normal stools.",
+  "A newborn with jaundice has a positive direct Coombs test. What is the underlying mechanism? — Maternal antibodies have crossed the placenta causing immune hemolysis of neonatal red cells.",
+  "Why is phototherapy less effective in infants with severe hypo‑albuminemia? — Less bilirubin is bound to albumin, leading to higher free bilirubin that may not be efficiently photo‑isomerised.",
+  "In a low‑resource setting without serum bilirubin, how would you decide to start phototherapy? — Use a transcutaneous bilirubinometer or age‑specific visual nomogram; if estimated level exceeds treatment threshold, start phototherapy.",
+  "What red‑flag symptom would prompt immediate referral for possible biliary atresia? — Persistent jaundice beyond 2 weeks with dark urine, pale stools, and hepatomegaly.",
+  "Explain why kernicterus is more likely with unconjugated bilirubin than conjugated. — Unconjugated bilirubin is lipid‑soluble, crosses the blood‑brain barrier, and deposits in basal ganglia; conjugated bilirubin is water‑soluble and does not cross.",
+  "A mother reports her baby is feeding poorly and has yellow eyes on day 5. What key question helps differentiate physiological from pathological jaundice? — Ask about urine colour, stool colour, and weight loss; significant weight loss or dark urine suggests pathology."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is the most common cause of neonatal jaundice in East African term infants?",
+   "o": [
+    "Biliary atresia",
+    "G6PD deficiency",
+    "Physiological immaturity of UGT1A1",
+    "Neonatal hepatitis",
+    "Maternal diabetes"
+   ],
+   "a": 2,
+   "e": "Physiological immaturity of UGT1A1 peaks days 2‑5 and is the leading cause; G6PD deficiency is common but less frequent than physiological jaundice."
+  },
+  {
+   "q": "A 3‑day‑old term baby has TSB 13 mg/dL, direct bilirubin 0.5 mg/dL, and is feeding well. Which intervention is most appropriate?",
+   "o": [
+    "Exchange transfusion",
+    "Intensive phototherapy",
+    "Observe only",
+    "IV immunoglobulin",
+    "Start antibiotics"
+   ],
+   "a": 1,
+   "e": "TSB 13 mg/dL on day 3 exceeds the phototherapy threshold for term infants; exchange is reserved for >20 mg/dL or encephalopathy."
+  },
+  {
+   "q": "Which laboratory finding supports a diagnosis of hemolytic jaundice?",
+   "o": [
+    "Elevated direct bilirubin",
+    "Absent urine urobilinogen",
+    "Elevated LDH and low haptoglobin",
+    "High alkaline phosphatase",
+    "Positive hepatitis B surface antigen"
+   ],
+   "a": 2,
+   "e": "Hemolysis raises LDH and consumes haptoglobin; direct bilirubin remains low, urine urobilinogen is increased."
+  },
+  {
+   "q": "In a newborn with conjugated hyperbilirubinaemia, which stool colour is expected?",
+   "o": [
+    "Yellow‑green",
+    "Brown",
+    "Clay‑coloured",
+    "Black",
+    "Red‑maroon"
+   ],
+   "a": 2,
+   "e": "Obstruction prevents bilirubin excretion into the gut, resulting in pale or clay‑coloured stools."
+  },
+  {
+   "q": "Which of the following is a contraindication to phototherapy?",
+   "o": [
+    "Prematurity <32 weeks",
+    "Bilirubin >25 mg/dL",
+    "G6PD deficiency",
+    "Breast‑feeding jaundice",
+    "Allergy to blue light"
+   ],
+   "a": 2,
+   "e": "G6PD deficiency can precipitate hemolysis with certain phototherapy lights; other options are not contraindications."
+  },
+  {
+   "q": "A neonate with jaundice has a positive direct Coombs test. What is the most likely diagnosis?",
+   "o": [
+    "ABO incompatibility",
+    "Rh incompatibility",
+    "Breast‑feeding jaundice",
+    "Physiological jaundice",
+    "Biliary atresia"
+   ],
+   "a": 0,
+   "e": "Direct Coombs positivity indicates maternal antibodies against infant red cells, most commonly ABO incompatibility."
+  },
+  {
+   "q": "Which clinical sign is most specific for acute bilirubin encephalopathy?",
+   "o": [
+    "Lethargy",
+    "High‑pitched cry",
+    "Seizures",
+    "Arching movements",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "While each can occur, the combination of high‑pitched cry, lethargy, seizures, and arching (opisthotonus) is characteristic; the answer expects the most specific composite sign."
+  },
+  {
+   "q": "In a low‑resource setting without serum bilirubin, which tool can safely guide phototherapy initiation?",
+   "o": [
+    "Transcutaneous bilirubinometer",
+    "Pulse oximeter",
+    "Auscultation of liver",
+    "Capillary refill time",
+    "Blood pressure measurement"
+   ],
+   "a": 0,
+   "e": "Transcutaneous bilirubinometry provides an estimate of TSB and is validated for decision‑making when lab testing is unavailable."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiology of kernicterus and why preterm infants are at higher risk. (5 marks)",
+   "marks": 5,
+   "answer": "1. Unconjugated bilirubin is lipid‑soluble and crosses the immature blood‑brain barrier. 2. It deposits in basal ganglia (globus pallidus) causing neuronal toxicity. 3. Preterm infants have lower albumin binding capacity and immature BBB, increasing free bilirubin. 4. High bilirubin levels (>20 mg/dL term, >25 mg/dL preterm) accelerate deposition. 5. Resulting encephalopathy manifests as lethargy, hypotonia, seizures, and permanent neuro‑deficits."
+  },
+  {
+   "q": "Outline a step‑wise management plan for a term infant on day 4 with TSB 16 mg/dL, adequate feeding, and no signs of hemolysis. (5 marks)",
+   "marks": 5,
+   "answer": "1. Confirm bilirubin level and fraction (unconjugated). 2. Initiate intensive phototherapy (blue‑light 460 nm) ensuring eye protection. 3. Encourage frequent breastfeeding/expressed milk to improve hydration and stool output. 4. Monitor TSB every 6‑8 hours; watch for rapid rise. 5. If TSB exceeds 20 mg/dL or encephalopathy develops, arrange exchange transfusion."
+  },
+  {
+   "q": "Discuss how you would differentiate obstructive from haemolytic jaundice in a newborn when laboratory facilities are limited. (5 marks)",
+   "marks": 5,
+   "answer": "1. Ask about urine colour – dark urine suggests conjugated (obstructive) jaundice. 2. Ask about stool colour – clay‑coloured stools point to obstruction. 3. Examine for hepatomegaly – more common in obstructive disease. 4. Look for signs of hemolysis – pallor, splenomegaly, rapid rise in bilirubin. 5. Use a simple urine dipstick for urobilinogen – present in haemolysis, absent in obstruction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a comprehensive essay on neonatal jaundice covering epidemiology, pathophysiology, clinical assessment, investigation, management, complications, and prevention strategies in low‑resource settings. (20 marks)",
+   "marks": 20,
+   "answer": "1. Epidemiology – incidence peaks days 2‑5; higher rates in African infants due to G6PD deficiency and sickle‑cell trait; mortality from kernicterus remains where phototherapy is scarce. 2. Pathophysiology – immature UGT1A1 limits conjugation; increased enterohepatic circulation; hemolysis adds bilirubin load; obstruction impairs excretion. 3. Clinical assessment – visual inspection of sclera, skin; history of feeding, weight loss, urine/stool colour; examination for hepatomegaly, splenomegaly, neurologic signs. 4. Investigation – serum total and direct bilirubin, Coombs test, G6PD screen, blood group, transcutaneous bilirubinometer when labs unavailable; ultrasound if cholestasis suspected. 5. Management – optimise feeding, phototherapy (conventional or LED), exchange transfusion thresholds, treat underlying hemolysis or infection, avoid oxidative drugs in G6PD deficiency. 6. Complications – acute bilirubin encephalopathy, kernicterus, chronic neurologic deficits, hearing loss, bilirubin‑induced liver dysfunction. 7. Prevention – early breastfeeding support, weight monitoring, routine bilirubin screening at 24‑48 h, G6PD newborn screening, maternal education on jaundice signs, vaccination against hepatitis B, safe use of antimalarials. 8. Low‑resource considerations – use of low‑cost LED phototherapy units, community health worker training for visual assessment, referral pathways for exchange transfusion, use of transcutaneous devices, prioritising high‑risk infants. 9. Summary – timely recognition, appropriate investigation, and prompt treatment prevent irreversible brain injury; public health measures and education are essential in resource‑limited settings."
+  }
  ],
  "related": [
-  "Neonatal Sepsis",
-  "Biliary Atresia",
-  "G6PD Deficiency",
-  "Kernicterus",
-  "Breast‑feeding Jaundice",
+  "Physiological Neonatal Jaundice",
   "Hemolytic Disease of the Newborn",
-  "Phototherapy Devices",
+  "G6PD Deficiency",
+  "Biliary Atresia",
+  "Kernicterus",
+  "Neonatal Sepsis",
+  "Phototherapy",
   "Exchange Transfusion"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-25",
+ "generatedAt": "2026-12-04",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-25",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-04",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }
