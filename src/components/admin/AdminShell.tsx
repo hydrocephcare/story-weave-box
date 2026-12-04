@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { AlertTriangle, Bot, BarChart3, Bell, BookOpen, Building2, Check, Edit3, FileText, Globe, HardDrive, KeyRound, Layers, ListChecks, Search, Settings, Sparkles, Upload, Wallet, Wrench } from "lucide-react";
+import { AlertTriangle, Bot, BarChart3, Bell, BookOpen, Building2, Check, ClipboardList, Edit3, FileText, Globe, HardDrive, KeyRound, Layers, ListChecks, Search, Settings, Sparkles, Upload, Wallet, Wrench } from "lucide-react";
 import AdminWorkspace, { type AdminNavGroup } from "@/components/admin/AdminWorkspace";
 
 /**
