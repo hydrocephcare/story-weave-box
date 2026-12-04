@@ -21,7 +21,7 @@ describe("independent clinical review keeps provider roles separate", () => {
     expect(result.providerUsed || "gemini").toBe("gemini");
   });
 
-  it("uses Groq when Gemini review credentials are missing", async () => {
+  it("allows the generic model router to use Groq when Gemini is unavailable", async () => {
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
       ({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }] }), text: async () => "" }),
     );
@@ -32,7 +32,7 @@ describe("independent clinical review keeps provider roles separate", () => {
     });
 
     expect(fetchImpl).toHaveBeenCalled();
-    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
     expect(result.text).toContain('"verdict":"ok"');
     expect(result.providerUsed).toBe("groq");
   });
@@ -52,8 +52,9 @@ describe("independent clinical review keeps provider roles separate", () => {
     });
 
     expect(result.validated).toBe(true);
+    expect(result.provider).toBe("gemini");
     expect(fetchImpl).toHaveBeenCalledTimes(1);
-    expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("does not substitute Groq when Gemini clinical review is unavailable", async () => {
