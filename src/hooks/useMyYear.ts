@@ -2,60 +2,111 @@ import { useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 
-const told = (): number | null => { try { const n = Number(localStorage.getItem("ompath_my_year")); return n >= 1 && n <= 6 ? n : null; } catch { return null; } };
-const cache = new Map<string, number | null>();
+const validYear = (value: unknown): number | null => {
+  const year = Number(value);
+  return Number.isInteger(year) && year >= 1 && year <= 6 ? year : null;
+};
+const yearKey = (userId?: string | null) => userId ? `ompath_my_year:user:${userId}` : "ompath_my_year:guest";
+const allYearsKey = (userId?: string | null) => userId ? `ompath_all_years:user:${userId}` : "ompath_all_years:guest";
+const told = (userId?: string | null): number | null => {
+  try { return validYear(localStorage.getItem(yearKey(userId))); } catch { return null; }
+};
+const readAll = (userId?: string | null): boolean => {
+  try { return localStorage.getItem(allYearsKey(userId)) === "1"; } catch { return false; }
+};
+const profileCache = new Map<string, number | null>();
 
 const CHOICE_EVENT = "ompath:year";
-/** The year a student picks with the Y1 to Y6 buttons. Kept on this device and it wins over the profile year, until they pick again, so every page follows the year they are working in. */
-export function chooseYear(y: number) {
-  try { localStorage.setItem("ompath_my_year", String(y)); } catch { /* storage blocked */ }
-  window.dispatchEvent(new Event(CHOICE_EVENT));
+const ALL_EVENT = "ompath:all-years";
+
+/** Save the selected year separately for each signed-in learner. Guest selection stays separate. */
+export function chooseYear(year: number, userId?: string | null) {
+  const safeYear = validYear(year);
+  if (!safeYear) return;
+  try { localStorage.setItem(yearKey(userId), String(safeYear)); } catch { /* storage blocked */ }
+  if (typeof window !== "undefined") window.dispatchEvent(new Event(CHOICE_EVENT));
 }
 
-/** The student's year: the one they last picked on this device, otherwise the year on their profile. Null when unknown. */
+/** The active study year: this account's last selection, otherwise its profile year. */
 export function useMyYear(): { year: number | null; ready: boolean } {
   const { user, loading } = useAuth();
-  const [choice, setChoice] = useState<number | null>(told);
-  useEffect(() => { const on = () => setChoice(told()); window.addEventListener(CHOICE_EVENT, on); window.addEventListener("storage", on); return () => { window.removeEventListener(CHOICE_EVENT, on); window.removeEventListener("storage", on); }; }, []);
-  const [profileYear, setYear] = useState<number | null>(() => (user && cache.has(user.id) ? cache.get(user.id)! : null));
-  const [ready, setReady] = useState(Boolean(user && cache.has(user.id)));
+  const [revision, setRevision] = useState(0);
+  const [profileYear, setProfileYear] = useState<number | null>(null);
+  const [ready, setReady] = useState(false);
+
   useEffect(() => {
-    if (loading) return;
-    if (!user) { setYear(null); setReady(true); return; }
-    if (cache.has(user.id)) { setYear(cache.get(user.id) ?? told()); setReady(true); return; }
-    let on = true;
-    (supabase as unknown as { from: (t: string) => any }).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle() // eslint-disable-line @typescript-eslint/no-explicit-any
+    const refresh = () => setRevision((n) => n + 1);
+    window.addEventListener(CHOICE_EVENT, refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener(CHOICE_EVENT, refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (loading) { setReady(false); return; }
+    if (!user) { setProfileYear(null); setReady(true); return; }
+    const cached = profileCache.get(user.id);
+    if (cached !== undefined || profileCache.has(user.id)) {
+      setProfileYear(cached ?? null);
+      setReady(true);
+      return;
+    }
+
+    let active = true;
+    setProfileYear(null);
+    setReady(false);
+    (supabase as unknown as { from: (table: string) => any }).from("profiles")
+      .select("study_year").eq("user_id", user.id).maybeSingle()
       .then(({ data }: { data: { study_year?: number | string } | null }) => {
-        const y = data?.study_year ? Number(data.study_year) : null;
-        cache.set(user.id, y);
-        if (on) { setYear(y ?? told()); setReady(true); }
-      }, () => { if (on) { setYear(told()); setReady(true); } });
-    return () => { on = false; };
-  }, [user, loading]);
-  return { year: choice ?? profileYear, ready };
+        const year = validYear(data?.study_year);
+        profileCache.set(user.id, year);
+        if (active) { setProfileYear(year); setReady(true); }
+      })
+      .catch(() => {
+        profileCache.set(user.id, null);
+        if (active) { setProfileYear(null); setReady(true); }
+      });
+    return () => { active = false; };
+  }, [user?.id, loading]);
+
+  // Read the current account's key during render so account switching never
+  // briefly displays the previous account's selected year.
+  void revision;
+  return { year: told(user?.id) ?? profileYear, ready };
 }
 
-const ALL_KEY = "ompath_all_years";
-const ALL_EVENT = "ompath:all-years";
-const readAll = (): boolean => { try { return localStorage.getItem(ALL_KEY) === "1"; } catch { return false; } };
-
-/** "All years" mode: a student who picked a year normally sees only that year; this switch (in the menu) lets them browse every year. Remembered on this device. */
-export function useAllYears(): [boolean, (v: boolean) => void] {
-  const [all, setAll] = useState(readAll);
-  useEffect(() => { const on = () => setAll(readAll()); window.addEventListener(ALL_EVENT, on); window.addEventListener("storage", on); return () => { window.removeEventListener(ALL_EVENT, on); window.removeEventListener("storage", on); }; }, []);
-  const set = (v: boolean) => { try { localStorage.setItem(ALL_KEY, v ? "1" : "0"); } catch { /* storage blocked */ } setAll(v); window.dispatchEvent(new Event(ALL_EVENT)); };
-  return [all, set];
+/** "All years" is also account-scoped; one learner cannot change another learner's browsing mode. */
+export function useAllYears(): [boolean, (value: boolean) => void] {
+  const { user } = useAuth();
+  const [revision, setRevision] = useState(0);
+  useEffect(() => {
+    const refresh = () => setRevision((n) => n + 1);
+    window.addEventListener(ALL_EVENT, refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener(ALL_EVENT, refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, []);
+  void revision;
+  const set = (value: boolean) => {
+    try { localStorage.setItem(allYearsKey(user?.id), value ? "1" : "0"); } catch { /* storage blocked */ }
+    window.dispatchEvent(new Event(ALL_EVENT));
+  };
+  return [readAll(user?.id), set];
 }
 
-/** The year the pages should be limited to: the student's own year, or null for "all years" mode and for people who never chose one. */
+/** The year pages should be limited to the learner's year, or null in all-years mode. */
 export function useScopedYear(): { year: number | null; myYear: number | null; allYears: boolean; ready: boolean } {
   const { year, ready } = useMyYear();
   const [allYears] = useAllYears();
   return { year: allYears ? null : year, myYear: year, allYears, ready };
 }
 
-/** The year a note or exam belongs to, from its category ("Year 4: Internal Medicine"), or null when it is for everyone. */
+/** Extract the year from a category such as "Year 4: Internal Medicine". */
 export const yearOfCategory = (category: string | null | undefined): number | null => {
-  const m = String(category ?? "").match(/\byear\s*([1-6])\b/i);
-  return m ? Number(m[1]) : null;
+  const match = String(category ?? "").match(/\byear\s*([1-6])\b/i);
+  return match ? Number(match[1]) : null;
 };
