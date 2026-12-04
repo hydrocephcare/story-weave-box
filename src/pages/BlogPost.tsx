@@ -6,7 +6,7 @@ import { applyPolish, getPolish, requestPageFix, wantsPolish, type Polish } from
 import AdSlot from "@/components/AdSlot";
 import SideAds from "@/components/SideAds";
 import { normaliseParenOptions } from "@/lib/parenOptions";
-import { isPaperTitle, tileColors, usableImage } from "@/lib/blogImage";
+import { isPaperTitle, usableImage } from "@/lib/blogImage";
 import BooksForPage from "@/components/BooksForPage";
 import { ArticleNav } from "@/components/NoteNavCards";
 import NoteModeSwitch, { canCondense, condenseNote } from "@/components/NoteModeSwitch";
@@ -421,7 +421,6 @@ function RelatedArticleCard({ article, compact = false }: { article: any; compac
   const paper = isPaperTitle(String(article.title ?? ""));
   const found = useTopicThumbnail(article.title ?? "", article.category, !own && !paper);
   const image = own || found || "";
-  const [c1, c2] = tileColors(article);
   const summary = readableSummary(article.meta_description, article.content, compact ? 95 : 135);
   return (
     <Link
@@ -432,9 +431,8 @@ function RelatedArticleCard({ article, compact = false }: { article: any; compac
         {image ? (
           <img src={image} alt={article.title} loading="lazy" className="h-full w-full object-cover" />
         ) : (
-          <div className="flex h-full min-h-24 flex-col justify-end p-3 text-white" style={{ backgroundImage: `linear-gradient(135deg, ${c1}, ${c2})` }}>
-            <FileText className="h-6 w-6 opacity-80" aria-hidden />
-            <span className="mt-1 line-clamp-2 text-[11px] font-bold uppercase tracking-wider opacity-80">{getCategoryDisplayName(article.category)}</span>
+          <div className="flex h-full min-h-24 items-center justify-center bg-muted text-muted-foreground">
+            <FileText className="h-6 w-6" aria-hidden />
           </div>
         )}
       </div>
