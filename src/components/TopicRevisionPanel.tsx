@@ -31,6 +31,8 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   const [cardMarks, setCardMarks] = useState<Record<number, "known" | "again">>({});
   const [scheduled, setScheduled] = useState(false);
   const { user } = useAuth();
+  const name = topic?.n ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\\b\\w/g, (x) => x.toUpperCase());
+  const category = topic?.c ?? context?.category ?? "Medical revision";
 
   useEffect(() => {
     let active = true;
