@@ -81,6 +81,7 @@ export default function YearHub() {
   const [yearArticles, setYearArticles] = useState<Article[]>([]);
   const [recentLoading, setRecentLoading] = useState(true);
   const [canonicalUnits, setCanonicalUnits] = useState<Unit[]>([]);
+  const [categoryUnits, setCategoryUnits] = useState<Unit[]>([]);
   const [unitsLoading, setUnitsLoading] = useState(true);
   const [unitStats, setUnitStats] = useState<Map<string, { total: number; read: number }>>(new Map());
 
@@ -92,7 +93,14 @@ export default function YearHub() {
     void Promise.all([getAllCategories().catch(() => []), loadTrail(user?.id ?? null, 300).catch(() => [])]).then(([cats, trail]) => {
       if (!on) return;
       const m = new Map<string, { total: number; read: number }>();
-      for (const c of cats as { name: string; articles: number }[]) if (c.name.startsWith(yearLabel + ":")) m.set(c.name, { total: c.articles, read: 0 });
+      const yearCategories = (cats as { name: string; articles: number }[]).filter((c) => c.name.startsWith(yearLabel + ":"));
+      setCategoryUnits(yearCategories.map((category) => ({
+        id: `category:${category.name}`,
+        name: getCategoryDisplayName(category.name),
+        slug: "",
+        legacy_category: category.name,
+      } as Unit)));
+      for (const c of yearCategories) m.set(c.name, { total: c.articles, read: 0 });
       for (const t of trail) if (t.done) { const e = m.get(t.category); if (e) e.read += 1; }
       setUnitStats(m);
     });
@@ -164,7 +172,7 @@ export default function YearHub() {
       icon: Pill,
     }, {
       title: "Must-knows by unit",
-      description: "What every Year 4 must know, with progress ticks",
+      description: `Must-know topics for Year ${parsedYear}, with progress ticks`,
       to: "/must-knows",
       icon: ListChecks,
     }] : []),
@@ -199,6 +207,25 @@ export default function YearHub() {
       icon: Trophy,
     },
   ];
+  // Merge canonical units with live published categories and static catalogue
+  // entries. Partial DB coverage must not hide existing year-specific resources.
+  const mergedUnits = (() => {
+    const seen = new Set<string>();
+    const result: Unit[] = [];
+    const candidates = [
+      ...canonicalUnits,
+      ...categoryUnits,
+      ...units.map((name) => ({ id: `static:${name}`, name, slug: "", legacy_category: `${yearLabel}: ${name}` } as Unit)),
+    ];
+    for (const unit of candidates) {
+      const key = unit.name.trim().toLowerCase();
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      result.push(unit);
+    }
+    return result;
+  })();
+
   const year3Groups = [1, 2, 3].map((semester) => {
     const articles = yearArticles.filter((article) => year3SemesterFor(article) === semester);
     const units = [...new Set(articles.map((article) => getCategoryDisplayName(article.category)).filter((unit) => unit !== "Reference"))].sort();
@@ -256,7 +283,7 @@ export default function YearHub() {
             <div className="mt-3 flex flex-wrap gap-2" aria-hidden="true">{Array.from({ length: 8 }).map((_, i) => <Skeleton key={i} className="h-7 w-24 rounded-lg" />)}</div>
           ) : (
             <ul className="mt-2 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-              {(canonicalUnits.length ? canonicalUnits : units.map((name) => ({ id: name, name, slug: "", legacy_category: `${yearLabel}: ${name}` } as Unit))).map((unit) => (
+              {mergedUnits.map((unit) => (
                 <li key={unit.id} className="border-b border-border">
                   <Link to={unit.slug ? unitPath(parsedYear, unit.slug) : `/blog?year=${encodeURIComponent(yearLabel)}&unit=${encodeURIComponent(unit.legacy_category || "")}`} className="flex items-center justify-between gap-2 py-3 text-[15px] font-semibold text-foreground hover:text-primary">
                     <span className="min-w-0 flex-1 truncate">{unit.name}</span>
