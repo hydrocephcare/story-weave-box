@@ -4,7 +4,6 @@ import { BookOpen, CalendarDays, ClipboardList, Flame, ListChecks, Pill, Downloa
 import registry from "@/data/libraries.json";
 import { useAuth } from "@/hooks/useAuth";
 import { chooseYear, useMyYear as useAcademicYear } from "@/hooks/useMyYear";
-import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
 import { getRecentArticles, type RecentArticle } from "@/lib/progress-store";
 import { MBCHB_2026_TRIMESTER_1 } from "@/lib/timetable2026";
