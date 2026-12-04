@@ -53,6 +53,7 @@ const QUICK_LINKS = [
   { to: "/papers", label: "Past papers", detail: "CATs, end-of-semester and model answers", icon: FileText },
   { to: "/flashcards", label: "Flashcards", detail: "Active recall and spaced repetition", icon: GraduationCap },
   { to: "/exams", label: "Timed exams", detail: "Attempt full-length practice papers", icon: ClipboardList },
+  { to: "/essays", label: "Essays & SAQs", detail: "Structured written questions and model answers", icon: FileText },
   { to: "/topics", label: "Topics A–Z", detail: "Find a subject or clinical topic", icon: Library },
 ];
 
@@ -63,6 +64,7 @@ const MORE_LINKS = [
   { to: "/daily", label: "Daily learning", detail: "Daily dose and weekly review", icon: CalendarDays },
   { to: "/research", label: "Research hub", detail: "Research methods and academic support", icon: FlaskConical },
   { to: "/books", label: "Books and references", detail: "Browse available learning references", icon: BookMarked },
+  { to: "/course-outlines", label: "Course outlines", detail: "Browse available course structures and units", icon: Library },
 ];
 
 export default function Index() {
@@ -200,7 +202,28 @@ export default function Index() {
           <DeferredHomeSection minHeight={0}><ContinueReading year={homeYear ?? undefined} /></DeferredHomeSection>
           {user && <DeferredHomeSection minHeight={0}><MyDecksCard /></DeferredHomeSection>}
         </div>
-      </section>
+      {user && (
+        <section className="mx-auto max-w-6xl px-5 pt-7" aria-label="Personal study tools">
+          <div className="rounded-xl border border-border bg-card p-4 sm:p-5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Your account</p>
+                <h2 className="mt-1 font-serif text-lg font-bold text-foreground">Personal study tools</h2>
+              </div>
+              <Link to="/dashboard" className="text-sm font-semibold text-primary hover:underline">Open dashboard <ArrowRight className="ml-1 inline h-4 w-4" /></Link>
+            </div>
+            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-3 text-sm">
+              <Link to="/my-revision" className="font-semibold text-foreground hover:text-primary">My revision</Link>
+              <Link to="/performance" className="font-semibold text-foreground hover:text-primary">Performance</Link>
+              <Link to="/mistakes" className="font-semibold text-foreground hover:text-primary">Mistake review</Link>
+              <Link to="/revision-planner" className="font-semibold text-foreground hover:text-primary">Revision planner</Link>
+              <Link to="/study-map" className="font-semibold text-foreground hover:text-primary">Study map</Link>
+              <Link to="/must-knows" className="font-semibold text-foreground hover:text-primary">Must-knows</Link>
+              <Link to="/revision-pack" className="font-semibold text-foreground hover:text-primary">Revision pack</Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Year selection changes academic relevance, not assumed university affiliation. */}
       {homeYear && (
