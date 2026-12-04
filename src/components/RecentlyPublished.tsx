@@ -19,9 +19,9 @@ function loadDb(): Promise<Row[]> {
   if (dbMemo && dbMemo.expiresAt > Date.now()) return dbMemo.promise;
   const promise = (async () => {
     const [articles, topics, mcqs] = await Promise.all([
-      supabase.from("articles").select("id,title,slug,category,created_at,featured_image,og_image_url,content_type").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(40),
-      (supabase as any).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(24),
-      (supabase as any).from("mcq_sets").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(40),
+      Promise.resolve((supabase as any).from("articles").select("id,title,slug,category,created_at,featured_image,og_image_url,content_type").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(40)).catch(() => ({ data: null })),
+      Promise.resolve((supabase as any).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(24)).catch(() => ({ data: null })),
+      Promise.resolve((supabase as any).from("mcq_sets").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(40)).catch(() => ({ data: null })),
     ]);
     const rows: Row[] = [];
     for (const r of (articles.data ?? []) as any[]) {
@@ -94,7 +94,7 @@ export default function RecentlyPublished({ year, limit = 8, className, directNa
   const rows = useMemo(() => {
     const own: Row[] = STATIC_NOTES.map((n, i) => ({
       key: `s:${n.slug}`, title: n.title, to: `/notes/${n.slug}`,
-      kind: n.paper ? "Past paper" : "Note", year: n.year, unit: n.unit,
+      kind: n.paper ? "Past paper" as const : "Note" as const, year: n.year, unit: n.unit,
       at: Date.parse(n.updated) + i * 1000, image: null,
     })).filter((r) => Number.isFinite(r.at));
     return [...own, ...db]
