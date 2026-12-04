@@ -62,6 +62,7 @@ export interface UnitResource {
   slug: string | null;
   category: string;
   unit_id?: string | null;
+  publication_destinations?: string[] | null;
   content_type: string | null;
   created_at: string;
   updated_at: string | null;
@@ -307,7 +308,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, unit_id, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
+      .select("id, title, slug, category, unit_id, publication_destinations, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
@@ -386,7 +387,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
 export function resourcePath(r: UnitResource): string {
   // MCQ sets always open in the self-paced practice reader. Timed mode is an explicit action in the Exam Center.
-  if (r.kind === "mcq") return buildMcqPath(r);
+  if (r.kind === "mcq") return r.publication_destinations?.includes("exam_center") ? "/exams/" + (r.slug || r.id) + "/start" : buildMcqPath(r);
   if (r.kind === "flashcard") return buildFlashcardPath(r);
   if (r.kind === "essay") return `/essays/${r.slug || r.id}`;
   if (r.kind === "paper") return `/papers/${r.slug || r.id}`;
@@ -398,7 +399,13 @@ export function classifyContentType(r: UnitResource): ContentType {
   const examType = (r.exam_type || "").toLowerCase();
   const explicit = (r.content_type || "").trim();
   const contentKind = (r.content_kind || "").toLowerCase();
-  // Exam metadata takes precedence over generic MCQ/Notes labels.
+  // MCQ banks remain practice resources unless the admin explicitly selected an assessment destination.
+  if (r.kind === "mcq") {
+    if (/\bcat\b|continuous assessment/.test(title + " " + examType)) return "CAT";
+    if (r.publication_destinations?.includes("past_papers")) return "Past Paper";
+    if (r.publication_destinations?.includes("exam_center")) return "Timed Exam";
+    return "MCQ Bank";
+  }
   if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
   if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam/.test(examType)) return "Past Paper";
   if (/weekly/.test(examType)) return "Timed Exam";
