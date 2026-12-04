@@ -142,7 +142,7 @@ export default function PapersLibrary() {
         if (!isPublicMcqSet(r)) continue;
         const derivedKind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
         const catalogKind = catalogById.get(r.id)?.kind;
-        const kind: Kind = derivedKind === "CAT" ? "CAT" : catalogKind === "past_paper" || derivedKind === "Past paper" ? "Past paper" : "MCQ bank";
+        const kind: Kind = catalogKind === "past_paper" || derivedKind === "Past paper" ? "Past paper" : derivedKind;
         const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
         const resourceYear = linked?.year ?? yearOf(r.category);
         const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
