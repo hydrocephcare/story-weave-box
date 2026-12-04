@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 import { askGeminiModel } from "../../supabase/functions/_shared/topicAi.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 
-describe("independent clinical review with cross-provider recovery", () => {
+describe("independent clinical review keeps provider roles separate", () => {
   it("can call Gemini directly when explicitly requested", async () => {
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
       new Response(JSON.stringify({
@@ -32,15 +32,15 @@ describe("independent clinical review with cross-provider recovery", () => {
     });
 
     expect(fetchImpl).toHaveBeenCalled();
-    expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
     expect(result.text).toContain('"verdict":"ok"');
     expect(result.providerUsed).toBe("groq");
   });
 
-  it("routes content checks through Groq first when it is available", async () => {
+  it("routes content checks through Gemini even when Groq is also configured", async () => {
     const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
       new Response(JSON.stringify({
-        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
+        candidates: [{ content: { parts: [{ text: '{"issues":[]}' }] } }],
       }), { status: 200, headers: { "Content-Type": "application/json" } }),
     );
 
@@ -54,5 +54,16 @@ describe("independent clinical review with cross-provider recovery", () => {
     expect(result.validated).toBe(true);
     expect(fetchImpl).toHaveBeenCalledTimes(1);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+  });
+
+  it("does not substitute Groq when Gemini clinical review is unavailable", async () => {
+    const fetchImpl = vi.fn();
+    await expect(checkContent({
+      title: "Asthma",
+      text: "Asthma is a chronic inflammatory airway disease.",
+      env: { GROQ_API_KEYS: "groq-only-key" },
+      fetchImpl,
+    })).rejects.toThrow("Gemini review is not configured");
+    expect(fetchImpl).not.toHaveBeenCalled();
   });
 });
