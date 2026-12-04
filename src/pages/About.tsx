@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, Mail, MessageCircle } from "lucide-react";
-import HeroAurora from "@/components/HeroAurora";
 
 const SITE = "https://www.ompathstudy.com";
 const EMAIL = "ompathstudy@gmail.com";
@@ -26,7 +25,7 @@ export default function About() {
       </Helmet>
 
       <header className="relative isolate overflow-hidden">
-        <HeroAurora about="Psychiatry" />
+        
         <div className="mx-auto max-w-4xl px-5 pb-12 pt-10 sm:pb-16 sm:pt-16">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Behind the site</p>
