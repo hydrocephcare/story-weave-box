@@ -135,19 +135,22 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   };
 
   const schedule = async () => {
-    const tomorrow = new Date();
-    tomorrow.setDate(tomorrow.getDate() + 1);
-    const scheduledDate = `${tomorrow.getFullYear()}-${String(tomorrow.getMonth()+1).padStart(2,"0")}-${String(tomorrow.getDate()).padStart(2,"0")}`;
+    const offsets = [1, 3, 7, 14, 30];
+    const dates = offsets.map((offset) => {
+      const d = new Date();
+      d.setDate(d.getDate() + offset);
+      return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+    });
     if (!user) {
       try {
-        localStorage.setItem(`ompath_topic_review_${slug}`, String(tomorrow.getTime()));
+        localStorage.setItem(`ompath_topic_review_${slug}`, String(Date.now() + 24 * 60 * 60 * 1000));
         setScheduled(true);
-        toast({ description: "Saved on this device. Sign in to sync topic reviews to your personal Revision Planner." });
+        toast({ description: "Saved a review reminder on this device. Sign in to sync spaced reviews to your personal Revision Planner." });
       } catch { setError("This device could not save the review reminder."); }
       return;
     }
     try {
-      const { data: activePlan, error: planLookupError } = await supabase.from("revision_plans").select("id").eq("user_id", user.id).eq("active", true).order("created_at", { ascending: false }).limit(1).maybeSingle();
+      const { data: activePlan, error: planLookupError } = await supabase.from("revision_plans").select("id,exam_date").eq("user_id", user.id).eq("active", true).order("created_at", { ascending: false }).limit(1).maybeSingle();
       if (planLookupError) throw planLookupError;
       let planId = activePlan?.id;
       if (!planId) {
@@ -158,18 +161,18 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         if (createError || !created) throw createError || new Error("Could not create a revision plan");
         planId = created.id;
       }
-      const { data: existing, error: itemLookupError } = await supabase.from("revision_plan_items").select("id").eq("plan_id", planId).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1).maybeSingle();
+      const validDates = dates.filter((date) => !activePlan?.exam_date || date <= activePlan.exam_date);
+      const { data: existingItems, error: itemLookupError } = await supabase.from("revision_plan_items").select("id,scheduled_date").eq("plan_id", planId).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending");
       if (itemLookupError) throw itemLookupError;
-      if (existing?.id) {
-        const { error: updateError } = await supabase.from("revision_plan_items").update({ scheduled_date: scheduledDate }).eq("id", existing.id).eq("user_id", user.id);
-        if (updateError) throw updateError;
-      } else {
-        const { error: itemError } = await supabase.from("revision_plan_items").insert({
-          plan_id: planId, user_id: user.id, scheduled_date: scheduledDate,
+      const existingDates = new Set((existingItems ?? []).map((item) => item.scheduled_date));
+      const missingDates = validDates.filter((date) => !existingDates.has(date));
+      if (missingDates.length) {
+        const { error: insertError } = await supabase.from("revision_plan_items").insert(missingDates.map((date, index) => ({
+          plan_id: planId, user_id: user.id, scheduled_date: date,
           resource_type: "topic", resource_title: name, activity: "review notes",
-          estimated_minutes: 30, status: "pending", display_order: 999,
-        });
-        if (itemError) throw itemError;
+          estimated_minutes: 30, status: "pending", display_order: 999 + index,
+        })));
+        if (insertError) throw insertError;
       }
       const { data: syllabusTopic } = await supabase.from("syllabus_topics").select("id").eq("slug", slug).maybeSingle();
       if (syllabusTopic?.id) {
@@ -182,7 +185,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       }
       setScheduled(true);
       window.dispatchEvent(new Event("ompath:review"));
-      toast({ description: "Topic review added to your personal Revision Planner for tomorrow." });
+      toast({ description: missingDates.length ? "Spaced reviews added to your personal Revision Planner." : "This topic already has upcoming reviews in your Revision Planner." });
     } catch (e) {
       console.error("Could not schedule topic revision:", e);
       setError("Could not save this topic to your personal Revision Planner. Please try again.");
@@ -248,8 +251,8 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       {mode !== "flashcards" && page?.faq?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">Frequently tested concepts</h3>{page.faq.slice(0,10).map((f,i)=><details key={i} className="rounded-xl border border-border p-3"><summary className="cursor-pointer text-sm font-semibold">{f.q}</summary><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p></details>)}</div> : null}
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border p-3">
-        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule a review in your personal Revision Planner.</p></div>
-        <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? "Review scheduled" : "Review tomorrow"}</button>
+        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule spaced reviews at 1, 3, 7, 14 and 30 days.</p></div>
+        <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? "Review scheduled" : "Schedule spaced reviews"}</button>
       </div>
       {page?.reviewed === false && <p className="text-xs text-muted-foreground">Clinical safety: verify drug doses, thresholds and treatment recommendations against current local guidelines and your course references.</p>}
     </section>
