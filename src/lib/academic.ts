@@ -289,7 +289,10 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   // A unit name alone is not unique across academic years. Full papers have no unit_id,
   // so require both academic_year and unit when matching by their display fields.
   const paperFilters = [...cats.map((c) => `category.eq.${c}`)];
-  if (academicYearNumber) paperFilters.push(`and(academic_year.eq.${academicYearNumber},unit.eq.${unit.name})`);
+  const unitNames = [unit.name];
+  if (category === "Year 4: General Surgery") unitNames.push("Surgery");
+  if (category === "Year 4: Pediatrics and Child Health") unitNames.push("Paediatrics", "Pediatrics");
+  if (academicYearNumber) paperFilters.push(...unitNames.map((name) => `and(academic_year.eq.${academicYearNumber},unit.eq.${name})`));
   const paperFilter = paperFilters.join(",");
 
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
