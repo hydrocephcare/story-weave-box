@@ -57,6 +57,29 @@ describe("independent clinical review keeps provider roles separate", () => {
     expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
   });
 
+  it("uses the Supabase gateway with provider=gemini when running from Cloudflare", async () => {
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, init?: RequestInit) =>
+      new Response(JSON.stringify({ text: '{"issues":[]}', model: "gemini-3.8-flash", providerUsed: "gemini" }), {
+        status: 200, headers: { "Content-Type": "application/json" },
+      }),
+    );
+    const result = await checkContent({
+      title: "Asthma",
+      text: "Asthma is a chronic inflammatory airway disease.",
+      env: {
+        OMPATH_SUPABASE_AI_REQUIRED: "true",
+        OMPATH_SUPABASE_AI_URL: "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai",
+        OMPATH_SUPABASE_AI_TOKEN: "workflow-token",
+        OMPATH_SUPABASE_AI_AUTH_KIND: "github",
+      },
+      fetchImpl,
+    });
+    expect(result.validated).toBe(true);
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("supabase.co/functions/v1/ompath-ai");
+    expect(JSON.parse(String(fetchImpl.mock.calls[0][1]?.body)).provider).toBe("gemini");
+  });
+
   it("does not substitute Groq when Gemini clinical review is unavailable", async () => {
     const fetchImpl = vi.fn();
     await expect(checkContent({
