@@ -177,16 +177,19 @@ export default function UnitPage() {
   const canonical = `${SITE_URL}/year/${year}/unit/${unit.slug}`;
   const title = `${unit.name} — Year ${year} Notes, Past Papers & MCQs | OmpathStudy`;
   const description =
-    (unit.description || `Year ${year} ${unit.name} notes, CATs, past papers, MCQ banks and flashcards.`).slice(0, 155);
+    (unit.description || `Year ${year} ${unit.name} notes, CATs, end-semester exams, past papers, MCQ papers, SAQs, LAQs and flashcards.`).slice(0, 155);
 
   const counts = [
     { label: "Notes", value: notes.length, icon: BookOpen },
     { label: "MCQ banks", value: (byType["MCQ Bank"] || []).length, icon: ListChecks },
+    { label: "MCQ papers", value: (byType["MCQ Paper"] || []).length, icon: ListChecks },
     { label: "CATs", value: (byType["CAT"] || []).length, icon: ClipboardList },
     { label: "Past papers", value: (byType["Past Paper"] || []).length, icon: FileText },
     { label: "Timed exams", value: (byType["Timed Exam"] || []).length, icon: Trophy },
+    { label: "End-semester exams", value: (byType["End-semester Exam"] || []).length, icon: Trophy },
     { label: "Flashcards", value: (byType["Flashcards"] || []).length, icon: GraduationCap },
     { label: "SAQ practice", value: (byType["SAQ Practice"] || []).length, icon: FileText },
+    { label: "LAQ practice", value: (byType["LAQ Practice"] || []).length, icon: FileText },
   ];
 
   return (
@@ -312,8 +315,11 @@ export default function UnitPage() {
 
           {([
             ["Question banks", byType["MCQ Bank"] || [], "Questions"],
+            ["MCQ papers", byType["MCQ Paper"] || [], "Questions"],
             ["Flashcards", byType["Flashcards"] || [], "Flashcards"],
             ["SAQ practice", byType["SAQ Practice"] || [], "Questions"],
+            ["LAQ practice", byType["LAQ Practice"] || [], "Questions"],
+            ["End-semester exams", byType["End-semester Exam"] || [], "Exams"],
             ["Timed exams", byType["Timed Exam"] || [], "Exams"],
             ["Past papers", byType["Past Paper"] || [], "Past Papers"],
             ["CATs", byType["CAT"] || [], "CATs"],
@@ -407,11 +413,11 @@ export default function UnitPage() {
 
         {([
           ...(!curriculumOutline ? [["Notes", notes] as [string, UnitResource[]]] : []),
-          ["Questions", [...(byType["MCQ Bank"] || []), ...(byType["SAQ Practice"] || []), ...(byType["Timed Exam"] || [])]],
+          ["Questions", [...(byType["MCQ Bank"] || []), ...(byType["MCQ Paper"] || []), ...(byType["SAQ Practice"] || []), ...(byType["LAQ Practice"] || [])]],
           ["CATs", byType["CAT"] || []],
           ["Past Papers", byType["Past Paper"] || []],
           ["Flashcards", byType["Flashcards"] || []],
-          ["Exams", byType["Timed Exam"] || []],
+          ["Exams", [...(byType["Timed Exam"] || []), ...(byType["End-semester Exam"] || [])]],
         ] as [string, UnitResource[]][]).map(([tab, list]) => (
           <TabsContent key={tab} value={tab} className="mt-4 space-y-2">
             {list.length ? list.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : (
