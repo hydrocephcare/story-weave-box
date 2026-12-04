@@ -73,6 +73,23 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   }, [slug]);
 
   useEffect(() => {
+    const focused = context?.testedSubtopic;
+    if (!focused || focused.trim().toLowerCase() === name.trim().toLowerCase()) return;
+    let active = true;
+    // When the background MCQ mapper identifies a narrower concept (e.g. asthma or pneumonia),
+    // fetch that concept's clinical images as well as the parent topic's visuals.
+    void loadWebMedia([focused]).then((found) => {
+      if (!active || !found) return;
+      setMedia((current) => ({
+        ...found,
+        hero: found.hero ?? current?.hero ?? null,
+        more: [...found.more, ...(current?.more ?? [])].filter((image, index, all) => all.findIndex((x) => x.u === image.u) === index).slice(0, 10),
+      }));
+    }).catch(() => undefined);
+    return () => { active = false; };
+  }, [context?.testedSubtopic, name]);
+
+  useEffect(() => {
     try { setCardMarks(JSON.parse(localStorage.getItem("ompath_topic_cards_" + slug) ?? "{}") as Record<number, "known" | "again">); } catch { setCardMarks({}); }
   }, [slug]);
 
