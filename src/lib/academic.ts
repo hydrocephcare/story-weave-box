@@ -1,6 +1,6 @@
 import { supabase } from "@/integrations/supabase/client";
 import { dedupeResourceSummaries, isPublicMcqSet, isPublicStudyTitle } from "@/lib/content-policy";
-import { buildMcqPath, buildBlogPath, buildFlashcardPath } from "@/lib/store";
+import { buildMcqPath, buildBlogPath, buildFlashcardPath, buildExamPath } from "@/lib/store";
 
 export type ResourceType = "article" | "mcq" | "flashcard" | "exam" | "paper" | "story" | "essay";
 
@@ -385,13 +385,18 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       updated_at: updatedAt(resource) > updatedAt(existing) ? (resource.updated_at || resource.created_at) : (existing.updated_at || existing.created_at),
     });
   }
-  return [...keepSeparate, ...mergedViews.values()].sort((a, b) => updatedAt(b) - updatedAt(a));
+  const merged = [...mergedViews.values()];
+  // Keep the self-paced MCQ entry and add a separate timed-exam entry when the same bank is published to Exam Center.
+  const examRows = merged.filter((r) => r.kind === "mcq" && Array.isArray(r.publication_destinations) && r.publication_destinations.includes("exam_center"))
+    .map((r) => ({ ...r, kind: "exam" as const }));
+  return [...keepSeparate, ...merged, ...examRows].sort((a, b) => updatedAt(b) - updatedAt(a));
 }
 
 export function resourcePath(r: UnitResource): string {
   // MCQ sets power the timed exam flow directly (see ExamStart.tsx, which
   // resolves this same slug-or-id against the mcq_sets table) -- link there
   // instead of a fuzzy title search on the blog.
+  if (r.kind === "exam") return buildExamPath(r);
   if (r.kind === "mcq") return buildMcqPath(r);
   if (r.kind === "flashcard") return buildFlashcardPath(r);
   if (r.kind === "essay") return `/essays/${r.slug || r.id}`;
@@ -404,9 +409,12 @@ export function classifyContentType(r: UnitResource): ContentType {
   const examType = (r.exam_type || "").toLowerCase();
   const explicit = (r.content_type || "").trim();
   const contentKind = (r.content_kind || "").toLowerCase();
+  // A dedicated exam clone is timed; its original MCQ row remains self-paced practice.
+  if (r.kind === "exam") return "Timed Exam";
   // Exam metadata takes precedence over generic MCQ/Notes labels.
   if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
   if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam/.test(examType)) return "Past Paper";
+  if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : /past (paper|examination)|main exam/.test(title) ? "Past Paper" : "MCQ Bank";
   if (/weekly/.test(examType)) return "Timed Exam";
   if (explicit === "CAT" || /continuous assessment/.test(explicit.toLowerCase())) return "CAT";
   if (explicit === "Past Paper") return "Past Paper";
