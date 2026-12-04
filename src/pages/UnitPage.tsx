@@ -30,7 +30,7 @@ function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?
   const found = useTopicThumbnailInfo(r.title, subject, remoteImage, subject || undefined);
   const ownImage = [r.featured_image, r.og_image_url].find((url) => Boolean(url && /^https?:\/\//i.test(url) && !looksLikeScan(url))) || null;
   const thumbnail = ownImage || found?.url || null;
-  const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
+  const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" || r.kind === "exam" ? ClipboardList : FileText;
   const examTo = r.kind === "mcq" && Array.isArray(r.publication_destinations) && r.publication_destinations.includes("exam_center") ? buildExamPath(r) : null;
   return (
     <article className="overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
@@ -49,7 +49,7 @@ function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?
             {type}{r.exam_year ? " · " + r.exam_year : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
           </span>
         </span>
-        <span className="shrink-0 text-xs font-bold text-primary">Practise / open →</span>
+        <span className="shrink-0 text-xs font-bold text-primary">{r.kind === "exam" ? "Start exam →" : r.kind === "mcq" ? "Practise MCQs →" : "Open →"}</span>
       </Link>
       {examTo && <div className="flex justify-end border-t border-border px-3 py-2">
         <Link to={examTo} className="text-[11px] font-bold text-primary hover:underline">Start timed exam <span aria-hidden>→</span></Link>
