@@ -8,9 +8,9 @@ import TopicRevisionAction from "@/components/TopicRevisionAction";
 
 type Selection = { wrong: string[]; solved: boolean; correct: string; firstAttempt?: boolean };
 
-export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, children }: {
+export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, options, children }: {
   articleId: string; questionKey: string; questionText: string; category: string; topic?: string;
-  label: string; text: string; correctLabel?: string; children: React.ReactNode;
+  label: string; text: string; correctLabel?: string; options?: string[]; children: React.ReactNode;
 }) {
   const { user } = useAuth();
   const access = useAccess();
@@ -74,7 +74,7 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
       </button>
       {label === "A" && (!correctLabel || !access.canReveal || selection?.solved || (selection?.wrong.length ?? 0) > 0) && (
         <div className="pl-10">
-          <TopicRevisionAction question={questionText} correctAnswer={correctLabel} category={topic || category} compact />
+          <TopicRevisionAction question={questionText} options={options} correctAnswer={correctLabel} category={topic || category} compact />
         </div>
       )}
     </div>
