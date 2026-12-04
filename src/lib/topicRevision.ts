@@ -29,6 +29,8 @@ export function matchCurriculumEvidence(context: TopicRevisionContext) {
  */
 export async function openTopicRevisionForMcq(context: TopicRevisionContext & { question: string }) {
   const index = await loadTopicIndex().catch(() => []);
+  const parentLabel = normalise(context.parentTopic || "");
+  const parentMatch = parentLabel ? index.find((item) => [item.n, ...(item.a ?? []), item.s.replace(/-/g, " ")].some((label) => normalise(label) === parentLabel)) : null;
   const curriculum = matchCurriculumEvidence(context);
   const enrichedContext: TopicRevisionContext = { ...context, ...(curriculum ? { curriculumUnit: curriculum.unit, curriculumFact: curriculum.fact, curriculumTopic: curriculum.tag } : {}) };
   const questionText = normalise(context.question);
@@ -57,12 +59,14 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
   // the actual learning objective (which may be narrower than the diagnosis named).
   const curriculumTag = normalise(curriculum?.tag ?? "");
   const curriculumTopic = curriculumTag ? index.find((item) => [item.n, ...(item.a ?? [])].some((label) => normalise(label) === curriculumTag)) : null;
-  let slug = matches[0]?.item.s ?? curriculumTopic?.s ?? null;
+  // When an MCQ comes from a named topic bank, keep that parent topic as the page.
+  // The answer choice is only a tested sub-concept and must never replace the parent.
+  let slug = parentMatch?.s ?? matches[0]?.item.s ?? curriculumTopic?.s ?? null;
   if (!slug) {
     const fallback = context.correctAnswer || context.category || "Clinical medicine";
     slug = await resolveTopicSlug(fallback).catch(() => null) ?? slugFromName(fallback);
   }
-  if (slug) topicPeek.openRevision(slug, enrichedContext);
+  if (slug) topicPeek.openRevision(slug, { ...enrichedContext, ...(parentMatch ? { parentTopic: parentMatch.n } : {}) });
 
   try {
     const { askOmpathAi } = await import("@/lib/topicWriter");
@@ -72,6 +76,7 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
       "Do not choose a topic merely because it appears as a distractor. Do not return a broad department, course, or system when a specific mechanism, diagnosis, investigation, complication, drug action, or clinical distinction is tested.",
       "Use supplied curriculum evidence to identify the correct academic unit and syllabus context, but still choose the precise medical concept being examined. A unit is not itself the topic page.",
       ...(curriculum ? [`Matched curriculum unit: ${curriculum.unit}`, `Relevant curriculum must-know: ${curriculum.fact}`, `Curriculum topic tag: ${curriculum.tag}`] : ["No exact must-know curriculum anchor was found; infer the unit from the full clinical content and site evidence."]),
+      parentMatch ? `Main parent topic (keep this as the revision page): ${parentMatch.n}. Identify the question's subtopic as a subsection within this parent, not as a replacement page.` : "No source parent topic was supplied; resolve the most appropriate canonical topic page.",
       "Return ONLY the canonical topic name, 2 to 6 words. No explanation, prefix, punctuation, or markdown.",
       `Department/context (weak supporting signal only): ${context.category || "Medical education"}`,
       `Question stem: ${context.question}`,
