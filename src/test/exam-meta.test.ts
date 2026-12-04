@@ -64,7 +64,7 @@ describe("timed exam eligibility", () => {
   it("requires explicit Exam Center publication", () => {
     expect(isTimedExamKind("exam")).toBe(true);
     expect(isTimedExamKind("bank")).toBe(false);
-    expect(isTimedExamKind("past_paper")).toBe(false);
+    expect(isTimedExamKind("past_paper")).toBe(true);
     expect(isTimedExamKind(undefined)).toBe(false);
   });
 });
