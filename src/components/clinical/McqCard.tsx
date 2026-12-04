@@ -88,7 +88,7 @@ export default function McqCard({ q: given, onDone, label }: Props) {
           {q.explain}
         </div>
       )}
-      {done && <TopicRevisionAction question={q.q} explanation={q.explain} correctAnswer={q.options.filter((o) => o.ok).map((o) => o.t).join("; ")} category={(q as any).category} compact />}
+      {done && <TopicRevisionAction question={q.q} options={q.options.map((o) => o.t)} explanation={q.explain} correctAnswer={q.options.filter((o) => o.ok).map((o) => o.t).join("; ")} category={(q as any).category} compact />}
 
       {!done && (
         <div className="mt-3 flex flex-wrap items-center gap-2">
