@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 type Kind = "Note" | "Past paper" | "Topic" | "Blog" | "MCQ bank";
 interface Row {
   key: string; title: string; to: string; kind: Kind; year: number | null;
-  unit: string; at: number; image: string | null;
+  unit: string; at: number; image: string | null; group?: string;
 }
 let dbMemo: { promise: Promise<Row[]>; expiresAt: number } | null = null;
 
@@ -21,7 +21,7 @@ function loadDb(): Promise<Row[]> {
     const [articles, topics, mcqs] = await Promise.all([
       Promise.resolve((supabase as any).from("articles").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url,content_type").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(60)).catch(() => ({ data: null })),
       Promise.resolve((supabase as any).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(24)).catch(() => ({ data: null })),
-      Promise.resolve((supabase as any).from("mcq_sets").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(60)).catch(() => ({ data: null })),
+      Promise.resolve((supabase as any).from("mcq_sets").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url,source_type,exam_year,owner_id").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(60)).catch(() => ({ data: null })),
     ]);
     const rows: Row[] = [];
     for (const r of (articles.data ?? []) as any[]) {
@@ -33,11 +33,11 @@ function loadDb(): Promise<Row[]> {
     for (const r of (mcqs.data ?? []) as any[]) {
       if (!isPublicMcqSet(r)) continue;
       const yearLabel = getYearFromCategory(r.category);
-      rows.push({ key: `m:${r.id}`, title: r.title, to: `/mcqs/${(r.slug || "").trim() || r.id}`, kind: "MCQ bank", year: yearLabel ? Number(yearLabel.slice(5)) : null, unit: getCategoryDisplayName(r.category), at: Date.parse(r.updated_at || r.created_at), image: r.featured_image || r.og_image_url || null });
+      rows.push({ key: `m:${r.id}`, title: r.title, to: `/mcqs/${(r.slug || "").trim() || r.id}`, kind: "MCQ bank", year: yearLabel ? Number(yearLabel.slice(5)) : null, unit: getCategoryDisplayName(r.category), at: Date.parse(r.updated_at || r.created_at), image: r.featured_image || r.og_image_url || null, group: `${r.category}:${r.source_type || "default"}:${r.exam_year || "undated"}:${r.owner_id || "public"}` });
     }
     const mcqVersions = new Map<string, Row>();
     for (const row of rows.filter((r) => r.kind === "MCQ bank").sort((a, b) => b.at - a.at)) {
-      const key = `${row.year || 0}:${row.unit.toLowerCase()}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}`;
+      const key = `${row.year || 0}:${row.group || `${row.unit}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}`}`;
       if (!mcqVersions.has(key)) mcqVersions.set(key, row);
     }
     const visibleRows = [...rows.filter((r) => r.kind !== "MCQ bank"), ...mcqVersions.values()];
