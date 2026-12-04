@@ -338,16 +338,9 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     }
   }
 
-  // Separate imports sometimes create a second record with a different ID/slug
-  // but the same resource title in the same unit. Keep the newest copy per type;
-  // preserve intentional pairs such as a note and its matching flashcard set.
-  const unique = new Map<string, UnitResource>();
-  for (const resource of [...bySlug.values(), ...byId.values()].sort((a, b) => updatedAt(b) - updatedAt(a))) {
-    const normalise = (value: string) => value.toLowerCase().replace(/\\b(mcqs?|flashcards?|essay questions?)\\b/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}`;
-    if (!unique.has(key)) unique.set(key, resource);
-  }
-  return [...unique.values()].sort((a, b) => updatedAt(b) - updatedAt(a));
+  // Keep distinct records with the same title visible: different versions can
+  // contain different questions/cards. Only identical slugs are collapsed above.
+  return [...bySlug.values(), ...byId.values()].sort((a, b) => updatedAt(b) - updatedAt(a));
 }
 
 export function resourcePath(r: UnitResource): string {
