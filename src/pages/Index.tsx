@@ -16,7 +16,6 @@ const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
 const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
 const RecentlyPublished = lazy(() => import("@/components/RecentlyPublished"));
-const RecentNotes = lazy(() => import("@/components/RecentNotes"));
 const HomeStories = lazy(() => import("@/components/HomeStories"));
 const ContestPromo = lazy(() => import("@/components/ContestPromo"));
 const FriendZoneTeaser = lazy(() => import("@/components/FriendZoneTeaser"));
@@ -333,7 +332,6 @@ export default function Index() {
         </div>
       </section>
 
-      {!homeYear && <DeferredHomeSection minHeight={200}><RecentNotes /></DeferredHomeSection>}
 
       <div className="mx-auto max-w-6xl px-5 py-6">
         <DeferredHomeSection minHeight={100}><ContestPromo /></DeferredHomeSection>
