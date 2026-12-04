@@ -115,7 +115,8 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
       // Refresh the live catalogue in the background. New Neon-published pages
       // become searchable when this finishes, without delaying the static list.
       if (!indexRefreshPromise) {
-        const refresh = (async () => {
+        let refresh: Promise<void>;
+        refresh = (async () => {
           const live = await within(
             Promise.resolve().then(() =>
               (supabase as unknown as { from: (t: string) => any }).from("topic_pages")
