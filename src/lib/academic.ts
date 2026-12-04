@@ -338,9 +338,35 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     }
   }
 
-  // Keep distinct records with the same title visible: different versions can
-  // contain different questions/cards. Only identical slugs are collapsed above.
-  return [...bySlug.values(), ...byId.values()].sort((a, b) => updatedAt(b) - updatedAt(a));
+  const rows = [...bySlug.values(), ...byId.values()];
+  const normalise = (value: string) => value.toLowerCase().replace(/\\s+/g, " ").trim();
+  const slugifyTitle = (value: string) => value.toLowerCase().trim().replace(/&/g, " and ")
+    .replace(/[^a-z0-9\\s-]/g, "").replace(/\\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+
+  // EssayStudy already combines every published essay record with the same
+  // cleaned title into one question page. Present that merged page once here.
+  // FlashcardStudy now combines same-title, same-unit versions into one deck.
+  const mergedViews = new Map<string, UnitResource>();
+  const keepSeparate: UnitResource[] = [];
+  for (const resource of rows) {
+    if (resource.kind !== "essay" && resource.kind !== "flashcard") {
+      keepSeparate.push(resource);
+      continue;
+    }
+    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}`;
+    const existing = mergedViews.get(key);
+    if (!existing) {
+      mergedViews.set(key, resource.kind === "essay" ? { ...resource, slug: slugifyTitle(resource.title) } : resource);
+      continue;
+    }
+    const canonical = new Date(resource.created_at).getTime() < new Date(existing.created_at).getTime() ? resource : existing;
+    mergedViews.set(key, {
+      ...canonical,
+      slug: resource.kind === "essay" ? slugifyTitle(resource.title) : canonical.slug,
+      updated_at: updatedAt(resource) > updatedAt(existing) ? (resource.updated_at || resource.created_at) : (existing.updated_at || existing.created_at),
+    });
+  }
+  return [...keepSeparate, ...mergedViews.values()].sort((a, b) => updatedAt(b) - updatedAt(a));
 }
 
 export function resourcePath(r: UnitResource): string {
