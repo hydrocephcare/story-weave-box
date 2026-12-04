@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Maximize2 } from "lucide-react";
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/ui/sheet";
 import { aiQuickPeek, enrichPeek, loadPeek, topicPeek, useTopicPeekSlug, useTopicPeekRevision, type Peek } from "@/lib/topicPeek";
-import TopicRevisionPanel from "@/components/TopicRevisionPanel";
+const TopicRevisionPanel = lazy(() => import("@/components/TopicRevisionPanel"));
 import { setNoteReturn } from "@/lib/noteReturn";
 import { pageForPeek } from "@/lib/topics";
 import { supabase } from "@/integrations/supabase/client";
@@ -163,7 +163,7 @@ export default function TopicPeekHost() {
                 ? <div className="mt-5 space-y-3" role="status" aria-label="Loading" aria-live="polite">{[0, 1, 2, 3].map((i) => <div key={i} className="h-4 animate-pulse rounded bg-foreground/10" style={{ width: `${96 - i * 9}%` }} />)}<div className="h-20 animate-pulse rounded-xl bg-foreground/10" /></div>
                 : <><p className="mt-4 text-[15px] text-muted-foreground">Open the full page to read about {peek.name}.</p><PeekNotes name={peek.name} onPick={(path) => { topicPeek.close(); navigate(path); }} /></>)}
               {!showRevision && slug && <button type="button" onClick={() => setShowRevision(true)} className="mt-5 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-4 py-3 text-sm font-bold text-primary hover:bg-primary/10"><Maximize2 className="h-4 w-4" aria-hidden /> Revise this topic comprehensively</button>}
-              {showRevision && slug && <TopicRevisionPanel key={slug} slug={slug} context={revisionContext} />}
+              {showRevision && slug && <Suspense fallback={<div className="mt-5 rounded-xl bg-muted/50 p-4 text-sm text-muted-foreground">Loading topic revision tools…</div>}><TopicRevisionPanel key={slug} slug={slug} context={revisionContext} /></Suspense>}
             </>
           ) : (
             <div aria-busy="true"><div className="h-4 w-24 animate-pulse rounded bg-muted" /><div className="mt-3 h-8 w-2/3 animate-pulse rounded bg-muted" /><div className="mt-6 h-24 animate-pulse rounded-2xl bg-muted" /><div className="mt-4 h-16 animate-pulse rounded-xl bg-muted" /></div>
