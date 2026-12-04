@@ -63,6 +63,8 @@ export interface UnitResource {
   content_type: string | null;
   created_at: string;
   updated_at: string | null;
+  featured_image?: string | null;
+  og_image_url?: string | null;
   verification_status?: string | null;
   completeness_status?: string | null;
   exam_year?: string | null;
@@ -286,7 +288,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .eq("published", true)
       .is("deleted_at", null)
       .or(articleFilter)
-      .order("created_at", { ascending: false })
+      .order("updated_at", { ascending: false })
       .limit(300),
     supabase
       .from("mcq_sets")
@@ -294,7 +296,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
-      .order("created_at", { ascending: false })
+      .order("updated_at", { ascending: false })
       .limit(150),
     supabase
       .from("flashcard_sets")
@@ -302,7 +304,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .eq("published", true)
       .is("deleted_at", null)
       .or(filter)
-      .order("created_at", { ascending: false })
+      .order("updated_at", { ascending: false })
       .limit(150),
     // Short-answer practice sets belong to a unit by category (they have no unit_id).
     cats.length
@@ -310,7 +312,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
     // Complete papers live in their own table and were previously invisible on unit pages.
     paperFilter
-      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("created_at", { ascending: false }).limit(150)
+      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("updated_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string | null; exam_type: string | null; exam_year: string | null; academic_year: number | null; unit: string | null; created_at: string; updated_at: string | null }[] }),
   ]);
 
