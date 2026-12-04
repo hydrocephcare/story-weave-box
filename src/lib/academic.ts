@@ -71,6 +71,8 @@ export interface UnitResource {
   completeness_status?: string | null;
   exam_year?: string | null;
   exam_type?: string | null;
+  semester_number?: number | null;
+  exam_date?: string | null;
   content_kind?: string | null;
   unit?: string | null;
   academic_year?: number | null;
@@ -286,7 +288,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
     supabase
       .from("articles")
-      .select("id, title, slug, category, content_type, content_kind, exam_type, unit, created_at, updated_at, featured_image, og_image_url, verification_status, completeness_status, exam_year")
+      .select("id, title, slug, category, content_type, content_kind, exam_type, unit, semester_number, created_at, updated_at, featured_image, og_image_url, verification_status, completeness_status, exam_year")
       .eq("published", true)
       .is("deleted_at", null)
       .or(articleFilter)
@@ -294,7 +296,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, exam_type, exam_year, source_type, owner_id, created_at, updated_at, featured_image, og_image_url")
+      .select("id, title, slug, category, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
@@ -314,7 +316,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
     // Complete papers live in their own table and were previously invisible on unit pages.
     paperFilter
-      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("updated_at", { ascending: false }).limit(150)
+      ? supabase.from("full_papers").select("id, title, slug, category, exam_type, exam_year, academic_year, unit, exam_date, created_at, updated_at").eq("published", true).is("deleted_at", null).or(paperFilter).order("updated_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string | null; exam_type: string | null; exam_year: string | null; academic_year: number | null; unit: string | null; created_at: string; updated_at: string | null }[] }),
   ]);
 
