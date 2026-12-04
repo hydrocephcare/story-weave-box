@@ -3,6 +3,7 @@ import "@/styles/topic-editorial.css";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useReadLog } from "@/lib/readLog";
 import SaveTopicButton from "@/components/SaveTopicButton";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 import MyNotesBox from "@/components/MyNotesBox";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
 import BooksForPage from "@/components/BooksForPage";
