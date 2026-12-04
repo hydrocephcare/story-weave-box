@@ -3,9 +3,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, ClipboardList, FileQuestion, Layers, Stethoscope } from "lucide-react";
 import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
-import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
+import { buildBlogPath, buildExamPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { buildStoryPath } from "@/lib/seo";
-import { STATIC_NOTES } from "@/data/staticNotes";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
@@ -13,7 +12,7 @@ import { cn } from "@/lib/utils";
 export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE";
 export interface ResourceRow {
   key: string; title: string; to: string; kind: ResourceKind; year: number | null; unit: string;
-  at: number; image: string | null; description?: string | null; semester: number | null; mergeKey?: string;
+  at: number; image: string | null; description?: string | null; semester: number | null; mergeKey?: string; isMcq?: boolean; examTo?: string;
 }
 const DAY = 86_400_000;
 const timestamp = (...values: (string | null | undefined)[]) => {
@@ -28,11 +27,6 @@ const yearNumber = (category?: string | null, academicYear?: number | null) => {
 const cleanImage = (title: string, ...values: (string | null | undefined)[]) => {
   if (/past paper|\bexam(?:ination)?\b|\bcat\b|\bmcqs?\b|\bsaqs?\b|question bank/i.test(title)) return null;
   return values.find((v) => typeof v === "string" && /^https?:\/\//i.test(v.trim()) && !looksLikeScan(v))?.trim() || null;
-};
-const semesterFromDate = (value?: string | null): number | null => {
-  if (!value) return null;
-  const month = new Date(value).getMonth() + 1;
-  return month >= 9 ? 1 : month <= 4 ? 2 : 3;
 };
 const kindFrom = (title: string, examType?: string | null, contentType?: string | null): ResourceKind => {
   const text = `${title} ${examType || ""} ${contentType || ""}`.toLowerCase().replace(/[_-]+/g, " ");
@@ -58,7 +52,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
   const promise = (async () => {
     const [articles, mcqs, flashcards, papers, essays, stories, cases] = await Promise.all([
       safeRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at,featured_image,og_image_url,meta_description"),
-      safeRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
+      safeRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,publication_destinations,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
       safeRows("essays", "id,title,slug,category,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
@@ -72,11 +66,14 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     }
     for (const r of mcqs as any[]) {
       if (!isPublicMcqSet(r)) continue;
-      const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type);
-      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind: kind === "Study note" ? "MCQ bank" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+      const detected = kindFrom(r.title, r.exam_type || r.category, r.content_type);
+      const kind: ResourceKind = detected === "Study note" ? "MCQ bank" : detected;
+      const destinations = Array.isArray(r.publication_destinations) ? r.publication_destinations : [];
+      const examTo = destinations.includes("exam_center") ? buildExamPath(r) : undefined;
+      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind, isMcq: true, examTo, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
     }
     for (const r of flashcards as any[]) rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
-    for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + r.slug, kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
+    for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + (r.slug || r.id), kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: null });
     for (const r of essays as any[]) {
       if (!hasEssayContent(r)) continue;
       const kind = kindFrom(r.title, r.category);
@@ -84,7 +81,6 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
-    for (const n of STATIC_NOTES) rows.push({ key: "static:" + n.slug, title: n.title, to: "/notes/" + n.slug, kind: n.paper ? "Past paper" : "Study note", year: n.year, unit: n.unit, at: timestamp(n.updated), image: null, semester: null });
     const unique = new Map<string, ResourceRow>();
     for (const row of rows.filter((r) => r.title && r.to && r.at > 0).sort((a, b) => b.at - a.at)) {
       const key = row.mergeKey || row.to;
@@ -125,19 +121,24 @@ function RealImage({ row, className }: { row: ResourceRow; className?: string })
 }
 function ResourceCard({ row, compact = false, showImage = true }: { row: ResourceRow; compact?: boolean; showImage?: boolean }) {
   const Icon = kindIcon[row.kind];
-  return <Link to={row.to} className={cn("group flex min-w-0 overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", compact ? "gap-3 p-3" : "flex-col")}>
-    {!compact && showImage && <RealImage row={row} className="aspect-[16/9] w-full" />}
-    <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
-      <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
-        <span className="text-primary">{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
-        {row.semester && <><span>·</span><span>Semester {row.semester}</span></>}
+  return <article className={cn("group flex min-w-0 flex-col overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md", compact && "flex-row gap-3 p-3")}>
+    <Link to={row.to} className={cn("flex min-w-0 flex-1 flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", compact && "flex-row gap-3")}>
+      {!compact && showImage && <RealImage row={row} className="aspect-[16/9] w-full" />}
+      <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
+        <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
+          <span className="text-primary">{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
+          {row.semester && <><span>·</span><span>Semester {row.semester}</span></>}
+        </span>
+        <span className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-foreground">{row.title}</span>
+        <span className="mt-1 flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
+          <span className="truncate">{row.unit}</span><span className="shrink-0">{ago(row.at)}</span>
+        </span>
       </span>
-      <span className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-foreground">{row.title}</span>
-      <span className="mt-1 flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
-        <span className="truncate">{row.unit}</span><span className="shrink-0">{ago(row.at)}</span>
-      </span>
-    </span>
-  </Link>;
+    </Link>
+    {row.examTo && <div className={cn("flex items-center justify-end border-t border-border px-3.5 py-2", compact && "border-0 px-0 py-0")}>
+      <Link to={row.examTo} className="text-[11px] font-bold text-primary hover:underline">Start timed exam <ArrowRight className="ml-0.5 inline h-3 w-3" /></Link>
+    </div>}
+  </article>;
 }
 
 /** The homepage/year view is grouped by academic unit; the full library view exposes year, unit and resource-type filters. */
@@ -158,7 +159,7 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
   const units = useMemo(() => [...new Set(inYear.map((r) => r.unit).filter(Boolean))].sort(), [inYear]);
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return inYear.filter((r) => (type === "all" || r.kind === type) && (!unit || r.unit === unit) &&
+    return inYear.filter((r) => (type === "all" || (type === "MCQ bank" ? Boolean(r.isMcq) : type === "Timed exam" ? r.kind === "Timed exam" || Boolean(r.examTo) : r.kind === type)) && (!unit || r.unit === unit) &&
       (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
   }, [inYear, type, unit, query]);
   const grouped = useMemo(() => {
@@ -167,7 +168,7 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
     return [...map.entries()].map(([name, rows]) => ({ name, rows: rows.sort((a, b) => b.at - a.at) }))
       .sort((a, b) => b.rows[0].at - a.rows[0].at).slice(0, limit);
   }, [inYear, limit]);
-  const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? inYear.length : inYear.filter((r) => r.kind === f.value).length })), [inYear]);
+  const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? inYear.length : f.value === "MCQ bank" ? inYear.filter((r) => r.isMcq).length : f.value === "Timed exam" ? inYear.filter((r) => r.kind === "Timed exam" || r.examTo).length : inYear.filter((r) => r.kind === f.value).length })), [inYear]);
   const pageSize = 18;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const visibleRows = filtered.slice((page - 1) * pageSize, page * pageSize);
