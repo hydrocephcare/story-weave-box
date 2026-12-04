@@ -5,6 +5,9 @@ import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 import { loadWebMedia, type WebMedia } from "@/lib/webMedia";
 import { topicPeek, type TopicRevisionContext } from "@/lib/topicPeek";
 import { askOmpathAi } from "@/lib/topicWriter";
+import { useAuth } from "@/hooks/useAuth";
+import { supabase } from "@/integrations/supabase/client";
+import { toast } from "@/hooks/use-toast";
 
 type Mode = "comprehensive" | "basics" | "clinical" | "comparison" | "cases" | "flashcards";
 
@@ -26,6 +29,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   const [cardIndex, setCardIndex] = useState(0);
   const [showCardAnswer, setShowCardAnswer] = useState(false);
   const [scheduled, setScheduled] = useState(false);
+  const { user } = useAuth();
 
   useEffect(() => {
     let active = true;
@@ -52,8 +56,16 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   }, [slug]);
 
   useEffect(() => {
-    try { setScheduled(Boolean(localStorage.getItem(`ompath_topic_review_${slug}`))); } catch { setScheduled(false); }
-  }, [slug]);
+    let active = true;
+    if (!user) {
+      try { setScheduled(Boolean(localStorage.getItem(`ompath_topic_review_${slug}`))); } catch { setScheduled(false); }
+      return () => { active = false; };
+    }
+    void supabase.from("revision_plan_items").select("id").eq("user_id", user.id).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1).then(({ data }) => {
+      if (active) setScheduled(Boolean(data?.length));
+    }).catch(() => { if (active) setScheduled(false); });
+    return () => { active = false; };
+  }, [slug, user?.id, name]);
 
   const name = topic?.n ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
   const category = topic?.c ?? context?.category ?? "Medical revision";
@@ -91,16 +103,60 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
     finally { setAiBusy(false); }
   };
 
-  const schedule = () => {
-    const next = Date.now() + 24 * 60 * 60 * 1000;
+  const schedule = async () => {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    const scheduledDate = `${tomorrow.getFullYear()}-${String(tomorrow.getMonth()+1).padStart(2,"0")}-${String(tomorrow.getDate()).padStart(2,"0")}`;
+    if (!user) {
+      try {
+        localStorage.setItem(`ompath_topic_review_${slug}`, String(tomorrow.getTime()));
+        setScheduled(true);
+        toast({ description: "Saved on this device. Sign in to sync topic reviews to your personal Revision Planner." });
+      } catch { setError("This device could not save the review reminder."); }
+      return;
+    }
     try {
-      const all = JSON.parse(localStorage.getItem("ompath_topic_review_schedule") ?? "{}") as Record<string, number>;
-      all[slug] = next;
-      localStorage.setItem("ompath_topic_review_schedule", JSON.stringify(all));
-      localStorage.setItem(`ompath_topic_review_${slug}`, String(next));
+      const { data: existing } = await supabase.from("revision_plan_items").select("id").eq("user_id", user.id).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending").limit(1).maybeSingle();
+      if (existing?.id) {
+        const { error: updateError } = await supabase.from("revision_plan_items").update({ scheduled_date: scheduledDate }).eq("id", existing.id).eq("user_id", user.id);
+        if (updateError) throw updateError;
+      } else {
+        const { data: plans, error: planError } = await supabase.from("revision_plans").select("id,exam_date").eq("user_id", user.id).eq("active", true).order("created_at", { ascending: false }).limit(1).maybeSingle();
+        if (planError) throw planError;
+        let planId = plans?.id;
+        if (!planId) {
+          const { data: created, error: createError } = await supabase.from("revision_plans").insert({
+            user_id: user.id, title: "My topic revision queue", unit_ids: [], rest_days: [],
+            activity_types: ["topic_revision"], daily_minutes: 30, study_days: 30, active: true,
+          }).select("id").single();
+          if (createError || !created) throw createError || new Error("Could not create a revision plan");
+          planId = created.id;
+        }
+        const { error: itemError } = await supabase.from("revision_plan_items").insert({
+          plan_id: planId, user_id: user.id, scheduled_date: scheduledDate,
+          resource_type: "topic", resource_title: name, activity: "review notes",
+          estimated_minutes: 30, status: "pending", display_order: 999,
+        });
+        if (itemError) throw itemError;
+      }
+      // Keep the existing syllabus progress model in sync whenever this topic
+      // already has a syllabus mapping. Most topic pages are not mapped yet.
+      const { data: syllabusTopic } = await supabase.from("syllabus_topics").select("id").eq("slug", slug).maybeSingle();
+      if (syllabusTopic?.id) {
+        const { data: progress } = await supabase.from("user_topic_progress").select("id").eq("user_id", user.id).eq("topic_id", syllabusTopic.id).maybeSingle();
+        if (progress?.id) {
+          await supabase.from("user_topic_progress").update({ status: "in_progress", last_studied_at: new Date().toISOString() }).eq("id", progress.id).eq("user_id", user.id);
+        } else {
+          await supabase.from("user_topic_progress").insert({ user_id: user.id, topic_id: syllabusTopic.id, status: "in_progress", confidence_level: 1, correct_answers: 0, attempted_questions: 0, last_studied_at: new Date().toISOString() });
+        }
+      }
       setScheduled(true);
       window.dispatchEvent(new Event("ompath:review"));
-    } catch { setError("This device could not save the review reminder."); }
+      toast({ description: "Topic review added to your personal Revision Planner for tomorrow." });
+    } catch (e) {
+      console.error("Could not schedule topic revision:", e);
+      setError("Could not save this topic to your personal Revision Planner. Please try again.");
+    }
   };
 
   return (
@@ -158,7 +214,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       {mode !== "flashcards" && page?.faq?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">Frequently tested concepts</h3>{page.faq.slice(0,10).map((f,i)=><details key={i} className="rounded-xl border border-border p-3"><summary className="cursor-pointer text-sm font-semibold">{f.q}</summary><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p></details>)}</div> : null}
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border p-3">
-        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule a review for tomorrow on this device.</p></div>
+        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule a review in your personal Revision Planner.</p></div>
         <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? "Review scheduled" : "Review tomorrow"}</button>
       </div>
       {page?.reviewed === false && <p className="text-xs text-muted-foreground">AI-generated supplementary material: not yet independently clinician-reviewed. Check current local guidelines and your course references.</p>}
