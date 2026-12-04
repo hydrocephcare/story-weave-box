@@ -354,7 +354,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   // Essays can be linked to their source article even when their own category is not year-prefixed.
   const articleIds = (articles.data || []).map((article) => article.id).filter(Boolean);
   const linkedEssays = articleIds.length
-    ? await supabase.from("essays").select("id, title, slug, category, article_id, created_at, updated_at, og_image_url")
+    ? await supabase.from("essays").select("id, title, slug, category, article_id, short_answer_questions, long_answer_questions, created_at, updated_at, og_image_url")
         .eq("published", true).is("deleted_at", null).in("article_id", articleIds)
         .order("updated_at", { ascending: false }).limit(150)
     : { data: [] as any[] };
