@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { classifyContentType } from "@/lib/academic";
+import { classifyContentType, yearFromLegacyCategory } from "@/lib/academic";
 
 describe("academic resource classification", () => {
   it("keeps weekly and spot MCQ sets in the MCQ library category", () => {
@@ -15,4 +15,11 @@ describe("academic resource classification", () => {
   it("allows full-paper records to be classified as timed exams", () => {
     expect(classifyContentType({ kind: "paper", title: "Weekly Surgery Exam", exam_type: "Weekly Exam" } as any)).toBe("Timed Exam");
   });
+  it("parses academic years from legacy year-prefixed categories", () => {
+    expect(yearFromLegacyCategory("Year 4: Surgery")).toBe(4);
+    expect(yearFromLegacyCategory("Year 1: Anatomy")).toBe(1);
+    expect(yearFromLegacyCategory("Year 3: General Pathology")).toBe(3);
+    expect(yearFromLegacyCategory("Surgery")).toBeNull();
+  });
+
 });
