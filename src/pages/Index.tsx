@@ -166,9 +166,9 @@ export default function Index() {
             </div>
           </div>
           <div className="mt-9 grid max-w-2xl grid-cols-3 gap-3 border-t border-white/15 pt-5 sm:mt-10">
-            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{allCounts.notes.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Published notes</p></div>
-            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{allCounts.mcqs.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">MCQ sets</p></div>
-            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{allCounts.flashcards.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Flashcard sets</p></div>
+            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories ? "—" : allCounts.notes.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Published notes</p></div>
+            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories ? "—" : allCounts.mcqs.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">MCQ sets</p></div>
+            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories ? "—" : allCounts.flashcards.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Flashcard sets</p></div>
           </div>
         </div>
       </section>
