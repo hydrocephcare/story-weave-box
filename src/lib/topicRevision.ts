@@ -15,7 +15,6 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
   const answerText = normalise(context.correctAnswer || "");
   const explanationText = normalise(context.explanation || "");
   const options = (context.options || []).map(normalise).filter(Boolean);
-  const categoryText = normalise(context.category || "");
 
   const matches = index
     .flatMap((item) => [item.n, ...(item.a ?? [])].map((label) => ({ item, label: normalise(label) })))
