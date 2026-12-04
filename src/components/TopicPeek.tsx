@@ -5,7 +5,7 @@ import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/
 import { aiQuickPeek, enrichPeek, loadPeek, topicPeek, useTopicPeekSlug, useTopicPeekRevision, type Peek } from "@/lib/topicPeek";
 const TopicRevisionPanel = lazy(() => import("@/components/TopicRevisionPanel"));
 import { setNoteReturn } from "@/lib/noteReturn";
-import { pageForPeek } from "@/lib/topics";
+import { loadTopic, pageForPeek } from "@/lib/topics";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
 
@@ -38,6 +38,11 @@ export default function TopicPeekHost() {
     // remember exactly where the reader was, before anything on screen moves
     origin.current = { path: `${window.location.pathname}${window.location.search}`, title: document.title.split(" | ")[0].split(" — ")[0] || "where you were", y: window.scrollY };
     let on = true;
+    // Start the MCQ-triggered reviewed page write immediately, in parallel with preview loading.
+    // It intentionally has no abort signal: closing the popup must not discard the publication session.
+    const revisionPagePromise = revisionContext?.question
+      ? loadTopic(slug).then((t) => pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? revisionContext.category ?? "", revisionContext)).catch(() => null)
+      : null;
     setPeek(null); setFilling(false);
     const blank: Omit<Peek, "names" | "written"> = { slug, name: slug.replace(/-/g, " ").replace(/\b([a-z])/g, (m) => m.toUpperCase()), category: "", summary: "", points: [], image: null };
     void loadPeek(slug).catch(() => ({ ...blank, names: [blank.name], written: false })).then(async (p0) => {
@@ -52,7 +57,7 @@ export default function TopicPeekHost() {
       // Closing the sheet does not abort this server request; a successful reviewed page is saved for everyone.
       if (revisionContext?.question || (!p.written && !p.points.length)) {
         setFilling(true);
-        const page = await pageForPeek(slug, p.name, p.category, revisionContext).catch(() => null);
+        const page = revisionPagePromise ? await revisionPagePromise : await pageForPeek(slug, p.name, p.category, revisionContext).catch(() => null);
         if (!on) return;
         if (page) { const again = await loadPeek(slug).then((x) => enrichPeek(x)).catch(() => p); if (on) setPeek(again); }
         else { const quick = await aiQuickPeek(p.name); if (on && quick) setPeek((cur) => (cur && cur.slug === slug ? { ...cur, summary: cur.summary || quick.summary, points: cur.points.length ? cur.points : quick.points } : cur)); }
