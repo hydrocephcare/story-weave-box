@@ -273,18 +273,6 @@ export default function Index() {
 
       {user && homeYear && <DeferredHomeSection minHeight={180}><SemesterDashboard /></DeferredHomeSection>}
       {homeYear && <DeferredHomeSection minHeight={160}><YourUnits year={homeYear} /></DeferredHomeSection>}
-      {!user && <DeferredHomeSection minHeight={160}><CoursePicker /></DeferredHomeSection>}
-
-      <DeferredHomeSection minHeight={120}><ContestPromo /></DeferredHomeSection>
-
-
-      <DeferredHomeSection minHeight={140}><div className="mx-auto max-w-6xl px-5 pt-8"><FriendZoneTeaser title="Friend Zone: play to remember" blurb="Race a friend on any topic, play Word Catch, or open a game anyone can join. Games are made from this site's notes and your year." /></div></DeferredHomeSection>
-
-
-      <DeferredHomeSection minHeight={280}><RecentlyPublished className="pt-10" limit={8} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
-
-      {!homeYear && <DeferredHomeSection minHeight={240}><RecentNotes /></DeferredHomeSection>}
-
       {/* ── Resource tiles ── */}
       <section className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
         <motion.div
@@ -357,6 +345,18 @@ export default function Index() {
           })}
         </motion.div>
       </section>
+
+      {!user && <DeferredHomeSection minHeight={160}><CoursePicker /></DeferredHomeSection>}
+
+      <DeferredHomeSection minHeight={120}><ContestPromo /></DeferredHomeSection>
+
+
+      <DeferredHomeSection minHeight={140}><div className="mx-auto max-w-6xl px-5 pt-8"><FriendZoneTeaser title="Friend Zone: play to remember" blurb="Race a friend on any topic, play Word Catch, or open a game anyone can join. Games are made from this site's notes and your year." /></div></DeferredHomeSection>
+
+
+      <DeferredHomeSection minHeight={280}><RecentlyPublished className="pt-10" limit={8} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
+
+      {!homeYear && <DeferredHomeSection minHeight={240}><RecentNotes /></DeferredHomeSection>}
 
       <section className="band-surface">
       <div className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
