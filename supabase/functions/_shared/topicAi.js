@@ -381,13 +381,17 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
   const start = turn++ % keys.length;
   let lastError = new Error("All Gemini review attempts failed.");
+  const deadline = Date.now() + Math.min(Math.max(5000, Number(timeoutMs) || 30000), 30000);
+  attempts:
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("gemini", key)) continue;
     for (const model of models) {
       if (modelIsCooling("gemini", key, model)) continue;
+      const remaining = deadline - Date.now();
+      if (remaining <= 0) break attempts;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      const timer = setTimeout(() => controller.abort(), Math.min(12000, remaining));
       try {
         const response = await fetchImpl(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
           method: "POST",
@@ -435,13 +439,17 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
 
   const start = turn++ % keys.length;
   let lastError = new Error("All Groq generation attempts failed.");
+  const deadline = Date.now() + Math.min(Math.max(5000, Number(timeoutMs) || 30000), 30000);
+  attempts:
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
       if (modelIsCooling("groq", key, model)) continue;
+      const remaining = deadline - Date.now();
+      if (remaining <= 0) break attempts;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      const timer = setTimeout(() => controller.abort(), Math.min(12000, remaining));
       try {
         const response = await fetchImpl("https://api.groq.com/openai/v1/chat/completions", {
           method: "POST",
@@ -490,26 +498,45 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   // be used outside the Supabase Edge Function. Supabase itself leaves it unset
   // and executes the provider calls inside its own isolated runtime.
   if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
-    let primaryError;
+    let gatewayError;
+    const gatewayOptions = {
+      ...options,
+      // Supabase gets the first attempt, but a stalled gateway must not hold
+      // an entire publishing workflow indefinitely.
+      timeoutMs: Math.min(Number(options.timeoutMs) || 50000, 55000),
+    };
     try {
-      const remote = await remoteProviderCall(primary, prompt, options);
+      const remote = await remoteProviderCall(primary, prompt, gatewayOptions);
       if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
       throw new Error("Supabase AI gateway URL or request identity is missing.");
     } catch (error) {
+      const message = String(error?.message || error);
+      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status)) ||
+          /quota exceeded|entitlement|subscription required|payment required/i.test(message)) throw error;
+      gatewayError = error;
+    }
+
+    // Supabase remains primary. Only after a transient gateway/provider failure
+    // do we use the server-side backup keys, matching the previous resilient
+    // workflow without bypassing login, quota or entitlement responses.
+    const backupOptions = { ...options, timeoutMs: Math.min(Number(options.timeoutMs) || 30000, 30000) };
+    let primaryError;
+    try {
+      const backup = await direct(prompt, backupOptions);
+      return { ...backup, providerUsed: primary, fallbackFrom: "supabase" };
+    } catch (error) {
       primaryError = error;
-      if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
     }
     try {
-      const remote = await remoteProviderCall(secondary, prompt, options);
-      if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
-      throw new Error("Supabase AI gateway URL or request identity is missing.");
-    } catch (fallbackError) {
-      if ([400, 401, 402, 403, 413, 422].includes(Number(fallbackError?.status))) throw fallbackError;
-      const combined = new Error("Supabase AI gateway could not complete the request. " +
-        primary + ": " + String(primaryError?.message || primaryError).slice(0, 150) +
-        "; " + secondary + ": " + String(fallbackError?.message || fallbackError).slice(0, 150));
-      combined.status = Number(primaryError?.status || fallbackError?.status) || 503;
-      combined.responseData = primaryError?.responseData || fallbackError?.responseData || null;
+      const backup = await fallbackDirect(prompt, backupOptions);
+      return { ...backup, providerUsed: secondary, fallbackFrom: primary };
+    } catch (secondaryError) {
+      const combined = new Error("Supabase AI and the configured backup providers are temporarily unavailable. " +
+        String(gatewayError?.message || gatewayError).slice(0, 140) + "; " +
+        String(primaryError?.message || primaryError).slice(0, 100) + "; " +
+        String(secondaryError?.message || secondaryError).slice(0, 100));
+      combined.status = Number(gatewayError?.status || secondaryError?.status || primaryError?.status) || 503;
+      combined.responseData = gatewayError?.responseData || secondaryError?.responseData || primaryError?.responseData || null;
       throw combined;
     }
   }
