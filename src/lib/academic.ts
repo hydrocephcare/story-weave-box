@@ -333,7 +333,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   // Prefer the dedicated full-paper record if the same slug is also exposed as a blog article.
   const combined: UnitResource[] = [
     ...(articles.data || []).filter((r) => belongsToThisUnit(r) && isPublicStudyTitle(r.title)).map((r) => ({ ...r, category: r.category || category || "", kind: "article" as const })),
-    ...dedupeResourceSummaries((mcqs.data || []).filter(isPublicMcqSet)).map((r) => ({ ...r, kind: "mcq" as const })),
+    ...dedupeResourceSummaries((mcqs.data || []).filter((r) => belongsToThisUnit(r) && isPublicMcqSet(r))).map((r) => ({ ...r, kind: "mcq" as const })),
     ...(flashcards.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, kind: "flashcard" as const })),
     ...(essays.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
     ...(papers.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, category: r.category || category || "", kind: "paper" as const })),
