@@ -18,7 +18,7 @@ describe("exam titles", () => {
     expect(examUnit("Year 4: Surgery")).toBe("General Surgery");
     expect(examYear("Weekly Exam: Year 2: GIT Physiology")).toBe(2);
     expect(examYear("Weekly Exam: Pathology")).toBeNull();
-    expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("Surgery · Year 4 · 30 questions");
+    expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("General Surgery · Year 4 · 30 questions");
   });
   it("keeps year-scoped MCQ catalogues strictly within the selected year", () => {
     expect(catalogRowMatchesYear({ category: "Year 4: Surgery", title: "Surgery CAT 1" }, 4)).toBe(true);
