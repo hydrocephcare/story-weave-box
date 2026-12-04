@@ -7,18 +7,18 @@ const legacyWriter = fs.readFileSync("api/_lib/llm.js", "utf8");
 const adminPage = fs.readFileSync("src/pages/Admin.tsx", "utf8");
 
 describe("article publishing AI provider routing", () => {
-  it("uses Groq as the primary article writer and supports Gemini fallback", () => {
-    expect(generator).toContain("askGroqModel(base");
-    expect(generator).not.toContain("askGrokModel");
-    expect(generator).toContain("askModel(prompt");
+  it("uses Groq-only drafting while keeping generic chat fallback separate", () => {
+    expect(generator).toContain("askGroqDraft(base");
+    expect(generator).toContain("askGroqDraft(repairPrompt");
+    expect(generator).not.toContain("askGeminiModel");
     expect(legacyWriter).toContain("const primary = opt.prefer === \"gemini\" ? viaGemini : viaGroq");
     expect(legacyWriter).toContain("const secondary = primary === viaGroq ? viaGemini : viaGroq");
   });
 
-  it("uses Groq-first independent clinical review with Gemini fallback available", () => {
+  it("uses Gemini-only independent clinical review", () => {
     expect(generator).toContain("checkContent({");
-    expect(generator).toContain("askGroqModel(repairPrompt");
-    expect(contentReviewer).toContain("askGroqModel(buildCheckPrompt");
+    expect(contentReviewer).toContain("askGeminiReview(buildCheckPrompt");
+    expect(contentReviewer).not.toContain("askGroqModel");
     expect(contentReviewer).toContain("coveragePlan");
     expect(contentReviewer).toContain("Missing coverage:");
   });

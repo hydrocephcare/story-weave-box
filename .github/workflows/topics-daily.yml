@@ -21,7 +21,7 @@ on:
         required: false
         default: "50"
       review:
-        description: "How many legacy topic pages to regenerate and Groq-review (Gemini fallback)"
+        description: "How many legacy topic pages to regenerate with Groq and independently review with Gemini"
         required: false
         default: "5"
       deep:
@@ -98,7 +98,7 @@ jobs:
       - name: Save new topic pages immediately
         if: always()
         run: node scripts/git/commit-generated.mjs "Daily comprehensive topic pages" public/topics src/data/topicAi public/image-sitemap.xml
-      - name: Regenerate and independently review legacy published topics (Groq-first, Gemini fallback)
+      - name: Regenerate and independently review legacy published topics (Groq draft, Gemini-only review)
         id: legacy_review
         continue-on-error: true
         timeout-minutes: 30

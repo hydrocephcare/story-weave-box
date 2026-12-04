@@ -1,6 +1,6 @@
 import { isNeonAdmin } from "./neonAdmin.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { askModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft } from "../../supabase/functions/_shared/topicAi.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -80,9 +80,18 @@ function parseEssays(raw) {
   return {saqs,laqs};
 }
 const parseJson = (raw) => { const m=String(raw||"").match(/\{[\s\S]*\}/); if(!m)throw new Error("The AI did not return valid JSON."); return JSON.parse(m[0]); };
+async function reviewGenerated(title,kind,value,env) {
+  const review=await checkContent({title,kind,text:JSON.stringify(value),env,timeoutMs:55000});
+  if(!review.validated) {
+    const issue=review.issues?.[0];
+    throw new Error("Gemini clinical review held this " + kind + " back: " + String(issue?.problem || "unresolved clinical or factual issue").slice(0,300));
+  }
+  return {status:"passed",provider:"gemini",model:review.model||"Gemini",reviewedAt:review.at};
+}
+
 async function callAI(messages,env,{plain=false,maxTokens=6000,timeoutMs=60000}={}) {
   const prompt=messages.map(m=>String(m.role||"user").toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const out=await askModel(prompt,{env,plain,maxTokens,timeoutMs});
+  const out=await askGroqDraft(prompt,{env,plain,maxTokens,timeoutMs});
   if(!out?.text?.trim())throw new Error("Supabase AI returned an empty response.");
   return out.text;
 }
@@ -109,7 +118,7 @@ function articleCoverageIssues(article, blueprint) {
 
 async function generateReviewedArticle(messages,customTitle,env,blueprint) {
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const generated=await askGroqModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
+  const generated=await askGroqDraft(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
   let article=normalizeArticleOutput(generated.text);
   if(customTitle)article.title=customTitle;
   let lastReview=null;
@@ -134,7 +143,7 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint) {
       "Original article draft:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
-    const revised=await askGroqModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
+    const revised=await askGroqDraft(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
     article=normalizeArticleOutput(revised.text);
     if(customTitle)article.title=customTitle;
   }
@@ -162,7 +171,7 @@ export default async function handler(req,res) {
     }
     if(type==="essay-qa") {
       messages=[{role:"system",content:"You are a medical examiner. Create exam-style written questions. Return ONLY JSON: {\"saqs\":[{\"question\":\"...\",\"model_answer\":\"...\",\"marks\":5}],\"laqs\":[{\"question\":\"...\",\"model_answer\":\"...\",\"marks\":20}]}. Create exactly six SAQs of 5 marks and one LAQ of 20 marks. Answers should be clinically structured and concise. No markdown."},{role:"user",content:safe}];
-      raw=await callAI(messages,env,{maxTokens:7000}); return res.status(200).json(parseEssays(raw));
+      raw=await callAI(messages,env,{maxTokens:7000}); const essays=parseEssays(raw); if(!essays.saqs.length&&!essays.laqs.length)throw new Error("No valid SAQs or LAQs were generated."); const aiReview=await reviewGenerated(customTitle||"Medical examination essays","medical SAQ and LAQ model answers",essays,env); return res.status(200).json({...essays,aiReview});
     }
     if(type==="publish-format") {
       messages=[{role:"system",content:"You are a fast medical publishing formatter. Return ONLY JSON: {\"title\":\"...\",\"content\":\"...\",\"tags\":[\"...\"],\"meta_title\":\"...\",\"meta_description\":\"...\",\"university\":\"Mount Kenya University\",\"school\":\"School of Medicine\",\"unit\":\"...\",\"exam_type\":\"...\",\"exam_year\":\"...\"}. Fix format only; do not rewrite academic meaning, shorten or remove questions, images or tables. Preserve MKU when present. Use clean markdown, 4-8 concise tags, and never invent exam details."},{role:"user",content:"Title: "+customTitle+"\n\nContent:\n"+safe}];
@@ -180,8 +189,8 @@ export default async function handler(req,res) {
       const blueprint=getArticleBlueprint(titleHint,category);
       const wordRange=blueprint.scope==="focused"?"350 to 700":blueprint.scope==="standard"?"600 to 1,100":"900 to 1,600";
       const rolePrompt=type==="article"
-        ? "Groq is the initial article writer. The full Groq key pool will independently check the draft and make necessary corrections; Gemini is the fallback when all Groq keys are exhausted."
-        : "Groq is the editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Gemini is the fallback when all Groq keys are exhausted.";
+        ? "Groq is the sole initial article writer. Do not claim to have independently reviewed the article. A separate Gemini clinical review will check the completed draft before it can be returned."
+        : "Groq is the sole editor and proofreader. Refine the supplied draft, correct inaccuracies, add missing subject-specific context and improve explanations. Do not claim independent clinical approval; Gemini reviews the completed draft separately.";
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
         rolePrompt,
@@ -203,14 +212,20 @@ export default async function handler(req,res) {
     if(type==="direct-mcqs"||type==="mcqs") {
       messages=[{role:"system",content:"You are a senior medical exam writer. Create EXACTLY "+cardCount+" clinically oriented MCQs. Return ONLY a JSON array with objects {\"question\":\"...\",\"options\":[\"A\",\"B\",\"C\",\"D\"],\"correct_answer\":0,\"explanation\":\"...\"}. Use four plausible options of similar length, exactly one best answer, no all/none of the above, clear clinical explanations. Spread correct positions naturally. Use accepted medical knowledge only."},{role:"user",content:"Create "+cardCount+" MCQs from these notes:\n\n"+safe}];
       raw=await callAI(messages,env,{maxTokens:9000});
-      return res.status(200).json(parseMcqs(raw,cardCount));
+      const questions=parseMcqs(raw,cardCount);
+      if(!questions.length)throw new Error("No valid MCQs were generated.");
+      await reviewGenerated(customTitle||"Medical MCQs","medical multiple-choice questions and answer keys",questions,env);
+      return res.status(200).json(questions);
     }
     if(type==="direct-flashcards"||type==="flashcards") {
       messages=[{role:"system",content:"You are a medical flashcard writer. Return ONLY a JSON array [{\"question\":\"...\",\"answer\":\"...\"}]. Create up to "+cardCount+" high-yield non-repetitive cards grounded in the supplied notes. Each answer should be concise but explanatory."},{role:"user",content:safe}];
       raw=await callAI(messages,env,{maxTokens:8000});
       const match=raw.match(/\[[\s\S]*\]/); if(!match)throw new Error("Failed to parse flashcards.");
       const parsed=JSON.parse(match[0]); if(!Array.isArray(parsed))throw new Error("Flashcards were not an array.");
-      return res.status(200).json(parsed.filter(x=>x?.question&&x?.answer).map(x=>({question:compact(x.question),answer:compact(x.answer)})).slice(0,cardCount));
+      const cards=parsed.filter(x=>x?.question&&x?.answer).map(x=>({question:compact(x.question),answer:compact(x.answer)})).slice(0,cardCount);
+      if(!cards.length)throw new Error("No valid flashcards were generated.");
+      await reviewGenerated(customTitle||"Medical flashcards","medical revision flashcards",cards,env);
+      return res.status(200).json(cards);
     }
     if(type==="generate-seo-meta") {
       messages=[{role:"system",content:"You are a medical SEO editor. Return ONLY JSON {\"meta_title\":\"...\",\"meta_description\":\"...\",\"slug\":\"...\"}. Title max 60 chars, description max 155 chars, slug lowercase hyphenated 3-6 words; do not invent clinical claims."},{role:"user",content:safe.slice(0,5000)}];

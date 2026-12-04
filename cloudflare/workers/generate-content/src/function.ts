@@ -1,5 +1,5 @@
 import { serve } from "./shim.js";
-import { askGroqModel } from "../../../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft } from "../../../../supabase/functions/_shared/topicAi.js";
 import { checkContent } from "../../../../supabase/functions/_shared/contentCheck.js";
 import { callOmniRoute, omniRouteConfig } from "../../../../supabase/functions/_shared/omniroute.ts";
 import { chatText } from "../../../../supabase/functions/_shared/aiChat.js";
@@ -150,7 +150,7 @@ ${String(message.content ?? "")}`).join("\n\n");
 CLINICAL REVIEW FINDINGS FROM THE PREVIOUS DRAFT — CORRECT EACH ITEM:
 - ${corrections.join("\n- ")}
 Do not repeat these errors. Preserve the article structure and correct only what is necessary.` : ""}`;
-    const generated = await askGroqModel(prompt, { env, maxTokens: 8000, timeoutMs: 60000 });
+    const generated = await askGroqDraft(prompt, { env, maxTokens: 8000, timeoutMs: 60000 });
     const article = normalizeArticleOutput(generated.text);
     if (customTitle) article.title = customTitle;
     const review = await checkContent({

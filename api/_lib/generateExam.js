@@ -2,7 +2,8 @@ import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
-import { askModel, askGeminiModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft, askGeminiReview } from "../../supabase/functions/_shared/topicAi.js";
+import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
@@ -17,7 +18,7 @@ const db = () => {
 };
 
 async function generateText(prompt, maxTokens = 5000, aiEnv) {
-  const result = await askModel(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
+  const result = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
   if (!result?.text?.trim()) throw new Error("The AI writer returned an empty response.");
   return result.text;
 }
@@ -73,9 +74,8 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
     let result = null;
     for (let attempt = 0; attempt < (strict ? 2 : 1); attempt++) {
       try {
-        // Groq is the primary reviewer; its wrapper rotates the full Groq key
-        // pool and falls back to Gemini only after all Groq routes fail.
-        const answer = await askGroqModel(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
+        // Gemini independently checks every generated MCQ; never use the Groq drafter as reviewer.
+        const answer = await askGeminiReview(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
         const match = answer.text.match(/\[[\s\S]*\]/);
         result = match ? JSON.parse(match[0]) : null;
         if (Array.isArray(result)) break;
@@ -305,7 +305,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
     }
     const review = await reviewQuestions(questions, true, aiEnv);
     if (review.reviewerUnavailable) {
-      skipped.push(group.unit.name + ": independent review is temporarily unavailable from both Groq and Gemini.");
+      skipped.push(group.unit.name + ": independent Gemini review is temporarily unavailable.");
       continue;
     }
     questions = placeNewQuestions(balanceBank(review.kept, { seed: group.unit.id + isoWeekKey() }).questions)
@@ -334,7 +334,7 @@ async function generateSpotExams({ body, sql, aiEnv, res }) {
       academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
       image_count: questions.length, source_image_count: sources.length,
       source_article_ids: sourceArticleIds, source_image_urls: sourceImageUrls, layout,
-      review: "Groq-first independent review passed; Gemini is the fallback", generated_at: new Date().toISOString(),
+      review: "Groq draft, Gemini independent review passed", generated_at: new Date().toISOString(),
     });
     let examId = null;
     try {
@@ -564,6 +564,17 @@ export default async function handler(req, res) {
       let essays = { saqs: [], laqs: [] };
       try { essays = parseEssays(await generateText(essayPrompt, 4500, aiEnv)); } catch {}
       if (essays.saqs.length < 4 || essays.laqs.length < 1) { skipped.push(unit + ": written paper did not pass format validation."); continue; }
+      let essayReview;
+      try {
+        essayReview = await checkContent({ title: unit + " weekly SAQ/LAQ paper", kind: "medical written examination questions and model answers", text: JSON.stringify(essays), env: aiEnv, timeoutMs: 45000 });
+      } catch {
+        skipped.push(unit + ": independent Gemini review of the written paper is unavailable; nothing was published.");
+        continue;
+      }
+      if (!essayReview.validated) {
+        skipped.push(unit + ": written paper did not pass independent Gemini clinical review.");
+        continue;
+      }
 
       const date = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       const title = "Weekly Year " + group.unit.yearNumber + ": " + unit + " Exam - " + date;
@@ -580,7 +591,7 @@ export default async function handler(req, res) {
           [title + " (Section A: MCQs)", slug, JSON.stringify(questions), JSON.stringify({
             type: "weekly_exam", unit, unit_id: group.unit.id, layout, generation_key: generationKey,
             academic_year_id: group.unit.academicYearId, academic_year: group.unit.yearNumber,
-            review: "Independent Gemini review passed", generated_at: new Date().toISOString(),
+            review: "Independent Gemini review passed", written_review: { provider: "gemini", model: essayReview.model || "Gemini", reviewed_at: essayReview.at }, generated_at: new Date().toISOString(),
             source_article_ids: sourceArticleIds, source_mcq_set_ids: sourceMcqIds,
           }), category, password, group.unit.id, unit, String(group.unit.yearNumber), sourceArticleIds[0] || sourceMcqIds[0] || null, generationKey],
         );
