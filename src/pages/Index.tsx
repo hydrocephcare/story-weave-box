@@ -340,7 +340,6 @@ export default function Index() {
       {!user && <DeferredHomeSection minHeight={150}><CoursePicker /></DeferredHomeSection>}
       <DeferredHomeSection minHeight={160}><HomeStories /></DeferredHomeSection>
 
-ooter>
     </main>
   );
 }
