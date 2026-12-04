@@ -82,7 +82,7 @@ export default function SiteFooter() {
         </nav>
 
         {!dental && <div className="order-4 col-span-2 lg:order-none lg:col-span-1">
-          <p className={head}>Recently added</p>
+          <p className={head}>Recently updated</p>
           <ul className="mt-3 space-y-0.5">
             {recent.filter((n) => !myYearFooter || n.year === myYearFooter).slice(0, 5).map((n, i) => (
               <li key={n.slug} className={i >= 3 ? "hidden sm:block" : undefined}><Link to={n.to} className="group flex items-baseline gap-2 py-1 text-[15px] leading-snug text-muted-foreground hover:text-primary"><span className="shrink-0 rounded bg-primary/10 px-1.5 py-0.5 text-[10px] font-bold text-primary">Y{n.year}</span><span className="min-w-0 truncate">{n.title}</span></Link></li>
