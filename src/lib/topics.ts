@@ -285,7 +285,7 @@ export async function pageForPeek(
   slug: string,
   name: string,
   category: string,
-  revisionContext?: { question?: string; options?: string[]; correctAnswer?: string; explanation?: string; curriculumUnit?: string; curriculumFact?: string; curriculumTopic?: string } | null,
+  revisionContext?: { question?: string; options?: string[]; correctAnswer?: string; explanation?: string; curriculumUnit?: string; curriculumFact?: string; curriculumTopic?: string; parentTopic?: string; parentEvidence?: string } | null,
 ): Promise<AiPage | null> {
   const [stored, topic] = await Promise.all([loadStoredPage(slug), loadTopic(slug)]);
   if (isComprehensiveTopicPage(stored)) return stored;
@@ -304,6 +304,9 @@ export async function pageForPeek(
     ...(topic.src ?? []).slice(0, 8).map((source) => source.t),
   ].filter(Boolean).join("\n") : "";
   const triggerEvidence = revisionContext?.question ? [
+    "MAIN PARENT TOPIC: " + (revisionContext.parentTopic ?? name),
+    "RELATED QUESTIONS AND SOURCE NOTES FROM THE SAME TOPIC BANK:",
+    (revisionContext.parentEvidence ?? "No additional source-bank material supplied").slice(0, 2200),
     "EXACT MCQ THAT OPENED THIS REVISION SESSION:",
     revisionContext.question,
     "All answer options: " + (revisionContext.options ?? []).join(" | "),
@@ -314,7 +317,7 @@ export async function pageForPeek(
     "Curriculum topic tag: " + (revisionContext.curriculumTopic ?? name),
     "Instruction: explicitly cover the precise tested distinction in the relevant full-topic section, then teach the complete topic and integrate the related site questions above.",
   ].join("\n") : "";
-  const context = [triggerEvidence, siteEvidence].filter(Boolean).join("\n\n").slice(0, 3000);
+  const context = [triggerEvidence, siteEvidence].filter(Boolean).join("\n\n").slice(0, 5500);
   const r = await askServer(slug, name, category || topic?.c || "", context);
   if (r.status === "published") return r.page;
   // A quick preview and the comprehensive revision panel can request the same page
