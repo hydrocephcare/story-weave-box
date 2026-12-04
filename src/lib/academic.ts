@@ -323,7 +323,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(150),
     // Short-answer practice sets belong to a unit by category (they have no unit_id).
     cats.length
-      ? supabase.from("essays").select("id, title, slug, category, created_at, updated_at, og_image_url").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("updated_at", { ascending: false }).limit(150)
+      ? supabase.from("essays").select("id, title, slug, category, article_id, created_at, updated_at, og_image_url").eq("published", true).is("deleted_at", null).or(cats.map((c) => `category.eq.${c}`).join(",")).order("updated_at", { ascending: false }).limit(150)
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[] }),
     // Complete papers live in their own table and were previously invisible on unit pages.
     paperFilter
@@ -331,12 +331,27 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       : Promise.resolve({ data: [] as { id: string; title: string; slug: string | null; category: string | null; exam_type: string | null; exam_year: string | null; academic_year: number | null; unit: string | null; created_at: string; updated_at: string | null }[] }),
   ]);
 
+  // Essays can be linked to their source article even when their own category is not year-prefixed.
+  const articleIds = (articles.data || []).map((article) => article.id).filter(Boolean);
+  const linkedEssays = articleIds.length
+    ? await supabase.from("essays").select("id, title, slug, category, article_id, created_at, updated_at, og_image_url")
+        .eq("published", true).is("deleted_at", null).in("article_id", articleIds)
+        .order("updated_at", { ascending: false }).limit(150)
+    : { data: [] as any[] };
+  const articleById = new Map((articles.data || []).map((article) => [String(article.id), article]));
+  const allEssays = new Map<string, any>();
+  for (const essay of [...(essays.data || []), ...(linkedEssays.data || [])]) allEssays.set(String(essay.id), essay);
+  const belongsToThisEssay = (essay: any) => {
+    const sourceArticle = essay.article_id ? articleById.get(String(essay.article_id)) : undefined;
+    return sourceArticle ? belongsToThisUnit(sourceArticle) : belongsToThisUnit(essay);
+  };
+
   // Prefer the dedicated full-paper record if the same slug is also exposed as a blog article.
   const combined: UnitResource[] = [
     ...(articles.data || []).filter((r) => belongsToThisUnit(r) && isPublicStudyTitle(r.title)).map((r) => ({ ...r, category: r.category || category || "", kind: "article" as const })),
     ...dedupeResourceSummaries((mcqs.data || []).filter((r) => belongsToThisUnit(r) && isPublicMcqSet(r))).map((r) => ({ ...r, kind: "mcq" as const })),
     ...(flashcards.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, kind: "flashcard" as const })),
-    ...(essays.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
+    ...[...allEssays.values()].filter(belongsToThisEssay).map((r) => ({ ...r, content_type: "SAQ Practice", kind: "essay" as const })),
     ...(papers.data || []).filter(belongsToThisUnit).map((r) => ({ ...r, category: r.category || category || "", kind: "paper" as const })),
   ];
   const priority: Record<ResourceType, number> = { paper: 5, mcq: 4, essay: 3, flashcard: 2, article: 1, exam: 1, story: 1 };
