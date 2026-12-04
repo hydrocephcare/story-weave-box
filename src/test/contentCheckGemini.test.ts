@@ -91,3 +91,38 @@ describe("independent clinical review keeps provider roles separate", () => {
     expect(fetchImpl).not.toHaveBeenCalled();
   });
 });
+
+import { checkContent as checkGatewayContent } from "../../supabase/functions/ompath-ai/contentCheck.js";
+
+describe("deployed ompath-ai reviewer stays Gemini-only", () => {
+  it("uses Gemini directly in the Edge Function copy, not the Groq drafting provider", async () => {
+    const fetchImpl = vi.fn(async (_url: RequestInfo | URL, _init?: RequestInit) =>
+      new Response(JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
+      }), { status: 200, headers: { "Content-Type": "application/json" } }),
+    );
+
+    const result = await checkGatewayContent({
+      title: "Asthma",
+      text: "Asthma is a chronic inflammatory airway disease.",
+      env: { GEMINI_API_KEYS: "gemini-edge-test-key", GROQ_API_KEYS: "groq-draft-only-key" },
+      fetchImpl,
+    });
+
+    expect(result.validated).toBe(true);
+    expect(result.provider).toBe("gemini");
+    expect(fetchImpl).toHaveBeenCalledTimes(1);
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
+  });
+
+  it("holds review when Gemini is unavailable even if Groq drafting is configured", async () => {
+    const fetchImpl = vi.fn();
+    await expect(checkGatewayContent({
+      title: "Asthma",
+      text: "Asthma is a chronic inflammatory airway disease.",
+      env: { GROQ_API_KEYS: "groq-draft-only-key" },
+      fetchImpl,
+    })).rejects.toThrow("Gemini review is not configured");
+    expect(fetchImpl).not.toHaveBeenCalled();
+  });
+});
