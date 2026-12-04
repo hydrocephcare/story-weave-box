@@ -11,7 +11,7 @@ const DAY = 86_400_000;
 const SKIP_FILE = /icon|logo|symbol|ambox|flag|commons-|wikidata|wikiquote|wiktionary|edit-|stub|portal|question|disambig|padlock|folder|nuvola|crystal|office-book|speaker|loudspeaker|button|arrow|red_pencil|merge|increase|decrease|steady|pictogram|map_of|\.ogg|\.ogv|\.webm|\.tif|\.pdf/i;
 // a picture found by searching must look clinical, and must not be about the military, buildings, ceremonies or groups of people
 const NOT_CLINICAL = /air force|army|navy|military|squadron|\bbase\b|troops?|soldier|veteran|ceremon|ribbon|opening of|celebrat|\bgroup\b|staff|team|building|campus|hospital (entrance|exterior)|facility|award|graduat|portrait|president|general\b|colonel|captain/i;
-const CLINICAL = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
+const CLINICAL = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|pneumonia|bronchopneumonia|consolidation|infiltrate|bronchiolitis|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
 const clinicalPic = (t: string, file: string) => !NOT_CLINICAL.test(`${t} ${file}`) && CLINICAL.test(`${t} ${file}`);
 const OK_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
 
