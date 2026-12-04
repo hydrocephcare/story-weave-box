@@ -24,19 +24,23 @@ const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers
 
 function ResourceRow({ r }: { r: UnitResource }) {
   const type = classifyContentType(r);
+  const thumbnail = r.featured_image || r.og_image_url;
+  const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
   return (
     <Link
       to={resourcePath(r)}
-      className="flex items-start gap-3 rounded-lg border border-border bg-card px-3 py-3 transition-colors hover:border-primary/40 hover:bg-primary/5"
+      className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-primary/5 hover:shadow-sm"
     >
-      <FileText className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+      <span className="relative h-[68px] w-[92px] shrink-0 overflow-hidden rounded-lg bg-gradient-to-br from-primary/15 via-muted to-primary/5">
+        {thumbnail ? <img src={thumbnail} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" /> : <span className="flex h-full w-full items-center justify-center text-primary"><Icon className="h-7 w-7" aria-hidden /></span>}
+      </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-sm font-medium text-foreground">{r.title}</span>
-        <span className="mt-0.5 block text-[11px] text-muted-foreground">
-          {type}
-          {r.exam_year ? ` · ${r.exam_year}` : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
+        <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground group-hover:text-primary">{r.title}</span>
+        <span className="mt-1 block text-[11px] text-muted-foreground">
+          {type}{r.exam_year ? ` · ${r.exam_year}` : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
         </span>
       </span>
+      <span className="shrink-0 text-xs font-bold text-primary">Open →</span>
     </Link>
   );
 }
