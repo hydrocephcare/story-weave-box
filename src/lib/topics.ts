@@ -145,7 +145,7 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
       return built;
     })().then((list) => {
       indexLoadedAt = Date.now();
-      if (!list.length && !indexRefreshPromise) indexPromise = null;
+      if (!list.length && !indexRefreshPromise && indexPromise === request) indexPromise = null;
       return list;
     });
     indexPromise = request;
@@ -421,8 +421,8 @@ export function useTopicPage(slug: string) {
       // the background. When the row becomes published, React swaps in the full
       // page automatically; the reader never has to refresh manually.
       setPhase("writing");
-      const pollCount = res.status === "generating" || res.status === "busy" ? 30 : 18;
-      const pollDelay = res.status === "generating" || res.status === "busy" ? 3000 : 4000;
+      const pollCount = res.status === "generating" || res.status === "busy" ? 30 : 24;
+      const pollDelay = res.status === "generating" || res.status === "busy" ? 3000 : 5000;
       for (let poll = 0; poll < pollCount && on; poll++) {
         await new Promise((r) => setTimeout(r, pollDelay));
         if (!on) return;
