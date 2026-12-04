@@ -147,6 +147,7 @@ export default function TopicPeekHost() {
   };
 
   return (
+    <>
     <Sheet open={Boolean(raw) && !revisionContext} onOpenChange={(o) => !o && closeHere()}>
       <SheetContent side={wide ? "right" : "bottom"} className={wide ? "flex h-full w-[28rem] max-w-full flex-col gap-0 p-0 sm:max-w-md" : "flex h-[82dvh] flex-col gap-0 rounded-t-3xl p-0"}>
         <div className="min-h-0 flex-1 touch-pan-y overflow-y-auto overscroll-contain px-5 pb-4 pt-6 [-webkit-overflow-scrolling:touch]" data-peek-scroll ref={scroller} onScroll={onScroll} onTouchStart={onTouchStart} onTouchMove={onTouchMove} onWheel={onWheel}>
@@ -193,6 +194,7 @@ export default function TopicPeekHost() {
         </div>
       </DialogContent>
     </Dialog>
+    </>
   );
 }
 
