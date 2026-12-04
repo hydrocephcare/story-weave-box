@@ -180,7 +180,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       console.error("Could not schedule topic revision:", e);
       setError("Could not save this topic to your personal Revision Planner. Please try again.");
     }
-  };;
+  };
 
   return (
     <section className="mt-5 space-y-5" aria-label={`Comprehensive revision: ${name}`}>
