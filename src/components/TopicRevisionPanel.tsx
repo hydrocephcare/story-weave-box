@@ -78,7 +78,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
 
   useEffect(() => {
     let active = true;
-    if (!hasMcqContext) { setQuestionTeaching(""); setQuestionTeachingBusy(false); return () => { active = false; }; }
+    if (!hasMcqContext || !context) { setQuestionTeaching(""); setQuestionTeachingBusy(false); return () => { active = false; }; }
     setQuestionTeaching("");
     setQuestionTeachingBusy(true);
     const optionLines = (context.options ?? []).map((option, i) => String.fromCharCode(65 + i) + ". " + option).join("\n");
