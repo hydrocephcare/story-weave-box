@@ -695,6 +695,17 @@ export async function getPublishedArticles(): Promise<Article[]> {
 const articleSummaryInflight = new Map<string, Promise<Article[]>>();
 const yearSummaryCache = new Map<string, { data: Article[]; expiresAt: number }>();
 
+function dedupeArticleSummaryVersions(rows: Article[]): Article[] {
+  const normal = (value: unknown) => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const ordered = [...rows].sort((a, b) => (Date.parse(a.created_at || "") || 0) - (Date.parse(b.created_at || "") || 0));
+  const unique = new Map<string, Article>();
+  for (const row of ordered) {
+    const key = [normal(row.title), normal(row.category), normal(row.unit), normal(row.exam_year), normal(row.exam_type), normal(row.content_kind)].join("|");
+    if (!unique.has(key)) unique.set(key, row);
+  }
+  return [...unique.values()].sort((a, b) => (Date.parse(b.updated_at || b.created_at || "") || 0) - (Date.parse(a.updated_at || a.created_at || "") || 0));
+}
+
 export async function getPublishedArticleSummaries(year?: string): Promise<Article[]> {
   const cacheKey = year || "__all__";
   if (!year) {
@@ -726,7 +737,7 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
     };
 
     const data = await readInParallelPages<any>(makeQuery);
-    const result = data.map((row) => toArticlePreview(row)).filter(isPublicStudyArticle);
+    const result = dedupeArticleSummaryVersions(data.map((row) => toArticlePreview(row)).filter(isPublicStudyArticle));
     if (!year) setCachedSummaries(result);
     else if (result.length) yearSummaryCache.set(cacheKey, { data: result, expiresAt: Date.now() + SUMMARY_CACHE_TTL });
     return result;
@@ -764,12 +775,12 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
   const { data, error } = await query;
   if (error) throw error;
 
-  return (data || []).map((row) =>
+  return dedupeArticleSummaryVersions((data || []).map((row) =>
     toArticlePreview({
       ...row,
       content: row.meta_description || "",
     }),
-  ).filter(isPublicStudyArticle);
+  ).filter(isPublicStudyArticle));
 }
 
 export async function getArticleById(id: string): Promise<Article | null> {
