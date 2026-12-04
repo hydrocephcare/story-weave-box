@@ -233,7 +233,7 @@ export default function PapersLibrary() {
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs. Filter by year, semester, unit and assessment type.</p>
           </div>
           <div className="grid grid-cols-3 gap-2 text-center">
-            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
+            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam" || r.kind==="End-semester exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
           </div>
         </div>
       </div>
