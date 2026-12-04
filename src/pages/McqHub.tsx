@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import FriendZoneTeaser from "@/components/FriendZoneTeaser";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, ChevronRight, FolderOpen, ListChecks, Search, X } from "lucide-react";
+import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
@@ -37,6 +38,7 @@ export default function McqHub() {
   const [params, setParams] = useSearchParams();
   const [rows, setRows] = useState<CatalogRow[] | null>(null);
   const [q, setQ] = useState("");
+  const [kindFilter, setKindFilter] = useState<"all" | "cat" | "topic">("all");
   const { year: myYear } = useScopedYear();
   // a student who has chosen a year sees that year's banks only; everyone else can browse any year
   const year = myYear ?? (Number(/(\d)/.exec(params.get("year") || "")?.[1]) || null);
@@ -58,16 +60,17 @@ export default function McqHub() {
 
   const all = rows || [];
   const inYear = useMemo(() => (year ? all.filter((r) => { const y = examYear(r.category, r.title); return myYear && year === myYear ? y === null || y <= year : y === year; }) : all), [all, year]);
+  const typed = useMemo(() => inYear.filter((r) => kindFilter === "all" || (kindFilter === "cat" ? /\bCAT\b|continuous assessment|class test/i.test(r.title) : !/\bCAT\b|continuous assessment|class test/i.test(r.title))), [inYear, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();
-    for (const r of inYear) { const u = examUnit(r.category); const f = m.get(u) || { banks: 0, questions: 0 }; f.banks++; f.questions += r.question_count; m.set(u, f); }
+    for (const r of typed) { const u = examUnit(r.category); const f = m.get(u) || { banks: 0, questions: 0 }; f.banks++; f.questions += r.question_count; m.set(u, f); }
     return [...m.entries()].sort((a, b) => b[1].questions - a[1].questions);
-  }, [inYear]);
+  }, [typed]);
   const needles = q.toLowerCase().split(/\s+/).filter(Boolean);
-  const list = useMemo(() => inYear.filter((r) => (needles.length || unit) && (!unit || examUnit(r.category) === unit) && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [inYear, unit, q]);
+  const list = useMemo(() => typed.filter((r) => (needles.length || unit) && (!unit || examUnit(r.category) === unit) && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [typed, unit, q]);
   const yearCount = (y: number) => all.filter((r) => examYear(r.category, r.title) === y).length;
   const loading = rows === null;
-  const showList = needles.length > 0 || !!unit;
+  const showList = needles.length > 0 || !!unit || kindFilter !== "all";
 
   return (
     <div className="min-h-screen bg-background">
@@ -93,6 +96,27 @@ export default function McqHub() {
       </header>
 
       <main className="mx-auto max-w-5xl px-4 py-8">
+        {!loading && (
+          <div className="mb-6 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-sm font-bold text-foreground">Browse question banks by type</p>
+              <p className="text-xs text-muted-foreground">{typed.length} banks · {typed.reduce((n, r) => n + r.question_count, 0)} questions</p>
+            </div>
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter question banks by type">
+              {([
+                ["all", "All question banks", inYear.length],
+                ["cat", "CATs & assessments", inYear.filter((r) => /\bCAT\b|continuous assessment|class test/i.test(r.title)).length],
+                ["topic", "Topic-based practice", inYear.filter((r) => !/\bCAT\b|continuous assessment|class test/i.test(r.title)).length],
+              ] as const).map(([value, label, count]) => (
+                <button key={value} type="button" aria-pressed={kindFilter === value} onClick={() => { setKindFilter(value); setQ(""); go({ unit: null }); }} className={cn("rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors", kindFilter === value ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50")}>
+                  {label} <span className="ml-1 opacity-70">{count}</span>
+                </button>
+              ))}
+              <Link to="/exams" className="rounded-full border border-dashed border-border px-3.5 py-2 text-sm font-semibold text-muted-foreground hover:border-primary hover:text-primary">Timed exams →</Link>
+              <Link to="/papers" className="rounded-full border border-dashed border-border px-3.5 py-2 text-sm font-semibold text-muted-foreground hover:border-primary hover:text-primary">Past papers →</Link>
+            </div>
+          </div>
+        )}
         {loading ? (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({ length: 6 }, (_, i) => <div key={i} className="h-28 animate-pulse rounded-2xl bg-muted/50" />)}</div>
         ) : showList ? (
