@@ -554,7 +554,7 @@ export async function askGeminiModel(prompt, options = {}) {
 /** Generates and sanitizes a topic page with Groq first and Gemini only after all Groq keys fail. */
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const deep = cleanChoices(choices).depth === "full";
-  const { text, model } = await askGroqModel(buildPrompt({ name, category, context, choices, fixes }), {
+  const { text, model } = await askGroqDirect(buildPrompt({ name, category, context, choices, fixes }), {
     env,
     fetchImpl,
     timeoutMs: timeoutMs ?? (deep ? 40000 : 35000),
@@ -627,25 +627,17 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
       ["ok", "issues"].includes(value.verdict) &&
       !(value.verdict === "issues" && value.issues.length === 0) &&
       !(value.verdict === "ok" && value.issues.length !== 0);
-    // Gemini is the independent clinical reviewer. Its configured key pool is
-    // exhausted before the provider router falls back to Groq.
+    // Clinical publication review is Gemini-only. Never substitute the drafter
+    // (Groq) for the independent reviewer, even when Gemini is rate-limited or unavailable.
     try {
-      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
-      reviewerProvider = result.providerUsed || "gemini";
+      result = await askGeminiDirect(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      reviewerProvider = "gemini";
       parsed = extractJson(result.text);
     } catch (geminiError) {
-      reviewerProvider = "groq";
-      if (!providerKeys(env, "GROQ").length) throw geminiError;
-    }
-    // If Gemini returns malformed structured output, request a fresh review
-    // from Groq rather than accepting malformed or incomplete findings.
-    if (!validReview(parsed) && reviewerProvider === "gemini" && providerKeys(env, "GROQ").length) {
-      result = await askGroqModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
-      reviewerProvider = result.providerUsed || "groq";
-      parsed = extractJson(result.text);
+      throw new Error("Independent Gemini clinical review unavailable; page held back: " + String(geminiError?.message || geminiError).slice(0, 220));
     }
     if (!validReview(parsed)) {
-      throw new Error("Clinical review returned an invalid structured response; page held back.");
+      throw new Error("Gemini clinical review returned an invalid structured response; page held back.");
     }
     const issues = parsed.issues.map((x) => ({
       severity: x?.severity === "high" ? "high" : "medium",
