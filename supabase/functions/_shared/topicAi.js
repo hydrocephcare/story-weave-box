@@ -264,29 +264,29 @@ export async function remoteProviderCall(provider, prompt, { env = {}, fetchImpl
   return { text: data.text, model: String(data.model || provider), providerUsed: String(data.providerUsed || provider), fallbackFrom: data.fallbackFrom || null };
 }
 export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  // In production Cloudflare routes, Supabase is the only permitted model
-  // execution boundary. The Edge Function's own runtime leaves this flag unset.
+  // Supabase is the preferred production AI execution boundary. If it has a
+  // transient outage, use the configured server-side provider keys as a backup.
+  // Authentication, entitlement and request-validation errors never fall back.
+  let lastErr = new Error("No working Groq or Gemini provider is configured.");
   if (env.OMPATH_SUPABASE_AI_REQUIRED === "true") {
     try {
       const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
       if (remote) return remote;
-      throw new Error("Supabase AI gateway URL or request identity is missing.");
+      lastErr = new Error("Supabase AI gateway URL or request identity is missing.");
+      lastErr.status = 503;
     } catch (error) {
       if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
-      const unavailable = new Error("Supabase AI gateway is unavailable: " + String(error?.message || error).slice(0, 180));
-      unavailable.status = Number(error?.status) || 503;
-      unavailable.responseData = error?.responseData || null;
-      throw unavailable;
+      lastErr = error instanceof Error ? error : new Error(String(error));
     }
-  }
-
-  // The gateway runtime itself executes provider calls locally inside Supabase.
-  let lastErr = new Error("No working Groq or Gemini provider is configured.");
-  try {
-    const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
-    if (remote) return remote;
-  } catch (error) {
-    lastErr = error instanceof Error ? error : new Error(String(error));
+  } else {
+    // Inside the Supabase Edge Function this code runs locally; the remote
+    // gateway is optional, then Groq/Gemini keys configured on Supabase are used.
+    try {
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+      if (remote) return remote;
+    } catch (error) {
+      lastErr = error instanceof Error ? error : new Error(String(error));
+    }
   }
   const timed = async (fn) => {
     const ctl = new AbortController();
