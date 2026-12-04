@@ -37,7 +37,7 @@ function loadDb(): Promise<Row[]> {
     }
     const mcqVersions = new Map<string, Row>();
     for (const row of rows.filter((r) => r.kind === "MCQ bank").sort((a, b) => b.at - a.at)) {
-      const key = `${row.unit.toLowerCase()}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}`;
+      const key = `${row.year || 0}:${row.unit.toLowerCase()}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}`;
       if (!mcqVersions.has(key)) mcqVersions.set(key, row);
     }
     const visibleRows = [...rows.filter((r) => r.kind !== "MCQ bank"), ...mcqVersions.values()];
