@@ -812,7 +812,9 @@ export async function generateDeepNotes({ name, category, base, past = [], fixes
 /** Deep-note generation is Groq-only; Gemini is reserved for independent review. */
 export async function generateDeepWithFallback(input, env) {
   const groqKeys = providerKeys(env, "GROQ");
-  if (!groqKeys.length) throw new Error("Groq drafting is not configured for deep-note generation.");
+  if (env.OMPATH_SUPABASE_AI_REQUIRED !== "true" && !groqKeys.length) {
+    throw new Error("Groq drafting is not configured for deep-note generation.");
+  }
   return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
