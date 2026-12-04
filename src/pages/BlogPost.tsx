@@ -339,6 +339,7 @@ function McqAnswerBlock({
   topic?: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [attempted, setAttempted] = useState(false);
   const [aiExplanation, setAiExplanation] = useState("");
   const [aiLoading, setAiLoading] = useState(false);
   const [aiError, setAiError] = useState("");
@@ -349,6 +350,7 @@ function McqAnswerBlock({
     const eventName = `ompath:answer:${articleId}:${questionKey}`;
     const reveal = (event: Event) => {
       const detail = (event as CustomEvent<{ solved?: boolean; firstAttempt?: boolean }>).detail;
+      setAttempted(true);
       if (!detail?.solved) return;
       setOpen(true);
       if (!detail.firstAttempt) return;
@@ -441,7 +443,7 @@ function McqAnswerBlock({
           </motion.div>
         )}
       </AnimatePresence>
-      {questionText && (
+      {questionText && (attempted || open || locked) && (
         <div className="mt-2">
           <TopicRevisionAction question={questionText} explanation={locked ? undefined : explanation} correctAnswer={locked ? undefined : answerLine} category={topic || category} compact />
         </div>
