@@ -21,7 +21,11 @@ function loadMcqCatalog(): Promise<CatalogRow[]> {
     if (error) throw error;
     const eligible = (data || []).filter(isPublicMcqSet).filter((r) => r.question_count > 0);
     const unique = new Map<string, CatalogRow>();
-    for (const row of eligible) { const prior = unique.get(row.id); if (!prior || row.kind === "bank") unique.set(row.id, row); }
+    for (const row of eligible) {
+      const prior = unique.get(row.id);
+      const priority = (kind: string) => kind === "past_paper" ? 2 : 1;
+      if (!prior || priority(row.kind) > priority(prior.kind)) unique.set(row.id, row);
+    }
     const rows = [...unique.values()];
     mcqCatalogCache = { rows, expiresAt: Date.now() + 5 * 60 * 1000 };
     return rows;
