@@ -30,7 +30,7 @@ const todo = index.filter((t) => {
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
 
-let done = 0, skipped = 0, failed = 0, next = 0, capReached = false;
+let done = 0, skipped = 0, failed = 0, next = 0, stopQueue = false;
 async function worker() {
   while (next < todo.length) {
     const it = todo[next++];
@@ -51,10 +51,10 @@ async function worker() {
           if (!page) lastError = "AI provider returned no reviewed page";
         } catch (e) {
           lastError = e instanceof Error ? e.message : String(e);
-          if (/HTTP 429|daily_cap/i.test(lastError)) {
-            capReached = true;
+          if (/\b429\b|daily_cap/i.test(lastError)) {
+            stopQueue = true;
             next = todo.length;
-            console.log("Neon daily publishing cap reached; stopping the remaining queue.");
+            console.log("AI provider rate limit or Neon daily publishing cap reached; stopping the remaining queue.");
             break;
           }
           console.warn(`[topic-generation] ${t.n}, attempt ${attempt + 1}/5: ${lastError.slice(0, 300)}`);
@@ -62,7 +62,7 @@ async function worker() {
         }
       }
       if (!page) {
-        if (capReached) break;
+        if (stopQueue) break;
         failed++; console.log("failed", t.n, "-", lastError.slice(0, 300)); continue;
       }
       if (!page.medical) { skipped++; console.log("not medical", t.n); continue; }
@@ -74,5 +74,5 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: PAR }, worker));
-console.log(`finished: ${done} written, ${skipped} not medical, ${failed} failed${capReached ? " (daily Neon publish cap reached)" : ""}`);
+console.log(`finished: ${done} written, ${skipped} not medical, ${failed} failed${stopQueue ? " (AI provider rate limit or daily Neon publish cap reached)" : ""}`);
 if (failed) process.exitCode = 1;
