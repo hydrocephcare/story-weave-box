@@ -117,9 +117,11 @@ describe("topic page writer", () => {
       env: { GROQ_API_KEYS: "groq-draft-key", GEMINI_API_KEYS: "gemini-review-key" },
       fetchImpl,
     })).rejects.toThrow("Independent Gemini clinical review unavailable; page held back");
-    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    // One Groq draft, then Gemini's configured model pool; never call Groq as reviewer.
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[2][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("holds a topic page when Gemini returns malformed clinical-review JSON", async () => {
