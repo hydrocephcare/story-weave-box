@@ -6,7 +6,7 @@ import LoadMoreButton from "@/components/LoadMoreButton";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { examUnit, examYear, isWeekly, setPath, shortTitle, weeklyDate, type CatalogRow } from "@/lib/examMeta";
+import { examUnit, examYear, isTimedExamKind, isWeekly, setPath, shortTitle, weeklyDate, type CatalogRow } from "@/lib/examMeta";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
 const DAY = 86_400_000;
@@ -109,7 +109,7 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
   const pool = useMemo(() => {
     const unique = new Map<string, any>();
     for (const row of rows || []) {
-      if (mcq ? row.kind !== "bank" : row.kind === "bank") continue;
+      if (mcq ? row.kind !== "bank" : !isTimedExamKind(row.kind)) continue;
       const prior = unique.get(row.id);
       if (!prior || (!mcq && row.kind === "exam") || (mcq && row.kind === "bank")) unique.set(row.id, row);
     }

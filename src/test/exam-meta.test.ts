@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { catalogRowMatchesYear, examUnit, examYear, isSpotExam, isTimedExamKind, metaLine, sameExamUnit, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
+import { catalogRowMatchesYear, examUnit, examYear, isSpotExam, isTimedExamKind, metaLine, preferredMcqCatalogRow, sameExamUnit, setPath, shortTitle, weeklyDate } from "@/lib/examMeta";
 
 describe("exam titles", () => {
   it("turns a weekly exam title into its unit and date", () => {
@@ -41,7 +41,24 @@ describe("exam titles", () => {
   it("sends banks to practice and exams to the timed page", () => {
     expect(setPath({ id: "1", slug: "a-b", kind: "bank", title: "t" })).toBe("/mcqs/a-b");
     expect(setPath({ id: "1", slug: null, kind: "exam", title: "t" })).toBe("/exams/1/start");
-    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/exams/past-paper-mcqs/start");
+    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/mcqs/past-paper-mcqs");
+  });
+});
+
+
+describe("MCQ library destination classification", () => {
+  const row = (kind: "exam" | "bank" | "past_paper") => ({
+    id: "same-set", title: "Year 4 Surgery MCQs", slug: "year-4-surgery", category: "Year 4: Surgery",
+    created_at: "2026-12-04", question_count: 30, kind, exam_year: null, university: "MKU",
+  });
+  it("keeps the past-paper filter while opening the set as self-paced MCQs", () => {
+    const selected = preferredMcqCatalogRow(row("bank"), row("past_paper"));
+    expect(selected.kind).toBe("past_paper");
+    expect(setPath(selected)).toBe("/mcqs/year-4-surgery");
+    expect(isTimedExamKind(selected.kind)).toBe(false);
+  });
+  it("prefers the MCQ bank over an exam-only catalogue row in the practice library", () => {
+    expect(preferredMcqCatalogRow(row("exam"), row("bank")).kind).toBe("bank");
   });
 });
 
@@ -66,7 +83,7 @@ describe("timed exam eligibility", () => {
   it("requires explicit Exam Center publication", () => {
     expect(isTimedExamKind("exam")).toBe(true);
     expect(isTimedExamKind("bank")).toBe(false);
-    expect(isTimedExamKind("past_paper")).toBe(true);
+    expect(isTimedExamKind("past_paper")).toBe(false);
     expect(isTimedExamKind(undefined)).toBe(false);
   });
 });
