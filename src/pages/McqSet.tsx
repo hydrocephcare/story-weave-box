@@ -351,36 +351,73 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   );
   const tone = !tried ? "bg-muted text-foreground" : pct >= 70 ? "bg-emerald-500 text-white" : pct >= 40 ? "bg-amber-500 text-white" : "bg-rose-500 text-white";
 
+
   const timerPanel = (
-  <section className="mb-5 rounded-2xl border border-border bg-card shadow-sm" aria-label="Practice timer">
-    <button type="button" aria-expanded={timerExpanded} onClick={() => setTimerExpanded((v) => !v)} className="flex min-h-12 w-full items-center justify-between gap-3 px-4 py-3 text-left">
-      <span className="flex items-center gap-2 text-sm font-semibold"><Clock className="h-4 w-4 text-primary" /> Timer</span>
-      <span className="flex items-center gap-3"><span className="font-mono text-base font-bold tabular-nums">{timerStatus === "idle" ? "Not set" : formatClock(remainingSeconds ?? 0)}</span><ChevronRight className={`h-4 w-4 text-muted-foreground transition-transform ${timerExpanded ? "rotate-90" : ""}`} /></span>
-    </button>
-    {timerExpanded && <div className="border-t border-border px-4 pb-4 pt-3">
-  
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <span className="grid h-10 w-10 place-items-center rounded-xl bg-primary/10 text-primary"><Clock className="h-5 w-5" /></span>
-          <div><p className="text-sm font-bold">Practice timer</p><p className="text-xs text-muted-foreground">Optional · track your answering speed</p></div>
+    <section className="mb-5 rounded-2xl border border-border bg-card shadow-sm lg:max-h-[calc(100vh-9rem)] lg:overflow-y-auto lg:overscroll-contain" aria-label="Practice timer">
+      <button type="button" aria-expanded={timerExpanded} onClick={() => setTimerExpanded((v) => !v)} className="sticky top-0 z-10 flex min-h-14 w-full items-center justify-between gap-2 rounded-2xl bg-card px-3 py-3 text-left">
+        <span className="flex min-w-0 items-center gap-2">
+          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary"><Clock className="h-4 w-4" /></span>
+          <span className="min-w-0">
+            <span className="block text-sm font-bold leading-tight">Practice timer</span>
+            <span className="mt-0.5 block text-[11px] text-muted-foreground">{timerStatus === "running" ? "In progress" : timerStatus === "paused" ? "Paused" : timerStatus === "finished" ? "Time is up" : "Optional"}</span>
+          </span>
+        </span>
+        <span className="flex shrink-0 items-center gap-1.5">
+          <span className={timerStatus === "finished" ? "font-mono text-base font-bold tabular-nums text-destructive" : "font-mono text-base font-bold tabular-nums text-foreground"}>{timerStatus === "idle" ? formatClock(timerMinutes * 60) : formatClock(remainingSeconds ?? 0)}</span>
+          <ChevronRight className={timerExpanded ? "h-4 w-4 rotate-90 text-muted-foreground transition-transform" : "h-4 w-4 text-muted-foreground transition-transform"} />
+        </span>
+      </button>
+      {timerExpanded && (
+        <div className="border-t border-border px-3 pb-3 pt-3">
+          <div className="rounded-xl bg-muted/60 px-3 py-4 text-center">
+            <p className={timerStatus === "finished" ? "font-mono text-3xl font-bold tabular-nums tracking-tight text-destructive" : "font-mono text-3xl font-bold tabular-nums tracking-tight text-foreground"}>{timerStatus === "idle" ? formatClock(timerMinutes * 60) : formatClock(remainingSeconds ?? 0)}</p>
+            <p className="mt-1 text-xs font-medium text-muted-foreground">{timerStatus === "running" ? "Time remaining" : timerStatus === "paused" ? "Timer paused" : timerStatus === "finished" ? "Practice time completed" : "Choose a time limit"}</p>
+          </div>
+          {timerStatus === "idle" && (
+            <label className="mt-3 block text-xs font-semibold text-muted-foreground">
+              Duration (minutes)
+              <input type="number" min={1} max={240} step={1} value={timerMinutes} onChange={(e) => setTimerMinutes(Math.max(1, Math.min(240, Number(e.target.value) || 1)))} className="mt-1.5 h-11 w-full rounded-xl border border-input bg-background px-3 text-sm font-semibold text-foreground outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20" />
+            </label>
+          )}
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            {timerStatus === "idle" && <button type="button" onClick={startTimer} className="col-span-2 inline-flex h-10 items-center justify-center gap-2 rounded-xl bg-primary px-3 text-sm font-bold text-primary-foreground transition hover:brightness-95"><Play className="h-4 w-4" /> Start timer</button>}
+            {timerStatus === "running" && <button type="button" onClick={pauseTimer} className="col-span-2 inline-flex h-10 items-center justify-center gap-2 rounded-xl border border-border bg-background px-3 text-sm font-bold transition hover:bg-muted"><Pause className="h-4 w-4" /> Pause timer</button>}
+            {timerStatus === "paused" && (
+              <>
+                <button type="button" onClick={startTimer} className="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl bg-primary px-2 text-sm font-bold text-primary-foreground"><Play className="h-4 w-4" /> Resume</button>
+                <button type="button" onClick={() => { setTimerStatus("idle"); setRemainingSeconds(null); setTimerEndsAt(null); setSessionStartedAt(null); savedRecordForSession.current = false; }} className="inline-flex h-10 items-center justify-center gap-1.5 rounded-xl border border-border bg-background px-2 text-xs font-semibold hover:bg-muted"><RotateCcw className="h-3.5 w-3.5" /> Reset</button>
+              </>
+            )}
+            {timerStatus === "finished" && <button type="button" onClick={() => { setTimerStatus("idle"); setRemainingSeconds(null); setTimerEndsAt(null); setSessionStartedAt(null); savedRecordForSession.current = false; }} className="col-span-2 inline-flex h-10 items-center justify-center gap-2 rounded-xl border border-border bg-background px-3 text-sm font-semibold hover:bg-muted"><RotateCcw className="h-4 w-4" /> Set another timer</button>}
+          </div>
+          {timerStatus !== "idle" && (
+            <div className="mt-3 grid grid-cols-2 gap-2 rounded-xl border border-border/70 p-2.5 text-center">
+              <div><p className="text-base font-bold tabular-nums">{tried}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">Answered</p></div>
+              <div><p className="text-base font-bold tabular-nums">{elapsedSeconds ? (elapsedSeconds / 60).toFixed(1) : "0.0"}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">Minutes elapsed</p></div>
+            </div>
+          )}
+          {timerStatus === "finished" && (
+            <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3">
+              <p className="text-sm font-bold">Time is up — your practice result</p>
+              <div className="mt-2 grid grid-cols-3 gap-1 text-center">
+                <div><p className="text-lg font-bold tabular-nums">{correct}/{tried || 0}</p><p className="text-[9px] font-semibold uppercase text-muted-foreground">Correct</p></div>
+                <div><p className="text-lg font-bold tabular-nums">{tried}/{qs.length}</p><p className="text-[9px] font-semibold uppercase text-muted-foreground">Attempted</p></div>
+                <div><p className="text-lg font-bold tabular-nums">{tried && elapsedSeconds ? (tried / (elapsedSeconds / 60)).toFixed(1) : "0.0"}</p><p className="text-[9px] font-semibold uppercase text-muted-foreground">Q/min</p></div>
+              </div>
+              <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground">Your answers are saved on this device. {accountHistorySynced ? "Results are also synced to your OmpathStudy account." : "Sign in to sync results across devices."}</p>
+            </div>
+          )}
+          {history.length > 0 && (
+            <details className="mt-3 border-t border-border pt-3">
+              <summary className="cursor-pointer text-xs font-bold text-muted-foreground">Previous attempts ({history.length})</summary>
+              <div className="mt-2 space-y-1.5">
+                {history.slice(0, 5).map((record) => <div key={record.id} className="flex items-center justify-between gap-2 rounded-lg bg-muted/50 px-2.5 py-2 text-[11px]"><span className="min-w-0 truncate">{new Date(record.completedAt).toLocaleDateString()}</span><span className="shrink-0 font-bold tabular-nums">{record.score}/{record.total} · {record.durationSeconds ? formatClock(record.durationSeconds) : "Untimed"}</span></div>)}
+              </div>
+            </details>
+          )}
         </div>
-        <div className="text-right"><p className={`font-mono text-2xl font-bold tabular-nums ${timerStatus === "finished" ? "text-destructive" : "text-foreground"}`}>{timerStatus === "idle" ? formatClock(timerMinutes * 60) : formatClock(remainingSeconds ?? 0)}</p><p className="text-[11px] text-muted-foreground">{timerStatus === "running" ? "Time remaining" : timerStatus === "paused" ? "Paused" : timerStatus === "finished" ? "Time is up" : "Set your time limit"}</p></div>
-      </div>
-      <div className="mt-4 flex flex-wrap items-end gap-2">
-        <label className="min-w-0 flex-1 text-xs font-semibold text-muted-foreground">Minutes
-          <input type="number" min={1} max={240} step={1} disabled={timerStatus !== "idle"} value={timerMinutes} onChange={(e) => setTimerMinutes(Math.max(1, Math.min(240, Number(e.target.value) || 1)))} className="mt-1 h-11 w-full rounded-xl border border-input bg-background px-3 text-sm font-semibold text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" />
-        </label>
-        {timerStatus === "idle" && <button type="button" onClick={startTimer} className="inline-flex h-11 items-center gap-2 rounded-xl bg-primary px-4 text-sm font-bold text-primary-foreground"><Play className="h-4 w-4" /> Start</button>}
-        {timerStatus === "running" && <button type="button" onClick={pauseTimer} className="inline-flex h-11 items-center gap-2 rounded-xl border border-border px-4 text-sm font-bold"><Pause className="h-4 w-4" /> Pause</button>}
-        {timerStatus === "paused" && <button type="button" onClick={startTimer} className="inline-flex h-11 items-center gap-2 rounded-xl bg-primary px-4 text-sm font-bold text-primary-foreground"><Play className="h-4 w-4" /> Resume</button>}
-        {(timerStatus === "paused" || timerStatus === "finished") && <button type="button" onClick={() => { setTimerStatus("idle"); setRemainingSeconds(null); setTimerEndsAt(null); setSessionStartedAt(null); savedRecordForSession.current = false; }} className="inline-flex h-11 items-center gap-2 rounded-xl border border-border px-3 text-sm font-semibold"><RotateCcw className="h-4 w-4" /> Reset timer</button>}
-      </div>
-      {timerStatus !== "idle" && <p className="mt-3 text-xs text-muted-foreground">{tried} answered · {elapsedSeconds ? (elapsedSeconds / 60).toFixed(1) : "0.0"} min elapsed · {elapsedSeconds > 0 ? (tried / (elapsedSeconds / 60)).toFixed(1) : "0.0"} questions/min</p>}
-      {timerStatus === "finished" && <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3"><p className="text-sm font-bold">Time is up — your practice result</p><div className="mt-2 grid grid-cols-3 gap-2 text-center"><div><p className="text-xl font-bold tabular-nums">{correct}/{tried || 0}</p><p className="text-[10px] uppercase text-muted-foreground">Correct</p></div><div><p className="text-xl font-bold tabular-nums">{tried}/{qs.length}</p><p className="text-[10px] uppercase text-muted-foreground">Attempted</p></div><div><p className="text-xl font-bold tabular-nums">{tried && elapsedSeconds ? (tried / (elapsedSeconds / 60)).toFixed(1) : "0.0"}</p><p className="text-[10px] uppercase text-muted-foreground">Questions/min</p></div></div><p className="mt-2 text-xs text-muted-foreground">Your answers are saved on this device. {accountHistorySynced ? "Completed results are also saved to your OmpathStudy account and will appear on your other devices." : "Sign in to sync completed results across your devices."} Start over to begin another attempt.</p></div>}
-      {history.length > 0 && <details className="mt-3 border-t border-border pt-3"><summary className="cursor-pointer text-xs font-bold text-muted-foreground">Previous attempts ({history.length})</summary><div className="mt-2 space-y-2">{history.slice(0,5).map((record) => <div key={record.id} className="flex items-center justify-between gap-3 rounded-lg bg-muted/50 px-3 py-2 text-xs"><span className="min-w-0 truncate">{new Date(record.completedAt).toLocaleString()}</span><span className="shrink-0 font-bold tabular-nums">{record.score}/{record.total} · {record.durationSeconds ? formatClock(record.durationSeconds) : "Untimed"}</span></div>)}</div></details>}
-  
-    </div>}
-  </section>
+      )}
+    </section>
   );
 
   return (
@@ -428,7 +465,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
       <p className="mt-2 text-[15px] text-muted-foreground">{qs.length} questions · pick an answer; retry wrong choices · optional practice timer</p>
 
       <div className="mt-6 grid gap-8 lg:grid-cols-[200px_1fr]">
-        <aside className="hidden lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain lg:pb-4 lg:self-start">
+        <aside className="hidden lg:sticky lg:top-20 lg:block lg:self-start">
           {progress}
           <div className="mt-6">{timerPanel}</div>
         </aside>
