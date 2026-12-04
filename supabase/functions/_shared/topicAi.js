@@ -482,6 +482,9 @@ async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 
  * never call each other, preventing fallback recursion.
  */
 async function runProviderWithFallback(primary, prompt, options = {}) {
+  const allowFallback = options.allowFallback !== false;
+  const providerOptions = { ...options };
+  delete providerOptions.allowFallback;
   const secondary = primary === "groq" ? "gemini" : "groq";
   const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
   const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
@@ -489,18 +492,24 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   // Cloudflare application routes set this flag: provider secrets must never
   // be used outside the Supabase Edge Function. Supabase itself leaves it unset
   // and executes the provider calls inside its own isolated runtime.
-  if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
+  if (providerOptions.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
     let primaryError;
     try {
-      const remote = await remoteProviderCall(primary, prompt, options);
+      const remote = await remoteProviderCall(primary, prompt, providerOptions);
       if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
       throw new Error("Supabase AI gateway URL or request identity is missing.");
     } catch (error) {
       primaryError = error;
       if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
     }
+    if (!allowFallback) {
+      const err = new Error("Supabase AI gateway could not complete the " + primary + " request. " + String(primaryError?.message || primaryError || "provider unavailable").slice(0, 180));
+      err.status = Number(primaryError?.status) || 503;
+      err.responseData = primaryError?.responseData || null;
+      throw err;
+    }
     try {
-      const remote = await remoteProviderCall(secondary, prompt, options);
+      const remote = await remoteProviderCall(secondary, prompt, providerOptions);
       if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
       throw new Error("Supabase AI gateway URL or request identity is missing.");
     } catch (fallbackError) {
@@ -518,26 +527,32 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   // is not used by Cloudflare API routes when the required-gateway flag is set.
   let primaryError = null;
   try {
-    const remote = await remoteProviderCall(primary, prompt, options);
+    const remote = await remoteProviderCall(primary, prompt, providerOptions);
     if (remote) return { ...remote, providerUsed: remote.providerUsed || primary };
   } catch (error) {
     primaryError = error;
     if ([400, 413, 422].includes(Number(error?.status))) throw error;
   }
   try {
-    return { ...(await direct(prompt, options)), providerUsed: primary };
+    return { ...(await direct(prompt, providerOptions)), providerUsed: primary };
   } catch (error) {
     primaryError = error;
     if ([400, 413, 422].includes(Number(error?.status))) throw error;
   }
+  if (!allowFallback) {
+    const err = new Error(primary + " provider unavailable after exhausting its configured keys/models. " + String(primaryError?.message || primaryError || "provider unavailable").slice(0, 180));
+    err.status = Number(primaryError?.status) || 503;
+    err.responseData = primaryError?.responseData || null;
+    throw err;
+  }
   try {
-    const remote = await remoteProviderCall(secondary, prompt, options);
+    const remote = await remoteProviderCall(secondary, prompt, providerOptions);
     if (remote) return { ...remote, providerUsed: remote.providerUsed || secondary, fallbackFrom: primary };
   } catch (error) {
     if ([400, 413, 422].includes(Number(error?.status))) throw error;
   }
   try {
-    return { ...(await fallbackDirect(prompt, options)), providerUsed: secondary, fallbackFrom: primary };
+    return { ...(await fallbackDirect(prompt, providerOptions)), providerUsed: secondary, fallbackFrom: primary };
   } catch (fallbackError) {
     const first = String(primaryError?.message || primaryError || "primary provider unavailable").slice(0, 180);
     const second = String(fallbackError?.message || fallbackError || "fallback provider unavailable").slice(0, 180);
@@ -545,16 +560,16 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   }
 }
 export async function askGroqModel(prompt, options = {}) {
-  return runProviderWithFallback("groq", prompt, options);
+  return runProviderWithFallback("groq", prompt, { ...options, allowFallback: false });
 }
 export async function askGeminiModel(prompt, options = {}) {
-  return runProviderWithFallback("gemini", prompt, options);
+  return runProviderWithFallback("gemini", prompt, { ...options, allowFallback: false });
 }
 
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const deep = cleanChoices(choices).depth === "full";
-  const { text, model } = await askGroqDirect(buildPrompt({ name, category, context, choices, fixes }), {
+  const { text, model } = await askGroqModel(buildPrompt({ name, category, context, choices, fixes }), {
     env,
     fetchImpl,
     timeoutMs: timeoutMs ?? (deep ? 40000 : 35000),
@@ -630,7 +645,7 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
     // Clinical publication review is Gemini-only. Never substitute the drafter
     // (Groq) for the independent reviewer, even when Gemini is rate-limited or unavailable.
     try {
-      result = await askGeminiDirect(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
       reviewerProvider = "gemini";
       parsed = extractJson(result.text);
     } catch (geminiError) {
@@ -683,7 +698,7 @@ export async function generateWithFallback(input, env) {
   return generateGroqTopicPage({ ...input, env });
 }
 
-/** The second layer: deep exam notes, written in three focused parts (run in parallel) that build on the revision page without repeating it. */
+/** The second layer: deep exam notes, written in three focused parts (run sequentially) that build on the revision page without repeating it. */
 const DEEP_PARTS = {
   clinical: {
     ask: 'Write 3 or 4 sections, in this order: "Bedside: history and how to examine" (the history questions as bullets, then the examination step by step: each named sign, how to elicit it, what a positive result means, and what a bedside test cannot tell you), "Investigations and how to read them" (use the "t" table: every test, the question it answers and how to read the result, including indices and diagnostic criteria, plus what to do when a test is unavailable), "Diagnosis, staging and severity" (the recognised criteria or classification, written as bullets), and if it fits "Look-alike conditions" (use the "t" table: condition, what points to it, how to separate it).',
@@ -770,20 +785,20 @@ export function sanitizeDeep(parts, name = "this topic") {
 
 export async function generateDeepNotes({ name, category, base, past = [], fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const run = async (part) => {
-    const { text, model } = await askModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
+    const { text, model } = await askGroqModel(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
     const json = extractJson(text);
     if (!json) throw new Error("no JSON in the reply");
     return { json, model };
   };
-  const done = await Promise.all(["clinical", "management", "exam"].map(run));
+  const done = [];
+  for (const part of ["clinical", "management", "exam"]) done.push(await run(part));
   return { ...sanitizeDeep(done.map((d) => d.json), name), model: done[0].model, generatedAt: new Date().toISOString().slice(0, 10) };
 }
 
-/** Deep-note generation prefers Groq, then uses every Gemini key if Groq is exhausted. */
+/** Deep-note drafting is Groq-only; Gemini is reserved for independent clinical review. */
 export async function generateDeepWithFallback(input, env) {
   const groqKeys = providerKeys(env, "GROQ");
-  const geminiKeys = providerKeys(env, "GEMINI");
-  if (!groqKeys.length && !geminiKeys.length) throw new Error("No Groq or Gemini API keys are configured for deep-note generation.");
+  if (!groqKeys.length) throw new Error("Deep-note drafting requires Groq; Gemini is reserved for independent clinical review.");
   return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
 }
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
@@ -815,9 +830,10 @@ export async function topicAiCore(input, { env, fetchImpl = fetch }) {
   const slug = slugOf(name);
   if (!slug || slug.length > 80) return { code: 400, body: { status: "invalid" } };
   const url = env.SUPABASE_URL, svc = env.SUPABASE_SERVICE_ROLE_KEY;
-  // Either provider can draft and review when the other provider is absent or exhausted.
-  const configuredKeys = providerKeys(env, "GROQ").length + providerKeys(env, "GEMINI").length;
-  if (!url || !svc || configuredKeys === 0) return { code: 503, body: { status: "unavailable" } };
+  // Topic generation requires Groq drafting and independent Gemini clinical review.
+  const hasGroq = providerKeys(env, "GROQ").length > 0;
+  const hasGemini = providerKeys(env, "GEMINI").length > 0;
+  if (!url || !svc || !hasGroq || !hasGemini) return { code: 503, body: { status: "unavailable" } };
 
   const rest = (p, init = {}) => fetchImpl(`${url}/rest/v1/${p}`, { ...init, headers: { apikey: svc, Authorization: `Bearer ${svc}`, "content-type": "application/json", ...(init.headers || {}) } });
   const save = async (row, createIfMissing = false) => {
