@@ -12,7 +12,7 @@ import { looksLikeScan } from "@/lib/blogImage";
 type Kind = "CAT" | "Timed exam" | "Past paper" | "MCQ bank" | "Written practice";
 type Source = "article" | "mcq" | "essay" | "full-paper";
 interface ExamResource {
-  key: string; title: string; href: string; practiceHref?: string; kind: Kind; source: Source; year: number | null;
+  key: string; title: string; href: string; practiceHref?: string; examHref?: string; kind: Kind; source: Source; year: number | null;
   semester: number | null; unit: string; examYear: string; at: number; detail: string; mergeKey?: string;
 }
 const dateOf = (...values: (string | null | undefined)[]) => {
@@ -94,6 +94,7 @@ function Card({ resource, showImage = true }: { resource: ExamResource; showImag
       <div className="flex flex-wrap items-center gap-3">
         <Link to={resource.href} className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-primary hover:underline">{resource.kind === "Timed exam" ? "Start exam" : "Open"} <ArrowRight className="h-3.5 w-3.5" /></Link>
         {resource.practiceHref && <Link to={resource.practiceHref} className="shrink-0 text-xs font-semibold text-muted-foreground hover:text-primary hover:underline">Practise MCQs</Link>}
+        {resource.examHref && <Link to={resource.examHref} className="shrink-0 text-xs font-semibold text-muted-foreground hover:text-primary hover:underline">Start timed exam</Link>}
       </div>
     </div>
   </article>;
@@ -152,12 +153,13 @@ export default function PapersLibrary() {
         const kind: Kind = derivedKind === "CAT" ? "CAT"
           : derivedKind === "Timed exam" || destinations.has("exam") ? "Timed exam"
           : derivedKind === "Past paper" || destinations.has("past_paper") ? "Past paper" : "MCQ bank";
-        const timedEntry = kind === "Timed exam" && destinations.has("exam");
+        const hasExamMode = destinations.has("exam");
+        const timedEntry = kind === "Timed exam" && hasExamMode;
         const yearNumber = yearOf(r.category);
         const unitName = unitOf(r.unit, r.category, yearNumber);
         const semesterNumber = semesterOf(r.semester_number, null, r.title + " " + r.category)
           || curriculumSemester(semesterMap, yearNumber, unitName, r.category || "");
-        next.push({ key: "m:" + r.id, title: r.title, href: timedEntry ? buildExamPath(r) : buildMcqPath(r), practiceHref: timedEntry ? buildMcqPath(r) : undefined, kind, source: "mcq", year: yearNumber, semester: semesterNumber, unit: unitName, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+        next.push({ key: "m:" + r.id, title: r.title, href: timedEntry ? buildExamPath(r) : buildMcqPath(r), practiceHref: timedEntry ? buildMcqPath(r) : undefined, examHref: hasExamMode && !timedEntry ? buildExamPath(r) : undefined, kind, source: "mcq", year: yearNumber, semester: semesterNumber, unit: unitName, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
