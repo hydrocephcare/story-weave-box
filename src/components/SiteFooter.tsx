@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
 import { useScopedYear, yearOfCategory } from "@/hooks/useMyYear";
 import { supabase } from "@/integrations/supabase/client";
-import { buildBlogPath } from "@/lib/store";
+import { buildBlogPath, buildMcqPath } from "@/lib/store";
 import { useTrack } from "@/lib/courseTrack";
 
 const STUDY = [
@@ -44,19 +44,34 @@ export default function SiteFooter() {
   const [recent, setRecent] = useState<{ slug: string; year: number; title: string; to: string; at: number }[]>([]);
   useEffect(() => {
     let on = true;
-    void import("@/data/staticNotes").then((m) => {
+    void import("@/data/staticNotes").then(async (m) => {
       if (!on) return;
-      const fixed = m.STATIC_NOTES.filter((n) => !n.paper).map((n, i) => ({ n, at: Date.parse(n.updated) + i * 1000 })).filter((x) => Number.isFinite(x.at)).map((x) => ({ slug: x.n.slug, year: x.n.year, title: x.n.title, to: `/notes/${x.n.slug}`, at: x.at }));
+      const fixed = m.STATIC_NOTES.filter((n) => !n.paper).map((n) => ({
+        slug: `static:${n.slug}`, year: n.year, title: n.title, to: `/notes/${n.slug}`, at: Date.parse(n.updated),
+      })).filter((x) => Number.isFinite(x.at));
       setRecent(fixed.sort((a, b) => b.at - a.at).slice(0, 5));
-      // notes added through the editor or the admin AI live in the database; merge the newest in
-      void Promise.resolve(supabase.rpc("home_recent", { limit_n: 12 })).then(({ data }) => {
-        if (!on || !data) return;
-        const live = (data as { id: string; title: string; category: string; created_at: string; slug: string | null; kind: string }[])
-          .filter((r) => r.kind === "article").map((r) => ({ slug: r.id, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildBlogPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.created_at) }))
-          .filter((x) => x.year > 0 && Number.isFinite(x.at));
-        setRecent([...fixed, ...live].sort((a, b) => b.at - a.at).slice(0, 12));
-      }, () => {});
-    });
+
+      // Read the public feeds directly: a failed/stale home_recent RPC must not
+      // leave the footer showing only old bundled notes.
+      const [articles, mcqs] = await Promise.all([
+        supabase.from("articles").select("id,title,slug,category,created_at,updated_at")
+          .eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(24),
+        supabase.from("mcq_sets").select("id,title,slug,category,created_at,updated_at")
+          .eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(24),
+      ]);
+      if (!on) return;
+      const live = [
+        ...((articles.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null }[])
+          .map((r) => ({ slug: `article:${r.id}`, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildBlogPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.updated_at || r.created_at) })),
+        ...((mcqs.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null }[])
+          .map((r) => ({ slug: `mcq:${r.id}`, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildMcqPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.updated_at || r.created_at) })),
+      ].filter((x) => x.year > 0 && Number.isFinite(x.at));
+      const unique = new Map<string, typeof live[number]>();
+      for (const item of [...fixed, ...live].sort((a, b) => b.at - a.at)) {
+        if (!unique.has(item.to)) unique.set(item.to, item);
+      }
+      setRecent([...unique.values()].sort((a, b) => b.at - a.at).slice(0, 12));
+    }).catch(() => {});
     return () => { on = false; };
   }, []);
   if (/^\/exams\/[^/]+\/start/.test(location.pathname)) return null;
