@@ -3,12 +3,13 @@ import { BookOpen, Loader2 } from "lucide-react";
 import { openTopicRevisionForMcq } from "@/lib/topicRevision";
 
 export default function TopicRevisionAction({
-  question, explanation, correctAnswer, category, compact = false,
+  question, explanation, correctAnswer, category, options, compact = false,
 }: {
   question: string;
   explanation?: string;
   correctAnswer?: string;
   category?: string;
+  options?: string[];
   compact?: boolean;
 }) {
   const [loading, setLoading] = useState(false);
@@ -16,7 +17,7 @@ export default function TopicRevisionAction({
     if (loading) return;
     setLoading(true);
     try {
-      await openTopicRevisionForMcq({ question, explanation, correctAnswer, category });
+      await openTopicRevisionForMcq({ question, explanation, correctAnswer, category, options });
     } finally {
       setLoading(false);
     }
