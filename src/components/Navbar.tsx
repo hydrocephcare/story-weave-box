@@ -202,12 +202,15 @@ export default function Navbar() {
   const selectYear = (yr: number | null) => {
     if (!yr) {
       sessionStorage.setItem(STORAGE_KEY, "All");
-      navigate("/");
+      setAllYears(true);
     } else {
       sessionStorage.setItem(STORAGE_KEY, `Year ${yr}`);
+      setAllYears(false);
       chooseYear(yr, user?.id);
-      navigate(`/year/${yr}`);
     }
+    // The year selector changes the learner's homepage context. The dedicated
+    // year hub remains available from the year links and the homepage itself.
+    navigate("/");
   };
 
   const activeSection = useMemo(() => {
