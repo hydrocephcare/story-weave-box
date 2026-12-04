@@ -2,7 +2,7 @@ import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 
 export function yearScopedCategory(category: string, year?: number | null): string {
   const value = String(category || "").trim();
-  if (!value || /^Year\\s*[1-6]\\s*:/i.test(value)) return value;
+  if (!value || /^Year\s*[1-6]\s*:/i.test(value)) return value;
   return year && year >= 1 && year <= 6 ? `Year ${year}: ${value}` : value;
 }
 
