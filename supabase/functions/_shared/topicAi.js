@@ -504,9 +504,9 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   const direct = primary === "groq" ? askGroqDirect : askGeminiDirect;
   const fallbackDirect = secondary === "groq" ? askGroqDirect : askGeminiDirect;
 
-  // Cloudflare application routes set this flag: provider secrets must never
-  // be used outside the Supabase Edge Function. Supabase itself leaves it unset
-  // and executes the provider calls inside its own isolated runtime.
+  // Cloudflare application routes set this flag. Supabase is attempted first;
+  // only transient gateway/provider failures may use the server-side backup keys.
+  // Authentication, quota and entitlement errors are never bypassed.
   if (options.env?.OMPATH_SUPABASE_AI_REQUIRED === "true") {
     let gatewayError;
     const gatewayOptions = {
