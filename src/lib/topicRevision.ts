@@ -59,14 +59,11 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
     const candidate = answer.replace(/[`*_#]/g, "").split(/[\n.!?]/)[0].trim().replace(/^["']|["']$/g, "").slice(0, 80);
     if (candidate) {
       const resolved = await resolveTopicSlug(candidate).catch(() => null);
-      if (resolved && resolved !== slug) {
+      if (resolved && resolved !== slug && topicPeek.isRevisionCurrent(context)) {
         slug = resolved;
         topicPeek.openRevision(slug, context);
-      } else if (!slug) {
-        slug = resolved ?? slugFromName(candidate);
-        topicPeek.openRevision(slug, context);
+      }
       }
     }
   } catch { /* keep the immediate evidence-based match if the AI refinement is unavailable */ }
-  if (slug && !matches.length) topicPeek.openRevision(slug, context);
 }
