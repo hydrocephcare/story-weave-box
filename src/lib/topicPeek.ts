@@ -4,22 +4,40 @@ import { useEffect, useState } from "react";
 import { loadStoredPage, loadTopic, type AiPage } from "@/lib/topics";
 import { loadWebMedia } from "@/lib/webMedia";
 
+export interface TopicRevisionContext {
+  question?: string;
+  explanation?: string;
+  correctAnswer?: string;
+  category?: string;
+}
 type Listener = (slug: string | null) => void;
+type RevisionListener = (context: TopicRevisionContext | null) => void;
 const listeners = new Set<Listener>();
+const revisionListeners = new Set<RevisionListener>();
 let current: string | null = null;
+let revisionContext: TopicRevisionContext | null = null;
 const emit = () => listeners.forEach((l) => l(current));
+const emitRevision = () => revisionListeners.forEach((l) => l(revisionContext));
 
 export const topicPeek = {
-  openDrug(id: string) { current = "drug:" + id; emit(); },
-  open(slug: string) { current = slug.replace(/^\/?topic\//, ""); emit(); },
-  close() { current = null; emit(); },
+  openDrug(id: string) { current = "drug:" + id; revisionContext = null; emit(); emitRevision(); },
+  open(slug: string) { current = slug.replace(/^\\/?topic\\//, ""); revisionContext = null; emit(); emitRevision(); },
+  openRevision(slug: string, context: TopicRevisionContext = {}) { current = slug.replace(/^\\/?topic\\//, ""); revisionContext = context; emit(); emitRevision(); },
+  close() { current = null; revisionContext = null; emit(); emitRevision(); },
   subscribe(l: Listener) { listeners.add(l); l(current); return () => { listeners.delete(l); }; },
+  subscribeRevision(l: RevisionListener) { revisionListeners.add(l); l(revisionContext); return () => { revisionListeners.delete(l); }; },
 };
 
 export function useTopicPeekSlug(): string | null {
   const [slug, setSlug] = useState<string | null>(current);
   useEffect(() => topicPeek.subscribe(setSlug), []);
   return slug;
+}
+
+export function useTopicPeekRevision(): TopicRevisionContext | null {
+  const [context, setContext] = useState<TopicRevisionContext | null>(revisionContext);
+  useEffect(() => topicPeek.subscribeRevision(setContext), []);
+  return context;
 }
 
 export interface Peek { slug: string; name: string; category: string; summary: string; points: { h: string; t: string }[]; image: { u: string; title: string } | null; names: string[]; written: boolean }
