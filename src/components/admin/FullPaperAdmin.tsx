@@ -16,7 +16,7 @@ import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
 import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 import PublishingConnectorAdmin from "@/components/admin/PublishingConnectorAdmin";
-import { resolvePublicationUnit } from "@/lib/publicationUnit";
+import { resolvePublicationUnit, yearScopedCategory } from "@/lib/publicationUnit";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -149,12 +149,13 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
-      const publicationUnit = await resolvePublicationUnit(form.category.trim());
+      const scopedCategory = yearScopedCategory(form.category.trim(), Number(form.academic_year));
+      const publicationUnit = await resolvePublicationUnit(scopedCategory);
       const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
       if (publish && finalDestinations.includes("mcq_library") && mcqs.questions.length) {
           await saveMcqSet({
             ...(linkedBank?.id ? { id: linkedBank.id } : {}),
-            title: `${form.title.trim()} — MCQs`, category: form.category.trim() || "Uncategorized",
+            title: `${form.title.trim()} — MCQs`, category: scopedCategory || "Uncategorized",
             questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
             access_password: "", is_raw: false, source_type: "full_paper_projection", source_reference: query.data.id,
             exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
