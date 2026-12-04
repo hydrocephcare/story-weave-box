@@ -316,7 +316,21 @@ export async function pageForPeek(
   ].join("\n") : "";
   const context = [triggerEvidence, siteEvidence].filter(Boolean).join("\n\n").slice(0, 3000);
   const r = await askServer(slug, name, category || topic?.c || "", context);
-  return r.status === "published" ? r.page : stored ?? topic?.ai ?? null;
+  if (r.status === "published") return r.page;
+  // A quick preview and the comprehensive revision panel can request the same page
+  // at once. If another request owns the writer, wait for its reviewed Neon publish
+  // instead of returning a thin preview and leaving the panel stuck on it.
+  if (r.status === "generating" || r.status === "busy") {
+    for (let poll = 0; poll < 30; poll++) {
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+      const status = await topicWriteStatus(slug);
+      if (status.status === "published") return status.page;
+      if (status.status === "rejected" || status.status === "failed" || status.status === "limit") break;
+    }
+    const recovered = await loadStoredPage(slug);
+    if (isComprehensiveTopicPage(recovered)) return recovered;
+  }
+  return stored ?? topic?.ai ?? null;
 }
 
 
