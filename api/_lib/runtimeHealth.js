@@ -1,7 +1,7 @@
 import { isAdmin } from "./adminAgent.js";
 import { getPolishSql, hasPolishWriteKey } from "./neonPolishStore.js";
 import { verifyNeonToken } from "./neonAdmin.js";
-import { askGeminiModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGeminiReview, askGroqDraft } from "../../supabase/functions/_shared/topicAi.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 
 const DEFAULT_JWKS = "https://ep-dry-haze-benks3ew.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/.well-known/jwks.json";
@@ -204,11 +204,11 @@ export default async function handler(req, res) {
 
   if (deepAI) {
     result.groqGeneration = await check("groq-generation", async () => {
-      const out = await askGroqModel("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
+      const out = await askGroqDraft("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
       return { ready: Boolean(out?.text?.trim()), model: out?.model || null };
     });
     result.geminiGeneration = await check("gemini-generation", async () => {
-      const out = await askGeminiModel("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
+      const out = await askGeminiReview("Reply with the single word OK.", { env: aiEnv, timeoutMs: 15000, maxTokens: 8 });
       return { ready: Boolean(out?.text?.trim()), model: out?.model || null };
     });
   }
