@@ -1,7 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { createRemoteJWKSet, jwtVerify } from "jose";
 import { pickSubject } from "../../supabase/functions/_shared/topicParts.js";
-import { askModel, generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft, generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 import { generateCheckedDeep, checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
@@ -100,7 +100,7 @@ TOPIC: ${article.title} | ${article.category}
 AVOID REPEATING: ${avoid.slice(0,30).map(q=>String(q).slice(0,120)).join("\n")}
 SOURCE NOTE:
 ${text}`;
-  const draft=await askModel(prompt,{env,plain:true,timeoutMs:55000,maxTokens:6500});
+  const draft=await askGroqDraft(prompt,{env,plain:true,timeoutMs:55000,maxTokens:6500});
   let questions=parseNoteMcqs(draft.text);
   if(questions.length<Math.max(8,Math.floor(count*0.55)))throw new Error("MCQ generation returned too few valid questions.");
   const weak=questions.map((q,i)=>weakness(q).some(w=>w!=="recall")?i:-1).filter(i=>i>=0).slice(0,8);
@@ -120,7 +120,7 @@ Return ONLY JSON array: [{"question":"...","answer":"..."}].
 TOPIC: ${article.title} | ${article.category}
 SOURCE NOTE:
 ${text}`;
-  const draft=await askModel(prompt,{env,plain:true,timeoutMs:55000,maxTokens:7000});
+  const draft=await askGroqDraft(prompt,{env,plain:true,timeoutMs:55000,maxTokens:7000});
   const cards=parseNoteCards(draft.text);
   if(cards.length<8)throw new Error("Flashcard generation returned too few distinct usable cards.");
   const review=await checkContent({title:article.title,kind:"medical revision flashcards",text:JSON.stringify(cards),env,timeoutMs:45000});
@@ -196,7 +196,7 @@ Preserve accuracy over breadth. Output only the finished Markdown article, with 
 
 UNIT CONTEXT:
 ${context}`;
-      let draft = await askModel(prompt, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9000 });
+      let draft = await askGroqDraft(prompt, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9000 });
       let content = String(draft.text || "").replace(/^\`\`\`(?:markdown|md)?\s*/i, "").replace(/\`\`\`\s*$/, "").trim();
       const quality = (text) => ({
         words: text.split(/\s+/).filter(Boolean).length,
@@ -213,7 +213,7 @@ ${context}`;
             metrics.questions < 6 ? "It has only " + metrics.questions + " practice questions; at least 6 with answers and explanations are required." : "",
           ].filter(Boolean);
           if (round === 1) throw new Error("Generated unit guide failed structural checks: " + issues.join(" "));
-          draft = await askModel("Expand and correct this article to satisfy every requirement. Preserve accurate content; do not invent local guidelines, doses, statistics or references.\n" + issues.join("\n") + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
+          draft = await askGroqDraft("Expand and correct this article to satisfy every requirement. Preserve accurate content; do not invent local guidelines, doses, statistics or references.\n" + issues.join("\n") + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
           content = String(draft.text || "").trim();
           metrics = quality(content);
           continue;
@@ -222,7 +222,7 @@ ${context}`;
         if (review.validated === true && review.model) break;
         if (round === 1) throw new Error("Gemini clinical review did not pass; the unit guide was not published.");
         const findings = (review.issues || []).map((item, index) => (index + 1) + ". " + item.problem + " Correct: " + item.fix).join("\n");
-        draft = await askModel("Correct the clinical and factual issues below, then return the complete article. Preserve the full teaching scope and structure. Do not invent doses, statistics, references or local protocols.\nISSUES:\n" + findings + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
+        draft = await askGroqDraft("Correct the clinical and factual issues below, then return the complete article. Preserve the full teaching scope and structure. Do not invent doses, statistics, references or local protocols.\nISSUES:\n" + findings + "\n\nARTICLE:\n" + content, { env: aiEnv, plain: true, timeoutMs: 90000, maxTokens: 9500 });
         content = String(draft.text || "").trim();
         metrics = quality(content);
       }
@@ -303,7 +303,7 @@ ${context}`;
         } catch { return []; }
       };
       const prompt = prompts[kind] + " Reply with ONLY a JSON object containing a questions array. Each question must have four options, one clearly best answer, a correct index and a one-sentence explanation. No all-of-the-above. Use standard medical terminology and accepted medical facts only.";
-      const draft = await askModel(prompt, { env: groqEnv, plain: true, timeoutMs: 45000, maxTokens: 5000 });
+      const draft = await askGroqDraft(prompt, { env: groqEnv, plain: true, timeoutMs: 45000, maxTokens: 5000 });
       let questions = parse(draft.text);
       if (questions.length < 5) return res.status(422).json({ validated: false, error: "The AI returned too few valid questions." });
       let review = await checkContent({ title: name + " " + label, kind: "medical MCQ, clinical case and pharmacology questions", text: JSON.stringify(questions), env: geminiEnv, timeoutMs: 45000 });
@@ -311,7 +311,7 @@ ${context}`;
         const repairPrompt = "Correct the medical or examination-quality problems listed below. Preserve the topic and year level. Ensure one best answer, plausible distractors and a clear explanation. Use accepted medical knowledge only. Output ONLY the complete JSON object with a questions array.\nISSUES:\n"
           + (review.issues || []).map((item, index) => (index + 1) + ". " + item.problem + " Fix: " + item.fix).join("\n")
           + "\nQUESTIONS:\n" + JSON.stringify(questions);
-        const fixed = await askModel(repairPrompt, { env: groqEnv, plain: true, timeoutMs: 45000, maxTokens: 5000 });
+        const fixed = await askGroqDraft(repairPrompt, { env: groqEnv, plain: true, timeoutMs: 45000, maxTokens: 5000 });
         questions = parse(fixed.text);
         if (questions.length < 5) return res.status(422).json({ validated: false, error: "The repaired question set was incomplete." });
         review = await checkContent({ title: name + " " + label, kind: "medical MCQ, clinical case and pharmacology questions", text: JSON.stringify(questions), env: geminiEnv, timeoutMs: 45000 });
@@ -461,7 +461,7 @@ Return ONLY JSON: {"summary":"2 or 3 plain sentences, 55 words at most, no hype,
 Use only information supported by the source text. Do not invent content.
 PAGE TEXT:
 """${sourceText}"""`;
-      const result = await askModel(prompt, { env: aiEnv, timeoutMs: 40000, maxTokens: 900 });
+      const result = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 40000, maxTokens: 900 });
       const match = String(result?.text || "").match(/\{[\s\S]*\}/);
       if (!match) return res.status(502).json({ error: "The AI summary was not valid JSON." });
       let parsed;
@@ -521,7 +521,7 @@ PAGE TEXT:
           "NOTE: " + title, "ISSUES:", first.issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" | Correction: "+x.fix).join("\n"),
           "ORIGINAL NOTE:", original
         ].join("\n\n");
-        const draft = await askModel(prompt, { env: aiEnv, timeoutMs: 55000, maxTokens: 10000, plain: true });
+        const draft = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 55000, maxTokens: 10000, plain: true });
         let fixed = String(draft.text || "").replace(/^\x60{3}(?:markdown|md)?\s*/i, "").replace(/\x60{3}\s*$/, "").trim();
         fixed = fixed.replace(/^---[\s\S]*?---\r?\n?/, "");
         if (fixed && fixed.length >= Math.min(500, original.length * 0.65)) {
