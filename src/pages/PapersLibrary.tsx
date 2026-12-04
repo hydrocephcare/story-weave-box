@@ -125,7 +125,11 @@ export default function PapersLibrary() {
       ]);
       if (!active) return;
       const semesterMap = new Map<string, number>();
-      const catalogById = new Map<string, any>((catalogRows || []).map((row: any) => [String(row.id), row] as [string, any]));
+      const catalogById = new Map<string, any>();
+      for (const row of catalogRows || []) {
+        const prior = catalogById.get(String((row as any).id));
+        if (!prior || (row as any).kind !== "bank") catalogById.set(String((row as any).id), row);
+      }
       for (const group of curriculum) for (const u of group) if (u.semester) {
         semesterMap.set(u.year + ":" + normalKey(u.unit), u.semester);
         if (u.legacy) semesterMap.set(u.year + ":" + normalKey(u.legacy), u.semester);
