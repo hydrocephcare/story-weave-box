@@ -31,7 +31,7 @@ export function chooseYear(year: number, userId?: string | null) {
 export function useMyYear(): { year: number | null; ready: boolean } {
   const { user, loading } = useAuth();
   const [revision, setRevision] = useState(0);
-  const [profileYear, setProfileYear] = useState<number | null>(null);
+  const [profile, setProfile] = useState<{ userId: string; year: number | null } | null>(null);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -46,27 +46,27 @@ export function useMyYear(): { year: number | null; ready: boolean } {
 
   useEffect(() => {
     if (loading) { setReady(false); return; }
-    if (!user) { setProfileYear(null); setReady(true); return; }
+    if (!user) { setProfile(null); setReady(true); return; }
     const cached = profileCache.get(user.id);
     if (cached !== undefined || profileCache.has(user.id)) {
-      setProfileYear(cached ?? null);
+      setProfile({ userId: user.id, year: cached ?? null });
       setReady(true);
       return;
     }
 
     let active = true;
-    setProfileYear(null);
+    setProfile(null);
     setReady(false);
     (supabase as unknown as { from: (table: string) => any }).from("profiles")
       .select("study_year").eq("user_id", user.id).maybeSingle()
       .then(({ data }: { data: { study_year?: number | string } | null }) => {
         const year = validYear(data?.study_year);
         profileCache.set(user.id, year);
-        if (active) { setProfileYear(year); setReady(true); }
+        if (active) { setProfile({ userId: user.id, year }); setReady(true); }
       })
       .catch(() => {
         profileCache.set(user.id, null);
-        if (active) { setProfileYear(null); setReady(true); }
+        if (active) { setProfile({ userId: user.id, year: null }); setReady(true); }
       });
     return () => { active = false; };
   }, [user?.id, loading]);
@@ -74,7 +74,7 @@ export function useMyYear(): { year: number | null; ready: boolean } {
   // Read the current account's key during render so account switching never
   // briefly displays the previous account's selected year.
   void revision;
-  return { year: told(user?.id) ?? profileYear, ready };
+  return { year: told(user?.id) ?? (user && profile?.userId === user.id ? profile.year : null), ready };
 }
 
 /** "All years" is also account-scoped; one learner cannot change another learner's browsing mode. */
