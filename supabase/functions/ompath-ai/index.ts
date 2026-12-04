@@ -291,7 +291,8 @@ Deno.serve(async(req:Request)=>{
       (async()=>{try{const r=await fetch(DATA_API_URL+"/topic_pages?select=slug&limit=1",{headers:{Authorization:"Bearer "+token,Accept:"application/json"},signal:AbortSignal.timeout(8000)});return {ok:r.ok,status:r.status};}catch{return {ok:false,status:0};}})()
     ]);
     const g=providerKeys(env,"GROQ"),m=providerKeys(env,"GEMINI"),x=providerKeys(env,"XAI");
-    return reply({ok:groq.ok||gemini.ok||grok.ok,checkedAt:new Date().toISOString(),
+    const medicalPublishingReady=groq.ok&&gemini.ok;
+    return reply({ok:medicalPublishingReady,medicalPublishingReady,genericChatReady:grok.ok,checkedAt:new Date().toISOString(),
       providers:{groq:{...groq,configuredKeys:g.length},gemini:{...gemini,configuredKeys:m.length},grok:{...grok,configuredKeys:x.length,provider:"xAI"}},
       neonStorage:storage,auth:{ok:true},functionVersion:"ompath-ai"},200,origin);
   }
