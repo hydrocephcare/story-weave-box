@@ -162,6 +162,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         planId = created.id;
       }
       const validDates = dates.filter((date) => !activePlan?.exam_date || date <= activePlan.exam_date);
+      if (!validDates.length) { setError("Your active exam plan ends before the next spaced-review date, so no future review was scheduled."); return; }
       const { data: existingItems, error: itemLookupError } = await supabase.from("revision_plan_items").select("id,scheduled_date").eq("plan_id", planId).eq("resource_type", "topic").eq("resource_title", name).eq("status", "pending");
       if (itemLookupError) throw itemLookupError;
       const existingDates = new Set((existingItems ?? []).map((item) => item.scheduled_date));
@@ -251,8 +252,8 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       {mode !== "flashcards" && page?.faq?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">Frequently tested concepts</h3>{page.faq.slice(0,10).map((f,i)=><details key={i} className="rounded-xl border border-border p-3"><summary className="cursor-pointer text-sm font-semibold">{f.q}</summary><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p></details>)}</div> : null}
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border p-3">
-        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule spaced reviews at 1, 3, 7, 14 and 30 days.</p></div>
-        <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? "Review scheduled" : "Schedule spaced reviews"}</button>
+        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">{user ? "Schedule spaced reviews at 1, 3, 7, 14 and 30 days." : "Sign in to sync spaced reviews across devices; guests can save a local reminder."}</p></div>
+        <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? (user ? "Reviews scheduled" : "Reminder saved") : (user ? "Schedule spaced reviews" : "Save reminder")}</button>
       </div>
       {page?.reviewed === false && <p className="text-xs text-muted-foreground">Clinical safety: verify drug doses, thresholds and treatment recommendations against current local guidelines and your course references.</p>}
     </section>
