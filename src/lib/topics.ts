@@ -287,7 +287,7 @@ export async function pageForPeek(slug: string, name: string, category: string):
   if (isComprehensiveTopicPage(topic?.ai ?? null)) return topic?.ai ?? null;
   // A thin saved summary is useful while the comprehensive page is prepared,
   // but it must not prevent the full topic writer from filling the missing sections.
-  const context = topic ? [topic.lead?.t, ...(topic.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...topic.snip.map((s) => s.t)].filter(Boolean).join("\\n") : "";
+  const context = topic ? [topic.lead?.t, ...(topic.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(topic.snip ?? []).map((s) => s.t)].filter(Boolean).join("\\n") : "";
   const r = await askServer(slug, name, category || topic?.c || "", context);
   return r.status === "published" ? r.page : stored ?? topic?.ai ?? null;
 }
