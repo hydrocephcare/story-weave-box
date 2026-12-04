@@ -75,6 +75,11 @@ jobs:
           node --check api/drive-notes.js
           node --check api/_lib/drive-notes.js
           node --check api/_lib/generateExam.js
+          node --check api/_lib/generateContent.js
+          node --check api/_lib/pageStudy.js
+          node --check api/_lib/runtimeHealth.js
+          node --check api/_lib/outlineParse.js
+          node --check api/_lib/paperDoctor.js
           node --check api/_lib/student-data.js
           node --check api/paystack.js
           node --check api/paystack-webhook.js
