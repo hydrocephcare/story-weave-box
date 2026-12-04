@@ -44,8 +44,8 @@ export async function resolveMcqSet(param: string, mergeVersions = true): Promis
   for (const version of versions) {
     const items = sanitizeMcqQuestions(version.questions) as McqQ[];
     for (const item of items) {
-      const stem = String(item.question || "").replace(/\\s+/g, " ").trim().toLowerCase();
-      const options = (item.options || []).map((option) => String(option).replace(/\\s+/g, " ").trim().toLowerCase());
+      const stem = String(item.question || "").replace(/\s+/g, " ").trim().toLowerCase();
+      const options = (item.options || []).map((option) => String(option).replace(/\s+/g, " ").trim().toLowerCase());
       const key = `${stem}| ${options.join("|")}|${item.correct_answer}`;
       const existing = merged.get(key);
       if (!existing || String(item.explanation || "").length > String(existing.explanation || "").length) merged.set(key, item);
