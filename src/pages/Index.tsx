@@ -177,15 +177,16 @@ export default function Index() {
         >
           <div>
             <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-white/80">
-              Free medical library · Worldwide
+              {homeYear ? `Year ${homeYear} · MBChB study hub` : "Free medical library · Worldwide"}
             </span>
             <h1 className="mt-5 font-serif text-[2.15rem] font-bold leading-[1.06] tracking-tight sm:text-5xl lg:text-[3.4rem]">
-              Every note, paper and MCQ<br className="hidden sm:block" />
-              <span style={{ color: "hsl(var(--highlight))" }}> for medical school.</span>
+              {homeYear ? `Your Year ${homeYear} study hub` : "Every note, paper and MCQ"}
+              {!homeYear && <><br className="hidden sm:block" /><span style={{ color: "hsl(var(--highlight))" }}> for medical school.</span></>}
             </h1>
             <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-white/75 sm:text-base">
-              Ompath Study organises the whole MBChB syllabus — notes, past papers, CATs, MCQ banks
-              and flashcards — by year, semester and unit, so revision starts in one click.
+              {homeYear
+                ? `Your Year ${homeYear} notes, MCQ banks, past papers, flashcards and unit resources are prioritised here. Switch years from the top menu whenever you need to.`
+                : "Ompath Study organises the MBChB syllabus — notes, past papers, CATs, MCQ banks and flashcards — by year, semester and unit, so revision starts in one click."}
             </p>
 
             {/* Search-first entry */}
