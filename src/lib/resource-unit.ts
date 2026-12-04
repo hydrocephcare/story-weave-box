@@ -15,7 +15,11 @@ export interface ResourceUnitIdentity {
 
 /** Strict unit membership: canonical unit IDs win; otherwise require a year-specific category or an explicit year + unit pair. */
 export function resourceBelongsToAcademicUnit(resource: ResourceUnitIdentity, target: AcademicUnitIdentity): boolean {
-  if (resource.unit_id) return resource.unit_id === target.id;
+  if (resource.unit_id) {
+    if (resource.unit_id !== target.id) return false;
+    if (resource.academic_year != null && resource.academic_year !== "" && Number(resource.academic_year) !== target.yearNumber) return false;
+    return true;
+  }
   const resourceYear = Number(resource.academic_year);
   if (resource.academic_year != null && resource.academic_year !== "" && resourceYear !== target.yearNumber) return false;
   if (resource.category && target.categories.includes(resource.category)) return true;
