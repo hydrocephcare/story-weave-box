@@ -26,6 +26,14 @@ describe("exam titles", () => {
     expect(catalogRowMatchesYear({ category: "Year 3: Pathology", title: "Pathology CAT" }, 4)).toBe(false);
     expect(catalogRowMatchesYear({ category: "Uncategorised", title: "General MCQs" }, 4)).toBe(false);
   });
+  it("applies exact-year filtering consistently across all six academic years", () => {
+    for (const year of [1, 2, 3, 4, 5, 6]) {
+      expect(catalogRowMatchesYear({ category: `Year ${year}: Surgery`, title: "Surgery CAT" }, year)).toBe(true);
+      for (const otherYear of [1, 2, 3, 4, 5, 6].filter((n) => n !== year)) {
+        expect(catalogRowMatchesYear({ category: `Year ${otherYear}: Anatomy`, title: "Anatomy MCQs" }, year)).toBe(false);
+      }
+    }
+  });
   it("matches canonical unit-name variants without crossing units", () => {
     expect(sameExamUnit("Surgery", "General Surgery")).toBe(true);
     expect(sameExamUnit("Pediatrics", "Paediatrics")).toBe(true);
