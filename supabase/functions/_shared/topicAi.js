@@ -337,7 +337,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
   // Gemini is the independent fallback when Groq is unavailable.
   const geminiKeys = providerKeys(env, "GEMINI");
-  const geminiModels = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
+  const geminiModels = [...new Set([...String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean), "gemini-2.5-flash", "gemini-2.5-flash-lite"])];
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
   geminiAttempts:
   for (let i = 0; i < geminiKeys.length; i++) {
@@ -385,7 +385,7 @@ async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
 
 
-  const models = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((model) => model.trim()).filter(Boolean);
+  const models = [...new Set([...String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((model) => model.trim()).filter(Boolean), "gemini-2.5-flash", "gemini-2.5-flash-lite"])];
   if (!keys.length) throw new Error("Gemini review is not configured (GEMINI_API_KEYS).");
   if (!models.length) throw new Error("No Gemini review model is configured.");
 
