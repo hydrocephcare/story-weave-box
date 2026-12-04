@@ -1,6 +1,7 @@
 import { loadTopicIndex, resolveTopicSlug, slugFromName } from "@/lib/topics";
 import { topicPeek, type TopicRevisionContext } from "@/lib/topicPeek";
 import { MUST_KNOWS } from "@/data/mustKnows";
+import { COURSE_OUTLINES } from "@/data/courseOutlines";
 
 const normalise = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const phraseIn = (text: string, phrase: string) => (" " + text + " ").includes(" " + phrase + " ");
@@ -19,7 +20,24 @@ export function matchCurriculumEvidence(context: TopicRevisionContext) {
   }))).filter((hit) => hit.score >= 2 && hit.overlap.length >= 2)
     .sort((a, b) => b.score - a.score || b.fact.length - a.fact.length);
   const best = hits[0];
-  return best ? { unit: best.unit.name, fact: best.fact, tag: best.tag } : null;
+  if (best) return { unit: best.unit.name, fact: best.fact, tag: best.tag };
+
+  // The site also has course-outline topics beyond the Year 4 Must-Knows.
+  // Use those as the next evidence layer so the mapper is not limited to one year.
+  const outlineHits = COURSE_OUTLINES.flatMap((outline) => outline.sections.flatMap((section) => section.items.map((item) => {
+    const source = [item.title, item.detail ?? "", section.title, outline.title].join(" ");
+    const sourceTerms = [...terms(source)];
+    const overlap = sourceTerms.filter((word) => questionTerms.has(word));
+    const exactTitle = normalise(context.question ?? "").includes(normalise(item.title).slice(0, 24));
+    return { outline, item, overlap, score: overlap.length + (exactTitle ? 4 : 0), source };
+  }))).filter((hit) => hit.overlap.length >= 2 && hit.score >= 2)
+    .sort((a, b) => b.score - a.score || b.item.title.length - a.item.title.length);
+  const outlineBest = outlineHits[0];
+  return outlineBest ? {
+    unit: `Year ${outlineBest.outline.year} · ${outlineBest.outline.department}`,
+    fact: [outlineBest.item.title, outlineBest.item.detail].filter(Boolean).join(" — "),
+    tag: outlineBest.item.title,
+  } : null;
 }
 
 /**
