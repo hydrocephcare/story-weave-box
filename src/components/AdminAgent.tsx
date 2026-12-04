@@ -237,7 +237,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
           else if (a.tool === "import_mcqs") d = await importMcqs(source, String(a.args?.title || "MCQ practice"), yearScopedCategory(String(a.args?.category || ""), Number(a.args?.year) || lastNote?.year));
           else if (a.tool === "write_article") { d = await draftArticle(String(a.args?.topic || raw), { category: a.args?.category, year: a.args?.year ?? null }, world.categories); lastNote = d as NoteDraft; }
           else if (a.tool === "make_mcqs") d = await draftMcqs(base, Number(a.args?.count) || 30, String(a.args?.title || (noteTitle ? `MCQs: ${noteTitle}` : "MCQ practice")), yearScopedCategory(String(lastNote?.category || a.args?.category || ""), lastNote?.year ?? (Number(a.args?.year) || null)));
-          else d = await draftCards(base, Number(a.args?.count) || 15, String(a.args?.title || (noteTitle ? `Flashcards: ${noteTitle}` : "Flashcards")), String(lastNote?.category || a.args?.category || ""));
+          else d = await draftCards(base, Number(a.args?.count) || 15, String(a.args?.title || (noteTitle ? `Flashcards: ${noteTitle}` : "Flashcards")), yearScopedCategory(String(lastNote?.category || a.args?.category || ""), lastNote?.year ?? (Number(a.args?.year) || null)));
           drafts.push(d); add.push({ kind: "draft", draft: d, state: "ready", fresh: true });
         } catch (e: any) { add.push({ kind: "text", role: "assistant", content: `I could not write that: ${e?.message || "error"}` }); }
       }
