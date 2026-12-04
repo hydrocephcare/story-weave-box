@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import {
-  getUnitsForYearSemester,
+  getUnitsForYear,
   getUnitResources,
   type Unit,
   type UnitResource,
@@ -15,7 +15,6 @@ import { getProgress, type ResourceProgress } from "@/lib/study";
 import { useMyYear } from "@/hooks/useMyYear";
 import { buildMcqPath, buildBlogPath, buildFlashcardPath } from "@/lib/store";
 import {
-  MBCHB_2026_TRIMESTER_1,
   YEAR_TEACHING_STAFF,
   YEAR_4_ROTATION_GRIDS,
 } from "@/lib/timetable2026";
@@ -30,26 +29,6 @@ const YEAR4_CODES: Record<string, string> = {
   "Pediatrics and Child Health": "MBPE 4311 / 4312",
   "Clinical Pharmacology II": "MBPL 4411",
 };
-
-function semesterWeek() {
-  const start = new Date(`${MBCHB_2026_TRIMESTER_1.startDate}T00:00:00`);
-  const today = new Date();
-  const elapsed = Math.max(0, Math.floor((today.getTime() - start.getTime()) / 86400000));
-  return Math.floor(elapsed / 7) + 1;
-}
-
-function dateRangeForCurrentWeek() {
-  const start = new Date(`${MBCHB_2026_TRIMESTER_1.startDate}T00:00:00`);
-  const elapsed = Math.max(0, Math.floor((new Date().getTime() - start.getTime()) / 86400000));
-  const monday = new Date(start);
-  monday.setDate(start.getDate() + Math.floor(elapsed / 7) * 7);
-  const sunday = new Date(monday);
-  sunday.setDate(monday.getDate() + 6);
-  return {
-    start: monday.toLocaleDateString(undefined, { day: "numeric", month: "short" }),
-    end: sunday.toLocaleDateString(undefined, { day: "numeric", month: "short" }),
-  };
-}
 
 function shortResourceType(kind: UnitResource["kind"]) {
   if (kind === "article") return "Note";
@@ -114,7 +93,7 @@ export default function SemesterDashboard() {
     setProgress([]);
 
     Promise.all([
-      getUnitsForYearSemester(studyYear, 1),
+      getUnitsForYear(studyYear),
       getProgress(user.id),
     ]).then(async ([units, userProgress]) => {
       const loaded = await Promise.all(
@@ -171,15 +150,13 @@ export default function SemesterDashboard() {
             <div>
               <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.15em] text-primary">
                 <CalendarDays className="h-4 w-4" />
-                Your semester
-                <span className="text-muted-foreground">·</span>
-                {MBCHB_2026_TRIMESTER_1.label}
+                Personalised study overview
               </div>
               <h2 className="mt-2 font-serif text-2xl font-bold text-foreground sm:text-3xl">
-                "Your study dashboard"
+                {`Your Year ${studyYear} study dashboard`}
               </h2>
               <p className="mt-1 text-sm text-muted-foreground">
-                Year {studyYear} · Week {week} · {weekDates.start}–{weekDates.end}
+                All published units and tracked resources across your selected year.
               </p>
             </div>
 
@@ -357,7 +334,7 @@ export default function SemesterDashboard() {
           <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-primary/5 px-4 py-3">
             <div className="flex items-center gap-2 text-xs text-muted-foreground">
               <GraduationCap className="h-4 w-4 text-primary" />
-              <span>Teaching period: 7 Sep–4 Dec 2026 · End-semester CAT: 8–12 Dec 2026.</span>
+              <span>Your progress is calculated from resources you have opened or completed in this year.</span>
             </div>
             <div className="flex flex-wrap items-center gap-4">
               <Link to="/timetable-2026" className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline">
