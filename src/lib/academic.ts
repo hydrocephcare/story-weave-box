@@ -416,7 +416,7 @@ export function classifyContentType(r: UnitResource): ContentType {
   // An MCQ set remains an MCQ resource even when its title or metadata mentions an exam.
   if (r.kind === "mcq") {
     if (/\bcat\b|continuous assessment/.test(examType + " " + title)) return "CAT";
-    if (/past (paper|examination)|main exam/.test(examType + " " + title)) return "Past Paper";
+    if (r.publication_destinations?.includes("past_papers") || /past (paper|examination)|main exam/.test(examType + " " + title)) return "Past Paper";
     return "MCQ Bank";
   }
   // Exam metadata takes precedence for full-paper records and other non-MCQ resources.
