@@ -294,7 +294,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, content_type, exam_type, created_at, updated_at, featured_image, og_image_url")
+      .select("id, title, slug, category, content_type, exam_type, exam_year, source_type, owner_id, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
@@ -347,15 +347,15 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
   // EssayStudy already combines every published essay record with the same
   // cleaned title into one question page. Present that merged page once here.
-  // FlashcardStudy now combines same-title, same-unit versions into one deck.
+  // FlashcardStudy and the MCQ practice reader combine same-title, same-unit/source versions.
   const mergedViews = new Map<string, UnitResource>();
   const keepSeparate: UnitResource[] = [];
   for (const resource of rows) {
-    if (resource.kind !== "essay" && resource.kind !== "flashcard") {
+    if (resource.kind !== "essay" && resource.kind !== "flashcard" && resource.kind !== "mcq") {
       keepSeparate.push(resource);
       continue;
     }
-    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}:${resource.kind === "flashcard" ? `${resource.owner_id || "public"}:${resource.source_type || "default"}` : ""}`;
+    const key = `${resource.kind}:${normalise(resource.category)}:${normalise(resource.title)}:${resource.kind === "essay" ? "" : `${resource.owner_id || "public"}:${resource.source_type || "default"}:${resource.kind === "mcq" ? resource.exam_year || "undated" : ""}`}`;
     const existing = mergedViews.get(key);
     if (!existing) {
       mergedViews.set(key, resource.kind === "essay" ? { ...resource, slug: slugifyTitle(resource.title) } : resource);
