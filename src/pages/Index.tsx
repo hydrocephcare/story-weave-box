@@ -166,7 +166,7 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
     description: "The current Year 6 catalogue includes a Paediatrics senior-clerkship outline and five indexed senior-clerkship paper notes across Internal Medicine, Paediatrics, Gynaecology and Psychiatry.",
     resources: [
       { to: "/course-outlines/year-6", label: "Year 6 course outline", detail: "Paediatrics & Child Health senior-clerkship outline", icon: ClipboardCheck },
-      { to: "/blog?year=Year%206", label: "Year 6 papers and notes", detail: "Browse the currently indexed Year 6 material", icon: BookOpen },
+      { to: "/notes?year=6", label: "Year 6 senior-clerkship papers", detail: "Five indexed paper notes across Internal Medicine, Paediatrics, Gynaecology and Psychiatry", icon: BookOpen },
       { to: "/papers?year=6", label: "Year 6 past-paper catalogue", detail: "Open the paper collection filtered to Year 6", icon: FileText, access: "Sign-in required" },
       { to: "/clinical/osce-2019", label: "Clinical OSCE practice", detail: "Shared Internal Medicine OSCE bank: 34 stations and 110 questions", icon: Stethoscope, access: "Sign-in required" },
     ],
