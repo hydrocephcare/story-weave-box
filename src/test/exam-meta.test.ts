@@ -14,6 +14,8 @@ describe("exam titles", () => {
   });
   it("reads unit and year from the category", () => {
     expect(examUnit("Weekly Exam: Year 2: GIT Physiology")).toBe("GIT Physiology");
+    expect(examUnit("Weekly Exam: Year 4: Surgery")).toBe("General Surgery");
+    expect(examUnit("Year 4: Surgery")).toBe("General Surgery");
     expect(examYear("Weekly Exam: Year 2: GIT Physiology")).toBe(2);
     expect(examYear("Weekly Exam: Pathology")).toBeNull();
     expect(metaLine({ category: "Year 4: Surgery", title: "x", question_count: 30, exam_year: null })).toBe("Surgery · Year 4 · 30 questions");
@@ -39,7 +41,7 @@ describe("exam titles", () => {
   it("sends banks to practice and exams to the timed page", () => {
     expect(setPath({ id: "1", slug: "a-b", kind: "bank", title: "t" })).toBe("/mcqs/a-b");
     expect(setPath({ id: "1", slug: null, kind: "exam", title: "t" })).toBe("/exams/1/start");
-    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/mcqs/past-paper-mcqs");
+    expect(setPath({ id: "2", slug: "past-paper-mcqs", kind: "past_paper", title: "Past Paper MCQs" })).toBe("/exams/past-paper-mcqs/start");
   });
 });
 
@@ -64,7 +66,7 @@ describe("timed exam eligibility", () => {
   it("requires explicit Exam Center publication", () => {
     expect(isTimedExamKind("exam")).toBe(true);
     expect(isTimedExamKind("bank")).toBe(false);
-    expect(isTimedExamKind("past_paper")).toBe(false);
+    expect(isTimedExamKind("past_paper")).toBe(true);
     expect(isTimedExamKind(undefined)).toBe(false);
   });
 });
