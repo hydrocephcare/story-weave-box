@@ -34,23 +34,12 @@ AS $function$
   CROSS JOIN LATERAL (
     SELECT 'mcq_library'::text AS destination
     UNION ALL
-    SELECT CASE
-      WHEN EXISTS (
-        SELECT 1 FROM jsonb_array_elements_text(
-          CASE WHEN jsonb_typeof(m.publication_destinations) = 'array'
-            THEN m.publication_destinations ELSE '[]'::jsonb END
-        ) AS selected(destination)
-        WHERE selected.destination = 'exam_center'
-      ) THEN 'exam_center'
-      ELSE 'past_papers'
-    END
-    WHERE EXISTS (
-      SELECT 1 FROM jsonb_array_elements_text(
-        CASE WHEN jsonb_typeof(m.publication_destinations) = 'array'
-          THEN m.publication_destinations ELSE '[]'::jsonb END
-      ) AS selected(destination)
-      WHERE selected.destination IN ('exam_center', 'past_papers')
-    )
+    SELECT selected.destination
+    FROM jsonb_array_elements_text(
+      CASE WHEN jsonb_typeof(m.publication_destinations) = 'array'
+        THEN m.publication_destinations ELSE '[]'::jsonb END
+    ) AS selected(destination)
+    WHERE selected.destination IN ('exam_center', 'past_papers')
   ) AS d
   WHERE m.published AND m.deleted_at IS NULL
   ORDER BY m.created_at DESC;
