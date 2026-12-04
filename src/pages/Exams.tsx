@@ -1,4 +1,4 @@
-import { useAllYears } from "@/hooks/useMyYear";
+import { useAllYears, useMyYear } from "@/hooks/useMyYear";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Clock, Flame, ListChecks, PlayCircle, Search, Timer, Trophy, X } from "lucide-react";
@@ -23,8 +23,6 @@ function progressOf(id: string, mcq: boolean): Progress {
   } catch { /* storage blocked */ }
   return null;
 }
-
-const myYear = (): number | null => { try { const y = Number(localStorage.getItem("ompath_my_year")); return y >= 1 && y <= 6 ? y : null; } catch { return null; } };
 
 function useCatalog() {
   const [rows, setRows] = useState<CatalogRow[] | null>(null);
@@ -96,14 +94,9 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
   const [type, setType] = useState<"all" | "weekly" | "past_paper">("all");
   const [unit, setUnit] = useState<string | null>(null);
   const [visible, setVisible] = useState(12);
-  const { user } = useAuth();
-  const [profileYear, setProfileYear] = useState<number | null>(myYear);
-  useEffect(() => {
-    if (!user) return;
-    (supabase as any).from("profiles").select("study_year").eq("user_id", user.id).maybeSingle().then(({ data }: { data: { study_year?: number | string } | null }) => { const y = Number(data?.study_year); if (y >= 1 && y <= 6) setProfileYear(y); });
-  }, [user]);
+  const { year: selectedYear } = useMyYear();
   const [allYearsMode] = useAllYears();
-  const mine = allYearsMode ? null : profileYear;
+  const mine = allYearsMode ? null : selectedYear;
   const yp = params.get("year");
   const year = mine ?? (yp === "all" ? null : Number(/([0-9])/.exec(yp || "")?.[1]) || (yp ? null : mine));   // no choice made yet: show the learner's own year
 
