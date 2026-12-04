@@ -62,7 +62,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       safeRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,publication_destinations,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
-      safeRows("essays", "id,title,slug,category,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
+      safeRows("essays", "id,title,slug,category,article_id,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
       (supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
       Promise.all([1, 2, 3, 4, 5, 6].map(async (year) => (await getUnitsForYear(year).catch(() => [])).map((unit) => ({ id: unit.id, year, unit: unit.name })))),
@@ -81,14 +81,21 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       const destinations = Array.isArray(r.publication_destinations) ? r.publication_destinations : [];
       const kind: ResourceKind = /\bcat\b|continuous assessment/i.test(text) ? "CAT" : destinations.includes("past_papers") ? "Past paper" : "MCQ bank";
       const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
-      rows.push({ key: "m:" + r.id, title: r.title, to: (destinations.includes("exam_center") ? "/exams/" + (r.slug || r.id) + "/start" : buildMcqPath(r)), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
     }
-    for (const r of flashcards as any[]) rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
+    for (const r of flashcards as any[]) {
+      const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
+      rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
+    }
     for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + (r.slug || r.id), kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
+    const articleById = new Map((articles as any[]).map((article) => [String(article.id), article]));
     for (const r of essays as any[]) {
       if (!hasEssayContent(r)) continue;
-      const kind = kindFrom(r.title, r.category);
-      rows.push({ key: "e:" + r.id, title: r.title, to: "/essays/" + (r.slug || r.id), kind: kind === "Study note" ? "Essay / SAQ" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Written revision"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["essay", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()].join(":") });
+      const sourceArticle = r.article_id ? articleById.get(String(r.article_id)) : undefined;
+      const linked = sourceArticle?.unit_id ? unitById.get(String(sourceArticle.unit_id)) : undefined;
+      const category = sourceArticle?.category || r.category;
+      const kind = kindFrom(r.title, category);
+      rows.push({ key: "e:" + r.id, title: r.title, to: "/essays/" + (r.slug || r.id), kind: kind === "Study note" ? "Essay / SAQ" : kind, year: linked?.year ?? yearNumber(category), unit: linked?.unit ?? getCategoryDisplayName(sourceArticle?.unit || category || "Written revision"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.og_image_url), description: r.meta_description, semester: Number(sourceArticle?.semester_number) || null, mergeKey: ["essay", category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()].join(":") });
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
@@ -128,7 +135,7 @@ function RealImage({ row, className }: { row: ResourceRow; className?: string })
   if (!src) return null;
   return <div className={cn("relative overflow-hidden bg-muted", className)}>
     <img src={src} alt={row.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-    {found?.url === src && <a href={found.pageUrl} target="_blank" rel="noreferrer" title={`${found.credit} · ${found.license}`} className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] font-medium text-white">Image source</a>}
+    {found?.url === src && <a href={found.pageUrl} target="_blank" rel="noreferrer" className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] font-medium text-white" title={`${found.credit} · ${found.license}`}>Image source</a>}
   </div>;
 }
 function ResourceCard({ row, compact = false, showImage = true }: { row: ResourceRow; compact?: boolean; showImage?: boolean }) {
@@ -207,9 +214,9 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
       <Link to={year ? `/recent?year=${year}` : "/recent"} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">View all <ArrowRight className="h-4 w-4" /></Link>
     </div>
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {grouped.map((group, i) => <div key={group.name} className="min-w-0 rounded-xl border border-border bg-card p-3.5 transition-shadow duration-300 hover:shadow-md">
+      {grouped.map((group) => <div key={group.name} className="min-w-0 rounded-xl border border-border bg-card p-3.5 transition-shadow duration-300 hover:shadow-md">
         <div className="mb-2 flex items-center justify-between gap-2"><h3 className="truncate text-sm font-bold">{group.name}</h3><span className="shrink-0 text-[10px] text-muted-foreground">{group.rows.length} resources</span></div>
-        <ResourceCard row={group.rows[0]} showImage={i < 6} />
+        <ResourceCard row={group.rows[0]} />
         {group.rows.length > 1 && <div className="mt-2 space-y-1.5">{group.rows.slice(1, 3).map((r) => <ResourceCard key={r.key} row={r} compact />)}</div>}
       </div>)}
     </div>
