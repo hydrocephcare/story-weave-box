@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { Check, X, Lightbulb, Clock, AlertTriangle, LogOut, Lock, CheckCircle, Phone, Loader2, Flag, ArrowLeft, ArrowRight, Grid3x3 } from "lucide-react";
+import { Check, X, Lightbulb, Clock, AlertTriangle, LogOut, Lock, CheckCircle, Phone, Loader2, Flag, ArrowLeft, ArrowRight, Grid3x3, RotateCcw } from "lucide-react";
 import OmpathMark from "@/components/ai/OmpathMark";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import { openAI } from "@/lib/aiEvents";
@@ -347,6 +347,30 @@ export default function ExamMode({
   ).length;
   const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
 
+  const restartExam = () => {
+    // A deliberate restart begins a clean attempt; never restore the submitted result.
+    if (setId) {
+      try { localStorage.removeItem(storageKey(setId)); } catch {}
+    }
+    clearSessionFromStorage(sessionId);
+    submittedRef.current = false;
+    setSubmitted(false);
+    setSubmitReason("manual");
+    setAnswers(new Map());
+    setDisplayAnswers(new Map());
+    setSavedScore(null);
+    setElapsed(0);
+    setStartTime(Date.now());
+    setPausedMs(0);
+    pauseStartRef.current = null;
+    setCur(0);
+    setFlags(new Set());
+    setFilter("all");
+    setShowSubmitConfirm(false);
+    setShowExitConfirm(false);
+    try { void document.documentElement.requestFullscreen?.().catch(() => undefined); } catch {}
+  };
+
   const handleExitWithSave = () => {
     saveSessionToStorage({
       sessionId,
@@ -504,6 +528,7 @@ export default function ExamMode({
               {wrongIdx.length > 0 && (
                 <button type="button" onClick={() => openAI(`I just sat the exam "${title}" and got these wrong. For each, explain the core idea in two lines, then tell me what to revise:\n${wrongIdx.slice(0, 10).map((i, n) => `${n + 1}. ${questions[i].question} (answer: ${questions[i].options[questions[i].correct_answer]})`).join("\n")}`)} className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground shadow"><OmpathMark className="h-6 w-6" /> Explain my mistakes</button>
               )}
+              <Button variant="outline" onClick={restartExam} className="rounded-full gap-2"><RotateCcw className="h-4 w-4" /> Restart exam</Button>
               <Button variant="outline" onClick={onExit} className="rounded-full">Back to Exam Center</Button>
             </div>
           </motion.div>
