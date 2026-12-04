@@ -85,8 +85,6 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
     return () => { active = false; };
   }, [slug, user?.id, name]);
 
-  const name = topic?.n ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
-  const category = topic?.c ?? context?.category ?? "Medical revision";
   const aiHtml = useMemo(() => mdToHtml(aiText).html, [aiText]);
   const sections = useMemo(() => {
     const base: AiPage["sections"] = page?.sections?.length ? page.sections : (topic?.sec ?? []).map((s) => ({ h: s.h, p: (s.b ?? []).join("\n"), b: s.b ?? [], t: undefined }));
