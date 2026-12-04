@@ -21,7 +21,7 @@ const emitRevision = () => revisionListeners.forEach((l) => l(revisionContext));
 
 export const topicPeek = {
   openDrug(id: string) { current = "drug:" + id; revisionContext = null; emit(); emitRevision(); },
-  open(slug: string) { current = slug.replace(/^\\/?topic\\//, ""); revisionContext = null; emit(); emitRevision(); },
+  open(slug: string) { current = slug.replace(/^\/?topic\//, ""); revisionContext = null; emit(); emitRevision(); },
   openRevision(slug: string, context: TopicRevisionContext = {}) { current = slug.replace(/^\\/?topic\\//, ""); revisionContext = context; emit(); emitRevision(); },
   close() { current = null; revisionContext = null; emit(); emitRevision(); },
   subscribe(l: Listener) { listeners.add(l); l(current); return () => { listeners.delete(l); }; },
