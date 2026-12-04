@@ -991,15 +991,16 @@ export async function getFlashcardSetById(id: string): Promise<FlashcardSet | nu
 }
 
 async function mergeFlashcardVersions(seed: FlashcardSet): Promise<FlashcardSet> {
-  const { data, error } = await supabase
+  let query = supabase
     .from("flashcard_sets")
     .select(FLASHCARD_DETAIL_COLUMNS)
     .eq("published", true)
     .is("deleted_at", null)
     .ilike("title", seed.title)
-    .ilike("category", seed.category)
-    .order("created_at", { ascending: true })
-    .limit(100);
+    .ilike("category", seed.category);
+  query = seed.owner_id ? query.eq("owner_id", seed.owner_id) : query.is("owner_id", null);
+  query = seed.source_type ? query.eq("source_type", seed.source_type) : query.is("source_type", null);
+  const { data, error } = await query.order("created_at", { ascending: true }).limit(100);
   if (error) throw error;
   const rows = (data || []) as unknown as FlashcardSet[];
   if (rows.length < 2) return seed;
