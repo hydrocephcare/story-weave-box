@@ -153,11 +153,11 @@ Make everything feel polished and professional.
 
 ## **AFTER LOVABLE BUILDS YOUR PROJECT:**
 
-### **Add Your API Key:**
+### **Configure API credentials safely**
 
-1. Look for the "Settings" or "API Configuration" page in your admin dashboard
-2. Paste your API key: `REDACTED_GOOGLE_API_KEY`
-3. Save it
+- Keep provider credentials in the approved server-side secret store.
+- Never commit API keys, paste them into source files, or expose them in browser code, documentation or chat.
+- If a real credential is ever committed, revoke it and issue a replacement immediately.
 
 ### **Test It:**
 
@@ -176,10 +176,7 @@ Click "Generate Article" or "Generate Flashcards" and watch the magic! ✨
 
 ## **Important Notes:**
 
-⚠️ **I've included your API key in this response, but for security:**
-- Don't share your API key publicly
-- Lovable should store it securely (environment variable)
-- You can regenerate a new key anytime at https://aistudio.google.com/app/apikey
+**Security:** This repository must not contain live provider credentials. Configure secrets server-side and rotate any credential that may have been exposed.
 
 ---
 
