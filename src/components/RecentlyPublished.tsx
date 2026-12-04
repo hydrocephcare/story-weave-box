@@ -207,9 +207,9 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
       <Link to={year ? `/recent?year=${year}` : "/recent"} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">View all <ArrowRight className="h-4 w-4" /></Link>
     </div>
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {grouped.map((group) => <div key={group.name} className="min-w-0 rounded-xl border border-border bg-card p-3.5 transition-shadow duration-300 hover:shadow-md">
+      {grouped.map((group, i) => <div key={group.name} className="min-w-0 rounded-xl border border-border bg-card p-3.5 transition-shadow duration-300 hover:shadow-md">
         <div className="mb-2 flex items-center justify-between gap-2"><h3 className="truncate text-sm font-bold">{group.name}</h3><span className="shrink-0 text-[10px] text-muted-foreground">{group.rows.length} resources</span></div>
-        <ResourceCard row={group.rows[0]} />
+        <ResourceCard row={group.rows[0]} showImage={i < 6} />
         {group.rows.length > 1 && <div className="mt-2 space-y-1.5">{group.rows.slice(1, 3).map((r) => <ResourceCard key={r.key} row={r} compact />)}</div>}
       </div>)}
     </div>
