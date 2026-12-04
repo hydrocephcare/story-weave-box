@@ -250,13 +250,12 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
     finally { setBusy(false); }
   }
 
-  // Auto-run: previews that came from your own text are published straight away; brand-new AI-written notes are saved as drafts for you to read first
+  // Auto-run is an explicit admin opt-in: publish every approved draft produced by the requested workflow.
   async function autoPublish(base: number, added: Item[]) {
     for (let k = 0; k < added.length; k++) {
       const it = added[k]; if (it.kind !== "draft") continue;
-      const aiWritten = it.draft.type === "note" && !(it.draft as NoteDraft).raw;
       const destinations: PublicationDestination[] | undefined = it.draft.type === "mcq" ? ["mcq_library"] : undefined;
-      await decide(base + k, aiWritten ? false : true, it.draft, destinations);
+      await decide(base + k, true, it.draft, destinations);
     }
   }
 
@@ -325,7 +324,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
           <OmpathMark className="h-11 w-11 shrink-0 shadow-lg shadow-primary/30" />
           <div className="min-w-0">
             <h2 className="font-serif text-xl font-bold leading-tight">Ompath Admin AI</h2>
-            <p className="truncate text-[13px] text-muted-foreground">Auto-publish supplied notes, MCQs and flashcards; new AI-written notes stay in drafts for review.</p>
+            <p className="truncate text-[13px] text-muted-foreground">When Auto-run is on, publish AI-written notes, supplied notes, MCQs and flashcards automatically.</p>
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-2">
