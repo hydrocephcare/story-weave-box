@@ -7,6 +7,7 @@ import { getActivity, getBookmarks, getProgress, computeStreak, type BookmarkRow
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
 import { Skeleton } from "@/components/ui/skeleton";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 
 type ArticleSummary = { id: string; title: string; slug: string | null; category: string; unit_id?: string | null; updated_at: string | null; created_at: string };
 
@@ -195,7 +196,7 @@ export default function MyRevision() {
         <section>
           <h2 className="mb-1 flex items-center gap-2 font-serif text-xl font-bold"><AlertTriangle className="h-5 w-5 text-amber-600" /> Topics to revise more</h2>
           <p className="mb-3 text-sm text-muted-foreground">Based on questions you answered incorrectly.</p>
-          <div className="space-y-2">{weakAreas.length ? weakAreas.map(x => <Link key={x.label} to={`/search?q=${encodeURIComponent(x.label)}`} className="flex justify-between rounded-xl border bg-card p-3 hover:border-primary"><span className="font-semibold">{x.label}</span><span className="text-sm text-red-600">{x.wrong}/{x.total} wrong</span></Link>) : <p className="rounded-xl border border-dashed p-6 text-center text-sm text-muted-foreground">Answer article questions to identify weak topics.</p>}</div>
+          <div className="space-y-2">{weakAreas.length ? weakAreas.map(x => <div key={x.label} className="rounded-xl border bg-card p-3"><Link to={`/search?q=${encodeURIComponent(x.label)}`} className="flex justify-between gap-3 hover:text-primary"><span className="font-semibold">{x.label}</span><span className="shrink-0 text-sm text-red-600">{x.wrong}/{x.total} wrong</span></Link><TopicRevisionAction question={"Revise " + x.label + " comprehensively because I have missed questions on it."} category={x.label} compact /></div>) : <p className="rounded-xl border border-dashed p-6 text-center text-sm text-muted-foreground">Answer article questions to identify weak topics.</p>}</div>
         </section>
         <section>
           <h2 className="mb-1 font-serif text-xl font-bold">Units not visited yet</h2>
