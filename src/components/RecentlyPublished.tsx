@@ -26,7 +26,7 @@ function loadDb(): Promise<Row[]> {
     const rows: Row[] = [];
     for (const r of (articles.data ?? []) as any[]) {
       const yearLabel = getYearFromCategory(r.category);
-      const kind: Kind = /past paper|cat\\b|exam/i.test(r.title) ? "Past paper" : r.content_type === "note" ? "Note" : "Blog";
+      const kind: Kind = /past paper|cat\\b|exam/i.test(r.title) ? "Past paper" : /^notes?$/i.test(String(r.content_type || "")) ? "Note" : "Blog";
       rows.push({ key: `a:${r.id}`, title: r.title, to: buildBlogPath(r), kind, year: yearLabel ? Number(yearLabel.slice(5)) : null, unit: getCategoryDisplayName(r.category), at: Date.parse(r.updated_at || r.created_at), image: r.featured_image || r.og_image_url || null });
     }
     for (const r of (topics.data ?? []) as any[]) rows.push({ key: `t:${r.slug}`, title: r.name, to: topicPath(r.slug), kind: "Topic", year: null, unit: r.category || "Medicine", at: Date.parse(r.updated_at), image: null });
