@@ -4,6 +4,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
 import { useAccess } from "@/lib/access";
 import { openSubscribePrompt } from "@/lib/subscribe-prompt";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 
 type Selection = { wrong: string[]; solved: boolean; correct: string; firstAttempt?: boolean };
 
@@ -58,15 +59,24 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
   const isCorrect = Boolean(selection?.solved && label === selection.correct);
   const isWrong = transientWrong === label;
   const isChosen = isCorrect || isWrong;
-  return <button type="button" onClick={choose} disabled={!correctLabel || Boolean(selection?.solved) || isWrong}
-    aria-pressed={isChosen}
-    className={`not-prose !my-1 flex min-h-12 w-full items-center gap-3 rounded-lg border px-3 py-2.5 text-left align-middle transition-colors ${
-      isCorrect ? "border-emerald-500 bg-emerald-500/10" : isWrong ? "border-rose-400/60 bg-rose-500/5" : !access.canReveal ? "border-border/60 bg-muted/20 opacity-75" : "border-transparent bg-transparent hover:bg-muted/50 hover:border-primary/50"
-    } disabled:cursor-default`}>
-    <span className={`flex h-7 w-7 shrink-0 items-center justify-center self-center rounded-md text-[11px] font-bold ${isCorrect ? "bg-emerald-600 text-white" : isWrong ? "bg-rose-500 text-white" : "bg-primary/10 text-primary"}`}>
-      {isCorrect ? <Check className="h-4 w-4" /> : isWrong ? <X className="h-4 w-4" /> : label}
-    </span>
-    <span className="min-w-0 flex-1 self-center text-[15px] leading-6 text-foreground">{children}</span>
-    {isChosen && <span className={`text-xs font-bold ${isCorrect ? "text-emerald-700 dark:text-emerald-400" : "text-red-700 dark:text-red-400"}`}>{isCorrect ? "Correct" : "Try again"}</span>}
-  </button>;
+  return (
+    <div className="not-prose">
+      <button type="button" onClick={choose} disabled={!correctLabel || Boolean(selection?.solved) || isWrong}
+        aria-pressed={isChosen}
+        className={`!my-1 flex min-h-12 w-full items-center gap-3 rounded-lg border px-3 py-2.5 text-left align-middle transition-colors ${
+          isCorrect ? "border-emerald-500 bg-emerald-500/10" : isWrong ? "border-rose-400/60 bg-rose-500/5" : !access.canReveal ? "border-border/60 bg-muted/20 opacity-75" : "border-transparent bg-transparent hover:bg-muted/50 hover:border-primary/50"
+        } disabled:cursor-default`}>
+        <span className={`flex h-7 w-7 shrink-0 items-center justify-center self-center rounded-md text-[11px] font-bold ${isCorrect ? "bg-emerald-600 text-white" : isWrong ? "bg-rose-500 text-white" : "bg-primary/10 text-primary"}`}>
+          {isCorrect ? <Check className="h-4 w-4" /> : isWrong ? <X className="h-4 w-4" /> : label}
+        </span>
+        <span className="min-w-0 flex-1 self-center text-[15px] leading-6 text-foreground">{children}</span>
+        {isChosen && <span className={`text-xs font-bold ${isCorrect ? "text-emerald-700 dark:text-emerald-400" : "text-red-700 dark:text-red-400"}`}>{isCorrect ? "Correct" : "Try again"}</span>}
+      </button>
+      {label === "A" && selection && (selection.solved || selection.wrong.length > 0) && (
+        <div className="pl-10">
+          <TopicRevisionAction question={questionText} correctAnswer={correctLabel} category={topic || category} compact />
+        </div>
+      )}
+    </div>
+  );
 }
