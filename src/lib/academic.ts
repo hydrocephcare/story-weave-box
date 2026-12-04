@@ -292,7 +292,8 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const articleFilter = filter;
   const mcqFilter = filter;
   const paperFilters = [...cats.map((c) => `category.eq.${c}`)];
-  if (yearNumber) paperFilters.push(`and(academic_year.eq.${yearNumber},unit.eq.${unit.name})`);
+  // Fetch the selected year broadly, then enforce the exact unit in belongsToThisUnit below.
+  if (yearNumber) paperFilters.push(`academic_year.eq.${yearNumber}`);
   const paperFilter = paperFilters.join(",");
 
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
