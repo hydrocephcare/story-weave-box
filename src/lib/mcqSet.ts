@@ -36,8 +36,9 @@ export async function resolveMcqSet(param: string): Promise<McqSetRow | null> {
  * Only explicitly designated past/full papers and weekly/spot examinations
  * use the timed-exam route. Unclassified legacy MCQ sets default to practice. */
 export const isExamLike = (row: Pick<McqSetRow, "title" | "category" | "exam_year" | "source_type">): boolean => {
-  if (row.source_type === "mcq_bank" || row.source_type === "note_generated") return false;
-  if (row.source_type === "past_paper" || row.source_type === "full_paper_projection") return true;
+  // /mcqs is always the self-paced question-bank reader. Timed entry is selected
+  // explicitly from the Exam Center, not inferred from a paper's provenance.
+  if (row.source_type === "mcq_bank" || row.source_type === "note_generated" || row.source_type === "past_paper" || row.source_type === "full_paper_projection") return false;
   return isWeekly(row.title, row.category) || isSpotExam(row.title, row.category);
 }
 
