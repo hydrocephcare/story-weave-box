@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Flame } from "lucide-react";
 import { srs, streak, useSrs, type Grade } from "@/lib/srs";
-import HeroAurora from "@/components/HeroAurora";
 import { cn } from "@/lib/utils";
 
 /** /review: the flashcards you made from pages, shown when they are due. Rate how well you remembered and the next one comes back sooner or later. */
@@ -20,7 +19,7 @@ export default function Review() {
   return (
     <main>
       <Helmet><title>Daily review | Ompath Study</title><meta name="description" content="Review the flashcards you made from your notes: the ones you are about to forget come first." /><meta name="robots" content="noindex" /></Helmet>
-      <header className="relative isolate overflow-hidden"><HeroAurora about="Medicine" />
+      <header className="relative isolate overflow-hidden">
         <div className="mx-auto max-w-2xl px-5 pb-10 pt-10 sm:pt-14">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Your cards</p>
           <h1 className="mt-1 font-serif text-4xl font-bold sm:text-5xl">Daily review</h1>
