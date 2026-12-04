@@ -49,8 +49,8 @@
   text-wrap: balance;
   color: hsl(var(--foreground));
 }
-.topic-prose { max-width: 70ch; }
-.topic-prose p { max-width: 68ch; margin: .95rem 0; }
+.topic-prose { max-width: 84ch; }
+.topic-prose p { max-width: 82ch; margin: .95rem 0; }
 .topic-prose h3 {
   margin: 2rem 0 .65rem;
   font-family: 'Source Serif 4', Georgia, serif;
@@ -61,7 +61,7 @@
 }
 .topic-prose ul, .topic-prose ol { padding-left: 1.5rem; }
 .topic-prose li { padding-left: .2rem; }
-.topic-bullets { max-width: 68ch; }
+.topic-bullets { max-width: 82ch; }
 .topic-bullets li::marker { color: hsl(var(--primary)); font-size: 1.05em; }
 .topic-facts > div {
   padding: .9rem 1rem;
