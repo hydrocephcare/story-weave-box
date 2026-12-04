@@ -1,13 +1,12 @@
 import { loadTopicIndex, resolveTopicSlug, slugFromName } from "@/lib/topics";
 import { topicPeek, type TopicRevisionContext } from "@/lib/topicPeek";
 import { MUST_KNOWS } from "@/data/mustKnows";
-import { COURSE_OUTLINES } from "@/data/courseOutlines";
 
 const normalise = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const phraseIn = (text: string, phrase: string) => (" " + text + " ").includes(" " + phrase + " ");
 const STOP_WORDS = new Set(["about","after","again","among","also","and","are","been","being","before","between","both","can","could","does","from","have","having","into","more","most","not","only","other","over","should","some","such","than","that","their","them","then","there","these","they","this","those","through","under","very","what","when","where","which","while","with","would","your"]);
 const terms = (value: string) => new Set(normalise(value).split(" ").filter((word) => word.length > 2 && !STOP_WORDS.has(word)));
-export function matchCurriculumEvidence(context: TopicRevisionContext) {
+export async function matchCurriculumEvidence(context: TopicRevisionContext) {
   const questionTerms = terms([context.question, context.correctAnswer, context.explanation, ...(context.options ?? [])].filter(Boolean).join(" "));
   if (questionTerms.size < 2) return null;
   const hits = MUST_KNOWS.flatMap((unit) => unit.sections.flatMap((section) => section.items.map((entry) => {
@@ -29,6 +28,7 @@ export function matchCurriculumEvidence(context: TopicRevisionContext) {
 
   // The site also has course-outline topics beyond the Year 4 Must-Knows.
   // Use those as the next evidence layer so the mapper is not limited to one year.
+  const { COURSE_OUTLINES } = await import("@/data/courseOutlines");
   const outlineHits = COURSE_OUTLINES.flatMap((outline) => outline.sections.flatMap((section) => section.items.map((item) => {
     const source = [item.title, item.detail ?? "", section.title, outline.title].join(" ");
     const sourceTerms = [...terms(source)];
@@ -54,7 +54,7 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
   const index = await loadTopicIndex().catch(() => []);
   const parentLabel = normalise(context.parentTopic || "");
   const parentMatch = parentLabel ? index.find((item) => [item.n, ...(item.a ?? []), item.s.replace(/-/g, " ")].some((label) => normalise(label) === parentLabel)) : null;
-  const curriculum = matchCurriculumEvidence(context);
+  const curriculum = await matchCurriculumEvidence(context);
   const enrichedContext: TopicRevisionContext = { ...context, ...(curriculum ? { curriculumUnit: curriculum.unit, curriculumFact: curriculum.fact, curriculumTopic: curriculum.tag } : {}) };
   const questionText = normalise(context.question);
   const answerText = normalise(context.correctAnswer || "");
