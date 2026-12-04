@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { examUnit, examYear, shortTitle, type CatalogRow } from "@/lib/examMeta";
+import { catalogRowMatchesYear, examUnit, examYear, sameExamUnit, shortTitle, type CatalogRow } from "@/lib/examMeta";
 import { useScopedYear } from "@/hooks/useMyYear";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -62,9 +62,9 @@ export default function McqHub() {
   };
 
   const all = rows || [];
-  const inYear = useMemo(() => (year ? all.filter((r) => { const y = examYear(r.category, r.title); return myYear && year === myYear ? y === null || y <= year : y === year; }) : all), [all, year]);
+  const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
-  const inUnit = useMemo(() => unit ? inYear.filter((r) => examUnit(r.category) === unit) : inYear, [inYear, unit]);
+  const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
   const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind === "bank" && !isCat(r));
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
