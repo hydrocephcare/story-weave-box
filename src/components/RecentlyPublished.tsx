@@ -35,7 +35,13 @@ function loadDb(): Promise<Row[]> {
       const yearLabel = getYearFromCategory(r.category);
       rows.push({ key: `m:${r.id}`, title: r.title, to: `/mcqs/${(r.slug || "").trim() || r.id}`, kind: "MCQ bank", year: yearLabel ? Number(yearLabel.slice(5)) : null, unit: getCategoryDisplayName(r.category), at: Date.parse(r.updated_at || r.created_at), image: r.featured_image || r.og_image_url || null });
     }
-    return rows.filter((r) => Number.isFinite(r.at));
+    const mcqVersions = new Map<string, Row>();
+    for (const row of rows.filter((r) => r.kind === "MCQ bank").sort((a, b) => b.at - a.at)) {
+      const key = `${row.unit.toLowerCase()}:${row.title.toLowerCase().replace(/\\s+/g, " ").trim()}`;
+      if (!mcqVersions.has(key)) mcqVersions.set(key, row);
+    }
+    const visibleRows = [...rows.filter((r) => r.kind !== "MCQ bank"), ...mcqVersions.values()];
+    return visibleRows.filter((r) => Number.isFinite(r.at));
   })().catch(() => []);
   dbMemo = { promise, expiresAt: Date.now() + 30_000 };
   return promise;
