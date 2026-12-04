@@ -28,6 +28,20 @@ export function examYear(category: string, title = ""): number | null {
   return m ? Number(m[1]) : null;
 }
 
+/** A year-scoped catalogue must show only resources explicitly assigned to that year. */
+export function catalogRowMatchesYear(row: Pick<CatalogRow, "category" | "title">, year: number): boolean {
+  return examYear(row.category, row.title) === year;
+}
+
+/** Match common unit-name variants without allowing another academic unit through. */
+export function sameExamUnit(left: string, right: string): boolean {
+  const normalise = (value: string) => String(value || "").toLowerCase()
+    .replace(/&/g, " and ").replace(/\bpediatrics\b/g, "paediatrics")
+    .replace(/\bgeneral surgery\b/g, "surgery")
+    .replace(/[^a-z0-9]+/g, " ").trim();
+  return normalise(left) === normalise(right);
+}
+
 export function isSpotExam(title: string, category = ""): boolean {
   return /spot\s+exam/i.test(category) || /image\s+spot\s+exam/i.test(title);
 }
