@@ -105,67 +105,50 @@ describe("topic page writer", () => {
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
-  it("uses Groq for the clinical review when Gemini is unavailable", async () => {
+  it("holds a topic page when independent Gemini clinical review is unavailable", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({
         choices: [{ message: { content: JSON.stringify(deepPage) } }],
       }), { status: 200 }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({
-        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
-      }), { status: 200 }));
-    const page = await generateTopicPage({
+      .mockResolvedValueOnce(new Response("Gemini quota exhausted", { status: 429 }));
+    await expect(generateTopicPage({
       name: "Oppositional defiant disorder",
       category: "Psychiatry",
-      env: { GROQ_API_KEYS: "groq-only-key" },
+      env: { GROQ_API_KEYS: "groq-draft-key", GEMINI_API_KEYS: "gemini-review-key" },
       fetchImpl,
-    });
-    expect(page.aiReview.status).toBe("passed");
-    expect(page.aiReview.provider).toBe("groq");
+    })).rejects.toThrow("Independent Gemini clinical review unavailable; page held back");
     expect(fetchImpl).toHaveBeenCalledTimes(2);
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
   });
 
-  it("falls back to Groq when Gemini returns malformed clinical-review JSON", async () => {
+  it("holds a topic page when Gemini returns malformed clinical-review JSON", async () => {
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({
         choices: [{ message: { content: JSON.stringify(deepPage) } }],
       }), { status: 200 }))
       .mockResolvedValueOnce(new Response(JSON.stringify({
         candidates: [{ content: { parts: [{ text: "not valid review JSON" }] } }],
-      }), { status: 200 }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({
-        choices: [{ message: { content: '{"verdict":"ok","issues":[]}' } }],
       }), { status: 200 }));
-    const page = await generateTopicPage({
+    await expect(generateTopicPage({
       name: "Oppositional defiant disorder",
       category: "Psychiatry",
-      env: { GROQ_API_KEYS: "groq-review-key", GEMINI_API_KEYS: "gemini-review-key" },
+      env: { GROQ_API_KEYS: "groq-draft-key", GEMINI_API_KEYS: "gemini-review-key" },
       fetchImpl,
-    });
-    expect(page.aiReview.status).toBe("passed");
-    expect(page.aiReview.provider).toBe("groq");
-    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    })).rejects.toThrow("Gemini clinical review returned an invalid structured response");
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
     expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
   });
 
-  it("uses Gemini as the writer fallback when Groq is not configured", async () => {
-    const fetchImpl = vi.fn()
-      .mockResolvedValueOnce(new Response(JSON.stringify({
-        candidates: [{ content: { parts: [{ text: JSON.stringify(deepPage) }] } }],
-      }), { status: 200 }))
-      .mockResolvedValueOnce(new Response(JSON.stringify({
-        candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }],
-      }), { status: 200 }));
-    const page = await generateTopicPage({
+  it("does not substitute Gemini for the required Groq draft", async () => {
+    const fetchImpl = vi.fn();
+    await expect(generateTopicPage({
       name: "Oppositional defiant disorder",
       category: "Psychiatry",
-      env: { GEMINI_API_KEYS: "v" },
+      env: { GEMINI_API_KEYS: "gemini-review-key" },
       fetchImpl,
-    });
-    expect(page.medical).toBe(true);
-    expect(fetchImpl).toHaveBeenCalled();
-    expect(String(fetchImpl.mock.calls[0][0])).toContain("generativelanguage.googleapis.com");
+    })).rejects.toThrow("Groq generation is not configured");
+    expect(fetchImpl).not.toHaveBeenCalled();
   });
 });
 
