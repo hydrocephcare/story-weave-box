@@ -310,9 +310,18 @@ export default function Index() {
           <DeferredHomeSection minHeight={80}><DrugOfTheDay /></DeferredHomeSection>
         </div>
         <div className="mt-4 flex flex-wrap gap-4 text-sm">
-          <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
-          <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
-          <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
+          {user ? (
+            <>
+              <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
+              <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
+              <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
+            </>
+          ) : (
+            <>
+              <Link to="/blog" className="font-semibold text-primary hover:underline">Browse study notes</Link>
+              <Link to="/papers" className="font-semibold text-primary hover:underline">Browse assessments and past papers</Link>
+            </>
+          )}
         </div>
       </section>
 
