@@ -133,7 +133,7 @@ function HoverMenu({ group, isActive, last }: { group: Group; isActive: (to: str
 export default function Navbar() {
   const location = useLocation();
   const navigate = useNavigate();
-  const { isAdmin } = useAuth();
+  const { isAdmin, user } = useAuth();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [expandedYear, setExpandedYear] = useState<number | null>(null);
   const [hidden, setHidden] = useState(false);
@@ -205,7 +205,7 @@ export default function Navbar() {
       navigate("/");
     } else {
       sessionStorage.setItem(STORAGE_KEY, `Year ${yr}`);
-      chooseYear(yr);
+      chooseYear(yr, user?.id);
       navigate(`/year/${yr}`);
     }
   };
