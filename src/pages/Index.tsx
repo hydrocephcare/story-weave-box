@@ -95,8 +95,8 @@ const MEMBER_LINKS: HomeLink[] = [
 
 const CLINICAL_LINKS: HomeLink[] = [
   { to: "/clinical", label: "Clinical case simulator", detail: "Patient cases, ward rounds, differentials, investigations and management", icon: Stethoscope },
-  { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank · 2019", detail: "34 stations and 110 questions, including clinical images, ECGs and model answers", icon: ClipboardCheck },
-  { to: "/clinical/osce-stations", label: "Photo and imaging OSCE stations", detail: "Seven stations and 27 questions with images and model answers", icon: ScanLine },
+  { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank · 2019", detail: "Clinical stations, ECGs, images and model answers", icon: ClipboardCheck },
+  { to: "/clinical/osce-stations", label: "Photo and imaging OSCE stations", detail: "Image interpretation stations with model answers", icon: ScanLine },
   { to: "/clinical/osce", label: "Timed OSCE circuit", detail: "Six timed stations back to back, with clinical skills practice", icon: ClipboardCheck },
 ];
 
@@ -106,7 +106,7 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
     title: "Build the basic medical sciences",
     description: "The Year 1 catalogue is strongest in anatomy, physiology, biochemistry and behavioural sciences.",
     resources: [
-      { to: "/library/year-1", label: "Year 1 course library", detail: "2,866 indexed files across the Year 1 library; use subject folders to narrow the collection", icon: Library },
+      { to: "/library/year-1", label: "Year 1 course library", detail: "Browse the Year 1 library by subject and unit.", icon: Library },
       { to: "/blog?year=Year%201", label: "Year 1 study notes", detail: "Open the notes and articles tagged to Year 1", icon: BookOpen },
       { to: "/mcqs?year=Year%201", label: "Year 1 MCQ catalogue", detail: "Browse questions tagged to this year", icon: ListChecks },
       { to: "/blog?year=Year%201&unit=Year%201%3A%20Aponeurosis%20-%20Anatomy", label: "Anatomy image spot bank", detail: "Shared Year 1 and Year 2 visual anatomy revision", icon: ScanLine },
@@ -117,7 +117,7 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
     title: "Connect physiology, microbiology and disease",
     description: "The Year 2 library covers biochemistry, immunology, microbiology, physiology and epidemiology, alongside anatomy and communication skills.",
     resources: [
-      { to: "/library/year-2", label: "Year 2 course library", detail: "357 indexed files arranged by subject", icon: Library },
+      { to: "/library/year-2", label: "Year 2 course library", detail: "Browse the Year 2 library by subject and unit.", icon: Library },
       { to: "/blog?year=Year%202", label: "Year 2 study notes", detail: "Browse published Year 2 notes and topic explanations", icon: BookOpen },
       { to: "/mcqs?year=Year%202", label: "Year 2 MCQ catalogue", detail: "Browse questions tagged to this year", icon: ListChecks },
       { to: "/blog?year=Year%202&unit=Year%202%3A%20Aponeurosis%20-%20Anatomy", label: "Anatomy image spot bank", detail: "Shared Year 1 and Year 2 visual anatomy revision", icon: ScanLine },
@@ -126,10 +126,10 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
   3: {
     kicker: "Pathology and therapeutics",
     title: "Prioritise pathology, microbiology and pharmacology",
-    description: "Year 3 has 1,034 indexed library files and six published course outlines spanning pathology, haematology, immunopathology, virology and basic pharmacology.",
+    description: "Explore Year 3 pathology, haematology, immunopathology, virology and basic pharmacology resources.",
     resources: [
-      { to: "/library/year-3", label: "Year 3 course library", detail: "1,034 indexed files across the Year 3 subject folders", icon: Library },
-      { to: "/course-outlines/year-3", label: "Year 3 course outlines", detail: "Six published outlines for the Year 3 units currently mapped", icon: ClipboardCheck },
+      { to: "/library/year-3", label: "Year 3 course library", detail: "Browse the Year 3 library by subject and unit.", icon: Library },
+      { to: "/course-outlines/year-3", label: "Year 3 course outlines", detail: "Open the currently published Year 3 course outlines.", icon: ClipboardCheck },
       { to: "/exams?year=Year%203", label: "Year 3 exam centre", detail: "Timed tests and examination practice for this year", icon: GraduationCap, access: "Sign-in required" },
       { to: "/blog?year=Year%203", label: "Year 3 notes and revision", detail: "Browse pathology, microbiology and pharmacology material", icon: BookOpen },
     ],
@@ -137,37 +137,39 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
   4: {
     kicker: "Junior clinical clerkship",
     title: "Move from theory to clinical decisions",
-    description: "Year 4 has 795 indexed library files, six published course outlines and an extensive clinical-notes collection across the main clerkship areas.",
+    description: "Explore the Year 4 clerkship resources across the main clinical rotations.",
     resources: [
       { to: "/library/year-4", label: "Year 4 course library", detail: "Internal Medicine, Obstetrics & Gynaecology, Paediatrics, Surgery, Clinical Pharmacology, Psychiatry and Radiology", icon: Library },
-      { to: "/course-outlines/year-4", label: "Year 4 course outlines", detail: "Six published clerkship and pharmacology outlines", icon: ClipboardCheck },
+      { to: "/course-outlines/year-4", label: "Year 4 course outlines", detail: "Browse the published clerkship and pharmacology outlines.", icon: ClipboardCheck },
       { to: "/imed", label: "Internal Medicine system guide", detail: "System-by-system learning and revision", icon: Stethoscope },
       { to: "/pharmacology", label: "Clinical pharmacology", detail: "Drug cards, mechanisms, cautions and practice", icon: Pill },
       { to: "/clinical", label: "Clinical cases and ward rounds", detail: "Practise clinical reasoning across the available rotations", icon: BriefcaseMedical, access: "Sign-in required" },
-      { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "34 stations and 110 questions", icon: ClipboardCheck, access: "Sign-in required" },
+      { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "Clinical stations with model answers", icon: ClipboardCheck, access: "Sign-in required" },
     ],
   },
   5: {
     kicker: "Senior clinical preparation",
-    title: "Find the clinical and spot-case practice already on the site",
-    description: "Use the shared clinical-practice resources alongside the material assigned by your own programme.",
+    title: "Organise senior clinical revision",
+    description: "Browse the Year 5 unit hub, assessment collection and published notes, alongside shared clinical-practice resources.",
     resources: [
-      { to: "/blog/year-4-radiology-spot-cases-5th-year-iv", label: "Radiology spot cases · 5th-year IV", detail: "A published 5th-year IV spot-case pack with linked essay and MCQ practice; the site currently indexes it under Year 4", icon: ScanLine },
-      { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "34 stations and 110 questions with images and model answers", icon: ClipboardCheck, access: "Sign-in required" },
-      { to: "/clinical/osce-stations", label: "Photo and imaging stations", detail: "Seven stations and 27 questions", icon: Activity, access: "Sign-in required" },
+      { to: "/year/5", label: "Year 5 unit hub", detail: "Browse Year 5 resources by unit and resource type", icon: Library },
+      { to: "/mcqs?year=Year%205", label: "Year 5 MCQ catalogue", detail: "Browse Year 5 question banks for self-paced practice", icon: ListChecks },
+      { to: "/papers?year=5", label: "Year 5 assessment library", detail: "Find the available CATs, past papers and examinations", icon: FileText },
+      { to: "/blog?year=Year%205", label: "Year 5 study notes", detail: "Browse published notes and revision guides", icon: BookOpen },
+      { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "Shared clinical stations and model answers", icon: ClipboardCheck, access: "Sign-in required" },
       { to: "/clinical", label: "Clinical case simulator", detail: "Shared patient cases and ward-round practice", icon: Stethoscope, access: "Sign-in required" },
     ],
-    note: "The current catalogue does not yet contain a dedicated Year 5 library or curated Year 5 course outline. These links are verified shared clinical resources, not a complete Year 5 curriculum map.",
+    note: "Some clinical practice resources are shared across academic years. Use the Year 5 unit hub to keep year-specific study material separate.",
   },
   6: {
     kicker: "Senior clerkship",
     title: "Prepare with senior-clerkship material",
-    description: "The current Year 6 catalogue includes a Paediatrics senior-clerkship outline and five indexed senior-clerkship paper notes across Internal Medicine, Paediatrics, Gynaecology and Psychiatry.",
+    description: "Use the available senior-clerkship outline, notes and assessment collections.",
     resources: [
       { to: "/course-outlines/year-6", label: "Year 6 course outline", detail: "Paediatrics & Child Health senior-clerkship outline", icon: ClipboardCheck },
-      { to: "/notes?year=6", label: "Year 6 senior-clerkship papers", detail: "Five indexed paper notes across Internal Medicine, Paediatrics, Gynaecology and Psychiatry", icon: BookOpen },
+      { to: "/blog?year=Year%206", label: "Year 6 senior-clerkship papers", detail: "Browse the available Year 6 senior-clerkship papers.", icon: BookOpen },
       { to: "/papers?year=6", label: "Year 6 past-paper catalogue", detail: "Open the paper collection filtered to Year 6", icon: FileText, access: "Sign-in required" },
-      { to: "/clinical/osce-2019", label: "Clinical OSCE practice", detail: "Shared Internal Medicine OSCE bank: 34 stations and 110 questions", icon: Stethoscope, access: "Sign-in required" },
+      { to: "/clinical/osce-2019", label: "Clinical OSCE practice", detail: "Shared Internal Medicine OSCE bank with clinical images and model answers", icon: Stethoscope, access: "Sign-in required" },
     ],
     note: "A dedicated Year 6 course-library catalogue is not currently registered. This section links to the published Paediatrics senior-clerkship outline and five indexed paper notes, alongside shared clinical practice tools.",
   },
@@ -499,7 +501,7 @@ export default function Index() {
             {MORE_LINKS.map((item) => (
               <Link key={item.to} to={item.to} className="flex items-center gap-3 rounded-lg border border-border bg-card p-3 transition-colors hover:border-primary/50">
                 <item.icon className="h-5 w-5 shrink-0 text-primary" aria-hidden />
-                <span className="min-w-0 flex-1"><span className="block text-sm font-semibold text-foreground">{item.label}</span><span className="block text-xs text-muted-foreground">{item.detail}</span></span>
+                <span className="min-w-0 flex-1"><span className="block text-sm font-semibold text-foreground">{item.label}</span><span className="block text-xs text-muted-foreground">{item.detail}</span>{item.access && <span className="mt-1 block text-[10px] font-bold text-muted-foreground">{item.access}</span>}</span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground" />
               </Link>
             ))}
@@ -507,6 +509,27 @@ export default function Index() {
         </div>
       </section>
 
+
+      <section className="mx-auto max-w-6xl px-5 py-10 sm:py-12" aria-labelledby="clinical-osce">
+        <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Clinical and practical learning</p>
+            <h2 id="clinical-osce" className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-3xl">Clinical cases, OSCEs and image stations</h2>
+            <p className="mt-1 max-w-3xl text-sm leading-relaxed text-muted-foreground">Find case-based reasoning, timed stations and image interpretation alongside the study notes and question banks.</p>
+          </div>
+          <Link to="/clinical" className="text-sm font-semibold text-primary hover:underline">Open clinical hub <ArrowRight className="ml-1 inline h-4 w-4" /></Link>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {CLINICAL_LINKS.map((item) => (
+            <Link key={item.to} to={item.to} className="group flex min-h-36 flex-col rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50 hover:bg-muted/30">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary"><item.icon className="h-5 w-5" aria-hidden /></span>
+              <span className="mt-3 font-bold text-foreground">{item.label}</span>
+              <span className="mt-1 flex-1 text-xs leading-relaxed text-muted-foreground">{item.detail}</span>
+              <span className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-primary">Explore <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" /></span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <div className="mx-auto max-w-6xl px-5 py-6">
         <DeferredHomeSection minHeight={100}><ContestPromo /></DeferredHomeSection>
