@@ -112,7 +112,7 @@ export default function PapersLibrary() {
   useEffect(() => {
     let active = true;
     void (async () => {
-      const [articles, mcqs, essays, papers, catalogRows, curriculum] = await Promise.all([
+      const [articles, mcqs, catalogRows, essays, papers, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
         (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
