@@ -180,7 +180,7 @@ export default function Index() {
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Study resources</p>
             <h2 id="start-studying" className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-3xl">What would you like to study?</h2>
           </div>
-          <Link to="/library" className="text-sm font-semibold text-primary hover:underline">Open full library <ArrowRight className="ml-1 inline h-4 w-4" /></Link>
+          <Link to="/blog" className="text-sm font-semibold text-primary hover:underline">Browse all notes <ArrowRight className="ml-1 inline h-4 w-4" /></Link>
         </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {QUICK_LINKS.map((item) => (
