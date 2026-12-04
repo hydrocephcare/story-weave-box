@@ -223,7 +223,7 @@ export default function Index() {
       )}
 
       {/* Latest publications appear near the top, with all-years or selected-year filtering. */}
-      <RecentlyPublished className="py-8 sm:py-10" limit={7} year={homeYear ?? undefined} directNavigation />
+      <DeferredHomeSection minHeight={420}><RecentlyPublished className="mx-auto max-w-6xl px-5 py-9 sm:py-12" limit={10} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
 
       {/* Six primary study destinations. */}
       <section className="mx-auto max-w-6xl px-5 py-9 sm:py-12" aria-labelledby="start-studying">
