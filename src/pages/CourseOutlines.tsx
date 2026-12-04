@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, Navigate, useParams, useSearchParams } from "react-router-dom";
 import { BadgeCheck, BookOpen, CheckCheck, ChevronDown, Download, Eye, FileText, FolderOpen, Flag, Lock, Printer, RotateCcw, Search, Target } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
+import { useMyYear } from "@/hooks/useMyYear";
 import { useOutlineProgress } from "@/hooks/useOutlineProgress";
 import { COURSE_OUTLINES, type CourseOutline, type OutlineSection } from "@/data/courseOutlines";
 import DriveFileViewer, { type DriveFile } from "@/components/DriveFileViewer";
@@ -62,13 +63,12 @@ function YearTabs({ year }: { year: number }) {
 export default function CourseOutlinesRoute() {
   const { dept } = useParams();
   const [params] = useSearchParams();
+  const { year: selectedYear } = useMyYear();
   const legacy = params.get("d");
   if (!dept && legacy && COURSE_OUTLINES.some((o) => o.id === legacy)) return <Navigate to={`/course-outlines/${legacy}`} replace />;
   const yearMatch = dept?.match(/^year-([1-6])$/);
   if (!dept || yearMatch) {
-    let saved = 0;
-    try { saved = Number(localStorage.getItem("ompath_my_year")); } catch { /* storage blocked */ }
-    const year = yearMatch ? Number(yearMatch[1]) : saved >= 1 && saved <= 4 ? saved : 4;
+    const year = yearMatch ? Number(yearMatch[1]) : selectedYear && selectedYear <= 4 ? selectedYear : 4;
     return <OutlineIndex year={year} />;
   }
   return <OutlineLoader id={dept} />;
