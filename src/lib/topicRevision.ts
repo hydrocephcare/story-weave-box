@@ -102,7 +102,7 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
         "Do not choose a topic merely because it appears as a distractor. Do not return a broad department, course, or system when a specific mechanism, diagnosis, investigation, complication, drug action, or clinical distinction is tested.",
         "Use supplied curriculum evidence to identify the correct academic unit and syllabus context, but still choose the precise medical concept being examined. A unit is not itself the topic page.",
         ...(curriculum ? [`Matched curriculum unit: ${curriculum.unit}`, `Relevant curriculum must-know: ${curriculum.fact}`, `Curriculum topic tag: ${curriculum.tag}`] : ["No exact must-know curriculum anchor was found; infer the unit from the full clinical content and site evidence."]),
-        context.parentTopic ? `Main parent topic (keep this as the revision page): ${parentMatch?.n ?? context.parentTopic}. Identify the question's subtopic as a subsection within this parent, not as a replacement page.` : "No source parent topic was supplied; resolve the most appropriate canonical topic page.",
+        context.parentTopic ? `Main parent topic (keep this as the revision page): ${parentMatch?.n ?? context.parentTopic}. Return only the narrower tested subtopic phrase, not the parent title; it will be taught as a subsection within the parent.` : "No source parent topic was supplied; resolve the most appropriate canonical topic page.",
         "Return ONLY the canonical topic name, 2 to 6 words. No explanation, prefix, punctuation, or markdown.",
         `Department/context (weak supporting signal only): ${context.category || "Medical education"}`,
         `Question stem: ${context.question}`,
