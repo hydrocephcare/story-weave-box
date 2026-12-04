@@ -6,6 +6,7 @@ import { Helmet } from "react-helmet-async";
 import { Check, X } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildMcqPath } from "@/lib/store";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 import { Skeleton } from "@/components/ui/skeleton";
 
 type Mistake = { set_id: string; set_title: string; set_slug: string | null; category: string; idx: number; question: string; selected: number; correct: number; options: string[] | null; explanation: string | null; at: string };
@@ -76,6 +77,7 @@ export default function MyMistakes() {
               </ul>
             )}
             {m.explanation && <p className="mt-3 rounded-lg bg-primary/5 p-3 text-sm"><strong>Why:</strong> {m.explanation}</p>}
+            <TopicRevisionAction question={m.question} explanation={m.explanation ?? undefined} correctAnswer={m.options?.[m.correct]} category={m.category} compact />
             <div className="mt-3 flex flex-wrap items-center gap-3 text-sm">
               <Link to={buildMcqPath({ id: m.set_id, title: m.set_title, slug: m.set_slug })} className="font-bold text-primary hover:underline">Practise this set</Link>
               <button type="button" onClick={() => mark(m)} className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-primary">I understand this</button>
