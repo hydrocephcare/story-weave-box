@@ -142,7 +142,7 @@ function ResourceCard({ row, compact = false }: { row: ResourceRow; compact?: bo
 }
 
 /** The homepage/year view is grouped by academic unit; the full library view exposes year, unit and resource-type filters. */
-export default function RecentlyPublished({ year, limit = 12, className, directNavigation = false, showAll = false }: { year?: number; limit?: number; className?: string; directNavigation?: boolean; showAll?: boolean }) {
+export default function RecentlyPublished({ year, limit = 12, className, showAll = false }: { year?: number; limit?: number; className?: string; directNavigation?: boolean; showAll?: boolean }) {
   const [db, setDb] = useState<ResourceRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [type, setType] = useState<"all" | ResourceKind>("all");
