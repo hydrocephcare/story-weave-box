@@ -140,7 +140,7 @@ export default function Index() {
             <form
               onSubmit={(event) => {
                 event.preventDefault();
-                navigate(query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search");
+                navigate(user ? (query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search") : (query.trim() ? "/blog?q=" + encodeURIComponent(query.trim()) : "/blog"));
               }}
               role="search"
               className="mt-7 flex min-h-14 max-w-2xl overflow-hidden rounded-xl bg-white shadow-xl ring-1 ring-white/20 focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
