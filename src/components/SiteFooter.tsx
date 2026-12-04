@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
-import { useScopedYear, yearOfCategory } from "@/hooks/useMyYear";
-import { supabase } from "@/integrations/supabase/client";
-import { buildBlogPath, buildMcqPath } from "@/lib/store";
+import { useScopedYear } from "@/hooks/useMyYear";
+import { loadPublishedResources } from "@/components/RecentlyPublished";
 import { useTrack } from "@/lib/courseTrack";
 
 const STUDY = [
@@ -44,43 +43,16 @@ export default function SiteFooter() {
   const [recent, setRecent] = useState<{ slug: string; year: number; title: string; to: string; at: number }[]>([]);
   useEffect(() => {
     let on = true;
-    void import("@/data/staticNotes").then(async (m) => {
+    void loadPublishedResources().then((rows) => {
       if (!on) return;
-      const fixed = m.STATIC_NOTES.filter((n) => !n.paper).map((n) => ({
-        slug: `static:${n.slug}`, year: n.year, title: n.title, to: `/notes/${n.slug}`, at: Date.parse(n.updated),
-      })).filter((x) => Number.isFinite(x.at));
-      setRecent(fixed.sort((a, b) => b.at - a.at).slice(0, 5));
-
-      // Read the public feeds directly: a failed/stale home_recent RPC must not
-      // leave the footer showing only old bundled notes.
-      const [articles, mcqs] = await Promise.all([
-        supabase.from("articles").select("id,title,slug,category,created_at,updated_at")
-          .eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(24),
-        supabase.from("mcq_sets").select("id,title,slug,category,created_at,updated_at,source_type,exam_year,owner_id")
-          .eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(24),
-      ]);
-      if (!on) return;
-      const mcqRows = ((mcqs.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null; source_type: string | null; exam_year: string | null; owner_id: string | null }[])
-        .sort((a, b) => Date.parse(b.updated_at || b.created_at) - Date.parse(a.updated_at || a.created_at));
-      const uniqueMcqs = new Map<string, typeof mcqRows[number]>();
-      for (const row of mcqRows) {
-        const key = `${row.category.toLowerCase()}:${row.title.toLowerCase().replace(/\s+/g, " ").trim()}:${row.source_type || "default"}:${row.exam_year || "undated"}:${row.owner_id || "public"}`;
-        if (!uniqueMcqs.has(key)) uniqueMcqs.set(key, row);
-      }
-      const live = [
-        ...((articles.data ?? []) as { id: string; title: string; category: string; created_at: string; updated_at: string | null; slug: string | null }[])
-          .map((r) => ({ slug: `article:${r.id}`, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildBlogPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.updated_at || r.created_at) })),
-        ...[...uniqueMcqs.values()]
-          .map((r) => ({ slug: `mcq:${r.id}`, year: yearOfCategory(r.category) ?? 0, title: r.title, to: buildMcqPath({ id: r.id, title: r.title, slug: r.slug }), at: Date.parse(r.updated_at || r.created_at) })),
-      ].filter((x) => x.year > 0 && Number.isFinite(x.at));
+      const live = rows.filter((row) => row.year && row.year >= 1 && row.year <= 6)
+        .map((row) => ({ slug: row.key, year: row.year as number, title: row.title, to: row.to, at: row.at }));
       const unique = new Map<string, typeof live[number]>();
-      for (const item of [...fixed, ...live].sort((a, b) => b.at - a.at)) {
-        if (!unique.has(item.to)) unique.set(item.to, item);
-      }
-      setRecent([...unique.values()].sort((a, b) => b.at - a.at).slice(0, 12));
-    }).catch(() => {});
+      for (const item of live.sort((a, b) => b.at - a.at)) if (!unique.has(item.to)) unique.set(item.to, item);
+      setRecent([...unique.values()].slice(0, 12));
+    }).catch(() => { if (on) setRecent([]); });
     return () => { on = false; };
-  }, []);
+  }, [location.pathname]);
   if (/^\/exams\/[^/]+\/start/.test(location.pathname)) return null;
 
   const icon = "flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-background text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary";
