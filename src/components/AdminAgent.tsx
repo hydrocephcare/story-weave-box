@@ -234,10 +234,10 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
           const noteTitle = lastNote?.title || (prior?.draft as NoteDraft | undefined)?.title || "";
           let d: Draft;
           if (a.tool === "publish_note") { d = await draftNote(source, { title: a.args?.title, category: a.args?.category, year: a.args?.year ?? null, enrich: Boolean(a.args?.enrich) }, world.categories); lastNote = d; }
-          else if (a.tool === "import_mcqs") d = await importMcqs(source, String(a.args?.title || "MCQ practice"), yearScopedCategory(String(a.args?.category || ""), Number(a.args?.year) || lastNote?.year));
+          else if (a.tool === "import_mcqs") d = await importMcqs(source, String(a.args?.title || "MCQ practice"), String(a.args?.category || ""));
           else if (a.tool === "write_article") { d = await draftArticle(String(a.args?.topic || raw), { category: a.args?.category, year: a.args?.year ?? null }, world.categories); lastNote = d as NoteDraft; }
-          else if (a.tool === "make_mcqs") d = await draftMcqs(base, Number(a.args?.count) || 30, String(a.args?.title || (noteTitle ? `MCQs: ${noteTitle}` : "MCQ practice")), yearScopedCategory(String(lastNote?.category || a.args?.category || ""), lastNote?.year ?? (Number(a.args?.year) || null)));
-          else d = await draftCards(base, Number(a.args?.count) || 15, String(a.args?.title || (noteTitle ? `Flashcards: ${noteTitle}` : "Flashcards")), yearScopedCategory(String(lastNote?.category || a.args?.category || ""), lastNote?.year ?? (Number(a.args?.year) || null)));
+          else if (a.tool === "make_mcqs") d = await draftMcqs(base, Number(a.args?.count) || 30, String(a.args?.title || (noteTitle ? `MCQs: ${noteTitle}` : "MCQ practice")), String(lastNote?.category || a.args?.category || ""));
+          else d = await draftCards(base, Number(a.args?.count) || 15, String(a.args?.title || (noteTitle ? `Flashcards: ${noteTitle}` : "Flashcards")), String(lastNote?.category || a.args?.category || ""));
           drafts.push(d); add.push({ kind: "draft", draft: d, state: "ready", fresh: true });
         } catch (e: any) { add.push({ kind: "text", role: "assistant", content: `I could not write that: ${e?.message || "error"}` }); }
       }
@@ -250,13 +250,12 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
     finally { setBusy(false); }
   }
 
-  // Auto-run: previews that came from your own text are published straight away; brand-new AI-written notes are saved as drafts for you to read first
+  // Auto-run is an explicit admin opt-in: publish every approved draft produced by the requested workflow.
   async function autoPublish(base: number, added: Item[]) {
     for (let k = 0; k < added.length; k++) {
       const it = added[k]; if (it.kind !== "draft") continue;
-      const aiWritten = it.draft.type === "note" && !(it.draft as NoteDraft).raw;
       const destinations: PublicationDestination[] | undefined = it.draft.type === "mcq" ? ["mcq_library"] : undefined;
-      await decide(base + k, aiWritten ? false : true, it.draft, destinations);
+      await decide(base + k, true, it.draft, destinations);
     }
   }
 
@@ -325,7 +324,7 @@ export default function AdminAgent({ compact = false }: { compact?: boolean }) {
           <OmpathMark className="h-11 w-11 shrink-0 shadow-lg shadow-primary/30" />
           <div className="min-w-0">
             <h2 className="font-serif text-xl font-bold leading-tight">Ompath Admin AI</h2>
-            <p className="truncate text-[13px] text-muted-foreground">Auto-publish supplied notes, MCQs and flashcards; new AI-written notes stay in drafts for review.</p>
+            <p className="truncate text-[13px] text-muted-foreground">When Auto-run is on, publish AI-written notes, supplied notes, MCQs and flashcards automatically.</p>
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-2">
