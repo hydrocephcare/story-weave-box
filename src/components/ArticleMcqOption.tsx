@@ -72,7 +72,7 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
         <span className="min-w-0 flex-1 self-center text-[15px] leading-6 text-foreground">{children}</span>
         {isChosen && <span className={`text-xs font-bold ${isCorrect ? "text-emerald-700 dark:text-emerald-400" : "text-red-700 dark:text-red-400"}`}>{isCorrect ? "Correct" : "Try again"}</span>}
       </button>
-      {label === "A" && (selection?.solved || (selection?.wrong.length ?? 0) > 0 || !access.canReveal) && (
+      {label === "A" && (!correctLabel || !access.canReveal || selection?.solved || (selection?.wrong.length ?? 0) > 0) && (
         <div className="pl-10">
           <TopicRevisionAction question={questionText} correctAnswer={correctLabel} category={topic || category} compact />
         </div>
