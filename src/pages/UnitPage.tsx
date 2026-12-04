@@ -103,9 +103,9 @@ export default function UnitPage() {
   const featured = notes[0];
   const curriculumOutline = year === 4 && unit ? getCourseOutlineForUnit(year, unit) : null;
   const recent = useMemo(
-    () => [...(resources.some((r) => r.kind !== "mcq" && r.kind !== "flashcard") ? resources.filter((r) => r.kind !== "mcq" && r.kind !== "flashcard") : resources)].sort((a, b) =>
+    () => [...resources].sort((a, b) =>
       new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime(),
-    ).slice(0, 6),
+    ).slice(0, 8),
     [resources],
   );
 
