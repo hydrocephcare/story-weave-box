@@ -34,9 +34,11 @@ const semesterOf = (semester?: number | null, examDate?: string | null, text = "
   if (examDate) { const month = new Date(examDate).getMonth() + 1; return month >= 9 ? 1 : month <= 4 ? 2 : 3; }
   return null;
 };
-const unitOf = (unit?: string | null, category?: string | null) => {
+const unitOf = (unit?: string | null, category?: string | null, year?: number | null) => {
   const value = String(unit || category || "Unclassified").replace(/^(?:weekly exam|spot exam|past paper|question bank)\s*:\s*/i, "").replace(/^year\s*[1-6]\s*:\s*/i, "").trim();
-  return getCategoryDisplayName(value || "Unclassified");
+  const display = getCategoryDisplayName(value || "Unclassified");
+  if (year === 4 && display.toLowerCase() === "surgery") return "General Surgery";
+  return display;
 };
 const normalKey = (value: string) => value.toLowerCase().replace(/^(?:weekly exam|spot exam|past paper|question bank)\s*:\s*/i, "").replace(/^year\s*[1-6]\s*:\s*/i, "").replace(/[^a-z0-9]+/g, " ").trim();
 const curriculumSemester = (map: Map<string, number>, year: number | null, unit: string, category: string) => {
@@ -55,6 +57,8 @@ const kindOf = (title: string, examType = "", contentType = "", contentKind = ""
   if (/weekly exam|timed exam|spot exam/.test(text)) return "Timed exam";
   if (/past paper|main exam|main examination|end[- ]of[- ](year|semester)|supplementary exam|final examination/.test(text)) return "Past paper";
   if (source === "mcq") return "MCQ bank";
+  if (source === "full-paper") return "Past paper";
+  if (/\\bexam(?:ination)?\\b|assessment/.test(text)) return "Timed exam";
   return "Written practice";
 };
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
@@ -128,22 +132,22 @@ export default function PapersLibrary() {
       for (const r of articles as any[]) {
         const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, r.content_kind, "article");
         if (kind === "Written practice" && !/\bmcq\b|\bsaq\b|\blaq\b|question bank|questions & answers/i.test(r.title)) continue;
-        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper", mergeKey: ["article", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
+        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(r.unit, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(r.unit, r.category, yearOf(r.category)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper", mergeKey: ["article", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
       }
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
         const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
-        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category, yearOf(r.category)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
         const kind = kindOf(r.title, r.category || "", "", "", "essay");
-        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(null, r.category), r.category || ""), unit: unitOf(null, r.category), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers", mergeKey: ["essay", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category].join(":") });
+        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(null, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(null, r.category, yearOf(r.category)), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers", mergeKey: ["essay", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category].join(":") });
       }
       for (const r of papers as any[]) {
         const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
         const written = (r.essay_questions?.length || 0) + (r.short_answer_questions?.length || 0) + (r.long_answer_questions?.length || 0);
-        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
+        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(r.unit, r.category, yearOf(r.category, Number(r.academic_year) || null)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
       }
       const unique = new Map<string, ExamResource>();
       for (const r of next.filter((x) => x.title && x.href && x.at > 0).sort((a, b) => b.at - a.at)) {
