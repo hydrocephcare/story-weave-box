@@ -26,7 +26,7 @@ const yearOf = (category?: string | null, academicYear?: number | null) => {
   const y = getYearFromCategory(category || "");
   return y ? Number(y.slice(5)) : null;
 };
-const semesterOf = (semester?: number | null, examDate?: string | null, text = "") => {
+const semesterOf = (semester?: number | null, _examDate?: string | null, text = "") => {
   const n = Number(semester);
   if (n >= 1 && n <= 3) return n;
   const match = text.match(/\b(?:semester|sem|trimester|trim)\s*([1-3])\b/i);
@@ -105,11 +105,11 @@ export default function PapersLibrary() {
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
-  useEffect(() => { setPage(1); }, [year, semester, kind, unit, query]);
   const year = params.get("year") === "all" || !params.get("year") ? null : Number(params.get("year")) || null;
   const semester = params.get("semester") ? Number(params.get("semester")) : null;
   const kind = (params.get("type") || "all") as "all" | Kind;
   const unit = params.get("unit") || "";
+  useEffect(() => { setPage(1); }, [year, semester, kind, unit, query]);
 
   useEffect(() => {
     let active = true;
