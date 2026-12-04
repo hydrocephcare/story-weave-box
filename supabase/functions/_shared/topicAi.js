@@ -268,9 +268,11 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   // transient outage, use the configured server-side provider keys as a backup.
   // Authentication, entitlement and request-validation errors never fall back.
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
+  const deadline = Date.now() + Math.min(Math.max(5000, Number(timeoutMs) || 35000), 35000);
+  const gatewayTimeout = Math.min(Number(timeoutMs) || 35000, 20000);
   if (env.OMPATH_SUPABASE_AI_REQUIRED === "true") {
     try {
-      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs: gatewayTimeout, maxTokens, plain, temperature });
       if (remote) return remote;
       lastErr = new Error("Supabase AI gateway URL or request identity is missing.");
       lastErr.status = 503;
@@ -282,15 +284,17 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     // Inside the Supabase Edge Function this code runs locally; the remote
     // gateway is optional, then Groq/Gemini keys configured on Supabase are used.
     try {
-      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+      const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs: gatewayTimeout, maxTokens, plain, temperature });
       if (remote) return remote;
     } catch (error) {
       lastErr = error instanceof Error ? error : new Error(String(error));
     }
   }
   const timed = async (fn) => {
+    const remaining = deadline - Date.now();
+    if (remaining <= 0) throw new Error("AI provider time budget exhausted.");
     const ctl = new AbortController();
-    const timer = setTimeout(() => ctl.abort(), timeoutMs);
+    const timer = setTimeout(() => ctl.abort(), Math.min(10000, remaining));
     try { return await fn(ctl.signal); } finally { clearTimeout(timer); }
   };
 
@@ -298,10 +302,13 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   const groqKeys = providerKeys(env, "GROQ");
   const groqModels = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   const gStart = groqKeys.length ? turn++ % groqKeys.length : 0;
+  groqAttempts:
   for (let i = 0; i < groqKeys.length; i++) {
+    if (Date.now() >= deadline) break;
     const key = groqKeys[(gStart + i) % groqKeys.length];
     if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
+      if (Date.now() >= deadline) break groqAttempts;
       if (deadModels.has(key + model)) continue;
       try {
         const text = await timed(async (signal) => {
@@ -332,10 +339,13 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   const geminiKeys = providerKeys(env, "GEMINI");
   const geminiModels = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
+  geminiAttempts:
   for (let i = 0; i < geminiKeys.length; i++) {
+    if (Date.now() >= deadline) break;
     const key = geminiKeys[(mStart + i) % geminiKeys.length];
     if (deadKeys.has(key) || keyIsCooling("gemini", key)) continue;
     for (const model of geminiModels) {
+      if (Date.now() >= deadline) break geminiAttempts;
       if (deadModels.has(key + model)) continue;
       try {
         const text = await timed(async (signal) => {
