@@ -132,10 +132,18 @@ export default function Index() {
   }, []);
 
   const selectedYearCategories = homeYear
-    ? categories.filter((category) => getYearFromCategory(category.name) === `Year ${homeYear}`)
-        .sort((a, b) => (b.articles + b.mcqs + b.flashcards) - (a.articles + a.mcqs + a.flashcards))
+    ? categories
+        .filter((category) => getYearFromCategory(category.name) === "Year " + homeYear)
+        .sort((left, right) => {
+          const order = YEAR_CATEGORIES["Year " + homeYear] || [];
+          const rankLeft = order.indexOf(getCategoryDisplayName(left.name));
+          const rankRight = order.indexOf(getCategoryDisplayName(right.name));
+          if (rankLeft >= 0 && rankRight >= 0) return rankLeft - rankRight;
+          if (rankLeft >= 0) return -1;
+          if (rankRight >= 0) return 1;
+          return (right.articles + right.mcqs + right.flashcards) - (left.articles + left.mcqs + left.flashcards);
+        })
     : [];
-
   const resourceTiles = homeYear ? [
     ...selectedYearCategories.slice(0, 5).map((category) => ({
       to: `/blog?year=${encodeURIComponent(`Year ${homeYear}`)}&unit=${encodeURIComponent(category.name)}`,
@@ -282,7 +290,7 @@ export default function Index() {
           viewport={{ once: true, amount: 0.4 }}
           className="rule-heading mb-5 font-serif text-xl font-bold text-foreground sm:text-2xl"
         >
-          Explore the library
+          {homeYear ? "Key resources for Year " + homeYear : "Explore the library"}
         </motion.div>
         <motion.div
           variants={staggerContainer}
@@ -301,7 +309,7 @@ export default function Index() {
                 <span className="min-w-0 flex-1">
                   <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-primary">Your essential anatomy revision</span>
                   <span className="mt-1 block font-serif text-xl font-bold text-foreground sm:text-2xl">Aponeurosis Anatomy Image Spot Bank</span>
-                  <span className="mt-1 block text-xs leading-relaxed text-muted-foreground sm:text-sm">Photographs and labelled structures with tap-to-reveal answers for Year 1 and Year 2.</span>
+                  <span className="mt-1 block text-xs leading-relaxed text-muted-foreground sm:text-sm">Photographs and labelled structures with tap-to-reveal answers for the selected year.</span>
                 </span>
                 <ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
               </Link>
