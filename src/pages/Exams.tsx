@@ -107,7 +107,7 @@ export default function Exams({ mode = "exam" }: { mode?: "exam" | "mcq" }) {
   useEffect(() => { setVisible(18); setUnit(null); setType("all"); }, [mcq, year]);
 
   const pool = useMemo(() => {
-    const unique = new Map<string, typeof rows[number]>();
+    const unique = new Map<string, any>();
     for (const row of rows || []) {
       if (mcq ? row.kind !== "bank" : row.kind === "bank") continue;
       const prior = unique.get(row.id);
