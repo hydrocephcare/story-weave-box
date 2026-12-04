@@ -51,7 +51,7 @@ async function worker() {
           if (!page) lastError = "AI provider returned no reviewed page";
         } catch (e) {
           lastError = e instanceof Error ? e.message : String(e);
-          if (/\b429\b|daily_cap/i.test(lastError)) {
+          if (/\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {
             stopQueue = true;
             next = todo.length;
             console.log("AI provider rate limit or Neon daily publishing cap reached; stopping the remaining queue.");
