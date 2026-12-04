@@ -103,11 +103,11 @@ export default function PapersLibrary() {
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
-  useEffect(() => { setPage(1); }, [year, semester, kind, unit, query]);
   const year = params.get("year") === "all" || !params.get("year") ? null : Number(params.get("year")) || null;
   const semester = params.get("semester") ? Number(params.get("semester")) : null;
   const kind = (params.get("type") || "all") as "all" | Kind;
   const unit = params.get("unit") || "";
+  useEffect(() => { setPage(1); }, [year, semester, kind, unit, query]);
 
   useEffect(() => {
     let active = true;
@@ -120,7 +120,7 @@ export default function PapersLibrary() {
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
         Promise.all([1,2,3,4,5,6].map(async (y) => {
           const [units, semesters] = await Promise.all([getUnitsForYear(y).catch(() => []), getSemestersForYear(y).catch(() => [])]);
-          return units.map((u) => ({ year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));
+          return units.map((u) => ({ id: u.id, year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));
         })),
       ]);
       if (!active) return;
@@ -149,7 +149,7 @@ export default function PapersLibrary() {
         const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
         const resourceYear = linked?.year ?? yearOf(r.category);
         const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
-        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: resourceYear, semester: linked?.semester || semesterOf(r.semester_number, null, r.title + " " + r.category), unit: resourceUnit, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: resourceYear, semester: linked?.semester || semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, resourceYear, resourceUnit, r.category || ""), unit: resourceUnit, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
