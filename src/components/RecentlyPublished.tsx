@@ -19,15 +19,15 @@ function loadDb(): Promise<Row[]> {
   if (dbMemo && dbMemo.expiresAt > Date.now()) return dbMemo.promise;
   const promise = (async () => {
     const [articles, topics, mcqs] = await Promise.all([
-      Promise.resolve((supabase as any).from("articles").select("id,title,slug,category,created_at,featured_image,og_image_url,content_type").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(40)).catch(() => ({ data: null })),
+      Promise.resolve((supabase as any).from("articles").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url,content_type").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(60)).catch(() => ({ data: null })),
       Promise.resolve((supabase as any).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(24)).catch(() => ({ data: null })),
-      Promise.resolve((supabase as any).from("mcq_sets").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(40)).catch(() => ({ data: null })),
+      Promise.resolve((supabase as any).from("mcq_sets").select("id,title,slug,category,created_at,updated_at,featured_image,og_image_url").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(60)).catch(() => ({ data: null })),
     ]);
     const rows: Row[] = [];
     for (const r of (articles.data ?? []) as any[]) {
       const yearLabel = getYearFromCategory(r.category);
       const kind: Kind = /past paper|cat\\b|exam/i.test(r.title) ? "Past paper" : r.content_type === "note" ? "Note" : "Blog";
-      rows.push({ key: `a:${r.id}`, title: r.title, to: buildBlogPath(r), kind, year: yearLabel ? Number(yearLabel.slice(5)) : null, unit: getCategoryDisplayName(r.category), at: Date.parse(r.created_at), image: r.featured_image || r.og_image_url || null });
+      rows.push({ key: `a:${r.id}`, title: r.title, to: buildBlogPath(r), kind, year: yearLabel ? Number(yearLabel.slice(5)) : null, unit: getCategoryDisplayName(r.category), at: Date.parse(r.updated_at || r.created_at), image: r.featured_image || r.og_image_url || null });
     }
     for (const r of (topics.data ?? []) as any[]) rows.push({ key: `t:${r.slug}`, title: r.name, to: topicPath(r.slug), kind: "Topic", year: null, unit: r.category || "Medicine", at: Date.parse(r.updated_at), image: null });
     for (const r of (mcqs.data ?? []) as any[]) {
