@@ -302,11 +302,11 @@ export default function UnitPage() {
                 <h2 className="font-serif text-lg font-bold text-foreground">{label} <span className="text-sm font-semibold text-muted-foreground">· {list.length}</span></h2>
                 <button type="button" onClick={() => { setTab(target); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-xs font-bold text-primary hover:underline">See all {list.length} →</button>
               </div>
-              <ul className="mt-1 divide-y divide-border border-y border-border">
-                {[...list].sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: "base", numeric: true })).slice(0, 6).map((r) => (
-                  <li key={`${r.kind}-${r.id}`}><Link to={resourcePath(r)} className="flex items-center justify-between gap-3 py-2.5 text-[15px] font-medium text-foreground hover:text-primary"><span className="min-w-0 truncate">{r.title.replace(/\s*[:—–-]?\s*(MCQs?|Flashcards)$/i, "")}</span><span className="shrink-0 text-xs text-primary/70">Open →</span></Link></li>
-                ))}
-              </ul>
+              <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                {[...list].sort((a, b) =>
+                  new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime()
+                ).slice(0, 6).map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />)}
+              </div>
             </section>
           ))}
 
