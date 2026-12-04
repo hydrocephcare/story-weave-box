@@ -155,10 +155,16 @@ export default function PapersLibrary() {
         const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
         next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: resourceYear, semester: linked?.semester || semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, resourceYear, resourceUnit, r.category || ""), unit: resourceUnit, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
+      const articleById = new Map((articles as any[]).map((article) => [String(article.id), article]));
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
-        const kind = kindOf(r.title, r.category || "", "", "", "essay");
-        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(null, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(null, r.category, yearOf(r.category)), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers", mergeKey: ["essay", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category].join(":") });
+        const sourceArticle = r.article_id ? articleById.get(String(r.article_id)) : undefined;
+        const category = sourceArticle?.category || r.category;
+        const linked = sourceArticle?.unit_id ? unitById.get(String(sourceArticle.unit_id)) : undefined;
+        const resourceYear = linked?.year ?? yearOf(category);
+        const resourceUnit = linked?.unit ?? unitOf(sourceArticle?.unit, category, resourceYear);
+        const kind = kindOf(r.title, category || "", "", "", "essay");
+        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: resourceYear, semester: linked?.semester || semesterOf(null, null, r.title + " " + category) || curriculumSemester(semesterMap, resourceYear, resourceUnit, category || ""), unit: resourceUnit, examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers", mergeKey: ["essay", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), category].join(":") });
       }
       for (const r of papers as any[]) {
         const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
