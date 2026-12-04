@@ -62,7 +62,7 @@ export default function QuizRunner({ items, track = true, onDone, onScore }: { i
           })}
         </ul>
         {picked !== null && q.explanation && <p className="mt-4 rounded-lg bg-primary/5 p-3 text-sm leading-relaxed"><strong>Why:</strong> {q.explanation}</p>}
-        {picked !== null && <TopicRevisionAction question={q.question} explanation={q.explanation} correctAnswer={q.options[q.correct]} category={q.category} compact />}
+        {picked !== null && <TopicRevisionAction question={q.question} options={q.options} explanation={q.explanation} correctAnswer={q.options[q.correct]} category={q.category} compact />}
         {picked !== null && (
           <button type="button" onClick={next} className="mt-4 w-full rounded-xl bg-primary px-4 py-3 text-sm font-bold text-primary-foreground hover:opacity-90 sm:w-auto">
             {i + 1 >= items.length ? "See my result" : "Next question"}
