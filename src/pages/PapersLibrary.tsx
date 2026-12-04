@@ -8,8 +8,9 @@ import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategor
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 import { looksLikeScan } from "@/lib/blogImage";
+import { classifyAssessmentKind, type AssessmentKind, type AssessmentSource } from "@/lib/assessment-kind";
 
-type Kind = "CAT" | "Timed exam" | "Past paper" | "MCQ bank" | "Written practice";
+type Kind = AssessmentKind;
 type Source = "article" | "mcq" | "essay" | "full-paper";
 interface ExamResource {
   key: string; title: string; href: string; kind: Kind; source: Source; year: number | null;
@@ -51,16 +52,8 @@ const curriculumSemester = (map: Map<string, number>, year: number | null, unit:
   if (year === 4 && [unit, category].some((v) => normalKey(v) === "surgery")) return map.get("4:general surgery") || null;
   return null;
 };
-const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind => {
-  const text = `${title} ${examType} ${contentType} ${contentKind}`.toLowerCase().replace(/[_-]+/g, " ");
-  if (/\bcat\b|continuous assessment/.test(text)) return "CAT";
-  if (/weekly exam|timed exam|spot exam/.test(text)) return "Timed exam";
-  if (/past paper|main exam|main examination|end[- ]of[- ](year|semester)|supplementary exam|final examination/.test(text)) return "Past paper";
-  if (source === "mcq") return "MCQ bank";
-  if (source === "full-paper") return "Past paper";
-  if (/\bexam(?:ination)?\b|assessment/.test(text)) return "Timed exam";
-  return "Written practice";
-};
+const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind =>
+  classifyAssessmentKind(title, examType, contentType, contentKind, source as AssessmentSource);
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
   try {
     let q = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
@@ -80,7 +73,7 @@ function Photo({ resource }: { resource: ExamResource }) {
   </div>;
 }
 function Card({ resource, showImage = true }: { resource: ExamResource; showImage?: boolean }) {
-  const icon = resource.kind === "MCQ bank" ? FileQuestion : resource.kind === "Written practice" ? BookOpen : ClipboardList;
+  const icon = resource.kind === "MCQ bank" || resource.kind === "MCQ paper" ? FileQuestion : resource.kind === "Written practice" || resource.kind === "SAQ" || resource.kind === "LAQ" ? BookOpen : ClipboardList;
   const Icon = icon;
   return <article className="group flex min-w-0 flex-col rounded-xl border border-border bg-card p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
     {showImage && <Photo resource={resource} />}
@@ -149,7 +142,7 @@ export default function PapersLibrary() {
         if (!isPublicMcqSet(r)) continue;
         const derivedKind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
         const catalogKind = catalogById.get(r.id)?.kind;
-        const kind: Kind = derivedKind === "CAT" ? "CAT" : catalogKind === "past_paper" || derivedKind === "Past paper" ? "Past paper" : "MCQ bank";
+        const kind: Kind = derivedKind === "CAT" || derivedKind === "End-semester exam" || derivedKind === "Timed exam" || derivedKind === "Past paper" || derivedKind === "MCQ paper" ? derivedKind : catalogKind === "past_paper" ? "Past paper" : "MCQ bank";
         const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
         const resourceYear = linked?.year ?? yearOf(r.category);
         const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
@@ -163,13 +156,33 @@ export default function PapersLibrary() {
         const linked = sourceArticle?.unit_id ? unitById.get(String(sourceArticle.unit_id)) : undefined;
         const resourceYear = linked?.year ?? yearOf(category);
         const resourceUnit = linked?.unit ?? unitOf(sourceArticle?.unit, category, resourceYear);
-        const kind = kindOf(r.title, category || "", "", "", "essay");
-        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: resourceYear, semester: linked?.semester || semesterOf(null, null, r.title + " " + category) || curriculumSemester(semesterMap, resourceYear, resourceUnit, category || ""), unit: resourceUnit, examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers", mergeKey: ["essay", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), category].join(":") });
+        const hasSAQ = Array.isArray(r.short_answer_questions) && r.short_answer_questions.length > 0;
+        const hasLAQ = Array.isArray(r.long_answer_questions) && r.long_answer_questions.length > 0;
+        const kinds: Kind[] = [
+          ...(hasSAQ ? ["SAQ" as const] : []),
+          ...(hasLAQ ? ["LAQ" as const] : []),
+          ...(!hasSAQ && !hasLAQ ? [kindOf(r.title, category || "", "", "", "essay")] : []),
+        ];
+        for (const kind of kinds) next.push({
+          key: "e:" + r.id + ":" + kind, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: resourceYear,
+          semester: linked?.semester || semesterOf(null, null, r.title + " " + category) || curriculumSemester(semesterMap, resourceYear, resourceUnit, category || ""),
+          unit: resourceUnit, examYear: "", at: dateOf(r.updated_at, r.created_at),
+          detail: kind === "SAQ" ? `${r.short_answer_questions.length} short-answer questions with model answers` : kind === "LAQ" ? `${r.long_answer_questions.length} long-answer questions with model answers` : "Written questions with model answers",
+          mergeKey: ["essay", kind, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), category].join(":"),
+        });
       }
       for (const r of papers as any[]) {
-        const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
+        const baseKind = kindOf(r.title, r.exam_type, "", "", "full-paper");
         const written = (r.essay_questions?.length || 0) + (r.short_answer_questions?.length || 0) + (r.long_answer_questions?.length || 0);
-        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(r.unit, r.category, yearOf(r.category, Number(r.academic_year) || null)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
+        const paperYear = yearOf(r.category, Number(r.academic_year) || null);
+        const paperSemester = semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, paperYear, unitOf(r.unit, r.category, paperYear), r.category || "");
+        const paperUnit = unitOf(r.unit, r.category, paperYear);
+        const href = "/papers/" + (r.slug || r.id);
+        const base = { title: r.title, href, source: "full-paper" as const, year: paperYear, semester: paperSemester, unit: paperUnit, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at) };
+        const mcqOnlyPaper = (r.mcqs?.length || 0) > 0 && written === 0 && /mcq|multiple choice/.test(`${r.title} ${r.exam_type}`.toLowerCase());
+        next.push({ ...base, key: "p:" + r.id, kind: mcqOnlyPaper ? "MCQ paper" : baseKind, detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
+        if ((r.short_answer_questions?.length || 0) > 0) next.push({ ...base, key: "p:" + r.id + ":saq", kind: "SAQ", detail: `${r.short_answer_questions.length} short-answer questions`, mergeKey: "full-paper-saq:" + r.id });
+        if ((r.long_answer_questions?.length || 0) > 0) next.push({ ...base, key: "p:" + r.id + ":laq", kind: "LAQ", detail: `${r.long_answer_questions.length} long-answer questions`, mergeKey: "full-paper-laq:" + r.id });
       }
       const unique = new Map<string, ExamResource>();
       for (const r of next.filter((x) => x.title && x.href && x.at > 0).sort((a, b) => b.at - a.at)) {
@@ -189,7 +202,7 @@ export default function PapersLibrary() {
       (!q || `${r.title} ${r.unit} ${r.kind} ${r.examYear}`.toLowerCase().includes(q)));
   }, [yearRows, kind, semester, unit, query]);
   const counts = useMemo(() => {
-    const types: ("all" | Kind)[] = ["all", "CAT", "Timed exam", "Past paper", "MCQ bank", "Written practice"];
+    const types: ("all" | Kind)[] = ["all", "CAT", "End-semester exam", "Timed exam", "Past paper", "MCQ paper", "MCQ bank", "SAQ", "LAQ", "Written practice"];
     return types.map((t) => ({ type: t, count: t === "all" ? yearRows.length : yearRows.filter((r) => r.kind === t).length }));
   }, [yearRows]);
   const pageSize = 24;
@@ -208,7 +221,7 @@ export default function PapersLibrary() {
   return <main className="min-h-screen bg-background">
     <Helmet>
       <title>CATs, Exams & Past Papers by Year and Semester | OmpathStudy</title>
-      <meta name="description" content="Browse medical CATs, timed exams, past papers, MCQ question banks and written SAQ and essay practice by academic year, semester and unit." />
+      <meta name="description" content="Browse medical CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs by academic year, semester and unit." />
       <link rel="canonical" href="https://www.ompathstudy.com/papers" />
     </Helmet>
     <header className="border-b border-border bg-card">
@@ -217,10 +230,10 @@ export default function PapersLibrary() {
         <div className="mt-2 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
             <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-4xl">CATs, examinations & past papers</h1>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, timed exams, full past papers, MCQ practice and written questions. Choose your year, semester and unit to find what you need.</p>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs. Filter by year, semester, unit and assessment type.</p>
           </div>
           <div className="grid grid-cols-3 gap-2 text-center">
-            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
+            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam" || r.kind==="End-semester exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
           </div>
         </div>
       </div>
