@@ -477,7 +477,7 @@ export function buildBlogPath(article: Pick<Article, "id" | "title"> & { slug?: 
 
 // Keep article reads lean. `select("*")` also transfers source/OCR/admin fields
 // that can be much larger than the rendered article itself.
-const ARTICLE_DETAIL_COLUMNS = "id,title,content,created_at,updated_at,published,category,is_raw,meta_title,meta_description,og_image_url,slug,countdown,html_embed,password_protected,access_password,tags,featured_image,reading_time_minutes,toc_enabled,comments_enabled,university,school,lecturer,exam_type,exam_year,unit,content_kind";
+const ARTICLE_DETAIL_COLUMNS = "id,title,content,created_at,updated_at,published,category,is_raw,meta_title,meta_description,og_image_url,slug,countdown,html_embed,password_protected,access_password,tags,featured_image,reading_time_minutes,toc_enabled,comments_enabled,university,school,lecturer,exam_type,exam_year,unit,content_kind,source_type";
 
 const isQueuedScanPlaceholder = (content: string | null | undefined) =>
   String(content || "").trim().length < 500 && /(?:original paper scans are available|transcription is (?:being generated|queued))/i.test(String(content || ""));
@@ -507,6 +507,7 @@ async function mergePublishedArticleVersions(article: Article | null): Promise<A
     query = article.exam_year ? query.eq("exam_year", article.exam_year) : query.is("exam_year", null);
     query = article.exam_type ? query.eq("exam_type", article.exam_type) : query.is("exam_type", null);
     query = article.content_kind ? query.eq("content_kind", article.content_kind) : query.is("content_kind", null);
+    query = article.source_type ? query.eq("source_type", article.source_type) : query.is("source_type", null);
     const { data, error } = await query;
     if (error || !data || data.length < 2) return article;
     const normalTitle = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
