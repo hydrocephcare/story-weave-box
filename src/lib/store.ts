@@ -495,6 +495,48 @@ async function hydrateLegacySource<T extends Record<string, any> | null>(article
   return { ...article, original_notes: source, content } as T;
 }
 
+/** Consolidate same-title, same-unit article versions into one canonical reader without discarding unique material. */
+async function mergePublishedArticleVersions(article: Article | null): Promise<Article | null> {
+  if (!article || !article.title || !article.category) return article;
+  try {
+    let query = supabase.from("articles").select(ARTICLE_DETAIL_COLUMNS)
+      .eq("published", true).is("deleted_at", null)
+      .eq("title", article.title).eq("category", article.category)
+      .order("created_at", { ascending: true }).limit(30);
+    query = article.unit ? query.eq("unit", article.unit) : query.is("unit", null);
+    query = article.exam_year ? query.eq("exam_year", article.exam_year) : query.is("exam_year", null);
+    query = article.exam_type ? query.eq("exam_type", article.exam_type) : query.is("exam_type", null);
+    query = article.content_kind ? query.eq("content_kind", article.content_kind) : query.is("content_kind", null);
+    const { data, error } = await query;
+    if (error || !data || data.length < 2) return article;
+    const normalTitle = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const versions = (data as Article[]).filter((row) => normalTitle(row.title) === normalTitle(article.title));
+    if (versions.length < 2) return article;
+    const hydrated = await Promise.all(versions.map((row) => hydrateLegacySource(row)));
+    const seen = new Set<string>();
+    const blocks: string[] = [];
+    for (const version of hydrated) {
+      for (const block of String(version.content || "").split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean)) {
+        const key = block.replace(/\s+/g, " ").toLowerCase();
+        if (key.length > 60 && seen.has(key)) continue;
+        if (key.length > 60) seen.add(key);
+        blocks.push(block);
+      }
+    }
+    const canonical = hydrated[0];
+    const latest = hydrated.reduce((value, row) => Math.max(value, Date.parse(row.updated_at || row.created_at) || 0), 0);
+    return {
+      ...canonical,
+      content: blocks.join("\n\n"),
+      updated_at: latest ? new Date(latest).toISOString() : canonical.updated_at,
+      featured_image: canonical.featured_image || hydrated.find((row) => row.featured_image)?.featured_image,
+      og_image_url: canonical.og_image_url || hydrated.find((row) => row.og_image_url)?.og_image_url,
+    };
+  } catch {
+    return article;
+  }
+}
+
 export function buildEssayPath(essay: { id: string; title: string; slug?: string | null }): string {
   const rawSlug = typeof essay.slug === "string" ? essay.slug.trim() : "";
   return `/essays/${cleanPublicSlug(rawSlug, essay.title, "essay")}`;
@@ -739,7 +781,7 @@ export async function getArticleById(id: string): Promise<Article | null> {
     .is("deleted_at", null)
     .maybeSingle();
   if (error) throw error;
-  return hydrateLegacySource(data as Article | null);
+  return mergePublishedArticleVersions(await hydrateLegacySource(data as Article | null));
 }
 
 async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null> {
@@ -770,7 +812,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
   if (slugError) throw slugError;
 
   const slugMatch = slugMatches?.[0];
-  if (slugMatch) return hydrateLegacySource(slugMatch as unknown as Article);
+  if (slugMatch) return mergePublishedArticleVersions(await hydrateLegacySource(slugMatch as unknown as Article));
 
   // Some imported Year 4 links were created before the final uniqueness suffix
   // was added to the canonical slug. Resolve the stable slug prefix as well.
@@ -784,7 +826,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
     .limit(1);
   if (slugPrefixError) throw slugPrefixError;
   const slugPrefixMatch = slugPrefixMatches?.[0];
-  if (slugPrefixMatch) return hydrateLegacySource(slugPrefixMatch as unknown as Article);
+  if (slugPrefixMatch) return mergePublishedArticleVersions(await hydrateLegacySource(slugPrefixMatch as unknown as Article));
 
   // Year 4 Google Drive ingestion may temporarily expose the source/file ID
   // in a generated link before the canonical Ompath slug is assigned. Resolve
@@ -800,7 +842,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
     .limit(1);
   if (sourceError) throw sourceError;
   const sourceMatch = sourceMatches?.[0];
-  if (sourceMatch) return hydrateLegacySource(sourceMatch as unknown as Article);
+  if (sourceMatch) return mergePublishedArticleVersions(await hydrateLegacySource(sourceMatch as unknown as Article));
 
   const { data, error } = await supabase
     .from("articles")
@@ -815,7 +857,7 @@ async function fetchArticleBySlugOrId(slugOrId: string): Promise<Article | null>
   const startsWithMatch = exactMatch || (data || []).find((row: any) => slugifyTitle(row.title).startsWith(normalizedParam));
   if (!startsWithMatch) return null;
 
-  return getArticleById(startsWithMatch.id);
+  return mergePublishedArticleVersions(await getArticleById(startsWithMatch.id));
 }
 
 const articleDetailCache = new Map<string, Article | null>();
