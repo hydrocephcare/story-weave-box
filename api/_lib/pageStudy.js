@@ -1,5 +1,5 @@
 // POST /api/page-study { mode: "cards" | "quiz", title, text }: flashcards or a short quiz made from the page the reader is on.
-// Groq first, Gemini as the backup (keys take turns), the same as the rest of the site's AI.
+// Groq drafts the study material; Gemini independently reviews it before publication.
 import { askGroqDraft, askGeminiReview } from "../../supabase/functions/_shared/topicAi.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { findExistingGeneratedDeck, publishGeneratedFlashcardDeck } from "./generatedFlashcards.js";
