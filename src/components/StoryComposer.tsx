@@ -65,7 +65,7 @@ const readDraft = (): { title?: string; html?: string; category?: string; year?:
 
 export default function StoryComposer({ open, onClose, onPublished, editing, startYear }: { open: boolean; onClose: () => void; onPublished: () => void; editing?: EditableStory | null; startYear?: number }) {
   const { user } = useAuth();
-  const { year: currentStudyYear } = useMyYear();
+  const { year: currentStudyYear, ready: yearReady } = useMyYear();
   const [title, setTitle] = useState("");
   const [html, setHtml] = useState("");
   const [initialHtml, setInitialHtml] = useState("");
@@ -93,7 +93,7 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
   const isEdit = Boolean(editing);
 
   useEffect(() => {
-    if (!open) return;
+    if (!open || !yearReady) return;
     setTab("write"); setDone(null);
     const key = `${editing?.id ?? "new"}-${Date.now()}`;
     if (editing) {
@@ -115,7 +115,7 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
     if (user && !d.uni) void (supabase as any).from("profiles").select("university").eq("user_id", user.id).maybeSingle().then(({ data }: { data: { university?: string } | null }) => { if (data?.university) setUni((u) => u || (data.university as string)); });
     setName(((user?.user_metadata?.full_name as string | undefined) ?? "").trim());
     setDocKey(key);
-  }, [open, user, editing, currentStudyYear]);
+  }, [open, user, editing, currentStudyYear, yearReady]);
 
   // A new story's draft is kept on this device, so closing the window or losing signal never loses it.
   useEffect(() => {
