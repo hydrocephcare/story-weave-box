@@ -181,7 +181,18 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
     const match = matchTopicIndex(decoded, index, 1)[0];
     if (match?.s) return match.s;
   }
-  return direct ?? null;
+  if (direct) return direct;
+  // A newly published page may not yet be present in the static index. Keep
+  // this exact lookup bounded so a slow Neon read cannot block topic navigation.
+  const live = await within(
+    Promise.resolve().then(() =>
+      (supabase as unknown as { from: (t: string) => any }).from("topic_pages")
+        .select("slug,name").eq("status", "published").ilike("name", decoded).limit(1),
+    ),
+    1500,
+    null as any,
+  ).catch(() => null);
+  return live?.data?.[0]?.slug ? String(live.data[0].slug) : null;
 }
 
 export async function loadTopic(slug: string): Promise<Topic | null> {
@@ -265,9 +276,14 @@ export async function loadStoredPage(slug: string): Promise<AiPage | null> {
   try {
     // The database RPC returns the public revision page to everyone and adds
     // the nested Deep Exam Notes only when the current account is entitled.
-    const { data, error } = await (supabase as unknown as {
-      rpc: (name: string, args: Record<string, unknown>) => Promise<{ data: any; error: unknown }>;
-    }).rpc("get_topic_page", { p_slug: slug });
+    const result = await within(
+      (supabase as unknown as {
+        rpc: (name: string, args: Record<string, unknown>) => Promise<{ data: any; error: unknown }>;
+      }).rpc("get_topic_page", { p_slug: slug }),
+      4000,
+      { data: null, error: new Error("Topic data request timed out") },
+    );
+    const { data, error } = result;
     if (error || !data?.content) return null;
     return { ...(data.content as AiPage), reviewed: Boolean(data.reviewed) };
   } catch { return null; }
