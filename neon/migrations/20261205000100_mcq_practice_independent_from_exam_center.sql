@@ -20,7 +20,11 @@ AS $function$
     m.id,
     m.title,
     m.slug,
-    COALESCE(m.category, 'Uncategorized'),
+    COALESCE(
+      CASE WHEN ay.year_number BETWEEN 1 AND 6 THEN 'Year ' || ay.year_number::text || ': ' || u.name END,
+      NULLIF(m.category, ''),
+      'Uncategorized'
+    ),
     m.created_at,
     CASE WHEN jsonb_typeof(m.questions) = 'array' THEN jsonb_array_length(m.questions) ELSE 0 END,
     CASE d.destination
@@ -31,6 +35,8 @@ AS $function$
     m.exam_year,
     m.university
   FROM public.mcq_sets m
+  LEFT JOIN public.units u ON u.id = m.unit_id
+  LEFT JOIN public.academic_years ay ON ay.id = u.academic_year_id
   CROSS JOIN LATERAL (
     SELECT 'mcq_library'::text AS destination
     UNION ALL

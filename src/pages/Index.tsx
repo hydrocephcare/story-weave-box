@@ -126,7 +126,6 @@ export default function Index() {
     <div className="min-h-dvh bg-background">
       {/* Search-led introduction. No account name, institution or timetable assumptions. */}
       <section className="relative overflow-hidden bg-[hsl(var(--ink))] text-white">
-        <div className="pointer-events-none absolute -right-28 -top-36 h-96 w-96 rounded-full bg-primary/25 blur-3xl" aria-hidden />
         <div className="relative mx-auto max-w-6xl px-5 pb-10 pt-10 sm:pb-14 sm:pt-14 lg:pb-16 lg:pt-16">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-white/65">
@@ -141,7 +140,7 @@ export default function Index() {
             <form
               onSubmit={(event) => {
                 event.preventDefault();
-                navigate(query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search");
+                navigate(user ? (query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search") : (query.trim() ? "/blog?q=" + encodeURIComponent(query.trim()) : "/blog"));
               }}
               role="search"
               className="mt-7 flex min-h-14 max-w-2xl overflow-hidden rounded-xl bg-white shadow-xl ring-1 ring-white/20 focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
@@ -223,7 +222,7 @@ export default function Index() {
       )}
 
       {/* Latest publications appear near the top, with all-years or selected-year filtering. */}
-      <RecentlyPublished className="py-8 sm:py-10" limit={7} year={homeYear ?? undefined} directNavigation />
+      <DeferredHomeSection minHeight={420}><RecentlyPublished className="mx-auto max-w-6xl px-5 py-9 sm:py-12" limit={10} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
 
       {/* Six primary study destinations. */}
       <section className="mx-auto max-w-6xl px-5 py-9 sm:py-12" aria-labelledby="start-studying">
@@ -311,9 +310,18 @@ export default function Index() {
           <DeferredHomeSection minHeight={80}><DrugOfTheDay /></DeferredHomeSection>
         </div>
         <div className="mt-4 flex flex-wrap gap-4 text-sm">
-          <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
-          <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
-          <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
+          {user ? (
+            <>
+              <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
+              <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
+              <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
+            </>
+          ) : (
+            <>
+              <Link to="/blog" className="font-semibold text-primary hover:underline">Browse study notes</Link>
+              <Link to="/papers" className="font-semibold text-primary hover:underline">Browse assessments and past papers</Link>
+            </>
+          )}
         </div>
       </section>
 

@@ -1,5 +1,4 @@
 import { Activity, BarChart3, Bone, BookOpen, Brain, Bug, Baby, Dna, Droplets, Eye, FlaskConical, Heart, Microscope, MessageCircle, Pill, Scissors, ShieldCheck, Stethoscope, Syringe, Users, type LucideIcon } from "lucide-react";
-import { tileColors } from "@/lib/blogImage";
 
 /** A unit always wears its own subject: a colour taken from the unit's name and an icon for the subject, never a stock photograph that may not match. */
 const ICONS: [RegExp, LucideIcon][] = [
@@ -50,7 +49,6 @@ export default function UnitTile({
   hint?: string;
 }) {
   const Icon = iconFor(title);
-  const [c1, c2] = tileColors({ title, category: title });
   const photo = photoFor(title);
   return (
     <button
@@ -59,7 +57,7 @@ export default function UnitTile({
         active ? "border-primary ring-2 ring-primary/20" : "border-border"
       }`}
     >
-      <span className="relative flex aspect-[16/9] w-full shrink-0 items-center justify-center overflow-hidden bg-muted text-white" style={photo ? undefined : { backgroundImage: `linear-gradient(135deg, ${c1}, ${c2})` }}>
+      <span className="relative flex aspect-[16/9] w-full shrink-0 items-center justify-center overflow-hidden bg-muted text-muted-foreground">
         {photo ? <img src={photo} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" /> : <Icon className="h-9 w-9 opacity-90 transition-transform duration-300 group-hover:scale-110" aria-hidden />}
       </span>
       <span className="flex min-h-[4.5rem] flex-1 flex-col px-3.5 py-3">

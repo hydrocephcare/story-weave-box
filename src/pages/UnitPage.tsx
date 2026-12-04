@@ -35,7 +35,7 @@ function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?
       {thumbnail ? (
         <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
           <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
-          {found?.url === thumbnail && <span title={found.pageUrl} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia</span>}
+          {found?.url === thumbnail && <a href={found.pageUrl} target="_blank" rel="noreferrer" title={`${found.credit} · ${found.license}`} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia source</a>}
         </span>
       ) : (
         <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
