@@ -116,7 +116,6 @@ export default function SemesterDashboard() {
   );
 
   const allResources = useMemo(() => bundles.flatMap((b) => b.resources), [bundles]);
-  const completedCount = allResources.filter((r) => progressMap.get(`${r.kind}:${r.id}`)?.status === "completed").length;
   const startedCount = allResources.filter((r) => progressMap.has(`${r.kind}:${r.id}`)).length;
   // reading counts as it happens: a finished note is whole, a note you are part-way through counts for the part you got to
   const share = (r: { kind: string; id: string }) => { const p = progressMap.get(`${r.kind}:${r.id}`); return !p ? 0 : p.status === "completed" ? 1 : Math.min(0.95, Math.max(0.05, (p.progress_percent || 0) / 100)); };
