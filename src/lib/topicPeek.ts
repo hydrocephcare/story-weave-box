@@ -6,6 +6,9 @@ import { loadWebMedia } from "@/lib/webMedia";
 
 export interface TopicRevisionContext {
   question?: string;
+  /** Main source topic or MCQ-bank heading; the tested sub-concept remains nested beneath it. */
+  parentTopic?: string;
+  testedSubtopic?: string;
   explanation?: string;
   correctAnswer?: string;
   category?: string;
