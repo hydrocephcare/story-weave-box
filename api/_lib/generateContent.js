@@ -1,6 +1,6 @@
 import { isNeonAdmin } from "./neonAdmin.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
-import { askModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft } from "../../supabase/functions/_shared/topicAi.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -82,7 +82,7 @@ function parseEssays(raw) {
 const parseJson = (raw) => { const m=String(raw||"").match(/\{[\s\S]*\}/); if(!m)throw new Error("The AI did not return valid JSON."); return JSON.parse(m[0]); };
 async function callAI(messages,env,{plain=false,maxTokens=6000,timeoutMs=60000}={}) {
   const prompt=messages.map(m=>String(m.role||"user").toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const out=await askModel(prompt,{env,plain,maxTokens,timeoutMs});
+  const out=await askGroqDraft(prompt,{env,plain,maxTokens,timeoutMs});
   if(!out?.text?.trim())throw new Error("Supabase AI returned an empty response.");
   return out.text;
 }
@@ -109,7 +109,7 @@ function articleCoverageIssues(article, blueprint) {
 
 async function generateReviewedArticle(messages,customTitle,env,blueprint) {
   const base=messages.map((m)=>String(m.role).toUpperCase()+":\n"+String(m.content||"")).join("\n\n");
-  const generated=await askGroqModel(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
+  const generated=await askGroqDraft(base,{env,plain:true,maxTokens:8500,timeoutMs:65000});
   let article=normalizeArticleOutput(generated.text);
   if(customTitle)article.title=customTitle;
   let lastReview=null;
@@ -134,7 +134,7 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint) {
       "Original article draft:",
       article.title+"\n\n"+article.content
     ].join("\n\n");
-    const revised=await askGroqModel(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
+    const revised=await askGroqDraft(repairPrompt,{env,plain:true,maxTokens:9500,timeoutMs:65000});
     article=normalizeArticleOutput(revised.text);
     if(customTitle)article.title=customTitle;
   }
