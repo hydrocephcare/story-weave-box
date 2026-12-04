@@ -73,7 +73,7 @@ function Photo({ resource }: { resource: ExamResource }) {
   </div>;
 }
 function Card({ resource, showImage = true }: { resource: ExamResource; showImage?: boolean }) {
-  const icon = resource.kind === "MCQ bank" ? FileQuestion : resource.kind === "Written practice" ? BookOpen : ClipboardList;
+  const icon = resource.kind === "MCQ bank" || resource.kind === "MCQ paper" ? FileQuestion : resource.kind === "Written practice" || resource.kind === "SAQ" || resource.kind === "LAQ" ? BookOpen : ClipboardList;
   const Icon = icon;
   return <article className="group flex min-w-0 flex-col rounded-xl border border-border bg-card p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
     {showImage && <Photo resource={resource} />}
@@ -221,7 +221,7 @@ export default function PapersLibrary() {
   return <main className="min-h-screen bg-background">
     <Helmet>
       <title>CATs, Exams & Past Papers by Year and Semester | OmpathStudy</title>
-      <meta name="description" content="Browse medical CATs, timed exams, past papers, MCQ question banks and written SAQ and essay practice by academic year, semester and unit." />
+      <meta name="description" content="Browse medical CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs by academic year, semester and unit." />
       <link rel="canonical" href="https://www.ompathstudy.com/papers" />
     </Helmet>
     <header className="border-b border-border bg-card">
@@ -230,7 +230,7 @@ export default function PapersLibrary() {
         <div className="mt-2 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-3xl">
             <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-4xl">CATs, examinations & past papers</h1>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, timed exams, full past papers, MCQ practice and written questions. Choose your year, semester and unit to find what you need.</p>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs. Filter by year, semester, unit and assessment type.</p>
           </div>
           <div className="grid grid-cols-3 gap-2 text-center">
             {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
