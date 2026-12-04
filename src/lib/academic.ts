@@ -272,6 +272,11 @@ export async function getTopicsForUnit(unitId: string): Promise<SyllabusTopic[]>
   return (data as SyllabusTopic[]) || [];
 }
 
+/** Parse a legacy year-prefixed category without guessing from unrelated text. */
+export function yearFromLegacyCategory(category: string | null | undefined): number | null {
+  return Number(/^Year\s*([1-6])\s*:/i.exec(category || "")?.[1]) || null;
+}
+
 /** Resource lists for a unit. Only summary columns are fetched. */
 export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const category = unit.legacy_category;
@@ -283,7 +288,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const academicYears = await getAcademicYears();
-  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? (Number(/^Year\\s*([1-6])\\s*:/i.exec(category || "")?.[1]) || null);
+  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? yearFromLegacyCategory(category);
   // A unit-name fallback is safe only when that exact curriculum name occurs once across all years.
   // This recovers legacy rows with unit set but no unit_id/category prefix without leaking another year's unit.
   const unitNameMatches = yearNumber
