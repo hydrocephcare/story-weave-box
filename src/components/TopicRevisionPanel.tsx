@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { BookOpen, Brain, CalendarClock, Check, ChevronRight, ClipboardList, ExternalLink, Image as ImageIcon, Loader2, RefreshCw, Stethoscope } from "lucide-react";
-import { loadTopic, loadStoredPage, pageForPeek, type AiPage, type Topic } from "@/lib/topics";
+import { loadTopic, loadStoredPage, pageForPeek, slugFromName, type AiPage, type Topic } from "@/lib/topics";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 import { loadWebMedia, type WebMedia } from "@/lib/webMedia";
 import { topicPeek, type TopicRevisionContext } from "@/lib/topicPeek";
@@ -57,6 +57,10 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   }, [slug]);
 
   useEffect(() => {
+    try { setCardMarks(JSON.parse(localStorage.getItem("ompath_topic_cards_" + slug) ?? "{}") as Record<number, "known" | "again">); } catch { setCardMarks({}); }
+  }, [slug]);
+
+  useEffect(() => {
     let active = true;
     if (!user) {
       try { setScheduled(Boolean(localStorage.getItem(`ompath_topic_review_${slug}`))); } catch { setScheduled(false); }
@@ -88,7 +92,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
     return sections.slice(0, 12).map((s) => ({ q: s.h, a: [s.p, ...(s.b ?? [])].filter(Boolean).join("\n") }));
   }, [page, sections]);
   const cases = page?.deep?.cases ?? [];
-  const related = topic?.rel ?? [];
+  const related = topic?.rel?.length ? topic.rel : (page?.related ?? []).map((n) => ({ s: slugFromName(n), n }));
 
   const askMode = async (next: "basics" | "clinical" | "cases" | "comparison") => {
     setMode(next); setAiText(""); setAiBusy(true);
@@ -99,7 +103,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       : next === "clinical"
         ? "Teach the clinical application of " + name + " to an MBChB student. Cover structured assessment, key history, examination, severity, differential diagnosis, investigations and interpretation, immediate and definitive management, complications and clinical decision points. Use a stepwise approach. Site material: " + contextText.slice(0, 7000)
         : next === "comparison"
-          ? "Compare " + name + " with these related conditions: " + (relatedNames || "the most important clinical differentials") + ". Create a clinically useful MBChB comparison covering age or setting, risk factors, onset, symptoms, distinguishing examination findings, investigations and interpretation, management priorities, complications and examination clues. Explain which findings favour each diagnosis and identify common traps. Use a compact comparison table followed by important clinical distinctions. Do not invent thresholds or drug doses. Site material: " + contextText.slice(0, 7000)
+          ? "Compare " + name + " with these related conditions: " + (relatedNames || "the most important clinical differentials") + ". Create a clinically useful MBChB comparison covering age or setting, risk factors, onset, symptoms, distinguishing examination findings, investigations and interpretation, management priorities, complications and examination clues. Explain which findings favour each diagnosis and identify common traps. Use clear side-by-side headings and concise bullet comparisons rather than a Markdown table. Do not invent thresholds or drug doses. Site material: " + contextText.slice(0, 7000)
           : "Create two educational clinical cases on " + name + " for an MBChB student. For each case provide presentation, questions on diagnosis, differentials, investigations and management, then model answers with reasoning. Do not invent drug doses or guideline claims. Site material: " + contextText.slice(0, 7000);
     try {
       const answer = await askOmpathAi(prompt, "", name, category);
