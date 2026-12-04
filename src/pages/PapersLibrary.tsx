@@ -113,8 +113,8 @@ export default function PapersLibrary() {
     let active = true;
     void (async () => {
       const [articles, mcqs, essays, papers, catalogRows, curriculum] = await Promise.all([
-        queryRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
-        queryRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
+        queryRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
+        queryRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
         (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
         queryRows("essays", "id,title,slug,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
@@ -130,18 +130,26 @@ export default function PapersLibrary() {
         semesterMap.set(u.year + ":" + normalKey(u.unit), u.semester);
         if (u.legacy) semesterMap.set(u.year + ":" + normalKey(u.legacy), u.semester);
       }
+      const unitById = new Map<string, { year: number; unit: string; semester: number | null }>();
+      for (const group of curriculum) for (const u of group) unitById.set(String((u as any).id || ""), { year: u.year, unit: u.unit, semester: u.semester });
       const next: ExamResource[] = [];
       for (const r of articles as any[]) {
         const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, r.content_kind, "article");
         if (kind === "Written practice" && !/\bmcq\b|\bsaq\b|\blaq\b|question bank|questions & answers/i.test(r.title)) continue;
-        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(r.unit, r.category, yearOf(r.category)), r.category || ""), unit: unitOf(r.unit, r.category, yearOf(r.category)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper", mergeKey: ["article", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
+        const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
+        const resourceYear = linked?.year ?? yearOf(r.category);
+        const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
+        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: resourceYear, semester: linked?.semester || semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, resourceYear, resourceUnit, r.category || ""), unit: resourceUnit, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper", mergeKey: ["article", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
       }
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
         const derivedKind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
         const catalogKind = catalogById.get(r.id)?.kind;
-        const kind: Kind = catalogKind === "past_paper" ? "Past paper" : derivedKind === "CAT" || derivedKind === "Timed exam" ? derivedKind : catalogKind === "exam" ? "Timed exam" : "MCQ bank";
-        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category, yearOf(r.category)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+        const kind: Kind = derivedKind === "CAT" ? "CAT" : catalogKind === "past_paper" ? "Past paper" : catalogKind === "exam" ? "Timed exam" : "MCQ bank";
+        const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
+        const resourceYear = linked?.year ?? yearOf(r.category);
+        const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
+        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: resourceYear, semester: linked?.semester || semesterOf(r.semester_number, null, r.title + " " + r.category), unit: resourceUnit, examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
