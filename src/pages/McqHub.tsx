@@ -21,7 +21,7 @@ function loadMcqCatalog(): Promise<CatalogRow[]> {
     if (error) throw error;
     const eligible = (data || []).filter(isPublicMcqSet).filter((r) => (r.kind === "bank" || r.kind === "past_paper") && r.question_count > 0);
     const unique = new Map<string, CatalogRow>();
-    for (const row of eligible) { const prior = unique.get(row.id); if (!prior || row.kind === "bank") unique.set(row.id, row); }
+    for (const row of eligible) { const prior = unique.get(row.id); if (!prior || (row.kind === "past_paper" && prior.kind !== "past_paper")) unique.set(row.id, row); }
     const rows = [...unique.values()];
     mcqCatalogCache = { rows, expiresAt: Date.now() + 5 * 60 * 1000 };
     return rows;
@@ -65,7 +65,7 @@ export default function McqHub() {
   const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
   const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
-  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind === "bank" && !isCat(r));
+  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" && !isCat(r) : r.kind === "bank" && !isCat(r));
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();
@@ -112,7 +112,7 @@ export default function McqHub() {
               {([
                 ["all", "All question banks", inYear.length],
                 ["cat", "CATs & assessments", inYear.filter(isCat).length],
-                ["past_paper", "Past-paper MCQs", inYear.filter((r) => r.kind === "past_paper").length],
+                ["past_paper", "Past-paper MCQs", inYear.filter((r) => r.kind === "past_paper" && !isCat(r)).length],
                 ["topic", "Topic-based practice", inYear.filter((r) => r.kind === "bank" && !isCat(r)).length],
               ] as const).map(([value, label, count]) => (
                 <button key={value} type="button" aria-pressed={kindFilter === value} onClick={() => { setKindFilter(value); setQ(""); go({ unit: null }); }} className={cn("rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors", kindFilter === value ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50")}>
@@ -140,7 +140,7 @@ export default function McqHub() {
                         <ListChecks className="h-5 w-5 shrink-0 text-primary" aria-hidden />
                         <span className="min-w-0 flex-1">
                           <span className="block truncate font-serif text-[17px] font-bold">{topicOf(r.title, r.category)}</span>
-                          <span className="block truncate text-sm text-muted-foreground">{[r.kind === "past_paper" ? "Past-paper MCQs" : isCat(r) ? "CAT / assessment" : "Topic practice", examUnit(r.category), y ? `Year ${y}` : "", `${r.question_count} questions`].filter(Boolean).join(" · ")}</span>
+                          <span className="block truncate text-sm text-muted-foreground">{[isCat(r) ? "CAT / assessment" : r.kind === "past_paper" ? "Past-paper MCQs" : "Topic practice", examUnit(r.category), y ? `Year ${y}` : "", `${r.question_count} questions`].filter(Boolean).join(" · ")}</span>
                         </span>
                         {score !== null && <span className="shrink-0 rounded-full bg-emerald-500/15 px-2.5 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300">{score}%</span>}
                         <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" aria-hidden />
