@@ -2,7 +2,7 @@ import { neon } from "@neondatabase/serverless";
 import { isNeonAdmin, isTrustedExamWorkflow } from "./neonAdmin.js";
 import { buildCurriculumIndex, canonicalYear4SpecialtyName, canonicalizeYear4Unit, resolveCurriculumUnit, rotateUnitsByYear } from "./examCurriculum.js";
 import { extractArticleImageSources, parseSpotMcqs } from "./spotImageSources.js";
-import { askModel, askGeminiModel, askGroqModel } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDraft } from "../../supabase/functions/_shared/topicAi.js";
 import { balanceBank, placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { isoWeekKey, shuffleQuestions } from "./examUtils.js";
@@ -17,7 +17,7 @@ const db = () => {
 };
 
 async function generateText(prompt, maxTokens = 5000, aiEnv) {
-  const result = await askModel(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
+  const result = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
   if (!result?.text?.trim()) throw new Error("The AI writer returned an empty response.");
   return result.text;
 }
@@ -75,7 +75,7 @@ async function reviewQuestions(questions, strict = true, aiEnv) {
       try {
         // Groq is the primary reviewer; its wrapper rotates the full Groq key
         // pool and falls back to Gemini only after all Groq routes fail.
-        const answer = await askGroqModel(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
+        const answer = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 45000, maxTokens: 5000, temperature: 0.1 });
         const match = answer.text.match(/\[[\s\S]*\]/);
         result = match ? JSON.parse(match[0]) : null;
         if (Array.isArray(result)) break;
