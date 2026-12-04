@@ -252,13 +252,34 @@ export default function Index() {
         </motion.div>
       </section>
 
+      {(user || homeYear) && (
+        <section className="mx-auto max-w-6xl px-5 pt-8 sm:pt-10" aria-label="Your study space">
+          <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-primary">{homeYear ? "Year " + homeYear + " · Personal study space" : "Personal study space"}</p>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">
+                {user ? "Welcome back, " + String(user.user_metadata?.full_name || user.user_metadata?.name || user.email?.split("@")[0] || "student").trim().split(/\s+/)[0] : "Pick up your studying"}
+              </h2>
+              <p className="mt-1 text-sm text-muted-foreground">{user ? "Your recent work, saved revision and progress." : "Your recent reading on this device."}</p>
+            </div>
+            {user && <Link to="/account" className="text-xs font-bold text-primary hover:underline">Account and study settings →</Link>}
+          </div>
+          <div className="grid gap-6 lg:grid-cols-2">
+            <DeferredHomeSection minHeight={90}><ContinueReading year={homeYear ?? undefined} /></DeferredHomeSection>
+            {user && <DeferredHomeSection minHeight={90}><MyDecksCard /></DeferredHomeSection>}
+          </div>
+        </section>
+      )}
+
+      {user && homeYear && <DeferredHomeSection minHeight={180}><SemesterDashboard /></DeferredHomeSection>}
+      {homeYear && <DeferredHomeSection minHeight={160}><YourUnits year={homeYear} /></DeferredHomeSection>}
       {!user && <DeferredHomeSection minHeight={160}><CoursePicker /></DeferredHomeSection>}
 
       <DeferredHomeSection minHeight={120}><ContestPromo /></DeferredHomeSection>
 
+
       <DeferredHomeSection minHeight={140}><div className="mx-auto max-w-6xl px-5 pt-8"><FriendZoneTeaser title="Friend Zone: play to remember" blurb="Race a friend on any topic, play Word Catch, or open a game anyone can join. Games are made from this site's notes and your year." /></div></DeferredHomeSection>
 
-      <DeferredHomeSection minHeight={180}><SemesterDashboard /></DeferredHomeSection>
 
       <DeferredHomeSection minHeight={280}><RecentlyPublished className="pt-10" limit={8} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
 
@@ -340,12 +361,10 @@ export default function Index() {
       <section className="band-surface">
       <div className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
         {/* Continue reading: follows the account across devices */}
-        <DeferredHomeSection minHeight={80}><ContinueReading className="mb-10" /></DeferredHomeSection>
-        <DeferredHomeSection minHeight={100}><MyDecksCard className="mb-10" /></DeferredHomeSection>
         <DeferredHomeSection minHeight={150}><QuestionOfTheDay className="mb-10" /></DeferredHomeSection>
         <DeferredHomeSection minHeight={150}><DrugOfTheDay className="mb-10" /></DeferredHomeSection>
 
-        {homeYear ? <DeferredHomeSection minHeight={220}><YourUnits year={homeYear} className="mb-10" /></DeferredHomeSection> : (
+        {!homeYear && (
           <>
         {/* Browse by Year */}
         <motion.div
