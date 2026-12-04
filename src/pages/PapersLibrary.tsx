@@ -13,7 +13,7 @@ type Kind = "CAT" | "Timed exam" | "Past paper" | "MCQ bank" | "Written practice
 type Source = "article" | "mcq" | "essay" | "full-paper";
 interface ExamResource {
   key: string; title: string; href: string; kind: Kind; source: Source; year: number | null;
-  semester: number | null; unit: string; examYear: string; at: number; detail: string;
+  semester: number | null; unit: string; examYear: string; at: number; detail: string; mergeKey?: string;
 }
 const dateOf = (...values: (string | null | undefined)[]) => {
   for (const v of values) { const n = v ? Date.parse(v) : 0; if (n > 0 && Number.isFinite(n)) return n; }
@@ -109,7 +109,7 @@ export default function PapersLibrary() {
     let active = true;
     void (async () => {
       const [articles, mcqs, essays, papers, curriculum] = await Promise.all([
-        queryRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,created_at,updated_at"),
+        queryRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
         queryRows("essays", "id,title,slug,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
@@ -128,17 +128,17 @@ export default function PapersLibrary() {
       for (const r of articles as any[]) {
         const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, r.content_kind, "article");
         if (kind === "Written practice" && !/\bmcq\b|\bsaq\b|\blaq\b|question bank|questions & answers/i.test(r.title)) continue;
-        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper" });
+        next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper", mergeKey: ["article", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
       }
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
         const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
-        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice" });
+        next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
         const kind = kindOf(r.title, r.category || "", "", "", "essay");
-        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(null, r.category), r.category || ""), unit: unitOf(null, r.category), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers" });
+        next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category) || curriculumSemester(semesterMap, yearOf(r.category), unitOf(null, r.category), r.category || ""), unit: unitOf(null, r.category), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers", mergeKey: ["essay", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category].join(":") });
       }
       for (const r of papers as any[]) {
         const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
@@ -146,9 +146,9 @@ export default function PapersLibrary() {
         next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title) || curriculumSemester(semesterMap, yearOf(r.category, Number(r.academic_year) || null), unitOf(r.unit, r.category), r.category || ""), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
       }
       const unique = new Map<string, ExamResource>();
-      for (const r of next.filter((x) => x.title && x.href && x.at > 0)) {
-        const old = unique.get(r.href);
-        if (!old || r.at > old.at) unique.set(r.href, r);
+      for (const r of next.filter((x) => x.title && x.href && x.at > 0).sort((a, b) => b.at - a.at)) {
+        const key = r.mergeKey || r.href;
+        if (!unique.has(key)) unique.set(key, r);
       }
       setRows([...unique.values()].sort((a, b) => b.at - a.at));
     })().catch(() => { if (active) setRows([]); }).finally(() => { if (active) setLoading(false); });
