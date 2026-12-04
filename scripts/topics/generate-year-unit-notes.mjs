@@ -7,10 +7,10 @@ let skipped = 0;
 for (let i = 0; i < count; i++) {
   const result = await maintenanceRequest("year-unit-note");
   if (result.done) {
-    console.log("[year-unit-notes] all eligible Year 5 and Year 6 units already have a published guide");
+    console.log("[year-unit-notes] all eligible Year 1–6 units already have a published study guide");
     break;
   }
-  if (!result.success) throw new Error(result.error || "A senior-year unit guide was not published.");
+  if (!result.success) throw new Error(result.error || "An academic-year unit study guide was not published.");
   if (result.existing) {
     skipped++;
     console.log("[year-unit-notes] already covered: " + result.title);
