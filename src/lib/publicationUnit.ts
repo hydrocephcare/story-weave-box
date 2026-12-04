@@ -23,8 +23,8 @@ export async function resolvePublicationUnit(category: string): Promise<Publicat
   const candidates = units.filter((unit) => {
     if (unit.legacy_category && unit.legacy_category === category) return true;
     const names = [unit.name, unit.short_name || ""].map(normalise);
-    const equivalent = [subject, ...(aliases[normalise(unit.name)] || [])];
-    return names.some((name) => equivalent.includes(name)) || equivalent.includes(subject) && names.includes("surgery");
+    const unitAliases = aliases[normalise(unit.name)] || [];
+    return names.includes(subject) || unitAliases.includes(subject);
   });
   if (candidates.length !== 1) return {};
   const unit = candidates[0];
