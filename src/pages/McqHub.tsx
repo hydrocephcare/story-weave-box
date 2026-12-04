@@ -21,11 +21,7 @@ function loadMcqCatalog(): Promise<CatalogRow[]> {
     if (error) throw error;
     const eligible = (data || []).filter(isPublicMcqSet).filter((r) => r.question_count > 0);
     const unique = new Map<string, CatalogRow>();
-    for (const row of eligible) {
-      const prior = unique.get(row.id);
-      const priority = (kind: string) => kind === "past_paper" ? 2 : 1;
-      if (!prior || priority(row.kind) > priority(prior.kind)) unique.set(row.id, row);
-    }
+    for (const row of eligible) { const prior = unique.get(row.id); if (!prior || row.kind === "bank") unique.set(row.id, row); }
     const rows = [...unique.values()];
     mcqCatalogCache = { rows, expiresAt: Date.now() + 5 * 60 * 1000 };
     return rows;
@@ -46,7 +42,7 @@ export default function McqHub() {
   const [rows, setRows] = useState<CatalogRow[] | null>(null);
   const [q, setQ] = useState("");
   const [kindFilter, setKindFilter] = useState<"all" | "cat" | "past_paper" | "topic">("all");
-  const { year: myYear } = useScopedYear();
+  const { year: myYear, ready: yearReady } = useScopedYear();
   // a student who has chosen a year sees that year's banks only; everyone else can browse any year
   const year = myYear ?? (Number(/(\d)/.exec(params.get("year") || "")?.[1]) || null);
   const unit = params.get("unit");
@@ -69,7 +65,7 @@ export default function McqHub() {
   const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
   const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
-  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind !== "past_paper" && !isCat(r));
+  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind === "bank" && !isCat(r));
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();
@@ -79,7 +75,7 @@ export default function McqHub() {
   const needles = q.toLowerCase().split(/\s+/).filter(Boolean);
   const list = useMemo(() => typed.filter((r) => (needles.length > 0 || !!unit || kindFilter !== "all") && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [typed, unit, q]);
   const yearCount = (y: number) => all.filter((r) => examYear(r.category, r.title) === y).length;
-  const loading = rows === null;
+  const loading = rows === null || !yearReady;
   const showList = needles.length > 0 || !!unit || kindFilter !== "all";
 
   return (
