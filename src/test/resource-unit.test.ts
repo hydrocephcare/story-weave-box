@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { resourceBelongsToAcademicUnit } from "@/lib/resource-unit";
+import { yearScopedCategory } from "@/lib/publicationUnit";
 
 const surgery = { id: "y4-surgery", name: "General Surgery", yearNumber: 4, categories: ["Year 4: General Surgery", "Year 4: Surgery"] };
 
@@ -21,5 +22,13 @@ describe("academic unit resource membership", () => {
     expect(resourceBelongsToAcademicUnit({ unit: "General Surgery", academic_year: 1 }, surgery)).toBe(false);
     expect(resourceBelongsToAcademicUnit({ unit: "General Surgery" }, surgery)).toBe(false);
     expect(resourceBelongsToAcademicUnit({ unit: "Anatomy", academic_year: 4 }, surgery)).toBe(false);
+  });
+});
+
+describe("year-scoped publication categories", () => {
+  it("adds the known year to an unscoped unit and preserves an existing year label", () => {
+    expect(yearScopedCategory("Surgery", 4)).toBe("Year 4: Surgery");
+    expect(yearScopedCategory("Year 4: General Surgery", 4)).toBe("Year 4: General Surgery");
+    expect(yearScopedCategory("Surgery", null)).toBe("Surgery");
   });
 });
