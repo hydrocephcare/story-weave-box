@@ -39,9 +39,11 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       const [t, stored] = await Promise.all([loadTopic(slug), loadStoredPage(slug)]);
       if (!active) return;
       setTopic(t);
-      const existing = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai ?? null) ? t?.ai ?? null : stored ?? t?.ai ?? null;
-      if (existing) setPage(existing);
+      const complete = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai ?? null) ? t?.ai ?? null : null;
+      const fallback = stored ?? t?.ai ?? null;
+      if (complete) setPage(complete);
       else {
+        if (fallback) setPage(fallback);
         setGenerating(true);
         const generated = await pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "").catch(() => null);
         if (active && generated) setPage(generated);
