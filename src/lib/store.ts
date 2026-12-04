@@ -41,6 +41,7 @@ export interface Article {
   /** Where the note came from: google_drive_* for lecturers' files imported from Drive, authored for notes written on the site. */
   source_type?: string;
   semester_number?: number;
+  unit_id?: string | null;
 }
 
 export interface ArticleCategory {
@@ -66,6 +67,7 @@ export interface FlashcardSet {
   owner_id?: string | null;
   source_reference?: string | null;
   source_type?: string | null;
+  unit_id?: string | null;
 }
 
 export interface McqSet {
@@ -102,6 +104,8 @@ export interface McqSet {
   source_type?: string | null;
   source_reference?: string | null;
   publication_destinations?: string[];
+  unit_id?: string | null;
+  semester_number?: number;
 }
 
 export interface Story {
@@ -972,7 +976,7 @@ export async function saveArticle(article: Omit<Article, "id"> & { id?: string }
   if (article.exam_type !== undefined) payload.exam_type = article.exam_type || null;
   if (article.exam_year !== undefined) payload.exam_year = article.exam_year || null;
   if (article.unit !== undefined) payload.unit = article.unit || null;
-  if ((article as any).unit_id !== undefined) payload.unit_id = (article as any).unit_id || null;
+  if (article.unit_id !== undefined) payload.unit_id = article.unit_id || null;
   if (article.semester_number !== undefined) payload.semester_number = article.semester_number || null;
 
   let saved: Article;
@@ -1124,7 +1128,7 @@ export async function saveFlashcardSet(set: Omit<FlashcardSet, "id"> & { id?: st
     category: set.category,
     is_raw: set.is_raw ?? false,
     slug: (set.slug && set.slug.trim()) || slugifyTitle(set.title) || null,
-    ...((set as any).unit_id !== undefined ? { unit_id: (set as any).unit_id || null } : {}),
+    ...(set.unit_id !== undefined ? { unit_id: set.unit_id || null } : {}),
   };
 
   if (set.id) {
@@ -1205,8 +1209,8 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
   if (set.exam_type !== undefined) payload.exam_type = set.exam_type || null;
   if (set.exam_year !== undefined) payload.exam_year = set.exam_year || null;
   if (set.unit !== undefined) payload.unit = set.unit || null;
-  if ((set as any).unit_id !== undefined) payload.unit_id = (set as any).unit_id || null;
-  if ((set as any).semester_number !== undefined) payload.semester_number = (set as any).semester_number || null;
+  if (set.unit_id !== undefined) payload.unit_id = set.unit_id || null;
+  if (set.semester_number !== undefined) payload.semester_number = set.semester_number || null;
   if (set.source_type !== undefined) payload.source_type = set.source_type || null;
   if (set.source_reference !== undefined) payload.source_reference = set.source_reference || null;
 
