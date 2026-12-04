@@ -1,6 +1,7 @@
 import { supabase } from "@/integrations/supabase/client";
 import { dedupeResourceSummaries, isPublicMcqSet, isPublicStudyTitle } from "@/lib/content-policy";
 import { buildMcqPath, buildBlogPath, buildFlashcardPath } from "@/lib/store";
+import { resourceBelongsToAcademicUnit } from "@/lib/resource-unit";
 
 export type ResourceType = "article" | "mcq" | "flashcard" | "exam" | "paper" | "story" | "essay";
 
@@ -351,12 +352,9 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
   const rows = [...bySlug.values(), ...byId.values()];
   const normalise = (value: string) => value.toLowerCase().replace(/\s+/g, " ").trim();
-  const belongsToThisUnit = (resource: any) => {
-    if (resource.unit_id) return resource.unit_id === unit.id;
-    if (resource.category && cats.includes(resource.category)) return true;
-    return Boolean(yearNumber && Number(resource.academic_year) === yearNumber &&
-      normalise(String(resource.unit || "")) === normalise(unit.name));
-  };
+  const belongsToThisUnit = (resource: any) => Boolean(yearNumber && resourceBelongsToAcademicUnit(resource, {
+    id: unit.id, name: unit.name, yearNumber, categories: cats,
+  }));
   const slugifyTitle = (value: string) => value.toLowerCase().trim().replace(/&/g, " and ")
     .replace(/[^a-z0-9\s-]/g, "").replace(/\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 
