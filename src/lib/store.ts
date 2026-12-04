@@ -584,6 +584,9 @@ function toArticlePreview(row: any): Article {
     featured_image: row.featured_image ?? undefined,
     content_kind: row.content_kind ?? undefined,
     content_type: row.content_type ?? undefined,
+    exam_year: row.exam_year ?? undefined,
+    exam_type: row.exam_type ?? undefined,
+    unit: row.unit ?? undefined,
     source_type: row.source_type ?? undefined,
     semester_number: row.semester_number ?? undefined,
   };
@@ -756,7 +759,7 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
   const tsQuery = safeQ.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 1).slice(0, 6).join(" & ");
   let query = supabase
     .from("articles")
-    .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type")
+    .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, exam_year, exam_type, unit")
     .eq("published", true)
     .or("is_raw.is.null,is_raw.eq.false")
     .is("deleted_at", null)
