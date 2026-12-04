@@ -103,24 +103,24 @@ export default function PapersLibrary() {
       if (!active) return;
       const next: ExamResource[] = [];
       for (const r of articles as any[]) {
-        const kind = kindOf(r.title, r.exam_type, r.content_type, r.content_kind, "article");
+        const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, r.content_kind, "article");
         if (kind === "Written practice" && !/\bmcq\b|\bsaq\b|\blaq\b|question bank|questions & answers/i.test(r.title)) continue;
         next.push({ key: "a:" + r.id, title: r.title, href: buildBlogPath(r), kind, source: "article", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "Study paper" });
       }
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
-        const kind = kindOf(r.title, r.exam_type, r.content_type, "", "mcq");
+        const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
         next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice" });
       }
       for (const r of essays as any[]) {
         if (!hasEssayContent(r)) continue;
-        const kind = kindOf(r.title, "", "", "", "essay");
+        const kind = kindOf(r.title, r.category || "", "", "", "essay");
         next.push({ key: "e:" + r.id, title: r.title, href: "/essays/" + (r.slug || r.id), kind, source: "essay", year: yearOf(r.category), semester: semesterOf(null, null, r.title + " " + r.category), unit: unitOf(null, r.category), examYear: "", at: dateOf(r.updated_at, r.created_at), detail: "Written questions with model answers" });
       }
       for (const r of papers as any[]) {
         const kind = kindOf(r.title, r.exam_type, "", "", "full-paper");
         const written = (r.essay_questions?.length || 0) + (r.short_answer_questions?.length || 0) + (r.long_answer_questions?.length || 0);
-        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + r.slug, kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
+        next.push({ key: "p:" + r.id, title: r.title, href: "/papers/" + (r.slug || r.id), kind, source: "full-paper", year: yearOf(r.category, Number(r.academic_year) || null), semester: semesterOf(null, r.exam_date, r.title), unit: unitOf(r.unit, r.category), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: `${r.mcqs?.length || 0} MCQs · ${written} written questions` });
       }
       const unique = new Map<string, ExamResource>();
       for (const r of next.filter((x) => x.title && x.href && x.at > 0)) {
