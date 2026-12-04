@@ -59,7 +59,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       safeRows("essays", "id,title,slug,category,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
       (supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
-      (supabase as any).from("topic_pages").select("slug,name,category,created_at,updated_at,featured_image,og_image_url,meta_description").eq("status", "published").order("updated_at", { ascending: false, nullsFirst: false }).limit(120).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
+      (supabase as any).from("topic_pages").select("slug,name,category,created_at,updated_at").eq("status", "published").order("updated_at", { ascending: false, nullsFirst: false }).limit(120).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
     ]);
     const rows: ResourceRow[] = [];
     for (const r of articles as any[]) {
@@ -83,7 +83,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
-    for (const r of topics as any[]) rows.push({ key: "t:" + r.slug, title: r.name, to: topicPath(r.slug), kind: "Topic guide", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Clinical medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.name, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
+    for (const r of topics as any[]) rows.push({ key: "t:" + r.slug, title: r.name, to: topicPath(r.slug), kind: "Topic guide", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Clinical medicine"), at: timestamp(r.updated_at, r.created_at), image: null, semester: null });
     const unique = new Map<string, ResourceRow>();
     for (const row of rows.filter((r) => r.title && r.to && r.at > 0).sort((a, b) => b.at - a.at)) {
       const key = row.mergeKey || row.to;
