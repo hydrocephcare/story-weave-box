@@ -112,9 +112,10 @@ export default function PapersLibrary() {
   useEffect(() => {
     let active = true;
     void (async () => {
-      const [articles, mcqs, essays, papers, curriculum] = await Promise.all([
+      const [articles, mcqs, essays, papers, catalogRows, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
+        (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
         queryRows("essays", "id,title,slug,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
         Promise.all([1,2,3,4,5,6].map(async (y) => {
@@ -124,6 +125,7 @@ export default function PapersLibrary() {
       ]);
       if (!active) return;
       const semesterMap = new Map<string, number>();
+      const catalogById = new Map<string, any>((catalogRows || []).map((row: any) => [row.id, row]));
       for (const group of curriculum) for (const u of group) if (u.semester) {
         semesterMap.set(u.year + ":" + normalKey(u.unit), u.semester);
         if (u.legacy) semesterMap.set(u.year + ":" + normalKey(u.legacy), u.semester);
@@ -136,7 +138,9 @@ export default function PapersLibrary() {
       }
       for (const r of mcqs as any[]) {
         if (!isPublicMcqSet(r)) continue;
-        const kind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
+        const derivedKind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
+        const catalogKind = catalogById.get(r.id)?.kind;
+        const kind: Kind = catalogKind === "past_paper" ? "Past paper" : derivedKind === "CAT" || derivedKind === "Timed exam" ? derivedKind : catalogKind === "exam" ? "Timed exam" : "MCQ bank";
         next.push({ key: "m:" + r.id, title: r.title, href: buildMcqPath(r), kind, source: "mcq", year: yearOf(r.category), semester: semesterOf(r.semester_number, null, r.title + " " + r.category), unit: unitOf(r.unit, r.category, yearOf(r.category)), examYear: r.exam_year || "", at: dateOf(r.updated_at, r.created_at), detail: "MCQ practice", mergeKey: ["mcq", r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.category, r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
       }
       for (const r of essays as any[]) {
