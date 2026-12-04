@@ -340,16 +340,7 @@ export default function Index() {
       {!user && <DeferredHomeSection minHeight={150}><CoursePicker /></DeferredHomeSection>}
       <DeferredHomeSection minHeight={160}><HomeStories /></DeferredHomeSection>
 
-      <footer className="border-t border-border bg-background">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-5 py-7 sm:flex-row">
-          <p className="text-sm text-muted-foreground">© {new Date().getFullYear()} OmpathStudy</p>
-          <div className="flex flex-wrap gap-4 text-sm">
-            <Link to="/about-us" className="text-muted-foreground hover:text-primary">About</Link>
-            <Link to="/contact" className="text-muted-foreground hover:text-primary">Contact</Link>
-            <Link to="/privacy" className="text-muted-foreground hover:text-primary">Privacy</Link>
-          </div>
-        </div>
-      </footer>
+ooter>
     </main>
   );
 }
