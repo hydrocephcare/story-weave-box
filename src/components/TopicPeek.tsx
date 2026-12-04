@@ -42,7 +42,7 @@ export default function TopicPeekHost() {
     // Start the MCQ-triggered reviewed page write immediately, in parallel with preview loading.
     // It intentionally has no abort signal: closing the popup must not discard the publication session.
     const revisionPagePromise = revisionContext?.question
-      ? loadTopic(slug).then((t) => pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? revisionContext.category ?? "", revisionContext)).catch(() => null)
+      ? loadTopic(slug).then((t) => pageForPeek(slug, revisionContext.parentTopic ?? t?.n ?? slug.replace(/-/g, " "), t?.c ?? revisionContext.category ?? "", revisionContext)).catch(() => null)
       : null;
     setPeek(null); setFilling(false);
     const blank: Omit<Peek, "names" | "written"> = { slug, name: slug.replace(/-/g, " ").replace(/\b([a-z])/g, (m) => m.toUpperCase()), category: "", summary: "", points: [], image: null };
