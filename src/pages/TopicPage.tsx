@@ -142,7 +142,7 @@ function Mcq({ q, n, topic }: { q: TopicQuestion; n: number; topic?: string }) {
           {q.u && <Link to={q.u} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">From: {q.s} <ChevronRight className="h-3.5 w-3.5" /></Link>}
         </div>
       )}
-      {done && <TopicRevisionAction question={q.q} options={q.o} explanation={q.e} correctAnswer={q.o[q.a]} category={topic} compact />}
+      {done && <TopicRevisionAction question={q.q} options={q.o} explanation={q.e} correctAnswer={q.o[q.a]} category={topic} parentTopic={topic} compact />}
     </article>
   );
 }

@@ -16,7 +16,7 @@ const GUEST_HOURLY_LIMIT = 5;
 const GUEST_DAILY_LIMIT = 15;
 
 const OPEN_IMAGE_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
-const CLINICAL_IMAGE = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
+const CLINICAL_IMAGE = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|pneumonia|bronchopneumonia|consolidation|infiltrate|bronchiolitis|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
 const stripMetadata = (value) => String(value || "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&#039;|&quot;/g, "'").replace(/\s+/g, " ").trim().slice(0, 180);
 
 /** Resolve open-licence Commons images before a newly generated topic page is saved. */

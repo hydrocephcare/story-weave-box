@@ -281,15 +281,59 @@ export async function ensureTopicPage(rawName: string): Promise<void> {
 }
 
 /** For the quick-read panel: the full write-up for a topic, from storage or written now. Null when it cannot be had. */
-export async function pageForPeek(slug: string, name: string, category: string): Promise<AiPage | null> {
+export async function pageForPeek(
+  slug: string,
+  name: string,
+  category: string,
+  revisionContext?: { question?: string; options?: string[]; correctAnswer?: string; explanation?: string; curriculumUnit?: string; curriculumFact?: string; curriculumTopic?: string; parentTopic?: string; parentEvidence?: string } | null,
+): Promise<AiPage | null> {
   const [stored, topic] = await Promise.all([loadStoredPage(slug), loadTopic(slug)]);
   if (isComprehensiveTopicPage(stored)) return stored;
   if (isComprehensiveTopicPage(topic?.ai ?? null)) return topic?.ai ?? null;
-  // A thin saved summary is useful while the comprehensive page is prepared,
-  // but it must not prevent the full topic writer from filling the missing sections.
-  const context = topic ? [topic.lead?.t, ...(topic.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(topic.snip ?? []).map((s) => s.t)].filter(Boolean).join("\n") : "";
+  // Build the write-up from the complete topic corpus, not only its short summary:
+  // include related MCQs, written questions, source notes and the exact triggering question.
+  const siteEvidence = topic ? [
+    topic.lead?.t,
+    ...(topic.sec ?? []).flatMap((section) => [section.h, ...section.b]),
+    ...(topic.snip ?? []).map((snippet) => snippet.t),
+    "Related site MCQs:",
+    ...(topic.qs ?? []).slice(0, 10).map((q, i) => "Q" + (i + 1) + ": " + q.q + "\nOptions: " + q.o.map((option, j) => String.fromCharCode(65 + j) + ". " + option).join("; ") + "\nAnswer: " + (q.o[q.a] ?? "Not supplied") + "\nRationale: " + q.e),
+    "Related site written questions:",
+    ...(topic.es ?? []).slice(0, 5).map((q) => q.q + "\nModel-answer extract: " + q.m.slice(0, 350)),
+    "Related source material:",
+    ...(topic.src ?? []).slice(0, 8).map((source) => source.t),
+  ].filter(Boolean).join("\n") : "";
+  const triggerEvidence = revisionContext?.question ? [
+    "MAIN PARENT TOPIC: " + (revisionContext.parentTopic ?? name),
+    "RELATED QUESTIONS AND SOURCE NOTES FROM THE SAME TOPIC BANK:",
+    (revisionContext.parentEvidence ?? "No additional source-bank material supplied").slice(0, 2200),
+    "EXACT MCQ THAT OPENED THIS REVISION SESSION:",
+    revisionContext.question,
+    "All answer options: " + (revisionContext.options ?? []).join(" | "),
+    "Correct answer: " + (revisionContext.correctAnswer ?? "Not supplied"),
+    "Existing explanation: " + (revisionContext.explanation ?? "Not supplied"),
+    "Curriculum unit: " + (revisionContext.curriculumUnit ?? category ?? "Infer from the clinical context"),
+    "Curriculum must-know: " + (revisionContext.curriculumFact ?? "No exact must-know match supplied"),
+    "Curriculum topic tag: " + (revisionContext.curriculumTopic ?? name),
+    "Instruction: teach the complete parent topic from foundations through clinical assessment, investigations, management and complications. Nest the tested subtopic under the correct parent-topic section; do not turn it into the whole page. Finish with an Exam connections and related questions section that synthesises the sibling MCQ themes and source notes supplied above.",
+  ].join("\n") : "";
+  const context = [triggerEvidence, siteEvidence].filter(Boolean).join("\n\n").slice(0, 5500);
   const r = await askServer(slug, name, category || topic?.c || "", context);
-  return r.status === "published" ? r.page : stored ?? topic?.ai ?? null;
+  if (r.status === "published") return r.page;
+  // A quick preview and the comprehensive revision panel can request the same page
+  // at once. If another request owns the writer, wait for its reviewed Neon publish
+  // instead of returning a thin preview and leaving the panel stuck on it.
+  if (r.status === "generating" || r.status === "busy") {
+    for (let poll = 0; poll < 30; poll++) {
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+      const status = await topicWriteStatus(slug);
+      if (status.status === "published") return status.page;
+      if (status.status === "rejected" || status.status === "failed" || status.status === "limit") break;
+    }
+    const recovered = await loadStoredPage(slug);
+    if (isComprehensiveTopicPage(recovered)) return recovered;
+  }
+  return stored ?? topic?.ai ?? null;
 }
 
 

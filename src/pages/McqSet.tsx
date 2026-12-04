@@ -508,8 +508,8 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                       const right = oi === q.correct_answer, was = tries.includes(oi);
                       const style = open ? (right ? "bg-emerald-500/10" : was ? "bg-rose-500/10 text-muted-foreground" : "text-muted-foreground") : was ? "bg-rose-500/10 text-muted-foreground line-through decoration-rose-500/50" : "hover:bg-primary/5";
                       return (
-                        <button key={oi} type="button" disabled={open || was} onClick={() => pick(i, oi)} aria-label={`Option ${LETTERS[oi]}: ${opt}${was ? " (not correct)" : ""}`} className={`flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left text-[15px] leading-snug transition-colors ${style}`}>
-                          <span className={`mt-px flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${open && right ? "bg-emerald-500 text-white" : was ? "bg-rose-500 text-white" : "bg-muted text-muted-foreground"}`}>{LETTERS[oi]}</span>
+                        <button key={oi} type="button" disabled={open || was} onClick={() => pick(i, oi)} aria-label={`Option ${LETTERS[oi]}: ${opt}${was ? " (not correct)" : ""}`} className={`flex w-full min-w-0 items-start gap-3 rounded-xl border border-border/70 px-3 py-3 text-left text-[15px] leading-relaxed transition-colors ${style} ${open && right ? "border-emerald-500/50" : was ? "border-rose-500/40" : "hover:border-primary/40"}`}>
+                          <span className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold ${open && right ? "bg-emerald-500 text-white" : was ? "bg-rose-500 text-white" : "bg-muted text-muted-foreground"}`}>{LETTERS[oi]}</span>
                           <span className="flex-1">{opt}</span>
                         </button>
                       );
@@ -518,15 +518,15 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                   {!open ? (
                     <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 px-3 text-sm">
                       {tries.length > 0 && <span className="font-semibold text-rose-600 dark:text-rose-300">Not quite. Try again.</span>}
-                      {tries.length > 0 && <TopicRevisionAction question={q.question} options={q.options} category={set.category} compact />}
+                      {tries.length > 0 && <TopicRevisionAction question={q.question} options={q.options} correctAnswer={q.options[q.correct_answer]} explanation={q.explanation} category={set.category} parentTopic={!isExamLike(set) ? set.title : undefined} parentEvidence={!isExamLike(set) ? [set.original_notes?.slice(0, 1200) ?? "", ...set.questions.filter((item) => item.question !== q.question).slice(0, 8).map((item, ri) => `Related question ${ri + 1}: ${item.question}\nOptions: ${item.options.join(" | ")}\nAnswer: ${item.options[item.correct_answer] ?? "Not supplied"}\nRationale: ${item.explanation ?? "Not supplied"}`)].filter(Boolean).join("\n\n") : undefined} compact />}
                       <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
-                    <div className="mt-3 border-l-[3px] border-primary/60 px-4 py-1">
-                      <p className={`text-sm font-bold ${first.get(i) === q.correct_answer ? "text-emerald-600 dark:text-emerald-300" : "text-foreground"}`}>{first.get(i) === q.correct_answer ? "Correct first time." : solved.has(i) ? `Correct${tries.length ? ` after ${tries.length} ${tries.length === 1 ? "try" : "tries"}` : ""}.` : "Answer revealed."} The answer is {LETTERS[q.correct_answer]}.</p>
-                      {q.explanation && <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">{q.explanation}</p>}
+                    <div className="mt-4 rounded-xl border border-primary/20 bg-primary/[0.04] p-4">
+                      <div className="flex flex-wrap items-center gap-2"><span className={`inline-flex items-center rounded-full px-2.5 py-1 text-xs font-bold ${first.get(i) === q.correct_answer ? "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300" : "bg-primary/10 text-primary"}`}>{first.get(i) === q.correct_answer ? "Correct first time" : solved.has(i) ? "Correct" : "Answer revealed"}</span><span className="text-sm font-bold">Answer {LETTERS[q.correct_answer]}: {q.options[q.correct_answer]}</span></div>
+                      {q.explanation && <p className="mt-3 text-[15px] leading-relaxed text-foreground/85">{q.explanation}</p>}
                       <button type="button" onClick={() => openAI(`Explain this question like I am a medical student and tell me what the examiner wants:\n${q.question}\nOptions: ${q.options.map((o, k) => `${LETTERS[k]}. ${o}`).join(" | ")}\nAnswer: ${LETTERS[q.correct_answer]}`)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain this with Ompath AI</button>
-                      <TopicRevisionAction question={q.question} options={q.options} explanation={q.explanation} correctAnswer={q.options[q.correct_answer]} category={set.category} compact />
+                      <TopicRevisionAction question={q.question} options={q.options} explanation={q.explanation} correctAnswer={q.options[q.correct_answer]} category={set.category} parentTopic={!isExamLike(set) ? title : undefined} parentEvidence={!isExamLike(set) ? [set.original_notes?.slice(0, 1200) ?? "", ...set.questions.filter((item) => item.question !== q.question).slice(0, 8).map((item, ri) => `Related question ${ri + 1}: ${item.question}\nOptions: ${item.options.join(" | ")}\nAnswer: ${item.options[item.correct_answer] ?? "Not supplied"}\nRationale: ${item.explanation ?? "Not supplied"}`)].filter(Boolean).join("\n\n") : undefined} compact />
                     </div>
                   )}
                 </article>

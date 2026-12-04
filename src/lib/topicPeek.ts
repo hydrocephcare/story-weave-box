@@ -6,11 +6,20 @@ import { loadWebMedia } from "@/lib/webMedia";
 
 export interface TopicRevisionContext {
   question?: string;
+  /** Main source topic or MCQ-bank heading; the tested sub-concept remains nested beneath it. */
+  parentTopic?: string;
+  /** Sibling MCQs and source notes from the same topic bank, used to teach the whole parent topic. */
+  parentEvidence?: string;
+  testedSubtopic?: string;
   explanation?: string;
   correctAnswer?: string;
   category?: string;
   /** Complete MCQ answer choices, retained so the revision sheet teaches the tested distinction. */
   options?: string[];
+  /** Unit and curriculum anchor matched from the site's own year/rotation must-knows. */
+  curriculumUnit?: string;
+  curriculumFact?: string;
+  curriculumTopic?: string;
 }
 type Listener = (slug: string | null) => void;
 type RevisionListener = (context: TopicRevisionContext | null) => void;

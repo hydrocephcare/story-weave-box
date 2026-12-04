@@ -9,11 +9,13 @@ import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "@/hooks/use-toast";
 import { mdToHtml } from "@/lib/miniMarkdown";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 type Mode = "comprehensive" | "basics" | "clinical" | "comparison" | "cases" | "flashcards";
 
 function TextBlock({ value }: { value: string }) {
-  return <div className="whitespace-pre-wrap text-[14px] leading-7 text-foreground/85">{value}</div>;
+  const html = useMemo(() => mdToHtml(value).html, [value]);
+  return <div className="note-body text-[14px] leading-7 text-foreground/85" dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
 export default function TopicRevisionPanel({ slug, context }: { slug: string; context: TopicRevisionContext | null }) {
@@ -33,9 +35,11 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   const [showCardAnswer, setShowCardAnswer] = useState(false);
   const [cardMarks, setCardMarks] = useState<Record<number, "known" | "again">>({});
   const [scheduled, setScheduled] = useState(false);
+  const [selectedVisual, setSelectedVisual] = useState<{ u: string; title: string; page: string; credit: string; licence: string } | null>(null);
   const { user } = useAuth();
-  const name = topic?.n ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
+  const name = topic?.n ?? context?.parentTopic ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
   const category = topic?.c ?? context?.category ?? "Medical revision";
+  const hasMcqContext = Boolean(context?.question && ((context.options?.length ?? 0) > 0 || context.correctAnswer || context.explanation));
 
   useEffect(() => {
     let active = true;
@@ -50,7 +54,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       else {
         if (fallback) setPage(fallback);
         setGenerating(true);
-        const generated = await pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "").catch(() => null);
+        const generated = await pageForPeek(slug, context?.parentTopic ?? t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "", context).catch(() => null);
         if (active && generated) {
           setPage(generated);
           if (!isComprehensiveTopicPage(generated)) setError("Only partial published notes are currently available for this topic. The linked resources remain available, and Ompath AI can still teach the missing concepts in the other learning modes.");
@@ -59,14 +63,35 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         if (active) setGenerating(false);
       }
       if (active) setLoading(false);
-      const names = [t?.n ?? slug.replace(/-/g, " "), ...(t?.a ?? [])].filter(Boolean);
+      const names = [context?.testedSubtopic, context?.curriculumTopic, t?.n ?? context?.parentTopic ?? slug.replace(/-/g, " "), ...(t?.a ?? [])].filter((value): value is string => Boolean(value));
       // Load open-licence images after the notes render so a slow image lookup
       // never delays the revision pop-up itself.
       const found = await loadWebMedia(names).catch(() => null);
-      if (active) setMedia(found);
+      if (active && found) setMedia((current) => ({
+        ...found,
+        hero: found.hero ?? current?.hero ?? null,
+        more: [...found.more, ...(current?.more ?? [])].filter((image, index, all) => all.findIndex((x) => x.u === image.u) === index).slice(0, 10),
+      }));
     })().catch(() => { if (active) { setError("Could not load the topic resources. Please try again."); setLoading(false); setGenerating(false); } });
     return () => { active = false; };
   }, [slug]);
+
+  useEffect(() => {
+    const focused = context?.testedSubtopic;
+    if (!focused || focused.trim().toLowerCase() === name.trim().toLowerCase()) return;
+    let active = true;
+    // When the background MCQ mapper identifies a narrower concept (e.g. asthma or pneumonia),
+    // fetch that concept's clinical images as well as the parent topic's visuals.
+    void loadWebMedia([focused]).then((found) => {
+      if (!active || !found) return;
+      setMedia((current) => ({
+        ...found,
+        hero: found.hero ?? current?.hero ?? null,
+        more: [...found.more, ...(current?.more ?? [])].filter((image, index, all) => all.findIndex((x) => x.u === image.u) === index).slice(0, 10),
+      }));
+    }).catch(() => undefined);
+    return () => { active = false; };
+  }, [context?.testedSubtopic, name]);
 
   useEffect(() => {
     try { setCardMarks(JSON.parse(localStorage.getItem("ompath_topic_cards_" + slug) ?? "{}") as Record<number, "known" | "again">); } catch { setCardMarks({}); }
@@ -74,7 +99,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
 
   useEffect(() => {
     let active = true;
-    if (!context?.question) { setQuestionTeaching(""); setQuestionTeachingBusy(false); return () => { active = false; }; }
+    if (!hasMcqContext || !context) { setQuestionTeaching(""); setQuestionTeachingBusy(false); return () => { active = false; }; }
     setQuestionTeaching("");
     setQuestionTeachingBusy(true);
     const optionLines = (context.options ?? []).map((option, i) => String.fromCharCode(65 + i) + ". " + option).join("\n");
@@ -87,9 +112,13 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       "Answer choices:\n" + (optionLines || "Not supplied"),
       "Correct answer: " + (context.correctAnswer || "Not supplied"),
       "Existing explanation: " + (context.explanation || "Not supplied"),
-      "Mapped topic page: " + name,
+      "Main topic page: " + (context.parentTopic || name),
+      "Question subtopic (teach this inside the main topic): " + (context.testedSubtopic || context.curriculumTopic || "Identify from the stem and choices"),
+      "Academic unit from curriculum: " + (context.curriculumUnit || category),
+      "Relevant curriculum must-know: " + (context.curriculumFact || "Infer the relevant syllabus content from the question and topic."),
+      "Curriculum topic tag: " + (context.curriculumTopic || name),
       "Department: " + category,
-      "Limit the clarification to about 300–500 words. Do not drift into unrelated sections of the broader topic."
+      "Limit the clarification to about 300–500 words. Do not drift into unrelated sections of the broader topic. The comprehensive topic notes below must still teach the whole topic, not just this MCQ."
     ].join("\n\n");
     void askOmpathAi(prompt, "", name, category).then((answer) => {
       if (active) setQuestionTeaching(answer || "A focused explanation is not available at the moment. The full topic notes remain below.");
@@ -97,7 +126,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       if (active) setQuestionTeaching("The focused explanation is temporarily unavailable. The full topic notes remain below.");
     }).finally(() => { if (active) setQuestionTeachingBusy(false); });
     return () => { active = false; };
-  }, [slug, context, name, category]);
+  }, [slug, context, name, category, hasMcqContext]);
 
   useEffect(() => {
     let active = true;
@@ -230,21 +259,23 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   };
 
   return (
+    <>
     <section className="mt-5 space-y-5" aria-label={`Comprehensive revision: ${name}`}>
       <div className="rounded-2xl border border-primary/25 bg-primary/5 p-4">
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary"><BookOpen className="h-4 w-4" /> Comprehensive topic revision</div>
         <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">{name}</h2>
         <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{category}</p>
-        {context?.question && <div className="mt-3 rounded-xl border border-primary/20 bg-background/90 p-3">
+        {context?.parentTopic && <p className="mt-2 text-sm text-muted-foreground">Main topic: <strong className="text-foreground">{context.parentTopic}</strong>{context.testedSubtopic ? <> · Tested subtopic: <strong className="text-foreground">{context.testedSubtopic}</strong></> : null}</p>}
+        {hasMcqContext && context?.question && <div className="mt-3 rounded-xl border border-primary/20 bg-background/90 p-3">
           <p className="text-[10px] font-bold uppercase tracking-wider text-primary">Question-specific clarification</p>
           <p className="mt-1 text-sm font-semibold leading-relaxed">{context.question}</p>
-          {context.options?.length ? <ol className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">{context.options.map((option, i) => <li key={i}><strong>{String.fromCharCode(65 + i)}.</strong> {option}</li>)}</ol> : null}
+          {context.options?.length ? <details className="mt-2"><summary className="cursor-pointer text-xs font-semibold text-primary">Show all answer choices</summary><ol className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">{context.options.map((option, i) => <li key={i}><strong>{String.fromCharCode(65 + i)}.</strong> {option}</li>)}</ol></details> : null}
           {context.correctAnswer && <p className="mt-2 text-xs font-semibold text-foreground">Correct answer: {context.correctAnswer}</p>}
           {context.explanation && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Provided rationale: {context.explanation}</p>}
         </div>}
       </div>
 
-      {context?.question && <section className="rounded-2xl border border-primary/25 bg-primary/5 p-4" aria-label="Focused MCQ explanation">
+      {hasMcqContext && context?.question && <section className="rounded-2xl border border-primary/25 bg-primary/5 p-4" aria-label="Focused MCQ explanation">
         <h3 className="font-serif text-lg font-bold">What this MCQ is actually testing</h3>
         {questionTeachingBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/> Analysing the stem and answer choices…</div> : <div className="mt-3"><TextBlock value={questionTeaching || "Preparing a focused explanation…"} /></div>}
       </section>}
@@ -263,7 +294,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       {mode === "comprehensive" && (
         <>
           {page?.summary && <div><h3 className="mb-2 font-serif text-lg font-bold">Overview</h3><TextBlock value={page.summary}/>{page.clinicalScope && <p className="mt-2 text-xs text-muted-foreground">Clinical scope: {page.clinicalScope}</p>}{page.aka?.length ? <p className="mt-1 text-xs text-muted-foreground">Also known as: {page.aka.join(", ")}</p> : null}</div>}
-          {sections.length > 0 ? sections.map((s, i) => <article key={`${s.h}-${i}`} className="rounded-xl border border-border bg-card p-4"><h3 className="font-serif text-lg font-bold">{s.h}</h3>{s.p && <div className="mt-2"><TextBlock value={s.p}/></div>}{s.b?.length ? <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/85">{s.b.map((b, j) => <li key={j}>{b}</li>)}</ul> : null}{s.t?.length ? <dl className="mt-3 space-y-3">{s.t.map((t,j)=><div key={j}><dt className="font-semibold">{t.a}</dt><dd className="text-sm leading-relaxed text-muted-foreground">{t.b}</dd></div>)}</dl> : null}</article>) : !loading && <p className="text-sm text-muted-foreground">No full write-up is published yet. Use the basics or clinical teaching modes, or open the linked site resources below.</p>}
+          {sections.length > 0 ? sections.map((s, i) => <details key={`${s.h}-${i}`} className="rounded-xl border border-border bg-card p-4"><summary className="cursor-pointer list-none pr-6 font-serif text-lg font-bold marker:hidden">{s.h}<span className="float-right text-xs font-semibold text-primary">Expand</span></summary>{s.p && <div className="mt-3"><TextBlock value={s.p}/></div>}{s.b?.length ? <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/85">{s.b.map((b, j) => <li key={j}>{b}</li>)}</ul> : null}{s.t?.length ? <dl className="mt-3 space-y-3">{s.t.map((t,j)=><div key={j}><dt className="font-semibold">{t.a}</dt><dd className="text-sm leading-relaxed text-muted-foreground">{t.b}</dd></div>)}</dl> : null}</details>) : !loading && <p className="text-sm text-muted-foreground">No full write-up is published yet. Use the basics or clinical teaching modes, or open the linked site resources below.</p>}
           {page?.exam?.length ? <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">Examination essentials</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.exam.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}          {!isComprehensiveTopicPage(page) && <div className="rounded-xl border border-primary/25 bg-primary/5 p-4"><h3 className="font-serif text-lg font-bold">Complete this topic with Ompath AI</h3><p className="mt-1 text-sm text-muted-foreground">The published notes do not yet cover every revision section. Generate a full MBChB lesson using the available site content as context.</p><button type="button" onClick={() => void askMode("comprehensive")} disabled={aiBusy} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-50">{aiBusy ? "Preparing full notes…" : "Generate comprehensive notes"}</button></div>}
           {aiText && <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">Ompath AI supplementary revision</h3><div className="note-body mt-2 text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: aiHtml }} /></div>}{page?.whenToSeekHelp?.length ? <div className="rounded-xl border border-rose-500/30 bg-rose-500/5 p-4"><h3 className="font-serif text-lg font-bold text-rose-700">Red flags and urgent features</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.whenToSeekHelp.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}
           {(page?.deep?.facts?.length || page?.deep?.mnemonics?.length || page?.deep?.mistakes?.length) ? <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">High-yield revision points</h3>{page.deep?.facts?.length ? <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.deep.facts.map((x,i)=><li key={"f"+i}>{x}</li>)}</ul> : null}{page.deep?.mnemonics?.map((m,i)=><p key={"m"+i} className="mt-3 text-sm"><strong>{m.n}:</strong> {m.t}</p>)}{page.deep?.mistakes?.length ? <div className="mt-3"><strong className="text-sm">Common mistakes</strong><ul className="mt-1 list-disc space-y-1 pl-5 text-sm">{page.deep.mistakes.map((x,i)=><li key={"e"+i}>{x}</li>)}</ul></div> : null}</div> : null}
@@ -284,7 +315,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
 
       {mode === "flashcards" && <div className="rounded-xl border border-border bg-card p-4"><div className="flex items-center justify-between text-xs text-muted-foreground"><span>Card {Math.min(cardIndex+1,cards.length)} of {cards.length}</span><span>Active recall</span></div>{cards.length ? <><button type="button" onClick={() => setShowCardAnswer((v)=>!v)} className="mt-3 min-h-36 w-full rounded-xl bg-muted/60 p-5 text-left"><p className="text-xs font-bold uppercase tracking-wider text-primary">{showCardAnswer ? "Answer" : "Question"}</p><p className="mt-2 whitespace-pre-wrap text-base font-semibold leading-relaxed">{showCardAnswer ? cards[cardIndex]?.a : cards[cardIndex]?.q}</p></button><div className="mt-3 flex justify-between gap-2"><button type="button" onClick={() => {setCardIndex((i)=>Math.max(0,i-1));setShowCardAnswer(false);}} disabled={cardIndex===0} className="rounded-full border border-border px-4 py-2 text-sm font-semibold disabled:opacity-40">Previous</button><button type="button" onClick={() => {setCardIndex((i)=>Math.min(cards.length-1,i+1));setShowCardAnswer(false);}} disabled={cardIndex>=cards.length-1} className="rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-40">Next</button></div>{showCardAnswer && <div className="mt-3 flex flex-wrap gap-2"><button type="button" onClick={() => { const next = { ...cardMarks, [cardIndex]: "known" as const }; setCardMarks(next); try { localStorage.setItem("ompath_topic_cards_" + slug, JSON.stringify(next)); } catch { /* best effort */ } }} className="rounded-full border border-emerald-500/40 px-3 py-2 text-xs font-bold text-emerald-700">I knew this</button><button type="button" onClick={() => { const next = { ...cardMarks, [cardIndex]: "again" as const }; setCardMarks(next); try { localStorage.setItem("ompath_topic_cards_" + slug, JSON.stringify(next)); } catch { /* best effort */ } void schedule(); }} className="rounded-full border border-amber-500/40 px-3 py-2 text-xs font-bold text-amber-700">Review again</button><span className="self-center text-[11px] text-muted-foreground">{cardMarks[cardIndex] === "known" ? "Marked as known" : cardMarks[cardIndex] === "again" ? "Added to review" : "Rate your recall"}</span></div>}</> : <p className="mt-3 text-sm text-muted-foreground">Flashcards will appear when this topic has viva or revision questions.</p>}</div>}
 
-      {mode !== "flashcards" && visuals.length > 0 && <div><h3 className="mb-2 flex items-center gap-2 font-serif text-lg font-bold"><ImageIcon className="h-4 w-4 text-primary"/> Medical pictorials</h3><div className="grid grid-cols-2 gap-3">{visuals.slice(0,8).map((image,i)=><a key={image.u+i} href={image.page || image.u} target="_blank" rel="noreferrer" className="overflow-hidden rounded-xl border border-border bg-card"><img src={image.u} alt={image.title} loading="lazy" className="h-32 w-full bg-white object-contain"/><span className="block p-2 text-xs font-medium leading-snug">{image.title}</span><span className="block px-2 pb-2 text-[10px] leading-snug text-muted-foreground">{image.credit} · {image.licence}</span></a>)}</div></div>}
+      {mode !== "flashcards" && visuals.length > 0 && <div><h3 className="mb-2 flex items-center gap-2 font-serif text-lg font-bold"><ImageIcon className="h-4 w-4 text-primary"/> Medical pictorials</h3><div className="grid grid-cols-2 gap-3">{visuals.slice(0,8).map((image,i)=><article key={image.u+i} className="overflow-hidden rounded-xl border border-border bg-card"><button type="button" onClick={() => setSelectedVisual(image)} className="block w-full text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"><img src={image.u} alt={image.title} loading="lazy" className="h-32 w-full bg-white object-contain"/><span className="block p-2 text-xs font-medium leading-snug">{image.title}</span><span className="block px-2 pb-2 text-[10px] leading-snug text-muted-foreground">Tap to enlarge</span></button>{image.page && <a href={image.page} target="_blank" rel="noreferrer" className="block border-t border-border px-2 py-2 text-[10px] font-semibold text-primary">Image source and licence</a>}</article>)}</div></div>}
 
       {mode !== "flashcards" && practiceQuestions.length ? <div className="space-y-3"><h3 className="font-serif text-lg font-bold">Related practice questions</h3>{practiceQuestions.slice(0,12).map((q,i)=><article key={i} className="rounded-xl border border-border p-3"><p className="text-sm font-semibold">{q.q}</p><div className="mt-2 space-y-1">{q.o.map((o,j)=><p key={j} className="text-sm text-muted-foreground">{String.fromCharCode(65+j)}. {o}</p>)}</div><button type="button" onClick={()=>setRevealed((v)=>({...v,[i]:!v[i]}))} className="mt-2 text-xs font-bold text-primary">{revealed[i]?"Hide answer":"Reveal answer"}</button>{revealed[i]&&<p className="mt-2 text-sm leading-relaxed"><strong>Answer: {String.fromCharCode(65+q.a)}.</strong> {q.o[q.a]} {q.e}</p>}</article>)}</div> : null}
 
@@ -305,5 +336,14 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       </div>
       {page?.reviewed === false && <p className="text-xs text-muted-foreground">Clinical safety: verify drug doses, thresholds and treatment recommendations against current local guidelines and your course references.</p>}
     </section>
+    <Dialog open={Boolean(selectedVisual)} onOpenChange={(open) => !open && setSelectedVisual(null)}>
+      <DialogContent className="max-h-[92dvh] w-[94vw] max-w-4xl overflow-y-auto">
+        <DialogHeader><DialogTitle>{selectedVisual?.title ?? "Medical image"}</DialogTitle><DialogDescription>Educational visual for this topic. Check the source and licence before reuse.</DialogDescription></DialogHeader>
+        {selectedVisual && <img src={selectedVisual.u} alt={selectedVisual.title} className="max-h-[68dvh] w-full rounded-xl bg-white object-contain" />}
+        {selectedVisual && <p className="text-xs text-muted-foreground">{selectedVisual.credit} · {selectedVisual.licence}</p>}
+        {selectedVisual?.page && <a href={selectedVisual.page} target="_blank" rel="noreferrer" className="text-sm font-semibold text-primary hover:underline">Open image source</a>}
+      </DialogContent>
+    </Dialog>
+    </>
   );
 }
