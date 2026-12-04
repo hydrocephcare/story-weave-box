@@ -9,6 +9,8 @@ export interface TopicRevisionContext {
   explanation?: string;
   correctAnswer?: string;
   category?: string;
+  /** Complete MCQ answer choices, retained so the revision sheet teaches the tested distinction. */
+  options?: string[];
 }
 type Listener = (slug: string | null) => void;
 type RevisionListener = (context: TopicRevisionContext | null) => void;
@@ -23,6 +25,7 @@ export const topicPeek = {
   openDrug(id: string) { current = "drug:" + id; revisionContext = null; emit(); emitRevision(); },
   open(slug: string) { current = slug.replace(/^\/?topic\//, ""); revisionContext = null; emit(); emitRevision(); },
   openRevision(slug: string, context: TopicRevisionContext = {}) { current = slug.replace(/^\/?topic\//, ""); revisionContext = context; emit(); emitRevision(); },
+  isRevisionCurrent(context: TopicRevisionContext) { return current !== null && revisionContext === context; },
   close() { current = null; revisionContext = null; emit(); emitRevision(); },
   subscribe(l: Listener) { listeners.add(l); l(current); return () => { listeners.delete(l); }; },
   subscribeRevision(l: RevisionListener) { revisionListeners.add(l); l(revisionContext); return () => { revisionListeners.delete(l); }; },

@@ -77,7 +77,7 @@ export default function MyMistakes() {
               </ul>
             )}
             {m.explanation && <p className="mt-3 rounded-lg bg-primary/5 p-3 text-sm"><strong>Why:</strong> {m.explanation}</p>}
-            <TopicRevisionAction question={m.question} explanation={m.explanation ?? undefined} correctAnswer={m.options?.[m.correct]} category={m.category} compact />
+            <TopicRevisionAction question={m.question} options={m.options ?? []} explanation={m.explanation ?? undefined} correctAnswer={m.options?.[m.correct]} category={m.category} compact />
             <div className="mt-3 flex flex-wrap items-center gap-3 text-sm">
               <Link to={buildMcqPath({ id: m.set_id, title: m.set_title, slug: m.set_slug })} className="font-bold text-primary hover:underline">Practise this set</Link>
               <button type="button" onClick={() => mark(m)} className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-primary">I understand this</button>

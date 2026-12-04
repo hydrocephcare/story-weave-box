@@ -25,6 +25,8 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   const [mode, setMode] = useState<Mode>("comprehensive");
   const [aiText, setAiText] = useState("");
   const [aiBusy, setAiBusy] = useState(false);
+  const [questionTeaching, setQuestionTeaching] = useState("");
+  const [questionTeachingBusy, setQuestionTeachingBusy] = useState(false);
   const [error, setError] = useState("");
   const [revealed, setRevealed] = useState<Record<number, boolean>>({});
   const [cardIndex, setCardIndex] = useState(0);
@@ -69,6 +71,33 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   useEffect(() => {
     try { setCardMarks(JSON.parse(localStorage.getItem("ompath_topic_cards_" + slug) ?? "{}") as Record<number, "known" | "again">); } catch { setCardMarks({}); }
   }, [slug]);
+
+  useEffect(() => {
+    let active = true;
+    if (!context?.question) { setQuestionTeaching(""); setQuestionTeachingBusy(false); return () => { active = false; }; }
+    setQuestionTeaching("");
+    setQuestionTeachingBusy(true);
+    const optionLines = (context.options ?? []).map((option, i) => String.fromCharCode(65 + i) + ". " + option).join("\n");
+    const prompt = [
+      "Teach the exact learning objective tested by this medical-school MCQ. This is a focused question clarification, NOT a general overview of the whole topic.",
+      "Start from the key concept and explain the reasoning step by step at MBChB level. Keep every paragraph directly relevant to this stem and its answer choices.",
+      "Use these headings: What the examiner is testing; The core concept from first principles; How to reason through the stem; Why the correct answer is correct; Why each other option is incorrect (address every supplied option); Exam takeaway.",
+      "Do not invent clinical facts, thresholds, or drug doses. If the supplied explanation conflicts with established medicine, flag the uncertainty rather than repeating it.",
+      "Question: " + context.question,
+      "Answer choices:\n" + (optionLines || "Not supplied"),
+      "Correct answer: " + (context.correctAnswer || "Not supplied"),
+      "Existing explanation: " + (context.explanation || "Not supplied"),
+      "Mapped topic page: " + name,
+      "Department: " + category,
+      "Limit the clarification to about 300–500 words. Do not drift into unrelated sections of the broader topic."
+    ].join("\n\n");
+    void askOmpathAi(prompt, "", name, category).then((answer) => {
+      if (active) setQuestionTeaching(answer || "A focused explanation is not available at the moment. The full topic notes remain below.");
+    }).catch(() => {
+      if (active) setQuestionTeaching("The focused explanation is temporarily unavailable. The full topic notes remain below.");
+    }).finally(() => { if (active) setQuestionTeachingBusy(false); });
+    return () => { active = false; };
+  }, [slug, context, name, category]);
 
   useEffect(() => {
     let active = true;
@@ -206,8 +235,19 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary"><BookOpen className="h-4 w-4" /> Comprehensive topic revision</div>
         <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">{name}</h2>
         <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{category}</p>
-        {context?.question && <div className="mt-3 rounded-xl bg-background/80 p-3"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Why this topic was opened</p><p className="mt-1 text-sm font-medium leading-relaxed">{context.question}</p>{context.correctAnswer && <p className="mt-2 text-xs text-muted-foreground">Correct answer: {context.correctAnswer}</p>}{context.explanation && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{context.explanation}</p>}</div>}
+        {context?.question && <div className="mt-3 rounded-xl border border-primary/20 bg-background/90 p-3">
+          <p className="text-[10px] font-bold uppercase tracking-wider text-primary">Question-specific clarification</p>
+          <p className="mt-1 text-sm font-semibold leading-relaxed">{context.question}</p>
+          {context.options?.length ? <ol className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">{context.options.map((option, i) => <li key={i}><strong>{String.fromCharCode(65 + i)}.</strong> {option}</li>)}</ol> : null}
+          {context.correctAnswer && <p className="mt-2 text-xs font-semibold text-foreground">Correct answer: {context.correctAnswer}</p>}
+          {context.explanation && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Provided rationale: {context.explanation}</p>}
+        </div>}
       </div>
+
+      {context?.question && <section className="rounded-2xl border border-primary/25 bg-primary/5 p-4" aria-label="Focused MCQ explanation">
+        <h3 className="font-serif text-lg font-bold">What this MCQ is actually testing</h3>
+        {questionTeachingBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/> Analysing the stem and answer choices…</div> : <div className="mt-3"><TextBlock value={questionTeaching || "Preparing a focused explanation…"} /></div>}
+      </section>}
 
       <div className="flex flex-wrap gap-2" role="group" aria-label="Learning mode">
         {([{id:"comprehensive",label:"Full notes",icon:BookOpen},{id:"basics",label:"Start from basics",icon:Brain},{id:"clinical",label:"Clinical application",icon:Stethoscope},{id:"comparison",label:"Compare conditions",icon:RefreshCw},{id:"cases",label:"Clinical cases",icon:ClipboardList},{id:"flashcards",label:"Flashcards",icon:BookOpen}] as const).map((item) => {

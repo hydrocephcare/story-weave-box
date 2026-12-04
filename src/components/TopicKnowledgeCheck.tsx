@@ -71,7 +71,7 @@ export default function TopicKnowledgeCheck({ topic, unit, overview, sourceText 
     {selected !== null && <div className="mt-3 rounded-xl border border-border bg-card p-3">
       <p className="text-sm font-bold">{selected === q.answer ? "Correct." : `Not quite. The correct answer is ${String.fromCharCode(65+q.answer)}.`}</p>
       <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{q.explanation}</p>
-      <TopicRevisionAction question={q.question} explanation={q.explanation} correctAnswer={q.options[q.answer]} category={topic} compact />
+      <TopicRevisionAction question={q.question} options={q.options} explanation={q.explanation} correctAnswer={q.options[q.answer]} category={topic} compact />
       <button type="button" onClick={() => { if (index + 1 >= questions.length) setFinished(true); else { setIndex((v) => v + 1); setSelected(null); } }} className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">{index + 1 >= questions.length ? "See my score" : "Next question"} <ArrowRight className="h-4 w-4" /></button>
     </div>}
   </section>;
