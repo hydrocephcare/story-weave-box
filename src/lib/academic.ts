@@ -414,7 +414,7 @@ export function classifyContentType(r: UnitResource): ContentType {
   // Exam metadata takes precedence over generic MCQ/Notes labels.
   if (/\bcat\b|continuous assessment/.test(examType)) return "CAT";
   if (/past (paper|examination)|main exam|end[- ]of[- ](?:the )?(?:\d+(?:st|nd|rd|th) )?semester|end[- ]of[- ]year|supplementary exam/.test(examType)) return "Past Paper";
-  if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : /past (paper|examination)|main exam/.test(title) ? "Past Paper" : "MCQ Bank";
+  if (r.kind === "mcq") return /\bcat\b|continuous assessment/.test(title) ? "CAT" : (r.publication_destinations || []).includes("past_papers") || /past (paper|examination)|main exam/.test(title) ? "Past Paper" : "MCQ Bank";
   if (/weekly/.test(examType)) return "Timed Exam";
   if (explicit === "CAT" || /continuous assessment/.test(explicit.toLowerCase())) return "CAT";
   if (explicit === "Past Paper") return "Past Paper";
