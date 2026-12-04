@@ -63,7 +63,7 @@ export default function McqHub() {
 
   const all = rows || [];
   const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
-  const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
+  const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test|weekly exam|spot exam/i.test(`${r.title} ${r.category}`);
   const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
   const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" && !isCat(r) : r.kind === "bank" && !isCat(r));
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
