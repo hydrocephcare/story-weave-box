@@ -13,6 +13,7 @@ describe("academic unit resource membership", () => {
     expect(resourceBelongsToAcademicUnit({ category: "Year 4: Surgery" }, surgery)).toBe(true);
     expect(resourceBelongsToAcademicUnit({ category: "Year 1: Anatomy" }, surgery)).toBe(false);
     expect(resourceBelongsToAcademicUnit({ category: "Year 3: Pathology" }, surgery)).toBe(false);
+    expect(resourceBelongsToAcademicUnit({ category: "Year 4: Surgery", academic_year: 1 }, surgery)).toBe(false);
   });
 
   it("requires an explicit matching year when matching by unit name", () => {
