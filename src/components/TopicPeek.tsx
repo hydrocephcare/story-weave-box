@@ -48,9 +48,11 @@ export default function TopicPeekHost() {
       if (!on) return;
       setPeek(p);
       // nothing written for this topic yet: it is prepared now, and the panel fills in when it is ready
-      if (!p.written && !p.points.length) {
+      // An MCQ-triggered revision always starts the full, reviewed topic-page write, even when a short preview exists.
+      // Closing the sheet does not abort this server request; a successful reviewed page is saved for everyone.
+      if (revisionContext?.question || (!p.written && !p.points.length)) {
         setFilling(true);
-        const page = await pageForPeek(slug, p.name, p.category).catch(() => null);
+        const page = await pageForPeek(slug, p.name, p.category, revisionContext).catch(() => null);
         if (!on) return;
         if (page) { const again = await loadPeek(slug).then((x) => enrichPeek(x)).catch(() => p); if (on) setPeek(again); }
         else { const quick = await aiQuickPeek(p.name); if (on && quick) setPeek((cur) => (cur && cur.slug === slug ? { ...cur, summary: cur.summary || quick.summary, points: cur.points.length ? cur.points : quick.points } : cur)); }
@@ -58,7 +60,7 @@ export default function TopicPeekHost() {
       }
     });
     return () => { on = false; };
-  }, [slug]);
+  }, [slug, revisionContext]);
 
   // a link to a topic anywhere in a note opens the panel instead of leaving the page
   useEffect(() => {
