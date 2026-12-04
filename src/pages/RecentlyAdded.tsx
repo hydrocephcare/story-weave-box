@@ -1,14 +1,12 @@
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowLeft } from "lucide-react";
-import { useScopedYear } from "@/hooks/useMyYear";
 import RecentlyPublished from "@/components/RecentlyPublished";
 
 export default function RecentlyAdded() {
-  const { year: myYear } = useScopedYear();
   const [params] = useSearchParams();
   const requested = params.get("year");
-  const year = requested === "all" ? undefined : Number(requested) || myYear || undefined;
+  const year = requested === "all" ? undefined : Number(requested) || undefined;
   return <main className="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
     <Helmet>
       <title>{year ? `Year ${year} latest resources` : "Latest medical study resources"} | OmpathStudy</title>
