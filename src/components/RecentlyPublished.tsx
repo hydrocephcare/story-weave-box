@@ -9,6 +9,7 @@ import { STATIC_NOTES } from "@/data/staticNotes";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
+import { getUnitsForYear } from "@/lib/academic";
 
 export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE";
 export interface ResourceRow {
@@ -56,24 +57,31 @@ let memo: { promise: Promise<ResourceRow[]>; expires: number } | null = null;
 export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
   if (!force && memo && memo.expires > Date.now()) return memo.promise;
   const promise = (async () => {
-    const [articles, mcqs, flashcards, papers, essays, stories, cases] = await Promise.all([
-      safeRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at,featured_image,og_image_url,meta_description"),
-      safeRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
+    const [articles, mcqs, flashcards, papers, essays, stories, cases, unitGroups] = await Promise.all([
+      safeRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at,featured_image,og_image_url,meta_description"),
+      safeRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,publication_destinations,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
       safeRows("essays", "id,title,slug,category,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
       (supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
+      Promise.all([1, 2, 3, 4, 5, 6].map(async (year) => (await getUnitsForYear(year).catch(() => [])).map((unit) => ({ id: unit.id, year, unit: unit.name })))),
     ]);
+    const unitById = new Map<string, { year: number; unit: string }>();
+    for (const group of unitGroups) for (const unit of group) unitById.set(unit.id, { year: unit.year, unit: unit.unit });
     const rows: ResourceRow[] = [];
     for (const r of articles as any[]) {
       const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type || r.content_kind);
-      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
+      const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
+      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
     }
     for (const r of mcqs as any[]) {
       if (!isPublicMcqSet(r)) continue;
-      const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type);
-      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind: kind === "Study note" ? "MCQ bank" : kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
+      const text = String(r.title || "") + " " + String(r.exam_type || "") + " " + String(r.category || "");
+      const destinations = Array.isArray(r.publication_destinations) ? r.publication_destinations : [];
+      const kind: ResourceKind = /\bcat\b|continuous assessment/i.test(text) ? "CAT" : destinations.includes("exam_center") ? "Timed exam" : destinations.includes("past_papers") ? "Past paper" : "MCQ bank";
+      const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
+      rows.push({ key: "m:" + r.id, title: r.title, to: buildMcqPath(r), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["mcq", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.exam_year || "undated", r.owner_id || "public"].join(":") });
     }
     for (const r of flashcards as any[]) rows.push({ key: "f:" + r.id, title: r.title, to: "/flashcards/" + (r.slug || r.id), kind: "Flashcards", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: null, mergeKey: ["flashcard", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.source_type || "default", r.owner_id || "public"].join(":") });
     for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + r.slug, kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.updated_at, r.created_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
