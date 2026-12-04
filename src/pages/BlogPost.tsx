@@ -1268,7 +1268,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       const questionOptions = optionWindow.map((line) => line.match(/^\*{0,2}\s*([A-E])\s*[.)]\s*\*{0,2}\s*(.+?)\s*\*{0,2}\s*$/i)?.[2]?.trim()).filter((value): value is string => Boolean(value));
       els.push(<ArticleMcqOption key={`mcqopt-${i}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={questionOptions} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
       if (explanationMatch?.[2]) {
-        els.push(<McqAnswerBlock key={`mcqopt-exp-${i}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
+        els.push(<McqAnswerBlock key={`mcqopt-exp-${i}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />);
       }
       continue;
     }
