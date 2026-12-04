@@ -270,8 +270,8 @@ export default function ExamStart() {
       // A question set is not a timed exam merely because its title contains "exam".
       // The publication destination in the shared catalogue is the source of truth.
       const { data: catalogue } = await (supabase as any).rpc("exam_catalog", undefined, { get: true });
-      const catalogueRow = (catalogue || []).find((row: any) => row.id === resolvedId);
-      if (!isTimedExamKind(catalogueRow?.kind)) {
+      const hasTimedListing = (catalogue || []).some((row: any) => row.id === resolvedId && isTimedExamKind(row.kind));
+      if (!hasTimedListing) {
         navigate(`/mcqs/${data.slug || resolvedId}`, { replace: true });
         return;
       }
