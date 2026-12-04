@@ -128,7 +128,7 @@ export default function PapersLibrary() {
       const catalogById = new Map<string, any>();
       for (const row of catalogRows || []) {
         const prior = catalogById.get(String((row as any).id));
-        if (!prior || (row as any).kind !== "bank") catalogById.set(String((row as any).id), row);
+        if (!prior || (row as any).kind === "past_paper" || (prior.kind !== "past_paper" && (row as any).kind === "bank")) catalogById.set(String((row as any).id), row);
       }
       for (const group of curriculum) for (const u of group) if (u.semester) {
         semesterMap.set(u.year + ":" + normalKey(u.unit), u.semester);
@@ -149,7 +149,7 @@ export default function PapersLibrary() {
         if (!isPublicMcqSet(r)) continue;
         const derivedKind = kindOf(r.title, `${r.exam_type || ""} ${r.category || ""}`, r.content_type, "", "mcq");
         const catalogKind = catalogById.get(r.id)?.kind;
-        const kind: Kind = derivedKind === "CAT" ? "CAT" : catalogKind === "past_paper" ? "Past paper" : catalogKind === "exam" ? "Timed exam" : "MCQ bank";
+        const kind: Kind = derivedKind === "CAT" ? "CAT" : catalogKind === "past_paper" || derivedKind === "Past paper" ? "Past paper" : "MCQ bank";
         const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
         const resourceYear = linked?.year ?? yearOf(r.category);
         const resourceUnit = linked?.unit ?? unitOf(r.unit, r.category, resourceYear);
