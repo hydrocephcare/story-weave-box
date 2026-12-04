@@ -56,6 +56,8 @@ import { openSubscribePrompt, useScrollSubscribePrompt } from "@/lib/subscribe-p
 import StudyControls from "@/components/StudyControls";
 import HelpfulVote from "@/components/HelpfulVote";
 import ArticleMcqOption from "@/components/ArticleMcqOption";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
+import { askOmpathAi } from "@/lib/topicWriter";
 import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
 import {
   splitLeakedAnswer, cleanMetaTitle, cleanMetaDescription,
@@ -326,8 +328,12 @@ function renderProse(t: string, key: string) {
   return out;
 }
 
-function McqAnswerBlock({ raw, articleId, questionKey }: { raw: string; articleId?: string; questionKey?: string }) {
+function McqAnswerBlock({ raw, articleId, questionKey, questionText, category, topic }: { raw: string; articleId?: string; questionKey?: string; questionText?: string; category?: string; topic?: string }) {
   const [open, setOpen] = useState(false);
+  const [attempted, setAttempted] = useState(false);
+  const [aiExplanation, setAiExplanation] = useState("");
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiError, setAiError] = useState("");
   const access = useAccess();
   const locked = !access.canReveal;
   useEffect(() => {
@@ -335,6 +341,7 @@ function McqAnswerBlock({ raw, articleId, questionKey }: { raw: string; articleI
     const eventName = `ompath:answer:${articleId}:${questionKey}`;
     const reveal = (event: Event) => {
       const detail = (event as CustomEvent<{ solved?: boolean; firstAttempt?: boolean }>).detail;
+      setAttempted(true);
       if (!detail?.solved) return;
       setOpen(true);
       if (!detail.firstAttempt) return;
@@ -359,6 +366,31 @@ function McqAnswerBlock({ raw, articleId, questionKey }: { raw: string; articleI
   const answerLine = formatSequence(cleanDisplayText(answerRaw));
   const explanation = formatSequence(cleanDisplayText(explanationRaw));
   if (!answerLine && !explanation) return null;
+
+  const explainWithOmpath = async () => {
+    if (aiLoading || !questionText) return;
+    setAiLoading(true);
+    setAiError("");
+    try {
+      const prompt = [
+        "You are Ompath AI, a medical teaching assistant for MBChB students.",
+        "Explain this MCQ clearly from first principles, then build to the clinical reasoning expected in an examination.",
+        "Explain why the supplied answer is correct, clarify the key mechanism or clinical principle, and explain important distinctions from common alternatives without inventing option text.",
+        "Use accurate medical terminology, define unfamiliar terms, and flag any guideline-sensitive point.",
+        `Question: ${questionText}`,
+        `Correct answer: ${answerLine || "Not supplied"}`,
+        `Published explanation: ${explanation || "No published explanation supplied"}`,
+      ].join("\n\n");
+      const result = await askOmpathAi(prompt, "", topic || category || "Medicine", "");
+      if (!result?.trim()) throw new Error("Empty AI response");
+      setAiExplanation(result.trim());
+    } catch {
+      setAiError("Ompath AI could not explain this question just now. Please try again.");
+    } finally {
+      setAiLoading(false);
+    }
+  };
+
   return (
     <div id={articleId && questionKey ? `answer-${articleId}-${questionKey}` : undefined} className="not-prose my-2">
       <button
@@ -384,10 +416,28 @@ function McqAnswerBlock({ raw, articleId, questionKey }: { raw: string; articleI
                   <Inline text={explanation} />
                 </div>
               )}
+              {questionText && (
+                <div className="border-t border-emerald-500/20 pt-3">
+                  <button type="button" onClick={explainWithOmpath} disabled={aiLoading} className="inline-flex items-center gap-2 rounded-full border border-primary/35 bg-primary/5 px-3 py-2 text-xs font-bold text-primary hover:bg-primary/10 disabled:opacity-60">
+                    {aiLoading ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Sparkles className="h-3.5 w-3.5" />}
+                    {aiLoading ? "Preparing explanation…" : aiExplanation ? "Regenerate Ompath AI explanation" : "Explain with Ompath AI"}
+                  </button>
+                  {aiError && <p role="alert" className="mt-2 text-xs text-destructive">{aiError}</p>}
+                  {aiExplanation && <div className="mt-3 rounded-lg border border-primary/20 bg-background/80 p-3 text-sm leading-7 text-foreground/90">
+                    <p className="mb-1 text-xs font-bold uppercase tracking-wider text-primary">Ompath AI explanation</p>
+                    <div className="whitespace-pre-line"><Inline text={aiExplanation} /></div>
+                  </div>}
+                </div>
+              )}
             </div>
           </motion.div>
         )}
       </AnimatePresence>
+      {questionText && (attempted || open || locked) && (
+        <div className="mt-2">
+          <TopicRevisionAction question={questionText} explanation={locked ? undefined : explanation} correctAnswer={locked ? undefined : answerLine} category={topic || category} compact />
+        </div>
+      )}
     </div>
   );
 }
@@ -979,7 +1029,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       pendingChoicesLabel = false;
       els.push(examMode === "essay"
         ? <InlineAnswerBlock key={`ans-${i}`} raw={buf.join("\n")} />
-        : <McqAnswerBlock key={`mcq-${i}`} raw={buf.join("\n")} articleId={articleId} questionKey={currentQuestionKey} />
+        : <McqAnswerBlock key={`mcq-${i}`} raw={buf.join("\n")} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />
       );
       skipUntil = j;
       continue;
@@ -1123,7 +1173,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
             <Inline text={leaked.text} />
           </p>
         );
-        if (leaked.answer) els.push(<McqAnswerBlock key={`q-stem-ans-${i}`} raw={leaked.answer} articleId={articleId} questionKey={currentQuestionKey} />);
+        if (leaked.answer) els.push(<McqAnswerBlock key={`q-stem-ans-${i}`} raw={leaked.answer} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />);
       }
       pendingChoicesLabel = true;
       continue;
@@ -1162,7 +1212,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
         }
         els.push(<ArticleMcqOption key={`mcqopt-combo-${i}-${n}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={combinedOpts.map((option) => (option[2] || "").replace(/^\*+|\*+$/g, "").trim())} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
         if (explanationMatch?.[2]) {
-          els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
+          els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />);
         }
       });
       continue;
