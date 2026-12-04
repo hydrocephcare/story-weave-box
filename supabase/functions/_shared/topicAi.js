@@ -498,6 +498,7 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
     } catch (error) {
       primaryError = error;
       if ([400, 401, 402, 403, 413, 422].includes(Number(error?.status))) throw error;
+      if (options.allowFallback === false) throw primaryError;
     }
     try {
       const remote = await remoteProviderCall(secondary, prompt, options);
@@ -529,6 +530,7 @@ async function runProviderWithFallback(primary, prompt, options = {}) {
   } catch (error) {
     primaryError = error;
     if ([400, 413, 422].includes(Number(error?.status))) throw error;
+    if (options.allowFallback === false) throw primaryError;
   }
   try {
     const remote = await remoteProviderCall(secondary, prompt, options);
@@ -630,7 +632,11 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
     // Gemini is the independent clinical reviewer. Never substitute the drafting
     // provider when Gemini is unavailable or returns malformed structured output:
     // the page must remain unpublished until the independent review succeeds.
-    result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1 });
+    try {
+      result = await askGeminiModel(reviewPrompt, { env, fetchImpl, timeoutMs: timeoutMs ?? 35000, maxTokens: 2200, temperature: 0.1, allowFallback: false });
+    } catch (error) {
+      throw new Error("Independent Gemini clinical review unavailable; page held back: " + String(error?.message || error).slice(0, 220));
+    }
     reviewerProvider = result.providerUsed || "gemini";
     if (reviewerProvider !== "gemini") throw new Error("Independent Gemini clinical review was not used; page held back.");
     parsed = extractJson(result.text);
