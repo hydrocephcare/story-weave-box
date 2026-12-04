@@ -16,6 +16,33 @@ const LIMIT = 30;
 const GUEST_HOURLY_LIMIT = 5;
 const GUEST_DAILY_LIMIT = 15;
 
+function transientGatewayFailure(result) {
+  const status = Number(result?.status) || 0;
+  const reason = String(result?.data?.reason || result?.data?.error || "").toLowerCase();
+  return [500, 502, 503, 504].includes(status) &&
+    !/quota|entitlement|subscription|payment|invalid.?token|unauthori[sz]ed/.test(reason);
+}
+
+function localProviderFallbackEnv() {
+  const env = { ...process.env, OMPATH_SUPABASE_AI_REQUIRED: "false" };
+  // Do not call the failed gateway a second time. Use only configured server-side backup keys.
+  delete env.OMPATH_SUPABASE_AI_URL;
+  delete env.OMPATH_SUPABASE_AI_TOKEN;
+  delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
+  delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
+  return env;
+}
+
+async function generateWithLocalBackup(input) {
+  const result = await generateReviewedTopicPage(input, {
+    env: localProviderFallbackEnv(),
+    fetchImpl: fetch,
+    timeoutMs: 35000,
+    maxFixRounds: 1,
+  });
+  return result?.page?.medical === true ? result.page : null;
+}
+
 const OPEN_IMAGE_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
 const CLINICAL_IMAGE = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|pneumonia|bronchopneumonia|consolidation|infiltrate|bronchiolitis|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
 const stripMetadata = (value) => String(value || "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&#039;|&quot;/g, "'").replace(/\s+/g, " ").trim().slice(0, 180);
