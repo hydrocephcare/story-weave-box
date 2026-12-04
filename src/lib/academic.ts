@@ -282,13 +282,15 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
     "Year 4: Pediatrics and Child Health": ["Year 4: Paediatrics"],
   };
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
-  // A unit name alone is not a safe join key: the same label can exist in several
-  // academic years. Prefer the canonical unit_id or a year-prefixed legacy category.
+  const academicYears = await getAcademicYears();
+  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? null;
+  const belongsToThisUnit = (resource: any) => Boolean(yearNumber && resourceBelongsToAcademicUnit(resource, {
+    id: unit.id, name: unit.name, yearNumber, categories: cats,
+  }));
+  // Category aliases are year-specific; canonical unit IDs take precedence.
   const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
   const articleFilter = filter;
   const mcqFilter = filter;
-  const academicYears = await getAcademicYears();
-  const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? null;
   const paperFilters = [...cats.map((c) => `category.eq.${c}`)];
   if (yearNumber) paperFilters.push(`and(academic_year.eq.${yearNumber},unit.eq.${unit.name})`);
   const paperFilter = paperFilters.join(",");
@@ -352,9 +354,6 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
 
   const rows = [...bySlug.values(), ...byId.values()];
   const normalise = (value: string) => value.toLowerCase().replace(/\s+/g, " ").trim();
-  const belongsToThisUnit = (resource: any) => Boolean(yearNumber && resourceBelongsToAcademicUnit(resource, {
-    id: unit.id, name: unit.name, yearNumber, categories: cats,
-  }));
   const slugifyTitle = (value: string) => value.toLowerCase().trim().replace(/&/g, " and ")
     .replace(/[^a-z0-9\s-]/g, "").replace(/\s+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 
