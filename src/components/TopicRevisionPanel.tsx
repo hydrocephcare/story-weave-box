@@ -39,6 +39,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
   const { user } = useAuth();
   const name = topic?.n ?? context?.parentTopic ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
   const category = topic?.c ?? context?.category ?? "Medical revision";
+  const hasMcqContext = Boolean(context?.question && ((context.options?.length ?? 0) > 0 || context.correctAnswer || context.explanation));
 
   useEffect(() => {
     let active = true;
@@ -104,7 +105,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       if (active) setQuestionTeaching("The focused explanation is temporarily unavailable. The full topic notes remain below.");
     }).finally(() => { if (active) setQuestionTeachingBusy(false); });
     return () => { active = false; };
-  }, [slug, context, name, category]);
+  }, [slug, context, name, category, hasMcqContext]);
 
   useEffect(() => {
     let active = true;
@@ -243,7 +244,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">{name}</h2>
         <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{category}</p>
         {context?.parentTopic && <p className="mt-2 text-sm text-muted-foreground">Main topic: <strong className="text-foreground">{context.parentTopic}</strong>{context.testedSubtopic ? <> · Tested subtopic: <strong className="text-foreground">{context.testedSubtopic}</strong></> : null}</p>}
-        {context?.question && <div className="mt-3 rounded-xl border border-primary/20 bg-background/90 p-3">
+        {hasMcqContext && context?.question && <div className="mt-3 rounded-xl border border-primary/20 bg-background/90 p-3">
           <p className="text-[10px] font-bold uppercase tracking-wider text-primary">Question-specific clarification</p>
           <p className="mt-1 text-sm font-semibold leading-relaxed">{context.question}</p>
           {context.options?.length ? <details className="mt-2"><summary className="cursor-pointer text-xs font-semibold text-primary">Show all answer choices</summary><ol className="mt-2 space-y-1 text-xs leading-relaxed text-muted-foreground">{context.options.map((option, i) => <li key={i}><strong>{String.fromCharCode(65 + i)}.</strong> {option}</li>)}</ol></details> : null}
@@ -252,7 +253,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         </div>}
       </div>
 
-      {context?.question && <section className="rounded-2xl border border-primary/25 bg-primary/5 p-4" aria-label="Focused MCQ explanation">
+      {hasMcqContext && context?.question && <section className="rounded-2xl border border-primary/25 bg-primary/5 p-4" aria-label="Focused MCQ explanation">
         <h3 className="font-serif text-lg font-bold">What this MCQ is actually testing</h3>
         {questionTeachingBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/> Analysing the stem and answer choices…</div> : <div className="mt-3"><TextBlock value={questionTeaching || "Preparing a focused explanation…"} /></div>}
       </section>}
