@@ -1,0 +1,165 @@
+import { useEffect, useMemo, useState } from "react";
+import { BookOpen, Brain, CalendarClock, Check, ChevronRight, ClipboardList, ExternalLink, Image as ImageIcon, Loader2, RefreshCw, Stethoscope } from "lucide-react";
+import { loadTopic, loadStoredPage, pageForPeek, type AiPage, type Topic } from "@/lib/topics";
+import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
+import { loadWebMedia, type WebMedia } from "@/lib/webMedia";
+import { topicPeek, type TopicRevisionContext } from "@/lib/topicPeek";
+import { askOmpathAi } from "@/lib/topicWriter";
+
+type Mode = "comprehensive" | "basics" | "clinical" | "comparison" | "cases" | "flashcards";
+
+function TextBlock({ value }: { value: string }) {
+  return <div className="whitespace-pre-wrap text-[14px] leading-7 text-foreground/85">{value}</div>;
+}
+
+export default function TopicRevisionPanel({ slug, context }: { slug: string; context: TopicRevisionContext | null }) {
+  const [topic, setTopic] = useState<Topic | null>(null);
+  const [page, setPage] = useState<AiPage | null>(null);
+  const [media, setMedia] = useState<WebMedia | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [generating, setGenerating] = useState(false);
+  const [mode, setMode] = useState<Mode>("comprehensive");
+  const [aiText, setAiText] = useState("");
+  const [aiBusy, setAiBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [revealed, setRevealed] = useState<Record<number, boolean>>({});
+  const [cardIndex, setCardIndex] = useState(0);
+  const [showCardAnswer, setShowCardAnswer] = useState(false);
+  const [scheduled, setScheduled] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    setLoading(true); setError(""); setTopic(null); setPage(null); setMedia(null);
+    void (async () => {
+      const [t, stored] = await Promise.all([loadTopic(slug), loadStoredPage(slug)]);
+      if (!active) return;
+      setTopic(t);
+      const existing = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai ?? null) ? t?.ai ?? null : stored ?? t?.ai ?? null;
+      if (existing) setPage(existing);
+      else {
+        setGenerating(true);
+        const generated = await pageForPeek(slug, t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "").catch(() => null);
+        if (active && generated) setPage(generated);
+        if (active && !generated) setError("A full topic write-up is not available yet. The existing notes and resources are still shown below.");
+        if (active) setGenerating(false);
+      }
+      const names = [t?.n ?? slug.replace(/-/g, " "), ...(t?.a ?? [])].filter(Boolean);
+      const found = await loadWebMedia(names).catch(() => null);
+      if (active) setMedia(found);
+      if (active) setLoading(false);
+    })().catch(() => { if (active) { setError("Could not load the topic resources. Please try again."); setLoading(false); setGenerating(false); } });
+    return () => { active = false; };
+  }, [slug]);
+
+  useEffect(() => {
+    try { setScheduled(Boolean(localStorage.getItem(`ompath_topic_review_${slug}`))); } catch { setScheduled(false); }
+  }, [slug]);
+
+  const name = topic?.n ?? page?.subject ?? slug.replace(/-/g, " ").replace(/\b\w/g, (x) => x.toUpperCase());
+  const category = topic?.c ?? context?.category ?? "Medical revision";
+  const sections = useMemo(() => page?.sections?.length ? page.sections : (topic?.sec ?? []).map((s) => ({ h: s.h, p: (s.b ?? []).join("\n"), b: s.b ?? [] })), [page, topic]);
+  const visuals = useMemo(() => {
+    const own = (topic?.imgs ?? []).map((x) => ({ u: x.u, title: x.a || name, page: x.p || x.s || "" }));
+    const checked = (page?.visuals ?? []).map((x) => ({ u: x.u, title: x.title, page: x.page }));
+    const web = [media?.hero, ...(media?.more ?? [])].filter(Boolean).map((x) => ({ u: x!.u, title: x!.title, page: x!.page }));
+    const seen = new Set<string>();
+    return [...own, ...checked, ...web].filter((x) => x.u && !seen.has(x.u) && Boolean(seen.add(x.u))).slice(0, 12);
+  }, [topic, page, media, name]);
+  const cards = useMemo(() => {
+    const deep = page?.deep?.vivas ?? [];
+    if (deep.length) return deep.map((x) => ({ q: x.q, a: x.a }));
+    if (page?.deep?.exam?.length) return page.deep.exam.slice(0, 20).map((line) => {
+      const i = line.search(/\s[—–-]\s/);
+      return i > 0 ? { q: line.slice(0, i).trim(), a: line.slice(i + 1).replace(/^[—–-]\s*/, "").trim() } : { q: line, a: "Review this point in the topic notes." };
+    });
+    return sections.slice(0, 12).map((s) => ({ q: s.h, a: [s.p, ...(s.b ?? [])].filter(Boolean).join("\n") }));
+  }, [page, sections]);
+  const cases = page?.deep?.cases ?? [];
+  const related = topic?.rel ?? [];
+
+  const askMode = async (next: "basics" | "clinical" | "cases") => {
+    setMode(next); setAiText(""); setAiBusy(true);
+    const prompt = next === "basics"
+      ? `Teach me ${name} from absolute zero to MBChB level. Assume I may not know the terminology. Define essential terms, explain normal physiology first, then build the pathophysiology step by step, clinical features, investigations, management and complications. Use clear headings and clinical examples. Use the following site material as the primary context and correct it only where reliable medical knowledge requires: ${sections.map((s) => s.h + "\n" + (s.p ?? "") + "\n" + (s.b ?? []).join("; ")).join("\n\n").slice(0, 9000)}`
+      : next === "clinical"
+        ? `Teach the clinical application of ${name} to an MBChB student. Cover structured assessment, key history, examination, severity, differential diagnosis, investigations and interpretation, immediate and definitive management, complications and common clinical decision points. Use a stepwise approach. Site context: ${sections.map((s) => s.h + " " + (s.p ?? "")).join("\n").slice(0, 7000)}`
+        : `Create two educational clinical cases on ${name} for an MBChB student. For each case provide presentation, questions on diagnosis, differentials, investigations and management, then model answers with reasoning. Do not invent drug doses or guideline claims. Site context: ${sections.map((s) => s.h + " " + (s.p ?? "")).join("\n").slice(0, 7000)}`;
+    try {
+      const answer = await askOmpathAi(prompt, "", name, category);
+      setAiText(answer || "Ompath AI did not return a response. Please try again.");
+    } catch { setAiText("Ompath AI is temporarily unavailable. Your existing topic notes remain available."); }
+    finally { setAiBusy(false); }
+  };
+
+  const schedule = () => {
+    const next = Date.now() + 24 * 60 * 60 * 1000;
+    try {
+      const all = JSON.parse(localStorage.getItem("ompath_topic_review_schedule") ?? "{}") as Record<string, number>;
+      all[slug] = next;
+      localStorage.setItem("ompath_topic_review_schedule", JSON.stringify(all));
+      localStorage.setItem(`ompath_topic_review_${slug}`, String(next));
+      setScheduled(true);
+      window.dispatchEvent(new Event("ompath:review"));
+    } catch { setError("This device could not save the review reminder."); }
+  };
+
+  return (
+    <section className="mt-5 space-y-5" aria-label={`Comprehensive revision: ${name}`}>
+      <div className="rounded-2xl border border-primary/25 bg-primary/5 p-4">
+        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary"><BookOpen className="h-4 w-4" /> Comprehensive topic revision</div>
+        <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">{name}</h2>
+        <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{category}</p>
+        {context?.question && <div className="mt-3 rounded-xl bg-background/80 p-3"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Why this topic was opened</p><p className="mt-1 text-sm font-medium leading-relaxed">{context.question}</p>{context.correctAnswer && <p className="mt-2 text-xs text-muted-foreground">Correct answer: {context.correctAnswer}</p>}{context.explanation && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{context.explanation}</p>}</div>}
+      </div>
+
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Learning mode">
+        {([{id:"comprehensive",label:"Full notes",icon:BookOpen},{id:"basics",label:"Start from basics",icon:Brain},{id:"clinical",label:"Clinical application",icon:Stethoscope},{id:"comparison",label:"Compare conditions",icon:RefreshCw},{id:"cases",label:"Clinical cases",icon:ClipboardList},{id:"flashcards",label:"Flashcards",icon:BookOpen}] as const).map((item) => {
+          const Icon = item.icon;
+          return <button key={item.id} type="button" onClick={() => item.id === "basics" || item.id === "clinical" || item.id === "cases" ? void askMode(item.id) : (setMode(item.id), setAiText(""))}
+            className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-bold transition ${mode === item.id ? "border-primary bg-primary text-primary-foreground" : "border-border bg-background text-foreground hover:border-primary/50"}`}><Icon className="h-3.5 w-3.5"/>{item.label}</button>;
+        })}
+      </div>
+
+      {(loading || generating) && <div className="flex items-center gap-2 rounded-xl bg-muted/60 p-3 text-sm text-muted-foreground" role="status"><Loader2 className="h-4 w-4 animate-spin"/>{generating ? "Preparing a comprehensive topic page with Ompath AI and the site's clinical review workflow…" : "Finding existing topic notes and resources…"}</div>}
+      {error && <p className="rounded-xl bg-amber-500/10 p-3 text-sm text-amber-800 dark:text-amber-200">{error}</p>}
+
+      {mode === "comprehensive" && (
+        <>
+          {page?.summary && <div><h3 className="mb-2 font-serif text-lg font-bold">Overview</h3><TextBlock value={page.summary}/></div>}
+          {sections.length > 0 ? sections.map((s, i) => <article key={`${s.h}-${i}`} className="rounded-xl border border-border bg-card p-4"><h3 className="font-serif text-lg font-bold">{s.h}</h3>{s.p && <div className="mt-2"><TextBlock value={s.p}/></div>}{s.b?.length ? <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/85">{s.b.map((b, j) => <li key={j}>{b}</li>)}</ul> : null}{s.t?.length ? <dl className="mt-3 space-y-3">{s.t.map((t,j)=><div key={j}><dt className="font-semibold">{t.a}</dt><dd className="text-sm leading-relaxed text-muted-foreground">{t.b}</dd></div>)}</dl> : null}</article>) : !loading && <p className="text-sm text-muted-foreground">No full write-up is published yet. Use the basics or clinical teaching modes, or open the linked site resources below.</p>}
+          {page?.exam?.length ? <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">Examination essentials</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.exam.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}
+        </>
+      )}
+
+      {(mode === "basics" || mode === "clinical" || mode === "cases") && (
+        <div className="rounded-xl border border-border bg-card p-4">
+          <h3 className="font-serif text-lg font-bold">{mode === "basics" ? "Teach me from the foundations" : mode === "clinical" ? "Clinical application" : "Clinical case practice"}</h3>
+          {aiBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Ompath AI is preparing this lesson…</div> : aiText ? <div className="mt-3"><TextBlock value={aiText}/></div> : <button type="button" onClick={() => void askMode(mode)} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">Generate with Ompath AI</button>}
+          {!aiBusy && aiText && <button type="button" onClick={() => void askMode(mode)} className="mt-3 inline-flex items-center gap-2 text-xs font-bold text-primary"><RefreshCw className="h-3.5 w-3.5"/> Regenerate explanation</button>}
+        </div>
+      )}
+
+      {mode === "comparison" && <div className="space-y-3"><h3 className="font-serif text-lg font-bold">Related conditions and differentials</h3>{related.length ? related.map((r) => <button key={r.s} type="button" onClick={() => topicPeek.openRevision(r.s, { category, question: `Compare ${name} with ${r.n}.` })} className="flex w-full items-center justify-between gap-3 rounded-xl border border-border bg-card p-3 text-left"><span><span className="block text-sm font-semibold">{r.n}</span><span className="text-xs text-muted-foreground">Open topic revision</span></span><ChevronRight className="h-4 w-4 text-muted-foreground"/></button>) : <p className="text-sm text-muted-foreground">No related topics are linked yet.</p>}</div>}
+
+      {mode === "cases" && cases.length > 0 && <div className="space-y-3">{cases.map((c,i)=><article key={i} className="rounded-xl border border-border p-4"><h3 className="font-semibold">Clinical case {i+1}</h3><p className="mt-2 text-sm leading-relaxed">{c.v}</p>{c.qs.map((q,j)=><details key={j} className="mt-3 rounded-lg bg-muted/50 p-3"><summary className="cursor-pointer text-sm font-semibold">{q.q}</summary><p className="mt-2 whitespace-pre-wrap text-sm leading-relaxed text-muted-foreground">{q.a}</p></details>)}</article>)}</div>}
+
+      {mode === "flashcards" && <div className="rounded-xl border border-border bg-card p-4"><div className="flex items-center justify-between text-xs text-muted-foreground"><span>Card {Math.min(cardIndex+1,cards.length)} of {cards.length}</span><span>Active recall</span></div>{cards.length ? <><button type="button" onClick={() => setShowCardAnswer((v)=>!v)} className="mt-3 min-h-36 w-full rounded-xl bg-muted/60 p-5 text-left"><p className="text-xs font-bold uppercase tracking-wider text-primary">{showCardAnswer ? "Answer" : "Question"}</p><p className="mt-2 whitespace-pre-wrap text-base font-semibold leading-relaxed">{showCardAnswer ? cards[cardIndex]?.a : cards[cardIndex]?.q}</p></button><div className="mt-3 flex justify-between gap-2"><button type="button" onClick={() => {setCardIndex((i)=>Math.max(0,i-1));setShowCardAnswer(false);}} disabled={cardIndex===0} className="rounded-full border border-border px-4 py-2 text-sm font-semibold disabled:opacity-40">Previous</button><button type="button" onClick={() => {setCardIndex((i)=>Math.min(cards.length-1,i+1));setShowCardAnswer(false);}} disabled={cardIndex>=cards.length-1} className="rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-40">Next</button></div></> : <p className="mt-3 text-sm text-muted-foreground">Flashcards will appear when this topic has viva or revision questions.</p>}</div>}
+
+      {mode !== "flashcards" && visuals.length > 0 && <div><h3 className="mb-2 flex items-center gap-2 font-serif text-lg font-bold"><ImageIcon className="h-4 w-4 text-primary"/> Medical pictorials</h3><div className="grid grid-cols-2 gap-3">{visuals.slice(0,8).map((image,i)=><a key={image.u+i} href={image.page || image.u} target="_blank" rel="noreferrer" className="overflow-hidden rounded-xl border border-border bg-card"><img src={image.u} alt={image.title} loading="lazy" className="h-32 w-full bg-white object-contain"/><span className="block p-2 text-xs font-medium leading-snug">{image.title}</span></a>)}</div></div>}
+
+      {mode !== "flashcards" && topic?.qs?.length ? <div className="space-y-3"><h3 className="font-serif text-lg font-bold">Related practice questions</h3>{topic.qs.slice(0,8).map((q,i)=><article key={i} className="rounded-xl border border-border p-3"><p className="text-sm font-semibold">{q.q}</p><div className="mt-2 space-y-1">{q.o.map((o,j)=><p key={j} className="text-sm text-muted-foreground">{String.fromCharCode(65+j)}. {o}</p>)}</div><button type="button" onClick={()=>setRevealed((v)=>({...v,[i]:!v[i]}))} className="mt-2 text-xs font-bold text-primary">{revealed[i]?"Hide answer":"Reveal answer"}</button>{revealed[i]&&<p className="mt-2 text-sm leading-relaxed"><strong>Answer: {String.fromCharCode(65+q.a)}.</strong> {q.o[q.a]} {q.e}</p>}</article>)}</div> : null}
+
+      {mode !== "flashcards" && topic?.src?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">Existing OmpathStudy notes and articles</h3><div className="divide-y divide-border rounded-xl border border-border">{topic.src.slice(0,12).map((s,i)=><a key={s.u+i} href={s.u} className="flex items-center justify-between gap-3 p-3 text-sm hover:bg-muted/40"><span><span className="block font-semibold">{s.t}</span><span className="text-xs text-muted-foreground">{s.n || s.k}</span></span><ExternalLink className="h-4 w-4 shrink-0 text-muted-foreground"/></a>)}</div></div> : null}
+
+      {mode !== "flashcards" && topic?.sets?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">MCQs and written papers</h3><div className="space-y-2">{topic.sets.slice(0,10).map((s,i)=><a key={s.u+i} href={s.u} className="flex items-center justify-between rounded-xl border border-border p-3 text-sm font-semibold"><span>{s.t}<span className="block text-xs font-normal text-muted-foreground">{s.k === "mcq" ? "MCQ bank" : "Written paper"}</span></span><ChevronRight className="h-4 w-4"/></a>)}</div></div> : null}
+
+      {mode !== "flashcards" && page?.faq?.length ? <div><h3 className="mb-2 font-serif text-lg font-bold">Frequently tested concepts</h3>{page.faq.slice(0,10).map((f,i)=><details key={i} className="rounded-xl border border-border p-3"><summary className="cursor-pointer text-sm font-semibold">{f.q}</summary><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p></details>)}</div> : null}
+
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border p-3">
+        <div><p className="text-sm font-semibold">Keep this topic in your revision plan</p><p className="text-xs text-muted-foreground">Schedule a review for tomorrow on this device.</p></div>
+        <button type="button" onClick={schedule} className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-4 py-2 text-xs font-bold text-primary">{scheduled ? <Check className="h-4 w-4"/> : <CalendarClock className="h-4 w-4"/>}{scheduled ? "Review scheduled" : "Review tomorrow"}</button>
+      </div>
+      {page?.reviewed === false && <p className="text-xs text-muted-foreground">AI-generated supplementary material: not yet independently clinician-reviewed. Check current local guidelines and your course references.</p>}
+    </section>
+  );
+}
