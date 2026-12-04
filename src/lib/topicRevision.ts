@@ -66,7 +66,8 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
     const fallback = context.correctAnswer || context.category || "Clinical medicine";
     slug = await resolveTopicSlug(fallback).catch(() => null) ?? slugFromName(fallback);
   }
-  if (slug) topicPeek.openRevision(slug, { ...enrichedContext, ...(parentMatch ? { parentTopic: parentMatch.n } : {}) });
+  const openedContext: TopicRevisionContext = { ...enrichedContext, ...(parentMatch ? { parentTopic: parentMatch.n } : {}) };
+  if (slug) topicPeek.openRevision(slug, openedContext);
 
   try {
     const { askOmpathAi } = await import("@/lib/topicWriter");
@@ -88,9 +89,14 @@ export async function openTopicRevisionForMcq(context: TopicRevisionContext & { 
     const candidate = answer.replace(/[`*_#]/g, "").split(/[\n.!?]/)[0].trim().replace(/^["']|["']$/g, "").slice(0, 80);
     if (candidate) {
       const resolved = await resolveTopicSlug(candidate).catch(() => null);
-      if (resolved && resolved !== slug && topicPeek.isRevisionCurrent(enrichedContext)) {
-        slug = resolved;
-        topicPeek.openRevision(slug, enrichedContext);
+      if (resolved && topicPeek.isRevisionCurrent(openedContext)) {
+        if (parentMatch) {
+          // The MCQ's narrower learning objective belongs inside its source topic.
+          topicPeek.openRevision(slug!, { ...openedContext, testedSubtopic: candidate });
+        } else if (resolved !== slug) {
+          slug = resolved;
+          topicPeek.openRevision(slug, { ...openedContext, testedSubtopic: candidate });
+        }
       }
     }
   } catch { /* keep the immediate evidence-based match if the AI refinement is unavailable */ }
