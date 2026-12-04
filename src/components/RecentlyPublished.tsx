@@ -57,7 +57,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
   if (!force && memo && memo.expires > Date.now()) return memo.promise;
   const promise = (async () => {
     const [articles, mcqs, flashcards, papers, essays, stories, cases] = await Promise.all([
-      safeRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,created_at,updated_at,featured_image,og_image_url,meta_description"),
+      safeRows("articles", "id,title,slug,category,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("mcq_sets", "id,title,slug,category,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
@@ -68,7 +68,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     const rows: ResourceRow[] = [];
     for (const r of articles as any[]) {
       const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type || r.content_kind);
-      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || ""].join(":") });
+      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: yearNumber(r.category), unit: getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
     }
     for (const r of mcqs as any[]) {
       if (!isPublicMcqSet(r)) continue;
