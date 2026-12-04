@@ -66,7 +66,7 @@ export default function TopicPeekHost() {
       }
     });
     return () => { on = false; };
-  }, [slug, revisionContext]);
+  }, [slug]);
 
   // a link to a topic anywhere in a note opens the panel instead of leaving the page
   useEffect(() => {
