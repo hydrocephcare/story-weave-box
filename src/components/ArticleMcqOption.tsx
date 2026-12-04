@@ -4,11 +4,10 @@ import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
 import { useAccess } from "@/lib/access";
 import { openSubscribePrompt } from "@/lib/subscribe-prompt";
-import TopicRevisionAction from "@/components/TopicRevisionAction";
 
 type Selection = { wrong: string[]; solved: boolean; correct: string; firstAttempt?: boolean };
 
-export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, options, children }: {
+export default function ArticleMcqOption({ articleId, questionKey, questionText, category, topic, label, text, correctLabel, children }: {
   articleId: string; questionKey: string; questionText: string; category: string; topic?: string;
   label: string; text: string; correctLabel?: string; options?: string[]; children: React.ReactNode;
 }) {
@@ -72,11 +71,6 @@ export default function ArticleMcqOption({ articleId, questionKey, questionText,
         <span className="min-w-0 flex-1 self-center text-[15px] leading-6 text-foreground">{children}</span>
         {isChosen && <span className={`text-xs font-bold ${isCorrect ? "text-emerald-700 dark:text-emerald-400" : "text-red-700 dark:text-red-400"}`}>{isCorrect ? "Correct" : "Try again"}</span>}
       </button>
-      {label === "A" && (!correctLabel || !access.canReveal || selection?.solved || (selection?.wrong.length ?? 0) > 0) && (
-        <div className="pl-10">
-          <TopicRevisionAction question={questionText} options={options} correctAnswer={correctLabel} category={topic || category} compact />
-        </div>
-      )}
     </div>
   );
 }
