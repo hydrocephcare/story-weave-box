@@ -12,7 +12,7 @@ import {
   type UnitResource,
 } from "@/lib/academic";
 import { getProgress, type ResourceProgress } from "@/lib/study";
-import { supabase } from "@/integrations/supabase/client";
+import { useMyYear } from "@/hooks/useMyYear";
 import { buildMcqPath, buildBlogPath, buildFlashcardPath } from "@/lib/store";
 import {
   MBCHB_2026_TRIMESTER_1,
@@ -93,62 +93,45 @@ function TimetableDay({ row }: { row: { day: string; group1: string; group2: str
 
 export default function SemesterDashboard() {
   const { user } = useAuth();
-  const [studyYear, setStudyYear] = useState<number | null>(null);
+  const { year: studyYear } = useMyYear();
   const [gridIdx, setGridIdx] = useState(0);
   const [wholeWeek, setWholeWeek] = useState(false);
-  const [displayName, setDisplayName] = useState("");
   const [bundles, setBundles] = useState<UnitBundle[]>([]);
   const [progress, setProgress] = useState<ResourceProgress[]>([]);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    if (!user) {
-      setStudyYear(null);
-      setDisplayName("");
+    if (!user?.id || !studyYear) {
+      setBundles([]);
+      setProgress([]);
+      setLoading(false);
       return;
     }
 
     let alive = true;
     setLoading(true);
+    setBundles([]);
+    setProgress([]);
 
-    (supabase as any)
-      .from("profiles")
-      .select("display_name,study_year")
-      .eq("user_id", user.id)
-      .maybeSingle()
-      .then(async ({ data }: { data: any }) => {
-        if (!alive) return;
-        const year = data?.study_year ? Number(data.study_year) : null;
-        setStudyYear(year);
-        setDisplayName(data?.display_name || String(user.user_metadata?.full_name || ""));
-
-        if (!year) {
-          setLoading(false);
-          return;
-        }
-
-        const [units, userProgress] = await Promise.all([
-          getUnitsForYearSemester(year, 1),
-          getProgress(user.id),
-        ]);
-
-        const loaded = await Promise.all(
-          units.map(async (unit) => ({ unit, resources: await getUnitResources(unit) })),
-        );
-
-        if (!alive) return;
-        setBundles(loaded);
-        setProgress(userProgress);
-        setLoading(false);
-      })
-      .catch(() => {
-        if (alive) setLoading(false);
-      });
+    Promise.all([
+      getUnitsForYearSemester(studyYear, 1),
+      getProgress(user.id),
+    ]).then(async ([units, userProgress]) => {
+      const loaded = await Promise.all(
+        units.map(async (unit) => ({ unit, resources: await getUnitResources(unit) })),
+      );
+      if (!alive) return;
+      setBundles(loaded);
+      setProgress(userProgress);
+      setLoading(false);
+    }).catch(() => {
+      if (alive) setLoading(false);
+    });
 
     return () => { alive = false; };
-  }, [user]);
+  }, [user?.id, studyYear]);
 
-  const progressMap = useMemo(
+    const progressMap = useMemo(
     () => new Map(progress.map((p) => [`${p.resource_type}:${p.resource_id}`, p])),
     [progress],
   );
@@ -193,7 +176,7 @@ export default function SemesterDashboard() {
                 {MBCHB_2026_TRIMESTER_1.label}
               </div>
               <h2 className="mt-2 font-serif text-2xl font-bold text-foreground sm:text-3xl">
-                {displayName ? `Welcome back, ${displayName.split(" ")[0]}` : "Your study dashboard"}
+                "Your study dashboard"
               </h2>
               <p className="mt-1 text-sm text-muted-foreground">
                 Year {studyYear} · Week {week} · {weekDates.start}–{weekDates.end}
