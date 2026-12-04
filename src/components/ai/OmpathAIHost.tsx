@@ -152,7 +152,7 @@ export default function OmpathAIHost() {
   const [uni, setUni] = useUniversity();
   const [changingUni, setChangingUni] = useState(false);
 
-  // Who is asking: the year comes from their profile, or from what they told Ompath AI before.
+  // Ompath AI uses the same selected year as the rest of the learner experience.
   const student = useStudentAccess();
   const siteCfg = useSiteConfig();
   const { year: myYear } = useMyYear();
@@ -328,7 +328,7 @@ export default function OmpathAIHost() {
     });
     if (mine) {
       try {
-        if (mine.setYear) { localStorage.setItem("ompath_my_year", String(mine.setYear)); setToldYear(mine.setYear); }
+        if (mine.setYear) chooseYear(mine.setYear, user?.id);
         if (mine.setGroup && myYear) localStorage.setItem(`ompath_group_y${myYear}`, mine.setGroup);
       } catch { /* storage blocked */ }
       aiStore.addTurn(sessionId, { id, q: text, answer: mine.answer, hits: [], grounded: true, followUps: mine.followUps, links: mine.links, clarify: mine.clarify, instant: "quick", at: Date.now() });
