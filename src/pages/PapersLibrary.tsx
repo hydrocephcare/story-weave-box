@@ -119,7 +119,7 @@ export default function PapersLibrary() {
         queryRows("essays", "id,title,slug,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
         Promise.all([1,2,3,4,5,6].map(async (y) => {
-          const [units, semesters] = await Promise.all([getUnitsForYear(y), getSemestersForYear(y)]);
+          const [units, semesters] = await Promise.all([getUnitsForYear(y).catch(() => []), getSemestersForYear(y).catch(() => [])]);
           return units.map((u) => ({ year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));
         })),
       ]);
