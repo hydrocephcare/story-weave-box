@@ -40,12 +40,12 @@ export default function RecentlyAdded() {
     void (async () => {
       const [notes, sets] = await Promise.all([
         getPublishedArticleSummaries().catch(() => []),
-        Promise.resolve(supabase.from("mcq_sets").select("id,title,slug,category,created_at").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(80)).then((r) => r.data ?? [], () => []),
+        Promise.resolve(supabase.from("mcq_sets").select("id,title,slug,category,created_at,updated_at").eq("published", true).is("deleted_at", null).order("updated_at", { ascending: false }).limit(160)).then((r) => r.data ?? [], () => []),
       ]);
       if (!on) return;
       const list: Item[] = [
-        ...notes.map((a) => ({ key: `n${a.id}`, id: a.id, kind: "note" as const, title: a.title, category: a.category, at: Date.parse(a.created_at ?? "") || 0, to: buildBlogPath(a) })),
-        ...(sets as { id: string; title: string; slug: string | null; category: string; created_at: string }[]).map((s) => ({ key: `m${s.id}`, id: s.id, kind: "mcq" as const, title: s.title, category: s.category, at: Date.parse(s.created_at) || 0, to: buildMcqPath({ id: s.id, title: s.title, slug: s.slug }) })),
+        ...notes.map((a) => ({ key: `n${a.id}`, id: a.id, kind: "note" as const, title: a.title, category: a.category, at: Date.parse(a.updated_at || a.created_at || "") || 0, to: buildBlogPath(a) })),
+        ...(sets as { id: string; title: string; slug: string | null; category: string; created_at: string; updated_at: string | null }[]).map((s) => ({ key: `m${s.id}`, id: s.id, kind: "mcq" as const, title: s.title, category: s.category, at: Date.parse(s.updated_at || s.created_at) || 0, to: buildMcqPath({ id: s.id, title: s.title, slug: s.slug }) })),
         ...STATIC_NOTES.filter((n) => !n.paper).map((n) => ({ key: `s${n.slug}`, id: `s${n.slug}`, kind: "note" as const, title: n.title, category: `Year ${n.year}: ${n.unit}`, at: Date.parse(n.updated) || 0, to: `/notes/${n.slug}` })),
       ].filter((i) => i.at > 0).sort((a, b) => b.at - a.at);
       setItems(list);
