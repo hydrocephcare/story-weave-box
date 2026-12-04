@@ -91,7 +91,7 @@ export function metaLine(row: Pick<CatalogRow, "category" | "title" | "question_
 /** Exam links go to the timed exam page, question banks to the practice page. */
 export function setPath(row: Pick<CatalogRow, "id" | "slug" | "kind" | "title">): string {
   const key = (row.slug || "").trim() || row.id;
-  return row.kind === "bank" ? `/mcqs/${key}` : `/exams/${key}/start`;
+  return row.kind === "exam" ? `/exams/${key}/start` : `/mcqs/${key}`;
 }
 
 /** Only records explicitly published to the Exam Center may start a timed attempt. */
