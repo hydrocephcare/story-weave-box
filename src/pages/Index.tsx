@@ -95,8 +95,8 @@ const MEMBER_LINKS: HomeLink[] = [
 
 const CLINICAL_LINKS: HomeLink[] = [
   { to: "/clinical", label: "Clinical case simulator", detail: "Patient cases, ward rounds, differentials, investigations and management", icon: Stethoscope },
-  { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank · 2019", detail: "34 stations and 110 questions, including clinical images, ECGs and model answers", icon: ClipboardCheck },
-  { to: "/clinical/osce-stations", label: "Photo and imaging OSCE stations", detail: "Seven stations and 27 questions with images and model answers", icon: ScanLine },
+  { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank · 2019", detail: "Clinical stations, ECGs, images and model answers", icon: ClipboardCheck },
+  { to: "/clinical/osce-stations", label: "Photo and imaging OSCE stations", detail: "Image interpretation stations with model answers", icon: ScanLine },
   { to: "/clinical/osce", label: "Timed OSCE circuit", detail: "Six timed stations back to back, with clinical skills practice", icon: ClipboardCheck },
 ];
 
@@ -144,7 +144,7 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
       { to: "/imed", label: "Internal Medicine system guide", detail: "System-by-system learning and revision", icon: Stethoscope },
       { to: "/pharmacology", label: "Clinical pharmacology", detail: "Drug cards, mechanisms, cautions and practice", icon: Pill },
       { to: "/clinical", label: "Clinical cases and ward rounds", detail: "Practise clinical reasoning across the available rotations", icon: BriefcaseMedical, access: "Sign-in required" },
-      { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "34 stations and 110 questions", icon: ClipboardCheck, access: "Sign-in required" },
+      { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "Clinical stations with images and model answers", icon: ClipboardCheck, access: "Sign-in required" },
     ],
   },
   5: {
@@ -167,9 +167,9 @@ const YEAR_SPOTLIGHTS: Record<number, { kicker: string; title: string; descripti
     description: "Use the available senior-clerkship outline, notes and assessment collections.",
     resources: [
       { to: "/course-outlines/year-6", label: "Year 6 course outline", detail: "Paediatrics & Child Health senior-clerkship outline", icon: ClipboardCheck },
-      { to: "/notes?year=6", label: "Year 6 senior-clerkship papers", detail: "Browse the available Year 6 senior-clerkship papers.", icon: BookOpen },
+      { to: "/blog?year=Year%206", label: "Year 6 senior-clerkship papers", detail: "Browse the available Year 6 senior-clerkship papers.", icon: BookOpen },
       { to: "/papers?year=6", label: "Year 6 past-paper catalogue", detail: "Open the paper collection filtered to Year 6", icon: FileText, access: "Sign-in required" },
-      { to: "/clinical/osce-2019", label: "Clinical OSCE practice", detail: "Shared Internal Medicine OSCE bank: 34 stations and 110 questions", icon: Stethoscope, access: "Sign-in required" },
+      { to: "/clinical/osce-2019", label: "Clinical OSCE practice", detail: "Shared Internal Medicine OSCE bank with images and model answers", icon: Stethoscope, access: "Sign-in required" },
     ],
     note: "Check the Year 6 unit pages for the available senior-clerkship material and recent additions.",
   },
