@@ -3,6 +3,7 @@ import "@/styles/topic-editorial.css";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useReadLog } from "@/lib/readLog";
 import SaveTopicButton from "@/components/SaveTopicButton";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 import MyNotesBox from "@/components/MyNotesBox";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
 import BooksForPage from "@/components/BooksForPage";
@@ -107,7 +108,7 @@ function TestTable({ rows }: { rows: { a: string; b: string }[] }) {
   );
 }
 
-function Mcq({ q, n }: { q: TopicQuestion; n: number }) {
+function Mcq({ q, n, topic }: { q: TopicQuestion; n: number; topic?: string }) {
   const [pick, setPick] = useState<number | null>(null);
   const done = pick !== null;
   return (
@@ -141,6 +142,7 @@ function Mcq({ q, n }: { q: TopicQuestion; n: number }) {
           {q.u && <Link to={q.u} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">From: {q.s} <ChevronRight className="h-3.5 w-3.5" /></Link>}
         </div>
       )}
+      {done && <TopicRevisionAction question={q.q} explanation={q.e} correctAnswer={q.o[q.a]} category={topic} compact />}
     </article>
   );
 }
@@ -291,7 +293,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
           )}
           {(deep.mcqs?.length ?? 0) > 0 && (
             <Section id="deep-mcqs" title="Test yourself: MCQs" deep>
-              <div className="space-y-8">{deepMcqs.map((m, i) => <Mcq key={m.q} n={i + 1} q={m} />)}</div>
+              <div className="space-y-8">{deepMcqs.map((m, i) => <Mcq key={m.q} n={i + 1} q={m} topic={name} />)}</div>
             </Section>
           )}
           {(deep.cases?.length ?? 0) > 0 && (
@@ -795,9 +797,9 @@ export default function TopicPage() {
               <Section id="practice" title={`Test yourself on ${name}`}>
                 <p className="text-base text-muted-foreground">Questions from OmpathStudy past papers, MCQ sets and the topic revision bank. Choose an answer or reveal a model answer.</p>
                 <div className="space-y-10">
-                  {qs.map((q, i) => <Mcq key={q.q} q={q} n={i + 1} />)}
+                  {qs.map((q, i) => <Mcq key={q.q} q={q} n={i + 1} topic={name} />)}
                   {(topic?.es ?? []).map((e) => <Written key={e.q} {...e} />)}
-                  {(page?.mcqs ?? []).map((q, i) => <Mcq key={`generated-${i}-${q.q}`} n={qs.length + i + 1} q={{ q: q.q, o: q.o, a: q.a, e: q.e, u: "", s: "OmpathStudy topic revision" }} />)}
+                  {(page?.mcqs ?? []).map((q, i) => <Mcq key={`generated-${i}-${q.q}`} n={qs.length + i + 1} topic={name} q={{ q: q.q, o: q.o, a: q.a, e: q.e, u: "", s: "OmpathStudy topic revision" }} />)}
                   {[...(page?.saqs ?? []), ...(page?.essays ?? [])].map((q, i) => (
                     <article key={`written-${i}-${q.q}`} className="py-1">
                       <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{i < (page?.saqs?.length ?? 0) ? "Short-answer question" : "Essay question"}{q.marks ? ` · ${q.marks} marks` : ""}</p>

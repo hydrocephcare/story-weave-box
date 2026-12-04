@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { CheckCircle2, CircleDashed, Lightbulb, RotateCcw, XCircle } from "lucide-react";
 import { displayOrder, scoreMcq, type McqResult } from "@/clinical/engine";
 import type { MCQ } from "@/clinical/types";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 import { recordMcq } from "@/clinical/mistakes";
 
 interface Props {
@@ -79,6 +80,7 @@ export default function McqCard({ q: given, onDone, label }: Props) {
           {result.correctPicked.length > 0 ? "△ Part of your answer is right, but it is incomplete or includes something wrong." : "✗ Not quite."} Use a hint and try again — you get one retry.
         </p>
       )}
+      {result && !done && <TopicRevisionAction question={q.q} explanation={q.explain} correctAnswer={q.options.filter((o) => o.ok).map((o) => o.t).join("; ")} category={(q as any).category} compact />}
 
       {done && result && (
         <div className="mt-3 rounded-xl border border-primary/25 bg-primary/5 p-3 text-xs leading-relaxed text-foreground">
@@ -86,6 +88,7 @@ export default function McqCard({ q: given, onDone, label }: Props) {
           {q.explain}
         </div>
       )}
+      {done && <TopicRevisionAction question={q.q} explanation={q.explain} correctAnswer={q.options.filter((o) => o.ok).map((o) => o.t).join("; ")} category={(q as any).category} compact />}
 
       {!done && (
         <div className="mt-3 flex flex-wrap items-center gap-2">
