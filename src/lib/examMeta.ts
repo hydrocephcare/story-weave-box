@@ -19,7 +19,9 @@ const LONG_MONTHS = ["january", "february", "march", "april", "may", "june", "ju
 
 /** "Weekly Exam: Year 3: Medical Virology" -> "Medical Virology". */
 export function examUnit(category: string): string {
-  const c = String(category || "").replace(/^(?:Weekly|Spot) Exam\s*:?\s*/i, "").replace(/^Year\s*\d\s*:\s*/i, "").trim();
+  const raw = String(category || "");
+  const c = raw.replace(/^(?:Weekly|Spot) Exam\s*:?\s*/i, "").replace(/^Year\s*\d\s*:\s*/i, "").trim();
+  if (/Year\s*4\s*:/i.test(raw) && /^Surgery$/i.test(c)) return "General Surgery";
   return c || "General";
 }
 
