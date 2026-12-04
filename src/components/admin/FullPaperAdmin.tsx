@@ -16,6 +16,7 @@ import { McqPracticeBank } from "@/pages/McqSet";
 import type { McqSetRow } from "@/lib/mcqSet";
 import { PublicationDestinationDialog, type PublicationDestination } from "@/components/admin/PublicationDestinationDialog";
 import PublishingConnectorAdmin from "@/components/admin/PublishingConnectorAdmin";
+import { resolvePublicationUnit } from "@/lib/publicationUnit";
 
 type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 type Written = { question: string; answer: string; marks?: number };
@@ -148,6 +149,7 @@ export function FullPaperAdmin() {
         ? await supabase.from("full_papers").update(payload).eq("id", editingId).select("id,slug").single()
         : await supabase.from("full_papers").insert(payload).select("id,slug").single();
       if (query.error) throw query.error;
+      const publicationUnit = await resolvePublicationUnit(form.category.trim());
       const { data: linkedBank } = await (supabase as any).from("mcq_sets").select("id").eq("source_type", "full_paper_projection").eq("source_reference", query.data.id).is("deleted_at", null).maybeSingle();
       if (publish && finalDestinations.includes("mcq_library") && mcqs.questions.length) {
           await saveMcqSet({
@@ -156,7 +158,7 @@ export function FullPaperAdmin() {
             questions: mcqs.questions, published: true, original_notes: rawPaper || form.mcqRaw,
             access_password: "", is_raw: false, source_type: "full_paper_projection", source_reference: query.data.id,
             exam_type: form.exam_type.trim() || null, exam_year: form.exam_year.trim() || null,
-            unit: form.unit.trim() || null, publication_destinations: ["mcq_library"],
+            unit: publicationUnit.unit || form.unit.trim() || null, ...publicationUnit, publication_destinations: ["mcq_library"],
           } as any);
       } else if (linkedBank?.id) {
         const { error: hideError } = await (supabase as any).from("mcq_sets").update({ published: false, deleted_at: new Date().toISOString() }).eq("id", linkedBank.id);
