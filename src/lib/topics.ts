@@ -418,7 +418,7 @@ export function useTopicPage(slug: string) {
       // topic payload and saved article together instead of serialising three
       // network round-trips before the page can render.
       const [target, t, stored] = await Promise.all([
-        resolveTopicSlug(slug),
+        within(resolveTopicSlug(slug), 2500, null),
         loadTopic(slug),
         loadStoredPage(slug),
       ]);
@@ -426,11 +426,13 @@ export function useTopicPage(slug: string) {
       if (target && target !== slug) { setRedirectTo(target); return; }
       if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
       setTopic(t);
+      const partial = stored ?? t?.ai ?? null;
+      if (partial) setPage(partial);
       // References, images, snippets and question banks are supporting resources.
       // Only a page that passes the same comprehensive gate as the daily workflow is complete.
       const hasSupportingMaterial = Boolean(t?.sec?.length || t?.src?.length || t?.sets?.length || t?.qs?.length || t?.es?.length || t?.imgs?.length || t?.snip?.length);
       if (!stored && !hasSupportingMaterial) {
-        const article = await findPublishedTopicArticle(deslug(slug));
+        const article = await within(findPublishedTopicArticle(deslug(slug)), 2500, null);
         if (!on) return;
         if (article) { setRedirectTo("/blog/" + (article.slug || slugFromName(article.title))); return; }
       }
@@ -468,7 +470,7 @@ export function useTopicPage(slug: string) {
               return;
             }
             if (status.status === "rejected") {
-              setPhase(t ? "ready" : "rejected");
+              setPhase(t || partial ? "ready" : "rejected");
               return;
             }
             if (status.status === "failed") break;
@@ -485,7 +487,7 @@ export function useTopicPage(slug: string) {
         }
         if (res.status === "limit") { setPhase("limit"); return; }
         if (res.status === "rejected") { setPhase(t ? "ready" : "rejected"); return; }
-        setPhase(t ? "ready" : res.status === "unavailable" ? "unavailable" : "failed");
+        setPhase(t || partial ? "ready" : res.status === "unavailable" ? "unavailable" : "failed");
         if (t) setFresh(false);
         return;
       }
