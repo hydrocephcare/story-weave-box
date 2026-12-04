@@ -12,7 +12,7 @@ import StudyControls from "@/components/StudyControls";
 import HelpfulVote from "@/components/HelpfulVote";
 import { sanitizeMcqQuestions } from "@/lib/mcq-normalization";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { isWeekly, shortTitle, weeklyDate } from "@/lib/examMeta";
+import { isTimedExamKind, isWeekly, shortTitle, weeklyDate } from "@/lib/examMeta";
 import { shuffleOptions } from "@/lib/mcqSet";
 import { useAuth } from "@/hooks/useAuth";
 import { trackEngagement } from "@/lib/analytics";
@@ -219,7 +219,7 @@ export default function ExamStart() {
       if (resolvedId) {
         const r = await supabase
           .from("mcq_sets")
-          .select("id, title, category, questions")
+          .select("id, title, category, questions, slug")
           .eq("id", resolvedId)
           .eq("published", true)
           .maybeSingle();
@@ -227,7 +227,7 @@ export default function ExamStart() {
       } else {
         const r = await supabase
           .from("mcq_sets")
-          .select("id, title, category, questions")
+          .select("id, title, category, questions, slug")
           .eq("slug", rawParam)
           .eq("published", true)
           .maybeSingle();
@@ -267,6 +267,14 @@ export default function ExamStart() {
         }
       }
       if (!resolvedId || !data || !isPublicMcqSet(data)) { navigate("/exams", { replace: true }); return; }
+      // A question set is not a timed exam merely because its title contains "exam".
+      // The publication destination in the shared catalogue is the source of truth.
+      const { data: catalogue } = await (supabase as any).rpc("exam_catalog", undefined, { get: true });
+      const catalogueRow = (catalogue || []).find((row: any) => row.id === resolvedId);
+      if (!isTimedExamKind(catalogueRow?.kind)) {
+        navigate(`/mcqs/${data.slug || resolvedId}`, { replace: true });
+        return;
+      }
       const questions = shuffleOptions(cleanExamQuestions(data.questions), resolvedId);
       if (!questions.length) { navigate("/exams", { replace: true }); return; }
       setExamId(resolvedId);
