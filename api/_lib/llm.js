@@ -5,11 +5,11 @@ const list = (...values) => [...new Set(values.flatMap((value) => {
   const raw = String(value ?? "").trim();
   if (!raw) return [];
   try { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed.map((key) => String(key).trim()).filter(Boolean); } catch {}
-  return raw.split(/[\\s,;]+/).map((key) => key.trim()).filter(Boolean);
+  return raw.split(/[\s,;]+/).map((key) => key.trim()).filter(Boolean);
 }))];
 
-// Kept for compatibility with the existing provider-rotation tests and configuration
-// diagnostics. This parser never makes a provider request or exposes a key.
+// Kept for compatibility with existing configuration diagnostics. This parser never
+// makes a provider request or exposes a key.
 export const parseProviderKeyEnv = (env = process.env, provider = "GROQ") => list(
   env[provider + "_API_KEYS"],
   env[provider + "_API_KEY"],
@@ -23,7 +23,7 @@ const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai"
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
 
 async function askSupabaseAI(msgs, opt) {
-  const token = String(opt.authToken || "").replace(/^Bearer\\s+/i, "").trim();
+  const token = String(opt.authToken || "").replace(/^Bearer\s+/i, "").trim();
   if (!token) {
     const error = new Error("A valid session is required to use the Supabase AI gateway.");
     error.status = 401;
@@ -33,7 +33,7 @@ async function askSupabaseAI(msgs, opt) {
   const provider = opt.prefer === "gemini" ? "gemini"
     : opt.prefer === "groq" || opt.prefer === "grok" ? "groq"
     : "auto";
-  const prompt = msgs.map((m) => String(m.content ?? "")).join("\\n\\n").slice(0, 26000);
+  const prompt = msgs.map((m) => String(m.content ?? "")).join("\n\n").slice(0, 26000);
   if (prompt.length < 2) throw new Error("An AI prompt is required.");
 
   const response = await fetch(AI_URL, {
