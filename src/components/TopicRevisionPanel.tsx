@@ -52,10 +52,12 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         if (active && !generated) setError("A full topic write-up is not available yet. The existing notes and resources are still shown below.");
         if (active) setGenerating(false);
       }
+      if (active) setLoading(false);
       const names = [t?.n ?? slug.replace(/-/g, " "), ...(t?.a ?? [])].filter(Boolean);
+      // Load open-licence images after the notes render so a slow image lookup
+      // never delays the revision pop-up itself.
       const found = await loadWebMedia(names).catch(() => null);
       if (active) setMedia(found);
-      if (active) setLoading(false);
     })().catch(() => { if (active) { setError("Could not load the topic resources. Please try again."); setLoading(false); setGenerating(false); } });
     return () => { active = false; };
   }, [slug]);
