@@ -284,16 +284,25 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
   const cats = category ? [category, ...(aliases[category] ?? [])] : [];
   const academicYears = await getAcademicYears();
   const yearNumber = academicYears.find((y) => y.id === unit.academic_year_id)?.year_number ?? (Number(/^Year\\s*([1-6])\\s*:/i.exec(category || "")?.[1]) || null);
+  // A unit-name fallback is safe only when that exact curriculum name occurs once across all years.
+  // This recovers legacy rows with unit set but no unit_id/category prefix without leaking another year's unit.
+  const unitNameMatches = yearNumber
+    ? await supabase.from("units").select("id").eq("name", unit.name).limit(2)
+    : { data: [] as { id: string }[] };
+  const allowUnitNameFallback = Boolean(unitNameMatches.data?.length === 1 && unitNameMatches.data[0].id === unit.id);
   const belongsToThisUnit = (resource: any) => Boolean(yearNumber && resourceBelongsToAcademicUnit(resource, {
-    id: unit.id, name: unit.name, yearNumber, categories: cats,
+    id: unit.id, name: unit.name, yearNumber, categories: cats, allowUnitNameFallback,
   }));
-  // Category aliases are year-specific; canonical unit IDs take precedence.
-  const filter = [`unit_id.eq.${unit.id}`, ...cats.map((c) => `category.eq.${c}`)].join(",");
-  const articleFilter = filter;
-  const mcqFilter = filter;
-  const paperFilters = [...cats.map((c) => `category.eq.${c}`)];
-  // Fetch the selected year broadly, then enforce the exact unit in belongsToThisUnit below.
+  // Canonical IDs and exact year-specific categories are preferred; a unique unit-name fallback
+  // catches legacy articles/MCQs/full papers that have no unit_id or year-prefixed category.
+  const categoryFilters = cats.map((c) => `category.eq.${c}`);
+  const unitNameFilter = allowUnitNameFallback ? [`unit.eq.${unit.name}`] : [];
+  const articleFilter = [`unit_id.eq.${unit.id}`, ...categoryFilters, ...unitNameFilter].join(",");
+  const mcqFilter = [`unit_id.eq.${unit.id}`, ...categoryFilters, ...unitNameFilter].join(",");
+  const flashcardFilter = [`unit_id.eq.${unit.id}`, ...categoryFilters].join(",");
+  const paperFilters = [...categoryFilters];
   if (yearNumber) paperFilters.push(`academic_year.eq.${yearNumber}`);
+  paperFilters.push(...unitNameFilter);
   const paperFilter = paperFilters.join(",");
 
   const [articles, mcqs, flashcards, essays, papers] = await Promise.all([
@@ -307,7 +316,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .limit(300),
     supabase
       .from("mcq_sets")
-      .select("id, title, slug, category, unit_id, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
+      .select("id, title, slug, category, unit, unit_id, content_type, exam_type, exam_year, source_type, owner_id, semester_number, created_at, updated_at, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
       .or(mcqFilter)
@@ -318,7 +327,7 @@ export async function getUnitResources(unit: Unit): Promise<UnitResource[]> {
       .select("id, title, slug, category, unit_id, content_type, created_at, updated_at, owner_id, source_type, featured_image, og_image_url")
       .eq("published", true)
       .is("deleted_at", null)
-      .or(filter)
+      .or(flashcardFilter)
       .order("updated_at", { ascending: false })
       .limit(150),
     // Short-answer practice sets belong to a unit by category (they have no unit_id).
