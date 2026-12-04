@@ -94,5 +94,5 @@ export function setPath(row: Pick<CatalogRow, "id" | "slug" | "kind" | "title">)
 
 /** Only records explicitly published to the Exam Center may start a timed attempt. */
 export function isTimedExamKind(kind: string | null | undefined): boolean {
-  return kind === "exam" || kind === "past_paper";
+  return kind === "exam";
 }
