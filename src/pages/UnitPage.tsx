@@ -5,12 +5,14 @@ import {
   BookOpen, Check, ClipboardList, FileText, GraduationCap, Info, ListChecks, Loader2, Target, Trophy,
 } from "lucide-react";
 import {
-  classifyContentType, getTopicsForUnit, getUnitBySlug, getUnitResources, resourcePath,
+  classifyContentType, getSemestersForYear, getTopicsForUnit, getUnitBySlug, getUnitResources, resourcePath,
   type SyllabusTopic, type Unit, type UnitResource,
 } from "@/lib/academic";
 import { getTopicProgress, setTopicProgress, type TopicProgress } from "@/lib/study";
 import { useAuth } from "@/hooks/useAuth";
 import { SITE_URL } from "@/lib/seo";
+import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
+import { looksLikeScan } from "@/lib/blogImage";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Skeleton } from "@/components/ui/skeleton";
