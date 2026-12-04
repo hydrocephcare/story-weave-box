@@ -518,6 +518,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                   {!open ? (
                     <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 px-3 text-sm">
                       {tries.length > 0 && <span className="font-semibold text-rose-600 dark:text-rose-300">Not quite. Try again.</span>}
+                      {tries.length > 0 && <TopicRevisionAction question={q.question} category={set.category} compact />}
                       <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
