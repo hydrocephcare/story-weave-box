@@ -2030,6 +2030,7 @@ function SettingsPanel({ setGeminiKey }: { setGeminiKey: (key: string) => void }
     <div className="max-w-lg space-y-6">
       <div className="rounded-xl border border-border bg-card p-6">
         <h3 className="mb-2 font-serif text-lg font-bold text-foreground">Google Gemini API Keys</h3>
+        <p className="mb-3 text-xs text-muted-foreground">Legacy compatibility settings are retained here. Current Ompath AI generation uses server-side gateway credentials and does not forward these stored keys in request bodies.</p>
         <p className="mb-4 text-sm text-muted-foreground">Add multiple keys from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" className="text-primary underline">Google AI Studio</a>. When one key hits its quota, the system automatically switches to the next.</p>
         <div className="space-y-2 mb-3">
           {geminiKeys.map((key, i) => (
