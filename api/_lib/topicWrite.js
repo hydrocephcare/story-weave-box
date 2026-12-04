@@ -1,5 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
+import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 
 const AI_URL = "https://rcntjfzivtnijnkliouc.supabase.co/functions/v1/ompath-ai";
 const AI_PUBLISHABLE_KEY = "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP";
@@ -14,6 +15,34 @@ const hits = new Map();
 const LIMIT = 30;
 const GUEST_HOURLY_LIMIT = 5;
 const GUEST_DAILY_LIMIT = 15;
+
+function transientGatewayFailure(result) {
+  const status = Number(result?.status) || 0;
+  const reason = String(result?.data?.reason || result?.data?.error || "").toLowerCase();
+  return [500, 502, 503, 504].includes(status) &&
+    !/quota|entitlement|subscription|payment|invalid.?token|unauthori[sz]ed/.test(reason);
+}
+
+function localProviderFallbackEnv() {
+  const env = { ...process.env, OMPATH_SUPABASE_AI_REQUIRED: "false" };
+  // Do not call the failed gateway a second time. Supabase remains primary;
+  // these Cloudflare-side keys are used only after a transient gateway outage.
+  delete env.OMPATH_SUPABASE_AI_URL;
+  delete env.OMPATH_SUPABASE_AI_TOKEN;
+  delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
+  delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
+  return env;
+}
+
+async function generateWithLocalBackup(input) {
+  const result = await generateReviewedTopicPage(input, {
+    env: localProviderFallbackEnv(),
+    fetchImpl: fetch,
+    timeoutMs: 35000,
+    maxFixRounds: 1,
+  });
+  return result?.page?.medical === true ? result.page : null;
+}
 
 const OPEN_IMAGE_LICENCE = /^(cc[- ]|cc0|public domain|pd|attribution|gfdl)/i;
 const CLINICAL_IMAGE = /x-?ray|radiograph|ct\b|mri|scan|ultrasound|histolog|patholog|microscop|stain|biopsy|specimen|anatom|diagram|illustration|lesion|rash|clinical|patient|disease|syndrome|infection|emphysema|asthma|copd|tuberculosis|malaria|tumou?r|cancer|lung|heart|liver|kidney|brain|blood|cell|bacteri|virus|parasite|drug|ecg|ekg|angiogra|endoscop|gross/i;
@@ -81,7 +110,7 @@ function safeTopicVisuals(visuals) {
 function bearer(req) {
   return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
 }
-async function invokeGateway(token, payload, timeoutMs = 90000) {
+async function invokeGateway(token, payload, timeoutMs = 150000) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
@@ -101,7 +130,7 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable" } };
   }
 }
-async function invokePublicGateway(payload, guestIp, timeoutMs = 90000) {
+async function invokePublicGateway(payload, guestIp, timeoutMs = 150000) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
@@ -174,12 +203,22 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
   if (!claimed.length) return { status: 202, data: { status: "generating", slug, name } };
 
   try {
-    const generated = await invokePublicGateway({
+    const generationInput = {
       name,
       category,
       context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000),
       choices,
-    }, ip, 85000);
+    };
+    let generated = await invokePublicGateway(generationInput, ip, 150000);
+    if (transientGatewayFailure(generated)) {
+      try {
+        console.warn("[topic-write] Supabase AI temporarily unavailable; using the configured server-side backup providers.");
+        const page = await generateWithLocalBackup(generationInput);
+        if (page) generated = { status: 200, data: { status: "generated", page, fallback: true } };
+      } catch (fallbackError) {
+        console.error("[topic-write] Backup topic generation failed:", String(fallbackError?.message || fallbackError).slice(0, 180));
+      }
+    }
     if (generated.status < 200 || generated.status >= 300) {
       throw new Error("Supabase public AI gateway returned HTTP " + generated.status + ": " + String(generated.data?.reason || generated.data?.error || "generation unavailable"));
     }
@@ -267,9 +306,10 @@ export default async function handler(req, res) {
       claimedIncompletePublished = true;
     }
   }
-  const result = token
-    ? await invokeGateway(token, payload, 90000)
+  let result = token
+    ? await invokeGateway(token, payload, 150000)
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
+
   if (result.status < 200 || result.status >= 300) {
     if (claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
     return res.status(result.status).json(result.data);
