@@ -16,7 +16,6 @@ const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
 const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
 const RecentlyPublished = lazy(() => import("@/components/RecentlyPublished"));
-const RecentNotes = lazy(() => import("@/components/RecentNotes"));
 const HomeStories = lazy(() => import("@/components/HomeStories"));
 const ContestPromo = lazy(() => import("@/components/ContestPromo"));
 const FriendZoneTeaser = lazy(() => import("@/components/FriendZoneTeaser"));
@@ -223,6 +222,9 @@ export default function Index() {
         </section>
       )}
 
+      {/* The public homepage shows all years; a selected year gets its own filtered feed. */}
+      <DeferredHomeSection minHeight={420}><RecentlyPublished className="mx-auto max-w-6xl px-5 py-9 sm:py-12" limit={10} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
+
       {/* Six primary study destinations. */}
       <section className="mx-auto max-w-6xl px-5 py-9 sm:py-12" aria-labelledby="start-studying">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
@@ -330,8 +332,6 @@ export default function Index() {
         </div>
       </section>
 
-      <DeferredHomeSection minHeight={240}><RecentlyPublished className="mx-auto max-w-6xl px-5 py-10" limit={8} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
-      {!homeYear && <DeferredHomeSection minHeight={200}><RecentNotes /></DeferredHomeSection>}
 
       <div className="mx-auto max-w-6xl px-5 py-6">
         <DeferredHomeSection minHeight={100}><ContestPromo /></DeferredHomeSection>
