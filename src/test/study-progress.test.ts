@@ -1,8 +1,12 @@
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+
+const { from } = vi.hoisted(() => ({ from: vi.fn() }));
+vi.mock("@/integrations/supabase/client", () => ({ supabase: { from } }));
 import { computeStreak, getBookmarks, getProgress, setProgress, toggleBookmark, type ActivityRow } from "@/lib/study";
 
 beforeEach(() => {
   localStorage.clear();
+  from.mockClear();
 });
 
 describe("computeStreak", () => {
@@ -51,5 +55,31 @@ describe("guest (signed-out) progress and bookmarks", () => {
     expect(await getBookmarks(null)).toHaveLength(1);
     await toggleBookmark(null, "flashcard", "f1", false);
     expect(await getBookmarks(null)).toHaveLength(0);
+  });
+});
+
+
+describe("UUID-backed Neon progress identifiers", () => {
+  const USER_ID = "550e8400-e29b-41d4-a716-446655440000";
+
+  it("keeps legacy numeric account IDs local and never queries UUID columns", async () => {
+    await setProgress("1", "article", "legacy-article-1", { status: "completed" });
+    expect(await getProgress("1")).toHaveLength(1);
+    await toggleBookmark("1", "article", "legacy-article-1", true);
+    expect(await getBookmarks("1")).toHaveLength(1);
+    await syncLocalProgress("1");
+    expect(await getTopicProgress("1")).toEqual([]);
+    await setTopicProgress("1", "legacy-topic-1", {});
+    await logActivity("1", "open", { resource_id: "legacy-article-1" });
+    expect(await getActivity("1")).toEqual([]);
+    expect(from).not.toHaveBeenCalled();
+  });
+
+  it("keeps legacy resource IDs on-device even for a valid account", async () => {
+    await setProgress(USER_ID, "article", "legacy-article-42", { status: "in_progress" });
+    await toggleBookmark(USER_ID, "article", "legacy-article-42", true);
+    expect(JSON.parse(localStorage.getItem("study:progress") || "[]")).toHaveLength(1);
+    expect(JSON.parse(localStorage.getItem("study:bookmarks") || "[]")).toHaveLength(1);
+    expect(from).not.toHaveBeenCalled();
   });
 });
