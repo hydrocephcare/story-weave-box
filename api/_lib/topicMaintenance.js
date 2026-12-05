@@ -408,7 +408,7 @@ ${context}`;
       }
       const candidate = requestedArticleId
         ? [{ id: requestedArticleId }]
-        : await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND COALESCE(lower(a.category),'') NOT IN ('stories','test me','news','announcements','community','contests') AND length(a.content) BETWEEN 2500 AND 150000 AND NOT (a.title ILIKE ANY (ARRAY['%mcq%','%question%','%exam%','%paper%','%quiz%','%bank%','%saq%','%laq%','%essay%','%osce%','%past%'])) AND NOT EXISTS (SELECT 1 FROM public.essays e WHERE e.article_id=a.id AND e.deleted_at IS NULL) ORDER BY a.created_at ASC LIMIT 1");
+        : await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND COALESCE(lower(a.category),'') NOT IN ('stories','test me','news','announcements','community','contests') AND length(a.content) BETWEEN 2500 AND 150000 AND NOT (a.title ILIKE ANY (ARRAY['%mcq%','%question bank%','%exam paper%','%past paper%','%quiz%','%saq%','%laq%','%short answer%','%long answer%','%essay question%','%osce%','CAT %','% CAT %','% CAT'])) AND NOT EXISTS (SELECT 1 FROM public.essays e WHERE e.article_id=a.id AND e.deleted_at IS NULL) ORDER BY a.created_at ASC LIMIT 1");
       if (!candidate.length) return res.status(200).json({ success: true, done: true });
       const rows = await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1", [candidate[0].id]);
       const article = rows[0];
