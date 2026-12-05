@@ -28,22 +28,32 @@ export default function Essays() {
   }, []);
   const [essays, setEssays] = useState<Essay[]>([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
+  const [retryKey, setRetryKey] = useState(0);
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE);
   const [searchParams] = useSearchParams();
   const selectedYear = searchParams.get("year") || "All";
 
   useEffect(() => {
+    let active = true;
+    setLoading(true);
+    setLoadError(false);
     supabase
       .from("essays")
       .select("id,slug,title,category,created_at,article_id")
       .eq("published", true)
       .is("deleted_at", null)
       .order("updated_at", { ascending: false })
-      .then(({ data }) => {
-        setEssays((data || []) as unknown as Essay[]);
-        setLoading(false);
-      });
-  }, []);
+      .then(({ data, error }) => {
+        if (error) throw error;
+        if (active) setEssays((data || []) as unknown as Essay[]);
+      })
+      .catch(() => {
+        if (active) { setEssays([]); setLoadError(true); }
+      })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [retryKey]);
 
   useEffect(() => {
     setVisibleCount(INITIAL_VISIBLE);
@@ -53,6 +63,7 @@ export default function Essays() {
     if (selectedYear === "All") return essays;
     return essays.filter((e) => getYearFromCategory(e.category) === selectedYear);
   }, [essays, selectedYear]);
+  const retryLoad = () => setRetryKey((value) => value + 1);
 
   return (
     <div className="min-h-screen bg-background">
@@ -69,7 +80,7 @@ export default function Essays() {
               Short answer and long answer questions generated from your articles. Practice writing structured medical answers.
             </p>
             {selectedYear !== "All" && (
-              <p className="mt-2 text-sm font-medium text-primary">{selectedYear} · {filtered.length} essay sets</p>
+              <p className="mt-2 text-sm font-medium text-primary">{selectedYear} · {loadError ? "—" : filtered.length} essay sets</p>
             )}
           </motion.div>
         </div>
@@ -79,6 +90,12 @@ export default function Essays() {
         {loading ? (
           <div className="flex justify-center py-16">
             <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
+          </div>
+        ) : loadError ? (
+          <div role="alert" className="rounded-2xl border border-amber-500/30 bg-amber-500/5 px-5 py-14 text-center">
+            <h2 className="font-serif text-lg font-bold">The essay library could not be loaded</h2>
+            <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">Published written questions have not been deleted. The library service is temporarily unavailable.</p>
+            <button type="button" onClick={retryLoad} className="mt-4 rounded-lg bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground">Try again</button>
           </div>
         ) : filtered.length === 0 ? (
           <p className="text-center text-muted-foreground py-16">
