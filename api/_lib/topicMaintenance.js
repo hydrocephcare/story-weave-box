@@ -5,6 +5,7 @@ import { askGroqDraft, generateReviewedTopicPage } from "../../supabase/function
 import { generateCheckedDeep, checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { mergeFlashcards } from "./flashcardMerge.js";
+import { generateReviewedNoteEssays } from "./noteEssayGeneration.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
@@ -398,6 +399,39 @@ ${context}`;
       const slug=`${base}-${String(article.id).replace(/-/g,"").slice(0,8)}`;
       await getDb().query("INSERT INTO public.flashcard_sets(title,slug,category,cards,published,source_reference,source_type,meta_description,original_notes,unit_id,updated_at) VALUES($1,$2,$3,$4::jsonb,true,$5,'note_generated',$6,$7,$8::uuid,now())",[title,slug,article.category,JSON.stringify(cards),String(article.id),description,meta,article.unit_id]);
       return res.status(200).json({success:true,title:article.title,cards:cards.length,reviewed:true,reviewProvider:cardsResult.review.provider||"gemini"});
+    }
+
+    if (task === "note-essays") {
+      const requestedArticleId = body.article_id ? String(body.article_id) : "";
+      if (requestedArticleId && !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(requestedArticleId)) {
+        return res.status(400).json({ error: "Invalid study-note ID." });
+      }
+      const candidate = requestedArticleId
+        ? [{ id: requestedArticleId }]
+        : await getDb().query("SELECT a.id FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND COALESCE(lower(a.category),'') NOT IN ('stories','test me','news','announcements','community','contests') AND length(a.content) BETWEEN 2500 AND 150000 AND NOT (a.title ILIKE ANY (ARRAY['%mcq%','%question bank%','%exam paper%','%past paper%','%quiz%','%saq%','%laq%','%short answer%','%long answer%','%essay question%','%osce%','CAT %','% CAT %','% CAT'])) AND NOT EXISTS (SELECT 1 FROM public.essays e WHERE e.article_id=a.id AND e.deleted_at IS NULL) ORDER BY a.created_at ASC LIMIT 1");
+      if (!candidate.length) return res.status(200).json({ success: true, done: true });
+      const rows = await getDb().query("SELECT id,title,category,content FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1", [candidate[0].id]);
+      const article = rows[0];
+      if (!article) return res.status(404).json({ error: "Published study note not found." });
+      const existing = await getDb().query("SELECT id,published FROM public.essays WHERE article_id=$1::uuid AND deleted_at IS NULL LIMIT 1", [article.id]);
+      if (existing.length) return res.status(200).json({ success: true, status: "existing", title: article.title, published: !!existing[0].published });
+      const generated = await generateReviewedNoteEssays(article, aiEnv, fetch);
+      const title = cleanTopicTitle(article.title) + ": Essay questions";
+      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70) + "-" + String(article.id).replace(/-/g, "").slice(0, 8);
+      const description = String(generated.saqs.length + generated.laqs.length) + " structured SAQ and LAQ practice questions with point-form model answers on " + String(article.title).slice(0, 70) + ".";
+      await getDb().query("INSERT INTO public.essays(title,slug,category,article_id,short_answer_questions,long_answer_questions,published,meta_title,meta_description,updated_at) VALUES($1,$2,$3,$4::uuid,$5::jsonb,$6::jsonb,true,$7,$8,now())", [
+        title, slug, article.category, String(article.id), JSON.stringify(generated.saqs), JSON.stringify(generated.laqs), title, description,
+      ]);
+      return res.status(200).json({
+        success: true,
+        status: "created",
+        title: article.title,
+        saqs: generated.saqs.length,
+        laqs: generated.laqs.length,
+        reviewed: true,
+        reviewProvider: generated.review.provider || "gemini",
+        reviewModel: generated.review.model || null,
+      });
     }
 
     if (task === "generate-publish") {

@@ -2,40 +2,32 @@
 
 Nothing here needs an AI assistant to keep working. This page lists every automatic job, where it lives, how to see whether it is running, and the one thing to do if it is not.
 
-## 1. When you add a note (by hand, from Drive or through GPT)
+## 1. How AI publishing works
 
-Publish the note. Within hours the site writes, on its own:
+The current architecture has three distinct responsibilities:
 
-| What | Job (Supabase, runs every) | Result |
-|---|---|---|
-| About 30 MCQs with explanations | `note-mcqs` (3 min) | An MCQ set under MCQs and on the unit page |
-| Flashcards | `note-flashcards` (3 min) | A flashcard deck |
-| Short and long answer questions | `note-essays` (4 min) | SAQ practice |
-| A checker over the new questions | `review-questions` (5 min) | Weak or wrong questions are fixed or hidden |
-| A clinical case (Year 4 rotations only) | `note-cases` (3 hours) | A new case in the Clinical simulator, with an illustrated patient and the note's own pictures where they fit |
+- **Neon** is the content database for published notes, MCQs, flashcards, essays and topic pages.
+- **Supabase Edge Function `ompath-ai`** is the AI execution gateway. Groq drafts; Gemini performs independent clinical-content review.
+- **Cloudflare Pages API routes** orchestrate publishing and write approved content to Neon. GitHub Actions calls those routes using its verified workflow identity.
 
-Each job writes one note per run and skips notes already done, so there is nothing to switch on. The sitemap, the search page, the unit pages and the Search Console feed read from the database, so new items appear without a deploy.
+When a note is published, the daily GitHub Actions workflow can create:
+- Note-based MCQ banks (`note-mcqs`).
+- Note-based flashcard decks (`note-flashcards`).
+- Note-based essay sets (`note-essays`): four SAQs and one LAQ, with point-form model answers.
 
-**Check they are running:** Supabase > SQL Editor:
+The essay task publishes only after the independent Gemini review passes. If drafting, review or Neon persistence fails, it does not publish an unchecked set. Existing essay sets are skipped rather than overwritten. MCQ and flashcard top-ups preserve existing questions/cards.
 
-```sql
-select j.jobname, d.status, d.start_time
-from cron.job_run_details d join cron.job j using (jobid)
-where j.jobname in ('note-mcqs','note-flashcards','note-essays','review-questions','note-cases')
-order by d.start_time desc limit 10;
-```
+**Important: do not deploy the legacy `supabase/functions/note-essays` implementation.** It writes essay content through the Supabase database client. The current content store is Neon; use the Cloudflare topic-maintenance route instead. MCQ and flashcard maintenance also run through that Neon-backed route.
 
-**See what is still waiting:**
+**Check the automation:** GitHub > Actions > “Daily topic pages and AI overviews”. Inspect the individual stages for topic generation, MCQs, flashcards and essays.
 
-```sql
-select count(*) as notes_without_cases from articles a
-where published and deleted_at is null and category ~* 'medicine|paediatric|surgery|obstetric|gynaecolog|psychiatr'
-  and not exists (select 1 from ai_cases c where c.source_article_id = a.id);
-```
+**Check AI execution:** Supabase project `rcntjfzivtnijnkliouc` > Edge Functions > `ompath-ai` logs. The function is the gateway; separate provider calls should not be made from browser code or Cloudflare API routes.
 
-**If a job is missing** (it can be lost in a project move): open `supabase/migrations/20261028121000_schedule_note_cases.sql` (cases) and the `20261028110000_restore_ai_jobs.sql` (the question writers), paste into the SQL Editor and press Run. They copy the working `weekly-exams` job, so no key is typed.
+**Check content persistence:** Neon project `weathered-butterfly-12926305`, production branch. If Neon returns HTTP 402/quota exceeded, content reads and writes may fail even while the website shell and cached recent-resource feed still load.
 
-**If notes stop getting questions:** the free AI keys are probably used up for the day. Nothing is lost; the jobs retry every few minutes and catch up when the quota returns. Add another free key under Supabase > Edge Functions > Secrets (`GEMINI_API_KEYS` or `GROQ_API_KEYS`, separate several with commas).
+**Current throughput:** the scheduled topic workflow is configured for 10 + 4 + 4 = 18 new topic pages per day. Manual workflow dispatch defaults to 50. The 50/day scheduled target is not yet configured. Do not increase the schedule until Groq and Gemini quotas can sustain it; when a provider quota is exhausted, the queue stops rather than publishing unreviewed material.
+
+**If AI stops:** check the Supabase `ompath-ai` provider logs and the Neon project quota first. Add/rotate `GROQ_API_KEYS` and `GEMINI_API_KEYS` only in the Supabase Edge Function secrets. Never put provider keys in browser code or public environment variables. The next scheduled run can resume from the first unprocessed candidate.
 
 ## 2. GitHub Actions (github.com > your repository > Actions)
 
@@ -54,9 +46,9 @@ Any workflow can be started by hand: Actions > pick it > Run workflow.
 
 Property: `https://www.ompathstudy.com/`. Sitemaps submitted: `sitemap.xml`, `image-sitemap.xml`, `library-sitemap.xml`, `dental-sitemap.xml`, `topics-sitemap.xml`, `sitemap-dynamic.xml`. New pages are found through them. Look at Pages > "Why pages aren't indexed" about once a month. Some entries are normal and not errors: pages marked noindex on purpose (search results, exam start pages), old addresses that redirect, and `/contests/.../register` (blocked in robots.txt on purpose).
 
-## 4. The website itself (Vercel)
+## 4. Production hosting (Cloudflare Pages)
 
-Every push to `main` deploys automatically. `api/sitemap.js` builds the sitemaps live from the database, so new notes, MCQ sets, flashcards, essays and clinical cases are listed the day they exist.
+The production site is Cloudflare Pages project `ompathstudy-main`, with `https://ompathstudy.com` as its live domain. A successful GitHub check is not a deployment: verify the Cloudflare deployment stages and then test the live URL. Vercel checks may exist for secondary projects, but they do not prove the Cloudflare production release.
 
 ## 5. Daily study features for students
 
@@ -64,7 +56,7 @@ Daily dose (5 questions), drug of the day, case of the day, the reminder bar and
 
 ## 6. Things only you can do
 
-- Pay for or renew the domain, and keep the Supabase and Vercel accounts reachable by an e-mail you can open.
-- Add an extra free AI key when the daily quota is not enough (section 1).
+- Keep the Cloudflare, Supabase and Neon accounts reachable by an e-mail you can open.
+- Restore Neon quota and ensure Groq/Gemini provider quotas can sustain the intended publishing volume (section 1).
 - Read the e-mails from GitHub when a check fails; each one says which page is wrong.
 - Review a few new AI cases and notes each week for medical accuracy. The AI writes; a clinician should still check.
