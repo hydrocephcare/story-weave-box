@@ -132,6 +132,22 @@ export function matchTopicIndex<T extends SearchableTopic>(query: string, index:
 /** Only exact titles and explicitly approved aliases are safe for AI-generated navigation. */
 export function findExactTopicMatch<T extends SearchableTopic>(query: string, index: T[]): T | null {
   const canonicalQuery = stripRedundantAcronym(normalize(query));
-  const exact = rankTopicMatches(canonicalQuery, index, index.length).find((match) => match.score >= 0.995);
-  return exact?.topic ?? null;
+  if (canonicalQuery.length < 2 || !Array.isArray(index)) return null;
+
+  let best: { topic: T; score: number } | null = null;
+  for (const topic of index) {
+    const title = stripRedundantAcronym(normalize(topic.n));
+    const titleMatch = title === canonicalQuery;
+    const aliasMatch = (topic.a ?? []).some((alias) => normalize(alias) === canonicalQuery);
+    if (!titleMatch && !aliasMatch) continue;
+
+    const score = titleMatch ? 1 : 0.995;
+    const betterTie = best && score === best.score && (
+      Number(topic.d) > Number(best.topic.d) ||
+      (Number(topic.d) === Number(best.topic.d) && topic.s.length < best.topic.s.length) ||
+      (Number(topic.d) === Number(best.topic.d) && topic.s.length === best.topic.s.length && Number(topic.ai) > Number(best.topic.ai))
+    );
+    if (!best || score > best.score || betterTie) best = { topic, score };
+  }
+  return best?.topic ?? null;
 }
