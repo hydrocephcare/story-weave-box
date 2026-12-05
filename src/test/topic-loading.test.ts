@@ -19,6 +19,10 @@ describe("topic-page resilience and review presentation", () => {
   it("does not expose the AI provider or clinician-review disclaimer in the topic badge", () => {
     const page = fs.readFileSync("src/pages/TopicPage.tsx", "utf8");
     expect(page).not.toContain("AI cross-checked by Gemini");
-    expect(page).toContain("AI quality check passed");
+    expect(page).toContain("Quality check passed");
+    expect(page).toContain("independent medical-content quality check");
+    expect(page).not.toContain("Groq drafts the material");
+    expect(page).not.toContain("Gemini independently checks");
+    expect(page).not.toContain("not reviewed by a doctor");
   });
 });
