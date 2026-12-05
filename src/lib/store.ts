@@ -702,6 +702,33 @@ export async function getPublishedArticles(): Promise<Article[]> {
 
 const articleSummaryInflight = new Map<string, Promise<Article[]>>();
 const yearSummaryCache = new Map<string, { data: Article[]; expiresAt: number }>();
+const yearUnitIdCache = new Map<string, { ids: string[]; expiresAt: number }>();
+
+async function getYearUnitIds(year: string): Promise<string[]> {
+  const cached = yearUnitIdCache.get(year);
+  if (cached && cached.expiresAt > Date.now()) return cached.ids;
+  const yearNumber = Number(/^Year ([1-6])$/.exec(year)?.[1]);
+  if (!yearNumber) return [];
+  const { data: years, error: yearError } = await supabase
+    .from("academic_years").select("id").eq("year_number", yearNumber).limit(1);
+  if (yearError) throw yearError;
+  const yearId = years?.[0]?.id;
+  if (!yearId) return [];
+  const { data: units, error: unitsError } = await supabase
+    .from("units").select("id").eq("academic_year_id", yearId).limit(100);
+  if (unitsError) throw unitsError;
+  const ids = (units || []).map((unit: { id: string }) => unit.id).filter(Boolean);
+  yearUnitIdCache.set(year, { ids, expiresAt: Date.now() + 5 * 60 * 1000 });
+  return ids;
+}
+
+function buildArticleYearFilter(year: string, unitIds: string[]): string {
+  const validIds = unitIds.filter((id) => /^[0-9a-f-]{36}$/i.test(id)).map((id) => id.toLowerCase());
+  const clauses = validIds.length ? [`unit_id.in.(${validIds.join(",")})`] : [];
+  clauses.push(`category.like.${year}:%`);
+  if (year === "Year 2") clauses.push("category.like.Year 1: Aponeurosis%");
+  return clauses.join(",");
+}
 
 function dedupeArticleSummaryVersions(rows: Article[]): Article[] {
   const normal = (value: unknown) => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -737,9 +764,8 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
         .order("updated_at", { ascending: false });
 
       if (year && /^Year [1-6]$/.test(year)) {
-        query = year === "Year 2"
-          ? query.or("category.like.Year 2:%,category.like.Year 1: Aponeurosis%")
-          : query.like("category", `${year}:%`);
+        const unitIds = await getYearUnitIds(year);
+        query = query.or(buildArticleYearFilter(year, unitIds));
       }
       return query;
     };
@@ -764,7 +790,7 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
   const tsQuery = safeQ.toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length > 1).slice(0, 6).join(" & ");
   let query = supabase
     .from("articles")
-    .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, exam_year, exam_type, unit")
+    .select("id, title, category, unit_id, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, exam_year, exam_type, unit")
     .eq("published", true)
     .or("is_raw.is.null,is_raw.eq.false")
     .is("deleted_at", null)
@@ -773,11 +799,17 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
     .limit(20); // keep public search payloads bounded; the UI can request a narrower query
 
   if (year && /^Year [1-6]$/.test(year)) {
-    query = query.like("category", `${year}:%`);
+    const unitIds = await getYearUnitIds(year);
+    query = query.or(buildArticleYearFilter(year, unitIds));
   }
 
   if (unit) {
-    query = query.eq("category", unit);
+    // Prefer the canonical unit relationship; retain exact-category matching for legacy rows.
+    const { data: unitRows, error: unitError } = await supabase
+      .from("units").select("id").eq("legacy_category", unit).limit(1);
+    if (unitError) throw unitError;
+    const unitId = unitRows?.[0]?.id;
+    query = unitId ? query.or(`unit_id.eq.${unitId},category.eq.${unit}`) : query.eq("category", unit);
   }
 
   const { data, error } = await query;
