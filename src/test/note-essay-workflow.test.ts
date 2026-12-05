@@ -5,6 +5,7 @@ describe("note-based essay workflow", () => {
   it("writes to Neon only after the independent review helper returns", () => {
     const maintenance = fs.readFileSync("api/_lib/topicMaintenance.js", "utf8");
     expect(maintenance).toContain('task === "note-essays"');
+    expect(maintenance).toContain("Invalid study-note ID.");
     expect(maintenance).toContain("generateReviewedNoteEssays(article, aiEnv, fetch)");
     expect(maintenance).toContain("NOT EXISTS (SELECT 1 FROM public.essays e WHERE e.article_id=a.id");
     expect(maintenance).toContain("INSERT INTO public.essays");
