@@ -40,6 +40,7 @@ describe("topic pages", () => {
             { s: "humerus", n: "Humerus", a: [], ai: 1, d: 8 },
           ],
     })));
+    await loadTopicIndex(true);
     await expect(resolveTopicSlug("ODD")).resolves.toBe("oppositional-defiant-disorder");
     await expect(resolveTopicSlug("humerus")).resolves.toBe("humerus");
     await expect(resolveTopicSlug("SLE")).resolves.toBe("systemic-lupus-erythematosus");
