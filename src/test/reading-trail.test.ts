@@ -44,7 +44,7 @@ describe("reading trail", () => {
   it("saves how far the reader got and counts 80% or more as read", async () => {
     await saveNotePosition(USER_ID, NOTE_ID, 0.9);
     expect(upserts.at(-1).v.progress_percent).toBe(90);
-    expect((await loadReadIds(null)).has("n3")).toBe(true);
+    expect((await loadReadIds(null)).has(NOTE_ID)).toBe(true);
     await saveNotePosition(null, "n4", 0.3);
     expect((await loadReadIds(null)).has("n4")).toBe(false);
   });
