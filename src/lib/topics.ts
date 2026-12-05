@@ -175,12 +175,17 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   // them together so canonical resolution does not add two serial waits.
   const [aliases, index] = await Promise.all([loadTopicAliases(), loadTopicIndex()]);
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
-  // Remove a trailing acronym when it merely repeats the initials of the full
-  // topic title (e.g. "...-sle" after "systemic-lupus-erythematosus").
-  const parts = key.split("-");
-  const acronym = parts.length > 1 ? parts.slice(0, -1).map((part) => part[0]).join("") : "";
-  const canonical = acronym && parts[parts.length - 1] === acronym ? parts.slice(0, -1).join("-") : "";
-  if (canonical && Array.isArray(index) && index.some((topic) => topic.s === canonical)) return canonical;
+  const stripRepeatedAcronym = (slug: string) => {
+    const parts = slug.split("-");
+    const acronym = parts.length > 1 ? parts.slice(0, -1).map((part) => part[0]).join("") : "";
+    return acronym && parts[parts.length - 1] === acronym ? parts.slice(0, -1).join("-") : slug;
+  };
+  // Canonicalize both the typed slug and its explicit alias target. For example,
+  // "SLE" may point to a generated "-sle" slug that duplicates the full title.
+  const canonical = stripRepeatedAcronym(key);
+  const canonicalDirect = direct ? stripRepeatedAcronym(direct) : "";
+  if (Array.isArray(index) && canonical !== key && index.some((topic) => topic.s === canonical)) return canonical;
+  if (Array.isArray(index) && canonicalDirect && index.some((topic) => topic.s === canonicalDirect)) return canonicalDirect;
   // An explicit alias to an existing canonical slug wins over a redundant
   // generated slug that also happens to appear in the static catalogue.
   if (direct && Array.isArray(index) && index.some((topic) => topic.s === direct)) return direct;
