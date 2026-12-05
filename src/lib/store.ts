@@ -1,6 +1,7 @@
 import { supabase } from "@/integrations/supabase/client";
 import { extractFirstImageFromContent, stripRichText, autoIndexUrls, SITE_URL } from "@/lib/seo";
 import { getYear3Semester } from "@/lib/year3Semesters";
+import { buildUnitResourceFilter, buildYearResourceFilter } from "@/lib/year-resource-filter";
 import { sanitizeMcqQuestions } from "@/lib/mcq-normalization";
 import { balanceBank, correctIndex as mcqCorrectIndex } from "../../supabase/functions/_shared/mcqPositions.js";
 import { mergeVisualSourceImages } from "@/lib/legacy-content";
@@ -722,13 +723,6 @@ async function getYearUnitIds(year: string): Promise<string[]> {
   return ids;
 }
 
-function buildArticleYearFilter(year: string, unitIds: string[]): string {
-  const validIds = unitIds.filter((id) => /^[0-9a-f-]{36}$/i.test(id)).map((id) => id.toLowerCase());
-  const clauses = validIds.length ? [`unit_id.in.(${validIds.join(",")})`] : [];
-  clauses.push(`category.like.${year}:%`);
-  if (year === "Year 2") clauses.push("category.like.Year 1: Aponeurosis%");
-  return clauses.join(",");
-}
 
 function dedupeArticleSummaryVersions(rows: Article[]): Article[] {
   const normal = (value: unknown) => String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -765,7 +759,7 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
 
       if (year && /^Year [1-6]$/.test(year)) {
         const unitIds = await getYearUnitIds(year);
-        query = query.or(buildArticleYearFilter(year, unitIds));
+        query = query.or(buildYearResourceFilter(year, unitIds));
       }
       return query;
     };
@@ -800,7 +794,7 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
 
   if (year && /^Year [1-6]$/.test(year)) {
     const unitIds = await getYearUnitIds(year);
-    query = query.or(buildArticleYearFilter(year, unitIds));
+    query = query.or(buildYearResourceFilter(year, unitIds));
   }
 
   if (unit) {
@@ -809,7 +803,7 @@ export async function searchPublishedArticles(queryText: string, year?: string, 
       .from("units").select("id").eq("legacy_category", unit).limit(1);
     if (unitError) throw unitError;
     const unitId = unitRows?.[0]?.id;
-    query = unitId ? query.or(`unit_id.eq.${unitId},category.eq.${unit}`) : query.eq("category", unit);
+    query = query.or(buildUnitResourceFilter(unitId || null, unit));
   }
 
   const { data, error } = await query;
