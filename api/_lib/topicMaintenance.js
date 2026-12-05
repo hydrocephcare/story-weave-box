@@ -4,6 +4,7 @@ import { pickSubject } from "../../supabase/functions/_shared/topicParts.js";
 import { askGroqDraft, generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 import { generateCheckedDeep, checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
+import { mergeFlashcards } from "./flashcardMerge.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
@@ -151,11 +152,23 @@ export default async function handler(req, res) {
 
 
     if (task === "year-coverage") {
+      // Canonical unit ownership is authoritative; legacy category labels are a fallback.
       const rows = await getDb()`SELECT ay.year_number,
-        (SELECT count(*)::int FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS articles,
-        (SELECT count(*)::int FROM public.mcq_sets m WHERE m.published=true AND m.deleted_at IS NULL AND m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS mcqs,
-        (SELECT count(*)::int FROM public.flashcard_sets f WHERE f.published=true AND f.deleted_at IS NULL AND f.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')) AS flashcards,
-        (SELECT count(*)::int FROM public.essays e WHERE e.published=true AND e.deleted_at IS NULL AND e.category ~ ('(^|: )Year '||ay.year_number::text||'([^0-9]|$)')) AS exams
+        (SELECT count(*)::int FROM public.articles a WHERE a.published=true AND a.deleted_at IS NULL
+          AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=a.unit_id AND u.academic_year_id=ay.id)
+            OR (a.unit_id IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS articles,
+        (SELECT count(*)::int FROM public.mcq_sets m WHERE m.published=true AND m.deleted_at IS NULL
+          AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=m.unit_id AND u.academic_year_id=ay.id)
+            OR (m.unit_id IS NULL AND (m.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)') OR m.category ~ ('^(Weekly Exam|Spot Exam): Year '||ay.year_number::text||':'))))) AS mcqs,
+        (SELECT count(*)::int FROM public.flashcard_sets f WHERE f.published=true AND f.deleted_at IS NULL
+          AND (EXISTS (SELECT 1 FROM public.units u WHERE u.id=f.unit_id AND u.academic_year_id=ay.id)
+            OR (f.unit_id IS NULL AND f.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)')))) AS flashcards,
+        (SELECT count(*)::int FROM public.essays e
+          LEFT JOIN public.articles a ON a.id=e.article_id AND a.published=true AND a.deleted_at IS NULL
+          WHERE e.published=true AND e.deleted_at IS NULL
+            AND ((a.unit_id IS NOT NULL AND EXISTS (SELECT 1 FROM public.units u WHERE u.id=a.unit_id AND u.academic_year_id=ay.id))
+              OR (a.id IS NOT NULL AND a.unit_id IS NULL AND a.category ~ ('^Year '||ay.year_number::text||'([^0-9]|$)'))
+              OR (a.id IS NULL AND e.category ~ ('(^|: )Year '||ay.year_number::text||'([^0-9]|$)')))) AS exams
         FROM public.academic_years ay WHERE ay.year_number BETWEEN 1 AND 6 ORDER BY ay.year_number`;
       return res.status(200).json({ success: true, years: rows });
     }
@@ -342,9 +355,8 @@ ${context}`;
         const needed=Math.max(0,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))-have.length);
         if(needed<4){await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"already enough"})]);return res.status(200).json({success:true,status:"already enough"});}
         const extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,16),have.map(q=>q.question));
-        const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})].slice(0,24);
+        const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})];
         await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now()",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)}),article.unit_id]);
-        await getDb().query("DELETE FROM public.mcq_review_log WHERE set_id=$1::uuid",[set.id]);
         return res.status(200).json({success:true,status:"topped up",title:set.title,questions:merged.length});
       }
       const rows=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
@@ -365,19 +377,21 @@ ${context}`;
       }
       let upgrade=null;
       if(!candidate.length){
-        const old=await getDb().query(`SELECT id,source_reference FROM public.flashcard_sets WHERE source_type='note_generated' AND published=true AND deleted_at IS NULL AND coalesce(original_notes,'') NOT LIKE '%"v":2%' AND source_reference IS NOT NULL ORDER BY created_at ASC LIMIT 1`);
-        if(old.length){candidate=[{id:old[0].source_reference}];upgrade={id:old[0].id};}
+        const old=await getDb().query(`SELECT id,source_reference,cards FROM public.flashcard_sets WHERE source_type='note_generated' AND published=true AND deleted_at IS NULL AND coalesce(original_notes,'') NOT LIKE '%"v":2%' AND source_reference IS NOT NULL ORDER BY created_at ASC LIMIT 1`);
+        if(old.length){candidate=[{id:old[0].source_reference}];upgrade={id:old[0].id,cards:Array.isArray(old[0].cards)?old[0].cards:[]};}
       }
       if(!candidate.length)return res.status(200).json({success:true,done:true});
       const rows=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
       const article=rows[0];if(!article)return res.status(404).json({error:"Published study note not found."});
       const cardsResult=await generateNoteFlashcards(article,aiEnv);
       const cards=cardsResult.cards;
-      const description=`${cards.length} flashcards to revise ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`;
-      const meta=JSON.stringify({type:"note_flashcards",v:2,article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_provider:cardsResult.review.provider||"gemini",review_model:cardsResult.review.model||null,reviewed_at:cardsResult.review.at||new Date().toISOString()});
+      const mergedCards=upgrade ? mergeFlashcards(upgrade.cards,cards) : cards;
+      const addedCards=mergedCards.length-(upgrade?.cards?.length || 0);
+      const description=`${mergedCards.length} flashcards to revise ${cleanTopicTitle(article.title)}, written from Ompath Study notes.`;
+      const meta=JSON.stringify({type:"note_flashcards",v:2,article_id:article.id,generated_at:new Date().toISOString(),reviewed:true,review_provider:cardsResult.review.provider||"gemini",review_model:cardsResult.review.model||null,reviewed_at:cardsResult.review.at||new Date().toISOString(),newly_reviewed_cards:cards.length,total_preserved_cards:mergedCards.length});
       if(upgrade){
-        await getDb().query("UPDATE public.flashcard_sets SET cards=$2::jsonb,original_notes=$3,meta_description=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now() WHERE id=$1::uuid",[upgrade.id,JSON.stringify(cards),meta,description,article.unit_id]);
-        return res.status(200).json({success:true,title:article.title,cards:cards.length,upgraded:true});
+        await getDb().query("UPDATE public.flashcard_sets SET cards=$2::jsonb,original_notes=$3,meta_description=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now() WHERE id=$1::uuid",[upgrade.id,JSON.stringify(mergedCards),meta,description,article.unit_id]);
+        return res.status(200).json({success:true,title:article.title,cards:mergedCards.length,added:addedCards,upgraded:true});
       }
       const title=`${cleanTopicTitle(article.title)}: Flashcards`;
       const base=title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,70);
