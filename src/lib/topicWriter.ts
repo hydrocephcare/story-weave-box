@@ -68,7 +68,7 @@ async function viaServer(
 
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
-      signal,
+      signal: signal ?? AbortSignal.timeout(160000),
       headers: {
         "Content-Type": "application/json",
         apikey: "sb_publishable_HdlAHkp2wXjRCYqWLnPckw_dOUcjEVP",
@@ -146,6 +146,7 @@ export async function topicWriteStatus(slug: string): Promise<WriteResult> {
   try {
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
+      signal: AbortSignal.timeout(5000),
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ mode: "status", slug }),
       cache: "no-store",
