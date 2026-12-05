@@ -6,7 +6,9 @@ const escapeHtml = (value: unknown) => String(value ?? "")
   .replace(/'/g, "&#39;");
 
 const humanise = (path: string) => {
-  const slug = decodeURIComponent(path.split("/").filter(Boolean).pop() || "Medical study resources");
+  const rawSlug = path.split("/").filter(Boolean).pop() || "Medical study resources";
+  let slug = rawSlug;
+  try { slug = decodeURIComponent(rawSlug); } catch { /* Keep the original URL segment if malformed. */ }
   return slug.replace(/[-_]+/g, " ").replace(/\s+/g, " ").trim()
     .replace(/\b\w/g, (letter) => letter.toUpperCase());
 };

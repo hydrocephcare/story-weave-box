@@ -4,6 +4,7 @@ import ensureUser from "../api/_lib/ensureUser.js";
 import neonFunctions from "../api/neon-functions.js";
 import { runCloudflarePagesHandler } from "./_lib/cloudflare-pages-handler.js";
 import { isPrerenderedStaticPath } from "./_lib/prerendered-routes.ts";
+import { createCrawlerFallbackHtml } from "./_lib/crawlerFallback.ts";
 import { onRequest as aiChat } from "./api/ai-chat.js";
 import { onRequest as aiHistory } from "./api/ai-history.js";
 import { onRequest as publishingMcp } from "./api/mcp.js";
@@ -63,10 +64,16 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     if (rendered.status >= 500 && ogError.startsWith("NEON_")) {
       console.error("[seo-metadata-fallback]", { path, error: ogError });
       const fallback = await context.next();
+      const html = await fallback.text();
+      const document = createCrawlerFallbackHtml(html, path, request.url);
       const headers = new Headers(fallback.headers);
-      headers.set("x-ompath-seo-fallback", "spa-shell");
+      headers.set("x-ompath-seo-fallback", "path-specific-shell");
       headers.set("cache-control", "no-store");
-      return new Response(fallback.body, { status: fallback.status, statusText: fallback.statusText, headers });
+      headers.set("content-type", "text/html; charset=utf-8");
+      headers.delete("content-length");
+      headers.delete("content-encoding");
+      headers.delete("etag");
+      return new Response(document, { status: fallback.status, statusText: fallback.statusText, headers });
     }
     return rendered;
   }

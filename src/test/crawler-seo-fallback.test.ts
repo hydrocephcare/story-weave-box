@@ -5,8 +5,9 @@ describe("crawler metadata resilience", () => {
   it("falls back to the application shell when Neon metadata reads fail", () => {
     const middleware = fs.readFileSync("functions/_middleware.ts", "utf8");
     expect(middleware).toContain('ogError.startsWith("NEON_")');
-    expect(middleware).toContain('headers.set("x-ompath-seo-fallback", "spa-shell")');
+    expect(middleware).toContain('headers.set("x-ompath-seo-fallback", "path-specific-shell")');
     expect(middleware).toContain("const fallback = await context.next()");
+    expect(middleware).toContain("createCrawlerFallbackHtml(html, path, request.url)");
   });
 
   it("preserves the distinct 2019 OSCE bank and image-stations resource", () => {
