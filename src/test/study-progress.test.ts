@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const { from } = vi.hoisted(() => ({ from: vi.fn() }));
 vi.mock("@/integrations/supabase/client", () => ({ supabase: { from } }));
-import { computeStreak, getBookmarks, getProgress, setProgress, toggleBookmark, type ActivityRow } from "@/lib/study";
+import { computeStreak, getActivity, getBookmarks, getProgress, getTopicProgress, logActivity, setProgress, setTopicProgress, syncLocalProgress, toggleBookmark, type ActivityRow } from "@/lib/study";
 
 beforeEach(() => {
   localStorage.clear();
