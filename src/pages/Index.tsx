@@ -79,6 +79,7 @@ export default function Index() {
   const navigate = useNavigate();
   const [categories, setCategories] = useState<Category[]>([]);
   const [loadingCategories, setLoadingCategories] = useState(true);
+  const [categoryLoadError, setCategoryLoadError] = useState(false);
   const [query, setQuery] = useState("");
 
   useEffect(() => {
@@ -88,8 +89,8 @@ export default function Index() {
     });
     let active = true;
     getAllCategories()
-      .then((rows) => { if (active) setCategories(rows); })
-      .catch(() => { if (active) setCategories([]); })
+      .then((rows) => { if (active) { setCategories(rows); setCategoryLoadError(false); } })
+      .catch(() => { if (active) { setCategories([]); setCategoryLoadError(true); } })
       .finally(() => { if (active) setLoadingCategories(false); });
     return () => { active = false; };
   }, []);
@@ -171,10 +172,11 @@ export default function Index() {
             </div>
           </div>
           <div className="mt-9 grid max-w-2xl grid-cols-3 gap-3 border-t border-white/15 pt-5 sm:mt-10">
-            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories ? "—" : allCounts.notes.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Published notes</p></div>
-            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories ? "—" : allCounts.mcqs.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">MCQ sets</p></div>
-            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories ? "—" : allCounts.flashcards.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Flashcard sets</p></div>
+            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories || categoryLoadError ? "—" : allCounts.notes.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Published notes</p></div>
+            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories || categoryLoadError ? "—" : allCounts.mcqs.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">MCQ sets</p></div>
+            <div><p className="font-serif text-2xl font-bold sm:text-3xl">{loadingCategories || categoryLoadError ? "—" : allCounts.flashcards.toLocaleString()}</p><p className="mt-0.5 text-xs text-white/60">Flashcard sets</p></div>
           </div>
+          {categoryLoadError && <p role="status" className="mt-2 text-xs text-white/65">Live catalogue totals are temporarily unavailable. Recently published resources remain available below.</p>}
         </div>
       </section>
 
@@ -217,6 +219,8 @@ export default function Index() {
                 </Link>
               ))}
             </div>
+          ) : categoryLoadError ? (
+            <p role="status" className="mt-5 rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">Live subject counts are temporarily unavailable. Open the Year {homeYear} hub to browse its curriculum units and retry the resource catalogue later.</p>
           ) : (
             <p className="mt-5 rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">The year hub contains the available units and resources for this year.</p>
           )}
