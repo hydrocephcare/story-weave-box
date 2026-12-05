@@ -75,7 +75,7 @@ describe("administrative AI provider fallback", () => {
       }
       throw new Error("Unexpected URL: " + url);
     }));
-    const result = await askJson([{ role: "user", content: "Review this article" }], { prefer: "gemini" });
+    const result = await askJson([{ role: "user", content: "Draft a long-form article" }], { prefer: "gemini" });
     expect(tried).toHaveLength(3);
     expect(new Set(tried)).toEqual(new Set(["gemini-primary-a", "gemini-primary-b", "gemini-primary-c"]));
     expect(result.text).toBe("Groq recovered the task");
