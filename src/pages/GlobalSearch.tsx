@@ -2,7 +2,7 @@ import { FormEvent, useDeferredValue, useEffect, useMemo, useRef, useState } fro
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, BookOpen, BookMarked, Search, Sparkles } from "lucide-react";
-import { slugFromName, topicPath, useTopicIndex } from "@/lib/topics";
+import { topicPath, useTopicIndex } from "@/lib/topics";
 import { openAI } from "@/lib/aiEvents";
 import { useSmartSearch } from "@/hooks/useSmartSearch";
 import { groupSiteHits, type SiteHit } from "@/lib/siteSearch";
@@ -15,7 +15,7 @@ import Highlight from "@/components/Highlight";
 import { HitIcon } from "@/components/HitIcon";
 import { cn } from "@/lib/utils";
 import { trackEngagement } from "@/lib/analytics";
-import { matchTopicIndex } from "@/lib/topicSearchMatch";
+import { findExactTopicMatch, matchTopicIndex } from "@/lib/topicSearchMatch";
 import { parseTopicIntentAnswer } from "@/lib/topicIntentAnswer";
 import { useWebMedia } from "@/lib/webMedia";
 const YEARS = [1, 2, 3, 4, 5, 6];
@@ -50,7 +50,7 @@ function VisualTopicSearchResult({ item, revisionHref }: { item: { s: string; n:
 }
 
 /** A short answer to what was searched, written from the site's own results first. Asked once per search, remembered for the session. */
-function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topic: string; hits: SiteHit[]; ready: boolean; existingTopic: boolean }) {
+function QuickAnswer({ q, hits, ready, matchedTopic, topicIndex }: { q: string; hits: SiteHit[]; ready: boolean; matchedTopic: { s: string; n: string; c: string } | null; topicIndex: { s: string; n: string; c: string; a?: string[] }[] | null }) {
   const { hasPass } = useAccess();
   const [text, setText] = useState("");
   const [state, setState] = useState<"idle" | "busy" | "done" | "limit" | "off">("idle");
@@ -77,7 +77,9 @@ function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topi
   }, [q, ready]);
   if (state === "idle" || state === "off") return null;
   const intent = parseTopicIntentAnswer(text);
-  const targetTopic = intent.topic || (existingTopic ? topic : "");
+  const exactQueryTopic = topicIndex ? findExactTopicMatch(q, topicIndex) : null;
+  const aiValidatedTopic = intent.topic && topicIndex ? findExactTopicMatch(intent.topic, topicIndex) : null;
+  const targetTopic = exactQueryTopic ?? (!intent.notMedical ? matchedTopic ?? aiValidatedTopic : null);
   return (
     <section aria-label="Quick answer" className="mt-8">
       <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><Sparkles className="h-4 w-4" aria-hidden /> Ompath AI · topic check</p>
@@ -88,12 +90,12 @@ function QuickAnswer({ q, topic, hits, ready, existingTopic }: { q: string; topi
       ) : (
         <div className="mt-3 max-w-[68ch] text-foreground/90"><Answer text={intent.answer || text} /></div>
       )}
-      {state === "done" && !intent.notMedical && targetTopic && (
+      {state === "done" && targetTopic && (
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
-          <Link data-no-peek to={topicPath(slugFromName(targetTopic))} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
-            Open the full page for {targetTopic} <ArrowRight className="h-4 w-4" aria-hidden />
+          <Link data-no-peek to={topicPath(targetTopic.s)} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">
+            Open the full page for {targetTopic.n} <ArrowRight className="h-4 w-4" aria-hidden />
           </Link>
-          <Link to={revisionPackHref(targetTopic)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+          <Link to={revisionPackHref(targetTopic.n, targetTopic.c)} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
             Open Revision Pack <BookMarked className="h-4 w-4" aria-hidden />
           </Link>
         </div>
@@ -119,11 +121,17 @@ export default function GlobalSearch() {
   const { hits, related, loading, deepLoading, searched, parsed } = useSmartSearch(deferredQuery, opts);
   const groups = useMemo(() => groupSiteHits(hits), [hits]);
   const topicIndex = useTopicIndex();
-  const topicQuery = parsed?.topic?.trim() || deferredQuery.trim();
-  const topicHits = useMemo(() => {
-    if (topicQuery.length < 2 || !topicIndex) return [];
-    return matchTopicIndex(topicQuery, topicIndex, 3);
-  }, [topicQuery, topicIndex]);
+  // Literal query has priority. Parsed intent is only a fallback and must still resolve to a real published topic.
+  const literalTopicHits = useMemo(() => {
+    if (deferredQuery.trim().length < 2 || !topicIndex) return [];
+    return matchTopicIndex(deferredQuery, topicIndex, 3);
+  }, [deferredQuery, topicIndex]);
+  const parsedTopicHits = useMemo(() => {
+    const candidate = parsed?.topic?.trim() ?? "";
+    if (candidate.length < 2 || !topicIndex) return [];
+    return matchTopicIndex(candidate, topicIndex, 3);
+  }, [parsed?.topic, topicIndex]);
+  const topicHits = literalTopicHits.length ? literalTopicHits : parsedTopicHits;
   useEffect(() => {
     const timer = window.setTimeout(() => {
       const trimmed = q.trim();
@@ -176,19 +184,17 @@ export default function GlobalSearch() {
         {parsed && searched && (parsed.topic && parsed.topic.toLowerCase() !== q.trim().toLowerCase() || parsed.year) && (
           <p className="mt-6 text-sm text-muted-foreground">Showing results for <strong className="text-foreground">{parsed.topic}</strong>{parsed.year && !year ? <> in <strong className="text-foreground">Year {parsed.year}</strong></> : null}</p>
         )}
-        <QuickAnswer q={asked} topic={topicHits[0]?.n ?? parsed?.topic ?? asked} hits={hits} ready={searched && !loading} existingTopic={topicHits.length > 0} />
-        {(topicHits.length > 0 || Boolean(parsed?.topic?.trim() && parsed.topic.trim().length >= 3)) ? (
+        <QuickAnswer q={asked} hits={hits} ready={searched && !loading} matchedTopic={topicHits[0] ?? null} topicIndex={topicIndex} />
+        {topicHits.length > 0 && (
           <section className="mt-8" aria-label="Topic pages">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Topic pages and close matches</p>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Best matching published topics</p>
             <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-              {topicHits.length > 0 ? topicHits.map((t) => (
+              {topicHits.map((t) => (
                 <VisualTopicSearchResult key={t.s} item={t} revisionHref={revisionPackHref(t.n, t.c, year)} />
-              )) : parsed?.topic?.trim() ? (
-                <VisualTopicSearchResult item={{ s: slugFromName(parsed.topic), n: parsed.topic, c: "Medicine", d: 0, q: 0, i: 0 }} revisionHref={revisionPackHref(parsed.topic, "Medicine", year)} />
-              ) : null}
+              ))}
             </ul>
           </section>
-        ) : null}
+        )}
         {related.length > 0 && (
           <p className="mt-6 flex flex-wrap items-center gap-2 text-sm"><span className="text-muted-foreground">Related:</span>{related.map((x) => <button key={x} type="button" onClick={() => setQ(x)} className="rounded-full border border-border px-3 py-1 font-semibold hover:border-primary/60 hover:text-primary">{x}</button>)}</p>
         )}
