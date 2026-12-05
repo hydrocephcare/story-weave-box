@@ -1310,6 +1310,9 @@ export async function getAllCategories(): Promise<CategoryCounts[]> {
         2500,
         { data: null, error: new Error("Category-count RPC timed out") } as any,
       );
+      if (rpc.error && (Number((rpc.error as any).status) === 402 || /quota|rate limit|timed out|timeout/i.test(String((rpc.error as any).message || "")))) {
+        throw rpc.error;
+      }
       if (!rpc.error && Array.isArray(rpc.data)) {
         return (rpc.data as any[]).map((r) => ({
           name: r.name as string,
