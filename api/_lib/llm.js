@@ -19,7 +19,7 @@ export const parseProviderKeyEnv = (env = process.env, provider = "GROQ") => lis
 );
 const keysFor = (provider) => parseProviderKeyEnv(process.env, provider);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const isDailyQuota = (value) => /quota exceeded|current\\s+quota|exceeded.{0,40}quota|quota.{0,40}exceeded|tokens?\\s+per\\s+day|\\bTPD\\b|requests?\\s+per\\s+day|daily\\s+(?:quota|limit)|billing\\s+limit/i.test(String(value ?? ""));
+const isDailyQuota = (value) => /quota exceeded|current\s+quota|exceeded.{0,40}quota|quota.{0,40}exceeded|tokens?\s+per\s+day|\bTPD\b|requests?\s+per\s+day|daily\s+(?:quota|limit)|billing\s+limit/i.test(String(value ?? ""));
 let turn = 0;
 // a model that just said "quota used up" (429) or "does not exist" (404) is skipped for a while, so one bad model does not slow every request
 const cool = new Map();
@@ -172,7 +172,7 @@ export async function askJson(msgs, opt = {}) {
     } catch (error) {
       const status = Number(error?.status) || 0;
       const message = String(error?.message || error);
-      if ([401, 402, 403].includes(status) || /unauthori[sz]ed|subscription required|not entitled|payment required|quota exceeded|current\\s+quota|exceeded.{0,40}quota|quota.{0,40}exceeded|tokens?\\s+per\\s+day|\\bTPD\\b|requests?\\s+per\\s+day|daily\\s+(?:quota|limit)|billing\\s+limit/i.test(message)) {
+      if ([401, 402, 403].includes(status) || /unauthori[sz]ed|subscription required|not entitled|payment required|quota exceeded|current\s+quota|exceeded.{0,40}quota|quota.{0,40}exceeded|tokens?\s+per\s+day|\bTPD\b|requests?\s+per\s+day|daily\s+(?:quota|limit)|billing\s+limit/i.test(message)) {
         return { error: "Supabase AI gateway rejected this request: " + message.slice(0, 180) };
       }
       const transient = [408, 425, 429, 500, 502, 503, 504].includes(status) ||
