@@ -6,6 +6,13 @@ import { getRecentArticles, markArticleVisited, type RecentArticle } from "@/lib
 const db = supabase as unknown as { from: (t: string) => any };
 const POS_KEY = "progress:positions";   // note id -> { at: 0..1, t: ms, sec: seconds really spent reading, done: read properly }
 
+// Neon stores article and auth identifiers in UUID columns. Legacy/local-only
+// resources may have numeric IDs; retain their progress locally, but never send
+// them to UUID-backed user_resource_progress or articles endpoints.
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+export const isValidProgressUuid = (value: unknown): value is string => typeof value === "string" && UUID_RE.test(value);
+const isUuid = isValidProgressUuid;
+
 export interface TrailItem {
   id: string;
   title: string;
@@ -31,7 +38,7 @@ function writePositions(p: Record<string, Pos>) {
 /** A note was opened: remember it here and, when signed in, in the account. Does not touch a status the reader already set. */
 export async function trackNoteOpen(userId: string | null, a: { id: string; title: string; category: string }) {
   markArticleVisited({ id: a.id, title: a.title, category: a.category, visitedAt: Date.now() });
-  if (!userId) return;
+  if (!isUuid(userId) || !isUuid(a.id)) return;
   try {
     await db.from("user_resource_progress").upsert(
       { user_id: userId, resource_type: "article", resource_id: a.id, last_opened_at: new Date().toISOString() },
@@ -53,7 +60,7 @@ export async function saveNotePosition(userId: string | null, id: string, at: nu
   const becameRead = done && !before?.done;
   p[id] = { at: Math.max(f, before?.at ?? 0), t: Date.now(), sec: seconds, done };
   writePositions(p);
-  if (!userId) return becameRead;
+  if (!isUuid(userId) || !isUuid(id)) return becameRead;
   const patch: Record<string, unknown> = { user_id: userId, resource_type: "article", resource_id: id, last_opened_at: new Date().toISOString(), progress_percent: Math.round(p[id].at * 100), last_position: String(Math.round(f * 1000) / 1000) };
   try {
     if (done) {
@@ -76,7 +83,7 @@ export async function loadTrail(userId: string | null, limit = 12): Promise<Trai
   const local = getRecentArticles();
   const pos = readPositions();
   for (const r of local as RecentArticle[]) items.set(r.id, { id: r.id, title: r.title, category: r.category, slug: null, openedAt: r.visitedAt, at: pos[r.id]?.at ?? 0, done: !!pos[r.id]?.done });
-  if (userId) {
+  if (isUuid(userId)) {
     try {
       const { data } = await db.from("user_resource_progress").select("resource_id, status, progress_percent, last_opened_at").eq("user_id", userId).eq("resource_type", "article").order("last_opened_at", { ascending: false }).limit(60);
       const rows = (data || []) as { resource_id: string; status: string; progress_percent: number | null; last_opened_at: string }[];
@@ -88,8 +95,8 @@ export async function loadTrail(userId: string | null, limit = 12): Promise<Trai
       }
     } catch { /* fall back to the local trail */ }
   }
-  const ids = [...items.values()].filter((i) => !i.title).map((i) => i.id);
-  const need = [...items.keys()].slice(0, 80);
+  const ids = [...items.values()].filter((i) => !i.title && isUuid(i.id)).map((i) => i.id);
+  const need = [...items.keys()].filter(isUuid).slice(0, 80);
   if (ids.length || need.length) {
     try {
       const { data } = await db.from("articles").select("id, title, slug, category").in("id", need.length ? need : ids).eq("published", true);
@@ -106,7 +113,7 @@ export async function loadTrail(userId: string | null, limit = 12): Promise<Trai
 export async function loadReadIds(userId: string | null): Promise<Set<string>> {
   const out = new Set<string>();
   for (const [id, p] of Object.entries(readPositions())) if (p.done) out.add(id);
-  if (userId) {
+  if (isUuid(userId)) {
     try {
       const { data } = await db.from("user_resource_progress").select("resource_id, status, progress_percent").eq("user_id", userId).eq("resource_type", "article").limit(2000);
       for (const r of (data || []) as { resource_id: string; status: string; progress_percent: number | null }[]) if (r.status === "completed") out.add(r.resource_id);
@@ -119,10 +126,11 @@ export async function loadReadIds(userId: string | null): Promise<Set<string>> {
 export async function syncTrailToAccount(userId: string) {
   const local = getRecentArticles();
   const pos = readPositions();
-  if (!local.length) return;
+  const validLocal = local.filter((r) => isUuid(r.id));
+  if (!isUuid(userId) || !validLocal.length) return;
   try {
     await db.from("user_resource_progress").upsert(
-      local.map((r) => ({ user_id: userId, resource_type: "article", resource_id: r.id, last_opened_at: new Date(r.visitedAt).toISOString(), ...(pos[r.id] ? { progress_percent: Math.round(pos[r.id].at * 100), last_position: String(pos[r.id].at) } : {}) })),
+      validLocal.map((r) => ({ user_id: userId, resource_type: "article", resource_id: r.id, last_opened_at: new Date(r.visitedAt).toISOString(), ...(pos[r.id] ? { progress_percent: Math.round(pos[r.id].at * 100), last_position: String(pos[r.id].at) } : {}) })),
       { onConflict: "user_id,resource_type,resource_id", ignoreDuplicates: true },
     );
   } catch { /* try again at the next sign-in */ }
