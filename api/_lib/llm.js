@@ -19,6 +19,7 @@ export const parseProviderKeyEnv = (env = process.env, provider = "GROQ") => lis
 );
 const keysFor = (provider) => parseProviderKeyEnv(process.env, provider);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const isDailyQuota = (value) => /quota exceeded|tokens?\\s+per\\s+day|\\bTPD\\b|requests?\\s+per\\s+day|daily\\s+(?:quota|limit)|billing\\s+limit/i.test(String(value ?? ""));
 let turn = 0;
 // a model that just said "quota used up" (429) or "does not exist" (404) is skipped for a while, so one bad model does not slow every request
 const cool = new Map();
@@ -53,6 +54,7 @@ async function viaGroq(msgs, opt, why) {
         if (r.status === 400 && json) continue;  // this model did not accept JSON mode: try it plain
         if (r.status === 413) tooBig.add(model);
         else if (r.status === 401 || r.status === 403) cool.set("groq:key:" + tag, Date.now() + 30 * 60_000);
+        else if (r.status === 429 && isDailyQuota(detail)) cool.set("groq:key:" + tag, Date.now() + 12 * 60 * 60_000);
         else noteFail(cid, r.status);
         void detail; break;
       } catch (e) { why.push(`${model}: ${String(e?.message ?? e).slice(0, 60)}`); break; }
@@ -123,8 +125,10 @@ async function viaGemini(msgs, opt, why) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", signal: AbortSignal.timeout(opt.fast ? 12000 : 45000), headers: { "content-type": "application/json", "x-goog-api-key": keys[(start + i) % keys.length] }, body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents, generationConfig: { responseMimeType: "application/json", temperature: opt.temperature ?? 0.3, maxOutputTokens: opt.maxTokens ?? 8000 } }) });
       if (r.ok) { const t = (await r.json())?.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join(""); if (t?.trim()) return t; why.push(`${model}: empty answer`); continue; }
+      const detail = (await r.text().catch(() => "")).slice(0, 240);
       why.push(`${model}: ${r.status}${r.status === 429 ? " rate limit" : ""}`);
       if (r.status === 401 || r.status === 403) cool.set("gemini:key:" + tag, Date.now() + 30 * 60_000);
+      else if (r.status === 429 && isDailyQuota(detail)) cool.set("gemini:key:" + tag, Date.now() + 12 * 60 * 60_000);
       else noteFail(cid, r.status);
     } catch (e) { why.push(`${model}: ${String(e?.message ?? e).slice(0, 60)}`); }
   }
@@ -168,7 +172,7 @@ export async function askJson(msgs, opt = {}) {
     } catch (error) {
       const status = Number(error?.status) || 0;
       const message = String(error?.message || error);
-      if ([401, 402, 403].includes(status) || /unauthori[sz]ed|subscription required|not entitled|payment required|quota exceeded/i.test(message)) {
+      if ([401, 402, 403].includes(status) || /unauthori[sz]ed|subscription required|not entitled|payment required|quota exceeded|tokens?\\s+per\\s+day|\\bTPD\\b|requests?\\s+per\\s+day|daily\\s+(?:quota|limit)|billing\\s+limit/i.test(message)) {
         return { error: "Supabase AI gateway rejected this request: " + message.slice(0, 180) };
       }
       const transient = [408, 425, 429, 500, 502, 503, 504].includes(status) ||
