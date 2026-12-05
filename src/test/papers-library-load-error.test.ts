@@ -9,7 +9,8 @@ describe("assessment library outage state", () => {
     expect(page).toContain("The assessment library could not be loaded");
     expect(page).toContain("Published assessments have not been deleted");
     expect(page).toContain("onClick={retryLoad}");
-    expect(page).toContain('loadError ? "—" : count');
+    expect(page).toContain('loading || loadError ? "—" : count');
+    expect(page).toContain("disabled={loading || loadError}");
     expect(page).toContain("No matching assessments");
   });
 });
