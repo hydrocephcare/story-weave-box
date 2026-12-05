@@ -35,7 +35,7 @@ describe("topic pages", () => {
       json: async () => String(url).includes("aliases")
         ? { odd: "oppositional-defiant-disorder", humerus: "humerus", sle: "systemic-lupus-erythematosus-sle", "systemic-lupus-erythematosus-sle": "systemic-lupus-erythematosus-sle" }
         : [
-            { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: [], ai: 1, d: 12 },
+            { s: "systemic-lupus-erythematosus", n: "Systemic Lupus Erythematosus", a: ["SLE"], ai: 1, d: 12 },
             { s: "systemic-lupus-erythematosus-sle", n: "Systemic Lupus Erythematosus SLE", a: [], ai: 1, d: 0 },
             { s: "humerus", n: "Humerus", a: [], ai: 1, d: 8 },
           ],
