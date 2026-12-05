@@ -49,11 +49,32 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
   // inside Cloudflare Pages Functions, with no external deployment rewrites.
   if (host !== "stories.ompathstudy.com") {
+    // This legacy OSCE URL and the current stations URL resolve to identical
+    // content. Keep one canonical destination for visitors and crawlers.
+    if (path === "/clinical/osce-2019") {
+      return Response.redirect(new URL("/clinical/osce-stations", request.url), 301);
+    }
+
     // Serve full build-time HTML directly to crawlers on routes that are already prerendered.
     if (!bot || url.searchParams.has("write") || isPrerenderedStaticPath(path) || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?|html)$/i.test(path) || path.startsWith("/google")) return context.next();
     const target = new URL("/api/og-meta", request.url);
     target.searchParams.set("path", path + url.search);
-    return mainOgMeta(new Request(target, request));
+    const rendered = await mainOgMeta(new Request(target, request));
+
+    // Neon may temporarily refuse metadata reads when the project's transfer
+    // quota is exhausted. Do not turn otherwise valid public articles into 503
+    // pages for crawlers: fall back to the normal SPA document so capable
+    // crawlers can render its client-side metadata when Neon recovers.
+    const ogError = rendered.headers.get("x-og-error-code") || "";
+    if (rendered.status >= 500 && ogError.startsWith("NEON_")) {
+      console.error("[seo-metadata-fallback]", { path, error: ogError });
+      const fallback = await context.next();
+      const headers = new Headers(fallback.headers);
+      headers.set("x-ompath-seo-fallback", "spa-shell");
+      headers.set("cache-control", "no-store");
+      return new Response(fallback.body, { status: fallback.status, statusText: fallback.statusText, headers });
+    }
+    return rendered;
   }
 
   if (!bot || (url.searchParams.has("write")) || !["/","/stories","/share-your-story","/finalists"].includes(path) && !path.startsWith("/stories/")) return context.next();
