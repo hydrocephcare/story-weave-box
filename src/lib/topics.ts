@@ -72,12 +72,27 @@ export function rememberTopic(s: string, n: string) {
 
 let indexPromise: Promise<TopicIndexItem[]> | null = null;
 let indexLoadedAt = 0;
+let indexRefreshPromise: Promise<void> | null = null;
 let aliasPromise: Promise<Record<string, string>> | null = null;
 
+function within<T>(promise: Promise<T>, ms: number, fallback: T): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  return Promise.race([
+    promise,
+    new Promise<T>((resolve) => { timer = setTimeout(() => resolve(fallback), ms); }),
+  ]).finally(() => clearTimeout(timer!));
+}
+
 async function getJson<T>(url: string): Promise<T> {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error(String(r.status));
-  return r.json() as Promise<T>;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4000);
+  try {
+    const r = await fetch(url, { signal: controller.signal });
+    if (!r.ok) throw new Error(String(r.status));
+    return await r.json() as T;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 /**
@@ -85,32 +100,59 @@ async function getJson<T>(url: string): Promise<T> {
  * published shows up in search, in the A-Z list and as a highlighted word in notes without waiting for the next deploy.
  */
 export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
-  // A permanently cached index made newly published pages invisible until the next visit/deploy.
-  if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) indexPromise = null;
-  indexPromise ??= (async () => {
-    const liveRead = (async () => {
-      try {
-        return await (supabase as unknown as { from: (t: string) => any }).from("topic_pages").select("slug,name,category,updated_at").eq("status", "published").order("updated_at", { ascending: false }).limit(1000);
-      } catch {
-        return null;
+  // The static catalogue is the fast path. A slow Neon read must never hold a
+  // topic page, search box or MCQ revision popup behind a database round-trip.
+  if (force || (indexPromise && Date.now() - indexLoadedAt > 5 * 60_000)) {
+    indexPromise = null;
+    indexRefreshPromise = null;
+  }
+  if (!indexPromise) {
+    let request: Promise<TopicIndexItem[]>;
+    request = (async () => {
+      const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
+      const built = Array.isArray(loaded) ? loaded : [];
+
+      // Refresh the live catalogue in the background. New Neon-published pages
+      // become searchable when this finishes, without delaying the static list.
+      if (!indexRefreshPromise) {
+        let refresh: Promise<void>;
+        refresh = (async () => {
+          const live = await within(
+            Promise.resolve().then(() =>
+              (supabase as unknown as { from: (t: string) => any }).from("topic_pages")
+                .select("slug,name,category,updated_at")
+                .eq("status", "published")
+                .order("updated_at", { ascending: false })
+                .limit(1000),
+            ),
+            1800,
+            null as any,
+          ).catch(() => null);
+          if (!live || live.error || !Array.isArray(live.data)) return;
+          const have = new Set(built.map((t) => t.s));
+          const fresh = (live.data as { slug: string; name: string; category: string | null }[])
+            .filter((r) => r.slug && r.name && !have.has(r.slug))
+            .map((r): TopicIndexItem => ({
+              s: r.slug, n: r.name,
+              c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine",
+              y: [], d: 0, q: 0, i: 0, a: [], ai: 1,
+            }));
+          if (indexPromise === request) indexPromise = Promise.resolve([...built, ...fresh]);
+        })().catch(() => undefined).finally(() => {
+          if (indexRefreshPromise === refresh) indexRefreshPromise = null;
+        });
+        indexRefreshPromise = refresh;
       }
-    })();
-    const [loaded, live] = await Promise.all([
-      getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]),
-      liveRead,
-    ]);
-    if (!Array.isArray(loaded)) return [];
-    const built = loaded;
-    if (!live || live.error) return built;
-    const have = new Set(built.map((t) => t.s));
-    const fresh = ((live.data ?? []) as { slug: string; name: string; category: string | null }[])
-      .filter((r) => r.slug && r.name && !have.has(r.slug))
-      .map((r): TopicIndexItem => ({ s: r.slug, n: r.name, c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine", y: [], d: 0, q: 0, i: 0, a: [], ai: 0 }));
-    return [...built, ...fresh];
-  })().then((list) => { indexLoadedAt = Date.now(); if (!list.length) indexPromise = null; return list; });
+      return built;
+    })().then((list) => {
+      indexLoadedAt = Date.now();
+      if (!list.length && !indexRefreshPromise && indexPromise === request) indexPromise = null;
+      return list;
+    });
+    indexPromise = request;
+  }
   return indexPromise;
 }
-
 /** A page that has just been written is added to the list at once, for this reader, without waiting for the database round trip. */
 export function addToTopicIndex(item: { s: string; n: string; c?: string }) {
   indexLoadedAt = 0;
