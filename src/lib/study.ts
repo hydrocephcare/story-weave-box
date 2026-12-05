@@ -38,11 +38,13 @@ function writeLocal(key: string, value: unknown) {
 }
 
 const db = supabase as unknown as { from: (t: string) => any };
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+const isUuid = (value: unknown): value is string => typeof value === "string" && UUID_RE.test(value);
 
 /* ---------------- progress ---------------- */
 
 export async function getProgress(userId: string | null): Promise<ResourceProgress[]> {
-  if (!userId) return readLocal<ResourceProgress[]>(LOCAL_PROGRESS, []);
+  if (!isUuid(userId)) return readLocal<ResourceProgress[]>(LOCAL_PROGRESS, []);
   // RLS already scopes this table to the caller's own rows, but the filter is
   // kept explicit as defense in depth (and to match getActivity below, whose
   // policy intentionally lets admins read every user's rows).
@@ -61,7 +63,7 @@ export async function setProgress(
   resource_id: string,
   patch: Partial<Omit<ResourceProgress, "resource_type" | "resource_id">>,
 ) {
-  if (!userId) {
+  if (!isUuid(userId) || !isUuid(resource_id)) {
     const list = readLocal<ResourceProgress[]>(LOCAL_PROGRESS, []);
     const idx = list.findIndex((p) => p.resource_type === resource_type && p.resource_id === resource_id);
     const base: ResourceProgress = {
@@ -94,28 +96,31 @@ export async function setProgress(
 
 /** Pushes local guest progress into the account after sign-in. */
 export async function syncLocalProgress(userId: string) {
+  if (!isUuid(userId)) return;
   const progress = readLocal<ResourceProgress[]>(LOCAL_PROGRESS, []);
   const bookmarks = readLocal<BookmarkRow[]>(LOCAL_BOOKMARKS, []);
-  if (progress.length) {
+  const validProgress = progress.filter((p) => isUuid(p.resource_id));
+  const validBookmarks = bookmarks.filter((b) => isUuid(b.resource_id));
+  if (validProgress.length) {
     await db.from("user_resource_progress").upsert(
-      progress.map((p) => ({ ...p, user_id: userId })),
+      validProgress.map((p) => ({ ...p, user_id: userId })),
       { onConflict: "user_id,resource_type,resource_id" },
     );
-    writeLocal(LOCAL_PROGRESS, []);
+    writeLocal(LOCAL_PROGRESS, progress.filter((p) => !isUuid(p.resource_id)));
   }
-  if (bookmarks.length) {
+  if (validBookmarks.length) {
     await db.from("user_bookmarks").upsert(
-      bookmarks.map((b) => ({ ...b, user_id: userId })),
+      validBookmarks.map((b) => ({ ...b, user_id: userId })),
       { onConflict: "user_id,resource_type,resource_id" },
     );
-    writeLocal(LOCAL_BOOKMARKS, []);
+    writeLocal(LOCAL_BOOKMARKS, bookmarks.filter((b) => !isUuid(b.resource_id)));
   }
 }
 
 /* ---------------- bookmarks ---------------- */
 
 export async function getBookmarks(userId: string | null): Promise<BookmarkRow[]> {
-  if (!userId) return readLocal<BookmarkRow[]>(LOCAL_BOOKMARKS, []);
+  if (!isUuid(userId)) return readLocal<BookmarkRow[]>(LOCAL_BOOKMARKS, []);
   const { data } = await db
     .from("user_bookmarks")
     .select("resource_type, resource_id, collection_name, created_at")
@@ -131,7 +136,7 @@ export async function toggleBookmark(
   resource_id: string,
   saved: boolean,
 ) {
-  if (!userId) {
+  if (!isUuid(userId) || !isUuid(resource_id)) {
     const list = readLocal<BookmarkRow[]>(LOCAL_BOOKMARKS, []).filter(
       (b) => !(b.resource_type === resource_type && b.resource_id === resource_id),
     );
@@ -166,7 +171,7 @@ export interface TopicProgress {
 }
 
 export async function getTopicProgress(userId: string | null): Promise<TopicProgress[]> {
-  if (!userId) return [];
+  if (!isUuid(userId)) return [];
   const { data } = await db
     .from("user_topic_progress")
     .select("topic_id, status, confidence_level, correct_answers, attempted_questions")
@@ -175,6 +180,7 @@ export async function getTopicProgress(userId: string | null): Promise<TopicProg
 }
 
 export async function setTopicProgress(userId: string, topic_id: string, patch: Partial<TopicProgress>) {
+  if (!isUuid(userId) || !isUuid(topic_id)) return;
   await db.from("user_topic_progress").upsert(
     { user_id: userId, topic_id, last_studied_at: new Date().toISOString(), ...patch },
     { onConflict: "user_id,topic_id" },
@@ -188,14 +194,18 @@ export async function logActivity(
   activity_type: string,
   extra: Record<string, unknown> = {},
 ) {
-  if (!userId) return;
-  await db.from("user_study_activity").insert({ user_id: userId, activity_type, ...extra });
+  if (!isUuid(userId)) return;
+  const safeExtra = { ...extra };
+  for (const key of ["resource_id", "topic_id"]) {
+    if (key in safeExtra && !isUuid(safeExtra[key])) delete safeExtra[key];
+  }
+  await db.from("user_study_activity").insert({ user_id: userId, activity_type, ...safeExtra });
 }
 
 export interface ActivityRow { created_at: string; activity_type: string; duration_seconds: number }
 
 export async function getActivity(userId: string | null, days = 30): Promise<ActivityRow[]> {
-  if (!userId) return [];
+  if (!isUuid(userId)) return [];
   const since = new Date(Date.now() - days * 86400000).toISOString();
   // Explicit filter is required here, not just defensive: the RLS read policy
   // on user_study_activity intentionally also lets admins see every user's
