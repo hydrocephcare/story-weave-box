@@ -6,6 +6,7 @@ import { sanitizeMcqQuestions } from "@/lib/mcq-normalization";
 import { balanceBank, correctIndex as mcqCorrectIndex } from "../../supabase/functions/_shared/mcqPositions.js";
 import { mergeVisualSourceImages } from "@/lib/legacy-content";
 import { dedupeResourceSummaries, hasEssayContent, isPublicMcqSet, isPublicStudyTitle } from "@/lib/content-policy";
+import { withTimeout } from "@/lib/withTimeout";
 
 export interface Article {
   id: string;
@@ -1304,7 +1305,11 @@ export async function getAllCategories(): Promise<CategoryCounts[]> {
   const request = (async (): Promise<CategoryCounts[]> => {
       // Aggregate in the database — the browser used to download every published
       // row's category just to count them, which dominated homepage load time.
-      const rpc = await (supabase as any).rpc("category_counts");
+      const rpc = await withTimeout(
+        (supabase as any).rpc("category_counts"),
+        2500,
+        { data: null, error: new Error("Category-count RPC timed out") } as any,
+      );
       if (!rpc.error && Array.isArray(rpc.data)) {
         return (rpc.data as any[]).map((r) => ({
           name: r.name as string,
@@ -1313,11 +1318,19 @@ export async function getAllCategories(): Promise<CategoryCounts[]> {
           mcqs: Number(r.mcqs) || 0,
         }));
       }
-      const [{ data: articles }, { data: flashcards }, { data: mcqs }] = await Promise.all([
-        supabase.from("articles").select("category, updated_at, created_at").eq("published", true),
-        supabase.from("flashcard_sets").select("category, updated_at, created_at").eq("published", true),
-        supabase.from("mcq_sets").select("category, updated_at, created_at").eq("published", true),
+      const [articleResult, flashcardResult, mcqResult] = await Promise.all([
+        withTimeout(supabase.from("articles").select("category, updated_at, created_at").eq("published", true), 2500,
+          { data: null, error: new Error("Article category query timed out") } as any),
+        withTimeout(supabase.from("flashcard_sets").select("category, updated_at, created_at").eq("published", true), 2500,
+          { data: null, error: new Error("Flashcard category query timed out") } as any),
+        withTimeout(supabase.from("mcq_sets").select("category, updated_at, created_at").eq("published", true), 2500,
+          { data: null, error: new Error("MCQ category query timed out") } as any),
       ]);
+      const failed = [articleResult, flashcardResult, mcqResult].find((result) => result.error);
+      if (failed?.error) throw failed.error;
+      const articles = articleResult.data || [];
+      const flashcards = flashcardResult.data || [];
+      const mcqs = mcqResult.data || [];
     
       const cats: Record<string, { articles: number; flashcards: number; mcqs: number; latest: number }> = {};
       const bump = (c: string, key: "articles" | "flashcards" | "mcqs", ts: string | null | undefined) => {
