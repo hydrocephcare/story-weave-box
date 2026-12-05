@@ -69,6 +69,25 @@ describe("production AI gateway fallback", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
+  it("does not bypass Gemini current-quota errors with Groq backup keys", async () => {
+    process.env.GEMINI_API_KEYS = "test-gemini-key";
+    process.env.GEMINI_CHAT_MODELS = "test-gemini-model";
+    process.env.GROQ_API_KEYS = "test-groq-key";
+    process.env.GROQ_CHAT_MODELS = "test-groq-model";
+    const fetchMock = vi.fn(async () => new Response(JSON.stringify({
+      error: "You exceeded your current quota, please check your plan and billing details.",
+    }), { status: 429, headers: { "Content-Type": "application/json" } }));
+    vi.stubGlobal("fetch", fetchMock);
+    const result = await askJson([{ role: "user", content: "test" }], {
+      authToken: "valid-admin-session",
+      env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
+      prefer: "gemini",
+      maxTokens: 100,
+    });
+    expect(result.error).toContain("rejected this request");
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
   it("does not call providers when the required gateway has no session", async () => {
     process.env.GROQ_API_KEYS = "test-groq-key";
     const fetchMock = vi.fn();
