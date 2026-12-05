@@ -14,6 +14,9 @@ describe("crawler metadata resilience", () => {
     expect(middleware).toContain('path === "/clinical/osce-2019"');
     expect(middleware).toContain('"/clinical/osce-stations"');
     expect(middleware).toContain("), 301)");
+    const home = fs.readFileSync("src/pages/Index.tsx", "utf8");
+    expect(home).not.toContain('to: "/clinical/osce-2019"');
+    expect(home).toContain('to: "/clinical/osce-stations"');
   });
 
   it("limits the fallback to crawler metadata responses, not visitor requests", () => {
