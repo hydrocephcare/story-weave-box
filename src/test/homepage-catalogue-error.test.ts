@@ -11,5 +11,6 @@ describe("homepage catalogue failure state", () => {
     expect(page).toContain("setCategoryLoadError(true)");
     expect(page).toContain("loadingCategories || categoryLoadError");
     expect(page).toContain("Live catalogue totals are temporarily unavailable");
+    expect(page).toContain('categoryLoadError ? "Counts temporarily unavailable"');
   });
 });
