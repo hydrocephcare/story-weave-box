@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { imageCaption, resolveTopicSlug, topicPath } from "@/lib/topics";
+import { imageCaption, loadTopicIndex, resolveTopicSlug, topicPath } from "@/lib/topics";
 
 describe("topic pages", () => {
   afterEach(() => vi.restoreAllMocks());
@@ -12,6 +12,21 @@ describe("topic pages", () => {
     expect(imageCaption("Q15 - humerus specimen with A and B labelled")).toBe("Humerus specimen with A and B labelled");
     expect(imageCaption("Q3: back dissection")).toBe("Back dissection");
     expect(imageCaption("")).toBe("Image");
+  });
+
+  it("returns the static topic catalogue without waiting for a slow live Neon refresh", async () => {
+    vi.stubGlobal("fetch", vi.fn((input: RequestInfo | URL) => {
+      if (String(input).includes("/topics/index.json")) {
+        return Promise.resolve({
+          ok: true,
+          json: async () => [{ s: "asthma", n: "Asthma", c: "Medicine", a: [], ai: 1, d: 1 }],
+        } as Response);
+      }
+      return new Promise<Response>(() => {});
+    }));
+    const loaded = await loadTopicIndex(true);
+    expect(loaded.some((topic) => topic.s === "asthma")).toBe(true);
+    vi.unstubAllGlobals();
   });
 
   it("finds the page for an abbreviation, whatever its case", async () => {
