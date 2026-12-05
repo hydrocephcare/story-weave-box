@@ -55,6 +55,7 @@ import { openSubscribePrompt, useScrollSubscribePrompt } from "@/lib/subscribe-p
 import StudyControls from "@/components/StudyControls";
 import HelpfulVote from "@/components/HelpfulVote";
 import ArticleMcqOption from "@/components/ArticleMcqOption";
+import TopicRevisionAction from "@/components/TopicRevisionAction";
 import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
 import {
   splitLeakedAnswer, cleanMetaTitle, cleanMetaDescription,
@@ -325,7 +326,15 @@ function renderProse(t: string, key: string) {
   return out;
 }
 
-function McqAnswerBlock({ raw, articleId, questionKey }: { raw: string; articleId?: string; questionKey?: string }) {
+function McqAnswerBlock({ raw, articleId, questionKey, questionText, category, topic, options }: {
+  raw: string;
+  articleId?: string;
+  questionKey?: string;
+  questionText?: string;
+  category?: string;
+  topic?: string;
+  options?: string[];
+}) {
   const [open, setOpen] = useState(false);
   const access = useAccess();
   const locked = !access.canReveal;
@@ -387,6 +396,19 @@ function McqAnswerBlock({ raw, articleId, questionKey }: { raw: string; articleI
           </motion.div>
         )}
       </AnimatePresence>
+      {questionText && (
+        <div className="mt-2 border-t border-border/60 pt-1">
+          <TopicRevisionAction
+            question={questionText}
+            explanation={locked ? undefined : explanation}
+            correctAnswer={locked ? undefined : answerLine}
+            category={topic || category}
+            options={options}
+            parentTopic={topic || undefined}
+            compact
+          />
+        </div>
+      )}
     </div>
   );
 }
@@ -976,7 +998,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       pendingChoicesLabel = false;
       els.push(examMode === "essay"
         ? <InlineAnswerBlock key={`ans-${i}`} raw={buf.join("\n")} />
-        : <McqAnswerBlock key={`mcq-${i}`} raw={buf.join("\n")} articleId={articleId} questionKey={currentQuestionKey} />
+        : <McqAnswerBlock key={`mcq-${i}`} raw={buf.join("\n")} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />
       );
       skipUntil = j;
       continue;
@@ -1120,7 +1142,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
             <Inline text={leaked.text} />
           </p>
         );
-        if (leaked.answer) els.push(<McqAnswerBlock key={`q-stem-ans-${i}`} raw={leaked.answer} articleId={articleId} questionKey={currentQuestionKey} />);
+        if (leaked.answer) els.push(<McqAnswerBlock key={`q-stem-ans-${i}`} raw={leaked.answer} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} />);
       }
       pendingChoicesLabel = true;
       continue;
@@ -1157,9 +1179,9 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
           if (explanationMatch?.[2]) pushBullet(explanationMatch[2].trim(), `essay-pt-exp-${i}-${n}`);
           return;
         }
-        els.push(<ArticleMcqOption key={`mcqopt-combo-${i}-${n}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={combinedOpts.map((option) => (option[2] || "").replace(/^\*+|\*+$/g, "").trim())} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
+        els.push(<ArticleMcqOption key={`mcqopt-combo-${i}-${n}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
         if (explanationMatch?.[2]) {
-          els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
+          els.push(<McqAnswerBlock key={`mcqopt-combo-exp-${i}-${n}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} options={combinedOpts.map((option) => (option[2] || "").replace(/^\*+|\*+$/g, "").trim())} />);
         }
       });
       continue;
@@ -1203,9 +1225,9 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       const nextQuestion = lines.slice(i + 1).findIndex((line) => /^(?:question\s+\d+|q\s*\d+)[\s:.)-]/i.test(line.trim()));
       const optionWindow = lines.slice(i, nextQuestion >= 0 ? i + 1 + nextQuestion : lines.length);
       const questionOptions = optionWindow.map((line) => line.match(/^\*{0,2}\s*([A-E])\s*[.)]\s*\*{0,2}\s*(.+?)\s*\*{0,2}\s*$/i)?.[2]?.trim()).filter((value): value is string => Boolean(value));
-      els.push(<ArticleMcqOption key={`mcqopt-${i}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} options={questionOptions} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
+      els.push(<ArticleMcqOption key={`mcqopt-${i}`} articleId={articleId} questionKey={currentQuestionKey || String(i)} questionText={currentQuestionText} category={category} topic={currentTopic} label={label} text={optText} correctLabel={answerKeys.get(currentQuestionKey)}><Inline text={optText} /></ArticleMcqOption>);
       if (explanationMatch?.[2]) {
-        els.push(<McqAnswerBlock key={`mcqopt-exp-${i}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} />);
+        els.push(<McqAnswerBlock key={`mcqopt-exp-${i}`} raw={`Answer: ${label}. ${optText}\nExplanation: ${explanationMatch[2]}`} articleId={articleId} questionKey={currentQuestionKey} questionText={currentQuestionText} category={category} topic={currentTopic} options={questionOptions} />);
       }
       continue;
     }
