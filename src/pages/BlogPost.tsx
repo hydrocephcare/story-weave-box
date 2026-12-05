@@ -254,19 +254,6 @@ function PracticeQuestion({ number, question, answer }: { number: string; questi
           </motion.div>
         )}
       </AnimatePresence>
-      {questionText && (
-        <div className="mt-2 border-t border-border/60 pt-1">
-          <TopicRevisionAction
-            question={questionText}
-            explanation={locked ? undefined : explanation}
-            correctAnswer={locked ? undefined : answerLine}
-            category={topic || category}
-            options={options}
-            parentTopic={topic || undefined}
-            compact
-          />
-        </div>
-      )}
     </div>
   );
 }
@@ -409,6 +396,19 @@ function McqAnswerBlock({ raw, articleId, questionKey, questionText, category, t
           </motion.div>
         )}
       </AnimatePresence>
+      {questionText && (
+        <div className="mt-2 border-t border-border/60 pt-1">
+          <TopicRevisionAction
+            question={questionText}
+            explanation={locked ? undefined : explanation}
+            correctAnswer={locked ? undefined : answerLine}
+            category={topic || category}
+            options={options}
+            parentTopic={topic || undefined}
+            compact
+          />
+        </div>
+      )}
     </div>
   );
 }
