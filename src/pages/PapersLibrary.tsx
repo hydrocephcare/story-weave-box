@@ -8,6 +8,7 @@ import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategor
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 import { looksLikeScan } from "@/lib/blogImage";
+import { withTimeout } from "@/lib/withTimeout";
 import { classifyAssessmentKind, type AssessmentKind, type AssessmentSource } from "@/lib/assessment-kind";
 
 type Kind = AssessmentKind;
@@ -59,8 +60,12 @@ const queryRows = async (table: string, columns: string, order = "updated_at") =
     let q = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
     if (order === "updated_at") q = q.order("updated_at", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false });
     else q = q.order(order, { ascending: false });
-    const { data, error } = await q.limit(1800);
-    return error ? [] : data || [];
+    const result = await withTimeout(
+      q.limit(1800),
+      2500,
+      { data: null, error: new Error("Assessment catalogue query timed out") } as any,
+    );
+    return result.error ? [] : result.data || [];
   } catch { return []; }
 };
 
@@ -108,11 +113,11 @@ export default function PapersLibrary() {
       const [articles, mcqs, catalogRows, essays, papers, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
-        (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
+        withTimeout((supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []), 2500, [] as any[]),
         queryRows("essays", "id,title,slug,article_id,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
         Promise.all([1,2,3,4,5,6].map(async (y) => {
-          const [units, semesters] = await Promise.all([getUnitsForYear(y).catch(() => []), getSemestersForYear(y).catch(() => [])]);
+          const [units, semesters] = await Promise.all([withTimeout(getUnitsForYear(y).catch(() => []), 2500, []), withTimeout(getSemestersForYear(y).catch(() => []), 2500, [])]);
           return units.map((u) => ({ id: u.id, year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));
         })),
       ]);
