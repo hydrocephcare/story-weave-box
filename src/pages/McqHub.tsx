@@ -40,6 +40,7 @@ const done = (id: string): number | null => {
 export default function McqHub() {
   const [params, setParams] = useSearchParams();
   const [rows, setRows] = useState<CatalogRow[] | null>(null);
+  const [loadError, setLoadError] = useState(false);
   const [q, setQ] = useState("");
   const [kindFilter, setKindFilter] = useState<"all" | "cat" | "past_paper" | "topic">("all");
   const { year: myYear, ready: yearReady } = useScopedYear();
@@ -50,7 +51,7 @@ export default function McqHub() {
   useEffect(() => {
     updateMetaTags({ title: "MCQ Library", description: "Practice multiple-choice questions by year and unit for Kenyan medical and health-science students, with an explanation for every answer." });
     let live = true;
-    void loadMcqCatalog().then((data) => { if (live) setRows(data); }).catch(() => { if (live) setRows([]); });
+    void loadMcqCatalog().then((data) => { if (live) setRows(data); }).catch(() => { if (live) { setRows([]); setLoadError(true); } });
     return () => { live = false; };
   }, []);
 
@@ -76,6 +77,11 @@ export default function McqHub() {
   const list = useMemo(() => typed.filter((r) => (needles.length > 0 || !!unit || kindFilter !== "all") && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [typed, unit, q]);
   const yearCount = (y: number) => all.filter((r) => examYear(r.category, r.title) === y).length;
   const loading = rows === null || !yearReady;
+  const retryCatalog = () => {
+    setRows(null);
+    setLoadError(false);
+    void loadMcqCatalog().then(setRows).catch(() => { setRows([]); setLoadError(true); });
+  };
   const showList = needles.length > 0 || !!unit || kindFilter !== "all";
 
   return (
@@ -96,13 +102,13 @@ export default function McqHub() {
           </label>
           <div className={`mt-5 flex gap-2 overflow-x-auto pb-1 ${myYear ? "hidden" : ""}`} role="tablist" aria-label="Year">
             <button type="button" role="tab" aria-selected={!year} onClick={() => go({ year: null })} className={`shrink-0 rounded-full border px-4 py-1.5 text-sm font-bold ${!year ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50"}`}>All years</button>
-            {YEARS.map((y) => <button key={y} type="button" role="tab" aria-selected={year === y} onClick={() => go({ year: y })} className={`shrink-0 rounded-full border px-4 py-1.5 text-sm font-bold ${year === y ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50"}`}>Year {y} <span className="opacity-60">{yearCount(y)}</span></button>)}
+            {YEARS.map((y) => <button key={y} type="button" role="tab" aria-selected={year === y} onClick={() => go({ year: y })} className={`shrink-0 rounded-full border px-4 py-1.5 text-sm font-bold ${year === y ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50"}`}>Year {y} <span className="opacity-60">{rows === null ? "…" : loadError ? "—" : yearCount(y)}</span></button>)}
           </div>
         </div>
       </header>
 
       <main className="mx-auto max-w-5xl px-4 py-8">
-        {!loading && (
+        {!loading && !loadError && (
           <div className="mb-6 space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className="text-sm font-bold text-foreground">Browse question banks by type</p>
@@ -126,6 +132,12 @@ export default function McqHub() {
         )}
         {loading ? (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({ length: 6 }, (_, i) => <div key={i} className="h-28 animate-pulse rounded-2xl bg-muted/50" />)}</div>
+        ) : loadError ? (
+          <div role="alert" className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-8 text-center">
+            <h2 className="font-serif text-xl font-bold">The MCQ catalogue could not be loaded</h2>
+            <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">Your question banks have not been removed. The catalogue service is temporarily unavailable, so bank counts are hidden rather than shown as zero.</p>
+            <button type="button" onClick={retryCatalog} className="mt-4 rounded-full bg-primary px-5 py-2 text-sm font-bold text-primary-foreground">Try again</button>
+          </div>
         ) : showList ? (
           <div>
             {unit && <button type="button" onClick={() => go({ unit: null })} className="mb-4 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"><ArrowLeft className="h-4 w-4" aria-hidden /> All units</button>}
