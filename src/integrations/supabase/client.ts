@@ -21,7 +21,9 @@ const retryTransientRead: typeof fetch = async (input, init) => {
   const method = String(init?.method || requestMethod).toUpperCase();
   const response = await fetch(input, init);
   if (method !== "GET" || ![502, 503, 504].includes(response.status)) return response;
-  await new Promise((resolve) => setTimeout(resolve, 350));
+  // Give the Neon gateway time to recover rather than immediately adding
+  // another request to a congested endpoint. Only idempotent GETs are retried.
+  await new Promise((resolve) => setTimeout(resolve, 800 + Math.floor(Math.random() * 400)));
   return fetch(input, init);
 };
 let neonClient: NeonClient | undefined;
