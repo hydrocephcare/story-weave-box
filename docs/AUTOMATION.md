@@ -17,7 +17,7 @@ When a note is published, the daily GitHub Actions workflow can create:
 
 The essay task publishes only after the independent Gemini review passes. If drafting, review or Neon persistence fails, it does not publish an unchecked set. Existing essay sets are skipped rather than overwritten. MCQ and flashcard top-ups preserve existing questions/cards.
 
-**Important: do not deploy the legacy Supabase functions under `supabase/functions/note-essays`, `note-mcqs` or `note-flashcards`.** Those older implementations use the Supabase database client for content writes. The current content store is Neon; use the Cloudflare topic-maintenance route instead.
+**Important: do not deploy the legacy `supabase/functions/note-essays` implementation.** It writes essay content through the Supabase database client. The current content store is Neon; use the Cloudflare topic-maintenance route instead. MCQ and flashcard maintenance also run through that Neon-backed route.
 
 **Check the automation:** GitHub > Actions > “Daily topic pages and AI overviews”. Inspect the individual stages for topic generation, MCQs, flashcards and essays.
 
