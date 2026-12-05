@@ -188,19 +188,24 @@ export default async function handler(req, res) {
     });
     const data = await response.json().catch(() => ({}));
     if (!response.ok || !data.providers) throw new Error(data.error || "Supabase provider status unavailable.");
-    return { ready: true, providers: data.providers };
+    const medicalPublishingReady = Boolean(data.providers.groq?.ok && data.providers.gemini?.ok);
+    return { ok: medicalPublishingReady, ready: medicalPublishingReady, medicalPublishingReady, genericChatReady: Boolean(data.providers.grok?.ok), providers: data.providers };
   });
   const configuredProviders = result.aiGateway?.providers || {};
   result.groq = {
     configured: Boolean(configuredProviders.groq?.configured),
+    available: Boolean(configuredProviders.groq?.ok),
     reachable: null,
     configuredKeyCount: Number(configuredProviders.groq?.configuredKeys || 0),
   };
   result.gemini = {
     configured: Boolean(configuredProviders.gemini?.configured),
+    available: Boolean(configuredProviders.gemini?.ok),
     reachable: null,
     configuredKeyCount: Number(configuredProviders.gemini?.configuredKeys || 0),
   };
+
+  result.aiPublishingReady = Boolean(result.groq?.available && result.gemini?.available);
 
   if (deepAI) {
     result.groqGeneration = await check("groq-generation", async () => {
