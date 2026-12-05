@@ -66,6 +66,11 @@ const MORE_LINKS = [
   { to: "/research", label: "Research hub", detail: "Research methods and academic support", icon: FlaskConical },
   { to: "/books", label: "Books and references", detail: "Browse available learning references", icon: BookMarked },
   { to: "/course-outlines", label: "Course outlines", detail: "Browse available course structures and units", icon: Library },
+  { to: "/games", label: "Study games", detail: "Quick interactive revision and learning challenges", icon: ListChecks },
+  { to: "/contests", label: "Medical contests", detail: "Explore competition rounds and leaderboards", icon: ClipboardList },
+  { to: "/new-notes", label: "New notes", detail: "Read the latest published study notes", icon: BookOpen },
+  { to: "/recent", label: "Recently added", detail: "Find new notes, questions, flashcards and assessments", icon: CalendarDays },
+  { to: "/stories", label: "Student stories", detail: "Read experiences and advice from medical school", icon: BookMarked },
 ];
 
 export default function Index() {
