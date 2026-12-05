@@ -54,7 +54,12 @@ export async function getProgress(userId: string | null): Promise<ResourceProgre
     .eq("user_id", userId)
     .order("last_opened_at", { ascending: false })
     .limit(1000);
-  return (data || []) as ResourceProgress[];
+  const merged = new Map<string, ResourceProgress>();
+  for (const row of (data || []) as ResourceProgress[]) merged.set(`${row.resource_type}:${row.resource_id}`, row);
+  for (const row of readLocal<ResourceProgress[]>(LOCAL_PROGRESS, [])) {
+    if (!isUuid(row.resource_id)) merged.set(`${row.resource_type}:${row.resource_id}`, row);
+  }
+  return [...merged.values()];
 }
 
 export async function setProgress(
@@ -127,7 +132,12 @@ export async function getBookmarks(userId: string | null): Promise<BookmarkRow[]
     .eq("user_id", userId)
     .order("created_at", { ascending: false })
     .limit(200);
-  return (data || []) as BookmarkRow[];
+  const merged = new Map<string, BookmarkRow>();
+  for (const row of (data || []) as BookmarkRow[]) merged.set(`${row.resource_type}:${row.resource_id}`, row);
+  for (const row of readLocal<BookmarkRow[]>(LOCAL_BOOKMARKS, [])) {
+    if (!isUuid(row.resource_id)) merged.set(`${row.resource_type}:${row.resource_id}`, row);
+  }
+  return [...merged.values()];
 }
 
 export async function toggleBookmark(
