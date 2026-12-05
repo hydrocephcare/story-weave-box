@@ -9,13 +9,14 @@ describe("crawler metadata resilience", () => {
     expect(middleware).toContain("const fallback = await context.next()");
   });
 
-  it("keeps the OSCE legacy URL on one canonical page", () => {
+  it("preserves the distinct 2019 OSCE bank and image-stations resource", () => {
     const middleware = fs.readFileSync("functions/_middleware.ts", "utf8");
-    expect(middleware).toContain('path === "/clinical/osce-2019"');
-    expect(middleware).toContain('"/clinical/osce-stations"');
-    expect(middleware).toContain("), 301)");
+    const app = fs.readFileSync("src/App.tsx", "utf8");
     const home = fs.readFileSync("src/pages/Index.tsx", "utf8");
-    expect(home).not.toContain('to: "/clinical/osce-2019"');
+    expect(middleware).not.toContain('path === "/clinical/osce-2019"');
+    expect(app).toContain('path="/clinical/osce-2019"');
+    expect(app).toContain('path="/clinical/osce-stations"');
+    expect(home).toContain('to: "/clinical/osce-2019"');
     expect(home).toContain('to: "/clinical/osce-stations"');
   });
 
