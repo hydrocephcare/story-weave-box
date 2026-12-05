@@ -260,7 +260,7 @@ export default function PapersLibrary() {
           <Link to="/papers/archive" className="inline-flex h-10 items-center gap-1 rounded-lg border border-border px-3 text-xs font-semibold hover:border-primary"><Layers className="h-3.5 w-3.5" /> Scanned archive</Link>
         </div>
         <div className="flex gap-1.5 overflow-x-auto pb-0.5">
-          {counts.map(({type:t,count})=><button key={t} onClick={()=>setFilter("type",t==="all"?"all":t)} className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold ${kind===t ? "bg-primary text-primary-foreground" : "border border-border text-muted-foreground hover:border-primary"}`}>{t==="all"?"All":t} <span className="ml-1 opacity-70">{loadError ? "—" : count}</span></button>)}
+          {counts.map(({type:t,count})=><button key={t} disabled={loading || loadError} onClick={()=>setFilter("type",t==="all"?"all":t)} className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold ${kind===t ? "bg-primary text-primary-foreground" : "border border-border text-muted-foreground hover:border-primary"} disabled:cursor-not-allowed disabled:opacity-60`}>{t==="all"?"All":t} <span className="ml-1 opacity-70">{loading || loadError ? "—" : count}</span></button>)}
         </div>
       </div>
     </section>
