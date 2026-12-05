@@ -1315,35 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "a0901af7fadb",
-   "validated": false,
-   "high": 2,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "medium",
-     "where": "Severity grading section – West‑Haven grade 0",
-     "problem": "The note states that minimal HE (grade 0) should receive early lactulose, which is incorrect; lactulose is not indicated for minimal HE.",
-     "fix": "Minimal HE (grade 0) requires only neuropsychological testing; lactulose is not started until grade 1 or higher."
-    },
-    {
-     "severity": "high",
-     "where": "Severity grading section – West‑Haven grade 3",
-     "problem": "The note recommends IV lactulose for grade 3, but lactulose is not given intravenously; it is given orally or via nasogastric tube.",
-     "fix": "For grade 3, give lactulose orally or via nasogastric tube and provide aggressive infection control; do not use IV lactulose."
-    },
-    {
-     "severity": "high",
-     "where": "Practice question 1 – answer A",
-     "problem": "Pressors are not the first‑line intervention for a patient with hepatic encephalopathy and low MAP; lactulose and treating precipitating factors should be prioritized.",
-     "fix": "The correct answer is C. Administer oral lactulose immediately (or via NG tube) while addressing the underlying cause; pressors are only used if hypotension persists despite volume resuscitation."
-    }
-   ],
-   "model": "openai/gpt-oss-20b",
-   "at": "2026-12-04",
-   "repairStatus": "held",
-   "repairAttempts": 13,
-   "lastAttempt": "2026-12-04T19:04:15.916Z"
+   "hash": "3b0176419993",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-05",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 14,
+   "lastAttempt": "2026-12-05T10:49:48.439Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1879,48 +1860,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
+   "hash": "d2a93daad6e0",
+   "validated": true,
    "high": 0,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "medium",
-     "where": "Section 6 – Anti‑TB drugs monitoring table",
-     "problem": "The table lists renal profile monitoring for pyrazinamide, yet the text states pyrazinamide is not nephrotoxic and renal monitoring is not required.",
-     "fix": "Remove renal profile from the pyrazinamide row and state that only LFTs and uric acid should be monitored."
-    }
-   ],
-   "model": "openai/gpt-oss-20b",
-   "at": "2026-12-04",
-   "repairStatus": "held",
-   "repairAttempts": 13,
-   "lastAttempt": "2026-12-04T19:05:36.631Z"
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-05",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 14,
+   "lastAttempt": "2026-12-05T10:50:51.002Z"
   },
   "geriatrics": {
-   "hash": "6448b046795e",
-   "validated": false,
-   "high": 1,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Stage according to organ involvement – Renal – eGFR > 60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
-     "problem": "The eGFR staging is incorrect; stage 1 is >90, stage 2 is 60‑89, stage 3 is 30‑59 mL/min/1.73 m²",
-     "fix": "Renal staging: eGFR > 90 mL/min/1.73 m² = stage 1, 60‑89 = stage 2, 30‑59 = stage 3, 15‑29 = stage 4, <15 = stage 5"
-    },
-    {
-     "severity": "medium",
-     "where": "Chronic heart failure first‑line therapy table",
-     "problem": "The regimen omits an ACE‑inhibitor or ARB, which is a guideline‑recommended first‑line agent for heart failure with reduced ejection fraction.",
-     "fix": "Add an ACE‑inhibitor or ARB (e.g., lisinopril 5–10 mg daily) to the first‑line CHF regimen alongside loop diuretic, beta‑blocker, and aldosterone antagonist."
-    }
-   ],
-   "model": "openai/gpt-oss-120b",
-   "at": "2026-12-03",
-   "repairStatus": "held",
-   "repairAttempts": 12,
-   "lastAttempt": "2026-12-03T15:50:56.787Z"
+   "hash": "65fb7fefb13d",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-05",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 13,
+   "lastAttempt": "2026-12-05T10:49:33.233Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
@@ -1945,34 +1906,15 @@
   },
   "nutrition": {
    "hash": "62860315fb62",
-   "validated": false,
-   "high": 2,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Section 8.1 PEM severity grading – BMI threshold",
-     "problem": "The severe acute malnutrition BMI cut‑off is listed as <14 kg/m², which is far below the WHO/MoH standard of <16 kg/m².",
-     "fix": "Use BMI < 16 kg/m² to define severe acute malnutrition (moderate is 16–16.9 kg/m²)."
-    },
-    {
-     "severity": "high",
-     "where": "Vitamin A dosing table – \"200 000 IU PO/IM on day 1, repeat after 2 weeks if needed\"",
-     "problem": "WHO recommends a single 200 000 IU dose; repeating after 2 weeks is unnecessary and may increase toxicity.",
-     "fix": "200 000 IU PO/IM on day 1 only; repeat only if deficiency persists after 4–6 weeks"
-    },
-    {
-     "severity": "medium",
-     "where": "Re‑feeding monitoring – \"Phosphate, potassium, magnesium every 24 h for first 5 days\"",
-     "problem": "WHO recommends monitoring these electrolytes every 12 h during the first 72 h of re‑feeding.",
-     "fix": "Monitor phosphate, potassium, and magnesium every 12 h for the first 72 h, then as clinically indicated"
-    }
-   ],
-   "model": "openai/gpt-oss-20b",
-   "at": "2026-12-03",
-   "repairStatus": "held",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-05",
+   "repairStatus": "clean",
    "repairAttempts": 12,
-   "lastAttempt": "2026-12-03T15:51:20.549Z"
+   "lastAttempt": "2026-12-05T10:49:36.405Z"
   },
   "lymphomas": {
    "hash": "cc7ddde80f04",
