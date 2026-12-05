@@ -1660,16 +1660,23 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "2d2654961fa5",
-   "validated": true,
-   "high": 0,
+   "hash": "20d05da1c367",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 2",
+     "problem": "Postural blood pressure swings in Guillain-Barre syndrome represent autonomic instability (orthostatic hypotension and labile blood pressure), not autonomic dysreflexia which is a specific phenomenon of spinal cord injury above T6.",
+     "fix": "Change the answer to autonomic instability or dysfunction rather than autonomic dysreflexia."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-05",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 14,
-   "lastAttempt": "2026-12-05T18:53:43.118Z"
+   "repairStatus": "held",
+   "repairAttempts": 15,
+   "lastAttempt": "2026-12-05T22:26:12.694Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1841,16 +1848,23 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "d2a93daad6e0",
-   "validated": true,
-   "high": 0,
+   "hash": "bfa4ca8839d4",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "dolutegravir 50 mg bid for adults",
+     "problem": "Dolutegravir dosing with rifampicin requires a 50 mg twice daily dose, but standard adult dosing without rifampicin is 50 mg once daily, and co-administration with rifampicin requires doubling the dose to 50 mg BD, which the text states as standard without clarifying the context.",
+     "fix": "Change dolutegravir dosing in the presence of rifampicin to 50 mg twice daily."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-05",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 14,
-   "lastAttempt": "2026-12-05T10:50:51.002Z"
+   "repairStatus": "held",
+   "repairAttempts": 15,
+   "lastAttempt": "2026-12-05T22:26:04.337Z"
   },
   "geriatrics": {
    "hash": "f7a7c0cbb3ee",

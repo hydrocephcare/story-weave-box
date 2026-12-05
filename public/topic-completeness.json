@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T18:52:50.548Z",
+  "generatedAt": "2026-12-05T22:25:54.709Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3179,
+    "total": 3185,
     "complete": 25,
-    "incomplete": 3154,
+    "incomplete": 3160,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -1113,6 +1113,32 @@
         }
       },
       {
+        "slug": "nsaids",
+        "name": "NSAIDs",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1002,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "cirrhosis",
         "name": "Cirrhosis",
         "publishedReady": false,
@@ -1158,32 +1184,6 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "nsaids",
-        "name": "NSAIDs",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1002,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1385,9 +1385,9 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3179,
+    "total": 3185,
     "complete": 24,
-    "incomplete": 3155,
+    "incomplete": 3161,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -2495,6 +2495,32 @@
         }
       },
       {
+        "slug": "nsaids",
+        "name": "NSAIDs",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1002,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "cirrhosis",
         "name": "Cirrhosis",
         "publishedReady": false,
@@ -2540,32 +2566,6 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "nsaids",
-        "name": "NSAIDs",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1002,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2767,10 +2767,10 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 820,
+    "total": 817,
     "complete": 25,
-    "incomplete": 795,
-    "completenessPercent": 3,
+    "incomplete": 792,
+    "completenessPercent": 3.1,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3789,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 3999,
+    "publishedTopicRecords": 4002,
     "completeRecords": 50,
-    "incompleteRecords": 3949
+    "incompleteRecords": 3952
   }
 }
