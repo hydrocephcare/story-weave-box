@@ -10,6 +10,7 @@ import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
 import { getUnitsForYear } from "@/lib/academic";
+import { withTimeout } from "@/lib/withTimeout";
 
 export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE";
 export interface ResourceRow {
@@ -48,8 +49,8 @@ const safeRows = async (table: string, columns: string, order = "updated_at") =>
     let query = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
     if (order === "updated_at") query = query.order("updated_at", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false });
     else query = query.order(order, { ascending: false });
-    const { data, error } = await query.limit(160);
-    return error ? [] : (data || []);
+    const result = await withTimeout(query.limit(160), 2500, { data: null, error: { message: "resource query timed out" } } as any);
+    return result.error ? [] : (result.data || []);
   } catch { return []; }
 };
 
@@ -64,8 +65,15 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "updated_at"),
       safeRows("essays", "id,title,slug,category,article_id,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
-      (supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
-      Promise.all([1, 2, 3, 4, 5, 6].map(async (year) => (await getUnitsForYear(year).catch(() => [])).map((unit) => ({ id: unit.id, year, unit: unit.name })))),
+      withTimeout(
+        Promise.resolve((supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80))
+          .then((r: any) => r.error ? [] : r.data || []).catch(() => []),
+        2500,
+        [] as any[],
+      ),
+      Promise.all([1, 2, 3, 4, 5, 6].map(async (year) =>
+        (await withTimeout(getUnitsForYear(year).catch(() => []), 2500, [])).map((unit) => ({ id: unit.id, year, unit: unit.name }))
+      )),
     ]);
     const unitById = new Map<string, { year: number; unit: string }>();
     for (const group of unitGroups) for (const unit of group) unitById.set(unit.id, { year: unit.year, unit: unit.unit });
