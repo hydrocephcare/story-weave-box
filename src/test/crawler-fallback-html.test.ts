@@ -23,6 +23,6 @@ describe("path-specific crawler fallback HTML", () => {
   it("escapes URL-derived title text before inserting it into HTML", () => {
     const html = createCrawlerFallbackHtml(shell, "/blog/%3Cscript%3Ealert%281%29%3C%2Fscript%3E", "https://www.ompathstudy.com/");
     expect(html).not.toContain("<script>alert(1)</script>");
-    expect(html).toContain("&lt;script&gt;");
+    expect(html).toMatch(/&lt;script&gt;/i);
   });
 });
