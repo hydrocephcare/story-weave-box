@@ -508,7 +508,21 @@ export default function TopicPage() {
 
   if (redirectTo) return <Navigate to={redirectTo.startsWith("/") ? redirectTo : topicPath(redirectTo)} replace />;
 
-  if (phase === "loading") return <main className="mx-auto max-w-4xl px-5 py-16"><div className="h-10 w-2/3 animate-pulse rounded bg-muted" /><div className="mt-4 h-5 w-1/2 animate-pulse rounded bg-muted" /><div className="mt-8 h-40 animate-pulse rounded-2xl bg-muted" /></main>;
+  if (phase === "loading") return (
+    <main className="mx-auto max-w-6xl px-5 py-10 lg:py-14">
+      <h1 className="font-serif text-3xl font-bold text-foreground sm:text-4xl">{name}</h1>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
+        <p className="text-sm text-muted-foreground">Opening the published notes and related study material.</p>
+        <button type="button" onClick={() => openAI(`Give me a concise clinical overview of ${name}, including its definition, key features and the most important examination points.`)} className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-bold text-foreground hover:bg-primary/15">
+          <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
+        </button>
+      </div>
+      <div className="mt-8 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className="h-56 animate-pulse rounded-2xl bg-muted/60" />
+        <div className="h-56 animate-pulse rounded-2xl bg-muted/60" />
+      </div>
+    </main>
+  );
 
   if (!topic && !page) {
     return (
@@ -516,14 +530,21 @@ export default function TopicPage() {
         <Helmet><title>{name} | Ompath Study</title><meta name="robots" content="noindex" /></Helmet>
         {phase === "writing" && (
           <div className="space-y-6">
-            <div>
-              <h1 className="font-serif text-2xl font-bold">Preparing your medical topic: {name}</h1>
-              <p className="mt-2 text-sm text-muted-foreground">You can keep learning while the full page is prepared. We are checking OmpathStudy notes and course resources related to this term.</p>
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div className="max-w-3xl">
+                <h1 className="font-serif text-2xl font-bold sm:text-3xl">Preparing your medical topic: {name}</h1>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">The full revision page is being prepared. You do not need to wait on an empty screen: use the existing notes and related questions below, or open a Quick Answer now.</p>
+              </div>
+              <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate MBChB-level overview of ${name}. Explain the definition, mechanism, key clinical features, initial investigations and first-line management in concise steps.`)} className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2.5 text-sm font-bold text-foreground hover:bg-primary/15">
+                <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
+              </button>
             </div>
             <Writing name={name} />
-            <LibrarySearchHits query={name} />
-            <NotesAbout name={name} />
-            <p className="text-xs text-muted-foreground">Related resources are existing study materials, not a substitute for the completed topic page.</p>
+            <div className="grid gap-6 lg:grid-cols-2">
+              <LibrarySearchHits query={name} />
+              <NotesAbout name={name} />
+            </div>
+            <p className="text-xs text-muted-foreground">These are existing OmpathStudy resources while the complete topic page is generated.</p>
           </div>
         )}
         {phase === "limit" && (
@@ -605,7 +626,7 @@ export default function TopicPage() {
             <nav aria-label="Breadcrumb" className="topic-breadcrumb flex items-center gap-1.5 text-sm text-muted-foreground"><button type="button" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/topics"))} className="mr-2 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-bold text-foreground/80 hover:border-primary/60"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Back</button><Link to="/topics" className="hover:text-primary hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5" /><span>{style.label}</span></nav>
             <h1 className={cn("mt-5 font-serif font-bold leading-[1.05] tracking-tight text-foreground [overflow-wrap:anywhere]", Math.max(...name.split(/\s+/).map((w) => w.length)) > 12 ? "text-[2.15rem] sm:text-6xl lg:text-7xl" : "text-5xl sm:text-6xl lg:text-7xl")}>{name}</h1>
             {aka.length > 0 && <p className="mt-3 text-lg text-muted-foreground">Also called {aka.join(", ")}</p>}
-            {(page as any)?.aiReview?.status === "passed" && <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-3 py-1.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300">AI cross-checked by Gemini · not clinician-reviewed</p>}
+            {(page as any)?.aiReview?.status === "passed" && <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-3 py-1.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300"><Check className="h-4 w-4" aria-hidden />AI quality check passed</p>}
             {summary ? <p className="mt-6 max-w-2xl text-xl leading-[1.65] text-foreground/85 sm:text-[1.4rem] sm:leading-[1.65]">{summary}</p> : writing ? <div className="mt-6 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-foreground/10" /><div className="h-5 w-11/12 animate-pulse rounded bg-foreground/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-foreground/10" /></div> : null}
             <OutlineLine title={name} className="mt-5 max-w-2xl" />
             {(summary || aiSections.length > 0) && <div className="topic-tools mt-6 max-w-2xl"><p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">Study tools</p><StudyTools className="max-w-2xl" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((s) => [s.h, s.p, ...(s.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} /></div>}
