@@ -175,8 +175,9 @@ export async function resolveTopicSlug(input: string): Promise<string | null> {
   // them together so canonical resolution does not add two serial waits.
   const [aliases, index] = await Promise.all([loadTopicAliases(), loadTopicIndex()]);
   const direct = aliases[key] ?? aliases[key.replace(/-/g, "")];
-  // Prefer the canonical published title over a redundant generated slug such as
-  // "systemic-lupus-erythematosus-sle" even if that duplicate appears in aliases.json.
+  // An explicit alias to an existing canonical slug wins over a redundant
+  // generated slug that also happens to appear in the static catalogue.
+  if (direct && Array.isArray(index) && index.some((topic) => topic.s === direct)) return direct;
   if (Array.isArray(index) && index.length) {
     const match = matchTopicIndex(decoded, index, 1)[0];
     if (match?.s) return match.s;
