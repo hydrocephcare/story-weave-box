@@ -8,6 +8,8 @@ describe("note-based essay workflow", () => {
     expect(maintenance).toContain("Invalid study-note ID.");
     expect(maintenance).toContain("generateReviewedNoteEssays(article, aiEnv, fetch)");
     expect(maintenance).toContain("NOT EXISTS (SELECT 1 FROM public.essays e WHERE e.article_id=a.id");
+    expect(maintenance).toContain("'%exam paper%'");
+    expect(maintenance).not.toContain("'%exam%'");
     expect(maintenance).toContain("INSERT INTO public.essays");
     expect(maintenance).toContain("reviewed: true");
   });
