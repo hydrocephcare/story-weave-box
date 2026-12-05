@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "3b0176419993",
+   "hash": "d8d6e997c70f",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-05",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 14,
-   "lastAttempt": "2026-12-05T10:49:48.439Z"
+   "repairAttempts": 15,
+   "lastAttempt": "2026-12-05T18:55:39.678Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,29 +1660,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Section 9.1 Immediate stabilisation – vital capacity threshold",
-     "problem": "The guideline threshold is 15 mL/kg (≈0.015 L/kg), not 0.2 L/kg as stated.",
-     "fix": "Use 15 mL/kg (≈0.015 L/kg) as the respiratory failure threshold."
-    },
-    {
-     "severity": "medium",
-     "where": "Question 2 in Practice questions – answer D",
-     "problem": "The term \"autonomic dysreflexia\" is incorrect for GBS; the correct term is autonomic dysfunction.",
-     "fix": "Replace \"autonomic dysreflexia\" with \"autonomic dysfunction\"."
-    }
-   ],
-   "model": "openai/gpt-oss-20b",
-   "at": "2026-12-04",
-   "repairStatus": "held",
-   "repairAttempts": 13,
-   "lastAttempt": "2026-12-04T19:04:29.756Z"
+   "hash": "2d2654961fa5",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-05",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 14,
+   "lastAttempt": "2026-12-05T18:53:43.118Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1724,26 +1711,20 @@
    "hash": "22407a99b2c3",
    "validated": false,
    "high": 1,
-   "medium": 1,
+   "medium": 0,
    "issues": [
     {
-     "severity": "medium",
-     "where": "Red‑flag checklist (“SNOOP” plus local additions): … Onset < 50 y or > 70 y",
-     "problem": "The age criterion for SNOOP is incorrect; it should be onset > 50 years, not < 50 or > 70.",
-     "fix": "Replace with “Onset > 50 y” as the age red‑flag."
-    },
-    {
      "severity": "high",
-     "where": "Empirical therapy should be started now? – answer: third‑generation cephalosporin + vancomycin",
-     "problem": "In immunocompromised adults (e.g., HIV with CD4 < 200) Listeria coverage with ampicillin is recommended but omitted.",
-     "fix": "Add ampicillin to the regimen: third‑generation cephalosporin + vancomycin + ampicillin, plus dexamethasone."
+     "where": "Tension-type preventive therapy / Cluster acute therapy",
+     "problem": "Cluster headache preventive taper dosing instructions make no clinical sense.",
+     "fix": "Cluster headache preventive therapy with verapamil is typically titrated upward to an effective dose, not tapered downward as an acute abortive regimen."
     }
    ],
-   "model": "openai/gpt-oss-20b",
-   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-05",
    "repairStatus": "held",
-   "repairAttempts": 13,
-   "lastAttempt": "2026-12-04T19:05:25.876Z"
+   "repairAttempts": 14,
+   "lastAttempt": "2026-12-05T18:53:51.084Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1872,7 +1853,7 @@
    "lastAttempt": "2026-12-05T10:50:51.002Z"
   },
   "geriatrics": {
-   "hash": "65fb7fefb13d",
+   "hash": "f7a7c0cbb3ee",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1880,8 +1861,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-05",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 13,
-   "lastAttempt": "2026-12-05T10:49:33.233Z"
+   "repairAttempts": 14,
+   "lastAttempt": "2026-12-05T18:54:45.225Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
