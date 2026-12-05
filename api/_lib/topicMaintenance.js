@@ -5,7 +5,6 @@ import { askGroqDraft, generateReviewedTopicPage } from "../../supabase/function
 import { generateCheckedDeep, checkContent } from "../../supabase/functions/_shared/contentCheck.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { mergeFlashcards } from "./flashcardMerge.js";
-import { generateReviewedNoteEssays } from "./noteEssayGeneration.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
@@ -667,9 +666,9 @@ PAGE TEXT:
       const existing = await getDb().query("SELECT id,published FROM public.essays WHERE article_id=$1::uuid AND deleted_at IS NULL LIMIT 1", [article.id]);
       if (existing.length) return res.status(200).json({ success: true, status: "existing", title: article.title, published: !!existing[0].published });
       const generated = await generateReviewedNoteEssays(article, aiEnv, fetch);
-      const title = `${cleanTopicTitle(article.title)}: Essay questions`;
-      const slug = `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70)}-${String(article.id).replace(/-/g, "").slice(0, 8)}`;
-      const description = `${generated.saqs.length + generated.laqs.length} independently reviewed SAQ and LAQ practice questions with point-form model answers on ${String(article.title).slice(0, 70)}.`;
+      const title = cleanTopicTitle(article.title) + ": Essay questions";
+      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70) + "-" + String(article.id).replace(/-/g, "").slice(0, 8);
+      const description = String(generated.saqs.length + generated.laqs.length) + " independently reviewed SAQ and LAQ practice questions with point-form model answers on " + String(article.title).slice(0, 70) + ".";
       await getDb().query("INSERT INTO public.essays(title,slug,category,article_id,short_answer_questions,long_answer_questions,published,meta_title,meta_description,updated_at) VALUES($1,$2,$3,$4::uuid,$5::jsonb,$6::jsonb,true,$7,$8,now())", [
         title, slug, article.category, String(article.id), JSON.stringify(generated.saqs), JSON.stringify(generated.laqs), title, description,
       ]);
