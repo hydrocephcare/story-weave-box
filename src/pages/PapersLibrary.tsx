@@ -8,6 +8,7 @@ import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategor
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
 import { looksLikeScan } from "@/lib/blogImage";
+import { withTimeout } from "@/lib/withTimeout";
 import { classifyAssessmentKind, type AssessmentKind, type AssessmentSource } from "@/lib/assessment-kind";
 
 type Kind = AssessmentKind;
@@ -55,13 +56,16 @@ const curriculumSemester = (map: Map<string, number>, year: number | null, unit:
 const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind =>
   classifyAssessmentKind(title, examType, contentType, contentKind, source as AssessmentSource);
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
-  try {
-    let q = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
-    if (order === "updated_at") q = q.order("updated_at", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false });
-    else q = q.order(order, { ascending: false });
-    const { data, error } = await q.limit(1800);
-    return error ? [] : data || [];
-  } catch { return []; }
+  let q = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
+  if (order === "updated_at") q = q.order("updated_at", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false });
+  else q = q.order(order, { ascending: false });
+  const result = await withTimeout(
+    q.limit(1800),
+    2500,
+    { data: null, error: new Error("Assessment catalogue query timed out") } as any,
+  );
+  if (result.error) throw result.error;
+  return result.data || [];
 };
 
 function Photo({ resource }: { resource: ExamResource }) {
@@ -94,6 +98,8 @@ export default function PapersLibrary() {
   const [params, setParams] = useSearchParams();
   const [rows, setRows] = useState<ExamResource[]>([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
+  const [retryKey, setRetryKey] = useState(0);
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
   const year = params.get("year") === "all" || !params.get("year") ? null : Number(params.get("year")) || null;
@@ -104,15 +110,17 @@ export default function PapersLibrary() {
 
   useEffect(() => {
     let active = true;
+    setLoading(true);
+    setLoadError(false);
     void (async () => {
       const [articles, mcqs, catalogRows, essays, papers, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
-        (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []),
+        withTimeout((supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []), 2500, [] as any[]),
         queryRows("essays", "id,title,slug,article_id,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
         Promise.all([1,2,3,4,5,6].map(async (y) => {
-          const [units, semesters] = await Promise.all([getUnitsForYear(y).catch(() => []), getSemestersForYear(y).catch(() => [])]);
+          const [units, semesters] = await Promise.all([withTimeout(getUnitsForYear(y).catch(() => []), 2500, []), withTimeout(getSemestersForYear(y).catch(() => []), 2500, [])]);
           return units.map((u) => ({ id: u.id, year: y, unit: u.name, legacy: u.legacy_category || "", semester: semesters.find((sem) => sem.id === u.semester_id)?.semester_number || null }));
         })),
       ]);
@@ -190,9 +198,9 @@ export default function PapersLibrary() {
         if (!unique.has(key)) unique.set(key, r);
       }
       setRows([...unique.values()].sort((a, b) => b.at - a.at));
-    })().catch(() => { if (active) setRows([]); }).finally(() => { if (active) setLoading(false); });
+    })().catch(() => { if (active) { setRows([]); setLoadError(true); } }).finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
-  }, []);
+  }, [retryKey]);
 
   const yearRows = useMemo(() => rows.filter((r) => !year || r.year === year), [rows, year]);
   const units = useMemo(() => [...new Set(yearRows.map((r) => r.unit).filter(Boolean))].sort(), [yearRows]);
@@ -217,6 +225,7 @@ export default function PapersLibrary() {
     return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0], undefined, { numeric: true }));
   }, [visibleRows]);
   const setFilter = (key: string, value: string) => { const next = new URLSearchParams(params); if (value) next.set(key, value); else next.delete(key); setParams(next, { replace: true }); };
+  const retryLoad = () => setRetryKey((value) => value + 1);
 
   return <main className="min-h-screen bg-background">
     <Helmet>
@@ -233,7 +242,7 @@ export default function PapersLibrary() {
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs. Filter by year, semester, unit and assessment type.</p>
           </div>
           <div className="grid grid-cols-3 gap-2 text-center">
-            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam" || r.kind==="End-semester exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
+            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam" || r.kind==="End-semester exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading || loadError ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
           </div>
         </div>
       </div>
@@ -256,8 +265,9 @@ export default function PapersLibrary() {
       </div>
     </section>
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
-      <div className="mb-5 flex items-center justify-between gap-3"><h2 className="font-serif text-xl font-bold">{year ? `Year ${year} assessments` : "Assessments across all years"}</h2><span className="text-xs text-muted-foreground">{loading ? "Loading…" : `${filtered.length.toLocaleString()} resources`}</span></div>
+      <div className="mb-5 flex items-center justify-between gap-3"><h2 className="font-serif text-xl font-bold">{year ? `Year ${year} assessments` : "Assessments across all years"}</h2><span className="text-xs text-muted-foreground">{loading ? "Loading…" : loadError ? "Temporarily unavailable" : `${filtered.length.toLocaleString()} resources`}</span></div>
       {loading ? <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({length:6},(_,i)=><div key={i} className="h-48 animate-pulse rounded-xl bg-muted/50" />)}</div>
+      : loadError ? <div role="alert" className="rounded-xl border border-amber-500/30 bg-amber-500/5 px-5 py-14 text-center"><h3 className="font-serif text-lg font-bold">The assessment library could not be loaded</h3><p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">Published assessments have not been deleted. The library service is temporarily unavailable, so the page is not treating a failed data request as an empty catalogue.</p><button type="button" onClick={retryLoad} className="mt-4 rounded-lg bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground">Try again</button></div>
       : grouped.length ? <div className="space-y-8">{grouped.map(([semesterName,list])=><section key={semesterName}><div className="mb-3 flex items-center justify-between border-b border-border pb-2"><h3 className="font-serif text-lg font-bold">{semesterName}</h3><span className="text-xs text-muted-foreground">{list.length} resources</span></div><div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{list.map((r,i)=><Card key={r.key} resource={r} showImage={i === 0} />)}</div></section>)}</div>
 
       : <div className="rounded-xl border border-dashed border-border px-5 py-14 text-center"><FileText className="mx-auto h-8 w-8 text-muted-foreground" /><h3 className="mt-3 font-serif text-lg font-bold">No matching assessments</h3><p className="mt-1 text-sm text-muted-foreground">Try another year, semester, unit or resource type.</p><button onClick={()=>{setQuery("");setParams(new URLSearchParams());}} className="mt-4 rounded-lg border border-border px-4 py-2 text-xs font-semibold hover:border-primary">Clear filters</button></div>}
