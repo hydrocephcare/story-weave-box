@@ -6,6 +6,7 @@ describe("homepage catalogue failure state", () => {
     const store = fs.readFileSync("src/lib/store.ts", "utf8");
     const page = fs.readFileSync("src/pages/Index.tsx", "utf8");
     expect(store).toContain("Category-count RPC timed out");
+    expect(store).toContain("Number((rpc.error as any).status) === 402");
     expect(store).toContain("if (failed?.error) throw failed.error");
     expect(page).toContain("setCategoryLoadError(true)");
     expect(page).toContain("loadingCategories || categoryLoadError");
