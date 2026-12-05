@@ -4,8 +4,8 @@
 //    and a returning student gets the whole app from their phone instead of downloading it again.
 //  - Database reads: network-first, but if the network is slow (over 3 seconds) and there is a saved copy, the saved copy is shown at once.
 //    An empty answer is never saved, so a database migration cannot blank the site.
-const CACHE_NAME = "ompath-v12";
-const API_CACHE = "ompath-api-v7";
+const CACHE_NAME = "ompath-v13";
+const API_CACHE = "ompath-api-v8";
 const SLOW_MS = 3000;
 const STATIC_ASSETS = ["/", "/index.html", "/manifest.json"];
 
@@ -50,10 +50,13 @@ self.addEventListener("fetch", (event) => {
       if (cached && age >= 0 && age < 600) return cached;
 
       const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 8000);
+      const timeoutId = setTimeout(() => controller.abort(), 30000);
       const network = fetch(new Request(event.request, { signal: controller.signal }))
         .then((response) => {
           clearTimeout(timeoutId);
+          // A transient Neon gateway failure should not replace a usable public
+          // catalogue copy with an error page.
+          if (!response.ok && [502, 503, 504].includes(response.status) && cached) return cached;
           if (response.ok && !signedIn) {
             const copy = response.clone();
             void copy.text().then((body) => {
@@ -65,9 +68,9 @@ self.addEventListener("fetch", (event) => {
         .catch(() => {
           clearTimeout(timeoutId);
           if (cached) return cached;
-          return new Response(JSON.stringify({ error: "The study data service did not respond within 8 seconds. Please retry." }), {
+          return new Response(JSON.stringify({ error: "The study data service did not respond within 30 seconds. Please retry shortly." }), {
             status: 504,
-            headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+            headers: { "Content-Type": "application/json", "Cache-Control": "no-store", "Retry-After": "3", "X-Ompath-Timeout": "1" },
           });
         });
 
