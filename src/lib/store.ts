@@ -748,17 +748,17 @@ export async function getPublishedArticleSummaries(year?: string): Promise<Artic
   if (pending) return pending;
 
   const request = (async () => {
+    const unitIds = year && /^Year [1-6]$/.test(year) ? await getYearUnitIds(year) : [];
     const makeQuery = () => {
       let query = supabase
         .from("articles")
-        .select("id, title, category, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, semester_number")
+        .select("id, title, category, unit_id, created_at, updated_at, published, slug, meta_description, og_image_url, tags, featured_image, content_kind, content_type, source_type, semester_number")
         .eq("published", true)
         .or("is_raw.is.null,is_raw.eq.false")
         .is("deleted_at", null)
         .order("updated_at", { ascending: false });
 
       if (year && /^Year [1-6]$/.test(year)) {
-        const unitIds = await getYearUnitIds(year);
         query = query.or(buildYearResourceFilter(year, unitIds));
       }
       return query;
