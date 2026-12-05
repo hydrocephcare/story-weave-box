@@ -11,8 +11,9 @@ import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
 import { getUnitsForYear } from "@/lib/academic";
 import { withTimeout } from "@/lib/withTimeout";
+import { kindFrom, type ResourceKind } from "@/lib/resource-kind";
+export type { ResourceKind } from "@/lib/resource-kind";
 
-export type ResourceKind = "Study note" | "MCQ bank" | "CAT" | "Timed exam" | "Past paper" | "Essay / SAQ" | "Flashcards" | "Clinical case" | "Student story" | "OSCE";
 export interface ResourceRow {
   key: string; title: string; to: string; kind: ResourceKind; year: number | null; unit: string;
   at: number; image: string | null; description?: string | null; semester: number | null; mergeKey?: string;
@@ -35,14 +36,6 @@ const semesterFromDate = (value?: string | null): number | null => {
   if (!value) return null;
   const month = new Date(value).getMonth() + 1;
   return month >= 9 ? 1 : month <= 4 ? 2 : 3;
-};
-const kindFrom = (title: string, examType?: string | null, contentType?: string | null): ResourceKind => {
-  const text = `${title} ${examType || ""} ${contentType || ""}`.toLowerCase().replace(/[_-]+/g, " ");
-  if (/\bosce\b|clinical station/.test(text)) return "OSCE";
-  if (/\bcat\b|continuous assessment/.test(text)) return "CAT";
-  if (/past paper|main examination|end[- ]of[- ](year|semester)|supplementary exam/.test(text)) return "Past paper";
-  if (/weekly exam|timed exam|spot exam/.test(text)) return "Timed exam";
-  return "Study note";
 };
 const safeRows = async (table: string, columns: string, order = "updated_at") => {
   try {
@@ -107,7 +100,11 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     }
     for (const r of stories as any[]) rows.push({ key: "s:" + r.id, title: r.title, to: buildStoryPath(r), kind: "Student story", year: yearNumber(r.category), unit: getCategoryDisplayName(r.category || "Student life"), at: timestamp(r.created_at), image: cleanImage(r.title, r.cover_image_url, r.featured_image, r.og_image_url), description: r.meta_description, semester: null });
     for (const r of cases as any[]) rows.push({ key: "c:" + r.id, title: r.title, to: "/clinical/case/" + r.id, kind: "Clinical case", year: yearNumber(r.rotation), unit: getCategoryDisplayName(r.rotation || "Clinical practice"), at: timestamp(r.created_at), image: null, semester: null });
-    for (const n of STATIC_NOTES) rows.push({ key: "static:" + n.slug, title: n.title, to: "/notes/" + n.slug, kind: n.paper ? "Past paper" : "Study note", year: n.year, unit: n.unit, at: timestamp(n.updated), image: null, semester: null });
+    for (const n of STATIC_NOTES) {
+      const detectedKind = kindFrom(n.title);
+      const kind = detectedKind === "Study note" && n.paper ? "Past paper" : detectedKind;
+      rows.push({ key: "static:" + n.slug, title: n.title, to: "/notes/" + n.slug, kind, year: n.year, unit: n.unit, at: timestamp(n.updated), image: null, semester: null });
+    }
     const unique = new Map<string, ResourceRow>();
     for (const row of rows.filter((r) => r.title && r.to && r.at > 0).sort((a, b) => b.at - a.at)) {
       const key = row.mergeKey || row.to;
