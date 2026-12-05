@@ -82,6 +82,9 @@ export default function YearHub() {
   const [canonicalUnits, setCanonicalUnits] = useState<Unit[]>([]);
   const [categoryUnits, setCategoryUnits] = useState<Unit[]>([]);
   const [unitsLoading, setUnitsLoading] = useState(true);
+  const [recentError, setRecentError] = useState(false);
+  const [unitsError, setUnitsError] = useState(false);
+  const [retryKey, setRetryKey] = useState(0);
   const [unitStats, setUnitStats] = useState<Map<string, { total: number; read: number }>>(new Map());
 
   const yearLabel = isValidYear ? `Year ${parsedYear}` : "";
@@ -113,6 +116,7 @@ export default function YearHub() {
     if (!isValidYear) { setRecentLoading(false); return; }
     let alive = true;
     setRecentLoading(true);
+    setRecentError(false);
     getPublishedArticleSummaries(yearLabel).then(list => {
       if (!alive) return;
       const sorted = [...list].sort((a, b) =>
@@ -122,22 +126,34 @@ export default function YearHub() {
       setRecent(sorted.slice(0, 6));
       setYearArticles(sorted);
       setRecentLoading(false);
+    }).catch(() => {
+      if (!alive) return;
+      setRecent([]);
+      setYearArticles([]);
+      setRecentError(true);
+      setRecentLoading(false);
     });
     return () => { alive = false; };
-  }, [isValidYear, yearLabel]);
+  }, [isValidYear, yearLabel, retryKey]);
 
   useEffect(() => {
     if (!isValidYear) { setUnitsLoading(false); return; }
     let alive = true;
     setCanonicalUnits([]);
     setUnitsLoading(true);
+    setUnitsError(false);
     getUnitsForYear(parsedYear).then((list) => {
       if (!alive) return;
       setCanonicalUnits(list);
       setUnitsLoading(false);
+    }).catch(() => {
+      if (!alive) return;
+      setCanonicalUnits([]);
+      setUnitsError(true);
+      setUnitsLoading(false);
     });
     return () => { alive = false; };
-  }, [isValidYear, parsedYear]);
+  }, [isValidYear, parsedYear, retryKey]);
 
   if (!isValidYear) {
     return (
@@ -281,6 +297,7 @@ export default function YearHub() {
         <section className="mt-8" aria-label={`Units in ${yearLabel}`}>
           <h2 className="font-serif text-2xl font-bold text-foreground">Units</h2>
           <p className="mt-0.5 text-sm text-muted-foreground">Open a unit for its notes, question banks, flashcards and past papers.</p>
+          {unitsError && <div role="alert" className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-sm"><span>Live unit data is temporarily unavailable. The year curriculum links remain available.</span><button type="button" onClick={() => setRetryKey((value) => value + 1)} className="font-bold text-primary hover:underline">Try again</button></div>}
           {unitsLoading ? (
             <div className="mt-3 flex flex-wrap gap-2" aria-hidden="true">{Array.from({ length: 8 }).map((_, i) => <Skeleton key={i} className="h-7 w-24 rounded-lg" />)}</div>
           ) : (
@@ -343,6 +360,7 @@ export default function YearHub() {
         </div>
       </details>
 
+      {recentError && (parsedYear === 2 || parsedYear === 3) && <div role="status" className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-sm"><span>Live article summaries are temporarily unavailable. Curated static notes remain available.</span><button type="button" onClick={() => setRetryKey((value) => value + 1)} className="font-bold text-primary hover:underline">Try again</button></div>}
       <RecentlyPublished year={parsedYear} limit={10} className="mt-6 !px-0" />
 
 
