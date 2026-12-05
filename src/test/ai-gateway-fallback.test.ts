@@ -51,6 +51,24 @@ describe("production AI gateway fallback", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
+
+  it("does not bypass provider daily token quotas with backup keys", async () => {
+    process.env.GROQ_API_KEYS = "test-groq-key";
+    process.env.GROQ_CHAT_MODELS = "test-model";
+    const fetchMock = vi.fn(async () => new Response(JSON.stringify({
+      error: "Rate limit reached for tokens per day (TPD): Limit 200000, Used 198250, Requested 4000.",
+    }), { status: 429, headers: { "Content-Type": "application/json" } }));
+    vi.stubGlobal("fetch", fetchMock);
+    const result = await askJson([{ role: "user", content: "test" }], {
+      authToken: "valid-admin-session",
+      env: { OMPATH_SUPABASE_AI_REQUIRED: "true" },
+      prefer: "groq",
+      maxTokens: 100,
+    });
+    expect(result.error).toContain("rejected this request");
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
   it("does not call providers when the required gateway has no session", async () => {
     process.env.GROQ_API_KEYS = "test-groq-key";
     const fetchMock = vi.fn();
