@@ -305,7 +305,7 @@ export default function Index() {
                   {group.names.length === 0 && <span className="text-xs text-muted-foreground">Explore available resources</span>}
                 </div>
                 <div className="mt-3 flex items-center justify-between border-t border-border pt-3 text-xs text-muted-foreground">
-                  <span>{group.totals.notes} notes · {group.totals.mcqs} MCQ sets</span><span className="font-bold text-primary">Open <ArrowRight className="ml-1 inline h-3.5 w-3.5" /></span>
+                  <span>{loadingCategories ? "Loading counts…" : categoryLoadError ? "Counts temporarily unavailable" : `${group.totals.notes} notes · ${group.totals.mcqs} MCQ sets`}</span><span className="font-bold text-primary">Open <ArrowRight className="ml-1 inline h-3.5 w-3.5" /></span>
                 </div>
               </Link>
             ))}
