@@ -49,12 +49,6 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
   // inside Cloudflare Pages Functions, with no external deployment rewrites.
   if (host !== "stories.ompathstudy.com") {
-    // This legacy OSCE URL and the current stations URL resolve to identical
-    // content. Keep one canonical destination for visitors and crawlers.
-    if (path === "/clinical/osce-2019") {
-      return Response.redirect(new URL("/clinical/osce-stations", request.url), 301);
-    }
-
     // Serve full build-time HTML directly to crawlers on routes that are already prerendered.
     if (!bot || url.searchParams.has("write") || isPrerenderedStaticPath(path) || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?|html)$/i.test(path) || path.startsWith("/google")) return context.next();
     const target = new URL("/api/og-meta", request.url);
