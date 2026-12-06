@@ -1667,16 +1667,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Question 2",
-     "problem": "Postural blood pressure swings in Guillain-Barre syndrome represent autonomic instability (orthostatic hypotension and labile blood pressure), not autonomic dysreflexia which is a specific phenomenon of spinal cord injury above T6.",
-     "fix": "Change the answer to autonomic instability or dysfunction rather than autonomic dysreflexia."
+     "where": "Question 3",
+     "problem": "Question 3 states the duration is 6 weeks and normal reflexes, but the explanation and correct answer call it CIDP which typically requires >8 weeks, and CIDP usually presents with absent or reduced reflexes, not normal reflexes.",
+     "fix": "Change the clinical vignette duration to greater than 8 weeks and state absent reflexes, or change the question to match a condition fitting 6 weeks of progressive weakness with normal reflexes."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-05",
+   "at": "2026-12-06",
    "repairStatus": "held",
-   "repairAttempts": 15,
-   "lastAttempt": "2026-12-05T22:26:12.694Z"
+   "repairAttempts": 16,
+   "lastAttempt": "2026-12-06T18:48:17.971Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,7 +1715,7 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "6a177cff6a06",
+   "hash": "45be9a2787f6",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1723,8 +1723,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-06",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 15,
-   "lastAttempt": "2026-12-06T10:35:45.046Z"
+   "repairAttempts": 16,
+   "lastAttempt": "2026-12-06T18:48:24.746Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1848,16 +1848,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "dolutegravir 50 mg bid for adults",
-     "problem": "Dolutegravir dosing with rifampicin requires a 50 mg twice daily dose, but standard adult dosing without rifampicin is 50 mg once daily, and co-administration with rifampicin requires doubling the dose to 50 mg BD, which the text states as standard without clarifying the context.",
-     "fix": "Change dolutegravir dosing in the presence of rifampicin to 50 mg twice daily."
+     "where": "Modify ART during TB treatment",
+     "problem": "Dolutegravir dose with rifampicin must be 50 mg twice daily throughout TB treatment, not just after the first 2 weeks.",
+     "fix": "Change dolutegravir to 50 mg twice daily co-administered with rifampicin and for 2 weeks after stopping rifampicin."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-05",
+   "at": "2026-12-06",
    "repairStatus": "held",
-   "repairAttempts": 15,
-   "lastAttempt": "2026-12-05T22:26:04.337Z"
+   "repairAttempts": 16,
+   "lastAttempt": "2026-12-06T18:48:08.562Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
@@ -1867,16 +1867,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "2. What immediate management steps should be taken? Answer: ... begin empiric oral nitrofurantoin ...",
-     "problem": "Nitrofurantoin achieves poor renal parenchymal and systemic tissue concentrations and is inappropriate for empiric treatment of febrile UTI or urosepsis in an elderly patient.",
-     "fix": "Use an appropriate systemic empiric antibiotic such as an IV cephalosporin or fluoroquinolone according to local guidelines instead of nitrofurantoin."
+     "where": "Question 4 Explanation: GeneXpert negativity rules out TB",
+     "problem": "A single negative GeneXpert MTB/RIF does not rule out pulmonary tuberculosis, especially in people with HIV.",
+     "fix": "A negative GeneXpert does not rule out tuberculosis; further workup such as sputum culture or chest CT may be needed if suspicion remains high."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-06",
    "repairStatus": "held",
-   "repairAttempts": 15,
-   "lastAttempt": "2026-12-06T10:35:55.517Z"
+   "repairAttempts": 16,
+   "lastAttempt": "2026-12-06T18:48:33.986Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
