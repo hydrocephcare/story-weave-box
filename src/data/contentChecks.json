@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "d8d6e997c70f",
+   "hash": "5815f270ac4c",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-05",
+   "at": "2026-12-06",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 15,
-   "lastAttempt": "2026-12-05T18:55:39.678Z"
+   "repairAttempts": 16,
+   "lastAttempt": "2026-12-06T10:36:13.507Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1715,23 +1715,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "22407a99b2c3",
-   "validated": false,
-   "high": 1,
+   "hash": "6a177cff6a06",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Tension-type preventive therapy / Cluster acute therapy",
-     "problem": "Cluster headache preventive taper dosing instructions make no clinical sense.",
-     "fix": "Cluster headache preventive therapy with verapamil is typically titrated upward to an effective dose, not tapered downward as an acute abortive regimen."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-05",
-   "repairStatus": "held",
-   "repairAttempts": 14,
-   "lastAttempt": "2026-12-05T18:53:51.084Z"
+   "at": "2026-12-06",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 15,
+   "lastAttempt": "2026-12-06T10:35:45.046Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1867,16 +1860,23 @@
    "lastAttempt": "2026-12-05T22:26:04.337Z"
   },
   "geriatrics": {
-   "hash": "f7a7c0cbb3ee",
-   "validated": true,
-   "high": 0,
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "2. What immediate management steps should be taken? Answer: ... begin empiric oral nitrofurantoin ...",
+     "problem": "Nitrofurantoin achieves poor renal parenchymal and systemic tissue concentrations and is inappropriate for empiric treatment of febrile UTI or urosepsis in an elderly patient.",
+     "fix": "Use an appropriate systemic empiric antibiotic such as an IV cephalosporin or fluoroquinolone according to local guidelines instead of nitrofurantoin."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-05",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 14,
-   "lastAttempt": "2026-12-05T18:54:45.225Z"
+   "at": "2026-12-06",
+   "repairStatus": "held",
+   "repairAttempts": 15,
+   "lastAttempt": "2026-12-06T10:35:55.517Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

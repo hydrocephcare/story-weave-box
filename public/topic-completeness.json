@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T22:25:54.709Z",
+  "generatedAt": "2026-12-06T10:34:45.238Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3185,
-    "complete": 25,
-    "incomplete": 3160,
+    "total": 3188,
+    "complete": 26,
+    "incomplete": 3162,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -192,32 +192,6 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "necrosis",
-        "name": "Necrosis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 850,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 11,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -809,32 +783,6 @@
         }
       },
       {
-        "slug": "seizure",
-        "name": "Seizure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 743,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "follow-up",
         "name": "Follow-up",
         "publishedReady": false,
@@ -854,6 +802,32 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "seizure",
+        "name": "Seizure",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 743,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1221,6 +1195,34 @@
         }
       },
       {
+        "slug": "epidemiology",
+        "name": "Epidemiology",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 700,
+          "sections": 12,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "ascites",
         "name": "Ascites",
         "publishedReady": false,
@@ -1244,34 +1246,6 @@
           "sections": 14,
           "weakSections": 1,
           "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "epidemiology",
-        "name": "Epidemiology",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 700,
-          "sections": 12,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1373,6 +1347,34 @@
         ],
         "metrics": {
           "teachingWords": 811,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "blood-count",
+        "name": "Blood Count",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 657,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1385,9 +1387,9 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3185,
-    "complete": 24,
-    "incomplete": 3161,
+    "total": 3188,
+    "complete": 25,
+    "incomplete": 3163,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -1574,32 +1576,6 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "necrosis",
-        "name": "Necrosis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 850,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 11,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2191,32 +2167,6 @@
         }
       },
       {
-        "slug": "seizure",
-        "name": "Seizure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 743,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "follow-up",
         "name": "Follow-up",
         "publishedReady": false,
@@ -2236,6 +2186,32 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "seizure",
+        "name": "Seizure",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 743,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2603,6 +2579,34 @@
         }
       },
       {
+        "slug": "epidemiology",
+        "name": "Epidemiology",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 700,
+          "sections": 12,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "ascites",
         "name": "Ascites",
         "publishedReady": false,
@@ -2626,34 +2630,6 @@
           "sections": 14,
           "weakSections": 1,
           "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "epidemiology",
-        "name": "Epidemiology",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 700,
-          "sections": 12,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2763,14 +2739,42 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "blood-count",
+        "name": "Blood Count",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 657,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 817,
-    "complete": 25,
+    "total": 818,
+    "complete": 26,
     "incomplete": 792,
-    "completenessPercent": 3.1,
+    "completenessPercent": 3.2,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3789,8 +3793,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4002,
-    "completeRecords": 50,
-    "incompleteRecords": 3952
+    "publishedTopicRecords": 4006,
+    "completeRecords": 52,
+    "incompleteRecords": 3954
   }
 }
