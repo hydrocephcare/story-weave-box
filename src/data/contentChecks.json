@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "5815f270ac4c",
+   "hash": "655fd7f14018",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-06",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 16,
-   "lastAttempt": "2026-12-06T10:36:13.507Z"
+   "repairAttempts": 17,
+   "lastAttempt": "2026-12-06T22:31:37.459Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1841,23 +1841,16 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
-   "high": 1,
+   "hash": "9a39681c0179",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Modify ART during TB treatment",
-     "problem": "Dolutegravir dose with rifampicin must be 50 mg twice daily throughout TB treatment, not just after the first 2 weeks.",
-     "fix": "Change dolutegravir to 50 mg twice daily co-administered with rifampicin and for 2 weeks after stopping rifampicin."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-06",
-   "repairStatus": "held",
-   "repairAttempts": 16,
-   "lastAttempt": "2026-12-06T18:48:08.562Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 17,
+   "lastAttempt": "2026-12-06T22:31:44.630Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
