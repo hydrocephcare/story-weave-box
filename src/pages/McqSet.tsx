@@ -121,7 +121,31 @@ function loadPracticeHistory(id: string): PracticeRecord[] {
  * Your score counts the first try only, so retrying teaches without inflating it.
  */
 export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?: boolean }) {
-  const [qs, setQs] = useState(() => loadPractice(set.id).qs || set.questions);
+  const [qs, setQs] = useState(() => {
+    // Saved sessions preserve option order and progress, but older snapshots may
+    // predate the answer-key fields added to the published paper. Rehydrate the
+    // correct option and explanation from the current published record by stem.
+    const saved = loadPractice(set.id).qs;
+    if (!saved?.length) return set.questions;
+    const latestByStem = new Map(set.questions.map((q) => [
+      String(q.question || "").replace(/\\s+/g, " ").trim().toLowerCase(),
+      q,
+    ]));
+    return saved.map((oldQuestion) => {
+      const key = String(oldQuestion.question || "").replace(/\\s+/g, " ").trim().toLowerCase();
+      const latest = latestByStem.get(key);
+      if (!latest) return oldQuestion;
+      const correctText = latest.options?.[latest.correct_answer];
+      const correctIndex = correctText
+        ? oldQuestion.options.findIndex((option) => String(option).replace(/\\s+/g, " ").trim().toLowerCase() === String(correctText).replace(/\\s+/g, " ").trim().toLowerCase())
+        : -1;
+      return {
+        ...oldQuestion,
+        ...(correctIndex >= 0 ? { correct_answer: correctIndex } : {}),
+        explanation: latest.explanation || oldQuestion.explanation,
+      };
+    });
+  });
   const access = useAccess();
   const [mcqPaywallEnabled, setMcqPaywallEnabled] = useState(false);
   const [freeRatio, setFreeRatio] = useState(0.25);
