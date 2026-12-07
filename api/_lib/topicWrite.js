@@ -243,6 +243,7 @@ export default async function handler(req, res) {
         choices: body.choices && typeof body.choices === "object" ? body.choices : undefined };
 
   let claimedIncompletePublished = false;
+  let claimedFreshRow = false;
   if (token && !deepMode) {
     const rows = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
     const existing = rows[0];
@@ -266,13 +267,36 @@ export default async function handler(req, res) {
       if (!claimed.length) return res.status(202).json({ status: "generating", slug, name });
       claimedIncompletePublished = true;
     }
+    if (!existing) {
+      // Claim a fresh row before generating, exactly like the guest path does.
+      // Without a claim the status endpoint answers "missing" while the writer
+      // runs (or after it dies), and browsers poll a page that can never appear.
+      const claimed = await getDb()`INSERT INTO public.topic_pages (slug, name, category, status, updated_at)
+        VALUES (${slug}, ${name}, ${category || null}, 'generating', now())
+        ON CONFLICT (slug) DO UPDATE
+          SET name = EXCLUDED.name, category = EXCLUDED.category, status = 'generating', updated_at = now()
+          WHERE topic_pages.status <> 'published'
+            AND (topic_pages.status <> 'generating' OR topic_pages.updated_at < now() - interval '3 minutes')
+        RETURNING slug`;
+      if (!claimed.length) return res.status(202).json({ status: "generating", slug, name });
+      claimedFreshRow = true;
+    }
   }
   const result = token
     ? await invokeGateway(token, payload, 90000)
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
   if (result.status < 200 || result.status >= 300) {
-    if (claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
-    return res.status(result.status).json(result.data);
+    if (claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+    // Always carry a known application status so the browser can classify the
+    // failure without starting a status poll that cannot succeed (a raw gateway
+    // error body used to read as "busy" and trigger up to thirty doomed retries).
+    const raw = result.data && typeof result.data === "object" ? result.data : {};
+    const known = ["busy", "limit", "rejected", "failed", "generating", "published"];
+    const status = known.includes(raw.status) ? raw.status
+      : result.status === 429 || result.status === 503 ? "busy"
+      : result.status === 402 ? "limit"
+      : "failed";
+    return res.status(result.status).json({ ...raw, status });
   }
   const data = result.data || {};
   // Another request may already be generating this topic. Preserve the 202
@@ -296,14 +320,14 @@ export default async function handler(req, res) {
 
     if (data.status === "published" && data.saved) return res.status(200).json(data);
     if (data.status !== "generated" || !data.page || data.page.medical !== true) {
-      if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(502).json({ status: "failed", reason: "topic_validation" });
     }
     // Attach licensed visual references before persistence; lookup failures never block publication.
     const visuals = await findTopicVisuals(name);
     if (visuals.length) data.page.visuals = visuals;
     if (!safeTopicPage(data.page)) {
-      if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(502).json({ status: "failed", reason: "topic_validation" });
     }
     const rows = await getDb()`SELECT public.publish_topic_page(
@@ -311,13 +335,13 @@ export default async function handler(req, res) {
     ) AS result`;
     const saved = rows[0]?.result;
     if (!saved?.ok) {
-      if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(saved?.reason === "busy" ? 429 : 502).json({ status: "failed", reason: saved?.reason || "persistence" });
     }
     return res.status(200).json({ status: "published", page: data.page, saved: true, slug, name, quota: data.quota, existing: saved.existing === true });
   } catch (error) {
     console.error("[topic-write] Neon persistence failed:", String(error?.message || error).slice(0, 220));
-    if (!token || claimedIncompletePublished) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
+    if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
     return res.status(503).json({ status: "failed", reason: "persistence_unavailable" });
   }
 }

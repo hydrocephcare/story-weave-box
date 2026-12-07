@@ -51,6 +51,6 @@
   <body>
     <div id="root"><div class="boot-loader" aria-hidden="true"></div></div>
     <script type="module" src="/src/main.tsx"></script>
-  <script id="bootwatch">setTimeout(function(){var l=document.querySelector(".boot-loader");if(!l||sessionStorage.getItem("boot_retry"))return;var repair=function(){var el=document.querySelector(".boot-loader");if(!el||sessionStorage.getItem("boot_retry"))return;if(navigator.onLine===false)return;sessionStorage.setItem("boot_retry","1");if(window.caches){caches.keys().then(function(k){return Promise.all(k.map(function(x){return caches.delete(x)}))}).finally(function(){location.reload()})}else location.reload()};if(document.readyState==="complete")repair();else window.addEventListener("load",function(){setTimeout(repair,3000)})},9000);</script>
+  <script id="bootwatch">setTimeout(function(){var l=document.querySelector(".boot-loader");if(!l||sessionStorage.getItem("boot_retry"))return;var repair=function(){var el=document.querySelector(".boot-loader");if(!el||sessionStorage.getItem("boot_retry"))return;if(navigator.onLine===false)return;sessionStorage.setItem("boot_retry","1");sessionStorage.setItem("boot_repair","1");location.reload()};if(document.readyState==="complete")repair();else window.addEventListener("load",function(){setTimeout(repair,3000)})},9000);if(sessionStorage.getItem("boot_repair")){sessionStorage.removeItem("boot_repair");if(window.caches){caches.keys().then(function(k){return Promise.all(k.map(function(x){return caches.delete(x)}))})}}</script>
 </body>
 </html>

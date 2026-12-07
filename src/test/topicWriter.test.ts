@@ -9,7 +9,7 @@ vi.mock("@/lib/ompathAi", () => ({
   streamAnswer: vi.fn(async () => ""),
 }));
 
-import { writeTopicPage, topicWriteStatus } from "@/lib/topicWriter";
+import { writeTopicPage, topicWriteStatus, clearAiWriteCooldown } from "@/lib/topicWriter";
 
 describe("topic generation authentication", () => {
   beforeEach(() => {
@@ -128,5 +128,56 @@ describe("broken API route handling", () => {
     )));
 
     await expect(topicWriteStatus("laboratory-testing")).resolves.toEqual({ status: "generating" });
+  });
+});
+
+describe("writer failure handling", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    localStorage.clear();
+    auth.getSession.mockResolvedValue({ data: { session: null }, error: null });
+  });
+
+  it("treats a gateway crash without a known status as a hard failure and pauses later writes", async () => {
+    const fetchMock = vi.fn(async () => new Response(JSON.stringify({ message: "Function failed" }), {
+      status: 502,
+      headers: { "Content-Type": "application/json" },
+    }));
+    vi.stubGlobal("fetch", fetchMock);
+
+    const result = await writeTopicPage({ name: "Laboratory testing", category: "Medicine", context: "" });
+    expect(result).toEqual({ status: "failed" });
+    expect(fetchMock).toHaveBeenCalledOnce();
+
+    // The cool-down spares the next topic page from re-hitting the dead writer...
+    const second = await writeTopicPage({ name: "Shoulder dystocia", category: "Medicine", context: "" });
+    expect(second).toEqual({ status: "paused" });
+    expect(fetchMock).toHaveBeenCalledOnce();
+
+    // ...until the reader explicitly asks again.
+    clearAiWriteCooldown();
+    const third = await writeTopicPage({ name: "Shoulder dystocia", category: "Medicine", context: "" });
+    expect(third).toEqual({ status: "failed" });
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it("still treats a rate-limit answer as busy", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(
+      JSON.stringify({ status: "busy", retryAfterMs: 5000 }),
+      { status: 503, headers: { "Content-Type": "application/json" } },
+    )));
+
+    await expect(writeTopicPage({ name: "Laboratory testing", category: "Medicine", context: "" })).resolves.toEqual({ status: "busy" });
+  });
+
+  it("stops waiting after a second consecutive missing-status answer", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(
+      JSON.stringify({ status: "missing" }),
+      { status: 404, headers: { "Content-Type": "application/json" } },
+    )));
+
+    await expect(topicWriteStatus("shoulder-dystocia")).resolves.toEqual({ status: "generating" });
+    await expect(topicWriteStatus("shoulder-dystocia")).resolves.toEqual({ status: "failed" });
+    await expect(topicWriteStatus("shoulder-dystocia")).resolves.toEqual({ status: "failed" });
   });
 });
