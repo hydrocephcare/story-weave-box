@@ -24,6 +24,18 @@ export const aiPaused = () => {
   catch { return false; }
 };
 
+// After a hard writer failure, spare every later topic page for a few minutes:
+// one failed attempt is enough noise; the "Try again" button clears this at once.
+const FAIL_AT = "ompath_ai_fail_at";
+const FAIL_COOLDOWN_MS = 5 * 60_000;
+const writeCoolingDown = () => {
+  try { return Date.now() - Number(localStorage.getItem(FAIL_AT) ?? 0) < FAIL_COOLDOWN_MS; }
+  catch { return false; }
+};
+const noteAiWriteFailure = () => { try { localStorage.setItem(FAIL_AT, String(Date.now())); } catch { /* storage blocked */ } };
+/** Clears the post-failure cool-down, so an explicit retry can run at any time. */
+export const clearAiWriteCooldown = () => { try { localStorage.removeItem(FAIL_AT); } catch { /* storage blocked */ } };
+
 export const looksLikeBot = () =>
   typeof navigator === "undefined"
   || /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent)
@@ -92,14 +104,8 @@ async function viaServer(
       name?: string;
     } | null;
 
-    // A 404 whose body is not JSON is the platform's "no such route" page (a broken
-    // deployment), not an application answer: fail fast so the reader gets a retry
-    // button instead of a status poll against a dead endpoint every three seconds.
-    if (!result) return response.status === 404 ? { status: "failed" } : { status: "busy" };
-    if (result.status === "failed") return { status: "failed" };
-    if (response.status === 429 || response.status === 503 || response.status >= 500) return { status: "busy" };
-
-    if (result.status === "published" && result.page) {
+    // Known application answers win over the status code.
+    if (result?.status === "published" && result.page) {
       return {
         status: "published",
         page: result.page,
@@ -108,11 +114,21 @@ async function viaServer(
         name: result.name,
       };
     }
-    if (result.status === "generating") return { status: "generating" };
-    if (result.status === "rejected") return { status: "rejected" };
-    if (result.status === "limit") return { status: "limit" };
-    if (result.status === "busy") return { status: "busy" };
-    return null;
+    if (result?.status === "generating") return { status: "generating" };
+    if (result?.status === "rejected") return { status: "rejected" };
+    if (result?.status === "limit") return { status: "limit" };
+    if (result?.status === "busy") return { status: "busy" };
+    if (result?.status === "failed") return { status: "failed" };
+
+    // A 404 whose body is not JSON is the platform's "no such route" page (a broken
+    // deployment), not an application answer: fail fast so the reader gets a retry
+    // instead of a status poll against a dead endpoint every three seconds.
+    if (!result && response.status === 404) return { status: "failed" };
+    // 429 and 503 mean "later" even without a body. Any other failure without a
+    // known application status is a crash, not a queue: fail fast instead of
+    // starting a status poll that cannot succeed.
+    if (response.status === 429 || response.status === 503) return { status: "busy" };
+    return { status: "failed" };
   } catch {
     return null;
   }
@@ -130,11 +146,16 @@ export async function writeTopicPage({
 }): Promise<WriteResult> {
   if (!validName(name)) return { status: "failed" };
   if (looksLikeBot()) return { status: "bot" };
+  if (writeCoolingDown()) return { status: "paused" };
   if (writesToday() >= PER_VISITOR_PER_DAY) return { status: "limit" };
 
   const result = await viaServer(name, category, context, choices, keepSlug, signal);
   if (!result) return { status: "busy" };
-  if (result.status !== "published") return result;
+  if (result.status !== "published") {
+    if (result.status === "failed") noteAiWriteFailure();
+    return result;
+  }
+  clearAiWriteCooldown();
   if (!result.saved) return { status: "failed" };
 
   countWrite();
@@ -147,8 +168,13 @@ export async function writeTopicPage({
   };
 }
 
+// Per-slug count of consecutive "missing" publication-status answers.
+const statusMisses = new Map<string, number>();
+
 /** Read publication state without submitting another generation request. */
 export async function topicWriteStatus(slug: string): Promise<WriteResult> {
+  // Consecutive "missing" answers per slug, so a page nobody is writing stops
+  // being polled after two tries (see the "missing" branch below).
   try {
     const response = await fetch("/api/ai?task=topic", {
       method: "POST",
@@ -161,17 +187,33 @@ export async function topicWriteStatus(slug: string): Promise<WriteResult> {
       status?: string; page?: AiPage & { subject?: string }; saved?: boolean; slug?: string; name?: string;
     } | null;
     if (result?.status === "published" && result.page && result.saved) {
+      statusMisses.delete(slug);
       return { status: "published", page: result.page, saved: true, slug: result.slug, name: result.name };
     }
-    if (result?.status === "generating" || response.status === 202) return { status: "generating" };
-    if (result?.status === "rejected") return { status: "rejected" };
-    if (result?.status === "failed") return { status: "failed" };
-    if (result?.status === "missing") return { status: "generating" };
-    // A 404 carrying a JSON answer means "not published yet, the writer is still
-    // working". A 404 whose body is not JSON means the API route itself is missing
-    // from the deployment: stop polling instead of hammering a dead endpoint.
-    if (response.status === 404) return result ? { status: "generating" } : { status: "failed" };
+    if (result?.status === "generating" || response.status === 202) {
+      statusMisses.delete(slug);
+      return { status: "generating" };
+    }
+    if (result?.status === "rejected") {
+      statusMisses.delete(slug);
+      return { status: "rejected" };
+    }
+    if (result?.status === "failed") {
+      statusMisses.delete(slug);
+      return { status: "failed" };
+    }
+    if (result?.status === "missing") {
+      // "missing" means no topic_pages row exists: nobody is writing this page.
+      // Tolerate one such answer (a claim can arrive a beat late) and stop on the
+      // second, instead of polling an endpoint that can never publish anything.
+      const misses = (statusMisses.get(slug) ?? 0) + 1;
+      statusMisses.set(slug, misses);
+      return { status: misses >= 2 ? "failed" : "generating" };
+    }
+    statusMisses.delete(slug);
     if (result?.status === "busy" || response.status === 503) return { status: "busy" };
+    // Anything else — including a non-JSON 404 from a missing route — is not a
+    // "still working" answer: stop instead of hammering it.
     return { status: "failed" };
   } catch {
     return { status: "busy" };

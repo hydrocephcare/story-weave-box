@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
-import { writeTopicPage, topicWriteStatus, looksLikeBot } from "@/lib/topicWriter";
+import { writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 
@@ -506,7 +506,7 @@ export function useTopicPage(slug: string) {
     return () => { on = false; };
   }, [slug, attempt]);
 
-  const retry = useCallback(() => { clearRejected(slug); setAttempt((a) => a + 1); }, [slug]);
+  const retry = useCallback(() => { clearRejected(slug); clearAiWriteCooldown(); setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
   return { topic, page, phase, fresh, redirectTo, retry, writing, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
 }
