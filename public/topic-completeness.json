@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T22:31:29.473Z",
+  "generatedAt": "2026-12-07T11:37:43.520Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3193,
-    "complete": 26,
-    "incomplete": 3167,
-    "completenessPercent": 0.8,
+    "complete": 29,
+    "incomplete": 3164,
+    "completenessPercent": 0.9,
     "incompleteExamples": [
       {
         "slug": "hypertension",
@@ -389,32 +389,6 @@
         }
       },
       {
-        "slug": "physical-examination",
-        "name": "Physical Examination",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 790,
-          "sections": 13,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "headache",
         "name": "Headache",
         "publishedReady": false,
@@ -432,6 +406,32 @@
         "metrics": {
           "teachingWords": 735,
           "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "physical-examination",
+        "name": "Physical Examination",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 790,
+          "sections": 13,
           "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
@@ -1773,32 +1773,6 @@
         }
       },
       {
-        "slug": "physical-examination",
-        "name": "Physical Examination",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 790,
-          "sections": 13,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "headache",
         "name": "Headache",
         "publishedReady": false,
@@ -1816,6 +1790,32 @@
         "metrics": {
           "teachingWords": 735,
           "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "physical-examination",
+        "name": "Physical Examination",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 790,
+          "sections": 13,
           "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
@@ -2771,10 +2771,10 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 818,
-    "complete": 26,
-    "incomplete": 792,
-    "completenessPercent": 3.2,
+    "total": 820,
+    "complete": 29,
+    "incomplete": 791,
+    "completenessPercent": 3.5,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3793,8 +3793,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4011,
-    "completeRecords": 52,
-    "incompleteRecords": 3959
+    "publishedTopicRecords": 4013,
+    "completeRecords": 58,
+    "incompleteRecords": 3955
   }
 }

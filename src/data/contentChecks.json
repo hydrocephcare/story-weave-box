@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "655fd7f14018",
+   "hash": "53861c87ef5e",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-06",
+   "at": "2026-12-07",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 17,
-   "lastAttempt": "2026-12-06T22:31:37.459Z"
+   "repairAttempts": 18,
+   "lastAttempt": "2026-12-07T11:38:34.457Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,16 +1667,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Question 3",
-     "problem": "Question 3 states the duration is 6 weeks and normal reflexes, but the explanation and correct answer call it CIDP which typically requires >8 weeks, and CIDP usually presents with absent or reduced reflexes, not normal reflexes.",
-     "fix": "Change the clinical vignette duration to greater than 8 weeks and state absent reflexes, or change the question to match a condition fitting 6 weeks of progressive weakness with normal reflexes."
+     "where": "Question 2",
+     "problem": "Autonomic dysfunction in Guillain-Barre syndrome is incorrectly named as autonomic dysreflexia, which is a specific spinal cord injury phenomenon.",
+     "fix": "Change the answer and explanation to reflect autonomic instability or autonomic dysfunction in GBS rather than autonomic dysreflexia."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-06",
+   "at": "2026-12-07",
    "repairStatus": "held",
-   "repairAttempts": 16,
-   "lastAttempt": "2026-12-06T18:48:17.971Z"
+   "repairAttempts": 17,
+   "lastAttempt": "2026-12-07T11:37:54.350Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,16 +1715,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "45be9a2787f6",
+   "hash": "915cabead51c",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-06",
+   "at": "2026-12-07",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 16,
-   "lastAttempt": "2026-12-06T18:48:24.746Z"
+   "repairAttempts": 17,
+   "lastAttempt": "2026-12-07T11:38:05.949Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1853,23 +1853,16 @@
    "lastAttempt": "2026-12-06T22:31:44.630Z"
   },
   "geriatrics": {
-   "hash": "6448b046795e",
-   "validated": false,
-   "high": 1,
+   "hash": "2726d4f16516",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 4 Explanation: GeneXpert negativity rules out TB",
-     "problem": "A single negative GeneXpert MTB/RIF does not rule out pulmonary tuberculosis, especially in people with HIV.",
-     "fix": "A negative GeneXpert does not rule out tuberculosis; further workup such as sputum culture or chest CT may be needed if suspicion remains high."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-06",
-   "repairStatus": "held",
-   "repairAttempts": 16,
-   "lastAttempt": "2026-12-06T18:48:33.986Z"
+   "at": "2026-12-07",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 17,
+   "lastAttempt": "2026-12-07T11:38:20.093Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
