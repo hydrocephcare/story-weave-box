@@ -83,21 +83,49 @@ function ArticleSubscribeGate({ hasMcqs }: { hasMcqs: boolean }) {
   return <SubscribeModal settings={access.settings} loading={access.loading} onUnlocked={access.applyPass} />;
 }
 
-/* ─── Inline text: bold/italic ─── */
+/* ─── Inline text: Markdown links + bold/italic ─── */
 const Inline = forwardRef<HTMLSpanElement, { text: string }>(({ text }, ref) => {
   const linkCtx = useKeywordLinks();
-  const parts = text.replace(/⭐+/g, "").split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
-  return (
-    <span ref={ref}>
-      {parts.map((part, j) => {
-        if (part.startsWith("**") && part.endsWith("**"))
-          return <strong key={j} className="font-semibold text-foreground">{linkifyText(part.slice(2, -2), linkCtx, `s${j}`)}</strong>;
-        if (part.startsWith("*") && part.endsWith("*") && part.length > 2)
-          return <em key={j} className="text-foreground/80">{linkifyText(part.slice(1, -1), linkCtx, `e${j}`)}</em>;
-        return <span key={j}>{linkifyText(part.replace(/\*/g, ""), linkCtx, `t${j}`)}</span>;
-      })}
-    </span>
-  );
+  const cleaned = text.replace(/⭐+/g, "");
+  const tokens = [...cleaned.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/(?!\/)[^)\s]*)\)|(\*\*[^*]+\*\*|\*[^*]+\*)/g)];
+  const nodes: React.ReactNode[] = [];
+  let cursor = 0;
+
+  const pushText = (value: string, key: string) => {
+    if (value) nodes.push(<span key={key}>{linkifyText(value.replace(/\*/g, ""), linkCtx, key)}</span>);
+  };
+
+  tokens.forEach((match, index) => {
+    const start = match.index ?? 0;
+    pushText(cleaned.slice(cursor, start), `text-${index}`);
+
+    if (match[1] && match[2]) {
+      const href = match[2];
+      const external = /^https?:\/\//i.test(href);
+      nodes.push(
+        <a
+          key={`markdown-link-${index}`}
+          href={href}
+          target={external ? "_blank" : undefined}
+          rel={external ? "noopener noreferrer" : undefined}
+          className="font-semibold text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary"
+        >
+          {match[1]}
+        </a>
+      );
+    } else {
+      const part = match[3] || "";
+      if (part.startsWith("**") && part.endsWith("**")) {
+        nodes.push(<strong key={`bold-${index}`} className="font-semibold text-foreground">{linkifyText(part.slice(2, -2), linkCtx, `bold-${index}`)}</strong>);
+      } else if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+        nodes.push(<em key={`italic-${index}`} className="text-foreground/80">{linkifyText(part.slice(1, -1), linkCtx, `italic-${index}`)}</em>);
+      }
+    }
+    cursor = start + match[0].length;
+  });
+
+  pushText(cleaned.slice(cursor), "text-end");
+  return <span ref={ref}>{nodes}</span>;
 });
 Inline.displayName = "Inline";
 
