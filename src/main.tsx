@@ -16,7 +16,10 @@ const tryReloadOnce = (reason: string) => {
   try {
     const KEY = "__chunk_reload_at__";
     const last = Number(sessionStorage.getItem(KEY) || "0");
-    if (Date.now() - last < 15000) return; // avoid loops
+    if (Date.now() - last < 30000) return; // avoid loops
+    // A reload cannot fetch a missing chunk while offline: skip it so the tab
+    // keeps its caches (and its current page) instead of bouncing uselessly.
+    if (typeof navigator !== "undefined" && navigator.onLine === false) return;
     sessionStorage.setItem(KEY, String(Date.now()));
     console.warn("[ompath] reloading after chunk error:", reason);
     // Best-effort: drop SW caches so the new index can fetch fresh assets

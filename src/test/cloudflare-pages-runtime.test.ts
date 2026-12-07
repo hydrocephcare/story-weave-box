@@ -31,4 +31,12 @@ describe("Cloudflare Pages runtime", () => {
     expect(source).toContain("request.arrayBuffer()");
     expect(source).toContain("does not invoke or depend on Vercel");
   });
+
+  it("dispatches the AI endpoints from the root middleware so a route manifest cannot 404 them", () => {
+    const middleware = fs.readFileSync("functions/_middleware.ts", "utf8");
+    // The topic pages poll POST /api/ai?task=topic; it must stay reachable even if
+    // the Pages route manifest or a nested matcher omits functions/api/ai.js.
+    expect(middleware).toContain('path === "/api/ai"');
+    expect(middleware).toContain('path === "/api/topic-write"');
+  });
 });

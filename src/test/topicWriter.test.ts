@@ -9,7 +9,7 @@ vi.mock("@/lib/ompathAi", () => ({
   streamAnswer: vi.fn(async () => ""),
 }));
 
-import { writeTopicPage } from "@/lib/topicWriter";
+import { writeTopicPage, topicWriteStatus } from "@/lib/topicWriter";
 
 describe("topic generation authentication", () => {
   beforeEach(() => {
@@ -89,5 +89,44 @@ describe("topic generation authentication", () => {
     expect(auth.getSession).toHaveBeenCalledOnce();
     expect(fetch).toHaveBeenCalledOnce();
     expect(result).toMatchObject({ status: "published", saved: true, slug: "nephrotic-syndrome" });
+  });
+});
+
+describe("broken API route handling", () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    localStorage.clear();
+    auth.getSession.mockResolvedValue({ data: { session: null }, error: null });
+  });
+
+  it("fails fast when the AI route itself returns a non-JSON 404 instead of retrying it", async () => {
+    const fetchMock = vi.fn(async () => new Response("<html>Not Found</html>", {
+      status: 404,
+      headers: { "Content-Type": "text/html" },
+    }));
+    vi.stubGlobal("fetch", fetchMock);
+
+    const result = await writeTopicPage({ name: "Laboratory testing", category: "Medicine", context: "" });
+
+    expect(result).toEqual({ status: "failed" });
+    expect(fetchMock).toHaveBeenCalledOnce();
+  });
+
+  it("reports the publication status as failed when the status route itself is gone", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("<html>Not Found</html>", {
+      status: 404,
+      headers: { "Content-Type": "text/html" },
+    })));
+
+    await expect(topicWriteStatus("laboratory-testing")).resolves.toEqual({ status: "failed" });
+  });
+
+  it("keeps waiting when the status endpoint answers a JSON 404 for a page that is not published yet", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(
+      JSON.stringify({ status: "missing" }),
+      { status: 404, headers: { "Content-Type": "application/json" } },
+    )));
+
+    await expect(topicWriteStatus("laboratory-testing")).resolves.toEqual({ status: "generating" });
   });
 });
