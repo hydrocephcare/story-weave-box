@@ -21,7 +21,7 @@ import { getCourseOutlineForUnit } from "@/data/courseOutlines";
 import Year4CurriculumNotes from "@/components/Year4CurriculumNotes";
 import ContinueReading from "@/components/ContinueReading";
 
-const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers", "Flashcards", "Exams"] as const;
+const TABS = ["CATs", "Overview", "Syllabus", "Notes", "Questions", "Past Papers", "Flashcards", "Exams"] as const;
 
 function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?: boolean }) {
   const type = classifyContentType(r);
@@ -63,7 +63,7 @@ export default function UnitPage() {
   const { yearNumber, unitSlug } = useParams();
   const year = Number(yearNumber);
   const { user } = useAuth();
-  const [tab, setTab] = useState<string>("Overview");
+  const [tab, setTab] = useState<string>("CATs");
   const [unit, setUnit] = useState<Unit | null>(null);
   const [semesterLabel, setSemesterLabel] = useState<string | null>(null);
   const unitPhoto = useTopicThumbnailInfo(unit?.name || "", unit?.legacy_category || "", Boolean(unit), unit?.name || undefined);
