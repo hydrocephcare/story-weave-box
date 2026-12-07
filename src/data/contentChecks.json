@@ -1668,15 +1668,15 @@
     {
      "severity": "high",
      "where": "Question 2",
-     "problem": "Autonomic dysfunction in Guillain-Barre syndrome is incorrectly named as autonomic dysreflexia, which is a specific spinal cord injury phenomenon.",
-     "fix": "Change the answer and explanation to reflect autonomic instability or autonomic dysfunction in GBS rather than autonomic dysreflexia."
+     "problem": "Positional blood pressure swings in Guillain-Barre syndrome represent autonomic instability/dysfunction, whereas autonomic dysreflexia is a specific syndrome typically seen in spinal cord injury above T6 and is the wrong term here.",
+     "fix": "Change the answer and explanation to reflect autonomic instability or autonomic dysfunction rather than autonomic dysreflexia."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-07",
    "repairStatus": "held",
-   "repairAttempts": 17,
-   "lastAttempt": "2026-12-07T11:37:54.350Z"
+   "repairAttempts": 18,
+   "lastAttempt": "2026-12-07T23:53:26.739Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,7 +1715,7 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "915cabead51c",
+   "hash": "18a055d4c198",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1723,8 +1723,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-07",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 17,
-   "lastAttempt": "2026-12-07T11:38:05.949Z"
+   "repairAttempts": 18,
+   "lastAttempt": "2026-12-07T23:53:35.086Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,19 +1841,26 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "9a39681c0179",
-   "validated": true,
-   "high": 0,
+   "hash": "bfa4ca8839d4",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "switch to dolutegravir 50 mg twice daily for the duration of rifampicin therapy",
+     "problem": "Dolutegravir co-administered with rifampicin requires the dose to be increased to 50 mg twice daily, but it should remain at 50 mg twice daily throughout rifampicin co-administration rather than reverting to once daily after 2 weeks.",
+     "fix": "Switch to dolutegravir 50 mg twice daily for the duration of rifampicin therapy and for 2 weeks after stopping rifampicin."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-06",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 17,
-   "lastAttempt": "2026-12-06T22:31:44.630Z"
+   "at": "2026-12-07",
+   "repairStatus": "held",
+   "repairAttempts": 18,
+   "lastAttempt": "2026-12-07T23:53:16.721Z"
   },
   "geriatrics": {
-   "hash": "2726d4f16516",
+   "hash": "1d95376ad69c",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1861,8 +1868,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-07",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 17,
-   "lastAttempt": "2026-12-07T11:38:20.093Z"
+   "repairAttempts": 18,
+   "lastAttempt": "2026-12-07T23:53:51.807Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

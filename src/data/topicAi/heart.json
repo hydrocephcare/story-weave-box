@@ -334,5 +334,408 @@
   "reviewedAt": "2026-12-03",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Collect a focused cardiac history and perform a systematic bedside exam, noting what each sign reveals and its limits.",
+    "b": [
+     "History: • Age, sex, ethnicity; • Symptom onset, character, triggers; • Dyspnoea, orthopnoea, paroxysmal nocturnal dyspnoea; • Chest pain, radiation, relation to exertion; • Palpitations, syncope, presyncope; • Systemic signs (edema, weight change, fever); • Past cardiac disease, rheumatic fever, hypertension, diabetes; • Medications, alcohol, smoking; • Family history of CAD o",
+     "Examination: • Inspection: chest shape, jugular venous distension (JVD), peripheral oedema; • Palpation: apex beat location (5th intercostal mid‑clavicular line), heave, lift, thrills; • Percussion: cardiac dullness, displaced heart borders; • Auscultation: first and second heart sounds, murmurs (location, timing, radiation), gallops (S3/S4); • Peripheral pulses: radial, femora",
+     "Positive findings: • S3 indicates volume overload; • S4 suggests stiff ventricle; • Murmur timing points to valve lesion; • JVD signals right‑sided pressure; • Thrill suggests high‑velocity flow.",
+     "Bedside limits: • Cannot quantify ejection fraction; • Cannot detect subclinical ischemia; • Limited in obese or chest wall deformities."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Use a structured table to match each test with its clinical question, interpretation, and action when unavailable.",
+    "t": [
+     {
+      "a": "12‑lead ECG",
+      "b": "Detects rhythm, conduction blocks, ischemia (ST/T changes), infarct location; interpret Q waves, reciprocal changes, bundle branch blocks."
+     },
+     {
+      "a": "Chest X‑ray",
+      "b": "Assesses cardiac silhouette size, pulmonary congestion, pleural effusion; a cardiomegaly >50% of thoracic width suggests heart failure."
+     },
+     {
+      "a": "Transthoracic echocardiogram (TTE)",
+      "b": "Measures EF, valve morphology, wall motion, pericardial fluid; EF <40% = HFrEF, 40–49% = HFmrEF, >50% = HFpEF."
+     },
+     {
+      "a": "BNP/NT‑proBNP",
+      "b": "Elevated >100 pg/mL (BNP) or >300 pg/mL (NT‑proBNP) supports heart failure diagnosis; trend over time guides therapy."
+     },
+     {
+      "a": "Coronary angiography",
+      "b": "Defines coronary anatomy, stenosis severity; >70% luminal narrowing = revascularization candidate."
+     },
+     {
+      "a": "Cardiac MRI",
+      "b": "Gold standard for ventricular volumes, fibrosis (late gadolinium), and congenital anomalies; use when TTE inconclusive."
+     },
+     {
+      "a": "Holter/Event monitor",
+      "b": "Detects paroxysmal arrhythmias; >30 premature beats/min or >5% ventricular ectopy indicates arrhythmia risk."
+     },
+     {
+      "a": "Laboratory panel (CBC, electrolytes, renal function, LFTs)",
+      "b": "Rule out anemia, electrolyte imbalance, renal dysfunction affecting cardiac function."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Apply evidence‑based criteria to classify cardiac disease severity and guide management.",
+    "b": [
+     "Heart failure: NYHA I–IV based on symptoms; EF categories (HFrEF <40%, HFmrEF 40–49%, HFpEF ≥50%).",
+     "Rheumatic mitral stenosis: Wilkins score (calcification, subvalvular thickening, leaflet mobility, commissural fusion) to predict surgical outcome.",
+     "Aortic stenosis: peak velocity >4 m/s, mean gradient >40 mmHg, valve area <1.0 cm² = severe; use valve area indexed to body surface area for small body size."
+    ],
+    "t": [
+     {
+      "a": "Miller–Gale score",
+      "b": "Quantifies mitral valve morphology; higher scores predict poor response to percutaneous mitral balloon valvotomy."
+     },
+     {
+      "a": "Carpentier classification",
+      "b": "Defines mitral regurgitation mechanism: Type I (normal leaflet motion), II (excessive motion), IIIa (restricted early systole), IIIb (restricted late systole)."
+     }
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Differentiate cardiac findings from mimics using key distinguishing features.",
+    "t": [
+     {
+      "a": "Pulmonary embolism",
+      "b": "Sudden dyspnoea, pleuritic chest pain, tachycardia; ECG shows S1Q3T3, right‑axis deviation; CT angiography confirms."
+     },
+     {
+      "a": "Pericardial tamponade",
+      "b": "Beck’s triad: hypotension, muffled heart sounds, JVD; pulsus paradoxus >10 mmHg; echo shows pericardial effusion with diastolic collapse."
+     },
+     {
+      "a": "Hypertrophic cardiomyopathy",
+      "b": "S4 gallop, loud S4, crescendo‑decrescendo systolic murmur at left sternal border; echo shows asymmetric septal hypertrophy."
+     },
+     {
+      "a": "Aortic dissection",
+      "b": "Sudden severe chest pain radiating to back, pulse deficit, differential BP; CT angiography confirms intimal flap."
+     },
+     {
+      "a": "Right‑sided heart failure vs. pulmonary hypertension",
+      "b": "Right heart failure shows peripheral oedema, ascites; pulmonary hypertension shows loud P2, right ventricular hypertrophy on ECG; echo assesses pulmonary artery pressure."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures that acute cardiac problems are stabilised first, then definitive therapy is applied, while monitoring guides escalation or referral.",
+    "b": [
+     "Initial assessment: ABCs, oxygen, high‑flow nasal cannula if SpO2 < 94 %, and rapid bedside cardiac exam.",
+     "Stabilisation: IV crystalloid bolus (if hypovolaemic) or cautious diuresis (if pulmonary congestion), and analgesia for chest pain.",
+     "Definitive treatment: choose drug class based on pathology – e.g., ACE inhibitors for systolic failure, beta‑blockers for chronic heart failure, anticoagulation for atrial fibrillation, antibiotics for infective endocarditis.",
+     "Monitoring: repeat vitals, urine output, mental status, and bedside ultrasound for volume status; ECG and cardiac enzymes as indicated.",
+     "Escalation criteria: persistent hypotension, worsening oxygenation, rising lactate, or new arrhythmia – trigger transfer to higher‑level care or cardiology consult.",
+     "Referral triggers: suspected structural defect needing surgery, refractory arrhythmia, or heart failure unresponsive to guideline‑directed medical therapy."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding common adverse effects and interactions helps avoid harm and allows rapid correction.",
+    "b": [
+     "ACE inhibitors – may cause cough or hyperkalaemia; check serum K⁺, switch to ARB if cough intolerable.",
+     "Beta‑blockers – can precipitate bradycardia or bronchospasm; avoid in severe asthma, monitor heart rate and adjust dose.",
+     "Loop diuretics – risk of hypokalaemia and renal dysfunction; supplement potassium and monitor creatinine.",
+     "Warfarin – interacts with many antibiotics and herbal remedies; obtain INR daily after any new drug, hold if INR > 4.",
+     "Direct oral anticoagulants – avoid with severe renal impairment; use creatinine clearance to decide eligibility.",
+     "Digoxin – narrow therapeutic index; watch for visual disturbances and arrhythmias, check serum level if toxicity suspected."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications often herald a need for higher‑level intervention or surgical management.",
+    "b": [
+     "Pulmonary oedema – worsening breathlessness, crackles, and rising BNP; start non‑invasive ventilation and consider ICU transfer.",
+     "Cardiogenic shock – systolic BP < 90 mmHg with signs of end‑organ hypoperfusion; initiate inotropes and urgent revascularisation if ischemic.",
+     "Ventricular arrhythmia – sustained VT or VF; defibrillate immediately and start anti‑arrhythmic infusion.",
+     "Thromboembolism – new unilateral leg swelling or neurological deficit; start therapeutic anticoagulation and arrange imaging.",
+     "Infective endocarditis complications – embolic stroke or heart block; arrange urgent echocardiography and surgical consult.",
+     "Renal failure secondary to diuretics – rising creatinine > 0.3 mg/dL in 48 h; reduce diuretic dose and assess volume status."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities common in low‑resource settings modify presentation, investigations and drug choices.",
+    "b": [
+     "HIV infection – higher risk of pericardial effusion and myocarditis; use efavirenz‑compatible antiretrovirals and monitor for drug‑drug interactions with protease inhibitors.",
+     "Tuberculosis – can cause constrictive pericarditis; start anti‑TB therapy before pericardiectomy, avoid steroids if active disease.",
+     "Malnutrition – reduces plasma protein binding, increasing free drug levels; adjust diuretic and anticoagulant dosing.",
+     "Pregnancy – avoid ACE inhibitors and warfarin; use labetalol or methyldopa for hypertension, low‑molecular‑weight heparin for anticoagulation.",
+     "Diabetes – masks typical chest pain; monitor glucose when using beta‑blockers, which may blunt hypoglycaemia warning signs.",
+     "Alcohol use – predisposes to cardiomyopathy; counsel cessation, avoid excessive diuretics that worsen dehydration.",
+     "Renal failure – limits use of ACE inhibitors and certain diuretics; prefer potassium‑sparing agents and adjust anticoagulant dose.",
+     "Liver disease – impairs metabolism of beta‑blockers and warfarin; check INR more frequently and consider dose reduction."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring cardiac care to vulnerable populations improves outcomes while respecting resource constraints.",
+    "b": [
+     "Children – dosing based on weight, use of pediatric echo for congenital lesions, avoid adult‑dose ACE inhibitors.",
+     "Pregnant women – prioritize drugs safe in pregnancy, monitor fetal growth, plan delivery timing with cardiology input.",
+     "Elderly – start low and go slow with beta‑blockers, watch for orthostatic hypotension, consider polypharmacy interactions.",
+     "People with HIV – screen for opportunistic cardiac infections, adjust ART to minimise cardiac toxicity.",
+     "Low‑resource settings – rely on clinical exam, bedside ultrasound, and basic ECG; use generic diuretics and affordable ACE inhibitors; refer only when life‑threatening complications arise."
+    ]
+   }
+  ],
+  "facts": [
+   "Normal adult resting heart rate: 60‑100 bpm.",
+   "Normal systolic blood pressure range for a healthy adult: 90‑120 mmHg.",
+   "Left ventricular ejection fraction ≥55 % is considered normal.",
+   "Coronary artery dominance: right dominant in ~85 % of people.",
+   "Aortic valve area ≤1.0 cm² defines severe aortic stenosis.",
+   "Mitral valve area ≤1.5 cm² defines severe mitral stenosis.",
+   "Cardiac output = stroke volume × heart rate; normal 4‑8 L/min.",
+   "Jugular venous pressure >3 cm above the sternal angle suggests right‑sided failure.",
+   "QRS duration >120 ms indicates bundle‑branch block.",
+   "Serum BNP >100 pg/mL supports diagnosis of heart failure."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "Define cardiac output and give its normal range.",
+    "a": "Cardiac output is the volume of blood the heart pumps per minute; normal 4‑8 L/min.",
+    "hot": true
+   },
+   {
+    "q": "What is the most reliable intra‑operative monitor for fluid responsiveness in a patient with systolic heart failure?",
+    "a": "Stroke volume variation measured by arterial waveform analysis, provided the patient is mechanically ventilated with regular tidal volumes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Explain why the right coronary artery supplies the AV node in most individuals.",
+    "a": "In right‑dominant circulation the AV nodal artery branches from the RCA near the crux, delivering blood to the AV node which lies in the interatrial septum.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A newborn has a continuous murmur best heard left infraclavicular. Which lesion is most likely?",
+    "a": "Patent ductus arteriosus (PDA).",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "In a trauma patient with muffled heart sounds, hypotension and JVD, which anatomical landmark guides emergency pericardiocentesis?",
+    "a": "The left 5th intercostal space at the mid‑clavicular line (subxiphoid approach is alternative).",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What ECG changes indicate inferior wall myocardial infarction and which artery is occluded?",
+    "a": "ST‑elevation in leads II, III, aVF; usually occlusion of the right coronary artery.",
+    "past": true
+   },
+   {
+    "q": "How would you differentiate cardiogenic from hypovolemic shock using bedside examination?",
+    "a": "Cardiogenic shock shows elevated JVP, pulmonary crackles, and peripheral coldness; hypovolemic shock shows low JVP, flat neck veins, and dry mucous membranes.",
+    "past": true
+   },
+   {
+    "q": "What is the first drug to start in a newly diagnosed HFrEF patient?",
+    "a": "An ACE inhibitor (or ARB if ACE intolerant) to reduce afterload and remodel the ventricle.",
+    "past": true
+   },
+   {
+    "q": "State the normal resting heart rate range for a newborn.",
+    "a": "120‑160 bpm.",
+    "past": true
+   },
+   {
+    "q": "Describe the steps to calculate heart rate from a regular rhythm ECG strip.",
+    "a": "Count the number of large squares between two R‑waves, divide 300 by that number; or count small squares and divide 1500.",
+    "past": true
+   },
+   {
+    "q": "How does atrial fibrillation remodel the atria?",
+    "a": "Rapid irregular activation leads to electrical remodeling (shortened refractory period) and structural remodeling (fibrosis), perpetuating the arrhythmia."
+   },
+   {
+    "q": "Why is a high‑dose beta‑blocker avoided in acute decompensated heart failure?",
+    "a": "It can worsen bradycardia and reduce contractility, precipitating cardiogenic shock."
+   },
+   {
+    "q": "What bedside sign distinguishes pericardial tamponade from massive pulmonary embolism?",
+    "a": "Pulsus paradoxus >10 mmHg is classic for tamponade; PE usually has clear pulse pressure."
+   },
+   {
+    "q": "When auscultating the apex beat, which valve closure creates the first heart sound (S1)?",
+    "a": "Closure of the mitral and tricuspid valves."
+   },
+   {
+    "q": "What is the clinical significance of a QRS duration of 130 ms on a routine ECG?",
+    "a": "It indicates a bundle‑branch block, which may predispose to ventricular dyssynchrony and heart failure."
+   },
+   {
+    "q": "A patient with rheumatic fever presents with fever, migratory arthritis and a new murmur. Which valve is most commonly affected first?",
+    "a": "The mitral valve, typically causing mitral regurgitation."
+   },
+   {
+    "q": "Explain the rationale for using a low‑dose aspirin in secondary prevention after myocardial infarction.",
+    "a": "Aspirin irreversibly inhibits platelet COX‑1, reducing thromboxane A2 and preventing further coronary thrombosis."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "In a low‑resource clinic with only stethoscope and chest X‑ray, how would you differentiate left‑sided from right‑sided heart failure?",
+    "o": [
+     "Check for JVP elevation",
+     "Measure blood pressure",
+     "Assess heart sounds for murmurs",
+     "Look for pulmonary congestion on X‑ray versus peripheral edema clinically"
+    ],
+    "a": 3,
+    "e": "Pulmonary infiltrates on X‑ray indicate left‑sided failure; peripheral edema points to right‑sided failure.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a criterion for diagnosing shock on its own?",
+    "o": [
+     "Elevated JVP",
+     "Lactate >2 mmol/L",
+     "Cold, clammy skin",
+     "Systolic BP <90 mmHg"
+    ],
+    "a": 0,
+    "e": "Elevated JVP alone does not define shock; it suggests a type of shock.",
+    "past": true
+   },
+   {
+    "q": "A 12‑year‑old girl with rheumatic heart disease develops fever after dental work. Which prophylactic measure is indicated?",
+    "o": [
+     "Daily penicillin prophylaxis",
+     "No prophylaxis needed",
+     "Single dose of amoxicillin before the procedure",
+     "IV ceftriaxone after the procedure"
+    ],
+    "a": 2,
+    "e": "A single dose of amoxicillin (or penicillin) before dental procedures prevents bacterial endocarditis in high‑risk patients.",
+    "past": true
+   },
+   {
+    "q": "Which valve area measurement defines severe aortic stenosis?",
+    "o": [
+     "<2.0 cm²",
+     "<1.5 cm²",
+     "<1.0 cm²",
+     "<0.8 cm²"
+    ],
+    "a": 2,
+    "e": "Severe aortic stenosis is defined by an aortic valve area ≤1.0 cm²."
+   },
+   {
+    "q": "Which coronary artery supplies the posterior third of the interventricular septum in a left‑dominant heart?",
+    "o": [
+     "Right coronary artery",
+     "Posterior descending branch of the circumflex",
+     "Left circumflex",
+     "Left anterior descending"
+    ],
+    "a": 1,
+    "e": "In left dominance the posterior descending artery arises from the left circumflex."
+   },
+   {
+    "q": "A step count of 12 000/day with resting HR 90 bpm in a fatigued patient most likely reflects:",
+    "o": [
+     "Physiological sinus tachycardia",
+     "Deconditioning",
+     "Hyperthyroidism",
+     "Anemia"
+    ],
+    "a": 3,
+    "e": "Anemia can cause a relatively high resting heart rate despite high activity levels.",
+    "past": true
+   },
+   {
+    "q": "Which medication should be added first to a patient already on ACE‑I, beta‑blocker, and diuretic for HFrEF who remains symptomatic?",
+    "o": [
+     "Spironolactone",
+     "Hydralazine‑isosorbide dinitrate",
+     "Digoxin",
+     "Ivabradine"
+    ],
+    "a": 0,
+    "e": "Mineralocorticoid receptor antagonists (e.g., spironolactone) are added next for mortality benefit."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 55‑year‑old man presents with progressive dyspnoea on exertion, orthopnoea, and a loud P2. Examination reveals a displaced apex, third heart sound, and bilateral basal crackles.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Chronic left‑sided heart failure with pulmonary congestion."
+     },
+     {
+      "q": "Which bedside investigation would confirm volume overload?",
+      "a": "Chest X‑ray showing cardiomegaly and interstitial edema."
+     },
+     {
+      "q": "First pharmacologic step in management?",
+      "a": "Start an ACE inhibitor to reduce afterload and improve symptoms."
+     }
+    ]
+   },
+   {
+    "v": "A 2‑day‑old neonate has a harsh, continuous murmur heard best at the left infraclavicular area, bounding pulses and a wide pulse pressure.",
+    "qs": [
+     {
+      "q": "What congenital lesion does this picture suggest?",
+      "a": "Patent ductus arteriosus (PDA)."
+     },
+     {
+      "q": "Which echocardiographic view best visualises the defect?",
+      "a": "High‑parasternal short‑axis view at the level of the ductus."
+     },
+     {
+      "q": "Initial medical therapy in a low‑resource setting?",
+      "a": "Oral indomethacin (or ibuprofen) to promote ductal closure."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing right‑dominant with left‑dominant coronary anatomy; always state the source of the posterior descending artery.",
+   "Calculating heart rate on ECG by counting beats over 6 seconds without adjusting for paper speed.",
+   "Prescribing beta‑blockers in acute decompensated heart failure without assessing perfusion status.",
+   "Assuming a continuous murmur always means PDA; rule out arteriovenous fistula in trauma.",
+   "Neglecting to assess jugular venous pressure when evaluating shock, leading to misclassification.",
+   "Using diuretics alone for severe aortic stenosis without addressing the valve lesion.",
+   "Over‑relying on a single bedside sign (e.g., pulsus paradoxus) without corroborating with imaging.",
+   "Failing to recognize that a low‑dose aspirin is contraindicated in active GI bleed despite its cardiovascular benefit."
+  ],
+  "exam": [
+   "Define cardiac output and give its normal range. — Cardiac output is the volume of blood the heart pumps per minute; normal 4‑8 L/min.",
+   "What is the most reliable intra‑operative monitor for fluid responsiveness in a patient with systolic heart failure? — Stroke volume variation measured by arterial waveform analysis, provided the patient is mechanically ventilated with regular tidal volumes.",
+   "Explain why the right coronary artery supplies the AV node in most individuals. — In right‑dominant circulation the AV nodal artery branches from the RCA near the crux, delivering blood to the AV node which lies in the interatrial septum.",
+   "A newborn has a continuous murmur best heard left infraclavicular. Which lesion is most likely? — Patent ductus arteriosus (PDA).",
+   "In a trauma patient with muffled heart sounds, hypotension and JVD, which anatomical landmark guides emergency pericardiocentesis? — The left 5th intercostal space at the mid‑clavicular line (subxiphoid approach is alternative).",
+   "What ECG changes indicate inferior wall myocardial infarction and which artery is occluded? — ST‑elevation in leads II, III, aVF; usually occlusion of the right coronary artery.",
+   "How would you differentiate cardiogenic from hypovolemic shock using bedside examination? — Cardiogenic shock shows elevated JVP, pulmonary crackles, and peripheral coldness; hypovolemic shock shows low JVP, flat neck veins, and dry mucous membranes.",
+   "What is the first drug to start in a newly diagnosed HFrEF patient? — An ACE inhibitor (or ARB if ACE intolerant) to reduce afterload and remodel the ventricle.",
+   "State the normal resting heart rate range for a newborn. — 120‑160 bpm.",
+   "Describe the steps to calculate heart rate from a regular rhythm ECG strip. — Count the number of large squares between two R‑waves, divide 300 by that number; or count small squares and divide 1500.",
+   "How does atrial fibrillation remodel the atria? — Rapid irregular activation leads to electrical remodeling (shortened refractory period) and structural remodeling (fibrosis), perpetuating the arrhythmia.",
+   "Why is a high‑dose beta‑blocker avoided in acute decompensated heart failure? — It can worsen bradycardia and reduce contractility, precipitating cardiogenic shock.",
+   "What bedside sign distinguishes pericardial tamponade from massive pulmonary embolism? — Pulsus paradoxus >10 mmHg is classic for tamponade; PE usually has clear pulse pressure.",
+   "When auscultating the apex beat, which valve closure creates the first heart sound (S1)? — Closure of the mitral and tricuspid valves."
+  ],
+  "model": "openai/gpt-oss-20b",
+  "generatedAt": "2026-12-07",
+  "checked": "2026-12-07"
+ }
 }
