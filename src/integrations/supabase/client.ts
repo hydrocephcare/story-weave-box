@@ -13,16 +13,89 @@ import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
 // work before a request exists, which Cloudflare rejects. Defer client creation
 // until the first real application access instead.
 type NeonClient = ReturnType<typeof createClient<Database>>;
-// Neon Data API GETs occasionally return transient 502/503/504 responses.
- // Retry one read once; never automatically retry writes or RPC POSTs because
- // the server may have committed them before a gateway timeout was returned.
+// Neon Data API GETs occasionally return transient 502/503/504 responses. When an
+// endpoint-wide outage happens, every mounted component used to hammer the same
+// tables in parallel and the tab filled with dozens of doomed 504s. Reads are now
+// deduplicated while in flight, retried with a short backoff, and short-circuited
+// for a cool-down once the outage is confirmed, so a page can finish rendering
+// from its static payloads and caches instead of queueing dead requests.
+// Writes and RPC POSTs are never retried or short-circuited: the server may have
+// committed them before a gateway timeout was returned, and a user action must
+// always reach the API.
+const TRANSIENT_STATUSES = [502, 503, 504];
+const inflightReads = new Map<string, Promise<Response>>();
+let transientFailures = 0;
+let cooldownUntil = 0;
+let cooldownMs = 15_000;
+
+const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+const headerOf = (input: RequestInfo | URL, init: RequestInit | undefined, name: string): string => {
+  const fromInit = init?.headers as Headers | Record<string, string> | undefined;
+  if (fromInit && typeof (fromInit as Headers).get === "function") return String((fromInit as Headers).get(name) || "");
+  if (fromInit && typeof fromInit === "object") {
+    const entry = Object.entries(fromInit).find(([key]) => key.toLowerCase() === name.toLowerCase());
+    return String(entry?.[1] ?? "");
+  }
+  if (typeof Request !== "undefined" && input instanceof Request) return String(input.headers.get(name) || "");
+  return "";
+};
+
+// The exact same shape a real gateway failure produces, so every caller's normal
+// error path handles a cool-down response without special-casing.
+const coolingDownResponse = () =>
+  new Response(JSON.stringify({ message: "Neon Data API is cooling down after repeated gateway errors." }), {
+    status: 503,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+
 const retryTransientRead: typeof fetch = async (input, init) => {
   const requestMethod = typeof Request !== "undefined" && input instanceof Request ? input.method : "GET";
   const method = String(init?.method || requestMethod).toUpperCase();
-  const response = await fetch(input, init);
-  if (method !== "GET" || ![502, 503, 504].includes(response.status)) return response;
-  await new Promise((resolve) => setTimeout(resolve, 350));
-  return fetch(input, init);
+  if (method !== "GET") return fetch(input, init);
+
+  // While the data API is confirmed sick, fail fast instead of adding more load.
+  if (Date.now() < cooldownUntil) return coolingDownResponse();
+
+  const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
+  const key = `${url}|${headerOf(input, init, "authorization")}|${headerOf(input, init, "apikey")}`;
+  const inflight = inflightReads.get(key);
+  if (inflight) return (await inflight).clone();
+
+  const request = (async (): Promise<Response> => {
+    let response: Response | null = null;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        response = await fetch(input, init);
+      } catch (error) {
+        transientFailures += 1;
+        if (attempt === 2) throw error;
+        await sleep(400 * (attempt + 1));
+        continue;
+      }
+      if (!TRANSIENT_STATUSES.includes(response.status)) {
+        transientFailures = 0;
+        cooldownMs = 15_000;
+        return response;
+      }
+      transientFailures += 1;
+      if (attempt === 2) break;
+      await sleep(400 * (attempt + 1));
+    }
+    if (transientFailures >= 3) {
+      cooldownUntil = Date.now() + cooldownMs;
+      cooldownMs = Math.min(cooldownMs * 2, 120_000);
+    }
+    return response ?? coolingDownResponse();
+  })();
+
+  inflightReads.set(key, request);
+  try {
+    // Every caller gets its own copy of the body; the shared response stays unread.
+    return (await request).clone();
+  } finally {
+    if (inflightReads.get(key) === request) inflightReads.delete(key);
+  }
 };
 let neonClient: NeonClient | undefined;
 const getNeonClient = (): NeonClient => {

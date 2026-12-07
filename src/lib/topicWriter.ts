@@ -50,7 +50,7 @@ async function viaServer(
   signal?: AbortSignal,
 ): Promise<
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "busy" | "generating" | "limit" }
+  | { status: "rejected" | "busy" | "generating" | "limit" | "failed" }
   | null
 > {
   try {
@@ -83,7 +83,6 @@ async function viaServer(
     if (response.status === 401) return null;
     if (response.status === 402) return { status: "limit" };
     if (response.status === 202) return { status: "generating" };
-    if (response.status === 429 || response.status === 503 || response.status >= 500) return { status: "busy" };
 
     const result = await response.json().catch(() => null) as {
       status?: string;
@@ -93,7 +92,14 @@ async function viaServer(
       name?: string;
     } | null;
 
-    if (result?.status === "published" && result.page) {
+    // A 404 whose body is not JSON is the platform's "no such route" page (a broken
+    // deployment), not an application answer: fail fast so the reader gets a retry
+    // button instead of a status poll against a dead endpoint every three seconds.
+    if (!result) return response.status === 404 ? { status: "failed" } : { status: "busy" };
+    if (result.status === "failed") return { status: "failed" };
+    if (response.status === 429 || response.status === 503 || response.status >= 500) return { status: "busy" };
+
+    if (result.status === "published" && result.page) {
       return {
         status: "published",
         page: result.page,
@@ -102,10 +108,10 @@ async function viaServer(
         name: result.name,
       };
     }
-    if (result?.status === "generating") return { status: "generating" };
-    if (result?.status === "rejected") return { status: "rejected" };
-    if (result?.status === "limit") return { status: "limit" };
-    if (result?.status === "busy") return { status: "busy" };
+    if (result.status === "generating") return { status: "generating" };
+    if (result.status === "rejected") return { status: "rejected" };
+    if (result.status === "limit") return { status: "limit" };
+    if (result.status === "busy") return { status: "busy" };
     return null;
   } catch {
     return null;
@@ -160,7 +166,11 @@ export async function topicWriteStatus(slug: string): Promise<WriteResult> {
     if (result?.status === "generating" || response.status === 202) return { status: "generating" };
     if (result?.status === "rejected") return { status: "rejected" };
     if (result?.status === "failed") return { status: "failed" };
-    if (result?.status === "missing" || response.status === 404) return { status: "generating" };
+    if (result?.status === "missing") return { status: "generating" };
+    // A 404 carrying a JSON answer means "not published yet, the writer is still
+    // working". A 404 whose body is not JSON means the API route itself is missing
+    // from the deployment: stop polling instead of hammering a dead endpoint.
+    if (response.status === 404) return result ? { status: "generating" } : { status: "failed" };
     if (result?.status === "busy" || response.status === 503) return { status: "busy" };
     return { status: "failed" };
   } catch {

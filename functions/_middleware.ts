@@ -8,6 +8,8 @@ import { createCrawlerFallbackHtml } from "./_lib/crawlerFallback.ts";
 import { onRequest as aiChat } from "./api/ai-chat.js";
 import { onRequest as aiHistory } from "./api/ai-history.js";
 import { onRequest as publishingMcp } from "./api/mcp.js";
+import { onRequest as topicWriteRoute } from "./api/topic-write.js";
+import aiHandler from "../api/ai.js";
 
 type StoriesEnv = { DATABASE_URL?: string };
 type PagesContext = { request: Request; env: StoriesEnv; next: () => Promise<Response> };
@@ -43,6 +45,11 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // function matcher accidentally omits /api/* routes.
   if (path === "/api/ensure-user") return runCloudflarePagesHandler(ensureUser, request);
   if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);
+  // /api/ai (Ompath AI chat, topic writing and the publication status poll) is the
+  // site's busiest POST endpoint. Dispatch it here as well, so a missing route
+  // manifest entry cannot 404 the topic pages and the AI assistant along with it.
+  if (path === "/api/ai") return runCloudflarePagesHandler(aiHandler, request);
+  if (path === "/api/topic-write") return topicWriteRoute({ request });
   if (path === "/api/ai-chat") return aiChat(context as any);
   if (path === "/api/ai-history") return aiHistory(context as any);
   if (path === "/api/mcp") return publishingMcp(context as any);

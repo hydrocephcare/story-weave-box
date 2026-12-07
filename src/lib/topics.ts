@@ -297,6 +297,21 @@ const wasRejected = (slug: string) => { try { const m = JSON.parse(localStorage.
 const markRejected = (slug: string) => { try { const m = JSON.parse(localStorage.getItem(REJ) ?? "{}") as Record<string, number>; m[slug] = Date.now(); localStorage.setItem(REJ, JSON.stringify(m)); } catch { /* ignore */ } };
 const clearRejected = (slug: string) => { try { const m = JSON.parse(localStorage.getItem(REJ) ?? "{}") as Record<string, number>; delete m[slug]; localStorage.setItem(REJ, JSON.stringify(m)); } catch { /* ignore */ } };
 
+/** Topic-slug redirects are rare and one-way. If the same from→to hop happens twice in one
+ *  tab, two slugs are aliasing each other and the tab would bounce forever: stop instead. */
+function allowTopicRedirect(from: string, to: string): boolean {
+  try {
+    const KEY = "ompath_topic_redirect_hops";
+    const hops = JSON.parse(sessionStorage.getItem(KEY) ?? "[]") as string[];
+    const hop = `${from}>${to}`;
+    const seen = hops.filter((h) => h === hop).length;
+    sessionStorage.setItem(KEY, JSON.stringify([...hops, hop].slice(-16)));
+    return seen < 1;
+  } catch {
+    return true;
+  }
+}
+
 async function askServer(slug: string, name: string, category: string, context: string): Promise<Ask> {
   if (wasRejected(slug)) return { status: "rejected" };
   const local = readLocal(slug);
@@ -419,8 +434,8 @@ export function useTopicPage(slug: string) {
         loadStoredPage(slug),
       ]);
       if (!on) return;
-      if (target && target !== slug) { setRedirectTo(target); return; }
-      if (!target && localAlias && localAlias !== slug) { setRedirectTo(localAlias); return; }
+      if (target && target !== slug && allowTopicRedirect(slug, target)) { setRedirectTo(target); return; }
+      if (!target && localAlias && localAlias !== slug && allowTopicRedirect(slug, localAlias)) { setRedirectTo(localAlias); return; }
       setTopic(t);
       // References, images, snippets and question banks are supporting resources.
       // Only a page that passes the same comprehensive gate as the daily workflow is complete.
