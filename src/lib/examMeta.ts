@@ -41,7 +41,11 @@ export function sameExamUnit(left: string, right: string): boolean {
     .replace(/&/g, " and ").replace(/\bpediatrics\b/g, "paediatrics")
     .replace(/\bgeneral surgery\b/g, "surgery")
     .replace(/[^a-z0-9]+/g, " ").trim();
-  return normalise(left) === normalise(right);
+  const canonical = (value: string) => {
+    const result = normalise(value);
+    return /^paediatrics(?: and child health)?$/.test(result) ? "paediatrics" : result;
+  };
+  return canonical(left) === canonical(right);
 }
 
 export function isSpotExam(title: string, category = ""): boolean {
