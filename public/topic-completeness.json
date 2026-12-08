@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T04:24:15.000Z",
+  "generatedAt": "2026-12-08T13:21:04.894Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3198,
-    "complete": 30,
-    "incomplete": 3168,
-    "completenessPercent": 0.9,
+    "complete": 31,
+    "incomplete": 3167,
+    "completenessPercent": 1,
     "incompleteExamples": [
       {
         "slug": "hypertension",
@@ -135,34 +135,6 @@
         ],
         "metrics": {
           "teachingWords": 325,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "shock",
-        "name": "Shock",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 432,
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1383,13 +1355,39 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "red-blood-cell",
+        "name": "Red Blood Cell",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 828,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3198,
-    "complete": 25,
-    "incomplete": 3173,
+    "complete": 26,
+    "incomplete": 3172,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -1529,34 +1527,6 @@
         }
       },
       {
-        "slug": "shock",
-        "name": "Shock",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 432,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "vitamins",
         "name": "Vitamins",
         "publishedReady": false,
@@ -2767,14 +2737,40 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "red-blood-cell",
+        "name": "Red Blood Cell",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 828,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 820,
-    "complete": 30,
+    "total": 821,
+    "complete": 31,
     "incomplete": 790,
-    "completenessPercent": 3.7,
+    "completenessPercent": 3.8,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3793,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4018,
-    "completeRecords": 60,
-    "incompleteRecords": 3958
+    "publishedTopicRecords": 4019,
+    "completeRecords": 62,
+    "incompleteRecords": 3957
   }
 }

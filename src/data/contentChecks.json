@@ -1848,16 +1848,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "switch to dolutegravir 50 mg twice daily for the duration of rifampicin therapy",
-     "problem": "Dolutegravir co-administered with rifampicin requires the dose to be increased to 50 mg twice daily, but it should remain at 50 mg twice daily throughout rifampicin co-administration rather than reverting to once daily after 2 weeks.",
-     "fix": "Switch to dolutegravir 50 mg twice daily for the duration of rifampicin therapy and for 2 weeks after stopping rifampicin."
+     "where": "How will you modify his ART during TB treatment?",
+     "problem": "Dolutegravir dose is stated as 50 mg once daily and then 'double the dose to 50 mg twice daily', which mathematically contradicts doubling 50 mg to 100 mg daily.",
+     "fix": "Switch to dolutegravir 50 mg twice daily (or add a separate 50 mg dose 12 hours apart) while on rifampicin-containing TB therapy."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-07",
+   "at": "2026-12-08",
    "repairStatus": "held",
-   "repairAttempts": 18,
-   "lastAttempt": "2026-12-07T23:53:16.721Z"
+   "repairAttempts": 19,
+   "lastAttempt": "2026-12-08T13:21:55.325Z"
   },
   "geriatrics": {
    "hash": "1d95376ad69c",
