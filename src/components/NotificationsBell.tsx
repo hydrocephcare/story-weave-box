@@ -75,7 +75,7 @@ export default function NotificationsBell() {
   const [messages, setMessages] = useState<Notice[]>([]);
   // flashcard decks made for the notes this reader has finished, for the last few days
   const myDecks = useMyDecks();
-  const deckNotes = useMemo<Notice[]>(() => (myDecks ?? []).filter((d) => Date.now() - Date.parse(d.created_at) < 5 * 86_400_000).slice(0, 5).map((d) => ({ id: `deck:${d.id}`, kind: "message" as const, title: `Flashcards ready: ${cleanTopicTitle(d.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, ""))}`, to: d.path, at: Date.parse(d.created_at) })), [myDecks]);
+  const deckNotes = useMemo<Notice[]>(() => (myDecks ?? []).filter((d) => Date.now() - Date.parse(d.created_at) < 5 * 86_400_000).slice(0, 5).map((d) => ({ id: `deck:${d.id}`, kind: "message" as const, title: `Flashcards ready: ${cleanTopicTitle(d.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, ""))}`, to: internalPath(d.path), at: Date.parse(d.created_at) })), [myDecks]);
   const ref = useRef<HTMLDivElement>(null);
   const { announcement: a } = useSiteConfig();
 
