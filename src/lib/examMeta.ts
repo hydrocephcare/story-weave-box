@@ -38,12 +38,16 @@ export function catalogRowMatchesYear(row: Pick<CatalogRow, "category" | "title"
 /** Match common unit-name variants without allowing another academic unit through. */
 export function sameExamUnit(left: string, right: string): boolean {
   const normalise = (value: string) => String(value || "").toLowerCase()
-    .replace(/&/g, " and ").replace(/\bpediatrics\b/g, "paediatrics")
+    .replace(/&/g, " and ")
+    .replace(/\bpediatrics?\b/g, "paediatrics")
     .replace(/\bgeneral surgery\b/g, "surgery")
     .replace(/[^a-z0-9]+/g, " ").trim();
-  return normalise(left) === normalise(right);
+  const canonical = (value: string) => {
+    const result = normalise(value);
+    return /^paediatrics(?: and child health)?$/.test(result) ? "paediatrics" : result;
+  };
+  return canonical(left) === canonical(right);
 }
-
 export function isSpotExam(title: string, category = ""): boolean {
   return /spot\s+exam/i.test(category) || /image\s+spot\s+exam/i.test(title);
 }

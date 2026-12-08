@@ -8,6 +8,7 @@ import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
 import { catalogRowMatchesYear, examUnit, examYear, preferredMcqCatalogRow, sameExamUnit, shortTitle, type CatalogRow } from "@/lib/examMeta";
 import { useScopedYear } from "@/hooks/useMyYear";
+import { useCurrentUnit } from "@/hooks/useCurrentUnit";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
 
@@ -44,9 +45,10 @@ export default function McqHub() {
   const [q, setQ] = useState("");
   const [kindFilter, setKindFilter] = useState<"all" | "cat" | "past_paper" | "topic">("all");
   const { year: myYear, ready: yearReady } = useScopedYear();
+  const [currentUnit, setCurrentUnit] = useCurrentUnit();
   // a student who has chosen a year sees that year's banks only; everyone else can browse any year
   const year = myYear ?? (Number(/(\d)/.exec(params.get("year") || "")?.[1]) || null);
-  const unit = params.get("unit");
+  const unit = params.get("unit") || currentUnit || null;
 
   useEffect(() => {
     updateMetaTags({ title: "MCQ Library", description: "Practice multiple-choice questions by year and unit for Kenyan medical and health-science students, with an explanation for every answer." });
@@ -57,8 +59,8 @@ export default function McqHub() {
 
   const go = (next: { year?: number | null; unit?: string | null }) => {
     const p = new URLSearchParams(params);
-    if ("year" in next) { if (next.year) p.set("year", `Year ${next.year}`); else p.delete("year"); p.delete("unit"); }
-    if ("unit" in next) { if (next.unit) p.set("unit", next.unit); else p.delete("unit"); }
+    if ("year" in next) { if (next.year) p.set("year", `Year ${next.year}`); else p.delete("year"); p.delete("unit"); setCurrentUnit(null); }
+    if ("unit" in next) { if (next.unit) { p.set("unit", next.unit); setCurrentUnit(next.unit); } else { p.delete("unit"); setCurrentUnit(null); } }
     setParams(p);
   };
 
@@ -66,16 +68,17 @@ export default function McqHub() {
   const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
   const inUnit = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
-  const matchesKind = (r: CatalogRow) => kindFilter === "all" || (kindFilter === "cat" ? isCat(r) : kindFilter === "past_paper" ? r.kind === "past_paper" : r.kind === "bank" && !isCat(r));
+  const bucketFor = (r: CatalogRow): "cat" | "past_paper" | "topic" => isCat(r) ? "cat" : r.kind === "past_paper" ? "past_paper" : "topic";
+  const matchesKind = (r: CatalogRow) => kindFilter === "all" || bucketFor(r) === kindFilter;
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();
-    for (const r of inYear.filter(matchesKind)) { const u = examUnit(r.category); const f = m.get(u) || { banks: 0, questions: 0 }; f.banks++; f.questions += r.question_count; m.set(u, f); }
+    for (const r of inYear.filter(matchesKind)) { const rawUnit = examUnit(r.category); const u = /paediatrics/i.test(rawUnit) ? "Paediatrics" : rawUnit; const f = m.get(u) || { banks: 0, questions: 0 }; f.banks++; f.questions += r.question_count; m.set(u, f); }
     return [...m.entries()].sort((a, b) => b[1].questions - a[1].questions);
   }, [inYear, kindFilter]);
   const needles = q.toLowerCase().split(/\s+/).filter(Boolean);
   const list = useMemo(() => typed.filter((r) => (needles.length > 0 || !!unit || kindFilter !== "all") && needles.every((w) => `${r.title} ${examUnit(r.category)}`.toLowerCase().includes(w))).sort((a, b) => topicOf(a.title, a.category).localeCompare(topicOf(b.title, b.category), undefined, { sensitivity: "base", numeric: true })), [typed, unit, q]);
-  const yearCount = (y: number) => all.filter((r) => examYear(r.category, r.title) === y).length;
+  const yearCount = (y: number) => all.filter((r) => catalogRowMatchesYear(r, y)).length;
   const loading = rows === null || !yearReady;
   const retryCatalog = () => {
     setRows(null);
@@ -116,12 +119,12 @@ export default function McqHub() {
             </div>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Filter question banks by type">
               {([
-                ["all", "All question banks", inYear.length],
-                ["cat", "CATs & assessments", inYear.filter(isCat).length],
-                ["past_paper", "Past-paper MCQs", inYear.filter((r) => r.kind === "past_paper").length],
-                ["topic", "Topic-based practice", inYear.filter((r) => r.kind === "bank" && !isCat(r)).length],
+                ["all", "All question banks", inUnit.length],
+                ["cat", "CATs & assessments", inUnit.filter((r) => bucketFor(r) === "cat").length],
+                ["past_paper", "Past-paper MCQs", inUnit.filter((r) => bucketFor(r) === "past_paper").length],
+                ["topic", "Topic-based practice", inUnit.filter((r) => bucketFor(r) === "topic").length],
               ] as const).map(([value, label, count]) => (
-                <button key={value} type="button" aria-pressed={kindFilter === value} onClick={() => { setKindFilter(value); setQ(""); go({ unit: null }); }} className={cn("rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors", kindFilter === value ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50")}>
+                <button key={value} type="button" aria-pressed={kindFilter === value} onClick={() => { setKindFilter(value); setQ(""); }} className={cn("rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors", kindFilter === value ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50")}>
                   {label} <span className="ml-1 opacity-70">{count}</span>
                 </button>
               ))}

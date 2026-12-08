@@ -21,26 +21,37 @@ const readDismissed = (): string[] => { try { const v = JSON.parse(localStorage.
 const writeDismissed = (ids: string[]) => { try { localStorage.setItem(DISMISS_KEY, JSON.stringify(ids.slice(-200))); } catch { /* storage blocked */ } };
 const readSeen = () => { try { return Number(localStorage.getItem(SEEN_KEY)) || 0; } catch { return 0; } };
 const writeSeen = (t: number) => { try { localStorage.setItem(SEEN_KEY, String(t)); } catch { /* storage blocked */ } };
+const internalPath = (value: string | null | undefined, fallback = "/"): string => {
+  const raw = String(value || "").trim();
+  if (!raw) return fallback;
+  try {
+    const url = new URL(raw, window.location.origin);
+    if (url.hostname !== window.location.hostname && !["ompathstudy.com", "www.ompathstudy.com"].includes(url.hostname)) return fallback;
+    return `${url.pathname}${url.search}${url.hash}` || fallback;
+  } catch {
+    return raw.startsWith("/") && !raw.startsWith("//") ? raw : fallback;
+  }
+};
 
 let memo: { at: number; items: Notice[] } | null = null;
 async function load(): Promise<Notice[]> {
   if (memo && Date.now() - memo.at < 5 * 60_000) return memo.items;
-  const recent = (t: "mcq_sets" | "articles") =>
+  const recent = (t: "articles") =>
     supabase.from(t).select("id,title,slug,category,created_at").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(60);
   const [exams, notes, contests] = await Promise.all([
-    Promise.resolve(recent("mcq_sets")).catch(() => ({ data: [] })),
+    Promise.resolve((supabase as any).rpc("exam_catalog", undefined, { get: true })).catch(() => ({ data: [] })),
     Promise.resolve(recent("articles")).catch(() => ({ data: [] })),
     loadContestPlatform().catch(() => ({ contests: [] })),
   ]);
   const items: Notice[] = [
-    ...((exams.data ?? []) as { id: string; title: string; slug: string | null; category: string | null; created_at: string }[]).map((r) => ({ id: `exam:${r.id}`, kind: "exam" as const, year: yearOfCategory(r.category), title: r.title, to: buildMcqPath(r), at: Date.parse(r.created_at) })),
-    ...((notes.data ?? []) as { id: string; title: string; slug: string | null; category: string | null; created_at: string }[]).map((r) => ({ id: `note:${r.id}`, kind: "note" as const, year: yearOfCategory(r.category), title: r.title, to: buildBlogPath(r), at: Date.parse(r.created_at) })),
+    ...([...new Map(((exams.data ?? []) as { id: string; title: string; slug: string | null; category: string | null; created_at: string; question_count?: number }[]).filter((r) => Number(r.question_count ?? 1) > 0).map((r) => [r.id, r])).values()].map((r) => ({ id: `exam:${r.id}`, kind: "exam" as const, year: yearOfCategory(r.category), title: r.title, to: internalPath(buildMcqPath(r)), at: Date.parse(r.created_at) }))),
+    ...((notes.data ?? []) as { id: string; title: string; slug: string | null; category: string | null; created_at: string }[]).map((r) => ({ id: `note:${r.id}`, kind: "note" as const, year: yearOfCategory(r.category), title: r.title, to: internalPath(buildBlogPath(r)), at: Date.parse(r.created_at) })),
     ...STATIC_NOTES.filter((n) => !n.paper).map((n) => ({ id: `static:${n.slug}`, kind: "note" as const, year: n.year, title: n.title, to: `/notes/${n.slug}`, at: Date.parse(n.updated) })),
     // Static clinical pages live in the app router, not in the Supabase articles table.
     // Add them explicitly so signed-in students see the new OSCE resources in the bell.
     { id: "release:imed-osce-2019", kind: "note" as const, year: 4, title: "New: Internal Medicine OSCEs 2019 — 36 stations with images and model answers", to: "/clinical/osce-2019", at: Date.parse("2026-10-21T14:25:23Z") },
     { id: "release:imed-osce-stations", kind: "note" as const, year: 4, title: "New: Internal Medicine picture stations — 7 clinical image stations", to: "/clinical/osce-stations", at: Date.parse("2026-10-21T13:04:27Z") },
-    ...contests.contests.filter((c) => !/closed|archived|complete|cancel/i.test(String(c.stage))).slice(0, 3).map((c) => ({ id: `contest:${c.id}`, kind: "contest" as const, title: c.title, to: `/contests/${c.slug}`, at: Date.parse(c.startsAt ?? "") || Date.now() - 86_400_000 })),
+    ...contests.contests.filter((c) => !/closed|archived|complete|cancel/i.test(String(c.stage))).slice(0, 3).map((c) => ({ id: `contest:${c.id}`, kind: "contest" as const, title: c.title, to: internalPath(`/contests/${c.slug}`), at: Date.parse(c.startsAt ?? "") || Date.now() - 86_400_000 })),
   ].filter((n) => Number.isFinite(n.at) && Date.now() - n.at < WEEKS).sort((a, b) => b.at - a.at);
   memo = { at: Date.now(), items };
   return items;
@@ -64,7 +75,7 @@ export default function NotificationsBell() {
   const [messages, setMessages] = useState<Notice[]>([]);
   // flashcard decks made for the notes this reader has finished, for the last few days
   const myDecks = useMyDecks();
-  const deckNotes = useMemo<Notice[]>(() => (myDecks ?? []).filter((d) => Date.now() - Date.parse(d.created_at) < 5 * 86_400_000).slice(0, 5).map((d) => ({ id: `deck:${d.id}`, kind: "message" as const, title: `Flashcards ready: ${cleanTopicTitle(d.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, ""))}`, to: d.path, at: Date.parse(d.created_at) })), [myDecks]);
+  const deckNotes = useMemo<Notice[]>(() => (myDecks ?? []).filter((d) => Date.now() - Date.parse(d.created_at) < 5 * 86_400_000).slice(0, 5).map((d) => ({ id: `deck:${d.id}`, kind: "message" as const, title: `Flashcards ready: ${cleanTopicTitle(d.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, ""))}`, to: internalPath(d.path), at: Date.parse(d.created_at) })), [myDecks]);
   const ref = useRef<HTMLDivElement>(null);
   const { announcement: a } = useSiteConfig();
 
@@ -77,7 +88,7 @@ export default function NotificationsBell() {
     void Promise.resolve((supabase as unknown as { from: (t: string) => any }).from("user_notifications").select("id,title,action_url,created_at").eq("user_id", user.id).order("created_at", { ascending: false }).limit(10)) // eslint-disable-line @typescript-eslint/no-explicit-any
       .then(({ data }: { data: { id: string; title: string; action_url: string | null; created_at: string }[] | null }) => {
         if (!on) return;
-        setMessages((data ?? []).map((r) => ({ id: `msg:${r.id}`, kind: "message" as const, title: r.title, to: (r.action_url ?? "/").replace(/^https?:\/\/(www\.)?ompathstudy\.com/i, "") || "/", at: Date.parse(r.created_at) })).filter((n) => Date.now() - n.at < WEEKS));
+        setMessages((data ?? []).map((r) => ({ id: `msg:${r.id}`, kind: "message" as const, title: r.title, to: internalPath(r.action_url), at: Date.parse(r.created_at) })).filter((n) => Date.now() - n.at < WEEKS));
       }, () => undefined);
     return () => { on = false; };
   }, [user]);
@@ -106,7 +117,7 @@ export default function NotificationsBell() {
   }, [open]);
 
   const all = useMemo<Notice[]>(() => {
-    const notice: Notice[] = a.enabled && a.text ? [{ id: "notice", kind: "notice", title: a.text, to: a.link || "/", at: Date.now() }] : [];
+    const notice: Notice[] = a.enabled && a.text ? [{ id: "notice", kind: "notice", title: a.text, to: internalPath(a.link), at: Date.now() }] : [];
     const asks: Notice[] = requests.map((r) => ({ id: `request:${r.user_id}`, kind: "request", title: `${r.email ?? "A student"} asked for MKU access${r.entered_text ? ` (typed "${r.entered_text}")` : ""}`, to: "/admin#students", at: Date.parse(r.created_at) || Date.now(), unseen: !r.admin_seen }));
     // new notes and exams are for signed-in students, and only for their own year (items for every year are shown when the year is not known yet)
     const mine = !user ? [] : (["exam", "note"] as const).flatMap((k) => items.filter((n) => n.kind === k && (!myYear || !n.year || n.year === myYear)).slice(0, 6));
