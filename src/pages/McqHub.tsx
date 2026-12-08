@@ -59,8 +59,8 @@ export default function McqHub() {
 
   const go = (next: { year?: number | null; unit?: string | null }) => {
     const p = new URLSearchParams(params);
-    if ("year" in next) { if (next.year) p.set("year", `Year ${next.year}`); else p.delete("year"); p.delete("unit"); }
-    if ("unit" in next) { if (next.unit) p.set("unit", next.unit); else p.delete("unit"); }
+    if ("year" in next) { if (next.year) p.set("year", `Year ${next.year}`); else p.delete("year"); p.delete("unit"); setCurrentUnit(null); }
+    if ("unit" in next) { if (next.unit) { p.set("unit", next.unit); setCurrentUnit(next.unit); } else { p.delete("unit"); setCurrentUnit(null); } }
     setParams(p);
   };
 
