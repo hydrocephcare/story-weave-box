@@ -22,12 +22,8 @@ import ContinueReading from "@/components/ContinueReading";
 
 const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers", "Flashcards", "Exams"] as const;
 
-function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?: boolean }) {
+function ResourceRow({ r }: { r: UnitResource }) {
   const type = classifyContentType(r);
-  const subject = String(r.unit || r.category || "").replace(/^(?:weekly exam|spot exam):\s*/i, "").replace(/^year\s*[1-6]:\s*/i, "");
-  const found = useTopicThumbnailInfo(r.title, subject, remoteImage, subject || undefined);
-  const ownImage = [r.featured_image, r.og_image_url].find((url) => Boolean(url && /^https?:\/\//i.test(url) && !looksLikeScan(url))) || null;
-  const thumbnail = ownImage || found?.url || null;
   const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
   return (
     <Link to={resourcePath(r)} className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
@@ -42,7 +38,6 @@ function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?
     </Link>
   );
 }
-
 function EmptyState({ label }: { label: string }) {
   return (
     <p className="rounded-lg border border-dashed border-border px-4 py-6 text-center text-sm text-muted-foreground">
