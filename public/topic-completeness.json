@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T13:21:04.894Z",
+  "generatedAt": "2026-12-08T22:01:32.035Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3198,
+    "total": 3203,
     "complete": 31,
-    "incomplete": 3167,
+    "incomplete": 3172,
     "completenessPercent": 1,
     "incompleteExamples": [
       {
@@ -887,6 +887,36 @@
         }
       },
       {
+        "slug": "cytokines",
+        "name": "Cytokines",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 667,
+          "sections": 15,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "bladder",
         "name": "Bladder",
         "publishedReady": false,
@@ -918,36 +948,6 @@
           "sections": 6,
           "weakSections": 4,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "cytokines",
-        "name": "Cytokines",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 667,
-          "sections": 15,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1111,36 +1111,6 @@
         }
       },
       {
-        "slug": "meningitis",
-        "name": "Meningitis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 616,
-          "sections": 14,
-          "weakSections": 1,
-          "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "cirrhosis",
         "name": "Cirrhosis",
         "publishedReady": false,
@@ -1167,53 +1137,29 @@
         }
       },
       {
-        "slug": "hepatitis-b",
-        "name": "Hepatitis B",
+        "slug": "meningitis",
+        "name": "Meningitis",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 896,
+          "teachingWords": 616,
           "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "epidemiology",
-        "name": "Epidemiology",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 700,
-          "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
+          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1251,8 +1197,36 @@
         }
       },
       {
-        "slug": "diabetes-mellitus",
-        "name": "Diabetes Mellitus",
+        "slug": "epidemiology",
+        "name": "Epidemiology",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 700,
+          "sections": 12,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "hepatitis-b",
+        "name": "Hepatitis B",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -1266,7 +1240,7 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 958,
+          "teachingWords": 896,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1319,6 +1293,32 @@
         ],
         "metrics": {
           "teachingWords": 811,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "diabetes-mellitus",
+        "name": "Diabetes Mellitus",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 958,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1385,9 +1385,9 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3198,
+    "total": 3203,
     "complete": 26,
-    "incomplete": 3172,
+    "incomplete": 3177,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -2269,6 +2269,36 @@
         }
       },
       {
+        "slug": "cytokines",
+        "name": "Cytokines",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 667,
+          "sections": 15,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "bladder",
         "name": "Bladder",
         "publishedReady": false,
@@ -2300,36 +2330,6 @@
           "sections": 6,
           "weakSections": 4,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "cytokines",
-        "name": "Cytokines",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 667,
-          "sections": 15,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2493,36 +2493,6 @@
         }
       },
       {
-        "slug": "meningitis",
-        "name": "Meningitis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 616,
-          "sections": 14,
-          "weakSections": 1,
-          "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "cirrhosis",
         "name": "Cirrhosis",
         "publishedReady": false,
@@ -2549,53 +2519,29 @@
         }
       },
       {
-        "slug": "hepatitis-b",
-        "name": "Hepatitis B",
+        "slug": "meningitis",
+        "name": "Meningitis",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 896,
+          "teachingWords": 616,
           "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "epidemiology",
-        "name": "Epidemiology",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 700,
-          "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
+          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2633,8 +2579,36 @@
         }
       },
       {
-        "slug": "diabetes-mellitus",
-        "name": "Diabetes Mellitus",
+        "slug": "epidemiology",
+        "name": "Epidemiology",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 700,
+          "sections": 12,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "hepatitis-b",
+        "name": "Hepatitis B",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -2648,7 +2622,7 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 958,
+          "teachingWords": 896,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -2701,6 +2675,32 @@
         ],
         "metrics": {
           "teachingWords": 811,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "diabetes-mellitus",
+        "name": "Diabetes Mellitus",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 958,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -3789,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4019,
+    "publishedTopicRecords": 4024,
     "completeRecords": 62,
-    "incompleteRecords": 3957
+    "incompleteRecords": 3962
   }
 }

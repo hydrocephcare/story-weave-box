@@ -1668,15 +1668,15 @@
     {
      "severity": "high",
      "where": "Question 2",
-     "problem": "Positional blood pressure swings in Guillain-Barre syndrome represent autonomic instability/dysfunction, whereas autonomic dysreflexia is a specific syndrome typically seen in spinal cord injury above T6 and is the wrong term here.",
-     "fix": "Change the answer and explanation to reflect autonomic instability or autonomic dysfunction rather than autonomic dysreflexia."
+     "problem": "Orthostatic blood pressure swings in GBS are due to autonomic instability, whereas autonomic dysreflexia is a specific spinal cord injury phenomenon, making the marked answer incorrect.",
+     "fix": "Change the answer to autonomic dysfunction or instability instead of autonomic dysreflexia."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-07",
+   "at": "2026-12-08",
    "repairStatus": "held",
-   "repairAttempts": 18,
-   "lastAttempt": "2026-12-07T23:53:26.739Z"
+   "repairAttempts": 19,
+   "lastAttempt": "2026-12-08T22:01:43.635Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1860,16 +1860,16 @@
    "lastAttempt": "2026-12-08T13:21:55.325Z"
   },
   "geriatrics": {
-   "hash": "1d95376ad69c",
+   "hash": "1141e85b459d",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-07",
+   "at": "2026-12-08",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 18,
-   "lastAttempt": "2026-12-07T23:53:51.807Z"
+   "repairAttempts": 19,
+   "lastAttempt": "2026-12-08T22:01:58.384Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
