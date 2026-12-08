@@ -1,12 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, BookOpen, ClipboardList, FileQuestion, Layers, Stethoscope } from "lucide-react";
 import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { buildStoryPath } from "@/lib/seo";
 import { STATIC_NOTES } from "@/data/staticNotes";
-import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
 import { getUnitsForYear } from "@/lib/academic";
@@ -37,7 +36,7 @@ const semesterFromDate = (value?: string | null): number | null => {
   const month = new Date(value).getMonth() + 1;
   return month >= 9 ? 1 : month <= 4 ? 2 : 3;
 };
-const safeRows = async (table: string, columns: string, order = "updated_at") => {
+const safeRows = async (table: string, columns: string, order = "created_at") => {
   try {
     let query = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
     if (order === "updated_at") query = query.order("updated_at", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false });
@@ -74,7 +73,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     for (const r of articles as any[]) {
       const kind = kindFrom(r.title, r.exam_type || r.category, r.content_type || r.content_kind);
       const linked = r.unit_id ? unitById.get(String(r.unit_id)) : undefined;
-      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.updated_at, r.created_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
+      rows.push({ key: "a:" + r.id, title: r.title, to: buildBlogPath(r), kind, year: linked?.year ?? yearNumber(r.category), unit: linked?.unit ?? getCategoryDisplayName(r.unit || r.category || "Medicine"), at: timestamp(r.created_at, r.updated_at), image: cleanImage(r.title, r.featured_image, r.og_image_url), description: r.meta_description, semester: Number(r.semester_number) || null, mergeKey: ["article", r.category, r.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), r.unit || "", r.exam_year || "", r.exam_type || "", r.content_kind || "", r.source_type || ""].join(":") });
     }
     for (const r of mcqs as any[]) {
       if (!isPublicMcqSet(r)) continue;
@@ -134,19 +133,9 @@ const TYPE_FILTERS: { value: "all" | ResourceKind; label: string }[] = [
   { value: "Clinical case", label: "Clinical cases" }, { value: "OSCE", label: "OSCEs" },
 ];
 
-function RealImage({ row, className }: { row: ResourceRow; className?: string }) {
-  const found = useTopicThumbnailInfo(row.title, row.unit, true, row.unit);
-  const src = row.image || found?.url || null;
-  if (!src) return null;
-  return <div className={cn("relative overflow-hidden bg-muted", className)}>
-    <img src={src} alt={row.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-    {found?.url === src && <a href={found.pageUrl} target="_blank" rel="noreferrer" className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] font-medium text-white" title={`${found.credit} · ${found.license}`}>Image source</a>}
-  </div>;
-}
-function ResourceCard({ row, compact = false, showImage = true }: { row: ResourceRow; compact?: boolean; showImage?: boolean }) {
+function ResourceCard({ row, compact = false }: { row: ResourceRow; compact?: boolean }) {
   const Icon = kindIcon[row.kind];
   return <Link to={row.to} className={cn("group flex min-w-0 overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", compact ? "gap-3 p-3" : "flex-col")}>
-    {!compact && showImage && <RealImage row={row} className="aspect-[16/9] w-full" />}
     <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
       <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
         <span className="text-primary">{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
@@ -165,10 +154,12 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
   const [db, setDb] = useState<ResourceRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [type, setType] = useState<"all" | ResourceKind>("all");
-  const [unit, setUnit] = useState("");
+  const [params, setParams] = useSearchParams();
+  const [unit, setUnit] = useState(() => params.get("unit") || "");
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
   useEffect(() => { setPage(1); }, [year, type, unit, query]);
+  useEffect(() => { const next = new URLSearchParams(params); if (unit) next.set("unit", unit); else next.delete("unit"); if (next.toString() !== params.toString()) setParams(next, { replace: true }); }, [unit]);
   useEffect(() => {
     let active = true;
     void loadPublishedResources().then((rows) => { if (active) setDb(rows); }).finally(() => { if (active) setLoading(false); });
@@ -197,7 +188,7 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
 
   if (showAll) return <section className={cn("mx-auto max-w-6xl", className)}>
     <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
-      <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">OmpathStudy library</p><h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{year ? `Year ${year} · Latest resources` : "Latest across all years"}</h2><p className="mt-1 text-sm text-muted-foreground">Updated resources from every published content collection, ordered by the latest edit or publication date.</p></div>
+      <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">OmpathStudy library</p><h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{year ? `Year ${year} · Latest resources` : "Latest across all years"}</h2><p className="mt-1 text-sm text-muted-foreground">Updated resources from every published content collection, ordered by original publication date, newest first.</p></div>
       <span className="text-xs text-muted-foreground">{filtered.length.toLocaleString()} resources</span>
     </div>
     <div className="mb-3 flex flex-wrap gap-1.5">{counts.map((f) => <button key={String(f.value)} type="button" onClick={() => setType(f.value)} aria-pressed={type === f.value} className={chip(type === f.value)}>{f.label} <span className="ml-1 opacity-65">{f.count}</span></button>)}</div>
@@ -205,7 +196,7 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
       <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search titles, units or resource types…" className="h-10 rounded-lg border border-input bg-card px-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/15" aria-label="Search latest resources" />
       <select value={unit} onChange={(e) => setUnit(e.target.value)} className="h-10 rounded-lg border border-input bg-card px-3 text-sm" aria-label="Filter by unit"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>
     </div>
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visibleRows.map((row, i) => <ResourceCard key={row.key} row={row} showImage={i < 6} />)}</div>
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visibleRows.map((row) => <ResourceCard key={row.key} row={row} />)}</div>
     {pageCount > 1 && <div className="mt-6 flex items-center justify-center gap-3">
       <button type="button" disabled={page === 1} onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Previous</button>
       <span className="text-xs tabular-nums text-muted-foreground">Page {page} of {pageCount}</span>
