@@ -26,7 +26,7 @@ const internalPath = (value: string | null | undefined, fallback = "/"): string 
   if (!raw) return fallback;
   try {
     const url = new URL(raw, window.location.origin);
-    if (url.origin !== window.location.origin) return fallback;
+    if (url.hostname !== window.location.hostname && !["ompathstudy.com", "www.ompathstudy.com"].includes(url.hostname)) return fallback;
     return `${url.pathname}${url.search}${url.hash}` || fallback;
   } catch {
     return raw.startsWith("/") && !raw.startsWith("//") ? raw : fallback;
