@@ -11,6 +11,8 @@ import { cn } from "@/lib/utils";
 import { getUnitsForYear } from "@/lib/academic";
 import { withTimeout } from "@/lib/withTimeout";
 import { kindFrom, type ResourceKind } from "@/lib/resource-kind";
+import { sameExamUnit } from "@/lib/examMeta";
+import { useCurrentUnit } from "@/hooks/useCurrentUnit";
 export type { ResourceKind } from "@/lib/resource-kind";
 
 export interface ResourceRow {
@@ -155,33 +157,43 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
   const [loading, setLoading] = useState(true);
   const [type, setType] = useState<"all" | ResourceKind>("all");
   const [params, setParams] = useSearchParams();
-  const [unit, setUnit] = useState(() => params.get("unit") || "");
+  const [currentUnit, setCurrentUnit] = useCurrentUnit();
+  const [unit, setUnit] = useState(() => params.get("unit") || currentUnit);
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
   useEffect(() => { setPage(1); }, [year, type, unit, query]);
-  useEffect(() => { const next = new URLSearchParams(params); if (unit) next.set("unit", unit); else next.delete("unit"); if (next.toString() !== params.toString()) setParams(next, { replace: true }); }, [unit]);
+  useEffect(() => {
+    setCurrentUnit(unit || null);
+    const next = new URLSearchParams(params);
+    if (unit) next.set("unit", unit); else next.delete("unit");
+    if (next.toString() !== params.toString()) setParams(next, { replace: true });
+  }, [unit]);
   useEffect(() => {
     let active = true;
     void loadPublishedResources().then((rows) => { if (active) setDb(rows); }).finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, []);
   const inYear = useMemo(() => db.filter((r) => !year || r.year === year), [db, year]);
-  const units = useMemo(() => [...new Set(inYear.map((r) => r.unit).filter(Boolean))].sort(), [inYear]);
+  const units = useMemo(() => {
+    const sorted = [...new Set(inYear.map((r) => r.unit).filter(Boolean))].sort();
+    return sorted.filter((value, index) => !sorted.slice(0, index).some((prior) => sameExamUnit(value, prior)));
+  }, [inYear]);
+  const unitRows = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(r.unit, unit)) : inYear, [inYear, unit]);
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return inYear.filter((r) => (type === "all" || r.kind === type) && (!unit || r.unit === unit) &&
+    return unitRows.filter((r) => (type === "all" || r.kind === type) &&
       (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
-  }, [inYear, type, unit, query]);
+  }, [unitRows, type, query]);
   const grouped = useMemo(() => {
     const map = new Map<string, ResourceRow[]>();
-    for (const row of inYear) map.set(row.unit, [...(map.get(row.unit) || []), row]);
+    for (const row of unitRows) map.set(row.unit, [...(map.get(row.unit) || []), row]);
     return [...map.entries()].map(([name, rows]) => ({ name, rows: rows.sort((a, b) => b.at - a.at) }))
       .sort((a, b) => b.rows[0].at - a.rows[0].at).slice(0, limit);
-  }, [inYear, limit]);
+  }, [unitRows, limit]);
   const scopedRows = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return inYear.filter((r) => (!unit || r.unit === unit) && (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
-  }, [inYear, unit, query]);
+    return unitRows.filter((r) => (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
+  }, [unitRows, query]);
   const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? scopedRows.length : scopedRows.filter((r) => r.kind === f.value).length })), [scopedRows]);
   const pageSize = 18;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -200,7 +212,7 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
       <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search titles, units or resource types…" className="h-10 rounded-lg border border-input bg-card px-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/15" aria-label="Search latest resources" />
       <select value={unit} onChange={(e) => setUnit(e.target.value)} className="h-10 rounded-lg border border-input bg-card px-3 text-sm" aria-label="Filter by unit"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>
     </div>
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visibleRows.map((row) => <ResourceCard key={row.key} row={row} />)}</div>
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visibleRows.length ? visibleRows.map((row) => <ResourceCard key={row.key} row={row} />) : <p className="rounded-xl border border-dashed border-border p-8 text-center text-sm text-muted-foreground sm:col-span-2 lg:col-span-3">No published resources match this unit and filter yet.</p>}</div>
     {pageCount > 1 && <div className="mt-6 flex items-center justify-center gap-3">
       <button type="button" disabled={page === 1} onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Previous</button>
       <span className="text-xs tabular-nums text-muted-foreground">Page {page} of {pageCount}</span>
@@ -211,7 +223,7 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
   return <section className={cn("mx-auto max-w-6xl", className)}>
     <div className="mb-5 flex items-end justify-between gap-3">
       <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">{year ? `Year ${year} · By subject` : "Across all six academic years"}</p><h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{year ? "Latest in each unit" : "Latest by subject"}</h2><p className="mt-1 text-sm text-muted-foreground">Each subject shows its newest published note, question bank, CAT, paper or revision resource.</p></div>
-      <Link to={year ? `/recent?year=${year}` : "/recent"} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">View all <ArrowRight className="h-4 w-4" /></Link>
+      <Link to={year ? `/recent?year=${year}${unit ? `&unit=${encodeURIComponent(unit)}` : ""}` : `/recent${unit ? `?unit=${encodeURIComponent(unit)}` : ""}`} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">View all <ArrowRight className="h-4 w-4" /></Link>
     </div>
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {grouped.map((group) => <div key={group.name} className="min-w-0 rounded-xl border border-border bg-card p-3.5 transition-shadow duration-300 hover:shadow-md">
