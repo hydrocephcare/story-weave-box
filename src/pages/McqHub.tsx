@@ -122,7 +122,7 @@ export default function McqHub() {
                 ["past_paper", "Past-paper MCQs", inUnit.filter((r) => bucketFor(r) === "past_paper").length],
                 ["topic", "Topic-based practice", inUnit.filter((r) => bucketFor(r) === "topic").length],
               ] as const).map(([value, label, count]) => (
-                <button key={value} type="button" aria-pressed={kindFilter === value} onClick={() => { setKindFilter(value); setQ(""); go({ unit: null }); }} className={cn("rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors", kindFilter === value ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50")}>
+                <button key={value} type="button" aria-pressed={kindFilter === value} onClick={() => { setKindFilter(value); setQ(""); }} className={cn("rounded-full border px-3.5 py-2 text-sm font-semibold transition-colors", kindFilter === value ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50")}>
                   {label} <span className="ml-1 opacity-70">{count}</span>
                 </button>
               ))}
