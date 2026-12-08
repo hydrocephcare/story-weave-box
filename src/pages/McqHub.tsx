@@ -73,7 +73,7 @@ export default function McqHub() {
   const typed = useMemo(() => inUnit.filter(matchesKind), [inUnit, kindFilter]);
   const folders = useMemo(() => {
     const m = new Map<string, { banks: number; questions: number }>();
-    for (const r of inYear.filter(matchesKind)) { const u = examUnit(r.category); const f = m.get(u) || { banks: 0, questions: 0 }; f.banks++; f.questions += r.question_count; m.set(u, f); }
+    for (const r of inYear.filter(matchesKind)) { const rawUnit = examUnit(r.category); const u = /paediatrics/i.test(rawUnit) ? "Paediatrics" : rawUnit; const f = m.get(u) || { banks: 0, questions: 0 }; f.banks++; f.questions += r.question_count; m.set(u, f); }
     return [...m.entries()].sort((a, b) => b[1].questions - a[1].questions);
   }, [inYear, kindFilter]);
   const needles = q.toLowerCase().split(/\s+/).filter(Boolean);
