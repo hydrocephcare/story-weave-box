@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, BookOpen, ClipboardList, FileQuestion, Layers, Stethoscope } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
@@ -123,11 +123,6 @@ const ago = (at: number) => {
   if (days < 7) return days + " days ago";
   return new Date(at).toLocaleDateString(undefined, { day: "numeric", month: "short" });
 };
-const kindIcon: Record<ResourceKind, typeof BookOpen> = {
-  "Study note": BookOpen, "MCQ bank": FileQuestion, CAT: ClipboardList, "Timed exam": ClipboardList,
-  "Past paper": ClipboardList, "Essay / SAQ": BookOpen, Flashcards: Layers, "Clinical case": Stethoscope,
-  "Student story": BookOpen, OSCE: Stethoscope,
-};
 const TYPE_FILTERS: { value: "all" | ResourceKind; label: string }[] = [
   { value: "all", label: "All resources" }, { value: "Study note", label: "Notes" }, { value: "MCQ bank", label: "MCQs" },
   { value: "CAT", label: "CATs" }, { value: "Timed exam", label: "Timed exams" }, { value: "Past paper", label: "Past papers" },
@@ -136,7 +131,6 @@ const TYPE_FILTERS: { value: "all" | ResourceKind; label: string }[] = [
 ];
 
 function ResourceCard({ row, compact = false }: { row: ResourceRow; compact?: boolean }) {
-  const Icon = kindIcon[row.kind];
   return <Link to={row.to} className={cn("group flex min-w-0 overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", compact ? "gap-3 p-3" : "flex-col")}>
     <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
       <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
