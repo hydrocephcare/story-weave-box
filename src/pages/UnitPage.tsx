@@ -12,7 +12,6 @@ import { getTopicProgress, setTopicProgress, type TopicProgress } from "@/lib/st
 import { useAuth } from "@/hooks/useAuth";
 import { SITE_URL } from "@/lib/seo";
 import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
-import { looksLikeScan } from "@/lib/blogImage";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -32,18 +31,11 @@ function ResourceRow({ r, remoteImage = false }: { r: UnitResource; remoteImage?
   const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
   return (
     <Link to={resourcePath(r)} className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
-      {thumbnail ? (
-        <span className="relative h-[76px] w-[112px] shrink-0 overflow-hidden rounded-lg bg-muted">
-          <img src={thumbnail} alt={subject || r.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
-          {found?.url === thumbnail && <a href={found.pageUrl} target="_blank" rel="noreferrer" title={`${found.credit} · ${found.license}`} className="absolute bottom-1 right-1 rounded bg-black/65 px-1 py-0.5 text-[9px] text-white">Wikimedia source</a>}
-        </span>
-      ) : (
-        <span className="flex h-[76px] w-[54px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
-      )}
+      <span className="flex h-[48px] w-[48px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
       <span className="min-w-0 flex-1">
         <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{r.title}</span>
         <span className="mt-1 block text-[11px] text-muted-foreground">
-          {type}{r.exam_year ? " · " + r.exam_year : ""} · updated {new Date(r.updated_at || r.created_at).toLocaleDateString()}
+          {type}{r.exam_year ? " · " + r.exam_year : ""} · published {new Date(r.created_at).toLocaleDateString()}
         </span>
       </span>
       <span className="shrink-0 text-xs font-bold text-primary">Open →</span>
@@ -359,7 +351,7 @@ export default function UnitPage() {
           <section className="rounded-2xl border border-border bg-card p-5">
             <h2 className="font-serif text-lg font-bold text-foreground">Recently added</h2>
             <div className="mt-3 space-y-2">
-              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} remoteImage />) : <EmptyState label="Resources being prepared." />}
+              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : <EmptyState label="Resources being prepared." />}
             </div>
           </section>
         </TabsContent>
