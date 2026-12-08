@@ -8,6 +8,7 @@ import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
 import { catalogRowMatchesYear, examUnit, examYear, preferredMcqCatalogRow, sameExamUnit, shortTitle, type CatalogRow } from "@/lib/examMeta";
 import { useScopedYear } from "@/hooks/useMyYear";
+import { useCurrentUnit } from "@/hooks/useCurrentUnit";
 
 const YEARS = [1, 2, 3, 4, 5, 6];
 
@@ -44,9 +45,10 @@ export default function McqHub() {
   const [q, setQ] = useState("");
   const [kindFilter, setKindFilter] = useState<"all" | "cat" | "past_paper" | "topic">("all");
   const { year: myYear, ready: yearReady } = useScopedYear();
+  const [currentUnit, setCurrentUnit] = useCurrentUnit();
   // a student who has chosen a year sees that year's banks only; everyone else can browse any year
   const year = myYear ?? (Number(/(\d)/.exec(params.get("year") || "")?.[1]) || null);
-  const unit = params.get("unit");
+  const unit = params.get("unit") || currentUnit || null;
 
   useEffect(() => {
     updateMetaTags({ title: "MCQ Library", description: "Practice multiple-choice questions by year and unit for Kenyan medical and health-science students, with an explanation for every answer." });
