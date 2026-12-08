@@ -39,8 +39,8 @@ export function catalogRowMatchesYear(row: Pick<CatalogRow, "category" | "title"
 export function sameExamUnit(left: string, right: string): boolean {
   const normalise = (value: string) => String(value || "").toLowerCase()
     .replace(/&/g, " and ")
-    .replace(/\\bpediatrics?\\b/g, "paediatrics")
-    .replace(/\\bgeneral surgery\\b/g, "surgery")
+    .replace(/\bpediatrics?\b/g, "paediatrics")
+    .replace(/\bgeneral surgery\b/g, "surgery")
     .replace(/[^a-z0-9]+/g, " ").trim();
   const canonical = (value: string) => {
     const result = normalise(value);
