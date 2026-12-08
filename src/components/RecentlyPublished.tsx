@@ -178,7 +178,11 @@ export default function RecentlyPublished({ year, limit = 12, className, showAll
     return [...map.entries()].map(([name, rows]) => ({ name, rows: rows.sort((a, b) => b.at - a.at) }))
       .sort((a, b) => b.rows[0].at - a.rows[0].at).slice(0, limit);
   }, [inYear, limit]);
-  const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? inYear.length : inYear.filter((r) => r.kind === f.value).length })), [inYear]);
+  const scopedRows = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return inYear.filter((r) => (!unit || r.unit === unit) && (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
+  }, [inYear, unit, query]);
+  const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? scopedRows.length : scopedRows.filter((r) => r.kind === f.value).length })), [scopedRows]);
   const pageSize = 18;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const visibleRows = filtered.slice((page - 1) * pageSize, page * pageSize);
