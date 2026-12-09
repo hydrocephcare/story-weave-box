@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T22:01:32.035Z",
+  "generatedAt": "2026-12-09T01:27:36.176Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3203,
-    "complete": 31,
-    "incomplete": 3172,
+    "complete": 32,
+    "incomplete": 3171,
     "completenessPercent": 1,
     "incompleteExamples": [
       {
@@ -413,34 +413,6 @@
         }
       },
       {
-        "slug": "blood-cell",
-        "name": "Blood Cell",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 644,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "chest-x-ray",
         "name": "Chest X-Ray",
         "publishedReady": false,
@@ -471,6 +443,34 @@
           "weakSections": 5,
           "examPrompts": 8,
           "faqs": 2,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "blood-cell",
+        "name": "Blood Cell",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 644,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
           "essays": 0
@@ -1795,34 +1795,6 @@
         }
       },
       {
-        "slug": "blood-cell",
-        "name": "Blood Cell",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 644,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "chest-x-ray",
         "name": "Chest X-Ray",
         "publishedReady": false,
@@ -1853,6 +1825,34 @@
           "weakSections": 5,
           "examPrompts": 8,
           "faqs": 2,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "blood-cell",
+        "name": "Blood Cell",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 644,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
           "essays": 0
@@ -2767,10 +2767,10 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 821,
-    "complete": 31,
+    "total": 822,
+    "complete": 32,
     "incomplete": 790,
-    "completenessPercent": 3.8,
+    "completenessPercent": 3.9,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3789,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4024,
-    "completeRecords": 62,
-    "incompleteRecords": 3962
+    "publishedTopicRecords": 4025,
+    "completeRecords": 64,
+    "incompleteRecords": 3961
   }
 }
