@@ -417,18 +417,16 @@ Mood, Cognition)
 
 ### Answer key: Topic 1 — Psychopathology
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | C | 11 | C | 21 | C |
-| 2 | D | 12 | D | 22 | C |
-| 3 | C | 13 | C | 23 | D |
-| 4 | C | 14 | D | 24 | E |
-| 5 | C | 15 | C | 25 | A |
-| 6 | C | 16 | C | 26 | A |
-| 7 | D | 17 | C | 27 | D |
-| 8 | B | 18 | D | 28 | E |
-| 9 | D | 19 | B | 29 | D |
-| 10 | C | 20 | D | 30 | B |
+- 1: C · 11: C · 21: C
+- 2: D · 12: D · 22: C
+- 3: C · 13: C · 23: D
+- 4: C · 14: D · 24: E
+- 5: C · 15: C · 25: A
+- 6: C · 16: C · 26: A
+- 7: D · 17: C · 27: D
+- 8: B · 18: D · 28: E
+- 9: D · 19: B · 29: D
+- 10: C · 20: D · 30: B
 
 ## Topic 2: Psychotic Disorders
 
@@ -617,18 +615,16 @@ Mood, Cognition)
 
 ### Answer key: Topic 2 — Psychotic Disorders
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | C | 11 | C | 21 | C |
-| 2 | C | 12 | D | 22 | B |
-| 3 | C | 13 | B | 23 | C |
-| 4 | C | 14 | C | 24 | C |
-| 5 | C | 15 | C | 25 | C |
-| 6 | D | 16 | C | 26 | B |
-| 7 | C | 17 | C | 27 | B |
-| 8 | C | 18 | D | 28 | C |
-| 9 | C | 19 | D | 29 | E |
-| 10 | B | 20 | E | 30 | A |
+- 1: C · 11: C · 21: C
+- 2: C · 12: D · 22: B
+- 3: C · 13: B · 23: C
+- 4: C · 14: C · 24: C
+- 5: C · 15: C · 25: C
+- 6: D · 16: C · 26: B
+- 7: C · 17: C · 27: B
+- 8: C · 18: D · 28: C
+- 9: C · 19: D · 29: E
+- 10: B · 20: E · 30: A
 
 ## Topic 3: Anxiety Disorders
 
@@ -818,18 +814,16 @@ Selective Mutism)
 
 ### Answer key: Topic 3 — Anxiety Disorders
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | C | 11 | C | 21 | C |
-| 2 | B | 12 | A | 22 | B |
-| 3 | D | 13 | A | 23 | C |
-| 4 | E | 14 | D | 24 | D |
-| 5 | C | 15 | C | 25 | D |
-| 6 | C | 16 | C | 26 | E |
-| 7 | C | 17 | B | 27 | C |
-| 8 | B | 18 | C | 28 | B |
-| 9 | C | 19 | C | 29 | C |
-| 10 | B | 20 | B | 30 | C |
+- 1: C · 11: C · 21: C
+- 2: B · 12: A · 22: B
+- 3: D · 13: A · 23: C
+- 4: E · 14: D · 24: D
+- 5: C · 15: C · 25: D
+- 6: C · 16: C · 26: E
+- 7: C · 17: B · 27: C
+- 8: B · 18: C · 28: B
+- 9: C · 19: C · 29: C
+- 10: B · 20: B · 30: C
 
 ## Topic 4: OCD and Stress-Related Disorders
 
@@ -1018,18 +1012,16 @@ Selective Mutism)
 
 ### Answer key: Topic 4 — OCD and Stress-Related Disorders
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | C | 11 | E | 21 | D |
-| 2 | B | 12 | C | 22 | C |
-| 3 | C | 13 | D | 23 | C |
-| 4 | D | 14 | C | 24 | C |
-| 5 | C | 15 | C | 25 | C |
-| 6 | C | 16 | C | 26 | C |
-| 7 | C | 17 | D | 27 | C |
-| 8 | D | 18 | C | 28 | C |
-| 9 | C | 19 | C | 29 | C |
-| 10 | B | 20 | B | 30 | C |
+- 1: C · 11: E · 21: D
+- 2: B · 12: C · 22: C
+- 3: C · 13: D · 23: C
+- 4: D · 14: C · 24: C
+- 5: C · 15: C · 25: C
+- 6: C · 16: C · 26: C
+- 7: C · 17: D · 27: C
+- 8: D · 18: C · 28: C
+- 9: C · 19: C · 29: C
+- 10: B · 20: B · 30: C
 
 ## Topic 5: Somatic Symptom and Dissociative Disorders
 
@@ -1218,18 +1210,16 @@ Selective Mutism)
 
 ### Answer key: Topic 5 — Somatic Symptom and Dissociative Disorders
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | C | 11 | B | 21 | D |
-| 2 | B | 12 | B | 22 | C |
-| 3 | C | 13 | B | 23 | C |
-| 4 | C | 14 | C | 24 | D |
-| 5 | A | 15 | B | 25 | D |
-| 6 | C | 16 | C | 26 | B |
-| 7 | B | 17 | C | 27 | B |
-| 8 | B | 18 | B | 28 | B |
-| 9 | B | 19 | C | 29 | C |
-| 10 | E | 20 | B | 30 | D |
+- 1: C · 11: B · 21: D
+- 2: B · 12: B · 22: C
+- 3: C · 13: B · 23: C
+- 4: C · 14: C · 24: D
+- 5: A · 15: B · 25: D
+- 6: C · 16: C · 26: B
+- 7: B · 17: C · 27: B
+- 8: B · 18: B · 28: B
+- 9: B · 19: C · 29: C
+- 10: E · 20: B · 30: D
 
 ## Topic 6: Child and Adolescent Psychiatry
 
@@ -1419,18 +1409,16 @@ Depression, Substance Use)
 
 ### Answer key: Topic 6 — Child and Adolescent Psychiatry
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | B | 11 | C | 21 | B |
-| 2 | D | 12 | B | 22 | E |
-| 3 | C | 13 | B | 23 | B |
-| 4 | C | 14 | C | 24 | C |
-| 5 | C | 15 | C | 25 | A |
-| 6 | C | 16 | C | 26 | B |
-| 7 | C | 17 | C | 27 | C |
-| 8 | C | 18 | C | 28 | A |
-| 9 | C | 19 | C | 29 | C |
-| 10 | B | 20 | C | 30 | B |
+- 1: B · 11: C · 21: B
+- 2: D · 12: B · 22: E
+- 3: C · 13: B · 23: B
+- 4: C · 14: C · 24: C
+- 5: C · 15: C · 25: A
+- 6: C · 16: C · 26: B
+- 7: C · 17: C · 27: C
+- 8: C · 18: C · 28: A
+- 9: C · 19: C · 29: C
+- 10: B · 20: C · 30: B
 
 ## Topic 7: Liaison Psychiatry and Organic Disorders
 
@@ -1619,15 +1607,13 @@ Depression, Substance Use)
 
 ### Answer key: Topic 7 — Liaison Psychiatry and Organic Disorders
 
-| Question | Answer | Question | Answer | Question | Answer |
-|---:|:---:|---:|:---:|---:|:---:|
-| 1 | B | 11 | C | 21 | B |
-| 2 | A | 12 | C | 22 | C |
-| 3 | C | 13 | B | 23 | C |
-| 4 | B | 14 | C | 24 | B |
-| 5 | A | 15 | C | 25 | A |
-| 6 | E | 16 | E | 26 | D |
-| 7 | C | 17 | C | 27 | C |
-| 8 | C | 18 | B | 28 | C |
-| 9 | B | 19 | C | 29 | C |
-| 10 | D | 20 | B | 30 | C |
+- 1: B · 11: C · 21: B
+- 2: A · 12: C · 22: C
+- 3: C · 13: B · 23: C
+- 4: B · 14: C · 24: B
+- 5: A · 15: C · 25: A
+- 6: E · 16: E · 26: D
+- 7: C · 17: C · 27: C
+- 8: C · 18: B · 28: C
+- 9: B · 19: C · 29: C
+- 10: D · 20: B · 30: C
