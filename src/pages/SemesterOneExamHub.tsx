@@ -29,6 +29,7 @@ const CURATED_PAPERS: Record<SubjectKey, CuratedPaper[]> = {
   psychiatry: [
     { title: "Year 4 Psychiatry CAT — June 2023", href: "/notes/papers-psychiatry-year-4-cat-june-2023-schizophrenia-mood-and-pharmacology", detail: "29 of 30 MCQs available · schizophrenia, mood, cognition and psychopharmacology" },
     { title: "Year 6 Psychiatry CAT — June 2023", href: "/notes/papers-psychiatry-year-6-cat-june-2023-psychopathology-and-psychotic-disorders", detail: "30 MCQs · psychopathology, psychosis, mood and child psychiatry" },
+    { title: "Year 6 Psychiatry CAT — October 2023", href: "/notes/papers-psychiatry-year-6-cat-october-2023-violence-defences-and-sleep", detail: "20 MCQs · violence, defence mechanisms, hallucinations and sleep" },
   ],
 };
 
