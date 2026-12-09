@@ -289,6 +289,13 @@ export default function YearHub() {
         </nav>
       </header>
 
+      {parsedYear === 4 && (
+        <Link to="/year-4/semester-one-exam-hub" className="mt-5 flex items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary/5 p-4 transition-colors hover:bg-primary/10">
+          <span><span className="block text-[11px] font-bold uppercase tracking-wider text-primary">Semester 1 · exam preparation</span><span className="mt-1 block font-serif text-lg font-bold text-foreground">Internal Medicine & Psychiatry Exam Hub</span><span className="mt-0.5 block text-sm text-muted-foreground">Past papers, CATs, MCQs, flashcards, lecture files and syllabus checklists.</span></span>
+          <ArrowRight className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+        </Link>
+      )}
+
       <YearPapersStrip year={parsedYear} />
 
       <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6"><FriendZoneTeaser blurb="Play on what you are studying this year: quizzes, Word Catch and more, alone or against friends." /></div>
