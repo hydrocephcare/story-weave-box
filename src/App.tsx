@@ -93,6 +93,7 @@ const AdminTools = lazy(() => import("./pages/AdminTools"));
 const AdminContentHealth = lazy(() => import("./pages/AdminContentHealth"));
 const AdminPolish = lazy(() => import("./pages/AdminPolish"));
 const Imed = lazy(() => import("./pages/Imed"));
+const SemesterOneExamHub = lazy(() => import("./pages/SemesterOneExamHub"));
 const MyWeek = lazy(() => import("./pages/MyWeek"));
 const AdminDuplicates = lazy(() => import("./pages/AdminDuplicates"));
 const AdminThinTopics = lazy(() => import("./pages/AdminThinTopics"));
@@ -276,6 +277,7 @@ const AnimatedRoutes = () => {
             <Route path="/supplementary-revision" element={<Navigate to="/revision-index" replace />} />
             <Route path="/revision-index" element={<SignedInRoute><RevisionIndex /></SignedInRoute>} />
             <Route path="/imed" element={<RailLayout><Imed /></RailLayout>} />
+            <Route path="/year-4/semester-one-exam-hub" element={<RailLayout><SemesterOneExamHub /></RailLayout>} />
             <Route path="/my-week" element={<SignedInRoute><RailLayout><MyWeek /></RailLayout></SignedInRoute>} />
             <Route path="/revise" element={<SignedInRoute><RailLayout><SmartRevision /></RailLayout></SignedInRoute>} />
             <Route path="/dashboard" element={<SignedInRoute><Dashboard /></SignedInRoute>} />
