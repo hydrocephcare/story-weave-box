@@ -79,7 +79,7 @@ function StaticNoteView() {
   // Reading a note counts toward today's study streak (once per visit, after the text has loaded).
   useEffect(() => { if (text) logStudy(5); }, [text]);
 
-  const parsed = useMemo(() => (text ? mdToHtml(text, { skipTitle: true, questions: !note?.paper }) : null), [text, note]);
+  const parsed = useMemo(() => (text ? mdToHtml(text, { skipTitle: true, questions: !note?.paper && note?.interactiveQuestions !== false }) : null), [text, note]);
   // Render structured SAQ/LAQ material with the same question-and-answer cards
   // even when it is published as an ordinary study note rather than a past paper.
   const hasStructuredEssay = useMemo(() => Boolean(text && parseSaq(text)), [text]);

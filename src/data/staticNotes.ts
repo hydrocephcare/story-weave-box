@@ -35,7 +35,7 @@ export interface PaperMeta {
 }
 
 /** unlisted: true makes a note SEO-only: it opens at its own address and is in the sitemap and the page Google reads, but is left out of search, lists, related links and topic pages on the site. */
-export interface StaticNote { unlisted?: boolean; slug: string; year: number; unit: string; group?: string; /** Series label shown above the note title. */ series?: string; /** Week within a teaching series. */ week?: string; /** id of the matching condition in the pharmacology guide */ condition?: string; title: string; description: string; updated: string; file: string; paper?: PaperMeta }
+export interface StaticNote { interactiveQuestions?: boolean; unlisted?: boolean; slug: string; year: number; unit: string; group?: string; /** Series label shown above the note title. */ series?: string; /** Week within a teaching series. */ week?: string; /** id of the matching condition in the pharmacology guide */ condition?: string; title: string; description: string; updated: string; file: string; paper?: PaperMeta }
 
 const ALL_NOTES = meta as StaticNote[];
 export const STATIC_NOTES = ALL_NOTES.filter((n) => !n.unlisted);
