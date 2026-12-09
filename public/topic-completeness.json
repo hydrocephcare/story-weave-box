@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T01:27:36.176Z",
+  "generatedAt": "2026-12-09T14:58:19.338Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3203,
+    "total": 3214,
     "complete": 32,
-    "incomplete": 3171,
+    "incomplete": 3182,
     "completenessPercent": 1,
     "incompleteExamples": [
       {
@@ -559,6 +559,34 @@
         }
       },
       {
+        "slug": "albumin",
+        "name": "Albumin",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 798,
+          "sections": 14,
+          "weakSections": 1,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "bone-marrow",
         "name": "Bone Marrow",
         "publishedReady": false,
@@ -582,34 +610,6 @@
           "sections": 14,
           "weakSections": 4,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "albumin",
-        "name": "Albumin",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 798,
-          "sections": 14,
-          "weakSections": 1,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1059,8 +1059,8 @@
         }
       },
       {
-        "slug": "nsaids",
-        "name": "NSAIDs",
+        "slug": "cirrhosis",
+        "name": "Cirrhosis",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -1074,7 +1074,7 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 1002,
+          "teachingWords": 1005,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1111,8 +1111,8 @@
         }
       },
       {
-        "slug": "cirrhosis",
-        "name": "Cirrhosis",
+        "slug": "nsaids",
+        "name": "NSAIDs",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -1126,7 +1126,7 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 1005,
+          "teachingWords": 1002,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1197,6 +1197,32 @@
         }
       },
       {
+        "slug": "hepatitis-b",
+        "name": "Hepatitis B",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 896,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "epidemiology",
         "name": "Epidemiology",
         "publishedReady": false,
@@ -1217,32 +1243,6 @@
           "teachingWords": 700,
           "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "hepatitis-b",
-        "name": "Hepatitis B",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 896,
-          "sections": 14,
-          "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
@@ -1385,9 +1385,9 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3203,
+    "total": 3214,
     "complete": 26,
-    "incomplete": 3177,
+    "incomplete": 3188,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -1941,6 +1941,34 @@
         }
       },
       {
+        "slug": "albumin",
+        "name": "Albumin",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 798,
+          "sections": 14,
+          "weakSections": 1,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "bone-marrow",
         "name": "Bone Marrow",
         "publishedReady": false,
@@ -1964,34 +1992,6 @@
           "sections": 14,
           "weakSections": 4,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "albumin",
-        "name": "Albumin",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 798,
-          "sections": 14,
-          "weakSections": 1,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2441,8 +2441,8 @@
         }
       },
       {
-        "slug": "nsaids",
-        "name": "NSAIDs",
+        "slug": "cirrhosis",
+        "name": "Cirrhosis",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -2456,7 +2456,7 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 1002,
+          "teachingWords": 1005,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -2493,8 +2493,8 @@
         }
       },
       {
-        "slug": "cirrhosis",
-        "name": "Cirrhosis",
+        "slug": "nsaids",
+        "name": "NSAIDs",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -2508,7 +2508,7 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 1005,
+          "teachingWords": 1002,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -2579,6 +2579,32 @@
         }
       },
       {
+        "slug": "hepatitis-b",
+        "name": "Hepatitis B",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 896,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "epidemiology",
         "name": "Epidemiology",
         "publishedReady": false,
@@ -2599,32 +2625,6 @@
           "teachingWords": 700,
           "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "hepatitis-b",
-        "name": "Hepatitis B",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 896,
-          "sections": 14,
-          "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
@@ -3789,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4025,
+    "publishedTopicRecords": 4036,
     "completeRecords": 64,
-    "incompleteRecords": 3961
+    "incompleteRecords": 3972
   }
 }

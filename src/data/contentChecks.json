@@ -1715,16 +1715,23 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "9a2241a570dc",
-   "validated": true,
+   "hash": "22407a99b2c3",
+   "validated": false,
    "high": 0,
-   "medium": 0,
-   "issues": [],
+   "medium": 1,
+   "issues": [
+    {
+     "severity": "medium",
+     "where": "- Cryptococcal meningitis: India‑ink positive, low opening pressure (often < 200 mm H₂O)",
+     "problem": "Cryptococcal meningitis characteristically presents with a high, not low, CSF opening pressure (typically > 250 mm H2O).",
+     "fix": "- Cryptococcal meningitis: India‑ink positive, high opening pressure (often > 250 mm H₂O); low glucose, high protein."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-08",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 19,
-   "lastAttempt": "2026-12-08T04:26:14.743Z"
+   "at": "2026-12-09",
+   "repairStatus": "held",
+   "repairAttempts": 20,
+   "lastAttempt": "2026-12-09T14:59:32.835Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -2173,6 +2180,18 @@
    "repairStatus": "clean",
    "repairAttempts": 0,
    "lastAttempt": "2026-11-30T14:52:42.106Z"
+  },
+  "psychiatry-mcq-revision-bank": {
+   "hash": "314c4a08e5e0",
+   "validated": true,
+   "high": 0,
+   "medium": 0,
+   "issues": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-09",
+   "repairStatus": "clean",
+   "repairAttempts": 0,
+   "lastAttempt": "2026-12-09T14:59:11.077Z"
   }
  },
  "topics": {}
