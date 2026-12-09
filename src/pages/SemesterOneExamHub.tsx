@@ -255,6 +255,7 @@ export default function SemesterOneExamHub() {
                 <Link to={config.library} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-2 text-xs font-bold hover:border-primary/50 hover:text-primary"><LibraryBig className="h-3.5 w-3.5" /> Open course library</Link>
                 <Link to={config.outline} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-2 text-xs font-bold hover:border-primary/50 hover:text-primary"><FolderOpen className="h-3.5 w-3.5" /> Course outline</Link>
                 <Link to={`/blog?year=Year%204&unit=${encodeURIComponent(subject === "imed" ? "Year 4: Internal Medicine" : "Year 4: Psychiatry")}`} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-2 text-xs font-bold hover:border-primary/50 hover:text-primary"><BookOpen className="h-3.5 w-3.5" /> All notes</Link>
+                {subject === "psychiatry" && <Link to="/notes/psychiatry-mcq-revision-bank" className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/5 px-3 py-2 text-xs font-bold text-primary hover:bg-primary/10"><ClipboardList className="h-3.5 w-3.5" /> Psychiatry MCQ bank · 7 topics</Link>}
               </div>
 
               <div className="mt-6 border-t border-border pt-4">
