@@ -1,19 +1,19 @@
 # Psychiatry MCQ Revision Bank
 **Mount Kenya University · Year 4 · First Semester · Psychiatry and Mental Health**
 
-This revision bank brings together the supplied psychiatry multiple-choice questions and their answer explanations in one place. Use the contents links to jump to a topic. The question wording and answer explanations are retained from the supplied source; this page is a study resource, not an official marking scheme.
+This revision bank brings together the supplied psychiatry multiple-choice questions and answer material in one place. Use the contents links to jump to a topic. The question wording and answer material are retained from the supplied source; this is a study resource, not an official marking scheme.
 
 ## Contents
-- [Opening psychopathology and general concepts MCQs](#psychopathology-general-concepts)
+- [Psychopathology and general concepts](#psychopathology-and-general-concepts)
 - [Topic 1: Psychopathology](#topic-1-psychopathology)
 - [Topic 2: Psychotic disorders](#topic-2-psychotic-disorders)
 - [Topic 3: Anxiety disorders](#topic-3-anxiety-disorders)
-- [Topic 4: OCD and stress-related disorders](#topic-4-obsessive-compulsive-and-stress-related-disorders)
+- [Topic 4: OCD and stress-related disorders](#topic-4-ocd-and-stress-related-disorders)
 - [Topic 5: Somatic symptom and dissociative disorders](#topic-5-somatic-symptom-and-dissociative-disorders)
 - [Topic 6: Child and adolescent psychiatry](#topic-6-child-and-adolescent-psychiatry)
-- [Topic 7: Liaison psychiatry and organic disorders](#topic-7-liaison-psychiatry-organic-disorders)
+- [Topic 7: Liaison psychiatry and organic disorders](#topic-7-liaison-psychiatry-and-organic-disorders)
 
-## Psychopathology & General Concepts
+## Psychopathology and General Concepts
 
 ### 1. Which of the following descriptions accurately defines the term Phenomenology in the context of psychiatric assessment?
 - **A.** The organized system for categorizing mental disorders based on observable symptoms and functional impairment
@@ -229,8 +229,9 @@ This revision bank brings together the supplied psychiatry multiple-choice quest
 **Answer 29.** D. Hyperthyroidism. Hyperthyroidism commonly presents with anxiety, irritability, and emotional lability, mimicking a primary anxiety disorder.
 **Answer 30.** C. Neurocognitive Disorder with Lewy Bodies. Characterized by fluctuating cognition, visual hallucinations, parkinsonism, and extreme sensitivity to antipsychotics.
 
-## Topic 1: Psychopathology (Fundamentals, Thought, Perception, Mood, Cognition)
+## Topic 1: Psychopathology
 
+Mood, Cognition)
 **Multiple Choice Questions (MCQs)**
 
 ### 1. The systematic study and description of mental phenomena as experienced by patients, focusing on subjective experiences rather than underlying causes, is referred to as:
@@ -761,8 +762,9 @@ E
 30.
 A
 
-## Topic 3: Anxiety Disorders (GAD, Panic, Phobia, SAD, Selective Mutism)
+## Topic 3: Anxiety Disorders
 
+Selective Mutism)
 **Multiple Choice Questions (MCQs)**
 
 ### 1. Anxiety disorders are the most common group of psychiatric conditions globally. What is the approximate lifetime risk for an individual to develop an anxiety disorder?
@@ -847,3 +849,1083 @@ A
 - **A.** Specific Phobia
 - **B.** Agoraphobia
 - **C.** Generalized Anxiety Disorder
+- **D.** Social Anxiety Disorder (Social Phobia)
+- **E.** Selective Mutism
+### 15. For Specific Phobia and Social Anxiety Disorder, the symptoms must typically persist for a minimum duration of:
+- **A.** 1 month
+- **B.** 3 months
+- **C.** 6 months or more
+- **D.** 1 year
+- **E.** 2 years
+### 16. Which phobic disorder is characterized by marked fear or anxiety about two or more of the following: public transport, open spaces, enclosed spaces, standing in line/crowds, or being outside the home alone?
+- **A.** Social Anxiety Disorder
+- **B.** Specific Phobia (Situational Type)
+- **C.** Agoraphobia
+- **D.** Separation Anxiety Disorder
+- **E.** Panic Disorder
+### 17. Historically considered a childhood disorder, DSM-5 now recognizes that Separation Anxiety Disorder can persist into or emerge during adulthood. What is the minimum duration required for diagnosis in children and adolescents?
+- **A.** At least 1 week
+- **B.** At least 4 weeks
+- **C.** At least 6 months
+- **D.** At least 1 year
+- **E.** Duration is not specified
+### 18. A key cognitive feature of Separation Anxiety Disorder involves persistent worry about:
+- **A.** Contamination and germs.
+- **B.** Gaining weight or body image distortion.
+- **C.** Losing attachment figures or harm befalling them.
+- **D.** Public speaking or performance.
+- **E.** Recurrent, intrusive sexual images.
+### 19. Which of the following is a symptom cluster used for diagnosing Separation Anxiety Disorder?
+- **A.** Persistent worry about loss of money.
+- **B.** Excessive time spent checking.
+- **C.** Persistent reluctance to go out or away from home due to separation fears.
+- **D.** Detachment from one's mental processes.
+- **E.** Hyper- or hyporeactivity to sensory input.
+### 20. Selective Mutism is characterized by consistent failure to speak in specific social situations where speaking is expected, despite speaking in other situations. This failure to speak must last for at least:
+- **A.** 1 week
+- **B.** 1 month (not limited to the first month of school)
+- **C.** 3 months
+- **D.** 6 months
+- **E.** 1 year
+### 21. Selective Mutism shows a strong comorbidity (up to 90%) with which other anxiety disorder?
+- **A.** Generalized Anxiety Disorder
+- **B.** Panic Disorder
+- **C.** Social Anxiety Disorder
+- **D.** Specific Phobia
+- **E.** Agoraphobia
+### 22. Substance-Induced Anxiety Disorder occurs when prominent anxiety or panic symptoms develop:
+- **A.** Due to a genetic predisposition alone.
+- **B.** During or soon after substance intoxication or withdrawal, or after medication exposure.
+- **C.** Exclusively due to early childhood trauma.
+- **D.** Only in the context of major depressive disorder.
+- **E.** When anxiety symptoms resolve within 1 hour of substance cessation.
+### 23. Which temporal pattern suggests that the anxiety symptoms are likely due to a Substance Induced Anxiety Disorder rather than a primary anxiety disorder?
+- **A.** Anxiety preceded the substance use.
+- **B.** Anxiety persists well beyond the expected withdrawal period.
+- **C.** Symptoms resolve within days to one month of substance cessation.
+- **D.** Symptoms occur only during a manic episode.
+- **E.** Symptoms are fully explained by a history of trauma.
+### 24. Which substance is listed as commonly causing anxiety symptoms during the intoxication phase?
+- **A.** Alcohol
+- **B.** Benzodiazepines
+- **C.** Opioids
+- **D.** Stimulants
+- **E.** Thyroid hormones (in appropriate replacement dose)
+### 25. Which substance is listed as commonly causing anxiety symptoms during the withdrawal phase?
+- **A.** Cannabis
+- **B.** Caffeine
+- **C.** Corticosteroids
+- **D.** Alcohol
+- **E.** Bronchodilators (Beta-agonists)
+### 26. An Anxiety Disorder Due to Another Medical Condition requires evidence that the disturbance is a direct physiological consequence of the medical condition. Which of the following endocrine conditions is listed as a potential cause?
+- **A.** Hyperthyroidism
+- **B.** Type 2 Diabetes Mellitus
+- **C.** Hypothyroidism
+- **D.** Adrenal insufficiency (Addison's)
+- **E.** All of the above are listed as endocrine causes
+### 27. The clinical pearl for late-onset anxiety symptoms (first presentation after age 35) without clear psychosocial stressors suggests maintaining heightened suspicion for:
+- **A.** Dissociative Identity Disorder.
+- **B.** Neurocognitive Disorder.
+- **C.** Underlying medical conditions or substance-related causes.
+- **D.** Conduct Disorder.
+- **E.** Primary Social Anxiety Disorder.
+### 28. In the management of secondary anxiety disorders, the paramount goal is:
+- **A.** Immediate prescription of high-dose SSRIs.
+- **B.** Treating the underlying cause (e.g., treating hyperthyroidism, supporting substance cessation).
+- **C.** Psychodynamic psychotherapy alone.
+- **D.** Avoiding all medical investigation to reduce patient anxiety.
+- **E.** Focusing solely on behavioral activation.
+### 29. The Locus Coeruleus is a brain region involved in the neurobiology of anxiety, primarily relating to the function of which neurotransmitter system?
+- **A.** GABA system
+- **B.** Serotonin system
+- **C.** Noradrenergic arousal system
+- **D.** Dopaminergic system
+- **E.** Glutamate system
+### 30. The onset of anxiety disorders typically peaks between which ages?
+- **A.** 5-10 years
+- **B.** 10-15 years
+- **C.** 15-35 years
+- **D.** 35-50 years
+- **E.** 50-65 years
+
+### Answers to Topic 3: Anxiety Disorders
+
+**Answer key**
+
+Answer
+**Answer key**
+
+Answer
+**Answer key**
+
+1.
+C
+11.
+C
+Answer
+21.
+2.
+B
+12.
+A
+C
+22.
+B
+**Answer key**
+
+Answer
+**Answer key**
+
+Answer
+**Answer key**
+
+3.
+D
+13.
+A
+Answer
+23.
+4.
+E
+14.
+D
+C
+24.
+5.
+C
+15.
+C
+D
+25.
+6.
+C
+16.
+C
+D
+26.
+7.
+C
+17.
+B
+E
+27.
+8.
+B
+18.
+C
+C
+28.
+9.
+C
+19.
+C
+B
+29.
+10.
+B
+20.
+B
+C
+30.
+C
+
+## Topic 4: OCD and Stress-Related Disorders
+
+**Multiple Choice Questions (MCQs)**
+
+### 1. According to DSM-5 criteria, a patient's symptoms of Obsessive-Compulsive Disorder (OCD) are considered time-consuming or cause significant distress if they take, on average, more than what duration per day?
+- **A.** 15 minutes
+- **B.** 30 minutes
+- **C.** 1 hour
+- **D.** 3 hours
+- **E.** 6 hours
+### 2. Obsessions are defined as recurrent, persistent, intrusive thoughts, urges, or images experienced as unwanted and causing marked anxiety or distress. What is the individual's typical attempt to deal with these thoughts?
+- **A.** Embracing the thoughts as ego-syntonic.
+- **B.** Neutralizing them with other thoughts or actions.
+- **C.** Sharing them immediately with others.
+- **D.** Ignoring them, which always resolves the anxiety.
+- **E.** Treating them as a sign of psychosis.
+### 3. Which of the following is listed as a common theme for OCD obsessions?
+- **A.** Excessive reassurance-seeking
+- **B.** Checking behaviours
+- **C.** Symmetry, ordering, and 'just right' feelings
+- **D.** Washing and cleaning rituals
+- **E.** Mental rituals (praying, reviewing)
+### 4. Compulsions are defined as repetitive behaviours or mental acts performed in response to obsessions. What is the primary goal of performing a compulsion in the short term?
+- **A.** Gaining insight into the irrationality of the thought.
+- **B.** Preventing the thought from ever recurring.
+- **C.** Achieving long-term therapeutic change.
+- **D.** Reducing distress or preventing feared outcomes.
+- **E.** Demonstrating control over reality.
+### 5. A patient reports having intrusive thoughts that she might accidentally harm someone she loves. She spends hours mentally reviewing every action she takes to confirm she did not cause harm. The mental reviewing and checking actions are examples of:
+- **A.** Obsessions
+- **B.** Avoidance (Criterion C for PTSD)
+- **C.** Compulsions (covert and overt rituals)
+- **D.** Delusional ideas
+- **E.** Negative cognitions
+### 6. In the context of the OCD cycle, which step immediately precedes the Compulsion?
+- **A.** Relief
+- **B.** Obsession
+- **C.** Anxiety
+- **D.** Reinforcement
+- **E.** Insight
+### 7. Which specifier for OCD indicates the patient acknowledges that the beliefs related to OCD (e.g., "I must wash 10 times or my family will die") are probably not true?
+- **A.** Absent insight / delusional beliefs
+- **B.** Poor insight
+- **C.** Good or fair insight
+- **D.** Tic-related
+- **E.** Treatment-resistant
+### 8. Which standardized, clinician-administered scale is considered the Gold Standard for quantifying the severity of Obsessive-Compulsive Disorder?
+- **A.** PHQ-9
+- **B.** GAD-7
+- **C.** PCL-5
+- **D.** Yale-Brown Obsessive Compulsive Scale (Y-BOCS)
+- **E.** Structured Clinical Interview (SCID-5)
+### 9. What is the recommended first-line psychological intervention for Obsessive-Compulsive Disorder (OCD)?
+- **A.** Eye Movement Desensitisation and Reprocessing (EMDR)
+- **B.** Trauma-Focused Cognitive Behavioural Therapy (TF-CBT)
+- **C.** Exposure and Response Prevention (ERP)
+- **D.** Deep Brain Stimulation (DBS)
+- **E.** Psychodynamic therapy
+### 10. When prescribing SSRIs for OCD, compared to treating Major Depressive Disorder, which strategy is often required?
+- **A.** Lower doses and shorter trials.
+- **B.** Higher doses and longer trials (10-12 weeks).
+- **C.** Starting with second-generation antipsychotics.
+- **D.** Avoiding the use of SSRIs entirely.
+- **E.** Using only Clomipramine due to its superior safety profile.
+### 11. According to the DSM-5 criteria for Post-Traumatic Stress Disorder (PTSD), exposure to trauma via which route does NOT typically qualify for Criterion A (Trauma Exposure)?
+- **A.** Direct experience of the trauma.
+- **B.** Witnessing the trauma in person.
+- **C.** Repeated or extreme indirect exposure to aversive details in the course of professional duties (e.g., first responders).
+- **D.** Learning about the trauma to a close family member or friend.
+- **E.** Media exposure alone (unless work-related).
+### 12. Which core symptom cluster for PTSD includes recurrent intrusive memories, traumatic nightmares, and dissociative reactions (flashbacks)?
+- **A.** Criterion C: Avoidance
+- **B.** Criterion D: Negative Cognitions/Mood
+- **C.** Criterion B: Intrusion
+- **D.** Criterion E: Arousal/Reactivity
+- **E.** Criterion A: Trauma Exposure
+### 13. The PTSD symptom cluster characterized by irritability/aggression, hypervigilance, exaggerated startle response, and sleep disturbance is:
+- **A.** Intrusion
+- **B.** Avoidance
+- **C.** Negative Cognitions/Mood
+- **D.** Arousal/Reactivity
+- **E.** Dissociation
+### 14. What is the required duration of symptoms for a diagnosis of Post-Traumatic Stress Disorder (PTSD)?
+- **A.** 3 days to 1 month
+- **B.** \ge 1 day and < 1 month
+- **C.** \ge 1 month
+- **D.** \ge 6 months
+- **E.** \ge 1 year
+### 15. Acute Stress Disorder is differentiated from PTSD primarily by which feature?
+- **A.** The presence of dissociative symptoms.
+- **B.** The type of trauma exposure.
+- **C.** The symptom duration (3 days to 1 month).
+- **D.** The absence of avoidance symptoms.
+- **E.** The presence of functional impairment.
+### 16. Which of the following is recognized as a first-line pharmacological treatment for Post Traumatic Stress Disorder (PTSD)?
+- **A.** Prazosin
+- **B.** Clonazepam
+- **C.** Sertraline
+- **D.** Lithium
+- **E.** Methylphenidate
+### 17. Which medication is specifically mentioned as an adjunctive option for treating trauma related nightmares in PTSD?
+- **A.** Sertraline
+- **B.** Paroxetine
+- **C.** Venlafaxine
+- **D.** Prazosin
+- **E.** Aripiprazole
+### 18. The PTSD symptom cluster that includes inability to recall key features of the trauma, negative beliefs about the world, and detachment from others is:
+- **A.** Intrusion
+- **B.** Avoidance
+- **C.** Negative Cognitions/Mood
+- **D.** Arousal/Reactivity
+- **E.** Dissociation
+### 19. Which evidence-based psychological intervention for PTSD is listed as an alternative to Trauma-Focused Cognitive Behavioural Therapy (TF-CBT)?
+- **A.** Psychodynamic Therapy
+- **B.** Deep Brain Stimulation
+- **C.** Eye Movement Desensitisation and Reprocessing (EMDR)
+- **D.** Mindfulness-Based Stress Reduction
+- **E.** Exposure and Response Prevention (ERP)
+### 20. What is the approximate lifetime prevalence of Post-Traumatic Stress Disorder (PTSD)?
+- **A.** \sim 20\%
+- **B.** \sim 8\%
+- **C.** \sim 5\%
+- **D.** \sim 1\%
+- **E.** \sim 50\%
+### 21. Adjustment Disorder is differentiated from Acute Stress Disorder and PTSD primarily because the stressor type is:
+- **A.** Only a life-threatening event.
+- **B.** Only military combat.
+- **C.** Only related to childhood abuse.
+- **D.** An identifiable stressor of any severity (not necessarily life-threatening).
+- **E.** Always medically unexplained.
+### 22. What neurobiological dysfunction is associated with the pathophysiology of Obsessive Compulsive Disorder (OCD)?
+- **A.** Amygdala hyperactivity
+- **B.** Prefrontal cortex hypofunction
+- **C.** Cortico-striato-thalamo-cortical (CSTC) circuit dysfunction
+- **D.** Excess mesolimbic dopamine
+- **E.** Glutamate hypofunction
+### 23. A score of \ge 33 on which standardized, self-report measure suggests a provisional diagnosis of PTSD according to the criteria outlined in the presentation?
+- **A.** Y-BOCS
+- **B.** GAD-7
+- **C.** PCL-5
+- **D.** PHQ-9
+- **E.** MMSE
+### 24. What is the recommended frequency for monitoring suicidality in adolescents prescribed an SSRI for depression/trauma, particularly during the first month of treatment?
+- **A.** Monthly visits
+- **B.** Bi-weekly visits
+- **C.** Weekly visits
+- **D.** Quarterly visits
+- **E.** Annually
+### 25. In the treatment of severe, refractory OCD, which advanced intervention might be considered?
+- **A.** Electroconvulsive Therapy (ECT)
+- **B.** Low-dose Prazosin
+- **C.** Deep Brain Stimulation (DBS)
+- **D.** Short-term Benzodiazepines
+- **E.** Psychoeducation alone
+### 26. Which type of cognitive distortion related to Criterion D (Negative Cognitions/Mood) in PTSD involves the trauma survivor believing they caused or deserved the traumatic event?
+- **A.** Diminished interest
+- **B.** Detachment from others
+- **C.** Distorted blame cognitions
+- **D.** Inability to experience positive emotions
+- **E.** Persistent negative emotional state
+### 27. What proportion of patients with Acute Stress Disorder are predicted to develop chronic PTSD?
+- **A.** Approximately 10\%
+- **B.** Approximately 25\%
+- **C.** Approximately 50\%
+- **D.** Approximately 75\%
+- **E.** Approximately 100\%
+### 28. Which characteristic of compulsions differentiates them from regular habits or routines?
+- **A.** They provide immediate, long-lasting relief.
+- **B.** They are easily stopped once recognized as excessive.
+- **C.** They are not realistically connected to the feared outcome or are clearly excessive.
+- **D.** They are always visible behavioural acts.
+- **E.** They are ego-syntonic (in line with one's self-image).
+### 29. Which SSRI is FDA-approved for treating PTSD, as listed in the presentation?
+- **A.** Fluoxetine
+- **B.** Citalopram
+- **C.** Sertraline
+- **D.** Escitalopram
+- **E.** Venlafaxine
+### 30. Which core feature is emphasized in the DSM-5 criteria for OCD regarding the relationship between the thought/image and the individual's experience?
+- **A.** The obsession is experienced as pleasurable.
+- **B.** The obsession is viewed as reality-based.
+- **C.** The obsession is experienced as unwanted and causes anxiety or distress.
+- **D.** The obsession must be non-bizarre and mood-congruent.
+- **E.** The obsession must be consistent with the individual's values.
+
+### Answers to Topic 4: Obsessive-Compulsive and Stress-Related Disorders
+
+**Answer key**
+
+**Answer 1.** C 11. E 21. D
+**Answer 2.** B 12. C 22. C
+**Answer 3.** C 13. D 23. C
+**Answer 4.** D 14. C 24. C
+**Answer 5.** C 15. C 25. C
+**Answer 6.** C 16. C 26. C
+**Answer 7.** C 17. D 27. C
+**Answer 8.** D 18. C 28. C
+**Answer 9.** C 19. C 29. C
+**Answer 10.** B 20. B 30. C
+
+## Topic 5: Somatic Symptom and Dissociative Disorders
+
+**Multiple Choice Questions (MCQs)**
+
+### 1. The DSM-5 classification of Somatic Symptom Disorder (SSD) shifted focus from "medically unexplained symptoms" to positive diagnostic criteria emphasizing:
+- **A.** The severity of physical pain reported by the patient.
+- **B.** The number of specialists consulted by the patient.
+- **C.** The psychological response to somatic symptoms.
+- **D.** The presence of a clear neurological deficit.
+- **E.** The use of specific pharmacological treatment.
+### 2. Somatic Symptom Disorder (SSD) requires the presence of one or more somatic symptoms that are distressing or result in significant disruption of daily life, plus at least one of which Criterion B features?
+- **A.** Presence of two or more distinct personality states.
+- **B.** Disproportionate and persistent thoughts about the seriousness of symptoms.
+- **C.** Inability to recall important autobiographical information.
+- **D.** Experience of detachment from one's mental processes.
+- **E.** Symptoms persisting for less than 3 months.
+### 3. What is the minimum typical duration required for the state of being symptomatic to be considered persistent for a diagnosis of Somatic Symptom Disorder (SSD)?
+- **A.** More than 1 month
+- **B.** More than 3 months
+- **C.** More than 6 months
+- **D.** More than 1 year
+- **E.** More than 2 years
+### 4. A patient reports having high health anxiety and a persistent preoccupation with having or acquiring a serious illness, despite minimal or no somatic symptoms and medical reassurance. This presentation is most consistent with:
+- **A.** Somatic Symptom Disorder (SSD)
+- **B.** Conversion Disorder
+- **C.** Illness Anxiety Disorder
+- **D.** Factitious Disorder
+- **E.** Depersonalization-Derealization Disorder
+### 5. Which specific criterion is used to differentiate Severe Somatic Symptom Disorder from Mild or Moderate forms?
+- **A.** The presence of two or more Criterion B symptoms plus multiple somatic complaints (or one very severe symptom).
+- **B.** The presence of only one Criterion B symptom.
+- **C.** The symptoms are completely medically unexplained.
+- **D.** The patient lacks any insight into their condition.
+- **E.** The duration of symptoms is less than 6 months.
+### 6. Conversion Disorder (Functional Neurological Symptom Disorder) is defined by one or more symptoms of altered voluntary motor or sensory function that are:
+- **A.** Intentionally produced for secondary gain.
+- **B.** Clearly explained by recognized neurological conditions.
+- **C.** Incompatible with recognized neurological conditions, with clinical findings of internal inconsistency.
+- **D.** Preceded by a period of major depression.
+- **E.** Associated with depersonalization only.
+### 7. A key clinical sign for functional leg weakness used in the diagnosis of Conversion Disorder is:
+- **A.** Romberg's Sign
+- **B.** Hoover's Sign
+- **C.** Babinski's Sign
+- **D.** Cogwheel Rigidity
+- **E.** Decorticate Posturing
+### 8. In Conversion Disorder, the DSM-5 criteria emphasizes which aspect regarding the psychological stressor?
+- **A.** A psychological stressor must be clearly identified for the diagnosis.
+- **B.** Psychological stressors are no longer required for diagnosis.
+- **C.** Psychological stressors must precede the symptom by at least 6 months.
+- **D.** The stressor must be life-threatening and unresolved.
+- **E.** The stressor must be related to an intimate relationship.
+### 9. Which motor symptom is listed as a common presentation of Conversion Disorder?
+- **A.** Waxy flexibility
+- **B.** Paralysis or weakness
+- **C.** Neologisms
+- **D.** Clanging
+- **E.** Alogia
+### 10. Dissociative disorders involve disruption of and/or discontinuity in the normal integration of which of the following?
+- **A.** Consciousness
+- **B.** Memory
+- **C.** Identity
+- **D.** Perception
+- **E.** All of the above
+### 11. Dissociative Identity Disorder (DID) is characterized by the presence of at least how many distinct personality states?
+- **A.** One
+- **B.** Two or more
+- **C.** Five or more
+- **D.** Ten or more
+- **E.** Zero (only identity confusion)
+### 12. The historical term for Dissociative Identity Disorder (DID) was:
+- **A.** Hypochondriasis
+- **B.** Multiple Personality Disorder
+- **C.** Hysterical Neurosis
+- **D.** Somatoform Disorder
+- **E.** Conversion Reaction
+### 13. Dissociative Amnesia is defined as the inability to recall important autobiographical information, usually traumatic or stressful, that is too extensive to be explained by:
+- **A.** Generalized amnesia
+- **B.** Ordinary forgetfulness
+- **C.** Retrograde amnesia
+- **D.** Anterograde amnesia
+- **E.** Dissociative fugue
+### 14. Which specific symptom occurs in Dissociative Amnesia, characterized by purposeful travel or bewildered wandering with amnesia for identity or other autobiographical information?
+- **A.** Déjà vu
+- **B.** Confabulation
+- **C.** Dissociative fugue
+- **D.** Derealization
+- **E.** Depersonalization
+### 15. Persistent or recurrent experiences of detachment from one's surroundings, where people or objects seem unreal, dreamlike, or distorted, is termed:
+- **A.** Depersonalization
+- **B.** Derealization
+- **C.** Confabulation
+- **D.** Illness Anxiety
+- **E.** Dissociative Amnesia
+### 16. The key feature in Depersonalization-Derealization Disorder that helps distinguish it from psychotic disorders is that:
+- **A.** The symptoms are always short-lived.
+- **B.** The symptoms are always associated with a clear stressor.
+- **C.** Reality testing remains intact (insight is preserved).
+- **D.** The symptoms are only depersonalization, not derealization.
+- **E.** The symptoms respond immediately to SSRIs.
+### 17. Which etiological factor almost always underlies the development of severe Dissociative Disorders?
+- **A.** Genetic predisposition
+- **B.** Minor life stressors
+- **C.** Severe, typically early, childhood trauma
+- **D.** Substance intoxication
+- **E.** Neurocognitive deficits
+### 18. What is the approximate prevalence of Somatic Symptom Disorder in general medical settings?
+- **A.** $1\%$ to $2\%$
+- **B.** $5\%$ to $7\%$
+- **C.** $10\%$ to $15\%$
+- **D.** $20\%$ to $25\%$
+- **E.** $50\%$
+### 19. What is the approximate female to male ratio for diagnosis across most Somatic Symptom Disorders?
+- **A.** $1:1$
+- **B.** $2:1$
+- **C.** $3:1$
+- **D.** $5:1$
+- **E.** $10:1$
+### 20. What is a recommended management approach for a patient with Somatic Symptom Disorder?
+- **A.** Encourage frequent, unscheduled, symptom-focused visits (PRN).
+- **B.** Establish a collaborative relationship and validate symptoms as real.
+- **C.** Immediately initiate high-dose benzodiazepines.
+- **D.** Repeatedly reassure the patient that their symptoms are "all in their head."
+- **E.** Recommend multiple, concurrent specialist referrals.
+### 21. Which therapeutic intervention is listed as evidence-based for treating Somatic Symptom Disorders?
+- **A.** Psychoanalysis
+- **B.** Trauma-Focused CBT (TF-CBT)
+- **C.** Exposure and Response Prevention (ERP)
+- **D.** Cognitive-Behavioral Therapy (CBT) targeting catastrophic thinking and reassurance-seeking
+- **E.** Deep Brain Stimulation
+### 22. What is the key focus in the long-term management of Somatic Symptom Disorders, rather than complete symptom resolution?
+- **A.** Finding the single underlying medical cause.
+- **B.** Complete elimination of all health anxiety.
+- **C.** Improving quality of life and functioning.
+- **D.** Proving the symptoms are not organic.
+- **E.** Minimizing all pharmacological interventions.
+### 23. Factitious Disorder is characterized by falsification of physical or psychological signs or symptoms, with deceptive behavior present even without:
+- **A.** Symptom persistence for 6 months.
+- **B.** An underlying medical condition.
+- **C.** Evidence of internal inconsistency.
+- **D.** Obvious external rewards.
+- **E.** A history of childhood trauma.
+### 24. Psychological Factors Affecting Other Medical Conditions is a DSM-5 category where psychological factors adversely affect a medical condition by:
+- **A.** Influencing its course.
+- **B.** Interfering with its treatment.
+- **C.** Posing additional health risks.
+- **D.** All of the above.
+- **E.** Causing dissociative amnesia.
+### 25. The shift in DSM-5 to focus on the psychological response rather than medically unexplained symptoms reduces diagnostic uncertainty and the potential for:
+- **A.** Misdiagnosis of Schizophrenia.
+- **B.** Dismissing patient concerns.
+- **C.** High comorbidity rates.
+- **D.** Late onset of symptoms.
+- **E.** Chronic functional impairment.
+### 26. Which of the following is an example of a sensory symptom seen in Conversion Disorder?
+- **A.** Abnormal movements (tremor, dystonia)
+- **B.** Seizure-like episodes (PNES)
+- **C.** Visual disturbances (blindness, tunnel vision)
+- **D.** Gait abnormalities
+- **E.** Speech symptoms (dysphonia)
+### 27. The clinical presentation of Psychogenic Non-Epileptic Seizures (PNES), a form of Conversion Disorder, often includes which feature?
+- **A.** Tonic-clonic movements with loss of consciousness.
+- **B.** Preserved consciousness and side-to-side head movements.
+- **C.** Positive postictal confusion.
+- **D.** Response to anti-epileptic medication.
+- **E.** Clear electroencephalogram (EEG) abnormalities during the event.
+### 28. The concept that dissociation exists on a continuum suggests that normal everyday experiences like highway hypnosis are related to which pathological conditions?
+- **A.** Factitious disorders
+- **B.** Somatic symptom disorders
+- **C.** Dissociative disorders
+- **D.** Conversion disorders
+- **E.** Substance-induced psychoses
+### 29. In the context of Somatic Symptom Disorder management, the therapeutic goal for behavioral activation is:
+- **A.** To increase health-related researching activities.
+- **B.** To stop all physical activity entirely.
+- **C.** To gradually increase engagement in avoided activities.
+- **D.** To schedule more visits to the emergency department.
+- **E.** To focus exclusively on symptom elimination.
+### 30. A patient reports feeling detached and observing his own body and mental processes from an outside perspective. This is specifically described as:
+- **A.** Derealization
+- **B.** Confabulation
+- **C.** Dissociative fugue
+- **D.** Depersonalization
+- **E.** Illusory body sensation
+
+### Answers to Topic 5: Somatic Symptom and Dissociative Disorders
+
+**Answer key**
+
+Answer
+**Answer key**
+
+Answer
+**Answer key**
+
+1.
+C
+11.
+B
+Answer
+21.
+2.
+B
+12.
+B
+D
+22.
+3.
+C
+13.
+B
+C
+23.
+4.
+C
+14.
+C
+D
+24.
+5.
+A
+15.
+B
+D
+25.
+6.
+C
+16.
+C
+B
+26.
+C
+**Answer key**
+
+Answer
+**Answer key**
+
+Answer
+**Answer key**
+
+7.
+B
+17.
+C
+Answer
+27.
+8.
+B
+18.
+B
+B
+28.
+9.
+B
+19.
+C
+C
+29.
+10.
+E
+20.
+B
+C
+30.
+D
+
+## Topic 6: Child and Adolescent Psychiatry
+
+Depression, Substance Use)
+**Multiple Choice Questions (MCQs)**
+
+### 1. Attention Deficit/Hyperactivity Disorder (ADHD) requires a persistent pattern of inattention and/or hyperactivity-impulsivity that interferes with functioning. Symptoms must be present in a minimum of how many settings (e.g., home, school, work)?
+- **A.** One
+- **B.** Two or more
+- **C.** Three or more
+- **D.** Only one setting (school or home)
+- **E.** At least four settings
+### 2. For a child under 17 years old to be diagnosed with ADHD, symptoms must be present for at least 6 months, inappropriate for the developmental level, and have an onset before what age?
+- **A.** Age 6
+- **B.** Age 8
+- **C.** Age 10
+- **D.** Age 12
+- **E.** Age 14
+### 3. The required number of symptoms of inattention and/or hyperactivity-impulsivity for a diagnosis of ADHD in adolescents aged 17 years and adults is:
+- **A.** Two or more
+- **B.** Four or more
+- **C.** Five or more
+- **D.** Six or more
+- **E.** Seven or more
+### 4. Which ADHD presentation subtype is identified as the most common overall?
+- **A.** Predominantly Inattentive Presentation
+- **B.** Predominantly Hyperactive-Impulsive Presentation
+- **C.** Combined Presentation
+- **D.** Not Otherwise Specified Presentation
+- **E.** Residual Presentation
+### 5. The first-line pharmacological treatment options for ADHD, as listed in the slides, are:
+- **A.** SSRIs and SNRIs
+- **B.** Atomoxetine and Clonidine
+- **C.** Methylphenidate and Amphetamine salts
+- **D.** Clozapine and Risperidone
+- **E.** Fluoxetine and Escitalopram
+### 6. Which psychosocial intervention is specifically mentioned as a component of the multimodal treatment approach for ADHD in young children?
+- **A.** Cognitive-behavioral therapy for adolescents
+- **B.** Deep brain stimulation
+- **C.** Behavioral parent training programs
+- **D.** Psychoanalysis
+- **E.** Eye Movement Desensitisation and Reprocessing (EMDR)
+### 7. A child diagnosed with Autism Spectrum Disorder (ASD) shows difficulty developing and maintaining relationships and abnormal conversation skills. These features fall under which core diagnostic criterion?
+- **A.** Restricted, Repetitive Behaviors
+- **B.** Hyper- or Hyporeactivity to Sensory Input
+- **C.** Persistent Deficits in Social Communication and Interaction
+- **D.** Insistence on Sameness
+- **E.** Stereotyped or Repetitive Motor Movements
+### 8. The DSM-5 criteria for Autism Spectrum Disorder (ASD) requires the presence of how many of the three criteria for Persistent Deficits in Social Communication and Interaction?
+- **A.** At least one
+- **B.** At least two
+- **C.** All three
+- **D.** At least four
+- **E.** At least five
+### 9. Which of the following must be present (at least two criteria) for the diagnosis of Autism Spectrum Disorder?
+- **A.** Difficulty developing relationships
+- **B.** Nonverbal communication challenges
+- **C.** Highly restricted, fixated interests abnormal in intensity or focus
+- **D.** Deficits in social-emotional reciprocity
+- **E.** All four criteria must be met
+### 10. ASD Severity Level 1 is defined as requiring:
+- **A.** No support
+- **B.** Requiring support
+- **C.** Requiring substantial support
+- **D.** Requiring very substantial support
+- **E.** Requiring medication only
+### 11. What is the recommended early intervention for children under 5 years old with ASD, involving 25-40 hours weekly, which shows significant improvements in IQ and language?
+- **A.** Social Skills Training
+- **B.** Speech-Language Therapy only
+- **C.** Applied Behavior Analysis (ABA) with Early Intensive Behavioral Intervention
+- **D.** Pharmacotherapy with Risperidone
+- **E.** School-based accommodations
+### 12. The most common presentation of Major Depressive Disorder (MDD) in adolescents, compared to sadness in adults, is often:
+- **A.** Increased pleasure (anhedonia reversed)
+- **B.** Irritability
+- **C.** Psychomotor agitation only
+- **D.** Clear verbalization of sad feelings
+- **E.** Excessive sleep (hypersomnia only)
+### 13. For the diagnosis of Major Depressive Disorder in adolescents, the core mood symptoms (depressed/irritable mood OR diminished interest/pleasure) must be present for a minimum duration of:
+- **A.** 1 week
+- **B.** 2 weeks
+- **C.** 1 month
+- **D.** 3 months
+- **E.** 6 months
+### 14. Which symptom is considered a Neurovegetative sign in adolescent depression?
+- **A.** Feelings of worthlessness
+- **B.** Suicidal ideation
+- **C.** Sleep disturbance
+- **D.** Diminished ability to concentrate
+- **E.** Irritability
+### 15. What is the recommended first-line pharmacological treatment for moderate-to-severe depression in adolescents when combined with psychotherapy?
+- **A.** Benzodiazepines
+- **B.** Stimulants
+- **C.** SSRIs (Fluoxetine or Escitalopram)
+- **D.** Antipsychotics
+- **E.** Lithium
+### 16. Which of the following is an example of a core domain of behavior for a diagnosis of Conduct Disorder?
+- **A.** Stereotyped or repetitive motor movements
+- **B.** Difficulty in social-emotional reciprocity
+- **C.** Aggression to people or animals
+- **D.** Persistent worry about attachment figures
+- **E.** Hypervigilance
+### 17. Conduct Disorder requires a repetitive and persistent pattern of behavior violating the basic rights of others or major age-appropriate societal norms/rules, with at least how many criteria present in the past 12 months?
+- **A.** One
+- **B.** Two
+- **C.** Three
+- **D.** Five
+- **E.** Six
+### 18. In the context of adolescent substance use, which screening tool is a 6-question instrument used to identify high-risk use (score $\ge 2$)?
+- **A.** PHQ-A
+- **B.** PCL-5
+- **C.** CRAFFT
+- **D.** Y-BOCS
+- **E.** MMSE
+### 19. Which substance is noted in the slides as being the most prevalent substance use among adolescents?
+- **A.** Cannabis
+- **B.** Prescribed opioids
+- **C.** Alcohol
+- **D.** Vaping/nicotine
+- **E.** Cocaine
+### 20. Which principle is emphasized as critical when assessing adolescents for substance use disorders to ensure honest disclosure?
+- **A.** Mandatory parental presence
+- **B.** Immediate reporting to school authorities
+- **C.** Strict confidentiality
+- **D.** Immediate mandatory detox referral
+- **E.** Starting high-dose medication
+### 21. What is the significance of "Brain development continues through age 25" in treating adolescents?
+- **A.** It means all treatments are ineffective until after age 25.
+- **B.** It influences symptom presentation and treatment response.
+- **C.** It dictates that only medication should be used.
+- **D.** It means developmental context is irrelevant.
+- **E.** It applies only to Conduct Disorder.
+### 22. For ADHD, which is listed as a potential cause?
+- **A.** Genes
+- **B.** Environmental Factors
+- **C.** Brain Injuries
+- **D.** Prenatal Factors
+- **E.** All of the above
+### 23. Which early warning sign for Autism Spectrum Disorder (ASD) should prompt further investigation?
+- **A.** Hyperactivity only
+- **B.** No babbling by 12 months
+- **C.** Onset of symptoms after age 12
+- **D.** Difficulty concentrating in class only
+- **E.** Occasional tantrums
+### 24. Which type of comorbidity is identified as the "rule, not the exception" in child and adolescent psychiatry?
+- **A.** Only ADHD and ASD
+- **B.** Only Depression and Conduct Disorder
+- **C.** Co-occurring disorders (e.g., Depression and Substance Use)
+- **D.** Only Anxiety and Psychosis
+- **E.** Somatic symptoms and Dissociation
+### 25. Which symptom pattern in adolescent depression is listed as a common presentation that is less likely to be verbalized than in adults?
+- **A.** Risk-taking behaviors
+- **B.** Hypervigilance
+- **C.** Clang associations
+- **D.** Delusions of grandeur
+- **E.** Excessive sleep only
+### 26. Which type of psychological intervention is most appropriate for mild to moderate depression in adolescents as monotherapy?
+- **A.** Psychoeducation alone
+- **B.** Cognitive Behavioural Therapy (CBT) or Interpersonal Therapy for Adolescents (IPT-A)
+- **C.** Prolonged Exposure Therapy
+- **D.** Family Therapy (without the child)
+- **E.** Only SSRIs
+### 27. What is the typical timeframe for monitoring symptom response when initiating combined treatment for adolescent depression?
+- **A.** $1-4$ days
+- **B.** $1-2$ weeks
+- **C.** $12-16$ sessions (with $60\%$ response rate expected)
+- **D.** $1$ year
+- **E.** Response is immediate
+### 28. According to the DSM-5 criteria, what must be present for the diagnosis of Conduct Disorder to ensure that the required pattern is met?
+- **A.** At least three criteria from the core domains present in the past 12 months, with at least one in the past 6 months.
+- **B.** All four core domains (Aggression, Destruction, Deceitfulness, Rule Violations) must be met.
+- **C.** The behavior must be due to an underlying psychotic disorder.
+- **D.** The individual must be over the age of 18.
+- **E.** The symptoms must only be present at home.
+### 29. In the management of child/adolescent psychiatry, which approach is highlighted as crucial for treatment success?
+- **A.** Focusing only on the individual child.
+- **B.** Avoiding all family involvement.
+- **C.** Family engagement and psychoeducation.
+- **D.** Relying exclusively on medication.
+- **E.** Treating only the most severe symptom.
+### 30. The severity levels of Autism Spectrum Disorder (Level 1, 2, 3) are primarily guides for:
+- **A.** The required duration of symptoms.
+- **B.** The type and amount of support required.
+- **C.** The specific genetic cause of the disorder.
+- **D.** The likelihood of comorbidity with ADHD.
+- **E.** The choice between stimulants or non-stimulants.
+
+### Answers to Topic 6: Child and Adolescent Psychiatry
+
+**Answer key**
+
+**Answer 1.** B 11. C 21. B
+**Answer 2.** D 12. B 22. E
+**Answer 3.** C 13. B 23. B
+**Answer 4.** C 14. C 24. C
+**Answer 5.** C 15. C 25. A
+**Answer 6.** C 16. C 26. B
+**Answer 7.** C 17. C 27. C
+**Answer 8.** C 18. C 28. A
+**Answer 9.** C 19. C 29. C
+**Answer 10.** B 20. C 30. B
+
+## Topic 7: Liaison Psychiatry and Organic Disorders
+
+**Multiple Choice Questions (MCQs)**
+
+### 1. The Red Flag requiring urgent investigation in a medical patient presenting with psychiatric symptoms is:
+- **A.** Presence of mild depressive symptoms
+- **B.** First psychiatric episode after age 40
+- **C.** Family history of bipolar disorder
+- **D.** Poor response to psychotherapy
+- **E.** History of remote childhood trauma
+### 2. Which clinical finding is listed as a "Red Flag" requiring urgent investigation for an underlying medical cause of psychiatric symptoms?
+- **A.** Atypical presentation
+- **B.** Mild memory loss
+- **C.** Chronic, stable anxiety
+- **D.** Good response to standard psychotropics
+- **E.** Symptoms that fluctuate daily (excluding delirium)
+### 3. According to the liaison psychiatry essentials, Delirium is considered a:
+- **A.** Normal presentation in the elderly
+- **B.** Chronic neurocognitive disorder
+- **C.** Medical emergency
+- **D.** Functional neurological disorder
+- **E.** Primary psychotic disorder
+### 4. Which approach is paramount when using psychotropic medications in medically ill patients, due to potential drug interactions and organ dysfunction?
+- **A.** Prescribing high doses immediately for quick effect
+- **B.** Starting low and going slow
+- **C.** Focusing only on the psychiatric diagnosis
+- **D.** Avoiding all medication entirely
+- **E.** Relying solely on patient self-report of side effects
+### 5. Which laboratory investigation is considered part of the basic screening panel when evaluating psychiatric symptoms in a medical patient?
+- **A.** Full blood count (CBC)
+- **B.** Autoimmune screen (if no suspicion)
+- **C.** Lumbar puncture (if no suspicion)
+- **D.** Genetic testing for neurocognitive disorders
+- **E.** All specific viral serology
+### 6. In Major Neurocognitive Disorders (Dementia), the DSM-5 criteria require evidence of cognitive decline from previous performance in one or more specific domains. Which of the following is an example of such a domain?
+- **A.** Complex attention
+- **B.** Social cognition
+- **C.** Learning and memory
+- **D.** Executive function
+- **E.** All of the above
+### 7. The most common cause of Major Neurocognitive Disorder (60-80% prevalence) is characterized by insidious onset, gradual progression, and predominant memory impairment early in the course. This is:
+- **A.** Vascular Neurocognitive Disorder
+- **B.** Neurocognitive Disorder with Lewy Bodies
+- **C.** Alzheimer's Disease
+- **D.** Frontotemporal Neurocognitive Disorder
+- **E.** Hypothyroidism
+### 8. Which neurocognitive disorder is characterized by fluctuating cognition, recurrent visual hallucinations, and parkinsonism?
+- **A.** Alzheimer's Disease
+- **B.** Vascular Neurocognitive Disorder
+- **C.** Neurocognitive Disorder with Lewy Bodies
+- **D.** Frontotemporal Neurocognitive Disorder
+- **E.** Neurocognitive Disorder due to HIV
+### 9. A key clinical feature of Neurocognitive Disorder with Lewy Bodies is:
+- **A.** Absence of motor symptoms
+- **B.** Extreme sensitivity to antipsychotics
+- **C.** Prominent language impairment in the early stages
+- **D.** Stepwise deterioration
+- **E.** Onset typically after age
+### 10. A patient presents with a history of hypertension and diabetes, exhibiting a stepwise deterioration in cognitive function and focal neurological signs. This presentation is highly suggestive of:
+- **A.** Alzheimer's Disease
+- **B.** Neurocognitive Disorder with Lewy Bodies
+- **C.** Frontotemporal Neurocognitive Disorder
+- **D.** Vascular Neurocognitive Disorder
+- **E.** Delirium
+### 11. What is the key differentiation point between a Major and Mild Neurocognitive Disorder in the DSM-5?
+- **A.** Major involves predominant memory loss; Mild involves executive dysfunction.
+- **B.** Major involves psychosis; Mild does not.
+- **C.** Major involves significant functional impairment; Mild involves preserved independence. 30
+- **D.** Major is always irreversible; Mild is reversible.
+- **E.** Mild occurs after age 65; Major occurs before age.
+### 12. Which endocrine condition is frequently associated with depression (50-70%), anxiety, and cognitive impairment, as listed under psychiatric presentations of medical illnesses?
+- **A.** Hyperthyroidism
+- **B.** Addison's disease
+- **C.** Cushing's syndrome
+- **D.** Hypothyroidism
+- **E.** Phaeochromocytoma
+### 13. The psychiatric presentation often referred to as "myxedema madness" is associated with:
+- **A.** Hyperthyroidism
+- **B.** Hypothyroidism
+- **C.** Neurosyphilis
+- **D.** Multiple Sclerosis
+- **E.** Huntington's disease
+### 14. A 55-year-old patient presents with new-onset anxiety, irritability, and emotional lability. The consulting psychiatrist should rule out which underlying medical condition as a priority?
+- **A.** Epilepsy
+- **B.** Multiple Sclerosis
+- **C.** Hyperthyroidism
+- **D.** Parkinson's disease
+- **E.** Neurocognitive Disorder with Lewy Bodies
+### 15. Psychiatric symptoms may precede, accompany, or follow physical manifestations of medical conditions. This requires the clinician to maintain a high index of suspicion and perform a:
+- **A.** Genetic screening for all known disorders.
+- **B.** Referral to a neurosurgeon only.
+- **C.** Systematic evaluation to rule out organic etiologies.
+- **D.** Prescription of an SSRI before any investigation.
+- **E.** Relying solely on the patient's report of their physical symptoms.
+### 16. Which of the following is NOT listed as a neurological condition that can present with psychiatric symptoms?
+- **A.** Epilepsy
+- **B.** Parkinson's
+- **C.** Huntington's
+- **D.** Multiple Sclerosis
+- **E.** Fibromyalgia
+### 17. The key principle for the Integrated Management of psychiatric symptoms in medical patients is to:
+- **A.** Treat only the psychiatric diagnosis.
+- **B.** Treat only the underlying medical condition.
+- **C.** Treat the underlying medical condition and address psychiatric symptoms, considering medication interactions.
+- **D.** Immediately transfer care to a specialist psychiatrist.
+- **E.** Stop all medications to prevent drug interactions.
+### 18. What information is essential to gather in the comprehensive history for liaison psychiatry, regarding the timeline of symptoms?
+- **A.** Only the patient's current symptoms.
+- **B.** Timeline of psychiatric and medical symptoms.
+- **C.** Only recent family changes.
+- **D.** Only symptoms that have been fully investigated previously.
+- **E.** Only substance use history.
+### 19. In Major Neurocognitive Disorder due to Alzheimer's Disease, the predominant cognitive impairment early in the course involves:
+- **A.** Executive function
+- **B.** Language
+- **C.** Memory
+- **D.** Perceptual-motor function
+- **E.** Social cognition
+### 20. A patient presents with acute confusion or delirium. This mandates which step as a clinical Red Flag?
+- **A.** Discharge home with an antipsychotic.
+- **B.** Urgent investigation.
+- **C.** Counseling for stress management.
+- **D.** Assessment only by a medical student.
+- **E.** Long-term cognitive rehabilitation planning.
+### 21. What clinical presentation of Systemic Lupus Erythematosus (SLE) is listed as an associated psychiatric symptom?
+- **A.** Catatonia only
+- **B.** Delirium
+- **C.** Visual hallucinations only
+- **D.** Dissociative amnesia
+- **E.** Conversion symptoms
+### 22. The term "Neurocognitive Disorders" was introduced in the DSM-5 to replace the historical term:
+- **A.** Psychosis
+- **B.** Hysteria
+- **C.** Dementia
+- **D.** Somatoform Disorders
+- **E.** Neurosis
+### 23. A patient with Frontotemporal Neurocognitive Disorder is typically characterized by which presentation, particularly in the behavioral variant?
+- **A.** Predominant memory loss early on.
+- **B.** Younger onset (45-65 years) and personality change.
+- **C.** Prominent visual hallucinations.
+- **D.** Stepwise deterioration related to vascular events.
+- **E.** Extreme sensitivity to antipsychotics.
+### 24. What is the core deficit in Neurocognitive Disorders, regardless of whether they are Mild or Major?
+- **A.** Fixed false beliefs (delusions).
+- **B.** Cognitive decline from previous performance.
+- **C.** Excessive, uncontrollable worry.
+- **D.** Repetitive compulsive behaviors.
+- **E.** Catatonic signs.
+### 25. Psychosis can be induced by substances and medications. Which agent is listed as a potential non-illicit medication cause of psychosis?
+- **A.** Corticosteroids
+- **B.** SSRIs
+- **C.** Antihypertensives
+- **D.** Local anesthetics
+- **E.** Anti-diabetic drugs
+### 26. Which type of hallucination is listed as a common feature in Neurocognitive Disorder with Lewy Bodies?
+- **A.** Auditory commands
+- **B.** Tactile (formication)
+- **C.** Olfactory
+- **D.** Visual
+- **E.** Gustatory
+### 27. What is a key investigation needed when a patient's psychiatric symptoms are suspected to be due to Substance/Medication-induced Psychosis?
+- **A.** EEG
+- **B.** Lumbar puncture
+- **C.** Toxicology screen
+- **D.** B12 and Folate levels
+- **E.** Autoimmune panel
+### 28. The concept that effective liaison psychiatry requires strong working relationships between medical teams and psychiatry is referred to as:
+- **A.** Fragmentation
+- **B.** Compartmentalization
+- **C.** Collaboration
+- **D.** Silo management
+- **E.** Diagnostic bias
+### 29. An essential first step in assessing somatic symptom disorders, dissociative disorders, and psychiatric symptoms in medically ill patients is:
+- **A.** Prescribing an SSRI.
+- **B.** Immediately diagnosing a primary psychiatric disorder.
+- **C.** Ruling out medical causes.
+- **D.** Reassurance that nothing is wrong.
+- **E.** Minimizing communication with medical teams.
+### 30. In the approach to a medical patient, which cognitive screening tool, besides MMSE, is mentioned for assessment?
+- **A.** PCL-5
+- **B.** Y-BOCS
+- **C.** MoCA 56
+- **D.** GAD-7
+- **E.** PHQ-9
+
+### Answers to Topic 7: Liaison Psychiatry & Organic Disorders
+
+**Answer key**
+
+Answer
+**Answer key**
+
+Answer
+1.
+B
+11.
+C
+**Answer key**
+
+Answer
+21.
+2.
+A
+12.
+C
+B
+22.
+3.
+C
+13.
+B
+C
+23.
+4.
+B
+14.
+C
+B
+24.
+5.
+A
+15.
+C
+B
+25.
+A
+**Answer key**
+
+**Answer 6.** E 16. E 26. D
+**Answer 7.** C 17. C 27. C
+**Answer 8.** C 18. B 28. C
+**Answer 9.** B 19. C 29. C
+**Answer 10.** D 20. B 30. C
