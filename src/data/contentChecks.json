@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "9693f90b7df6",
+   "hash": "a0163513438a",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-09",
+   "at": "2026-12-10",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 20,
-   "lastAttempt": "2026-12-09T01:28:08.910Z"
+   "repairAttempts": 21,
+   "lastAttempt": "2026-12-10T00:56:26.148Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,16 +1667,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Question 2",
-     "problem": "Orthostatic blood pressure swings in GBS are due to autonomic instability, whereas autonomic dysreflexia is a specific spinal cord injury phenomenon, making the marked answer incorrect.",
-     "fix": "Change the answer to autonomic dysfunction or instability instead of autonomic dysreflexia."
+     "where": "Question 2 answer",
+     "problem": "Positional blood pressure swings in GBS are autonomic instability/dysfunction, not autonomic dysreflexia (which occurs with spinal cord injuries above T6).",
+     "fix": "Change the answer to Autonomic instability or Autonomic dysfunction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-08",
+   "at": "2026-12-10",
    "repairStatus": "held",
-   "repairAttempts": 19,
-   "lastAttempt": "2026-12-08T22:01:43.635Z"
+   "repairAttempts": 20,
+   "lastAttempt": "2026-12-10T00:54:30.644Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,23 +1715,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "22407a99b2c3",
-   "validated": false,
+   "hash": "7bd59146b694",
+   "validated": true,
    "high": 0,
-   "medium": 1,
-   "issues": [
-    {
-     "severity": "medium",
-     "where": "- Cryptococcal meningitis: India‑ink positive, low opening pressure (often < 200 mm H₂O)",
-     "problem": "Cryptococcal meningitis characteristically presents with a high, not low, CSF opening pressure (typically > 250 mm H2O).",
-     "fix": "- Cryptococcal meningitis: India‑ink positive, high opening pressure (often > 250 mm H₂O); low glucose, high protein."
-    }
-   ],
+   "medium": 0,
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-09",
-   "repairStatus": "held",
-   "repairAttempts": 20,
-   "lastAttempt": "2026-12-09T14:59:32.835Z"
+   "at": "2026-12-10",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 21,
+   "lastAttempt": "2026-12-10T00:56:35.121Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1855,28 +1848,28 @@
    "issues": [
     {
      "severity": "high",
-     "where": "How will you modify his ART during TB treatment?",
-     "problem": "Dolutegravir dose is stated as 50 mg once daily and then 'double the dose to 50 mg twice daily', which mathematically contradicts doubling 50 mg to 100 mg daily.",
-     "fix": "Switch to dolutegravir 50 mg twice daily (or add a separate 50 mg dose 12 hours apart) while on rifampicin-containing TB therapy."
+     "where": "Alternatively, switch to a dolutegravir‑based regimen (e.g., dolutegravir 50 mg twice daily)",
+     "problem": "Dolutegravir for patients on rifampicin-containing TB treatment is given as 50 mg twice daily, but section 7.2 calls it a \"dose-adjusted dolutegravir\" while stating the exact same dose (50 mg twice daily) as the standard once-daily dose, missing that standard once-daily is 50 mg once daily.",
+     "fix": "Switch to dolutegravir 50 mg twice daily (adding an extra 50 mg dose 12 hours apart from the standard once-daily 50 mg dose)."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-08",
+   "at": "2026-12-10",
    "repairStatus": "held",
-   "repairAttempts": 19,
-   "lastAttempt": "2026-12-08T13:21:55.325Z"
+   "repairAttempts": 20,
+   "lastAttempt": "2026-12-10T00:53:37.808Z"
   },
   "geriatrics": {
-   "hash": "1141e85b459d",
+   "hash": "9f2ae5c4fe60",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-08",
+   "at": "2026-12-10",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 19,
-   "lastAttempt": "2026-12-08T22:01:58.384Z"
+   "repairAttempts": 20,
+   "lastAttempt": "2026-12-10T00:55:33.918Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

@@ -342,5 +342,460 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient presents with a red, swollen or painful area, the clinician must ask focused questions and perform a systematic exam to distinguish acute from chronic inflammation and to recognise red‑flag features that need urgent care.",
+    "b": [
+     "Onset: sudden (minutes‑hours) versus insidious (days‑weeks).",
+     "Duration: <2 weeks suggests acute, >2 weeks suggests chronic.",
+     "Pain quality: throbbing, heat‑related pain points to active vascular response.",
+     "Systemic signs: fever, tachycardia, malaise indicate systemic involvement.",
+     "Local aggravators: trauma, insect bite, recent wound, traditional remedy.",
+     "Associated symptoms: discharge, foul smell, ulceration, joint limitation.",
+     "Risk factors: HIV, diabetes, malnutrition, recent travel to malaria‑endemic area."
+    ],
+    "t": [
+     {
+      "a": "Inspection",
+      "b": "Identify colour (rubor), swelling (tumor), and demarcation; a well‑defined edge favours cellulitis, diffuse edge suggests cellulitis‑like dermatitis."
+     },
+     {
+      "a": "Palpation for warmth",
+      "b": "Increased temperature confirms hyperemia; absence does not rule out deep infection."
+     },
+     {
+      "a": "Tenderness test",
+      "b": "Pain on light pressure indicates superficial inflammation; deep tenderness suggests abscess or fasciitis."
+     },
+     {
+      "a": "Fluctuance",
+      "b": "A fluid‑filled cavity feels wave‑like; positive result indicates a collection that may need drainage."
+     },
+     {
+      "a": "Provocative stretch test (e.g., pain on passive stretch of calf for necrotising fasciitis)",
+      "b": "Severe pain out of proportion is a red flag; negative test does not exclude early fasciitis."
+     },
+     {
+      "a": "Capillary refill",
+      "b": "Delayed refill (>2 seconds) suggests compromised perfusion; normal refill does not exclude infection."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In low‑resource settings, the choice of tests is guided by availability and the clinical question they answer. When a test is missing, clinical surrogates are used.",
+    "b": [
+     "Full blood count (FBC) – answers whether leukocytosis is present; neutrophils >7 ×10⁹/L support acute bacterial inflammation."
+    ],
+    "t": [
+     {
+      "a": "FBC with differential",
+      "b": "Detects leukocytosis, neutrophilia, eosinophilia; neutrophil count >7 ×10⁹/L suggests acute bacterial process, lymphocyte predominance suggests viral or chronic."
+     },
+     {
+      "a": "Erythrocyte sedimentation rate (ESR)",
+      "b": "Elevated (>30 mm/hr) indicates ongoing inflammation; useful when CRP unavailable."
+     },
+     {
+      "a": "Serum albumin",
+      "b": "Low (<35 g/L) may reflect chronic inflammation or protein loss; helps differentiate exudate from transudate."
+     },
+     {
+      "a": "Ultrasound of the affected area",
+      "b": "Shows fluid collection, abscess cavity, or fascial thickening; hypoechoic collection with posterior enhancement = abscess."
+     },
+     {
+      "a": "Gram stain / culture of pus",
+      "b": "Identifies causative organism; presence of Gram‑positive cocci in clusters points to Staphylococcus aureus."
+     },
+     {
+      "a": "Rapid malaria test (if hepatic/splenic inflammation suspected)",
+      "b": "Positive test confirms malaria‑related inflammation; negative test prompts other work‑up."
+     },
+     {
+      "a": "When a test is unavailable (e.g., CRP)",
+      "b": "Rely on clinical severity scores: fever + WBC + tachycardia + local signs = high severity; document trend of signs."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "The working diagnosis combines history, exam and investigations. Staging follows recognised criteria that guide management intensity.",
+    "b": [
+     "Acute cellulitis: erythema > 5 cm, warmth, tenderness, fever, neutrophilia.",
+     "Abscess: fluctuant mass, ultrasound‑confirmed collection, systemic signs may be present.",
+     "Necrotising fasciitis: pain out of proportion, rapid spread, systemic toxicity, crepitus, fascial thickening on imaging.",
+     "Chronic inflammatory scar: >4 weeks, fibrosis on exam, mononuclear infiltrate if biopsy performed."
+    ],
+    "t": [
+     {
+      "a": "Mild acute inflammation",
+      "b": "Localized signs, no systemic toxicity, WBC ≤12 ×10⁹/L; treat outpatient with oral antibiotics."
+     },
+     {
+      "a": "Moderate acute inflammation",
+      "b": "Fever ≥ 38 °C, WBC 12‑15 ×10⁹/L, limited systemic signs; consider short inpatient observation."
+     },
+     {
+      "a": "Severe acute inflammation / SIRS",
+      "b": "Temperature > 38 °C or < 36 °C, HR > 90, RR > 20, WBC > 12 ×10⁹/L; requires urgent IV therapy and possible ICU."
+     },
+     {
+      "a": "Chronic inflammation grading",
+      "b": "Grade 1: mild fibrosis, no functional loss; Grade 2: moderate fibrosis with limited function; Grade 3: extensive fibrosis with organ dysfunction."
+     }
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several non‑infectious processes mimic inflammatory signs. A focused comparison helps avoid misdiagnosis, especially where resources are limited.",
+    "b": [
+     "Deep vein thrombosis (DVT) can present with unilateral leg swelling and warmth.",
+     "Venous stasis dermatitis produces chronic erythema and edema but lacks systemic fever.",
+     "Lymphedema shows non‑pitting swelling without acute pain or heat.",
+     "Allergic contact dermatitis causes erythema and itching, often with a clear exposure history."
+    ],
+    "t": [
+     {
+      "a": "DVT",
+      "b": "History of immobilisation, calf tenderness on Homan’s sign; duplex ultrasound confirms thrombus; inflammation labs usually normal."
+     },
+     {
+      "a": "Venous stasis dermatitis",
+      "b": "History of chronic venous insufficiency, hemosiderin staining; edema is pitting; absence of fever distinguishes from cellulitis."
+     },
+     {
+      "a": "Lymphedema",
+      "b": "Non‑pitting, soft swelling, often bilateral; Stemmer’s sign positive; imaging shows dilated lymphatics, not pus."
+     },
+     {
+      "a": "Allergic contact dermatitis",
+      "b": "Itching predominates, clear exposure to allergen, rash often linear; patch testing confirms; no leukocytosis."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A practical ladder for treating acute or chronic inflammation in low‑resource settings, starting with immediate stabilisation and moving to definitive therapy and monitoring.",
+    "b": [
+     "Assess airway, breathing, circulation; treat shock or sepsis first with fluid bolus and oxygen.",
+     "Identify the likely cause (infection, trauma, malaria, TB) and start empiric therapy appropriate to local epidemiology.",
+     "Use broad‑spectrum antibiotics for suspected bacterial infection; switch to targeted agents when cultures or microscopy are available.",
+     "Control pain and fever with paracetamol; reserve NSAIDs for patients with normal renal function and no active GI ulcer.",
+     "If abscess or necrotic tissue is present, perform incision‑and‑drainage or debridement promptly.",
+     "Begin adjunctive therapy: antimalarials for malaria‑related inflammation, antitubercular drugs for TB, antiretroviral optimisation for HIV‑related lesions.",
+     "Monitor vital signs, wound appearance, and laboratory markers (e.g., leukocyte count) at least every 8 hours.",
+     "Escalate to referral if: worsening organ dysfunction, uncontrolled sepsis, need for advanced imaging, or surgical expertise unavailable locally."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Key adverse effects and interactions of the main drug classes used in inflammatory conditions, with simple actions for clinicians.",
+    "b": [
+     "Beta‑lactam antibiotics may cause hypersensitivity; stop drug and give antihistamine if rash develops.",
+     "Fluoroquinolones can precipitate tendon rupture, especially in older adults; avoid in pregnancy and advise rest if tendon pain occurs.",
+     "Paracetamol overdose risk rises with chronic alcohol use; monitor liver function and switch to NSAID if safe.",
+     "NSAIDs impair platelet function and renal perfusion; discontinue if creatinine rises or GI bleeding appears, give proton‑pump inhibitor if needed.",
+     "Antitubercular therapy (isoniazid, rifampicin) induces hepatic enzymes; check baseline liver enzymes and avoid concurrent hepatotoxic drugs.",
+     "Antiretroviral drugs (e.g., protease inhibitors) interact with rifampicin; use rifabutin or adjust ART regimen under specialist guidance.",
+     "Traditional herbal preparations may contain nephrotoxic compounds; inquire about use and counsel cessation if renal impairment present."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Potential complications of uncontrolled inflammation and clear triggers for higher‑level care.",
+    "b": [
+     "Septic shock: persistent hypotension despite fluids, lactate > 2 mmol/L – call for intensive care transfer.",
+     "Abscess enlargement or gas formation (crepitus) indicating necrotizing infection – urgent surgical debridement needed.",
+     "Chronic fibrosis leading to organ dysfunction (e.g., strictures in bowel) – refer for specialist evaluation and possible reconstruction.",
+     "Systemic inflammatory response causing multi‑organ failure (renal, hepatic, respiratory) – escalate to tertiary centre.",
+     "Deep vein thrombosis from prolonged immobility and inflammation – start anticoagulation if no contraindication."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "How common co‑morbidities and contextual factors modify presentation, investigations, and treatment of inflammation.",
+    "b": [
+     "HIV infection blunts typical fever response; rely more on local signs and CD4 count for severity assessment.",
+     "Malnutrition reduces leukocyte function; consider higher antibiotic thresholds and provide nutritional support.",
+     "Pregnancy alters immune response; avoid teratogenic drugs (e.g., certain fluoroquinolones) and use pregnancy‑safe antibiotics.",
+     "Diabetes predisposes to rapid spread of infection; monitor glucose tightly and use agents with low hyperglycaemic risk.",
+     "Chronic kidney disease limits NSAID use and requires dose‑adjusted antibiotics cleared renally.",
+     "Liver failure impairs metabolism of many drugs (e.g., isoniazid); choose hepatically safe regimens and monitor enzymes.",
+     "Alcohol use can potentiate hepatotoxicity of paracetamol and antitubercular drugs; counsel reduction and monitor liver function."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailored considerations for children, pregnant women, the elderly, people living with HIV, and low‑resource environments.",
+    "b": [
+     "Children: use weight‑based dosing, prefer amoxicillin for skin infections, avoid tetracyclines; monitor growth impact of chronic inflammation.",
+     "Pregnancy: choose penicillins or cephalosporins; avoid aminoglycosides unless benefit outweighs fetal risk; manage pain with paracetamol.",
+     "Elderly: start antibiotics at lower intensity, avoid NSAIDs due to renal/GI risk, watch for atypical presentations and polypharmacy interactions.",
+     "People with HIV: ensure ART adherence, screen for opportunistic infections, use prophylactic cotrimoxazole where indicated, adjust drug doses for CD4 count.",
+     "Low‑resource settings: rely on clinical diagnosis, use point‑of‑care ultrasound for abscess detection, prioritize oral antibiotics when IV supply limited, employ community health workers for follow‑up."
+    ]
+   }
+  ],
+  "facts": [
+   "Acute inflammation onset: minutes‑hours; neutrophil predominance; exudate rich in protein.",
+   "Chronic inflammation onset: weeks‑months; mononuclear cells (macrophages, lymphocytes); fibrosis or granuloma formation.",
+   "Systemic inflammatory response syndrome (SIRS) criteria: temperature >38 °C or <36 °C, HR >90, RR >20 or PaCO₂ <32 mmHg, WBC >12 000 or <4 000 or >10 % bands.",
+   "Common tropical precipitants in East Africa: bacterial skin infection (Staph aureus, Strep pyogenes), malaria‑related hepatic/splenic inflammation, HIV‑associated TB or fungal infection.",
+   "Leukocyte adhesion cascade steps: margination, rolling (selectins), firm adhesion (integrins), transmigration (diapedesis).",
+   "Exudate vs transudate: exudate protein >30 g/L, LDH >0.6× serum; transudate protein <30 g/L, LDH <0.6× serum.",
+   "First‑line anti‑inflammatory drugs in low‑resource settings: paracetamol, ibuprofen; avoid NSAIDs in acute kidney injury or active peptic ulcer disease.",
+   "Steroid contraindications in infection: untreated bacterial sepsis, active tuberculosis, uncontrolled HIV with opportunistic infection.",
+   "Granulomatous inflammation hallmark: epithelioid macrophages, multinucleated giant cells, peripheral lymphocytes, often with caseous necrosis in TB."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "Define acute inflammation and list its three cardinal signs.",
+    "a": "Acute inflammation is the immediate vascular and cellular response to tissue injury; the cardinal signs are rubor (redness), calor (heat), and dolor (pain) plus tumor (swelling).",
+    "hot": true
+   },
+   {
+    "q": "What are the SIRS criteria and why are they important in low‑resource hospitals?",
+    "a": "SIRS: temperature >38 °C or <36 °C, HR >90, RR >20 or PaCO₂ <32 mmHg, WBC >12 000 or <4 000 or >10 % bands; they identify patients at risk of sepsis when advanced labs are unavailable.",
+    "hot": true
+   },
+   {
+    "q": "Explain how DAMPs initiate the inflammatory cascade.",
+    "a": "DAMPs released from injured cells bind pattern‑recognition receptors on mast cells and macrophages, triggering histamine, prostaglandins and cytokine release, which start vasodilation and leukocyte recruitment.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How would you differentiate exudate from transudate without laboratory tests?",
+    "a": "Clinically, exudate is often purulent, thick, and associated with pain and fever; transudate is clear, watery, and linked to systemic hydrostatic or oncotic changes."
+   },
+   {
+    "q": "Why are NSAIDs contraindicated in a patient with acute kidney injury?",
+    "a": "NSAIDs inhibit prostaglandin‑mediated renal vasodilation, reducing glomerular filtration pressure and worsening renal failure.",
+    "hot": true
+   },
+   {
+    "q": "List three common tropical infections that trigger acute inflammation and the typical organ involved.",
+    "a": "Malaria (liver/spleen), bacterial cellulitis from Staph aureus (skin), Mycobacterium tuberculosis (lung).",
+    "past": true
+   },
+   {
+    "q": "A child presents with a 2 cm pustule after a thorn prick, no fever, normal WBC. What is the likely diagnosis?",
+    "a": "Localized superficial bacterial infection (impetigo) or sterile foreign‑body reaction; absence of systemic signs points to mild cellulitis/impetigo.",
+    "past": true
+   },
+   {
+    "q": "What bedside test can you use to assess severity of inflammation when CRP is unavailable?",
+    "a": "Measure temperature trend, heart rate, respiratory rate, and look for leukocytosis on a full blood count; the combination approximates severity.",
+    "past": true
+   },
+   {
+    "q": "Describe two ways the coagulation system aids immune defense during acute inflammation.",
+    "a": "Fibrin clot formation walls off infection, and thrombin generates fibrin degradation products that attract neutrophils and enhance opsonisation.",
+    "past": true
+   },
+   {
+    "q": "What is the main histological feature distinguishing chronic from acute inflammation?",
+    "a": "Chronic inflammation shows mononuclear infiltrate, fibrosis, and possibly granulomas, whereas acute inflammation is dominated by neutrophils and edema."
+   },
+   {
+    "q": "How does malaria cause hepatic inflammation?",
+    "a": "Infected erythrocytes sequester in hepatic sinusoids, releasing parasite antigens that trigger Kupffer cell activation and cytokine‑mediated hepatitis."
+   },
+   {
+    "q": "When is steroid therapy appropriate in inflammatory conditions in low‑resource settings?",
+    "a": "For severe, non‑infectious inflammation such as autoimmune vasculitis or severe allergic reactions, after ruling out active infection."
+   },
+   {
+    "q": "What are the key differences between cellulitis and abscess on examination?",
+    "a": "Cellulitis: diffuse, warm, tender, no fluctuation; abscess: localized collection with fluctuation, possible pus drainage."
+   },
+   {
+    "q": "Explain why a high neutrophil count with left shift suggests acute bacterial inflammation.",
+    "a": "A left shift indicates release of immature neutrophils (bands) from bone marrow, reflecting rapid demand typical of bacterial infection."
+   },
+   {
+    "q": "What communication error occurs when a clinician says ‘you are not in pain, it is just inflammation’?",
+    "a": "It dismisses the patient’s subjective experience, violating empathy and shared decision‑making."
+   },
+   {
+    "q": "What is the most likely diagnosis for a 65‑year‑old with left lower quadrant pain, fever, and CT showing inflamed diverticulum?",
+    "a": "Acute diverticulitis.",
+    "past": true
+   },
+   {
+    "q": "Identify the causative agent reactivated in progressive multifocal leukoencephalopathy without inflammation.",
+    "a": "John Cunningham (JC) virus.",
+    "past": true
+   },
+   {
+    "q": "Why is mucositis after head‑and‑neck radiotherapy considered a rapid‑onset inflammatory reaction?",
+    "a": "Radiation damages mucosal DNA, causing cytokine release and ulceration within days, reflecting an acute inflammatory response.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 30‑year‑old farmer presents with a painful, erythematous 8 cm area on the lower leg, fever 38.5 °C, WBC 15 000 with neutrophilia. Which is the most appropriate initial management?",
+    "o": [
+     "Oral amoxicillin‑clavulanate",
+     "Topical mupirocin",
+     "Intravenous ceftriaxone",
+     "Observation only"
+    ],
+    "a": 0,
+    "e": "Oral amoxicillin‑clavulanate covers common skin pathogens and is suitable for moderate cellulitis in outpatient settings."
+   },
+   {
+    "q": "A patient with HIV develops a rapidly expanding thigh swelling with crepitus. Which organism is most likely responsible?",
+    "o": [
+     "Streptococcus pyogenes",
+     "Candida albicans",
+     "Mycobacterium tuberculosis",
+     "Clostridium perfringens"
+    ],
+    "a": 3,
+    "e": "Clostridium perfringens produces gas (crepitus) and causes necrotizing soft‑tissue infection.",
+    "past": true
+   },
+   {
+    "q": "Which laboratory finding best distinguishes exudate from transudate in a pleural effusion?",
+    "o": [
+     "Protein 20 g/L",
+     "LDH 150 U/L with serum LDH 200 U/L",
+     "Glucose 90 mg/dL",
+     "pH 7.45"
+    ],
+    "a": 1,
+    "e": "LDH >0.6× serum LDH indicates exudate."
+   },
+   {
+    "q": "A child with a 2 cm pustule after a thorn prick has normal temperature and WBC. Which is the most likely diagnosis?",
+    "o": [
+     "Acute cellulitis",
+     "Staphylococcal abscess",
+     "Impetigo",
+     "Foreign‑body granuloma"
+    ],
+    "a": 2,
+    "e": "Imp etigo presents as localized pustules without systemic signs.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is a contraindication to NSAID use in acute inflammation?",
+    "o": [
+     "Acute kidney injury",
+     "Mild hypertension",
+     "Uncontrolled diabetes",
+     "Stable asthma"
+    ],
+    "a": 0,
+    "e": "NSAIDs can worsen renal perfusion in acute kidney injury."
+   },
+   {
+    "q": "In a patient with suspected SIRS, which combination fulfills the criteria?",
+    "o": [
+     "Temp 37 °C, HR 85, RR 18, WBC 10 000",
+     "Temp 36 °C, HR 70, RR 12, WBC 4 500",
+     "Temp 39 °C, HR 95, RR 22, WBC 13 000",
+     "Temp 38 °C, HR 88, RR 19, WBC 11 000"
+    ],
+    "a": 2,
+    "e": "Three or more abnormalities (temp >38 °C, HR >90, RR >20, WBC >12 000) are present.",
+    "past": true
+   },
+   {
+    "q": "Which drug is first‑line for severe allergic inflammation when steroids are contraindicated?",
+    "o": [
+     "Paracetamol",
+     "Antihistamine (H1 blocker)",
+     "Hydroxychloroquine",
+     "Ibuprofen"
+    ],
+    "a": 1,
+    "e": "H1 antihistamines reduce histamine‑mediated inflammation without steroid side effects."
+   },
+   {
+    "q": "A 65‑year‑old with left lower quadrant pain and CT showing inflamed diverticulum is most likely suffering from:",
+    "o": [
+     "Crohn’s disease",
+     "Colonic carcinoma",
+     "Ischemic colitis",
+     "Acute diverticulitis"
+    ],
+    "a": 3,
+    "e": "Imaging of an inflamed diverticulum with pain and fever points to acute diverticulitis.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28‑year‑old male farmer presents with a 6 cm erythematous, warm, tender area on the anterior shin, fever 38.7 °C, pulse 110 bpm, WBC 14 500 with neutrophilia. No abscess fluctuation.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Acute cellulitis of the lower leg."
+     },
+     {
+      "q": "What initial investigation is essential in this setting?",
+      "a": "Full blood count and blood glucose; consider wound swab if purulent discharge appears."
+     },
+     {
+      "q": "Outline the first‑line management plan.",
+      "a": "Start oral amoxicillin‑clavulanate, advise limb elevation, monitor temperature and limb for progression; advise return if worsening or systemic signs develop."
+     }
+    ]
+   },
+   {
+    "v": "A 45‑year‑old woman with HIV (CD4 150) presents with a rapidly enlarging, painful thigh mass, crepitus on palpation, fever 39 °C, WBC 18 000. No recent trauma.",
+    "qs": [
+     {
+      "q": "What organism is most likely responsible?",
+      "a": "Clostridium perfringens causing gas‑forming necrotizing infection."
+     },
+     {
+      "q": "Which bedside sign confirms gas formation?",
+      "a": "Palpable crepitus (crackling sensation) over the swelling."
+     },
+     {
+      "q": "Immediate management steps?",
+      "a": "Urgent surgical debridement, broad‑spectrum IV antibiotics covering anaerobes (e.g., penicillin plus clindamycin), aggressive fluid resuscitation, and ICU transfer."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing exudate with transudate based solely on colour; always use protein/LDH criteria.",
+   "Prescribing NSAIDs in patients with renal impairment or active peptic ulcer disease.",
+   "Failing to consider HIV‑related opportunistic infections as a cause of chronic inflammation.",
+   "Neglecting to obtain a baseline full blood count before starting steroids in infection‑suspected patients.",
+   "Assuming all cellulitis requires IV antibiotics; many cases are managed orally with close follow‑up.",
+   "Overlooking the need for limb elevation and immobilisation in lower‑leg cellulitis, leading to worsening edema.",
+   "Misinterpreting a left shift as normal in severe infection; it indicates acute bacterial response.",
+   "Using the term ‘inflammation’ to dismiss patient pain, damaging therapeutic relationship."
+  ],
+  "exam": [
+   "Define acute inflammation and list its three cardinal signs. — Acute inflammation is the immediate vascular and cellular response to tissue injury; the cardinal signs are rubor (redness), calor (heat), and dolor (pain) plus tumor (swelling).",
+   "What are the SIRS criteria and why are they important in low‑resource hospitals? — SIRS: temperature >38 °C or <36 °C, HR >90, RR >20 or PaCO₂ <32 mmHg, WBC >12 000 or <4 000 or >10 % bands; they identify patients at risk of sepsis when advanced labs are unavailable.",
+   "Explain how DAMPs initiate the inflammatory cascade. — DAMPs released from injured cells bind pattern‑recognition receptors on mast cells and macrophages, triggering histamine, prostaglandins and cytokine release, which start vasodilation and leukocyte recruitment.",
+   "How would you differentiate exudate from transudate without laboratory tests? — Clinically, exudate is often purulent, thick, and associated with pain and fever; transudate is clear, watery, and linked to systemic hydrostatic or oncotic changes.",
+   "Why are NSAIDs contraindicated in a patient with acute kidney injury? — NSAIDs inhibit prostaglandin‑mediated renal vasodilation, reducing glomerular filtration pressure and worsening renal failure.",
+   "List three common tropical infections that trigger acute inflammation and the typical organ involved. — Malaria (liver/spleen), bacterial cellulitis from Staph aureus (skin), Mycobacterium tuberculosis (lung).",
+   "A child presents with a 2 cm pustule after a thorn prick, no fever, normal WBC. What is the likely diagnosis? — Localized superficial bacterial infection (impetigo) or sterile foreign‑body reaction; absence of systemic signs points to mild cellulitis/impetigo.",
+   "What bedside test can you use to assess severity of inflammation when CRP is unavailable? — Measure temperature trend, heart rate, respiratory rate, and look for leukocytosis on a full blood count; the combination approximates severity.",
+   "Describe two ways the coagulation system aids immune defense during acute inflammation. — Fibrin clot formation walls off infection, and thrombin generates fibrin degradation products that attract neutrophils and enhance opsonisation.",
+   "What is the main histological feature distinguishing chronic from acute inflammation? — Chronic inflammation shows mononuclear infiltrate, fibrosis, and possibly granulomas, whereas acute inflammation is dominated by neutrophils and edema.",
+   "How does malaria cause hepatic inflammation? — Infected erythrocytes sequester in hepatic sinusoids, releasing parasite antigens that trigger Kupffer cell activation and cytokine‑mediated hepatitis.",
+   "When is steroid therapy appropriate in inflammatory conditions in low‑resource settings? — For severe, non‑infectious inflammation such as autoimmune vasculitis or severe allergic reactions, after ruling out active infection.",
+   "What are the key differences between cellulitis and abscess on examination? — Cellulitis: diffuse, warm, tender, no fluctuation; abscess: localized collection with fluctuation, possible pus drainage.",
+   "Explain why a high neutrophil count with left shift suggests acute bacterial inflammation. — A left shift indicates release of immature neutrophils (bands) from bone marrow, reflecting rapid demand typical of bacterial infection."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-10",
+  "checked": "2026-12-10"
+ }
 }
