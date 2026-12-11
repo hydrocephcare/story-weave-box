@@ -333,5 +333,388 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient presents with chest symptoms, the clinician must ask focused questions and perform a systematic physical exam to differentiate pleural, parenchymal and airway problems.",
+    "b": [
+     "Onset: sudden (pneumothorax, embolism) vs. gradual (infection, malignancy).",
+     "Pain character: pleuritic (sharp, worsens with breathing) suggests pleural irritation; dull, constant pain points to parenchymal disease.",
+     "Associated symptoms: cough, sputum colour, fever, haemoptysis, dyspnoea, weight loss.",
+     "Risk factors: trauma, recent surgery, smoking, occupational exposures (silica, asbestos), pregnancy, recent travel, immunosuppression.",
+     "Physical exam step‑by‑step:",
+     "Inspection – look for chest wall asymmetry, use of accessory muscles, cyanosis.",
+     "Palpation – assess tactile fremitus (decreased in pleural effusion, increased in consolidation).",
+     "Percussion – note hyperresonance (pneumothorax) or dullness (effusion, consolidation).",
+     "Auscultation – listen for breath sounds, crackles, wheeze, egophony, bronchial breathing.",
+     "Bedside tests – eg, point‑of‑care ultrasound for sliding sign (absence suggests pneumothorax) but cannot quantify volume of effusion."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In low‑resource settings the choice of investigations is guided by availability; each test answers a specific clinical question.",
+    "t": [
+     {
+      "a": "Chest X‑ray (PA & lateral)",
+      "b": "Confirms presence and location of pneumothorax, pleural effusion, consolidation or mass; look for absent lung markings (pneumothorax), meniscus sign (effusion), air‑bronchograms (consolidation)."
+     },
+     {
+      "a": "Point‑of‑care lung ultrasound",
+      "b": "Answers: is there lung sliding? Presence of B‑lines indicates interstitial fluid; absence of sliding with lung point confirms pneumothorax."
+     },
+     {
+      "a": "Arterial blood gas (ABG)",
+      "b": "Assesses gas exchange; PaO2 < 60 mmHg indicates hypoxaemia, PaCO2 > 45 mmHg suggests hypoventilation."
+     },
+     {
+      "a": "Complete blood count (CBC)",
+      "b": "Detects infection (leukocytosis) or anaemia that may worsen dyspnoea."
+     },
+     {
+      "a": "Sputum Gram stain & culture",
+      "b": "Identifies bacterial aetiology in pneumonia; growth of typical pathogens guides antibiotics."
+     },
+     {
+      "a": "CT thorax (if available)",
+      "b": "Provides detailed anatomy; differentiates cavitary lesions, pulmonary embolus, and mediastinal masses."
+     },
+     {
+      "a": "Pleural fluid analysis (when effusion present)",
+      "b": "Answers exudate vs. transudate using Light’s criteria; cell count, pH, glucose guide further management."
+     },
+     {
+      "a": "When a test is unavailable",
+      "b": "Rely on clinical synthesis: e.g., if ultrasound not available, use percussion and auscultation to infer pneumothorax; if CT unavailable, use chest X‑ray plus clinical probability scores for embolism."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "After gathering history, exam and investigations, the clinician classifies the problem using recognised criteria.",
+    "b": [
+     "Pneumothorax – size < 2 cm from chest wall on X‑ray = small; ≥ 2 cm = large; tension if mediastinal shift present.",
+     "Pleural effusion – Light’s criteria: pleural protein/serum protein > 0.5 or pleural LDH/serum LDH > 0.6 or pleural LDH > 2/3 upper normal serum LDH = exudate.",
+     "Community‑acquired pneumonia – CURB‑65 score ≥ 2 indicates need for inpatient care; severity graded by PaO2/FiO2 ratio.",
+     "Pulmonary embolism – Wells score ≥ 4 suggests high probability; confirm with CT pulmonary angiography if possible.",
+     "Bronchiectasis – HRCT shows bronchial wall thickening > 2 mm and lack of tapering; severity scored by number of lobes involved.",
+     "Asthma exacerbation – Peak expiratory flow < 50 % predicted denotes severe attack."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several pathologies mimic each other on history, exam or imaging; a focused comparison helps avoid misdiagnosis.",
+    "t": [
+     {
+      "a": "Pneumothorax vs. large pleural effusion",
+      "b": "Both cause decreased fremitus and dullness/hyperresonance; ultrasound shows absent sliding in pneumothorax, fluid anechoic space in effusion; chest X‑ray shows air‑filled lung edge vs. meniscus."
+     },
+     {
+      "a": "Consolidation vs. atelectasis",
+      "b": "Both produce dullness and bronchial breath sounds; atelectasis shifts mediastinum toward the side, while consolidation does not; CT shows volume loss in atelectasis."
+     },
+     {
+      "a": "Pulmonary embolism vs. pneumonia",
+      "b": "Both may cause fever and pleuritic pain; embolism often has sudden dyspnoea, normal or low white count, and V/Q mismatch; pneumonia shows infiltrate with air‑bronchograms and elevated WBC."
+     },
+     {
+      "a": "Tuberculous pleural effusion vs. malignant effusion",
+      "b": "Both are exudates; lymphocyte‑predominant fluid with ADA > 40 U/L favours TB; malignant cells on cytology or very high protein (> 5 g/dL) suggest cancer."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "When a lung problem presents, start with life‑saving actions, then move to definitive care, monitor, and know when to refer.",
+    "b": [
+     "1. Assess airway, breathing, circulation – secure airway if distress, give oxygen if SpO2 <92%.",
+     "2. Obtain urgent chest X‑ray or ultrasound to confirm pneumothorax, effusion or mass.",
+     "3. Initiate empirical antibiotics for suspected infection (e.g., amoxicillin‑clavulanate for community‑acquired pneumonia).",
+     "4. Start bronchodilators (short‑acting β2 agonist) if wheeze or obstructive pattern is seen.",
+     "5. Give corticosteroids (oral prednisone) for inflammatory conditions like asthma or COPD exacerbation.",
+     "6. Monitor vitals, oxygen saturation, and repeat imaging every 4–6 h for unstable cases.",
+     "7. Escalate to ICU or surgical consult if haemodynamic instability, massive haemoptysis, or tension pneumothorax develops."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Know the main side‑effects of common lung drugs and how to manage them.",
+    "b": [
+     "Antibiotics – watch for rash, diarrhoea, or allergic reactions; stop if severe.",
+     "Beta‑agonists – tremor, tachycardia; advise patient to hold dose if palpitations.",
+     "Corticosteroids – hyperglycaemia, mood changes; monitor blood glucose and counsel on diet.",
+     "Anticoagulants for pulmonary embolism – bleeding risk; check haemoglobin and watch for bruising.",
+     "Bronchial blockers – risk of hypoxia; ensure adequate oxygenation before use.",
+     "Avoid NSAIDs in patients with renal impairment as they can worsen fluid overload."
+    ]
+   },
+   {
+    "h": "Complications and when to escalat",
+    "p": "Recognise red flags that require urgent referral or higher care.",
+    "b": [
+     "1. Persistent haemoptysis >200 mL/day – refer for interventional radiology or surgery.",
+     "2. Rapidly worsening hypoxia (SpO2 <85%) despite oxygen – ICU admission.",
+     "3. Signs of tension pneumothorax (tracheal deviation, unilateral breath sounds) – immediate needle decompression.",
+     "4. Development of sepsis (fever, tachycardia, leukocytosis) – broaden antibiotics and consider ICU.",
+     "5. Sudden drop in blood pressure or altered mental status – suspect pulmonary embolism or massive haemorrhage."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Certain conditions change how lung disease presents or is treated.",
+    "b": [
+     "HIV – higher risk of opportunistic infections; use antiretroviral therapy and consider prophylaxis.",
+     "TB – co‑infection can mask symptoms; obtain sputum cultures and start ATT promptly.",
+     "Malnutrition – impaired healing; provide nutritional support.",
+     "Pregnancy – altered physiology; avoid teratogenic drugs (e.g., fluoroquinolones).",
+     "Diabetes – increased infection risk; monitor blood glucose closely.",
+     "Herbal remedies – possible hepatotoxicity; review all supplements.",
+     "Alcohol – can worsen liver function and drug metabolism.",
+     "Kidney/liver failure – adjust drug doses, avoid nephrotoxic or hepatotoxic agents.",
+     "Elderly – reduced drug clearance; use lowest effective dose and monitor for falls."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailor care for children, pregnant women, the elderly, HIV patients and low‑resource settings.",
+    "b": [
+     "Children – use weight‑based dosing; prefer oral amoxicillin for pneumonia; monitor growth.",
+     "Pregnancy – use corticosteroids for fetal lung maturation; avoid teratogens; give magnesium sulphate for pre‑term labour.",
+     "Elderly – start with low‑dose bronchodilators; watch for cognitive side‑effects; consider frailty in surgical decisions.",
+     "HIV – integrate ART with pulmonary care; screen for cryptococcal infection in severe cases.",
+     "Low‑resource settings – rely on clinical signs and basic imaging; use affordable antibiotics; prioritize vaccination and smoking cessation."
+    ]
+   }
+  ],
+  "facts": [
+   "Right lung: 3 lobes, 10 bronchopulmonary segments; left lung: 2 lobes, 8 segments plus cardiac notch.",
+   "Apex of each lung extends 2–3 cm above the first rib into the root of the neck.",
+   "Pulmonary arteries accompany bronchi (eparterial on right, hyparterial on left).",
+   "Four pulmonary veins (two per lung) drain oxygenated blood into the left atrium.",
+   "Bronchial arteries (1–2 per lung) arise from the thoracic aorta and supply the conducting airways and pleura.",
+   "Parasympathetic (vagus) stimulation causes bronchoconstriction; sympathetic (stellate ganglion) causes bronchodilation.",
+   "Surfactant deficiency in premature infants reduces lung compliance and raises the work of breathing.",
+   "The inferior pulmonary ligament anchors the lung to the mediastinum and limits descent during inspiration.",
+   "Azygos vein drains the right posterior thoracic wall and empties into the superior vena cava; it is not a pulmonary vein.",
+   "The three fetal shunts (foramen ovale, ductus arteriosus, ductus venosus) bypass the lungs and liver until birth."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "Define a bronchopulmonary segment and its clinical significance.",
+    "a": "A bronchopulmonary segment is a discrete lung unit supplied by a tertiary bronchus and its own arterial and venous branches; it can be surgically resected without affecting adjacent segments."
+   },
+   {
+    "q": "What is the landmark for safe chest tube insertion in a traumatic hemothorax?",
+    "a": "The 5th intercostal space at the mid‑axillary line, just above the rib to avoid the neurovascular bundle.",
+    "hot": true
+   },
+   {
+    "q": "Explain why the left lung’s superior lobe is smaller than the right’s upper lobe.",
+    "a": "The left lung accommodates the cardiac notch and the aortic arch, reducing space for the superior lobe."
+   },
+   {
+    "q": "A patient presents with sudden left‑sided chest pain and absent breath sounds. What is your next step?",
+    "a": "Suspect a pneumothorax; perform immediate needle decompression at the 2nd intercostal space mid‑clavicular line if tension is suspected, then insert a chest tube.",
+    "hot": true
+   },
+   {
+    "q": "During a routine exam you note decreased tactile fremitus over the right lower zone. What pathology does this suggest?",
+    "a": "Decreased fremitus indicates air or fluid in the pleural space, most commonly a pleural effusion or pneumothorax."
+   },
+   {
+    "q": "Explain the pathway of bronchial arterial supply and why it matters in massive hemoptysis.",
+    "a": "Bronchial arteries arise from the thoracic aorta, run with the bronchi, and supply the airway walls; they are high‑pressure vessels, so bleeding from them can be massive and requires bronchial artery embolisation."
+   },
+   {
+    "q": "Why is surfactant deficiency problematic in premature infants?",
+    "a": "Lack of surfactant raises surface tension, causing alveolar collapse (atelectasis), reduced compliance, and respiratory distress requiring ventilation."
+   },
+   {
+    "q": "A 22‑year‑old pregnant woman at 20 weeks gestation presents with threatened pre‑term labour. Which drug accelerates fetal lung maturation?",
+    "a": "Betamethasone administered intramuscularly enhances surfactant production and reduces neonatal respiratory distress syndrome.",
+    "past": true
+   },
+   {
+    "q": "Commonest site of aspiration lung abscess in an upright patient?",
+    "a": "The right posterior segment of the upper lobe or the superior segment of the right lower lobe; the right side is more vertical.",
+    "past": true
+   },
+   {
+    "q": "Most common microbial cause of primary lung abscess?",
+    "a": "Anaerobic bacteria from the oral cavity, especially Bacteroides species and Fusobacterium.",
+    "past": true
+   },
+   {
+    "q": "Young woman with recurrent pneumothorax, chylous effusion, cystic lungs and renal angiomyolipomas. Diagnosis?",
+    "a": "Tuberous sclerosis complex.",
+    "past": true
+   },
+   {
+    "q": "Lung abscess persisting beyond 6 weeks despite treatment. First consider:",
+    "a": "Underlying bronchial obstruction such as a tumor or foreign body.",
+    "past": true
+   },
+   {
+    "q": "Coal miner with rheumatoid arthritis and multiple peripheral lung nodules. Diagnosis?",
+    "a": "Caplan’s syndrome (rheumatoid pneumoconiosis).",
+    "past": true
+   },
+   {
+    "q": "Asbestos exposure most strongly raises lung cancer risk when combined with:",
+    "a": "Smoking.",
+    "past": true
+   },
+   {
+    "q": "Farmer's lung is caused by:",
+    "a": "Type III hypersensitivity to thermophilic actinomycete spores in moldy hay.",
+    "past": true
+   },
+   {
+    "q": "List the three fetal circulatory shunts that bypass the lungs and liver.",
+    "a": "Foramen ovale, ductus arteriosus, ductus venosus.",
+    "past": true
+   },
+   {
+    "q": "Compare spirometric patterns of obstructive vs restrictive disease.",
+    "a": "Obstructive: reduced FEV1/FVC (<0.70), increased TLC; Restrictive: normal or increased FEV1/FVC, reduced TLC and total lung capacity."
+   },
+   {
+    "q": "Why must a chest tube be inserted above the rib?",
+    "a": "The neurovascular bundle runs inferior to each rib; inserting above avoids nerve and vessel injury."
+   },
+   {
+    "q": "How to differentiate a pleural effusion from a pneumothorax on percussion?",
+    "a": "Effusion gives dullness over the fluid; pneumothorax gives hyperresonance due to air."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 30‑year‑old male presents with sudden dyspnea after a rib fracture. Breath sounds are absent on the left. Which immediate intervention is indicated?",
+    "o": [
+     "Chest physiotherapy",
+     "Oxygen via nasal cannula",
+     "Thoracentesis at 8th intercostal space posteriorly",
+     "Needle decompression at 5th intercostal space mid‑axillary line"
+    ],
+    "a": 3,
+    "e": "Tension pneumothorax requires rapid needle decompression; the 5th intercostal space mid‑axillary line is the standard site."
+   },
+   {
+    "q": "Which bronchial artery most commonly supplies the right upper lobe?",
+    "o": [
+     "Left bronchial artery crossing midline",
+     "Second bronchial artery from the subclavian",
+     "First bronchial artery from the aorta",
+     "Posterior intercostal artery"
+    ],
+    "a": 2,
+    "e": "The first bronchial artery arising directly from the thoracic aorta supplies the right upper lobe."
+   },
+   {
+    "q": "A newborn at 28 weeks gestation develops respiratory distress. Which finding supports surfactant deficiency?",
+    "o": [
+     "Low alveolar‑arterial gradient",
+     "Elevated PaCO2",
+     "Increased lung compliance",
+     "Normal chest X‑ray"
+    ],
+    "a": 1,
+    "e": "Surfactant deficiency leads to hypoventilation and hypercapnia (raised PaCO2)."
+   },
+   {
+    "q": "Which of the following is NOT a typical radiographic feature of asbestosis?",
+    "o": [
+     "Pleural plaques",
+     "Calcified lymph nodes",
+     "Diffuse reticular opacities in lower zones",
+     "Honey‑comb fibrosis"
+    ],
+    "a": 3,
+    "e": "Honey‑comb fibrosis is characteristic of idiopathic pulmonary fibrosis, not early asbestosis."
+   },
+   {
+    "q": "In a patient with suspected pulmonary embolism, which D‑dimer cut‑off is used to rule out disease in low‑risk patients?",
+    "o": [
+     "250 µg/L",
+     "500 µg/L",
+     "1000 µg/L",
+     "150 µg/L"
+    ],
+    "a": 1,
+    "e": "A D‑dimer <500 µg/L effectively excludes PE in low‑risk individuals."
+   },
+   {
+    "q": "Which lung lobe is most commonly involved in left‑sided pleural effusion causing blunting of the costophrenic angle on X‑ray?",
+    "o": [
+     "Upper lobe",
+     "Middle lobe",
+     "Lower lobe",
+     "Lingula"
+    ],
+    "a": 2,
+    "e": "Fluid accumulates in the dependent lower zone, blunting the costophrenic angle."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 45‑year‑old male farmer presents with sudden left‑sided chest pain, dyspnea, and absent breath sounds on the left. No trauma history.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Spontaneous primary pneumothorax."
+     },
+     {
+      "q": "What immediate management should be performed?",
+      "a": "If tension suspected, needle decompression at the 2nd intercostal space mid‑clavicular line, followed by chest tube placement at the 5th intercostal space mid‑axillary line."
+     },
+     {
+      "q": "Which radiographic sign confirms the diagnosis?",
+      "a": "Visible visceral pleural line with absent lung markings peripheral to it on chest X‑ray."
+     }
+    ]
+   },
+   {
+    "v": "A 28‑week gestation pregnant woman is admitted with threatened pre‑term labour. She has no contraindications to steroids.",
+    "qs": [
+     {
+      "q": "What is the primary benefit of this therapy for the neonate?",
+      "a": "Reduced incidence of neonatal respiratory distress syndrome and intraventricular hemorrhage."
+     },
+     {
+      "q": "When should the next dose be given relative to delivery?",
+      "a": "Complete the course at least 24 hours before anticipated delivery for maximal effect."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Inserting a chest tube below the rib, risking injury to the intercostal neurovascular bundle.",
+   "Confusing the azygos vein with a pulmonary vein on imaging; the azygos lies posterior to the right main bronchus.",
+   "Assuming all lung abscesses are caused by aerobic bacteria; anaerobes are the most common primary pathogens.",
+   "Neglecting to consider bronchial artery bleeding as a source of massive hemoptysis.",
+   "Using the same D‑dimer cut‑off for all patients; age‑adjusted thresholds improve specificity.",
+   "Mistaking a pleural effusion for pneumothorax on percussion; effusion is dull, pneumothorax is hyperresonant."
+  ],
+  "exam": [
+   "Define a bronchopulmonary segment and its clinical significance. — A bronchopulmonary segment is a discrete lung unit supplied by a tertiary bronchus and its own arterial and venous branches; it can be surgically resected without affecting adjacent segments.",
+   "What is the landmark for safe chest tube insertion in a traumatic hemothorax? — The 5th intercostal space at the mid‑axillary line, just above the rib to avoid the neurovascular bundle.",
+   "Explain why the left lung’s superior lobe is smaller than the right’s upper lobe. — The left lung accommodates the cardiac notch and the aortic arch, reducing space for the superior lobe.",
+   "A patient presents with sudden left‑sided chest pain and absent breath sounds. What is your next step? — Suspect a pneumothorax; perform immediate needle decompression at the 2nd intercostal space mid‑clavicular line if tension is suspected, then insert a chest tube.",
+   "During a routine exam you note decreased tactile fremitus over the right lower zone. What pathology does this suggest? — Decreased fremitus indicates air or fluid in the pleural space, most commonly a pleural effusion or pneumothorax.",
+   "Explain the pathway of bronchial arterial supply and why it matters in massive hemoptysis. — Bronchial arteries arise from the thoracic aorta, run with the bronchi, and supply the airway walls; they are high‑pressure vessels, so bleeding from them can be massive and requires bronchial artery embolisation.",
+   "Why is surfactant deficiency problematic in premature infants? — Lack of surfactant raises surface tension, causing alveolar collapse (atelectasis), reduced compliance, and respiratory distress requiring ventilation.",
+   "A 22‑year‑old pregnant woman at 20 weeks gestation presents with threatened pre‑term labour. Which drug accelerates fetal lung maturation? — Betamethasone administered intramuscularly enhances surfactant production and reduces neonatal respiratory distress syndrome.",
+   "Commonest site of aspiration lung abscess in an upright patient? — The right posterior segment of the upper lobe or the superior segment of the right lower lobe; the right side is more vertical.",
+   "Most common microbial cause of primary lung abscess? — Anaerobic bacteria from the oral cavity, especially Bacteroides species and Fusobacterium.",
+   "Young woman with recurrent pneumothorax, chylous effusion, cystic lungs and renal angiomyolipomas. Diagnosis? — Tuberous sclerosis complex.",
+   "Lung abscess persisting beyond 6 weeks despite treatment. First consider: — Underlying bronchial obstruction such as a tumor or foreign body.",
+   "Coal miner with rheumatoid arthritis and multiple peripheral lung nodules. Diagnosis? — Caplan’s syndrome (rheumatoid pneumoconiosis).",
+   "Asbestos exposure most strongly raises lung cancer risk when combined with: — Smoking."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-11",
+  "checked": "2026-12-11"
+ }
 }

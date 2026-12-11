@@ -333,5 +333,407 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Gather key facts about the patient’s beliefs, triggers, and impact on function. A focused exam checks for associated psychiatric signs and medical causes.",
+    "b": [
+     "History: 1. Onset and duration of belief 2. Content and specificity 3. Insight and conviction 4. Functional impairment 5. Associated mood or psychotic features 6. Substance use 7. Medical/medication history 8. Family psychiatric history"
+    ],
+    "t": [
+     {
+      "a": "Mental status exam",
+      "b": "Assesses thought content, reality testing, affect, and cognition; a positive finding is fixed, false belief with preserved insight."
+     },
+     {
+      "a": "Cognitive screening (MMSE or MoCA)",
+      "b": "Detects cognitive deficits that may mimic or exacerbate delusions; a score <24 suggests impairment."
+     },
+     {
+      "a": "Physical exam for neurological signs",
+      "b": "Identifies focal deficits or signs of infection/lesion; a positive sign indicates possible organic cause."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Use a structured table to decide which tests to order, interpret results, and act when resources are limited.",
+    "t": [
+     {
+      "a": "Serum electrolytes & glucose",
+      "b": "Rule out metabolic causes; hypoglycaemia <70 mg/dL or hyponatraemia <130 mmol/L can precipitate psychosis."
+     },
+     {
+      "a": "Complete blood count & ESR",
+      "b": "Look for infection or inflammation; elevated ESR >20 mm/h may suggest cytokine‑mediated dopamine up‑regulation."
+     },
+     {
+      "a": "Liver function tests",
+      "b": "Elevated AST/ALT >2× ULN may indicate hepatic encephalopathy contributing to altered cognition."
+     },
+     {
+      "a": "Serum vitamin B6 (PLP)",
+      "b": "Low levels (<20 nmol/L) impair aromatic L‑amino‑acid decarboxylase, reducing dopamine synthesis; treat with pyridoxine."
+     },
+     {
+      "a": "Urine drug screen",
+      "b": "Detects substances that can induce or worsen delusions; a positive result mandates adjustment of therapy."
+     },
+     {
+      "a": "Neuroimaging (CT/MRI) if available",
+      "b": "Identify structural lesions; a focal mass or hemorrhage supports organic etiology."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Apply recognised criteria to classify the delusional disorder and gauge its impact.",
+    "b": [
+     "DSM‑5 criteria: 1. Delusion >1 month, 2. No other psychotic symptoms, 3. Function not markedly impaired, 4. Not due to substance or medical condition"
+    ],
+    "t": [
+     {
+      "a": "Delusional Disorder, Type",
+      "b": "Classifies by content: persecutory, grandiose, somatic, etc.; guides management focus."
+     },
+     {
+      "a": "Severity scales (e.g., PANSS positive subscale)",
+      "b": "Score >20 indicates moderate severity; >30 severe; informs need for antipsychotic therapy."
+     },
+     {
+      "a": "Functional assessment (GAF score)",
+      "b": "Score 60–70 = mild impairment; 40–50 = moderate; <40 = severe; directs psychosocial support."
+     }
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Differentiate delusions from other psychiatric or medical states that mimic fixed false beliefs.",
+    "t": [
+     {
+      "a": "Schizophrenia",
+      "b": "Presence of hallucinations, disorganized speech, or catatonia; requires broader antipsychotic regimen."
+     },
+     {
+      "a": "Mood disorder with psychotic features",
+      "b": "Delusions occur with major depressive or bipolar episode; treat underlying mood disorder first."
+     },
+     {
+      "a": "Organic brain syndrome (e.g., Wernicke encephalopathy)",
+      "b": "Confusion, ataxia, ophthalmoplegia; treat thiamine promptly."
+     },
+     {
+      "a": "Substance‑induced psychosis",
+      "b": "Temporal relation to drug use; cessation often resolves delusions."
+     },
+     {
+      "a": "Thyroid dysfunction",
+      "b": "Hyperthyroidism can cause anxiety and paranoid ideation; check TSH and free T4."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A clear, staged plan helps clinicians in low‑resource settings treat delusional disorders safely while monitoring for complications.",
+    "b": [
+     "1️⃣ Initial assessment: confirm delusional belief, rule out delirium, substance intoxication, and medical causes; obtain brief history, mental status, and basic labs (CBC, glucose, electrolytes).",
+     "2️⃣ Establish therapeutic alliance: use calm, non‑confrontational language; explain you are there to help, not to argue about the belief.",
+     "3️⃣ First‑line pharmacology: start a low‑potency atypical antipsychotic (e.g., risperidone) to reduce dopaminergic excess; avoid high‑dose typical agents in patients at risk of extrapyramidal side‑effects.",
+     "4️⃣ Adjunctive psychosocial support: brief psycho‑education, reality‑testing techniques, and involvement of family or community health workers.",
+     "5️⃣ Monitor response: review symptom change after 2‑3 weeks, check for side‑effects, and repeat basic labs if needed.",
+     "6️⃣ Escalate if no improvement: consider switching to another atypical (e.g., olanzapine) or adding a low‑dose mood stabiliser if affective features present.",
+     "7️⃣ Refer for specialist care when: severe aggression, catatonia, or comorbid neurological disease develops, or when safe medication monitoring is unavailable.",
+     "8️⃣ Long‑term plan: maintain the lowest effective antipsychotic dose, schedule regular follow‑up, and address social determinants (housing, stigma, poverty)."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antipsychotics can cause predictable adverse events; early detection and simple interventions prevent serious harm.",
+    "b": [
+     "Sedation – counsel patient to avoid driving; if severe, reduce dose or switch to a less sedating agent.",
+     "Extrapyramidal symptoms (EPS) – watch for rigidity, tremor, or bradykinesia; treat with low‑dose anticholinergic (e.g., benztropine) and consider switching to an atypical.",
+     "Weight gain/metabolic change – advise diet, physical activity; check fasting glucose and lipids every 3‑6 months.",
+     "Hyperprolactinaemia – look for galactorrhoea or menstrual changes; if problematic, switch to a prolactin‑sparing antipsychotic.",
+     "QT prolongation – avoid co‑administration of drugs that also lengthen QT (e.g., certain anti‑arrhythmics); obtain baseline ECG if feasible.",
+     "Hepatic or renal impairment – use agents with minimal metabolism (e.g., haloperidol) only when liver function is poor; adjust dose in renal failure.",
+     "Drug‑herb interactions – warn against St. John’s wort which induces CYP enzymes and reduces antipsychotic levels."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Recognising worsening or new problems prompts timely escalation to avoid morbidity.",
+    "b": [
+     "Acute psychotic agitation with risk to self or others – give rapid‑acting intramuscular antipsychotic (e.g., haloperidol) and arrange emergency observation.",
+     "Neuroleptic malignant syndrome (rare but fatal) – look for fever, rigidity, autonomic instability; stop all antipsychotics, start supportive care, and refer urgently.",
+     "Severe EPS unresponsive to anticholinergics – consider switching class and involve a neurologist.",
+     "Persistent suicidal ideation despite treatment – admit for close monitoring and consider adding a mood stabiliser or antidepressant.",
+     "Medication non‑adherence due to delusional belief about drugs – involve community health worker for supervised dosing.",
+     "Development of comorbid infection (e.g., TB) that interacts with antipsychotic metabolism – reassess drug choice and dosage."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Many common conditions in East Africa modify presentation, investigations, and therapy of delusional disorders.",
+    "b": [
+     "HIV infection – may cause neurocognitive impairment mimicking delusions; check CD4 count and consider opportunistic CNS infections.",
+     "Tuberculosis meningitis – presents with psychosis; obtain CSF analysis if fever or neck stiffness present.",
+     "Malnutrition – low B‑vitamin levels can worsen neurochemical balance; supplement thiamine and folate.",
+     "Pregnancy – avoid drugs with known teratogenicity (e.g., high‑dose typical antipsychotics); prefer agents with safety data in pregnancy.",
+     "Diabetes – antipsychotic‑induced weight gain can worsen glycaemic control; monitor blood glucose closely.",
+     "Alcohol use – can potentiate sedation and EPS; counsel on abstinence and adjust dose.",
+     "Renal or hepatic failure – reduces drug clearance; select agents with minimal hepatic metabolism and monitor for toxicity.",
+     "Age extremes – children need lower‑potency agents; elderly are prone to sedation and falls, requiring cautious dosing."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring care to vulnerable populations ensures equitable outcomes in low‑resource environments.",
+    "b": [
+     "Children and adolescents – use low‑dose atypical antipsychotics; involve school and caregivers; monitor growth parameters.",
+     "Pregnant women – choose agents with Category B evidence (e.g., haloperidol) and discuss risks versus benefits; involve obstetrician.",
+     "Elderly – start at half the adult dose; prioritize non‑pharmacologic de‑escalation; watch for falls and confusion.",
+     "People living with HIV – coordinate with antiretroviral therapy to avoid CYP interactions; monitor for neurocognitive decline.",
+     "Low‑resource settings – use oral formulations that do not require refrigeration; train community health volunteers for supervised dosing and side‑effect surveillance."
+    ]
+   }
+  ],
+  "facts": [
+   "Tyrosine hydroxylase converts tyrosine to L‑DOPA, rate‑limiting step in dopamine synthesis.",
+   "Aromatic L‑amino‑acid decarboxylase needs pyridoxal‑5′‑phosphate (vitamin B6) to produce dopamine.",
+   "Monoamine oxidase‑A (MAO‑A) degrades dopamine; inhibition raises synaptic levels.",
+   "Catechol‑O‑methyltransferase (COMT) polymorphisms alter dopamine clearance.",
+   "Cortisol surge during acute stress increases dopamine release in mesolimbic pathway.",
+   "Prefrontal cortical deficits impair suppression of implausible interpretations.",
+   "High dopamine in mesolimbic pathway leads to over‑attribution of salience to neutral stimuli.",
+   "Dopamine excess correlates with persecutory and grandiose delusions in schizophrenia."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "What is the rate‑limiting enzyme in dopamine synthesis?",
+    "a": "Tyrosine hydroxylase converts tyrosine to L‑DOPA.",
+    "hot": true
+   },
+   {
+    "q": "Which vitamin is required by aromatic L‑amino‑acid decarboxylase?",
+    "a": "Pyridoxal‑5′‑phosphate (vitamin B6).",
+    "hot": true
+   },
+   {
+    "q": "Explain the feedback loop that sustains a delusion.",
+    "a": "Stress → cortisol → dopamine ↑ → salience attribution ↑ → belief reinforced → more dopamine release.",
+    "hot": true
+   },
+   {
+    "q": "Why does haloperidol cause rigidity and tremor?",
+    "a": "High‑dose haloperidol blocks D2 receptors, reducing dopamine in nigrostriatal pathway, leading to extrapyramidal symptoms.",
+    "hot": true
+   },
+   {
+    "q": "Which delusional type is most associated with severe depression?",
+    "a": "Somatic delusions of illness often co‑occur with depression.",
+    "hot": true
+   },
+   {
+    "q": "A patient with a somatic delusion of cancer needs which investigation before confirming?",
+    "a": "Baseline full blood count, liver function tests and imaging to rule out actual malignancy.",
+    "hot": true
+   },
+   {
+    "q": "How would you differentiate a reference delusion from normal religious belief in an East African setting?",
+    "a": "Reference delusion assigns personal significance to ordinary events; religious belief is culturally shared and not perceived as personal threat.",
+    "hot": true
+   },
+   {
+    "q": "What is the clinical significance of COMT polymorphisms?",
+    "a": "They reduce dopamine clearance, increasing risk of psychosis and influencing antipsychotic response.",
+    "hot": true
+   },
+   {
+    "q": "Why is cytokine‑mediated up‑regulation of tyrosine hydroxylase relevant in infection‑related delusions?",
+    "a": "Infection raises cytokines, which stimulate tyrosine hydroxylase, boosting dopamine and precipitating psychosis.",
+    "hot": true
+   },
+   {
+    "q": "Which delusional content most often leads to violent behaviour toward caregivers?",
+    "a": "Persecutory delusions, where the patient believes caregivers intend harm.",
+    "hot": true
+   },
+   {
+    "q": "What is the most common type of hallucination in schizophrenia?",
+    "a": "Auditory hallucinations.",
+    "hot": true
+   },
+   {
+    "q": "A 33‑year‑old woman fears shellfish and refuses to eat it. What is the diagnosis?",
+    "a": "Specific phobia (food type).",
+    "past": true
+   },
+   {
+    "q": "A 4‑year‑old girl has low vWF antigen but normal ristocetin cofactor activity. Which type of von Willebrand disease?",
+    "a": "Type 2N (low antigen, normal function).",
+    "past": true
+   },
+   {
+    "q": "Which type of comorbidity is the rule in child psychiatry?",
+    "a": "Psychiatric comorbidity is the rule, not the exception.",
+    "past": true
+   },
+   {
+    "q": "Which psychological intervention is best for mild‑to‑moderate adolescent depression as monotherapy?",
+    "a": "Cognitive behavioural therapy (CBT).",
+    "past": true
+   },
+   {
+    "q": "Which cognitive distortion involves blaming oneself for a traumatic event?",
+    "a": "Self‑blame or guilt distortion.",
+    "past": true
+   },
+   {
+    "q": "Disproportionate and persistent thoughts about symptom seriousness is a criterion for which cluster?",
+    "a": "Somatic symptom disorder.",
+    "past": true
+   },
+   {
+    "q": "Which organism causes maxillary sinusitis in poorly controlled diabetic?",
+    "a": "Streptococcus aureus (often MRSA).",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 45‑year‑old woman with a grandiose delusion refuses medication, claiming she is a deity. Which legal principle applies?",
+    "o": [
+     "Right to refuse",
+     "Capacity",
+     "Informed consent",
+     "Paternalism"
+    ],
+    "a": 0,
+    "e": "She has capacity but refuses treatment."
+   },
+   {
+    "q": "A patient on high‑dose haloperidol develops rigidity and tremor. What is the most likely diagnosis?",
+    "o": [
+     "Parkinsonism",
+     "Neuroleptic malignant syndrome",
+     "Extrapyramidal side effect",
+     "Serotonin syndrome"
+    ],
+    "a": 2,
+    "e": "Extrapyramidal side effect due to dopamine blockade."
+   },
+   {
+    "q": "Which enzyme deficiency causes low dopamine and is treatable with L‑DOPA?",
+    "o": [
+     "Aromatic L‑amino‑acid decarboxylase deficiency",
+     "Tyrosine hydroxylase deficiency",
+     "MAO‑A deficiency",
+     "COMT deficiency"
+    ],
+    "a": 1,
+    "e": "Tyrosine hydroxylase deficiency reduces L‑DOPA production."
+   },
+   {
+    "q": "A 28‑year‑old HIV patient believes neighbours are poisoning him. Which delusional type is most likely?",
+    "o": [
+     "Erotomanic",
+     "Grandiose",
+     "Somatic",
+     "Persecutory"
+    ],
+    "a": 3,
+    "e": "Persecutory delusion of harm."
+   },
+   {
+    "q": "Which laboratory test is essential before diagnosing a somatic delusion of cancer?",
+    "o": [
+     "Serum calcium",
+     "CBC",
+     "Liver enzymes",
+     "All of the above"
+    ],
+    "a": 3,
+    "e": "All tests rule out organic disease."
+   },
+   {
+    "q": "Which cytokine is most implicated in up‑regulating tyrosine hydroxylase during infection?",
+    "o": [
+     "TNF‑α",
+     "IL‑6",
+     "IFN‑γ",
+     "IL‑10"
+    ],
+    "a": 1,
+    "e": "IL‑6 stimulates tyrosine hydroxylase."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 32‑year‑old man with HIV presents with a firm belief that his neighbours are plotting to poison him. He is otherwise well, no other psychiatric symptoms. He denies hallucinations.",
+    "qs": [
+     {
+      "q": "What is the most likely delusional type?",
+      "a": "Persecutory delusion."
+     },
+     {
+      "q": "Which neurochemical change is most likely contributing?",
+      "a": "Elevated mesolimbic dopamine due to stress and HIV‑related cytokines."
+     },
+     {
+      "q": "What initial investigation would you order?",
+      "a": "Baseline CBC, liver function tests, and a basic metabolic panel to rule out organic causes."
+     }
+    ]
+   },
+   {
+    "v": "A 45‑year‑old woman with a grandiose delusion refuses all medication, claiming she is a deity. She has no other psychiatric history. She is stable and not in danger.",
+    "qs": [
+     {
+      "q": "What is the first step in management?",
+      "a": "Assess capacity to consent and document her refusal."
+     },
+     {
+      "q": "Which therapeutic approach is most appropriate?",
+      "a": "Cognitive behavioural therapy focusing on reality testing."
+     },
+     {
+      "q": "When is compulsory treatment justified?",
+      "a": "If she poses a danger to herself or others, or is unable to care for herself."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming all delusions are psychotic without considering cultural context.",
+   "Confusing persecutory with grandiose delusions in history taking.",
+   "Overlooking the need for baseline labs before diagnosing somatic delusions.",
+   "Failing to assess capacity in patients refusing treatment.",
+   "Misattributing extrapyramidal symptoms to Parkinson’s disease instead of drug side effect.",
+   "Ignoring cytokine‑mediated dopamine changes in infection‑related psychosis.",
+   "Not recognising the role of COMT polymorphisms in antipsychotic response.",
+   "Treating all hallucinations as auditory without considering visual or tactile types."
+  ],
+  "exam": [
+   "What is the rate‑limiting enzyme in dopamine synthesis? — Tyrosine hydroxylase converts tyrosine to L‑DOPA.",
+   "Which vitamin is required by aromatic L‑amino‑acid decarboxylase? — Pyridoxal‑5′‑phosphate (vitamin B6).",
+   "Explain the feedback loop that sustains a delusion. — Stress → cortisol → dopamine ↑ → salience attribution ↑ → belief reinforced → more dopamine release.",
+   "Why does haloperidol cause rigidity and tremor? — High‑dose haloperidol blocks D2 receptors, reducing dopamine in nigrostriatal pathway, leading to extrapyramidal symptoms.",
+   "Which delusional type is most associated with severe depression? — Somatic delusions of illness often co‑occur with depression.",
+   "A patient with a somatic delusion of cancer needs which investigation before confirming? — Baseline full blood count, liver function tests and imaging to rule out actual malignancy.",
+   "How would you differentiate a reference delusion from normal religious belief in an East African setting? — Reference delusion assigns personal significance to ordinary events; religious belief is culturally shared and not perceived as personal threat.",
+   "What is the clinical significance of COMT polymorphisms? — They reduce dopamine clearance, increasing risk of psychosis and influencing antipsychotic response.",
+   "Why is cytokine‑mediated up‑regulation of tyrosine hydroxylase relevant in infection‑related delusions? — Infection raises cytokines, which stimulate tyrosine hydroxylase, boosting dopamine and precipitating psychosis.",
+   "Which delusional content most often leads to violent behaviour toward caregivers? — Persecutory delusions, where the patient believes caregivers intend harm.",
+   "What is the most common type of hallucination in schizophrenia? — Auditory hallucinations.",
+   "A 33‑year‑old woman fears shellfish and refuses to eat it. What is the diagnosis? — Specific phobia (food type).",
+   "A 4‑year‑old girl has low vWF antigen but normal ristocetin cofactor activity. Which type of von Willebrand disease? — Type 2N (low antigen, normal function).",
+   "Which type of comorbidity is the rule in child psychiatry? — Psychiatric comorbidity is the rule, not the exception."
+  ],
+  "model": "openai/gpt-oss-20b",
+  "generatedAt": "2026-12-11",
+  "checked": "2026-12-11"
+ }
 }

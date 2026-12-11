@@ -339,5 +339,410 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Collect a focused history and perform a systematic exam to localise renal pathology and assess severity.",
+    "b": [
+     "History: sudden flank pain radiating to groin; fever, chills, dysuria; weight loss, haematuria; past CKD, hypertension, diabetes; medications; recent infections or trauma; smoking, alcohol, travel; family renal disease.",
+     "Exam: inspect for pallor, bruising; palpate flank for tenderness, mass, rebound; auscultate for bruit over renal arteries; percussion for dullness (ascites); check for costovertebral angle tenderness (CVAT) – positive suggests pyelonephritis or obstruction; assess for orthostatic hypotension (renal sympathetic dysfunction)."
+    ],
+    "t": [
+     {
+      "a": "CVAT",
+      "b": "Pain on percussion of costovertebral angle; indicates renal inflammation or obstruction."
+     },
+     {
+      "a": "Renal bruit",
+      "b": "Systolic/diastolic murmur over flank; suggests renovascular hypertension or stenosis."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Use simple, low‑cost tests where possible; interpret values against established thresholds.",
+    "t": [
+     {
+      "a": "Serum creatinine",
+      "b": "Measures glomerular filtration; >1.5 mg/dL (≈133 µmol/L) suggests CKD; trend over 3 months confirms chronicity."
+     },
+     {
+      "a": "eGFR (CKD‑EPI)",
+      "b": "eGFR <60 mL/min/1.73 m² = CKD stage 3 or higher; <30 = stage 4/5."
+     },
+     {
+      "a": "Urinalysis",
+      "b": "Protein >300 mg/day, haematuria, casts indicate glomerular disease; sterile pyuria suggests infection."
+     },
+     {
+      "a": "Blood pressure",
+      "b": "Hypertension >140/90 mmHg; resistant hypertension may indicate renovascular disease."
+     },
+     {
+      "a": "Ultrasound (if available)",
+      "b": "Shows hydronephrosis, stones, masses; size >4 cm raises suspicion of malignancy."
+     },
+     {
+      "a": "Plain X‑ray KUB",
+      "b": "Detects radio‑opaque stones; useful when ultrasound unavailable."
+     },
+     {
+      "a": "Serum electrolytes",
+      "b": "Hyponatraemia, hyperkalaemia, metabolic acidosis point to advanced CKD."
+     },
+     {
+      "a": "CBC",
+      "b": "Anemia (Hb <12 g/dL) common in CKD; leukocytosis suggests infection."
+     },
+     {
+      "a": "Coagulation profile",
+      "b": "Prolonged PT/INR in advanced CKD; important before invasive procedures."
+     },
+     {
+      "a": "Contrast choice",
+      "b": "Use iso‑osmolar, low‑ionic contrast if eGFR 30–59; avoid nephrotoxic agents if eGFR <30."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Apply standard criteria to classify renal disease and guide management.",
+    "b": [
+     "Acute kidney injury (AKI): rise in serum creatinine ≥0.3 mg/dL within 48 h or ≥50% increase from baseline within 7 days, or urine output <0.5 mL/kg/h for 6 h.",
+     "CKD stages: 1 (eGFR ≥90), 2 (60–89), 3a (45–59), 3b (30–44), 4 (15–29), 5 (<15 or dialysis).",
+     "Hypertensive nephrosclerosis: biopsy shows arteriolosclerosis, interstitial fibrosis; clinical: long‑standing hypertension, CKD stage 3+.",
+     "Glomerulonephritis: hematuria, proteinuria, active urine sediment; biopsy confirms type (e.g., IgA, post‑streptococcal).",
+     "Obstructive uropathy: hydronephrosis on imaging, pain, possible infection; relieve with stent or nephrostomy."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Differentiate renal disease from other causes of flank pain or abnormal labs.",
+    "t": [
+     {
+      "a": "Acute pyelonephritis",
+      "b": "Fever, chills, costovertebral angle tenderness, sterile pyuria; differentiate from renal colic by systemic signs."
+     },
+     {
+      "a": "Renal colic (stone)",
+      "b": "Sudden, colicky pain radiating to groin, hematuria; imaging shows stone; no fever or leukocytosis."
+     },
+     {
+      "a": "Musculoskeletal strain",
+      "b": "Pain worsens with movement, no systemic signs, normal urinalysis; ruled out by absence of CVAT."
+     },
+     {
+      "a": "Adrenal tumour",
+      "b": "Hypertension, hyperaldosteronism; adrenal imaging needed; no proteinuria."
+     },
+     {
+      "a": "Liver disease (hepatic colic)",
+      "b": "Right upper quadrant pain, hepatomegaly, jaundice; imaging shows hepatic pathology."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "When a patient presents with suspected renal pathology, follow a clear ladder from initial assessment to definitive care, prioritising life‑saving interventions and avoiding nephrotoxic drugs.",
+    "b": [
+     "1. Immediate history and focused exam – look for pain, haematuria, fever, hypertension, drug use.",
+     "2. Bedside investigations – point‑of‑care urine dipstick, basic metabolic panel, pulse oximetry.",
+     "3. Stabilise haemodynamics – give isotonic fluids if hypotensive, avoid nephrotoxic contrast until cleared.",
+     "4. Definitive treatment – antibiotics for infection, analgesia, anticoagulation for thrombus, or surgery for obstruction.",
+     "5. Monitoring – serial vitals, urine output, serum creatinine, electrolytes, and imaging as needed.",
+     "6. Escalation – refer to nephrology or urology if creatinine rises >30% in 48h, oliguria <0.5 mL/kg/h, or imaging shows obstruction.",
+     "7. Post‑treatment follow‑up – repeat labs, counsel on hydration, avoid NSAIDs, and schedule imaging if indicated."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Renal drugs can harm the kidney; recognise adverse effects early and adjust therapy accordingly.",
+    "b": [
+     "NSAIDs – cause afferent arteriolar vasoconstriction, reduce GFR; stop if creatinine rises or BP falls.",
+     "ACE inhibitors/ARBs – lower intraglomerular pressure; monitor creatinine and potassium, hold if >30% rise.",
+     "Diuretics – can precipitate volume depletion and electrolyte imbalance; check electrolytes and urine output.",
+     "Corticosteroids – may worsen hypertension and proteinuria; taper slowly if used long‑term.",
+     "Antibiotics (e.g., aminoglycosides, vancomycin) – nephrotoxic; use therapeutic drug monitoring and avoid high troughs.",
+     "Contrast media – risk of contrast‑induced nephropathy; pre‑hydrate and use low‑osmolar agents.",
+     "Herbal remedies (e.g., Aristolochia) – cause interstitial nephritis; obtain full medication history."
+    ]
+   },
+   {
+    "h": "Complications and when to escal",
+    "p": "Identify red flags that warrant urgent specialist input or surgical intervention.",
+    "b": [
+     "1. Oliguria <0.5 mL/kg/h for >6 h – indicates acute kidney injury; refer to nephrology.",
+     "2. Rising creatinine >30% in 48 h – consider nephrology or urology.",
+     "3. Persistent fever with leukocytosis – possible pyelonephritis or abscess; imaging and antibiotics.",
+     "4. Severe flank pain with haematuria – suspect stone or tumour; urgent urology.",
+     "5. Hypertension >180/110 mmHg despite meds – evaluate for renovascular disease; refer to interventional radiology.",
+     "6. Signs of sepsis – start broad‑spectrum antibiotics and supportive care; ICU if unstable.",
+     "7. Anuria or anuria with metabolic acidosis – urgent dialysis or surgical decompression."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities and external factors alter presentation, diagnostics and treatment of renal disease.",
+    "b": [
+     "HIV – increases risk of opportunistic infections; avoid nephrotoxic ART components.",
+     "TB – can cause tuberculous pyelonephritis; use RIPE regimen with renal dosing.",
+     "Malnutrition – reduces drug clearance, worsens AKI; provide protein‑rich diet.",
+     "Pregnancy – physiological rise in GFR; avoid ACE inhibitors, NSAIDs, and contrast.",
+     "Diabetes – accelerates CKD; tight glucose control and avoid nephrotoxins.",
+     "Herbal remedies – many contain nephrotoxic compounds; screen for Aristolochia, oxalates.",
+     "Alcohol – chronic use leads to tubular damage; counsel abstinence.",
+     "Kidney or liver failure – adjust drug doses, avoid hepatically cleared nephrotoxins.",
+     "Age extremes – elderly have reduced reserve; children need weight‑based dosing and careful monitoring."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailor renal care to vulnerable populations common in low‑resource settings.",
+    "b": [
+     "Children – use weight‑based dosing, monitor urine output closely, avoid NSAIDs.",
+     "Pregnancy – use low‑osmolar contrast, avoid ACE inhibitors, monitor fetal growth.",
+     "Elderly – start low doses, monitor for falls and dehydration, avoid polypharmacy.",
+     "HIV patients – monitor for drug‑drug interactions, use tenofovir sparingly.",
+     "Low‑resource settings – rely on urine dipstick, bedside ultrasound, and clinical judgment; use oral antibiotics when IV access limited."
+    ]
+   }
+  ],
+  "facts": [
+   "Kidney length 10–12 cm, width 5–7 cm, thickness 3 cm; right kidney 1–2 cm lower than left.",
+   "Renal arterial supply: single renal artery with 5–6 segmental branches (anterior/posterior) that are end‑arteries.",
+   "Renal venous drainage: right renal vein drains directly into IVC; left renal vein passes anterior to aorta and receives left gonadal, adrenal and lumbar veins.",
+   "Accessory renal arteries occur in ~30 % of people and may arise from aorta, iliac or mesenteric vessels.",
+   "Renal capsule pain refers to T10‑T12 dermatomes (flank) and T11‑L1 (groin) via sympathetic afferents.",
+   "Urine formation: GFR ≈ 125 mL/min/1.73 m²; filtration fraction ≈ 20 %; renal plasma flow ≈ 600 mL/min.",
+   "Chronic kidney disease (CKD) stages: GFR ≥ 90 (stage 1) to <15 mL/min/1.73 m² (stage 5).",
+   "Metabolic acidosis in CKD: expected chronic PaCO₂ ≈ 1.5 × [HCO₃⁻] + 8 ± 2 (Winter’s formula).",
+   "Safe contrast for CKD eGFR ≥ 30 mL/min: iso‑osmolar non‑ionic iodinated (e.g., iodixanol) or low‑dose gadolinium with caution."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "What is the clinical significance of the segmental nature of renal arterial supply in partial nephrectomy?",
+    "a": "Each segmental artery supplies a distinct renal zone; ligating one allows removal of a tumor‑bearing segment while preserving the rest, minimizing ischemic loss.",
+    "hot": true
+   },
+   {
+    "q": "A patient presents with sudden left flank pain radiating to the groin. What is the next immediate step?",
+    "a": "Assess for renal colic; obtain non‑contrast CT KUB if available, otherwise perform bedside ultrasound for hydronephrosis.",
+    "hot": true
+   },
+   {
+    "q": "Why does renal capsule pain refer to T10‑L1 dermatomes?",
+    "a": "Sympathetic afferent fibers travel with the renal plexus to spinal segments T10‑L1, producing referred flank and groin pain.",
+    "hot": true
+   },
+   {
+    "q": "How can you differentiate an ectopic pelvic kidney from a renal mass on physical exam in a low‑resource setting?",
+    "a": "Palpate a firm, non‑pulsatile mass high in the abdomen; a pelvic kidney is usually soft, moves with respiration, and may be heard with a bruit if vascularized."
+   },
+   {
+    "q": "List three congenital renal anomalies and their typical clinical problems.",
+    "a": "Duplex kidney – recurrent UTIs; Horseshoe kidney – obstruction and stones; Polycystic kidney disease – hypertension and CKD."
+   },
+   {
+    "q": "In a rural clinic without serum creatinine, how would you assess for chronic kidney disease?",
+    "a": "Use urine dipstick for protein, measure blood pressure, and assess for anemia or edema; persistent proteinuria suggests CKD."
+   },
+   {
+    "q": "What is the most important peri‑operative medication adjustment for a CKD stage 3 patient undergoing colorectal surgery?",
+    "a": "Adjust dose of renally cleared drugs (e.g., avoid NSAIDs, reduce metformin) and monitor fluid balance.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Define acute kidney injury (AKI) and outline its clinical spectrum.",
+    "a": "AKI is an abrupt decline in kidney function; spectrum ranges from mild creatinine rise (stage 1) to oliguria/anuria with need for dialysis (stage 3).",
+    "past": true
+   },
+   {
+    "q": "Explain mechanisms of intrinsic renal AKI.",
+    "a": "Tubular necrosis from ischemia or nephrotoxins, interstitial nephritis from drugs/allergies, and glomerulonephritis from immune injury cause intrinsic AKI.",
+    "past": true
+   },
+   {
+    "q": "Discuss AKI in pediatric patients: pathogenesis and post‑renal considerations.",
+    "a": "Common causes are hypovolemia, sepsis, obstructive uropathy; post‑renal obstruction (e.g., posterior urethral valves) must be ruled out with bladder scan.",
+    "past": true
+   },
+   {
+    "q": "Outline diagnostic criteria for CKD in children.",
+    "a": "eGFR < 90 mL/min/1.73 m² for >3 months or markers of kidney damage (proteinuria, structural abnormalities) persisting >3 months.",
+    "past": true
+   },
+   {
+    "q": "A 70‑year‑old man with CKD stage 4 presents with fever, productive cough and new left upper lobe consolidation. Which organism is most likely?",
+    "a": "Streptococcus pneumoniae is the common cause of community‑acquired pneumonia in CKD patients.",
+    "past": true
+   },
+   {
+    "q": "A 45‑year‑old man with CKD presents with fever, productive cough and new left lower lobe consolidation. Which organism is most likely?",
+    "a": "Haemophilus influenzae is more frequent in lower‑lobe pneumonia in CKD patients.",
+    "past": true
+   },
+   {
+    "q": "A 70‑year‑old man with CKD has ABG: pH 7.30, PaCO₂ 40 mmHg, HCO₃⁻ 16 mmol/L. Expected PaCO₂ if metabolic acidosis is chronic?",
+    "a": "Using Winter’s formula: PaCO₂ ≈ 1.5 × 16 + 8 = 32 mmHg (±2).",
+    "past": true
+   },
+   {
+    "q": "Which contrast agent is safest for a CKD patient (eGFR 35) needing renal imaging?",
+    "a": "Iso‑osmolar non‑ionic iodinated contrast (e.g., iodixanol) is safest at this eGFR.",
+    "past": true
+   },
+   {
+    "q": "Which contrast agent should be avoided in a CKD patient (eGFR 28) undergoing abdominal CT?",
+    "a": "High‑osmolar ionic iodinated contrast should be avoided due to higher nephrotoxicity.",
+    "past": true
+   },
+   {
+    "q": "Which neuromuscular blocker is safest for a CKD patient (eGFR 35) undergoing 4‑hour laparoscopy?",
+    "a": "Cis‑atracurium is organ‑independent (Hofmann elimination) and safest.",
+    "past": true
+   },
+   {
+    "q": "Which neuromuscular blocker is safest for a CKD patient (eGFR 30) undergoing 4‑hour laparoscopy?",
+    "a": "Cis‑atracurium is preferred for the same reason as above.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 55‑year‑old man with CKD (eGFR 32) needs imaging for suspected pyelonephritis. Which contrast is most appropriate?",
+    "o": [
+     "High‑osmolar ionic iodinated contrast",
+     "Iso‑osmolar non‑ionic iodinated contrast",
+     "Low‑osmolar non‑ionic iodinated contrast",
+     "Gadolinium‑based contrast"
+    ],
+    "a": 1,
+    "e": "Iso‑osmolar non‑ionic iodinated contrast has the lowest nephrotoxicity risk at eGFR > 30."
+   },
+   {
+    "q": "Which of the following best explains why an accessory renal artery matters in transplantation?",
+    "o": [
+     "It provides collateral flow to the adrenal gland",
+     "It reduces the need for ureteral re‑implantation",
+     "It may be injured during donor nephrectomy causing graft ischemia",
+     "It increases risk of postoperative hypertension"
+    ],
+    "a": 2,
+    "e": "An accessory artery must be re‑anastomosed; missing it can cause segmental infarction of the graft."
+   },
+   {
+    "q": "A patient with CKD presents with flank pain and a palpable mass. Ultrasound is unavailable. Which bedside sign helps differentiate a renal tumor from an enlarged kidney due to hydronephrosis?",
+    "o": [
+     "Mass is firm and non‑compressible",
+     "Mass expands with deep inspiration",
+     "Mass is tender to percussion",
+     "Mass disappears when patient lies supine"
+    ],
+    "a": 0,
+    "e": "Renal tumors are typically firm and fixed, whereas hydronephrotic kidneys are softer and may shift."
+   },
+   {
+    "q": "Which of the following is a contraindication to using gadolinium contrast in a CKD patient?",
+    "o": [
+     "eGFR 45 mL/min",
+     "eGFR 25 mL/min",
+     "eGFR 35 mL/min with diabetes",
+     "eGFR 60 mL/min with hypertension"
+    ],
+    "a": 1,
+    "e": "Gadolinium is avoided when eGFR < 30 mL/min due to risk of nephrogenic systemic fibrosis."
+   },
+   {
+    "q": "In a low‑resource setting, which test is most reliable for detecting early CKD?",
+    "o": [
+     "Serum urea",
+     "Blood pressure measurement",
+     "Serum electrolytes",
+     "Urine dipstick for protein"
+    ],
+    "a": 3,
+    "e": "Proteinuria on dipstick is an early marker of kidney damage before GFR falls."
+   },
+   {
+    "q": "Which neuromuscular blocker is least dependent on renal excretion?",
+    "o": [
+     "Vecuronium",
+     "Rocuronium",
+     "Pancuronium",
+     "Cis‑atracurium"
+    ],
+    "a": 3,
+    "e": "Cis‑atracurium undergoes Hofmann elimination, independent of kidney function."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28‑year‑old male farmer presents with left flank pain radiating to the groin, nausea, and hematuria. No fever. Blood pressure 130/80 mmHg. Ultrasound unavailable; bedside percussion reveals dullness over left flank.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Renal colic due to ureteric stone."
+     },
+     {
+      "q": "What immediate management step should be taken?",
+      "a": "Provide analgesia (e.g., NSAID if renal function permits) and arrange urgent non‑contrast CT if possible; otherwise, give IV fluids and monitor."
+     },
+     {
+      "q": "How would you differentiate stone‑related pain from pyelonephritis clinically?",
+      "a": "Stone pain is colicky, radiates to groin, with hematuria; pyelonephritis has fever, chills, and constant dull ache."
+     }
+    ]
+   },
+   {
+    "v": "A 62‑year‑old woman with known CKD stage 3 (eGFR 45) presents with progressive shortness of breath, pedal edema, and a blood pressure of 165/95 mmHg. Physical exam shows bilateral basal crackles and a palpable, non‑tender left flank mass.",
+    "qs": [
+     {
+      "q": "What is the most likely cause of the flank mass?",
+      "a": "Renal cystic disease (e.g., autosomal dominant polycystic kidney disease) causing enlarged kidneys."
+     },
+     {
+      "q": "Which investigation is safest to evaluate the mass given her eGFR?",
+      "a": "Renal ultrasound (no contrast) is safest and can assess cyst burden."
+     },
+     {
+      "q": "What key management step addresses her hypertension and fluid overload?",
+      "a": "Start an ACE inhibitor or ARB (monitor potassium) and prescribe loop diuretics, adjusting dose for renal function."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing the renal artery’s segmental branches as collateral pathways; they are end‑arteries with minimal overlap.",
+   "Assuming all contrast agents are safe in CKD; high‑osmolar iodinated and gadolinium agents are contraindicated at low eGFR.",
+   "Neglecting to adjust doses of renally cleared drugs (e.g., metformin, NSAIDs) leading to accumulation.",
+   "Using serum creatinine alone to stage CKD without calculating eGFR, especially in low‑muscle‑mass patients.",
+   "Mistaking flank tenderness for renal colic without checking for fever or urinary signs that suggest infection.",
+   "Over‑relying on urine dipstick protein without confirming albumin‑to‑creatinine ratio, missing early CKD.",
+   "Failing to recognize that accessory renal arteries must be re‑anastomosed during transplantation to avoid segmental infarction.",
+   "Choosing cis‑atracurium dose based on weight alone without considering prolonged surgery time, which may require repeat dosing."
+  ],
+  "exam": [
+   "What is the clinical significance of the segmental nature of renal arterial supply in partial nephrectomy? — Each segmental artery supplies a distinct renal zone; ligating one allows removal of a tumor‑bearing segment while preserving the rest, minimizing ischemic loss.",
+   "A patient presents with sudden left flank pain radiating to the groin. What is the next immediate step? — Assess for renal colic; obtain non‑contrast CT KUB if available, otherwise perform bedside ultrasound for hydronephrosis.",
+   "Why does renal capsule pain refer to T10‑L1 dermatomes? — Sympathetic afferent fibers travel with the renal plexus to spinal segments T10‑L1, producing referred flank and groin pain.",
+   "How can you differentiate an ectopic pelvic kidney from a renal mass on physical exam in a low‑resource setting? — Palpate a firm, non‑pulsatile mass high in the abdomen; a pelvic kidney is usually soft, moves with respiration, and may be heard with a bruit if vascularized.",
+   "List three congenital renal anomalies and their typical clinical problems. — Duplex kidney – recurrent UTIs; Horseshoe kidney – obstruction and stones; Polycystic kidney disease – hypertension and CKD.",
+   "In a rural clinic without serum creatinine, how would you assess for chronic kidney disease? — Use urine dipstick for protein, measure blood pressure, and assess for anemia or edema; persistent proteinuria suggests CKD.",
+   "What is the most important peri‑operative medication adjustment for a CKD stage 3 patient undergoing colorectal surgery? — Adjust dose of renally cleared drugs (e.g., avoid NSAIDs, reduce metformin) and monitor fluid balance.",
+   "Define acute kidney injury (AKI) and outline its clinical spectrum. — AKI is an abrupt decline in kidney function; spectrum ranges from mild creatinine rise (stage 1) to oliguria/anuria with need for dialysis (stage 3).",
+   "Explain mechanisms of intrinsic renal AKI. — Tubular necrosis from ischemia or nephrotoxins, interstitial nephritis from drugs/allergies, and glomerulonephritis from immune injury cause intrinsic AKI.",
+   "Discuss AKI in pediatric patients: pathogenesis and post‑renal considerations. — Common causes are hypovolemia, sepsis, obstructive uropathy; post‑renal obstruction (e.g., posterior urethral valves) must be ruled out with bladder scan.",
+   "Outline diagnostic criteria for CKD in children. — eGFR < 90 mL/min/1.73 m² for >3 months or markers of kidney damage (proteinuria, structural abnormalities) persisting >3 months.",
+   "A 70‑year‑old man with CKD stage 4 presents with fever, productive cough and new left upper lobe consolidation. Which organism is most likely? — Streptococcus pneumoniae is the common cause of community‑acquired pneumonia in CKD patients.",
+   "A 45‑year‑old man with CKD presents with fever, productive cough and new left lower lobe consolidation. Which organism is most likely? — Haemophilus influenzae is more frequent in lower‑lobe pneumonia in CKD patients.",
+   "A 70‑year‑old man with CKD has ABG: pH 7.30, PaCO₂ 40 mmHg, HCO₃⁻ 16 mmol/L. Expected PaCO₂ if metabolic acidosis is chronic? — Using Winter’s formula: PaCO₂ ≈ 1.5 × 16 + 8 = 32 mmHg (±2)."
+  ],
+  "model": "openai/gpt-oss-20b",
+  "generatedAt": "2026-12-11",
+  "checked": "2026-12-11"
+ }
 }
