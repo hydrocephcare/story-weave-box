@@ -1,299 +1,321 @@
 {
  "medical": true,
- "clinicalScope": "Management of congestive cardiac failure in children in low‑resource East African hospitals",
- "title": "Congestive Cardiac Failure in Children",
+ "clinicalScope": "Pediatric congestive cardiac failure (CCF) in children presenting to low‑resource hospitals in East Africa and similar settings",
+ "title": "Management of Pediatric Congestive Cardiac Failure",
  "subject": "Paediatrics",
- "summary": "Congestive cardiac failure (CCF) in children is a life‑threatening condition that often follows rheumatic heart disease, congenital defects, or severe anemia. Prompt recognition, supportive care, and targeted drugs can reverse decompensation even when investigations are limited.",
+ "summary": "Congestive cardiac failure in children is a life‑threatening condition caused by heart disease, severe anaemia or infection. Prompt recognition, supportive care and targeted drugs can reverse decompensation even when investigations are limited.",
  "aka": [
-  "Pediatric heart failure",
-  "Childhood CHF"
+  "Paediatric heart failure",
+  "CCF in children"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Congestive cardiac failure (CCF) is the inability of the heart to pump blood adequately to meet the body’s needs, leading to fluid accumulation and organ hypoperfusion. In sub‑Saharan Africa, rheumatic heart disease (RHD) and severe malaria‑related anemia are the leading causes in children.",
+   "h": "Definition and diagnosis",
+   "p": "CCF is the inability of the heart to pump enough blood to meet the metabolic needs of the child, leading to fluid accumulation.",
    "b": [
-    "Incidence 1–5 per 1000 children in endemic areas",
-    "RHD accounts for ~70% of pediatric CCF",
-    "Malaria and sickle cell anemia contribute 20–30%",
-    "Congenital heart disease (CHD) ~10%",
-    "Hospital mortality 15–30% without treatment"
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Risk factors cluster around infections, nutritional deficits, and genetic heart disease.",
-   "b": [
-    "Rheumatic fever (strep throat) – untreated or recurrent",
-    "Severe malaria or sickle cell anemia – high-output failure",
-    "Congenital heart defects (VSD, PDA, Tetralogy) – structural",
-    "Infective endocarditis – HIV, poor hygiene",
-    "Myocarditis – viral, post‑malaria",
-    "Hypertensive heart disease – rare"
-   ],
-   "t": [
-    {
-     "a": "Streptococcal throat culture",
-     "b": "Positive culture supports diagnosis and guides penicillin prophylaxis"
-    }
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "CCF results from a mismatch between cardiac output and systemic demand, leading to neurohormonal activation and fluid retention.",
-   "b": [
-    "Increased preload from volume overload (e.g., VSD) or anemia",
-    "Afterload elevation from hypertension or pulmonary hypertension",
-    "Myocardial depression from myocarditis or ischemia",
-    "Neurohormonal cascade: RAAS, sympathetic, ADH cause sodium and water retention"
-   ],
-   "t": [
-    {
-     "a": "BNP/NT‑proBNP",
-     "b": "Elevated in CCF; useful when available"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms and signs vary with age and severity but commonly reflect pulmonary congestion and systemic hypoperfusion.",
-   "b": [
-    "Rapid, shallow breathing; intercostal retractions",
-    "Cyanosis, cool extremities, delayed capillary refill",
-    "Jugular venous distension (older children)",
-    "Edema of lower limbs, hepatomegaly",
-    "Poor feeding, irritability in infants"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "If available, confirms heart enlargement and fluid"
-    }
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and physical exam can identify the underlying cause and severity.",
-   "b": [
-    "History of sore throat, fever, rash, recent malaria",
-    "Family history of heart disease",
-    "Growth and feeding patterns",
-    "Examination: respiratory effort, heart sounds (murmur), peripheral pulses, capillary refill, edema, abdominal girth"
-   ],
-   "t": [
-    {
-     "a": "Peripheral pulse oximetry",
-     "b": "SpO2 <90% indicates severe hypoxia"
-    }
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Conditions mimicking CCF must be ruled out to avoid inappropriate therapy.",
-   "b": [
-    "Severe pneumonia – fever, focal crackles, no hepatomegaly",
-    "Nephrotic syndrome – massive edema, normal respiratory effort",
-    "Acute gastroenteritis with dehydration – dry mucosa, no pulmonary crackles",
-    "Anaphylaxis – wheeze, hypotension, no cardiac murmurs"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "Low BP indicates shock"
-    }
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Investigation priorities depend on availability; clinical judgment guides management when tests are missing.",
-   "b": [
-    "Full blood count – anemia, infection markers",
-    "Electrolytes – sodium, potassium, renal function",
-    "Chest X‑ray – cardiomegaly, pulmonary edema",
-    "Echocardiography – ventricular function, valve disease"
-   ],
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Leukocytosis suggests infection"
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Hyperkalemia contraindicates ACE inhibitors"
-    }
+    "Clinical diagnosis relies on history, physical signs and simple bedside tests; imaging is supportive when available.",
+    "Key diagnostic criteria: tachypnoea, hepatomegaly, peripheral oedema, and a gallop or murmur on auscultation.",
+    "In low‑resource settings, a chest X‑ray (if present) showing cardiomegaly or pulmonary congestion strengthens the diagnosis."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The WHO/ISHLT staging guides therapy intensity.",
+   "p": "The Ross classification is widely used in paediatrics to grade functional limitation.",
    "b": [
-    "Stage I – no limitation, normal activity",
-    "Stage II – mild limitation, fatigue on exertion",
-    "Stage III – marked limitation, symptoms at rest",
-    "Stage IV – severe, refractory to treatment"
-   ],
+    "Stage I – No limitation of ordinary activity; asymptomatic at rest.",
+    "Stage II – Slight limitation; fatigue on moderate exertion.",
+    "Stage III – Marked limitation; symptoms at rest or with minimal activity.",
+    "Stage IV – Severe symptoms; refractory heart failure despite therapy."
+   ]
+  },
+  {
+   "h": "Causes, most likely first",
+   "p": "In East Africa the aetiology differs from high‑income countries; infections and anaemia dominate.",
+   "b": [
+    "Rheumatic heart disease (RHD) – most common chronic cause, especially after untreated streptococcal pharyngitis.",
+    "Severe anaemia (malaria, sickle‑cell disease, nutritional) – high‑output failure.",
+    "Congenital heart defects (VSD, PDA, Tetralogy of Fallot) – structural obstruction or shunt.",
+    "Infective endocarditis – HIV‑related or poor hygiene, precipitates acute decompensation."
+   ]
+  },
+  {
+   "h": "How it presents",
+   "p": "Children may present with a mixture of respiratory, circulatory and feeding disturbances.",
+   "b": [
+    "Rapid, shallow breathing with intercostal retractions; may progress to grunting.",
+    "Hepatomegaly and tender liver edge; palpable below the costal margin.",
+    "Peripheral oedema of feet/ankles; in infants, generalized puffiness.",
+    "Poor feeding, irritability, failure to thrive; in severe cases, cyanosis and cool extremities."
+   ]
+  },
+  {
+   "h": "Investigations",
+   "p": "Select tests that answer the most pressing clinical questions; adapt when resources are lacking.",
    "t": [
     {
-     "a": "Functional class",
-     "b": "Stage III/IV require urgent intervention"
+     "a": "Full blood count",
+     "b": "Is anaemia or infection present? – Low haemoglobin supports high‑output failure; raised WBC suggests infection."
+    },
+    {
+     "a": "Chest X‑ray (if available)",
+     "b": "Is there cardiomegaly or pulmonary congestion? – Cardiac silhouette > half thoracic width indicates enlargement; perihilar haze suggests pulmonary oedema."
+    },
+    {
+     "a": "Electrolytes & renal function",
+     "b": "Are sodium, potassium and creatinine within safe limits for diuretics? – Hyponatraemia or hyperkalaemia guide drug choice."
+    },
+    {
+     "a": "Echocardiography (reference centre)",
+     "b": "What is the underlying structural lesion? – Confirms RHD valve disease, VSD size, ventricular function."
     }
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities can worsen prognosis and alter treatment choices.",
+   "h": "Red flags and complications",
+   "p": "Identify features that demand urgent escalation or referral.",
    "b": [
-    "HIV – increases risk of endocarditis, drug interactions",
-    "Malaria – causes anemia and myocarditis",
-    "Sickle cell disease – vaso‑occlusive crises",
-    "Malnutrition – impairs drug metabolism",
-    "Coagulopathy – contraindicates anticoagulation"
-   ],
-   "t": [
-    {
-     "a": "HIV test",
-     "b": "Positive status requires adjusted drug choices"
-    }
+    "Persistent tachypnoea > 60 breaths/min despite oxygen and diuretics.",
+    "Oliguria or anuria for > 6 h, indicating renal hypoperfusion.",
+    "Altered mental status, seizures, or coma – cerebral hypoxia.",
+    "Severe metabolic acidosis (if ABG available) or deep breathing (Kussmaul)."
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Early supportive care, drug therapy, and definitive treatment of the underlying cause are essential.",
+   "h": "Management",
+   "p": "Treat the precipitating cause first, then provide supportive cardiac therapy while avoiding harmful drugs.",
    "b": [
-    "Initial assessment: ABCs, oxygen if SpO2 <90%",
-    "Diuretics (furosemide) to reduce preload – avoid if dehydrated",
-    "ACE inhibitors (enalapril) after stabilization – afterload reduction",
-    "Beta‑blockers (carvedilol) in stable patients – improve remodeling",
-    "Treat anemia – transfusion if Hb <7 g/dL",
-    "Treat infection – penicillin for RHD, appropriate antibiotics for endocarditis",
-    "Antiretroviral therapy for HIV",
-    "Nutritional support and iron supplementation",
-    "Consider referral for surgical correction of CHD or valve replacement"
-   ],
-   "t": [
-    {
-     "a": "Furosemide",
-     "b": "Monitor urine output and electrolytes"
-    }
+    "Treat underlying aetiology: give antimalarials for malaria, antibiotics for bacterial infection, penicillin for rheumatic fever, transfuse for severe anaemia.",
+    "Loop diuretics (e.g., furosemide) – reduce preload and pulmonary congestion; avoid if renal failure suspected.",
+    "Inotropes (e.g., dopamine) – for low‑output states with hypotension; start only when adequate volume status confirmed.",
+    "ACE inhibitors (e.g., enalapril) – after stabilisation to reduce afterload; contraindicated in bilateral renal artery stenosis.",
+    "Corticosteroids – NOT indicated in standard paediatric CCF; avoid as per Ompath guidelines."
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Early recognition of deterioration prevents irreversible organ damage.",
+   "h": "Follow‑up and prevention",
+   "p": "Long‑term care focuses on disease control, growth monitoring and secondary prophylaxis.",
    "b": [
-    "Hypotension or shock – immediate fluid resuscitation",
-    "Oliguria or rising creatinine – renal failure",
-    "Severe arrhythmias – ECG monitoring",
-    "Pulmonary edema with cyanosis – intubation",
-    "Heart block – pacemaker if available"
-   ],
-   "t": [
-    {
-     "a": "Urine output",
-     "b": "Prompt fluid or inotropes needed"
-    }
+    "Regular clinic review every 2–4 weeks for medication titration and growth assessment.",
+    "Secondary prophylaxis for RHD: monthly benzathine penicillin G for at least 10 years.",
+    "Nutritional optimisation and malaria prophylaxis (insecticide‑treated nets, intermittent preventive therapy).",
+    "Education of caregivers on early signs of decompensation and when to return to hospital."
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Certain populations require tailored approaches.",
+   "h": "Often confused with",
+   "p": "Conditions that mimic CCF must be distinguished to avoid mis‑management.",
    "b": [
-    "Infants – lower thresholds for diuretics, careful fluid balance",
-    "Elderly children – higher risk of drug toxicity",
-    "Children with HIV – avoid nephrotoxic drugs",
-    "Malaria endemic areas – monitor for cerebral malaria",
-    "Sickle cell disease – avoid high‑dose steroids"
-   ],
-   "t": [
-    {
-     "a": "Renal function",
-     "b": "Avoid ACE inhibitors if creatinine >1.5 mg/dL"
-    }
-   ]
-  },
-  {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "With timely treatment, many children recover; long‑term follow‑up is crucial to prevent recurrence.",
-   "b": [
-    "Mortality 15–30% without treatment, <5% with early care",
-    "Regular clinic review every 4–6 weeks",
-    "Annual echocardiography if structural disease",
-    "Penicillin prophylaxis for RHD",
-    "Vaccination against pneumococcus and influenza",
-    "Education on early signs of decompensation"
-   ],
-   "t": [
-    {
-     "a": "Follow‑up clinic",
-     "b": "Adjust medications as needed"
-    }
+    "Severe pneumonia – presents with cough, focal crackles, and fever; CCF has hepatomegaly and peripheral oedema without primary lung infiltrates.",
+    "Nephrotic syndrome – massive oedema but lacks tachypnoea, hepatomegaly, and cardiac murmurs; urine proteinuria is a key clue.",
+    "Acute gastroenteritis with dehydration – dry mucous membranes and absent pulmonary crackles; CCF shows wet lung fields."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Certain investigations may give false negatives or positives in low‑resource settings.",
+   "p": "Interpretation pitfalls common in low‑resource settings.",
    "b": [
-    "Chest X‑ray may be normal in early CCF",
-    "BNP can be elevated in sepsis",
-    "Echocardiography limited by operator skill",
-    "Blood cultures may be negative in low‑volume samples"
-   ],
-   "t": [
-    {
-     "a": "BNP",
-     "b": "Interpret with clinical context"
-    }
+    "Normal chest X‑ray does NOT exclude early CCF; rely on clinical signs.",
+    "Hyponatraemia may be dilutional from diuretics rather than primary renal loss; review medication history.",
+    "Elevated white cell count may reflect stress response, not infection; correlate with temperature and malaria test."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent hypotension despite fluids",
-  "SpO2 <90% on room air",
-  "Oliguria or rising creatinine",
-  "New arrhythmia or syncope",
-  "Severe respiratory distress with cyanosis"
+  "Sudden worsening of breathing despite oxygen",
+  "No urine output for >6 h",
+  "Severe chest pain or new arrhythmia",
+  "Unresponsiveness or seizures"
  ],
  "faq": [
   {
-   "q": "Why are diuretics avoided in severe dehydration?",
-   "a": "They can worsen intravascular volume and precipitate shock."
+   "q": "Why are corticosteroids not used in paediatric CCF?",
+   "a": "They do not improve cardiac output and increase infection risk; guidelines list them as an exception."
   },
   {
-   "q": "When is an ACE inhibitor contraindicated?",
-   "a": "In bilateral renal artery stenosis, pregnancy, or hyperkalemia."
+   "q": "What is the first drug to give for pulmonary congestion?",
+   "a": "A loop diuretic such as furosemide, after confirming adequate renal perfusion."
   },
   {
-   "q": "What is the first drug to give in acute CCF?",
-   "a": "Oxygen and diuretics if no dehydration; otherwise stabilize ABCs first."
+   "q": "How long should secondary prophylaxis for rheumatic fever continue?",
+   "a": "At least 10 years or until age 21, whichever is longer, with monthly benzathine penicillin."
   }
  ],
  "exam": [
-  "What is the most likely underlying cause of CCF in a 7‑year‑old with a history of sore throat and a holosystolic murmur? — RHD causing MR or VSD; look for fever, throat pain, and a murmur.",
-  "Which drug should be avoided in a child with severe anemia and CCF? — Diuretics if dehydrated; avoid if Hb <7 g/dL.",
-  "A child with CCF has SpO2 88% on room air. What is the next step? — Give oxygen to maintain SpO2 >90% and reassess.",
-  "Why is furosemide preferred over mannitol in low‑resource settings? — Furosemide is oral/IV, cheaper, and effective for preload reduction.",
-  "When is an echocardiogram essential in CCF management? — When structural heart disease is suspected or to guide definitive therapy.",
-  "What is the key red flag indicating impending cardiogenic shock? — Persistent hypotension despite fluids and oliguria.",
-  "How does malaria‑related anemia lead to CCF? — High-output failure due to tachycardia and increased cardiac work.",
-  "What is the rationale for starting ACE inhibitors after initial stabilization? — Reduce afterload and improve remodeling.",
-  "Which infection requires penicillin prophylaxis in a child with RHD? — Group A streptococcal pharyngitis.",
-  "Why should beta‑blockers be avoided in acute decompensation? — They can worsen heart rate and contractility."
+  "A 4‑year‑old with known RHD presents with tachypnoea, hepatomegaly and peripheral oedema. What is the next immediate management step? — Assess volume status and start a loop diuretic if no renal failure.",
+  "Explain how severe anaemia leads to high‑output cardiac failure in a malaria‑endemic child. — Anaemia reduces oxygen‑carrying capacity, causing peripheral vasodilation and increased cardiac output; chronic demand exhausts myocardial reserve.",
+  "A child on furosemide develops hyponatraemia. How should you adjust therapy? — Reduce diuretic dose, monitor fluid intake, and consider adding a potassium‑sparing agent if needed.",
+  "Distinguish between CCF and severe pneumonia on examination. — CCF shows hepatomegaly, peripheral oedema, and gallop; pneumonia has focal crackles, fever, and no systemic congestion.",
+  "Why is ACE‑inhibitor therapy delayed until after initial stabilisation? — They can worsen renal perfusion in hypovolaemic states; stabilisation ensures safe use.",
+  "A child with sickle‑cell disease develops sudden dyspnoea and chest pain. How does this differ from CCF? — Acute chest syndrome presents with infiltrates on X‑ray and fever; CCF shows chronic congestion without infiltrates.",
+  "What red‑flag sign mandates urgent referral to a tertiary centre? — Oliguria for >6 h with hypotension despite fluids.",
+  "Outline the Ross classification and its clinical relevance. — Stages I‑IV based on activity limitation; guides intensity of therapy and monitoring.",
+  "How does malaria precipitate CCF, and what preventive measures reduce this risk? — Severe malaria causes anaemia and myocarditis; prevention includes insecticide‑treated nets and intermittent prophylaxis.",
+  "A child with suspected CCF has no chest X‑ray available. What bedside findings confirm the diagnosis? — Tachypnoea, hepatomegaly, peripheral oedema, gallop rhythm, and a murmur consistent with underlying lesion."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following is NOT part of standard management of paediatric congestive cardiac failure?",
+   "o": [
+    "Loop diuretic",
+    "ACE inhibitor",
+    "Corticosteroid",
+    "Inotrope",
+    "Antibiotic for underlying infection"
+   ],
+   "a": 2,
+   "e": "Corticosteroids are not indicated; all other options are used depending on the clinical scenario."
+  },
+  {
+   "q": "A 6‑month‑old infant presents with tachypnoea, hepatomegaly and a harsh systolic murmur. The most likely underlying cause in East Africa is:",
+   "o": [
+    "Ventricular septal defect",
+    "Rheumatic mitral stenosis",
+    "Severe malaria anaemia",
+    "Bronchiolitis",
+    "Nephrotic syndrome"
+   ],
+   "a": 0,
+   "e": "VSD is the common congenital lesion causing volume overload in this age group; rheumatic disease is rare in infants."
+  },
+  {
+   "q": "Which investigation is most useful to differentiate CCF from severe pneumonia when a chest X‑ray is unavailable?",
+   "o": [
+    "Pulse oximetry",
+    "Abdominal ultrasound",
+    "Peripheral oedema assessment",
+    "Blood culture",
+    "Urine dipstick"
+   ],
+   "a": 2,
+   "e": "Peripheral oedema is a hallmark of CCF and is absent in isolated pneumonia."
+  },
+  {
+   "q": "In a child with CCF secondary to severe anaemia, the first definitive therapy is:",
+   "o": [
+    "Furosemide",
+    "Blood transfusion",
+    "ACE inhibitor",
+    "Beta‑blocker",
+    "Diuretics"
+   ],
+   "a": 1,
+   "e": "Transfusion corrects the primary high‑output driver; diuretics are added after volume status is restored."
+  },
+  {
+   "q": "Which sign is most specific for right‑sided heart failure in a child?",
+   "o": [
+    "Cyanosis",
+    "Jugular venous distension",
+    "Crackles",
+    "Gallop rhythm",
+    "Murmur"
+   ],
+   "a": 1,
+   "e": "Jugular venous distension reflects elevated right atrial pressure; other signs are less specific."
+  },
+  {
+   "q": "A child on furosemide develops worsening renal function. The next step is:",
+   "o": [
+    "Increase diuretic dose",
+    "Add a thiazide diuretic",
+    "Stop furosemide and give IV fluids",
+    "Start ACE inhibitor",
+    "Give corticosteroids"
+   ],
+   "a": 2,
+   "e": "Renal hypoperfusion requires fluid optimisation; diuretics should be held until renal function improves."
+  },
+  {
+   "q": "Which of the following is a recommended secondary prophylaxis for rheumatic heart disease?",
+   "o": [
+    "Daily amoxicillin",
+    "Monthly benzathine penicillin G",
+    "Quarterly azithromycin",
+    "Weekly sulfadoxine‑pyrimethamine",
+    "Annual influenza vaccine"
+   ],
+   "a": 1,
+   "e": "Monthly benzathine penicillin G prevents recurrent streptococcal infection."
+  },
+  {
+   "q": "In the Ross classification, Stage III indicates:",
+   "o": [
+    "No limitation of activity",
+    "Slight limitation on exertion",
+    "Marked limitation, symptoms at rest",
+    "Severe limitation, refractory symptoms",
+    "Asymptomatic at rest"
+   ],
+   "a": 2,
+   "e": "Stage III denotes marked limitation with symptoms occurring at rest or with minimal activity."
+  },
+  {
+   "q": "Which of the following is a red‑flag sign requiring urgent referral?",
+   "o": [
+    "Mild peripheral oedema",
+    "Tachypnoea 40/min",
+    "Oliguria >6 h",
+    "Mild hepatomegaly",
+    "Low‑grade fever"
+   ],
+   "a": 2,
+   "e": "Oliguria indicates renal hypoperfusion and impending organ failure."
+  },
+  {
+   "q": "Which drug class is contraindicated in a child with CCF and bilateral renal artery stenosis?",
+   "o": [
+    "Loop diuretics",
+    "Beta‑blockers",
+    "ACE inhibitors",
+    "Inotropes",
+    "Antibiotics"
+   ],
+   "a": 2,
+   "e": "ACE inhibitors can precipitate acute renal failure in bilateral renal artery stenosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the step‑wise approach to a child presenting with suspected congestive cardiac failure in a low‑resource setting (5 marks).",
+   "marks": 5,
+   "answer": "1. Rapid assessment – airway, breathing, circulation; give oxygen if SpO₂ < 92 %. 2. History – recent infection, malaria, sore throat, family heart disease, feeding pattern. 3. Examination – tachypnoea, retractions, hepatomegaly, peripheral oedema, heart sounds, capillary refill. 4. Immediate investigations – bedside haemoglobin (or malaria test), urine output, if possible full blood count and electrolytes. 5. Stabilisation – treat precipitating cause (antimalarial, antibiotics, transfusion), start loop diuretic if no renal failure, consider inotrope for hypotension, arrange referral if red‑flags present."
+  },
+  {
+   "q": "Discuss why corticosteroids are not part of standard therapy for paediatric congestive cardiac failure (5 marks).",
+   "marks": 5,
+   "answer": "1. No evidence of benefit in improving cardiac output or survival. 2. They increase susceptibility to infection, a common precipitant of CCF. 3. Can cause fluid retention and hypertension, worsening congestion. 4. May mask signs of infection, delaying appropriate antimicrobial therapy. 5. Guidelines (Ompath Study library) list corticosteroids as an exception to standard CCF management."
+  },
+  {
+   "q": "Explain the pathophysiological link between severe malaria‑induced anaemia and high‑output cardiac failure (5 marks).",
+   "marks": 5,
+   "answer": "1. Malaria destroys red cells → profound anaemia → reduced oxygen delivery. 2. Peripheral vasodilation occurs to maintain tissue oxygenation. 3. Cardiac output must increase (high‑output state) to meet metabolic demand. 4. Persistent high output leads to ventricular dilation and reduced contractility. 5. Eventually the heart cannot sustain the workload, resulting in congestive failure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the comprehensive management of paediatric congestive cardiac failure in a low‑resource East African hospital, including acute stabilisation, treatment of underlying causes, drug choices, monitoring, and long‑term prevention (20 marks).",
+   "marks": 20,
+   "answer": "1. Acute stabilisation – ensure airway, give high‑flow oxygen, monitor vitals, start IV access. 2. Identify and treat precipitating cause: a. Severe malaria – give parenteral artesunate. b. Bacterial infection – start broad‑spectrum antibiotics. c. Anaemia – transfuse packed red cells to raise Hb >7 g/dL. d. Rheumatic fever – give benzathine penicillin G and consider anti‑inflammatories. 3. Cardiac support: a. Loop diuretic (furosemide) to reduce preload, only if urine output ≥0.5 mL/kg/h. b. Inotrope (dopamine) for hypotension with low output after volume assessment. c. ACE inhibitor (enalapril) once euvolemic, to lower afterload. d. Avoid corticosteroids and NSAIDs unless specific indication. 4. Monitoring – hourly urine output, daily weight, vitals, signs of fluid overload, electrolytes every 24 h if possible. 5. Escalation – refer to tertiary centre if red‑flags (oliguria >6 h, worsening tachypnoea, altered mental status) develop. 6. Long‑term prevention: a. Secondary prophylaxis for RHD – monthly benzathine penicillin G for ≥10 years. b. Malaria control – insecticide‑treated nets, intermittent preventive therapy. c. Nutritional support and iron supplementation where appropriate. d. Regular follow‑up for growth, cardiac function (clinical exam, echo when available). 7. Education – teach caregivers signs of decompensation, importance of medication adherence, and when to seek urgent care. 8. Documentation – maintain a simple chart of weight, drug doses, and follow‑up dates to ensure continuity of care."
+  }
  ],
  "related": [
-  "Rheumatic Heart Disease",
-  "Congenital Heart Disease",
-  "Severe Malaria",
-  "Sickle Cell Anemia",
-  "Pediatric Hypertension"
+  "Rheumatic heart disease",
+  "Severe malaria in children",
+  "Sickle‑cell disease cardiac complications",
+  "Paediatric hypertension",
+  "Acute myocarditis",
+  "Congenital heart defects"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-23",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-11",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-23",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-11",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }
