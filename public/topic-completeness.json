@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T03:21:10.769Z",
+  "generatedAt": "2026-12-11T07:44:06.953Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3215,
-    "complete": 32,
-    "incomplete": 3183,
+    "complete": 33,
+    "incomplete": 3182,
     "completenessPercent": 1,
     "incompleteExamples": [
       {
@@ -37,34 +37,6 @@
         }
       },
       {
-        "slug": "management-of",
-        "name": "Management of",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 457,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "cough",
         "name": "Cough",
         "publishedReady": false,
@@ -1381,13 +1353,39 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "bile",
+        "name": "Bile",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 765,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3215,
-    "complete": 26,
-    "incomplete": 3189,
+    "complete": 27,
+    "incomplete": 3188,
     "completenessPercent": 0.8,
     "incompleteExamples": [
       {
@@ -1419,34 +1417,6 @@
         }
       },
       {
-        "slug": "management-of",
-        "name": "Management of",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 457,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "cough",
         "name": "Cough",
         "publishedReady": false,
@@ -2763,14 +2733,40 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "bile",
+        "name": "Bile",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 765,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
     "total": 822,
-    "complete": 32,
-    "incomplete": 790,
-    "completenessPercent": 3.9,
+    "complete": 33,
+    "incomplete": 789,
+    "completenessPercent": 4,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3790,7 +3786,7 @@
   },
   "overall": {
     "publishedTopicRecords": 4037,
-    "completeRecords": 64,
-    "incompleteRecords": 3973
+    "completeRecords": 66,
+    "incompleteRecords": 3971
   }
 }
