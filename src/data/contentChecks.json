@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "c7e68bfa01c1",
+   "hash": "b0e990ad1761",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11",
+   "at": "2026-12-12",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 23,
-   "lastAttempt": "2026-12-11T03:23:05.423Z"
+   "repairAttempts": 24,
+   "lastAttempt": "2026-12-12T03:17:36.932Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,23 +1660,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "3327db163e7f",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2",
-     "problem": "Postural blood pressure swings in GBS are due to cardiovascular autonomic instability, not autonomic dysreflexia, which is classically seen in high spinal cord injury.",
-     "fix": "Change the answer to cardiovascular autonomic instability or autonomic dysfunction."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11",
-   "repairStatus": "held",
-   "repairAttempts": 23,
-   "lastAttempt": "2026-12-11T18:17:44.097Z"
+   "at": "2026-12-12",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 24,
+   "lastAttempt": "2026-12-12T03:17:51.737Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,16 +1708,23 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "5c07d145562a",
-   "validated": true,
-   "high": 0,
+   "hash": "22407a99b2c3",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Tuberculous meningitis intensive phase duration",
+     "problem": "The intensive phase of tuberculous meningitis treatment is stated as 2 weeks, which is incorrect compared to standard guidelines.",
+     "fix": "The intensive phase for tuberculous meningitis is 2 months (8 weeks)."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 24,
-   "lastAttempt": "2026-12-11T18:18:43.602Z"
+   "at": "2026-12-12",
+   "repairStatus": "held",
+   "repairAttempts": 25,
+   "lastAttempt": "2026-12-12T03:18:09.543Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,28 +1841,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "c45de817e031",
+   "hash": "cb425e1ab5b4",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11",
+   "at": "2026-12-12",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 24,
-   "lastAttempt": "2026-12-11T18:18:52.860Z"
+   "repairAttempts": 25,
+   "lastAttempt": "2026-12-12T03:18:16.518Z"
   },
   "geriatrics": {
-   "hash": "6d1405753ad2",
+   "hash": "c40e2a264e3e",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11",
+   "at": "2026-12-12",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 23,
-   "lastAttempt": "2026-12-11T18:17:59.372Z"
+   "repairAttempts": 24,
+   "lastAttempt": "2026-12-12T03:17:59.966Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
