@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "b0e990ad1761",
+   "hash": "50e62ca1da23",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-12",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 24,
-   "lastAttempt": "2026-12-12T03:17:36.932Z"
+   "repairAttempts": 25,
+   "lastAttempt": "2026-12-12T17:08:19.667Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,16 +1660,23 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "3327db163e7f",
-   "validated": true,
-   "high": 0,
+   "hash": "20d05da1c367",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 2",
+     "problem": "Autonomic lability in GBS is termed autonomic instability, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
+     "fix": "Change the answer and explanation from autonomic dysreflexia to autonomic instability/dysfunction."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-12",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 24,
-   "lastAttempt": "2026-12-12T03:17:51.737Z"
+   "repairStatus": "held",
+   "repairAttempts": 25,
+   "lastAttempt": "2026-12-12T17:08:27.432Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,16 +1722,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Tuberculous meningitis intensive phase duration",
-     "problem": "The intensive phase of tuberculous meningitis treatment is stated as 2 weeks, which is incorrect compared to standard guidelines.",
-     "fix": "The intensive phase for tuberculous meningitis is 2 months (8 weeks)."
+     "where": "SNOOP",
+     "problem": "Onset age for red-flag headache is usually given as age > 50 years, not < 50 or > 70.",
+     "fix": "Onset new or different after age 50."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-12",
    "repairStatus": "held",
-   "repairAttempts": 25,
-   "lastAttempt": "2026-12-12T03:18:09.543Z"
+   "repairAttempts": 26,
+   "lastAttempt": "2026-12-12T17:09:36.628Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,7 +1848,7 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "cb425e1ab5b4",
+   "hash": "366c6b44c2d8",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1849,20 +1856,27 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-12",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 25,
-   "lastAttempt": "2026-12-12T03:18:16.518Z"
+   "repairAttempts": 26,
+   "lastAttempt": "2026-12-12T17:09:50.303Z"
   },
   "geriatrics": {
-   "hash": "c40e2a264e3e",
-   "validated": true,
-   "high": 0,
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 1 answer and explanation",
+     "problem": "An intertrochanteric hip fracture requires prompt surgical fixation (typically sliding hip screw or intramedullary nail), not total hip arthroplasty, and starting LMWH before surgery does not replace urgent surgical fixation.",
+     "fix": "Arrange urgent surgical fixation (such as sliding hip screw or cephalomedullary nail) within 48 hours alongside VTE prophylaxis."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-12",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 24,
-   "lastAttempt": "2026-12-12T03:17:59.966Z"
+   "repairStatus": "held",
+   "repairAttempts": 25,
+   "lastAttempt": "2026-12-12T17:08:37.549Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
