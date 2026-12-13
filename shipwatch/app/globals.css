@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f5f8f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5f8f7;
+  color: #172b3a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #75b9a9;
+  outline-offset: 3px;
+}
+
+.hero-grid {
+  background:
+    radial-gradient(ellipse at 80% 15%, rgba(23, 107, 91, 0.09), transparent 38%),
+    linear-gradient(135deg, #eef6f2 0%, #f7faf9 58%, #f0f5f3 100%);
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #172b3a;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.field-input {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  border: 1px solid #cbd5dc;
+  border-radius: 0.75rem;
+  background: #fff;
+  padding: 0.75rem 0.875rem;
+  color: #172b3a;
+  font-size: 0.95rem;
+}
+
+.field-input::placeholder {
+  color: #83919b;
+}
+
+.field-input:focus {
+  border-color: #176b5b;
+  outline: 3px solid rgba(23, 107, 91, 0.14);
+}
+
+.button-primary,
+.button-secondary,
+.button-danger {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.7rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.button-primary {
+  border: 1px solid #176b5b;
+  background: #176b5b;
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #105346;
+}
+
+.button-secondary {
+  border: 1px solid #cbd5dc;
+  background: #fff;
+  color: #176b5b;
+}
+
+.button-secondary:hover {
+  border-color: #176b5b;
+  background: #f1f8f5;
+}
+
+.button-danger {
+  border: 1px solid #fecaca;
+  background: #fff;
+  color: #b42318;
+}
+
+.button-danger:hover {
+  background: #fef2f2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behaviour: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behaviour: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
