@@ -1,3 +1,4 @@
+import { brotliCompressSync, deflateSync, gzipSync } from 'node:zlib';
 import { EventEmitter } from 'node:events';
 import { Readable } from 'node:stream';
 import { resolve4, resolve6 } from 'node:dns/promises';
@@ -120,7 +121,57 @@ it('exercises the POST handler through DNS, redirects, HTML and auxiliary GETs',
   expect(report.coverage.links).toMatchObject({ attempted: 1, responses: 1 });
   expect(request.mock.calls.map(([options]) => options.path)).toEqual(['/', '/home', '/robots.txt', '/sitemap.xml', '/docs']);
   for (const [options] of request.mock.calls) {
-    expect(options.headers).toEqual({ Host: 'example.com', 'Accept-Encoding': 'identity',
+    expect(options.headers).toEqual({ Host: 'example.com', 'Accept-Encoding': 'gzip, deflate, br',
       'User-Agent': 'ShipWatchBot/1.0 (+read-only site check)' });
   }
+});
+
+const htmlHeaders = { 'content-type': 'text/html' };
+it.each([
+  ['gzip', gzipSync], ['deflate', deflateSync], ['br', brotliCompressSync],
+] as const)('decodes a split %s response before interpreting its character set', async (encoding, compress) => {
+  const text = '<meta charset="windows-1252"><title>Café</title>';
+  const bytes = compress(Buffer.from(text, 'latin1'));
+  reply(200, { ...htmlHeaders, 'content-encoding': encoding }, [bytes.subarray(0, 3), bytes.subarray(3)]);
+  expect(await safeFetch('example.com')).toMatchObject({ body: text, truncated: false });
+});
+
+it('uses the HTTP charset ahead of a conflicting meta tag', async () => {
+  const text = '<meta charset="utf-8"><title>Café</title>';
+  reply(200, { 'content-type': 'text/html; charset="windows-1252"' }, [Buffer.from(text, 'latin1')]);
+  expect((await safeFetch('example.com')).body).toBe(text);
+});
+
+it('uses a UTF-8 BOM ahead of a conflicting HTTP charset', async () => {
+  reply(200, { 'content-type': 'text/html; charset=windows-1252' }, [Buffer.from('\ufeffNairobi – Café')]);
+  expect((await safeFetch('example.com')).body).toBe('Nairobi – Café');
+});
+
+it('caps compressed output before handing HTML to the parser', async () => {
+  const bytes = gzipSync(Buffer.alloc(3 * 1024 * 1024, 97));
+  reply(200, { ...htmlHeaders, 'content-encoding': 'gzip' }, [bytes]);
+  const result = await safeFetch('example.com');
+  expect(result.truncated).toBe(true);
+  expect(result.body).toHaveLength(2 * 1024 * 1024);
+});
+
+it('limits encoded input even before the decoder can produce HTML', async () => {
+  reply(200, { ...htmlHeaders, 'content-encoding': 'br' }, [Buffer.alloc(2 * 1024 * 1024 + 1)]);
+  await expect(safeFetch('example.com')).rejects.toMatchObject({ code: 'FETCH_FAILED', message: 'Compressed response too large.' });
+});
+
+it.each(['gzip', 'br, gzip', 'unknown'])('rejects corrupt or unsupported %s without exposing decoder details', async encoding => {
+  reply(200, { ...htmlHeaders, 'content-encoding': encoding }, [Buffer.from('not encoded')]);
+  await expect(safeFetch('example.com')).rejects.toMatchObject({ code: 'FETCH_FAILED',
+    message: encoding === 'gzip' ? 'Could not read the site.' : 'Unsupported response encoding.' });
+});
+
+it('decodes compressed robots files but never decompresses status-only or binary responses', async () => {
+  const rules = 'User-agent: *\nDisallow: /';
+  reply(200, { 'content-type': 'text/plain', 'content-encoding': 'gzip' }, [gzipSync(rules)]);
+  expect((await safeFetch('https://example.com/robots.txt', 'robots')).body).toBe(rules);
+  reply(200, { ...htmlHeaders, 'content-encoding': 'gzip' }, [Buffer.from('invalid')]);
+  expect((await safeFetch('https://example.com/docs', 'status')).body).toBe('');
+  reply(200, { 'content-type': 'image/png', 'content-encoding': 'br' }, [Buffer.from('invalid')]);
+  expect((await safeFetch('example.com')).body).toBe('');
 });

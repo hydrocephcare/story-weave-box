@@ -3,6 +3,10 @@
 // publicly until outbound network policy also blocks internal and metadata services.
 import * as http from 'node:http';
 import * as https from 'node:https';
+import { Transform, Writable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
+import { createBrotliDecompress, createGunzip, createInflate } from 'node:zlib';
+import { decodeBuffer } from 'encoding-sniffer';
 import { isIP } from 'node:net';
 import { isPublicPage, isSameSite, ScanError, validateAndResolveUrl } from './urlSafety';
 
@@ -20,6 +24,57 @@ export interface FetchResult {
 
 type Mode = 'html' | 'robots' | 'status';
 
+function decompressor(encoding: string) {
+  switch (encoding) {
+    case 'identity': return null;
+    case 'gzip': return createGunzip();
+    case 'br': return createBrotliDecompress();
+    case 'deflate': return createInflate();
+    default: throw new ScanError('FETCH_FAILED', 'Unsupported response encoding.');
+  }
+}
+
+async function readBody(res: http.IncomingMessage, mode: Mode, signal: AbortSignal) {
+  const decoder = decompressor(res.headers['content-encoding']?.trim().toLowerCase() ?? 'identity');
+  const chunks: Buffer[] = [];
+  let size = 0;
+  const capped = new Error('Decoded body limit');
+  const sink = new Writable({
+    write(chunk: Buffer, _, done) {
+      const part = chunk.subarray(0, limit - size);
+      chunks.push(part);
+      size += part.length;
+      // Stop upstream immediately rather than decompressing the rest into memory.
+      done(size === limit ? capped : undefined);
+    },
+  });
+  try {
+    if (decoder) {
+      // An encoded stream can also consume excessive input while producing little text.
+      let wireBytes = 0;
+      const wireLimit = new Transform({
+        transform(chunk: Buffer, _, done) {
+          wireBytes += chunk.length;
+          if (wireBytes > limit) return done(new ScanError('FETCH_FAILED', 'Compressed response too large.'));
+          done(null, chunk);
+        },
+      });
+      await pipeline(res, wireLimit, decoder, sink, { signal });
+    } else {
+      await pipeline(res, sink, { signal });
+    }
+  } catch (error) {
+    if (error !== capped) throw error;
+  }
+  const bytes = Buffer.concat(chunks, size);
+  const charset = res.headers['content-type']?.match(/;\s*charset\s*=\s*["']?([^\s;"']+)/i)?.[1];
+  // HTML uses BOM, HTTP charset, then early meta declarations. Robots is UTF-8.
+  const body = mode === 'robots' ? bytes.toString('utf8') : decodeBuffer(bytes, {
+    defaultEncoding: 'UTF-8', transportLayerEncodingLabel: charset,
+  });
+  return { body, truncated: size === limit };
+}
+
 async function hop(input: string | URL, mode: Mode, signal: AbortSignal) {
   const { url, addresses } = await validateAndResolveUrl(input);
   signal.throwIfAborted();
@@ -32,7 +87,7 @@ async function hop(input: string | URL, mode: Mode, signal: AbortSignal) {
       path: url.pathname + url.search, agent: false, signal,
       servername: isIP(name) ? '' : name,
       headers: { Host: url.host, 'User-Agent': 'ShipWatchBot/1.0 (+read-only site check)',
-        'Accept-Encoding': 'identity' },
+        'Accept-Encoding': 'gzip, deflate, br' },
     }, resolve).on('error', reject);
   });
   const status = res.statusCode ?? 0;
@@ -40,22 +95,11 @@ async function hop(input: string | URL, mode: Mode, signal: AbortSignal) {
   const type = headers['content-type']?.split(';')[0].trim().toLowerCase();
   const read = mode === 'html' ? type === 'text/html' || type === 'application/xhtml+xml'
     : mode === 'robots' && type === 'text/plain';
-  const chunks: Buffer[] = [];
-  let size = 0;
-  let truncated = false;
   try {
-    if (read && !redirects.has(status)) {
-      if (headers['content-encoding'] && headers['content-encoding'] !== 'identity') {
-        throw new ScanError('FETCH_FAILED', 'Unsupported response encoding.');
-      }
-      for await (const chunk of res) {
-        chunks.push(chunk.subarray(0, limit - size));
-        size += chunk.length;
-        if (size >= limit) { truncated = true; break; }
-      }
-    }
+    const content = read && !redirects.has(status) && status !== 204 && status !== 205
+      ? await readBody(res, mode, signal) : { body: '', truncated: false };
+    return { status, headers, ...content, finalUrl: url.href };
   } finally { res.destroy(); }
-  return { status, headers, body: Buffer.concat(chunks).toString('utf8'), truncated, finalUrl: url.href };
 }
 
 export async function safeFetch(input: string | URL, mode: Mode = 'html', scanSignal?: AbortSignal): Promise<FetchResult> {
