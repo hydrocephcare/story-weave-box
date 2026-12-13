@@ -14,7 +14,7 @@ const severityOrder: Record<Severity, number> = { high: 0, medium: 1, low: 2, in
 
 export default function ReportPage() {
   const params = useParams<{ id: string }>();
-  const id = decodeURIComponent(params.id);
+  const id = params.id;
   const isExample = id === "example";
   const [report, setReport] = useState<ScanReport | null>(isExample ? exampleReport : null);
   const [loaded, setLoaded] = useState(isExample);
