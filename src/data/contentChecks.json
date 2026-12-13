@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "c65adb6840fc",
+   "hash": "bc9f27e4e1a5",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-13",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 26,
-   "lastAttempt": "2026-12-13T02:06:06.759Z"
+   "repairAttempts": 27,
+   "lastAttempt": "2026-12-13T16:16:29.873Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,23 +1660,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "e9d33e18b61d",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2 Explanation: Autonomic dysreflexia",
-     "problem": "Autonomic dysreflexia is a complication of spinal cord injury above T6, not Guillain-Barré syndrome.",
-     "fix": "The correct complication is cardiovascular autonomic instability or autonomic dysfunction, not autonomic dysreflexia."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-13",
-   "repairStatus": "held",
-   "repairAttempts": 26,
-   "lastAttempt": "2026-12-13T02:06:15.290Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 27,
+   "lastAttempt": "2026-12-13T16:16:55.551Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",

@@ -317,5 +317,386 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "First ask simple questions, then perform a focused exam that reveals whether the heart can meet the child's metabolic needs.",
+    "b": [
+     "Onset and speed of breathing change – sudden worsening suggests acute decompensation.",
+     "Feeding history – poor intake or failure to thrive points to chronic heart strain.",
+     "Recent infections, malaria episodes or sickle‑cell crises that could raise cardiac output.",
+     "Medication use – diuretics, ACE‑inhibitors or traditional remedies that may affect fluid balance.",
+     "Observe for chest retractions, nasal flaring and use of accessory muscles.",
+     "Palpate liver edge: >2 cm below costal margin indicates congestion.",
+     "Check peripheral oedema: pitting in ankles or generalized puffiness in infants.",
+     "Auscultate for a gallop (S3) or murmurs; note timing and intensity but remember a quiet child may have silent failure."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Select tests that answer the most urgent questions; when a test is unavailable, rely on clinical surrogates.",
+    "t": [
+     {
+      "a": "Chest X‑ray (if available)",
+      "b": "Does it show cardiomegaly or pulmonary congestion? Cardiothoracic ratio >0.55 suggests enlargement; perihilar haze indicates fluid overload."
+     },
+     {
+      "a": "Full blood count",
+      "b": "Is anaemia present? Haemoglobin <8 g/dL in malaria‑endemic areas supports high‑output failure."
+     },
+     {
+      "a": "Serum electrolytes",
+      "b": "Look for hyponatraemia (<130 mmol/L) from diuretic over‑use; correct before adding ACE‑inhibitors."
+     },
+     {
+      "a": "Creatinine",
+      "b": "Is renal perfusion falling? Creatinine rise >0.3 mg/dL in 48 h signals renal hypoperfusion, prompting fluid optimisation."
+     },
+     {
+      "a": "Echocardiogram (if possible)",
+      "b": "Confirms structural lesions, ejection fraction <55 % indicates systolic dysfunction; valve regurgitation severity graded by colour Doppler."
+     },
+     {
+      "a": "Point‑of‑care ultrasound for IVC diameter",
+      "b": "Collapsed IVC (<1 cm) suggests hypovolaemia; plethoric IVC (>2 cm) supports congestion when X‑ray unavailable."
+     },
+     {
+      "a": "Rapid malaria test",
+      "b": "Positive result in a febrile child with anaemia directs antimalarial therapy as part of heart‑failure management."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Combine clinical criteria with any available investigations to place the child on a recognised severity scale.",
+    "b": [
+     "Diagnosis of CCF requires at least two of: tachypnoea >60 bpm, hepatomegaly >2 cm below costal margin, peripheral pitting oedema, gallop rhythm or murmur.",
+     "Ross classification: Stage I – no limitation; Stage II – fatigue on moderate activity; Stage III – marked limitation, symptoms at rest; Stage IV – refractory failure despite therapy.",
+     "In low‑resource settings, use the “clinical severity score”: 1 point for each sign (tachypnoea, hepatomegaly, oedema, gallop); 0‑1 mild, 2‑3 moderate, 4 severe.",
+     "Presence of red‑flag signs (persistent tachypnoea >60 bpm despite oxygen, oliguria >6 h, altered mental status) upgrades to urgent referral regardless of score."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several common paediatric illnesses mimic CCF; a focused comparison helps avoid misdiagnosis.",
+    "t": [
+     {
+      "a": "Severe pneumonia",
+      "b": "Key points: fever, crackles, chest indrawing, normal liver size. Distinguish by auscultation (bronchial breath sounds, wheeze) and lack of peripheral oedema; chest X‑ray shows infiltrates without cardiomegaly."
+     },
+     {
+      "a": "Severe anaemia without cardiac failure",
+      "b": "Key points: pallor, tachycardia, but normal respiratory rate and no hepatomegaly. Peripheral oedema absent; rapid malaria test positive; treat anaemia first, monitor for secondary failure."
+     },
+     {
+      "a": "Nephrotic syndrome",
+      "b": "Key points: massive oedema, ascites, hypoalbuminaemia, but respiratory rate usually normal. Urine dipstick shows proteinuria; kidney ultrasound may show normal heart size."
+     },
+     {
+      "a": "Acute severe asthma",
+      "b": "Key points: wheeze, prolonged expiration, hyperinflated lungs on X‑ray, no hepatomegaly. Response to bronchodilators differentiates; oedema uncommon."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A clear, ordered plan helps stabilise the child, treat the underlying cause and prevent deterioration.",
+    "b": [
+     "1. Immediate stabilisation: airway, oxygen, position upright, calm environment.",
+     "2. Rapid assessment: vitals, perfusion, mental status, urine output; give IV bolus of isotonic saline if signs of poor perfusion.",
+     "3. Diuretics (loop diuretic) to reduce preload when pulmonary congestion dominates; avoid excess fluid overload.",
+     "4. After stabilisation, start afterload reduction (ACE inhibitor or ARB) unless hypotensive or renal failure present.",
+     "5. Treat underlying cause: anti‑malarial for malaria‑related anaemia, antibiotics for infective endocarditis, penicillin prophylaxis for rheumatic heart disease.",
+     "6. Initiate disease‑specific therapy: surgical referral for large VSD/PDA, valve repair for rheumatic lesions, transfusion for severe anaemia.",
+     "7. Monitoring: hourly vitals, strict input‑output chart, daily weight, repeat chest exam, and bedside ultrasound if available.",
+     "8. Escalate or refer when: persistent tachypnoea > 60/min, oliguria > 6 h, worsening mental status, or need for inotropic support."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Recognising adverse effects early prevents iatrogenic harm and guides safe continuation or change of therapy.",
+    "b": [
+     "Loop diuretics – may cause hyponatraemia, hypokalaemia, ototoxicity; monitor electrolytes, replace potassium, avoid rapid high‑dose bolus.",
+     "ACE inhibitors – can precipitate hypotension and acute kidney injury; check blood pressure and creatinine after first dose, hold if systolic < 90 mmHg.",
+     "Beta‑blockers (if used for chronic management) – may worsen bronchospasm; avoid in active wheeze, start low dose, monitor heart rate.",
+     "Iron therapy for anaemia – gastrointestinal upset, constipation; give with food, encourage fluid intake.",
+     "Antibiotics for infective endocarditis – watch for drug‑induced neutropenia and hepatic toxicity; perform baseline CBC and liver tests."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications signal failure of current management and require higher‑level care.",
+    "b": [
+     "Pulmonary oedema worsening despite diuretics – consider non‑invasive ventilation or intubation.",
+     "Renal hypoperfusion (creatinine rise, oliguria) – start inotropes, consider renal replacement if no response.",
+     "Arrhythmias (ventricular ectopy, atrial flutter) – obtain ECG, treat with appropriate anti‑arrhythmic, involve cardiology.",
+     "Severe hyponatraemia (< 125 mmol/L) – raise sodium cautiously, consider hypertonic saline under ICU supervision.",
+     "Progressive hepatomegaly with rising bilirubin – evaluate for hepatic congestion, adjust diuretic regimen."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑existing conditions modify presentation, test results and therapeutic choices.",
+    "b": [
+     "HIV infection – higher risk of myocarditis and opportunistic infections; avoid nephrotoxic drugs, monitor CD4 and viral load.",
+     "Tuberculosis – pericardial TB can mimic heart failure; consider pericardial effusion, use anti‑TB therapy when indicated.",
+     "Malnutrition – reduces plasma protein, exaggerates oedema; give cautious re‑feeding, monitor electrolytes closely.",
+     "Pregnancy – avoid ACE inhibitors, use hydralazine‑nitrate combination for afterload reduction; monitor fetal growth.",
+     "Diabetes – increased risk of infection and renal impairment; prefer diuretics that spare potassium, monitor glucose.",
+     "Herbal remedies (e.g., traditional plant extracts) – may contain nephrotoxic alkaloids; ask history, discontinue if unknown."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring management to the patient’s context ensures safety and effectiveness.",
+    "b": [
+     "Children – weight‑based dosing, use of age‑appropriate formulations, careful fluid balance to avoid overload.",
+     "Pregnant adolescents – prioritize drugs safe in pregnancy, involve obstetric team early, monitor fetal heart rate.",
+     "Elderly – reduced renal clearance, higher susceptibility to hypotension; start ACE inhibitor at low dose, monitor orthostasis.",
+     "People with HIV – screen for drug‑drug interactions with antiretrovirals, avoid protease‑inhibitor‑inducing agents.",
+     "Low‑resource settings – rely on clinical signs, bedside ultrasound, and cheap diuretics; arrange referral for surgical lesions when possible."
+    ]
+   }
+  ],
+  "facts": [
+   "Tachypnoea > 60 breaths/min in infants or > 40 in older children suggests decompensated heart failure.",
+   "Hepatomegaly > 2 cm below costal margin is a key sign of volume overload.",
+   "Peripheral oedema graded 0‑+‑++‑+++; ++ or higher indicates severe failure.",
+   "Ross classification Stage III or IV mandates urgent escalation.",
+   "ACE‑inhibitor (e.g., enalapril) started only after euvolemia to avoid hypotension.",
+   "Serum sodium < 130 mmol/L in a child on diuretics signals hyponatraemia needing fluid adjustment.",
+   "Chest X‑ray cardiothoracic ratio > 0.55 indicates cardiomegaly.",
+   "B-type natriuretic peptide > 100 pg/mL supports diagnosis in settings where available."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "Define congestive cardiac failure (CCF) in a child.",
+    "a": "Inability of the heart to pump sufficient blood to meet metabolic demands, leading to fluid accumulation and organ hypoperfusion."
+   },
+   {
+    "q": "What bedside test distinguishes CCF from severe pneumonia?",
+    "a": "Presence of a gallop rhythm or displaced apex with clear lung fields versus crackles and bronchial breath sounds in pneumonia.",
+    "hot": true
+   },
+   {
+    "q": "Why delay ACE‑inhibitors until after initial diuresis?",
+    "a": "Because ACE‑inhibitors can cause hypotension and worsen renal perfusion when intravascular volume is still overloaded.",
+    "hot": true
+   },
+   {
+    "q": "Interpret a chest X‑ray showing cardiothoracic ratio 0.60 with pulmonary venous congestion.",
+    "a": "Findings are consistent with cardiomegaly and pulmonary congestion, supporting CCF diagnosis."
+   },
+   {
+    "q": "What is the next step if a child on furosemide develops serum sodium 125 mmol/L?",
+    "a": "Reduce or pause loop diuretic, give isotonic saline bolus if hypovolaemic, and monitor electrolytes.",
+    "hot": true
+   },
+   {
+    "q": "How does severe anaemia cause high‑output failure?",
+    "a": "Anaemia reduces oxygen‑carrying capacity, prompting vasodilation and increased cardiac output; the heart eventually cannot sustain the demand."
+   },
+   {
+    "q": "Red‑flag sign that mandates urgent referral?",
+    "a": "Oliguria < 0.5 mL/kg/h for >6 h despite diuretics indicates renal hypoperfusion and requires tertiary care.",
+    "hot": true
+   },
+   {
+    "q": "Distinguish CCF from septic shock on exam.",
+    "a": "CCF shows elevated JVP, hepatomegaly, and peripheral oedema; septic shock presents with warm extremities, bounding pulses, and absent oedema."
+   },
+   {
+    "q": "Why is spironolactone added after loop diuretic?",
+    "a": "It antagonises aldosterone, preventing potassium loss and providing additional diuresis in refractory oedema."
+   },
+   {
+    "q": "What is the Ross classification and its clinical relevance?",
+    "a": "A functional grading system (I‑IV) for paediatric heart failure; higher stages guide intensity of therapy and referral."
+   },
+   {
+    "q": "Explain why hyponatraemia occurs with furosemide in CCF.",
+    "a": "Loop diuretics increase renal loss of sodium and water; excessive free water intake can dilute serum sodium.",
+    "past": true
+   },
+   {
+    "q": "How to tell a Tet spell from CCF exacerbation?",
+    "a": "Tet spell presents with sudden cyanosis, squatting, and hyper‑dynamic pre‑cordium; CCF has chronic oedema and hepatomegaly without acute cyanosis.",
+    "past": true
+   },
+   {
+    "q": "What is source control in intra‑abdominal infection?",
+    "a": "Surgical drainage or removal of infected tissue; essential to reduce bacterial load before antibiotics.",
+    "past": true
+   },
+   {
+    "q": "Outline the immediate management of TRALI.",
+    "a": "Stop transfusion, provide supportive oxygen, consider diuretics if fluid overloaded, and monitor respiratory status.",
+    "past": true
+   },
+   {
+    "q": "Why avoid beta‑blockers in acute decompensated CCF?",
+    "a": "They can worsen bronchospasm and reduce cardiac output when the heart is already failing."
+   },
+   {
+    "q": "What long‑term therapy reduces mortality in rheumatic heart disease?",
+    "a": "Secondary prophylaxis with penicillin every 3‑4 weeks to prevent recurrent streptococcal infection."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 5‑year‑old with RHD presents with tachypnoea, hepatomegaly and peripheral oedema. Which drug should be added after the first furosemide bolus?",
+    "o": [
+     "Enalapril",
+     "Spironolactone",
+     "Digoxin",
+     "Hydralazine"
+    ],
+    "a": 1,
+    "e": "Spironolactone provides aldosterone antagonism and helps control refractory oedema.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a red‑flag sign in paediatric CCF?",
+    "o": [
+     "Persistent tachypnoea >60/min",
+     "Oliguria >6 h",
+     "Warm flushed skin",
+     "Altered mental status"
+    ],
+    "a": 2,
+    "e": "Warm flushed skin suggests sepsis, not CCF red‑flag."
+   },
+   {
+    "q": "In a child with severe anaemia‑related high‑output failure, the primary initial therapy is:",
+    "o": [
+     "Beta‑blocker",
+     "Loop diuretic",
+     "ACE‑inhibitor",
+     "Blood transfusion"
+    ],
+    "a": 3,
+    "e": "Correcting anaemia restores oxygen‑carrying capacity and reduces cardiac workload."
+   },
+   {
+    "q": "Which chest X‑ray finding most strongly supports CCF over pneumonia?",
+    "o": [
+     "Cardiothoracic ratio >0.55",
+     "Patchy infiltrates",
+     "Air‑bronchograms",
+     "Mediastinal widening"
+    ],
+    "a": 0,
+    "e": "Enlarged cardiac silhouette indicates cardiomegaly typical of CCF."
+   },
+   {
+    "q": "A child on furosemide develops serum sodium 124 mmol/L. The next step is:",
+    "o": [
+     "Increase furosemide dose",
+     "Reduce/hold furosemide and give isotonic saline if hypovolaemic",
+     "Give hypertonic saline",
+     "Start ACE‑inhibitor"
+    ],
+    "a": 1,
+    "e": "Reducing diuretic and correcting volume status addresses hyponatraemia.",
+    "past": true
+   },
+   {
+    "q": "Which medication is contraindicated in acute decompensated CCF with hypotension?",
+    "o": [
+     "Spironolactone",
+     "Hydralazine",
+     "Digoxin",
+     "Enalapril"
+    ],
+    "a": 3,
+    "e": "ACE‑inhibitors can precipitate severe hypotension before euvolemia is achieved."
+   },
+   {
+    "q": "The Ross classification Stage II indicates:",
+    "o": [
+     "No limitation of activity",
+     "Marked limitation with symptoms at rest",
+     "Slight limitation with fatigue on moderate exertion",
+     "Severe symptoms despite therapy"
+    ],
+    "a": 2,
+    "e": "Stage II describes slight limitation on moderate activity."
+   },
+   {
+    "q": "Which of the following best describes the mechanism of loop diuretics in CCF?",
+    "o": [
+     "Block Na‑K‑2Cl transporter in thick ascending limb",
+     "Increase renal sodium reabsorption",
+     "Inhibit aldosterone receptors",
+     "Vasodilate systemic arteries"
+    ],
+    "a": 0,
+    "e": "Loop diuretics inhibit the Na‑K‑2Cl cotransporter, promoting natriuresis."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 7‑year‑old boy with known rheumatic mitral regurgitation presents with rapid breathing, a tender liver 4 cm below the costal margin, and pitting oedema up to the knees. Pulse 130/min, BP 90/60 mmHg, SpO₂ 92% on room air.",
+    "qs": [
+     {
+      "q": "What is the most likely Ross stage?",
+      "a": "Stage III – marked limitation with symptoms at rest or minimal activity."
+     },
+     {
+      "q": "When is it appropriate to start an ACE‑inhibitor?",
+      "a": "After achieving euvolemia and stable blood pressure, typically 24‑48 h later."
+     }
+    ]
+   },
+   {
+    "v": "A 3‑year‑old girl from a malaria‑endemic area presents with pallor, tachypnoea 70/min, mild hepatomegaly, and no peripheral oedema. Hemoglobin 5 g/dL, rapid malaria test positive.",
+    "qs": [
+     {
+      "q": "What type of cardiac failure is she developing?",
+      "a": "High‑output failure due to severe anaemia."
+     },
+     {
+      "q": "First‑line treatment to reverse the cardiac strain?",
+      "a": "Prompt blood transfusion to raise haemoglobin above 7 g/dL."
+     },
+     {
+      "q": "Why are diuretics not indicated initially?",
+      "a": "Because the problem is volume overload from low oxygen‑carrying capacity, not fluid excess."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Starting ACE‑inhibitors before correcting intravascular volume, leading to hypotension.",
+   "Using high‑dose loop diuretics without monitoring electrolytes, causing hyponatraemia or hypokalaemia.",
+   "Mistaking warm, flushed skin for CCF; it more likely indicates sepsis.",
+   "Failing to add spironolactone in refractory oedema, missing aldosterone‑mediated fluid retention.",
+   "Assuming all tachypnoea is pneumonia and delaying diuretics in true CCF.",
+   "Neglecting to assess for hepatomegaly; missing a key sign of volume overload.",
+   "Over‑reliance on chest X‑ray in settings where it is unavailable, delaying bedside clinical diagnosis.",
+   "Prescribing beta‑blockers in acute decompensation, worsening cardiac output."
+  ],
+  "exam": [
+   "Define congestive cardiac failure (CCF) in a child. — Inability of the heart to pump sufficient blood to meet metabolic demands, leading to fluid accumulation and organ hypoperfusion.",
+   "What bedside test distinguishes CCF from severe pneumonia? — Presence of a gallop rhythm or displaced apex with clear lung fields versus crackles and bronchial breath sounds in pneumonia.",
+   "Why delay ACE‑inhibitors until after initial diuresis? — Because ACE‑inhibitors can cause hypotension and worsen renal perfusion when intravascular volume is still overloaded.",
+   "Interpret a chest X‑ray showing cardiothoracic ratio 0.60 with pulmonary venous congestion. — Findings are consistent with cardiomegaly and pulmonary congestion, supporting CCF diagnosis.",
+   "What is the next step if a child on furosemide develops serum sodium 125 mmol/L? — Reduce or pause loop diuretic, give isotonic saline bolus if hypovolaemic, and monitor electrolytes.",
+   "How does severe anaemia cause high‑output failure? — Anaemia reduces oxygen‑carrying capacity, prompting vasodilation and increased cardiac output; the heart eventually cannot sustain the demand.",
+   "Red‑flag sign that mandates urgent referral? — Oliguria < 0.5 mL/kg/h for >6 h despite diuretics indicates renal hypoperfusion and requires tertiary care.",
+   "Distinguish CCF from septic shock on exam. — CCF shows elevated JVP, hepatomegaly, and peripheral oedema; septic shock presents with warm extremities, bounding pulses, and absent oedema.",
+   "Why is spironolactone added after loop diuretic? — It antagonises aldosterone, preventing potassium loss and providing additional diuresis in refractory oedema.",
+   "What is the Ross classification and its clinical relevance? — A functional grading system (I‑IV) for paediatric heart failure; higher stages guide intensity of therapy and referral.",
+   "Explain why hyponatraemia occurs with furosemide in CCF. — Loop diuretics increase renal loss of sodium and water; excessive free water intake can dilute serum sodium.",
+   "How to tell a Tet spell from CCF exacerbation? — Tet spell presents with sudden cyanosis, squatting, and hyper‑dynamic pre‑cordium; CCF has chronic oedema and hepatomegaly without acute cyanosis.",
+   "What is source control in intra‑abdominal infection? — Surgical drainage or removal of infected tissue; essential to reduce bacterial load before antibiotics.",
+   "Outline the immediate management of TRALI. — Stop transfusion, provide supportive oxygen, consider diuretics if fluid overloaded, and monitor respiratory status."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-13",
+  "checked": "2026-12-13"
+ }
 }
