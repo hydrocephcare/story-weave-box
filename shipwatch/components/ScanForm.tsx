@@ -2,7 +2,8 @@
 
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
-import type { ApiError, Platform, ScanReport, ScanRequest } from "@/types/scan";
+import type { ApiError, Platform, ScanRequest } from "@/types/scan";
+import { isScanReport } from "@/types/scan";
 import { saveReport } from "@/lib/storage";
 
 const platforms: Platform[] = ["Lovable", "Bolt", "Replit", "v0", "Other"];
@@ -23,15 +24,23 @@ export function ScanForm() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (loading) return;
     setError("");
     const candidate = normaliseUrl(url);
 
     let parsed: URL;
     try {
       parsed = new URL(candidate);
-      if (!["http:", "https:"].includes(parsed.protocol)) throw new Error("Unsupported protocol");
+      if (
+        !["http:", "https:"].includes(parsed.protocol) ||
+        !parsed.hostname ||
+        parsed.username ||
+        parsed.password
+      ) {
+        throw new Error("Unsupported website address");
+      }
     } catch {
-      setError("Enter a valid website address, such as https://your-site.com.");
+      setError("Enter a valid public website address, such as https://your-site.com.");
       return;
     }
 
@@ -52,15 +61,22 @@ export function ScanForm() {
 
       if (!response.ok) {
         const apiError = payload as ApiError | null;
-        throw new Error(apiError && typeof apiError.error === "string" ? apiError.error : "The scan could not be completed. Please try again.");
+        throw new Error(
+          apiError && typeof apiError.error === "string"
+            ? apiError.error
+            : "The scan could not be completed. Please try again.",
+        );
       }
 
-      const report = payload as ScanReport;
-      if (!report || typeof report.id !== "string" || !Array.isArray(report.findings)) {
-        throw new Error("The scan service returned an unexpected response. Please try again later.");
+      if (!isScanReport(payload)) {
+        throw new Error("The scan service returned an incomplete or invalid report. Please try again later.");
       }
-      saveReport(report);
-      router.push(`/report/${encodeURIComponent(report.id)}`);
+
+      if (!saveReport(payload)) {
+        throw new Error("The report was received, but this browser could not save it. Check your browser storage settings and try again.");
+      }
+
+      router.push(`/report/${encodeURIComponent(payload.id)}`);
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : "Something went wrong. Please try again.");
     } finally {
@@ -81,6 +97,7 @@ export function ScanForm() {
           value={url}
           onChange={(event) => setUrl(event.target.value)}
           aria-describedby="url-help"
+          aria-invalid={Boolean(error)}
           className="field-input"
           disabled={loading}
         />
