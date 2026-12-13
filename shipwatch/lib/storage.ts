@@ -1,4 +1,5 @@
 import type { ScanReport } from "@/types/scan";
+import { isScanReport } from "@/types/scan";
 
 const STORAGE_KEY = "shipwatch.reports";
 const MAX_REPORTS = 20;
@@ -19,7 +20,8 @@ export function listReports(): ScanReport[] {
     const raw = storage.getItem(STORAGE_KEY);
     if (!raw) return [];
     const parsed: unknown = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as ScanReport[]) : [];
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter(isScanReport).slice(0, MAX_REPORTS);
   } catch {
     return [];
   }
@@ -27,7 +29,7 @@ export function listReports(): ScanReport[] {
 
 export function saveReport(report: ScanReport): boolean {
   const storage = getStorage();
-  if (!storage || !report?.id) return false;
+  if (!storage || !isScanReport(report)) return false;
   try {
     const reports = listReports().filter((item) => item.id !== report.id);
     storage.setItem(STORAGE_KEY, JSON.stringify([report, ...reports].slice(0, MAX_REPORTS)));
