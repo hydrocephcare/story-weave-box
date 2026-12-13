@@ -25,7 +25,7 @@ function normaliseUrl(value: string): string {
   return /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
 }
 
-export function ScanForm() {
+export function ScanForm({ initialUrl = "" }: { initialUrl?: string }) {
   const router = useRouter();
   const [url, setUrl] = useState("");
   const [platform, setPlatform] = useState<Platform>("Lovable");
@@ -34,6 +34,13 @@ export function ScanForm() {
   const [error, setError] = useState("");
   const [elapsed, setElapsed] = useState(0);
   const controllerRef = useRef<AbortController | null>(null);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    if (!initialUrl) return;
+    setUrl(initialUrl);
+    inputRef.current?.focus();
+  }, [initialUrl]);
 
   useEffect(() => {
     if (!loading) return;
@@ -132,6 +139,7 @@ export function ScanForm() {
         <label htmlFor="site-url" className="field-label">Website address</label>
         <input
           id="site-url"
+          ref={inputRef}
           type="text"
           inputMode="url"
           autoComplete="url"

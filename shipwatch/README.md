@@ -28,6 +28,11 @@ Reports are stored locally in the current browser, with a maximum of 20 saved re
 - Mark findings as fixed. Progress is stored per report in this browser (`shipwatch.fixed.<reportId>`) and is cleared when the report is deleted. Marking a finding fixed does not re-scan the site.
 - Copy all open fix prompts, download the report as Markdown, or print / save it as PDF (print styles hide navigation and buttons).
 
+## Re-checks and comparison
+
+- "Re-check" (home page list or report page) pre-fills the scan form via `/?url=<address>#check`. The visitor still confirms permission and submits.
+- When an earlier saved report exists for the same site (hostname without `www`, plus path), the report page shows what is new, no longer found and still present. Findings are matched by severity and title because finding IDs are per scan, so this is best-effort.
+
 ## Scan request behaviour
 
 - Requests to `/api/scan` time out after 90 seconds and can be cancelled by the visitor.

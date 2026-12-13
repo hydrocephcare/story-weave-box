@@ -3,25 +3,54 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ScanForm } from "@/components/ScanForm";
+import { getFixedFindings } from "@/lib/progress";
 import { deleteAllReports, deleteReport, listReports } from "@/lib/storage";
-import type { ScanReport } from "@/types/scan";
+import type { ScanReport, Severity } from "@/types/scan";
+
+const badgeStyles: Record<Severity, string> = {
+  high: "bg-red-100 text-red-800",
+  medium: "bg-amber-100 text-amber-900",
+  low: "bg-blue-100 text-blue-800",
+  info: "bg-slate-100 text-slate-700",
+};
+
+function formatDate(value: string): string {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? "Unknown date" : date.toLocaleString();
+}
 
 export default function HomePage() {
   const [reports, setReports] = useState<ScanReport[]>([]);
+  const [fixedCounts, setFixedCounts] = useState<Record<string, number>>({});
+  const [initialUrl, setInitialUrl] = useState("");
+
+  function refresh() {
+    const next = listReports();
+    setReports(next);
+    setFixedCounts(Object.fromEntries(next.map((report) => [report.id, getFixedFindings(report.id).length])));
+  }
 
   useEffect(() => {
-    setReports(listReports());
+    refresh();
+    const requested = new URLSearchParams(window.location.search).get("url");
+    if (requested) setInitialUrl(requested.slice(0, 2048));
   }, []);
 
+  function recheck(url: string) {
+    setInitialUrl(url);
+    document.getElementById("check")?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
   function removeReport(id: string) {
+    if (!window.confirm("Delete this report from this browser?")) return;
     deleteReport(id);
-    setReports(listReports());
+    refresh();
   }
 
   function removeAll() {
     if (!window.confirm("Delete all saved reports from this browser?")) return;
     deleteAllReports();
-    setReports([]);
+    refresh();
   }
 
   return (
@@ -52,7 +81,7 @@ export default function HomePage() {
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink">Your website, at a glance.</h2>
               <p className="mt-2 text-sm leading-6 text-muted">Add your public website address to begin.</p>
             </div>
-            <ScanForm />
+            <ScanForm initialUrl={initialUrl} />
             <p className="mt-4 text-center text-xs leading-5 text-muted">Only check websites you own or have permission to assess.</p>
           </div>
         </div>
@@ -99,18 +128,37 @@ export default function HomePage() {
             </div>
           ) : (
             <ul className="mt-6 divide-y divide-slate-200 rounded-2xl border border-slate-200">
-              {reports.map((report) => (
-                <li key={report.id} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
-                  <div className="min-w-0">
-                    <p className="truncate font-medium text-ink">{report.url}</p>
-                    <p className="mt-1 text-xs text-muted">{new Date(report.createdAt).toLocaleString()} · {report.findings.length} finding(s)</p>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-4">
-                    <Link href={`/report/${encodeURIComponent(report.id)}`} className="text-sm font-semibold text-brand underline underline-offset-4">Open report</Link>
-                    <button type="button" onClick={() => removeReport(report.id)} className="text-sm text-red-700 underline underline-offset-4">Delete</button>
-                  </div>
-                </li>
-              ))}
+              {reports.map((report) => {
+                const fixed = Math.min(fixedCounts[report.id] ?? 0, report.findings.length);
+                const counts = (["high", "medium", "low", "info"] as Severity[])
+                  .map((severity) => ({ severity, count: report.findings.filter((finding) => finding.severity === severity).length }))
+                  .filter(({ count }) => count > 0);
+                return (
+                  <li key={report.id} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
+                    <div className="min-w-0">
+                      <p className="truncate font-medium text-ink">{report.url}</p>
+                      <p className="mt-1 text-xs text-muted">
+                        {formatDate(report.createdAt)} · {report.findings.length} finding(s)
+                        {report.findings.length > 0 && ` · ${fixed} marked fixed`}
+                      </p>
+                      {counts.length > 0 && (
+                        <div className="mt-2 flex flex-wrap gap-1.5">
+                          {counts.map(({ severity, count }) => (
+                            <span key={severity} className={`rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide ${badgeStyles[severity]}`}>
+                              {count} {severity}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                    <div className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-2">
+                      <Link href={`/report/${encodeURIComponent(report.id)}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-brand underline underline-offset-4">Open report</Link>
+                      <button type="button" onClick={() => recheck(report.url)} className="inline-flex min-h-11 items-center text-sm font-semibold text-brand underline underline-offset-4">Re-check</button>
+                      <button type="button" onClick={() => removeReport(report.id)} className="inline-flex min-h-11 items-center text-sm text-red-700 underline underline-offset-4">Delete</button>
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           )}
           <p className="mt-8 text-center text-xs text-muted">Version 1. Basic checks only.</p>

@@ -3,13 +3,16 @@
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import { ComparisonPanel } from "@/components/ComparisonPanel";
 import { CopyButton } from "@/components/CopyButton";
 import { FindingCard } from "@/components/FindingCard";
 import { LimitationsBanner } from "@/components/LimitationsBanner";
+import { compareReports, findPreviousReport } from "@/lib/compare";
 import { exampleReport } from "@/lib/exampleReport";
 import { getFixedFindings, setFixedFindings } from "@/lib/progress";
 import { downloadTextFile, reportFileName, reportToMarkdown, sortFindings } from "@/lib/reportExport";
-import { deleteReport, getReport } from "@/lib/storage";
+import { deleteReport, getReport, listReports } from "@/lib/storage";
+import type { ReportComparison } from "@/lib/compare";
 import type { ScanReport, Severity } from "@/types/scan";
 
 const severities: Severity[] = ["high", "medium", "low", "info"];
@@ -37,13 +40,32 @@ export default function ReportPage() {
   const [hideFixed, setHideFixed] = useState(false);
   const [fixedIds, setFixedIds] = useState<string[]>([]);
   const [notice, setNotice] = useState("");
+  const [comparison, setComparison] = useState<ReportComparison | null>(null);
 
   useEffect(() => {
     const next = isExample ? exampleReport : getReport(id);
     setReport(next);
     setFixedIds(next && !isExample ? getFixedFindings(next.id) : []);
+    setFilter("all");
+    if (next && !isExample) {
+      const previous = findPreviousReport(next, listReports());
+      setComparison(previous ? compareReports(next, previous) : null);
+    } else {
+      setComparison(null);
+    }
     setLoaded(true);
   }, [id, isExample]);
+
+  useEffect(() => {
+    if (!report) return;
+    let host = report.url;
+    try {
+      host = new URL(report.url).hostname;
+    } catch {
+      // Use the stored address as-is.
+    }
+    document.title = `${isExample ? "Example report" : `Report for ${host}`} · ShipWatch`;
+  }, [report, isExample]);
 
   const findings = useMemo(() => (report ? sortFindings(report) : []), [report]);
 
@@ -122,6 +144,9 @@ export default function ReportPage() {
           />
           <button type="button" onClick={handleDownload} className="button-secondary">Download (.md)</button>
           <button type="button" onClick={() => window.print()} className="button-secondary">Print / save PDF</button>
+          {!isExample && (
+            <Link href={`/?url=${encodeURIComponent(report.url)}#check`} className="button-secondary">Re-check this site</Link>
+          )}
           {!isExample && <button type="button" onClick={handleDelete} className="button-danger">Delete report</button>}
         </div>
       </div>
@@ -161,6 +186,8 @@ export default function ReportPage() {
           </p>
         </section>
       )}
+
+      {comparison && <ComparisonPanel comparison={comparison} />}
 
       <section className="mt-10">
         <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
