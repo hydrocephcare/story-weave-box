@@ -5,6 +5,8 @@ import { isPublicPage, isSameSite } from './urlSafety';
 export type FindingId = 'homepage-status' | 'redirect-chain' | 'missing-title' | 'missing-description'
   | 'missing-canonical' | 'external-canonical' | 'noindex' | 'missing-viewport' | 'thin-html'
   | 'preview-reference' | 'robots-unreachable' | 'robots-disallow' | 'sitemap-unreachable' | 'broken-links';
+export type CheckCoverage = 'complete' | 'partial' | 'skipped';
+
 export interface Observation {
   id: FindingId;
   severity: 'high' | 'medium' | 'low' | 'info';
@@ -43,19 +45,26 @@ export function checkMetadata($: CheerioAPI, page: FetchResult): Observation[] {
     title: 'Possible mobile layout problem', evidenceDetails: 'No viewport meta setting in the homepage HTML.' });
   const href = $('link[rel~="canonical" i]').first().attr('href')?.trim();
   const canonical = href && resolveHref(href, documentBase($, page.finalUrl));
-  if (!canonical) issues.push({ id: 'missing-canonical', severity: 'low', title: 'Missing canonical URL',
+  if (!canonical || !/^https?:$/.test(canonical.protocol) || canonical.username || canonical.password) issues.push({ id: 'missing-canonical', severity: 'low', title: 'Missing canonical URL',
     evidenceDetails: `No usable canonical link on ${page.finalUrl}` });
   else if (!isSameSite(canonical, page.finalUrl)) issues.push({ id: 'external-canonical', severity: 'medium',
-    title: 'Canonical points to another host', evidenceDetails: `${page.finalUrl} declares ${canonical.href}` });
+    title: 'Canonical points to another host', evidenceDetails: `${page.finalUrl} declares a canonical on ${canonical.origin}` });
   return issues;
 }
 
 export function checkIndexing(page: FetchResult, $?: CheerioAPI): Observation[] {
-  const tags = $ ? $('meta[name="robots" i]').toArray().map(el => `meta robots: ${$(el).attr('content')}`) : [];
-  tags.push(`X-Robots-Tag: ${page.headers['x-robots-tag'] ?? ''}`);
-  const evidence = tags.filter(tag => /\b(?:noindex|none)\b/i.test(tag));
-  return evidence.length ? [{ id: 'noindex', severity: 'high', title: 'Indexing may be disabled',
-    evidenceDetails: evidence.join('; ').slice(0, 500) }] : [];
+  // Only copy recognized directives into evidence, not arbitrary header or tag text.
+  const evidence = new Set<string>();
+  function inspect(source: string, value: string) {
+    const directive = value.match(/(?:^|[,:\s])(noindex|none)(?=$|[,;\s])/i);
+    if (directive) evidence.add(`${source}: ${directive[1].toLowerCase()}`);
+  }
+  if ($) {
+    $('meta[name="robots" i]').each((_, el) => inspect('meta robots', $(el).attr('content') ?? ''));
+  }
+  inspect('X-Robots-Tag', String(page.headers['x-robots-tag'] ?? ''));
+  return evidence.size ? [{ id: 'noindex', severity: 'high', title: 'Indexing may be disabled',
+    evidenceDetails: [...evidence].join('; ') }] : [];
 }
 
 export function checkThinHtml($: CheerioAPI): Observation[] {
@@ -72,8 +81,9 @@ export function checkPreview(html: string, finalUrl: string): Observation[] {
   const host = new URL(finalUrl).hostname.replace(/\.$/, '');
   const pattern = /(?<![\w.-])(?:localhost|127\.0\.0\.1|(?:[a-z0-9-]+\.)*(?:lovableproject\.com|stackblitz\.io|webcontainer\.io|vercel\.app))(?![\w.-])/gi;
   for (const match of html.matchAll(pattern)) {
-    if (match[0].toLowerCase() !== host) return [{ id: 'preview-reference', severity: 'medium',
-      title: 'Possible local or preview reference', evidenceDetails: html.slice(Math.max(0, match.index - 25), match.index + match[0].length + 35) }];
+    // Keep the literal hostname snippet, not adjacent tokens, passwords or scripts.
+    if (match[0].length <= 253 && match[0].toLowerCase() !== host) return [{ id: 'preview-reference', severity: 'medium',
+      title: 'Possible local or preview reference', evidenceDetails: `Matched hostname: ${match[0]}` }];
   }
   return [];
 }
@@ -95,19 +105,38 @@ function blocksAll(text: string) {
   return false;
 }
 
-export async function checkFile(finalUrl: string, file: 'robots.txt' | 'sitemap.xml', signal?: AbortSignal): Promise<Observation[]> {
+type CrawlerFile = 'robots.txt' | 'sitemap.xml';
+interface FileResult {
+  issues: Observation[];
+  reachability: CheckCoverage;
+  rules: CheckCoverage;
+}
+
+export async function inspectFile(finalUrl: string, file: CrawlerFile, signal?: AbortSignal): Promise<FileResult> {
   const url = new URL('/' + file, finalUrl);
   const robots = file === 'robots.txt';
   const result = await safeFetch(url, robots ? 'robots' : 'status', signal).catch(() => null);
   signal?.throwIfAborted();
-  const type = result?.headers['content-type'] ?? '';
-  if (!result || result.status < 200 || result.status >= 300 || /text\/html/i.test(type)
-      || (robots && !/^text\/plain\b/i.test(type))) {
-    return [{ id: robots ? 'robots-unreachable' : 'sitemap-unreachable', severity: robots ? 'info' : 'low',
-      title: `Could not confirm ${file}`, evidenceDetails: `${url.href}: ${result ? `HTTP ${result.status} ${type}` : 'request failed'}` }];
+  const type = result?.headers['content-type']?.split(';')[0].trim().toLowerCase() ?? '';
+  // An HTML fallback, empty response or arbitrary binary file is not a sitemap.
+  const expected = robots ? type === 'text/plain' : ['application/xml', 'text/xml'].includes(type);
+  if (!result || result.status !== 200 || !expected || result.headers['content-length'] === '0') {
+    const reason = !result ? 'request failed' : `HTTP ${result.status}${type === 'text/html' ? ' (HTML)' : ''}`;
+    return {
+      reachability: result ? 'complete' : 'partial', rules: 'skipped',
+      issues: [{ id: robots ? 'robots-unreachable' : 'sitemap-unreachable', severity: robots ? 'info' : 'low',
+        title: `Could not confirm ${file}`, evidenceDetails: `${url.href}: ${reason}` }],
+    };
   }
-  return robots && blocksAll(result.body) ? [{ id: 'robots-disallow', severity: 'low',
-    title: 'Wildcard crawl restriction', evidenceDetails: `${url.href}: User-agent: * with Disallow: /` }] : [];
+  return {
+    reachability: 'complete', rules: !robots ? 'skipped' : result.truncated ? 'partial' : 'complete',
+    issues: robots && blocksAll(result.body) ? [{ id: 'robots-disallow', severity: 'low',
+      title: 'Wildcard crawl restriction', evidenceDetails: `${url.href}: User-agent: * with Disallow: /` }] : [],
+  };
+}
+
+export async function checkFile(finalUrl: string, file: CrawlerFile, signal?: AbortSignal): Promise<Observation[]> {
+  return (await inspectFile(finalUrl, file, signal)).issues;
 }
 
 export function collectLinks($: CheerioAPI, finalUrl: string): string[] {
@@ -125,7 +154,8 @@ export function collectLinks($: CheerioAPI, finalUrl: string): string[] {
   return [...links];
 }
 
-export async function checkLinks(links: string[], signal?: AbortSignal): Promise<Observation[]> {
+export async function inspectLinks(links: string[], signal?: AbortSignal) {
+  let responses = 0;
   const queue = links.slice(0, 15);
   const failures: string[] = [];
   async function worker() {
@@ -134,12 +164,18 @@ export async function checkLinks(links: string[], signal?: AbortSignal): Promise
       const link = queue.shift()!;
       const result = await safeFetch(link, 'status', signal).catch(() => null);
       signal?.throwIfAborted();
+      if (result) responses++;
       if (!result || result.status >= 400) failures.push(`${link}: ${result ? `HTTP ${result.status}` : 'request failed'}`);
     }
   }
   await Promise.all([worker(), worker(), worker()]);
-  return failures.length ? [{ id: 'broken-links', severity: 'medium', title: 'Possibly broken same-site links',
+  const issues: Observation[] = failures.length ? [{ id: 'broken-links', severity: 'medium', title: 'Possibly broken same-site links',
     evidenceDetails: failures.sort().join('\n') }] : [];
+  return { issues, responses };
+}
+
+export async function checkLinks(links: string[], signal?: AbortSignal): Promise<Observation[]> {
+  return (await inspectLinks(links, signal)).issues;
 }
 
 export function parseHomepage(page: FetchResult) {
@@ -147,10 +183,14 @@ export function parseHomepage(page: FetchResult) {
   // An error template is not the homepage. Never enqueue its navigation or
   // recommend changing the site's metadata based on that template.
   const successful = page.status >= 200 && page.status < 300;
-  const $ = successful && html ? load(page.body) : undefined;
+  const $ = successful && html && page.status !== 204 && page.status !== 205 ? load(page.body) : undefined;
+  const incomplete = page.truncated || page.status === 206;
+  const htmlCoverage: CheckCoverage = !$ ? 'skipped' : incomplete ? 'partial' : 'complete';
+  // A prefix cannot prove the absence of metadata or readable page content.
+  const metadata = $ ? checkMetadata($, page).filter(issue => !incomplete || issue.id === 'external-canonical') : [];
   return {
-    html, successful, links: $ ? collectLinks($, page.finalUrl) : [],
+    htmlCoverage, successful, links: $ ? collectLinks($, page.finalUrl) : [],
     issues: [...checkStatus(page), ...(successful ? checkIndexing(page, $) : []),
-      ...($ ? [...checkMetadata($, page), ...checkThinHtml($), ...checkPreview(page.body, page.finalUrl)] : [])],
+      ...($ ? [...metadata, ...(incomplete ? [] : checkThinHtml($)), ...checkPreview(page.body, page.finalUrl)] : [])],
   };
 }

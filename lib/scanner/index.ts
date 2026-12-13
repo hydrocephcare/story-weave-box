@@ -1,4 +1,5 @@
-import { checkFile, checkLinks, parseHomepage, type Observation } from './checks';
+import { createHash } from 'node:crypto';
+import { inspectFile, inspectLinks, parseHomepage, type CheckCoverage, type FindingId, type Observation } from './checks';
 import { safeFetch } from './fetcher';
 import { buildFixPrompt } from './fixPrompts';
 import { ScanError, type ApiErrorCode } from './urlSafety';
@@ -7,6 +8,13 @@ export type { ApiErrorCode } from './urlSafety';
 export interface ApiError { code: ApiErrorCode; message: string }
 export interface ScanRequest { url: string; platform: string; ownershipConfirmed: boolean }
 export interface Finding extends Observation { fixPrompt: string }
+// Coverage describes execution, not whether the website passed. Older reports
+// without coverage must not be interpreted as having completed every check.
+export interface ScanCoverage {
+  version: 1;
+  checks: Record<FindingId, CheckCoverage>;
+  links: { attempted: number; responses: number; sampleHash: string | null };
+}
 export interface ScanReport {
   url: string;
   finalUrl: string;
@@ -15,6 +23,7 @@ export interface ScanReport {
   scannedAt: string;
   elapsedMs: number;
   pagesChecked: number;
+  coverage: ScanCoverage;
   findings: Finding[];
   limitations: string[];
 }
@@ -34,14 +43,34 @@ export async function runScan(request: ScanRequest, caller?: AbortSignal): Promi
     signal.throwIfAborted();
     const page = await safeFetch(request.url, 'html', signal);
     signal.throwIfAborted();
-    const { issues, links, html, successful } = parseHomepage(page);
-    const [robots, sitemap, broken] = await Promise.all([
-      checkFile(page.finalUrl, 'robots.txt', signal),
-      checkFile(page.finalUrl, 'sitemap.xml', signal),
-      checkLinks(links, signal),
+    const { issues, links, htmlCoverage, successful } = parseHomepage(page);
+    const [robots, sitemap] = await Promise.all([
+      inspectFile(page.finalUrl, 'robots.txt', signal),
+      inspectFile(page.finalUrl, 'sitemap.xml', signal),
     ]);
+    const restricted = robots.issues.some(issue => issue.id === 'robots-disallow');
+    const sample = restricted ? [] : links;
+    const { issues: broken, responses } = await inspectLinks(sample, signal);
     signal.throwIfAborted();
-    const findings = [...issues, ...robots, ...sitemap, ...broken]
+    const coverage: ScanCoverage = {
+      version: 1,
+      checks: {
+        'homepage-status': 'complete', 'redirect-chain': 'complete',
+        'missing-title': htmlCoverage, 'missing-description': htmlCoverage,
+        'missing-canonical': htmlCoverage, 'external-canonical': htmlCoverage,
+        'missing-viewport': htmlCoverage, 'preview-reference': htmlCoverage,
+        'thin-html': htmlCoverage === 'complete' ? 'complete' : 'skipped',
+        noindex: !successful ? 'skipped' : htmlCoverage === 'complete' ? 'complete' : 'partial',
+        'robots-unreachable': robots.reachability, 'robots-disallow': robots.rules,
+        'sitemap-unreachable': sitemap.reachability,
+        'broken-links': !sample.length ? 'skipped' : responses === sample.length && htmlCoverage === 'complete'
+          ? 'complete' : 'partial',
+      },
+      // Compare samples without persisting a second list of navigation URLs.
+      links: { attempted: sample.length, responses, sampleHash: sample.length
+        ? createHash('sha256').update(JSON.stringify([...sample].sort())).digest('hex') : null },
+    };
+    const findings = [...issues, ...robots.issues, ...sitemap.issues, ...broken]
       .sort((a, b) => rank[a.severity] - rank[b.severity])
       .map(issue => ({ ...issue, fixPrompt: buildFixPrompt(issue.id, request.platform, issue.evidenceDetails) }));
     const limitations = [
@@ -53,12 +82,16 @@ export async function runScan(request: ScanRequest, caller?: AbortSignal): Promi
       'Only checks default robots and sitemap locations, not full rules or XML validity.',
     ];
     if (!successful) limitations.push('Homepage did not return a successful response; skipped metadata and link checks.');
-    else if (!html) limitations.push('The homepage was not served as HTML; skipped HTML and link checks.');
+    else if (htmlCoverage === 'skipped') limitations.push('No HTML document was available; skipped HTML and link checks.');
+    else if (restricted) limitations.push('Skipped link checks because robots.txt disallows the root for all agents.');
+    else if (!sample.length) limitations.push('No eligible same-site links were found in the HTML read.');
+    if (page.status === 206) limitations.push('The server returned only part of the homepage.');
+    if (robots.rules === 'partial') limitations.push('Only part of robots.txt was read.');
     if (page.truncated) limitations.push('The homepage reached the 2 MiB read limit; results may be incomplete.');
     return {
       url: request.url, finalUrl: page.finalUrl, status: page.status, redirectChain: page.redirectChain,
       scannedAt: new Date().toISOString(), elapsedMs: Date.now() - start,
-      pagesChecked: 1 + links.length, findings, limitations,
+      pagesChecked: 1 + sample.length, coverage, findings, limitations,
     };
   } catch (error) {
     if (signal.aborted) throw new ScanError('TIMEOUT', 'The scan timed out or was cancelled.');

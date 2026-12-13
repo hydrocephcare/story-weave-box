@@ -5,10 +5,26 @@ import path from "path";
 export default defineConfig({
   plugins: [react()],
   test: {
-    environment: "jsdom",
     globals: true,
-    setupFiles: ["./src/test/setup.ts"],
-    include: ["src/**/*.{test,spec}.{ts,tsx}"],
+    projects: [
+      {
+        extends: true,
+        test: {
+          name: "app",
+          environment: "jsdom",
+          setupFiles: ["./src/test/setup.ts"],
+          include: ["src/**/*.{test,spec}.{ts,tsx}"],
+        },
+      },
+      {
+        extends: true,
+        test: {
+          name: "scanner",
+          environment: "node",
+          include: ["lib/scanner/**/*.test.ts"],
+        },
+      },
+    ],
     // Cloudflare production builds run the full suite on shared runners; allow
     // slower integration-style unit tests to finish under CI load.
     testTimeout: 15000,

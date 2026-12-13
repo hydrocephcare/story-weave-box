@@ -1,9 +1,12 @@
+import { createServer } from 'node:http';
+import { once } from 'node:events';
+import handler from '../../api/scan';
 import { beforeEach, expect, it, vi } from 'vitest';
 import { safeFetch, type FetchResult } from './fetcher';
 import { checkFile, checkLinks, parseHomepage } from './checks';
 import { runScan } from './index';
 import { POST } from '../../app/api/scan/route';
-import { allowScan } from '../rateLimit';
+import { acquireScan, allowScan } from '../rateLimit';
 
 vi.mock('./fetcher', () => ({ safeFetch: vi.fn() }));
 const fetchMock = vi.mocked(safeFetch);
@@ -104,7 +107,8 @@ it('requires ownership and never echoes unexpected errors', async () => {
 
 it('does not scan an error template as the homepage', async () => {
   fetchMock.mockResolvedValueOnce({ ...page, status: 503, body: '<a href="/fallback">Fallback</a>' })
-    .mockResolvedValue({ ...page, headers: { 'content-type': 'text/plain' } });
+    .mockResolvedValueOnce({ ...page, headers: { 'content-type': 'text/plain' } })
+    .mockResolvedValueOnce({ ...page, headers: { 'content-type': 'application/xml' } });
   const report = await runScan({ url: page.finalUrl, platform: 'Lovable', ownershipConfirmed: true });
   expect(report.findings.map(issue => issue.id)).toEqual(['homepage-status']);
   expect(report.pagesChecked).toBe(1);
@@ -177,8 +181,199 @@ it('enforces ten scans per trusted client and does not fetch on the eleventh', a
     const before = fetchMock.mock.calls.length;
     const rejected = await post('192.0.2.18');
     expect(rejected.status).toBe(429);
+    expect(Number(rejected.headers.get('retry-after'))).toBeGreaterThan(0);
+    expect((await post('::ffff:192.0.2.18')).status).toBe(429);
     expect(await rejected.json()).toMatchObject({ code: 'RATE_LIMITED' });
     expect(fetchMock).toHaveBeenCalledTimes(before);
     expect((await post('192.0.2.19')).status).toBe(200);
   } finally { vi.unstubAllEnvs(); }
+});
+
+it('limits active scans per process and client without charging busy attempts', () => {
+  const slots = ['alpha', 'alpha', 'beta', 'gamma'].map(ip => acquireScan(ip));
+  try {
+    expect(slots.every(slot => slot.allowed)).toBe(true);
+    expect(acquireScan('delta')).toMatchObject({ allowed: false, retryAfter: 5 });
+    const last = slots[3];
+    if (last.allowed) last.release();
+    for (let i = 0; i < 12; i++) expect(acquireScan('alpha').allowed).toBe(false);
+  } finally {
+    for (const slot of slots) if (slot.allowed) slot.release();
+  }
+  for (let i = 0; i < 8; i++) expect(allowScan('alpha')).toBe(true);
+  expect(allowScan('alpha')).toBe(false);
+});
+
+it('rounds the remaining rolling window up to whole seconds', () => {
+  vi.useFakeTimers();
+  try {
+    const now = Date.now();
+    for (let i = 0; i < 10; i++) allowScan('rolling', now + i);
+    vi.setSystemTime(now + 3_598_999);
+    expect(acquireScan('rolling')).toMatchObject({ allowed: false, retryAfter: 2 });
+    vi.setSystemTime(now + 3_600_000);
+    const slot = acquireScan('rolling');
+    expect(slot.allowed).toBe(true);
+    if (slot.allowed) slot.release();
+  } finally { vi.useRealTimers(); }
+});
+
+it('rejects excess concurrent POSTs before fetching and releases slots after failures', async () => {
+  vi.stubEnv('SCAN_TRUST_PROXY', '1');
+  const post = () => POST(new Request('http://localhost/api/scan', {
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-real-ip': '192.0.2.123' }, body: scanBody,
+  }));
+  let fail!: (error: Error) => void;
+  const pending = new Promise<FetchResult>((_, reject) => { fail = reject; });
+  fetchMock.mockReturnValue(pending);
+  const first = post(), second = post();
+  try {
+    await vi.waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(2));
+    const busy = await post();
+    expect(busy.status).toBe(429);
+    expect(busy.headers.get('retry-after')).toBe('5');
+    expect(await busy.json()).toMatchObject({ code: 'RATE_LIMITED' });
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    fail(new Error('offline'));
+    expect((await first).status).toBe(500);
+    expect((await second).status).toBe(500);
+    fetchMock.mockResolvedValue(page);
+    expect((await post()).status).toBe(200);
+  } finally {
+    fail(new Error('cleanup'));
+    await Promise.all([first, second]);
+    vi.unstubAllEnvs();
+  }
+});
+
+it('keeps sensitive URL parts and nearby HTML out of evidence and builder prompts', async () => {
+  const body = good.replace('href="/"', 'href="https://other.example/secret-path?key=secret-key"')
+    + '<meta name="robots" content="noindex, secret-instruction">'
+    + '<script src="https://secret-user:secret-pass@demo.vercel.app/?token=secret-token"></script>';
+  fetchMock.mockResolvedValueOnce({ ...page, body, headers: { ...page.headers, 'x-robots-tag': 'none, secret-header' } })
+    .mockResolvedValue({ ...page, headers: { 'content-type': 'text/html; note=secret-param' } });
+  const report = await runScan({ url: page.finalUrl, platform: 'Lovable', ownershipConfirmed: true });
+  const output = JSON.stringify(report.findings);
+  expect(output).not.toContain('secret');
+  for (const expected of ['demo.vercel.app', 'other.example', 'noindex', 'X-Robots-Tag: none']) {
+    expect(output).toContain(expected);
+  }
+});
+
+it.each(['https://user:pass@example.com/', 'javascript:alert(1)', 'data:text/plain,test'])('rejects unusable canonical %s', href => {
+  expect(ids(good.replace('href="/"', `href="${href}"`))).toEqual(['missing-canonical']);
+});
+
+async function withAdapter(test: (endpoint: string) => Promise<void>) {
+  const server = createServer(handler);
+  server.listen(0, '127.0.0.1');
+  try {
+    await once(server, 'listening');
+    const address = server.address();
+    if (!address || typeof address === 'string') throw new Error('No TCP listener');
+    await test(`http://127.0.0.1:${address.port}/api/scan`);
+  } finally {
+    server.close();
+    server.closeAllConnections();
+    vi.unstubAllEnvs();
+  }
+}
+
+it('leaves the Node endpoint off by default and only accepts POST', () => withAdapter(async endpoint => {
+  vi.stubEnv('SCAN_ENABLED', undefined);
+  const disabled = await fetch(endpoint, { method: 'POST', body: scanBody });
+  expect(disabled.status).toBe(503);
+  expect(await disabled.json()).toMatchObject({ code: 'SCAN_FAILED' });
+  const get = await fetch(endpoint);
+  expect(get.status).toBe(405);
+  expect(get.headers.get('allow')).toBe('POST');
+  expect(fetchMock).not.toHaveBeenCalled();
+}));
+
+it('serves the report through Node and preserves rate-limit headers', () => withAdapter(async endpoint => {
+  vi.stubEnv('SCAN_ENABLED', '1');
+  vi.stubEnv('SCAN_TRUST_PROXY', '1');
+  fetchMock.mockResolvedValue(page);
+  const post = () => fetch(endpoint, { method: 'POST', body: scanBody,
+    headers: { 'content-type': 'application/json', 'x-real-ip': '192.0.2.138' } });
+  const response = await post();
+  expect(response.status).toBe(200);
+  expect(response.headers.get('cache-control')).toBe('no-store');
+  expect(await response.json()).toMatchObject({ finalUrl: page.finalUrl, pagesChecked: 1 });
+  for (let i = 0; i < 9; i++) expect(allowScan('192.0.2.138')).toBe(true);
+  const rejected = await post();
+  expect(rejected.status).toBe(429);
+  expect(Number(rejected.headers.get('retry-after'))).toBeGreaterThan(0);
+}));
+
+it('returns JSON instead of resetting the connection for an oversized chunked upload', () => withAdapter(async endpoint => {
+  vi.stubEnv('SCAN_ENABLED', '1');
+  const response = await fetch(endpoint, {
+    method: 'POST', headers: { 'content-type': 'application/json' }, duplex: 'half',
+    body: new ReadableStream({ start(controller) {
+      controller.enqueue(new Uint8Array(16_385));
+      controller.close();
+    } }),
+  } as RequestInit);
+  expect(response.status).toBe(400);
+  expect(await response.json()).toMatchObject({ code: 'INVALID_REQUEST' });
+  expect(fetchMock).not.toHaveBeenCalled();
+}));
+
+const scan = () => runScan({ url: page.finalUrl, platform: 'Lovable', ownershipConfirmed: true });
+const robotsPage = { ...page, headers: { 'content-type': 'text/plain' }, body: 'User-agent: *\nAllow: /' };
+const sitemapPage = { ...page, headers: { 'content-type': 'application/xml' }, body: '' };
+
+it('does not request sampled links when robots.txt disallows the root', async () => {
+  fetchMock.mockResolvedValueOnce({ ...page, body: good + '<a href="/docs">Docs</a>' })
+    .mockResolvedValueOnce({ ...robotsPage, body: 'User-agent: *\nDisallow: /' })
+    .mockResolvedValueOnce(sitemapPage);
+  const report = await scan();
+  expect(report.pagesChecked).toBe(1);
+  expect(fetchMock).toHaveBeenCalledTimes(3);
+  expect(report.findings.map(issue => issue.id)).toEqual(['robots-disallow']);
+  expect(report.coverage.checks['broken-links']).toBe('skipped');
+  expect(report.coverage.links).toEqual({ attempted: 0, responses: 0, sampleHash: null });
+});
+
+it.each([206, 200])('does not infer missing metadata or thin content from partial HTML (%i)', async status => {
+  fetchMock.mockResolvedValueOnce({ ...page, status, truncated: status === 200,
+    body: '<meta name="robots" content="noindex"><div id="root"></div><script src="bundle.js"></script>' })
+    .mockResolvedValueOnce(robotsPage).mockResolvedValueOnce(sitemapPage);
+  const report = await scan();
+  expect(report.findings.map(issue => issue.id)).toEqual(['noindex']);
+  expect(report.coverage.checks).toMatchObject({ 'missing-title': 'partial', 'thin-html': 'skipped', noindex: 'partial' });
+});
+
+it('reports header-only indexing checks separately from skipped HTML checks', async () => {
+  fetchMock.mockResolvedValueOnce({ ...page, headers: { 'content-type': 'application/pdf', 'x-robots-tag': 'noindex' } })
+    .mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce(sitemapPage);
+  const report = await scan();
+  expect(report.coverage.checks).toMatchObject({ 'missing-title': 'skipped', noindex: 'partial',
+    'robots-disallow': 'skipped', 'robots-unreachable': 'partial', 'sitemap-unreachable': 'complete' });
+  expect(report.findings.map(issue => issue.id)).toContain('noindex');
+});
+
+it('distinguishes network failures from completed links and fingerprints the sample independent of order', async () => {
+  async function sample(paths: string[], offline = false) {
+    const body = good + paths.map(path => `<a href="/${path}">Link</a>`).join('');
+    fetchMock.mockResolvedValueOnce({ ...page, body }).mockResolvedValueOnce(robotsPage).mockResolvedValueOnce(sitemapPage);
+    if (offline) fetchMock.mockRejectedValueOnce(new Error('offline'));
+    fetchMock.mockResolvedValue(page);
+    return (await scan()).coverage;
+  }
+  const first = await sample(['one', 'two'], true);
+  const second = await sample(['two', 'one']);
+  const changed = await sample(['one', 'three']);
+  expect(first.checks['broken-links']).toBe('partial');
+  expect(first.links).toMatchObject({ attempted: 2, responses: 1 });
+  expect(second.checks['broken-links']).toBe('complete');
+  expect(second.links.sampleHash).toMatch(/^[a-f0-9]{64}$/);
+  expect(first.links.sampleHash).toBe(second.links.sampleHash);
+  expect(changed.links.sampleHash).not.toBe(second.links.sampleHash);
+});
+
+it.each(['text/html', 'text/plain', 'image/png'])('does not confirm %s as a sitemap', async type => {
+  fetchMock.mockResolvedValueOnce({ ...page, headers: { 'content-type': type } });
+  expect((await checkFile(page.finalUrl, 'sitemap.xml'))[0].id).toBe('sitemap-unreachable');
 });

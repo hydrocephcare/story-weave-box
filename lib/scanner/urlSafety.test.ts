@@ -102,7 +102,7 @@ it('exercises the POST handler through DNS, redirects, HTML and auxiliary GETs',
   const { POST } = await import('../../app/api/scan/route');
   reply(301, { location: '/home', 'set-cookie': 'session=private' });
   reply(200, { 'content-type': 'text/html; charset=utf-8' }, [Buffer.from('<a href="/docs">Docs</a>')]);
-  reply(200, { 'content-type': 'text/plain' }, [Buffer.from('User-agent: *\nDisallow: /')]);
+  reply(200, { 'content-type': 'text/plain' }, [Buffer.from('User-agent: *\nAllow: /')]);
   reply(200, { 'content-type': 'application/xml' });
   reply(404, { 'content-type': 'text/html' });
   const response = await POST(new Request('http://localhost/api/scan', {
@@ -114,8 +114,10 @@ it('exercises the POST handler through DNS, redirects, HTML and auxiliary GETs',
   const report = await response.json();
   expect(report).toMatchObject({ pagesChecked: 2, finalUrl: 'https://example.com/home', redirectChain: ['https://example.com/'] });
   expect(report.findings).toEqual(expect.arrayContaining([
-    expect.objectContaining({ id: 'robots-disallow' }), expect.objectContaining({ id: 'broken-links' }),
+    expect.objectContaining({ id: 'broken-links' }),
   ]));
+  expect(report.coverage.checks['broken-links']).toBe('complete');
+  expect(report.coverage.links).toMatchObject({ attempted: 1, responses: 1 });
   expect(request.mock.calls.map(([options]) => options.path)).toEqual(['/', '/home', '/robots.txt', '/sitemap.xml', '/docs']);
   for (const [options] of request.mock.calls) {
     expect(options.headers).toEqual({ Host: 'example.com', 'Accept-Encoding': 'identity',
