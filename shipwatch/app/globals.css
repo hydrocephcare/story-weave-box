@@ -125,7 +125,29 @@ select:focus-visible {
   *,
   *::before,
   *::after {
-    scroll-behaviour: auto !important;
+    scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  :root {
+    background: #fff;
+  }
+
+  article,
+  section {
+    break-inside: avoid;
+  }
+
+  pre {
+    white-space: pre-wrap;
   }
 }

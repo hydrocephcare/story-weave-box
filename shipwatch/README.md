@@ -21,3 +21,15 @@ The frontend sends only `POST /api/scan` with a JSON `ScanRequest` and expects a
 The backend route is intentionally not implemented in this directory. Arena AI owns the backend implementation. Until that route is available and connected, a real scan will return an API error; the example report is clearly labelled and does not call the API or save sample data.
 
 Reports are stored locally in the current browser, with a maximum of 20 saved reports.
+
+## Report features
+
+- Filter findings by severity by tapping the count cards.
+- Mark findings as fixed. Progress is stored per report in this browser (`shipwatch.fixed.<reportId>`) and is cleared when the report is deleted. Marking a finding fixed does not re-scan the site.
+- Copy all open fix prompts, download the report as Markdown, or print / save it as PDF (print styles hide navigation and buttons).
+
+## Scan request behaviour
+
+- Requests to `/api/scan` time out after 90 seconds and can be cancelled by the visitor.
+- `404`, `405` and `501` responses are shown as "scan service not available yet", so the frontend degrades clearly until the backend route exists.
+- `429`, `408`/`504` and other `5xx` responses get specific, non-technical messages. An `error` string from the API is shown for `4xx` responses.

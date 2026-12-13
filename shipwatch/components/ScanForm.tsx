@@ -1,12 +1,23 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { ApiError, Platform, ScanRequest } from "@/types/scan";
 import { isScanReport } from "@/types/scan";
 import { saveReport } from "@/lib/storage";
 
 const platforms: Platform[] = ["Lovable", "Bolt", "Replit", "v0", "Other"];
+const SCAN_TIMEOUT_MS = 90_000;
+
+function messageForStatus(status: number, apiMessage: string | null): string {
+  if (status === 404 || status === 405 || status === 501) {
+    return "The scan service is not available yet. Please try again later, or view the example report to see what a report looks like.";
+  }
+  if (status === 429) return apiMessage || "Too many checks in a short time. Please wait a minute and try again.";
+  if (status === 408 || status === 504) return "The check took too long to finish. The site may be slow or unreachable. Please try again.";
+  if (status >= 500) return "The scan service had a problem. Please try again in a few minutes.";
+  return apiMessage || "The scan could not be completed. Please check the address and try again.";
+}
 
 function normaliseUrl(value: string): string {
   const trimmed = value.trim();
@@ -21,6 +32,22 @@ export function ScanForm() {
   const [permission, setPermission] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [elapsed, setElapsed] = useState(0);
+  const controllerRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    if (!loading) return;
+    setElapsed(0);
+    const started = Date.now();
+    const timer = window.setInterval(() => setElapsed(Math.floor((Date.now() - started) / 1000)), 1000);
+    return () => window.clearInterval(timer);
+  }, [loading]);
+
+  useEffect(() => () => controllerRef.current?.abort(), []);
+
+  function cancelScan() {
+    controllerRef.current?.abort("cancelled");
+  }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -50,22 +77,35 @@ export function ScanForm() {
     }
 
     setLoading(true);
+    const controller = new AbortController();
+    controllerRef.current = controller;
+    const timeout = window.setTimeout(() => controller.abort("timeout"), SCAN_TIMEOUT_MS);
     try {
       const request: ScanRequest = { url: parsed.toString(), platform };
-      const response = await fetch("/api/scan", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(request),
-      });
+      let response: Response;
+      try {
+        response = await fetch("/api/scan", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(request),
+          signal: controller.signal,
+        });
+      } catch {
+        if (controller.signal.aborted) {
+          throw new Error(
+            controller.signal.reason === "cancelled"
+              ? "Check cancelled."
+              : "The check took too long to finish. The site may be slow or unreachable. Please try again.",
+          );
+        }
+        throw new Error("Could not reach the scan service. Check your internet connection and try again.");
+      }
       const payload: unknown = await response.json().catch(() => null);
 
       if (!response.ok) {
         const apiError = payload as ApiError | null;
-        throw new Error(
-          apiError && typeof apiError.error === "string"
-            ? apiError.error
-            : "The scan could not be completed. Please try again.",
-        );
+        const apiMessage = apiError && typeof apiError.error === "string" ? apiError.error : null;
+        throw new Error(messageForStatus(response.status, apiMessage));
       }
 
       if (!isScanReport(payload)) {
@@ -80,6 +120,8 @@ export function ScanForm() {
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : "Something went wrong. Please try again.");
     } finally {
+      window.clearTimeout(timeout);
+      controllerRef.current = null;
       setLoading(false);
     }
   }
@@ -127,7 +169,15 @@ export function ScanForm() {
       <button type="submit" disabled={loading} className="button-primary w-full disabled:cursor-not-allowed disabled:opacity-60">
         {loading ? "Checking your site…" : "Check my site"}
       </button>
-      {loading && <p role="status" aria-live="polite" className="text-center text-sm text-muted">Checking your site. This can take up to 30 seconds.</p>}
+      {loading && (
+        <div className="flex flex-col items-center gap-2 text-center text-sm text-muted">
+          <p role="status" aria-live="polite">
+            {elapsed < 10 ? "Opening your site…" : elapsed < 25 ? "Reading pages and checking the basics…" : "Still working. Slower sites can take up to a minute…"}
+            <span className="ml-1 tabular-nums">({elapsed}s)</span>
+          </p>
+          <button type="button" onClick={cancelScan} className="font-semibold text-brand underline underline-offset-4">Cancel</button>
+        </div>
+      )}
     </form>
   );
 }

@@ -43,7 +43,7 @@ export function CopyButton({ text, label = "Copy", className = "" }: CopyButtonP
   }
 
   return (
-    <span className="inline-flex flex-col items-start gap-1">
+    <span className="flex flex-col gap-1 sm:inline-flex sm:items-start">
       <button type="button" onClick={handleCopy} className={className || "button-secondary"}>
         {copied ? "Copied" : label}
       </button>

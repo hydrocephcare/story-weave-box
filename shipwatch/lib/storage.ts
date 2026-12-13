@@ -1,5 +1,6 @@
 import type { ScanReport } from "@/types/scan";
 import { isScanReport } from "@/types/scan";
+import { clearFixedFindings } from "@/lib/progress";
 
 const STORAGE_KEY = "shipwatch.reports";
 const MAX_REPORTS = 20;
@@ -51,6 +52,7 @@ export function deleteReport(id: string): boolean {
     const reports = listReports();
     const remaining = reports.filter((report) => report.id !== id);
     storage.setItem(STORAGE_KEY, JSON.stringify(remaining));
+    clearFixedFindings(id);
     return remaining.length !== reports.length;
   } catch {
     return false;
@@ -62,6 +64,7 @@ export function deleteAllReports(): boolean {
   if (!storage) return false;
   try {
     storage.removeItem(STORAGE_KEY);
+    clearFixedFindings();
     return true;
   } catch {
     return false;
