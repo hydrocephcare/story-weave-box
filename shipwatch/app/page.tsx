@@ -87,6 +87,17 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section aria-label="Works with" className="border-y border-slate-200 bg-white">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-5 py-6 sm:flex-row sm:justify-between sm:px-8">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted">Prompts written for your builder</p>
+          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-semibold text-ink">
+            {["Lovable", "Bolt", "Replit", "v0", "Any AI builder"].map((name) => (
+              <li key={name}>{name}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
@@ -147,6 +158,9 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      <p className="mx-auto -mt-6 max-w-6xl px-5 pb-12 text-sm text-muted sm:px-8">
+        More detail: <Link href="/how-it-works" className="font-semibold text-brand underline underline-offset-4">how a check works</Link> and <Link href="/checks" className="font-semibold text-brand underline underline-offset-4">what is and is not checked</Link>.
+      </p>
 
       <section className="border-t border-slate-200 bg-white">
         <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">

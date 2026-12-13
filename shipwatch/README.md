@@ -24,6 +24,17 @@ npm run build       # production build
 
 `npm run build` runs the type-check and unit tests first (via `prebuild`), so the existing GitHub Actions build step also runs the tests.
 
+## Pages
+
+- `/` home: scan form, example link, FAQ, saved reports
+- `/how-it-works`, `/checks` (what is and is not tested, severity guide), `/privacy`
+- `/report/example` and `/report/<id>` for reports
+- Shared sticky header with a mobile menu, skip link and footer navigation
+
+Set `NEXT_PUBLIC_SITE_URL` (for example `https://shipwatch.app`) when deploying so `sitemap.xml`, `robots.txt` and social metadata use absolute URLs. Without it the sitemap is empty.
+
+The `/checks` copy names page titles, descriptions and image alternative text as Version 1 checks. Update it if the backend's checks differ.
+
 ## Backend contract
 
 The frontend sends only `POST /api/scan` with a JSON `ScanRequest` and expects a `ScanReport` response. Shared TypeScript contract types are in `types/scan.ts`.

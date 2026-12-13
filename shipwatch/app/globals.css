@@ -151,3 +151,26 @@ select:focus-visible {
     white-space: pre-wrap;
   }
 }
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 50;
+  border-radius: 0.75rem;
+  background: #176b5b;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media print {
+  .site-header,
+  .skip-link {
+    display: none !important;
+  }
+}
