@@ -1,194 +1,338 @@
 {
  "medical": true,
- "clinicalScope": "Arterial blood pressure regulation and measurement in adult patients presenting to low‑resource East African hospitals",
- "title": "Blood Pressure Physiology and Clinical Assessment",
+ "clinicalScope": "Blood pressure regulation and disorders in adults presenting to low‑resource East African hospitals, focusing on hypertension and hypotension in the context of common tropical co‑morbidities.",
+ "title": "Blood Pressure: Physiology and Clinical Management",
  "subject": "Physiology",
- "summary": "Blood pressure is the force of blood against artery walls, created by the heart and vessels. It is vital for delivering oxygen and nutrients, and its regulation involves cardiac output, vascular resistance, and nervous and hormonal control.",
+ "summary": "Blood pressure is the force of blood against artery walls, essential for organ perfusion. It is determined by cardiac output and vascular resistance and is tightly regulated by neural and hormonal loops. Understanding these mechanisms helps clinicians diagnose and treat hypertension and hypotension, especially where resources are limited.",
  "aka": [
-  "arterial pressure"
+  "Arterial pressure"
  ],
  "sections": [
   {
    "h": "Overview and homeostasis",
-   "p": "Blood pressure (BP) is maintained within a narrow range to ensure adequate tissue perfusion while avoiding damage to vessels.",
+   "p": "Blood pressure (BP) is a vital sign that reflects the balance between cardiac output (CO) and total peripheral resistance (TPR). Homeostatic control maintains a mean arterial pressure (MAP) of at least 65 mmHg to ensure tissue perfusion.",
    "b": [
-    "Normal adult BP: <140/90 mmHg; systolic <120 mmHg and diastolic <80 mmHg are ideal.",
-    "Mean arterial pressure (MAP) ≈ (2 × diastolic + systolic)/3; MAP ≥ 65 mmHg is needed for organ perfusion.",
-    "BP reflects cardiac output (CO) × total peripheral resistance (TPR).",
-    "Homeostatic loops involve baroreceptors, the renin‑angiotensin‑aldosterone system (RAAS), and antidiuretic hormone (ADH)."
+    "Normal adult BP: <140/90 mmHg; ideal <120/80 mmHg.",
+    "MAP ≈ (2 × diastolic + systolic)/3; MAP ≥ 65 mmHg is required for organ perfusion.",
+    "Key homeostatic loops: baroreceptor reflex, renin‑angiotensin‑aldosterone system (RAAS), and antidiuretic hormone (ADH)."
    ]
   },
   {
    "h": "Normal physiology step by step",
-   "p": "During each cardiac cycle, systole ejects blood, creating systolic pressure; diastole reflects arterial recoil, giving diastolic pressure.",
+   "p": "Blood pressure results from the interaction of heart, vessels, and blood volume in a sequential cascade.",
    "b": [
-    "Stroke volume (SV) + heart rate (HR) = CO.",
-    "Arterial compliance determines how pressure rises with each stroke.",
-    "Peripheral arterioles regulate TPR via smooth‑muscle tone.",
-    "Venous return influences preload and thus SV."
+    "1️⃣ Stroke volume (SV) + heart rate (HR) → cardiac output (CO).",
+    "2️⃣ CO × arterial compliance determines systolic pressure rise.",
+    "3️⃣ Peripheral arteriolar tone sets total peripheral resistance, shaping diastolic pressure.",
+    "4️⃣ Venous return influences preload, which modulates SV via the Frank‑Starling mechanism."
    ]
   },
   {
    "h": "Cellular and molecular mechanisms",
-   "p": "Vascular smooth‑muscle cells contract or relax in response to calcium fluxes and signaling molecules.",
+   "p": "Vascular smooth‑muscle tone and cardiac contractility are governed by intracellular signaling pathways.",
    "b": [
-    "Angiotensin II binds AT1 receptors → ↑ intracellular Ca²⁺ → vasoconstriction.",
-    "Nitric oxide (NO) from endothelium → ↑ cGMP → smooth‑muscle relaxation.",
-    "Sympathetic norepinephrine → α1‑adrenergic receptors → vasoconstriction.",
-    "Aldosterone promotes Na⁺/water retention, expanding intravascular volume."
+    "Angiotensin II binds AT1 receptors → ↑ intracellular Ca²⁺ → vasoconstriction and aldosterone release.",
+    "Nitric oxide (NO) from endothelial cells activates guanylate cyclase → ↑ cGMP → smooth‑muscle relaxation.",
+    "Catecholamines (norepinephrine) act on α₁‑adrenergic receptors → ↑ Ca²⁺ → vasoconstriction; β₁‑receptors increase heart rate and contractility."
    ]
   },
   {
    "h": "Regulation and feedback",
-   "p": "Rapid (seconds‑minutes) and long‑term (hours‑days) mechanisms keep BP stable.",
+   "p": "Rapid and slower feedback loops keep BP within narrow limits.",
    "b": [
-    "Baroreceptor stretch in carotid sinus/aortic arch → vagal and sympathetic output adjustment.",
-    "Low MAP → juxtaglomerular cells release renin → angiotensin II and aldosterone rise.",
-    "High plasma osmolality → ADH release → water reabsorption.",
-    "Chronic volume changes → natriuretic peptides promote natriuresis."
+    "Baroreceptors in carotid sinus and aortic arch fire when stretch increases; they modulate sympathetic outflow via the medulla.",
+    "Low renal perfusion → juxtaglomerular cells release renin → angiotensin I → angiotensin II → vasoconstriction and ADH release.",
+    "Hyperosmolarity or low volume → hypothalamic osmoreceptors trigger ADH release → water reabsorption, raising intravascular volume."
    ]
   },
   {
    "h": "Integration across organ systems",
-   "p": "BP interacts with renal, endocrine, and nervous systems to match metabolic demand.",
+   "p": "BP regulation intertwines cardiovascular, renal, endocrine, and nervous systems.",
    "b": [
-    "Kidneys filter plasma; glomerular filtration pressure depends on MAP.",
-    "Adrenal medulla releases epinephrine during stress, raising HR and TPR.",
-    "Skeletal muscle vasodilation during exercise is mediated by local metabolites.",
-    "Pulmonary circulation is low‑pressure; systemic BP does not directly affect it."
+    "Kidneys filter blood; pressure‑dependent glomerular filtration rate (GFR) links BP to renal excretory function.",
+    "The adrenal cortex secretes aldosterone in response to angiotensin II, promoting Na⁺/water retention.",
+    "The autonomic nervous system adjusts peripheral resistance and heart rate during posture changes, exercise, or stress."
    ]
   },
   {
    "h": "Factors affecting normal function",
-   "p": "Several physiological and environmental variables modify BP readings.",
+   "p": "Several physiological and environmental variables modify BP in low‑resource settings.",
    "b": [
-    "Age: arterial stiffness raises systolic pressure.",
-    "Altitude: hypoxia triggers sympathetic activation.",
-    "Caffeine, nicotine, and acute pain cause transient spikes.",
-    "Post‑ural cuff size: too small → falsely high systolic/diastolic."
+    "Age‑related arterial stiffening raises systolic pressure.",
+    "High salt intake, common in preserved foods, expands extracellular volume.",
+    "Infections (malaria, HIV, TB) can cause anemia or sepsis, altering CO and vascular tone.",
+    "Pregnancy increases plasma volume and cardiac output, often lowering diastolic pressure."
    ]
   },
   {
    "h": "Pathophysiology: what goes wrong",
-   "p": "Abnormalities arise from excess CO, increased TPR, or impaired regulation.",
+   "p": "Hypertension and hypotension represent the two ends of dysregulated BP control.",
    "b": [
-    "Essential hypertension: multifactorial, often increased TPR and volume.",
-    "Hypotension from hypovolemia, sepsis‑induced vasodilation, or adrenal insufficiency.",
-    "Orthostatic drop ≥20 mmHg systolic or ≥10 mmHg diastolic within 3 min of standing.",
-    "White‑coat effect: anxiety‑driven sympathetic surge."
+    "Essential hypertension: chronic up‑regulation of RAAS, sympathetic over‑activity, and reduced arterial compliance.",
+    "Secondary hypertension: renal disease, endocrine disorders (e.g., pheochromocytoma, hyperthyroidism), and drug‑induced (e.g., NSAIDs, steroids).",
+    "Hypotension: hypovolemia (diarrhoea, malaria), septic vasodilation, adrenal insufficiency, or autonomic neuropathy (e.g., diabetic)."
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "BP abnormalities may be silent or produce systemic signs.",
+   "p": "BP abnormalities present with systemic signs that guide urgency and etiology.",
    "b": [
-    "Hypertension: headache, visual blurring, left‑ventricular hypertrophy, renal impairment.",
-    "Hypotension: dizziness, syncope, oliguria, cool clammy skin.",
-    "Orthostatic hypotension: falls, especially in elderly or those on diuretics.",
-    "Severe hypertension (>180/120 mmHg) can cause encephalopathy or retinal hemorrhage."
+    "Hypertension: often asymptomatic; severe cases may cause headache, visual blurring, or chest pain.",
+    "Orthostatic hypotension: dizziness or syncope on standing; drop ≥20 mmHg systolic or ≥10 mmHg diastolic within 3 min.",
+    "Septic hypotension: cold clammy skin, altered mental status, oliguria; MAP < 65 mmHg despite fluids.",
+    "Pregnancy‑related hypertension: proteinuria, oedema, and elevated BP after 20 weeks."
    ]
   },
   {
    "h": "Investigations and interpretation",
-   "p": "Accurate measurement and targeted tests guide diagnosis.",
+   "p": "In low‑resource hospitals, a focused set of tests confirms the cause and severity of BP disorders.",
    "t": [
     {
      "a": "Manual sphygmomanometer (auscultatory)",
-     "b": "What is the current BP? – Provides baseline and trend; ensure correct cuff size and patient seated 5 min."
+     "b": "What is the current BP? – Determines stage of hypertension or presence of hypotension."
     },
     {
-     "a": "Orthostatic BP measurement",
-     "b": "Is there a ≥20 mmHg systolic or ≥10 mmHg diastolic drop? – Confirms autonomic or volume‑related hypotension."
+     "a": "Urine dipstick for protein",
+     "b": "Is there proteinuria? – Suggests renal or pregnancy‑related hypertension."
     },
     {
-     "a": "Urine sodium/potassium",
-     "b": "Is renal sodium handling abnormal? – Helps differentiate volume‑dependent hypertension from primary."
+     "a": "Serum electrolytes & creatinine",
+     "b": "Are renal function and electrolytes abnormal? – Guides secondary hypertension work‑up and fluid management."
     },
     {
-     "a": "Serum creatinine & electrolytes",
-     "b": "Are kidneys affected? – Detects hypertensive nephropathy or hypovolemic renal injury."
+     "a": "Rapid malaria test (RDT)",
+     "b": "Is malaria contributing to hypotension? – Detects severe malaria causing sequestration and hypovolemia."
     }
    ]
   },
   {
    "h": "Clinical applications",
-   "p": "Bedside reasoning links BP to immediate management decisions.",
+   "p": "Management decisions hinge on the underlying mechanism and resource availability.",
    "b": [
-    "In shock, prioritize fluid resuscitation before vasopressors; monitor MAP ≥ 65 mmHg.",
-    "For hypertensive emergency, initiate IV antihypertensives (e.g., labetalol) while seeking ICU care.",
-    "When BP is low and patient is on antihypertensives, consider drug hold and volume assessment.",
-    "In pregnancy, treat severe hypertension to prevent placental insufficiency."
+    "Hypertension: lifestyle modification (salt reduction, weight control) plus first‑line agents—thiazide‑type diuretic or ACE‑inhibitor if renal disease is present.",
+    "Hypotension: restore intravascular volume with oral rehydration salts or IV crystalloids; treat sepsis with early antibiotics and fluids.",
+    "Orthostatic hypotension: educate on slow positional changes, compression stockings, and review medications that lower BP (e.g., antihypertensives, antidepressants).",
+    "Pregnancy hypertension: monitor BP weekly, assess for pre‑eclampsia, and refer for magnesium sulfate if severe."
    ]
   },
   {
    "h": "Common misconceptions",
-   "p": "Understanding pitfalls avoids misdiagnosis.",
+   "p": "Misunderstandings about BP can lead to misdiagnosis or inappropriate therapy.",
    "b": [
-    "White‑coat hypertension is not true hypertension; confirm with home or ambulatory BP.",
-    "A single high reading does not equal sustained hypertension; need ≥2 readings on different days.",
-    "Low diastolic with high systolic (wide pulse pressure) often reflects arterial stiffness, not isolated diastolic failure.",
-    "BP does not equal cardiac output; high CO with low TPR can still produce normal BP."
+    "Myth: “Low BP is always good.” – Severe hypotension compromises organ perfusion and is life‑threatening.",
+    "Myth: “Only the systolic number matters.” – Pulse pressure (systolic‑diastolic) reflects arterial stiffness; wide pulse pressure signals aortic disease.",
+    "Myth: “A single reading diagnoses hypertension.” – Diagnosis requires ≥2 elevated readings on separate occasions or ambulatory monitoring."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "Examiners test integration of physiology, interpretation, and management.",
+   "p": "Examiners test integration of physiology, bedside skills, and management.",
    "b": [
-    "Explain baroreceptor reflex and predict response to rapid hemorrhage.",
-    "Interpret orthostatic BP results and propose next step.",
-    "Differentiate primary vs secondary hypertension based on clinical clues.",
-    "Outline immediate actions for a patient with MAP < 60 mmHg and altered mental status."
+    "Ask the candidate to demonstrate correct cuff size selection and positioning.",
+    "Interpret a set of vitals (BP 85/55, HR 120, RR 28) and decide immediate management steps.",
+    "Explain why ACE‑inhibitors are preferred in diabetic kidney disease versus calcium‑channel blockers.",
+    "Discuss how malaria‑induced anaemia can mask hypertension signs."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Systolic <90 mmHg or MAP <65 mmHg with altered consciousness, chest pain, or oliguria",
-  "Sudden BP rise >180/120 mmHg with headache, visual loss, or neurological deficit"
+  "Systolic BP < 90 mmHg or MAP < 65 mmHg with altered mental status",
+  "Sudden severe headache with BP > 180/120 mmHg",
+  "Chest pain or dyspnoea with hypertensive crisis",
+  "Signs of end‑organ damage (e.g., visual loss, seizures) in hypertension"
  ],
  "faq": [
   {
    "q": "Why is MAP more important than systolic pressure for organ perfusion?",
-   "a": "MAP reflects the average driving pressure throughout the cardiac cycle, ensuring continuous flow to vital organs."
+   "a": "MAP reflects the average pressure driving blood through the microcirculation; organs are perfused when MAP stays above ~65 mmHg."
   },
   {
-   "q": "Can a patient have normal BP but poor tissue perfusion?",
-   "a": "Yes; in septic shock, vasodilation may keep BP normal initially while microcirculation is impaired."
+   "q": "Can dehydration cause hypertension?",
+   "a": "No; dehydration reduces plasma volume, lowering CO and BP. Chronic high‑salt intake is a common cause of hypertension."
   },
   {
-   "q": "How does altitude affect BP measurement?",
-   "a": "Higher altitude triggers sympathetic activation, modestly raising systolic pressure; cuff readings remain reliable if calibrated."
+   "q": "What is the first step in managing an unconscious patient with low BP?",
+   "a": "Assess airway, breathing, and circulation; start rapid IV crystalloid bolus while searching for reversible causes."
   }
  ],
  "exam": [
-  "Explain the baroreceptor reflex and predict the heart‑rate response to a sudden drop in systolic BP — activation of sympathetic outflow, increased HR, vasoconstriction.",
-  "A 68‑year‑old on thiazide diuretic presents with dizziness on standing; BP falls 22/12 mmHg after 2 min — identify the diagnosis and immediate management — orthostatic hypotension; advise fluid loading, review diuretic dose, consider compression stockings.",
-  "Interpret a MAP of 58 mmHg in a septic patient with a GCS of 13 — what does this indicate and what is the first therapeutic step — inadequate perfusion; begin rapid IV crystalloid bolus to target MAP ≥ 65 mmHg.",
-  "Distinguish primary from secondary hypertension based on three clinical clues — age < 30 y, abrupt onset, or presence of endocrine signs suggest secondary causes.",
-  "Why is white‑coat hypertension not treated as true hypertension? — it is transient stress‑related elevation; confirm with out‑of‑clinic measurements before initiating therapy.",
-  "A patient with chronic kidney disease has BP 165/95 mmHg; what renal‑related mechanism contributes to the elevation? — impaired sodium excretion leading to volume expansion and activation of RAAS.",
-  "List two reasons why an automatic BP device may give falsely low readings in a thin patient — cuff too large for arm circumference; algorithm calibration for adult arm size.",
-  "In a trauma patient with a BP of 80/50 mmHg, what is the most likely cause of hypotension and the priority intervention? — hypovolemic shock from hemorrhage; immediate fluid resuscitation and hemorrhage control.",
-  "Explain why beta‑blockers are avoided in acute decompensated heart failure with low BP — they reduce contractility and may worsen hypotension, compromising perfusion.",
-  "What is the significance of a pulse pressure >60 mmHg in an elderly patient? — indicates arterial stiffness and increased risk of cardiovascular events; prompts assessment for isolated systolic hypertension."
+  "A 58‑year‑old farmer presents with a BP of 165/100 mmHg and no symptoms. What is the next best step? — Classify as Stage 2 hypertension; initiate lifestyle advice and start a thiazide diuretic, checking renal function.",
+  "A patient with severe malaria has a BP of 78/50 mmHg after fluid resuscitation. Which intervention is most appropriate? — Give a second fluid bolus of isotonic crystalloid; if MAP remains <65 mmHg, start vasopressor (e.g., norepinephrine) while treating malaria.",
+  "Explain why orthostatic hypotension is a red flag in a diabetic patient on antihypertensives. — It may indicate autonomic neuropathy; the antihypertensive dose may need reduction to avoid falls.",
+  "During a ward round you note a wide pulse pressure (140/60 mmHg). What pathology should you consider? — Aortic regurgitation or stiff arterial system; obtain cardiac auscultation and consider echocardiography.",
+  "A pregnant woman at 32 weeks has BP 150/95 mmHg and proteinuria. What is the diagnosis and immediate management? — Pre‑eclampsia; admit, start magnesium sulfate for seizure prophylaxis, and plan delivery at 37 weeks or earlier if severe.",
+  "Why are ACE‑inhibitors contraindicated in bilateral renal artery stenosis? — They block angiotensin II‑mediated efferent arteriolar constriction, causing a precipitous fall in GFR.",
+  "A patient on venlafaxine develops a BP rise to 150/95 mmHg. What should you do? — Review dose; consider switching to an antidepressant with less sympathomimetic effect; monitor BP regularly.",
+  "Interpret a MAP of 58 mmHg in a septic patient. What does it indicate and what is the target? — Inadequate perfusion; aim to raise MAP ≥ 65 mmHg with fluids and vasopressors.",
+  "List three reversible causes of secondary hypertension common in East Africa. — Renal disease (glomerulonephritis), endocrine disorders (pheochromocytoma, hyperthyroidism), and chronic NSAID use.",
+  "How does chronic high salt intake affect the RAAS? — It suppresses renin release, but persistent volume expansion leads to pressure‑natriuresis failure, maintaining hypertension."
+ ],
+ "mcqs": [
+  {
+   "q": "Which of the following best explains why systolic pressure rises with age?",
+   "o": [
+    "Increased heart rate",
+    "Decreased arterial compliance",
+    "Higher plasma volume",
+    "Reduced sympathetic tone",
+    "Elevated renal renin"
+   ],
+   "a": 1,
+   "e": "Arterial stiffening reduces compliance, causing larger pressure spikes during systole. Other options affect diastolic or cardiac output, not the primary age‑related systolic rise."
+  },
+  {
+   "q": "A 45‑year‑old woman on a thiazide diuretic presents with hyponatremia and low BP. Which mechanism is responsible?",
+   "o": [
+    "Increased ADH secretion",
+    "Loss of Na⁺ and water in urine",
+    "Renin over‑production",
+    "Beta‑blockade",
+    "Elevated atrial natriuretic peptide"
+   ],
+   "a": 1,
+   "e": "Thiazides block Na⁺‑Cl⁻ reabsorption in the distal tubule, causing natriuresis and secondary volume depletion, leading to hyponatremia and hypotension."
+  },
+  {
+   "q": "Which test is most useful to differentiate orthostatic hypotension from hypovolemic shock in a patient unable to stand?",
+   "o": [
+    "Serum lactate",
+    "Passive leg raise test",
+    "Supine‑to‑sitting BP measurement",
+    "Echocardiography",
+    "Urine specific gravity"
+   ],
+   "a": 2,
+   "e": "Measuring BP after moving from supine to sitting (or standing) reveals the characteristic ≥20/10 mmHg drop of orthostatic hypotension; hypovolemic shock shows low baseline BP without a positional change."
+  },
+  {
+   "q": "In a patient with severe malaria, which of the following contributes most to hypotension?",
+   "o": [
+    "Cerebral vasospasm",
+    "Capillary sequestration of parasitized RBCs",
+    "Renal artery stenosis",
+    "Hyperthyroidism",
+    "Aortic regurgitation"
+   ],
+   "a": 1,
+   "e": "Sequestration leads to intravascular volume loss and systemic vasodilation, causing hypotension. Other options are unrelated to malaria pathophysiology."
+  },
+  {
+   "q": "Which antihypertensive class should be avoided in a pregnant woman with hypertension?",
+   "o": [
+    "Methyldopa",
+    "Labetalol",
+    "ACE‑inhibitor",
+    "Calcium‑channel blocker",
+    "Thiazide diuretic"
+   ],
+   "a": 2,
+   "e": "ACE‑inhibitors are teratogenic, causing fetal renal dysgenesis and oligohydramnios. Methyldopa and labetalol are safe in pregnancy."
+  },
+  {
+   "q": "A patient on venlafaxine develops a BP of 160/100 mmHg. Which is the most appropriate next step?",
+   "o": [
+    "Add a beta‑blocker",
+    "Discontinue venlafaxine and start an SSRI",
+    "Increase the venlafaxine dose",
+    "Start a thiazide diuretic",
+    "Begin ACE‑inhibitor therapy"
+   ],
+   "a": 1,
+   "e": "Venlafaxine can raise BP dose‑dependently; switching to an SSRI removes the sympathomimetic effect. Adding antihypertensives without addressing the cause is less optimal."
+  },
+  {
+   "q": "Which of the following findings most strongly suggests secondary hypertension due to renal artery stenosis?",
+   "o": [
+    "Bilateral abdominal bruits",
+    "Elevated aldosterone/renin ratio",
+    "Unilateral atrophic kidney on ultrasound",
+    "Low serum potassium",
+    "Elevated catecholamines"
+   ],
+   "a": 2,
+   "e": "Renal artery stenosis causes reduced perfusion, stimulating renin release; the renin:aldosterone ratio is high. Unilateral atrophy may be seen but is less specific."
+  },
+  {
+   "q": "In a patient with septic shock, which intervention most directly raises MAP?",
+   "o": [
+    "IV fluid bolus",
+    "Broad‑spectrum antibiotics",
+    "Norepinephrine infusion",
+    "Low‑dose steroids",
+    "High‑flow oxygen"
+   ],
+   "a": 2,
+   "e": "Norepinephrine is a potent α‑adrenergic agonist that increases vascular tone, directly raising MAP. Fluids are first‑line but act indirectly by increasing preload."
+  },
+  {
+   "q": "Which clinical sign is most specific for severe aortic regurgitation causing wide pulse pressure?",
+   "o": [
+    "Bounding carotid pulse",
+    "Systolic murmur at the left sternal border",
+    "Elevated JVP",
+    "Peripheral edema",
+    "Crescendo‑decrescendo murmur"
+   ],
+   "a": 0,
+   "e": "A bounding (water‑hammer) carotid pulse reflects the rapid rise and fall of pressure characteristic of severe aortic regurgitation."
+  },
+  {
+   "q": "A 30‑year‑old man with HIV presents with BP 130/85 mmHg and proteinuria. Which mechanism most likely explains his hypertension?",
+   "o": [
+    "Renal artery stenosis",
+    "Antiretroviral‑induced vasoconstriction",
+    "HIV‑associated nephropathy causing sodium retention",
+    "Hyperthyroidism",
+    "Cushing’s syndrome"
+   ],
+   "a": 2,
+   "e": "HIV‑associated nephropathy leads to glomerular damage, sodium retention, and secondary hypertension. Other options are less common in this context."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the baroreceptor reflex and how it compensates for an acute drop in blood pressure.",
+   "marks": 5,
+   "answer": "1. Baroreceptors in the carotid sinus and aortic arch sense decreased stretch when BP falls. 2. Afferent signals travel via glossopharyngeal and vagus nerves to the nucleus tractus solitarius in the medulla. 3. The medulla reduces parasympathetic outflow and increases sympathetic discharge. 4. Resulting effects: ↑ heart rate (chronotropy), ↑ contractility (inotropy), and vasoconstriction of arterioles, raising SV and TPR. 5. Within seconds, MAP is restored toward baseline."
+  },
+  {
+   "q": "Outline the step‑wise management of a patient with hypertensive emergency presenting with a BP of 210/120 mmHg and acute renal failure in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Confirm BP with correctly sized cuff; obtain two readings. 2. Establish IV access and begin rapid infusion of isotonic saline (if not volume overloaded). 3. Give an IV bolus of a short‑acting antihypertensive available locally (e.g., labetalol or hydralazine) aiming for a 10‑15 % MAP reduction in the first hour. 4. Monitor urine output, mental status, and MAP every 15 min. 5. Once BP falls to ~160/100 mmHg, transition to oral agents (thiazide + ACE‑inhibitor) and arrange referral for renal assessment."
+  },
+  {
+   "q": "Discuss how chronic high dietary salt intake contributes to the development of essential hypertension.",
+   "marks": 5,
+   "answer": "1. Excess sodium expands extracellular fluid volume, increasing preload and cardiac output. 2. Persistent volume expansion leads to pressure‑natriuresis failure, where kidneys cannot excrete the excess salt. 3. Elevated CO raises systolic pressure; over time, arterial walls remodel, reducing compliance and raising diastolic pressure. 4. High salt also sensitizes the vasculature to catecholamines and angiotensin II, enhancing peripheral resistance. 5. The combined effect sustains elevated MAP, establishing essential hypertension."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Provide a comprehensive overview of hypertension in East African low‑resource hospitals, covering epidemiology, pathophysiology, diagnosis, management, complications, and public‑health strategies.",
+   "marks": 20,
+   "answer": "1. Epidemiology: Hypertension prevalence is rising (≈30 % of adults) due to urbanisation, dietary salt, and limited screening. 2. Pathophysiology: Interaction of genetic predisposition, high salt intake, chronic kidney disease, and sympathetic over‑activity leads to sustained elevation of CO and TPR. 3. Diagnosis: Use calibrated manual sphygmomanometer; define hypertension as ≥140/90 mmHg on two separate visits or ambulatory monitoring. Screen for secondary causes (renal disease, endocrine disorders, HIV‑related nephropathy). 4. Management: Lifestyle modification (salt <5 g/day, weight loss, physical activity). First‑line pharmacotherapy: thiazide‑type diuretic; ACE‑inhibitor if diabetic or renal disease; calcium‑channel blocker if isolated systolic hypertension. Titrate based on BP response; monitor electrolytes and renal function when possible. 5. Complications: Stroke, heart failure, chronic kidney disease, retinopathy, and peripheral arterial disease; emphasize early detection to prevent end‑organ damage. 6. Public‑health strategies: Community health‑worker BP screening campaigns, integration of BP checks into antenatal and HIV clinics, salt‑reduction policies, patient education using visual aids, and task‑shifting to nurses for medication titration. 7. Follow‑up: Monthly BP checks for newly diagnosed; quarterly for controlled patients; reinforce adherence and lifestyle. 8. Challenges: Limited drug supply, lack of laboratory monitoring, and cultural beliefs; propose solutions such as fixed‑dose combination pills, point‑of‑care creatinine testing, and culturally appropriate counseling."
+  }
  ],
  "related": [
   "Hypertension",
-  "Shock",
-  "Renin‑Angiotensin‑Aldosterone System",
-  "Baroreceptor Reflex",
-  "Orthostatic Hypotension",
-  "Cardiac Output",
-  "Peripheral Vascular Resistance",
-  "Kidney Function and Blood Pressure"
+  "Hypotension",
+  "Orthostatic hypotension",
+  "Renin‑angiotensin‑aldosterone system",
+  "Septic shock",
+  "Pregnancy‑induced hypertension",
+  "Malaria and cardiovascular effects",
+  "Antihypertensive pharmacology"
  ],
  "kind": "physiology",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-17",
+ "generatedAt": "2026-12-13",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-17",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-13",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }
