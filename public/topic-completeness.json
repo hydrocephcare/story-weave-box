@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T02:05:57.226Z",
+  "generatedAt": "2026-12-13T06:05:02.570Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3215,
-    "complete": 33,
-    "incomplete": 3182,
-    "completenessPercent": 1,
+    "complete": 34,
+    "incomplete": 3181,
+    "completenessPercent": 1.1,
     "incompleteExamples": [
       {
         "slug": "hypertension",
@@ -86,34 +86,6 @@
           "mcqs": 8,
           "saqs": 3,
           "essays": 1
-        }
-      },
-      {
-        "slug": "blood-pressure",
-        "name": "Blood Pressure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 325,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
         }
       },
       {
@@ -1374,6 +1346,36 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "nutrition",
+        "name": "Nutrition",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 151,
+          "sections": 14,
+          "weakSections": 1,
+          "examPrompts": 12,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1384,9 +1386,9 @@
   },
   "localGeneratedSources": {
     "total": 3215,
-    "complete": 27,
-    "incomplete": 3188,
-    "completenessPercent": 0.8,
+    "complete": 28,
+    "incomplete": 3187,
+    "completenessPercent": 0.9,
     "incompleteExamples": [
       {
         "slug": "hypertension",
@@ -1466,34 +1468,6 @@
           "mcqs": 8,
           "saqs": 3,
           "essays": 1
-        }
-      },
-      {
-        "slug": "blood-pressure",
-        "name": "Blood Pressure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 325,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
         }
       },
       {
@@ -2759,14 +2733,44 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "nutrition",
+        "name": "Nutrition",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 151,
+          "sections": 14,
+          "weakSections": 1,
+          "examPrompts": 12,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 822,
-    "complete": 33,
+    "total": 823,
+    "complete": 34,
     "incomplete": 789,
-    "completenessPercent": 4,
+    "completenessPercent": 4.1,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3785,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4037,
-    "completeRecords": 66,
-    "incompleteRecords": 3971
+    "publishedTopicRecords": 4038,
+    "completeRecords": 68,
+    "incompleteRecords": 3970
   }
 }
