@@ -111,6 +111,43 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section aria-labelledby="faq-title" className="mx-auto max-w-6xl px-5 pb-12 sm:px-8">
+        <p className="text-sm font-semibold text-brand">QUESTIONS</p>
+        <h2 id="faq-title" className="mt-2 text-2xl font-semibold text-ink">Before you check</h2>
+        <div className="mt-6 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+          {[
+            [
+              "What does ShipWatch check?",
+              "A small set of visible website basics on public pages, such as page titles, descriptions and image alternative text. Each report lists exactly what was found and what was not tested.",
+            ],
+            [
+              "Will a check change my website?",
+              "No. ShipWatch only reads public pages. You decide whether to use any fix prompt in your site builder.",
+            ],
+            [
+              "Where are my reports kept?",
+              "In this browser only, up to 20 reports. Clearing your browser data, or using another device, means they will not be available. You can download any report as a Markdown file.",
+            ],
+            [
+              "Does it test security, forms, login or payments?",
+              "No. These need deeper testing than a basic page check. A report with no findings does not mean a site is error-free.",
+            ],
+            [
+              "Can I check any website?",
+              "Only check websites you own or have permission to assess. Private, local and internal addresses are not supported.",
+            ],
+          ].map(([question, answer]) => (
+            <details key={question} className="group p-5">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-ink">
+                {question}
+                <span aria-hidden="true" className="text-xl leading-none text-brand transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="mt-3 text-sm leading-6 text-muted">{answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
       <section className="border-t border-slate-200 bg-white">
         <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4">

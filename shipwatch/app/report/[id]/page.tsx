@@ -136,18 +136,20 @@ export default function ReportPage() {
           )}
           <p className="mt-1 text-sm text-muted">Checked {formatDate(report.createdAt)} · {report.pagesChecked} page(s) checked</p>
         </div>
-        <div className="no-print grid grid-cols-1 gap-2 sm:flex sm:flex-wrap lg:justify-end">
-          <CopyButton
-            text={allPrompts || "No open fix prompts for this report."}
-            label={fixedCount > 0 ? "Copy open fix prompts" : "Copy all fix prompts"}
-            className="button-primary w-full sm:w-auto"
-          />
-          <button type="button" onClick={handleDownload} className="button-secondary">Download (.md)</button>
-          <button type="button" onClick={() => window.print()} className="button-secondary">Print / save PDF</button>
+        <div className="no-print grid grid-cols-2 gap-2 sm:flex sm:flex-wrap lg:justify-end">
+          <div className="col-span-2 sm:col-auto">
+            <CopyButton
+              text={allPrompts || "No open fix prompts for this report."}
+              label={fixedCount > 0 ? "Copy open fix prompts" : "Copy all fix prompts"}
+              className="button-primary w-full sm:w-auto"
+            />
+          </div>
           {!isExample && (
-            <Link href={`/?url=${encodeURIComponent(report.url)}#check`} className="button-secondary">Re-check this site</Link>
+            <Link href={`/?url=${encodeURIComponent(report.url)}#check`} className="button-secondary col-span-2 sm:col-auto">Re-check this site</Link>
           )}
-          {!isExample && <button type="button" onClick={handleDelete} className="button-danger">Delete report</button>}
+          <button type="button" onClick={handleDownload} className="button-secondary">Download .md</button>
+          <button type="button" onClick={() => window.print()} className="button-secondary">Print / PDF</button>
+          {!isExample && <button type="button" onClick={handleDelete} className="button-danger col-span-2 sm:col-auto">Delete report</button>}
         </div>
       </div>
 

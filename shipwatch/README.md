@@ -14,6 +14,16 @@ npm run dev
 
 Open http://localhost:3000.
 
+## Checks
+
+```bash
+npm run typecheck   # TypeScript
+npm test            # Vitest unit tests in tests/
+npm run build       # production build
+```
+
+`npm run build` runs the type-check and unit tests first (via `prebuild`), so the existing GitHub Actions build step also runs the tests.
+
 ## Backend contract
 
 The frontend sends only `POST /api/scan` with a JSON `ScanRequest` and expects a `ScanReport` response. Shared TypeScript contract types are in `types/scan.ts`.
