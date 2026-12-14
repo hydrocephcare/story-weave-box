@@ -1315,16 +1315,23 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "1468c2773dc6",
-   "validated": true,
-   "high": 0,
+   "hash": "a0901af7fadb",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 5, Answer C",
+     "problem": "Gastrointestinal bleeding is a common precipitant of hepatic encephalopathy and is an indication for lactulose, not a contraindication.",
+     "fix": "Ongoing gastrointestinal bleeding is an indication for lactulose to clear blood from the gut, not a contraindication."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 28,
-   "lastAttempt": "2026-12-14T01:56:42.527Z"
+   "repairStatus": "held",
+   "repairAttempts": 29,
+   "lastAttempt": "2026-12-14T17:35:59.038Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,23 +1667,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "e705a9b3bc68",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2",
-     "problem": "Autonomic dysreflexia is incorrect terminology for GBS autonomic instability; the correct term is autonomic dysfunction or cardiovascular instability.",
-     "fix": "Change the answer option and explanation to autonomic dysfunction or cardiovascular instability."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14",
-   "repairStatus": "held",
-   "repairAttempts": 28,
-   "lastAttempt": "2026-12-14T01:57:58.640Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 29,
+   "lastAttempt": "2026-12-14T17:36:30.089Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1715,7 +1715,7 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "dd95b9701235",
+   "hash": "5be9325bf8e9",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1723,8 +1723,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 29,
-   "lastAttempt": "2026-12-14T05:44:22.574Z"
+   "repairAttempts": 30,
+   "lastAttempt": "2026-12-14T17:37:16.508Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,7 +1841,7 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "609930fd54dc",
+   "hash": "720d46e4fcda",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1849,11 +1849,11 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 28,
-   "lastAttempt": "2026-12-14T01:55:10.301Z"
+   "repairAttempts": 29,
+   "lastAttempt": "2026-12-14T17:35:03.833Z"
   },
   "geriatrics": {
-   "hash": "06d0d485e8b1",
+   "hash": "e28af56df5a0",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1861,8 +1861,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 28,
-   "lastAttempt": "2026-12-14T05:44:15.840Z"
+   "repairAttempts": 29,
+   "lastAttempt": "2026-12-14T17:36:45.605Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
