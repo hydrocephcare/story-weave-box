@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T12:11:38.025Z",
+  "generatedAt": "2026-12-15T21:49:03.897Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3222,
-    "complete": 34,
-    "incomplete": 3188,
+    "complete": 35,
+    "incomplete": 3187,
     "completenessPercent": 1.1,
     "incompleteExamples": [
       {
@@ -279,32 +279,6 @@
         }
       },
       {
-        "slug": "breast",
-        "name": "Breast",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 778,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "headache",
         "name": "Headache",
         "publishedReady": false,
@@ -1381,13 +1355,39 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "thrombosis",
+        "name": "Thrombosis",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 937,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3222,
-    "complete": 28,
-    "incomplete": 3194,
+    "complete": 29,
+    "incomplete": 3193,
     "completenessPercent": 0.9,
     "incompleteExamples": [
       {
@@ -1661,32 +1661,6 @@
         }
       },
       {
-        "slug": "breast",
-        "name": "Breast",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 778,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "headache",
         "name": "Headache",
         "publishedReady": false,
@@ -2763,14 +2737,40 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "thrombosis",
+        "name": "Thrombosis",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 937,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 823,
-    "complete": 34,
+    "total": 824,
+    "complete": 35,
     "incomplete": 789,
-    "completenessPercent": 4.1,
+    "completenessPercent": 4.2,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3789,8 +3789,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4045,
-    "completeRecords": 68,
-    "incompleteRecords": 3977
+    "publishedTopicRecords": 4046,
+    "completeRecords": 70,
+    "incompleteRecords": 3976
   }
 }
