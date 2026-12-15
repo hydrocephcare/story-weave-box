@@ -1315,23 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "a0901af7fadb",
-   "validated": false,
-   "high": 1,
+   "hash": "ef48aead56f7",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 5, Answer C",
-     "problem": "Gastrointestinal bleeding is a common precipitant of hepatic encephalopathy and is an indication for lactulose, not a contraindication.",
-     "fix": "Ongoing gastrointestinal bleeding is an indication for lactulose to clear blood from the gut, not a contraindication."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-14",
-   "repairStatus": "held",
-   "repairAttempts": 29,
-   "lastAttempt": "2026-12-14T17:35:59.038Z"
+   "at": "2026-12-15",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 30,
+   "lastAttempt": "2026-12-15T07:40:31.003Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,16 +1660,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "e705a9b3bc68",
+   "hash": "153c78439d49",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-14",
+   "at": "2026-12-15",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 29,
-   "lastAttempt": "2026-12-14T17:36:30.089Z"
+   "repairAttempts": 30,
+   "lastAttempt": "2026-12-15T07:40:48.412Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1841,28 +1834,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "720d46e4fcda",
+   "hash": "a99dac7b594d",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-14",
+   "at": "2026-12-15",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 29,
-   "lastAttempt": "2026-12-14T17:35:03.833Z"
+   "repairAttempts": 30,
+   "lastAttempt": "2026-12-15T07:40:15.374Z"
   },
   "geriatrics": {
-   "hash": "e28af56df5a0",
+   "hash": "6ec46dbaabb6",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-14",
+   "at": "2026-12-15",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 29,
-   "lastAttempt": "2026-12-14T17:36:45.605Z"
+   "repairAttempts": 30,
+   "lastAttempt": "2026-12-15T07:40:59.816Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

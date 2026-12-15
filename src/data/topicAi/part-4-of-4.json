@@ -304,5 +304,416 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Ask patients about pain, bleeding, previous C‑sections, labour history, and any abdominal swelling. Examine the abdomen for tenderness, bulging, and signs of haemorrhage. Use a systematic approach to detect LUS rupture or other lower uterine pathology.",
+    "b": [
+     "History: • Onset, character, and location of pain (lower abdomen)",
+     "• Previous low‑transverse Caesarean or uterine surgery",
+     "• History of obstructed labour or prolonged labour",
+     "• Vaginal bleeding or spotting",
+     "• Urinary symptoms (dysuria, frequency)",
+     "• Recent abdominal trauma or surgery"
+    ],
+    "t": [
+     {
+      "a": "Tenderness over LUS",
+      "b": "Positive if pain reproduces with light palpation; suggests LUS inflammation or rupture."
+     },
+     {
+      "a": "Bulging lower abdomen",
+      "b": "Positive if a firm, tender mass is felt; may indicate uterine rupture or haematoma."
+     },
+     {
+      "a": "Shifting dullness",
+      "b": "Positive if dullness changes with position; indicates intra‑abdominal fluid, possible haemorrhage."
+     },
+     {
+      "a": "Bladder distension on palpation",
+      "b": "Positive if bladder is palpable; may signal bladder injury or retained urine."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Use bedside and laboratory tests to confirm LUS integrity, haemorrhage, and infection. Interpret results against established thresholds and consider alternatives when resources are limited.",
+    "t": [
+     {
+      "a": "Hemoglobin/hematocrit",
+      "b": "Answers: ongoing bleeding. Drop >2 g/dL in 24 h indicates significant haemorrhage."
+     },
+     {
+      "a": "White cell count with differential",
+      "b": "Answers: infection. WCC >15 ×10⁹/L with neutrophilia suggests PID or sepsis."
+     },
+     {
+      "a": "Urine dipstick for blood",
+      "b": "Answers: bladder injury. Positive blood indicates possible bladder breach."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Classify LUS rupture and related complications using clinical criteria and imaging findings. Severity grading guides urgency of intervention.",
+    "b": [
+     "Stage I – Subclinical LUS thinning or micro‑rupture; no haemorrhage",
+     "Stage II – Macroscopic LUS tear with contained haemorrhage; stable vitals",
+     "Stage III – LUS rupture with haemoperitoneum; haemodynamic instability",
+     "Stage IV – Massive haemorrhage with shock; requires emergency laparotomy"
+    ],
+    "t": [
+     {
+      "a": "LUS thickness measurement",
+      "b": "Normal <3 cm; >5 cm indicates high rupture risk."
+     },
+     {
+      "a": "Haemoglobin drop",
+      "b": ">2 g/dL over 24 h signals significant bleeding."
+     }
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Differentiate LUS rupture from other causes of lower abdominal pain and bleeding.",
+    "t": [
+     {
+      "a": "Uterine fibroid degeneration",
+      "b": "Pain is often crampy, with palpable mass; no haemoperitoneum."
+     },
+     {
+      "a": "Ovarian torsion",
+      "b": "Sudden unilateral pain, adnexal mass; Doppler shows reduced flow."
+     },
+     {
+      "a": "Bladder rupture",
+      "b": "Pain with urinary urgency, haematuria; ultrasound shows extravasated urine."
+     },
+     {
+      "a": "Pelvic inflammatory disease",
+      "b": "Pain with cervical motion tenderness, fever; WCC and CRP elevated."
+     },
+     {
+      "a": "Ectopic pregnancy",
+      "b": "Positive pregnancy test, adnexal mass, haemoperitoneum; ruled out by β‑hCG trend."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "When a patient presents with suspected lower uterine segment (LUS) rupture or impending rupture, a clear, rapid algorithm guides care from initial assessment to definitive surgery, with special attention to drug choices suitable for low‑resource settings.",
+    "b": [
+     "1. Immediate assessment: check vitals, fetal heart rate, abdominal tenderness, and uterine tone.",
+     "2. Stabilise haemodynamics: give IV fluids, cross‑match blood, start broad‑spectrum antibiotics (e.g., ceftriaxone + metronidazole) to cover peripartum flora.",
+     "3. Definitive treatment: if haemorrhage or uterine rupture confirmed, perform emergency laparotomy with uterine repair or hysterectomy as needed.",
+     "4. Post‑op monitoring: observe for bleeding, infection, and uterine viability; monitor fetal status if viable."
+    ],
+    "t": [
+     {
+      "a": "Antibiotics",
+      "b": "Use ceftriaxone + metronidazole to cover gram‑negative and anaerobic organisms common in obstetric haemorrhage."
+     },
+     {
+      "a": "Avoid",
+      "b": "Avoid clindamycin alone in low‑resource settings due to limited coverage of gram‑negative rods."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Key medications used in LUS management have distinct adverse profiles; recognising them early prevents complications.",
+    "b": [
+     "1. Broad‑spectrum antibiotics: watch for rash, neutropenia, and drug‑induced liver injury; discontinue if severe.",
+     "2. Antifibrinolytics (e.g., tranexamic acid): monitor for thrombosis, especially in patients with clotting disorders.",
+     "3. Analgesics (opioids): avoid respiratory depression; use low‑dose paracetamol as first line for pain control.",
+     "4. Anticoagulants (if indicated for thromboembolism): balance bleeding risk; hold before surgery."
+    ],
+    "t": [
+     {
+      "a": "Interaction",
+      "b": "Tranexamic acid + anticoagulants ↑ thrombotic risk; avoid concomitant use unless benefit outweighs risk."
+     },
+     {
+      "a": "Monitoring",
+      "b": "Check liver function tests if antibiotics are prolonged; monitor platelet count if antifibrinolytics are used."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Recognising early signs of deterioration allows timely escalation to higher care levels.",
+    "b": [
+     "1. Persistent tachycardia >120 bpm despite fluids indicates ongoing bleeding.",
+     "2. Drop in systolic BP <90 mmHg or MAP <65 mmHg signals shock; immediate surgical intervention required.",
+     "3. Fetal distress (reduced heart rate variability) warrants urgent delivery if maternal status allows.",
+     "4. Signs of infection (fever >38 °C, leukocytosis) after repair suggest abscess or sepsis; refer for imaging and drainage."
+    ],
+    "t": [
+     {
+      "a": "Escalation trigger",
+      "b": "Any haemodynamic instability or uncontrolled bleeding should prompt transfer to a centre with blood bank and surgical theatre."
+     },
+     {
+      "a": "Monitoring",
+      "b": "Serial hemoglobin checks every 4–6 h; repeat ultrasound if abdominal pain recurs."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities and local resource constraints modify presentation, diagnosis, and treatment of LUS pathology.",
+    "b": [
+     "1. HIV: increased infection risk; use broader antibiotic coverage and monitor for drug interactions with antiretrovirals.",
+     "2. TB: consider anti‑TB drugs that may interact with antibiotics; monitor liver function.",
+     "3. Malnutrition: impaired wound healing; provide protein supplementation if possible.",
+     "4. Diabetes: hyperglycaemia worsens infection risk; maintain glucose <180 mg/dL.",
+     "5. Herbal remedies: some herbs (e.g., kava) can prolong bleeding; take thorough medication history.",
+     "6. Kidney or liver failure: adjust antibiotic dosing; avoid nephrotoxic agents.",
+     "7. Age extremes: elderly may mask pain; children require dose adjustments and careful monitoring."
+    ],
+    "t": [
+     {
+      "a": "Adjustment",
+      "b": "In HIV patients, avoid nephrotoxic antibiotics; use therapeutic drug monitoring where available."
+     },
+     {
+      "a": "Interaction",
+      "b": "Herbal anticoagulants (e.g., garlic) can potentiate bleeding; counsel patients to discontinue before surgery."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring care to children, pregnant women, the elderly, and HIV‑positive patients ensures optimal outcomes in diverse settings.",
+    "b": [
+     "1. Children: use weight‑based dosing; consider smaller surgical instruments; monitor for rapid fluid shifts.",
+     "2. Pregnancy: avoid teratogenic drugs; use magnesium sulphate for pre‑eclampsia if present.",
+     "3. Elderly: reduce opioid doses; monitor for delirium; consider frailty scores.",
+     "4. HIV‑positive: ensure ART is optimised; screen for opportunistic infections; use non‑interacting antibiotics.",
+     "5. Low‑resource settings: rely on clinical assessment, use point‑of‑care haemoglobin tests, and prioritize essential drugs (ceftriaxone, metronidazole, tranexamic acid)."
+    ],
+    "t": [
+     {
+      "a": "Drug choice",
+      "b": "In children, use paracetamol for pain; avoid NSAIDs if bleeding risk is high."
+     },
+     {
+      "a": "Monitoring",
+      "b": "In HIV patients, check CD4 count and viral load to guide infection risk assessment."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "LUS thickness 2–3 cm at term, up to 5 cm during active labour",
+   "Primary arterial supply: uterine artery via arcuate vessels; secondary: ovarian artery",
+   "Venous drainage: uterine veins → internal iliac veins",
+   "Innervation: sympathetic fibers with uterine vessels; sensory via T10–L1",
+   "Lymphatics: accompany uterine veins to internal iliac (obturator) nodes",
+   "Risk of rupture higher at LUS scar than fundus due to thinner myometrium",
+   "Bladder dome lies anterior to LUS; risk of injury during low‑transverse incision",
+   "LUS lies between uterine body and cervix; posteriorly adjacent to rectouterine pouch"
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "Why does uterine rupture most often occur at the LUS scar rather than the fundus?",
+    "a": "The LUS is thinner and has less contractile smooth muscle; scar tissue is less compliant, making it a weak point during labour.",
+    "hot": true
+   },
+   {
+    "q": "During a Caesarean, the surgeon notices a bladder injury. Which anatomical relationship explains this?",
+    "a": "The bladder dome lies directly anterior to the LUS; a low‑transverse incision can breach the bladder if dissection is not careful.",
+    "hot": true
+   },
+   {
+    "q": "A woman at 38 weeks with a previous low‑transverse Caesarean presents with mild lower abdominal pain. What is the next step?",
+    "a": "Assess for uterine scar dehiscence: perform a bedside ultrasound or, if unavailable, palpate for a tender bulge and consider early delivery.",
+    "hot": true
+   },
+   {
+    "q": "In a low‑resource clinic without ultrasound, how can a clinician assess risk of LUS rupture?",
+    "a": "Use history (previous scar, labour duration), physical exam (tender bulge, palpable scar), and basic obstetric parameters (fetal station, cervical dilation).",
+    "hot": true
+   },
+   {
+    "q": "Explain the lymphatic drainage pathway of the LUS and its relevance to cancer staging.",
+    "a": "Lymphatics follow uterine veins to internal iliac (obturator) nodes; metastasis to these nodes indicates stage IIIB uterine cancer."
+   },
+   {
+    "q": "Which laboratory investigation is considered part of the basic screening panel when evaluating psychiatric symptoms in a medical patient?",
+    "a": "Complete blood count, electrolytes, thyroid function tests, and liver enzymes.",
+    "past": true
+   },
+   {
+    "q": "The diverticulum seen in the H‑shaped gut diagram is most commonly found in which part of the small intestine?",
+    "a": "The jejunum.",
+    "past": true
+   },
+   {
+    "q": "Which of the following clinical findings is NOT part of the minimum criteria for presumptive treatment of PID?",
+    "a": "Presence of a cervical motion tenderness.",
+    "past": true
+   },
+   {
+    "q": "Which cytokine is NOT part of the initial pro‑inflammatory response?",
+    "a": "Interferon‑γ.",
+    "past": true
+   },
+   {
+    "q": "A 32‑year‑old nulliparous woman is investigated for infertility after 14 months of regular unprotected intercourse. Which of the following is considered part of the initial routine first‑line female investigation?",
+    "a": "Transvaginal ultrasound to assess ovarian reserve and uterine cavity.",
+    "past": true
+   },
+   {
+    "q": "A 30‑year‑old man undergoes a standard semen analysis as part of an infertility work‑up. Which of the following is considered a normal reference parameter value listed in the text?",
+    "a": "Motility >40% progressive.",
+    "past": true
+   },
+   {
+    "q": "List and explain the hand hygiene steps required as part of aseptic technique.",
+    "a": "1) Wet hands, 2) Apply soap, 3) Rub palms, 4) Rub backs of hands, 5) Rub between fingers, 6) Rinse, 7) Dry with sterile towel, 8) Turn off tap with towel.",
+    "past": true
+   },
+   {
+    "q": "As part of a forensic investigation involving a suspected poisoning, the role of the liver in metabolism and excretion is crucial. Outline the primary functions of bile in the human body.",
+    "a": "Bile emulsifies dietary fats, aids absorption of fat‑soluble vitamins, and facilitates excretion of bilirubin and cholesterol.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 38‑week pregnant woman with a previous low‑transverse Caesarean reports mild lower abdominal pain. Which of the following is the most appropriate next step?",
+    "o": [
+     "Order a pelvic X‑ray",
+     "Schedule an immediate Caesarean",
+     "Administer oxytocin",
+     "Perform a bedside ultrasound"
+    ],
+    "a": 3,
+    "e": "Bedside ultrasound can detect uterine scar dehiscence or haematoma."
+   },
+   {
+    "q": "During a low‑transverse Caesarean, the surgeon encounters a bladder injury. Which anatomical structure is most likely involved?",
+    "o": [
+     "Bladder dome",
+     "Uterine artery",
+     "Uterine vein",
+     "Ovarian artery"
+    ],
+    "a": 0,
+    "e": "The bladder dome lies directly anterior to the LUS."
+   },
+   {
+    "q": "Which of the following is a risk factor for uterine rupture at the LUS scar?",
+    "o": [
+     "Short inter‑delivery interval (<12 months)",
+     "Multiparity",
+     "Early onset labour",
+     "All of the above"
+    ],
+    "a": 3,
+    "e": "All listed factors increase rupture risk."
+   },
+   {
+    "q": "The LUS is primarily supplied by which artery?",
+    "o": [
+     "Ovarian artery",
+     "Superior vesical artery",
+     "Internal iliac artery",
+     "Uterine artery"
+    ],
+    "a": 3,
+    "e": "Uterine artery via arcuate vessels supplies the LUS."
+   },
+   {
+    "q": "A tender bulge in the lower abdomen of a woman in obstructed labour suggests which pathology?",
+    "o": [
+     "Placental abruption",
+     "Ovarian torsion",
+     "Uterine rupture",
+     "Pelvic inflammatory disease"
+    ],
+    "a": 2,
+    "e": "Tender bulge indicates uterine rupture."
+   },
+   {
+    "q": "Which lymph node group receives drainage from the LUS?",
+    "o": [
+     "Inguinal nodes",
+     "Pelvic (obturator) nodes",
+     "Supraclavicular nodes",
+     "Axillary nodes"
+    ],
+    "a": 1,
+    "e": "Lymphatics follow uterine veins to internal iliac (obturator) nodes."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28‑year‑old woman, G2P1, presents at 39 weeks with a previous low‑transverse Caesarean. She reports mild lower abdominal pain and a palpable tender bulge. On examination, the uterus is tender and the cervix is 2 cm dilated.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Uterine scar dehiscence or impending rupture."
+     },
+     {
+      "q": "What is the immediate management step?",
+      "a": "Arrange urgent Caesarean section and prepare for massive transfusion."
+     },
+     {
+      "q": "Which imaging modality is most useful if available?",
+      "a": "Transvaginal ultrasound to assess scar integrity and haematoma."
+     }
+    ]
+   },
+   {
+    "v": "A 35‑year‑old woman, G3P2, at 38 weeks with a previous low‑transverse Caesarean, undergoes a Caesarean. The surgeon notes a small defect in the bladder dome during incision. What is the best immediate action?",
+    "qs": [
+     {
+      "q": "What is the first step?",
+      "a": "Close the bladder defect with a watertight suture and place a Foley catheter."
+     },
+     {
+      "q": "What postoperative care is required?",
+      "a": "Monitor urine output, administer prophylactic antibiotics, and observe for urinary leakage."
+     },
+     {
+      "q": "When can the catheter be removed?",
+      "a": "After 48–72 hours if no leakage is seen on a cystogram."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming the LUS is as thick as the fundus",
+   "Ignoring the bladder dome anterior to the LUS during incision",
+   "Overlooking the dual arterial supply leading to underestimation of bleeding risk",
+   "Failing to assess for tender bulge in obstructed labour",
+   "Misidentifying the lymphatic drainage as pelvic nodes instead of obturator nodes",
+   "Not recognizing that scar dehiscence can present with mild pain",
+   "Underestimating the risk of uterine rupture in short inter‑delivery intervals",
+   "Not performing a bedside ultrasound when resources allow"
+  ],
+  "exam": [
+   "Why does uterine rupture most often occur at the LUS scar rather than the fundus? — The LUS is thinner and has less contractile smooth muscle; scar tissue is less compliant, making it a weak point during labour.",
+   "During a Caesarean, the surgeon notices a bladder injury. Which anatomical relationship explains this? — The bladder dome lies directly anterior to the LUS; a low‑transverse incision can breach the bladder if dissection is not careful.",
+   "A woman at 38 weeks with a previous low‑transverse Caesarean presents with mild lower abdominal pain. What is the next step? — Assess for uterine scar dehiscence: perform a bedside ultrasound or, if unavailable, palpate for a tender bulge and consider early delivery.",
+   "In a low‑resource clinic without ultrasound, how can a clinician assess risk of LUS rupture? — Use history (previous scar, labour duration), physical exam (tender bulge, palpable scar), and basic obstetric parameters (fetal station, cervical dilation).",
+   "Explain the lymphatic drainage pathway of the LUS and its relevance to cancer staging. — Lymphatics follow uterine veins to internal iliac (obturator) nodes; metastasis to these nodes indicates stage IIIB uterine cancer.",
+   "Which laboratory investigation is considered part of the basic screening panel when evaluating psychiatric symptoms in a medical patient? — Complete blood count, electrolytes, thyroid function tests, and liver enzymes.",
+   "The diverticulum seen in the H‑shaped gut diagram is most commonly found in which part of the small intestine? — The jejunum.",
+   "Which of the following clinical findings is NOT part of the minimum criteria for presumptive treatment of PID? — Presence of a cervical motion tenderness.",
+   "Which cytokine is NOT part of the initial pro‑inflammatory response? — Interferon‑γ.",
+   "A 32‑year‑old nulliparous woman is investigated for infertility after 14 months of regular unprotected intercourse. Which of the following is considered part of the initial routine first‑line female investigation? — Transvaginal ultrasound to assess ovarian reserve and uterine cavity.",
+   "A 30‑year‑old man undergoes a standard semen analysis as part of an infertility work‑up. Which of the following is considered a normal reference parameter value listed in the text? — Motility >40% progressive.",
+   "List and explain the hand hygiene steps required as part of aseptic technique. — 1) Wet hands, 2) Apply soap, 3) Rub palms, 4) Rub backs of hands, 5) Rub between fingers, 6) Rinse, 7) Dry with sterile towel, 8) Turn off tap with towel.",
+   "As part of a forensic investigation involving a suspected poisoning, the role of the liver in metabolism and excretion is crucial. Outline the primary functions of bile in the human body. — Bile emulsifies dietary fats, aids absorption of fat‑soluble vitamins, and facilitates excretion of bilirubin and cholesterol."
+  ],
+  "model": "openai/gpt-oss-20b",
+  "generatedAt": "2026-12-15",
+  "checked": "2026-12-15"
+ }
 }
