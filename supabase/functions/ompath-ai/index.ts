@@ -197,10 +197,14 @@ Deno.serve(async(req:Request)=>{
     }
   }
   if(body.task==="public_topic") {
-    const ip=req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    // Guests arrive through Cloudflare, whose own address would make every visitor share one allowance.
+    const ip=req.headers.get("x-ompath-guest-ip")||req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
     const now=Date.now(),recent=(publicTopicHits.get(ip)||[]).filter(t=>now-t<86400000);
     if(recent.filter(t=>now-t<3600000).length>=4||recent.length>=12)
       return reply({status:"busy",reason:"public_topic_rate_limit",retryAfterMs:3600000},429,origin);
+    // A caller can invent the address above, so guest writing also has one overall hourly ceiling.
+    const lastHour=[...publicTopicHits.values()].flat().filter(t=>now-t<3600000).length;
+    if(lastHour>=30)return reply({status:"busy",reason:"public_topic_busy",retryAfterMs:600000},429,origin);
     const name=String(body.name??"").trim();
     const category=String(body.category??"").slice(0,60);
     const context=String(body.context??"").slice(0,3000);
@@ -255,11 +259,14 @@ Deno.serve(async(req:Request)=>{
     try {
       const options={env,fetchImpl:fetch,timeoutMs:Math.min(90000,Math.max(3000,Number(body.timeoutMs)||50000)),
         maxTokens:Math.min(12000,Math.max(32,Number(body.maxTokens)||3500)),plain:body.plain===true,
-        temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3))};
+        temperature:Math.min(1.5,Math.max(0,Number(body.temperature)||0.3)),
+        keyRole:workflow?"workflow":"user"};
       const result=provider==="groq"?await askGroqDirect(prompt,options):provider==="grok"?await askGrokModel(prompt,options):provider==="gemini"?await askGeminiDirect(prompt,options):await askModel(prompt,options);
       return reply({text:result.text,model:result.model||provider,provider,providerUsed:result.providerUsed||provider,fallbackFrom:result.fallbackFrom||null},200,origin);
     } catch(e) {
       console.error("Supabase provider proxy failed",provider,String(e).slice(0,240));
+      if((e as {status?:number})?.status===429)
+        return reply({error:"quota_exhausted",detail:String(e).slice(0,180),retryAfterMs:(e as {retryAfterMs?:number}).retryAfterMs},429,origin);
       return reply({error:"provider_unavailable",detail:String(e).slice(0,180)},503,origin);
     }
   }

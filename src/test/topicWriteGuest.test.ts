@@ -148,3 +148,15 @@ describe("public guest topic generation", () => {
     expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(0);
   });
 });
+
+describe("automated visitors", () => {
+  it("never spend AI quota on a new topic", async () => {
+    mocks.fetch.mockClear();
+    mocks.sql.mockReset();
+    mocks.sql.mockResolvedValue([]);
+    const res = responseRecorder();
+    await handler({ method: "POST", headers: { "user-agent": "Googlebot/2.1" }, body: { name: "Crawled topic" } } as any, res as any);
+    expect(res.statusCode).toBe(404);
+    expect(mocks.fetch).not.toHaveBeenCalled();
+  });
+});

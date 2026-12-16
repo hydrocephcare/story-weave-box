@@ -161,6 +161,79 @@ export function sanitizePage(raw, options = {}) {
 }
 
 /**
+ * Which Groq keys a caller may use. The first key is held for students: scheduled
+ * workflows never touch it, and students fall back to the others once it is spent.
+ */
+export function groqKeysFor(env = {}, keyRole = "user") {
+  const [reserved, ...shared] = providerKeys(env, "GROQ");
+  if (!shared.length) return reserved ? [reserved] : [];
+  const start = turn++ % shared.length;
+  const rotated = [...shared.slice(start), ...shared.slice(0, start)];
+  return keyRole === "workflow" ? rotated : [reserved, ...rotated];
+}
+
+/** How long a rate-limited key should rest, from the provider's own answer. A spent daily quota can ask for hours. */
+export function retryAfterMs(response, detail = "") {
+  const header = Number(response?.headers?.get?.("retry-after"));
+  if (header > 0) return header * 1000;
+  const said = /try again in (?:(\d+)h)?(?:(\d+)m(?!s))?(?:([\d.]+)s)?/i.exec(detail);
+  const ms = said ? (Number(said[1] || 0) * 3600 + Number(said[2] || 0) * 60 + Number(said[3] || 0)) * 1000 : 0;
+  return ms > 0 ? Math.ceil(ms) : 60_000;
+}
+
+/** The error to report when every usable key is resting after a rate limit. */
+function quotaSpent(provider, keys, models) {
+  const waits = keys.flatMap((key) => models.map((model) => (providerModelCooldowns.get(provider + ":" + key + ":" + model) || 0) - Date.now()));
+  if (!waits.length || waits.some((wait) => wait <= 0)) return null;
+  return Object.assign(new Error(provider + " quota is used up on every key."), { status: 429, retryAfterMs: Math.min(...waits) });
+}
+
+/**
+ * Drafting on NVIDIA's hosted models: first choice for scheduled workflows, backup
+ * for students once Groq cannot answer. It stands in for Groq only, so Gemini still
+ * reviews what it writes. Returns null when no NVIDIA
+ * key is configured or none could answer.
+ */
+export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+  const keys = providerKeys(env, "NVIDIA");
+  const models = String(env.NVIDIA_MODELS ?? "qwen/qwen4-35b-a3b,nvidia/nemotron-3-ultra-550b-a55b").split(",").map((m) => m.trim()).filter(Boolean);
+  const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
+  const start = keys.length ? turn++ % keys.length : 0;
+  for (let i = 0; i < keys.length; i++) {
+    const key = keys[(start + i) % keys.length];
+    if (keyIsCooling("nvidia", key)) continue;
+    for (const model of models) {
+      if (modelIsCooling("nvidia", key, model)) continue;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        const response = await fetchImpl("https://integrate.api.nvidia.com/v1/chat/completions", {
+          method: "POST",
+          signal: controller.signal,
+          headers: { "content-type": "application/json", Authorization: "Bearer " + key },
+          body: JSON.stringify({ model, temperature, max_tokens: maxTokens, messages: [{ role: "user", content }] }),
+        });
+        if (!response.ok) {
+          const detail = await response.text().catch(() => "");
+          console.warn("NVIDIA attempt failed", model, response.status);
+          if (response.status === 429) coolProviderModel("nvidia", key, model, retryAfterMs(response, detail));
+          if (response.status === 401 || response.status === 403) { coolProviderKey("nvidia", key, 30 * 60_000); break; }
+          continue;
+        }
+        const reply = String((await response.json())?.choices?.[0]?.message?.content ?? "").trim();
+        const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
+        if (text) return { text, model: "nvidia/" + model };
+      } catch (error) {
+        console.warn("NVIDIA attempt failed", model, String(error).slice(0, 100));
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+  }
+  return null;
+}
+
+/**
  * Asks a Gemini model. Tried in order: the Lovable gateway (what Ompath AI uses), OmniRoute, then a Google key directly.
  * env is a plain object of secrets. Throws if every route fails.
  */
@@ -187,6 +260,7 @@ export const parseProviderKeys = (...values) => [...new Set(values.flatMap((valu
  // Keep the plural list and unnumbered primary key for backwards compatibility.
 export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys(
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
+  env[provider + "_API_KEY_PRIMARY"], env[provider + "_API_KEY_SECONDARY"],
   ...Array.from({ length: 100 }, (_, i) => [
     env[provider + "_API_KEY_" + (i + 1)],
     env[provider + "_API_KEY" + (i + 1)],
@@ -293,7 +367,7 @@ export async function askGeminiReview(prompt, options = {}) {
   return { ...(await askGeminiDirect(prompt, options)), providerUsed: "gemini" };
 }
 
-export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user" } = {}) {
   // In production Cloudflare routes, Supabase is the only permitted model
   // execution boundary. The Edge Function's own runtime leaves this flag unset.
   if (env.OMPATH_SUPABASE_AI_REQUIRED === "true") {
@@ -311,6 +385,10 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
+  if (keyRole === "workflow") {
+    const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+    if (drafted) return { ...drafted, providerUsed: "groq" };
+  }
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
   try {
     const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
@@ -325,11 +403,10 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   };
 
   // Groq is the primary generation provider.
-  const groqKeys = providerKeys(env, "GROQ");
+  const groqKeys = groqKeysFor(env, keyRole);
   const groqModels = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
-  const gStart = groqKeys.length ? turn++ % groqKeys.length : 0;
   for (let i = 0; i < groqKeys.length; i++) {
-    const key = groqKeys[(gStart + i) % groqKeys.length];
+    const key = groqKeys[i];
     if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
       if (deadModels.has(key + model) || modelIsCooling("groq", key, model)) continue;
@@ -342,7 +419,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
               ...(plain ? {} : { response_format: { type: "json_object" } }),
               messages: [{ role: "user", content: prompt }] }),
           });
-          if (r.status === 429) { coolProviderModel("groq", key, model, 60_000); throw new Error("groq 429"); }
+          if (r.status === 429) { coolProviderModel("groq", key, model, retryAfterMs(r, await r.text().catch(() => ""))); throw new Error("groq 429"); }
           if (r.status === 401 || r.status === 403) { coolProviderKey("groq", key, 30 * 60_000); throw new Error("groq " + r.status); }
           if (r.status === 503) { coolProviderModel("groq", key, model, 15_000); throw new Error("groq 503"); }
           if (r.status === 404) {
@@ -352,11 +429,15 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
           if (!r.ok) throw new Error("groq " + r.status);
           return (await r.json())?.choices?.[0]?.message?.content;
         });
-        if (typeof text === "string" && text.trim()) return { text, model };
+        if (typeof text === "string" && text.trim()) return { text, model, providerUsed: "groq" };
         lastErr = new Error("Groq returned an empty answer.");
       } catch (e) { lastErr = e instanceof Error ? e : new Error(String(e)); }
     }
   }
+
+  const overflow = keyRole === "workflow" ? null : await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  // NVIDIA stands in for the drafter, so callers treat it as the Groq route.
+  if (overflow) return { ...overflow, providerUsed: "groq" };
 
   // Gemini is the independent fallback when Groq is unavailable.
   const geminiKeys = providerKeys(env, "GEMINI");
@@ -387,13 +468,13 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
           if (!r.ok) throw new Error("gemini " + r.status);
           return (await r.json())?.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("");
         });
-        if (typeof text === "string" && text.trim()) return { text, model };
+        if (typeof text === "string" && text.trim()) return { text, model, providerUsed: "gemini" };
         lastErr = new Error("Gemini returned an empty answer.");
       } catch (e) { lastErr = e instanceof Error ? e : new Error(String(e)); }
       if (deadKeys.has(key)) break;
     }
   }
-  throw lastErr;
+  throw quotaSpent("groq", groqKeys, groqModels) ?? lastErr;
 }
 
 /**
@@ -457,16 +538,30 @@ export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, tim
  * Direct Groq attempts. The exported wrapper falls back to Gemini only after
  * every configured Groq key has been tried.
  */
-export async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  const keys = providerKeys(env, "GROQ");
+export async function askGroqDirect(prompt, options = {}) {
+  // Heavy scheduled work goes to NVIDIA first, which keeps Groq's daily allowance for students.
+  const bulk = options.keyRole === "workflow";
+  if (bulk) {
+    const drafted = await askNvidia(prompt, options);
+    if (drafted) return drafted;
+  }
+  try {
+    return await askGroqOnly(prompt, options);
+  } catch (error) {
+    const overflow = bulk ? null : await askNvidia(prompt, options);
+    if (overflow) return overflow;
+    throw error;
+  }
+}
+
+async function askGroqOnly(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user" } = {}) {
+  const keys = groqKeysFor(env, keyRole);
   const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");
   if (!models.length) throw new Error("No Groq generation model is configured.");
 
-  const start = turn++ % keys.length;
   let lastError = new Error("All Groq generation attempts failed.");
-  for (let i = 0; i < keys.length; i++) {
-    const key = keys[(start + i) % keys.length];
+  for (const key of keys) {
     if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
       if (modelIsCooling("groq", key, model)) continue;
@@ -489,7 +584,7 @@ export async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeo
         if (!response.ok) {
           const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
           lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")" + (detail ? ": " + detail : ".")), { status: response.status });
-          if (response.status === 429) { coolProviderModel("groq", key, model, 60_000); continue; }
+          if (response.status === 429) { coolProviderModel("groq", key, model, retryAfterMs(response, detail)); continue; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("groq", key, 30 * 60_000); break; }
           continue;
         }
@@ -503,7 +598,7 @@ export async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeo
       }
     }
   }
-  throw lastError;
+  throw quotaSpent("groq", keys, models) ?? lastError;
 }
 
 /**
