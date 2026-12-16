@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 // @ts-expect-error plain JavaScript module shared with the Edge Function
-import { askGroqDirect, askModel, groqKeysFor, retryAfterMs } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDirect, askModel, groqKeysFor, providerKeys, retryAfterMs } from "../../supabase/functions/_shared/topicAi.js";
 
 const env = { GROQ_API_KEY1: "students", GROQ_API_KEY2: "two", GROQ_API_KEY3: "three" };
 
@@ -45,5 +45,18 @@ describe("Groq key roles", () => {
   it("says which provider answered on the automatic route", async () => {
     const fetchImpl = vi.fn(async () => new Response(JSON.stringify({ choices: [{ message: { content: "{}" } }] })));
     await expect(askModel("json please", { env: { GROQ_API_KEY: "auto-key" }, fetchImpl })).resolves.toMatchObject({ providerUsed: "groq" });
+  });
+
+  it("sends workflow drafting to NVIDIA first and leaves students on Groq", async () => {
+    const fetchImpl = vi.fn(async (_url: string) => new Response(JSON.stringify({ choices: [{ message: { content: "{}" } }] })));
+    const keys = { GROQ_API_KEY1: "role-a", NVIDIA_API_KEY_PRIMARY: "nv-a" };
+    await askGroqDirect("json please", { env: keys, fetchImpl, keyRole: "workflow" });
+    expect(fetchImpl.mock.calls[0][0]).toContain("nvidia");
+    await askGroqDirect("json please", { env: keys, fetchImpl });
+    expect(fetchImpl.mock.calls[1][0]).toContain("groq");
+  });
+
+  it("reads primary and secondary key names", () => {
+    expect(providerKeys({ NVIDIA_API_KEY_PRIMARY: "p", NVIDIA_API_KEY_SECONDARY: "s" }, "NVIDIA")).toEqual(["p", "s"]);
   });
 });

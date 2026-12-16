@@ -189,8 +189,9 @@ function quotaSpent(provider, keys, models) {
 }
 
 /**
- * Overflow drafting on NVIDIA's hosted models once Groq cannot answer. It stands in
- * for Groq only, so Gemini still reviews what it writes. Returns null when no NVIDIA
+ * Drafting on NVIDIA's hosted models: first choice for scheduled workflows, backup
+ * for students once Groq cannot answer. It stands in for Groq only, so Gemini still
+ * reviews what it writes. Returns null when no NVIDIA
  * key is configured or none could answer.
  */
 export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
@@ -259,6 +260,7 @@ export const parseProviderKeys = (...values) => [...new Set(values.flatMap((valu
  // Keep the plural list and unnumbered primary key for backwards compatibility.
 export const providerKeys = (env = {}, provider = "GEMINI") => parseProviderKeys(
   env[provider + "_API_KEYS"], env[provider + "_API_KEY"],
+  env[provider + "_API_KEY_PRIMARY"], env[provider + "_API_KEY_SECONDARY"],
   ...Array.from({ length: 100 }, (_, i) => [
     env[provider + "_API_KEY_" + (i + 1)],
     env[provider + "_API_KEY" + (i + 1)],
@@ -383,6 +385,10 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
+  if (keyRole === "workflow") {
+    const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+    if (drafted) return { ...drafted, providerUsed: "groq" };
+  }
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
   try {
     const remote = await remoteProviderCall("auto", prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
@@ -429,7 +435,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     }
   }
 
-  const overflow = await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  const overflow = keyRole === "workflow" ? null : await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
   // NVIDIA stands in for the drafter, so callers treat it as the Groq route.
   if (overflow) return { ...overflow, providerUsed: "groq" };
 
@@ -533,10 +539,16 @@ export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, tim
  * every configured Groq key has been tried.
  */
 export async function askGroqDirect(prompt, options = {}) {
+  // Heavy scheduled work goes to NVIDIA first, which keeps Groq's daily allowance for students.
+  const bulk = options.keyRole === "workflow";
+  if (bulk) {
+    const drafted = await askNvidia(prompt, options);
+    if (drafted) return drafted;
+  }
   try {
     return await askGroqOnly(prompt, options);
   } catch (error) {
-    const overflow = await askNvidia(prompt, options);
+    const overflow = bulk ? null : await askNvidia(prompt, options);
     if (overflow) return overflow;
     throw error;
   }
