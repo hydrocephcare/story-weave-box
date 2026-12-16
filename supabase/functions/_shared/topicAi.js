@@ -196,7 +196,7 @@ function quotaSpent(provider, keys, models) {
  */
 export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = providerKeys(env, "NVIDIA");
-  const models = String(env.NVIDIA_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
+  const models = String(env.NVIDIA_MODELS ?? "qwen/qwen4-35b-a3b,nvidia/nemotron-3-ultra-550b-a55b").split(",").map((m) => m.trim()).filter(Boolean);
   const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
   const start = keys.length ? turn++ % keys.length : 0;
   for (let i = 0; i < keys.length; i++) {

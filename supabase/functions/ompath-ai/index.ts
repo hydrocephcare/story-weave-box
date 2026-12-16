@@ -1,5 +1,5 @@
 // Stateless technical AI gateway only: do not persist article bodies, drafts or model responses in Supabase. Persistent content is read/written through Neon Data API.
-import { generateReviewedTopicPage, validName, slugOf, askModel, askGroqDirect, askGrokModel, askGeminiDirect, askNvidia, providerKeys } from "./topicAi.js";
+import { generateReviewedTopicPage, validName, slugOf, askModel, askGroqDirect, askGrokModel, askGeminiDirect, providerKeys } from "./topicAi.js";
 import { generateCheckedDeep } from "./contentCheck.js";
 import { createRemoteJWKSet, jwtVerify } from "npm:jose@5.9.6";
 
@@ -18,7 +18,6 @@ const jwks=JWKS_URL?createRemoteJWKSet(new URL(JWKS_URL)):null;
 
 const split=(v:unknown)=>[...new Set(String(v??"").split(/[\s,]+/).map(k=>k.trim()).filter(Boolean))];
 let turn=0;
-let selfTest:{at:number;results:{key:number;ok:boolean;status:number;model:string|null;ms:number}[]}|null=null;
 const cooldown=new Map<string,number>();
 const publicAssistHits=new Map<string,number[]>();
 const publicTopicHits=new Map<string,number[]>();
@@ -107,21 +106,6 @@ Deno.serve(async(req:Request)=>{
   delete env.OMPATH_SUPABASE_AI_AUTH_KIND;
   delete env.OMPATH_SUPABASE_AI_PUBLISHABLE_KEY;
   delete env.OMPATH_AI_FEATURE;
-  if(body.task==="nvidia_selftest") {
-    // Open but harmless: a fixed tiny prompt, no caller input, at most one real run per ten minutes.
-    if(!selfTest||Date.now()-selfTest.at>600000) {
-      const keys=providerKeys(env,"NVIDIA");
-      const results=await Promise.all(keys.map(async(key,index)=>{
-        let status=0;
-        const watch=async(url:string,init:RequestInit)=>{const r=await fetch(url,init);status=r.status;return r;};
-        const started=Date.now();
-        const out=await askNvidia('Return only this JSON object: {"ok":true}',{env:{NVIDIA_API_KEY:key},fetchImpl:watch,timeoutMs:30000,maxTokens:400});
-        return {key:index+1,ok:Boolean(out),status,model:out?.model||null,ms:Date.now()-started};
-      }));
-      selfTest={at:Date.now(),results};
-    }
-    return reply({configuredKeys:selfTest.results.length,testedAt:new Date(selfTest.at).toISOString(),results:selfTest.results},200,origin);
-  }
   if(body.task==="public_transcribe") {
     const ip=req.headers.get("x-client-ip")||req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
     const now=Date.now(),recent=(publicTranscribeHits.get(ip)||[]).filter(t=>now-t<3600000);

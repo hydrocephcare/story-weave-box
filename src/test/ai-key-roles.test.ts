@@ -39,7 +39,7 @@ describe("Groq key roles", () => {
       ? new Response(JSON.stringify({ choices: [{ message: { content: '```json\n{"ok":true}\n```' } }] }))
       : new Response("try again in 2h", { status: 429 }));
     const options = { env: { GROQ_API_KEY1: "spent-c", NVIDIA_API_KEY: "nv" }, fetchImpl };
-    await expect(askGroqDirect("json please", options)).resolves.toEqual({ text: '{"ok":true}', model: "nvidia/openai/gpt-oss-120b" });
+    await expect(askGroqDirect("json please", options)).resolves.toEqual({ text: '{"ok":true}', model: "nvidia/qwen/qwen4-35b-a3b" });
   });
 
   it("says which provider answered on the automatic route", async () => {
