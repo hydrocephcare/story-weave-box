@@ -188,6 +188,10 @@ function quotaSpent(provider, keys, models) {
   return Object.assign(new Error(provider + " quota is used up on every key."), { status: 429, retryAfterMs: Math.min(...waits) });
 }
 
+// NVIDIA answers short jobs quickly but often runs out of time on a long draft, so only
+// short scheduled work starts there. Long drafts use the shared Groq keys first.
+const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens <= 2500;
+
 /**
  * Drafting on NVIDIA's hosted models: first choice for scheduled workflows, backup
  * for students once Groq cannot answer. It stands in for Groq only, so Gemini still
@@ -199,13 +203,16 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
   const models = String(env.NVIDIA_MODELS ?? "qwen/qwen4-35b-a3b,nvidia/nemotron-3-ultra-550b-a55b").split(",").map((m) => m.trim()).filter(Boolean);
   const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
   const start = keys.length ? turn++ % keys.length : 0;
+  const deadline = Date.now() + timeoutMs;
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("nvidia", key)) continue;
     for (const model of models) {
       if (modelIsCooling("nvidia", key, model)) continue;
+      const left = deadline - Date.now();
+      if (left <= 0) return null;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      const timer = setTimeout(() => controller.abort(), left);
       try {
         const response = await fetchImpl("https://integrate.api.nvidia.com/v1/chat/completions", {
           method: "POST",
@@ -385,8 +392,8 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
-  if (keyRole === "workflow") {
-    const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  if (nvidiaFirst(keyRole, maxTokens)) {
+    const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs: timeoutMs * 0.4, maxTokens, plain, temperature });
     if (drafted) return { ...drafted, providerUsed: "groq" };
   }
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
@@ -435,7 +442,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     }
   }
 
-  const overflow = keyRole === "workflow" ? null : await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  const overflow = nvidiaFirst(keyRole, maxTokens) ? null : await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
   // NVIDIA stands in for the drafter, so callers treat it as the Groq route.
   if (overflow) return { ...overflow, providerUsed: "groq" };
 
@@ -540,9 +547,10 @@ export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, tim
  */
 export async function askGroqDirect(prompt, options = {}) {
   // Heavy scheduled work goes to NVIDIA first, which keeps Groq's daily allowance for students.
-  const bulk = options.keyRole === "workflow";
+  const bulk = nvidiaFirst(options.keyRole, options.maxTokens ?? 5000);
   if (bulk) {
-    const drafted = await askNvidia(prompt, options);
+    // Leave Groq enough of the caller's time if NVIDIA is slow today.
+    const drafted = await askNvidia(prompt, { ...options, timeoutMs: (options.timeoutMs ?? 50000) * 0.4 });
     if (drafted) return drafted;
   }
   try {

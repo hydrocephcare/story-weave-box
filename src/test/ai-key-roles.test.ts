@@ -47,10 +47,10 @@ describe("Groq key roles", () => {
     await expect(askModel("json please", { env: { GROQ_API_KEY: "auto-key" }, fetchImpl })).resolves.toMatchObject({ providerUsed: "groq" });
   });
 
-  it("sends workflow drafting to NVIDIA first and leaves students on Groq", async () => {
+  it("sends short workflow jobs to NVIDIA first and leaves students on Groq", async () => {
     const fetchImpl = vi.fn(async (_url: string) => new Response(JSON.stringify({ choices: [{ message: { content: "{}" } }] })));
     const keys = { GROQ_API_KEY1: "role-a", NVIDIA_API_KEY_PRIMARY: "nv-a" };
-    await askGroqDirect("json please", { env: keys, fetchImpl, keyRole: "workflow" });
+    await askGroqDirect("json please", { env: keys, fetchImpl, keyRole: "workflow", maxTokens: 800 });
     expect(fetchImpl.mock.calls[0][0]).toContain("nvidia");
     await askGroqDirect("json please", { env: keys, fetchImpl });
     expect(fetchImpl.mock.calls[1][0]).toContain("groq");
@@ -58,5 +58,11 @@ describe("Groq key roles", () => {
 
   it("reads primary and secondary key names", () => {
     expect(providerKeys({ NVIDIA_API_KEY_PRIMARY: "p", NVIDIA_API_KEY_SECONDARY: "s" }, "NVIDIA")).toEqual(["p", "s"]);
+  });
+
+  it("starts long workflow drafts on the shared Groq keys", async () => {
+    const fetchImpl = vi.fn(async (_url: string) => new Response(JSON.stringify({ choices: [{ message: { content: "{}" } }] })));
+    await askGroqDirect("json please", { env: { GROQ_API_KEY1: "long-a", GROQ_API_KEY2: "long-b", NVIDIA_API_KEY: "nv" }, fetchImpl, keyRole: "workflow", maxTokens: 9000 });
+    expect(fetchImpl.mock.calls[0][0]).toContain("groq");
   });
 });
