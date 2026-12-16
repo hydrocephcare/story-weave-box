@@ -189,6 +189,50 @@ function quotaSpent(provider, keys, models) {
 }
 
 /**
+ * Overflow drafting on NVIDIA's hosted models once Groq cannot answer. It stands in
+ * for Groq only, so Gemini still reviews what it writes. Returns null when no NVIDIA
+ * key is configured or none could answer.
+ */
+export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+  const keys = providerKeys(env, "NVIDIA");
+  const models = String(env.NVIDIA_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
+  const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
+  const start = keys.length ? turn++ % keys.length : 0;
+  for (let i = 0; i < keys.length; i++) {
+    const key = keys[(start + i) % keys.length];
+    if (keyIsCooling("nvidia", key)) continue;
+    for (const model of models) {
+      if (modelIsCooling("nvidia", key, model)) continue;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        const response = await fetchImpl("https://integrate.api.nvidia.com/v1/chat/completions", {
+          method: "POST",
+          signal: controller.signal,
+          headers: { "content-type": "application/json", Authorization: "Bearer " + key },
+          body: JSON.stringify({ model, temperature, max_tokens: maxTokens, messages: [{ role: "user", content }] }),
+        });
+        if (!response.ok) {
+          const detail = await response.text().catch(() => "");
+          console.warn("NVIDIA attempt failed", model, response.status);
+          if (response.status === 429) coolProviderModel("nvidia", key, model, retryAfterMs(response, detail));
+          if (response.status === 401 || response.status === 403) { coolProviderKey("nvidia", key, 30 * 60_000); break; }
+          continue;
+        }
+        const reply = String((await response.json())?.choices?.[0]?.message?.content ?? "").trim();
+        const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
+        if (text) return { text, model: "nvidia/" + model };
+      } catch (error) {
+        console.warn("NVIDIA attempt failed", model, String(error).slice(0, 100));
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+  }
+  return null;
+}
+
+/**
  * Asks a Gemini model. Tried in order: the Lovable gateway (what Ompath AI uses), OmniRoute, then a Google key directly.
  * env is a plain object of secrets. Throws if every route fails.
  */
@@ -379,11 +423,15 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
           if (!r.ok) throw new Error("groq " + r.status);
           return (await r.json())?.choices?.[0]?.message?.content;
         });
-        if (typeof text === "string" && text.trim()) return { text, model };
+        if (typeof text === "string" && text.trim()) return { text, model, providerUsed: "groq" };
         lastErr = new Error("Groq returned an empty answer.");
       } catch (e) { lastErr = e instanceof Error ? e : new Error(String(e)); }
     }
   }
+
+  const overflow = await askNvidia(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  // NVIDIA stands in for the drafter, so callers treat it as the Groq route.
+  if (overflow) return { ...overflow, providerUsed: "groq" };
 
   // Gemini is the independent fallback when Groq is unavailable.
   const geminiKeys = providerKeys(env, "GEMINI");
@@ -414,7 +462,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
           if (!r.ok) throw new Error("gemini " + r.status);
           return (await r.json())?.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("");
         });
-        if (typeof text === "string" && text.trim()) return { text, model };
+        if (typeof text === "string" && text.trim()) return { text, model, providerUsed: "gemini" };
         lastErr = new Error("Gemini returned an empty answer.");
       } catch (e) { lastErr = e instanceof Error ? e : new Error(String(e)); }
       if (deadKeys.has(key)) break;
@@ -484,7 +532,17 @@ export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, tim
  * Direct Groq attempts. The exported wrapper falls back to Gemini only after
  * every configured Groq key has been tried.
  */
-export async function askGroqDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user" } = {}) {
+export async function askGroqDirect(prompt, options = {}) {
+  try {
+    return await askGroqOnly(prompt, options);
+  } catch (error) {
+    const overflow = await askNvidia(prompt, options);
+    if (overflow) return overflow;
+    throw error;
+  }
+}
+
+async function askGroqOnly(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user" } = {}) {
   const keys = groqKeysFor(env, keyRole);
   const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");

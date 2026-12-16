@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 // @ts-expect-error plain JavaScript module shared with the Edge Function
-import { askGroqDirect, groqKeysFor, retryAfterMs } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDirect, askModel, groqKeysFor, retryAfterMs } from "../../supabase/functions/_shared/topicAi.js";
 
 const env = { GROQ_API_KEY1: "students", GROQ_API_KEY2: "two", GROQ_API_KEY3: "three" };
 
@@ -32,5 +32,18 @@ describe("Groq key roles", () => {
     const calls = fetchImpl.mock.calls.length;
     await expect(askGroqDirect("json please", options)).rejects.toMatchObject({ status: 429 });
     expect(fetchImpl.mock.calls.length).toBe(calls);
+  });
+
+  it("drafts with NVIDIA once Groq is spent", async () => {
+    const fetchImpl = vi.fn(async (url: string) => url.includes("nvidia")
+      ? new Response(JSON.stringify({ choices: [{ message: { content: '```json\n{"ok":true}\n```' } }] }))
+      : new Response("try again in 2h", { status: 429 }));
+    const options = { env: { GROQ_API_KEY1: "spent-c", NVIDIA_API_KEY: "nv" }, fetchImpl };
+    await expect(askGroqDirect("json please", options)).resolves.toEqual({ text: '{"ok":true}', model: "nvidia/openai/gpt-oss-120b" });
+  });
+
+  it("says which provider answered on the automatic route", async () => {
+    const fetchImpl = vi.fn(async () => new Response(JSON.stringify({ choices: [{ message: { content: "{}" } }] })));
+    await expect(askModel("json please", { env: { GROQ_API_KEY: "auto-key" }, fetchImpl })).resolves.toMatchObject({ providerUsed: "groq" });
   });
 });
