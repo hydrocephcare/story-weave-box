@@ -87,6 +87,9 @@ export interface UnitResource {
 }
 
 const cache = new Map<string, { at: number; value: unknown }>();
+// A failed load must not be remembered: callers get an empty list this time and
+// the next call asks the database again.
+class LoadFailed extends Error {}
 const TTL = 5 * 60 * 1000;
 
 async function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
@@ -97,18 +100,26 @@ async function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
   return value;
 }
 
+const emptyIfFailed = <T>(load: Promise<T[]>): Promise<T[]> =>
+  load.catch((error) => {
+    if (error instanceof LoadFailed) return [];
+    throw error;
+  });
+
 export function clearAcademicCache() {
   cache.clear();
+  allUnits = null;
 }
 
 export async function getAcademicYears(): Promise<AcademicYear[]> {
-  return cached("years", async () => {
-    const { data } = await supabase
+  return emptyIfFailed(cached("years", async () => {
+    const { data, error } = await supabase
       .from("academic_years")
       .select("id, year_number, title, description, published")
       .order("display_order");
+    if (error) throw new LoadFailed();
     return (data as AcademicYear[]) || [];
-  });
+  }));
 }
 
 export interface Semester {
@@ -120,17 +131,18 @@ export interface Semester {
 }
 
 export async function getSemestersForYear(yearNumber: number): Promise<Semester[]> {
-  return cached(`semesters:${yearNumber}`, async () => {
+  return emptyIfFailed(cached(`semesters:${yearNumber}`, async () => {
     const years = await getAcademicYears();
     const year = years.find((y) => y.year_number === yearNumber);
     if (!year) return [];
-    const { data } = await supabase
+    const { data, error } = await supabase
       .from("semesters")
       .select("id,academic_year_id,semester_number,title,description")
       .eq("academic_year_id", year.id)
       .order("semester_number");
+    if (error) throw new LoadFailed();
     return (data as Semester[]) || [];
-  });
+  }));
 }
 
 export async function getUnitsForYearSemester(yearNumber: number, semesterNumber: number): Promise<Unit[]> {
@@ -143,19 +155,32 @@ export async function getUnitsForYearSemester(yearNumber: number, semesterNumber
   return units.filter((u) => u.semester_id === semester.id);
 }
 
-export async function getUnitsForYear(yearNumber: number): Promise<Unit[]> {
-  return cached(`units:${yearNumber}`, async () => {
-    const years = await getAcademicYears();
-    const year = years.find((y) => y.year_number === yearNumber);
-    if (!year) return [];
-    const { data } = await supabase
+// Every year's units come from one request, shared by callers that ask together.
+let allUnits: { at: number; load: Promise<Unit[]> } | null = null;
+
+function getAllUnits(): Promise<Unit[]> {
+  if (allUnits && Date.now() - allUnits.at < TTL) return allUnits.load;
+  const load = (async () => {
+    const { data, error } = await supabase
       .from("units")
       .select("id,academic_year_id,semester_id,name,slug,short_name,course_code,description,learning_objectives,exam_information,legacy_category,display_order,published,icon,color")
-      .eq("academic_year_id", year.id)
       .order("display_order")
       .order("name");
+    if (error) throw new LoadFailed();
     return (data as Unit[]) || [];
+  })();
+  const entry = { at: Date.now(), load };
+  allUnits = entry;
+  load.catch(() => {
+    if (allUnits === entry) allUnits = null;
   });
+  return load;
+}
+
+export async function getUnitsForYear(yearNumber: number): Promise<Unit[]> {
+  const [years, units] = await Promise.all([getAcademicYears(), emptyIfFailed(getAllUnits())]);
+  const year = years.find((y) => y.year_number === yearNumber);
+  return year ? units.filter((u) => u.academic_year_id === year.id) : [];
 }
 
 export async function getUnitBySlug(yearNumber: number, slug: string): Promise<Unit | null> {

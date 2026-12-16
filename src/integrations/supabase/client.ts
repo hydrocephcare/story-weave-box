@@ -7,6 +7,7 @@
 import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
+import { fallbackKey, recallRead, rememberRead } from "@/lib/read-fallback";
 
 // Cloudflare Pages evaluates server bundles in a restricted global scope.
 // Creating the Neon Auth adapter at module load time can trigger async crypto
@@ -54,10 +55,13 @@ const retryTransientRead: typeof fetch = async (input, init) => {
   const method = String(init?.method || requestMethod).toUpperCase();
   if (method !== "GET") return fetch(input, init);
 
-  // While the data API is confirmed sick, fail fast instead of adding more load.
-  if (Date.now() < cooldownUntil) return coolingDownResponse();
-
   const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
+  const saveKey = fallbackKey(url, headerOf(input, init, "authorization"));
+  const lastGood = () => (saveKey ? recallRead(saveKey) : null);
+
+  // While the data API is confirmed sick, fail fast instead of adding more load.
+  if (Date.now() < cooldownUntil) return lastGood() ?? coolingDownResponse();
+
   const key = `${url}|${headerOf(input, init, "authorization")}|${headerOf(input, init, "apikey")}`;
   const inflight = inflightReads.get(key);
   if (inflight) return (await inflight).clone();
@@ -69,13 +73,18 @@ const retryTransientRead: typeof fetch = async (input, init) => {
         response = await fetch(input, init);
       } catch (error) {
         transientFailures += 1;
-        if (attempt === 2) throw error;
+        if (attempt === 2) {
+          const saved = lastGood();
+          if (saved) return saved;
+          throw error;
+        }
         await sleep(400 * (attempt + 1));
         continue;
       }
       if (!TRANSIENT_STATUSES.includes(response.status)) {
         transientFailures = 0;
         cooldownMs = 15_000;
+        if (saveKey && response.ok) await rememberRead(saveKey, response);
         return response;
       }
       transientFailures += 1;
@@ -86,7 +95,7 @@ const retryTransientRead: typeof fetch = async (input, init) => {
       cooldownUntil = Date.now() + cooldownMs;
       cooldownMs = Math.min(cooldownMs * 2, 120_000);
     }
-    return response ?? coolingDownResponse();
+    return lastGood() ?? response ?? coolingDownResponse();
   })();
 
   inflightReads.set(key, request);
