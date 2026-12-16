@@ -239,6 +239,8 @@ export default async function handler(req, res) {
       "UPDATE public.blog_polish SET status='failed',reason=$2,updated_at=now() WHERE article_id=$1",
       [id, String(error?.message || "review failed").slice(0, 240)],
     );
+    const quota = Number(error?.status) === 429 || /quota/i.test(String(error?.message || error));
+    if (quota) return res.status(429).json({ status: "failed", reason: "quota_exhausted", more: false });
     return res.status(/429|503/.test(String(error?.message || error)) ? 429 : 502).json({ status: "failed", more: false });
   }
 }

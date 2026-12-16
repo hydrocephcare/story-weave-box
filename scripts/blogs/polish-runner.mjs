@@ -31,16 +31,23 @@ if(!queued.response.ok||queued.data.success!==true) throw new Error(queued.data.
 const articles=Array.isArray(queued.data.articles)?queued.data.articles:[];
 console.log(articles.length+" published articles queued for incremental polishing.");
 let polished=0,failed=0,held=0;
+// Each attempt can spend AI quota, so give up early instead of hammering a provider that cannot answer.
+const MAX_ERRORS=3, MAX_WAITS=4;
+let outOfQuota=false;
 for(const article of articles) {
-  if(Date.now()>deadline) break;
-  let finished=false;
+  if(Date.now()>deadline||outOfQuota) break;
+  let finished=false,errors=0,waits=0;
   for(let attempt=0;attempt<35&&Date.now()<deadline;attempt++) {
     try {
       const {response,data}=await post("/api/ai-polish",{id:article.id});
       if(response.status===401) {
         finished=true;failed++;console.error("publishing identity rejected despite refreshing the OIDC token: "+article.title.slice(0,70));break;
       }
+      if(data.reason==="quota_exhausted") {
+        outOfQuota=true;finished=true;console.log("AI quota is used up; stopping this run.");break;
+      }
       if(response.status===429||response.status===503) {
+        if(++waits>MAX_WAITS) { outOfQuota=true;console.log("providers stayed busy; stopping this run.");break; }
         console.log("waiting for provider capacity: "+article.title.slice(0,60));
         await pause(15000);
         continue;
@@ -68,6 +75,7 @@ for(const article of articles) {
       await pause(5000);
     } catch(error) {
       console.log("retrying "+article.title.slice(0,60)+": "+String(error?.message||error).slice(0,120));
+      if(++errors>=MAX_ERRORS) break;
       await pause(10000);
     }
   }

@@ -131,7 +131,10 @@ function safeDeep(deep) {
     && !/(https?:|www\.|<[a-z/!]|javascript:|onerror\s*=|data:text)/i.test(JSON.stringify(deep)));
 }
 
-async function generateGuestTopic({ slug, name, category, context, choices, ip }) {
+// Crawlers may read saved pages, but only people may spend AI quota on new ones.
+const BOT_AGENT = /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|whatsapp|curl|wget|python-requests/i;
+
+async function generateGuestTopic({ slug, name, category, context, choices, ip, agent }) {
   const existing = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
   const row = existing[0];
   if (row?.status === "published" && safeTopicPage(row.content)) {
@@ -141,6 +144,8 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip }
   const age = row ? Date.now() - Date.parse(row.updated_at || 0) : Infinity;
   if (row?.status === "generating" && age < 3 * 60_000) return { status: 202, data: { status: "generating", slug, name } };
   if (row?.status === "failed" && age < 45_000) return { status: 503, data: { status: "busy", retryAfterMs: 5000 } };
+
+  if (BOT_AGENT.test(agent || "")) return { status: 404, data: { status: "rejected", reason: "automated_client" } };
 
   // Only new anonymous generation consumes the per-IP allowance; cached public topics stay freely readable.
   const now = Date.now();
@@ -284,7 +289,7 @@ export default async function handler(req, res) {
   }
   const result = token
     ? await invokeGateway(token, payload, 90000)
-    : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip });
+    : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip, agent: String(req.headers["user-agent"] || "") });
   if (result.status < 200 || result.status >= 300) {
     if (claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = 'failed', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
     // Always carry a known application status so the browser can classify the
