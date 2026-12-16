@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "642d779b6e2a",
+   "hash": "bd321119c85c",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-15",
+   "at": "2026-12-16",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 32,
-   "lastAttempt": "2026-12-15T21:50:32.129Z"
+   "repairAttempts": 33,
+   "lastAttempt": "2026-12-16T13:46:18.944Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,16 +1660,23 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "5a79ca711ac1",
-   "validated": true,
-   "high": 0,
+   "hash": "20d05da1c367",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 2 answer",
+     "problem": "Labile blood pressure in GBS is autonomic instability, not autonomic dysreflexia (which occurs with spinal cord injury above T6).",
+     "fix": "Change the answer to reflect autonomic instability or autonomic dysfunction rather than autonomic dysreflexia."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-15",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 31,
-   "lastAttempt": "2026-12-15T21:49:34.243Z"
+   "at": "2026-12-16",
+   "repairStatus": "held",
+   "repairAttempts": 32,
+   "lastAttempt": "2026-12-16T13:43:21.136Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1841,28 +1848,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "276419f1756c",
+   "hash": "a8b596635206",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-15",
+   "at": "2026-12-16",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 31,
-   "lastAttempt": "2026-12-15T12:12:41.593Z"
+   "repairAttempts": 32,
+   "lastAttempt": "2026-12-16T13:42:56.494Z"
   },
   "geriatrics": {
-   "hash": "a14e69f4abbc",
+   "hash": "736102cbf5d6",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-15",
+   "at": "2026-12-16",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 31,
-   "lastAttempt": "2026-12-15T21:49:45.350Z"
+   "repairAttempts": 32,
+   "lastAttempt": "2026-12-16T13:44:38.246Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
