@@ -65,4 +65,15 @@ describe("Groq key roles", () => {
     await askGroqDirect("json please", { env: { GROQ_API_KEY1: "long-a", GROQ_API_KEY2: "long-b", NVIDIA_API_KEY: "nv" }, fetchImpl, keyRole: "workflow", maxTokens: 9000 });
     expect(fetchImpl.mock.calls[0][0]).toContain("groq");
   });
+
+  it("keeps the small Groq model for long drafts until last", async () => {
+    const seen: string[] = [];
+    const fetchImpl = vi.fn(async (url: string, init?: RequestInit) => {
+      if (url.includes("groq")) seen.push(JSON.parse(String(init?.body)).model);
+      return new Response("tokens per day, try again in 1h", { status: 429 });
+    });
+    await expect(askGroqDirect("json please", { env: { GROQ_API_KEY1: "big-a" }, fetchImpl, maxTokens: 9000 })).rejects.toMatchObject({ status: 429 });
+    expect(seen[0]).toBe("openai/gpt-oss-120b");
+    expect(seen.slice(0, 1)).not.toContain("openai/gpt-oss-20b");
+  });
 });
