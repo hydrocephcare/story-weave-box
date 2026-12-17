@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { fallbackKey, recallRead, rememberRead } from "@/lib/read-fallback";
+import { fallbackKey, freshRead, recallRead, rememberRead } from "@/lib/read-fallback";
 
 const API = "https://example.test/neondb/rest/v1";
 const token = (sub: string) => `Bearer x.${btoa(JSON.stringify({ sub }))}.y`;
@@ -32,5 +32,13 @@ describe("read fallback", () => {
   it("ignores copies older than a week", () => {
     localStorage.setItem("k", JSON.stringify({ at: Date.now() - 8 * 86_400_000, body: "[]" }));
     expect(recallRead("k")).toBeNull();
+  });
+
+  it("answers guests from a recent copy, but not signed-in users", async () => {
+    const url = `${API}/units?select=id`;
+    for (const auth of ["", token("admin")]) await rememberRead(fallbackKey(url, auth)!, new Response("[]"));
+    expect(freshRead(fallbackKey(url, "")!)).not.toBeNull();
+    expect(freshRead(fallbackKey(url, token("admin"))!)).toBeNull();
+    expect(fallbackKey(`${API}/mcq_sets?select=id`, "")).toBeNull();
   });
 });

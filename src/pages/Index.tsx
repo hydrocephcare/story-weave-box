@@ -140,7 +140,7 @@ export default function Index() {
               {homeYear ? "Selected year · Year " + homeYear : "A better way to study"}
             </p>
             <h1 className="mt-3 max-w-3xl font-serif text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Learn it. Practise it. <span className="text-[hsl(var(--highlight))]">Remember it.</span>
+              Learn it. Practise it. <span className="whitespace-nowrap text-[hsl(var(--highlight))]">Remember it.</span>
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/75 sm:text-lg">
               One place for study notes, question banks, past papers, flashcards and clinical practice. Choose a year to bring the most relevant material forward.
