@@ -553,18 +553,22 @@ export async function askGroqDirect(prompt, options = {}) {
     const drafted = await askNvidia(prompt, { ...options, timeoutMs: (options.timeoutMs ?? 50000) * 0.4 });
     if (drafted) return drafted;
   }
+  // A long page written by the small model comes out thin and is rejected, wasting the call.
+  // So long drafts try Groq's largest model, then NVIDIA, and use the small model last.
+  const long = (options.maxTokens ?? 5000) > 2500;
   try {
-    return await askGroqOnly(prompt, options);
+    return await askGroqOnly(prompt, { ...options, largestOnly: long });
   } catch (error) {
     const overflow = bulk ? null : await askNvidia(prompt, options);
     if (overflow) return overflow;
+    if (long) return askGroqOnly(prompt, options);
     throw error;
   }
 }
 
-async function askGroqOnly(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user" } = {}) {
+async function askGroqOnly(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user", largestOnly = false } = {}) {
   const keys = groqKeysFor(env, keyRole);
-  const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean);
+  const models = String(env.GROQ_MODELS ?? "openai/gpt-oss-120b,openai/gpt-oss-20b").split(",").map((m) => m.trim()).filter(Boolean).slice(0, largestOnly ? 1 : undefined);
   if (!keys.length) throw new Error("Groq generation is not configured (GROQ_API_KEYS).");
   if (!models.length) throw new Error("No Groq generation model is configured.");
 
