@@ -1,13 +1,14 @@
 /**
- * Last good copy of public reference data, served only when the Neon Data API
- * cannot answer (502/503/504 or network failure). It never replaces a live
- * answer, so it hides an outage from visitors without delaying edits.
+ * Last good copy of public reference data. Guests get a copy under five minutes old
+ * straight away, which is faster and spares the database. Otherwise it is served only
+ * when the Neon Data API cannot answer (502/503/504 or network failure).
  *
  * Only catalogue-style reads are kept. Personal tables (profiles, progress,
  * reviews) are never written to the browser.
  */
 const PREFIX = "read-fallback:v1:";
 const MAX_AGE_MS = 7 * 24 * 60 * 60_000;
+const FRESH_MS = 5 * 60_000;
 const MAX_BYTES = 200_000;
 
 // app_settings can hold admin-only values, so settings are listed one by one.
@@ -24,7 +25,9 @@ const userOf = (authorization: string): string => {
   const payload = authorization.split(".")[1];
   if (!payload) return "guest";
   try {
-    return String(JSON.parse(atob(payload.replace(/-/g, "+").replace(/_/g, "/"))).sub || "guest");
+    const claims = JSON.parse(atob(payload.replace(/-/g, "+").replace(/_/g, "/")));
+    if (/anon/i.test(String(claims.role || ""))) return "guest";
+    return String(claims.sub || "guest");
   } catch {
     return "guest";
   }
@@ -39,6 +42,9 @@ export function fallbackKey(url: string, authorization: string): string | null {
     table === "semesters" ||
     table === "units" ||
     table === "rpc/exam_catalog" ||
+    // Published catalogue lists; the filter keeps drafts out of the browser.
+    (["mcq_sets", "flashcard_sets", "full_papers", "articles", "stories"].includes(table) && searchParams.get("published") === "eq.true") ||
+    (table === "ai_cases" && searchParams.get("status") === "eq.published") ||
     (table === "contests" && searchParams.get("published") === "eq.true") ||
     (table === "topic_pages" && searchParams.get("status") === "eq.published") ||
     (table === "app_settings" && PUBLIC_SETTINGS.has((searchParams.get("key") || "").replace(/^eq\./, "")));
@@ -55,10 +61,15 @@ export async function rememberRead(key: string, response: Response): Promise<voi
   }
 }
 
-export function recallRead(key: string): Response | null {
+/** A recent copy for a signed-out visitor, so the page need not wait for the database. */
+export function freshRead(key: string): Response | null {
+  return key.startsWith(PREFIX + "guest:") ? recallRead(key, FRESH_MS) : null;
+}
+
+export function recallRead(key: string, maxAgeMs = MAX_AGE_MS): Response | null {
   try {
     const saved = JSON.parse(localStorage.getItem(key) || "null") as { at: number; body: string } | null;
-    if (!saved || Date.now() - saved.at > MAX_AGE_MS) return null;
+    if (!saved || Date.now() - saved.at > maxAgeMs) return null;
     return new Response(saved.body, { status: 200, headers: { "Content-Type": "application/json" } });
   } catch {
     return null;

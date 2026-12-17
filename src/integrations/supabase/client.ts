@@ -7,7 +7,7 @@
 import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
-import { fallbackKey, recallRead, rememberRead } from "@/lib/read-fallback";
+import { fallbackKey, freshRead, recallRead, rememberRead } from "@/lib/read-fallback";
 
 // Cloudflare Pages evaluates server bundles in a restricted global scope.
 // Creating the Neon Auth adapter at module load time can trigger async crypto
@@ -58,6 +58,9 @@ const retryTransientRead: typeof fetch = async (input, init) => {
   const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
   const saveKey = fallbackKey(url, headerOf(input, init, "authorization"));
   const lastGood = () => (saveKey ? recallRead(saveKey) : null);
+
+  const fresh = saveKey ? freshRead(saveKey) : null;
+  if (fresh) return fresh;
 
   // While the data API is confirmed sick, fail fast instead of adding more load.
   if (Date.now() < cooldownUntil) return lastGood() ?? coolingDownResponse();

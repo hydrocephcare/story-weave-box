@@ -5,7 +5,8 @@ name: Site health check
 # It runs after every deploy, every morning, and on demand (Actions > Site health check > Run workflow).
 # A failed run is e-mailed to you by GitHub, and the log lists exactly which page and what is wrong.
 on:
-  deployment_status:
+  # Not on every deployment: preview deploys triggered several full-site crawls
+  # at once and overloaded the database. It runs daily and on demand.
   schedule:
     - cron: "30 3 * * *"
   workflow_dispatch:
