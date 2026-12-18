@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T20:09:19.683Z",
+  "generatedAt": "2026-12-18T08:34:57.001Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3222,
-    "complete": 35,
-    "incomplete": 3187,
+    "complete": 36,
+    "incomplete": 3186,
     "completenessPercent": 1.1,
     "incompleteExamples": [
       {
@@ -251,34 +251,6 @@
         }
       },
       {
-        "slug": "heart-failure",
-        "name": "Heart Failure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 663,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 11,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "headache",
         "name": "Headache",
         "publishedReady": false,
@@ -1381,13 +1353,43 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "diarrhoea",
+        "name": "Diarrhoea",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 609,
+          "sections": 14,
+          "weakSections": 1,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3222,
-    "complete": 29,
-    "incomplete": 3193,
+    "complete": 30,
+    "incomplete": 3192,
     "completenessPercent": 0.9,
     "incompleteExamples": [
       {
@@ -1633,34 +1635,6 @@
         }
       },
       {
-        "slug": "heart-failure",
-        "name": "Heart Failure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 663,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 11,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "headache",
         "name": "Headache",
         "publishedReady": false,
@@ -2763,14 +2737,44 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "diarrhoea",
+        "name": "Diarrhoea",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 609,
+          "sections": 14,
+          "weakSections": 1,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 823,
-    "complete": 35,
+    "total": 824,
+    "complete": 36,
     "incomplete": 788,
-    "completenessPercent": 4.3,
+    "completenessPercent": 4.4,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3789,8 +3793,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4045,
-    "completeRecords": 70,
-    "incompleteRecords": 3975
+    "publishedTopicRecords": 4046,
+    "completeRecords": 72,
+    "incompleteRecords": 3974
   }
 }
