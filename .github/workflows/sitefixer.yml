@@ -1,0 +1,31 @@
+name: SiteFixer
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: sitefixer
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Download the SiteFixer runner and check it
+        run: |
+          curl -fsSL https://sitefixer.pages.dev/runner/sitefixer-runner.mjs -o "$RUNNER_TEMP/sitefixer-runner.mjs"
+          echo "6cd29805f28bf74836cd774dd3d908560f6c1e5bef3b9c20bd8cad16e08ec1ba  $RUNNER_TEMP/sitefixer-runner.mjs" | sha256sum -c -
+      - name: Fix waiting tasks
+        env:
+          SITEFIXER_URL: https://sitefixer-api.hydrocephcare.workers.dev
+          SITEFIXER_KEY: ${{ secrets.SITEFIXER_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node "$RUNNER_TEMP/sitefixer-runner.mjs"
