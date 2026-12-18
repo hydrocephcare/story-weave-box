@@ -20,12 +20,14 @@ jobs:
           node-version: 22
       - name: Download the SiteFixer runner and check it
         run: |
-          curl -fsSL https://sitefixer.pages.dev/runner/sitefixer-runner.mjs -o "$RUNNER_TEMP/sitefixer-runner.mjs"
-          echo "6cd29805f28bf74836cd774dd3d908560f6c1e5bef3b9c20bd8cad16e08ec1ba  $RUNNER_TEMP/sitefixer-runner.mjs" | sha256sum -c -
+          curl -fsSL https://sitefixer.gomentalgreenke.org/runner/sitefixer-runner-5c6598a5cc88.mjs -o "$RUNNER_TEMP/sitefixer-runner.mjs"
+          echo "5c6598a5cc88594263b888d2d0c33bae52ec6a4e3a741ba36119d2cc10296963  $RUNNER_TEMP/sitefixer-runner.mjs" | sha256sum -c -
       - name: Fix waiting tasks
         env:
-          SITEFIXER_URL: https://sitefixer-api.hydrocephcare.workers.dev
+          SITEFIXER_URL: https://sitefixer.gomentalgreenke.org
           SITEFIXER_KEY: ${{ secrets.SITEFIXER_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
           GITHUB_TOKEN: ${{ github.token }}
         run: node "$RUNNER_TEMP/sitefixer-runner.mjs"
