@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 // @ts-expect-error plain JavaScript module shared with the Edge Function
-import { askGroqDirect, askModel, groqKeysFor, providerKeys, retryAfterMs } from "../../supabase/functions/_shared/topicAi.js";
+import { askGroqDirect, askModel, askNvidia, groqKeysFor, providerKeys, retryAfterMs } from "../../supabase/functions/_shared/topicAi.js";
 
 const env = { GROQ_API_KEY1: "students", GROQ_API_KEY2: "two", GROQ_API_KEY3: "three" };
 
@@ -75,5 +75,22 @@ describe("Groq key roles", () => {
     await expect(askGroqDirect("json please", { env: { GROQ_API_KEY1: "big-a" }, fetchImpl, maxTokens: 9000 })).rejects.toMatchObject({ status: 429 });
     expect(seen[0]).toBe("openai/gpt-oss-120b");
     expect(seen.slice(0, 1)).not.toContain("openai/gpt-oss-20b");
+  });
+});
+
+describe("NVIDIA drafting", () => {
+  it("switches thinking off, and retries without it if a model rejects the setting", async () => {
+    const bodies: Record<string, unknown>[] = [];
+    const fetchImpl = vi.fn(async (_url: string, init?: RequestInit) => {
+      const body = JSON.parse(String(init?.body));
+      bodies.push(body);
+      return body.chat_template_kwargs
+        ? new Response("unsupported", { status: 400 })
+        : new Response(JSON.stringify({ choices: [{ message: { content: "{}" } }] }));
+    });
+    const out = await askNvidia("json please", { env: { NVIDIA_API_KEY: "think-a" }, fetchImpl });
+    expect(out?.text).toBe("{}");
+    expect(bodies[0].chat_template_kwargs).toEqual({ enable_thinking: false });
+    expect(bodies[1].chat_template_kwargs).toBeUndefined();
   });
 });
