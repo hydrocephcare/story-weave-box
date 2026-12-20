@@ -214,12 +214,16 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), left);
       try {
-        const response = await fetchImpl("https://integrate.api.nvidia.com/v1/chat/completions", {
+        // These are "thinking" models: left alone they can spend the whole token budget
+        // reasoning and return no page at all, so thinking is switched off for drafting.
+        const ask = (extra) => fetchImpl("https://integrate.api.nvidia.com/v1/chat/completions", {
           method: "POST",
           signal: controller.signal,
           headers: { "content-type": "application/json", Authorization: "Bearer " + key },
-          body: JSON.stringify({ model, temperature, max_tokens: maxTokens, messages: [{ role: "user", content }] }),
+          body: JSON.stringify({ model, temperature, max_tokens: maxTokens, messages: [{ role: "user", content }], ...extra }),
         });
+        let response = await ask({ chat_template_kwargs: { enable_thinking: false } });
+        if (response.status === 400) response = await ask({});
         if (!response.ok) {
           const detail = await response.text().catch(() => "");
           console.warn("NVIDIA attempt failed", model, response.status);
@@ -695,7 +699,8 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     env,
     fetchImpl,
     timeoutMs: timeoutMs ?? (deep ? 40000 : 35000),
-    maxTokens: deep ? 8500 : 4500,
+    // A page with nine sections, question banks and model answers needs well over 4,500 tokens.
+    maxTokens: deep ? 12000 : 9000,
   });
   const json = extractJson(text);
   if (!json) throw new Error("Groq returned no valid JSON.");
