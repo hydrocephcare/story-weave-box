@@ -98,7 +98,7 @@ export function buildPrompt({ name, category, context = "", choices, fixes = [],
         ? `{"medical": true, "clinicalScope": "one sentence naming the entity and population", "title": "textbook title, 2-8 words", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences under 60 words, starting in plain language then the precise meaning", "aka": ["other names"], "sections": [...]}`
         : `{"sections": [...]}`;
       const notMedical = chunk === 0 ? ` If the query is clearly not about medicine or health even after typo correction, reply {"medical": false}.` : "";
-      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}.\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets of 12-25 words each"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs at least 4 substantive bullets.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
+      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}.\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets of 12-25 words each"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs 5-6 substantive bullets of 15-25 words, about 90 words per section in total.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
     }
     if (part === "T") return `${head}\n\nWrite the closing material.${kind === "disease" ? "" : " This topic is not a disease, so whenToSeekHelp must be an empty list []."} Shape: {"whenToSeekHelp": [${kind === "disease" ? '"warning signs needing urgent medical care"' : ""}], "faq": [{"q": "question", "a": "short answer"}, {"q": "...", "a": "..."}, {"q": "...", "a": "..."}], "exam": ["question — key points of a good answer"], "related": ["4-8 related topic names"]}\n"exam" needs ${deep ? "10-12" : "8"} strategic examiner questions (what to do next, what distinguishes it, why a drug is avoided), each written as the question, then the EM DASH character " — ", then the key points of a good answer. Every exam item MUST contain " — ". "faq" needs exactly 3 items.${ctx}${fx}`;
     if (part === "Q1" || part === "Q1b") return `${head}\n\nWrite exactly 6 single-best-answer MCQs${part === "Q1" ? " on mechanisms, diagnosis, investigations and interpretation" : " on management, drug choice, complications, special groups and clinical application"}. Shape: {"mcqs": [{"q": "clinical vignette question", "o": ["A","B","C","D","E"], "a": 0, "e": "why the answer is right and why key distractors are wrong"}]}. Each has exactly five options and a zero-based answer index (a number 0-4). Vary the answer position; no duplicate stems.${ctx}${fx}`;
@@ -734,6 +734,8 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
         return ((Array.isArray(x?.b) ? x.b.length : 0) < 3 && (Array.isArray(x?.t) ? x.t.length : 0) < 2) || (structured < 34 && words(x?.p) < 40);
       });
       if (thin.length) return `these sections are too short; give each at least 4 bullets of 12-25 words: ${thin.map((x) => x?.h).join(", ")}`;
+      const total = words(list.flatMap((x) => [x?.p, ...(x?.b ?? []), ...(x?.t ?? []).flatMap((r) => [r?.a, r?.b])]).join(" "));
+      if (total < 75 * list.length) return `the sections hold only ${total} words; write about 90 words per section (5-6 bullets of 15-25 words)`;
     } else if (part === "T") {
       if ((json.exam ?? []).filter((x) => String(x).includes("—")).length < 8) return "need at least 8 exam items each containing ' — '";
       if ((json.faq ?? []).length < 3) return "need 3 faq items";
@@ -749,9 +751,10 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     const kept = !fixes.length && partCache?.get(cacheKey(part));
     if (kept && Date.now() - kept.at < 15 * 60000) return kept.value;
     let note = "";
+    let last = null;
     for (let attempt = 0; attempt < 2; attempt++) {
       const remaining = budget - (Date.now() - startedAt);
-      if (remaining < (attempt ? 22000 : 4000)) throw new Error("Topic drafting ran out of time.");
+      if (remaining < (attempt ? 22000 : 4000)) { if (last) return last; throw new Error("Topic drafting ran out of time."); }
       const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes: note ? [...fixes, note] : fixes, part }), {
         // The fast model is tried first; a part it wrote too thinly is rewritten by the larger one.
         env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-lightning-30b-a3b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
@@ -775,6 +778,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if (part[0] === "S" && Array.isArray(json.sections)) {
         json.sections = json.sections.map((x) => ({ ...x, h: x?.h ?? x?.heading ?? x?.title ?? x?.name, b: x?.b ?? x?.bullets ?? x?.points }));
       }
+      last = { json, model };
       const problem = weak(part, json);
       if (!problem) return { json, model };
       console.warn("[topic-part]", name, part, "attempt", attempt + 1, problem.slice(0, 160));
