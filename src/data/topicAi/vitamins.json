@@ -1,205 +1,424 @@
 {
  "medical": true,
- "clinicalScope": "Micronutrient deficiency disorders (vitamin A, D, B1, B12, C, folate, K) in children and adults presenting to low‑resource East African hospitals",
- "title": "Vitamin Deficiency Disorders",
+ "clinicalScope": "Vitamin deficiencies in low-resource settings presenting with clinical signs and biochemical abnormalities",
+ "title": "Vitamins Biochemistry",
  "subject": "Biochemistry & genetics",
- "summary": "Vitamins are essential micronutrients that act as co‑enzymes or signalling precursors. Deficiencies cause characteristic clinical syndromes, especially where diets are limited and diagnostic tests scarce.",
+ "summary": "Vitamins are organic micronutrients required in small amounts for normal metabolism. Deficiencies cause characteristic clinical syndromes, especially where diets are limited and diagnostic tests are scarce.",
  "aka": [
-  "Micronutrient deficiencies",
-  "Vitamin deficiency syndromes"
+  "Micronutrients",
+  "Essential nutrients"
  ],
  "sections": [
   {
    "h": "Overview and biological role",
-   "p": "Vitamins are organic compounds required in minute amounts for enzymatic reactions, gene regulation and structural integrity. They are divided into fat‑soluble (A, D, E, K) and water‑soluble (B‑complex, C) groups.",
+   "p": "Vitamins act as co-enzymes, hormone precursors, antioxidants, and regulators of gene expression. They are essential for energy production, DNA repair, and maintaining cellular function.",
    "b": [
-    "Co‑enzymes: e.g., B2 (FAD) in redox reactions, B6 (PLP) in amino‑acid metabolism.",
-    "Hormone precursors: Vitamin D → calcitriol for calcium homeostasis.",
-    "Antioxidants: Vitamin E protects membrane lipids; Vitamin C regenerates Vitamin E.",
-    "Gene expression: Vitamin A (retinoic acid) regulates transcription via nuclear receptors."
-   ]
-  },
-  {
-   "h": "Structure and key components",
-   "p": "Each vitamin has a distinct chemical scaffold that determines solubility, storage and transport.",
-   "b": [
-    "Fat‑soluble vitamins are stored in hepatic and adipose tissue; excess can be toxic.",
-    "Water‑soluble vitamins circulate freely; excess is excreted in urine.",
-    "Vitamin K exists as phylloquinone (K1, plants) and menaquinones (K2, bacteria).",
-    "B‑complex vitamins share a pyridine or pteridine ring core."
-   ]
-  },
-  {
-   "h": "Pathway or mechanism step by step",
-   "p": "Absorption, transport and activation differ by solubility, influencing clinical presentation when a step fails.",
-   "b": [
-    "Fat‑soluble: incorporated into micelles with bile salts, absorbed in the jejunum, packaged into chylomicrons, delivered to liver.",
-    "Water‑soluble: absorbed by active transport (e.g., B12‑intrinsic factor complex in ileum).",
-    "Activation: Vitamin D → 25‑OHD in liver → 1,25‑OH2D in kidney (1‑α‑hydroxylase).",
-    "Cofactor formation: Riboflavin → FMN/FAD; Niacin → NAD+/NADP+."
-   ]
-  },
-  {
-   "h": "Enzymes and cofactors",
-   "p": "Vitamins serve as essential cofactors for a range of enzymes critical to metabolism.",
-   "b": [
-    "Thiamine (B1) – pyruvate dehydrogenase, α‑ketoglutarate dehydrogenase.",
-    "Pyridoxine (B6) – aminotransferases, glycogen phosphorylase.",
-    "Cobalamin (B12) – methylmalonyl‑CoA mutase, methionine synthase.",
-    "Vitamin K – γ‑carboxylase for clotting factors II, VII, IX, X."
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Homeostasis is maintained by dietary intake, enterohepatic recycling and hormonal control.",
-   "b": [
-    "Vitamin D synthesis regulated by UV exposure and PTH‑driven renal 1‑α‑hydroxylase.",
-    "Vitamin K recycled by gut microbiota; antibiotics can precipitate deficiency.",
-    "B12 absorption requires intrinsic factor; gastric atrophy reduces IF production.",
-    "Water‑soluble vitamins have limited stores; frequent intake needed."
-   ]
-  },
-  {
-   "h": "Integration and energy balance",
-   "p": "Vitamins intersect with carbohydrate, lipid and protein metabolism, influencing clinical energy status.",
-   "b": [
-    "Thiamine deficiency impairs aerobic glucose oxidation → lactic acidosis.",
-    "Niacin deficiency reduces NAD+/NADP+ pools → impaired ATP generation.",
-    "Vitamin A modulates immune cell differentiation, affecting infection risk.",
-    "Vitamin C is required for hydroxylation of pro‑collagen, linking nutrition to wound healing."
-   ]
-  },
-  {
-   "h": "Clinical and disease correlations",
-   "p": "Deficiency patterns reflect diet, infections and socioeconomic factors common in East Africa.",
-   "b": [
-    "Vitamin A: night blindness, xerophthalmia, increased child mortality.",
-    "Vitamin D: rickets in children, osteomalacia in adults, hypocalcemic seizures.",
-    "Thiamine (B1): dry beriberi (peripheral neuropathy) and wet beriberi (high‑output cardiac failure).",
-    "Cobalamin (B12): megaloblastic anemia, subacute combined degeneration of spinal cord.",
-    "Folate: megaloblastic anemia, neural‑tube defect risk in pregnancy.",
-    "Vitamin C: scurvy – gum bleeding, perifollicular hemorrhage, impaired wound healing.",
-    "Vitamin K: bleeding diathesis, prolonged prothrombin time."
-   ]
-  },
-  {
-   "h": "Laboratory assessment and interpretation",
+    "Water-soluble vitamins (B, C) are not stored and require daily intake.",
+    "Fat-soluble vitamins (A, D, E, K) are stored in liver and adipose tissue.",
+    "Vitamin A maintains vision; deficiency causes night blindness and xerophthalmia.",
+    "Vitamin D regulates calcium absorption and bone mineralisation.",
+    "Vitamin E protects cell membranes from oxidative damage.",
+    "Vitamin K is essential for synthesis of coagulation factors."
+   ],
    "t": [
     {
-     "a": "Serum retinol",
-     "b": "Is vitamin A status adequate? <0.7 µmol/L indicates deficiency."
-    },
-    {
-     "a": "25‑hydroxyvitamin D",
-     "b": "What is vitamin D nutritional status? <30 nmol/L = deficiency; 30‑50 nmol/L = insufficiency."
-    },
-    {
-     "a": "Serum thiamine (or erythrocyte transketolase activity)",
-     "b": "Is thiamine depleted? <70 nmol/L or >20 % increase after thiamine addition suggests deficiency."
-    },
-    {
-     "a": "Serum B12",
-     "b": "Is cobalamin low? <150 pmol/L confirms deficiency."
-    },
-    {
-     "a": "Serum folate",
-     "b": "Is folate low? <10 nmol/L indicates deficiency."
-    },
-    {
-     "a": "Prothrombin time (PT) / INR",
-     "b": "Is vitamin K deficiency present? PT > 1.5 × control or INR >1.5."
+     "a": "Serum vitamin levels",
+     "b": "Low levels confirm deficiency; however, levels may be normal in early depletion with functional impairment."
     }
    ]
   },
   {
-   "h": "Disorders and consequences",
-   "p": "Untreated deficiencies lead to organ‑specific damage and increased mortality.",
+   "h": "Structure and key components",
+   "p": "Vitamins have diverse chemical structures, ranging from simple molecules like ascorbic acid to complex ring structures like retinoids. Their bioavailability depends on dietary form, fat content, and intestinal health.",
    "b": [
-    "Neurologic: B12 → dorsal column loss, gait ataxia; Thiamine → Wernicke’s encephalopathy.",
-    "Cardiac: Wet beriberi → high‑output failure, edema.",
-    "Skeletal: Vitamin D deficiency → fractures, growth retardation.",
-    "Hematologic: Folate/B12 → pancytopenia, hypersegmented neutrophils.",
-    "Bleeding: Vitamin K → coagulopathy, intracranial hemorrhage."
+    "Vitamin A (retinol) is a terpenoid derived from beta-carotene.",
+    "Vitamin D (cholecalciferol) is secosteroid with a broken B-ring structure.",
+    "Vitamin E (tocopherols) are phenolic antioxidants with a phytyl tail.",
+    "Vitamin K (phylloquinone) has a naphthoquinone ring with a saturated side chain.",
+    "Vitamin C (ascorbic acid) is a six-carbon lactone with antioxidant properties.",
+    "B-complex vitamins contain nitrogen and act as co-enzyme precursors."
+   ],
+   "t": [
+    {
+     "a": "Dietary assessment",
+     "b": "Identifies inadequate intake; useful in resource-limited settings where lab tests are unavailable."
+    }
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Vitamins enter cells and are converted to active co-enzyme forms through sequential phosphorylation or hydroxylation. These active forms then participate in specific metabolic reactions.",
+   "b": [
+    "Vitamin B1 (thiamine) is phosphorylated to thiamine pyrophosphate (TPP).",
+    "TPP serves as co-enzyme in pyruvate dehydrogenase and transketolase.",
+    "Vitamin B6 (pyridoxine) is phosphorylated to pyridoxal phosphate (PLP).",
+    "PLP is essential for amino acid decarboxylation and transamination.",
+    "Vitamin C acts as electron donor for collagen synthesis and carnitine production.",
+    "Vitamin K cycle: reduced vitamin K hydroquinone re-oxidised by vitamin K epoxide reductase."
+   ],
+   "t": [
+    {
+     "a": "Enzyme activity assays",
+     "b": "Functional impairment may exist despite normal vitamin levels; assays detect metabolic block."
+    }
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Many vitamins serve as precursors for co-enzymes that bind to specific enzymes, enabling catalysis of biochemical reactions. Deficiency leads to accumulation of substrates and depletion of products.",
+   "b": [
+    "FAD (from B2) accepts electrons in oxidative phosphorylation and fatty acid oxidation.",
+    "NAD+ (from niacin) is electron carrier in TCA cycle and glycolysis.",
+    "Coenzyme A (from B5) carries acyl groups in metabolism.",
+    "Biotin (B7) carries CO2 in carboxylation reactions.",
+    "Methylcobalamin (B12) transfers methyl groups in DNA synthesis.",
+    "Tetrahydrobiopterin regulates nitric oxide synthesis."
+   ],
+   "t": [
+    {
+     "a": "RBC transketolase assay",
+     "b": "Increased activity coefficient indicates thiamine deficiency; reflects enzyme activation by added TPP."
+    }
+   ]
+  },
+  {
+   "h": "Regulation",
+   "p": "Vitamin homeostasis is maintained through intestinal absorption, hepatic storage, and renal reabsorption. Feedback mechanisms adjust binding protein synthesis and metabolic enzyme activity.",
+   "b": [
+    "Vitamin D synthesis is regulated by parathyroid hormone and fibroblast growth factor 23.",
+    "Hepatic stores of vitamin A and D are mobilised during deficiency.",
+    "Intestinal absorption of fat-soluble vitamins requires dietary fat and bile salts.",
+    "Renal excretion of water-soluble vitamins increases with high intake.",
+    "Genetic polymorphisms affect vitamin metabolism and requirements.",
+    "Breast milk provides adequate vitamins except vitamin D in exclusively breastfed infants."
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "Vitamins are organic micronutrients required in small amounts for normal metabolism, growth, and bodily functions. They act as co-enzymes, hormone precursors, and antioxidants, integrating with macronutrient metabolism to maintain energy balance.",
+   "b": [
+    "Fat-soluble vitamins A, D, E, K require bile and fat for absorption; water-soluble vitamins B, C are absorbed directly.",
+    "Vitamin D synthesis depends on skin exposure to UVB radiation and renal hydroxylation to active calcitriol.",
+    "Vitamin B12 and folate are essential for DNA synthesis and red cell maturation; deficiency causes megaloblastic anaemia.",
+    "Vitamin C is a potent antioxidant that regenerates vitamin E and is required for collagen synthesis.",
+    "Thiamine (B1) is a co-factor for pyruvate dehydrogenase, linking carbohydrate metabolism to the citric acid cycle.",
+    "Riboflavin (B2) forms FAD and FMN, critical electron carriers in oxidative phosphorylation."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Vitamin deficiencies manifest as characteristic syndromes where diets are limited, infection burden is high, or malabsorption is present. Recognition is key for prompt treatment and prevention of irreversible damage.",
+   "b": [
+    "Vitamin A deficiency causes night blindness and xerophthalmia, leading to preventable blindness in children.",
+    "Vitamin D deficiency results in rickets in children and osteomalacia in adults, with bone pain and fractures.",
+    "Vitamin B12 deficiency presents with subacute combined degeneration, glossitis, and hypersegmented neutrophils on blood film.",
+    "Vitamin C deficiency leads to scurvy, featuring perifollicular haemorrhages, gum disease, and poor wound healing.",
+    "Niacin (B3) deficiency causes pellagra, characterised by dermatitis, diarrhoea, and dementia.",
+    "Vitamin E deficiency results in neurological damage, peripheral neuropathy, and spinocerebellar ataxia."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Laboratory diagnosis relies on biochemical markers, blood films, and clinical context. Interpretation must account for acute-phase reactants, renal function, and dietary intake.",
+   "b": [
+    "Serum 25-hydroxyvitamin D is the best indicator of vitamin D status; deficiency is less than 25 nmol/L, sufficiency 50 nmol/L or more.",
+    "Serum ferritin assesses iron stores; acute inflammation can falsely raise levels, requiring CRP correction.",
+    "Reticulocyte count rises within days of effective vitamin B12 or folate therapy, reflecting improved erythropoiesis.",
+    "Peripheral blood film may show macro-ovalocytes and hypersegmented neutrophils in B12 or folate deficiency.",
+    "Plasma homocysteine and methylmalonic acid are sensitive markers for B12 deficiency, elevated in renal failure too.",
+    "Vitamin C levels are rarely measured; diagnosis of scurvy is primarily clinical with low serum ascorbate supporting the case."
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Untreated vitamin deficiencies cause progressive organ damage, impaired immunity, and increased mortality. Special groups include pregnant women, the elderly, and patients with chronic disease or malabsorption.",
+   "b": [
+    "Vitamin A deficiency increases mortality from measles and diarrhoea in children under five; high-dose supplementation is life-saving.",
+    "Vitamin D deficiency is linked to increased risk of respiratory infections, falls in the elderly, and poor tuberculosis treatment outcomes.",
+    "Neural tube defects are strongly associated with periconceptional folate deficiency; fortification programmes reduce incidence.",
+    "Vitamin B12 deficiency can cause irreversible spinal cord degeneration if treatment is delayed beyond six months.",
+    "Oxidative stress from vitamin E deficiency exacerbates haemolytic anaemia in premature infants and patients with abetalipoproteinaemia.",
+    "Vitamin K deficiency in newborns causes intracranial haemorrhage; intramuscular prophylaxis is standard practice."
    ]
   },
   {
    "h": "Therapeutic implications",
-   "p": "Management combines rapid repletion, addressing underlying cause and prevention.",
+   "p": "Treatment aims to restore stores, correct symptoms, and prevent recurrence. Therapy must be tailored to the aetiology, severity, and patient factors such as malabsorption or drug interactions.",
    "b": [
-    "Chronic supplementation: daily multivitamin containing A, D, B‑complex, C, K for at‑risk populations.",
-    "Treat malabsorption: give B12 intramuscularly when intrinsic factor deficient.",
-    "Preventive public health: fortify staple foods (e.g., flour with folic acid, oil with vitamin A).",
-    "Avoid antagonists: stop broad‑spectrum antibiotics that suppress gut K2 production when possible."
+    "Oral vitamin A is given for 2 days in children with xerophthalmia; high-dose intramuscular or oral is used for severe deficiency.",
+    "Vitamin D2 or D3 repletion corrects deficiency; maintenance dose depends on sun exposure and baseline levels.",
+    "Parenteral vitamin B12 (hydroxocobalamin) is preferred for malabsorption, neurological symptoms, or pernicious anaemia.",
+    "Vitamin C for scurvy is oral or intravenous depending on severity; resolution of symptoms occurs within weeks.",
+    "Vitamin E supplementation is indicated only for proven deficiency with neurological symptoms; high doses may increase mortality."
    ]
   },
   {
    "h": "Common errors",
+   "p": "Students often confuse fat-soluble and water-soluble vitamin behaviour, leading to incorrect reasoning about storage, toxicity, and deficiency patterns.",
    "b": [
-    "Assuming normal serum B12 rules out deficiency – check MMA when neurological signs present.",
-    "Relying on serum folate after recent meals – use red‑cell folate for chronic status.",
-    "Treating low vitamin D with calcitriol alone – need substrate (25‑OHD) and calcium.",
-    "Neglecting gut flora contribution to vitamin K – consider probiotic loss after antibiotics."
+    "Confusing fat-soluble storage with water-soluble excretion when interpreting deficiency signs",
+    "Assuming all vitamin deficiencies present with identical clinical pictures across populations",
+    "Overlooking dietary patterns as the primary cause of micronutrient gaps in low-resource settings",
+    "Misinterpreting acute-phase reactant changes as primary vitamin deficiency rather than concurrent illness",
+    "Failing to distinguish primary deficiency from secondary malabsorption in chronic disease contexts",
+    "Ignoring that vitamin A deficiency increases mortality from common infections in children"
    ]
   },
   {
    "h": "Exam approach",
+   "p": "When answering vitamin-related exam questions, first classify the vitamin by solubility, then identify the specific deficiency syndrome before considering differentials or investigations.",
    "b": [
-    "History: diet (maize‑based, low‑fat), alcohol use, malabsorption, medications (phenytoin, metformin).",
-    "Exam: skin changes, ocular signs, neuropathy, cardiac exam, bleeding time.",
-    "Prioritize: treat life‑threatening deficiency (thiamine, B12) before labs.",
-    "Algorithm: suspect deficiency → bedside signs → give empiric high‑dose vitamin → confirm with labs when possible."
+    "Classify vitamin as fat-soluble or water-soluble before analysing clinical features",
+    "Link specific deficiency signs to the vitamin's biochemical role and target tissues",
+    "Prioritise dietary history and risk factor assessment before ordering laboratory studies",
+    "Recognise that low-resource settings require clinical diagnosis when tests are unavailable",
+    "Distinguish isolated deficiency from multi-vitamin deficiency in patients with poor intake",
+    "Use characteristic signs (e.g., night blindness for vitamin A, bleeding for vitamin K) to guide management"
+   ],
+   "t": [
+    {
+     "a": "Vitamin A deficiency vs. xerophthalmia",
+     "b": "Night blindness indicates early deficiency; Bitot spots and corneal ulceration define established xerophthalmia requiring urgent treatment"
+    },
+    {
+     "a": "Vitamin K deficiency bleeding risk",
+     "b": "Protracted neonatal bleeding or INR >5 on warfarin indicates deficiency; dietary deficiency rare in adults without malabsorption"
+    },
+    {
+     "a": "B12 deficiency neurological vs. haematological presentation",
+     "b": "Subacute combined degeneration with dorsal column signs versus megaloblastic anaemia; neurological damage may precede anaemia"
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe neurological decline (confusion, ataxia) suggestive of Wernicke’s or B12 spinal cord disease",
-  "Uncontrolled bleeding with prolonged PT/INR",
-  "Cardiogenic shock from wet beriberi",
-  "Severe hypocalcemic seizures from vitamin D deficiency"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are fat‑soluble vitamins stored in the liver?",
-   "a": "Their lipophilic nature allows incorporation into hepatic lipid droplets, providing a reserve that can become toxic if excess accumulates."
+   "q": "Why are fat-soluble vitamins at risk in malnutrition?",
+   "a": "Stored in liver and fat; depleted when intake is low and absorption is impaired."
   },
   {
-   "q": "Can a normal serum B12 level be misleading?",
-   "a": "Yes; functional deficiency may exist with normal serum B12, especially in liver disease; elevated methylmalonic acid confirms true deficiency."
+   "q": "Which vitamin deficiency causes hypersegmented neutrophils?",
+   "a": "Vitamin B12 or folate deficiency."
   },
   {
-   "q": "What is the best bedside test for vitamin A deficiency?",
-   "a": "Examination for conjunctival xerosis and Bitot’s spots; these are highly specific in children."
+   "q": "Why is vitamin C given cautiously in some contexts?",
+   "a": "It is converted to oxalate, increasing urinary oxalate excretion."
   }
  ],
  "exam": [
-  "A 3‑year‑old with night blindness and Bitot’s spots – which vitamin is deficient and what is the first therapeutic step? — Vitamin A; give high‑dose oral/IM vitamin A immediately.",
-  "A chronic alcoholic presents with confusion, ophthalmoplegia and ataxia – which deficiency is most likely and why is thiamine given before glucose? — Thiamine deficiency (Wernicke’s); glucose without thiamine can precipitate seizures.",
-  "A child with rickets has a serum 25‑OHD of 20 nmol/L – what does this indicate and what adjunct therapy is required? — Vitamin D deficiency; give vitamin D supplementation plus calcium.",
-  "A patient on long‑term warfarin develops a PT of 30 seconds – what vitamin deficiency should be considered and how to correct it? — Vitamin K deficiency; administer vitamin K (phytonadione) intravenously.",
-  "A malnourished HIV patient has macrocytic anemia, normal serum B12 but elevated MMA – what is the diagnosis and next step? — Functional B12 deficiency; give intramuscular cyanocobalamin.",
-  "A refugee with chronic diarrhea presents with peripheral neuropathy and a low erythrocyte transketolase activity – which vitamin is lacking and what is the pathophysiology? — Thiamine; impaired pyruvate dehydrogenase leads to lactic acidosis and nerve damage.",
-  "In a low‑resource clinic, vitamin D testing is unavailable; what clinical signs guide diagnosis and management? — Rickets/osteomalacia signs (bowed legs, bone pain); start empiric vitamin D and calcium.",
-  "Why might broad‑spectrum antibiotics precipitate a bleeding tendency in a newborn? — They eradicate gut flora that synthesize vitamin K2, leading to deficiency and prolonged PT.",
-  "A patient with sickle cell disease develops a painful leg ulcer and low plasma vitamin C – what role does this vitamin play in wound healing? — Vitamin C is required for collagen hydroxylation; deficiency impairs fibroblast function and angiogenesis."
+  "What characteristic blood finding distinguishes vitamin B12 deficiency from other megaloblastic anemias? — Hypersegmented neutrophils on peripheral smear.",
+  "Which coagulation factor synthesis depends on vitamin K, and why is this relevant when DOACs are unavailable? — Factors II, VII, IX, X; INR 2–3 monitoring required for warfarin reversal.",
+  "Why is vitamin A supplementation critical in severe malnutrition despite the risk of toxicity? — It prevents blindness and reduces mortality in measles and xerophthalmia where deficiency is common.",
+  "What is the biochemical role of vitamin B6 as a co-enzyme, and which metabolic pathway is primarily affected? — PLP-dependent amino-acid metabolism, including decarboxylation and transamination.",
+  "How does vitamin D achieve calcium homeostasis, and why is sunlight exposure alone often insufficient in low-resource settings? — Conversion to calcitriol in liver and kidney; limited dietary sources and skin pigmentation reduce synthesis.",
+  "What clinical sign suggests vitamin E deficiency, and what underlying condition is it most associated with? — Spinocerebellar ataxia and peripheral neuropathy in malabsorption syndromes such as cystic fibrosis.",
+  "Why is vitamin C not stored in the body, and what is the consequence of chronic inadequate intake? — Water-soluble; scurvy with bleeding gums, poor wound healing, and perifollicular hemorrhages.",
+  "Which vitamins are most commonly deficient in populations relying on maize-based diets, and what are the clinical consequences? — Niacin (pellagra), tryptophan deficiency, and protein-energy malnutrition presenting with dermatitis, diarrhea, and dementia.",
+  "What is the recommended initial management for a newborn at risk of vitamin K deficiency bleeding in a setting where intramuscular vitamin K is unavailable? — Expressed breast milk via nasogastric tube as soon as the infant is stable.",
+  "Why should high-dose vitamin C supplements be avoided in patients with a history of calcium oxalate kidney stones? — Increased oxalate excretion raises stone recurrence risk.",
+  "Identify one vitamin whose deficiency can mimic neurological disease and describe the key diagnostic feature on blood film. — Vitamin B12 deficiency with hypersegmented neutrophils."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman with chronic malabsorption presents with easy bruising and menorrhagia. Which coagulation factor activity is most likely decreased?",
+   "o": [
+    "Factor II",
+    "Factor VII",
+    "Factor VIII",
+    "Factor IX",
+    "Factor X"
+   ],
+   "a": 1,
+   "e": "Factor VII has the shortest half-life and is most sensitive to vitamin K depletion; factors II, IX, and X have longer half-lives and are less affected acutely."
+  },
+  {
+   "q": "A 45-year-old man with alcoholic liver disease has a prolonged prothrombin time. Which vitamin deficiency is the primary contributor?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin C"
+   ],
+   "a": 3,
+   "e": "The liver stores vitamin K and synthesizes coagulation factors; chronic liver disease depletes these stores, whereas vitamins A, D, and E have different primary clinical roles."
+  },
+  {
+   "q": "A 65-year-old man on long-term warfarin therapy presents with an INR of 8.0 after starting a new herbal supplement. Which vitamin should be administered urgently?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin C"
+   ],
+   "a": 3,
+   "e": "Vitamin K reverses warfarin-induced anticoagulation; the other vitamins do not correct the INR and may delay specific treatment."
+  },
+  {
+   "q": "A 30-year-old woman with persistent diarrhea and weight loss has macrocytic anemia. Which vitamin deficiency is most likely?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin B12",
+    "Vitamin C"
+   ],
+   "a": 3,
+   "e": "Vitamin B12 deficiency causes megaloblastic anemia with macro-ovalocytes and hypersegmented neutrophils; the other vitamins do not produce this blood picture."
+  },
+  {
+   "q": "A 5-year-old child with night blindness and Bitot spots is suspected to have vitamin A deficiency. Which finding confirms the diagnosis?",
+   "o": [
+    "Low serum retinol",
+    "Low serum ferritin",
+    "Low serum vitamin B12",
+    "Low serum vitamin C",
+    "Low serum zinc"
+   ],
+   "a": 0,
+   "e": "Low serum retinol is the standard biochemical marker for vitamin A status; the other analytes assess different deficiencies."
+  },
+  {
+   "q": "A 60-year-old man with osteoporosis and bone pain has a low bone density scan. Which vitamin deficiency should be considered first in this setting?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin C"
+   ],
+   "a": 1,
+   "e": "Vitamin D is essential for calcium absorption and bone mineralization; its deficiency is a common, treatable cause of secondary osteoporosis."
+  },
+  {
+   "q": "A 28-year-old pregnant woman in rural Kenya presents with night blindness. Which vitamin deficiency is most likely responsible?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin E"
+   ],
+   "a": 0,
+   "e": "Vitamin A deficiency causes nyctalopia (night blindness) due to impaired rhodopsin regeneration in retinal photoreceptors. Other options do not primarily cause night blindness."
+  },
+  {
+   "q": "A 4-year-old child with chronic diarrhea and failure to thrive is found to have bleeding gums and easy bruising. Which vitamin deficiency is most likely?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B6",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 2,
+   "e": "Vitamin C deficiency (scurvy) presents with bleeding gums, petechiae, and poor wound healing due to defective collagen synthesis. Vitamin K deficiency causes bleeding but typically presents with mucosal or internal bleeding rather than gum-specific signs."
+  },
+  {
+   "q": "A 65-year-old man with a mechanical heart valve on warfarin develops an INR of 8.0 after starting a new herbal supplement. Which vitamin should be administered?",
+   "o": [
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12",
+    "Vitamin E"
+   ],
+   "a": 2,
+   "e": "Vitamin K is the specific reversal agent for warfarin-induced over-anticoagulation. It replenishes hepatic clotting factor reserves. Other vitamins do not reverse anticoagulant effects."
+  },
+  {
+   "q": "A strict vegetarian refugee from South Sudan presents with megaloblastic anemia and peripheral neuropathy. Which vitamin deficiency should be suspected?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 1,
+   "e": "Vitamin B12 is found almost exclusively in animal products. Deficiency causes megaloblastic anemia and subacute combined degeneration of the spinal cord with peripheral neuropathy. Plant-based diets require fortified foods or supplementation."
+  },
+  {
+   "q": "A 3-month-old infant exclusively breastfed by a mother with poor nutrition presents with seizures. Which vitamin deficiency is most likely?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B6",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 1,
+   "e": "Vitamin B6 (pyridoxine) deficiency can cause infantile seizures, particularly in malnourished mothers or infants with malabsorption. Seizures result from impaired neurotransmitter synthesis. Other deficiencies do not typically present with acute seizures."
+  },
+  {
+   "q": "A 5-year-old child with chronic fat malabsorption secondary to cystic fibrosis presents with rickets. Which vitamin deficiency is most likely?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 3,
+   "e": "Vitamin D is fat-soluble and absorbed via micelles; malabsorption leads to deficiency and impaired calcium bone mineralization causing rickets. Fat malabsorption also affects vitamins A, E, and K, but rickets is specific to vitamin D."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the mechanism by which Vitamin D deficiency causes hypocalcemic seizures in a child from a low-resource setting.",
+   "marks": 5,
+   "answer": "Vitamin D is essential for intestinal calcium absorption. Deficiency reduces calcium uptake, lowering serum ionized calcium. When levels fall below the seizure threshold, neuromuscular excitability increases, triggering seizures. This is common in regions with limited sun exposure and fortified foods."
+  },
+  {
+   "q": "Describe the haematological findings and neurological features of Vitamin B12 deficiency relevant to clinical practice in East Africa.",
+   "marks": 5,
+   "answer": "Vitamin B12 deficiency causes megaloblastic anaemia with hypersegmented neutrophils on blood film. Neurologically, it presents with subacute combined degeneration of the spinal cord, featuring sensory ataxia, peripheral neuropathy, and possible cognitive changes, often mistaken for other neuropathies."
+  },
+  {
+   "q": "Outline the clinical approach to suspected Vitamin A deficiency with xerophthalmia in a preschool child presenting to a district hospital.",
+   "marks": 5,
+   "answer": "Xerophthalmia progresses from night blindness to Bitot's spots and corneal ulceration. Management includes high-dose vitamin A supplementation, treating any secondary infection, and addressing the underlying dietary deficiency. Eye protection is advised during treatment."
+  },
+  {
+   "q": "Discuss the role of folate (Vitamin B9) supplementation in preventing neural tube defects and its relevance to antenatal care in low-resource settings.",
+   "marks": 5,
+   "answer": "Folate is critical for neural tube closure during early embryogenesis. Periconceptional supplementation reduces the risk of spina bifida and anencephaly. In settings where dietary intake is unreliable, fortification or routine supplementation is a cost-effective public health strategy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the biochemical basis and clinical management of Vitamin K deficiency bleeding (VKDB) in the newborn, including the rationale for prophylaxis.",
+   "marks": 20,
+   "answer": "Vitamin K is essential for the hepatic synthesis of coagulation factors II, VII, IX, and X. Newborns are at risk of VKDB due to low placental transfer, low breast milk content, and sterile gut. Intramuscular prophylaxis at birth provides stores lasting months, preventing the potentially fatal intracranial haemorrhage associated with late-onset VKDB."
+  },
+  {
+   "q": "Describe the pathophysiology of scurvy (Vitamin C deficiency) and its management in a patient with limited dietary access.",
+   "marks": 20,
+   "answer": "Vitamin C is a co-factor for prolyl and lysyl hydroxylase, enzymes required for collagen stabilization. Deficiency leads to defective collagen synthesis, causing capillary fragility, impaired wound healing, and perifollicular haemorrhages. Clinical features include gingival bleeding, petechiae, and corkscrew hair. Management involves immediate oral vitamin C replacement and dietary improvement, which resolves symptoms within weeks."
+  }
  ],
  "related": [
-  "Micronutrient malnutrition",
-  "Anemia of chronic disease",
+  "Nutrition and micronutrient deficiencies",
+  "Megaloblastic anemia",
+  "Coagulation disorders",
+  "Malabsorption syndromes",
+  "Xerophthalmia",
   "Scurvy",
-  "Rickets and osteomalacia",
-  "Wernicke‑Korsakoff syndrome",
-  "Subacute combined degeneration",
-  "Coagulopathy and vitamin K antagonists",
-  "Food fortification programs"
+  "Pellagra",
+  "Beriberi"
  ],
  "kind": "biochemistry",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-19",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-20",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-19",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-20",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

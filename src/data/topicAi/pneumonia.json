@@ -1,227 +1,419 @@
 {
  "medical": true,
- "clinicalScope": "Community‑acquired pneumonia in children and adults presenting to low‑resource East African hospitals",
+ "clinicalScope": "Lung parenchyma infection in adult patients presenting to low-resource hospitals",
+ "title": "Pneumonia Essentials",
  "subject": "Medicine",
- "summary": "Pneumonia is an infection that fills the tiny air sacs of the lungs with fluid, causing fever, cough and difficulty breathing. In East African district hospitals the most common causes are bacteria like Streptococcus pneumoniae and aspiration of oral contents, and doctors must often decide with limited tests.",
+ "summary": "Pneumonia is an infection of the lung tissue (alveoli and interstitium) causing air-space filling with inflammatory fluid. It ranges from mild to severe, typically presenting with acute respiratory symptoms and requiring prompt assessment to determine the need for hospital admission and antimicrobial therapy.",
  "aka": [
-  "lung infection"
+  "Community-acquired pneumonia",
+  "Lobar pneumonia"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Pneumonia is infection of the lung parenchyma (alveoli and interstitium) leading to consolidation – air‑filled spaces become filled with inflammatory exudate.",
+   "h": "Definition and diagnosis",
+   "p": "Pneumonia is defined as an infection of the lung parenchyma, specifically the alveoli and surrounding interstitium, resulting in consolidation where air spaces fill with exudate. Diagnosis relies on clinical features and chest imaging, as sputum microscopy is often unavailable in low-resource settings.",
    "b": [
-    "Global cause of ~15 % of all deaths; highest mortality in children <5 yr and adults >65 yr in low‑resource settings.",
-    "In East Africa, incidence ≈ 0.5–1 episode per 100 person‑years, with seasonal peaks during the rainy months.",
-    "Male predominance modest (≈55 % of cases) due to higher exposure to indoor smoke and occupational dust.",
-    "Case‑fatality in district hospitals ranges 5–12 % without timely antibiotics."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In the described setting bacterial pathogens dominate, but local risk factors shape the aetiology.",
-   "b": [
-    "Streptococcus pneumoniae – most frequent, especially in children >2 yr and adults with HIV.",
-    "Aspiration of oropharyngeal contents – common after stroke, alcohol intoxication, seizures; right lower lobe predilection.",
-    "Haemophilus influenzae – especially in children with malnutrition or recent viral illness.",
-    "Staphylococcus aureus – post‑influenza or skin infection; higher risk of necrotising disease.",
-    "Mycoplasma pneumoniae – atypical, milder, more common in school‑aged children and young adults.",
-    "HIV infection – predisposes to bacterial, Mycobacterium tuberculosis and Pneumocystis jirovecii pneumonia.",
-    "Indoor air pollution (biomass fuel) – chronic bronchial irritation increases bacterial colonisation."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Inhaled organisms or aspirated material trigger an innate immune response that fills alveoli with protein‑rich exudate, impairing gas exchange.",
-   "b": [
-    "Microbial adhesion to alveolar epithelium → release of cytokines (IL‑1, TNF‑α).",
-    "Neutrophil influx → capillary leakage, fibrin deposition, formation of consolidation.",
-    "Ventilation‑perfusion mismatch → hypoxaemia; shunt physiology when alveoli are completely filled.",
-    "Systemic inflammatory response may progress to sepsis if bacterial load is high."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Typical presentation is abrupt and systemic, but in low‑resource settings atypical features are common.",
-   "b": [
-    "Fever ≥38 °C, chills, rigors.",
-    "Productive cough; sputum may be rust‑coloured (blood) or purulent.",
-    "Pleuritic chest pain worsening on inspiration.",
-    "Dyspnoea with respiratory rate ≥30 /min (adult) or ≥60 /min (child).",
-    "General malaise, anorexia, sometimes confusion in the elderly."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and physical guide severity assessment and choice of investigations.",
-   "b": [
-    "Ask about recent viral illness, sick contacts, HIV status, smoking, indoor smoke exposure, dysphagia or recent vomiting.",
-    "Examine for: tachypnoea, use of accessory muscles, cyanosis, fever, and mental status changes.",
-    "Auscultation: bronchial breath sounds over consolidation, crackles (rales), egophony (nasal quality of voice).",
-    "Percussion: dullness over the affected lobe; fremitus increased.",
-    "Check for pleural effusion: dullness with shifting dullness when patient sits up."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Conditions that mimic pneumonia on history or exam must be considered, especially where diagnostics are limited.",
-   "b": [
-    "Pulmonary tuberculosis – chronic cough, weight loss, night sweats; often upper‑lobe infiltrates.",
-    "Acute bronchitis – cough without focal consolidation, normal chest exam.",
-    "Heart failure – bilateral crackles, peripheral oedema, cardiomegaly on X‑ray.",
-    "Pulmonary embolism – sudden dyspnoea, pleuritic pain, clear lungs on exam.",
-    "Lung cancer – weight loss, persistent localized mass, often in smokers."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Use a step‑wise approach; when a test is unavailable, rely on clinical scoring.",
-   "t": [
-    {
-     "a": "Chest X‑ray (postero‑anterior)",
-     "b": "Is there a new infiltrate? – Presence confirms consolidation; lobar pattern suggests typical bacteria, interstitial pattern suggests atypical or viral."
-    },
-    {
-     "a": "Full blood count",
-     "b": "What is the white cell count? – WCC >12 ×10⁹/L with neutrophilia supports bacterial infection; lymphocytosis may suggest viral/atypical."
-    },
-    {
-     "a": "Sputum Gram stain / culture (if patient can expectorate)",
-     "b": "Which organism dominates? – Helps narrow antibiotic choice; Gram‑positive diplococci → S. pneumoniae."
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "SpO₂ < 90 % on room air? – Indicates need for supplemental oxygen and possible inpatient care."
-    },
-    {
-     "a": "Urine antigen for S. pneumoniae",
-     "b": "Is antigen detected? – Positive test confirms pneumococcal aetiology, useful when sputum unavailable."
-    }
+    "Alveoli fill with inflammatory fluid, displacing air on imaging",
+    "Productive cough with purulent sputum is a common presenting feature",
+    "Fever, chills, and pleuritic chest pain frequently accompany the infection",
+    "Rapid breathing (tachypnoea) indicates respiratory compromise",
+    "Reduced breath sounds or bronchial breathing may be heard over the affected area",
+    "Chest X-ray showing consolidation confirms the diagnosis when available"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "CURB‑65 and the WHO Integrated Management of Adolescent and Adult Illness (IMAI) score guide admission decisions.",
+   "p": "Severity is assessed using clinical criteria to identify patients needing hospital admission versus those manageable as outpatients. In low-resource settings, simple clinical tools guide this decision, as laboratory scores may be unavailable.",
    "b": [
-    "CURB‑65 ≥2 → consider hospitalisation; ≥3 → intensive care.",
-    "IMAI danger signs: respiratory rate >30/min (adult) or >60/min (child), SpO₂ <90 %, inability to drink, altered consciousness.",
-    "Assess comorbidities (HIV, heart disease) that raise risk.",
-    "Document PaO₂/FiO₂ if arterial blood gas available; <200 mmHg indicates severe disease."
+    "Age over 60 years or under 2 years increases risk of severe disease",
+    "Respiratory rate of 30 breaths per minute or more signals severe pneumonia",
+    "Oxygen saturation below 90% on room air indicates severe hypoxaemia",
+    "Inability to eat or drink due to respiratory distress requires admission",
+    "Confusion or altered mental status suggests severe infection in older patients",
+    "Low blood pressure (systolic less than 90 mmHg) indicates septic shock"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑existing conditions frequently alter presentation and management.",
+   "h": "Causes, most likely first",
+   "p": "The majority of pneumonia cases in this setting are caused by Streptococcus pneumoniae, with other bacterial and atypical organisms also contributing. Viral causes are common during certain seasons or in specific patient groups.",
    "b": [
-    "HIV infection – higher likelihood of atypical organisms; need broader coverage (e.g., add cotrimoxazole for P. jirovecii if CD4 <200).",
-    "Malnutrition – blunted fever, lower WCC, higher mortality.",
-    "Concurrent malaria – overlapping fever; malaria test required before attributing all fever to pneumonia.",
-    "Recent antibiotic use – may mask typical sputum findings, increase resistance risk."
+    "Streptococcus pneumoniae is the most common bacterial cause of community-acquired pneumonia",
+    "Haemophilus influenzae type b remains a significant pathogen in unvaccinated populations",
+    "Atypical organisms such as Mycoplasma pneumoniae cause milder but persistent infection",
+    "Respiratory viruses including influenza can predispose to secondary bacterial pneumonia",
+    "Aspiration pneumonia commonly involves anaerobes and right lower lobe",
+    "Tuberculosis must be excluded in endemic areas with chronic symptoms"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the pathogen, support oxygenation, and monitor for deterioration.",
+   "h": "How it presents",
+   "p": "Patients typically present with acute onset of respiratory symptoms, though presentation can vary based on the causative organism and patient comorbidities. Key symptoms guide initial assessment and differential diagnosis.",
    "b": [
-    "First dose of empiric antibiotic within 1 hour of diagnosis.",
-    "Oxygen to keep SpO₂ ≥ 94 % (≥ 90 % in COPD).",
-    "Hydration, antipyretics, and chest physiotherapy for sputum clearance.",
-    "Re‑evaluate at 48 h; switch to oral route if clinically improving."
+    "Sudden fever and rigors (shaking chills) are classic presenting features",
+    "Productive cough often produces green or rust-coloured sputum",
+    "Pleuritic chest pain worsens with deep breathing or coughing",
+    "Dyspnoea (shortness of breath) may develop rapidly",
+    "Fatigue and malaise frequently accompany the acute illness",
+    "Chest discomfort may be mistaken for cardiac pain in some cases"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Early recognition of complications prevents mortality.",
+   "h": "Investigations",
+   "p": "Investigations aim to confirm the diagnosis, identify the causative organism when possible, and assess severity to guide management. In low-resource settings, focus is on bedside and simple tests.",
    "b": [
-    "Empyema – pleuritic pain, fever, pleural fluid pH < 7.2, glucose < 40 mg/dL; requires thoracentesis and drainage.",
-    "Lung abscess – cavitary lesion >2 cm on imaging, foul‑smelling sputum; treat prolonged antibiotics and consider surgical drainage.",
-    "Septic shock – MAP < 65 mmHg despite fluids, cold extremities, altered mental status; initiate aggressive fluid resuscitation and vasopressors.",
-    "Respiratory failure – rising PaCO₂, falling PaO₂; need high‑flow oxygen or non‑invasive ventilation."
+    "Chest X-ray is the key imaging study to demonstrate consolidation",
+    "Blood smear or rapid test may suggest tuberculosis in endemic regions",
+    "C-reactive protein or procalcitonin can help differentiate bacterial from viral causes",
+    "Pulse oximetry measures oxygen saturation to assess severity",
+    "Sputum Gram stain and culture are useful if laboratory services exist",
+    "Full blood count may show neutrophilia indicating bacterial infection"
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Children, pregnant women, and HIV‑positive patients need tailored approaches.",
+   "h": "Red flags and complications",
+   "p": "Pneumonia can rapidly progress to life-threatening hypoxaemia or respiratory failure, especially in young children, the elderly, or those with comorbidities. Early recognition of danger signs is critical for timely escalation.",
    "b": [
-    "Infants <2 months – consider viral (RSV) and bacterial (Group B Strep); give ampicillin plus gentamicin.",
-    "Pregnancy – avoid tetracyclines; use amoxicillin or ceftriaxone; monitor for pre‑term labour.",
-    "HIV with CD4 < 200 – add cotrimoxazole prophylaxis and consider TMP‑SMX for P. jirovecii if diffuse bilateral infiltrates.",
-    "Sickle cell disease – higher risk of pneumococcal infection; ensure pneumococcal vaccination and give high‑dose penicillin."
+    "New or worsening respiratory distress with use of accessory muscles",
+    "SpO2 below 90% on room air or rising oxygen requirement",
+    "Confusion, altered consciousness, or inability to maintain airway",
+    "Persistent high fever despite appropriate antibiotics for 48-72 hours",
+    "Hypotension or tachycardia out of proportion to fever",
+    "Signs of sepsis: cold extremities, reduced urine output, lactate elevation"
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "New or worsening infiltrate; pleural effusion; empyema; may be normal early in viral pneumonia"
+    },
+    {
+     "a": "Blood gas",
+     "b": "PaO2/FiO2 ratio < 300 indicates moderate ARDS; < 200 indicates severe; guide oxygen therapy"
+    }
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most patients recover with timely therapy; follow‑up ensures resolution and vaccination.",
+   "h": "Management",
+   "p": "Treatment targets the likely pathogen while supporting oxygenation and addressing severity. In low-resource settings, empiric therapy must balance efficacy with available agents and local resistance patterns.",
    "b": [
-    "Re‑check clinical status at 48–72 h; if no improvement, reassess diagnosis and antibiotics.",
-    "Chest X‑ray repeat at 2 weeks if persistent fever or cough.",
-    "Vaccinate against Streptococcus pneumoniae (PCV13 for children, PPSV23 for adults >65 yr or high‑risk).",
-    "Promote hand hygiene, reduce indoor smoke, and ensure HIV testing and treatment."
+    "Assess severity using WHO/CRB-65 or CURB-65 score; admit if score >= 2 or vital signs abnormal",
+    "Oxygen therapy: start at 2L/min via nasal cannula; titrate to keep SpO2 90-94% in adults, 92-96% in children",
+    "Hydration: oral fluids if able; avoid excessive IV fluids unless signs of shock or dehydration",
+    "Consider corticosteroids only in severe CAP with refractory shock or specific indications per local guideline"
+   ],
+   "t": [
+    {
+     "a": "CRB-65 score",
+     "b": "0 = low risk home; 1-2 consider admit; 3-4 severe hospital risk; based on confusion, RR > 30, SBP < 90, pulse > 100"
+    },
+    {
+     "a": "Procalcitonin",
+     "b": "Low levels (< 0.25 ng/mL) suggest viral or mild bacterial; rising levels support bacterial cause and need for antibiotics"
+    }
+   ]
+  },
+  {
+   "h": "Follow-up and prevention",
+   "p": "Resolution of infection and prevention of recurrence require completion of therapy, lifestyle measures, and addressing underlying risk factors. Public health measures are vital in high-burden settings.",
+   "b": [
+    "Review symptoms at 48-72 hours; expect early improvement; persistent or worsening symptoms warrant reassessment",
+    "Complete full antibiotic course; stop only if clinical stability achieved and local protocol allows shorter courses",
+    "Chest X-ray follow-up not routinely needed unless no improvement after 4-6 weeks or suspected complication",
+    "Smoking cessation and reduction of indoor air pollution lower future risk",
+    "Vaccination: pneumococcal conjugate vaccine (PCV) and influenza vaccine where available and recommended",
+    "Screen and treat HIV, TB, and manage chronic lung disease to reduce pneumonia burden"
+   ],
+   "t": [
+    {
+     "a": "Sputum culture",
+     "b": "Only if treatment failure; guide targeted therapy; results after 48-72 hours; do not delay empiric treatment"
+    },
+    {
+     "a": "HIV test",
+     "b": "Offer to all severe pneumonia patients; HIV increases risk of PCP and atypical infections; start ART if not on treatment"
+    }
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Several conditions mimic pneumonia clinically or on imaging, leading to misdiagnosis and inappropriate treatment. A careful history, examination, and targeted investigations differentiate them.",
+   "b": [
+    "Acute bronchitis: cough without fever or consolidation; viral; no antibiotic benefit",
+    "Pulmonary tuberculosis: subacute onset; night sweats; apical cavitation on X-ray; request Xpert MTB/RIF",
+    "Congestive heart failure: bilateral basal crackles; orthopnoea; elevated JVP; BNP or B-type natriureptide helpful",
+    "Lung cancer: weight loss; age > 50; persistent cough; mass or nodule on imaging; exclude with CT",
+    "COVID-19: dyspnea; bilateral ground-glass opacities; rapid antigen or PCR testing required",
+    "Empyema/parapneumonic effusion: pleural pain; fever; ultrasound shows fluid; may need drainage"
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray comparison",
+     "b": "Lobar consolidation favours pneumonia; interstitial pattern favours viral or TB; effusion suggests parapneumonic process"
+    },
+    {
+     "a": "Sputum Gram stain",
+     "b": "Neutrophils with bacteria typical pneumonia; eosinophils suggest eosinophilic pneumonia; few organisms may be colonising"
+    }
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Interpretation pitfalls are common in low‑resource settings.",
+   "p": "Investigation findings must be interpreted in the clinical context; isolated abnormalities may reflect colonisation, prior disease, or non-infectious processes. Over-reliance on tests without clinical correlation risks incorrect management.",
    "b": [
-    "Normal WCC does not exclude bacterial pneumonia in HIV or malnourished patients.",
-    "Chest X‑ray may be falsely negative early in disease; rely on clinical criteria.",
-    "CRP can be elevated in malaria; use malaria rapid test to differentiate.",
-    "Sputum Gram stain may show normal flora; do not withhold antibiotics if clinical picture fits."
+    "White cell count may be normal or low in viral pneumonia; raised neutrophils support bacterial but not diagnostic alone",
+    "Procalcitonin can be elevated in severe viral infections or post-operative state; not specific for bacterial pneumonia",
+    "Chest X-ray may be normal early in the course; do not withhold antibiotics if clinical suspicion remains high",
+    "Sputum culture colonisation: many patients have bacteria in airways without infection; treat clinical picture not just culture",
+    "Pleural fluid pH > 7.2 often indicates simple transudate or uncomplicated parapneumonic effusion; < 7.2 suggests empyema",
+    "Oxygen saturation may improve with supplemental O2 but underlying cause may persist; assess trend and effort"
+   ],
+   "t": [
+    {
+     "a": "PCR respiratory panel",
+     "b": "Detects viruses (influenza, RSV, SARS-CoV-2); positive result does not exclude bacterial co-infection; use with clinical judgement"
+    },
+    {
+     "a": "Serum lactate",
+     "b": "Elevated lactate indicates tissue hypoperfusion; sepsis screen; trend matters more than single value for resuscitation"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Respiratory rate > 30/min (adult) or > 60/min (child) with inability to speak full sentences",
-  "SpO₂ < 90 % on room air",
-  "Systolic blood pressure < 90 mmHg or MAP < 65 mmHg",
-  "New confusion or decreased consciousness",
-  "Persistent high fever > 39 °C despite antipyretics for > 48 h"
+  "Difficulty breathing or inability to speak in full sentences",
+  "Persistent high fever unresponsive to antipyretics",
+  "Coughing up blood or rust-coloured sputum",
+  "Signs of severe dehydration (no urine output, dry mouth)",
+  "Confusion, drowsiness or inability to stay awake",
+  "Chest pain that worsens with breathing",
+  "Rapid heart rate (over 100 beats per minute) with low blood pressure"
  ],
  "faq": [
   {
-   "q": "Why is amoxicillin preferred over macrolides in most East African patients?",
-   "a": "Local resistance data show low macrolide resistance but high penicillin susceptibility; amoxicillin is cheap, widely available, and covers the most common pathogen, S. pneumoniae."
+   "q": "How is pneumonia diagnosed in a resource-limited setting?",
+   "a": "Clinical diagnosis based on fever, cough, and focal chest signs; chest X-ray is reserved for severe cases or failure to improve on treatment."
   },
   {
-   "q": "Can a normal chest X‑ray rule out pneumonia?",
-   "a": "No. Early infiltrates may be invisible; clinical signs and severity scores guide treatment even when the film is normal."
+   "q": "What is the first-line antibiotic for outpatient pneumonia?",
+   "a": "Amoxicillin is the recommended first-line treatment; doxycycline is an alternative for penicillin-allergic patients."
   },
   {
-   "q": "When should I add anaerobic coverage?",
-   "a": "If the history suggests aspiration (e.g., recent vomiting, alcohol intoxication, neurological impairment) or if sputum is foul‑smelling, add metronidazole or clindamycin."
+   "q": "Can pneumonia be prevented?",
+   "a": "Yes, through vaccination (e.g., pneumococcal conjugate vaccine), smoking cessation, and good infection control practices."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with HIV (CD4 150) presents with fever, cough and pleuritic chest pain; what initial antibiotics would you choose and why? — Amoxicillin plus metronidazole for typical/aspiration coverage; consider adding TMP‑SMX if P. jirovecii suspected because CD4 < 200.",
-  "A child aged 3 years has a respiratory rate of 68/min, fever 38.5 °C, and crackles over the right lower lung; chest X‑ray unavailable. How do you decide on admission? — Use WHO IMCI criteria: fast breathing plus chest indrawing or danger sign → admit for IV antibiotics and oxygen.",
-  "Explain how CURB‑65 is calculated and how it influences disposition. — Assign one point each for Confusion, Urea >7 mmol/L, Respiratory rate ≥30/min, Blood pressure (systolic <90 mmHg or diastolic ≤60 mmHg), Age ≥65 yr; ≥2 points → hospitalise, ≥3 → consider ICU.",
-  "A patient on day 3 of ceftriaxone develops pleuritic pain and a new dullness on percussion; pleural fluid analysis shows pH 7.1, glucose 30 mg/dL, neutrophil predominance. What is the diagnosis and next step? — Empyema; insert chest tube drainage and continue antibiotics.",
-  "Why is a sputum Gram stain of normal flora not sufficient to stop antibiotics in a patient with classic pneumonia signs? — In low‑resource settings, sputum quality may be poor; clinical syndrome and severity guide therapy regardless of culture.",
-  "Describe the pathophysiological reason for hypoxaemia in lobar pneumonia. — Consolidated alveoli are filled with exudate, eliminating ventilation while perfusion continues, creating a right‑to‑left shunt and lowering arterial oxygen.",
-  "A 70‑year‑old woman with hypertension presents with confusion, RR 32, BP 85/50, urea 9 mmol/L. What is her CURB‑65 score and management? — Score 4 (confusion, urea, RR, BP); admit to high‑dependency unit, start IV broad‑spectrum antibiotics and aggressive fluid resuscitation.",
-  "When is it appropriate to use doxycycline instead of amoxicillin? — When atypical organisms are suspected (young adult, dry cough, no lobar consolidation) or when penicillin allergy exists.",
-  "What are the key differences between aspiration pneumonia and typical bacterial pneumonia on imaging? — Aspiration often shows right lower‑lobe infiltrate, may be patchy or cavitary; typical bacterial pneumonia shows lobar consolidation.",
-  "A patient with malaria test positive and also meets pneumonia criteria. How do you prioritize treatment? — Treat both simultaneously; give antimalarial therapy and start empiric antibiotics because co‑infection is common and delaying antibiotics increases mortality.",
-  "Explain why pulse oximetry is preferred over arterial blood gas in district hospitals. — It is non‑invasive, rapid, requires no laboratory, and provides a reliable surrogate for oxygenation to guide oxygen therapy.",
-  "What vaccination strategies reduce community‑acquired pneumonia burden in East Africa? — Routine infant PCV13, adult PPSV23 for >65 yr or chronic disease, and influenza vaccination for high‑risk groups."
+  "What is the most common cause of community-acquired pneumonia in adults? — Streptococcus pneumoniae is the leading bacterial cause worldwide.",
+  "How does viral pneumonia differ from bacterial pneumonia on examination? — Viral often presents with more diffuse wheeze and less consolidation; bacterial typically shows lobar consolidation with focal crackles.",
+  "Why is amoxicillin preferred over macrolides as first-line therapy in many settings? — Streptococcus pneumoniae resistance to macrolides is common; amoxicillin covers penicillin-susceptible strains effectively.",
+  "What danger sign on examination suggests a parapneumonic effusion or empyema developing? — New or worsening pleuritic chest pain with decreased breath sounds at the base suggests fluid in the pleural space.",
+  "Which clinical feature reliably distinguishes pneumonia from acute bronchitis? — Pneumonia involves consolidation (focal dullness to percussion and bronchial breath sounds); bronchitis typically does not.",
+  "What is the recommended duration of antibiotic treatment for uncomplicated pneumonia in a previously healthy adult? — Five days of an appropriate antibiotic is non-inferior to longer courses; stop when the patient is afrile and symptoms improve.",
+  "Why should cough suppressants be used cautiously in pneumonia? — Suppressing the cough may hinder clearance of secretions and increase risk of complications like atelectasis or empyema.",
+  "What is the significance of rust-coloured sputum in the clinical assessment? — Rust-coloured sputum suggests alveolar bleeding, commonly associated with pneumococcal pneumonia, but its presence does not change first-line antibiotic choice.",
+  "When should a patient with suspected pneumonia be admitted to hospital? — Admission is warranted if the patient has vital sign instability, high severity scores (e.g., CURB-65 score of 2 or more), or lives alone without reliable follow-up.",
+  "What is the role of chest X-ray in the initial workup of pneumonia? — Not routine; obtain if the patient is older, has high fever, tachycardia, tachypnoea, or focal chest signs to confirm consolidation and exclude other pathology.",
+  "How does aspiration pneumonia differ in typical location and microbiology from typical community-acquired pneumonia? — Aspiration pneumonia commonly affects the right lower lobe and is caused by anaerobes and mixed flora, unlike the typical lobar pattern and Streptococcus pneumoniae of CAP."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old farmer presents with sudden fever, productive cough and pleuritic chest pain. On auscultation, there is bronchial breath sounds over the right lower lobe. Which pathogen is most likely responsible?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Haemophilus influenzae",
+    "Mycoplasma pneumoniae",
+    "Chlamydophila pneumoniae",
+    "Legionella pneumophila"
+   ],
+   "a": 0,
+   "e": "Streptococcus pneumoniae is the commonest cause of lobar consolidation with rust‑colored sputum and bronchial breath sounds. Mycoplasma and Chlamydophila usually give interstitial patterns; Haemophilus and Legionella are less common in this setting."
+  },
+  {
+   "q": "A 65‑year‑old patient with chronic heart failure develops fever and productive cough. Chest X‑ray shows a new right lower lobe consolidation. Which feature best differentiates pneumonia from heart failure exacerbation?",
+   "o": [
+    "Presence of pleuritic chest pain",
+    "Systolic murmur",
+    "Elevated jugular venous pressure",
+    "Pulmonary crackles bilaterally",
+    "Weight gain"
+   ],
+   "a": 0,
+   "e": "Pleuritic pain is typical of pneumonia; heart failure usually presents with bilateral crackles, JVP elevation, and weight gain without sharp chest pain."
+  },
+  {
+   "q": "Which investigation is most useful to confirm the diagnosis of community‑acquired pneumonia in a low‑resource setting when the patient is stable?",
+   "o": [
+    "Chest X‑ray",
+    "Complete blood count",
+    "Sputum Gram stain",
+    "Pulse oximetry",
+    "Blood culture"
+   ],
+   "a": 0,
+   "e": "Chest X‑ray is the standard confirmatory test for consolidation. CBC, sputum Gram stain, and pulse oximetry aid assessment but do not confirm pneumonia."
+  },
+  {
+   "q": "A patient with pneumonia develops a pleural effusion that is exudative, neutrophil‑rich, and pH 7.10. What is the most likely complication?",
+   "o": [
+    "Parapneumonic effusion",
+    "Empyema",
+    "Pleural empyema",
+    "Bronchopleural fistula",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "An exudative, neutrophil‑rich fluid with low pH indicates empyema, a collection of pus in the pleural space. Parapneumonic effusion is usually transudative and less acidic."
+  },
+  {
+   "q": "Which of the following is NOT a typical feature of lobar pneumonia on auscultation?",
+   "o": [
+    "Bronchial breath sounds",
+    "Crepitations over the affected lobe",
+    "Bronchial breathing with a hollow sound",
+    "Consolidation breath sounds",
+    "Auscultatory dullness"
+   ],
+   "a": 2,
+   "e": "Bronchial breathing with a hollow sound is not characteristic; bronchial breath sounds are hollow and resonant. Consolidation breath sounds are present, and dullness may be heard."
+  },
+  {
+   "q": "A 40‑year‑old patient with a history of alcohol abuse presents with fever and right lower lobe consolidation. Which complication is most likely due to aspiration?",
+   "o": [
+    "Pulmonary embolism",
+    "Lung abscess",
+    "Bronchial asthma",
+    "Interstitial lung disease",
+    "Pulmonary hypertension"
+   ],
+   "a": 1,
+   "e": "Aspiration pneumonia often leads to lung abscess formation, especially in the right lower lobe. Pulmonary embolism and other options are unrelated to aspiration."
+  },
+  {
+   "q": "A 5-year-old child presents with fever, cough, and respiratory distress. Which finding on chest examination is most suggestive of lower zone consolidation?",
+   "o": [
+    "Apex hyper-resonance",
+    "Tracheal tug",
+    "Reduced air entry at lung base",
+    "Clubbing of fingers",
+    "Precordial bulge"
+   ],
+   "a": 2,
+   "e": "Reduced air entry at the lung base indicates consolidation in the lower zones. Apex hyper-resonance suggests hyperinflation; tracheal tug suggests tracheal deviation; clubbing is a chronic sign; precordial bulge indicates right ventricular heave."
+  },
+  {
+   "q": "A 35-year-old male with HIV presents with subacute onset fever and dry cough. Sputum microscopy shows acid-fast bacilli. Which antibiotic is the most appropriate initial treatment?",
+   "o": [
+    "Amoxicillin",
+    "Cotrimoxazole",
+    "Doxycycline",
+    "Ceftriaxone",
+    "Azithromycin"
+   ],
+   "a": 1,
+   "e": "Cotrimoxazole is first-line for suspected tuberculosis in HIV-positive patients. Amoxicillin and ceftriaxone treat typical bacterial pneumonia; doxycycline and azithromycin are alternatives for atypical organisms, not confirmed TB."
+  },
+  {
+   "q": "A patient with suspected parapneumonic effusion has pleural fluid pH 7.15. What is the most appropriate next step?",
+   "o": [
+    "Observation only",
+    "Tube thoracostomy",
+    "Intrapleural fibrinolytic therapy",
+    "CT scan of chest",
+    "Refer for video-assisted thoracoscopic surgery"
+   ],
+   "a": 1,
+   "e": "A pleural fluid pH < 7.20 indicates a complicated parapneumonic effusion or empyema, requiring drainage via tube thoracostomy. Observation is inappropriate; CT and surgery are reserved for specific failure scenarios."
+  },
+  {
+   "q": "A 65-year-old patient with newly diagnosed pneumonia has confusion but no focal neurological signs. What is the most likely cause?",
+   "o": [
+    "Stroke",
+    "Urosepsis",
+    "Hypoxaemia from pneumonia",
+    "Metabolic encephalopathy due to dehydration",
+    "Delirium tremens"
+   ],
+   "a": 2,
+   "e": "Confusion in an elderly patient with pneumonia is most commonly due to hypoxaemia and the systemic inflammatory response. While dehydration and urosepsis can contribute, the primary driver is the pulmonary process."
+  },
+  {
+   "q": "A patient returning from a rural area presents with fever and productive cough. Sputum Gram stain shows numerous neutrophils and intracellular Gram-negative rods. Which complication should be specifically excluded?",
+   "o": [
+    "Lung abscess",
+    "Empyema",
+    "Necrotising pneumonia",
+    "Bronchiectasis",
+    "Pleural effusion"
+   ],
+   "a": 2,
+   "e": "The presence of intracellular Gram-negative rods suggests aspiration pneumonia, which can progress to necrotising pneumonia (cavitation). The other options are broader complications; necrotising pneumonia is the specific entity linked to this microbiological picture."
+  },
+  {
+   "q": "A 40-year-old female with 3 days of fever and pleuritic chest pain has a pleural rub on examination. Chest X-ray shows blunting of the costophrenic angle. What is the most likely diagnosis?",
+   "o": [
+    "Community-acquired pneumonia",
+    "Pulmonary embolism",
+    "Parapneumonic effusion",
+    "Spontaneous pneumothorax",
+    "Tuberculous pleurisy"
+   ],
+   "a": 2,
+   "e": "Pleuritic pain with a pleural rub and costophrenic angle blunting on CXR are classic for a parapneumonic effusion. Pulmonary embolism typically lacks a rub; pneumothorax shows hyper-resonance; TB pleurisy usually has a more insidious onset."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four key features of typical bacterial pneumonia presentation.",
+   "marks": 5,
+   "answer": "Sudden onset of fever and chills; productive cough with rust-colored sputum; pleuritic chest pain; and dyspnea. Physical signs may include bronchial breathing and crackles over the affected area."
+  },
+  {
+   "q": "Describe the clinical significance of a pleural rub in a patient with pneumonia.",
+   "marks": 5,
+   "answer": "A pleural rub indicates pleural inflammation (pleuritis) often due to underlying pleural involvement such as parapneumonic effusion or empyema. It suggests the infection has extended beyond the lung parenchyma into the pleural space."
+  },
+  {
+   "q": "Outline the indications for chest imaging in suspected pneumonia according to standard guidelines.",
+   "marks": 5,
+   "answer": "Chest X-ray is indicated for older patients, those with high fever, tachycardia, tachypnoea, or focal chest signs. It is not routinely performed in young, fit patients with typical viral symptoms and no red flags."
+  },
+  {
+   "q": "Differentiate between parapneumonic effusion and empyema based on pleural fluid analysis.",
+   "marks": 5,
+   "answer": "Parapneumonic effusion typically has a neutrophil predominance, pH > 7.2, and may be sterile. Empyema is defined by pus in the pleural space, pH < 7.2, positive Gram stain or culture, and often loculated fluid on imaging."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, and management of lobar pneumonia.",
+   "marks": 20,
+   "answer": "Lobar pneumonia typically involves consolidation of an entire lung lobe due to bacterial infection, most commonly Streptococcus pneumoniae. Pathophysiology begins with alveolar inflammation and exudate filling air spaces, leading to consolidation. Clinical presentation features sudden onset of high fever, rigors, productive cough with rust-colored sputum, pleuritic chest pain, and dyspnea. Physical examination may reveal bronchial breathing, egophony, and crackles over the affected area. Complications can include pleural effusion, empyema, or lung abscess. Management involves prompt antibiotic therapy; amoxicillin or doxycycline is first-line for outpatient treatment, while severe cases require hospitalization, oxygen support, and broader antibiotic coverage. Corticosteroids are not routinely recommended. Early mobilization and supportive care are essential."
+  },
+  {
+   "q": "Explain the diagnostic approach and treatment principles for a patient with suspected empyema in a low-resource setting.",
+   "marks": 20,
+   "answer": "Empyema is suspected in a patient with recent pneumonia, pleuritic chest pain, fever, and signs of pleural effusion. Diagnosis is confirmed by chest X-ray or ultrasound showing loculated fluid, and diagnostic thoracentesis with analysis showing pus, pH < 7.2, positive Gram stain, and neutrophil predominance. In low-resource settings, bedside ultrasound is valuable. Treatment involves intravenous antibiotics covering anaerobes and typical pathogens, and chest tube drainage if fluid is loculated or infected. Surgical intervention or fibrinolytic therapy (e.g., tPA/DNase) may be considered for trapped lung. Close monitoring for re-expansion pulmonary edema is necessary after drainage."
+  }
  ],
  "related": [
-  "Tuberculosis",
-  "Acute bronchitis",
-  "Heart failure",
+  "Lobar pneumonia",
+  "Viral pneumonia",
   "Empyema",
-  "HIV‑associated lung disease",
-  "Malaria",
-  "Vaccination in low‑resource settings"
+  "Lung abscess",
+  "Heart failure",
+  "Tuberculosis",
+  "Bronchitis",
+  "Pleural effusion"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-18",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-20",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-18",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-20",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
