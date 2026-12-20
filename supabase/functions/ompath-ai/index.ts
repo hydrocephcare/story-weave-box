@@ -23,6 +23,7 @@ const publicAssistHits=new Map<string,number[]>();
 const publicTopicHits=new Map<string,number[]>();
 const publicTranscribeHits=new Map<string,number[]>();
 // Coalesce simultaneous requests for the same topic within this warm edge-function isolate.
+const topicPartCache=new Map<string,unknown>();
 const activeTopicWrites=new Map<string,number>();
 const GEM=["gemini-3.8-flash","gemini-3.5-flash-lite"];
 const GROQ=["openai/gpt-oss-120b","openai/gpt-oss-20b"];
@@ -216,8 +217,8 @@ Deno.serve(async(req:Request)=>{
     activeTopicWrites.set(slug,now);
     try {
       const generated=await generateReviewedTopicPage(
-        {name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},
-        {env,fetchImpl:fetch,timeoutMs:75000,maxFixRounds:1}
+        {name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch,partCache:topicPartCache},
+        {env,fetchImpl:fetch,timeoutMs:55000,maxFixRounds:0}
       );
       const page=generated.page;
       if(!page?.medical)return reply({status:"rejected"},422,origin);
