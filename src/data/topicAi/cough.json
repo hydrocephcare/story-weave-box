@@ -1,645 +1,357 @@
 {
  "medical": true,
- "clinicalScope": "Acute and chronic cough in adult patients in low‑resource East African hospitals",
+ "clinicalScope": "Cough in a Year 4 clinical student preparing for ward rounds and exams in low-resource settings",
+ "title": "Cough Essentials",
  "subject": "Medicine",
- "summary": "Cough is the most common symptom of respiratory disease. In East Africa it often reflects infections, asthma, TB or post‑tubercular changes. Clinicians must use focused history, simple exams and limited tests to identify the cause and start appropriate treatment.",
+ "summary": "Cough is a protective reflex clearing the airways. Chronic cough persists beyond 8 weeks and signals underlying respiratory, cardiac, or environmental pathology requiring systematic assessment.",
  "aka": [
   "Tussis",
-  "Coughing"
+  "Productive/non-productive cough"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Cough is a protective reflex that clears the airway. In low‑resource settings it is the most frequent reason for clinic visits, with viral infections, TB and asthma as leading causes.",
+   "h": "Definition and diagnosis",
+   "p": "Cough is a defensive reflex clearing secretions from the lower airways. Chronic cough lasts 8 weeks or more; acute cough resolves in under 3 weeks.",
    "b": [
-    "Acute cough <3 weeks",
-    "Chronic cough ≥8 weeks",
-    "Most common in adults 30–50 years",
-    "Higher prevalence in rural areas due to TB"
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In East Africa the hierarchy of causes differs from high‑income countries.",
-   "b": [
-    "Viral upper respiratory infection (common cold)",
-    "Acute bronchitis",
-    "Pneumonia (bacterial or TB)",
-    "Asthma (often undiagnosed)",
-    "Post‑tubercular bronchiectasis",
-    "HIV‑associated PCP",
-    "ACE‑inhibitor use",
-    "Environmental dust exposure"
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Cough is triggered by afferent fibres in the larynx, trachea and bronchi that sense irritation.",
-   "b": [
-    "Irritation → afferent signal to medulla",
-    "Medulla activates efferent vagal and spinal pathways",
-    "Effector phase: glottic closure, abdominal muscle contraction, expiratory airflow"
-   ],
-   "t": [
-    {
-     "a": "Cytokine profile",
-     "b": "Indicates inflammatory drive"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "History and physical exam reveal clues to the underlying pathology.",
-   "b": [
-    "Acute dry cough with colds",
-    "Productive cough with purulent sputum in bacterial pneumonia",
-    "Nocturnal cough suggests asthma",
-    "Hemoptysis points to TB or bronchiectasis",
-    "Weight loss and night sweats raise TB suspicion"
-   ],
-   "t": [
-    {
-     "a": "Sputum colour",
-     "b": "Purulent = bacterial infection"
-    }
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A structured history and focused exam are essential.",
-   "b": [
-    "Onset, duration, dry/productive",
-    "Triggers (dust, cold, exercise)",
-    "Associated fever, weight loss, night sweats",
-    "Examination: auscultation for wheeze, crackles, bronchial breath sounds",
-    "Check for wheeze at rest vs. exertion",
-    "Look for post‑tussive vomiting"
-   ],
-   "t": [
-    {
-     "a": "Peak expiratory flow",
-     "b": "Normal in infection"
-    }
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "List of conditions that mimic cough.",
-   "b": [
-    "Asthma",
-    "Bronchiectasis",
-    "Tuberculosis",
-    "Pneumonia",
-    "Upper airway cough syndrome",
-    "ACE‑inhibitor cough",
-    "Lung cancer",
-    "Post‑viral cough"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows tree‑in‑bud in TB"
-    }
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Limited tests are available; use them judiciously.",
-   "b": [
-    "Sputum microscopy for AFB (TB) – positive = TB",
-    "Rapid antigen test for influenza – positive = viral",
-    "Chest X‑ray – look for infiltrate, cavity, bronchiectasis",
-    "Pulse oximetry – SpO₂ <90% = severe hypoxia",
-    "Spirometry (if available) – reversible obstruction = asthma"
-   ],
-   "t": [
-    {
-     "a": "AFB smear",
-     "b": "Negative does not rule out TB"
-    }
+    "Cough lasting 8 weeks or more defines chronic cough",
+    "Acute cough usually resolves within 3 weeks without treatment",
+    "Productive cough expels sputum; non-productive is dry",
+    "Smoking history and occupational exposures are key risk factors",
+    "TB must be excluded in chronic cough from endemic regions"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Classify cough to guide urgency and treatment.",
+   "p": "Severity is graded by impact on daily life, sleep, and associated features like haemoptysis or weight loss; staging helps guide investigation urgency.",
    "b": [
-    "Acute <3 weeks – usually self‑limited",
-    "Chronic 3–8 weeks – investigate",
-    "Chronic >8 weeks – treat underlying disease"
+    "Severe cough disrupts sleep and daily activities",
+    "Haemoptysis or weight loss indicates higher urgency",
+    "Staging often correlates with duration and underlying cause",
+    "In low-resource settings, TB is a leading cause of severe chronic cough",
+    "Response to initial treatment helps refine severity assessment"
+   ]
+  },
+  {
+   "h": "Causes, most likely first",
+   "p": "In low-resource settings, infectious and environmental causes predominate; elsewhere, asthma, reflux, and ACE-inhibitors are common.",
+   "b": [
+    "Post-infectious cough can persist weeks after acute infection",
+    "TB remains a leading cause of chronic cough in East Africa",
+    "Bronchiectasis often follows untreated or severe pneumonia",
+    "Upper airway cough syndrome from sinus disease is frequent",
+    "ACE-inhibitor use can induce chronic dry cough"
+   ]
+  },
+  {
+   "h": "How it presents",
+   "p": "History should define duration, character, triggers, and red flags; examination localises the likely cause and excludes emergency pathology.",
+   "b": [
+    "Onset acute suggests infection; insidious onset suggests chronic disease",
+    "Nocturnal cough strongly suggests asthma or reflux",
+    "Diurnal variation helps differentiate asthma from COPD",
+    "Auscultation may reveal wheeze, crackles, or reduced air entry",
+    "Red flags: haemoptysis, dyspnoonia, or unilateral crackles"
+   ]
+  },
+  {
+   "h": "Investigations",
+   "p": "Investigations target the suspected underlying cause in a cough lasting more than three weeks. In low-resource settings, focus on sputum microscopy, chest radiography and simple lung function assessment.",
+   "b": [
+    "Sputum microscopy for acid-fast bacilli: request three specimens on separate days; two positive diagnoses active pulmonary tuberculosis",
+    "Chest radiograph: look for upper-zone cavitation, infiltrates or pleural effusion; a normal film makes TB less likely",
+    "Peak expiratory flow (PEF) or spirometry: reduced FEV1/FVC ratio supports asthma or COPD; portable spirometers are available in district hospitals",
+    "Blood count: eosinophilia suggests allergic or eosinophilic bronchitis; neutrophilia may indicate bacterial infection",
+    "C-reactive protein (CRP) or erythrocyte sedimentation rate (ESR): raised values indicate active inflammation; useful to monitor treatment response"
    ],
    "t": [
     {
-     "a": "WHO TB staging",
-     "b": "Stage 4: severe disease with weight loss"
+     "a": "Sputum Xpert MTB/RIF",
+     "b": "Rapid molecular test for TB and rifampicin resistance; positive result confirms TB, negative does not exclude if clinical suspicion remains"
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "May show apical infiltrates or cavitation in TB; may show hyperinflation or wheeze in asthma; appearance guides further action"
     }
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Factors that mask or worsen cough.",
+   "h": "Red flags and complications",
+   "p": "Identify warning features that suggest severe disease, TB complications or life-threatening conditions requiring urgent action.",
    "b": [
-    "HIV infection – atypical presentations",
-    "Malnutrition – blunted inflammatory response",
-    "Co‑existing malaria – fever may be attributed to malaria"
-   ],
-   "t": [
-    {
-     "a": "HbA1c",
-     "b": "High HbA1c → impaired immunity"
-    }
+    "Persistent fever, night sweats and weight loss: screen for TB; complications include bronchiectasis or empyema",
+    "Dyspnoea at rest, cyanosis or use of accessory muscles: indicates respiratory failure; start oxygen and consider ICU transfer",
+    "Stridor or hoarseness: suggests upper-airway obstruction or recurrent laryngeal nerve involvement; urgent ENT assessment",
+    "Pneumothorax signs: sudden chest pain and breathlessness; confirm with clinical examination and chest X-ray"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause first, then supportive care.",
+   "h": "Management",
+   "p": "Management is directed at the underlying cause; symptomatic relief alone is insufficient if TB, asthma or bronchiectasis is present. Use WHO and national TB programme guidelines.",
    "b": [
-    "If viral: rest, fluids, antitussives (codeine sparingly)",
-    "If bacterial pneumonia: empiric antibiotics (amoxicillin or amoxicillin‑clavulanate)",
-    "If TB: start DOTS regimen",
-    "If asthma: inhaled β2‑agonist, consider inhaled steroids",
-    "If ACE‑inhibitor cough: switch drug",
-    "If post‑tussive vomiting: advise hydration and antiemetics"
-   ],
-   "t": [
-    {
-     "a": "Antibiotic choice",
-     "b": "Avoid macrolides if resistance common"
-    }
+    "TB suspected: start first-line anti-TB therapy (isoniazid, rifampicin, pyrazinamide, ethambutol) after sputum sampling; treat for 6 months with continuation phase",
+    "Asthma or COPD: inhaled bronchodilator (salbutamol) and inhaled corticosteroid (beclometasone); ensure correct inhaler technique",
+    "Post‑infectious cough: reassure, simple expectorant if productive; avoid unnecessary antibiotics unless bacterial infection confirmed",
+    "ACE‑inhibitor cough: switch to alternative antihypertensive (e.g. ARB or calcium‑channel blocker) if timing fits",
+    "Bronchiectasis: airway clearance techniques, physiotherapy; treat acute exacerbations with antibiotics covering common organisms"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Identify urgent situations.",
+   "h": "Follow-up and prevention",
+   "p": "Ensure treatment completion, symptom resolution and address modifiable risk factors. Provide health education to reduce transmission and recurrence.",
    "b": [
-    "Shortness of breath with SpO₂ <90%",
-    "Rapid weight loss >10%",
-    "Persistent fever >7 days",
-    "Signs of sepsis (tachycardia, hypotension)"
-   ],
-   "t": [
-    {
-     "a": "SpO₂",
-     "b": "Consider transfer to higher facility"
-    }
+    "TB treatment follow-up: sputum smear or Xpert at month 2 and end of treatment to confirm conversion; default tracing in community settings",
+    "Asthma: peak flow chart at each visit; adjust therapy if symptoms or PEF variability persists",
+    "Smoking cessation: advise quitting; offer nicotine replacement or counselling if available",
+    "Infection prevention: cover cough, perform hand hygiene; BCG vaccination according to national policy",
+    "Bronchiectasis: annual chest physiotherapy review; treat underlying cause (e.g. allergic bronchopulmonary aspergillosis) if identified"
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Adjust approach for vulnerable patients.",
+   "h": "Often confused with",
+   "p": "Cough is a protective reflex, not a disease. Students frequently confuse its causes or mistake one condition for another, especially in low-resource settings where TB and asthma share overlapping features.",
    "b": [
-    "Pregnancy – avoid certain antibiotics",
-    "Elderly – atypical presentations",
-    "Children – higher risk of viral infections"
+    "Chronic bronchitis is defined by productive cough on most days for at least three months in two consecutive years; acute bronchitis is self-limiting and should not be labelled chronic bronchitis.",
+    "Upper-airway cough syndrome (post-nasal drip from rhinitis or sinusitis) causes nocturnal and early-morning cough often mistaken for asthma.",
+    "Gastro-oesophageal reflux disease causes chronic cough with or without heartburn; many patients have no oesophageal symptoms at all.",
+    "ACE-inhibitor cough is dry, starts within weeks of the drug, and persists up to one month after stopping; it is often missed because blood pressure is being managed.",
+    "Pulmonary tuberculosis and bronchial carcinoma both cause chronic cough with weight loss; assuming one excludes the other is a dangerous error.",
+    "Cough-variant asthma presents with cough as the sole symptom without audible wheeze; spirometry with bronchodilator reversibility testing is needed to distinguish it."
    ],
    "t": [
     {
-     "a": "Pregnancy category",
-     "b": "Avoid fluoroquinolones"
-    }
-   ]
-  },
-  {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most coughs resolve with treatment; prevention focuses on infection control.",
-   "b": [
-    "Vaccination against influenza and pneumococcus",
-    "Smoking cessation",
-    "Dust control in homes",
-    "Prompt TB treatment reduces transmission"
-   ],
-   "t": [
+     "a": "Duration of cough",
+     "b": "Acute cough lasts under three weeks; subacute three to eight weeks; chronic cough eight weeks or longer. Duration guides the differential list."
+    },
     {
-     "a": "Follow‑up",
-     "b": "Repeat sputum if TB suspected"
+     "a": "Sputum character",
+     "b": "Purulent sputum suggests bacterial infection or bronchiectasis; blood-stained sputum (haemoptysis) raises TB, bronchiectasis, or malignancy; clear/white sputum favours asthma or viral causes."
+    },
+    {
+     "a": "Response to empiric therapy",
+     "b": "Failure to improve on antibiotics for acute cough suggests viral aetiology or non-infective cause; failure on asthma therapy suggests alternative diagnosis."
     }
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Be aware of false negatives and normal findings that may hide disease.",
+   "p": "Investigation results in cough workup can be falsely reassuring or falsely alarming, especially when pre-test probability is not considered alongside the result.",
    "b": [
-    "AFB smear negative in early TB",
-    "Chest X‑ray normal in early COPD",
-    "Spirometry may be normal in mild asthma"
+    "A normal chest radiograph does not exclude TB, asthma, or early bronchiectasis; sputum GeneXpert or culture may still be needed in high-prevalence settings.",
+    "Spirometry showing normal baseline flow does not rule out cough-variant asthma; bronchodilator reversibility or bronchial challenge testing is required.",
+    "A tuberculin skin test may be negative in disseminated TB, malnutrition, or HIV coinfection despite active disease.",
+    "Sputum smear microscopy for acid-fast bacilli has low sensitivity in paucibacillary disease; a negative smear does not exclude pulmonary TB.",
+    "Peak flow variability recorded during an acute exacerbation may overestimate long-term asthma severity; repeat testing when stable is needed.",
+    "Eosinophil count in blood may be normal in non-eosinophilic asthma or suppressed by concurrent infection or corticosteroid use."
    ],
    "t": [
     {
-     "a": "AFB smear",
-     "b": "Repeat after 2 weeks if high suspicion"
+     "a": "Sputum GeneXpert (Xpert MTB/RIF)",
+     "b": "Detects Mycobacterium tuberculosis DNA and rifampicin resistance; more sensitive than smear but still misses some culture-positive cases; use when TB is clinically suspected regardless of smear result."
+    },
+    {
+     "a": "Chest radiograph in TB",
+     "b": "In HIV-positive patients, apical cavitation may be absent and hilar lymphadenopathy may predominate; a 'normal' film can coexist with culture-positive disease."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe shortness of breath with SpO₂ <90%",
-  "Rapid weight loss >10%",
-  "Persistent fever >7 days",
-  "Signs of sepsis"
+  "Cough with haemoptysis or blood-stained sputum",
+  "Cough lasting more than 8 weeks without improvement",
+  "High fever with rapid breathing or chest indrawing",
+  "Difficulty breathing or inability to complete sentences",
+  "Unexplained weight loss with cough"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of chronic cough in East Africa?",
-   "a": "Tuberculosis and post‑tubercular bronchiectasis are common, along with asthma."
+   "q": "What is the definition of chronic cough?",
+   "a": "Cough lasting 8 weeks or longer in adults."
   },
   {
-   "q": "When is a chest X‑ray mandatory?",
-   "a": "Any cough >3 weeks, hemoptysis, or signs of pneumonia or TB."
+   "q": "When should a cough with sputum be investigated?",
+   "a": "If productive cough persists beyond 3 weeks or contains blood."
   },
   {
-   "q": "Can a cough be a sign of heart failure?",
-   "a": "Yes, especially if associated with orthopnea, crackles and nocturnal cough."
+   "q": "Can asthma present only as a cough without wheeze?",
+   "a": "Yes, cough-variant asthma may present with isolated dry cough, often nocturnal."
   }
  ],
  "exam": [
-  "What is the first investigation you would order for a patient with a 4‑week productive cough and weight loss? — Sputum AFB smear to rule out TB.",
-  "In a patient with nocturnal dry cough and wheeze, what drug class is first line? — Short‑acting β2‑agonist inhaler.",
-  "A patient on an ACE inhibitor develops a dry cough. What is the most appropriate management? — Discontinue ACE inhibitor and switch to an ARB.",
-  "Why is a negative sputum AFB not sufficient to rule out TB in a high‑prevalence area? — Early disease may have low bacillary load; repeat testing or use GeneXpert.",
-  "What is the significance of a normal spirometry in a patient with chronic cough? — May still have asthma; consider bronchodilator challenge.",
-  "What is the role of antitussives in viral cough? — They relieve symptoms but do not treat the underlying infection.",
-  "How do you differentiate bacterial pneumonia from viral bronchitis on exam? — Presence of focal crackles, bronchial breath sounds, and consolidation on X‑ray.",
-  "What is the recommended antibiotic for community‑acquired pneumonia in a setting with high macrolide resistance? — Amoxicillin or amoxicillin‑clavulanate.",
-  "Why is post‑tussive vomiting a red flag? — It indicates severe cough that can cause aspiration or dehydration."
+  "How do you differentiate asthma from COPD on examination? — Look for variable air entry, wheeze, and hyperinflation signs; COPD typically has fixed obstruction and cyanosis.",
+  "What is post-tussive vomiting and which condition is it typical of? — It is vomiting triggered by severe coughing; typical of pertussis or severe asthma.",
+  "Why are ACE inhibitors a recognised cause of chronic cough? — They increase bradykinin and substance P in the airways; cough resolves within weeks of stopping the drug.",
+  "Which red flag in a cough history should prompt immediate chest X-ray? — Haemoptysis or blood-stained sputum in a smoker or elderly patient.",
+  "What is the significance of diurnal variation in cough symptoms? — Nocturnal or early morning cough strongly suggests asthma or GERD.",
+  "How does upper-airway cough syndrome present and what is its common trigger? — Post-nasal drip from rhinosinusitis; worse at night and when lying flat.",
+  "What examination finding localises lung pathology to the base? — Reduced air entry and dullness to percussion at lung bases.",
+  "Why is a history of occupational exposure important in chronic cough? — Exposure to silica, asbestos, or farming dust can cause occupational lung disease or bronchiectasis.",
+  "What is the ‘smoker’s cough’ and when does it become pathological? — A chronic productive cough in a smoker; pathological if productive for 3 months per year for 2 consecutive years (chronic bronchitis criteria).",
+  "How do you distinguish TB cough from other chronic coughs? — Typically persistent, often nocturnal, may have low-grade fever and night sweats; confirmed by sputum microscopy."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old man presents with a 3-week history of productive cough, low-grade fever and night sweats. He is HIV-negative. Which investigation is most appropriate as the initial diagnostic test?",
+   "o": [
+    "Chest X-ray",
+    "Sputum culture",
+    "Sputum GeneXpert MTB/RIF",
+    "CT chest",
+    "Bronchoscopy"
+   ],
+   "a": 2,
+   "e": "GeneXpert is the recommended initial test for suspected TB in resource-limited settings, providing rapid detection of Mycobacterium tuberculosis and rifampicin resistance. Sputum culture takes weeks. Chest X-ray may be normal in early TB."
+  },
+  {
+   "q": "A 45-year-old woman has a 5-month history of daily cough with yellow sputum, worse in the mornings. She has no wheeze. Which condition is the most likely diagnosis?",
+   "o": [
+    "Bronchiectasis",
+    "COPD",
+    "Bronchial asthma",
+    "Upper-airway cough syndrome",
+    "Gastro-oesophageal reflux disease"
+   ],
+   "a": 1,
+   "e": "Chronic productive cough with diurnal variation (worse in mornings) suggests chronic bronchitis, a phenotype of COPD. Asthma typically has wheeze and reversibility. Bronchiectasis usually has copious foul-smelling sputum."
+  },
+  {
+   "q": "A 12-year-old boy presents with a 2-week history of cough, wheeze and dyspnoea that worsens at night and with exercise. Which finding on examination would best support the diagnosis?",
+   "o": [
+    "Reduced air entry at both lung bases",
+    "Prolonged expiratory phase with wheeze",
+    "Decreased chest expansion",
+    "Crepitations at the right base",
+    "Tachycardia and fever"
+   ],
+   "a": 1,
+   "e": "Asthma is characterised by variable airflow obstruction. A prolonged expiratory phase and wheeze are hallmark signs. Reduced air entry suggests severe obstruction or pneumonia."
+  },
+  {
+   "q": "A 60-year-old man with a 3-month history of cough and weight loss undergoes chest X-ray which shows an upper lobe cavitary lesion. Sputum is smear-positive for acid-fast bacilli. Which is the most appropriate treatment regimen?",
+   "o": [
+    "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol for 6 months",
+    "Rifampicin, Isoniazid for 6 months only",
+    "Doxycycline for 8 weeks",
+    "Amoxicillin-clavulanate for 2 weeks",
+    "Observation only"
+   ],
+   "a": 0,
+   "e": "Standard 6-month intensive phase with 4 drugs is recommended for smear-positive pulmonary TB. The regimen includes Rifampicin, Isoniazid, Pyrazinamide and Ethambutol during the first 2 months, followed by Rifampicin and Isoniazid continuation."
+  },
+  {
+   "q": "A 5-year-old child presents with a 1-week history of cough and breathing difficulty. On examination, there are bilateral wheeze and decreased air entry. What is the most likely diagnosis?",
+   "o": [
+    "Pneumonia",
+    "Bronchiolitis",
+    "Asthma exacerbation",
+    "Foreign body aspiration",
+    "Tuberculosis"
+   ],
+   "a": 2,
+   "e": "The history of wheeze and breathing difficulty in a child is most consistent with asthma exacerbation. Pneumonia typically presents with fever and focal signs. Bronchiolitis typically affects infants under 2 years."
+  },
+  {
+   "q": "A 35-year-old woman has a 6-week history of cough, worse when exposed to dust and animal fur. She reports no wheeze or fever. Which investigation is most useful to confirm the diagnosis?",
+   "o": [
+    "Sputum microscopy",
+    "Skin prick testing for allergens",
+    "Methacholine challenge test",
+    "Chest CT scan",
+    "Pulmonary function tests with bronchodilator reversal"
+   ],
+   "a": 4,
+   "e": "Spirometry showing reversible airflow obstruction (improvement after bronchodilator) is the key diagnostic test for asthma. Methacholine challenge is used when spirometry is normal but suspicion remains."
+  },
+  {
+   "q": "A patient with a 2-month history of cough produces large volumes of foul-smelling sputum daily. Chest X-ray shows bronchial wall thickening. Which condition is most likely?",
+   "o": [
+    "Simple bronchitis",
+    "Bronchiectasis",
+    "Lung cancer",
+    "COPD exacerbation",
+    "Pulmonary tuberculosis"
+   ],
+   "a": 1,
+   "e": "The combination of daily large-volume foul-smelling sputum and bronchial wall thickening on imaging is classic for bronchiectasis. COPD typically has limited sputum volume."
+  },
+  {
+   "q": "A 70-year-old man with a 4-month history of chronic cough and hoarseness is found to have gastro-oesophageal reflux. Which feature best distinguishes reflux-related cough from other causes?",
+   "o": [
+    "Cough improves with antacids or lifestyle modification",
+    "Cough is productive of green sputum",
+    "Cough is associated with high fever",
+    "Cough worsens when lying flat only",
+    "Cough is worse in the early morning"
+   ],
+   "a": 0,
+   "e": "Refractory cough due to GER often improves with acid-suppression therapy or lifestyle changes (elevated head of bed, avoiding late meals). Other causes do not typically respond to antacids."
+  },
+  {
+   "q": "A 25-year-old man complains of a persistent dry cough for 8 weeks. He is a non-smoker. Which of the following is NOT a common cause of chronic cough in this setting?",
+   "o": [
+    "Upper-airway cough syndrome",
+    "ACE-inhibitor use",
+    "Occupational dust exposure",
+    "Bronchiectasis",
+    "Pulmonary embolism"
+   ],
+   "a": 4,
+   "e": "Pulmonary embolism typically presents with acute onset dyspnoea, pleuritic chest pain and haemoptysis, not a isolated 8-week dry cough. The other options are well-established causes of chronic cough."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of chronic cough in a low-resource setting.",
+   "marks": 5,
+   "answer": "Tuberculosis, bronchiectasis, chronic bronchitis (COPD), and upper-airway cough syndrome from sinus disease are common causes of chronic cough in low-resource settings."
+  },
+  {
+   "q": "What is the key feature that distinguishes asthma cough from other causes?",
+   "marks": 5,
+   "answer": "Asthma cough is typically associated with wheeze, breathlessness, or chest tightness and shows diurnal variation or nocturnal predominance, indicating bronchial hyper-responsiveness."
+  },
+  {
+   "q": "Describe the clinical significance of haemoptysis in a patient with chronic cough.",
+   "marks": 5,
+   "answer": "Haemoptysis with chronic cough raises suspicion for tuberculosis, bronchiectasis, or malignancy and requires urgent investigation including chest Xpert and sputum examination."
+  },
+  {
+   "q": "How does a history of ACE-inhibitor use relate to chronic cough?",
+   "marks": 5,
+   "answer": "ACE-inhibitor induced cough is a well-described adverse effect that resolves within weeks of drug discontinuation and should be excluded in patients with unexplained chronic cough."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the approach to investigating a patient with chronic cough in an East African hospital.",
+   "marks": 20,
+   "answer": "Begin with a focused history assessing duration, sputum character, haemoptysis, diurnal variation, and occupational exposures. Perform examination looking for clubbing, wheeze, and basal crepitations. Order a chest X-ray to exclude TB, bronchiectasis, or malignancy. If TB is suspected, request Xpert MTB/RIF and sputum microscopy. Consider spirometry if available to assess for asthma or COPD. Investigate for upper-airway disease and gastro-oesophageal reflux if initial workup is negative."
+  },
+  {
+   "q": "Discuss the differential diagnosis of acute cough and red flags requiring immediate intervention.",
+   "marks": 20,
+   "answer": "Acute cough lasting less than three weeks is most commonly due to viral upper respiratory infection, acute bronchitis, or pneumonia. Red flags include haemoptysis, dyspnea, high fever, unilateral crackles, and respiratory failure. These warrant urgent chest imaging, pulse oximetry, and microbiological testing. In resource-limited settings, exclude tuberculosis and severe bacterial pneumonia requiring hospital admission and oxygen therapy."
+  }
  ],
  "related": [
-  "Tuberculosis",
   "Asthma",
+  "COPD",
+  "Tuberculosis",
   "Bronchiectasis",
-  "Pneumonia",
-  "Upper airway cough syndrome"
+  "Lung Cancer",
+  "GERD",
+  "Upper Airway Cough Syndrome",
+  "Pneumonia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-18",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-20",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-18",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-20",
+  "fixRounds": 0,
+  "issues": []
  },
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Ask the patient about cough characteristics and look for clues that point to specific causes. Then perform a focused physical exam, noting signs that help differentiate viral, bacterial, or chronic conditions.",
-    "b": [
-     "History: • Onset (acute <3 weeks, chronic ≥8 weeks) • Colour, volume, and character of sputum • Timing (day/night) • Associated symptoms (fever, weight loss, haemoptysis, wheeze, chest pain) • Exposure (dust, smoking, HIV, TB contacts) • Medication history (ACE‑inhibitors, steroids) • Past respiratory disease (COPD, asthma) • Travel or occupational history",
-     "Examination: • Inspection of chest for asymmetry or use of accessory muscles (positive if visible) • Palpation for tactile fremitus (absent = pleural effusion) • Percussion for dullness (localized dullness = consolidation) • Auscultation: crackles (alveolar oedema), wheeze (bronchospasm), egophony (consolidation) • Respiratory rate and pattern (tachypnoea, rapid shallow breathi",
-     "Bedside tests: • Rapid antigen test for influenza (may miss atypical viruses) • Pulse oximetry (does not distinguish cause) • Chest auscultation (cannot detect deep lung infiltrates)"
-    ],
-    "t": [
-     {
-      "a": "Sputum Gram stain",
-      "b": "Identifies bacterial morphology; a predominance of neutrophils suggests bacterial infection, but cannot rule out atypical pathogens"
-     },
-     {
-      "a": "Spirometry",
-      "b": "Measures FEV1/FVC; a ratio <0.70 indicates obstruction (asthma/COPD), but normal values do not exclude chronic cough causes"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a stepwise approach, prioritising tests that are affordable and available in low‑resource settings. Interpret results against established thresholds and consider local prevalence of TB and HIV.",
-    "t": [
-     {
-      "a": "Chest X‑ray",
-      "b": "Answers: is there consolidation, cavitation, or mass? Normal in early viral bronchitis; consolidation with lobar pattern suggests bacterial pneumonia; cavitation or nodules raise TB or malignancy"
-     },
-     {
-      "a": "Sputum AFB smear",
-      "b": "Answers: is there acid‑fast bacilli? Positive = TB; negative does not exclude TB in high‑prevalence areas (repeat 3 samples)"
-     },
-     {
-      "a": "Rapid HIV test",
-      "b": "Answers: is the patient HIV‑positive? Positive result prompts PCP workup and CD4 count"
-     },
-     {
-      "a": "Pulse oximetry",
-      "b": "Answers: is oxygenation adequate? SpO₂ <94 % indicates need for supplemental O₂ or further imaging"
-     },
-     {
-      "a": "Mantoux test",
-      "b": "Answers: is there latent TB? Positive in high‑prevalence areas; must be interpreted with exposure history"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply simple, evidence‑based criteria to classify cough and guide management. Severity grading helps decide when to refer or admit.",
-    "b": [
-     "Acute cough (<3 weeks): usually viral; treat symptomatically unless red flags (fever >38 °C, haemoptysis, weight loss)",
-     "Chronic cough (≥8 weeks): evaluate for TB, asthma, COPD, post‑viral, GERD, ACE‑inhibitor, post‑bronchiectasis",
-     "Severity (WHO): Mild (no dyspnoea, SpO₂ ≥94 %), Moderate (dyspnoea, SpO₂ 90‑93 %), Severe (respiratory distress, SpO₂ <90 %)",
-     "Staging of TB cough: S1 (symptomatic, sputum positive), S2 (symptomatic, sputum negative), S3 (asymptomatic, sputum positive)",
-     "Asthma severity: Intermittent, Mild persistent, Moderate persistent, Severe persistent (based on symptom frequency and FEV1)",
-     "COPD GOLD stages: 1 (FEV1 ≥80 % predicted) to 4 (FEV1 <30 % predicted)"
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Certain diseases mimic cough; use key distinguishing features to avoid misdiagnosis.",
-    "t": [
-     {
-      "a": "Bronchiectasis",
-      "b": "Chronic productive cough, recurrent infections, clubbing; CT shows dilated bronchi"
-     },
-     {
-      "a": "Lung cancer",
-      "b": "Weight loss, haemoptysis, unilateral chest pain; CT shows spiculated nodule, PET positive"
-     },
-     {
-      "a": "Pulmonary embolism",
-      "b": "Sudden onset pleuritic chest pain, tachypnoea, hypoxia; CT‑PA or D-dimer (if low risk) confirm"
-     },
-     {
-      "a": "GERD",
-      "b": "Heartburn, cough worse at night, improves with antacids; pH probe or empirical trial of PPIs"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat the cough by first confirming the underlying cause, then using targeted therapy while monitoring response and recognising when to refer.",
-    "b": [
-     "1️⃣ Identify if cough is acute (<3 weeks) or chronic (≥8 weeks) and obtain a focused history and exam.",
-     "2️⃣ For acute viral upper‑respiratory infection: supportive care, hydration, humidified air, and short‑course (≤5 days) of a first‑generation antihistamine if severe irritation.",
-     "3️⃣ If bacterial pneumonia suspected (fever, lobar infiltrate, purulent sputum): start empiric broad‑spectrum antibiotic (e.g., amoxicillin‑clavulanate or a β‑lactam‑plus‑macrolide) pending sputum culture.",
-     "4️⃣ For suspected TB (weight loss, night sweats, cavitary lesion): obtain sputum for Gene‑Xpert; start standard 4‑drug regimen (rifampicin, isoniazid, pyrazinamide, ethambutol) while awaiting result.",
-     "5️⃣ Asthma‑related cough: inhaled low‑dose corticosteroid plus short‑acting β₂‑agonist; add leukotriene receptor antagonist if eosinophilic phenotype.",
-     "6️⃣ COPD exacerbation with increased sputum: short course oral corticosteroid, bronchodilator optimisation, and antibiotics if purulent sputum or new infiltrate.",
-     "7️⃣ Review medication list; stop ACE‑inhibitor if drug‑induced dry cough persists after 2 weeks."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Know the key adverse effects and interactions of the medicines used for cough so you can act quickly.",
-    "b": [
-     "β‑lactam antibiotics: rash, diarrhoea, rare anaphylaxis – stop if severe skin reaction, give alternative non‑β‑lactam.",
-     "Macrolides: QT prolongation, hepatic enzyme inhibition – avoid with known arrhythmia or strong CYP3A4 inhibitors; monitor ECG if risk factors present.",
-     "Inhaled corticosteroids: oral thrush, dysphonia – advise spacer use, rinse mouth after inhalation.",
-     "Systemic steroids: hyperglycaemia, hypertension, infection risk – limit to ≤ 7 days, monitor blood glucose in diabetics.",
-     "Leukotriene antagonists: neuropsychiatric symptoms, liver enzyme rise – stop if mood changes, check LFTs if pre‑existing liver disease.",
-     "ACE‑inhibitors: dry cough, angio‑edema – discontinue and switch to ARB if cough persists.",
-     "First‑generation antihistamines: sedation, anticholinergic effects – avoid in elderly fall‑risk patients.",
-     "Mucolytics (e.g., N‑acetylcysteine): nausea, bronchospasm – give with bronchodilator, stop if wheeze worsens."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Cough can lead to serious sequelae; recognise warning signs early and act.",
-    "b": [
-     "Pneumothorax: sudden pleuritic chest pain, unilateral absent breath sounds – obtain urgent chest X‑ray, refer for chest tube.",
-     "Bronchiectasis progression: recurrent purulent sputum, haemoptysis – consider physiotherapy, long‑term antibiotics, refer to pulmonology.",
-     "Aspiration pneumonia: cough after meals, dysphagia – assess swallow, start broad‑spectrum antibiotics, involve speech therapist.",
-     "Severe weight loss or cachexia: > 10 % body weight in 6 months – nutritional support, treat underlying infection, consider referral to nutritionist.",
-     "Acute respiratory failure: SpO₂ < 90 % on room air, tachypnoea > 30/min – provide supplemental O₂, consider non‑invasive ventilation, urgent transfer.",
-     "Drug‑induced severe adverse reaction (e.g., Stevens‑Johnson syndrome from antibiotics) – stop offending drug, admit to high‑dependency unit.",
-     "Persistent cough > 8 weeks despite guideline‑directed therapy – repeat imaging, consider bronchoscopy, refer for specialist assessment.",
-     "Psychosocial impact (social isolation, anxiety) – screen with PHQ‑9, offer counselling or support groups."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and contextual issues can mask or modify cough presentation and treatment response.",
-    "b": [
-     "HIV infection: opportunistic infections (PCP, TB) present with dry cough; CD4 < 200 cells/µL warrants prophylactic TMP‑SMX and early bronchoscopy.",
-     "Malnutrition: weak cough reflex, delayed healing – give high‑protein diet, vitamin A, zinc supplementation.",
-     "Pregnancy: avoid radiographs unless essential; use safe antibiotics (e.g., erythromycin) and inhaled steroids; avoid ACE‑inhibitors and systemic steroids unless life‑threatening.",
-     "Diabetes: higher risk of bacterial pneumonia; monitor glucose when using systemic steroids; choose antibiotics with minimal glycaemic impact.",
-     "Herbal remedies (e.g., ginger, honey): may interact with anticoagulants; ask about use and counsel on safety.",
-     "Alcohol misuse: predisposes to aspiration, liver disease affecting drug metabolism – adjust doses of hepatically cleared drugs.",
-     "Renal failure: dose‑adjust antibiotics cleared renally (e.g., aminoglycosides); avoid nephrotoxic NSAIDs.",
-     "Elderly extremes: reduced cough strength, polypharmacy – prioritize non‑sedating agents, monitor for delirium."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor assessment and therapy to the needs of vulnerable populations while respecting resource constraints.",
-    "b": [
-     "Children (< 5 years): viral aetiology dominates; avoid antibiotics unless bacterial pneumonia signs; use age‑appropriate dosing of nebulised saline and humidified air.",
-     "Pregnant women: prioritize safety – inhaled bronchodilators, low‑dose inhaled steroids; treat TB with first‑line drugs except streptomycin.",
-     "Elderly (> 65 years): high prevalence of COPD and ACE‑inhibitor cough; start low‑dose inhaled therapy, monitor for falls, avoid anticholinergic cough suppressants.",
-     "People living with HIV: screen for TB and PCP early; use cotrimoxazole prophylaxis; consider drug‑drug interactions with antiretrovirals (e.g., rifampicin reduces protease inhibitor levels).",
-     "Low‑resource settings: rely on clinical algorithm, use sputum smear or Gene‑Xpert where available, reserve chest X‑ray for severe cases, employ community health workers for follow‑up."
-    ]
-   }
-  ],
-  "facts": [
-   "Acute cough <3 weeks, chronic cough ≥8 weeks.",
-   "In East Africa TB accounts for ~30% of chronic cough presentations.",
-   "A normal chest X‑ray with cough and fever suggests viral bronchitis.",
-   "Sputum AFB smear sensitivity ~60% in high‑prevalence settings; culture needed.",
-   "FEV1/FVC <0.70 post‑bronchodilator defines airflow obstruction.",
-   "ACE‑inhibitor cough improves within 1–2 weeks after drug withdrawal.",
-   "Bronchiectasis diagnosis requires bronchial wall thickening >2 mm on CT."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define acute versus chronic cough and give the time cut‑offs.",
-    "a": "Acute cough lasts less than 3 weeks; chronic cough persists for 8 weeks or more.",
-    "hot": true
-   },
-   {
-    "q": "What is the first investigation for a 4‑week productive cough in a rural Kenyan clinic?",
-    "a": "A sputum sample for Gram stain, culture and AFB smear, plus a chest X‑ray.",
-    "hot": true
-   },
-   {
-    "q": "Why is a single negative sputum AFB not enough to rule out TB in high‑prevalence areas?",
-    "a": "Sensitivity is limited; repeat sputum or GeneXpert is required to improve detection.",
-    "hot": true
-   },
-   {
-    "q": "When is it appropriate to prescribe an antitussive for a viral cough?",
-    "a": "Only for severe, distressing dry cough after ruling out productive causes; avoid in children <5 years.",
-    "hot": true
-   },
-   {
-    "q": "A 66‑year‑old man with COPD and recent dyspnoea drug develops worsening cough. Which drug is responsible?",
-    "a": "A long‑acting β2‑agonist/anticholinergic combination can increase mucus production; the likely culprit is a new inhaled anticholinergic (e.g., tiotropium) causing dry cough.",
-    "past": true
-   },
-   {
-    "q": "A 60‑year‑old man with neutrophilic sputum and CT mucus plugging – diagnosis?",
-    "a": "Chronic bronchitis phenotype of COPD.",
-    "past": true
-   },
-   {
-    "q": "HIV patient CD4 150, dry cough, ground‑glass CT – next step?",
-    "a": "Obtain induced sputum for PCP PCR or perform bronchoscopy with BAL for Pneumocystis jirovecii.",
-    "past": true
-   },
-   {
-    "q": "Interpret spirometry: FEV1 55% predicted, FEV1/FVC 0.68 post‑bronchodilator.",
-    "a": "Moderate COPD (GOLD stage II) with persistent obstruction.",
-    "past": true
-   },
-   {
-    "q": "Which factor predisposes a COPD patient on chronic steroids to pneumococcal pneumonia?",
-    "a": "Impaired mucosal immunity and reduced opsonisation from steroids.",
-    "past": true
-   },
-   {
-    "q": "A COPD patient shows post‑bronchodilator FEV1 increase of 22%. Which phenotype?",
-    "a": "Asthma‑COPD overlap (ACO) phenotype.",
-    "past": true
-   },
-   {
-    "q": "Next step for a 62‑year‑old smoker with a 3‑cm spiculated nodule and high PET uptake?",
-    "a": "Proceed to image‑guided needle biopsy to obtain histology before surgery.",
-    "past": true
-   },
-   {
-    "q": "What host factor predisposes to MAC infection in a COPD patient?",
-    "a": "Chronic lung disease with structural damage and impaired local immunity.",
-    "past": true
-   },
-   {
-    "q": "Explain the mechanism of centrally acting antitussives.",
-    "a": "They act on the medullary cough centre to raise the cough threshold, e.g., dextromethorphan binds NMDA receptors."
-   },
-   {
-    "q": "Contrast expectorants and mucolytics in productive cough management.",
-    "a": "Expectorants increase airway water to loosen mucus (e.g., guaifenesin); mucolytics break disulfide bonds in mucus glycoproteins (e.g., N‑acetylcysteine)."
-   },
-   {
-    "q": "What is the Reid Index and its relevance in chronic cough?",
-    "a": "Ratio of mucous gland thickness to bronchial wall thickness; >0.5 indicates chronic bronchitis contributing to cough."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old man with nocturnal dry cough, wheeze and normal chest X‑ray. First‑line drug?",
-    "o": [
-     "Oral antihistamine",
-     "Short‑acting β2‑agonist",
-     "Inhaled corticosteroid",
-     "Leukotriene receptor antagonist"
-    ],
-    "a": 2,
-    "e": "Inhaled corticosteroid treats underlying airway inflammation in asthma."
-   },
-   {
-    "q": "Which investigation is most specific for pulmonary TB in a smear‑negative patient?",
-    "o": [
-     "Chest X‑ray",
-     "Sputum culture",
-     "Mantoux test",
-     "GeneXpert MTB/RIF"
-    ],
-    "a": 3,
-    "e": "GeneXpert detects MTB DNA and rifampicin resistance, high specificity."
-   },
-   {
-    "q": "A patient on ACE inhibitor develops a dry cough. What is the next step?",
-    "o": [
-     "Switch to an ARB",
-     "Add a cough suppressant",
-     "Increase ACE inhibitor dose",
-     "Start steroids"
-    ],
-    "a": 0,
-    "e": "ARBs block the same pathway without causing cough."
-   },
-   {
-    "q": "Which finding most strongly suggests bronchiectasis on CT?",
-    "o": [
-     "Ground‑glass opacity",
-     "Bronchial wall thickening >2 mm with lumen dilatation",
-     "Tree‑in‑bud pattern",
-     "Pleural effusion"
-    ],
-    "a": 1,
-    "e": "Bronchial wall >2 mm with airway dilatation is diagnostic for bronchiectasis."
-   },
-   {
-    "q": "In a high‑TB prevalence area, a patient with chronic cough and normal sputum smear should have which next test?",
-    "o": [
-     "Bronchoscopy with BAL",
-     "Chest ultrasound",
-     "Repeat sputum smear",
-     "Empirical antibiotics"
-    ],
-    "a": 2,
-    "e": "Repeating sputum increases cumulative sensitivity."
-   },
-   {
-    "q": "Which drug class is contraindicated in a patient with COPD and recent myocardial infarction?",
-    "o": [
-     "Long‑acting β2‑agonists",
-     "Inhaled anticholinergics",
-     "Systemic corticosteroids",
-     "Theophylline"
-    ],
-    "a": 3,
-    "e": "Theophylline has cardiac toxicity and is avoided post‑MI."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 38‑year‑old woman, HIV negative, presents with a 2‑week dry cough, low‑grade fever, and pleuritic chest pain. Exam: tachypnoea, normal breath sounds. Chest X‑ray shows bilateral interstitial infiltrates.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Acute viral lower respiratory infection (e.g., influenza)."
-     },
-     {
-      "q": "Which investigation would you order first?",
-      "a": "Rapid antigen test for influenza or PCR for respiratory viruses."
-     },
-     {
-      "q": "Management plan?",
-      "a": "Supportive care, antipyretics, and consider oseltamivir if influenza confirmed within 48 h."
-     }
-    ]
-   },
-   {
-    "v": "A 55‑year‑old male farmer, smoker, with 3‑month productive cough, weight loss, night sweats. Exam: clubbing, crackles at right upper zone. Sputum AFB negative x2, chest X‑ray shows cavitary lesion in right upper lobe.",
-    "qs": [
-     {
-      "q": "What is the next diagnostic step?",
-      "a": "Obtain GeneXpert MTB/RIF on sputum or perform bronchoscopy with BAL for culture."
-     },
-     {
-      "q": "Why is the negative smear insufficient?",
-      "a": "Smear sensitivity is low; molecular test improves detection and guides therapy."
-     },
-     {
-      "q": "Initial empirical treatment while awaiting results?",
-      "a": "Start standard anti‑TB regimen (RIPE) if clinical suspicion high, pending confirmation."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming a single negative sputum AFB excludes TB in high‑prevalence settings.",
-   "Prescribing antitussives for productive cough without addressing underlying infection.",
-   "Confusing reversible obstruction (asthma) with fixed obstruction (COPD) on spirometry.",
-   "Neglecting to repeat sputum or use GeneXpert when initial smear is negative.",
-   "Starting macrolides for community‑acquired pneumonia without considering local resistance patterns.",
-   "Over‑relying on chest X‑ray alone to rule out early TB or bronchiectasis."
-  ],
-  "exam": [
-   "Define acute versus chronic cough and give the time cut‑offs. — Acute cough lasts less than 3 weeks; chronic cough persists for 8 weeks or more.",
-   "What is the first investigation for a 4‑week productive cough in a rural Kenyan clinic? — A sputum sample for Gram stain, culture and AFB smear, plus a chest X‑ray.",
-   "Why is a single negative sputum AFB not enough to rule out TB in high‑prevalence areas? — Sensitivity is limited; repeat sputum or GeneXpert is required to improve detection.",
-   "When is it appropriate to prescribe an antitussive for a viral cough? — Only for severe, distressing dry cough after ruling out productive causes; avoid in children <5 years.",
-   "A 66‑year‑old man with COPD and recent dyspnoea drug develops worsening cough. Which drug is responsible? — A long‑acting β2‑agonist/anticholinergic combination can increase mucus production; the likely culprit is a new inhaled anticholinergic (e.g., tiotropium) causing dry cough.",
-   "A 60‑year‑old man with neutrophilic sputum and CT mucus plugging – diagnosis? — Chronic bronchitis phenotype of COPD.",
-   "HIV patient CD4 150, dry cough, ground‑glass CT – next step? — Obtain induced sputum for PCP PCR or perform bronchoscopy with BAL for Pneumocystis jirovecii.",
-   "Interpret spirometry: FEV1 55% predicted, FEV1/FVC 0.68 post‑bronchodilator. — Moderate COPD (GOLD stage II) with persistent obstruction.",
-   "Which factor predisposes a COPD patient on chronic steroids to pneumococcal pneumonia? — Impaired mucosal immunity and reduced opsonisation from steroids.",
-   "A COPD patient shows post‑bronchodilator FEV1 increase of 22%. Which phenotype? — Asthma‑COPD overlap (ACO) phenotype.",
-   "Next step for a 62‑year‑old smoker with a 3‑cm spiculated nodule and high PET uptake? — Proceed to image‑guided needle biopsy to obtain histology before surgery.",
-   "What host factor predisposes to MAC infection in a COPD patient? — Chronic lung disease with structural damage and impaired local immunity.",
-   "Explain the mechanism of centrally acting antitussives. — They act on the medullary cough centre to raise the cough threshold, e.g., dextromethorphan binds NMDA receptors.",
-   "Contrast expectorants and mucolytics in productive cough management. — Expectorants increase airway water to loosen mucus (e.g., guaifenesin); mucolytics break disulfide bonds in mucus glycoproteins (e.g., N‑acetylcysteine)."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-12-15",
-  "checked": "2026-12-15"
- }
+ "reviewed": false
 }

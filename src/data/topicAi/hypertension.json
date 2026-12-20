@@ -1,228 +1,346 @@
 {
  "medical": true,
- "clinicalScope": "Essential (primary) hypertension in adults presenting to low‑resource East African hospitals",
- "title": "Essential Hypertension",
+ "clinicalScope": "Hypertension in adult patients presenting to low-resource hospital settings",
+ "title": "Clinical Hypertension",
  "subject": "Medicine",
- "summary": "High blood pressure that persists over time and raises the risk of heart, kidney and brain damage. In East Africa it is common, often linked to diet, stress and limited access to care. This page shows how to think through diagnosis and management on a busy ward.",
+ "summary": "Hypertension is a chronic condition where blood pressure is persistently high enough to damage vessels and organs. Clinically, it is defined by sustained systolic/diastolic pressures meeting specific thresholds, requiring measurement and confirmation. It is a major risk factor for stroke, heart disease, and kidney failure if untreated.",
  "aka": [
-  "high blood pressure"
+  "High blood pressure"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Essential hypertension is a sustained systolic BP ≥140 mmHg or diastolic BP ≥90 mmHg on at least two separate visits, without an identifiable secondary cause.",
+   "h": "Definition and diagnosis",
+   "p": "Hypertension is diagnosed when blood pressure readings are consistently elevated across multiple visits. The diagnosis relies on standardized measurement and classification systems to distinguish sustained elevation from transient spikes.",
    "b": [
-    "Affects ~30 % of adults in sub‑Saharan Africa, rising with urbanisation.",
-    "Higher prevalence in men <45 y and women >55 y.",
-    "Often asymptomatic; diagnosis relies on accurate measurement.",
-    "In low‑resource settings, community health workers may use automated cuffs."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Most cases are multifactorial; identify modifiable contributors early.",
-   "b": [
-    "Excess dietary sodium (common in processed foods and salty sauces).",
-    "Obesity and central adiposity – waist circumference >94 cm (men) or >80 cm (women).",
-    "High alcohol intake (>30 g/day for men, >15 g/day for women).",
-    "Physical inactivity – <150 min moderate activity weekly.",
-    "Family history of hypertension or premature cardiovascular disease.",
-    "Chronic kidney disease, HIV infection, and use of herbal stimulants."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Elevated BP results from an imbalance between vasoconstrictor and vasodilator forces, plus altered renal sodium handling.",
-   "b": [
-    "Sympathetic over‑activity → increased heart rate and peripheral resistance.",
-    "Renin‑angiotensin‑aldosterone system (RAAS) activation → vasoconstriction and sodium retention.",
-    "Endothelial dysfunction reduces nitric‑oxide mediated vasodilation.",
-    "Arterial stiffness from collagen deposition raises systolic pressure."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Most patients are asymptomatic; when symptoms occur they are non‑specific.",
-   "b": [
-    "Occipital headache, especially in the morning.",
-    "Dizziness, visual blurring, or epistaxis in severe cases.",
-    "Palpitations or exertional dyspnoea due to left‑ventricular strain.",
-    "Signs of target‑organ damage (e.g., LVH on exam, retinal changes)."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and physical guide risk stratification and uncover secondary causes.",
-   "b": [
-    "Ask about diet (salt), alcohol, tobacco, physical activity, stress, and family history.",
-    "Screen for HIV, TB, and chronic kidney disease symptoms.",
-    "Measure BP in both arms after 5 min rest; repeat after 1‑2 weeks.",
-    "Look for abdominal bruits (renal artery stenosis), thyroid enlargement, and signs of heart failure."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Consider conditions that mimic or cause elevated BP.",
-   "b": [
-    "Secondary hypertension: renal artery stenosis, primary aldosteronism, pheochromocytoma, obstructive sleep apnoea.",
-    "White‑coat hypertension – elevated BP only in clinical setting.",
-    "Acute pain, anxiety, or caffeine excess causing transient spikes.",
-    "Pregnancy‑induced hypertension (excluded by scope)."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Select tests that confirm diagnosis, assess organ damage and guide therapy, keeping in mind limited lab availability.",
-   "t": [
-    {
-     "a": "Blood pressure measurement (automated cuff)",
-     "b": "Confirms sustained hypertension; ≥140 mmHg systolic or ≥90 mmHg diastolic on ≥2 visits."
-    },
-    {
-     "a": "Serum creatinine & eGFR",
-     "b": "Evaluates renal function; eGFR <60 mL/min/1.73 m² indicates chronic kidney disease."
-    },
-    {
-     "a": "Urine dipstick for protein",
-     "b": "Detects early nephropathy; ≥1+ protein suggests target‑organ damage."
-    },
-    {
-     "a": "Electrocardiogram (ECG)",
-     "b": "Looks for left‑ventricular hypertrophy (LVH) – tall R waves in V5‑V6."
-    },
-    {
-     "a": "Fundoscopy (if available)",
-     "b": "Grades hypertensive retinopathy; arteriolar narrowing = mild disease, papilledema = emergency."
-    },
-    {
-     "a": "Serum potassium",
-     "b": "Baseline before diuretics; <3.5 mmol/L warns of hypokalaemia risk."
-    }
+    "Systolic blood pressure 140 mmHg or higher",
+    "Diastolic blood pressure 90 mmHg or higher",
+    "Readings taken on at least two separate occasions",
+    "Home or ambulatory monitoring may confirm the diagnosis",
+    "White-coat effect must be excluded before labeling persistent hypertension",
+    "Grade 1: 140-159/90-99 mmHg; Grade 2: 160 or higher/100 or higher"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Use the WHO/ISH classification, which aligns with most African guidelines.",
+   "p": "Severity is graded by the level of blood pressure elevation, guiding urgency of investigation and initiation of treatment. Staging helps standardize management across different health system levels.",
    "b": [
-    "Stage 1: 140‑159 mmHg systolic or 90‑99 mmHg diastolic.",
-    "Stage 2: 160‑179 mmHg systolic or 100‑109 mmHg diastolic.",
-    "Stage 3: ≥180 mmHg systolic or ≥110 mmHg diastolic.",
-    "Presence of target‑organ damage upgrades risk regardless of numeric stage."
+    "Grade 1 hypertension: sustained 140-159/90-99 mmHg",
+    "Grade 2 hypertension: sustained 160 or higher/100 or higher mmHg",
+    "Grade 3 (hypertensive emergency): systolic 180 or higher or diastolic 120 or higher with acute end-organ damage",
+    "Staging also considers cardiovascular risk factors and target organ damage",
+    "Risk stratification guides whether to start one or multiple drugs initially",
+    "All grades require lifestyle measures alongside pharmacological therapy"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Local conditions can mask or worsen hypertension.",
+   "h": "Causes, most likely first",
+   "p": "In most settings, hypertension is classified as essential (primary) when no secondary cause is identified. Secondary hypertension should be suspected when blood pressure is very high, resistant to treatment, or accompanied by clues on examination or history.",
    "b": [
-    "Co‑infection with HIV – protease inhibitors raise BP; renal disease common.",
-    "Malaria‑related anaemia may lower diastolic pressure, hiding systolic rise.",
-    "Traditional herbal remedies (e.g., stimulants) can cause vasoconstriction.",
-    "Limited laboratory capacity may delay detection of secondary causes."
+    "Essential (primary) hypertension: no identifiable cause, linked to genetics and lifestyle",
+    "Secondary hypertension: caused by another condition such as renal disease or endocrine disorder",
+    "Renovascular hypertension: due to renal artery stenosis, common in younger patients",
+    "Endocrine causes: primary aldosteronism, pheochromocytoma, Cushing's syndrome",
+    "Chronic kidney disease can both cause and result from hypertension",
+    "In low-resource settings, undiagnosed renal disease is a frequent secondary cause"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Combine lifestyle change with pharmacotherapy; prioritize drugs that are affordable and available.",
+   "h": "How it presents",
+   "p": "Many patients with hypertension are asymptomatic for years, which delays presentation and increases risk of complications. When symptoms occur, they usually relate to target organ damage or very high blood pressure levels.",
    "b": [
-    "1️⃣ Lifestyle: sodium <2 g/day, weight loss 5‑10 % if BMI >25, ≥150 min moderate exercise weekly, limit alcohol.",
-    "2️⃣ First‑line drugs (choose one): thiazide‑like diuretic (e.g., chlorthalidone), calcium‑channel blocker (CCB) (e.g., amlodipine), ACE inhibitor or ARB if renal function permits.",
-    "3️⃣ Add a second class if BP remains ≥140/90 mmHg after 4‑6 weeks.",
-    "4️⃣ Monitor BP monthly, electrolytes after diuretic initiation, renal function after ACE/ARB.",
-    "5️⃣ If target‑organ damage present, aim for tighter control (≤130/80 mmHg)."
+    "Often asymptomatic; found incidentally during routine check-up or unrelated illness",
+    "Headache, dizziness, or visual disturbances may occur with very high pressures",
+    "Chest pain or shortness of breath may indicate cardiac involvement",
+    "Reduced urine output or swelling may suggest renal impairment",
+    "Palpitations may occur if secondary causes like pheochromocytoma are present",
+    "Fundoscopy may show hypertensive retinopathy changes in long-standing cases"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Identify acute situations that need urgent care.",
+   "h": "Investigations",
+   "p": "Initial assessment aims to confirm the diagnosis, assess target organ damage, and identify secondary causes. In low-resource settings, basic tests are prioritised before advanced imaging.",
    "b": [
-    "Hypertensive emergency: BP ≥180/120 mmHg with encephalopathy, chest pain, acute kidney injury, or retinal papilledema.",
-    "Hypertensive urgency: severe BP without organ damage – still requires rapid oral therapy.",
-    "Sudden neurological deficit → possible stroke.",
-    "Acute dyspnoea with pulmonary oedema → consider heart failure."
+    "Blood pressure measured in both arms; seated after 5 minutes rest, using a validated cuff appropriate for arm circumference.",
+    "Urine dipstick for protein and blood; microscopy if protein > 1+ or haematuria present to screen for renal disease.",
+    "Fasting blood glucose or random glucose to detect diabetes, a common comorbidity that accelerates end-organ damage.",
+    "Serum creatinine and eGFR to calculate renal function and guide medication selection; eGFR < 60 mL/min/1.73m² indicates chronic kidney disease.",
+    "Electrolytes (sodium, potassium, bicarbonate) especially if on diuretics or presenting with muscle weakness or palpitations.",
+    "12-lead ECG to detect left ventricular hypertrophy, conduction defects, or prior silent ischaemia; voltage criteria require Sokolow-Lyon product > 35 mm."
+   ],
+   "t": [
+    {
+     "a": "Office BP measurement",
+     "b": "Sustained reading of 140/90 mmHg or higher on two separate occasions confirms the diagnosis; white-coat effect may require ambulatory monitoring."
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Adjust goals and drug choices for vulnerable populations.",
+   "h": "Red flags and complications",
+   "p": "Hypertension becomes life-threatening when acute rises in pressure damage vessels or when chronic pressure causes organ failure. Immediate assessment is required if any of the following are present.",
    "b": [
-    "Pregnant women – excluded from this scope; refer to obstetrics.",
-    "Elderly – start low, go slow; avoid aggressive diuresis that may cause falls.",
-    "HIV‑positive on protease inhibitors – prefer CCB or diuretic; watch for drug‑drug interactions.",
-    "Patients with chronic kidney disease – favour ACE inhibitor/ARB if potassium safe, otherwise diuretic."
+    "Severe headache, visual disturbances, or confusion suggesting hypertensive encephalopathy.",
+    "Chest pain, dyspnoea, or haemoptysis indicating possible acute coronary syndrome or aortic dissection.",
+    "Acute kidney injury evidenced by a rise in serum creatinine > 26.5 µmol/L or 50% increase from baseline.",
+    "New-onset heart failure with pulmonary oedema (orthopnoea, paroxysmal nocturnal dyspnoea, bilateral crackles).",
+    "Retinal examination showing grade 3 or 4 hypertensive retinopathy (cotton-wool spots, haemorrhages, exudates, papilloedema).",
+    "Aortic dissection presenting as tearing chest or back pain, often with unequal blood pressure in arms."
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Long‑term control reduces morbidity; community programmes are key.",
+   "h": "Management",
+   "p": "Treatment aims to lower blood pressure safely, reduce cardiovascular risk, and address secondary causes. Lifestyle modification is the foundation for all patients, irrespective of drug therapy.",
    "b": [
-    "Target BP <140/90 mmHg for most adults; <130/80 mmHg if diabetes or CKD.",
-    "Review every 3‑6 months; assess adherence, side‑effects, and organ damage.",
-    "Primary prevention: public health campaigns on salt reduction and physical activity.",
-    "Task‑shifting: train nurses to measure BP and titrate meds using simple algorithms."
+    "First-line therapy for most adults is an ACE inhibitor or ARB, particularly if diabetes, chronic kidney disease, or proteinuria is present.",
+    "If ACE‑I/ARB not tolerated, a calcium‑channel blocker is an effective alternative; both classes reduce cardiovascular events equally.",
+    "Thiazide‑like diuretics add benefit in black patients or those with isolated systolic hypertension; monitor potassium and glucose.",
+    "Fixed-dose combination pills improve adherence but start with single agents to titrate dose and monitor for adverse effects.",
+    "In pregnancy, methyldopa or labetalol are preferred; ACE‑I/ARBs are contraindicated due to fetal risk.",
+    "Rapid BP lowering should be avoided in hypertensive emergencies; target reduction no more than 25% in the first hour."
+   ]
+  },
+  {
+   "h": "Follow-up and prevention",
+   "p": "Long-term control requires regular review, adherence support, and modification of cardiovascular risk factors. Lifestyle changes can halve the need for medication in early disease.",
+   "b": [
+    "Review BP and symptoms every 3–6 months after initiating therapy; sooner if side effects or poor control.",
+    "Repeat urine albumin-to-creatinine ratio and eGFR at baseline, then annually; more frequently if kidney disease or proteinuria present.",
+    "Lifestyle advice: reduce salt intake to less than 5 g/day, increase potassium-rich foods, limit alcohol, stop smoking, and increase physical activity.",
+    "Screen for and treat dyslipidaemia and diabetes; combined therapy reduces risk of stroke and myocardial infarction.",
+    "Patient education on medication adherence; pill boxes or fixed-dose combinations help in resource-limited settings.",
+    "In endemic areas, screen for secondary causes such as renal artery stenosis or obstructive sleep apnoea if resistant hypertension persists."
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Hypertension is frequently mistaken for other conditions causing elevated blood pressure or similar symptoms. Understanding these mimics is essential for safe clinical decision-making, especially where laboratory support is limited.",
+   "b": [
+    "White-coat hypertension: BP elevated in clinic but normal at home; requires out-of-clinic confirmation before labelling persistent hypertension.",
+    "Secondary hypertension: Identifiable cause such as renal artery stenosis, pheochromocytoma, or endocrine disorders; suspect if BP very high, resistant to three drugs, or onset before age 30.",
+    "Orthostatic hypotension: Drop in systolic BP of 20 mmHg or more within 3 minutes of standing; causes dizziness and falls, distinct from chronic hypertension.",
+    "Pheochromocytoma paroxysms: Sudden severe hypertension with headache, sweating, and tachycardia; rare but must be excluded in resistant cases.",
+    "Metabolic syndrome cluster: Co-exists with insulin resistance; features central obesity, dyslipidaemia, and glucose intolerance alongside raised BP."
+   ],
+   "t": [
+    {
+     "a": "Clinic vs home BP measurement",
+     "b": "Clinic reading >140/90 mmHg with normal home readings suggests white-coat effect; sustained hypertension confirmed only if home BP also consistently elevated."
+    },
+    {
+     "a": "Urine dipstick for protein",
+     "b": "Proteinuria may suggest renal parenchymal disease causing secondary hypertension; absent in essential hypertension but common in chronic kidney disease."
+    }
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or false‑positive findings in low‑resource settings.",
+   "p": "Blood pressure and laboratory results are prone to interpretation errors that can lead to over- or under-treatment. Awareness of these pitfalls improves diagnostic accuracy in resource‑limited settings.",
    "b": [
-    "White‑coat effect may overestimate true BP – confirm with home or ambulatory readings if possible.",
-    "Urine dipstick may miss micro‑albuminuria; consider spot albumin‑creatinine ratio when feasible.",
-    "ECG LVH criteria have low sensitivity; rely on echo if available for definitive assessment.",
-    "Serum potassium may appear normal if patient is on potassium‑rich diet despite diuretic use."
+    "White-coat effect: Clinic readings artificially high; always corroborate with home or ambulatory BP before initiating therapy.",
+    "Orthostatic measurement omission: Failing to check sitting and standing BP may miss symptomatic low BP or masked hypertension.",
+    "Serum creatinine single snapshot: Can be misleading if dehydration or acute kidney injury is present; always trend over 3 months if possible.",
+    "Electrolyte shift with ACE‑I/ARB: Hyperkalaoma more likely if renal function already impaired; check K⁺ within 1–2 weeks of starting.",
+    "Fundoscopy interpretation: Grade changes depend on examiner experience; cup‑to‑disc ratio comparison with prior exams is more reliable than single visit grading.",
+    "Urinalysis dipstick false positives: Vitamin C, blood in stool, or improper storage can alter results; confirm with microscopy if available."
+   ],
+   "t": [
+    {
+     "a": "Ambulatory BP monitoring (ABPM)",
+     "b": "Gold standard to confirm hypertension; 24‑hour average >130/80 mmHg diagnoses hypertension, excluding white-coat effect."
+    },
+    {
+     "a": "Funduscopy cup‑to‑disc ratio",
+     "b": "Increased ratio indicates hypertensive retinopathy; however, myopia or glaucoma can mimic changes, so correlate with BP control."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe headache with vomiting",
-  "Chest pain or shortness of breath",
-  "Rapidly worsening vision or focal neurological deficit",
-  "BP ≥180/120 mmHg with any sign of organ damage"
+  "BP 180/120 or higher with headache, confusion, or chest pain",
+  "Sudden vision loss or severe shortness of breath",
+  "New weakness on one side or slurred speech"
  ],
  "faq": [
   {
-   "q": "Why are thiazide‑like diuretics preferred over thiazides in Africa?",
-   "a": "They have longer duration, better BP reduction, and are less affected by low sodium diets."
+   "q": "Can hypertension be cured without tablets?",
+   "a": "Lifestyle changes may normalize BP in early cases, but most require lifelong medication to prevent organ damage."
   },
   {
-   "q": "Can I rely on a single BP reading to diagnose hypertension?",
-   "a": "No – at least two readings on separate days are required, unless there is an emergency."
+   "q": "Is salt the only dietary factor?",
+   "a": "No, excess alcohol, processed foods, and low potassium intake also raise BP."
   },
   {
-   "q": "What is the first step if a patient cannot afford medication?",
-   "a": "Emphasise lifestyle changes and use the cheapest effective drug (often a thiazide‑like diuretic)."
+   "q": "Why check potassium with ACE inhibitors?",
+   "a": "They reduce aldosterone, which can dangerously raise potassium levels, especially if kidneys are impaired."
   }
  ],
  "exam": [
-  "A 52‑year‑old farmer with BP 165/98 mmHg, BMI 31 kg/m², and no organ damage: which first‑line drug is most appropriate and why? — CCB or thiazide‑like diuretic; both are inexpensive, but CCB works well in black patients with low renin activity.",
-  "You measure a BP of 182/115 mmHg in a patient with acute chest pain and elevated troponin. What is your immediate management? — Treat as hypertensive emergency with IV labetalol or nitroprusside while arranging cardiac care.",
-  "A patient on an ACE inhibitor develops a cough. What are your options? — Switch to an ARB (same RAAS blockade, no cough) or to a CCB if ARB unavailable.",
-  "How does chronic HIV infection influence hypertension management? — Protease inhibitors raise BP; monitor renal function; avoid drugs with significant CYP3A4 interaction.",
-  "Explain why left‑ventricular hypertrophy on ECG upgrades cardiovascular risk even if BP is only stage 1. — LVH indicates chronic pressure overload and predicts future events; target BP should be lower.",
-  "A woman presents with BP 150/92 mmHg and proteinuria 1+. What does this suggest? — Early hypertensive nephropathy; intensify BP control and monitor renal function.",
-  "Why might a patient with high dietary potassium have a normal serum potassium despite diuretic use? — Intracellular shift and renal adaptation can mask mild depletion; check urine potassium if suspicion remains.",
-  "In a setting without ambulatory BP monitors, how can you reduce white‑coat effect? — Take multiple readings after 5 min rest, use a quiet room, and repeat on another visit.",
-  "What lifestyle modification yields the greatest BP reduction in African populations? — Sodium reduction (≈10 mmHg drop) combined with weight loss.",
-  "A patient on a thiazide‑like diuretic develops hypokalaemia. What is the next step? — Add potassium‑sparing diuretic or oral potassium supplement; re‑check electrolytes.",
-  "How does chronic kidney disease alter the choice of antihypertensive? — ACE inhibitors/ARBs protect renal function; avoid high‑dose diuretics that may worsen renal perfusion.",
-  "When is referral to a specialist indicated for hypertension? — Suspected secondary cause, refractory hypertension after three drugs, or rapid progression of organ damage."
+  "What is the first-line drug choice for a 55-year-old Black African patient with hypertension? — ACE inhibitors or ARBs are first choice, but calcium‑channel blockers are preferred if ACE‑I not tolerated, per NICE CG 127.",
+  "How does a thiazide‑like diuretic lower blood pressure? — It reduces sodium and chloride reabsorption in the distal convoluted tubule, decreasing plasma volume and cardiac output.",
+  "What finding on examination reliably distinguishes hypertensive encephalopathy from a stroke? — Generalised seizures or focal neurology suggests stroke; altered consciousness with papilloedema and hypertension suggests encephalopathy.",
+  "Why are beta‑blockers no longer first‑line for uncomplicated hypertension? — They are less effective at preventing stroke and have more metabolic side‑effects compared with ACE‑I/ARBs or CCBs.",
+  "What is the significance of a urinary protein:creatinine ratio 1+ on routine dipstick? — It indicates mild proteinuria; repeat with morning sample and calculate ratio to assess kidney damage risk.",
+  "How should blood pressure be measured accurately in a busy ward setting? — Patient seated, back supported, arm at heart level, cuff bladder width 40% of arm circumference, three readings taken 1 minute apart.",
+  "What is the target systolic blood pressure for a patient with diabetes and hypertension? — Less than 130 mmHg, per most international guidelines, to reduce microvascular risk.",
+  "Describe the pathophysiology of renovascular hypertension. — Renal artery stenosis activates renin‑angiotensin‑aldosterone system, raising systemic vascular resistance.",
+  "What ECG change suggests left ventricular hypertrophy from long‑standing hypertension? — Deep S wave in leads I or aVL, or deep R wave in V5‑V6, with voltage criteria.",
+  "Why is it important to rule out secondary causes in young patients with hypertension? — Correctable causes like renal artery stenosis or endocrine disorders can cure the hypertension if found early.",
+  "What is the role of home blood pressure monitoring? — It reduces white‑coat effect, confirms true hypertension, and helps tailor medication adjustments."
  ],
- "related": [
-  "Secondary hypertension",
-  "Heart failure",
-  "Chronic kidney disease",
-  "Stroke prevention",
-  "Cardiovascular risk assessment",
-  "Lifestyle medicine in Africa",
-  "Antihypertensive drug interactions"
+ "mcqs": [
+  {
+   "q": "A 55-year-old man presents with headache and BP 168/102 mmHg. Which finding would most strongly indicate end-organ damage?",
+   "o": [
+    "Retinal arteriolar nicking",
+    "Morning surge of BP",
+    "Left ventricular hypertrophy on ECG",
+    "Systolic BP > 140 mmHg",
+    "Diastolic BP > 90 mmHg"
+   ],
+   "a": 2,
+   "e": "Left ventricular hypertrophy indicates hypertensive heart disease. Retinal nicking is a sign of chronic hypertension but not end-organ damage. BP thresholds define hypertension but do not indicate damage."
+  },
+  {
+   "q": "Which investigation is most appropriate to assess target organ damage in newly diagnosed hypertension?",
+   "o": [
+    "Urinalysis for protein",
+    "Serum creatinine",
+    "Fundoscopy",
+    "Electrocardiogram",
+    "Chest X-ray"
+   ],
+   "a": 1,
+   "e": "Urinalysis detects proteinuria, a marker of renal damage. Serum creatinine assesses renal function but not damage. Fundoscopy evaluates retinal changes. ECG detects LVH. Chest X-ray is not routine."
+  },
+  {
+   "q": "A patient with hypertension has a urine roll test positive. What does this indicate?",
+   "o": [
+    "Diabetes mellitus",
+    "Renal impairment",
+    "Urinary tract infection",
+    "Dehydration",
+    "Hypertension severity"
+   ],
+   "a": 1,
+   "e": "Proteinuria indicated by urine roll test suggests renal impairment. It is not diagnostic of diabetes, infection, or dehydration. It may reflect hypertensive nephrosclerosis."
+  },
+  {
+   "q": "Which blood pressure target is recommended for most adults with hypertension in primary care?",
+   "o": [
+    "Less than 120/80 mmHg",
+    "Less than 130/80 mmHg",
+    "Less than 140/90 mmHg",
+    "Less than 150/90 mmHg",
+    "Less than 160/100 mmHg"
+   ],
+   "a": 2,
+   "e": "Current guidelines recommend a target of less than 130/80 mmHg for most adults. Lower targets may be considered in specific groups but 130/80 is the standard primary care goal."
+  },
+  {
+   "q": "First-line pharmacological treatment for a 60-year-old Black African man with hypertension should include which class?",
+   "o": [
+    "Thiazide diuretic",
+    "ACE inhibitor",
+    "ARB",
+    "Beta-blocker",
+    "Calcium-channel blocker"
+   ],
+   "a": 4,
+   "e": "Calcium-channel blockers are preferred first-line in Black African patients per many guidelines. Thiazides may be less effective. ACE/ARBs are useful but CCB often recommended initially."
+  },
+  {
+   "q": "A hypertensive patient on ACE inhibitor develops a dry cough. Which alternative is most appropriate?",
+   "o": [
+    "Switch to ARB",
+    "Add a diuretic",
+    "Increase ACE inhibitor dose",
+    "Switch to beta-blocker",
+    "Stop all antihypertensives"
+   ],
+   "a": 0,
+   "e": "Angiotensin receptor blockers (ARBs) are the preferred alternative as they do not cause cough. Adding a diuretic may help but does not address the cough mechanism."
+  },
+  {
+   "q": "Which finding on fundoscopy is most suggestive of malignant hypertension?",
+   "o": [
+    "Venous beading",
+    "Arteriolar narrowing",
+    "Flame haemorrhages",
+    "Cotton-wool spots",
+    "Optic disc oedema"
+   ],
+   "a": 4,
+   "e": "Optic disc oedema (papilloedema) is a hallmark of malignant/hypertensive encephalopathy. Flame haemorrhages and cotton-wool spots can occur but disc oedema is the key malignant feature."
+  },
+  {
+   "q": "A patient with hypertension presents with sudden severe headache, vomiting, and confusion. What is the most likely complication?",
+   "o": [
+    "Stroke",
+    "Acute kidney injury",
+    "Pulmonary oedema",
+    "Aortic dissection",
+    "Malignant hypertension"
+   ],
+   "a": 0,
+   "e": "Sudden severe headache with confusion suggests intracranial haemorrhage or stroke. Acute kidney injury may occur but neurological symptoms point to cerebrovascular complication."
+  },
+  {
+   "q": "Which sign on physical examination reliably suggests increased intracranial pressure in a hypertensive emergency?",
+   "o": [
+    "Papilloedema",
+    "Cushing's triad",
+    "Focal neurological signs",
+    "Bradycardia",
+    "Hypertension itself"
+   ],
+   "a": 0,
+   "e": "Papilloedema (optic disc swelling) is a direct sign of raised intracranial pressure. Cushing's triad (bradycardia, hypertension, irregular breathing) is a late sign of brainstem compression."
+  }
  ],
+ "saqs": [
+  {
+   "q": "List four first-line antihypertensive drug classes per NICE CG 127.",
+   "marks": 5,
+   "answer": "ACE inhibitors, ARBs, calcium-channel blockers, thiazide-like diuretics. ACE inhibitors block angiotensin I to II conversion; ARBs block AT1 receptors; CCBs inhibit vascular smooth‑muscle L‑type calcium channels; thiazides reduce distal tubular NaCl reabsorption."
+  },
+  {
+   "q": "Describe the mechanism of a dry cough associated with ACE inhibitor therapy.",
+   "marks": 5,
+   "answer": "ACE inhibitors reduce bradykinin and substance P degradation in the lungs, sensitising airway sensory nerves and triggering a non‑productive cough in susceptible patients."
+  },
+  {
+   "q": "Identify two key parameters to monitor when initiating an ACE inhibitor or ARB.",
+   "marks": 5,
+   "answer": "Renal function (serum creatinine and eGFR) and serum potassium concentration, as these agents can reduce GFR and raise K⁺, especially in patients with comorbidities."
+  },
+  {
+   "q": "Explain the rationale for using a calcium‑channel blocker in a black African patient with hypertension.",
+   "marks": 5,
+   "answer": "Evidence shows CCBs are particularly effective in black African populations; they cause arterial vasodilation by blocking L‑type calcium channels, reducing peripheral resistance without triggering reflex tachycardia to the same extent as other classes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical approach to diagnosing hypertension in a low‑resource setting, including when to suspect secondary causes.",
+   "marks": 20,
+   "answer": "Diagnosis requires sustained BP elevation (>140/90 mmHg) on at least two visits. In low‑resource settings, confirm with repeated measures before labelling chronic. History should elicit secondary causes: renal disease (proteinuria, renal failure), endocrine disorders (hyperaldosteronism, Cushing’s), obstructive sleep apnoea, and co‑infections like HIV or renal tuberculosis. Examination looks for stigmata of secondary causes (e.g., Cushingoid features, peripheral stigmata of renal disease). Investigations include urinalysis, basic electrolytes, serum creatinine, fasting glucose, and an ECG. Consider renal ultrasound if renal impairment or bilateral small kidneys suggest chronic disease. Screen for target organ damage (LVH on ECG/Echo, retinal changes). If BP is very high (>180/120) with acute symptoms, consider hypertensive emergency. Treat secondary causes first when identified; otherwise initiate lifestyle measures and first‑line antihypertensives per local guidelines."
+  },
+  {
+   "q": "Outline the stepwise management of a newly diagnosed hypertensive patient without comorbidities in a primary care / low‑resource hospital setting.",
+   "marks": 20,
+   "answer": "Begin with non‑pharmacological measures: sodium reduction, weight loss if BMI >25, limit alcohol, regular aerobic exercise, and smoking cessation. If BP remains elevated, start a single-agent therapy: an ACE inhibitor or ARB if age <55 years; a calcium‑channel blocker if age ≥55 years or black African ancestry. Thiazide‑like diuretics are added as second‑line or combined therapy. Recheck BP and symptoms after 4–8 weeks. If target BP not achieved, add a second agent from a different class, typically a thiazide‑like diuretic or a beta‑blocker if indicated (e.g., post‑MI, heart failure). Monitor renal function and potassium after each change. Continue titration until BP target (<140/90 mmHg, or <130/80 if diabetes or chronic kidney disease) is reached, adhering to local resource constraints."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-16",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-20",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-16",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-20",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
