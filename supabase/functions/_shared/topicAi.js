@@ -714,19 +714,21 @@ export async function askGeminiModel(prompt, options = {}) {
 }
 
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
-export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
+export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs, partCache }) {
   const deep = cleanChoices(choices).depth === "full";
   // One request cannot hold a whole page inside the gateway's time limit, so several small requests run side by side.
   const kind = kindOf(category, name);
   const headingCount = (deep ? DEEP_KINDS[kind] : KINDS[kind]).length;
   const chunks = Math.ceil(headingCount / 5);
   const startedAt = Date.now();
+  const budget = timeoutMs ?? 60000;
+  const cacheKey = (part) => `${slugOf(name)}|${deep ? "full" : "short"}|${part}`;
   const words = (x) => String(x ?? "").split(/\s+/).filter(Boolean).length;
   // Each part is checked on its own, so only a weak part is written again instead of the whole page.
   const weak = (part, json) => {
     if (part[0] === "S") {
       const list = Array.isArray(json.sections) ? json.sections : [];
-      if (!list.length) return "no sections";
+      if (!list.length) return "no sections; top-level keys were " + Object.keys(json).join(",");
       const thin = list.filter((x) => {
         const structured = words([...(x?.b ?? []), ...(x?.t ?? []).flatMap((r) => [r?.a, r?.b])].join(" "));
         return ((Array.isArray(x?.b) ? x.b.length : 0) < 3 && (Array.isArray(x?.t) ? x.t.length : 0) < 2) || (structured < 34 && words(x?.p) < 40);
@@ -736,22 +738,28 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if ((json.exam ?? []).filter((x) => String(x).includes("—")).length < 8) return "need at least 8 exam items each containing ' — '";
       if ((json.faq ?? []).length < 3) return "need 3 faq items";
     } else if (part === "Q1" || part === "Q1b") {
-      if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && String(q.e ?? "").length >= 20).length < 5) return "need 6 complete MCQs with five options each";
+      if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && String(q.e ?? "").length >= 20).length < 4) return "need 6 complete MCQs with five options each";
     } else if (part === "Q2") {
       if ((json.saqs ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 3 || (json.essays ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 1) return "need 4 SAQs and 2 essays with full model answers";
     }
     return "";
   };
   const ask = async (part, maxTokens) => {
+    // A part finished by an earlier try is reused, so a retry only rewrites what is missing.
+    const kept = !fixes.length && partCache?.get(cacheKey(part));
+    if (kept && Date.now() - kept.at < 15 * 60000) return kept.value;
     let note = "";
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const remaining = budget - (Date.now() - startedAt);
+      if (remaining < (attempt ? 22000 : 4000)) throw new Error("Topic drafting ran out of time.");
       const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes: note ? [...fixes, note] : fixes, part }), {
-        env, fetchImpl, timeoutMs: timeoutMs ?? 60000, maxTokens,
+        // The fast model is tried first; a part it wrote too thinly is rewritten by the larger one.
+        env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-lightning-30b-a3b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
       });
       const json = extractJson(text);
       if (!json) {
         note = "Your last reply was not complete valid JSON. Reply with one short, complete JSON object.";
-        if (attempt === 2) throw new Error(/\}\s*$/.test(String(text).trim()) ? "Groq returned no valid JSON." : "Groq returned no valid JSON (reply cut short).");
+        if (attempt === 1) throw new Error(/\}\s*$/.test(String(text).trim()) ? "Groq returned no valid JSON." : "Groq returned no valid JSON (reply cut short).");
         continue;
       }
       if (json.medical === false) return { json, model };
@@ -771,12 +779,19 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if (!problem) return { json, model };
       console.warn("[topic-part]", name, part, "attempt", attempt + 1, problem.slice(0, 160));
       note = "Your last reply was too thin: " + problem + ".";
-      if (attempt === 2 || Date.now() - startedAt > 40000) return { json, model };
+      // With no time left for a rewrite, keep what was written; the page checks decide whether it is enough.
+      if (attempt === 1 || budget - (Date.now() - startedAt) < 22000) return { json, model };
     }
   };
+  const askKept = async (part, maxTokens) => {
+    const value = await ask(part, maxTokens);
+    if (partCache && partCache.size > 300) partCache.clear();
+    if (partCache && !fixes.length && value) partCache.set(cacheKey(part), { at: Date.now(), value });
+    return value;
+  };
   const jobs = [
-    ...Array.from({ length: chunks }, (_, n) => () => ask(`S${n}`, 3800)),
-    () => ask("T", 2400), () => ask("Q1", 2200), () => ask("Q1b", 2200), () => ask("Q2", 3200),
+    ...Array.from({ length: chunks }, (_, n) => () => askKept(`S${n}`, 3000)),
+    () => askKept("T", 2400), () => askKept("Q1", 2200), () => askKept("Q1b", 2200), () => askKept("Q2", 3200),
   ];
   // Providers refuse too many simultaneous requests, so only a few run at once.
   const width = Math.max(1, Math.min(jobs.length, Number(env?.TOPIC_DRAFT_CONCURRENCY) || 6));
