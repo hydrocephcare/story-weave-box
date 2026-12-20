@@ -309,5 +309,388 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient comes for a screening visit, the clinician first confirms eligibility, then asks focused questions and performs a brief exam that can identify early disease without causing harm.",
+    "b": [
+     "Age, sex and occupation – does the patient fall into the defined target group for the screen?",
+     "Risk‑factor checklist (e.g., HIV status, smoking, hypertension, family history, reproductive history).",
+     "Symptoms that would move the patient from screening to diagnostic pathway (e.g., unexplained weight loss, haemoptysis).",
+     "Previous screening results and follow‑up actions – any abnormal prior test?",
+     "Consent and understanding – explain purpose, benefits, possible false results."
+    ],
+    "t": [
+     {
+      "a": "Visual inspection with acetic acid (VIA) for cervical precancer",
+      "b": "Detects acetowhite lesions on the cervix; a well‑defined white area after 1% acetic acid is positive. Does not differentiate CIN grade; requires same‑day treatment if positive."
+     },
+     {
+      "a": "Blood pressure measurement for hypertension screening",
+      "b": "First reading ≥140/90 mmHg triggers repeat measurement on a different day; sustained ≥140/90 mmHg confirms screen‑positive. Cannot determine end‑organ damage."
+     },
+     {
+      "a": "Rapid HIV antibody/antigen combo test",
+      "b": "Detects HIV‑1/2 antibodies and p24 antigen; a positive line indicates infection, but requires confirmatory second rapid test. Cannot stage disease."
+     },
+     {
+      "a": "Digital chest examination for TB suspicion",
+      "b": "Percussion dullness, bronchial breath sounds, and crackles suggest pulmonary pathology; not specific for TB and must be followed by sputum testing."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Screening tests are chosen for safety, affordability and acceptable accuracy. When the gold‑standard test is unavailable, validated alternatives are used.",
+    "b": [
+     "VIA result: acetowhite lesion → screen‑positive; no lesion → screen‑negative. Sensitivity ≈80 %, specificity ≈85 % in low‑resource settings.",
+     "GeneXpert MTB/RIF (if available): detects MTB DNA and rifampicin resistance; Ct value <28 indicates high bacterial load. If unavailable, use sputum smear (≥1 + is positive).",
+     "Automated BP device: average of two readings; ≥140/90 mmHg on two separate days confirms hypertension screen‑positive.",
+     "Rapid HIV combo: one reactive line = screen‑positive; repeat with a different rapid test for confirmation. If discordant, send for ELISA."
+    ],
+    "t": [
+     {
+      "a": "VIA",
+      "b": "Answers: Does the cervix have precancerous changes? Positive = acetowhite area; negative = normal appearance. If unavailable, refer for cytology where possible."
+     },
+     {
+      "a": "GeneXpert MTB/RIF",
+      "b": "Answers: Is Mycobacterium tuberculosis present? Positive = MTB detected; also reports rifampicin resistance. If cartridge stock out, use sputum smear plus clinical algorithm."
+     },
+     {
+      "a": "Automated BP monitor",
+      "b": "Answers: Is the patient hypertensive? ≥140 systolic or ≥90 diastolic on two visits = screen‑positive. If device unavailable, use manual sphygmomanometer with proper technique."
+     },
+     {
+      "a": "Rapid HIV combo",
+      "b": "Answers: Is the patient HIV infected? Reactive line = screen‑positive; requires second confirmatory rapid test. If rapid kits out of stock, send dried blood spot for laboratory ELISA."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "A positive screen moves the patient into the diagnostic pathway where disease‑specific criteria confirm the diagnosis and assign severity.",
+    "b": [
+     "Cervical precancer: confirmed by colposcopic biopsy; CIN 2/3 or AIS = high‑grade disease requiring treatment.",
+     "Pulmonary TB: positive GeneXpert or two sputum smears + compatible clinical picture; classify as new vs. retreatment case.",
+     "Hypertension: confirmed after ≥2 elevated readings; stage 1 (140‑159/90‑99 mmHg), stage 2 (≥160/≥100 mmHg).",
+     "HIV infection: confirmed by two different rapid tests or laboratory ELISA/Western blot; stage by WHO clinical criteria or CD4 count if available."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Certain presentations mimic the screened disease; key discriminators help avoid misclassification.",
+    "b": [
+     "VIA positive but caused by inflammation or infection – look for discharge, treat infection and repeat VIA after 4 weeks.",
+     "Elevated BP due to white‑coat effect – repeat measurement in a calm setting or use ambulatory BP monitoring if feasible.",
+     "Positive sputum smear due to non‑tuberculous mycobacteria – consider culture or line‑probe assay if patient does not improve on standard TB therapy.",
+     "Reactive HIV rapid test in a patient on recent blood transfusion – repeat testing after 3 months to rule out false‑positive seroconversion window."
+    ],
+    "t": [
+     {
+      "a": "Inflammatory cervical changes",
+      "b": "Points: recent STI, vaginal discharge, bleeding. Separate by treating infection, then re‑performing VIA."
+     },
+     {
+      "a": "White‑coat hypertension",
+      "b": "Points: anxiety, elevated clinic BP only. Separate by home or ambulatory BP monitoring."
+     },
+     {
+      "a": "Non‑tuberculous mycobacterial infection",
+      "b": "Points: smear positive, poor response to first‑line TB drugs. Separate by culture or molecular speciation."
+     },
+     {
+      "a": "Recent blood product exposure causing transient HIV seroreactivity",
+      "b": "Points: recent transfusion, low‑risk behavior. Separate by repeat testing after window period."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures that a positive screen leads to timely confirmation, treatment, and follow‑up while avoiding unnecessary interventions.",
+    "b": [
+     "1. Confirm the screen result with a diagnostic test that has higher specificity (e.g., VIA positive → colposcopy; rapid HIV positive → second rapid test or ELISA).",
+     "2. Stage or grade the disease according to the confirmatory test (e.g., CIN 2/3 for cervical precancer, blood pressure ≥140/90 on two visits for hypertension).",
+     "3. Initiate definitive therapy appropriate to the stage (e.g., cryotherapy for VIA‑positive CIN 2/3, antiretroviral therapy for HIV, first‑line antihypertensive for stage 1 hypertension).",
+     "4. Provide counseling, lifestyle advice and linkage to chronic care (e.g., smoking cessation, diet, adherence support).",
+     "5. Schedule monitoring visits: repeat test to assess treatment response (e.g., repeat VIA at 12 months, BP check after 4 weeks, CD4 count at 6 months).",
+     "6. Escalate or refer if: treatment failure, complications, comorbidities, or inability to achieve control (e.g., persistent high BP → add second drug, persistent VIA positivity → excisional surgery, HIV with opportunistic infection → specialist referral)."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding common adverse effects and interactions helps prevent harm and maintain treatment effectiveness.",
+    "b": [
+     "ACE‑inhibitors (e.g., enalapril) may cause cough or hyper‑kalaemia; switch to calcium‑channel blocker if cough persists.",
+     "Thiazide diuretics can lower potassium and raise uric acid; monitor electrolytes and consider potassium‑sparing agent if hypokalaemia develops.",
+     "First‑line ART (tenofovir + lamivudine + efavirenz) may cause renal tubular dysfunction; check creatinine and phosphate regularly.",
+     "Rapid HIV test reagents can give false‑positive results in recent vaccinations; confirm with a second rapid test before treatment.",
+     "GeneXpert cartridges, when used, may be limited; if unavailable, avoid empiric rifampicin monotherapy to prevent resistance."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Prompt recognition of complications prevents progression to severe disease and guides referral.",
+    "b": [
+     "Persistent positive VIA after two cryotherapy sessions → refer for loop electrosurgical excision procedure (LEEP).",
+     "Uncontrolled hypertension (≥160/100) despite two drugs → refer to a physician for possible secondary causes.",
+     "HIV rapid test positive but confirmatory test negative → repeat testing after 4 weeks; consider acute infection window period.",
+     "TB screen positive with GeneXpert negative but high clinical suspicion → start empiric treatment and refer for specialist review.",
+     "Severe adverse drug reaction (e.g., Stevens‑Johnson syndrome from nevirapine) → stop drug immediately and refer to dermatology."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑existing conditions can alter test performance, disease presentation, and therapeutic choices.",
+    "b": [
+     "HIV infection lowers CD4 count, increasing false‑negative TB smear; use GeneXpert or clinical algorithm.",
+     "Malnutrition blunts skin‑test reactivity for TB; rely on sputum microscopy or GeneXpert.",
+     "Pregnancy changes haemodynamics; blood pressure thresholds remain the same but use seated measurement and avoid ACE‑inhibitors.",
+     "Chronic kidney disease reduces clearance of thiazides; prefer loop diuretics and monitor electrolytes.",
+     "Alcohol use can raise blood pressure and interfere with ART adherence; provide counseling and consider liver‑friendly regimens."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring screening and management to vulnerable populations maximises benefit and minimizes harm.",
+    "b": [
+     "Children: Use age‑appropriate tools (e.g., M-CHAT for autism, newborn heel‑prick for metabolic disorders); avoid radiation‑based screens unless clearly indicated.",
+     "Pregnancy: Prefer VIA over cytology for cervical cancer; avoid teratogenic drugs (e.g., ACE‑inhibitors) and use pregnancy‑safe antihypertensives (e.g., labetalol).",
+     "Elderly: Adjust BP targets (e.g., <150/90 if frail); screen for orthostatic hypotension before starting antihypertensives.",
+     "People living with HIV: Prioritise integrated screen‑and‑treat for cervical cancer and TB; choose ART regimens with minimal renal toxicity.",
+     "Low‑resource settings: Use point‑of‑care rapid tests, visual inspection methods, and task‑shifting to trained nurses; maintain simple paper registers for monitoring."
+    ]
+   }
+  ],
+  "facts": [
+   "Cervical cancer screening starts at age 25 or 3 years after first sexual intercourse, whichever is later.",
+   "VIA (Visual Inspection with Acetic Acid) is the recommended primary test in East Africa where cytology labs are unavailable.",
+   "A positive VIA test is defined by acetowhitening of the cervix visible to the naked eye.",
+   "HIV rapid test positivity requires a second rapid test (determine or parallel) to confirm before ART initiation.",
+   "GeneXpert MTB/RIF is the preferred initial test for TB; if unavailable, sputum smear microscopy plus symptom screening is used.",
+   "Hypertension screening: systolic BP ≥ 140 mmHg or diastolic BP ≥ 90 mmHg on two separate visits confirms diagnosis.",
+   "Cervical cancer incidence in East Africa is approximately 30 cases per 100,000 women per year.",
+   "HIV prevalence in the general adult population of East Africa is approximately 5%.",
+   "Pulmonary TB incidence in East Africa is approximately 200 cases per 100,000 population per year.",
+   "Hypertension prevalence in East African adults is approximately 25%."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB treatment: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Ensures rapid bacterial kill and prevents resistance."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 32-year-old HIV-positive woman presents for routine care. Which cervical cancer screening method is most appropriate in a resource-limited setting and why?",
+    "a": "VIA (Visual Inspection with Acetic Acid) is most appropriate because it requires no laboratory infrastructure, is affordable, and can be performed by trained nurses or clinicians during a single visit.",
+    "hot": true
+   },
+   {
+    "q": "You are in a district hospital with no GeneXpert cartridges. A 45-year-old miner with chronic cough and weight loss is suspected of having TB. What is the next best step?",
+    "a": "Perform sputum smear microscopy for AFB; if negative and clinical suspicion remains high, repeat smears or use a symptom-based algorithm to initiate empirical TB treatment.",
+    "hot": true
+   },
+   {
+    "q": "During a community outreach, a 55-year-old smoker is offered low-dose CT for lung cancer screening. What is the main concern with this intervention in a low-resource setting?",
+    "a": "Low-dose CT is expensive, requires radiation exposure, and is not feasible for mass screening; smoking cessation and symptom awareness are more practical interventions.",
+    "hot": true
+   },
+   {
+    "q": "A patient screened positive for hypertension has a BP of 165/105 mmHg on two separate visits. What is the immediate next step in management?",
+    "a": "Assess for end-organ damage (retina, heart, kidneys) and initiate lifestyle advice; if no contraindications, start first-line antihypertensive therapy such as a thiazide diuretic or ACE inhibitor.",
+    "hot": true
+   },
+   {
+    "q": "Explain how lead-time bias can affect interpretation of mortality data from a cervical cancer screening programme.",
+    "a": "Lead-time bias makes survival time appear longer simply because diagnosis was detected earlier, without actually delaying death; mortality reduction must be measured from diagnosis in unscreened vs. screened groups.",
+    "hot": true
+   },
+   {
+    "q": "A nurse reports a 10% positivity rate for VIA in a rural clinic, higher than the national average. What does this likely indicate?",
+    "a": "It may indicate a higher prevalence of cervical intraepithelial neoplasia in that catchment area, or it may reflect operator-dependent variation in VIA interpretation; re-training and quality assurance are needed.",
+    "hot": true
+   },
+   {
+    "q": "What are the key components of a ‘screen-and-treat’ approach for cervical precancer?",
+    "a": "A single-visit approach where a positive VIA is immediately treated with cryotherapy or LEEP, eliminating the need for a separate follow-up appointment and reducing loss to follow-up.",
+    "hot": true
+   },
+   {
+    "q": "During a health-system review, you notice low ART initiation after HIV rapid-test positivity. List two possible reasons and one solution.",
+    "a": "Reasons: patient fear of stigma, or loss to follow-up before confirmatory testing. Solution: same-day ART initiation with confirmatory testing completed on the same visit.",
+    "hot": true
+   },
+   {
+    "q": "A 25-year-old man presents with painless lymphadenopathy. Which screening test would you order first and why?",
+    "a": "HIV test, as painless lymphadenopathy is a common early manifestation of HIV infection; ruling out HIV is a critical first step in differential diagnosis."
+   },
+   {
+    "q": "Why is male circumcision considered a protective factor against HIV acquisition?",
+    "a": "Circumcision reduces the risk of HIV acquisition by approximately 50–60%, likely due to a thinner keratinized epithelium on the glans and reduced mucosal surface area, making transmission less efficient."
+   },
+   {
+    "q": "In the context of TB screening, what is the significance of a positive Mantoux test in a BCG-vaccinated patient?",
+    "a": "A positive Mantoux test indicates TB infection but cannot distinguish between BCG vaccination and active TB disease; interpretation must be combined with clinical findings and IGRA or Xpert MTB/RIF results."
+   },
+   {
+    "q": "A patient with newly diagnosed HIV has a CD4 count of 350 cells/µL. What screening intervention is indicated according to current guidelines?",
+    "a": "Screen for and treat opportunistic infections (e.g., TB, cryptococcal meningitis) and initiate ART regardless of CD4 count, as early treatment improves outcomes."
+   },
+   {
+    "q": "Which single automated BP measurement is used for initial hypertension screening, and when is a repeat measurement required?",
+    "a": "A single automated measurement is taken; hypertension is confirmed if the average of two or more readings on two separate visits is ≥ 140/90 mmHg."
+   },
+   {
+    "q": "Explain the difference between sensitivity and specificity in the context of a screening test.",
+    "a": "Sensitivity is the proportion of true positives correctly identified (ability to rule out disease); specificity is the proportion of true negatives correctly identified (ability to rule in disease)."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 22-year-old university student reports daily shisha and nicotine cigarette use, with occasional khat use. He has no other medical problems. Which screening tool would be most appropriate to assess his substance use risk?",
+    "o": [
+     "A. AUDIT-C",
+     "B. CAGE questionnaire",
+     "C. PHQ-9",
+     "D. STEADI tool"
+    ],
+    "a": 0,
+    "e": "AUDIT-C is a 3-item alcohol screening tool; however, for polysubstance use including shisha and khat, a more comprehensive substance use screen like AUDIT or a brief drug use screen would be preferred, but among the options AUDIT-C is the only substance-related tool."
+   },
+   {
+    "q": "A newborn screening shows HbF 95% and HbA 5%. Which condition does this pattern most strongly suggest?",
+    "o": [
+     "A. Sickle cell disease",
+     "B. Thalassaemia trait",
+     "C. Hereditary persistence of fetal hemoglobin (HPFH)",
+     "D. Iron deficiency anaemia"
+    ],
+    "a": 2,
+    "e": "HbF 95% with HbA 5% is the typical pattern for Hereditary Persistence of Fetal Hemoglobin (HPFH), a benign condition where fetal hemoglobin is not suppressed after birth."
+   },
+   {
+    "q": "Which of the following is the most reliable screening test for carrier status of sickle cell disease in a newborn?",
+    "o": [
+     "A. Peripheral blood smear",
+     "B. Solubility test",
+     "C. Hemoglobin electrophoresis",
+     "D. PCR for sickle mutation"
+    ],
+    "a": 2,
+    "e": "Hemoglobin electrophoresis is the gold standard for detecting abnormal haemoglobins and reliably identifies sickle cell carriers (AS genotype) in newborns."
+   },
+   {
+    "q": "A 55-year-old woman with no family history of colorectal cancer attends a primary-care clinic. She is asymptomatic. Which screening modality is most cost-effective for average-risk adults aged 50–75 in a resource-limited setting?",
+    "o": [
+     "A. Colonoscopy every 10 years",
+     "B. FIT (faecal immunochemical test) annually",
+     "C. CT colonography every 5 years",
+     "D. Stool DNA test every 3 years"
+    ],
+    "a": 1,
+    "e": "FIT is the most cost-effective and feasible modality in resource-limited settings; it is non-invasive, affordable, and has good sensitivity for detecting colorectal cancer and advanced adenomas."
+   },
+   {
+    "q": "In the context of adolescent substance use, which screening tool is a 6-question instrument used to identify high-risk use (score ≥ 2)?",
+    "o": [
+     "A. CRAFFT",
+     "B. AUDIT",
+     "C. DAST-10",
+     "D. SASQ"
+    ],
+    "a": 0,
+    "e": "CRAFFT is a 6-question screening tool designed for adolescents and young adults to identify high-risk alcohol and other drug use; a score ≥ 2 indicates a positive screen."
+   },
+   {
+    "q": "Transcranial Doppler screening in sickle cell anaemia is done yearly at ages:",
+    "o": [
+     "A. 2–16 years",
+     "B. 1–10 years",
+     "C. 5–18 years",
+     "D. 10–21 years"
+    ],
+    "a": 0,
+    "e": "Transcranial Doppler ultrasonography is recommended yearly for children with sickle cell disease between the ages of 2 and 16 years to assess stroke risk."
+   },
+   {
+    "q": "A 32-year-old HIV-positive woman presents for routine care. Which cervical cancer screening method is most appropriate in a resource-limited setting and why?",
+    "o": [
+     "A. Pap smear",
+     "B. HPV DNA test",
+     "C. VIA",
+     "D. Colposcopy"
+    ],
+    "a": 2,
+    "e": "VIA (Visual Inspection with Acetic Acid) is recommended as the primary screening test in resource-limited settings because it is affordable, does not require a laboratory, and can be performed during a single visit."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 35-year-old woman living with HIV presents to a rural clinic for a routine follow-up visit. She is asymptomatic and has been on ART for 2 years with good adherence. She requests cervical cancer screening.",
+    "qs": [
+     {
+      "q": "Which cervical cancer screening test would you offer her in this setting and why?",
+      "a": "Offer VIA (Visual Inspection with Acetic Acid) because it is the recommended primary test in resource-limited settings, requires no laboratory infrastructure, and can be performed in a single visit. A positive test would be followed by cryotherapy or referral for LEEP."
+     },
+     {
+      "q": "What would you do if the VIA test is positive?",
+      "a": "Proceed with immediate treatment (cryotherapy if lesions are suitable) or refer for large loop excision of the transformation zone (LEEP) depending on local protocols and lesion extent; avoid delaying treatment to prevent loss to follow-up."
+     },
+     {
+      "q": "How would you integrate her HIV care with the cervical cancer screening visit?",
+      "a": "Perform the VIA screen during the same clinic visit as her ART refill, ensure she receives her ART that day, and provide health education on the importance of regular screening and adherence to treatment."
+     }
+    ]
+   },
+   {
+    "v": "A 45-year-old miner working in a dusty quarry presents with a chronic productive cough of 3 weeks duration, weight loss of 4 kg over 2 months, and night sweats. He is HIV-negative. You suspect pulmonary TB.",
+    "qs": [
+     {
+      "q": "What is the initial diagnostic test of choice in this setting and why?",
+      "a": "Order sputum smear microscopy for Acid-Fast Bacilli (AFB); it is rapid, inexpensive, and available at district hospitals, and a positive result confirms TB diagnosis for treatment initiation."
+     },
+     {
+      "q": "If the sputum smear is negative but clinical suspicion remains high, what would you do next?",
+      "a": "Collect a second sputum sample for smear microscopy, and if still negative, request a GeneXpert MTB/RIF test if cartridges are available, or start empirical TB treatment based on clinical criteria and chest X-ray findings."
+     },
+     {
+      "q": "What infection control measures should be implemented while awaiting test results?",
+      "a": "Place the patient in a well-ventilated area or separate cubicle, use a surgical mask on the patient, and ensure healthcare workers wear N95 respirators and follow airborne precautions."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Using Pap smear as the primary screening test in a setting without a functional cytology laboratory, leading to delayed results and loss to follow-up.",
+   "Initiating ART immediately after a single positive rapid HIV test without confirming the result with a second test.",
+   "Relying solely on symptom screening for TB without requesting sputum microscopy or GeneXpert, missing many asymptomatic or paucisymptomatic cases.",
+   "Diagnosing hypertension based on a single BP reading, rather than averaging multiple readings on two separate visits.",
+   "Offering low-dose CT for lung cancer screening in a low-resource setting without considering the cost, radiation risk, and lack of follow-up capacity.",
+   "Interpreting a positive Mantoux test as definitive proof of active TB disease in a BCG-vaccinated patient without further investigation.",
+   "Failing to assess for end-organ damage or comorbidities before starting antihypertensive therapy in a newly diagnosed patient.",
+   "Not providing immediate treatment (cryotherapy/LEEP) after a positive VIA screen, resulting in multiple visits and high loss to follow-up rates."
+  ],
+  "exam": [
+   "A 32-year-old HIV-positive woman presents for routine care. Which cervical cancer screening method is most appropriate in a resource-limited setting and why? — VIA (Visual Inspection with Acetic Acid) is most appropriate because it requires no laboratory infrastructure, is affordable, and can be performed by trained nurses or clinicians during a single visit.",
+   "You are in a district hospital with no GeneXpert cartridges. A 45-year-old miner with chronic cough and weight loss is suspected of having TB. What is the next best step? — Perform sputum smear microscopy for AFB; if negative and clinical suspicion remains high, repeat smears or use a symptom-based algorithm to initiate empirical TB treatment.",
+   "During a community outreach, a 55-year-old smoker is offered low-dose CT for lung cancer screening. What is the main concern with this intervention in a low-resource setting? — Low-dose CT is expensive, requires radiation exposure, and is not feasible for mass screening; smoking cessation and symptom awareness are more practical interventions.",
+   "A patient screened positive for hypertension has a BP of 165/105 mmHg on two separate visits. What is the immediate next step in management? — Assess for end-organ damage (retina, heart, kidneys) and initiate lifestyle advice; if no contraindications, start first-line antihypertensive therapy such as a thiazide diuretic or ACE inhibitor.",
+   "Explain how lead-time bias can affect interpretation of mortality data from a cervical cancer screening programme. — Lead-time bias makes survival time appear longer simply because diagnosis was detected earlier, without actually delaying death; mortality reduction must be measured from diagnosis in unscreened vs. screened groups.",
+   "A nurse reports a 10% positivity rate for VIA in a rural clinic, higher than the national average. What does this likely indicate? — It may indicate a higher prevalence of cervical intraepithelial neoplasia in that catchment area, or it may reflect operator-dependent variation in VIA interpretation; re-training and quality assurance are needed.",
+   "What are the key components of a ‘screen-and-treat’ approach for cervical precancer? — A single-visit approach where a positive VIA is immediately treated with cryotherapy or LEEP, eliminating the need for a separate follow-up appointment and reducing loss to follow-up.",
+   "During a health-system review, you notice low ART initiation after HIV rapid-test positivity. List two possible reasons and one solution. — Reasons: patient fear of stigma, or loss to follow-up before confirmatory testing. Solution: same-day ART initiation with confirmatory testing completed on the same visit.",
+   "A 25-year-old man presents with painless lymphadenopathy. Which screening test would you order first and why? — HIV test, as painless lymphadenopathy is a common early manifestation of HIV infection; ruling out HIV is a critical first step in differential diagnosis.",
+   "Why is male circumcision considered a protective factor against HIV acquisition? — Circumcision reduces the risk of HIV acquisition by approximately 50–60%, likely due to a thinner keratinized epithelium on the glans and reduced mucosal surface area, making transmission less efficient.",
+   "In the context of TB screening, what is the significance of a positive Mantoux test in a BCG-vaccinated patient? — A positive Mantoux test indicates TB infection but cannot distinguish between BCG vaccination and active TB disease; interpretation must be combined with clinical findings and IGRA or Xpert MTB/RIF results.",
+   "A patient with newly diagnosed HIV has a CD4 count of 350 cells/µL. What screening intervention is indicated according to current guidelines? — Screen for and treat opportunistic infections (e.g., TB, cryptococcal meningitis) and initiate ART regardless of CD4 count, as early treatment improves outcomes.",
+   "Which single automated BP measurement is used for initial hypertension screening, and when is a repeat measurement required? — A single automated measurement is taken; hypertension is confirmed if the average of two or more readings on two separate visits is ≥ 140/90 mmHg.",
+   "Explain the difference between sensitivity and specificity in the context of a screening test. — Sensitivity is the proportion of true positives correctly identified (ability to rule out disease); specificity is the proportion of true negatives correctly identified (ability to rule in disease)."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-20",
+  "checked": "2026-12-20"
+ }
 }

@@ -306,5 +306,412 @@
   "reviewedAt": "2026-12-02",
   "fixRounds": 1
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Take a focused history using SOCRATES and ask targeted questions for abdominal pain; then perform a systematic exam looking for localisation, peritoneal signs and organ‑specific findings.",
+    "b": [
+     "Onset: sudden vs gradual, relation to meals, trauma or menstrual cycle.",
+     "Character: colicky, constant, burning, tearing; ask if pain improves leaning forward.",
+     "Radiation: to back (pancreas), groin (ureter), shoulder (diaphragmatic irritation).",
+     "Associated symptoms: vomiting, fever, urinary changes, vaginal discharge or bleeding.",
+     "Risk factors: recent travel, malaria, sickle‑cell disease, pregnancy, known stones or ulcers.",
+     "Examination step 1 – inspection: distension, scars, visible peristalsis, bruising.",
+     "Step 2 – auscultation: absent bowel sounds suggest ileus; high‑pitched sounds suggest obstruction.",
+     "Step 3 – palpation: light touch for tenderness, deep for guarding, rebound for peritoneal irritation; note localisation.",
+     "Step 4 – special tests: Murphy’s sign (gallbladder), Rovsing’s sign (appendicitis), psoas sign (retrocecal appendix), obturator sign (pelvic appendix).",
+     "What bedside tests cannot tell you: they cannot confirm perforation without imaging, nor differentiate pancreatitis from peptic ulcer without labs."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Select investigations that answer a single clinical question; interpret results with defined cut‑offs; have alternatives when a test is unavailable.",
+    "b": [
+     "Full blood count – looks for leukocytosis (>12 ×10⁹/L) indicating infection or neutropenia suggesting malaria; haemoglobin drop may signal sickle‑cell crisis or bleeding.",
+     "Serum electrolytes & renal function – assess dehydration, renal obstruction; creatinine >150 µmol/L may limit contrast use.",
+     "Serum lipase – value ≥3 × upper limit confirms acute pancreatitis; normal lipase makes pancreatitis unlikely.",
+     "Urinalysis – leukocyte esterase positive with nitrites suggests UTI; microscopic haematuria with crystals points to ureteric colic.",
+     "Pregnancy test – any positive in reproductive age mandates obstetric ultrasound before imaging.",
+     "FAST (focused assessment with sonography for trauma) – free fluid in Morison’s pouch or pelvis indicates intra‑abdominal bleed; negative does not rule out perforation.",
+     "Abdominal ultrasound – first line for hepatobiliary disease, obstetric assessment, and renal stones when CT unavailable.",
+     "Plain abdominal X‑ray – looks for air under diaphragm (perforation), dilated loops (obstruction)."
+    ],
+    "t": [
+     {
+      "a": "Serum lipase",
+      "b": "Confirms pancreatitis; ≥3 × upper limit is diagnostic, <3 × normal makes it unlikely."
+     },
+     {
+      "a": "FAST",
+      "b": "Detects free intraperitoneal fluid; positive = likely bleed or perforation, negative does not exclude hollow‑viscus injury."
+     },
+     {
+      "a": "Urinalysis",
+      "b": "Distinguishes urinary source; leukocytes with nitrites = infection, haematuria without nitrites = possible stone."
+     },
+     {
+      "a": "Abdominal X‑ray",
+      "b": "Shows free air (perforation) or air‑fluid levels (obstruction); absence does not exclude early perforation."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Use clinical criteria to categorise abdominal pain into diagnostic groups and severity stages that guide urgency of intervention.",
+    "b": [
+     "Mild: pain <4/10, normal vitals, no guarding or rebound, able to eat.",
+     "Moderate: pain 4‑7/10, mild fever (<38.5 °C) or tachycardia (90‑120 bpm), no peritoneal signs.",
+     "Severe: pain ≥8/10, hypotension (SBP <90 mmHg) or tachypnea (>22/min), guarding/rebound, altered mental status.",
+     "Critical (surgical abdomen): shock, loss of consciousness, rigid abdomen, absent bowel sounds, free air on imaging.",
+     "Diagnostic grouping – upper GI (peptic ulcer, pancreatitis), lower GI (appendicitis, colitis), genitourinary (UTI, stones, ectopic), systemic (DKA, malaria).",
+     "Red‑flag checklist – peritoneal signs, hemodynamic instability, vomiting blood, inability to pass stool or flatus >24 h."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several pathologies mimic each other; key discriminators help avoid misdiagnosis.",
+    "b": [
+     "Appendicitis vs ureteric colic – colicky flank pain radiating to groin, haematuria, and positive flank tenderness point to stone; migratory right iliac fossa pain with Rovsing’s sign favours appendicitis.",
+     "Ectopic pregnancy vs PID – positive pregnancy test, unilateral adnexal tenderness, and no cervical motion tenderness suggest ectopic; cervical motion tenderness and mucopurulent discharge suggest PID.",
+     "Acute pancreatitis vs perforated ulcer – epigastric pain radiating to back, lipase ≥3 × normal, and absent peritoneal rigidity suggest pancreatitis; sudden severe pain with rigid abdomen and free air on X‑ray suggest perforation.",
+     "Septic malaria vs typhoid fever – malaria often has jaundice, anemia, and positive rapid test; typhoid presents with stepwise fever, rose spots, and relative bradycardia."
+    ],
+    "t": [
+     {
+      "a": "Appendicitis vs ureteric colic",
+      "b": "Stone: haematuria, flank tenderness, pain radiates to groin; Appendicitis: migratory RLQ pain, rebound, Rovsing’s sign."
+     },
+     {
+      "a": "Ectopic pregnancy vs PID",
+      "b": "Ectopic: positive pregnancy test, unilateral adnexal mass, no cervical motion tenderness; PID: cervical motion tenderness, discharge, bilateral pain."
+     },
+     {
+      "a": "Pancreatitis vs perforated ulcer",
+      "b": "Pancreatitis: lipase ≥3 × ULN, pain improves leaning forward; Perforation: rigid abdomen, free air on X‑ray."
+     },
+     {
+      "a": "Malaria vs typhoid",
+      "b": "Malaria: positive rapid test, anemia, jaundice; Typhoid: stepwise fever, rose spots, relative bradycardia."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures that life‑threatening causes are treated first, while still addressing the underlying disease.",
+    "b": [
+     "1️⃣ Initial assessment: ABCs, vital signs, pain score, bedside FAST if perforation or bleed suspected.",
+     "2️⃣ Stabilisation: IV crystalloid bolus for hypotension, oxygen if SpO₂ < 94 %, analgesia with opioid or paracetamol; avoid NSAIDs if perforation possible.",
+     "3️⃣ Targeted investigations: bedside urine dipstick, full blood count, malaria rapid test, serum lactate, and focused ultrasound; send urine for microscopy if ureteric colic suspected.",
+     "4️⃣ Empiric therapy while awaiting results: broad‑spectrum antibiotics (e.g., ceftriaxone + metronidazole) for suspected intra‑abdominal infection; antimalarial if malaria test positive; insulin drip for DKA.",
+     "5️⃣ Definitive treatment: surgical review for peritoneal signs, obstetric emergency, or obstructive uropathy; percutaneous drainage for abscess; endoscopic removal for gallstone pancreatitis when indicated.",
+     "6️⃣ Monitoring: repeat vitals every 15 min until stable, urine output, pain reassessment, and serial abdominal exams; track lactate and hemoglobin trends.",
+     "7️⃣ Escalation/Referral: call senior surgeon or obstetrician if worsening guarding, rising lactate, or hemodynamic collapse; arrange transfer to higher‑level centre if imaging or intensive care unavailable."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding adverse effects helps you intervene early and avoid harmful interactions, especially in low‑resource settings where monitoring is limited.",
+    "b": [
+     "Ceftriaxone: may cause biliary sludge; if jaundice appears, switch to a non‑beta‑lactam.",
+     "Metronidazole: produces a metallic taste and can cause peripheral neuropathy with prolonged use; stop if neuropathy develops.",
+     "Opioids (e.g., morphine): risk of respiratory depression, especially in hypoxic patients; give naloxone if breathing slows.",
+     "IV fluids (normal saline): large volumes can cause hyperchloremic acidosis; monitor serum electrolytes and switch to balanced solution if acidosis emerges.",
+     "Insulin infusion: hypoglycaemia is the main danger; check capillary glucose every hour and give dextrose if <70 mg/dL.",
+     "Antimalarials (artesunate): hemolysis may occur in G6PD deficiency; test if hemolysis signs appear."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications often signal that the initial management is insufficient and require higher‑level care.",
+    "b": [
+     "Perforation → free air on ultrasound or X‑ray, sudden worsening pain, tachycardia; call surgery immediately.",
+     "Septic shock → lactate > 2 mmol/L, MAP < 65 mmHg despite fluids; start vasopressors and transfer to ICU.",
+     "Acute kidney injury → urine output < 0.5 mL/kg/h, rising creatinine; adjust fluid balance and avoid nephrotoxic drugs.",
+     "Massive hemorrhage (e.g., ruptured ectopic) → falling hemoglobin, hypotension, abdominal distension; massive transfusion protocol and urgent operative intervention.",
+     "Pancreatitis necrosis → persistent fever, rising CRP, CT evidence; consider percutaneous necrosectomy.",
+     "DVT/PE in immobilised patients → new chest pain or dyspnoea; start anticoagulation if no contraindication."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities and local conditions can mask or modify typical presentations and affect drug choices.",
+    "b": [
+     "HIV infection: higher risk of opportunistic abdominal infections (e.g., CMV colitis); CD4 count guides prophylaxis and drug selection.",
+     "Tuberculosis: may present as chronic abdominal pain with ascites; consider GeneXpert on fluid and avoid steroids unless TB confirmed.",
+     "Malnutrition: reduces plasma protein binding, increasing free drug levels; monitor for toxicity of aminoglycosides and quinolones.",
+     "Pregnancy: avoid ionising imaging, limit NSAIDs after 20 weeks, use cefazolin or ampicillin for infection, and give safe analgesia.",
+     "Diabetes: hyperglycaemia worsens infection; insulin required, but watch for hypoglycaemia when oral intake is nil.",
+     "Herbal remedies (e.g., St. John’s wort): induce CYP enzymes, lowering efficacy of antibiotics; ask patients about traditional medicines.",
+     "Alcohol use: predisposes to pancreatitis and interferes with liver metabolism of drugs; avoid acetaminophen in chronic heavy drinkers.",
+     "Renal or hepatic failure: dose‑adjust or avoid nephrotoxic/ hepatotoxic agents; prefer renally cleared antibiotics like ertapenem if GFR < 30 mL/min."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring care to vulnerable populations improves outcomes while respecting resource constraints.",
+    "b": [
+     "Children: use weight‑based fluid resuscitation, avoid radiation; prefer ultrasound for appendicitis; give cefotaxime + metronidazole for intra‑abdominal infection.",
+     "Pregnant women: prioritize maternal stability, use ultrasound for diagnosis, give ceftriaxone + metronidazole for PID, avoid teratogenic drugs, monitor fetal heart rate.",
+     "Elderly: lower physiological reserve, higher baseline pain thresholds; start with lower opioid doses, watch for delirium, and consider early surgical review.",
+     "People with HIV: screen for opportunistic pathogens, use broader antimicrobial coverage, adjust doses for drug‑drug interactions with antiretrovirals.",
+     "Low‑resource settings: rely on clinical scoring (e.g., peritoneal signs, shock index) when imaging unavailable; use rapid malaria test, point‑of‑care lactate, and empiric broad‑spectrum antibiotics."
+    ]
+   }
+  ],
+  "facts": [
+   "Pain score ≥8/10 with guarding or rebound suggests surgical abdomen requiring immediate review.",
+   "SBP <90 mmHg or HR >120 bpm defines shock in abdominal emergencies.",
+   "Free fluid on FAST in a hypotensive patient has >90% positive predictive value for solid organ injury.",
+   "Ureteric colic pain character: colicky, starts in flank, radiates to groin/testis, comes in waves.",
+   "Ectopic pregnancy β-hCG discriminator: <1500 IU/L = serial US; ≥1500 IU/L = likely intrauterine or non-viable.",
+   "Pancreatitis lipase: >3× upper limit of normal is diagnostic; amylase is non-specific.",
+   "NSAIDs contraindicated in suspected perforated peptic ulcer due to risk of worsening bleeding/perforation.",
+   "Schistosomiasis colitis: insidious onset of bloody diarrhea, eosinophilia, and bladder symptoms.",
+   "Sickle-cell vaso-occlusive crisis: bone pain + abdominal pain + drop in Hb; avoid opioids if possible."
+  ],
+  "mnemonics": [
+   {
+    "n": "SOCRATES",
+    "t": "Site, Onset, Character, Radiation, Timing, Exacerbating/relieving factors, Associated symptoms. Used to structure history of any abdominal pain."
+   },
+   {
+    "n": "SIRS criteria",
+    "t": "Systemic inflammatory response syndrome: Temp >38 or <36, HR >90, RR >20, WBC >12k or <4k. Triggers sepsis workup in abdominal pain."
+   },
+   {
+    "n": "Rovsing's sign",
+    "t": "RLQ pain on palpation of LLQ. Suggests appendicitis even if pain is not yet in the right iliac fossa."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 22‑year‑old woman presents with lower abdominal pain, cervical motion tenderness and fever. What is the most likely diagnosis and initial management?",
+    "a": "Most likely pelvic inflammatory disease (PID). Initial management is empirical antibiotics: doxycycline plus metronidazole covering anaerobes, plus safe sex counselling and partner treatment.",
+    "hot": true
+   },
+   {
+    "q": "A patient with known sickle‑cell disease has acute abdominal pain, fever and a drop in haemoglobin. What is the priority investigation and diagnosis?",
+    "a": "Priority is bedside ultrasound to rule out splenic sequestration or hepatic crisis; most likely sickle‑cell vaso‑occlusive crisis with abdominal crisis. Manage with analgesia, hydration, and transfusion if Hb <7 g/dL.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "You detect free fluid on FAST in a hypotensive male with generalized peritonitis. What is the priority action?",
+    "a": "Assume solid organ injury with haemorrhage. Urgent laparotomy/exploration is required; do not delay for CT. Resuscitate en route.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A pregnant woman at 8 weeks gestation has unilateral lower pain and light vaginal bleeding. Which investigation is most important?",
+    "a": "Transvaginal ultrasound to locate gestation and rule out ectopic pregnancy. If β‑hCG <1500 IU/L and US is non‑diagnostic, serial β‑hCG every 48 hours.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 27‑year‑old presents with lower abdominal pain, urinary frequency, and flank pain radiating to the groin. Urinalysis shows leukocytes but no nitrites. Which diagnosis is most likely?",
+    "a": "Ureteric colic (renal stone) rather than UTI. No nitrites makes uncomplicated UTI less likely. Manage with analgesia and IV fluids; urology review if obstruction persists.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 31‑year‑old woman with a history of PID presents with lower abdominal pain and fever. Cervical motion tenderness is absent. Which of the following is the most appropriate next step?",
+    "a": "Repeat pelvic examination to confirm tenderness; if still absent, consider alternative causes (e.g., appendicitis, ovarian cyst) and request USS or CT pelvis.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 28‑year‑old presents with lower abdominal pain, vaginal bleeding, and a positive pregnancy test. Her β‑hCG is 1,200 IU/L and transvaginal ultrasound shows no intrauterine gestation. What is the most appropriate management?",
+    "a": "Diagnostic laparoscopy or serial β‑hCG monitoring every 48 hours. With β‑hCG <1500 IU/L and no IUP, expectant management or methotrexate if rising/falling trends are confirmed.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 30‑year‑old woman presents with lower abdominal pain, fever, and purulent vaginal discharge. She has a history of multiple sexual partners. Which laboratory test is essential before starting treatment?",
+    "a": "Nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis to guide targeted therapy and contact tracing.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 28‑year‑old woman with a 3 cm pedunculated subserosal fibroid presents with sudden, severe lower abdominal pain. What is the most likely diagnosis?",
+    "a": "Degeneration (red degeneration) of the fibroid, typically occurring in pregnancy; manage supportively with analgesia and bed rest.",
+    "past": true
+   },
+   {
+    "q": "A 27‑year‑old woman with a 3 cm intramural fibroid is pregnant at 20 weeks. She develops sudden, localized lower abdominal pain. What is the most likely cause?",
+    "a": "Fibroid torsion or acute placental abruption; ultrasound is essential to differentiate. Torsion presents with acute pain and fetal distress.",
+    "past": true
+   },
+   {
+    "q": "A 32‑year‑old woman with a positive urine pregnancy test reports lower abdominal pain and spotting. She is tachycardic and has a blood pressure of 90/55 mmHg. What is the priority action?",
+    "a": "Immediate exclusion of ectopic pregnancy with transvaginal ultrasound and β‑hCG; if unstable, prepare for emergency laparotomy.",
+    "past": true
+   },
+   {
+    "q": "Serum lipase is 2.5× normal in a patient with epigastric pain radiating to the back. How should you interpret this?",
+    "a": "Lipase >3× upper limit of normal is diagnostic for acute pancreatitis; 2.5× is suggestive but not definitive. Exclude other causes and repeat lipase if clinical suspicion remains.",
+    "past": true
+   },
+   {
+    "q": "Which feature distinguishes ureteric colic from appendicitis?",
+    "a": "Ureteric colic is colicky, starts in flank, radiates to groin, and may have hematuria. Appendicitis is constant, periumbilical to RLQ, with anorexia and guarding.",
+    "past": true
+   },
+   {
+    "q": "A febrile child from a malaria‑endemic area has abdominal pain and jaundice. What is the most likely diagnosis?",
+    "a": "Severe malaria with hepatic involvement (malarial hepatitis). Look for parasites on blood smear; treat with artemisinin-based combination therapy.",
+    "past": true
+   },
+   {
+    "q": "Why are NSAIDs avoided in a patient with suspected perforated peptic ulcer?",
+    "a": "NSAIDs inhibit platelet function and can worsen bleeding or mask the clinical picture; they are contraindicated until surgical assessment is complete.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 25-year-old woman presents with acute onset severe epigastric pain, nausea, and vomiting. She appears distressed. Vital signs: HR 110, BP 130/80. What is the most likely diagnosis?",
+    "o": [
+     "A. Acute cholecystitis",
+     "B. Peptic ulcer perforation",
+     "C. Acute pancreatitis",
+     "D. Mesenteric ischemia"
+    ],
+    "a": 2,
+    "e": "Elevated amylase/lipase and pain radiating to back are classic; cholecystitis typically has RUQ fever and Murphy's sign."
+   },
+   {
+    "q": "A 30-year-old man has sudden onset right flank pain radiating to the groin, nausea, and macroscopic hematuria. Urinalysis shows many WBCs and RBCs, no nitrites. What is the most likely diagnosis?",
+    "o": [
+     "A. Uncomplicated UTI",
+     "B. Ureteric colic",
+     "C. Acute pyelonephritis",
+     "D. Appendicitis"
+    ],
+    "a": 1,
+    "e": "Colicky flank-to-groin pain with hematuria and sterile pyuria (no nitrites) is typical of renal colic."
+   },
+   {
+    "q": "A 22-year-old sexually active woman has lower abdominal pain, purulent vaginal discharge, and cervical motion tenderness. Temperature 38.2°C. Which single organism is most commonly identified?",
+    "o": [
+     "A. Trichomonas vaginalis",
+     "B. Neisseria gonorrhoeae",
+     "C. Chlamydia trachomatis",
+     "D. Gardnerella vaginalis"
+    ],
+    "a": 2,
+    "e": "Chlamydia trachomatis is the most frequent cause of PID; gonorrhoeae often co-exists but Chlamydia alone is most common."
+   },
+   {
+    "q": "A pregnant woman at 10 weeks gestation has unilateral lower abdominal pain and vaginal bleeding. β‑hCG is 2,000 IU/L. Transvaginal ultrasound shows no intrauterine gestation. What is the most likely diagnosis?",
+    "o": [
+     "A. Threatened miscarriage",
+     "B. Ectopic pregnancy",
+     "C. Decidual cast",
+     "D. Corpus luteum cyst"
+    ],
+    "a": 1,
+    "e": "With β‑hCG >1500 and no IUP on USS, ectopic pregnancy is the top concern until proven otherwise."
+   },
+   {
+    "q": "A patient with known perforated peptic ulcer has board-like abdomen and free air under diaphragm on X-ray. Which analgesic should be avoided?",
+    "o": [
+     "A. Paracetamol",
+     "B. Morphine",
+     "C. Ibuprofen",
+     "D. Omeprazole"
+    ],
+    "a": 2,
+    "e": "Ibuprofen and other NSAIDs impair platelet aggregation and can exacerbate bleeding in perforation."
+   },
+   {
+    "q": "A 45-year-old man with epigastric pain that worsens after meals and radiates to the back. Lipase is 3× upper limit of normal. What is the next best step?",
+    "o": [
+     "A. Order abdominal CT",
+     "B. Start IV fluid resuscitation alone",
+     "C. Diagnose acute pancreatitis and initiate supportive care",
+     "D. Perform urgent ERCP"
+    ],
+    "a": 2,
+    "e": "Lipase >3× ULN diagnostic; proceed with IV fluids, analgesia, and NPO status, not immediate CT or ERCP."
+   },
+   {
+    "q": "A febrile 5-year-old from a malaria-endemic area presents with abdominal pain, vomiting, and jaundice. What is the most likely cause?",
+    "o": [
+     "A. Acute gastroenteritis",
+     "B. Severe malaria with hepatic involvement",
+     "C. Typhoid fever",
+     "D. Intussusception"
+    ],
+    "a": 1,
+    "e": "Jaundice + abdominal pain in malaria-endemic area highly suggests severe malaria with liver involvement; confirm with blood smear."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 26-year-old woman presents with 12 hours of lower abdominal pain, fever of 38.5°C, and purulent vaginal discharge. Examination shows cervical motion tenderness. No rebound tenderness. Urine dipstick shows leukocytes but no nitrites.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Empirical antibiotic treatment should be initiated immediately with doxycycline plus metronidazole, covering both aerobic and anaerobic organisms, and the sexual partner should be treated simultaneously."
+     },
+     {
+      "q": "Which investigation is essential before starting treatment?",
+      "a": "NAAT results do not delay treatment; empirical therapy should start immediately while results are pending."
+     },
+     {
+      "q": "What red‑flag feature would change management to urgent surgical review?",
+      "a": "These features warrant immediate surgical assessment and possible intervention."
+     }
+    ]
+   },
+   {
+    "v": "A 35-year-old man presents with sudden onset severe epigastric pain that radiates through to the back, nausea, and vomiting. He appears anxious. Vital signs: HR 112, BP 125/80. He has a blood alcohol history. Serum amylase is mildly elevated (1.5× ULN), but lipase is 4× ULN.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Management includes immediate IV fluid resuscitation (crystalloid), analgesia (avoid NSAIDs), and NPO status; monitor for complications such as fluid collections or organ failure."
+     },
+     {
+      "q": "Which feature argues against a diagnosis of perforated peptic ulcer?",
+      "a": "Perforation would present with acute board-like rigidity and free sub‑diaphragmatic air on imaging."
+     },
+     {
+      "q": "What is the initial fluid of choice for resuscitation?",
+      "a": "Avoid hydroxyethyl starch; balanced crystalloids are preferred in current guidelines."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Ignoring peritoneal signs and attributing them to 'just gas' when free perforation is present.",
+   "Relying solely on amylase lipase ratio; lipase is more specific for pancreatitis.",
+   "Delaying antibiotic treatment in PID while awaiting NAAT results when the patient is systemically unwell.",
+   "Using NSAIDs as first-line analgesia in suspected perforated ulcer, risking worsening hemorrhage.",
+   "Assuming all flank pain is renal colic; always exclude appendicitis and ectopic pregnancy.",
+   "Failing to ask about pregnancy in women of child‑bearing age with lower abdominal pain, missing ectopic pregnancy.",
+   "Over‑interpreting free fluid on FAST in a stable patient; free fluid without hypotension may be benign.",
+   "Treating ureteric colic with antibiotics; it is a mechanical obstruction, not infection."
+  ],
+  "exam": [
+   "A 22‑year‑old woman presents with lower abdominal pain, cervical motion tenderness and fever. What is the most likely diagnosis and initial management? — Most likely pelvic inflammatory disease (PID). Initial management is empirical antibiotics: doxycycline plus metronidazole covering anaerobes, plus safe sex counselling and partner treatment.",
+   "A patient with known sickle‑cell disease has acute abdominal pain, fever and a drop in haemoglobin. What is the priority investigation and diagnosis? — Priority is bedside ultrasound to rule out splenic sequestration or hepatic crisis; most likely sickle‑cell vaso‑occlusive crisis with abdominal crisis. Manage with analgesia, hydration, and transfusion if Hb <7 g/dL.",
+   "You detect free fluid on FAST in a hypotensive male with generalized peritonitis. What is the priority action? — Assume solid organ injury with haemorrhage. Urgent laparotomy/exploration is required; do not delay for CT. Resuscitate en route.",
+   "A pregnant woman at 8 weeks gestation has unilateral lower pain and light vaginal bleeding. Which investigation is most important? — Transvaginal ultrasound to locate gestation and rule out ectopic pregnancy. If β‑hCG <1500 IU/L and US is non‑diagnostic, serial β‑hCG every 48 hours.",
+   "A 27‑year‑old presents with lower abdominal pain, urinary frequency, and flank pain radiating to the groin. Urinalysis shows leukocytes but no nitrites. Which diagnosis is most likely? — Ureteric colic (renal stone) rather than UTI. No nitrites makes uncomplicated UTI less likely. Manage with analgesia and IV fluids; urology review if obstruction persists.",
+   "A 31‑year‑old woman with a history of PID presents with lower abdominal pain and fever. Cervical motion tenderness is absent. Which of the following is the most appropriate next step? — Repeat pelvic examination to confirm tenderness; if still absent, consider alternative causes (e.g., appendicitis, ovarian cyst) and request USS or CT pelvis.",
+   "A 28‑year‑old presents with lower abdominal pain, vaginal bleeding, and a positive pregnancy test. Her β‑hCG is 1,200 IU/L and transvaginal ultrasound shows no intrauterine gestation. What is the most appropriate management? — Diagnostic laparoscopy or serial β‑hCG monitoring every 48 hours. With β‑hCG <1500 IU/L and no IUP, expectant management or methotrexate if rising/falling trends are confirmed.",
+   "A 30‑year‑old woman presents with lower abdominal pain, fever, and purulent vaginal discharge. She has a history of multiple sexual partners. Which laboratory test is essential before starting treatment? — Nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis to guide targeted therapy and contact tracing.",
+   "A 28‑year‑old woman with a 3 cm pedunculated subserosal fibroid presents with sudden, severe lower abdominal pain. What is the most likely diagnosis? — Degeneration (red degeneration) of the fibroid, typically occurring in pregnancy; manage supportively with analgesia and bed rest.",
+   "A 27‑year‑old woman with a 3 cm intramural fibroid is pregnant at 20 weeks. She develops sudden, localized lower abdominal pain. What is the most likely cause? — Fibroid torsion or acute placental abruption; ultrasound is essential to differentiate. Torsion presents with acute pain and fetal distress.",
+   "A 32‑year‑old woman with a positive urine pregnancy test reports lower abdominal pain and spotting. She is tachycardic and has a blood pressure of 90/55 mmHg. What is the priority action? — Immediate exclusion of ectopic pregnancy with transvaginal ultrasound and β‑hCG; if unstable, prepare for emergency laparotomy.",
+   "Serum lipase is 2.5× normal in a patient with epigastric pain radiating to the back. How should you interpret this? — Lipase >3× upper limit of normal is diagnostic for acute pancreatitis; 2.5× is suggestive but not definitive. Exclude other causes and repeat lipase if clinical suspicion remains.",
+   "Which feature distinguishes ureteric colic from appendicitis? — Ureteric colic is colicky, starts in flank, radiates to groin, and may have hematuria. Appendicitis is constant, periumbilical to RLQ, with anorexia and guarding.",
+   "A febrile child from a malaria‑endemic area has abdominal pain and jaundice. What is the most likely diagnosis? — Severe malaria with hepatic involvement (malarial hepatitis). Look for parasites on blood smear; treat with artemisinin-based combination therapy."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-20",
+  "checked": "2026-12-20"
+ }
 }

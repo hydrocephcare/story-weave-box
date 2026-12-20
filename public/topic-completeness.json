@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T15:59:32.517Z",
+  "generatedAt": "2026-12-20T19:35:03.229Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3224,
-    "complete": 43,
-    "incomplete": 3181,
-    "completenessPercent": 1.3,
+    "complete": 44,
+    "incomplete": 3180,
+    "completenessPercent": 1.4,
     "incompleteExamples": [
       {
         "slug": "abdominal-pain",
@@ -47,34 +47,6 @@
         ],
         "metrics": {
           "teachingWords": 958,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "anemia",
-        "name": "Anemia",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 556,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1387,13 +1359,39 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "parasites",
+        "name": "Parasites",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 904,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3224,
-    "complete": 35,
-    "incomplete": 3189,
+    "complete": 36,
+    "incomplete": 3188,
     "completenessPercent": 1.1,
     "incompleteExamples": [
       {
@@ -1445,34 +1443,6 @@
         }
       },
       {
-        "slug": "anemia",
-        "name": "Anemia",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 556,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "anaemia",
         "name": "Anaemia",
         "publishedReady": false,
@@ -2775,14 +2745,40 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "parasites",
+        "name": "Parasites",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 904,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 831,
-    "complete": 43,
+    "total": 832,
+    "complete": 44,
     "incomplete": 788,
-    "completenessPercent": 5.2,
+    "completenessPercent": 5.3,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3801,8 +3797,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4055,
-    "completeRecords": 86,
-    "incompleteRecords": 3969
+    "publishedTopicRecords": 4056,
+    "completeRecords": 88,
+    "incompleteRecords": 3968
   }
 }
