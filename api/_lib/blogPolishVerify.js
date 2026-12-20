@@ -80,11 +80,20 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
   if (source.length > 90000) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article exceeds the safe multi-part refinement limit.", fix: "Split the article into smaller, coherent sections before reviewing." }] };
 
   // Gemini actively refines every Pro-requested or scheduled review. Long articles are divided at headings and refined in parallel.
-  const parts = chunkText(source, 12000);
-  if (parts.length > 8) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article needs more than eight refinement sections in one background run.", fix: "Review the article in smaller access-triggered batches." }] };
-  const refinedParts = await Promise.all(parts.map(async (part, index) => {
+  const parts = chunkText(source, 5000);
+  if (parts.length > 16) return { status: "held", content: null, model: null, at: at(), issues: [{ severity: "medium", where: "article length", problem: "This article needs more than eight refinement sections in one background run.", fix: "Review the article in smaller access-triggered batches." }] };
+  // Only a few sections run at once: free-tier providers refuse bursts, and a slow model needs room to finish each one.
+  const pool = async (items, width, work) => {
+    const out = new Array(items.length);
+    let next = 0;
+    await Promise.all(Array.from({ length: Math.min(width, items.length) }, async () => {
+      while (next < items.length) { const n = next++; out[n] = await work(items[n], n); }
+    }));
+    return out;
+  };
+  const refinedParts = await pool(parts, 5, async (part, index) => {
     const result = await askGroqDraft(refinementPrompt(article, part, index + 1, parts.length), {
-      env, plain: true, timeoutMs, maxTokens: 9000, temperature: 0.2,
+      env, plain: true, timeoutMs, maxTokens: 4000, temperature: 0.2,
     });
     const refined = String(result.text || "").trim();
     if (!refined || refined.length < Math.min(450, part.length * 0.7)) {
@@ -92,7 +101,7 @@ export async function verifyBlogContent(article, candidate, env, { allowRepair =
     }
     if (missingImages(part, refined).length) throw new Error("Gemini omitted an original embedded image.");
     return { text: refined, model: result.model };
-  }));
+  });
   let refined = refinedParts.map((part) => part.text).join("\n\n");
   if (missingImages(source, refined).length) {
     return { status: "held", content: null, model: refinedParts[0]?.model, at: at(), issues: [{ severity: "high", where: "embedded images", problem: "The refinement omitted one or more original embedded image lines.", fix: "Restore every original image line and URL exactly before saving." }] };

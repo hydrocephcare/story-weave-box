@@ -108,7 +108,7 @@ export default async function handler(req, res) {
   try {
     // Groq writes the initial draft at publication. This review stage is Gemini-only:
     // it refines and independently checks the current saved article without generating a second draft.
-    const review = await verifyBlogContent(article, candidate, env, { allowRepair: true, timeoutMs: 15000 });
+    const review = await verifyBlogContent(article, candidate, env, { allowRepair: true, timeoutMs: 45000 });
     const passed = review.status === "passed" && Boolean(review.content);
     const finalContent = passed ? review.content : String(article.content || "");
     const image = firstImage(finalContent) || article.featured_image || article.og_image_url || null;
