@@ -1860,16 +1860,23 @@
    "lastAttempt": "2026-12-16T20:03:10.809Z"
   },
   "geriatrics": {
-   "hash": "736102cbf5d6",
-   "validated": true,
-   "high": 0,
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Clinical case - Question 2 Answer",
+     "problem": "Nitrofurantoin is inadequate for treating acute pyelonephritis or upper urinary tract infections and is contraindicated in significant renal impairment (eGFR < 45-60 mL/min).",
+     "fix": "Use an appropriate empiric systemic antibiotic such as ceftriaxone or amoxicillin/clavulanate instead of nitrofurantoin for a febrile UTI."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-16",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 32,
-   "lastAttempt": "2026-12-16T13:44:38.246Z"
+   "at": "2026-12-20",
+   "repairStatus": "held",
+   "repairAttempts": 33,
+   "lastAttempt": "2026-12-20T14:47:02.779Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
