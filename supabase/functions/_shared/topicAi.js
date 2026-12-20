@@ -83,16 +83,27 @@ export function buildPrompt({ name, category, context = "", choices, fixes = [],
   const deep = ch.depth === "full";
   const allHeadings = deep ? DEEP_KINDS[kind] : KINDS[kind];
   const fullMinimum = deep ? Math.max(9, allHeadings.length - 1) : Math.max(3, allHeadings.length - 1);
-  const half = Math.ceil(allHeadings.length / 2);
-  const headings = part === "A" ? allHeadings.slice(0, half) : part === "B" ? allHeadings.slice(half) : allHeadings;
-  const minimumSections = part === "A" ? Math.min(headings.length, Math.ceil(fullMinimum / 2)) : part === "B" ? Math.min(headings.length, fullMinimum - Math.ceil(fullMinimum / 2)) : fullMinimum;
-  const partNote = part === "A"
-    ? `\n\nSPLIT REQUEST, PART 1 OF 3: reply with ONE JSON object holding ONLY these keys: medical, clinicalScope, title, subject, summary, aka, sections. "sections" covers ONLY the headings listed below. Leave out whenToSeekHelp, faq, exam, mcqs, saqs, essays and related (other requests write them). Be complete but compact.`
-    : part === "B"
-    ? `\n\nSPLIT REQUEST, PART 2 OF 3: reply with ONE JSON object holding ONLY these keys: sections, whenToSeekHelp, faq, exam, related. "sections" covers ONLY the headings listed below (another request wrote the earlier headings). Do not write summary, mcqs, saqs or essays.`
-    : part === "C"
-    ? `\n\nSPLIT REQUEST, PART 3 OF 3: reply with ONE JSON object holding ONLY these keys: medical (true), mcqs, saqs, essays. Write exactly 9 MCQs with five options each, 4 SAQs and 2 essays, all with model answers. Do not write sections, summary, faq or exam.`
-    : "";
+  const SECTION_CHUNK = 4;
+  const sectionPart = /^S(\d+)$/.exec(part ?? "");
+  const chunk = sectionPart ? Number(sectionPart[1]) : -1;
+  const headings = sectionPart ? allHeadings.slice(chunk * SECTION_CHUNK, (chunk + 1) * SECTION_CHUNK) : allHeadings;
+  const minimumSections = sectionPart ? headings.length : fullMinimum;
+  if (part) {
+    const setting0 = ch.setting === "tropical" ? "East African and other low-resource hospitals" : "general international practice";
+    const head = `You are a clinical reasoning tutor writing PART of a study page about "${name}" (area: ${category || "medicine"}) for ${READER[ch.level]}. Setting: ${setting0}. Interpret misspellings generously and use the correct textbook name. Cover the exact clinical entity that fits the area; never blend different entities. Reply with ONLY one compact JSON object, no markdown fence and no text around it. Every bullet under 25 words. No doses, no brand names, no invented statistics. Standard accepted medical knowledge only.${ACCURACY_RULES}`;
+    const ctx = context ? `\nLibrary notes (main source):\n${clip(context, 1500)}\n` : "";
+    const fx = fixes.length ? `\nFix these problems from the previous draft:\n- ${fixes.map((x) => clip(x, 300)).join("\n- ")}\n` : "";
+    if (sectionPart) {
+      const keys = chunk === 0
+        ? `{"medical": true, "clinicalScope": "one sentence naming the entity and population", "title": "textbook title, 2-8 words", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences under 60 words, starting in plain language then the precise meaning", "aka": ["other names"], "sections": [...]}`
+        : `{"sections": [...]}`;
+      const notMedical = chunk === 0 ? ` If the query is clearly not about medicine or health even after typo correction, reply {"medical": false}.` : "";
+      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}.\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs at least 4 substantive bullets.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
+    }
+    if (part === "T") return `${head}\n\nWrite the closing material.${kind === "disease" ? "" : " This topic is not a disease, so whenToSeekHelp must be an empty list []."} Shape: {"whenToSeekHelp": [${kind === "disease" ? '"warning signs needing urgent medical care"' : ""}], "faq": [{"q": "question", "a": "short answer"}, {"q": "...", "a": "..."}, {"q": "...", "a": "..."}], "exam": ["question — key points of a good answer"], "related": ["4-8 related topic names"]}\n"exam" needs ${deep ? "10-12" : "8"} strategic examiner questions (what to do next, what distinguishes it, why a drug is avoided), each written as the question, then the EM DASH character " — ", then the key points of a good answer. Every exam item MUST contain " — ". "faq" needs exactly 3 items.${ctx}${fx}`;
+    if (part === "Q1") return `${head}\n\nWrite exactly 9 single-best-answer MCQs. Shape: {"mcqs": [{"q": "clinical vignette question", "o": ["A","B","C","D","E"], "a": 0, "e": "why the answer is right and why key distractors are wrong"}]}. Each has exactly five options and a zero-based answer index. Test mechanisms, diagnosis, investigations, management and complications; vary the answer position; no duplicate stems.${ctx}${fx}`;
+    return `${head}\n\nWrite 4 short-answer questions and 2 essays with model answers. Shape: {"saqs": [{"q": "question", "marks": 5, "answer": "structured model answer of 60-120 words"}], "essays": [{"q": "question", "marks": 20, "answer": "structured model answer of 200-300 words"}]}. Questions test mechanisms, diagnosis, management and application.${ctx}${fx}`;
+  }
   const focus = ch.angles.length ? ` The reader asked for special attention to: ${ch.angles.map((a) => ANGLE_TEXT[a]).join("; ")}.` : "";
   const setting = ch.setting === "tropical" ? "East African and other low-resource hospitals (common local conditions first, and tests that may not be available)" : "general international practice";
   return `You are a clinical reasoning tutor. Write an accurate study page about "${name}" (area: ${category || "medicine"}) that teaches a student to think like a clinician, not to recite a list. The reader is ${READER[ch.level]}. Setting: ${setting}.${focus}${deep ? DEEP_RULES : ""} The summary must start in plain language for the public, then give the precise clinical or scientific meaning.
@@ -115,7 +126,7 @@ Each section needs "p", "b" or "t". 3 faq items.
 PRACTICE QUESTIONS (mandatory): include 8-10 clinically relevant MCQs, each with exactly five options, one correct zero-based answer index and a teaching explanation; 3-5 SAQs (typically 5 marks) with structured model answers; and 1-2 long-answer essays (typically 15-20 marks) with complete model answers. Questions must test mechanisms, diagnosis, investigations, interpretation, management, complications and clinical application. Avoid duplicate stems and keep all answers consistent with the article.\nPlan first, then write. The reader is a clinical-year student, so before you write, decide the angles an examiner would use for this topic: the bedside approach (history, examination, a patient lying in bed), internal medicine, surgery, pathology, pharmacology, complications and look-alike conditions, and the first things to do in an emergency. "exam" must hold ${deep ? "10-12" : "6-8"} strategic, tricky questions across those angles (what would you do next, what distinguishes it from, why is this drug avoided), never plain definitions.
 ${ACCURACY_RULES}
 Rules: standard accepted medical knowledge only; leave out anything you are unsure of; no doses, no brand names, no invented statistics or references. Lab thresholds and diagnostic criteria are welcome. Every bullet under ${deep ? 40 : 28} words. Plain words a first-year student can follow.
-${fixes.length ? `\nA CLINICAL REVIEWER FOUND THESE ERRORS IN THE PREVIOUS DRAFT. Correct them precisely and do not repeat them:\n- ${fixes.map((x) => clip(x, 400)).join("\n- ")}\n` : ""}${context ? `\nThe Ompath Study library says (use as main source, keep to it where specific):\n${clip(context, 3000)}\n` : ""}${partNote}`;
+${fixes.length ? `\nA CLINICAL REVIEWER FOUND THESE ERRORS IN THE PREVIOUS DRAFT. Correct them precisely and do not repeat them:\n- ${fixes.map((x) => clip(x, 400)).join("\n- ")}\n` : ""}${context ? `\nThe Ompath Study library says (use as main source, keep to it where specific):\n${clip(context, 3000)}\n` : ""}`;
 }
 
 /** Checks and tidies whatever the model returned. Returns {medical:false} or a safe page; throws when it is not usable. */
@@ -210,7 +221,7 @@ const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens 
  */
 export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = providerKeys(env, "NVIDIA");
-  const models = String(env.NVIDIA_MODELS ?? "qwen/qwen4-35b-a3b,nvidia/nemotron-3-ultra-550b-a55b").split(",").map((m) => m.trim()).filter(Boolean);
+  const models = String(env.NVIDIA_MODELS ?? "nvidia/nemotron-3.5-lightning-30b-a3b,qwen/qwen4-35b-a3b").split(",").map((m) => m.trim()).filter(Boolean);
   const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
   const start = keys.length ? turn++ % keys.length : 0;
   const deadline = Date.now() + timeoutMs;
@@ -705,24 +716,53 @@ export async function askGeminiModel(prompt, options = {}) {
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const deep = cleanChoices(choices).depth === "full";
-  // One request cannot hold a whole page inside the gateway's time limit, so three small requests run side by side.
+  // One request cannot hold a whole page inside the gateway's time limit, so several small requests run side by side.
+  const kind = kindOf(category, name);
+  const headingCount = (deep ? DEEP_KINDS[kind] : KINDS[kind]).length;
+  const chunks = Math.ceil(headingCount / 4);
   const ask = async (part, maxTokens) => {
     const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes, part }), {
-      env, fetchImpl, timeoutMs: timeoutMs ?? (deep ? 60000 : 55000), maxTokens,
+      env, fetchImpl, timeoutMs: timeoutMs ?? 60000, maxTokens,
     });
     const json = extractJson(text);
     if (!json) throw new Error(/\}\s*$/.test(String(text).trim()) ? "Groq returned no valid JSON." : "Groq returned no valid JSON (reply cut short).");
     return { json, model };
   };
-  const [a, b, c] = await Promise.all([ask("A", 5500), ask("B", 5500), ask("C", 5000)]);
+  const jobs = [
+    ...Array.from({ length: chunks }, (_, n) => () => ask(`S${n}`, 3400)),
+    () => ask("T", 2400), () => ask("Q1", 3000), () => ask("Q2", 3200),
+  ];
+  // Providers refuse too many simultaneous requests, so only a few run at once.
+  const width = Math.max(1, Math.min(jobs.length, Number(env?.TOPIC_DRAFT_CONCURRENCY) || 6));
+  const settled = new Array(jobs.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: width }, async () => {
+    while (next < jobs.length) {
+      const n = next++;
+      await new Promise((r) => setTimeout(r, 350 * (n % width)));
+      // A provider that refuses a burst usually accepts the same request a moment later.
+      try { settled[n] = await jobs[n](); } catch (error) {
+        if (!/429|all .* attempts failed/i.test(String(error?.message))) throw error;
+        for (let again = 0; again < 3 && !settled[n]; again++) {
+          await new Promise((r) => setTimeout(r, 3000));
+          try { settled[n] = await jobs[n](); } catch (e2) { if (again === 2) throw e2; }
+        }
+      }
+    }
+  }));
+  const results = settled;
+  const sectionResults = results.slice(0, chunks);
+  const [tail, q1, q2] = results.slice(chunks);
+  const a = sectionResults[0];
   if (a.json.medical === false) return { medical: false };
   const merged = {
     ...a.json,
     medical: true,
-    sections: [...(Array.isArray(a.json.sections) ? a.json.sections : []), ...(Array.isArray(b.json.sections) ? b.json.sections : [])]
+    sections: sectionResults.flatMap((r) => (Array.isArray(r.json.sections) ? r.json.sections : []))
       .filter((section, i, all) => all.findIndex((x) => String(x?.h).toLowerCase() === String(section?.h).toLowerCase()) === i),
-    whenToSeekHelp: b.json.whenToSeekHelp, faq: b.json.faq, exam: b.json.exam, related: b.json.related,
-    mcqs: c.json.mcqs, saqs: c.json.saqs, essays: c.json.essays,
+    whenToSeekHelp: tail.json.whenToSeekHelp, faq: tail.json.faq,
+    exam: (Array.isArray(tail.json.exam) ? tail.json.exam : []).map((x) => String(x).replace(/\s[–-]{1,2}\s|\s?:\s(?=[A-Z])/, (m, i, whole) => (whole.includes("—") ? m : " — "))), related: tail.json.related,
+    mcqs: q1.json.mcqs, saqs: q2.json.saqs, essays: q2.json.essays,
   };
   const page = sanitizePage(merged, { name, category, choices });
   return page.medical ? { ...page, kind: kindOf(category, name), model: a.model, generatedAt: new Date().toISOString().slice(0, 10) } : page;
