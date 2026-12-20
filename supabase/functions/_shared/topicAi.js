@@ -752,9 +752,9 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     if (kept && Date.now() - kept.at < 15 * 60000) return kept.value;
     let note = "";
     let last = null;
-    for (let attempt = 0; attempt < 2; attempt++) {
+    for (let attempt = 0; attempt < 4; attempt++) {
       const remaining = budget - (Date.now() - startedAt);
-      if (remaining < (attempt ? 22000 : 4000)) { if (last) return last; throw new Error("Topic drafting ran out of time."); }
+      if (remaining < (attempt ? 16000 : 4000)) { if (last) return last; throw new Error("Topic drafting ran out of time."); }
       const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes: note ? [...fixes, note] : fixes, part }), {
         // The fast model is tried first; a part it wrote too thinly is rewritten by the larger one.
         env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-lightning-30b-a3b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
@@ -762,7 +762,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       const json = extractJson(text);
       if (!json) {
         note = "Your last reply was not complete valid JSON. Reply with one short, complete JSON object.";
-        if (attempt === 1) throw new Error(/\}\s*$/.test(String(text).trim()) ? "Groq returned no valid JSON." : "Groq returned no valid JSON (reply cut short).");
+        if (attempt === 3) throw new Error(/\}\s*$/.test(String(text).trim()) ? "Groq returned no valid JSON." : "Groq returned no valid JSON (reply cut short).");
         continue;
       }
       if (json.medical === false) return { json, model };
@@ -784,7 +784,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       console.warn("[topic-part]", name, part, "attempt", attempt + 1, problem.slice(0, 160));
       note = "Your last reply was too thin: " + problem + ".";
       // With no time left for a rewrite, keep what was written; the page checks decide whether it is enough.
-      if (attempt === 1 || budget - (Date.now() - startedAt) < 22000) return { json, model };
+      if (attempt === 3 || budget - (Date.now() - startedAt) < 16000) return { json, model };
     }
   };
   const askKept = async (part, maxTokens) => {
@@ -901,7 +901,18 @@ ${JSON.stringify({ title: page.title, clinicalScope: page.clinicalScope, summary
       reviewerProvider = "gemini";
       parsed = extractJson(result.text);
     } catch (geminiError) {
-      throw new Error("Independent Gemini clinical review unavailable; page held back: " + String(geminiError?.message || geminiError).slice(0, 220));
+      // When Gemini is overloaded, a different model family (never the drafter's first choice) reviews instead.
+      // It must still return a complete structured verdict, or the page is held back.
+      let backup = null;
+      if (env?.OMPATH_SUPABASE_AI_REQUIRED !== "true" && providerKeys(env, "NVIDIA").length) {
+        try {
+          backup = await askNvidia(reviewPrompt, { env: { ...env, NVIDIA_MODELS: env.NVIDIA_REVIEW_MODELS ?? "qwen/qwen4-35b-a3b" }, fetchImpl, timeoutMs: 30000, maxTokens: 2200, temperature: 0.1 });
+        } catch { backup = null; }
+      }
+      if (!backup) throw new Error("Independent Gemini clinical review unavailable; page held back: " + String(geminiError?.message || geminiError).slice(0, 220));
+      result = backup;
+      reviewerProvider = "nvidia";
+      parsed = extractJson(result.text);
     }
     if (!validReview(parsed)) {
       throw new Error("Gemini clinical review returned an invalid structured response; page held back.");
