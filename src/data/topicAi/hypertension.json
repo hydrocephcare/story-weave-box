@@ -342,5 +342,381 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A structured approach ensures no red flags are missed and helps differentiate essential from secondary hypertension. In low-resource settings, a focused history looking for secondary causes is vital before labelling the condition essential.",
+    "b": [
+     "Ask about the onset: insidious onset suggests essential hypertension; sudden onset or rapid rise suggests secondary causes (e.g., renal artery stenosis, pheochromocytoma).",
+     "Query for symptoms of end-organ damage: new headaches, visual changes, chest pain, or breathlessness may indicate hypertensive emergency or complications.",
+     "Drug history: enquire about oral contraceptives, NSAIDs, herbal remedies, and illicit drugs (cocaine/amphetamines) which can cause or worsen hypertension.",
+     "Family history: early-onset hypertension in parents or siblings increases suspicion for essential hypertension or genetic endocrine causes.",
+     "Examine for features of secondary causes: look for Cushing's stigmata (central obesity, striae), goitre or eye signs of thyroid disease, and signs of renal disease (small kidneys, bruits).",
+     "Measure blood pressure in both arms: a difference > 10-15 mmHg may indicate coarctation of the aorta or subclavian artery stenosis.",
+     "Check for postural hypotension: ask the patient to sit then stand; a drop > 20 mmHg systolic suggests autonomic dysfunction or over-treatment.",
+     "Fundoscopy: look for grade of retinopathy (copper wiring, arteriovenous nicking, haemorrhages, exudates) which correlates with duration and severity of hypertension."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations confirm the diagnosis, grade severity, identify secondary causes, and assess cardiovascular risk. Where resources are limited, prioritise tests that change management.",
+    "t": [
+     {
+      "a": "Blood pressure measurement (clinic, home, ABPM)",
+      "b": "Confirms hypertension. Clinic reading >= 140/90 on two visits; home/ABPM preferred to exclude white-coat effect. ABPM gold standard for diagnosis."
+     },
+     {
+      "a": "Serum creatinine and eGFR",
+      "b": "Stages chronic kidney disease (CKD). eGFR < 60 ml/min/1.73m² for >= 3 months diagnoses CKD; CKD can cause hypertension and vice versa."
+     },
+     {
+      "a": "Electrolytes (Na, K, bicarbonate)",
+      "b": "Identifies secondary causes: low K suggests hyperaldosteronism or diuretic use; high K suggests renal failure or spironolactone; low bicarbonate suggests renal tubular acidosis."
+     },
+     {
+      "a": "Fasting glucose / HbA1c",
+      "b": "Screen for diabetes mellitus, a major cardiovascular risk multiplier in hypertension."
+     },
+     {
+      "a": "Lipid profile (total cholesterol, LDL, HDL)",
+      "b": "Assesses cardiovascular risk; guided by overall risk score to determine intensity of blood pressure and lipid lowering."
+     },
+     {
+      "a": "Electrocardiogram (ECG)",
+      "b": "Looks for left ventricular hypertrophy (LVST criteria), strain pattern, or arrhythmias. LVH indicates increased afterload and target organ damage."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Assesses cardiac size (cardiomegaly), pulmonary venous congestion, and aortic calcification. Useful if echocardiography unavailable."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "The diagnosis rests on consistently elevated readings; staging integrates blood pressure levels with risk factors and target organ damage to guide urgency of treatment.",
+    "b": [
+     "Grade 1 hypertension: sustained SBP 140-159 or DBP 90-99 mmHg on multiple visits.",
+     "Grade 2 hypertension: sustained SBP >= 160 or DBP >= 100 mmHg on multiple visits.",
+     "Grade 3 (hypertensive emergency): SBP >= 180 or DBP >= 120 mmHg with acute end-organ damage (encephalopathy, cardiac ischaemia, renal failure, retinal haemorrhage/ exudates).",
+     "Staging also considers: age, sex, smoking status, lipids, diabetes, and presence of target organ damage (LVH, CKD, retinopathy).",
+     "Risk stratification (low, moderate, high, very high) determines whether to start one drug or combination therapy initially.",
+     "All grades require simultaneous lifestyle measures (salt reduction, weight loss, physical activity, alcohol moderation).",
+     "In resource-limited settings, if secondary causes are suspected (young age, resistant hypertension, signs of endocrine disease), investigate renin, aldosterone, and imaging before labelling essential."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions mimic hypertension or present with elevated blood pressure; careful history and examination differentiate them from true hypertension.",
+    "t": [
+     {
+      "a": "White-coat hypertension",
+      "b": "Blood pressure elevated in clinic but normal at home/ABPM. No treatment needed unless high risk. Exclude by home monitoring or ABPM."
+     },
+     {
+      "a": "Orthostatic hypotension",
+      "b": "Drop in SBP > 20 mmHg on standing. Causes include dehydration, autonomic neuropathy, or over-treatment. Distinguish from essential hypertension by timing."
+     },
+     {
+      "a": "Pheochromocytoma",
+      "b": "Paroxysmal severe hypertension, headache, sweating, palpitations. Triggered by stress or positional changes. Urine metanephrines confirm."
+     },
+     {
+      "a": "Secondary hypertension due to renal disease",
+      "b": "Young patients, resistant hypertension, or CKD. Look for small kidneys, bruits, or proteinuria. Renal artery stenosis may cause abdominal bruit."
+     },
+     {
+      "a": "Sleep apnoea-related hypertension",
+      "b": "Resistant hypertension with snoring, daytime sleepiness. Treat underlying apnoea; BP often improves."
+     },
+     {
+      "a": "Malignant hypertension vs hypertensive emergency",
+      "b": "Malignant hypertension: severe BP with retinal exudates/hard exudates and papilloedema. Hypertensive emergency: acute end-organ damage. Both require urgent treatment but targets differ."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures no critical step is missed, from initial assessment to long-term control. In low-resource settings, simplicity and accessibility of drugs guide the ladder.",
+    "b": [
+     "First things first: Exclude white-coat effect with home or ambulatory monitoring; confirm BP elevation on at least two separate visits. Assess for secondary causes (renal disease, endocrine) in young patients or resistant hypertension.",
+     "Definitive treatment: Initiate lifestyle measures (salt reduction, weight loss, reduced alcohol, high fruit/vegetable diet) alongside pharmacotherapy. In most adults, start with a single drug (monotherapy) and titrate before adding a second agent.",
+     "Drug class choices: Thiazide-like diuretics (e.g., hydrochlorothiazide) are useful as first-line in Black African patients and elderly due to good efficacy and low cost. Calcium-channel blockers (e.g., amlodipine) are effective first-line alternatives, especially if diuretics are unsuitable. ACE inhibitors (e.g., ramipril) are preferred in patients with diabetes, chronic kidney",
+     "Monitoring: Check BP at each visit; assess for end-organ damage (retina, heart, kidneys) annually. Monitor electrolytes and creatinine after starting or changing drugs, especially with diuretics or ACE inhibitors. Home BP logging improves accuracy.",
+     "When to escalate or refer: If BP remains above target after 3-4 drugs (resistant hypertension), refer to a specialist. Escalate urgently if BP is 180+/120+ with acute symptoms (headache, visual changes, chest pain) – treat as hypertensive emergency. Refer pregnant patients with hypertension to obstetric care.",
+     "Special considerations: Avoid ACE inhibitors/ARBs in pregnancy. In chronic kidney disease, adjust drug choices and doses based on eGFR. Use fixed-dose combination pills where available to improve adherence in resource-limited settings."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding the action and adverse effect profile of each drug class helps in choosing the right agent for the individual patient and managing side effects promptly.",
+    "b": [
+     "Thiazide-like diuretics: Lower BP by reducing plasma volume and promoting sodium excretion. Common adverse effects: electrolyte disturbances (hypokalaemia, hyponatraemia), hyperuricaemia (gout flare), and glucose intolerance. Monitor potassium and uric acid.",
+     "Calcium-channel blockers (dihydropyridines): Relax arterial smooth muscle, reducing peripheral resistance. Common adverse effects: peripheral oedema, flushing, headache. Interactions: Avoid concurrent strong CYP3A4 inhibitors (e.g., some antifungals, HIV protease inhibitors) which increase drug levels.",
+     "ACE inhibitors: Block conversion of angiotensin I to II, causing vasodilation and reducing aldosterone. Common adverse effects: dry cough, hyperkalaemia, acute kidney injury (especially if dehydrated or combined with NSAIDs/ARBs). Action: Stop if cough persists; monitor K+ and creatinine.",
+     "ARBs (Angiotensin II Receptor Blockers): Similar BP-lowering effect to ACE inhibitors but lower risk of cough. Used as alternative in patients who cannot tolerate ACE inhibitors. Monitor potassium and renal function similarly.",
+     "Beta-blockers: Reduce cardiac output and renin release. No longer first-line for uncomplicated hypertension due to inferior stroke prevention compared to other classes and metabolic effects (weight gain, masking hypoglycaemia). Use only if comorbidities like heart failure, post-MI, or atrial fibrillation are present."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Uncontrolled hypertension damages vessels and organs over time. Early recognition of complications prevents permanent damage and guides urgent treatment.",
+    "b": [
+     "Stroke: Hypertension is the most important modifiable risk factor for both ischaemic and haemorrhagic stroke. Control BP tightly to reduce risk. Acute stroke management follows standard protocols; avoid overly rapid BP lowering in acute ischaemic stroke.",
+     "Cardiovascular disease: Left ventricular hypertrophy (LVH) and heart failure can develop from chronic pressure overload. Echocardiography assesses LVH. Beta-blockers or ACE inhibitors/ARBs are preferred in established heart failure.",
+     "Retinopathy: Fundus exam may show arteriovenous nicking, haemorrhages, exudates, and cotton-wool spots. Malignant hypertension (grade 3) features severe retinopathy with papilloedema. Visual loss requires urgent BP control and ophthalmology review.",
+     "When to escalate: Any acute end-organ damage (acute kidney injury, acute heart failure, stroke, aortic dissection) constitutes a hypertensive emergency. Admit for IV BP control in a monitored setting. Do not lower BP faster than 25% in the first hour to avoid organ hypoperfusion."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the hypertension picture, the interpretation of results, and the choice of safe and effective treatment. A thorough history is essential before prescribing.",
+    "b": [
+     "HIV/TB: Some antiretroviral drugs (especially efavirenz, protease inhibitors) can raise BP or cause lipodystrophy. Isoniazid and rifampicin interact with many antihypertensives (rifampicin reduces drug levels). TB itself can affect renal function, altering drug choices.",
+     "Malnutrition and low income: May limit access to prescribed medications and healthy diet. Prioritise cheap, effective first-line drugs (thiazides, amlodipine). Advice on low-salt local foods is more feasible than complex supplement regimens.",
+     "Pregnancy: New-onset hypertension after 20 weeks requires assessment for pre-eclampsia. Avoid ACE inhibitors and ARBs (teratogenic, cause fetal renal damage). Methyldopa or labetalol are safer first-line options in pregnancy. Monitor urine protein and liver enzymes.",
+     "Diabetes: Target BP is lower (usually <130/80 mmHg) due to higher cardiovascular risk. ACE inhibitors or ARBs are preferred as first-line to protect the kidneys (renoprotective effect). Strict glucose control synergises with BP control to reduce microvascular complications.",
+     "Drugs and herbal remedies: NSAIDs (ibuprofen, naproxen) can raise BP and reduce the effect of antihypertensives, especially diuretics and ACE inhibitors. Some traditional/herbal remedies (e.g., liquorice, ephedra) can raise BP. Always ask about concurrent use.",
+     "Alcohol: Excessive intake raises BP and reduces medication adherence. Counsel on reduction; complete abstinence is not always required but limiting to moderate amounts helps control.",
+     "Kidney or liver failure: In renal failure, drug clearance is reduced; avoid ACE inhibitors/ARBs if K+ >5.5 mmol/L or eGFR <30 ml/min (use with caution). In liver failure, avoid beta-blockers if ascites/varices present (risk of spontaneous bacterial peritonitis) and beware of sodium retention."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the unique physiology and risk profile of these groups to achieve target BP safely and effectively.",
+    "b": [
+     "Children: Hypertension is defined by age, sex, and height-specific percentile charts. Primary (essential) is most common, but secondary causes (renal disease, coarctation of aorta) must be excluded. Treatment starts with lifestyle; drugs like ACE inhibitors may be used if BP remains high, with careful monitoring.",
+     "Pregnancy: See above. Key distinction: pre-eclampsia (new hypertension + proteinuria/organ damage after 20 weeks) vs. chronic hypertension pregnancy. Aspirin prophylaxis is recommended for high-risk women from 12 weeks gestation to reduce pre-eclampsia risk.",
+     "The elderly: Systolic BP often rises with age due to arterial stiffness; isolated systolic hypertension is common. Target is often <150 mmHg if over 65, or <140 if tolerated, to avoid falls from orthostatic hypotension. Start low, go slow; prioritise drugs with once-daily dosing and few central side effects.",
+     "People with HIV: See complicating factors section. Interactions between ART and antihypertensives are common. Some NNRTIs/PIs increase cardiovascular risk. Simplify regimens where possible; prefer drugs with low interaction potential (e.g., amlodipine, thiazides).",
+     "Low-resource settings: Focus on accessible, cheap, once-daily drugs (hydrochlorothiazide, amlodipine). Fixed-dose combinations improve adherence. Task-shifting to nurses/clinicians is effective. Use home BP monitoring where possible (even with manual sphygmomanometers). Address barriers like cost, distance, and literacy in follow-up."
+    ]
+   }
+  ],
+  "facts": [
+   "Hypertension diagnosed when BP consistently elevated across multiple visits.",
+   "Grade 1: sustained SBP 140-159 or DBP 90-99 mmHg.",
+   "Grade 2: sustained SBP 160 or higher or DBP 100 or higher mmHg.",
+   "Grade 3 (hypertensive emergency): SBP 180 or higher or DBP 120 or higher with acute end-organ damage.",
+   "First-line drugs: thiazide-like diuretic, calcium channel blocker, or ACE inhibitor/ARB.",
+   "Black African patients: calcium channel blocker or thiazide diuretic preferred over ACE inhibitor.",
+   "Home or ambulatory BP monitoring used to exclude white-coat effect before labelling persistent hypertension.",
+   "All grades require lifestyle measures (salt reduction, weight loss, physical activity) alongside drugs.",
+   "Secondary causes common in low-resource settings: undiagnosed renal disease, renovascular disease.",
+   "Target BP for diabetes: SBP < 130 mmHg (or < 140 if poorly controlled)."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs (Rifampicin, Isoniazid, Pyrazinamide, Ethambutol) - included as standard textbook mnemonic."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define hypertension and list the BP thresholds for Grade 1 and Grade 2 disease.",
+    "a": "Hypertension is diagnosed when BP is consistently elevated across multiple visits. Grade 1: sustained SBP 140-159 or DBP 90-99 mmHg. Grade 2: sustained SBP 160 or higher or DBP 100 or higher mmHg.",
+    "hot": true
+   },
+   {
+    "q": "A 55-year-old Black African man presents with BP 165/105 mmHg. What is the most appropriate first-line drug class and why?",
+    "a": "Calcium channel blocker or thiazide-like diuretic is preferred because Black African patients often have lower renin hypertension, making ACE inhibitors less effective as first-line.",
+    "hot": true
+   },
+   {
+    "q": "What is the white-coat effect and how should it be excluded before labelling persistent hypertension?",
+    "a": "White-coat effect is a transient BP rise in clinic due to anxiety. Exclude it by using home BP monitoring or 24-hour ambulatory BP monitoring over several days.",
+    "hot": true
+   },
+   {
+    "q": "A patient on a thiazide diuretic develops hyponatraemia. What is the mechanism and what should you check?",
+    "a": "Thiazides increase urinary sodium loss, potentially causing low serum sodium. Check serum electrolytes and fluid status; adjust dose or switch drug if severe."
+   },
+   {
+    "q": "Why are beta-blockers no longer first-line for uncomplicated hypertension?",
+    "a": "Beta-blockers have inferior cardiovascular risk reduction compared to other classes and are associated with metabolic side effects like weight gain and glucose intolerance."
+   },
+   {
+    "q": "What finding on examination reliably distinguishes hypertensive encephalopathy from a stroke?",
+    "a": "Hypertensive encephalopathy typically shows global confusion, headache, and visual disturbances with a normal or mildly confused conscious level, whereas stroke focal signs (e.g., unilateral weakness) localize the lesion."
+   },
+   {
+    "q": "A patient with hypertension has a urinary protein:creatinine ratio 1+ on dipstick. What is the significance?",
+    "a": "A 1+ protein:creatinine ratio roughly corresponds to proteinuria of 0.5–1.0 g/day, indicating increased cardiovascular risk and possible early kidney involvement; quantify with formal urine albumin-to-creatinine ratio."
+   },
+   {
+    "q": "How should blood pressure be measured accurately in a busy ward setting?",
+    "a": "Patient seated with back supported, feet flat, arm at heart level, cuff bladder width covering 40% of arm circumference; rest 5 minutes before reading; take two readings and average."
+   },
+   {
+    "q": "What is the target systolic blood pressure for a patient with diabetes and hypertension?",
+    "a": "Target SBP < 130 mmHg (or < 140 mmHg if BP is very difficult to control)."
+   },
+   {
+    "q": "Describe the pathophysiology of renovascular hypertension.",
+    "a": "Renovascular hypertension results from renal artery stenosis, reducing renal perfusion. The kidney activates the renin-angiotensin-aldosterone system, causing systemic vasoconstriction and sodium retention, raising BP."
+   },
+   {
+    "q": "A 30-year-old man with newly diagnosed hypertension develops a metallic taste and dry mouth after starting an ACE inhibitor. What is the mechanism?",
+    "a": "ACE inhibitors reduce breakdown of bradykinin and substance P; accumulation in salivary glands causes dry mouth and altered taste sensation."
+   },
+   {
+    "q": "A 70-year-old man with hypertension presents with sudden severe headache, nausea, and blurred vision. BP is 200/130 mmHg. What is the most likely diagnosis?",
+    "a": "Hypertensive emergency with acute end-organ damage (likely hypertensive encephalopathy or retinopathy)."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 60-year-old woman with hypertension reports new-onset halitosis and a metallic taste. Examination reveals a 4 mm probing depth on the mandibular canine and a plaque-filled tongue. Which systemic condition most likely causes this?",
+    "o": [
+     "A. Uncontrolled diabetes mellitus",
+     "B. Chronic kidney disease",
+     "C. Hypertension-related uremia",
+     "D. Periodontitis with secondary hypertension"
+    ],
+    "a": 3,
+    "e": "Periodontitis is linked to hypertension; the metallic taste and plaque suggest severe gum disease contributing to secondary hypertension."
+   },
+   {
+    "q": "A 38-year-old man with a recent diagnosis of hypertension is started on lisinopril and later develops a metallic taste and dry mouth. Which mechanism explains these oral symptoms?",
+    "o": [
+     "A. Drug-induced xerostomia from anticholinergic effect",
+     "B. Accumulation of bradykinin and substance P",
+     "C. Hypoglycaemia from improved glucose control",
+     "D. Allergic reaction to the tablet excipient"
+    ],
+    "a": 1,
+    "e": "Lisinopril, an ACE inhibitor, causes taste disturbances and dry mouth via bradykinin accumulation, not anticholinergic action."
+   },
+   {
+    "q": "A 30-year-old man with uncontrolled hypertension is started on amlodipine and later develops gingival overgrowth. Which drug class is most commonly associated with this side effect?",
+    "o": [
+     "A. Thiazide diuretics",
+     "B. Calcium channel blockers (amlodipine)",
+     "C. Beta-blockers",
+     "D. ACE inhibitors"
+    ],
+    "a": 1,
+    "e": "Gingival overgrowth is a well-known side effect of calcium channel blockers, especially amlodipine, due to fibroblast overgrowth."
+   },
+   {
+    "q": "A 70-year-old man with hypertension and hyperlipidaemia presents with a 2 mm, painless, well-circumscribed, pink gingival nodule near the mandibular premolar. Histology shows proliferating endothelial cells forming vascular channels. What is the most likely diagnosis?",
+    "o": [
+     "A. Pyogenic granuloma",
+     "B. Peripheral ossifying fibroma",
+     "C. Peripheral giant cell granuloma",
+     "D. Peripheral ameloblastoma"
+    ],
+    "a": 0,
+    "e": "The description of a pink, well-circumscribed gingival nodule with proliferating endothelial cells is characteristic of pyogenic granuloma, often associated with hypertension medication."
+   },
+   {
+    "q": "A 70-year-old man with hypertension presents with sudden dyspnea and pleuritic chest pain. ECG shows new S1Q3T3 pattern. CT pulmonary angiography confirms a segmental embolus. Which factor most likely contributed to clot formation?",
+    "o": [
+     "A. Atrial fibrillation",
+     "B. Deep vein thrombosis",
+     "C. Hypercoagulability from antiphospholipid syndrome",
+     "D. Left ventricular hypertrophy with stasis"
+    ],
+    "a": 3,
+    "e": "The S1Q3T3 pattern suggests pulmonary embolism; hypertension and immobility increase stasis and risk of clot formation, though AF is the commonest cardiac source."
+   },
+   {
+    "q": "A 45-year-old man with hypertension develops sudden severe flank pain; CT shows a wedge-shaped renal infarct. Which histologic change would be seen 24 hours after the event?",
+    "o": [
+     "A. Coagulative necrosis",
+     "B. Caseating granuloma",
+     "C. Fibrinoid necrosis",
+     "D. Fat necrosis"
+    ],
+    "a": 0,
+    "e": "Renal infarcts from arterial occlusion show coagulative necrosis initially; 24 hours later, neutrophilic infiltration and karyorrhectic debris are seen."
+   },
+   {
+    "q": "A 70-year-old man with hypertension develops a subarachnoid hemorrhage after a sudden severe headache. Autopsy shows a saccular outpouching at the anterior communicating artery. Which wall layer is primarily involved in its formation?",
+    "o": [
+     "A. Tunica intima",
+     "B. Tunica media",
+     "C. Tunica adventitia",
+     "D. All layers equally"
+    ],
+    "a": 1,
+    "e": "Saccular aneurysms at the circle of Willis are primarily media-layer disorders, involving smooth muscle and elastic fibre degeneration."
+   },
+   {
+    "q": "A 70-year-old man with chronic hypertension presents with sudden visual loss; fundus exam shows flame-shaped hemorrhages and cotton-wool spots. Which retinal change best explains these findings?",
+    "o": [
+     "A. Branch retinal artery occlusion",
+     "B. Hypertensive retinopathy with microvascular damage",
+     "C. Central retinal vein occlusion",
+     "D. Diabetic retinopathy"
+    ],
+    "a": 1,
+    "e": "Flame-shaped hemorrhages and cotton-wool spots are classic for hypertensive retinopathy, reflecting arteriolar damage and retinal ischemia from chronic high BP."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 55-year-old market woman presents with a 3-month history of headache, dizziness, and a blood pressure of 175/110 mmHg measured on three separate visits. She is otherwise well, takes herbal medicine, and has no prior medical history.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and how should the severity be graded?",
+      "a": "The diagnosis is hypertension, Grade 2 (sustained SBP 160 or higher/DBP 100 or higher). Grade is based on BP level and guides urgency of investigation and treatment."
+     },
+     {
+      "q": "Which first-line drug class would be most appropriate and why?",
+      "a": "A calcium channel blocker or thiazide-like diuretic is preferred, especially given her Black African ancestry, where these classes are more effective than ACE inhibitors as first-line therapy."
+     },
+     {
+      "q": "What lifestyle measures should be advised initially?",
+      "a": "Advise salt reduction, weight loss if BMI >25, regular physical activity, and limit alcohol; these measures are required alongside any pharmacological therapy."
+     }
+    ]
+   },
+   {
+    "v": "A 30-year-old man is started on hydrochlorothiazide for newly diagnosed hypertension. Two weeks later, he notices increased thirst and passes large volumes of urine. On examination, his serum sodium is 130 mmol/L (low).",
+    "qs": [
+     {
+      "q": "What is the most likely cause of his symptoms and what should be checked?",
+      "a": "The symptoms are likely due to thiazide-induced hyponatraemia from increased urinary sodium loss; serum electrolytes and volume status should be checked, and the dose may need adjustment."
+     },
+     {
+      "q": "Which alternative antihypertensive would be preferred if hyponatraemia persists?",
+      "a": "If hyponatraemia persists, switch to a calcium channel blocker or ACE inhibitor, which do not typically cause electrolyte disturbances."
+     },
+     {
+      "q": "What advice regarding fluid intake and diet should be given?",
+      "a": "Monitor fluid intake, avoid excessive water consumption without medical advice, and ensure adequate dietary sodium unless contraindicated; review the medication if symptoms persist."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming a single high BP reading diagnoses hypertension; multiple visits are required.",
+   "Prescribing an ACE inhibitor as first-line for all Black African patients without checking renin status or considering alternatives.",
+   "Ignoring the white-coat effect and labelling persistent hypertension based on clinic readings alone.",
+   "Using beta-blockers as first-line therapy for uncomplicated hypertension when other classes have better outcome data.",
+   "Failing to assess for secondary causes (renal disease, endocrine disorders) in young patients or resistant hypertension.",
+   "Advising excessive salt restriction without assessing the patient's ability to comply or access to low-salt foods.",
+   "Overlooking lifestyle measures and treating only with drugs, missing the foundation of hypertension management.",
+   "Misinterpreting a 1+ protein dipstick as significant proteinuria without calculating the protein:creatinine ratio."
+  ],
+  "exam": [
+   "Define hypertension and list the BP thresholds for Grade 1 and Grade 2 disease. — Hypertension is diagnosed when BP is consistently elevated across multiple visits. Grade 1: sustained SBP 140-159 or DBP 90-99 mmHg. Grade 2: sustained SBP 160 or higher or DBP 100 or higher mmHg.",
+   "A 55-year-old Black African man presents with BP 165/105 mmHg. What is the most appropriate first-line drug class and why? — Calcium channel blocker or thiazide-like diuretic is preferred because Black African patients often have lower renin hypertension, making ACE inhibitors less effective as first-line.",
+   "What is the white-coat effect and how should it be excluded before labelling persistent hypertension? — White-coat effect is a transient BP rise in clinic due to anxiety. Exclude it by using home BP monitoring or 24-hour ambulatory BP monitoring over several days.",
+   "A patient on a thiazide diuretic develops hyponatraemia. What is the mechanism and what should you check? — Thiazides increase urinary sodium loss, potentially causing low serum sodium. Check serum electrolytes and fluid status; adjust dose or switch drug if severe.",
+   "Why are beta-blockers no longer first-line for uncomplicated hypertension? — Beta-blockers have inferior cardiovascular risk reduction compared to other classes and are associated with metabolic side effects like weight gain and glucose intolerance.",
+   "What finding on examination reliably distinguishes hypertensive encephalopathy from a stroke? — Hypertensive encephalopathy typically shows global confusion, headache, and visual disturbances with a normal or mildly confused conscious level, whereas stroke focal signs (e.g., unilateral weakness) localize the lesion.",
+   "A patient with hypertension has a urinary protein:creatinine ratio 1+ on dipstick. What is the significance? — A 1+ protein:creatinine ratio roughly corresponds to proteinuria of 0.5–1.0 g/day, indicating increased cardiovascular risk and possible early kidney involvement; quantify with formal urine albumin-to-creatinine ratio.",
+   "How should blood pressure be measured accurately in a busy ward setting? — Patient seated with back supported, feet flat, arm at heart level, cuff bladder width covering 40% of arm circumference; rest 5 minutes before reading; take two readings and average.",
+   "What is the target systolic blood pressure for a patient with diabetes and hypertension? — Target SBP < 130 mmHg (or < 140 mmHg if BP is very difficult to control).",
+   "Describe the pathophysiology of renovascular hypertension. — Renovascular hypertension results from renal artery stenosis, reducing renal perfusion. The kidney activates the renin-angiotensin-aldosterone system, causing systemic vasoconstriction and sodium retention, raising BP.",
+   "A 30-year-old man with newly diagnosed hypertension develops a metallic taste and dry mouth after starting an ACE inhibitor. What is the mechanism? — ACE inhibitors reduce breakdown of bradykinin and substance P; accumulation in salivary glands causes dry mouth and altered taste sensation.",
+   "A 70-year-old man with hypertension presents with sudden severe headache, nausea, and blurred vision. BP is 200/130 mmHg. What is the most likely diagnosis? — Hypertensive emergency with acute end-organ damage (likely hypertensive encephalopathy or retinopathy)."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-20",
+  "checked": "2026-12-20"
+ }
 }

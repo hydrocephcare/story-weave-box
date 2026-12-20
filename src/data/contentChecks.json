@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "bd321119c85c",
+   "hash": "71e3d93ee74f",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-16",
+   "at": "2026-12-20",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 33,
-   "lastAttempt": "2026-12-16T13:46:18.944Z"
+   "repairAttempts": 34,
+   "lastAttempt": "2026-12-20T16:04:20.497Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,23 +1660,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20d05da1c367",
-   "validated": false,
-   "high": 1,
+   "hash": "db377d9e2703",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Question 2",
-     "problem": "Postural blood pressure swings in GBS are classified as cardiovascular autonomic instability, whereas autonomic dysreflexia refers to a specific spinal cord lesion reflex phenomenon.",
-     "fix": "Change the answer to cardiovascular autonomic dysfunction."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-16",
-   "repairStatus": "held",
-   "repairAttempts": 33,
-   "lastAttempt": "2026-12-16T20:03:44.100Z"
+   "at": "2026-12-20",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 34,
+   "lastAttempt": "2026-12-20T16:08:25.762Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1867,16 +1860,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Clinical case - Question 2 Answer",
-     "problem": "Nitrofurantoin is inadequate for treating acute pyelonephritis or upper urinary tract infections and is contraindicated in significant renal impairment (eGFR < 45-60 mL/min).",
-     "fix": "Use an appropriate empiric systemic antibiotic such as ceftriaxone or amoxicillin/clavulanate instead of nitrofurantoin for a febrile UTI."
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3).",
+     "problem": "The staging of chronic kidney disease (CKD) based on eGFR is incorrectly defined.",
+     "fix": "Stage 1 is eGFR ≥90, Stage 2 is 60–89, Stage 3a is 45–59, Stage 3b is 30–44, and Stage 4 is 15–29 mL/min/1.73 m²."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-20",
    "repairStatus": "held",
-   "repairAttempts": 33,
-   "lastAttempt": "2026-12-20T14:47:02.779Z"
+   "repairAttempts": 34,
+   "lastAttempt": "2026-12-20T16:09:36.089Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
