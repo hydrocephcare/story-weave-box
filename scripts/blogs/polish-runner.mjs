@@ -52,7 +52,7 @@ for(const article of articles) {
         await pause(15000);
         continue;
       }
-      if(!response.ok) throw new Error(data.error||"HTTP "+response.status);
+      if(!response.ok) throw new Error(data.error||(data.reason?"HTTP "+response.status+" - "+data.reason:"HTTP "+response.status));
       if(data.status==="done") {
         finished=true;
         if(data.verified===true) polished++;
@@ -74,7 +74,7 @@ for(const article of articles) {
       if(data.status==="invalid") { finished=true;held++;break; }
       await pause(5000);
     } catch(error) {
-      console.log("retrying "+article.title.slice(0,60)+": "+String(error?.message||error).slice(0,120));
+      console.log("retrying "+article.title.slice(0,60)+": "+String(error?.message||error).slice(0,220));
       if(++errors>=MAX_ERRORS) break;
       await pause(10000);
     }

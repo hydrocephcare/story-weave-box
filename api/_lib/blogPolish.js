@@ -241,6 +241,7 @@ export default async function handler(req, res) {
     );
     const quota = Number(error?.status) === 429 || /quota/i.test(String(error?.message || error));
     if (quota) return res.status(429).json({ status: "failed", reason: "quota_exhausted", more: false });
-    return res.status(/429|503/.test(String(error?.message || error)) ? 429 : 502).json({ status: "failed", more: false });
+    console.error("[blog-polish] review failed:", String(error?.message || error).slice(0, 240));
+    return res.status(/429|503/.test(String(error?.message || error)) ? 429 : 502).json({ status: "failed", more: false, reason: String(error?.message || "review failed").replace(/\s+/g, " ").slice(0, 160) });
   }
 }
