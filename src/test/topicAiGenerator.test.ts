@@ -151,6 +151,12 @@ describe("strict provider role routing through the Supabase gateway", () => {
         text: JSON.stringify(page), model: "openai/gpt-oss-120b", providerUsed: "groq",
       }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({
+        text: JSON.stringify(page), model: "openai/gpt-oss-120b", providerUsed: "groq",
+      }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        text: JSON.stringify(page), model: "openai/gpt-oss-120b", providerUsed: "groq",
+      }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
         text: '{"verdict":"ok","issues":[]}', model: "gemini-3.8-flash", providerUsed: "gemini",
       }), { status: 200, headers: { "Content-Type": "application/json" } }));
     const env = {
@@ -168,10 +174,10 @@ describe("strict provider role routing through the Supabase gateway", () => {
       { env, fetchImpl, maxFixRounds: 0 },
     );
 
-    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(fetchImpl).toHaveBeenCalledTimes(4);
     expect(fetchImpl.mock.calls.every(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toBe(true);
     expect(JSON.parse(String(fetchImpl.mock.calls[0][1].body)).provider).toBe("groq");
-    expect(JSON.parse(String(fetchImpl.mock.calls[1][1].body)).provider).toBe("gemini");
+    expect(JSON.parse(String(fetchImpl.mock.calls[3][1].body)).provider).toBe("gemini");
     expect(result.review.provider).toBe("gemini");
   });
 
@@ -235,6 +241,8 @@ describe("Groq topic generation boundary", () => {
   it("instructs Gemini to check entity mixing, heading accuracy and missing sections", async () => {
     const page = makePage("Umbilical Vein Thrombosis", "Paediatrics", 16);
     const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockImplementationOnce(async (_url: RequestInfo | URL, init?: RequestInit) => {
         const body = JSON.parse(String(init?.body));
@@ -330,6 +338,8 @@ describe("Groq topic generation boundary", () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
     const result = await generateReviewedTopicPage(
@@ -337,9 +347,9 @@ describe("Groq topic generation boundary", () => {
       { env: { GROQ_API_KEYS: "groq-test-key", GEMINI_API_KEYS: "gemini-test-key" }, fetchImpl },
     );
 
-    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(fetchImpl).toHaveBeenCalledTimes(4);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[3][0])).toContain("generativelanguage.googleapis.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.review.status).toBe("passed");
   });
@@ -347,6 +357,8 @@ describe("Groq topic generation boundary", () => {
   it("holds a page back when both Groq and Gemini cannot review it", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response("Groq review unavailable", { status: 503 }))
       .mockResolvedValueOnce(new Response("Gemini review unavailable", { status: 503 }));
@@ -361,7 +373,11 @@ describe("Groq topic generation boundary", () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"issues","issues":[{"severity":"high","where":"Management: inhaled treatment","problem":"The statement omits the required clinical safety qualification.","fix":"State the appropriate guideline-based safety qualification."}]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
@@ -370,11 +386,11 @@ describe("Groq topic generation boundary", () => {
       { env: { GROQ_API_KEYS: "groq-test-key", GEMINI_API_KEYS: "gemini-test-key" }, fetchImpl },
     );
 
-    expect(fetchImpl).toHaveBeenCalledTimes(4);
+    expect(fetchImpl).toHaveBeenCalledTimes(8);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("generativelanguage.googleapis.com");
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[2][1]?.body)).toContain("appropriate guideline-based safety qualification");
+    expect(String(fetchImpl.mock.calls[3][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[4][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[4][1]?.body)).toContain("appropriate guideline-based safety qualification");
     expect(result.page.aiReview.fixRounds).toBe(1);
   });
 
@@ -384,6 +400,8 @@ describe("Groq topic generation boundary", () => {
       .mockResolvedValueOnce(new Response("[]", { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response("[]", { status: 200, headers: { "Content-Range": "0-0/0" } }))
       .mockResolvedValueOnce(new Response(null, { status: 204 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify([{ slug: "asthma" }]), { status: 200, headers: { "Content-Type": "application/json" } }));
@@ -399,7 +417,7 @@ describe("Groq topic generation boundary", () => {
     );
 
     expect(result.code).toBe(200);
-    const saved = JSON.parse(String(fetchImpl.mock.calls[5][1]?.body));
+    const saved = JSON.parse(String(fetchImpl.mock.calls[7][1]?.body));
     expect(saved.status).toBe("published");
     expect(saved.ai_review_status).toBe("passed");
     expect(saved.ai_review_model).toBeTruthy();
@@ -412,6 +430,8 @@ describe("Groq topic generation boundary", () => {
   it("fails closed when Gemini labels findings but supplies no usable correction", async () => {
     const page = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(page) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
       .mockResolvedValueOnce(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"verdict":"issues","issues":[{"severity":"high","where":"","problem":"Error","fix":""}]}' }] } }] }), { status: 200, headers: { "Content-Type": "application/json" } }));
 
@@ -440,6 +460,18 @@ describe("topic validation and provider routing", () => {
     const completePage = makePage("Asthma", "Medicine", 16);
     const fetchImpl = vi.fn()
       .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(thinPage) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(thinPage) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(thinPage) } }] }), { status: 200, headers: { "Content-Type": "application/json" } }))
+      .mockImplementationOnce(async (_url: RequestInfo | URL, init?: RequestInit) => {
+        const body = JSON.parse(String(init?.body));
+        expect(body.messages?.[0]?.content).toContain("previous draft failed structural validation");
+        return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(completePage) } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+      })
+      .mockImplementationOnce(async (_url: RequestInfo | URL, init?: RequestInit) => {
+        const body = JSON.parse(String(init?.body));
+        expect(body.messages?.[0]?.content).toContain("previous draft failed structural validation");
+        return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(completePage) } }] }), { status: 200, headers: { "Content-Type": "application/json" } });
+      })
       .mockImplementationOnce(async (_url: RequestInfo | URL, init?: RequestInit) => {
         const body = JSON.parse(String(init?.body));
         expect(body.messages?.[0]?.content).toContain("previous draft failed structural validation");
@@ -452,10 +484,10 @@ describe("topic validation and provider routing", () => {
       { env: { GROQ_API_KEYS: "groq-validation-retry-key", GEMINI_API_KEYS: "gemini-validation-retry-key" }, fetchImpl },
     );
 
-    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    expect(fetchImpl).toHaveBeenCalledTimes(7);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[1][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[2][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[3][0])).toContain("api.groq.com");
+    expect(String(fetchImpl.mock.calls[6][0])).toContain("generativelanguage.googleapis.com");
     expect(result.page.aiReview.status).toBe("passed");
     expect(result.page.aiReview.fixRounds).toBe(1);
   });
