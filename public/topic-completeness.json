@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T09:14:33.681Z",
+  "generatedAt": "2026-12-21T20:03:00.681Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3224,
-    "complete": 49,
-    "incomplete": 3175,
+    "total": 3226,
+    "complete": 50,
+    "incomplete": 3176,
     "completenessPercent": 1.5,
     "incompleteExamples": [
       {
@@ -175,6 +175,32 @@
         }
       },
       {
+        "slug": "tachycardia",
+        "name": "Tachycardia",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 914,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 11,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "albumin",
         "name": "Albumin",
         "publishedReady": false,
@@ -226,32 +252,6 @@
           "sections": 14,
           "weakSections": 4,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "tachycardia",
-        "name": "Tachycardia",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 914,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 11,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -503,6 +503,36 @@
         }
       },
       {
+        "slug": "cytokines",
+        "name": "Cytokines",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 667,
+          "sections": 15,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "bladder",
         "name": "Bladder",
         "publishedReady": false,
@@ -534,36 +564,6 @@
           "sections": 6,
           "weakSections": 4,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "cytokines",
-        "name": "Cytokines",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 667,
-          "sections": 15,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -753,6 +753,32 @@
         }
       },
       {
+        "slug": "asthma",
+        "name": "Asthma",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 811,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "meningitis",
         "name": "Meningitis",
         "publishedReady": false,
@@ -806,32 +832,6 @@
           "sections": 14,
           "weakSections": 1,
           "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "asthma",
-        "name": "Asthma",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 811,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1111,6 +1111,32 @@
         }
       },
       {
+        "slug": "depression",
+        "name": "Depression",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 934,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "malnutrition",
         "name": "Malnutrition",
         "publishedReady": false,
@@ -1132,32 +1158,6 @@
           "sections": 15,
           "weakSections": 0,
           "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "depression",
-        "name": "Depression",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 934,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1277,6 +1277,32 @@
         }
       },
       {
+        "slug": "collagen",
+        "name": "Collagen",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 761,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 12,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "pancreatitis",
         "name": "Pancreatitis",
         "publishedReady": false,
@@ -1331,32 +1357,6 @@
         }
       },
       {
-        "slug": "collagen",
-        "name": "Collagen",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 761,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "heart-rate",
         "name": "Heart Rate",
         "publishedReady": false,
@@ -1387,9 +1387,9 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3224,
+    "total": 3226,
     "complete": 40,
-    "incomplete": 3184,
+    "incomplete": 3186,
     "completenessPercent": 1.2,
     "incompleteExamples": [
       {
@@ -1559,6 +1559,32 @@
         }
       },
       {
+        "slug": "tachycardia",
+        "name": "Tachycardia",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 914,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 11,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "albumin",
         "name": "Albumin",
         "publishedReady": false,
@@ -1610,32 +1636,6 @@
           "sections": 14,
           "weakSections": 4,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "tachycardia",
-        "name": "Tachycardia",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 914,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 11,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1887,6 +1887,36 @@
         }
       },
       {
+        "slug": "cytokines",
+        "name": "Cytokines",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:1",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 667,
+          "sections": 15,
+          "weakSections": 1,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "bladder",
         "name": "Bladder",
         "publishedReady": false,
@@ -1918,36 +1948,6 @@
           "sections": 6,
           "weakSections": 4,
           "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "cytokines",
-        "name": "Cytokines",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 667,
-          "sections": 15,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2137,6 +2137,32 @@
         }
       },
       {
+        "slug": "asthma",
+        "name": "Asthma",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 811,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "meningitis",
         "name": "Meningitis",
         "publishedReady": false,
@@ -2190,32 +2216,6 @@
           "sections": 14,
           "weakSections": 1,
           "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "asthma",
-        "name": "Asthma",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 811,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2495,6 +2495,32 @@
         }
       },
       {
+        "slug": "depression",
+        "name": "Depression",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 934,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "malnutrition",
         "name": "Malnutrition",
         "publishedReady": false,
@@ -2516,32 +2542,6 @@
           "sections": 15,
           "weakSections": 0,
           "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "depression",
-        "name": "Depression",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 934,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2661,6 +2661,32 @@
         }
       },
       {
+        "slug": "collagen",
+        "name": "Collagen",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 761,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 12,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "pancreatitis",
         "name": "Pancreatitis",
         "publishedReady": false,
@@ -2715,32 +2741,6 @@
         }
       },
       {
-        "slug": "collagen",
-        "name": "Collagen",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 761,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "heart-rate",
         "name": "Heart Rate",
         "publishedReady": false,
@@ -2771,10 +2771,10 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 837,
-    "complete": 49,
+    "total": 838,
+    "complete": 50,
     "incomplete": 788,
-    "completenessPercent": 5.9,
+    "completenessPercent": 6,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3793,8 +3793,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4061,
-    "completeRecords": 98,
-    "incompleteRecords": 3963
+    "publishedTopicRecords": 4064,
+    "completeRecords": 100,
+    "incompleteRecords": 3964
   }
 }

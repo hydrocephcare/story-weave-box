@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "18728c18f553",
+   "hash": "e6e7c0accbe9",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 36,
-   "lastAttempt": "2026-12-21T09:18:12.832Z"
+   "repairAttempts": 37,
+   "lastAttempt": "2026-12-21T20:07:46.983Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,7 +1660,7 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "f1d034a7b71e",
+   "hash": "fbaa2f5726d8",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1668,8 +1668,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 36,
-   "lastAttempt": "2026-12-21T09:19:15.043Z"
+   "repairAttempts": 37,
+   "lastAttempt": "2026-12-21T20:09:00.615Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1841,16 +1841,23 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "62d0595fdd16",
-   "validated": true,
-   "high": 0,
+   "hash": "bfa4ca8839d4",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "How will you modify his ART during TB treatment?",
+     "problem": "Dolutegravir dose adjustment for rifampicin co-administration requires 50mg twice daily, not a vague twice-daily dose adjustment, and dolutegravir is an integrase inhibitor, not a protease inhibitor.",
+     "fix": "Switch to dolutegravir 50 mg twice daily, as rifampicin induces its metabolism, while efavirenz can be continued at the standard 600 mg daily dose."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 35,
-   "lastAttempt": "2026-12-21T09:16:14.342Z"
+   "repairStatus": "held",
+   "repairAttempts": 36,
+   "lastAttempt": "2026-12-21T20:05:34.031Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",

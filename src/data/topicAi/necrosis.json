@@ -349,5 +349,417 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "Necrosis presents with tissue loss, pain, or signs of systemic inflammation. A focused history and examination can distinguish the likely type and guide urgent referral.",
+    "b": [
+     "Onset and precipitating event: Ask about sudden severe pain, trauma, burns, recent surgery, insect bites, or exposure to toxins (e.g., herbal remedies, black-water fever). In low-resource settings, also ask about prolonged immobility or obstructed labour.",
+     "Pain character: Ischemic necrosis (coagulative) often causes severe, constant pain out of proportion to physical signs initially. Infected (wet) gangrene is associated with throbbing pain and rapid spread.",
+     "Skin and limb inspection: Look for colour changes (pallor, then cyanosis, then black mummification in dry gangrene), swelling, blistering, and foul-smelling discharge. Check for loss of sensation (numbness) indicating nerve involvement.",
+     "Systemic symptoms: Fever, chills, and tachycardia suggest infection or wet gangrene. General malaise and dark urine may point to hemolysis or toxin-mediated necrosis (e.g., black-water fever).",
+     "Examination step‑by‑step:",
+     "1. Inspect the skin and underlying tissues for colour, temperature, and integrity.",
+     "2. Palpate for warmth, tenderness, induration, and pulses (absent pulses suggest vascular compromise).",
+     "3. Test sensation (light touch) in the affected area to assess nerve involvement.",
+     "4. Look for crepitus (subcutaneous gas) which indicates wet gangrene or gas-forming infection.",
+     "5. Compare bilateral limbs or sides for symmetry of findings.",
+     "Bedside test limitation: A bedside exam cannot distinguish between coagulative vs. liquefactive necrosis at a distance; imaging (US/X‑ray) is required to see tissue outline or gas. It also cannot assess depth of tissue loss without surgical exploration."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Laboratory and imaging investigations support the clinical diagnosis, define the extent of tissue damage, and look for underlying causes. In low‑resource settings, prioritise cheap, available tests.",
+    "b": [
+     "Full blood count (FBC): Leukocytosis (raised WBC) suggests bacterial infection (wet gangrene). A left shift (bands) indicates acute inflammation. Anaemia may suggest chronic disease or bleeding.",
+     "C‑reactive protein (CRP) or erythrocyte sedimentation rate (ESR): Raised in inflammatory necrosis; useful to monitor response to treatment.",
+     "Blood culture: Take before antibiotics if sepsis is suspected; identifies causative organisms in wet gangrene or abscesses.",
+     "Renal function (urea & creatinine): Necessary if contrast or aminoglycosides were given; acute rise suggests acute tubular necrosis.",
+     "Serum lactate: Raised in ischemic necrosis; a rapid rise indicates poor perfusion and high mortality risk.",
+     "Imaging:",
+     "- X‑ray: Looks for gas in tissues (wet gangrene), bone destruction, or soft‑tissue swelling. Useful at bedside.",
+     "- Ultrasound (portable): Shows fluid‑filled cavities (liquefactive necrosis), absent blood flow on Doppler (ischemia), or gas shadows. Available in most district hospitals.",
+     "- CT (if available): Gold standard for organ necrosis (e.g., pancreatic, renal) but often unavailable in low‑resource hospitals.",
+     "Bedside test limitation: A normal WBC does not exclude necrosis, especially in early stages or in patients on steroids/immunosuppressants. Lactate may be normal in mild ischemia."
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "The diagnosis of necrosis is primarily morphological, but clinical staging guides urgency of intervention. The type of necrosis determines the management pathway.",
+    "b": [
+     "Clinical classification:",
+     "- Coagulative necrosis: Usually due to ischemia; skin may be pale, cool, and insensate. No pus unless secondarily infected.",
+     "- Liquefactive necrosis: Often bacterial or tuberculous; presents as a soft, fluctuant mass or cavity with purulent discharge.",
+     "- Gangrenous necrosis: Divided into dry (coagulative, mummified limb, no infection) and wet (coagulative + infection, foul smell, purulent exudate).",
+     "- Fat necrosis: Chalky white areas, often after abdominal trauma or pancreatitis; skin may have a bruised appearance.",
+     "Staging (simple clinical grades):",
+     "- Grade 1: Small, superficial area of skin colour change, intact sensation, no systemic symptoms.",
+     "- Grade 2: Larger area with tissue hardening, palpable pulses present, mild systemic upset (low fever).",
+     "- Grade 3: Extensive tissue loss, pulses absent, severe pain, fever, tachycardia, signs of sepsis.",
+     "- Grade 4: Life‑threatening; extensive necrosis, multi‑organ failure, hemodynamic instability.",
+     "Severity triggers for urgent referral: Absent distal pulses, crepitus, rapidly spreading erythema, fever >38.5°C, or confusion suggesting sepsis."
+    ]
+   },
+   {
+    "h": "Look‑alike Conditions",
+    "p": "Several conditions mimic necrosis clinically or on imaging; careful differentiation avoids unnecessary surgery and targets the correct treatment.",
+    "t": [
+     {
+      "a": "Erythema ab igne",
+      "b": "Looks like mottled hyperpigmentation from chronic heat exposure (e.g., near fires). Skin is discoloured but intact; no tissue loss. History of heat source is key."
+     },
+     {
+      "a": "Lymphedema",
+      "b": "Swelling without colour change or pain; pits on pressure. No necrosis of tissue. Compare bilateral limbs; pitting suggests lymphatic obstruction."
+     },
+     {
+      "a": "Deep vein thrombosis (DVT)",
+      "b": "Unilateral swelling, warmth, and pain; skin may be red but not mummified. Doppler ultrasound confirms clot; anticoagulation is treatment, not debridement."
+     },
+     {
+      "a": "Cellulitis",
+      "b": "Spreading bacterial infection of skin and subcutaneous tissue; presents with redness, warmth, and edema. No tissue mummification or gas unless complicated by necrotising fasciitis. Responds to antibiotics; necrosis requires surgical debridement."
+     },
+     {
+      "a": "Charcot foot (neuropathic arthropathy)",
+      "b": "Joint swelling and deformity in a patient with loss of sensation (e.g., diabetes). Skin may be warm and red but not necrotic. Key is loss of protective sensation; X‑ray shows joint destruction without infection."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Management of necrosis focuses on treating the underlying cause, preserving viable tissue, and preventing sepsis. In low-resource settings, early recognition and referral are critical when local capacity is exceeded.",
+    "b": [
+     "First things first: Stabilise the airway, breathing, and circulation. Control bleeding and manage pain. Identify and reverse the inciting cause (e.g., stop the offending drug, treat the infection, relieve obstruction).",
+     "Definitive treatment: Surgical debridement is the mainstay for gangrenous and necrotising infections to remove dead tissue and drain abscesses. For ischaemic necrosis, revascularisation (angioplasty or bypass) or amputation may be required depending on limb viability.",
+     "Monitoring: Daily wound assessment for signs of spreading redness, swelling, or fever. Monitor vital signs, white blood cell count, and lactate levels. In acute kidney injury from haemoglobinuria (black-water fever), monitor urine output and fluid balance closely.",
+     "When to escalate or refer: Refer urgently if there is progressive tissue loss, systemic sepsis (fever, tachycardia, hypotension), organ failure, or if the necrosis is extensive and local debridement is insufficient. Transfer to a centre with ICU and surgical capacity.",
+     "Drug choices: Use broad-spectrum antibiotics covering Gram-positives, Gram-negatives, and anaerobes (e.g., ceftriaxzone + metronidazole) for infected necrosis. Avoid aminoglycosides in renal failure. For tuberculous caseous necrosis, a standard multi-drug anti-tuberculosis regimen is required.",
+     "What to avoid: Do not use corticosteroids as routine treatment for most types of necrosis as they may impair tissue repair. Avoid tourniquets or tight bandages that compromise perfusion. Do not delay surgical intervention in established gangrene.",
+     "Supportive care: Aggressive fluid resuscitation for shock. Nutritional support, especially protein and vitamins, is essential for wound healing and tissue regeneration.",
+     "Adjunctive therapies: Hyperbaric oxygen may be considered for selected cases of refractory tissue hypoxia, though availability is limited in most low-resource settings."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacological management of necrosis targets the underlying aetiology and modulates the inflammatory response. Drug choices must consider organ function, especially kidney and liver, which are often compromised in necrotic conditions.",
+    "b": [
+     "Antibiotics: Broad-spectrum agents are used to control infection driving liquefactive or gangrenous necrosis. Watch for drug-induced liver injury; switch if transaminases rise. Avoid nephrotoxic agents like aminoglycosides when acute tubular necrosis is present.",
+     "Anti-inflammatory agents: NSAIDs can reduce inflammation but must be used cautiously in patients with renal impairment or dehydration, as they may precipitate acute kidney injury worsening necrosis.",
+     "Anticoagulants: In vascular necrosis (e.g., warfarin-induced skin necrosis), reversing the anticoagulant and using heparin bridging may be required, but bleeding risk must be balanced.",
+     "Immunomodulators: In immune-mediated vasculitis causing fibrinoid necrosis, corticosteroids and immunosuppressants (e.g., cyclophosphamide) are used, but this requires specialist monitoring for infections.",
+     "What to do with adverse effects: If a drug reaction causes skin necrosis (e.g., severe cutaneous adverse reactions), immediately stop the offending drug and provide supportive care; dapsone-induced necrosis requires specific antidotal considerations.",
+     "Interactions: Aminoglycosides combined with diuretics increase ototoxicity risk. Sulfonamides can precipitate hemolysis in G6PD deficiency, leading to black-water fever and subsequent tubular necrosis.",
+     "Monitoring: Regular monitoring of renal function (creatinine, urine output), liver enzymes, and full blood count is essential when drugs are used in the context of established necrosis.",
+     "Key principle: Always review the medication list for offending agents (herbal, prescription, traditional) as drug-induced necrosis is common and often preventable."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Necrosis is a dynamic process; complications arise from the spread of cell death, secondary infection, and systemic inflammatory response. Early recognition of complications dictates the need for escalation.",
+    "b": [
+     "Sepsis and septic shock: Tissue necrosis releases DAMPs that trigger a massive inflammatory cascade. If the patient develops fever, tachycardia, hypotension, and altered consciousness, suspect sepsis and initiate resuscitation protocols immediately.",
+     "Organ failure: Extensive necrosis can lead to acute kidney injury (from haemoglobinuria or hypotension), acute respiratory distress syndrome (from pulmonary necrosis), or liver failure. Monitor organ function labs closely.",
+     "Amputation: In dry or wet gangrene of a limb, necrosis may progress to involve the entire limb, necessitating surgical amputation to control sepsis and save the patient's life.",
+     "Permanent tissue loss: Even after the acute insult resolves, necrotic areas may leave permanent scarring, functional impairment, or cosmetic deformity (e.g., facial ulceration in vasculitis, limb length discrepancy after gangrene).",
+     "Recurrence: If the underlying cause (e.g., uncontrolled diabetes, ongoing tobacco use, persistent infection) is not addressed, necrosis can recur in the same or a different site.",
+     "Fistula formation: In intra-abdominal or pelvic necrosis, erosion through adjacent organs can create abnormal connections (fistulae) requiring further surgical repair.",
+     "Chronic non-healing wounds: Necrotic tissue that fails to demarcate or heal may become chronic, requiring prolonged wound care and risk of malignant transformation in long-standing ulcers.",
+     "Referral trigger: Escalate if there is failure of clinical improvement after 48-72 hours of appropriate therapy, rising lactate, or new organ dysfunction."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Several patient factors modify the presentation, severity, and treatment of necrosis. Understanding these is essential for safe management, especially in low-resource settings where comorbidities are common.",
+    "b": [
+     "HIV infection: Impairs immune surveillance, leading to more aggressive infections (e.g., necrotising fasciitis, opportunistic fungal necrosis). Antiretroviral therapy should be optimised; prophylaxis for opportunistic infections may be needed.",
+     "Tuberculosis: The hallmark of caseous necrosis. Patients with active TB may present with pulmonary or extrapulmonary caseous granulomas. Treatment is anti-tuberculosis therapy, not surgical debridement alone.",
+     "Malnutrition: Protein-energy malnutrition impairs tissue repair and wound healing, increasing the risk of necrosis progressing to gangrene and slowing recovery after debridement.",
+     "Diabetes mellitus: Causes peripheral neuropathy and vasculopathy, predisposing to foot necrosis and ulceration. Poor glycemic control undermines antibiotic efficacy and wound healing. Inspect feet daily.",
+     "Pregnancy: Alters pharmacokinetics and increases risk of certain necrotic conditions like amniotic fluid embolism or fat necrosis of the breast. Many drugs (e.g., certain antibiotics) require dose adjustment or avoidance.",
+     "Alcohol use disorder: Direct toxicity to liver (leading to centrilobular necrosis) and immunosuppression increases risk of severe infections. Withdrawal management must be balanced against necrosis risk.",
+     "Kidney or liver failure: Alters drug clearance; nephrotoxic drugs must be avoided or dose-reduced. In renal failure, accumulation of metabolites can worsen tubular necrosis. Liver failure reduces clotting factor synthesis, increasing bleeding risk at necrotic sites.",
+     "Age extremes: The elderly have reduced physiological reserve; skin is thinner, and healing is slower. Children have higher metabolic rates but are more sensitive to fluid shifts and drug toxicities. Dosing and monitoring must be age-appropriate."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the specific needs and vulnerabilities of special patient groups to optimise outcomes and minimise harm.",
+    "b": [
+     "Children: Growth and development must be considered. Drug dosing is weight-based. Neonates have immature hepatic and renal clearance; avoid nephrotoxins and hepatotoxins. Parents should be educated on early signs of skin infection to prevent progression to necrosis.",
+     "Pregnancy: A multidisciplinary team (obstetrician, physician, surgeon) is needed. Some imaging and drugs are teratogenic. Fat necrosis of the breast can occur postpartum; management is usually conservative. Deep vein thrombosis necrosis risk is increased; prophylaxis is indicated.",
+     "The elderly: Frailty increases risk of falls and pressure injuries leading to necrosis. Cognition may be impaired, limiting history-taking. Polypharmacy increases drug interaction risk. Focus on prevention (mobility, skin care) and early intervention.",
+     "People with HIV: Higher susceptibility to opportunistic infections causing necrosis (e.g., oral hairy leukoplakia, cryptococcal meningitis with secondary necrosis). CD4 count guides prophylaxis. Antiretroviral therapy improves immune function and reduces necrosis risk.",
+     "Low-resource settings: Limited access to ICU, dialysis, and advanced imaging. Clinical diagnosis is key. Empiric antibiotics should be broad but affordable. Referral thresholds should be lower for signs of sepsis or extensive tissue loss. Traditional medicine use must be enquired about to avoid herb-induced toxicity."
+    ]
+   }
+  ],
+  "facts": [
+   "Coagulative necrosis preserves tissue architecture and is typical of ischemic infarcts in heart, kidney, and spleen.",
+   "Liquefactive necrosis turns tissue into a liquid or creamy mass, typical of brain infarcts and bacterial abscesses.",
+   "Caseous necrosis has a cheese-like appearance and is the hallmark of tuberculous granulomas.",
+   "Gangrenous necrosis (dry) results from ischemia without infection, presenting as black, shriveled tissue (e.g., dry gangrene of limb).",
+   "Gangrenous necrosis (wet) results from ischemic tissue secondary to bacterial infection, presenting as moist, foul-smelling tissue.",
+   "Fat necrosis shows chalky white areas with a soapy consistency, typically after pancreatitis or trauma.",
+   "Ischemia/hypoxia is the most common cause of necrosis, due to arterial occlusion, severe anemia, or sickle-cell vaso-occlusion.",
+   "Aminoglycosides, contrast media, herbal nephrotoxins, and black-water fever (malaria) are toxins causing necrosis.",
+   "Bacterial infections (e.g., lung abscess, necrotising fasciitis) and tuberculosis are common infectious causes of necrosis.",
+   "Mechanical pressure from prolonged obstructed labour, crush injuries, or tight tourniquets can cause localized necrosis."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the standard treatment regimen."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define necrosis and give two key differences between coagulative and liquefactive necrosis.",
+    "a": "Necrosis is uncontrolled cell death that destroys tissue architecture and triggers inflammation. Coagulative necrosis preserves tissue outlines and is typical of ischemic infarcts (heart, kidney, spleen). Liquefactive necrosis destroys architecture and liquefies tissue, typical of brain infarcts and bacterial abscesses.",
+    "hot": true
+   },
+   {
+    "q": "A 55-year-old farmer presents with sudden left flank pain and hematuria. CT is unavailable. What is the most likely diagnosis and what would you examine for at the bedside?",
+    "a": "Most likely renal infarct. At bedside, examine for costovertebral angle tenderness, check for supine hypotension, and look for a palpable abdominal mass or flank discoloration.",
+    "hot": true
+   },
+   {
+    "q": "A patient with uncontrolled diabetes develops a foul-smelling cough and cavitary lesion on chest X-ray. What type of necrosis is likely and what organism is common?",
+    "a": "Liquefactive necrosis secondary to bacterial lung abscess; common organisms include Staphylococcus aureus or Klebsiella pneumoniae.",
+    "hot": true
+   },
+   {
+    "q": "Explain the cellular cascade from severe ATP depletion to membrane rupture in necrosis.",
+    "a": "Severe ATP depletion Na+/K+ pump failure cellular swelling Calcium influx activates phospholipases proteases endonucleases Lysosomal rupture releases hydrolytic enzymes that digest intracellular structures Plasma membrane rupture releases DAMPs triggering inflammation.",
+    "hot": true
+   },
+   {
+    "q": "Why are aminoglycosides avoided in a patient with suspected acute tubular necrosis?",
+    "a": "Aminoglycosides are nephrotoxic and can precipitate or worsen acute tubular necrosis, leading to irreversible renal failure.",
+    "hot": true
+   },
+   {
+    "q": "A 70-year-old man with atrial fibrillation is found dead; autopsy shows a pale, wedge-shaped area in the kidney. Which type of necrosis is this?",
+    "a": "This represents coagulative necrosis due to renal infarction from an embolus.",
+    "hot": true
+   },
+   {
+    "q": "A 22-year-old man with sore throat develops a painless ulcer on the palate; biopsy shows necrotizing vasculitis with fibrinoid necrosis. Which disease?",
+    "a": "Most likely Granulomatosis with polyangiitis (GPA, formerly Wegener's granulomatosis).",
+    "past": true
+   },
+   {
+    "q": "A 22-year-old woman presents with fever, sore throat, and maculopapular rash after taking sulfonamides. Skin biopsy shows epidermal necrosis with subepidermal blistering. Which hypersensitivity type?",
+    "a": "Type B (or Type II) hypersensitivity reaction, specifically drug-induced cutaneous necrosis.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old man with chronic alcohol use has serum amylase 350 U/L and CT showing pancreatic necrosis. Which intracellular organelle is initially damaged by ethanol metabolism?",
+    "a": "Mitochondria are initially damaged by ethanol metabolism, leading to impaired ATP production and pancreatitis.",
+    "past": true
+   },
+   {
+    "q": "A 40-year-old man with chronic alcohol use develops a painful, swollen tongue. Biopsy shows mucosal ulceration with neutrophils and fibrin. Which type of necrosis?",
+    "a": "Coagulative necrosis is most characteristic of mucosal injury in alcohol-related damage.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old man with atrial fibrillation is found dead; autopsy shows a pale, wedge-shaped area in the kidney. Which type of necrosis does this represent?",
+    "a": "Coagulative necrosis representing renal infarction.",
+    "past": true
+   },
+   {
+    "q": "Warfarin-induced skin necrosis is linked to:",
+    "a": "Anticoagulation-induced skin necrosis is linked to protein C and S depletion (short half-life proteins) before the antithrombotic effect fully develops.",
+    "past": true
+   },
+   {
+    "q": "Which genotype is classically moderate with retinopathy, avascular necrosis and persistent splenomegaly?",
+    "a": "HbS/C genotype classically presents with moderate disease, retinopathy, avascular necrosis, and persistent splenomegaly.",
+    "past": true
+   },
+   {
+    "q": "A 33-year-old man presents with a painful, erythematous, swollen thumb after a puncture wound. The area is warm, and there is a small area of necrosis at the wound site. Which organism is most likely?",
+    "a": "Staphylococcus aureus is the most likely organism causing wound infection with necrosis.",
+    "past": true
+   },
+   {
+    "q": "Outline the pathophysiology of intestinal obstruction leading from initial blockage to necrosis and perforation.",
+    "a": "Initial blockage leads to increased intraluminal pressure, venous outflow obstruction, arterial compression, ischemia, mucosal necrosis, and eventually transmural perforation.",
+    "past": true
+   },
+   {
+    "q": "Discuss the morphology and clinical outcomes of osteonecrosis (avascular necrosis).",
+    "a": "Osteonecrosis presents as bone death due to disrupted blood supply; clinically presents with joint pain and collapse; radiographically shows subchondral lucency and collapse.",
+    "past": true
+   },
+   {
+    "q": "Outline the pathophysiology and clinical consequences of Renal Papillary Necrosis (RPN).",
+    "a": "RPN involves necrosis of renal papillae, often due to obstruction, sickle cell disease, or nephrotoxins; clinically presents with flank pain, hematuria, and can progress to chronic kidney disease.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old male presents with acute liver injury. Histology reveals necrosis predominantly affecting the centrilobular region (Zone 3). List three common etiologies.",
+    "a": "Three common etiologies: viral hepatitis (especially hepatitis B), ischemic shock/hypotension, and acetaminophen (paracetamol) overdose.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 55-year-old farmer presents with sudden left flank pain and hematuria. CT is unavailable. What is the most likely diagnosis?",
+    "o": [
+     "A. Renal cell carcinoma",
+     "B. Renal infarct",
+     "C. Pyelonephritis",
+     "D. Nephrolithiasis"
+    ],
+    "a": 1,
+    "e": "The presentation of acute flank pain and hematuria in a farmer is classic for renal infarct; CT would show a wedge-shaped defect."
+   },
+   {
+    "q": "A patient with uncontrolled diabetes develops a foul-smelling cough and cavitary lesion on chest X-ray. What type of necrosis is likely?",
+    "o": [
+     "A. Coagulative",
+     "B. Liquefactive",
+     "C. Caseous",
+     "D. Gangrenous"
+    ],
+    "a": 1,
+    "e": "Foul-smelling cavitary lesions indicate bacterial infection with liquefactive necrosis."
+   },
+   {
+    "q": "Explain the cellular cascade from severe ATP depletion to membrane rupture in necrosis.",
+    "o": [
+     "A. ATP depletion → Na/K pump failure → cellular swelling → Ca2+ influx → lysosomal rupture → membrane rupture",
+     "B. ATP depletion → Ca2+ efflux → cellular shrinkage → mitochondrial swelling → membrane rupture",
+     "C. ATP depletion → K+ influx → cellular dehydration → enzyme activation → membrane rupture",
+     "D. ATP depletion → Na+ efflux → cellular swelling → protease activation → membrane rupture"
+    ],
+    "a": 0,
+    "e": "Option A correctly sequences the events: ATP depletion stops the Na/K pump, cells swell, calcium enters, lysosomes rupture, and the membrane finally ruptures."
+   },
+   {
+    "q": "Why are aminoglycosides avoided in a patient with suspected acute tubular necrosis?",
+    "o": [
+     "A. They cause hepatotoxicity",
+     "B. They are nephrotoxic and worsen ATN",
+     "C. They cause bone marrow suppression",
+     "D. They induce allergic vasculitis"
+    ],
+    "a": 1,
+    "e": "Aminoglycosides are directly toxic to renal tubular cells and can precipitate or exacerbate acute tubular necrosis."
+   },
+   {
+    "q": "A 70-year-old man with atrial fibrillation is found dead; autopsy shows a pale, wedge-shaped area in the kidney. Which type of necrosis?",
+    "o": [
+     "A. Liquefactive",
+     "B. Caseous",
+     "C. Coagulative",
+     "D. Fat"
+    ],
+    "a": 2,
+    "e": "A pale, wedge-shaped renal infarct is the classic gross description of coagulative necrosis."
+   },
+   {
+    "q": "Warfarin-induced skin necrosis is linked to:",
+    "o": [
+     "A. Protein C and S depletion",
+     "B. Platelet activation",
+     "C. Fibrinolysis shutdown",
+     "D. Hypercoagulability"
+    ],
+    "a": 0,
+    "e": "Warfarin initially depletes the short-half-life natural anticoagulants Protein C and S, causing paradoxical skin necrosis before the antithrombotic effect takes hold."
+   },
+   {
+    "q": "Which genotype is classically moderate with retinopathy, avascular necrosis and persistent splenomegaly?",
+    "o": [
+     "A. HbAA",
+     "B. HbAS",
+     "C. HbSS",
+     "D. HbSC"
+    ],
+    "a": 3,
+    "e": "The HbSC genotype classically presents with a moderate phenotype featuring retinopathy, avascular necrosis, and persistent splenomegaly."
+   },
+   {
+    "q": "A 33-year-old man presents with a painful, erythematous, swollen thumb after a puncture wound. The area is warm, and there is necrosis at the site. Which organism?",
+    "o": [
+     "A. Streptococcus pyogenes",
+     "B. Pseudomonas aeruginosa",
+     "C. Staphylococcus aureus",
+     "D. Mycobacterium tuberculosis"
+    ],
+    "a": 2,
+    "e": "Staphylococcus aureus is the most common cause of acute bacterial skin and soft tissue infections with necrosis after puncture wounds."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 60-year-old man with a history of chronic alcoholism is brought to the clinic with a 2-day history of severe epigastric pain, nausea, and vomiting. He looks ill, has epigastric tenderness, and Cullen's sign is absent. Lab: amylase 450 U/L, lipase 600 U/L. CT shows pancreatic necrosis.",
+    "qs": [
+     {
+      "q": "Which intracellular organelle is initially damaged by ethanol metabolism in this patient?",
+      "a": "Mitochondria are initially damaged by ethanol metabolism, leading to impaired ATP production and predisposing to pancreatic necrosis."
+     },
+     {
+      "q": "What type of necrosis is most characteristic of the pancreatic tissue in this setting?",
+      "a": "Coagulative necrosis is most characteristic of pancreatic injury, preserving tissue outlines initially."
+     },
+     {
+      "q": "Name two common etiologies of acute pancreatitis besides alcohol in this clinical context.",
+      "a": "Gallstones and hypertriglyceridemia are two common etiologies; in this patient, alcohol is the likely cause."
+     }
+    ]
+   },
+   {
+    "v": "A 5-year-old child from a rural area presents with dark urine, fatigue, and reduced urine output. He has a history of fever and was treated for malaria two weeks ago. Exam: pale conjunctiva, tender enlarged spleen. Lab: hemoglobin 7 g/dL, bilirubin 5 mg/dL, creatinine 2.5 mg/dL. Blood film shows schistocytes.",
+    "qs": [
+     {
+      "q": "Which toxin-mediated necrosis is most likely responsible for the acute kidney injury in this child?",
+      "a": "Black-water fever (malaria) mediated necrosis, specifically hemoglobinuria-induced acute tubular necrosis."
+     },
+     {
+      "q": "What is the most likely cause of the dark urine in this child?",
+      "a": "Dark urine is due to hemoglobinuria from intravascular hemolysis caused by severe malaria."
+     },
+     {
+      "q": "Which drug class should be avoided in this child to prevent worsening of the kidney injury?",
+      "a": "Aminoglycosides should be avoided as they are nephrotoxic and can worsen acute tubular necrosis."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing coagulative and liquefactive necrosis gross appearances (infarct vs abscess).",
+   "Forgetting that aminoglycosides are nephrotoxic and can cause acute tubular necrosis.",
+   "Missing the distinction between dry gangrene (ischemic) and wet gangrene (infected).",
+   "Not recognizing caseous necrosis as the hallmark of tuberculosis.",
+   "Overlooking that fat necrosis has a soapy consistency due to saponification.",
+   "Failing to link warfarin-induced skin necrosis to Protein C/S depletion.",
+   "Confusing HbS/C genotype severity with HbSS.",
+   "Missing the cellular cascade: ATP depletion → pump failure → Ca2+ influx → lysosomal rupture."
+  ],
+  "exam": [
+   "Define necrosis and give two key differences between coagulative and liquefactive necrosis. — Necrosis is uncontrolled cell death that destroys tissue architecture and triggers inflammation. Coagulative necrosis preserves tissue outlines and is typical of ischemic infarcts (heart, kidney, spleen). Liquefactive necrosis destroys architecture and liquefies tissue, typical of brain infarcts and bacterial abscesses.",
+   "A 55-year-old farmer presents with sudden left flank pain and hematuria. CT is unavailable. What is the most likely diagnosis and what would you examine for at the bedside? — Most likely renal infarct. At bedside, examine for costovertebral angle tenderness, check for supine hypotension, and look for a palpable abdominal mass or flank discoloration.",
+   "A patient with uncontrolled diabetes develops a foul-smelling cough and cavitary lesion on chest X-ray. What type of necrosis is likely and what organism is common? — Liquefactive necrosis secondary to bacterial lung abscess; common organisms include Staphylococcus aureus or Klebsiella pneumoniae.",
+   "Explain the cellular cascade from severe ATP depletion to membrane rupture in necrosis. — Severe ATP depletion Na+/K+ pump failure cellular swelling Calcium influx activates phospholipases proteases endonucleases Lysosomal rupture releases hydrolytic enzymes that digest intracellular structures Plasma membrane rupture releases DAMPs triggering inflammation.",
+   "Why are aminoglycosides avoided in a patient with suspected acute tubular necrosis? — Aminoglycosides are nephrotoxic and can precipitate or worsen acute tubular necrosis, leading to irreversible renal failure.",
+   "A 70-year-old man with atrial fibrillation is found dead; autopsy shows a pale, wedge-shaped area in the kidney. Which type of necrosis is this? — This represents coagulative necrosis due to renal infarction from an embolus.",
+   "A 22-year-old man with sore throat develops a painless ulcer on the palate; biopsy shows necrotizing vasculitis with fibrinoid necrosis. Which disease? — Most likely Granulomatosis with polyangiitis (GPA, formerly Wegener's granulomatosis).",
+   "A 22-year-old woman presents with fever, sore throat, and maculopapular rash after taking sulfonamides. Skin biopsy shows epidermal necrosis with subepidermal blistering. Which hypersensitivity type? — Type B (or Type II) hypersensitivity reaction, specifically drug-induced cutaneous necrosis.",
+   "A 55-year-old man with chronic alcohol use has serum amylase 350 U/L and CT showing pancreatic necrosis. Which intracellular organelle is initially damaged by ethanol metabolism? — Mitochondria are initially damaged by ethanol metabolism, leading to impaired ATP production and pancreatitis.",
+   "A 40-year-old man with chronic alcohol use develops a painful, swollen tongue. Biopsy shows mucosal ulceration with neutrophils and fibrin. Which type of necrosis? — Coagulative necrosis is most characteristic of mucosal injury in alcohol-related damage.",
+   "A 70-year-old man with atrial fibrillation is found dead; autopsy shows a pale, wedge-shaped area in the kidney. Which type of necrosis does this represent? — Coagulative necrosis representing renal infarction.",
+   "Warfarin-induced skin necrosis is linked to: — Anticoagulation-induced skin necrosis is linked to protein C and S depletion (short half-life proteins) before the antithrombotic effect fully develops.",
+   "Which genotype is classically moderate with retinopathy, avascular necrosis and persistent splenomegaly? — HbS/C genotype classically presents with moderate disease, retinopathy, avascular necrosis, and persistent splenomegaly.",
+   "A 33-year-old man presents with a painful, erythematous, swollen thumb after a puncture wound. The area is warm, and there is a small area of necrosis at the wound site. Which organism is most likely? — Staphylococcus aureus is the most likely organism causing wound infection with necrosis."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-21",
+  "checked": "2026-12-21"
+ }
 }
