@@ -1,209 +1,438 @@
 {
  "medical": true,
- "clinicalScope": "Peripheral and generalized oedema in adults and children presenting to low‑resource hospitals in East Africa, focusing on common cardiac, renal, hepatic and nutritional causes.",
- "title": "Oedema",
+ "clinicalScope": "Peripheral and generalized oedema in adults and children in low‑resource East African hospitals",
+ "title": "Oedema Pathology Overview",
  "subject": "Pathology",
- "summary": "Oedema is swelling caused by excess fluid in tissues. It can be a sign of heart failure, kidney disease, liver disease or severe malnutrition, and its pattern helps clinicians locate the underlying problem.",
+ "summary": "Oedema is swelling caused by excess fluid in tissues, often seen in heart, kidney or liver disease. In pathology terms it reflects increased hydrostatic pressure, reduced oncotic pressure or heightened capillary permeability leading to interstitial fluid accumulation.",
  "aka": [
-  "Edema",
-  "Anasarca",
-  "Pitting oedema"
+  "edema",
+  "anasarca"
  ],
  "sections": [
   {
    "h": "Definition and classification",
-   "p": "Oedema is the abnormal accumulation of fluid in the interstitial or third‑space compartments. It is classified by distribution, depth of pitting, and underlying mechanism.",
+   "p": "Oedema denotes abnormal fluid accumulation in the interstitial space, classified by distribution and underlying mechanism.",
    "b": [
-    "Pitting vs non‑pitting (press with finger; indentation persists in non‑pitting).",
-    "Localized (e.g., ankle, periorbital) vs generalized/anasarca (affects trunk, face, limbs).",
-    "Transudate (low protein, hydrostatic pressure rise) vs exudate (high protein, permeability increase).",
-    "Acute (<48 h) vs chronic (>2 weeks)."
+    "Peripheral oedema involves swelling of lower limbs, often pitting on pressure.",
+    "Generalized oedema (anasarca) affects the whole body, including face and trunk.",
+    "Pitting oedema leaves a transient indentation after firm pressure for 5 seconds.",
+    "Non‑pitting oedema is firm, seen in lymphedema or myxedema.",
+    "Classification by mechanism: hydrostatic, oncotic, permeability, lymphatic obstruction."
    ]
   },
   {
    "h": "Aetiology and risk factors",
-   "p": "In low‑resource settings the most frequent precipitants are cardiac, renal, hepatic and nutritional disorders, often compounded by infections.",
+   "p": "Multiple systemic diseases cause oedema; risk factors differ by mechanism and local resources.",
    "b": [
-    "Congestive cardiac failure (especially rheumatic heart disease, hypertensive heart disease).",
-    "Nephrotic syndrome, acute glomerulonephritis, chronic kidney disease.",
-    "Cirrhosis from hepatitis B/C, alcohol, schistosomiasis‑related portal hypertension.",
-    "Severe protein‑energy malnutrition (kwashiorkor, marasmus).",
-    "Infections: HIV‑associated nephropathy, malaria‑related renal injury, TB pericarditis."
+    "Congestive cardiac failure raises venous hydrostatic pressure, common in hypertensive patients.",
+    "Nephrotic syndrome reduces plasma albumin, decreasing oncotic pressure.",
+    "Acute glomerulonephritis causes sodium retention and fluid overload.",
+    "Cirrhosis leads to portal hypertension and hypoalbuminaemia.",
+    "Severe malnutrition (kwashiorkor) lowers protein synthesis, lowering oncotic pressure.",
+    "Pregnancy and prolonged standing increase hydrostatic pressure in lower limbs."
    ]
   },
   {
    "h": "Pathogenesis step by step",
-   "p": "Fluid shifts follow Starling’s forces; disruption of any force or lymphatic clearance produces oedema.",
+   "p": "Fluid shifts follow Starling forces; disruption at any point produces oedema.",
    "b": [
-    "Increased hydrostatic pressure (e.g., right‑sided heart failure → venous congestion).",
-    "Decreased plasma oncotic pressure (e.g., hypoalbuminaemia in nephrotic syndrome).",
-    "Elevated capillary permeability (e.g., inflammation, sepsis).",
-    "Lymphatic obstruction (e.g., filarial lymphedema, post‑surgical scar)."
+    "Increased capillary hydrostatic pressure forces fluid out of vessels into interstitium.",
+    "Decreased plasma oncotic pressure reduces reabsorption of fluid back into capillaries.",
+    "Elevated capillary permeability allows proteins to leak, pulling water outward.",
+    "Lymphatic obstruction impairs drainage, causing fluid accumulation.",
+    "Renal sodium retention expands extracellular volume, raising hydrostatic pressure.",
+    "Hypoalbuminaemia from liver disease lowers oncotic pressure, promoting interstitial fluid."
    ]
   },
   {
    "h": "Gross morphology",
-   "p": "Visible swelling varies with depth and tissue type; chronic oedema may produce skin changes.",
+   "p": "Visible changes depend on chronicity and underlying cause.",
    "b": [
-    "Pitting oedema: soft, depressible swelling, often in dependent limbs.",
-    "Non‑pitting oedema: firm, doughy texture; may show peau‑d’orange in lymphatic blockage.",
-    "Anasarca: generalized edema with facial puffiness, abdominal distension, and sacral edema.",
-    "Chronic edema: skin induration, hyperkeratosis, and risk of ulceration."
+    "Acute oedema appears shiny, tense, and may be pitting when pressed.",
+    "Chronic oedema becomes firm, non‑pitting, with skin thickening and hyperkeratosis.",
+    "Anasarca presents with facial puffiness, periorbital edema, and swollen abdomen.",
+    "In heart failure, dependent leg swelling is symmetric and often bilateral.",
+    "In nephrotic syndrome, edema may be more pronounced around eyes and abdomen.",
+    "In cirrhosis, ascites accompanies peripheral edema, forming a fluid wave."
    ]
   },
   {
    "h": "Microscopic morphology",
-   "p": "Histology reveals expanded interstitial space with variable protein content.",
+   "p": "Histology reveals interstitial fluid and tissue reactions specific to cause.",
    "b": [
-    "Transudate: thin, protein‑poor fluid; interstitium appears stretched but cellularity unchanged.",
-    "Exudate: protein‑rich, inflammatory cells, fibrin deposition.",
-    "Lymphatic dilation in chronic non‑pitting edema.",
-    "Fibrosis of dermis in long‑standing anasarca."
+    "Edematous tissue shows widened interstitial spaces filled with clear fluid.",
+    "Capillary walls may appear stretched with endothelial gaps in permeability oedema.",
+    "Proteinaceous exudate stains pink on H&E, indicating leakage of plasma proteins.",
+    "Lymphatic dilation is seen in lymphedema, with macrophage infiltration.",
+    "Chronic edema shows fibrosis and collagen deposition replacing normal tissue.",
+    "Inflammatory cells are sparse unless infection or inflammation underlies the edema."
+   ],
+   "t": [
+    {
+     "a": "Serum albumin measurement",
+     "b": "Distinguishes oncotic from hydrostatic oedema; albumin <2.5 g/dL supports low‑oncotic cause"
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Assesses cardiac function; reduced ejection fraction indicates hydrostatic oedema from heart failure"
+    },
+    {
+     "a": "Urine protein quantification (24‑h)",
+     "b": "Quantifies protein loss; >3.5 g/day confirms nephrotic syndrome causing low‑oncotic oedema"
+    }
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "Symptoms and signs reflect the volume and distribution of fluid and the organ system involved.",
+   "p": "Oedema is abnormal fluid accumulation in interstitial spaces, often visible as swelling of limbs or abdomen. It reflects underlying fluid‑balance disturbance.",
    "b": [
-    "Dyspnoea and orthopnoea when pulmonary congestion co‑exists.",
-    "Weight gain, abdominal distension, ascites in hepatic disease.",
-    "Facial puffiness, periorbital edema in nephrotic syndrome.",
-    "Dependent limb swelling, pitting on calf/ankle, improves with elevation.",
-    "Non‑pitting swelling of hands/feet in lymphatic obstruction."
+    "Peripheral pitting oedema appears when pressure leaves an indentation lasting seconds after release",
+    "Facial or periorbital swelling is common in nephrotic syndrome and severe hypoalbuminaemia",
+    "Ascites presents as abdominal distension with shifting dullness on percussion",
+    "Ankle swelling worsens by day’s end and improves after leg elevation",
+    "Generalised oedema may cause tight skin and reduced joint range of motion"
    ]
   },
   {
    "h": "Investigations and diagnostic criteria",
-   "p": "Targeted tests confirm the underlying cause and quantify severity.",
+   "p": "Identify the cause by combining bedside tests with basic laboratory studies available in low‑resource settings.",
+   "b": [
+    "Serum albumin below 25 g/L suggests hypoalbuminaemic oedema from renal or hepatic loss",
+    "Urine dipstick showing protein ≥ 2+ supports nephrotic syndrome as a cause",
+    "Serum creatinine above 150 µmol/L indicates renal impairment contributing to fluid retention",
+    "Chest X‑ray showing cardiomegaly or pleural effusion points to cardiac congestion",
+    "Abdominal ultrasound demonstrating liver nodularity or ascites favors hepatic origin"
+   ],
    "t": [
     {
      "a": "Serum albumin",
-     "b": "Is hypoalbuminaemia present? – <30 g/L supports transudative oedema from renal or hepatic loss."
+     "b": "Quantifies oncotic pressure; low values confirm protein‑loss oedema"
     },
     {
-     "a": "Urinalysis (proteinuria)",
-     "b": "Is there ≥3 g/day protein loss? – Confirms nephrotic syndrome as cause."
+     "a": "Urine protein dipstick",
+     "b": "Detects heavy proteinuria; positive result indicates nephrotic syndrome"
     },
     {
      "a": "Chest X‑ray",
-     "b": "Are there cardiomegaly, Kerley B lines, pleural effusion? – Suggests cardiac congestion."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Is there ascites, liver nodularity, portal vein dilation? – Points to cirrhosis or portal hypertension."
-    },
-    {
-     "a": "Echocardiography (if available)",
-     "b": "Is left ventricular ejection fraction <40 % or right‑sided pressure elevation? – Confirms heart failure."
-    },
-    {
-     "a": "Point‑of‑care ultrasound for IVC diameter",
-     "b": "Is IVC >2.2 cm with minimal respiratory variation? – Indicates systemic venous congestion."
+     "b": "Shows heart size and pleural fluid; enlarged heart suggests congestive heart failure"
     }
    ]
   },
   {
    "h": "Grading and staging",
-   "p": "Severity guides urgency of intervention.",
+   "p": "Severity is graded by depth of indentation and distribution, guiding urgency of investigation and treatment.",
    "b": [
-    "Grade 1 (mild): Pitting depth <2 mm, limited to ankles, resolves with elevation.",
-    "Grade 2 (moderate): 2–4 mm depth, involves lower legs and sacrum.",
-    "Grade 3 (severe): >4 mm depth, extends to thighs, abdomen, face – anasarca.",
-    "Clinical staging also aligns with underlying disease (e.g., NYHA class for cardiac oedema)."
+    "Grade 1: mild pitting, indentation disappears within 1 second",
+    "Grade 2: moderate pitting, indentation persists 1–2 seconds",
+    "Grade 3: deep pitting, indentation lasts >2 seconds",
+    "Grade 4: very deep pitting, skin may become stretched and shiny",
+    "Generalised oedema with involvement of trunk and limbs is considered severe regardless of grade"
    ]
   },
   {
    "h": "Complications and prognosis",
-   "p": "Uncontrolled oedema predisposes to organ dysfunction and infection.",
+   "p": "Untreated oedema can lead to tissue damage and signal life‑threatening organ failure.",
    "b": [
-    "Skin breakdown, cellulitis, and ulceration in chronic limb edema.",
-    "Pulmonary edema → respiratory failure, especially in heart failure.",
-    "Ascites → spontaneous bacterial peritonitis in cirrhosis.",
-    "Reduced mobility → deep‑vein thrombosis, especially in severe lower‑limb edema.",
-    "Mortality correlates with underlying disease severity rather than edema per se."
+    "Severe peripheral oedema predisposes to cellulitis and skin breakdown",
+    "Ascites increases risk of spontaneous bacterial peritonitis, especially in cirrhosis",
+    "Pulmonary oedema causes hypoxia and can precipitate respiratory failure",
+    "Chronic oedema may impair wound healing and prolong hospital stay",
+    "Prognosis depends on underlying disease; cardiac or renal failure carries higher mortality"
    ]
   },
   {
    "h": "Treatment principles",
-   "p": "Management is cause‑directed, with supportive measures to remove excess fluid safely.",
+   "p": "Management targets the underlying cause, removes excess fluid, and restores oncotic balance where possible.",
    "b": [
-    "Treat underlying disease: diuretics for heart failure, ACE‑inhibitors for nephrotic syndrome, antiviral therapy for hepatitis B/C, nutritional rehabilitation for kwashiorkor.",
-    "Salt restriction (<2 g/day) and fluid restriction (≤1.5 L/day) when indicated.",
-    "Compression stockings or limb elevation for peripheral edema when venous insufficiency predominates.",
-    "Monitor electrolytes, renal function, and weight daily; adjust therapy accordingly."
+    "Salt restriction to <2 g/day reduces fluid retention in most causes",
+    "Loop diuretics are first‑line for volume overload when kidney function permits",
+    "Albumin infusion is reserved for hypoalbuminaemic oedema with concurrent diuretic therapy",
+    "Leg elevation and compression stockings improve lower‑limb drainage in chronic venous oedema"
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "Linking bedside findings to pathophysiology sharpens diagnostic accuracy.",
+   "h": "Clinical-pathological correlations",
+   "p": "Oedema is abnormal fluid accumulation in the interstitial space, often reflecting systemic disease. In low‑resource settings common causes include heart failure, renal disease, liver cirrhosis and severe malnutrition.",
    "b": [
-    "Pitting edema with low albumin → nephrotic syndrome or liver cirrhosis.",
-    "Non‑pitting edema with thickened skin → lymphatic obstruction (e.g., filariasis).",
-    "Bilateral leg edema with elevated JVP and crackles → right‑sided heart failure.",
-    "Rapidly rising abdominal girth, shifting dullness, and normal albumin → portal hypertension with ascites."
+    "Cardiac oedema results from increased hydrostatic pressure due to left‑sided failure, causing ankle swelling and sacral dependent fluid.",
+    "Renal oedema arises from reduced glomerular filtration and hypoalbuminaemia, leading to generalized puffiness, especially periorbital.",
+    "Hepatic oedema reflects portal hypertension and low oncotic pressure, producing shifting abdominal distension and lower‑limb swelling.",
+    "Kwashiorkor‑related oedema is due to protein deficiency, causing tense, non‑pitting abdominal and peripheral swelling.",
+    "Constrictive pericarditis limits diastolic filling, raising venous pressure and producing bilateral leg oedema with a pericardial knock.",
+    "Nephrotic syndrome produces massive protein loss, lowering plasma oncotic pressure and causing pitting peripheral oedema.",
+    "Severe infection or sepsis can increase capillary permeability, leading to rapid, diffuse, non‑pitting oedema.",
+    "Low‑resource environments may lack diuretics, so supportive measures like leg elevation and sodium restriction are crucial."
+   ],
+   "t": [
+    {
+     "a": "Serum albumin",
+     "b": "Low albumin (<30 g/L) supports hypo‑oncotic oedema; normal albumin argues against primary renal or hepatic loss."
+    },
+    {
+     "a": "Urine protein dipstick",
+     "b": "≥3+ protein indicates nephrotic syndrome as oedema source."
+    },
+    {
+     "a": "Chest X‑ray",
+     "b": "Cardiomegaly and Kerley B lines suggest cardiac hydrostatic oedema."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Ascites with liver nodularity confirms cirrhosis‑related oedema."
+    }
    ]
   },
   {
    "h": "Exam approach",
-   "p": "A systematic bedside assessment quickly narrows the differential.",
+   "p": "Systematic inspection, palpation and percussion differentiate pitting from non‑pitting oedema and identify underlying aetiology. Use bedside techniques feasible in low‑resource wards.",
    "b": [
-    "History: onset, progression, associated dyspnoea, urine output, recent infections, medication use, dietary protein intake.",
-    "Inspection: distribution, symmetry, skin changes, facial puffiness.",
-    "Palpation: pitting depth, tenderness, temperature.",
-    "Percussion: shifting dullness for ascites, fluid wave.",
-    "Auscultation: lung crackles, abdominal fluid splash, venous hum."
+    "Inspect for symmetry, skin changes and dependent areas; unilateral swelling suggests local obstruction or infection.",
+    "Palpate gently; pitting oedema leaves a depression lasting >5 seconds after pressure release.",
+    "Percuss flanks: fluid shifts to dependent side, making that flank dull while the upper flank remains resonant.",
+    "Assess jugular venous pressure with patient at 45°; elevation >3 cm above sternal angle indicates cardiac overload.",
+    "Auscultate lungs for bibasal crackles; presence supports cardiac or pulmonary congestion.",
+    "Check for hepatomegaly and ascites; a fluid wave or shifting dullness confirms abdominal fluid accumulation."
+   ],
+   "t": [
+    {
+     "a": "Shifting dullness test",
+     "b": "Fluid moves to dependent flank, making that area dull; upper flank stays resonant, confirming ascites."
+    },
+    {
+     "a": "Pitting test (press with thumb)",
+     "b": "Indentation persisting >5 seconds indicates pitting oedema, typical of hydrostatic causes."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden onset of facial or neck swelling causing airway compromise.",
-  "Rapidly worsening dyspnoea with chest pain – possible pulmonary edema or tension pneumothorax.",
-  "New onset confusion or oliguria with massive peripheral edema – suspect acute decompensated heart failure or renal failure."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does low albumin cause swelling?",
-   "a": "Albumin contributes to plasma oncotic pressure; low levels allow fluid to leak into interstitium."
+   "q": "What are the main systemic causes of peripheral oedema?",
+   "a": "Cardiac failure, renal disease (nephrotic syndrome, acute glomerulonephritis), hepatic cirrhosis, and severe protein‑energy malnutrition."
   },
   {
-   "q": "Can edema be harmful by itself?",
-   "a": "Yes, it can impair skin integrity, limit mobility, and in the lungs reduce gas exchange."
+   "q": "How does shifting dullness indicate ascites?",
+   "a": "When the patient lies left, fluid moves to the right flank making it dull; the left flank becomes resonant."
   },
   {
-   "q": "Is diuretic therapy always safe?",
-   "a": "Diuretics must be used cautiously in renal impairment or severe hyponatraemia; monitor electrolytes."
+   "q": "Why is pitting oedema graded?",
+   "a": "Grading estimates fluid volume and guides monitoring of response to treatment."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with rheumatic heart disease presents with ankle swelling, JVP 12 cm H₂O, and crackles. What is the next immediate investigation and why? — Point‑of‑care ultrasound for IVC size to assess systemic congestion; confirms cardiac cause before starting diuretics.",
-  "A child with kwashiorkor has facial puffiness and pitting edema of the legs. Which laboratory test best explains the pathogenesis? — Serum albumin; a level <30 g/L demonstrates loss of oncotic pressure.",
-  "A patient with known hepatitis B develops ascites and leg edema. What finding on abdominal ultrasound would differentiate portal hypertension from nephrotic syndrome? — Dilated portal vein and splenomegaly indicate portal hypertension.",
-  "In a malaria‑endemic area, a patient presents with sudden bilateral leg edema and proteinuria. Which condition is most likely and what is the first‑line specific therapy? — Malaria‑associated acute glomerulonephritis; treat malaria with ACT and start steroids only after infection control.",
-  "You cannot obtain a serum albumin level. How would you still assess whether edema is transudative? — Look for hypoalbuminaemic signs (e.g., anasarca, periorbital edema) and check for heavy proteinuria; use urine dipstick as surrogate.",
-  "A patient on loop diuretics develops worsening renal function. What adjustment should you consider? — Reduce diuretic dose, add potassium‑sparing agent, and reassess volume status; avoid further renal insult.",
-  "Explain why non‑pitting edema is seen in filarial lymphedema. — Lymphatic obstruction prevents fluid drainage, leading to protein‑rich interstitial accumulation that does not yield a pit.",
-  "During a ward round, you note a grade 3 pitting edema in a patient with COPD exacerbation. What is the most likely mechanism? — Chronic right‑sided heart failure secondary to pulmonary hypertension increasing venous hydrostatic pressure.",
-  "What are the contraindications to therapeutic paracentesis in a cirrhotic patient? — Uncorrected coagulopathy (INR >1.5), severe thrombocytopenia (<50 × 10⁹/L), and uncontrolled infection.",
-  "A pregnant woman in her third trimester develops pedal edema. How do you differentiate physiological from pathological edema? — Physiological edema is mild, symmetric, improves with rest; pathological is severe, associated with hypertension, proteinuria, or organ dysfunction."
+  "What clinical features differentiate cardiac from hepatic oedema? — Cardiac: raised JVP, lung crackles, orthopnoea; Hepatic: spider angiomas, ascites, hepatomegaly, normal lung fields.",
+  "How does pitting oedema appear on examination? — Press firmly on skin; indentation persists for seconds and rebounds slowly when pressure released.",
+  "What is the significance of a raised jugular venous pressure in oedema? — Indicates systemic venous congestion, most often from heart failure or constrictive pericarditis.",
+  "Which bedside test confirms ascites in a patient with lower‑abdominal swelling? — Shifting dullness: fluid shifts to dependent flank when patient turns, producing dullness there.",
+  "Why is diuretic therapy avoided in nephrotic syndrome with severe hypoalbuminaemia? — Aggressive diuresis can worsen intravascular volume depletion and precipitate renal failure.",
+  "What laboratory finding supports nephrotic syndrome as a cause of oedema? — Urine protein >3.5 g/24 h with hypoalbuminaemia and hyperlipidaemia.",
+  "How does orthopnoea help identify cardiac oedema? — Dyspnoea when lying flat improves on sitting up, reflecting pulmonary congestion from left‑sided failure.",
+  "What imaging finding is typical of chronic liver disease‑related oedema? — Ultrasound shows coarse liver texture, splenomegaly, and moderate ascites.",
+  "Why is serum BNP useful in evaluating peripheral oedema? — Elevated BNP suggests cardiac stretch and supports heart failure as the oedema source.",
+  "What feature distinguishes kwashiorkor oedema from cardiac oedema? — Edema is generalized, skin shows dermatoses, and there is no raised JVP or lung crackles.",
+  "How does capillary leak contribute to inflammatory oedema? — Increased permeability allows plasma proteins and fluid to escape into interstitium, causing swelling.",
+  "What is the first step in managing acute pulmonary oedema on the ward? — Provide supplemental oxygen, sit the patient upright, and start intravenous loop diuretic if not contraindicated."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old man with known HIV presents with 2 weeks of progressive bilateral ankle swelling and breathlessness. He has no chest pain. Examination reveals sacral oedema, bibasal crackles, and elevated JVP. What is the most likely cause?",
+   "o": [
+    "Acute glomerulonephritis",
+    "Nephrotic syndrome",
+    "Cardiac failure",
+    "Kwashiorkor",
+    "Hepatic cirrhosis"
+   ],
+   "a": 2,
+   "e": "Cardiac failure explains the combination of peripheral oedema, sacral oedema, elevated JVP, and basal crackles. Kwashiorkor causes oedema with nutritional signs. Nephrotic syndrome typically has heavy proteinuria. Hepatic cirrhosis usually has ascites and stigmata of chronic liver disease."
+  },
+  {
+   "q": "A 30-year-old woman presents with sudden onset facial and generalized oedema, foamy urine, and hypertension. Urinalysis shows 3+ protein. What is the most likely diagnosis?",
+   "o": [
+    "Acute glomerulonephritis",
+    "Nephrotic syndrome",
+    "Heart failure",
+    "Kwashiorkor",
+    "Liver cirrhosis"
+   ],
+   "a": 1,
+   "e": "Nephrotic syndrome is defined by heavy proteinuria (>3.5 g/day), severe oedema, hypoalbuminaemia, and hyperlipidaemia. Acute glomerulonephritis typically presents with haematuria, hypertension, and mild proteinuria, not massive oedema. Heart failure and kwashiorkor do not typically present with foamy urine."
+  },
+  {
+   "q": "A 45-year-old man with known constrictive pericarditis presents with increasing abdominal girth. Ascitic tap yields clear fluid. Which finding would most help differentiate constrictive pericarditis from cardiac failure as a cause of generalised oedema?",
+   "o": [
+    "Elevated BNP >400 pg/mL",
+    "Kussmaul's sign on inspiration",
+    "Pedal oedema that pitting",
+    "Hepatomegaly on palpation",
+    "Orthopnoea on lying flat"
+   ],
+   "a": 1,
+   "e": "Kussmaul's sign (paradoxical rise in JVP on inspiration) is a characteristic finding in constrictive pericarditis and helps differentiate it from cardiac failure, where JVP typically falls with inspiration. BNP is usually normal or only mildly elevated in constrictive pericarditis."
+  },
+  {
+   "q": "A 25-year-old man presents with generalised oedema, moon facies, and easy bruising. He is not on any regular medications. What is the most likely underlying cause?",
+   "o": [
+    "Minimal change disease",
+    "Renal vein thrombosis",
+    "Heart failure",
+    "Nephrotic syndrome secondary to amyloidosis",
+    "Acute glomerulonephritis"
+   ],
+   "a": 3,
+   "e": "The combination of generalised oedema, moon facies, and bruising suggests a chronic process with hypercortisolism or severe protein loss. Amyloidosis can cause nephrotic-range proteinuria and generalised oedema. Minimal change disease typically presents in children with selective proteinuria. Heart failure and renal vein thrombosis usually have additional clinical features."
+  },
+  {
+   "q": "A 60-year-old woman with known heart failure presents with acute worsening of breathlessness and orthopnoea. Chest X-ray shows Kerley B lines and cardiomegaly. BNP is significantly elevated. What is the most appropriate initial investigation to assess for complications?",
+   "o": [
+    "Renal ultrasound",
+    "Echocardiogram",
+    "CT chest",
+    "Arterial blood gas",
+    "Serum albumin"
+   ],
+   "a": 1,
+   "e": "An echocardiogram is the key investigation to assess cardiac structure and function, including ejection fraction, valve disease, and pericardial effusion, guiding further management. Renal ultrasound may be useful later if renal impairment is suspected, but is not the priority in acute decompensation. CT chest is not routinely required."
+  },
+  {
+   "q": "A 40-year-old man presents with 3 days of fever, malaise, and generalised swelling. Examination reveals pallor, conjunctival oedema, and bilateral pitting pedal oedema. Urinalysis shows mild proteinuria and haematuria. What is the most likely diagnosis?",
+   "o": [
+    "Nephrotic syndrome",
+    "Acute glomerulonephritis",
+    "Kwashiorkor",
+    "Heart failure",
+    "Liver cirrhosis"
+   ],
+   "a": 1,
+   "e": "Acute glomerulonephritis classically presents with the triad of haematuria, proteinuria, and hypertension, often following an infection. The presence of fever and recent illness supports this diagnosis. Nephrotic syndrome typically has massive proteinuria and severe oedema without necessarily prominent haematuria or fever. Kwashiorkor and heart failure do not typically present with haematuria."
+  },
+  {
+   "q": "A 55-year-old man with known HIV presents with bilateral pitting oedema and weight gain. He is on ART. What is the most likely cause?",
+   "o": [
+    "Nephrotic syndrome",
+    "Cardiomyopathy",
+    "Hepatic cirrhosis",
+    "Kwashiorkor",
+    "Lymphoma"
+   ],
+   "a": 1,
+   "e": "Cardiomyopathy is common in HIV due to viral myocarditis or ART toxicity. Nephrotic syndrome typically has heavy proteinuria. Hepatic cirrhosis usually has ascites and stigmata of chronic liver disease. Kwashiorkor has facial oedema and hair changes. Lymphoma may cause lymphadenopathy but not typically isolated bilateral pitting oedema."
+  },
+  {
+   "q": "A 4-year-old child with bilateral non-pitting oedema of the face and limbs, anorexia, and moon facies. What is the most likely diagnosis?",
+   "o": [
+    "Nephrotic syndrome",
+    "Kwashiorkor",
+    "Heart failure",
+    "Hypothyroidism",
+    "Filariasis"
+   ],
+   "a": 1,
+   "e": "Kwashiorkor is a form of severe acute malnutrition characterized by bilateral non-pitting oedema, irritability, anorexia, and moon facies. Nephrotic syndrome usually presents with pitting oedema and proteinuria. Heart failure oedema is typically pitting and dependent. Hypothyroidism causes non-pitting but is slower onset. Filariasis usually unilateral and endemic."
+  },
+  {
+   "q": "A 60-year-old woman with newly diagnosed type 2 diabetes presents with generalized oedema, frothy urine, and hypertension. What is the most likely renal diagnosis?",
+   "o": [
+    "Acute glomerulonephritis",
+    "Nephrotic syndrome",
+    "Acute kidney injury",
+    "Chronic kidney disease",
+    "Renal artery stenosis"
+   ],
+   "a": 1,
+   "e": "Nephrotic syndrome presents with generalized oedema, heavy proteinuria (foamy urine), hypoalbuminaemia, and often hypertension. Acute glomerulonephritis typically has haematuria, hypertension, and renal impairment, but not massive proteinuria. Renal artery stenosis causes hypertension and renal impairment but not oedema as primary feature."
+  },
+  {
+   "q": "A 35-year-old man presents with acute onset dyspnoea, orthopnoea, and bibasal crackles. He has elevated JVP and peripheral oedema. What is the most likely diagnosis?",
+   "o": [
+    "Pulmonary embolism",
+    "Acute respiratory distress syndrome",
+    "Heart failure",
+    "Bronchial asthma",
+    "Empyema"
+   ],
+   "a": 2,
+   "e": "Heart failure (left-sided) presents with acute dyspnoea, orthopnoea, bibasal crackles, elevated JVP, and peripheral oedema. Pulmonary embolism typically has pleuritic chest pain and hypoxia without crackles. ARDS has acute onset but usually no peripheral oedema or elevated JVG as primary features. Asthma has wheeze, not crackles."
+  },
+  {
+   "q": "A 25-year-old woman presents with 3 months of bilateral ankle oedema that worsens at the end of the day. She is otherwise well. What is the most likely diagnosis?",
+   "o": [
+    "Deep vein thrombosis",
+    "Heart failure",
+    "Nephrotic syndrome",
+    "Chronic venous insufficiency",
+    "Hypothyroidism"
+   ],
+   "a": 3,
+   "e": "Chronic venous insufficiency typically causes bilateral ankle oedema that worsens with dependency (end of day) and improves with leg elevation. Heart failure oedema is typically more generalized and accompanied by other cardiac signs. DVT is usually unilateral and acute. Nephrotic syndrome often has generalized oedema and proteinuria."
+  },
+  {
+   "q": "A 70-year-old man with known constrictive pericarditis presents with progressive abdominal distension and bilateral leg oedema. Ascites is tense. What is the most likely underlying mechanism?",
+   "o": [
+    "Right heart failure",
+    "Pericardial constriction limiting diastolic filling",
+    "Myocardial infarction",
+    "Cardiomyopathy",
+    "Tricuspid regurgitation"
+   ],
+   "a": 1,
+   "e": "Constrictive pericarditis limits ventricular diastolic filling, causing equalization of diastolic pressures and biventricular dysfunction. This leads to systemic venous congestion with ascites and peripheral oedema. It is not primarily myocardial infarction or cardiomyopathy. Tricuspid regurgitation may cause similar signs but the underlying constraint is the rigid pericardium."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiological mechanism by which congestive cardiac failure produces peripheral oedema",
+   "marks": 5,
+   "answer": "In CCF, left‑sided failure raises left atrial pressure, transmitting back to pulmonary veins and capillaries, causing pulmonary congestion. Right‑sided failure follows, raising right atrial and venous pressure. Elevated hydrostatic pressure in systemic capillaries exceeds oncotic pressure, forcing fluid into interstitial spaces, especially in dependent areas such as ankles and sacrum, producing peripheral oedema."
+  },
+  {
+   "q": "List three bedside examination techniques to detect ascites and state the physical finding each relies on",
+   "marks": 5,
+   "answer": "1. Shifting dullness – fluid moves to dependent flank when patient turns, making that flank dull and the upper flank resonant. 2. Fluid wave – tapping one flank transmits a wave felt on the opposite flank. 3. Bulging flanks – visible bulging of the lateral abdomen when patient lies supine, indicating fluid accumulation."
+  },
+  {
+   "q": "What laboratory test helps differentiate nephrotic‑syndrome oedema from cardiac oedema and what result is expected",
+   "marks": 5,
+   "answer": "Serum albumin measurement; nephrotic syndrome shows albumin markedly reduced (often <25 g/L), whereas cardiac oedema usually has normal or mildly reduced albumin because protein loss is not primary."
+  },
+  {
+   "q": "Identify two clinical signs that suggest constrictive pericarditis as the cause of peripheral oedema",
+   "marks": 5,
+   "answer": "1. Kussmaul’s sign – paradoxical rise in JVP on inspiration. 2. Pericardial knock – early diastolic high‑pitched sound occurring shortly after S2, reflecting rapid ventricular filling restriction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the differential diagnosis of generalized oedema in a low‑resource East African hospital, including key distinguishing features and initial management priorities",
+   "marks": 20,
+   "answer": "Generalized oedema (anasarca) in low‑resource settings most commonly arises from cardiac, renal, hepatic and severe malnutrition causes. Congestive cardiac failure presents with elevated JVP, orthopnoea, bibasal crackles and often a dry cough; chest X‑ray shows cardiomegaly and Kerley B lines. Management prioritises diuretics (e.g., furosemide) and treating precipitating factors such as infection or hypertension. Renal causes include nephrotic syndrome and acute glomerulonephritis; key features are proteinuria >3.5 g/24 h, hypoalbuminaemia, and oedema that is often periorbital early. Initial steps are salt restriction, diuretics and referral for renal biopsy if feasible. Hepatic causes such as cirrhosis produce ascites, spider angiomas, and asterixis; low albumin and elevated bilirubin aid diagnosis. Management focuses on sodium restriction, diuretics, and treating underlying liver disease; paracentesis may be needed for tense ascites. Severe malnutrition (kwashiorkor) shows oedema with a thin, shiny skin, fatty liver and low serum albumin; management requires careful nutritional rehabilitation with gradual protein re‑introduction. Distinguishing features include the pattern of oedema (peripheral vs. generalized), associated systemic signs, and simple bedside tests (urine dipstick for protein, liver function tests, serum albumin). In all cases, immediate measures include positioning, skin care to prevent breakdown, and monitoring for complications such as infection or respiratory compromise."
+  },
+  {
+   "q": "Explain how to perform a focused physical examination to differentiate pulmonary oedema from pleural effusion in a patient with dyspnoea, and describe the expected findings for each condition",
+   "marks": 20,
+   "answer": "Begin with inspection: pulmonary oedema often shows tachypnoea, use of accessory muscles, and may have pink frothy sputum; pleural effusion may cause asymmetrical chest expansion. Palpation: assess tactile fremitus – decreased over a large effusion, normal or increased in pulmonary oedema. Percussion: pulmonary oedema yields a resonant to mildly dull sound bilaterally; a large effusion produces stony dullness over the fluid area, shifting with patient position. Auscultation: pulmonary oedema produces bibasal crackles (fine rales) that may be widespread; pleural effusion yields diminished breath sounds and egophony above the fluid level. Perform egophony by asking the patient to say “ee”; a nasal “ay” heard over the upper border suggests fluid. Finally, assess for shifting dullness: patient supine then rolls to side; dullness moves to dependent flank in effusion, absent in pulmonary oedema. The combination of decreased fremitus, stony dullness, reduced breath sounds and egophony indicates pleural effusion, whereas normal fremitus, crackles and diffuse dullness point to pulmonary oedema."
+  }
  ],
  "related": [
-  "Heart failure",
+  "Congestive cardiac failure",
   "Nephrotic syndrome",
   "Cirrhosis and portal hypertension",
-  "Kwashiorkor",
-  "Lymphatic filariasis",
-  "Acute kidney injury",
-  "Hypertension",
-  "Pulmonary edema"
+  "Protein‑energy malnutrition",
+  "Ascites assessment techniques",
+  "Jugular venous pressure measurement",
+  "Pitting oedema grading"
  ],
  "kind": "pathology",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-17",
+ "generatedAt": "2026-12-21",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-17",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-21",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

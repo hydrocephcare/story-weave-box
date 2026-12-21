@@ -1,225 +1,396 @@
 {
  "medical": true,
- "clinicalScope": "Blood cell disorders (anemia, leukopenia, thrombocytopenia) in adult patients presenting to low‑resource hospitals in East Africa",
- "title": "Blood Cell Disorders",
+ "clinicalScope": "Severe anemia in children presenting to low‑resource hospitals in East Africa",
+ "title": "Severe Childhood Anemia",
  "subject": "Medicine",
- "summary": "Blood cells carry oxygen, fight infection, and stop bleeding. When their numbers fall or are abnormal, patients can feel tired, get infections, or bleed, especially in settings where malaria, HIV, and nutrition problems are common.",
+ "summary": "Anemia means the blood has too few red cells or hemoglobin, causing reduced oxygen delivery. In East African children severe anemia (hemoglobin ≤5 g/dL) is common due to malaria, nutritional deficiency, and sickle cell disease, requiring rapid assessment and treatment.",
  "aka": [
-  "Cytopenias",
-  "Hematologic abnormalities"
+  "Severe paediatric anaemia",
+  "Life‑threatening anemia"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Blood cell disorders refer to quantitative or qualitative abnormalities of red cells, white cells, or platelets that impair oxygen delivery, immunity, or hemostasis.",
+   "h": "Definition and diagnosis",
+   "p": "Severe anemia is defined by a hemoglobin concentration of 5 g/dL or less, or hematocrit ≤15 %. Diagnosis relies on point‑of‑care hemoglobin measurement and peripheral smear review.",
    "b": [
-    "Anemia affects ~30% of adults in sub‑Saharan Africa, driven by malaria, hookworm, and nutritional deficits.",
-    "Leukopenia is common in advanced HIV and after severe malaria.",
-    "Thrombocytopenia occurs in dengue, malaria, and drug‑induced immune reactions.",
-    "Combined cytopenias suggest marrow infiltration (e.g., leukemia) or aplastic processes."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Identify the most prevalent aetiologies in the local context before rare causes.",
-   "b": [
-    "Anemia: malaria, hookworm, iron‑deficiency diet, sickle‑cell disease, HIV‑related marrow suppression.",
-    "Leukopenia: advanced HIV, severe malaria, tuberculosis, chemotherapy, aplastic anemia.",
-    "Thrombocytopenia: dengue, malaria, HIV, drug‑induced immune thrombocytopenia, sepsis‑associated DIC.",
-    "Combined cytopenias: acute leukemia, myelodysplastic syndrome, severe sepsis, nutritional pancytopenia."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Each cell line has a distinct production pathway and destruction mechanism that can be disrupted.",
-   "b": [
-    "Red cells: decreased production (iron deficiency, marrow suppression) or increased loss (hemolysis, bleeding).",
-    "White cells: marrow suppression or peripheral destruction (viral infection, immune‑mediated).",
-    "Platelets: reduced megakaryocyte output, peripheral consumption (DIC), or immune clearance.",
-    "Cytokine storms in severe malaria cause splenic sequestration of all cell lines."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms reflect the cell type that is deficient and the speed of decline.",
-   "b": [
-    "Anemia: fatigue, pallor, tachycardia, dyspnoea on exertion, splenomegaly in sickle‑cell disease.",
-    "Leukopenia: recurrent infections, oral thrush, weight loss, fever of unknown origin.",
-    "Thrombocytopenia: easy bruising, petechiae, mucosal bleeding, prolonged bleeding after minor cuts.",
-    "Mixed cytopenias: generalized weakness, fever, lymphadenopathy, hepatosplenomegaly."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and physical can narrow the differential before labs.",
-   "b": [
-    "Ask about recent malaria episodes, deworming, HIV status, medication use (e.g., antimalarials, antibiotics).",
-    "Dietary history for iron, folate, B12 intake.",
-    "Examine for pallor (conjunctiva, nail beds), scleral icterus, splenomegaly, lymphadenopathy, petechiae, and active bleeding.",
-    "Measure heart rate and respiratory rate; tachycardia may signal severe anemia."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Separate primary marrow disorders from peripheral loss or destruction.",
-   "b": [
-    "Anemia: iron deficiency vs. hemolysis vs. chronic disease vs. sickle‑cell disease.",
-    "Leukopenia: HIV‑related vs. drug‑induced vs. aplastic anemia vs. early leukemia.",
-    "Thrombocytopenia: dengue vs. immune thrombocytopenia vs. DIC vs. marrow failure.",
-    "Combined cytopenias: acute leukemia vs. severe sepsis vs. nutritional pancytopenia."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Use a stepwise approach; when a test is unavailable, rely on clinical clues.",
-   "t": [
-    {
-     "a": "Full blood count (FBC) with differential",
-     "b": "Quantifies each cell line; hemoglobin <7 g/dL = severe anemia, WBC <4 ×10⁹/L = leukopenia, platelets <50 ×10⁹/L = thrombocytopenia."
-    },
-    {
-     "a": "Peripheral blood smear",
-     "b": "Detects morphology (e.g., sickle cells, blasts, schistocytes)."
-    },
-    {
-     "a": "Malaria rapid diagnostic test (RDT)",
-     "b": "Identifies Plasmodium falciparum infection causing anemia or thrombocytopenia."
-    },
-    {
-     "a": "HIV rapid antibody test",
-     "b": "Detects HIV infection, a common cause of leukopenia and thrombocytopenia."
-    },
-    {
-     "a": "Serum ferritin / iron studies (if lab available)",
-     "b": "Low ferritin confirms iron‑deficiency anemia."
-    },
-    {
-     "a": "Bone marrow aspirate/biopsy",
-     "b": "Indicated when blasts >20 % on smear or unexplained pancytopenia."
-    }
+    "Hemoglobin ≤5 g/dL confirms severe anemia regardless of age under 12 years",
+    "Hematocrit ≤15 % correlates with the same severity threshold",
+    "Capillary hemoglobin devices (e.g., HemoCue) are acceptable in low‑resource settings",
+    "Peripheral smear shows normocytic normochromic cells in acute blood loss or microcytic hypochromic cells in iron deficiency",
+    "Reticulocyte count distinguishes marrow response: >2 % suggests peripheral loss, <2 % suggests production failure"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Guides urgency of treatment and need for transfusion.",
+   "p": "Severity guides urgency of transfusion and monitoring. Staging uses hemoglobin thresholds and clinical signs of compromise.",
    "b": [
-    "Severe anemia: hemoglobin <7 g/dL (or <5 g/dL in children) – consider transfusion.",
-    "Critical leukopenia: WBC <2 ×10⁹/L with fever – start broad‑spectrum antibiotics.",
-    "Life‑threatening thrombocytopenia: platelets <20 ×10⁹/L with active bleeding – platelet transfusion.",
-    "WHO malaria severity criteria (e.g., hemoglobin <5 g/dL, renal failure) dictate inpatient care."
+    "Stage 1: hemoglobin 4–5 g/dL with mild tachycardia, no respiratory distress",
+    "Stage 2: hemoglobin <4 g/dL with tachypnea, chest indrawing, or altered mental status",
+    "Stage 3: hemoglobin <4 g/dL plus shock signs—cold extremities, capillary refill >3 s",
+    "Stage 4: hemoglobin <3 g/dL with cardiac failure or coma, requiring immediate transfusion",
+    "Stage 5: hemoglobin <3 g/dL with multi‑organ failure, high mortality risk"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities common in low‑resource settings can mask or worsen cytopenias.",
+   "h": "Causes, most likely first",
+   "p": "In East Africa the leading causes are malaria‑induced hemolysis, nutritional iron deficiency, and sickle cell disease; infections and bone‑marrow disorders follow.",
    "b": [
-    "Concurrent malaria and HIV can cause overlapping anemia and thrombocytopenia.",
-    "Pregnancy physiologically lowers hemoglobin; differentiate from true anemia.",
-    "Chronic kidney disease reduces erythropoietin, leading to normocytic anemia.",
-    "Herbal medicines may cause marrow suppression or immune thrombocytopenia."
+    "Plasmodium falciparum malaria causes rapid hemolysis and sequestration, often the first cause in febrile children",
+    "Iron deficiency from chronic dietary shortage or helminthic blood loss is common in school‑age children",
+    "Sickle cell disease produces chronic hemolysis and acute vaso‑occlusive crises, especially in tribal populations",
+    "Severe bacterial sepsis (e.g., Salmonella) can cause hemolysis and marrow suppression",
+    "Acute leukemia presents with marrow infiltration and pancytopenia, but is less frequent than infectious causes"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause first, then provide supportive care.",
+   "h": "How it presents",
+   "p": "Children with severe anemia often appear pale, fatigued, and may develop compensatory tachycardia and respiratory changes.",
    "b": [
-    "Anemia: treat malaria with ACT, give oral iron (ferrous sulfate) if iron deficiency, consider folate, transfuse packed red cells only when hemoglobin <7 g/dL or symptomatic.",
-    "Leukopenia: start ART for HIV, treat opportunistic infections, avoid neutropenic drugs, consider granulocyte‑colony stimulating factor only in severe neutropenia with infection.",
-    "Thrombocytopenia: manage dengue with careful fluid balance, give platelet transfusion if <20 ×10⁹/L with bleeding, stop offending drugs, consider IVIG for immune thrombocytopenia.",
-    "Combined cytopenias: refer for bone‑marrow evaluation; start empirical broad‑spectrum antibiotics if febrile neutropenia."
+    "Marked pallor of conjunctivae, palms, and mucous membranes is the most visible sign",
+    "Tachycardia >160 bpm in infants indicates compensatory response",
+    "Tachypnea and chest indrawing occur when cardiac output cannot meet oxygen demand",
+    "Irritability or lethargy signals cerebral hypoxia",
+    "Cool extremities and prolonged capillary refill suggest impending shock"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Recognize when the situation is life‑threatening.",
+   "h": "Investigations",
+   "p": "Basic laboratory tests confirm anemia, identify cause, and assess severity; imaging is rarely needed in acute settings.",
    "b": [
-    "Hemoglobin <5 g/dL with cardiac failure – risk of sudden decompensation.",
-    "WBC >30 ×10⁹/L with circulating blasts – suspect acute leukemia, urgent referral.",
-    "Platelets <20 ×10⁹/L with intracranial bleed – immediate neuro‑imaging and transfusion.",
-    "Persistent fever >48 h in neutropenia (WBC <0.5 ×10⁹/L) – start empiric anti‑pseudomonal antibiotics."
+    "Hemoglobin measurement determines severity and transfusion need",
+    "Peripheral smear evaluates cell size, shape, and presence of parasites or sickle cells",
+    "Reticulocyte count differentiates hemolysis from marrow failure",
+    "Serum ferritin and transferrin saturation assess iron stores when resources allow",
+    "Rapid malaria test (RDT) identifies Plasmodium infection as a treatable cause"
+   ],
+   "t": [
+    {
+     "a": "Hemoglobin",
+     "b": "Quantifies red cell mass; ≤5 g/dL defines severe anemia and triggers transfusion protocol"
+    },
+    {
+     "a": "Peripheral smear",
+     "b": "Shows morphology; microcytosis suggests iron deficiency, sickle cells confirm sickle cell disease, parasites confirm malaria"
+    },
+    {
+     "a": "Reticulocyte count",
+     "b": "High (>2 %) indicates peripheral loss, low (<2 %) indicates production problem"
+    },
+    {
+     "a": "Serum ferritin",
+     "b": "Low (<30 µg/L) confirms iron deficiency in the absence of inflammation"
+    },
+    {
+     "a": "Malaria rapid diagnostic test",
+     "b": "Positive result indicates malaria‑related hemolysis, guiding antimalarial therapy"
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Pregnant women, children, and patients with sickle‑cell disease need tailored approaches.",
+   "h": "Red flags and complications",
+   "p": "Identify life‑threatening features and downstream problems of severe anemia in low‑resource settings. Prompt recognition prevents organ damage.",
    "b": [
-    "Pregnancy: give iron, folate, and malaria prophylaxis; avoid teratogenic drugs.",
-    "Children: use weight‑based dosing for antimalarials and antibiotics; monitor growth.",
-    "Sickle‑cell disease: hydroxyurea is avoided in pregnancy; vaccinate against encapsulated organisms.",
-    "Elderly: screen for renal insufficiency before iron or erythropoietin therapy."
+    "Sudden drop in haemoglobin below 7 g/dL causing tachycardia, hypotension, altered mental status signals acute decompensation",
+    "Chest pain or dyspnoea at rest suggests myocardial ischaemia from inadequate oxygen delivery",
+    "New onset jaundice with dark urine indicates haemolysis or severe transfusion reaction",
+    "Bleeding from gums, epistaxis, or menorrhagia points to coagulopathy or platelet dysfunction",
+    "Persistent fatigue with weight loss may mask underlying malignancy such as leukaemia"
+   ],
+   "t": [
+    {
+     "a": "Haemoglobin measurement",
+     "b": "Values <7 g/dL require urgent transfusion; 7‑9 g/dL need careful monitoring and cause‑specific therapy"
+    }
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most cytopenias improve with treatment of the cause; prevention reduces recurrence.",
+   "h": "Management",
+   "p": "Treat the underlying cause while stabilising oxygen‑carrying capacity, using resources commonly available in East African hospitals.",
    "b": [
-    "Anemia: iron supplementation and deworming reduce prevalence by up to 40 % in endemic areas.",
-    "Leukopenia: early ART initiation improves white‑cell recovery.",
-    "Thrombocytopenia: vector control for dengue and malaria lowers incidence.",
-    "Schedule repeat FBC after 2–4 weeks of therapy to confirm response."
+    "Immediate oxygen and fluid resuscitation for shock; consider blood transfusion if haemoglobin <7 g/dL",
+    "Treat malaria with artesunate if parasitaemia present, as it contributes to haemolysis and anaemia",
+    "Screen for HIV and treat opportunistic infections that can cause anaemia",
+    "Provide deworming with albendazole for hookworm‑related iron loss"
+   ],
+   "t": [
+    {
+     "a": "Peripheral blood smear",
+     "b": "Microcytic hypochromic cells suggest iron deficiency; macrocytosis suggests folate/B12 deficiency; schistocytes indicate haemolysis"
+    }
+   ]
+  },
+  {
+   "h": "Follow‑up and prevention",
+   "p": "Regular monitoring and community interventions reduce recurrence and long‑term morbidity.",
+   "b": [
+    "Re‑measure haemoglobin after 4 weeks of iron therapy; expect rise of ≥1 g/dL if compliant",
+    "Educate caregivers on iron‑rich foods such as beans, leafy greens, and fortified cereals",
+    "Implement intermittent deworming programmes for school‑age children to prevent chronic blood loss",
+    "Promote insecticide‑treated nets and prompt malaria treatment to avoid parasite‑induced anaemia",
+    "Vaccinate against hepatitis B and provide antiretroviral therapy to limit HIV‑related marrow suppression",
+    "Encourage antenatal iron supplementation to prevent maternal and neonatal anaemia"
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Distinguish true anaemia from conditions that mimic low haemoglobin or cause similar symptoms.",
+   "b": [
+    "Thalassaemia trait shows low mean corpuscular volume but normal haemoglobin, unlike iron‑deficiency anaemia",
+    "Sickle cell disease presents with anaemia and pain crises, not microcytosis typical of iron deficiency",
+    "Chronic kidney disease causes anaemia via reduced erythropoietin, not nutrient deficiency",
+    "Acute blood loss produces normocytic anaemia, whereas iron deficiency is microcytic",
+    "Leukaemia may cause pancytopenia, but blasts on smear differentiate it from simple anaemia"
+   ],
+   "t": [
+    {
+     "a": "Serum ferritin",
+     "b": "Low <30 µg/L indicates iron deficiency; high levels suggest inflammation or iron overload"
+    }
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Be aware of false‑normal or false‑abnormal values in low‑resource labs.",
+   "p": "Interpret laboratory data cautiously, especially when infections or malnutrition alter standard values.",
    "b": [
-    "Hemoglobin measured by point‑of‑care devices may overestimate in severe dehydration.",
-    "Platelet clumping on smear can falsely lower automated counts.",
-    "Malaria RDTs may be negative in low‑parasite‑density infections; confirm with microscopy.",
-    "HIV rapid tests can give false‑negative results during the window period; repeat after 4 weeks if exposure suspected."
+    "Inflammation raises ferritin, masking iron deficiency; consider transferrin saturation alongside ferritin",
+    "Malaria parasitaemia can cause false‑low haemoglobin due to sequestration of infected cells",
+    "Hookworm infection may cause normal iron studies despite chronic loss; rely on stool microscopy"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden collapse with pallor or chest pain – possible severe anemia or hemorrhage.",
-  "Fever >38 °C with neutrophil count <0.5 ×10⁹/L – febrile neutropenia.",
-  "Unexplained bruising or bleeding with platelets <20 ×10⁹/L – risk of intracranial bleed.",
-  "New onset confusion or seizures in a patient with severe anemia or thrombocytopenia."
+  "Difficulty breathing or chest pain",
+  "Confusion or inability to stay awake",
+  "Uncontrolled bleeding or very pale appearance",
+  "High fever with stiff neck or severe headache"
  ],
  "faq": [
   {
-   "q": "Why is malaria such a common cause of low platelets?",
-   "a": "Parasite‑induced immune activation and splenic sequestration destroy platelets, and dengue‑like viral mechanisms may coexist."
+   "q": "What causes anaemia in this setting?",
+   "a": "Common causes include malaria, HIV, nutritional deficiencies, and chronic disease."
   },
   {
-   "q": "Can iron supplements be given during an infection?",
-   "a": "Yes, unless there is active bacterial sepsis where excess iron could fuel pathogens; give after infection control."
+   "q": "How does malaria affect blood counts?",
+   "a": "Severe malaria can cause anaemia through red cell destruction and may show atypical lymphocytes or thrombocytopenia."
   },
   {
-   "q": "When is a bone‑marrow biopsy essential?",
-   "a": "When blasts >20 % on peripheral smear, unexplained pancytopenia, or lack of response to empirical therapy."
+   "q": "When should a blood transfusion be considered?",
+   "a": "When haemoglobin falls below 7-8 g/dL or the patient has symptoms of severe anaemia."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman with HIV presents with fever, pallor, and platelets 30 ×10⁹/L. Which investigation will most directly guide immediate management? — Peripheral smear to look for malaria parasites and schistocytes; if positive, treat malaria first.",
-  "In a patient with hemoglobin 6 g/dL, tachycardia, and no overt bleeding, what is the next step? — Give packed red‑cell transfusion if symptomatic or cardiac failure, then treat underlying cause.",
-  "How does severe malaria cause anemia beyond hemolysis? — Sequestration of infected RBCs in spleen, bone‑marrow suppression, and dyserythropoiesis; therefore antimalarial therapy plus supportive care is required.",
-  "A febrile neutropenic patient (WBC 0.4 ×10⁹/L) is in a district hospital without G‑CSF. What is the safest initial management? — Start broad‑spectrum anti‑pseudomonal antibiotics promptly; monitor and refer if no improvement.",
-  "Why is platelet transfusion not routinely given for a dengue patient with platelets 45 ×10⁹/L and no bleeding? — Transfusion carries risk and does not improve outcome unless platelets <20 ×10⁹/L or active bleeding.",
-  "What feature on peripheral smear distinguishes iron‑deficiency anemia from thalassemia? — Microcytosis with hypochromia and target cells in thalassemia; iron deficiency shows anisopoikilocytosis without target cells.",
-  "A child with sickle‑cell disease presents with acute chest pain and a drop in hemoglobin. Which complication should be high on the list? — Acute vaso‑occlusive crisis with possible splenic sequestration; urgent transfusion may be needed.",
-  "When is it appropriate to start oral iron in a malaria‑positive patient with anemia? — After initiating antimalarial therapy and confirming iron‑deficiency (low ferritin) or when anemia persists beyond 2 weeks.",
-  "Explain why a normal hemoglobin measured by a handheld device might be misleading in a dehydrated patient. — Dehydration concentrates blood, falsely elevating hemoglobin; re‑hydrate and repeat measurement.",
-  "A patient on long‑term TMP‑SMX develops pancytopenia. What is the most likely mechanism? — Drug‑induced bone‑marrow suppression; stop the drug and provide supportive care."
+  "What is the most common cause of anaemia in this region — malaria or nutritional deficiency — and how does it differ from iron-deficiency anaemia? — Malaria causes anaemia mainly through red cell destruction and sequestration, often with features like schistocytes or thrombocytopenia, whereas iron-deficiency anaemia shows microcytosis, low ferritin, and responds to iron therapy.",
+  "Which blood film finding would suggest leukaemia versus reactive changes, and what immediate action would you take? — Leukaemia shows blast cells ≥20% or specific immunophenotype; immediate action is urgent haematology referral and avoidance of unnecessary invasive procedures.",
+  "Why is aspirin avoided in certain haematological conditions, and what sign would alert you to a problem? — Aspirin is avoided in conditions with platelet dysfunction or active bleeding risk; alert sign is unexplained bruising or bleeding after minor trauma.",
+  "What distinguishes iron-deficiency anaemia from anaemia of chronic disease on blood film and iron studies? — Iron-deficiency shows microcytosis, low ferritin, high RDW; anaemia of chronic disease is usually normocytic with normal or high ferritin.",
+  "How would you interpret a blood film showing teardrop cells and nucleated red blood cells, and what condition does this suggest? — Teardrop cells and nucleated RBCs suggest bone marrow infiltration or fibrosis; immediate action is to request bone marrow biopsy and specialist referral.",
+  "What is the significance of red blood cell casts in the urine, and how do they differ from simple haematuria? — Red blood cell casts indicate glomerular disease or severe renal impairment, whereas simple haematuria may be from lower urinary tract without casts.",
+  "Which drug class is contraindicated in patients with G6PD deficiency, and what acute complication can result? — Antimalarials like primaquine are contraindicated; risk is acute haemolytic crisis with jaundice and dark urine.",
+  "What bedside test can rapidly assess severity of anaemia in a resource-limited setting, and what value triggers urgent transfusion? — A rapid haemoglobinometer or visual comparison; urgent transfusion typically triggered when Hb < 7 g/dL with symptoms.",
+  "Describe the morphological features of megaloblastic anaemia and its common cause in this region. — Megaloblastic anaemia shows macro-ovalocytes and hypersegmented neutrophils; common cause is B12 or folate deficiency, often dietary or due to malabsorption.",
+  "How does severe sepsis present with haematological abnormalities, and what organ system is primarily affected? — Severe sepsis causes consumption coagulopathy, thrombocytopenia, and multi-organ failure; primary system affected is microvascular endothelium.",
+  "What are the key features of the ABCD2 score, and when would you use it in a patient with suspected stroke? — ABCD2 scores stroke risk within 48 hours; score ≥4 indicates high risk and warrants early investigation and secondary prevention."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, weight loss, and generalised lymphadenopathy. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "Peripheral blood smear for malaria parasites",
+    "Chest X-ray for cavitating lesions",
+    "HIV antibody test with Western blot confirmation",
+    "Stool microscopy for ova and parasites",
+    "Bone marrow biopsy for blast cells"
+   ],
+   "a": 2,
+   "e": "The clinical picture is consistent with HIV/AIDS. HIV antibody testing with Western blot is the standard confirmatory test. The other options target different diagnoses."
+  },
+  {
+   "q": "A 5-year-old child presents with pallor, splenomegaly, and a haemoglobin of 7 g/dL. Peripheral blood smear shows microcytic hypochromic red cells and target cells. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Thalassaemia trait",
+    "Anemia of chronic disease",
+    "Sickle cell disease",
+    "Aplastic anaemia"
+   ],
+   "a": 1,
+   "e": "Microcytic hypochromic anaemia with target cells strongly suggests Thalassaemia trait, common in this region. Iron deficiency usually has RDW elevation; sickle cell has painful crises."
+  },
+  {
+   "q": "A patient with known Thalassaemia trait presents with jaundice and an acute drop in haemoglobin after taking an antimalarial drug. What is the most likely cause?",
+   "o": [
+    "Iron overload crisis",
+    "Autoimmune haemolysis",
+    "Drug-induced haemolysis due to G6PD deficiency",
+    "Splenic rupture",
+    "Malaria co-infection"
+   ],
+   "a": 2,
+   "e": "Some antimalarials can trigger acute haemolysis in G6PD-deficient individuals. Thalassaemia trait does not typically cause acute drug-induced crises."
+  },
+  {
+   "q": "Which of the following peripheral blood film findings is characteristic of severe iron deficiency anaemia?",
+   "o": [
+    "Microcytic hypochromic cells with anisopoikilocytosis",
+    "Normocytic cells with nucleated red blood cells",
+    "Macrocytic cells with hypersegmented neutrophils",
+    "Sickle-shaped cells with Howell-Jolly bodies",
+    "Target cells with elevated HbA2"
+   ],
+   "a": 0,
+   "e": "Iron deficiency anaemia classically presents with microcytic hypochromic cells and anisopoikilocytosis (variation in size and shape). Target cells are feature of Thalassaemia."
+  },
+  {
+   "q": "A 25-year-old male presents with easy bruising, petechiae, and a platelet count of 20 x 10^9/L. What is the most likely diagnosis?",
+   "o": [
+    "Immune thrombocytopenic purpura (ITP)",
+    "Disseminated intravascular coagulation (DIC)",
+    "Aplastic anaemia",
+    "Heparin-induced thrombocytopenia",
+    "Thrombotic thrombocytopenic purpura (TTP)"
+   ],
+   "a": 1,
+   "e": "The acute presentation with isolated thrombocytopenia and normal coagulation screen suggests ITP. DIC typically has prolonged PT/aPTT and schistocytes on film."
+  },
+  {
+   "q": "A patient with suspected malaria has a negative rapid diagnostic test (RDT) but a high clinical suspicion. What is the next best step?",
+   "o": [
+    "Presume malaria and treat anyway",
+    "Repeat the RDT in 24 hours",
+    "Perform a thick and thin blood film microscopy",
+    "Order a chest X-ray",
+    "Start broad-spectrum antibiotics"
+   ],
+   "a": 2,
+   "e": "Microscopy remains the gold standard for malaria diagnosis. A negative RDT does not exclude malaria, especially with low parasite densities. Treatment should not be based solely on RDT."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, pallor, and splenomegaly. Blood film shows numerous ring forms and gametocytes. What is the most appropriate immediate management?",
+   "o": [
+    "Oral artemisinin-based combination therapy",
+    "Intravenous quinine plus clindamycin",
+    "Intramuscular artesunate",
+    "Exchange transfusion",
+    "Supportive care only"
+   ],
+   "a": 1,
+   "e": "Severe malaria with complications requires parenteral antimalarials. Intramuscular artesunate is WHO-recommended first-line for severe P. falciparum malaria in resource-limited settings, while IV quinine plus clindamycin is an alternative. Oral therapy is inappropriate for severe disease."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 32 weeks presents with severe anaemia (Hb 7.2 g/dL). What is the most appropriate management?",
+   "o": [
+    "Blood transfusion immediately",
+    "Oral iron and folate supplementation",
+    "Packed red blood cell transfusion if symptomatic or Hb <8 g/dL",
+    "Intramuscular iron dextran",
+    "Hydroxycarbamide"
+   ],
+   "a": 2,
+   "e": "Transfuse packed red blood cells to raise haemoglobin above 9 g/dL, then initiate oral iron therapy to replenish depleted stores. In pregnancy, threshold is often Hb <8 g/dL with symptoms or <7 g/dL asymptomatic, but transfusion is indicated for severe anaemia or symptoms."
+  },
+  {
+   "q": "A 45-year-old man presents with easy bruising, petechiae, and mucosal bleeding. Platelets are 25 x 10^9/L. What is the most likely diagnosis?",
+   "o": [
+    "Immune thrombocytopenic purpura",
+    "Disseminated intravascular coagulation",
+    "Aplastic anaemia",
+    "Myelodysplastic syndrome",
+    "Leukaemia"
+   ],
+   "a": 0,
+   "e": "Immune thrombocytopenic purpura (ITP) typically presents with isolated thrombocytopenia and normal or increased megakaryocytes on bone marrow. DIC would show coagulopathy and schistocytes. Aplastic anaemia would show pancytopenia."
+  },
+  {
+   "q": "A 10-year-old child presents with fever, bone pain, and pallor. Blood film shows 20% blasts. What is the most appropriate next step?",
+   "o": [
+    "Empirical antibiotics",
+    "Bone marrow biopsy",
+    "Start chemotherapy immediately",
+    "Blood transfusion only",
+    "HIV testing"
+   ],
+   "a": 1,
+   "e": "Leukaemia is a malignant clonal proliferation of hematopoietic stem cells resulting in uncontrolled growth of immature white blood cells (blasts) in the bone marrow. Definitive diagnosis requires bone marrow biopsy with aspiration showing blast percentage. Biopsy is essential before treatment planning."
+  },
+  {
+   "q": "A 55-year-old man with known sickle cell disease presents with acute onset right-sided weakness and speech difficulty. What is the most likely complication?",
+   "o": [
+    "Sickle cell crisis with vaso-occlusion",
+    "Cerebral malaria",
+    "Stroke due to sickling",
+    "Simple anaemia crisis",
+    "Priapism"
+   ],
+   "a": 2,
+   "e": "Sickle cell disease increases stroke risk due to vaso-occlusion and chronic anaemia. Neurological deficits suggest cerebral involvement. Brain imaging would show ischaemic or haemorrhagic stroke, not the sequestration features of malaria."
+  },
+  {
+   "q": "A 25-year-old woman presents with fatigue, koilonychia, and glossitis. Investigations show Hb 9.5 g/dL, MCV 72 fL, RDW elevated. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Thalassaemia trait",
+    "Anemia of chronic disease",
+    "Vitamin B12 deficiency",
+    "Folate deficiency"
+   ],
+   "a": 0,
+   "e": "Iron deficiency anaemia microcytosis (low MCV) with elevated RDW is classic. Koilonychia and glossitis are mucosal signs. Thalassaemia trait typically has low MCV with normal RDW. Anaemia of chronic disease is usually normocytic."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiological mechanism by which Plasmodium falciparum infection leads to severe anaemia in children living in low‑resource settings.",
+   "marks": 5,
+   "answer": "P. falciparum infects red blood cells (RBCs) and induces cytoadherence to endothelium, causing microvascular obstruction. Infected RBCs are destroyed by splenic macrophages, while uninfected RBCs are also cleared due to altered deformability. Concurrent bone‑marrow suppression reduces erythropoiesis. The combination of increased haemolysis, splenic sequestration, and impaired production results in rapid fall in haemoglobin, producing severe anaemia."
+  },
+  {
+   "q": "List three laboratory features that help differentiate acute haemolytic transfusion reaction from a febrile non‑haemolytic reaction.",
+   "marks": 5,
+   "answer": "1. Sudden rise in plasma free haemoglobin. 2. Positive direct antiglobulin test (DAT) indicating IgG or complement on patient RBCs. 3. Presence of haemoglobinuria (red‑brown urine) without significant fever alone."
+  },
+  {
+   "q": "Describe the key clinical signs that suggest a patient with sickle cell disease is developing acute chest syndrome.",
+   "marks": 5,
+   "answer": "New infiltrate on chest X‑ray plus at least one of: fever, chest pain, tachypnoea, cough, or hypoxaemia (SpO2 < 92%). The infiltrate may be peripheral and associated with pleuritic pain on deep breathing."
+  },
+  {
+   "q": "Identify two red cell indices that are most useful for distinguishing iron‑deficiency anaemia from anaemia of chronic disease in an adult patient.",
+   "marks": 5,
+   "answer": "1. Mean corpuscular volume (MCV) – low (< 80 fL) in iron deficiency, usually normal or low‑normal in chronic disease. 2. Red cell distribution width (RDW) – elevated (> 14 %) in iron deficiency, typically normal in chronic disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the diagnostic approach to a patient presenting with unexplained pancytopenia in a district hospital, including key investigations and how results guide management.",
+   "marks": 20,
+   "answer": "Begin with a thorough history (exposures, infections, drugs, family history) and physical exam (splenomegaly, lymphadenopathy, skin lesions). Obtain a complete blood count with peripheral smear to assess cell morphology; look for blasts, dysplasia, or abnormal granules. Perform reticulocyte count to evaluate marrow response; low reticulocytes suggest production failure. Basic biochemistry (renal, liver, vitamin B12, folate) rules out metabolic causes. Screen for HIV, hepatitis B/C, and malaria, common in low‑resource settings. If smear shows blasts or dysplasia, arrange bone‑marrow aspiration and trephine biopsy for lineage assessment, cytogenetics, and flow cytometry; this distinguishes acute leukaemia, myelodysplastic syndrome, or aplastic anaemia. Positive direct antiglobulin test or evidence of hemolysis directs immunologic work‑up. Based on findings, initiate disease‑specific therapy: supportive transfusion, infection prophylaxis, or referral for chemotherapy/hematopoietic stem‑cell transplant when leukaemia is confirmed. In resource‑limited hospitals, stabilise with blood products and antibiotics while arranging transfer for definitive care."
+  },
+  {
+   "q": "Explain how the spleen contributes to red blood cell homeostasis and the clinical consequences when splenic function is impaired, particularly in malaria‑endemic regions.",
+   "marks": 20,
+   "answer": "The spleen filters senescent or rigid RBCs through its red pulp cords and sinusoidal channels; macrophages phagocytose damaged cells, recycling iron and maintaining normal cell lifespan (~120 days). It also mounts immune responses to encapsulated organisms. In malaria, infected RBCs become less deformable and are trapped in the splenic cords, leading to splenomegaly and increased clearance of both parasitized and uninfected RBCs, contributing to anaemia. When splenic function is impaired (functional asplenia from repeated malaria episodes or surgical splenectomy), patients lose this filtration capacity, resulting in higher circulating abnormal RBCs, increased risk of severe malaria, and susceptibility to encapsulated bacterial sepsis (e.g., Streptococcus pneumoniae). Clinically, such patients present with persistent anaemia, jaundice, and may develop overwhelming infection; prophylactic antibiotics and vaccination are essential preventive measures."
+  }
  ],
  "related": [
-  "Malaria‑induced anemia",
-  "HIV‑related cytopenias",
-  "Dengue hemorrhagic fever",
-  "Sickle‑cell disease",
-  "Acute leukemia",
-  "Nutritional iron deficiency",
-  "Aplastic anemia",
-  "Disseminated intravascular coagulation"
+  "Anaemia management",
+  "Malaria complications",
+  "Leukaemia overview",
+  "Iron deficiency anaemia",
+  "Thalassaemia syndromes",
+  "Sickle cell disease",
+  "Vitamin B12 and folate deficiency",
+  "Coagulopathy in sepsis"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-17",
+ "generatedAt": "2026-12-21",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-17",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-21",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
