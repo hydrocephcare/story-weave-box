@@ -334,5 +334,432 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A systematic approach ensures no clue is missed. Begin with the patient's narrative, then proceed to a structured physical assessment tailored to blood pressure assessment.",
+    "b": [
+     "History: Chief complaint (headache, dizziness, palpitations, or asymptomatic). Onset (sudden vs gradual). Duration. Associated symptoms (visual changes, chest pain, shortness of breath). Drug history (including traditional/herbal remedies common in the region). Family history of hypertension or stroke. Dietary salt intake.",
+     "History: Review of systems for end-organ damage (visual disturbances, renal symptoms, cardiac symptoms). History of orthostatic symptoms (dizziness on standing). History of recent trauma or surgery.",
+     "Examination - Posture and Pulse: Measure lying and standing blood pressure and heart rate. A drop of ·20 mmHg systolic or symptoms of dizziness defines orthostatic hypotension.",
+     "Examination - Carotid Sinus: Gentle pressure on the carotid sinus (avoid in carotid bruits) can provoke syncope; note if present.",
+     "Examination - JVP: Assess jugular venous pressure; elevated JVP suggests volume overload or right heart failure.",
+     "Examination - Heart: Listen for S1, S2, gallops (S3/S4), and murmurs (aortic stenosis, regurgitation). A collapsing (water-hammer) pulse indicates high pulse pressure.",
+     "Examination - Lungs: Crepitations suggest fluid overload; absent breath sounds suggest tension pneumothorax (low BP cause).",
+     "Examination - Abdomen: Aortic aneurysm (pulsatile mass); renal artery stenosis (abdominal bruits).",
+     "Examination - Skin: Central cyanosis, pallor, or flushing. Petechiae may indicate disseminated intravascular coagulation (low BP cause).",
+     "Bedside limitation: The clinical examination cannot quantify total peripheral resistance or cardiac output precisely; it guides but does not replace measurement. A normal exam does not exclude severe hypertension or shock."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations aim to identify the cause, assess end-organ damage, and gauge severity. In low-resource settings, prioritize tests available on site; interpret results against the clinical picture rather than absolute numbers alone.",
+    "b": [
+     "Blood Pressure Measurement: Use a properly sized cuff. Systolic >140 or diastolic >90 mmHg on two separate occasions confirms hypertension. Home or ambulatory confirmation is ideal before labeling.",
+     "Laboratory: Urinalysis for protein/ blood. Blood glucose (random or fasting). Serum creatinine (estimates GFR; CKD stage). Electrolytes (Na+, K+, bicarbonate). Liver function tests.",
+     "Electrocardiogram (ECG): Left ventricular hypertrophy (LVH) strain pattern suggests chronic hypertension. Acute changes (ST elevation/depression) suggest cardiac ischemia or strain.",
+     "Chest X-ray: Cardiomegaly; pulmonary edema (erased vascular markings, cephalization); aortic calcification.",
+     "Echocardiography (if available): Assesses left ventricular ejection fraction, wall thickness, and diastolic function. Detects valvular disease.",
+     "Fundoscopy: Grade retinal changes ( arteriovenous nicking, hemorrhages, exudates) using the Keith-Wagener-Barker classification; indicates hypertensive retinopathy severity.",
+     "Investigation unavailable: If echocardiography or fundoscopy is absent, rely on BP levels, symptoms, and simple labs (creatinine, ECG) to estimate risk. A raised creatinine with hypertension suggests renal involvement.",
+     "Orthostatic vital signs: Measure lying and standing BP/HR. A drop ·20 mmHg systolic or HR increase >20 bpm confirms autonomic dysfunction or hypovolemia."
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Classification guides management and predicts risk. The following criteria apply to adult patients in standard and low-resource settings, adapted from WHO/ISH guidelines where applicable.",
+    "b": [
+     "Normal: Systolic <120 AND diastolic <80 mmHg.",
+     "Elevated (Pre-hypertension): Systolic 120-139 OR diastolic 80-89 mmHg. Lifestyle intervention recommended.",
+     "Stage 1 Hypertension: Systolic 140-159 OR diastolic 90-99 mmHg. Initiate lifestyle changes; consider drug therapy if cardiovascular risk is high.",
+     "Stage 2 Hypertension: Systolic ≥160 OR diastolic ≥100 mmHg. Initiate drug therapy immediately.",
+     "Hypertensive Urgency: BP ≥180/120 mmHg without acute end-organ damage. Oral agents can be used over 24-48 hours.",
+     "Hypertensive Emergency: BP ≥180/120 mmHg WITH acute end-organ damage (encephalopathy, eclampsia, acute coronary syndrome, aortic dissection, acute kidney injury). Requires rapid IV titration in a monitored setting.",
+     "Orthostatic Hypotension: Systolic BP drop ·20 mmHg within 3 minutes of standing, with or without symptoms.",
+     "Permissive Hypotension: Target SBP 80-90 mmHg in selected trauma patients with uncontrolled hemorrhage; avoid if spinal injury or head injury suspected."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Many conditions mimic hypertension or hypotension. A structured differential prevents mismanagement. The table below contrasts key features.",
+    "t": [
+     {
+      "a": "White-coat Hypertension",
+      "b": "BP elevated in clinic but normal at home. Rule out by ambulatory monitoring or home readings. No treatment needed if truly benign."
+     },
+     {
+      "a": "Masked Hypertension",
+      "b": "BP normal in clinic but high at home. High risk of untreated hypertension. Requires home monitoring."
+     },
+     {
+      "a": "Orthostatic Hypotension vs. Volume Depletion",
+      "b": "Both cause dizziness on standing. Volume depletion has history of diuretics, vomiting, diarrhea, or low intake. Orthostatic hypotension is defined by the BP drop itself."
+     },
+     {
+      "a": "Pheochromocytoma",
+      "b": "Paroxysmal hypertension, headache, sweating, palpitations. BP may be persistently high between episodes. Urine metanephrines confirm."
+     },
+     {
+      "a": "Secondary Hypertension (Renal Artery Stenosis)",
+      "b": "Onset before age 30, resistant hypertension, abdominal bruit. ACE-inhibitors may worsen renal function. Duplex ultrasound or CTA diagnoses."
+     },
+     {
+      "a": "Hypotension Mimics (Sepsis vs. Cardiac Tamponade)",
+      "b": "Sepsis: warm extremities, bounding pulse, history of infection. Tamponade: muffled heart sounds, elevated JVP, pulsus paradoxus >10 mmHg."
+     },
+     {
+      "a": "Pulsus Alternans",
+      "b": "Alternating strong and weak pulses despite regular rhythm. Indicates severe left ventricular dysfunction."
+     },
+     {
+      "a": "Pulsus Paradoxus",
+      "b": ">10 mmHg drop in SBP during inspiration. Constrictive pericarditis, cardiac tamponade, severe asthma/COPD exacerbation."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Blood pressure emergencies require a structured approach to identify the cause, stabilize the patient, and determine the appropriate pharmacological pathway. The following ladder outlines the sequence of actions from initial assessment to definitive management and escalation.",
+    "b": [
+     "Assess airway, breathing, and circulation (ABCs). Identify if the patient is haemodynamically stable or in shock before focusing on BP numbers.",
+     "Obtain a focused history: onset, duration, associated symptoms (headache, chest pain, visual changes), current medications, and relevant comorbidities (pregnancy, HIV, TB).",
+     "Perform clinical examination: look for fundal haemorrhage/papilloedema, peripheral pulses, signs of fluid overload, and fundoscopy for retinal changes.",
+     "Classify the BP reading: isolated systolic elevation, moderate hypertension (140-179/90-109), severe hypertension (180+/110+), or hypertensive emergency (with end-organ damage).",
+     "Initiate immediate non-pharmacological measures: lie the patient flat, remove tight clothing, ensure accurate cuff size, and rest for 5 minutes.",
+     "If no end-organ damage: treat as stable hypertension – address lifestyle factors and arrange follow-up; do not rush to start drugs in clinic.",
+     "If severe hypertension or hypertensive emergency: start rapid-acting IV or oral agents to lower MAP by no more than 25% within the first hour, then target 160/100-110 mmHg within 2-24 hours.",
+     "Address the underlying cause: treat infection (malaria, TB), correct anaemia, manage pre-eclampsia, or control pain/anxiety before or alongside BP drugs."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacological BP control relies on different drug classes that target the physiological mechanisms of BP regulation. Choosing the right agent depends on the clinical context, comorbidities, and the need for rapid vs. sustained action.",
+    "b": [
+     "ACE inhibitors (e.g., ramipril, enalapril): Block conversion of angiotensin I to II, reducing vasoconstriction and aldosterone. First-line for chronic hypertension, especially with proteinuria or diabetes. Avoid in pregnancy and bilateral renal artery stenosis.",
+     "Calcium channel blockers (e.g., nifedipine, amlodipine): Prevent calcium entry into smooth muscle, causing vasodilation. Effective for systolic hypertension; nifedipine sublingual acts fast but can cause reflex tachycardia.",
+     "Beta-blockers (e.g., metoprolol, atenolol): Reduce heart rate and cardiac output via beta-1 receptor blockade. Useful in young patients, post-MI, or with tachycardia; less preferred as first-line in isolated systolic hypertension.",
+     "Diuretics (e.g., hydrochlorothiazide, furosemide): Reduce blood volume by promoting sodium and water excretion. Often combined with other agents; loop diuretics used in renal failure or heart failure.",
+     "Avoid rapid over-correction: lowering BP too quickly can cause cerebral hypoperfusion, especially in chronic hypertensive patients (risk of stroke). Target a gradual decline.",
+     "Drug interactions: NSAIDs reduce the efficacy of antihypertensives; some herbal remedies (e.g., licorice, ephedra) can raise BP or interfere with drug action.",
+     "Adverse effects to monitor: ACE inhibitors – cough, hyperkalaemia; CCBs – peripheral oedema, flushing; Beta-blockers – bradycardia, fatigue, bronchospasm in asthmatics."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Uncontrolled or severely elevated blood pressure can lead to acute damage in multiple organ systems. Recognising these complications early and knowing when to escalate care is critical for patient safety.",
+    "b": [
+     "Stroke: Hypertension is the leading modifiable risk factor for both ischaemic and haemorrhagic stroke. Acute BP spikes can precipitate vessel rupture or thrombosis.",
+     "Acute kidney injury: Severe BP can damage glomerular capillaries; conversely, renal failure impairs BP control, creating a vicious cycle.",
+     "Heart failure: Chronic hypertension causes left ventricular hypertrophy and eventual systolic dysfunction; acute pulmonary oedema may present as breathlessness and rising BP.",
+     "Retinopathy: Fundoscopic examination may show arteriovenous nicking, haemorrhages, or papilloedema, indicating severe hypertension or pre-eclampsia.",
+     "Escalation triggers: Any new neurological symptom (weakness, speech difficulty), chest pain, severe headache, visual disturbance, or BP > 220/130 mmHg warrants immediate intensive care review.",
+     "Urgency vs. Emergency: Hypertensive urgency has severe BP but no symptoms; hypertensive emergency has severe BP with acute end-organ damage. The latter requires hospitalisation and IV therapy.",
+     "Sequelae of overtreatment: Post-treatment hypotension can cause dizziness and falls, especially in the elderly; always reassess BP after drug changes."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "In low-resource settings and among specific populations, BP readings must be interpreted in the context of other health conditions, environmental factors, and concomitant medications. These factors can mimic, mask, or exacerbate hypertension.",
+    "b": [
+     "HIV and antiretroviral therapy: Some ARVs (especially protease inhibitors) cause metabolic changes and hypertension. Co-trimoxazole and other TB drugs may interact with antihypertensives. Assess ART regimen when prescribing.",
+     "Tuberculosis: Renal TB can cause proteinuria and secondary hypertension; active infection may cause fluid shifts. Screen for TB symptoms in hypertensive patients in endemic areas.",
+     "Malnutrition and anaemia: Low albumin can affect drug binding; severe anaemia can cause high-output heart failure with wide pulse pressure, masking true hypertension.",
+     "Pregnancy: New-onset hypertension after 20 weeks with proteinuria suggests pre-eclampsia. Hypertension in pregnancy requires different drug safety profiles (avoid ACE inhibitors, ARBs, and diuretics unless specifically indicated).",
+     "Diabetes mellitus: Accelerates vascular damage; target BP is usually lower (<130/80 mmHg). Screen for retinopathy and nephropathy regularly.",
+     "Drugs and herbal remedies: Oral contraceptives can raise BP; NSAIDs and decongestants cause sodium retention. Ask about traditional remedies (e.g., khat, traditional salts) which may contain sodium or stimulants.",
+     "Alcohol excess: Causes sympathetic activation and liver damage; reduction in intake often lowers BP significantly.",
+     "Kidney or liver failure: Renal failure triggers RAAS activation and fluid overload; hepatic failure causes sodium retention and altered drug metabolism. Adjust drug choices and doses accordingly."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Blood pressure management must be tailored to the specific physiological state and risk profile of the patient. What is appropriate for a healthy adult may be harmful in the elderly, pregnant, or immunocompromised.",
+    "b": [
+     "Children: Hypertension is often secondary (renal, cardiac). Use age-, sex-, and height-specific percentile charts. Focus on treating the underlying cause rather than long-term monotherapy.",
+     "Pregnancy: Monitor BP at every antenatal visit. Target <140/90 mmHg. If severe (160+/110+), treat with labetalol or methyldopa; these are safest in pregnancy. Avoid ACE/ARI due to fetal risk.",
+     "The elderly: Arterial stiffening raises systolic pressure; isolated systolic hypertension is common. Treat to <150/90 mmHg if tolerated, focusing on preventing falls and dizziness. Review orthostatic BP.",
+     "People with HIV: Higher prevalence of hypertension due to ART, chronic inflammation, and lifestyle factors. Screen regularly; prefer agents with low drug-interaction potential (e.g., thiazides, CCBs).",
+     "Low-resource settings: Use accurate, validated cuffs (palpatory or oscillometric methods). Treat with accessible, generic drug classes (thiazides, CCBs). Task-shifting to nurses/clinicians is effective for stable chronic management. Address salt intake and access to clean water.",
+     "Diabetes: Target BP <130/80 mmHg. Use ACE inhibitors or ARBs as first-line due to renal protective effects, even if urine albumin is not markedly elevated."
+    ]
+   }
+  ],
+  "facts": [
+   "Normal adult BP: <140/90 mmHg; ideal <120/80 mmHg.",
+   "MAP ≈ (2 × diastolic + systolic)/3; MAP ≥ 65 mmHg required for organ perfusion.",
+   "Baroreceptors in carotid sinus and aortic arch detect stretch and modulate sympathetic tone.",
+   "RAAS: Low renal perfusion → juxtaglomerular cells release renin → angiotensin I → angiotensin II.",
+   "Angiotensin II binds AT1 receptors → ↑ intracellular Ca²⁺ → vasoconstriction and aldosterone release.",
+   "Nitric oxide (NO) from endothelium → guanylate cyclase → ↑ cGMP → smooth-muscle relaxation.",
+   "Venous return → preload → Frank-Starling mechanism → stroke volume modulation.",
+   "Orthostatic hypotension defined as SBP drop ≥20 mmHg or DBP drop ≥10 mmHg within 3 minutes of standing.",
+   "Wide pulse pressure (>60 mmHg) suggests aortic regurgitation or arteriovenous fistula.",
+   "ACE-inhibitors contraindicated in pregnancy (teratogenic) and bilateral renal artery stenosis."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 58-year-old farmer presents with BP 165/100 mmHg and no symptoms. What is the next best step?",
+    "a": "Confirm the reading with a second measurement after 5 minutes rest; if sustained, diagnose stage 2 hypertension and start lifestyle advice plus consider single-pill combination therapy.",
+    "hot": true
+   },
+   {
+    "q": "A patient with severe malaria has BP 78/50 mmHg after fluid resuscitation. Which intervention is most likely to restore perfusion quickly?",
+    "a": "Start a vasopressor (e.g., norepinephrine) to raise MAP above 65 mmHg while continuing careful fluid management.",
+    "hot": true
+   },
+   {
+    "q": "Explain why orthostatic hypotension is a red flag in a diabetic patient on antihypertensives.",
+    "a": "Diabetic autonomic neuropathy impairs baroreceptor reflexes; combined with antihypertensives, standing causes excessive BP drop, increasing fall and syncope risk.",
+    "hot": true
+   },
+   {
+    "q": "During a ward round you note a wide pulse pressure (140/60 mmHg). What pathology should you consider?",
+    "a": "Consider aortic regurgitation, arteriovenous fistula, or hyperdynamic states (e.g., fever, anemia) where stroke volume is increased.",
+    "hot": true
+   },
+   {
+    "q": "A pregnant woman at 32 weeks has BP 150/95 mmHg and proteinuria. What is the diagnosis and immediate action?",
+    "a": "Diagnosis is pre-eclampsia; immediate action is urgent referral for assessment of severity, fetal wellbeing, and initiation of antihypertensives if BP ≥160/110 mmHg.",
+    "hot": true
+   },
+   {
+    "q": "Why are ACE-inhibitors contraindicated in bilateral renal artery stenosis?",
+    "a": "ACE-inhibitors reduce glomerular filtration pressure by dilating efferent arterioles; in bilateral stenosis this precipitates acute renal failure.",
+    "hot": true
+   },
+   {
+    "q": "A patient on venlafaxine develops BP rise to 150/95 mmHg. What should you do?",
+    "a": "Assess for drug interaction or withdrawal; if BP remains elevated, consider switching antidepressant or adding antihypertensive, and monitor closely.",
+    "hot": true
+   },
+   {
+    "q": "Interpret a MAP of 58 mmHg in a septic patient. What does it indicate and what is the target?",
+    "a": "MAP 58 mmHg indicates inadequate organ perfusion; target is to raise MAP ≥65 mmHg with fluids and vasopressors per sepsis guidelines.",
+    "hot": true
+   },
+   {
+    "q": "A 22-year-old man with pelvic fracture, SBP 85 mmHg, HR 92 bpm. What is the most appropriate immediate management?",
+    "a": "Apply anti-shock garment or pelvic binder, start rapid crystalloid resuscitation, and prepare for possible angiography or embolisation if bleeding persists.",
+    "past": true
+   },
+   {
+    "q": "A 35-year-old man with severe dyspnea, absent right breath sounds, tracheal deviation to left, BP 80/50 mmHg. Which intervention restores perfusion quickly?",
+    "a": "Immediate needle decompression or chest tube insertion for tension pneumothorax; this restores intrathoracic pressure and cardiac output.",
+    "past": true
+   },
+   {
+    "q": "A 32-year-old woman with positive pregnancy test, lower abdominal pain, spotting, tachycardic, BP 90/55 mmHg. What is the priority action?",
+    "a": "Exclude ectopic pregnancy urgently; if suspected, perform transvaginal ultrasound and start IV fluids/ resuscitation while preparing for surgery.",
+    "past": true
+   },
+   {
+    "q": "A 32-year-old woman at 34 weeks gestation, BP 180/110 mmHg, proteinuria. Which drug is most appropriate for immediate BP control?",
+    "a": "Labetalol or nifedipine are first-line for rapid BP reduction in pre-eclampsia; avoid ACE-inhibitors and ARBs.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old woman with hypertension, sudden severe headache, neck pain, BP 210/110 mmHg. Which imaging study first to rule out life-threatening condition?",
+    "a": "Non-contrast CT head to rule out intracranial hemorrhage; lumbar puncture if CT negative and clinical suspicion remains.",
+    "past": true
+   },
+   {
+    "q": "A clinician uses a smartphone app aggregating wearable data showing decreasing BP trend, but home cuff shows stable readings. Which of the following is most likely?",
+    "a": "The wearable device may have poor contact or calibration error; home cuff is the gold standard for diagnosis; verify with manual measurement.",
+    "past": true
+   },
+   {
+    "q": "A 45-year-old man, 30-pack-year smoking, BMI 28, BP 140/90 mmHg. Which is the most appropriate first-line therapy?",
+    "a": "Start a thiazide-type diuretic or calcium channel blocker; consider lifestyle modification and reassess in 3 months.",
+    "past": true
+   },
+   {
+    "q": "A 60-year-old man, 40-pack-year smoking, BP 138/86 mmHg being evaluated for hypertension. Which drug class is preferred as first-line?",
+    "a": "Thiazide diuretic or calcium channel blocker is preferred in older adults; ACE-inhibitor or ARB if comorbidities like diabetes or CKD present.",
+    "past": true
+   },
+   {
+    "q": "List and explain the determinants of arterial blood pressure and how pharmacological interventions can lower it.",
+    "a": "BP = CO × TPR; CO = HR × SV. Drugs lower BP by reducing HR (β-blockers), SV (vasodilators), or TPR (ACE-inhibitors, calcium channel blockers).",
+    "past": true
+   },
+   {
+    "q": "Discuss physiological regulation of BP by RAAS, and detail pharmacology, clinical applications, adverse effects, and monitoring of ACE inhibitor.",
+    "a": "RAAS increases BP via angiotensin II vasoconstriction and aldosterone sodium retention; ACE inhibitors block conversion of angiotensin I to II, lowering BP; monitor for cough, hyperkalaemia, and renal function rise >30%.",
+    "past": true
+   },
+   {
+    "q": "Why is aggressively restoring BP to normal before bleeding control achieved harmful in severe active haemorrhage?",
+    "a": "High BP can disclots, worsen bleeding, and increase mortality; permissive hypotension (target MAP 60-65 mmHg) is maintained until haemorrhage is controlled.",
+    "past": true
+   },
+   {
+    "q": "Identify target BP parameters for permissive hypotension and list clinical situations where this strategy must be avoided or used with caution.",
+    "a": "Target SBP 80-90 mmHg or MAP 60-65 mmHg; avoid in traumatic brain injury, spinal injury, or patients on chronic antihypertensives where baseline is higher.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A patient with severe malaria, BP 78/50 mmHg after fluid resuscitation. Which intervention is most likely to restore perfusion quickly?",
+    "o": [
+     "A. Continue large-volume crystalloid infusion",
+     "B. Add a loop diuretic",
+     "C. Start a vasopressor such as norepinephrine",
+     "D. Administer high-dose corticosteroids"
+    ],
+    "a": 2,
+    "e": "Vasopressors raise MAP directly when fluids alone are insufficient; excessive fluids may cause fluid overload in malaria."
+   },
+   {
+    "q": "Wide pulse pressure (140/60 mmHg) in a young adult should prompt consideration of which condition?",
+    "o": [
+     "A. Essential hypertension",
+     "B. Aortic regurgitation",
+     "C. Cardiac tamponade",
+     "D. Constrictive pericarditis"
+    ],
+    "a": 1,
+    "e": "Wide pulse pressure reflects increased stroke volume or decreased arterial compliance, classic for aortic regurgitation."
+   },
+   {
+    "q": "Pregnant woman at 32 weeks, BP 150/95 mmHg, proteinuria. Immediate action?",
+    "o": [
+     "A. Reassure and repeat BP in 2 weeks",
+     "B. Start oral nifedipine and discharge",
+     "C. Urgent referral for pre-eclampsia assessment",
+     "D. Initiate low-dose aspirin only"
+    ],
+    "a": 2,
+    "e": "BP ≥140/90 with proteinuria defines pre-eclampsia; urgent assessment is required to prevent eclampsia."
+   },
+   {
+    "q": "ACE-inhibitors contraindicated in bilateral renal artery stenosis because?",
+    "o": [
+     "A. They cause severe hypertension",
+     "B. They precipitate acute renal failure",
+     "C. They cause hypernatremia",
+     "D. They induce cough"
+    ],
+    "a": 1,
+    "e": "Efferent arteriole dilation reduces glomerular filtration pressure, leading to acute kidney injury in bilateral stenosis."
+   },
+   {
+    "q": "Patient on venlafaxine develops BP 150/95 mmHg. What should you do?",
+    "o": [
+     "A. Stop venlafaxine immediately",
+     "B. Add a thiazide diuretic",
+     "C. Assess for interaction/withdrawal and consider switching antidepressant",
+     "D. Initiate urgent dialysis"
+    ],
+    "a": 2,
+    "e": "Antidepressants can raise BP; management involves review and possible switch, not immediate cessation."
+   },
+   {
+    "q": "MAP of 58 mmHg in septic patient indicates?",
+    "o": [
+     "A. Adequate organ perfusion",
+     "B. Septic shock with inadequate perfusion",
+     "C. Fluid overload",
+     "D. Normal response to vasopressors"
+    ],
+    "a": 1,
+    "e": "MAP <65 mmHg is the threshold for organ hypoperfusion in sepsis; requires intervention to raise it."
+   },
+   {
+    "q": "45-year-old man, 30-pack-year smoking, BMI 28, BP 140/90 mmHg. Most appropriate first-line therapy?",
+    "o": [
+     "A. ACE-inhibitor",
+     "B. Beta-blocker",
+     "C. Thiazide diuretic or calcium channel blocker",
+     "D. Alpha-blocker"
+    ],
+    "a": 2,
+    "e": "Guidelines recommend thiazide or CCB as first-line for uncomplicated hypertension in this profile."
+   },
+   {
+    "q": "60-year-old man, 40-pack-year smoking, BP 138/86 mmHg evaluated for hypertension. Preferred first-line drug class?",
+    "o": [
+     "A. ACE-inhibitor",
+     "B. Beta-blocker",
+     "C. Thiazide diuretic or calcium channel blocker",
+     "D. Central alpha-agonist"
+    ],
+    "a": 2,
+    "e": "Older adults benefit from thiazide or CCB; ACE-inhibitor added if diabetes or CKD present."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 62-year-old man with a 20-pack-year smoking history presents with a 3-hour history of sudden severe 'tearing' chest pain radiating to the back. He is hypertensive (BP 185/110 mmHg). On examination, there is a diastolic murmur heard best at the left sternal border. His right arm BP is 140 mmHg and left arm BP is 110 mmHg.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Acute aortic dissection; the tearing pain, pulse pressure discrepancy between arms, and new diastolic murmur suggest involvement of the aortic valve or coronaries."
+     },
+     {
+      "q": "Which investigation should be performed immediately to confirm the diagnosis?",
+      "a": "Emergent CT angiography of the chest is the investigation of choice to visualise the intimal flap and false lumen."
+     },
+     {
+      "q": "What is the immediate management step while awaiting imaging?",
+      "a": "Aggressive blood pressure control with intravenous antihypertensives (e.g., labetalol or sodium nitroprusside) to reduce shear stress on the aorta, and prepare for surgical or endovascular repair."
+     }
+    ]
+   },
+   {
+    "v": "A 28-year-old woman, 34 weeks gestation, presents with a headache, visual disturbances, and swelling of the feet. Her blood pressure is 165/105 mmHg on two occasions 4 hours apart. Urine dipstick shows 3+ protein.",
+    "qs": [
+     {
+      "q": "What is the diagnosis?",
+      "a": "Severe pre-eclampsia; hypertension after 20 weeks with proteinuria and maternal symptoms (headache, visual changes) indicate severe disease."
+     },
+     {
+      "q": "Which antihypertensive is most appropriate for immediate control of her BP?",
+      "a": "Labetalol or nifedipine are first-line; avoid ACE-inhibitors and ARBs due to fetal risk."
+     },
+     {
+      "q": "What fetal and maternal complications should be anticipated and monitored?",
+      "a": "Maternal risk of eclampsia, HELP syndrome; fetal risk of growth restriction, preterm birth; monitor fetal wellbeing with CTG and ultrasound for liquor volume and growth."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Measuring BP immediately after exercise or caffeine, leading to falsely elevated readings.",
+   "Using a cuff that is too small or too large for the arm, causing under- or over-estimation of BP.",
+   "Diagnosing hypertension based on a single reading without confirmation on a separate visit.",
+   "Prescribing ACE-inhibitors or ARBs in pregnancy without excluding gestation, teratogenic risk.",
+   "Ignoring orthostatic hypotension in patients on antihypertensives, resulting in falls and syncope.",
+   "Treating wide pulse pressure as essential hypertension without investigating aortic pathology.",
+   "Over-aggressively lowering BP in acute hemorrhage, precipitating cardiac arrest due to inadequate organ perfusion.",
+   "Confusing permissive hypotension with no BP monitoring; applying it in traumatic brain injury where higher MAP is required."
+  ],
+  "exam": [
+   "A 58-year-old farmer presents with BP 165/100 mmHg and no symptoms. What is the next best step? — Confirm the reading with a second measurement after 5 minutes rest; if sustained, diagnose stage 2 hypertension and start lifestyle advice plus consider single-pill combination therapy.",
+   "A patient with severe malaria has BP 78/50 mmHg after fluid resuscitation. Which intervention is most likely to restore perfusion quickly? — Start a vasopressor (e.g., norepinephrine) to raise MAP above 65 mmHg while continuing careful fluid management.",
+   "Explain why orthostatic hypotension is a red flag in a diabetic patient on antihypertensives. — Diabetic autonomic neuropathy impairs baroreceptor reflexes; combined with antihypertensives, standing causes excessive BP drop, increasing fall and syncope risk.",
+   "During a ward round you note a wide pulse pressure (140/60 mmHg). What pathology should you consider? — Consider aortic regurgitation, arteriovenous fistula, or hyperdynamic states (e.g., fever, anemia) where stroke volume is increased.",
+   "A pregnant woman at 32 weeks has BP 150/95 mmHg and proteinuria. What is the diagnosis and immediate action? — Diagnosis is pre-eclampsia; immediate action is urgent referral for assessment of severity, fetal wellbeing, and initiation of antihypertensives if BP ≥160/110 mmHg.",
+   "Why are ACE-inhibitors contraindicated in bilateral renal artery stenosis? — ACE-inhibitors reduce glomerular filtration pressure by dilating efferent arterioles; in bilateral stenosis this precipitates acute renal failure.",
+   "A patient on venlafaxine develops BP rise to 150/95 mmHg. What should you do? — Assess for drug interaction or withdrawal; if BP remains elevated, consider switching antidepressant or adding antihypertensive, and monitor closely.",
+   "Interpret a MAP of 58 mmHg in a septic patient. What does it indicate and what is the target? — MAP 58 mmHg indicates inadequate organ perfusion; target is to raise MAP ≥65 mmHg with fluids and vasopressors per sepsis guidelines.",
+   "A 22-year-old man with pelvic fracture, SBP 85 mmHg, HR 92 bpm. What is the most appropriate immediate management? — Apply anti-shock garment or pelvic binder, start rapid crystalloid resuscitation, and prepare for possible angiography or embolisation if bleeding persists.",
+   "A 35-year-old man with severe dyspnea, absent right breath sounds, tracheal deviation to left, BP 80/50 mmHg. Which intervention restores perfusion quickly? — Immediate needle decompression or chest tube insertion for tension pneumothorax; this restores intrathoracic pressure and cardiac output.",
+   "A 32-year-old woman with positive pregnancy test, lower abdominal pain, spotting, tachycardic, BP 90/55 mmHg. What is the priority action? — Exclude ectopic pregnancy urgently; if suspected, perform transvaginal ultrasound and start IV fluids/ resuscitation while preparing for surgery.",
+   "A 32-year-old woman at 34 weeks gestation, BP 180/110 mmHg, proteinuria. Which drug is most appropriate for immediate BP control? — Labetalol or nifedipine are first-line for rapid BP reduction in pre-eclampsia; avoid ACE-inhibitors and ARBs.",
+   "A 45-year-old woman with hypertension, sudden severe headache, neck pain, BP 210/110 mmHg. Which imaging study first to rule out life-threatening condition? — Non-contrast CT head to rule out intracranial hemorrhage; lumbar puncture if CT negative and clinical suspicion remains.",
+   "A clinician uses a smartphone app aggregating wearable data showing decreasing BP trend, but home cuff shows stable readings. Which of the following is most likely? — The wearable device may have poor contact or calibration error; home cuff is the gold standard for diagnosis; verify with manual measurement."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-21",
+  "checked": "2026-12-21"
+ }
 }

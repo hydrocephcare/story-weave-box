@@ -392,5 +392,416 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused clinical assessment is essential before ordering investigations. In low-resource settings, a detailed history and careful examination can differentiate viral hepatitis from other causes of jaundice and identify red flags for acute decompensation.",
+    "b": [
+     "Ask about the incubation period (2-6 weeks for HAV/HEV, longer for HBV/HCV) and prodromal symptoms such as malaise, anorexia, nausea, and RUQ discomfort.",
+     "Inquire specifically for risk factors: blood exposure (unsafe injections, transfusions), unprotected sex, traditional scarification, and consumption of untreated water or raw shellfish.",
+     "Characterise the jaundice: onset speed (fulminant vs subacute), stool colour (pale suggests obstruction/HEV), urine colour (dark tea-colour), and pruritus severity.",
+     "Exclude chronic liver disease history: prior TB, alcohol use, or known HIV/HCV status.",
+     "Ask about pregnancy status for any woman of child-bearing age, as HEV carries high mortality in the third trimester."
+    ],
+    "t": [
+     {
+      "a": "History of risk exposure",
+      "b": "Identifies the likely viral aetiology (e.g., scarification suggests HCV; water exposure suggests HAV/HEV; sexual contact suggests HBV)"
+     },
+     {
+      "a": "Duration of symptoms",
+      "b": "Distinguishes acute (weeks) from chronic (months to years) infection"
+     },
+     {
+      "a": "Pregnancy status",
+      "b": "Flags risk for HEV mortality if positive"
+     }
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Laboratory confirmation is required for specific aetiology and to assess synthetic function. In settings where PCR or advanced imaging is unavailable, rely on serology and clinical indices.",
+    "b": [
+     "Serum ALT and AST: Markers of hepatocellular injury. In acute viral hepatitis, ALT typically exceeds AST (ratio <1), whereas in alcoholic hepatitis or cirrhosis, AST may exceed ALT (ratio >1 or >2).",
+     "Total and conjugated bilirubin: Conjugated hyperbilirubinaemia (>20µmol/L) causes dark urine and scleral icterus. A predominance of conjugated bilirubinaemia suggests intrahepatic or post-hepatic causes.",
+     "Alkaline phosphatase (ALP) and γ-glutamyl transferase (GGT): Elevation suggests cholestatic disease or biliary obstruction; disproportionate ALT/AST rise points to viral hepatitis.",
+     "Prothrombin time (PT) or INR: Elevation indicates loss of synthetic function. INR >1.5 or PT >5 seconds control suggests significant hepatic impairment; INR >2.0 with encephalopathy defines acute liver failure.",
+     "Hepatitis serology: HBsAg (active HBV infection), anti-HAV IgM (acute HAV), anti-HCV antibody (past/present HCV infection, confirm with RNA PCR), anti-HEV IgM (acute HEV).",
+     "Rapid bed-side tests: If PCR unavailable, use anti-HCV rapid test for screening; positive result requires clinical correlation, not necessarily treatment initiation without confirmatory RNA."
+    ],
+    "t": [
+     {
+      "a": "ALT/AST",
+      "b": "Question: Is there hepatocellular injury? Result: ALT/AST usually >100µ/L in acute viral; ratio helps differentiate causes"
+     },
+     {
+      "a": "INR",
+      "b": "Question: Is synthetic function preserved? Result: INR >1.5 indicates impaired synthetic function; >2.0 with encephalopathy = acute liver failure"
+     },
+     {
+      "a": "Anti-HAV IgM",
+      "b": "Question: Is this acute Hepatitis A? Result: Positive confirms acute HAV infection; IgG indicates past infection/immunity"
+     },
+     {
+      "a": "HBsAg",
+      "b": "Question: Is this active Hepatitis B? Result: Positive >6 months indicates chronic infection; acute infection may clear and become anti-HBs positive"
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Diagnosis integrates history, examination, and laboratory findings. Staging determines the natural history and guides management, particularly differentiating acute from chronic and assessing fibrosis/cirrhosis risk.",
+    "b": [
+     "Acute hepatitis: Symptoms <6 months, ALT/AST markedly elevated, usually with normal or only mildly elevated bilirubin initially. Synthetic function (INR) is typically preserved unless fulminant.",
+     "Fulminant hepatic failure: Defined by the acute onset of encephalopathy (confusion, asterixis) within 8-24 weeks of symptom onset in a patient with coagulopathy (INR >1.5) and no pre-existing liver disease.",
+     "Chronic hepatitis: Persistent hepatitis B surface antigen (HBsAg) or anti-HCV positivity for >6 months with ongoing necroinflammation. Assess fibrosis using clinical signs (ascites, varices) or non-invasive scores (FIB-4, APRI) if available.",
+     "Cirrhosis: Clinically evidenced by ascites, spontaneous bacterial peritonitis, hepatic encephalopathy, or portosystemic collateral veins (palmar erythema, spider angiomas). Histologically, Laennec or METAVIR scoring (F0-F4).",
+     "Staging classification: Acute (self-limiting or fulminant), Chronic active (persistent viremia/ALT elevation), Chronic inactive (HBsAg positive but normal ALT, low replication), Cirrhosis (decompensated or compensated)."
+    ],
+    "t": [
+     {
+      "a": "INR + Encephalopathy",
+      "b": "Question: Does this define acute liver failure? Result: INR >1.5 with new confusion/asterixis within 24 weeks of jaundice = fulminant hepatic failure"
+     },
+     {
+      "a": "HBsAg duration",
+      "b": "Question: Acute or chronic HBV? Result: Positive <6 months may be acute; positive >6 months indicates chronic infection"
+     },
+     {
+      "a": "FIB-4 score",
+      "b": "Question: What is the fibrosis stage? Result: Calculation using age, AST, ALT, platelet count; <1.45 suggests low risk, >3.25 suggests advanced fibrosis/cirrhosis"
+     }
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Jaundice can arise from disorders outside viral hepatitis. A structured differential is vital to avoid misdiagnosis, especially when viral serology is negative or when coinfection masks the typical picture.",
+    "b": [
+     "Gilbert syndrome: Unconjugated hyperbilirubinaemia triggered by stress/fasting; ALT/AST normal, no synthetic dysfunction, no pruritus. A benign condition often found incidentally.",
+     "Alcoholic hepatitis: AST>ALT (ratio >2), often with history of binge drinking; may have neutrophilic leukocytosis and elevated GGT. History is key to exclusion.",
+     "Drug-induced liver injury (DILI): Acute onset within days to weeks of new medication (e.g., isoniazid, valproate); temporal relationship to drug exposure is the diagnostic clue.",
+     "Autoimmune hepatitis: More common in young women; may have positive ANA or anti-smooth muscle antibody; often presents with acute hepatitis picture but chronic course without viral cause."
+    ],
+    "t": [
+     {
+      "a": "Conjugated vs unconjugated bilirubinaemia",
+      "b": "Question: Is the jaundice medical or physiological? Result: Unconjugated with normal ALT suggests Gilbert; conjugated with high ALT suggests hepatitis"
+     },
+     {
+      "a": "AST/ALT ratio",
+      "b": "Question: Is this alcoholic or viral? Result: Ratio >2 suggests alcoholic hepatitis; ratio <1 suggests viral hepatitis"
+     },
+     {
+      "a": "Drug exposure history",
+      "b": "Question: Is this DILI? Result: Temporal relation to new drug intake; exclusion of viral serology helps diagnosis"
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures timely control of inflammation, prevention of liver failure, and identification of patients who need urgent specialist care. The following ladder guides the clinician from initial assessment to definitive management and escalation.",
+    "b": [
+     "First things first: Assess severity immediately. Check mental status (GCS), INR, and bilirubin. If INR > 1.5 or encephalopathy is present, suspect acute liver failure and initiate emergency referral. Advise complete alcohol abstinence and strict rest if acute.",
+     "Definitive treatment: There is no specific antiviral cure for most acute viral hepatitis; management is supportive. For HBV, initiate nucleos(t)ide analogue (e.g., tenofovir or entecavir) if HBeAg positive with elevated ALT or if cirrhosis is present. For HCV, refer for direct-acting antiviral (DAA) assessment; treat if chronic infection > 6 months or fibrosis is evident.",
+     "Monitoring: Check liver function tests (ALT, AST, bilirubin, INR) every 1–2 weeks in acute cases. In chronic HBV/HCV, monitor every 3–6 months for ALT, AFP, and ultrasound surveillance for HCC. Educate patients on signs of decompensation (ascites, encephalopathy).",
+     "When to escalate or refer: Transfer to a higher facility if INR rises > 2.0, encephalopathy develops, or there is intractable vomiting/dehydration. Refer for liver transplantation evaluation if there is fulminant failure, refractory coagulopathy, or Child-Pugh C cirrhosis with complications.",
+     "Key drug classes and rationale: Corticosteroids (e.g., prednisone) are reserved for autoimmune hepatitis or severe acute HBV with rapid deterioration, not routine viral hepatitis. Avoid unnecessary hepatotoxic drugs (e.g., high-dose paracetamol, certain TB drugs) and herbal mixtures with unknown hepatotoxicity."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding the pharmacology of supportive and antiviral drugs helps avoid harm and maximises viral suppression. Most adverse effects are dose-related or result from immune reconstitution; vigilance is key.",
+    "b": [
+     "Nucleos(t)ide analogues (tenofovir, entecavir) for HBV: These inhibit viral reverse transcriptase, reducing viral load and preventing cirrhosis. Monitor renal function (tenofovir) and liver enzymes; stop if severe nephrotoxicity occurs.",
+     "Direct-acting antivirals (DAAs) for HCV: These target viral NS3/4A protease or NS5B polymerase, achieving > 95% sustained virological response. Generally well-tolerated, but watch for headache, fatigue, and potential drug–drug interactions with rifampicin or antacids.",
+     "Corticosteroids (prednisone) for autoimmune hepatitis: Suppress T-cell mediated inflammation. Risks include hyperglycaemia, hypertension, osteoporosis, and increased infection rate. Taper slowly once remission is achieved; do not stop abruptly.",
+     "Supportive care: Analgesics such as paracetamol must be avoided or strictly limited (usually < 2–3 g/day) due to narrow therapeutic index in liver failure. Use oral rehydration for nausea/vomiting; avoid antiemetics that cause QT prolongation if electrolyte imbalance is present.",
+     "What to do with adverse effects: If a patient on antivirals develops rash, nausea, or worsening jaundice, pause the drug and assess for hypersensitivity or hepatotoxicity. Switch to an alternative agent if toxicity is confirmed and renal function permits."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Hepatitis can progress from simple inflammation to life-threatening decompensation. Recognising early warning signs allows timely intervention and reduces mortality.",
+    "b": [
+     "Acute liver failure: Defined by encephalopathy and coagulopathy (INR > 1.5) within 26 weeks of onset. Requires ICU care, correction of coagulopathy, and urgent transplantation assessment if irreversible.",
+     "Chronic complications: Cirrhosis develops after decades of inflammation; leads to portal hypertension, oesophageal varices, ascites, and hepatic encephalopathy. Annual surveillance with ultrasound and AFP is mandatory.",
+     "Hepatocellular carcinoma (HCC): Strongly associated with chronic HBV or HCV cirrhosis. Presenting features include rapid weight loss, right upper quadrant pain, and a new liver mass on imaging. Alpha-fetoprotein > 400 μm/L is highly suggestive.",
+     "Decompensated cirrhosis: Ascites that is tense or spontaneous bacterial peritonitis (SBP) with fever and abdominal pain. Encephalopathy that is recurrent or worsening. These require hospitalisation, diuretics, antibiotics, and albumin infusion.",
+     "When to escalate: Any patient with new confusion, massive ascites, or variceal bleeding (haematemesis/melena) should be admitted immediately. SBP is a medical emergency treated with IV ceftriaxone or norfloxacin prophylaxis."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient comorbidities and external factors dramatically alter the hepatitis trajectory, treatment choices, and prognosis. A holistic assessment prevents iatrogenic harm and optimises outcomes.",
+    "b": [
+     "HIV co-infection: Accelerates fibrosis progression in HBV and HCV. Antiretroviral therapy (ART) must be started concurrently; some ARVs (e.g., tenofovir) also treat HBV, simplifying regimens. Check for immune reconstitution inflammatory syndrome (IRIS).",
+     "Tuberculosis: Can mimic hepatic TB or occur as an opportunistic infection in HIV/HBV/HCV. Isoniazid and rifampicin are hepatotoxic; monitor LFTs closely. Always exclude active TB before starting long-term antivirals.",
+     "Malnutrition and alcohol: Protein-energy malnutrition worsens synthetic function and increases encephalopathy risk. Alcohol is directly hepatotoxic and synergises with viral injury; complete abstinence is advised in all chronic liver disease.",
+     "Pregnancy: HEV genotype 1 carries high mortality (up to 20%) in the third trimester. HBV can be transmitted vertically; ensure newborn receives HBIG and vaccine within 24 hours. Avoid valproate and other hepatotoxic drugs if possible.",
+     "Diabetes mellitus: Impairs immune response and increases risk of fatty liver overlap. Poor glycaemic control worsens fibrosis; tight glucose monitoring is part of chronic hepatitis management.",
+     "Drugs and herbal remedies: Many traditional medicines (e.g., certain weight-loss teas, herbal hepatics) are unregulated and hepatotoxic. Always ask about use and counsel patients to stop any suspect product if LFTs rise.",
+     "Kidney or liver failure: Dosing of antivirals (especially tenofovir) must be adjusted for CrCl. In end-stage liver disease, avoid NSAIDs and be cautious with sedatives due to encephalopathy risk.",
+     "Age extremes: Children may present with atypical symptoms and higher risk of fulminant HEV. The elderly have reduced drug clearance (adjusted doses) and higher baseline comorbidity burden, increasing decompensation risk."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring care to specific populations ensures safety, efficacy, and equity. These groups require adjusted protocols, enhanced monitoring, and sometimes different first-line agents.",
+    "b": [
+     "Children: Hepatitis A is usually self-limited; focus on supportive care and hygiene. Hepatitis B vaccination at birth is critical. For chronic HBV, paediatric dosing of tenofovir or entecavir is weight-based; monitor growth and bone density long-term.",
+     "Pregnancy: HEV requires close fetal monitoring; deliver in a facility with ICU capacity if maternal encephalopathy develops. HBV: Administer HBIG and first dose of vaccine to the infant within 24 hours of birth, regardless of delivery mode. Avoid unnecessary imaging with contrast.",
+     "Elderly: Reduce antiviral doses based on renal function; increase frequency of LFT and renal monitoring. Be vigilant for drug–drug interactions with cardiovascular medications. Prioritise vaccination and early detection of HCC given shorter life expectancy.",
+     "People with HIV: Integrated care is essential. Start ART regardless of CD4 count; choose tenofovir–based regimens for dual HBV/HCV coverage. Screen for HCV routinely; treat HCV first as it simplifies HBV management and improves survival.",
+     "Low-resource settings: Use rapid serological tests (HBV DNA PCR where available, anti-HCV rapid tests). Where DAAs are unavailable, focus on HBV vaccination, harm reduction (safe injections), and palliative care for decompensated cases. Referral pathways must be clear and affordable."
+    ]
+   }
+  ],
+  "facts": [
+   "ALT and AST are the primary markers; ALT higher than AST suggests viral or drug-induced hepatitis.",
+   "AST:ALT ratio > 2:1 strongly suggests alcoholic liver disease or cirrhosis.",
+   "Conjugated hyperbilirubinaemia (>2 mg/dL) causes dark urine and scleral icterus.",
+   "INR > 1.5 indicates significant synthetic dysfunction; INR > 2.5 suggests acute liver failure.",
+   "Anti-HAV IgM confirms acute Hepatitis A infection; HBsAg positive >6 months indicates chronic infection.",
+   "Anti-HCV antibody is the initial screen; HCV RNA PCR confirms active replication.",
+   "Hepatitis E (HEV) is the most common cause of acute viral hepatitis in pregnancy; mortality can reach 20%.",
+   "Liver biopsy or FibroScan is used for fibrosis staging in chronic hepatitis C when non-invasive tests are discordant.",
+   "All pregnant women and infants born to HBsAg-positive mothers should receive Hepatitis B immunoglobulin and vaccine within 24 hours.",
+   "Safe injection practices and screening of blood products are the cornerstone of hepatitis prevention in low-resource settings."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core treatment regimen."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What specific serological marker confirms acute Hepatitis A infection?",
+    "a": "Anti-HAV IgM. It appears early in infection and indicates recent acute illness.",
+    "hot": true
+   },
+   {
+    "q": "Why is the AST to ALT ratio clinically useful in differentiating hepatitis causes?",
+    "a": "A ratio >2:1 strongly suggests alcoholic liver disease or cirrhosis, whereas a ratio <1:1 (ALT > AST) is typical of viral hepatitis or drug-induced injury.",
+    "hot": true
+   },
+   {
+    "q": "What defines acute liver failure in the context of viral hepatitis?",
+    "a": "The onset of hepatic encephalopathy and coagulopathy (INR >1.5) within 26 weeks of illness in a patient without pre-existing liver disease.",
+    "hot": true
+   },
+   {
+    "q": "Which hepatitis virus is uniquely associated with high mortality in pregnant women in developing regions?",
+    "a": "Hepatitis E virus (HEV). Infection in the third trimester can cause fulminant hepatitis with mortality up to 20%.",
+    "hot": true
+   },
+   {
+    "q": "What does a positive HBsAg test lasting beyond six months signify?",
+    "a": "It indicates chronic Hepatitis B infection; HBsAg persistence beyond this period defines chronicity.",
+    "hot": true
+   },
+   {
+    "q": "Which bedside clinical sign suggests chronic liver disease and portal hypertension?",
+    "a": "Palmar erythema and spider angiomas are common stigmata of chronic liver disease."
+   },
+   {
+    "q": "Why must sedative medications be avoided in patients with acute viral hepatitis?",
+    "a": "Sedatives are metabolised by the liver; in acute hepatitis, reduced synthetic function can lead to prolonged sedation and encephalopathy."
+   },
+   {
+    "q": "What does an elevated INR signify in acute viral hepatitis?",
+    "a": "It signifies loss of hepatic synthetic function, specifically reduced production of clotting factors, and indicates severe hepatic impairment."
+   },
+   {
+    "q": "A 55-year-old man with chronic hepatitis C develops a liver lesion that on MRI shows hyperintensity on T1-weighted images and washout on delayed phases. Which lesion is most likely?",
+    "a": "Hepatocellular carcinoma (HCC). The imaging pattern is characteristic of HCC in a cirrhatic liver.",
+    "past": true
+   },
+   {
+    "q": "A 58-year-old man with chronic hepatitis C presents with a 2-cm liver mass on ultrasound. Biopsy shows cords of atypical hepatocytes with bile production and no portal tracts. Which feature best predicts malignant potential?",
+    "a": "The presence of bile production (hepatocytic differentiation) and architectural patterns such as pseudoglandular formation. Well-differentiated tumours have better prognosis.",
+    "past": true
+   },
+   {
+    "q": "A 42-year-old man with chronic hepatitis B develops a liver mass that on immunohistochemistry is positive for HepPar-1 and glypican-3. Which tumor type does this profile indicate?",
+    "a": "Hepatocellular carcinoma (HCC). HepPar-1 and glypican-3 are markers of hepatocellular differentiation.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old woman with known chronic hepatitis B presents for routine follow-up. Her serology shows HBsAg negative, anti-HBs positive, anti-HBc IgG positive. What does this pattern indicate?",
+    "a": "Resolved Hepatitis B infection with immunity; the patient has cleared the virus and developed protective antibodies.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old man with chronic hepatitis B is evaluated for infectivity. Which serologic marker best reflects active viral replication and infectivity?",
+    "a": "HBeAg (Hepatitis B e antigen). Its presence indicates active viral replication and high infectivity.",
+    "past": true
+   },
+   {
+    "q": "To manage a 3-day-old infant of a hepatitis B carrier mother, you need to...",
+    "a": "Administer Hepatitis B immunoglobulin (HBIG) and the first dose of Hepatitis B vaccine within 24 hours of birth to prevent vertical transmission.",
+    "past": true
+   },
+   {
+    "q": "Which of the following statements is characteristic of acute hepatitis B infection?",
+    "a": "It often presents asymptomatically in adults; when symptoms occur, they include jaundice, fatigue, and right upper quadrant pain, with seroconversion from IgM anti-HBc indicating recent infection.",
+    "past": true
+   },
+   {
+    "q": "Outline the virological characteristics, laboratory testing, and transmission prevention of Hepatitis B Virus (HBV).",
+    "a": "HBV is a partially double-stranded DNA virus; diagnosis is by HBsAg, anti-HBc total, and HBeAg; transmission is parenteral, sexual, and perinatal; prevention includes universal vaccination and screening of blood products.",
+    "past": true
+   },
+   {
+    "q": "Discuss the classification and specific transmission route characteristics of Hepatitis A, B, C, D, and E based on the provided text.",
+    "a": "HAV and HEV are enterically transmitted via faecal-oral route; HBV and HCV are parenteral via blood and body fluids; HDV is a defective virus requiring HBV co-infection. Vaccines exist for HAV and HBV.",
+    "past": true
+   },
+   {
+    "q": "Outline the history of Hepatitis B infection control and epidemiological findings in Saudi Arabia.",
+    "a": "Saudi Arabia has implemented universal newborn vaccination and screening of blood donors; prevalence has declined significantly over the past two decades due to these control measures.",
+    "past": true
+   },
+   {
+    "q": "List and explain the basic 4 steps of viral hepatitis diagnosis and the associated laboratory findings.",
+    "a": "1. History and exposure risk; 2. Serological markers (e.g., HBsAg, anti-HAV IgM); 3. Liver biochemistry (elevated ALT/AST); 4. Virological confirmation (PCR or antigen detection) to identify the specific virus.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 32-year-old man presents with acute onset of malaise, nausea, and dark urine two weeks after returning from a trip to rural Kenya. He has scleral icterus. Which investigation would most reliably confirm the diagnosis?",
+    "o": [
+     "A. Anti-HAV IgG",
+     "B. Anti-HAV IgM",
+     "C. HBsAg",
+     "D. Anti-HCV antibody"
+    ],
+    "a": 1,
+    "e": "Anti-HAV IgM indicates recent acute infection; IgG indicates past exposure or immunity."
+   },
+   {
+    "q": "A 45-year-old woman with a 5-year history of chronic hepatitis C presents with increasing abdominal size. Ultrasound shows ascites. Which of the following is the most likely cause?",
+    "o": [
+     "A. Acute viral hepatitis",
+     "B. Cirrhosis with portal hypertension",
+     "C. Hepatocellular carcinoma without cirrhosis",
+     "D. Alcoholic hepatitis"
+    ],
+    "a": 1,
+    "e": "Ascites in a patient with chronic HCV strongly suggests decompensated cirrhosis and portal hypertension."
+   },
+   {
+    "q": "A 60-year-old man with known chronic hepatitis B presents with confusion and drowsiness. He has a flapping tremor. What is the immediate next step in management?",
+    "o": [
+     "A. Administer oral lactulose",
+     "B. Perform an urgent CT scan of the head",
+     "C. Administer intravenous antibiotics",
+     "D. Start oral antiviral therapy immediately"
+    ],
+    "a": 0,
+    "e": "The presentation is consistent with hepatic encephalopathy; lactulose is first-line to reduce ammonia levels."
+   },
+   {
+    "q": "Which of the following statements regarding Hepatitis E virus (HEV) is correct?",
+    "o": [
+     "A. It is primarily transmitted via blood transfusion.",
+     "B. It causes chronic infection in immunocompetent adults.",
+     "C. It is the most common cause of acute viral hepatitis in pregnancy.",
+     "D. It has a highly effective vaccine widely available in Kenya."
+    ],
+    "a": 2,
+    "e": "HEV is notorious for severe disease and high mortality in pregnant women, especially in the third trimester."
+   },
+   {
+    "q": "A 25-year-old woman, 28 weeks pregnant, presents with jaundice. She is diagnosed with acute viral hepatitis. Which virus should be strongly suspected given the epidemiological setting in East Africa?",
+    "o": [
+     "A. HAV",
+     "B. HBV",
+     "C. HCV",
+     "D. HEV"
+    ],
+    "a": 3,
+    "e": "Hepatitis E is uniquely dangerous in pregnancy and is a common cause of acute hepatitis in East Africa due to water contamination."
+   },
+   {
+    "q": "A 40-year-old man with chronic hepatitis B has an undetectable HBV DNA by PCR but is HBsAg positive. What is the implication for his infectivity?",
+    "o": [
+     "A. He is highly infectious",
+     "B. He is not infectious",
+     "C. Infectivity cannot be determined",
+     "D. He requires immediate antiviral therapy regardless of ALT"
+    ],
+    "a": 1,
+    "e": "Undetectable HBV DNA indicates low-level or no active replication, significantly reducing infectivity risk."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 45-year-old man presents with a 3-week history of fatigue, loss of appetite, and dark urine. He reports no alcohol intake. On examination, he has scleral icterus and mild right upper quadrant discomfort. His temperature is 37.2°C.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and which serological marker would you request first to confirm it?",
+      "a": "Acute viral hepatitis; request Anti-HAV IgM and HBsAg to differentiate the cause."
+     },
+     {
+      "q": "What clinical feature would suggest a fulminant course requiring intensive care?",
+      "a": "The development of confusion or hepatic encephalopathy along with an INR >1.5 indicates acute liver failure."
+     },
+     {
+      "q": "What advice would you give regarding work and social activities?",
+      "a": "Rest, avoidance of hepatotoxic medications, and safe food/water practices; the patient can return to work when symptoms resolve and liver enzymes trend downwards."
+     }
+    ]
+   },
+   {
+    "v": "A 60-year-old woman with a 10-year history of chronic hepatitis C presents for follow-up. She has no symptoms but reports a 2-month history of increasing abdominal size and mild leg swelling. Examination reveals a distended abdomen with shifting dullness and spider nevi on the chest.",
+    "qs": [
+     {
+      "q": "What is the most likely underlying pathophysiology for her presentation?",
+      "a": "Decompensated cirrhosis with portal hypertension leading to ascites and collateral vessel development (spider nevi)."
+     },
+     {
+      "q": "Which investigation would best assess the degree of liver fibrosis and guide prognosis?",
+      "a": "Transient elastography (FibroScan) or liver biopsy to quantify fibrosis stage."
+     },
+     {
+      "q": "What is the immediate next step in managing her ascites?",
+      "a": "Image-guided large-volume paracentesis if tense, along with sodium restriction and diuretic therapy (spironolactone)."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming ALT/AST elevation always indicates viral hepatitis; many drugs and ischaemia can raise these enzymes.",
+   "Relying solely on a positive anti-HCV antibody without confirming active infection with HCV RNA PCR.",
+   "Ignoring the risk of Hepatitis E in pregnancy; a high index of suspicion is needed in endemic areas.",
+   "Misinterpreting an isolated positive HBsAg as chronic infection without assessing duration ( <6 months = acute, >6 months = chronic).",
+   "Advising alcohol abstinence only after the acute phase; patients should avoid alcohol during acute viral hepatitis to reduce hepatic stress.",
+   "Failing to screen for co-infections (HIV, malaria) which are common in East Africa and worsen hepatic outcomes.",
+   "Using the AST:ALT ratio >1 as a rule-in for alcoholic liver disease; a ratio >2:1 is the more specific cutoff.",
+   "Delaying vaccination of infants born to HBsAg-positive mothers; the birth dose must be given within 24 hours to be effective."
+  ],
+  "exam": [
+   "What specific serological marker confirms acute Hepatitis A infection? — Anti-HAV IgM. It appears early in infection and indicates recent acute illness.",
+   "Why is the AST to ALT ratio clinically useful in differentiating hepatitis causes? — A ratio >2:1 strongly suggests alcoholic liver disease or cirrhosis, whereas a ratio <1:1 (ALT > AST) is typical of viral hepatitis or drug-induced injury.",
+   "What defines acute liver failure in the context of viral hepatitis? — The onset of hepatic encephalopathy and coagulopathy (INR >1.5) within 26 weeks of illness in a patient without pre-existing liver disease.",
+   "Which hepatitis virus is uniquely associated with high mortality in pregnant women in developing regions? — Hepatitis E virus (HEV). Infection in the third trimester can cause fulminant hepatitis with mortality up to 20%.",
+   "What does a positive HBsAg test lasting beyond six months signify? — It indicates chronic Hepatitis B infection; HBsAg persistence beyond this period defines chronicity.",
+   "Which bedside clinical sign suggests chronic liver disease and portal hypertension? — Palmar erythema and spider angiomas are common stigmata of chronic liver disease.",
+   "Why must sedative medications be avoided in patients with acute viral hepatitis? — Sedatives are metabolised by the liver; in acute hepatitis, reduced synthetic function can lead to prolonged sedation and encephalopathy.",
+   "What does an elevated INR signify in acute viral hepatitis? — It signifies loss of hepatic synthetic function, specifically reduced production of clotting factors, and indicates severe hepatic impairment.",
+   "A 55-year-old man with chronic hepatitis C develops a liver lesion that on MRI shows hyperintensity on T1-weighted images and washout on delayed phases. Which lesion is most likely? — Hepatocellular carcinoma (HCC). The imaging pattern is characteristic of HCC in a cirrhatic liver.",
+   "A 58-year-old man with chronic hepatitis C presents with a 2-cm liver mass on ultrasound. Biopsy shows cords of atypical hepatocytes with bile production and no portal tracts. Which feature best predicts malignant potential? — The presence of bile production (hepatocytic differentiation) and architectural patterns such as pseudoglandular formation. Well-differentiated tumours have better prognosis.",
+   "A 42-year-old man with chronic hepatitis B develops a liver mass that on immunohistochemistry is positive for HepPar-1 and glypican-3. Which tumor type does this profile indicate? — Hepatocellular carcinoma (HCC). HepPar-1 and glypican-3 are markers of hepatocellular differentiation.",
+   "A 62-year-old woman with known chronic hepatitis B presents for routine follow-up. Her serology shows HBsAg negative, anti-HBs positive, anti-HBc IgG positive. What does this pattern indicate? — Resolved Hepatitis B infection with immunity; the patient has cleared the virus and developed protective antibodies.",
+   "A 55-year-old man with chronic hepatitis B is evaluated for infectivity. Which serologic marker best reflects active viral replication and infectivity? — HBeAg (Hepatitis B e antigen). Its presence indicates active viral replication and high infectivity.",
+   "To manage a 3-day-old infant of a hepatitis B carrier mother, you need to... — Administer Hepatitis B immunoglobulin (HBIG) and the first dose of Hepatitis B vaccine within 24 hours of birth to prevent vertical transmission."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-21",
+  "checked": "2026-12-21"
+ }
 }

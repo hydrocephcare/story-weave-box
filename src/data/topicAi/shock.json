@@ -321,5 +321,418 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused bedside assessment is essential in low-resource settings where laboratory support may be limited. History should prioritise identifying the precipitating cause and assessing perfusion. Examination must systematically evaluate vital signs, perfusion status, and specific signs pointing to the shock subtype.",
+    "b": [
+     "Ask about the onset and duration of symptoms: sudden onset suggests obstructive or cardiogenic causes; gradual onset with fluid loss suggests hypovolaemic shock; fever and focus of infection suggest septic shock.",
+     "Document the '4 key questions': (1) Recent trauma or surgery? (2) History of vomiting/diarrhoea or oral intake? (3) Presence of fever, cough, or dysuria? (4) Obstetric history including recent delivery or pregnancy complications.",
+     "Assess perfusion: look for tachycardia, cool extremities, delayed capillary refill (>2 seconds), and altered mental state. These indicate compensatory mechanisms failing.",
+     "Examine for specific aetiological signs: purpura or rash suggesting meningococcemia; chest pain/radiation to back suggesting aortic dissection; abdominal distension or guarding suggesting intra-abdominal pathology; JVD suggesting cardiac failure.",
+     "Examination step-by-step: (a) Inspect skin for mottling, cyanosis, or rash; (b) Palpate JVD (elevated >3 cm above sternal angle indicates raised CVP); (c) Listen to heart for gallop rhythm or murmurs; (d) Listen to lungs for crackles or decreased air entry; (e) Feel peripheral pulses (absent or weak in severe hypovolaemia); (f) Test capillary refill time on the thenar eminence.",
+     "A positive tachycardia with cool extremities indicates sympathetic compensation; a positive JVD with tachycardia suggests cardiogenic or obstructive shock; a positive rash with fever suggests septic shock.",
+     "A bedside test cannot replace measurement of blood pressure or lactate; it also cannot differentiate between types of shock if the aetiology is mixed or if the patient is on beta-blockers which blunt the tachycardia response."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations confirm the diagnosis, identify the cause, and assess severity. In low-resource settings, focus on simple, available tests first. The 'table' below outlines the key tests, the clinical question they answer, and how to interpret the result.",
+    "b": [
+     "When a test is unavailable (e.g., no lactate machine): Use clinical surrogate signs. A capillary refill time >2 seconds, cool skin, and tachycardia proxy for elevated lactate. A BUN:Cr ratio >20:1 proxies for renal hypoperfusion.",
+     "Bedside ultrasound (if available): Focused Assessment with Sonography in Trauma (FAST) can detect free fluid (blood) in the abdomen; echocardiography can assess cardiac function and rule out tamponade.",
+     "Interpret thresholds consistently: Always record values the same way (e.g., 'Lactate >2 mmol/L', never 'lactate over 2').",
+     "Do not over-rely on isolated values; always correlate with clinical examination and response to intervention."
+    ],
+    "t": [
+     {
+      "a": "Hb / Haematocrit",
+      "b": "Anaemia severity and ongoing blood loss. Hb <7 g/dL suggests severe anaemia; falling Hb during resuscitation indicates ongoing haemorrhage."
+     },
+     {
+      "a": "Blood Urea Nitrogen (BUN) / Creatinine",
+      "b": "Renal perfusion and acute kidney injury. BUN:Creatinine ratio >20:1 suggests prerenal azotaemia (hypovolaemia); ratio <10:1 suggests intrinsic renal failure."
+     },
+     {
+      "a": "Serum Lactate",
+      "b": "Global tissue hypoxia. Lactate >2 mmol/L or a rising trend indicates inadequate perfusion; lactate >4 mmol/L carries high mortality. Trend is more important than single value."
+     },
+     {
+      "a": "Blood Gas (pH, pCO2)",
+      "b": "Metabolic acidosis and respiratory compensation. pH <7.20 indicates severe acidosis; expected pCO2 = 1.5 × HCO3- + 8 (±2)."
+     },
+     {
+      "a": "White Cell Count (WCC) / Neutrophil count",
+      "b": "Infection severity. WCC >15×10⁹/L or neutrophil count >7.5×10⁹/L suggests severe bacterial infection/sepsis."
+     },
+     {
+      "a": "Blood Culture",
+      "b": "Identification of causative organism in septic shock. Always take before antibiotics; a positive result guides targeted therapy."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Shock is classified by the underlying mechanism and staged by the degree of hemodynamic compromise. The following criteria help categorise the patient and guide intensity of treatment.",
+    "b": [
+     "Hypovolaemic shock: defined by a precipitating cause of volume loss (hemorrhage, dehydration) plus tachycardia, hypotension (MAP <65 mmHg), and signs of hypoperfusion (oliguria, altered consciousness).",
+     "Distributive (septic) shock: defined by sepsis with persisting hypotension (MAP <65 mmHg) requiring vasopressors to maintain MAP ≥65 mmHg, AND serum lactate >2 mmol/L despite adequate fluid resuscitation (Sepsis-3 criteria).",
+     "Cardiogenic shock: defined by acute heart failure with hypotension (MAP <65 mmHg), signs of end-organ hypoperfusion, and evidence of cardiac dysfunction (e.g., new ECG changes, echo showing reduced ejection fraction).",
+     "Obstructive shock: defined by mechanical obstruction of blood flow (e.g., tension pneumothorax, massive PE, cardiac tamponade) causing hypotension and distended neck veins (JVD).",
+     "Compensated shock: patient maintains normal blood pressure via sympathetic tone; presents with tachycardia, tachypnoea, cool extremities, and normal or elevated MAP.",
+     "Decompensated shock: blood pressure falls (hypotension); patient becomes oliguric, confused, and lactate rises. This is a medical emergency with high mortality.",
+     "Shock Index (SI): Heart rate (bpm) / Systolic BP (mmHg). SI >0.9 suggests significant hypovolaemia and higher risk of mortality; SI >1.0 indicates severe hypovolaemia.",
+     "qSOFA score: Used to identify possible sepsis outside ICU. Includes altered mental status, SBP ≤100 mmHg, and RR ≥22. A score ≥2 prompts suspicion of poor outcome."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions mimic shock but have different underlying mechanisms and require distinct management. Recognising these prevents misdiagnosis and inappropriate treatment.",
+    "b": [
+     "Differentiation relies on the presence or absence of hypotension, the response to fluid challenge, and specific associated features (e.g., rash in anaphylaxis, hyperpigmentation in adrenal crisis).",
+     "Always exclude obstructive causes (tension pneumothorax, cardiac tamponade) by clinical examination (JVD, tracheal deviation, absent breath sounds) before labelling shock as 'primary'."
+    ],
+    "t": [
+     {
+      "a": "Syncope / Vasovagal episode",
+      "b": "Sudden onset, triggered by pain, emotion, or standing. Patient recovers quickly with lying down. Consciousness returns fully. No persistent hypotension or lactate rise."
+     },
+     {
+      "a": "Anaphylaxis",
+      "b": "Acute onset after exposure to allergen. Features urticaria, angioedema, wheeze. Shock is distributive; look for rapid response to intramuscular adrenaline."
+     },
+     {
+      "a": "Adrenal crisis (Addisonian crisis)",
+      "b": "Chronic fatigue, weight loss, hyperpigmentation. Precipitated by stress/infection. Presents with hypotension, hyponatremia, hyperkalemia. History of adrenal disease or sudden withdrawal of steroids."
+     },
+     {
+      "a": "Severe hypertension (Hypertensive emergency)",
+      "b": "Severe headache, confusion, visual disturbances. BP >>180/120 mmHg. Target organ damage (retinopathy, encephalopathy) is key differentiator from shock."
+     },
+     {
+      "a": "Sepsis without shock",
+      "b": "Infection with systemic inflammatory response (fever, tachycardia, WCC abnormal) but MAP remains normal. Requires early antibiotics but not necessarily vasopressors."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Shock management follows a structured sequence to restore perfusion while identifying the underlying cause. In low-resource settings, prioritise interventions that can be performed immediately at the bedside.",
+    "b": [
+     "Assess ABCs and secure the airway; give high-flow oxygen if available and the patient is hypoxic.",
+     "Establish two large-bore intravenous lines; begin rapid crystalloid infusion (balanced salt solution if possible) to restore circulating volume.",
+     "Apply cardiac monitoring (ECG, continuous non-invasive blood pressure) and measure lactate if a meter is available; a rising lactate signals ongoing anaerobic metabolism.",
+     "Identify and treat the cause: control bleeding, treat infection with appropriate antibiotics, relieve obstruction (e.g. needle decompression for tension pneumothorax), or support the failing heart.",
+     "If blood pressure remains low after initial fluids, consider vasopressors (norepinephrine or vasopressin) to maintain target MAP ≥65 mmHg.",
+     "Reassess the patient continuously; escalate to ICU or referral if urine output falls, consciousness deteriorates, or shock persists despite interventions."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacotherapy in shock aims to restore tissue perfusion. The choice of drug depends on the shock type and patient comorbidities. Always balance the benefit of raising blood pressure against the risk of reducing organ blood flow.",
+    "b": [
+     "Crystalloids (normal saline, Ringer's lactate): expand intravascular volume; large volumes may cause dilution or hyperchloraemic acidosis, balanced solutions reduce this risk.",
+     "Colloids (human albumin, hydroxyethyl starch): used when large volumes of crystalloid are required; hydroxyethyl starch is associated with renal injury and is generally avoided in critical care.",
+     "Vasopressors (norepinephrine, vasopressin): cause arterial vasoconstriction to increase MAP; norepinephrine is first-line in distributive shock but may increase myocardial oxygen demand in cardiogenic shock.",
+     "Inotropes (dobutamine, milrinone): increase cardiac contractility and output; useful in cardiogenic shock or septic shock with myocardial dysfunction, but can cause tachycardia.",
+     "Corticosteroids (hydrocortisone): considered only in refractory septic shock when vasopressor requirements are high; they have limited benefit in other shock types and can worsen glucose control.",
+     "Avoid rapid fluid boluses in patients with cardiac dysfunction or renal failure; diuretics may be needed if fluid overload develops."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Shock is a dynamic state; complications arise from prolonged hypoperfusion, treatment effects, or the underlying disease. Early recognition prevents irreversible organ damage.",
+    "b": [
+     "Acute kidney injury: oliguria, rising creatinine, and urine output <0.5 ml/kg/h; often reversible if perfusion is restored within 24–48 hours.",
+     "Metabolic acidosis: lactate accumulation and bicarbonate loss; severe acidosis (pH <7.20) impairs cardiac contractility and may require buffering in intensive care.",
+     "Coagulopathy: consumption of clotting factors and platelets; manifests as bleeding from sites or oozing from wounds; may require blood product transfusion.",
+     "Adult respiratory distress syndrome (ARDS): fluid overload or sepsis-related lung injury; presents with hypoxemia and bilateral infiltrates on chest X-ray.",
+     "Gastrointestinal bleeding or perforation: mucosal ischemia can lead to stress ulcers or bowel necrosis; monitor stool for occult blood and abdominal signs.",
+     "Escalation trigger: failure to achieve target MAP after 30–60 minutes of fluids and vasopressors, new-onset encephalopathy, or need for mechanical ventilation."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the presentation, interpretation of signs, and choice of treatment in shock. Recognising these is essential for safe care in low-resource hospitals.",
+    "b": [
+     "HIV infection: may mask typical infection signs; patients can present with atypical sepsis or opportunistic infections; antiretroviral status affects drug metabolism and immune recovery.",
+     "Tuberculosis: can cause tuberculous pericarditis (obstructive shock) or military TB (distributive shock); night sweats and weight loss may point to a chronic process.",
+     "Malnutrition and anaemia: reduced oxygen-carrying capacity compounds tissue hypoxia; may present with shock at lower volumes of blood loss or dehydration.",
+     "Pregnancy: aortocaval compression in late pregnancy reduces venous return; peripartum cardiomyopathy is a cause of cardiogenic shock; consider amniotic fluid embolism if sudden collapse occurs.",
+     "Diabetes mellitus: autonomic neuropathy can blunt tachycardia and vasoconstriction; patients may present with 'cold' shock without typical tachycardia; monitor for hyperosmolar state.",
+     "Drugs and herbal remedies: some traditional medicines contain vasoconstrictors or cardiotoxins; recreational drugs (cocaine, amphetamines) cause tachyarrhythmic shock.",
+     "Alcohol intoxication: may mimic septic shock with vasodilation; withdrawal can precipitate sympathetic surge and hypertension.",
+     "Age extremes: infants and children compensate longer but decompensate rapidly; elderly have reduced cardiac reserve and comorbidities that limit fluid tolerance."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the physiological and pathological features of these groups. What is safe for a healthy adult may be harmful in these populations.",
+    "b": [
+     "Children: use age-appropriate fluid resuscitation (20 ml/kg bolus of isotonic crystalloid); reassess after each bolus; shock in children is most commonly hypovolaemic from diarrhoea or sepsis.",
+     "Pregnancy: place the woman in left lateral tilt to relieve aortocaval compression; administer oxygen; consider rapid caesarean delivery if peripartum cardiomyopathy or amniotic fluid embolism is suspected.",
+     "Elderly: start with smaller fluid volumes (10 ml/kg); avoid excessive crystalloid to prevent pulmonary oedema; monitor for confusion as a sign of hypoperfusion rather than delirium.",
+     "People with HIV: assess CD4 count and viral load; prophylaxis for opportunistic infections (e.g. PCP, TB) may be needed; drug interactions between antiretrovirals and vasopressors must be checked.",
+     "Low-resource settings: prioritise rapid assessment, early antibiotics for suspected sepsis, and safe blood transfusion; limited ICU capacity means early escalation and community-based prevention (vaccines, clean delivery) are vital."
+    ]
+   }
+  ],
+  "facts": [
+   "Shock is defined as acute circulatory failure with inadequate tissue perfusion and cellular oxygen delivery.",
+   "Four major types in low-resource settings: hypovolaemic, distributive (septic), cardiogenic, obstructive.",
+   "Early (compensated) phase: sympathetic activation, tachycardia, peripheral vasoconstriction, blood pressure may be normal.",
+   "Late (decompensated) phase: hypotension, lactate >2 mmol/L, metabolic acidosis, organ dysfunction.",
+   "Mixed or undifferentiated shock is common when the primary cause is not immediately clear.",
+   "Hypovolaemic causes: severe diarrhoea (cholera, dysentery), vomiting, malaria-related dehydration, postpartum haemorrhage.",
+   "Septic (distributive) causes: bacterial sepsis (typhoid, pneumonia, UTI), malaria, HIV-related opportunistic infections.",
+   "Cardiogenic causes: rheumatic heart disease with acute valve failure, peripartum cardiomyopathy, myocardial infarction.",
+   "Obstructive causes: massive pulmonary embolism, tension pneumothorax, cardiac tamponade (often tuberculous pericarditis).",
+   "Shock Index = Heart Rate (bpm) / Systolic BP (mmHg); a value >0.9 indicates high risk of mortality in trauma."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used for standard tuberculosis treatment."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define shock and state the four major types encountered in low-resource hospitals.",
+    "a": "Shock is acute circulatory failure with inadequate tissue perfusion and cellular oxygen delivery. The four major types are hypovolaemic, distributive (septic), cardiogenic, and obstructive.",
+    "hot": true
+   },
+   {
+    "q": "A 28-year-old farmer presents with 2 days of profuse watery diarrhoea, tachycardia 120 bpm, cold extremities, and a blood pressure of 95/60 mmHg. What type of shock is most likely, and what is the immediate next step?",
+    "a": "Most likely hypovolaemic shock secondary to severe diarrhoea. Immediate next step is rapid intravenous fluid resuscitation with crystalloids (e.g., normal saline or Ringer's lactate).",
+    "hot": true
+   },
+   {
+    "q": "A postpartum woman has a hard, tender uterus, fetal demise, and a blood pressure of 80/50 mmHg. What type of shock is this, and what is the immediate management?",
+    "a": "This is hypovolaemic shock due to postpartum haemorrhage. Immediate management is uterine massage, resuscitation with IV fluids, and urgent exploration if bleeding continues.",
+    "hot": true
+   },
+   {
+    "q": "A patient with known HIV presents with fever, hypotension, and a lactate of 5 mmol/L. Blood cultures grow Streptococcus pneumoniae. What type of shock is this, and which antibiotic is first-line?",
+    "a": "This is septic (distributive) shock. First-line antibiotic is typically a third-generation cephalosporin such as ceftriaxone, covering common bacterial pathogens.",
+    "hot": true
+   },
+   {
+    "q": "A patient with massive hemorrhage has a Shock Index of 1.2. Which statement best reflects this finding?",
+    "a": "A Shock Index of 1.2 indicates that the heart rate is 20% higher than the systolic blood pressure would predict, reflecting significant compensatory tachycardia and high risk of decompensation.",
+    "hot": true
+   },
+   {
+    "q": "A 30-year-old man is brought to the ED after a motor-vehicle collision. He is alert but tachycardic (HR 120 bpm) with a systolic BP of 110 mmHg. Capillary refill is 4 s and his skin is cool. Which type of shock is most likely?",
+    "a": "This is most likely hypovolaemic shock from internal bleeding. The cool skin and delayed capillary refill indicate peripheral vasoconstriction and inadequate perfusion.",
+    "hot": true
+   },
+   {
+    "q": "A 28-year-old woman presents with sudden hypotension, urticaria and wheeze after a bee sting. Which shock type is most likely?",
+    "a": "This is anaphylactic shock, a severe allergic reaction causing massive mast cell degranulation, distributive shock with vasodilation and increased vascular permeability.",
+    "hot": true
+   },
+   {
+    "q": "A 50-year-old man with septic shock has a qSOFA score of 2. Which of the following is the most appropriate initial antibiotic choice?",
+    "a": "The most appropriate initial antibiotic choice is broad-spectrum coverage targeting likely pathogens; typically a combination or a third-generation cephalosporin plus a fluoroquinolone or aminoglycoside based on local resistance patterns.",
+    "hot": true
+   },
+   {
+    "q": "A 70-year-old man with a ruptured abdominal aortic aneurysm is hypotensive. Which of the following is the most likely cause of his shock?",
+    "a": "The most likely cause is massive internal haemorrhage from the ruptured aneurysm leading to hypovolaemic shock.",
+    "hot": true
+   },
+   {
+    "q": "A 60-year-old woman with septic shock has a MAP of 55 mmHg. Which vasopressor is first-line to maintain MAP ≥65 mmHg?",
+    "a": "Norepinephrine is the first-line vasopressor to maintain MAP ≥65 mmHg in septic shock.",
+    "hot": true
+   },
+   {
+    "q": "State the Sepsis-3 definition of septic shock, including the haemodynamic and biochemical criteria.",
+    "a": "Septic shock is defined as a sepsis-induced circulatory failure characterized by persisting hypotension requiring vasopressives to maintain MAP ≥65 mmHg and serum lactate >2 mmol/L despite fluid resuscitation.",
+    "hot": true
+   },
+   {
+    "q": "Compare and contrast spinal shock and neurogenic shock based on their features, levels, and duration.",
+    "a": "Spinal shock is a temporary loss of all neurological function below the level of injury, lasting weeks, with areflexia; neurogenic shock is specifically hypotension and bradycardia due to loss of sympathetic tone, often with warm extremities.",
+    "hot": true
+   },
+   {
+    "q": "Explain the pathophysiology of shock in upper gastrointestinal bleeding.",
+    "a": "Upper GI bleeding leads to hypovolaemic shock through acute blood loss; the severity depends on the rate and volume of bleeding, with potential for rapid hemodynamic decompensation if not resuscitated.",
+    "hot": true
+   },
+   {
+    "q": "Define pediatric shock and outline the three stages of its progression.",
+    "a": "Pediatric shock is defined as inadequate tissue perfusion in infants and children. The three stages are: compensated (early), decompensated (late), and irreversible (end-stage with multi-organ failure).",
+    "hot": true
+   },
+   {
+    "q": "A patient with pericardial effusion from tuberculous pericarditis presents with hypotension and muffled heart sounds. What type of shock is this, and what is the immediate intervention?",
+    "a": "This is obstructive shock (cardiac tamponade). Immediate intervention is emergency pericardiocentesis to relieve cardiac compression.",
+    "hot": true
+   },
+   {
+    "q": "In a resource-limited ward, lactate measurement is unavailable. Which bedside surrogate can indicate shock severity?",
+    "a": "Bedside surrogates include tachycardia, prolonged capillary refill time (>2 s), cool extremities, and hypotension; these indicate the compensatory or decompensated state.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 60-year-old man with perforated duodenal ulcer is in septic shock. Which of the following is the best initial fluid choice?",
+    "o": [
+     "A. 5% Dextrose in Water",
+     "B. Normal Saline",
+     "C. Colloid (Haesstarch)",
+     "D. Blood transfusion"
+    ],
+    "a": 1,
+    "e": "Normal saline is the recommended initial crystalloid for fluid resuscitation in septic shock."
+   },
+   {
+    "q": "A patient with massive hemorrhage has a Shock Index of 1.2. Which statement best reflects this finding?",
+    "o": [
+     "A. The patient is normotensive and stable",
+     "B. The heart rate is significantly elevated relative to the systolic pressure, indicating compensatory tachycardia",
+     "C. The patient has neurogenic shock",
+     "D. The lactate is normal"
+    ],
+    "a": 1,
+    "e": "A Shock Index >0.9 indicates that the heart rate is disproportionately high compared to the systolic blood pressure, reflecting significant compensatory mechanisms and high mortality risk."
+   },
+   {
+    "q": "A 30-year-old man is brought to the ED after a motor-vehicle collision. He is alert but tachycardic (HR 120 bpm) with a systolic BP of 110 mmHg. Capillary refill is 4 s and his skin is cool. Which type of shock is most likely?",
+    "o": [
+     "A. Anaphylactic",
+     "B. Cardiogenic",
+     "C. Hypovolaemic",
+     "D. Obstructive"
+    ],
+    "a": 2,
+    "e": "The presentation of tachycardia, cool skin, and delayed capillary refill after trauma is classic for hypovolaemic shock from hemorrhage."
+   },
+   {
+    "q": "A 28-year-old woman presents with sudden hypotension, urticaria and wheeze after a bee sting. Which shock type is most likely?",
+    "o": [
+     "A. Hypovolaemic",
+     "B. Septic",
+     "C. Anaphylactic",
+     "D. Cardiogenic"
+    ],
+    "a": 2,
+    "e": "The acute onset of hypotension, urticaria, and wheeze following a sting is pathognomonic for anaphylactic (allergic) shock."
+   },
+   {
+    "q": "A 50-year-old man with septic shock has a qSOFA score of 2. Which of the following is the most appropriate initial antibiotic choice?",
+    "o": [
+     "A. Oral Paracetamol",
+     "B. Intramuscular Vitamin C",
+     "C. Intravenous Broad-spectrum Antibiotics",
+     "D. High-flow Nasal Oxygen"
+    ],
+    "a": 2,
+    "e": "A qSOFA score of 2 indicates high risk of poor outcome in sepsis; immediate intravenous broad-spectrum antibiotics are the cornerstone of initial management."
+   },
+   {
+    "q": "A 70-year-old man with a ruptured abdominal aortic aneurysm is hypotensive. Which of the following is the most likely cause of his shock?",
+    "o": [
+     "A. Distributive shock",
+     "B. Obstructive shock",
+     "C. Hypovolaemic shock",
+     "D. Neurogenic shock"
+    ],
+    "a": 2,
+    "e": "A ruptured AAA causes massive internal bleeding, leading to hypovolaemic shock due to acute blood loss."
+   },
+   {
+    "q": "A 60-year-old woman with septic shock has a MAP of 55 mmHg. Which vasopressor is first-line to maintain MAP ≥65 mmHg?",
+    "o": [
+     "A. Dopamine",
+     "B. Epinephrine",
+     "C. Norepinephrine",
+     "D. Phenylephrine"
+    ],
+    "a": 2,
+    "e": "Norepinephrine is the first-line vasopressor in septic shock to target a MAP of at least 65 mmHg due to its potent alpha-adrenergic effects with less tachycardia."
+   },
+   {
+    "q": "State the Sepsis-3 definition of septic shock, including the haemodynamic and biochemical criteria.",
+    "o": [
+     "A. Infection plus SIRS criteria",
+     "B. Sepsis-induced hypotension requiring fluids only",
+     "C. Sepsis-induced circulatory failure persisting despite fluid resuscitation with lactate >2 mmol/L and MAP <65 on vasopressors",
+     "D. Any patient with fever and tachycardia"
+    ],
+    "a": 2,
+    "e": "Sepsis-3 defines septic shock as sepsis-induced circulatory failure persisting despite adequate fluid resuscitation, requiring vasopressors to maintain MAP ≥65 mmHg and serum lactate >2 mmol/L."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28-year-old farmer presents with 2 days of profuse watery diarrhoea, tachycardia 120 bpm, cold extremities, and a blood pressure of 95/60 mmHg.",
+    "qs": [
+     {
+      "q": "What type of shock is most likely, and what is the immediate next step in management?",
+      "a": "Most likely hypovolaemic shock secondary to severe diarrhoea. Immediate next step is rapid intravenous fluid resuscitation with crystalloids (normal saline or Ringer's lactate)."
+     },
+     {
+      "q": "Which laboratory finding would help confirm the severity of shock in this patient?",
+      "a": "Serum lactate would be expected to be elevated (>2 mmol/L), indicating anaerobic metabolism and severe tissue hypoperfusion."
+     },
+     {
+      "q": "If the patient develops oliguria, what organ system is primarily affected, and what is the likely mechanism?",
+      "a": "Renal system is primarily affected; the mechanism is renal hypoperfusion leading to acute tubular necrosis due to sustained hypoxia."
+     }
+    ]
+   },
+   {
+    "v": "A postpartum woman has a hard, tender uterus, fetal demise, and a blood pressure of 80/50 mmHg.",
+    "qs": [
+     {
+      "q": "What type of shock is this, and what is the immediate management?",
+      "a": "This is hypovolaemic shock due to postpartum haemorrhage. Immediate management is uterine massage, resuscitation with IV fluids, and urgent exploration if bleeding continues."
+     },
+     {
+      "q": "Which two clinical signs would you look for to assess the severity of the haemorrhage?",
+      "a": "Tachycardia and falling blood pressure; additionally, cool clammy skin and delayed capillary refill indicate worsening hypoperfusion."
+     },
+     {
+      "q": "What is the most common cause of postpartum haemorrhage in this setting, and how can it be prevented?",
+      "a": "The most common cause is uterine atony; it can be prevented by active management of the third stage of labour, including oxytocic administration and controlled cord traction."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing the types of shock: hypovolaemic vs. distributive vs. cardiogenic vs. obstructive; always identify the primary mechanism first.",
+   "Relying on blood pressure alone to diagnose shock; early compensated shock may have normal blood pressure despite severe perfusion deficits.",
+   "Using Shock Index >0.9 as a definitive diagnosis; it is a risk-stratification tool, not a diagnostic criterion.",
+   "Delaying fluid resuscitation in hypovolaemic shock; early aggressive crystalloid infusion is life-saving.",
+   "Giving inappropriate vasopressors (e.g., phenylephrine) as first-line in septic shock; norepinephrine is preferred.",
+   "Ignoring lactate measurement; lactate >2 mmol/L is a key marker of shock severity and tissue hypoxia.",
+   "Misidentifying obstructive shock (e.g., tension pneumothorax) as hypovolaemic; always look for tracheal deviation, absent breath sounds.",
+   "Failing to treat the underlying cause; antibiotics for sepsis, blood for hemorrhage, surgery for obstruction, inotropes for cardiogenic."
+  ],
+  "exam": [
+   "Define shock and state the four major types encountered in low-resource hospitals. — Shock is acute circulatory failure with inadequate tissue perfusion and cellular oxygen delivery. The four major types are hypovolaemic, distributive (septic), cardiogenic, and obstructive.",
+   "A 28-year-old farmer presents with 2 days of profuse watery diarrhoea, tachycardia 120 bpm, cold extremities, and a blood pressure of 95/60 mmHg. What type of shock is most likely, and what is the immediate next step? — Most likely hypovolaemic shock secondary to severe diarrhoea. Immediate next step is rapid intravenous fluid resuscitation with crystalloids (e.g., normal saline or Ringer's lactate).",
+   "A postpartum woman has a hard, tender uterus, fetal demise, and a blood pressure of 80/50 mmHg. What type of shock is this, and what is the immediate management? — This is hypovolaemic shock due to postpartum haemorrhage. Immediate management is uterine massage, resuscitation with IV fluids, and urgent exploration if bleeding continues.",
+   "A patient with known HIV presents with fever, hypotension, and a lactate of 5 mmol/L. Blood cultures grow Streptococcus pneumoniae. What type of shock is this, and which antibiotic is first-line? — This is septic (distributive) shock. First-line antibiotic is typically a third-generation cephalosporin such as ceftriaxone, covering common bacterial pathogens.",
+   "A patient with massive hemorrhage has a Shock Index of 1.2. Which statement best reflects this finding? — A Shock Index of 1.2 indicates that the heart rate is 20% higher than the systolic blood pressure would predict, reflecting significant compensatory tachycardia and high risk of decompensation.",
+   "A 30-year-old man is brought to the ED after a motor-vehicle collision. He is alert but tachycardic (HR 120 bpm) with a systolic BP of 110 mmHg. Capillary refill is 4 s and his skin is cool. Which type of shock is most likely? — This is most likely hypovolaemic shock from internal bleeding. The cool skin and delayed capillary refill indicate peripheral vasoconstriction and inadequate perfusion.",
+   "A 28-year-old woman presents with sudden hypotension, urticaria and wheeze after a bee sting. Which shock type is most likely? — This is anaphylactic shock, a severe allergic reaction causing massive mast cell degranulation, distributive shock with vasodilation and increased vascular permeability.",
+   "A 50-year-old man with septic shock has a qSOFA score of 2. Which of the following is the most appropriate initial antibiotic choice? — The most appropriate initial antibiotic choice is broad-spectrum coverage targeting likely pathogens; typically a combination or a third-generation cephalosporin plus a fluoroquinolone or aminoglycoside based on local resistance patterns.",
+   "A 70-year-old man with a ruptured abdominal aortic aneurysm is hypotensive. Which of the following is the most likely cause of his shock? — The most likely cause is massive internal haemorrhage from the ruptured aneurysm leading to hypovolaemic shock.",
+   "A 60-year-old woman with septic shock has a MAP of 55 mmHg. Which vasopressor is first-line to maintain MAP ≥65 mmHg? — Norepinephrine is the first-line vasopressor to maintain MAP ≥65 mmHg in septic shock.",
+   "State the Sepsis-3 definition of septic shock, including the haemodynamic and biochemical criteria. — Septic shock is defined as a sepsis-induced circulatory failure characterized by persisting hypotension requiring vasopressives to maintain MAP ≥65 mmHg and serum lactate >2 mmol/L despite fluid resuscitation.",
+   "Compare and contrast spinal shock and neurogenic shock based on their features, levels, and duration. — Spinal shock is a temporary loss of all neurological function below the level of injury, lasting weeks, with areflexia; neurogenic shock is specifically hypotension and bradycardia due to loss of sympathetic tone, often with warm extremities.",
+   "Explain the pathophysiology of shock in upper gastrointestinal bleeding. — Upper GI bleeding leads to hypovolaemic shock through acute blood loss; the severity depends on the rate and volume of bleeding, with potential for rapid hemodynamic decompensation if not resuscitated.",
+   "Define pediatric shock and outline the three stages of its progression. — Pediatric shock is defined as inadequate tissue perfusion in infants and children. The three stages are: compensated (early), decompensated (late), and irreversible (end-stage with multi-organ failure)."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-21",
+  "checked": "2026-12-21"
+ }
 }
