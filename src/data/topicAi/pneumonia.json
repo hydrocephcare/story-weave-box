@@ -415,5 +415,430 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused clinical assessment is essential before ordering investigations. In low-resource settings, a thorough history and bedside examination often provide sufficient information to diagnose pneumonia and assess severity, guiding whether the patient can be managed at home or requires hospital admission.",
+    "b": [
+     "Onset and duration: Ask about sudden onset of fever, chills, and productive cough. Note how quickly symptoms developed and if they are worsening.",
+     "Sputum character: Ask about the colour and consistency of cough sputum. Rust-coloured or green sputum suggests bacterial infection, while blood-stained sputum requires urgent exclusion of TB or malignancy.",
+     "Systemic symptoms: enquire about rigors (shaking chills), high fever, chest pain (especially when breathing deeply), and shortness of breath on minimal exertion.",
+     "Risk factors: inquire about age (under 2 or over 60), smoking history, chronic lung disease (e.g. asthma, COPD), immune status (e.g. HIV), and recent aspiration events.",
+     "Examination step-by-step:",
+     "1. Inspection: Look for respiratory distress (use of accessory muscles, tracheal tug, cyanosis).",
+     "2. Palpation: Feel for tactile fremitus (increased over consolidation, decreased over effusion/atelectasis).",
+     "3. Percussion: Tap the chest. Note resonant note over healthy lung, dull note over consolidation, and hyper-resonant note over pneumothorax or large bullae.",
+     "4. Auscultation: Listen for bronchial breathing (loud, high-pitched inspiration heard over consolidated lung), crackles (fine or coarse) indicating fluid in alveoli, and decreased breath sounds over the affected area.",
+     "5. Look for added signs: Clubbing (suggests chronic disease), finger clubbing or central cyanosis (severe hypoxaemia).",
+     "Bedside test cannot tell you: A bedside examination cannot visualise the lung parenchyma directly, cannot identify the specific causative organism, and cannot reliably distinguish between viral and bacterial aetiology based on signs alone."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations confirm the diagnosis, identify the causative organism where possible, and assess organ function and severity. In settings where advanced tests are unavailable, rely on basic bedside and imaging tools.",
+    "t": [
+     {
+      "a": "Chest X-ray (postero-anterior view)",
+      "b": "Does it show consolidation (white area) or pleural effusion? Consolidation confirms pneumonia. Look for air-fluid level if empyema is suspected. If X-ray is normal but clinical suspicion is high, repeat in 48-72 hours or consider ultrasound."
+     },
+     {
+      "a": "Pulse Oximetry (SpO₂)",
+      "b": "What is the oxygen saturation on room air? Severe hypoxaemia is SpO₂ < 90%. This indicates the need for supplemental oxygen and hospital admission. Always compare with clinical signs of distress."
+     },
+     {
+      "a": "C-reactive protein (CRP) or Procalcitonin (PCT)",
+      "b": "What is the inflammatory marker? CRP rises within 6-24 hours of infection; PCT is more specific for bacterial aetiology and helps decide if antibiotics are needed. Both are supportive; treatment decisions should not rely on them alone."
+     },
+     {
+      "a": "Full Blood Count (FBC)",
+      "b": "Is the white cell count elevated? Bacterial pneumonia often shows neutrophilia (high neutrophils). Viral pneumonia may show lymphopenia or normal counts. Haemoconcentration may occur due to dehydration from tachypnoea."
+     },
+     {
+      "a": "Sputum Gram stain and culture",
+      "b": "What bacteria are growing? Gram stain helps identify the likely organism (e.g. Gram-positive cocci for Strep pneumo). Culture is the gold standard but takes 24-48 hours; results may not change initial empiric therapy in resource-limited settings."
+     },
+     {
+      "a": "Arterial Blood Gas (ABG)",
+      "b": "Is the patient hypoxaemic (low PaO₂) or retaining CO₂ (high PaCO₂)? In severe pneumonia, you typically see low PaO₂ with low or normal PaCO₂ (tachypnoea blowing off CO₂). High PaCO₂ indicates respiratory fatigue and is a red flag for ICU admission."
+     },
+     {
+      "a": "Rapid diagnostic tests (e.g. urine antigen for Legionella/S. pneumoniae)",
+      "b": "Are specific atypical organisms present? These are helpful adjuncts but negative results do not exclude pneumonia. They are most useful in severe community-acquired pneumonia requiring ICU care."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Diagnosis is clinical, supported by chest X-ray. Severity assessment determines the setting of care (home vs hospital). The following criteria help identify patients at high risk of poor outcome.",
+    "b": [
+     "Diagnosis requires: Acute onset of respiratory symptoms (cough, breathlessness) plus either fever/chills or hypothermia, and a new infiltrate on chest imaging (X-ray or clinical signs if imaging unavailable).",
+     "Severity markers (use 2 or more to define severe CAP):",
+     "- Respiratory rate ≥ 30 breaths/minute.",
+     "- Oxygen saturation < 90% on room air (or PaO₂ < 60 mmHg).",
+     "- Systolic blood pressure < 90 mmHg (or diastolic < 60 mmHg).",
+     "- Altered mental status (confusion, disorientation) not attributable to other causes.",
+     "- Inability to maintain oral intake (cannot eat or drink) due to respiratory distress.",
+     "Outpatient (home) management: Patient is stable, can take oral antibiotics, has no severity markers, and has reliable follow-up.",
+     "Inpatient management: Patient has one or more severity markers, is unable to swallow, or has comorbidities requiring observation.",
+     "If oxygen saturation is available and is ≥ 95% with RR < 25 and BP normal, the patient may be safely managed as an outpatient regardless of age."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions mimic pneumonia, and it is important to exclude them to avoid unnecessary antibiotic use and delayed treatment of the true cause.",
+    "t": [
+     {
+      "a": "Acute Bronchitis",
+      "b": "Points to it: Cough is the dominant symptom, usually without fever or with low-grade fever. Breath sounds are typically clear or have scattered wheeze/coarse crackles, but bronchial breathing is absent. Chest X-ray is usually normal."
+     },
+     {
+      "a": "Pulmonary Tuberculosis (TB)",
+      "b": "Points to it: Chronic symptoms (cough > 2 weeks), night sweats, weight loss, haemoptysis (blood-stained sputum). Upper lobe predominance on X-ray (though any lobe can be involved). History of contact with TB or living in endemic area."
+     },
+     {
+      "a": "Congestive Heart Failure (CHF)",
+      "b": "Points to it: History of heart disease, orthopnoea (breathlessness when lying flat), paroxysmal nocturnal dyspnoema, bilateral basal crackles, and cardiomegaly on X-ray. JVP may be elevated."
+     },
+     {
+      "a": "Lung Abscess",
+      "b": "Points to it: Foul-smelling sputum, weight loss, often a history of poor dental hygiene, aspiration, or alcoholism. X-ray may show a cavitary lesion with an air-fluid level."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures no critical step is missed, from initial assessment to definitive care. In low-resource settings, prioritise oxygen and referral while awaiting transfer.",
+    "b": [
+     "First things first: Assess airway, breathing, and circulation; give high-flow oxygen if SpO₂ < 90% or central cyanosis is present; establish IV access; send blood for culture and basic labs before antibiotics.",
+     "Definitive treatment: Start empiric antibiotics within 2 hours of admission for severe pneumonia; amoxicillin is preferred as first-line where Streptococcus pneumoniae is the likely cause; add a macrolide if atypical coverage is suspected or local resistance is high.",
+     "Monitoring: Track respiratory rate, heart rate, temperature, SpO₂, and level of consciousness every 2-4 hours; monitor urine output and vital signs for improvement or deterioration; repeat chest X-ray if no clinical improvement after 48-72 hours.",
+     "When to escalate or refer: Escalate to ICU if SpO₂ remains < 90% on oxygen, conscious level drops, systolic BP < 90 mmHg, or respiratory failure develops; refer urgently if oxygen, IV drugs, or monitoring are unavailable and the patient is high risk (e.g., age > 60, comorbidities)."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding antibiotic pharmacology helps choose the right agent and manage side-effects. Always consider local resistance patterns and patient allergies.",
+    "b": [
+     "Amoxicillin: Inhibits bacterial cell wall synthesis; effective against Streptococcus pneumoniae; generally well-tolerated; avoid in penicillin-allergic patients due to risk of cross-reactivity.",
+     "Macrolides (e.g., azithromycin): Inhibit protein synthesis; cover atypical organisms like Mycoplasma and Legionella; common side-effects include gastrointestinal upset and QT prolongation; avoid in known macrolide resistance or as sole therapy for severe pneumococcal pneumonia.",
+     "Co-trimoxazole (Septrin): Inhibits folic acid synthesis; used as alternative in resource-limited settings or for Pneumocystis pneumonia prophylaxis; can cause hyperkalaemia, rash, or bone marrow suppression; monitor renal function.",
+     "What to do if treatment fails: Ensure adherence, check for drug interactions (e.g., antacids reducing absorption), rule out complications (empyema, effusion), and consider switching to a broader-spectrum agent if resistance is suspected."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Pneumonia can progress to life-threatening conditions; early recognition and escalation improve outcomes. In low-resource settings, watch for signs that cannot be managed locally.",
+    "b": [
+     "Parapneumonic effusion and empyema: Fluid collection in the pleural space; if infected (empyema) requires drainage; suspect if fever persists despite antibiotics, dullness to percussion, or reduced breath sounds at the base.",
+     "Respiratory failure: Defined by SpO₂ < 90% on oxygen or PaO₂ < 60 mmHg; may require non-invasive ventilation (NIV) or intubation; escalate early in severe cases or when oxygen is insufficient.",
+     "Septic shock: Systolic BP < 90 mmHg or drop > 40 mmHg from baseline, with signs of organ hypoperfusion (altered mental status, oliguria); requires aggressive fluid resuscitation and vasopressors in a critical care setting.",
+     "Lung abscess: Necrotic cavity formation, often from aspiration; suspect if productive cough with foul-smelling sputum or failure to improve after 1 week of antibiotics; may need CT scan or percutaneous drainage.",
+     "Empyema necessitans: Rare extension of infection through chest wall; presents as a chronic draining sinus; requires surgical intervention."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient factors such as HIV, TB, and malnutrition alter the pneumonia presentation, diagnostic results, and treatment choices. A high index of suspicion is needed in these groups.",
+    "b": [
+     "HIV infection: Impairs cell-mediated immunity; increases risk of atypical organisms (Pneumocystis jirovecii, Mycobacterium tuberculosis), bacterial pneumonia, and treatment failure; CD4 count guides prophylaxis and antiretroviral timing.",
+     "Tuberculosis: Must be excluded in endemic areas with chronic symptoms (> 2 weeks), night sweats, weight loss, or cavitary lesions on X-ray; TB can mimic pneumonia and requires specific antituberculous therapy, not standard antibiotics.",
+     "Malnutrition: Reduces immune reserves; increases risk of severe disease and prolonged recovery; assess weight loss, oedema, and mid-upper arm circumference; support with nutritional rehabilitation alongside antibiotics.",
+     "Diabetes mellitus: Impairs neutrophil function and wound healing; increases risk of bacteraemia and fungal complications; tight glycaemic control is important during acute illness; monitor for ketoacidosis if steroids are used.",
+     "Kidney or liver failure: Alters drug clearance (e.g., macrolides, co-trimoxazole); adjust doses based on creatinine or bilirubin; avoid nephrotoxic agents if possible; monitor renal function closely.",
+     "Pregnancy: Physiological changes increase oxygen demand and risk of respiratory compromise; amoxicillin and erythromycin are safe; avoid doxycycline and quinolones due to fetal risk; oxygen therapy is priority.",
+     "Age extremes: Elderly may present with confusion or hypothermia rather than fever; children may have faster respiratory rates as the primary sign; adjust severity criteria and dosing accordingly."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the specific needs of vulnerable populations to ensure safety and efficacy. Low-resource settings require pragmatic, guideline-based choices.",
+    "b": [
+     "Children: Most common cause is viral; bacterial pneumonia more common in infants < 2 months; use age-appropriate severity scores (e.g., IMCI); amoxicillin is first-line; advise home care with follow-up if able to drink, eat, and play.",
+     "Pregnancy: Increased risk of severe disease due to diaphragmatic elevation and reduced functional residual capacity; safe antibiotics include penicillins and macrolides; monitor fetal wellbeing if unwell; prioritise oxygen and early referral.",
+     "Elderly: Atypical presentation is common (confusion, falls, reduced appetite); higher baseline comorbidity; use severity criteria with caution; ensure adequate analgesia and mobility to prevent atelectasis; vaccinate against influenza and S. pneumoniae where possible.",
+     "People with HIV: Co-trimoxazole prophylaxis recommended if CD4 < 200 cells/µl; investigate for OIs if recurrent pneumonia; ART should be optimised; be aware of drug interactions between antibiotics and antiretrovirals.",
+     "Low-resource settings: Amoxicillin dispersible tablets are preferred for children; intramuscular benzathine penicillin for severe pneumococcal disease if IV access unavailable; oxygen concentrators are priority over cylinders where electricity exists; refer early if any severe sign present."
+    ]
+   }
+  ],
+  "facts": [
+   "Pneumonia is defined as infection of the alveoli with inflammatory fluid filling the air spaces.",
+   "Alveoli fill with fluid, displacing air; consolidation appears white (opaque) on chest X-ray.",
+   "Productive cough with purulent (green/yellow) sputum is the most common presenting symptom.",
+   "Fever, chills (rigors), and pleuritic chest pain frequently accompany bacterial pneumonia.",
+   "Tachypnoea (RR >= 30 breaths/min) is a key clinical sign of severe pneumonia.",
+   "SpO2 < 90% on room air indicates severe hypoxaemia requiring hospital admission.",
+   "Confusion or altered mental status in older patients suggests severe infection (sepsis).",
+   "Systolic BP < 90 mmHg indicates septic shock and requires urgent resuscitation.",
+   "Streptococcus pneumoniae is the most common cause of community-acquired pneumonia (CAP).",
+   "Haemophilus influenzae type b is a significant pathogen in unvaccinated populations."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to treat tuberculosis, not typical pneumonia."
+   },
+   {
+    "n": "SMART-COP",
+    "t": "Score to identify need for ICU admission in CAP: SBP, Mental status, Age, Respiratory rate, Oxygenation, Consolidation, Pleural effusion."
+   },
+   {
+    "n": "SMART",
+    "t": "Severity criteria: Systolic BP, Mental status, Age, Respiratory rate, Temperature."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is the most common cause of community-acquired pneumonia in adults?",
+    "a": "Streptococcus pneumoniae is the most common bacterial cause of community-acquired pneumonia in adults.",
+    "hot": true
+   },
+   {
+    "q": "A 60-year-old man with pneumonia has a PaO2 of 60 mmHg and SpO2 of 90%. Which factor most directly reduces his arterial oxygen content?",
+    "a": "The low PaO2 directly reduces the amount of oxygen dissolved in arterial blood, lowering arterial oxygen content.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Pneumonia with hyponatraemia, diarrhoea and confusion. Best diagnostic test?",
+    "a": "Urine Legionella antigen test or urinary Streptococcus pneumoniae antigen; also request sputum culture and serology for TB if chronic.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Haemolysis complicating Mycoplasma pneumonia is mediated by?",
+    "a": "Cold agglutinins (IgM antibodies) that cause agglutination and premature destruction of red blood cells.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Necrotising cavitating pneumonia after influenza in a young adult. Most likely cause?",
+    "a": "Staphylococcus aureus (including MRSA) is the most common cause of necrotising pneumonia following viral influenza.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Pneumonia with severe headache, relative bradycardia and raised transaminases after contact with parrots. Best treatment?",
+    "a": "Doxycycline or macrolide; consider Chlamydophila psittaci (parrot fever). Supportive care and symptomatic treatment.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "No improvement after 72 hours of appropriate antibiotics for pneumonia. Best next step?",
+    "a": "Reassess diagnosis (look for empyema, lung abscess, or resistant organisms); obtain repeat imaging and consider culture-directed therapy.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 60-year-old smoker has repeated pneumonia in the same lobe. Next step?",
+    "a": "Exclude lung cancer; request chest CT scan and consider fibreoptic bronchoscopy if mass suspected.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 40-year-old man with severe pneumonia on mechanical ventilation has ABG: pH 7.55, PaCO2 28 mmHg, HCO3- 22 mmol/L. Most likely cause of low PaCO2?",
+    "a": "Appropriate respiratory alkalosis due to compensatory hyperventilation from metabolic acidosis or sepsis.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "List the risk factors for Community-Acquired Pneumonia (CAP) as described in the notes.",
+    "a": "Key risk factors include age >60 years or <2 years, smoking, chronic lung disease (COPD, asthma), immunosuppression (HIV, chemotherapy), and aspiration risk.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "List the extrapulmonary features associated with Mycoplasma and Legionella pneumonia.",
+    "a": "Mycoplasma: rash (erythema multiforme), haemolytic anaemia, neurological symptoms. Legionella: GI symptoms (diarrhoea, nausea), confusion, elevated transaminases, relative bradycardia.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Discuss the clinical features, investigations, and general management of Community-Acquired Pneumonia (CAP).",
+    "a": "Clinical features: acute onset fever, cough, sputum, chest pain. Investigations: CXR showing consolidation, CBC (leukocytosis), blood cultures if severe. Management: empiric antibiotics (amoxicillin or doxycycline), oxygen if SpO2 <90%, fluids, and early escalation if worsening.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "List the four cardinal markers of severity in community-acquired pneumonia and state the clinical implication of having two or more of these markers.",
+    "a": "The four cardinal markers are: RR >= 30, SpO2 < 90%, confusion/altered mental status, and SBP < 90 mmHg. Having two or more suggests severe pneumonia requiring hospital admission and high-flow oxygen or ICU care.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is amoxicillin preferred over macrolides as first-line therapy in many settings?",
+    "a": "Amoxicillin has reliable coverage against Streptococcus pneumoniae, the most common cause, and lower resistance rates compared to macrolides in many regions.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What danger sign on examination suggests a parapneumonic effusion or empyema developing?",
+    "a": "Reduced breath sounds with dullness to percussion at the lung base, or new pleural effusion on imaging, suggests parapneumonic effusion; fever and chest pain may also be present.",
+    "hot": true
+   },
+   {
+    "q": "Which clinical feature reliably distinguishes pneumonia from acute bronchitis?",
+    "a": "Pneumonia typically shows focal signs on examination (reduced breath sounds, bronchial breathing or crackles) and consolidation on CXR, whereas bronchitis is often diffuse and CXR is usually normal.",
+    "hot": true
+   },
+   {
+    "q": "What is the recommended duration of antibiotic treatment for uncomplicated pneumonia in a previously healthy adult?",
+    "a": "5 to 7 days of appropriate antibiotics is non-inferior to longer courses; duration can be shortened if clinical stability is achieved.",
+    "hot": true
+   },
+   {
+    "q": "Why should cough suppressants be used cautiously in pneumonia?",
+    "a": "Coughing helps clear infectious secretions from the lungs; suppressing it may retain secretions and increase risk of complications atelectasis or empyema.",
+    "hot": true
+   },
+   {
+    "q": "What is the significance of rust-coloured sputum in the clinical assessment?",
+    "a": "Rust-coloured sputum is classically associated with Streptococcus pneumoniae infection, though it is not diagnostic on its own.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 65-year-old man presents with acute onset fever, productive cough, and rust-coloured sputum. Chest X-ray shows consolidation of the right lower lobe. Which of the following is the most likely causative organism? A) Mycoplasma pneumoniae B) Legionella pneumophila C) Streptococcus pneumoniae D) Haemophilus influenzae",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "Streptococcus pneumoniae is the most common cause of CAP and classically associated with rust-coloured sputum and lobar consolidation."
+   },
+   {
+    "q": "A previously healthy 25-year-old student develops fever, non-productive cough, and headache. Examination reveals bilateral basal crackles. Which investigation is most useful to confirm the diagnosis? A) Sputum culture B) Chest X-ray C) Blood culture D) PCR for viral respiratory pathogens",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "Chest X-ray showing consolidation is the key imaging finding that confirms the diagnosis of pneumonia when available."
+   },
+   {
+    "q": "A 70-year-old woman with pneumonia is found to have an SpO2 of 88% on room air. Her respiratory rate is 24/min. She is able to eat and drink. What is the most appropriate initial management? A) Discharge home with oral amoxicillin B) Admit to hospital for oxygen and IV antibiotics C) Prescribe a cough suppressant and discharge D) Order a CT scan immediately",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "SpO2 < 90% on room air is a severity marker indicating need for hospital admission and supplemental oxygen."
+   },
+   {
+    "q": "A 50-year-old man with HIV presents with subacute onset fever, weight loss, and productive cough. Sputum smear is negative for acid-fast bacilli. Which of the following is the most important next step? A) Start empirical anti-TB treatment B) Request Xpert MTB/RIF assay C) Request fungal serology D) Start high-dose corticosteroids",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "In endemic areas, TB must be excluded; Xpert MTB/RIF is the recommended rapid molecular test.",
+    "past": true
+   },
+   {
+    "q": "A young adult develops severe pneumonia 48 hours after confirmed influenza infection. Chest X-ray shows multiple cavitary lesions. Which organism is most likely responsible? A) Streptococcus pneumoniae B) Staphylococcus aureus C) Pseudomonas aeruginosa D) Klebsiella pneumoniae",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "Necrotising cavitating pneumonia is a well-known complication of severe influenza, most commonly caused by Staphylococcus aureus."
+   },
+   {
+    "q": "A patient with pneumonia develops confusion, low systolic BP (85 mmHg), and SpO2 89%. According to severity criteria, how many cardinal markers of severity are present? A) 1 B) 2 C) 3 D) 4",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "Confusion/altered mental status and SBP < 90 mmHg are two cardinal severity markers; SpO2 < 90% would be a third."
+   },
+   {
+    "q": "Rust-coloured sputum is classically associated with which of the following? A) Viral pneumonia B) Mycoplasma pneumoniae C) Streptococcus pneumoniae D) Pneumocystis jirovecii",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "Rust-coloured sputum is a classic clinical feature associated with Streptococcus pneumoniae infection."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 72-year-old retired teacher presents with 3 days of high fever, rigors, and productive cough with green sputum. He has a history of hypertension and smoking. He appears unwell, temperature 38.8°C, RR 28/min, HR 102/min, BP 110/70 mmHg, SpO2 93% on room air. Chest examination reveals reduced breath sounds and bronchial breathing over the right base with coarse crackles. Chest X-ray shows consolidation of the right lower lobe.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and what is the most common causative organism?",
+      "a": "The most likely diagnosis is community-acquired pneumonia (CAP). The most common causative organism is Streptococcus pneumoniae."
+     },
+     {
+      "q": "Identify two severity markers from the presentation and explain the clinical implication.",
+      "a": "Tachypnoea (RR 28/min, near the cutoff of 30) and SpO2 93% (near the 90% threshold). Having one marker suggests increased risk; if two or more were present, hospital admission and oxygen would be indicated."
+     },
+     {
+      "q": "What is the recommended first-line antibiotic treatment for this patient?",
+      "a": "Amoxicillin is the recommended first-line empiric therapy against Streptococcus pneumoniae; if Mycoplasma or Legionella is suspected, a macrolide could be added."
+     }
+    ]
+   },
+   {
+    "v": "A 45-year-old male accountant presents with a 5-day history of fever, non-productive cough, and headache. He recently acquired pet parrots. He is systemically well with temperature 38.1°C, RR 16/min, HR 88/min, BP 120/80 mmHg, SpO2 96% on room air. Chest examination is largely clear with few crackles at the base. Chest X-ray shows bilateral interstitial infiltrates.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and which organism should be considered?",
+      "a": "Key extrapulmonary features to ask about include severe headache, relative bradycardia, and raised transaminases, which are characteristic of Legionella or Chlamydophila psittaci infection."
+     },
+     {
+      "q": "What is the recommended treatment?",
+      "a": "Doxycycline or a macrolide is recommended; treatment covers Chlamydophila psittaci and typical viral-bacterial co-infections."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming that a normal chest X-ray rules out pneumonia (some cases, especially viral or early bacterial, may not show consolidation early).",
+   "Over-reliance on sputum colour to identify the causative organism (rust-coloured sputum suggests S. pneumoniae but is not diagnostic).",
+   "Using cough suppressives routinely, which can hinder secretion clearance and increase complication risk.",
+   "Failing to exclude tuberculosis in endemic areas when pneumonia is chronic or does not respond to standard antibiotics.",
+   "Discharging a patient with SpO2 < 90% or RR >= 30 without admission, ignoring severity criteria.",
+   "Prescribing macrolides as sole first-line therapy without considering local resistance patterns to Streptococcus pneumoniae.",
+   "Ignoring the possibility of a parapneumonic effusion or empyema when there is new dullness at the lung base on examination.",
+   "Not asking about animal exposure or travel history, which can reveal zoonotic causes like psittacosis or tuberculosis."
+  ],
+  "exam": [
+   "What is the most common cause of community-acquired pneumonia in adults? — Streptococcus pneumoniae is the most common bacterial cause of community-acquired pneumonia in adults.",
+   "A 60-year-old man with pneumonia has a PaO2 of 60 mmHg and SpO2 of 90%. Which factor most directly reduces his arterial oxygen content? — The low PaO2 directly reduces the amount of oxygen dissolved in arterial blood, lowering arterial oxygen content.",
+   "Pneumonia with hyponatraemia, diarrhoea and confusion. Best diagnostic test? — Urine Legionella antigen test or urinary Streptococcus pneumoniae antigen; also request sputum culture and serology for TB if chronic.",
+   "Haemolysis complicating Mycoplasma pneumonia is mediated by? — Cold agglutinins (IgM antibodies) that cause agglutination and premature destruction of red blood cells.",
+   "Necrotising cavitating pneumonia after influenza in a young adult. Most likely cause? — Staphylococcus aureus (including MRSA) is the most common cause of necrotising pneumonia following viral influenza.",
+   "Pneumonia with severe headache, relative bradycardia and raised transaminases after contact with parrots. Best treatment? — Doxycycline or macrolide; consider Chlamydophila psittaci (parrot fever). Supportive care and symptomatic treatment.",
+   "No improvement after 72 hours of appropriate antibiotics for pneumonia. Best next step? — Reassess diagnosis (look for empyema, lung abscess, or resistant organisms); obtain repeat imaging and consider culture-directed therapy.",
+   "A 60-year-old smoker has repeated pneumonia in the same lobe. Next step? — Exclude lung cancer; request chest CT scan and consider fibreoptic bronchoscopy if mass suspected.",
+   "A 40-year-old man with severe pneumonia on mechanical ventilation has ABG: pH 7.55, PaCO2 28 mmHg, HCO3- 22 mmol/L. Most likely cause of low PaCO2? — Appropriate respiratory alkalosis due to compensatory hyperventilation from metabolic acidosis or sepsis.",
+   "List the risk factors for Community-Acquired Pneumonia (CAP) as described in the notes. — Key risk factors include age >60 years or <2 years, smoking, chronic lung disease (COPD, asthma), immunosuppression (HIV, chemotherapy), and aspiration risk.",
+   "List the extrapulmonary features associated with Mycoplasma and Legionella pneumonia. — Mycoplasma: rash (erythema multiforme), haemolytic anaemia, neurological symptoms. Legionella: GI symptoms (diarrhoea, nausea), confusion, elevated transaminases, relative bradycardia.",
+   "Discuss the clinical features, investigations, and general management of Community-Acquired Pneumonia (CAP). — Clinical features: acute onset fever, cough, sputum, chest pain. Investigations: CXR showing consolidation, CBC (leukocytosis), blood cultures if severe. Management: empiric antibiotics (amoxicillin or doxycycline), oxygen if SpO2 <90%, fluids, and early escalation if worsening.",
+   "List the four cardinal markers of severity in community-acquired pneumonia and state the clinical implication of having two or more of these markers. — The four cardinal markers are: RR >= 30, SpO2 < 90%, confusion/altered mental status, and SBP < 90 mmHg. Having two or more suggests severe pneumonia requiring hospital admission and high-flow oxygen or ICU care.",
+   "Why is amoxicillin preferred over macrolides as first-line therapy in many settings? — Amoxicillin has reliable coverage against Streptococcus pneumoniae, the most common cause, and lower resistance rates compared to macrolides in many regions."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-21",
+  "checked": "2026-12-21"
+ }
 }
