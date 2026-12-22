@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "12fdfe533902",
+   "hash": "c8f745007777",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-21",
+   "at": "2026-12-22",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 38,
-   "lastAttempt": "2026-12-21T22:55:36.817Z"
+   "repairAttempts": 39,
+   "lastAttempt": "2026-12-22T09:29:30.389Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1834,16 +1834,23 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "cb485ac70e2c",
-   "validated": true,
-   "high": 0,
+   "hash": "bfa4ca8839d4",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Clinical case, Question 2 answer",
+     "problem": "Dolutegravir does not require a twice-daily dose when co-administered with rifampicin in current WHO/Kenya guidelines; instead, it requires a separate additional 50 mg dose of dolutegravir taken 12 hours apart.",
+     "fix": "Maintain efavirenz, or switch to dolutegravir with an additional 50 mg dose of dolutegravir 12 hourly during rifampicin co-administration."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-21",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 37,
-   "lastAttempt": "2026-12-21T22:54:43.665Z"
+   "at": "2026-12-22",
+   "repairStatus": "held",
+   "repairAttempts": 38,
+   "lastAttempt": "2026-12-22T09:27:58.954Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",

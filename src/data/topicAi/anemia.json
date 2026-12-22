@@ -352,5 +352,444 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient presents with possible anemia, the clinician must ask focused questions and perform a systematic exam to uncover the cause and assess severity.",
+    "b": [
+     "Onset and duration of fatigue or pallor – acute suggests bleeding, chronic suggests nutritional or marrow disorder.",
+     "Menstrual history (frequency, flow, recent changes) – heavy or prolonged menses point to iron loss.",
+     "Gastro‑intestinal symptoms (melena, hematochezia, dyspepsia, weight loss) – suggest occult blood loss or malabsorption.",
+     "Dietary intake of iron, folate, vitamin B12, and protein – vegetarian or low‑meat diets raise suspicion for deficiency.",
+     "Past infections (malaria, HIV, TB, helminths) or chronic inflammatory disease – indicate anemia of chronic disease or hemolysis.",
+     "Family history of hemoglobinopathies (sickle cell, thalassemia) – guides genetic causes.",
+     "Medication review (NSAIDs, antiplatelets, chemotherapy) – can cause blood loss or marrow suppression."
+    ],
+    "t": [
+     {
+      "a": "General inspection",
+      "b": "Look for conjunctival pallor, nail bed pallor, tachycardia, and peripheral cyanosis; positive pallor suggests low hemoglobin but cannot quantify severity."
+     },
+     {
+      "a": "Cardiovascular exam",
+      "b": "Palpate apex beat and assess for hyperdynamic circulation; a laterally displaced, brisk apex suggests high-output state from anemia."
+     },
+     {
+      "a": "Respiratory exam",
+      "b": "Listen for tachypnea or accessory muscle use; indicates compensatory increase in ventilation when oxygen delivery falls."
+     },
+     {
+      "a": "Abdominal exam",
+      "b": "Check for splenomegaly (hemolysis) or hepatomegaly (chronic disease); a palpable spleen >2 cm below costal margin supports hemolytic anemia."
+     },
+     {
+      "a": "Peripheral smear (bedside smear if microscope available)",
+      "b": "Identify shape abnormalities (microcytosis, macrocytosis, sickle cells); can hint at iron deficiency, B12 deficiency, or sickle cell disease but not definitive without lab confirmation."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Laboratory tests answer specific pathophysiological questions; when a test is unavailable, use clinical surrogates or combine simpler tests.",
+    "b": [
+     "Full blood count (FBC) – gives hemoglobin, mean corpuscular volume (MCV), red cell distribution width (RDW); microcytic + high RDW suggests iron deficiency.",
+     "Serum ferritin – reflects iron stores; <30 µg/L confirms iron deficiency, but acute inflammation can raise ferritin falsely.",
+     "Serum transferrin saturation – calculated as serum iron ÷ total iron‑binding capacity ×100; <15 % supports iron deficiency.",
+     "Peripheral smear morphology – microcytosis with hypochromia points to iron deficiency; target cells and basophilic stippling suggest thalassemia or lead.",
+     "Reticulocyte count (or corrected retic) – high (>2 %) indicates marrow response (hemolysis or blood loss); low suggests production failure.",
+     "Serum vitamin B12 and folate – low B12 (<150 pmol/L) or folate (<10 nmol/L) indicates macrocytic anemia.",
+     "Hemoglobin electrophoresis – quantifies HbA2 and HbF; HbA2 > 3.5 % is diagnostic of beta‑thalassemia trait.",
+     "Renal function (creatinine, eGFR) and erythropoietin level – low eGFR with low EPO points to CKD‑related anemia."
+    ],
+    "t": [
+     {
+      "a": "FBC",
+      "b": "Answers: Is the anemia micro‑, normo‑, or macro‑cytic? A low MCV (<80 fL) with high RDW suggests iron deficiency; normal MCV with normal RDW suggests anemia of chronic disease."
+     },
+     {
+      "a": "Serum ferritin",
+      "b": "Answers: Are iron stores depleted? <30 µg/L confirms deficiency; >100 µg/L with low saturation suggests anemia of chronic disease."
+     },
+     {
+      "a": "Transferrin saturation",
+      "b": "Answers: Is circulating iron low? <15 % supports iron deficiency; >20 % with low ferritin suggests mixed causes."
+     },
+     {
+      "a": "Reticulocyte count",
+      "b": "Answers: Is marrow compensating? Corrected retic >2 % indicates hemolysis or acute loss; <2 % indicates marrow suppression."
+     },
+     {
+      "a": "Hemoglobin electrophoresis",
+      "b": "Answers: Is a hemoglobinopathy present? HbA2 > 3.5 % confirms beta‑thalassemia trait; HbS presence confirms sickle cell disease."
+     },
+     {
+      "a": "Serum B12/folate",
+      "b": "Answers: Is a macrocytic deficiency present? B12 <150 pmol/L or folate <10 nmol/L confirms respective deficiency."
+     },
+     {
+      "a": "Renal function + EPO",
+      "b": "Answers: Is CKD causing anemia? eGFR <30 mL/min/1.73 m² with low EPO supports CKD‑related anemia."
+     },
+     {
+      "a": "If a test unavailable",
+      "b": "Use clinical surrogates: high RDW + low MCV without ferritin can still treat as probable iron deficiency; bedside smear can guide toward hemolysis when labs are limited."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Classification integrates hemoglobin level, morphology, and etiology to guide treatment urgency.",
+    "b": [
+     "Mild anemia: Hb 100–119 g/L (adult); usually asymptomatic, monitor and treat underlying cause.",
+     "Moderate anemia: Hb 80–99 g/L; symptoms may appear, consider oral iron or vitamin therapy, evaluate for occult loss.",
+     "Severe anemia: Hb <80 g/L; tachycardia, dyspnea on minimal exertion, may need transfusion if symptomatic or <70 g/L.",
+     "Critical anemia: Hb <50 g/L; risk of cardiac failure, urgent transfusion even if stable.",
+     "Microcytic anemia: MCV <80 fL; first differentiate iron deficiency vs thalassemia vs anemia of chronic disease.",
+     "Normocytic anemia: MCV 80–100 fL; think anemia of chronic disease, early iron deficiency, renal disease, hemolysis.",
+     "Macrocytic anemia: MCV >100 fL; evaluate B12, folate, alcohol, hypothyroidism, marrow failure.",
+     "Hemolytic anemia: reticulocytosis >2 % + elevated LDH + low haptoglobin; requires specific work‑up for immune or mechanical causes."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several disorders mimic anemia clinically or on basic labs; targeted tests separate them.",
+    "b": [
+     "Thalassemia trait vs iron deficiency – both microcytic; HbA2 >3.5 % and normal ferritin favor thalassemia.",
+     "Anemia of chronic disease vs iron deficiency – both low iron; ferritin >100 µg/L and normal RDW point to chronic disease.",
+     "Sickle cell disease vs iron deficiency – both cause fatigue; sickle cells on smear and HbS on electrophoresis confirm sickle disease.",
+     "G6PD deficiency hemolysis vs autoimmune hemolysis – both have low haptoglobin; positive Heinz bodies on smear suggest G6PD, Coombs‑positive test suggests autoimmune."
+    ],
+    "t": [
+     {
+      "a": "Thalassemia trait",
+      "b": "Key points: microcytosis, normal/raised ferritin, HbA2 >3.5 %; differentiate with electrophoresis."
+     },
+     {
+      "a": "Anemia of chronic disease",
+      "b": "Key points: normocytic or mild microcytic, ferritin high or normal, low transferrin saturation; treat underlying inflammation."
+     },
+     {
+      "a": "Sickle cell disease",
+      "b": "Key points: sickle cells on smear, HbS on electrophoresis, episodic pain crises; not corrected by iron."
+     },
+     {
+      "a": "G6PD deficiency hemolysis",
+      "b": "Key points: episodic hemolysis after oxidative stress, bite cells/Heinz bodies, normal Coombs; avoid oxidant drugs."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures no critical step is missed, especially in low-resource settings where laboratory turnaround may be slow.",
+    "b": [
+     "Confirm severity and urgency: Check hemoglobin (Hb) and assess symptoms. Transfusion is reserved for Hb <70 g/L, symptomatic severe anemia, or cardiac failure (Hb <50 g/L).",
+     "Identify and treat the underlying cause: Iron deficiency requires oral iron (ferrous sulfate) or parenteral iron if intolerant. B12/folate deficiency requires specific vitamin replacement. Treat infections (malaria, hookworm) and stop offending drugs.",
+     "Supportive care and symptom relief: Blood transfusion for unstable patients; oxygen if hypoxic; treat heart failure diuretics if present. Blood pressure support only if septic/shock.",
+     "Monitor response: Recheck Hb and reticulocyte count after 2-4 weeks of treatment. A rising reticulocyte count indicates adequate bone marrow response; falling Hb suggests ongoing loss or incorrect diagnosis.",
+     "Escalate or refer if: Hb does not rise after 4 weeks of compliant therapy, or if features of complications (cardiac failure, severe infection, or active bleeding) develop. Refer to higher center for chronic management if needed."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding drug actions and adverse effects prevents harm, especially when patients take multiple medications or traditional remedies.",
+    "b": [
+     "Oral iron (ferrous sulfate): Increases serum iron and replenishes stores. Common adverse effects: gastric irritation, constipation, dark stools. Take with food if GI upset, but avoid calcium-rich foods at the same time as they block absorption.",
+     "Parenteral iron (IV iron): Used for malabsorption, severe intolerance, or rapid correction needed. Risks: Anaphylactoid reactions (test dose required), infection risk. Advantage: Bypasses gut, useful in inflammatory bowel disease or chronic kidney disease.",
+     "Folic acid / Vitamin B12: Corrects megaloblastic anemia. B12 is given parenterally if intrinsic factor deficient (pernicious anemia). Folic acid masks B12 deficiency neurological symptoms if given alone, so B12 must be ruled out first.",
+     "Blood transfusion: Increases oxygen-carrying capacity acutely. Risks: Transfusion-associated circulatory overload (TACO), acute hemolytic reactions, infection transmission. Only use when Hb <70 g/L or symptomatic severe anemia.",
+     "Avoid in G6PD deficiency: Oxidizing drugs (primaquine, dapsone, high-dose vitamin C, certain antibiotics) can precipitate acute hemolysis. Always screen or ask about G6PD status before starting these drugs."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Severe anemia decompensates when the heart cannot maintain output, or when tissue hypoxia triggers multi-organ failure.",
+    "b": [
+     "Cardiac failure: The commonest cause of death in severe anemia. Look for tachycardia, cardiomegaly, pulmonary edema, or raised JVP. May occur even at Hb <50 g/L without prior symptoms.",
+     "High-output heart failure: Chronic severe anemia forces the heart to pump faster and harder, leading to ventricular hypertrophy and eventual failure.",
+     "Transfusion reactions: Febrile non-hemolytic, allergic, or acute hemolytic. Stop the transfusion immediately if fever, chills, rigor, or dark urine occurs. Investigate and label the unit.",
+     "Organ hypoxia: Severe anemia (Hb <50 g/L) can cause confusion, seizures, or renal failure due to poor tissue perfusion. Treat the underlying anemia urgently.",
+     "When to escalate: Any patient with Hb <50 g/L, active cardiac symptoms, or rapid Hb drop requires immediate escalation, often to ICU or higher facility for transfusion and organ support."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the anemia presentation, investigation results, and choice of treatment. Always contextualize the data.",
+    "b": [
+     "HIV/TB: Chronic inflammation causes anemia of chronic disease. TB may cause GI bleeding (Pott's disease) or bone marrow suppression. ART may cause macrocytosis from B12/Folate interference or AZT toxicity.",
+     "Malnutrition: Deficiencies in iron, B12, folate, and protein all cause anemia. In low-resource settings, assess diet diversity. Malabsorption (coeliac disease, post-gastric bypass) mimics deficiency.",
+     "Pregnancy: Physiologic dilution lowers Hb in 2nd trimester (Hb >110 g/L is normal). Iron demands increase 3-fold. Anemia increases risk of preterm birth and low birth weight. Supplementation is routine.",
+     "Diabetes: Chronic kidney disease (CKD) from diabetic nephropathy causes anemia due to low erythropoietin. May need ESA (erythropoiesis-stimulating agent) and iron repletion.",
+     "Drugs and herbs: NSAIDs cause occult GI blood loss. Herbal remedies (e.g., traditional enemas) may cause rectal bleeding. Some herbs interfere with iron absorption. Always review medication history.",
+     "Alcohol: Causes macrocytosis (even without B12/Folate deficiency) due to direct bone marrow toxicity and folate depletion. Stopping alcohol often improves counts.",
+     "Kidney/liver failure: Renal failure -> low EPO -> microcytic or normocytic anemia. Liver failure -> impaired factor synthesis, possible macrocytosis, and bleeding risk from thrombocytopenia.",
+     "Age extremes: Elderly have higher baseline Hb thresholds for symptoms but also higher risk of occult cancer causing iron deficiency. Children: G6PD deficiency is X-linked; screen males. Infants may have physiological anemia of prematurity."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Anemia management must be tailored to the specific physiological needs and risks of these groups to avoid harm and ensure efficacy.",
+    "b": [
+     "Children: Most common cause is iron deficiency due to poor diet or malaria. Give iron syrup. Watch for catch-up growth. Severe anemia in infants (<6 months) may reflect prematurity or congenital disorders. BCG scar + pallor -> suspect HIV.",
+     "Pregnancy: Expand definition of anemia to Hb <110 g/L. Iron and folic acid supplementation starts at first antenatal visit. Monitor for pica (ice eating) which suggests iron deficiency. Watch for postpartum hemorrhage risk.",
+     "Elderly: Rule out colorectal cancer or GI ulcer as cause of iron deficiency anemia. Atrophic gastritis reduces B12 absorption. Polypharmacy increases drug interaction risk. Functional decline may be from anemia, not just aging.",
+     "People with HIV: Anemia is common (ART-related, opportunistic infection, or CKD). Check reticulocyte count to distinguish production failure from hemolysis. Treat underlying infection; may need ESA if Hb <100 g/L and symptomatic.",
+     "Low-resource settings: Use point-of-care hemoglobinometry for screening. First-line treatment is oral iron where malaria and hookworm are excluded. Treat parasitic infections (albendazole) concurrently. Blood transfusion is scarce; use strict Hb <70 g/L threshold and optimize nutrition."
+    ]
+   }
+  ],
+  "facts": [
+   "Hb below 130 g/L defines anemia in adult males",
+   "Hb below 120 g/L defines anemia in non-pregnant females",
+   "Hb below 110 g/L defines anemia in pregnancy",
+   "Mild anemia: Hb 100-119 g/L in adults",
+   "Moderate anemia: Hb 80-99 g/L in adults",
+   "Severe anemia: Hb less than 80 g/L in adults",
+   "Transfusion usually reserved for Hb <70 g/L or symptomatic severe anemia",
+   "Cardiac failure may occur at Hb <50 g/L even without symptoms",
+   "Reticulocyte count >3% or corrected >2% indicates adequate marrow response",
+   "Peripheral smear: microcytic hypochromic = iron deficiency; macrocytic = B12/folate or liver disease"
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the standard regimen for tuberculosis treatment."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 60-year-old man one year after colon cancer resection has normal CEA but new iron-deficiency anemia. Which test is most appropriate?",
+    "a": "Colonoscopy is the most appropriate test to identify the source of iron-deficiency anemia in a post-resection patient with normal CEA, to rule out synchronous malignancy or recurrence.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How do you differentiate iron deficiency anemia from thalassemia trait?",
+    "a": "Iron deficiency shows low ferritin and high RDW; thalassemia trait shows normal/high ferritin and low RDW with microcytosis out of proportion to hypochromia on peripheral smear.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is folic acid supplementation important in anemia of chronic disease?",
+    "a": "Folic acid is important because anemia of chronic disease can coexist with folate deficiency due to poor intake or malabsorption; supplementation ensures adequate erythropoiesis when erythropoietin is inappropriately low.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What sign distinguishes severe anemia from simple volume depletion?",
+    "a": "Severe anemia may present with bounding pulses and flow murmurs out of proportion to dehydration signs; volume depletion typically has orthostatic hypotension and dry mucous membranes without the hyperdynamic circulation of severe anemia.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which drug class is avoided in G6PD deficiency and why?",
+    "a": "Primaquine and other 8-aminoquinolines are avoided because they cause oxidative hemolysis in G6PD-deficient red cells; dapsone also poses risk.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What is the rationale for blood transfusion threshold in stable patients?",
+    "a": "Transfusion is typically reserved for Hb <70 g/L in stable patients because the body can compensate for gradual drops in hemoglobin, and the risks of transfusion (infection, iron overload) outweigh benefits unless symptomatic or very low.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How does chronic kidney disease cause anemia and what is the role of erythropoietin?",
+    "a": "Chronic kidney disease reduces erythropoietin production from peritubular fibroblasts; exogenous recombinant erythropoietin stimulates marrow erythropoiesis, often supplemented with iron.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What laboratory feature suggests hemolytic anemia rather than production failure?",
+    "a": "Reticulocytosis (elevated reticulocyte count) with peripheral smear showing spherocytes or schistocytes, increased bilirubin, and low haptoglobin suggests hemolysis; production failure shows low reticulocytes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A patient with chronic autoimmune gastritis develops pernicious anemia due to loss of intrinsic factor. Which distinct cell type in the gastric oxyntic glands is destroyed in this condition?",
+    "a": "Parietal cells in the gastric oxyntic glands are destroyed in chronic autoimmune gastritis, leading to loss of intrinsic factor and vitamin B12 malabsorption, causing pernicious anemia.",
+    "past": true
+   },
+   {
+    "q": "List and explain the rationale for using allogeneic adsorption with phenotype-matched cells in a patient with warm autoimmune hemolytic anemia (WAIHA) and a pan-reactive antibody screen.",
+    "a": "Allogeneic adsorption removes pathogenic antibodies from the patient's plasma using donor red cells; phenotype-matched cells are then transfused to provide oxygen carrying capacity while minimizing further antibody production against mismatched antigens.",
+    "past": true
+   },
+   {
+    "q": "Discuss the mechanisms by which defects in DNA repair and replication pathways contribute to genomic instability and cancer predisposition, using at least three of the disorders (e.g., Xeroderma Pigmentosum, Fanconi Anemia).",
+    "a": "Defects in DNA repair pathways (e.g., nucleotide excision repair in XP, interstrand crosslink repair in Fanconi anemia) lead to accumulation of mutations; these germline defects predispose to squamous cell carcinoma (XP) and acute myeloid leukemia (Fanconi), illustrating how genomic instability drives cancer predisposition.",
+    "past": true
+   },
+   {
+    "q": "Discuss the compensatory mechanisms that occur in response to hemolytic anemia and how they can affect bone marrow and skeletal radiographs.",
+    "a": "Compensatory mechanisms include extramedullary erythropoiesis (splenomegaly, hepatomegaly), bone marrow expansion causing thinning of cortices and 'hair-on-end' appearance on radiographs, and increased intestinal iron absorption; skeletal changes include osteoporosis and marrow fibrosis.",
+    "past": true
+   },
+   {
+    "q": "Outline the laboratory evaluation steps for a patient suspected of having hemolytic anemia, including key tests and what they indicate.",
+    "a": "Steps: 1) Reticulocyte count (elevated indicates marrow response), 2) Peripheral smear (spherocytes, schistocytes, bite cells), 3) Lactate dehydrogenase (elevated indicates cell destruction), 4) Haptoglobin (low indicates consumption), 5) Indirect bilirubin (elevated), 6) Coombs test (direct for WAIHA, indirect for drug-induced).",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old woman has iron-deficiency anemia and a sessile sigmoid colon lesion on colonoscopy. What is the most likely histologic type of this cancer?",
+    "a": "Adenocarcinoma is the most likely histologic type of sessile sigmoid colon cancer; other types like lymphoma or GIST are rare.",
+    "past": true
+   },
+   {
+    "q": "A 14-month-old with iron-deficiency anemia is fed a diet lacking meat and beans. Which addition would most improve non-heme iron absorption?",
+    "a": "Vitamin C (ascorbic acid) added to the meal most improves non-heme iron absorption by reducing ferric iron to the more soluble ferrous form.",
+    "past": true
+   },
+   {
+    "q": "A patient undergoing extensive distal ileal resection subsequently develops macrocytic anemia and severe neurological deficits. Which specific physiological transport mechanism within the resected segment has been permanently lost?",
+    "a": "Vitamin B12 intrinsic factor complex absorption via cubam receptor in the distal ileum has been permanently lost, leading to pernicious anemia-like picture with neurological deficits.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 45-year-old woman presents with fatigue, pallor, and koilonychia. Hb 95 g/L, MCV 70 fL, peripheral smear shows microcytic hypochromic cells. Which is the most likely cause?",
+    "o": [
+     "A. Iron deficiency anemia",
+     "B. Thalassemia trait",
+     "C. Anemia of chronic disease",
+     "D. Sideroblastic anemia"
+    ],
+    "a": 0,
+    "e": "Microcytic hypochromic smear is classic for iron deficiency; koilonychia is a specific sign."
+   },
+   {
+    "q": "A 6-month-old infant presents with pallor and failure to thrive. Mother is vegetarian and exclusively breastfeeds. Hb 85 g/L, MCV 72 fL. Which investigation is most useful to confirm the diagnosis?",
+    "o": [
+     "A. Serum ferritin",
+     "B. Reticulocyte count",
+     "C. Hemoglobin electrophoresis",
+     "D. Bone marrow biopsy"
+    ],
+    "a": 0,
+    "e": "Low serum ferritin confirms depleted iron stores; this is the most useful single test in this setting."
+   },
+   {
+    "q": "A patient with known G6PD deficiency is prescribed primaquine for presumed malaria. Which adverse effect is most likely?",
+    "o": [
+     "A. Severe hyperglycemia",
+     "B. Acute hemolytic anemia",
+     "C. Peripheral neuropathy",
+     "D. Hepatotoxicity"
+    ],
+    "a": 1,
+    "e": "Primaquine causes oxidative hemolysis in G6PD-deficient red cells, leading to acute hemolytic anemia."
+   },
+   {
+    "q": "A 70-year-old man with iron-deficiency anemia undergoes colonoscopy. A sessile lesion is found in the ascending colon. Which histologic type is most common for cancer at this site?",
+    "o": [
+     "A. Squamous cell carcinoma",
+     "B. Adenocarcinoma",
+     "C. Small cell carcinoma",
+     "D. Carcinoid tumor"
+    ],
+    "a": 1,
+    "e": "Adenocarcinoma is the most common colonic cancer, typically arising from adenomatous polyps in the colon."
+   },
+   {
+    "q": "A 30-year-old woman with menorrhagia presents with Hb 105 g/L. Which finding would most suggest iron deficiency rather than thalassemia trait?",
+    "o": [
+     "A. Low RDW",
+     "B. High ferritin",
+     "C. High RDW",
+     "D. Normal MCV"
+    ],
+    "a": 2,
+    "e": "Iron deficiency typically produces high RDW (anisocytosis); thalassemia trait has low RDW (uniform microcytosis)."
+   },
+   {
+    "q": "A patient with warm autoimmune hemolytic anemia has a positive direct Coombs test. Which immunoglobulin is most commonly involved?",
+    "o": [
+     "A. IgG",
+     "B. IgA",
+     "C. IgM",
+     "D. IgE"
+    ],
+    "a": 0,
+    "e": "IgG is the most common immunoglobulin coating red cells in warm autoimmune hemolytic anemia."
+   },
+   {
+    "q": "A 5-year-old child with suspected hemolytic anemia has the following: Hb 75 g/L, reticulocyte count 12%, total bilirubin 3 mg/dL, haptoglobin undetectable. Which finding best confirms hemolysis?",
+    "o": [
+     "A. Elevated LDH",
+     "B. Low MCV",
+     "C. High ferritin",
+     "D. Normal peripheral smear"
+    ],
+    "a": 0,
+    "e": "Elevated LDH is a hallmark of cell destruction in hemolysis; the other findings are non-specific or opposite."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28-year-old female presents with 3 months of fatigue, shortness of breath on exertion, and heavy menstrual bleeding. She takes no regular medication. Examination shows pallor, koilonychia, and glossitis. Hb 92 g/L, MCV 72 fL, RDW 18%.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and what single laboratory test would confirm it?",
+      "a": "Iron deficiency anemia; serum ferritin would be low, confirming depleted iron stores."
+     },
+     {
+      "q": "What is the first-line oral treatment and key counseling point?",
+      "a": "Oral iron supplementation (e.g., ferrous sulfate) and dietary counseling to include iron-rich foods; advise taking with vitamin C to improve absorption."
+     },
+     {
+      "q": "When would you request a colonoscopy?",
+      "a": "In a woman over 50 with iron deficiency anemia, or if there is no response to iron therapy within 2 months, to exclude gastrointestinal malignancy."
+     }
+    ]
+   },
+   {
+    "v": "A 10-year-old boy from a malaria-endemic area presents with pallor, dark urine, and jaundice. He was recently treated for malaria with artemether-lumefantrine. Exam shows splenomegaly, Hb 68 g/L, reticulocyte count 15%, undetectable haptoglobin, total bilirubin 4.5 mg/dL. Peripheral smear shows schistocytes.",
+    "qs": [
+     {
+      "q": "What is the most likely mechanism for his anemia?",
+      "a": "Paroxysmal nocturnal hemoglobinuria-like hemolysis triggered by recent malaria infection, causing oxidative damage to red cells."
+     },
+     {
+      "q": "Which antimalarial drug should be avoided in the future and why?",
+      "a": "Primaquine should be avoided because it can cause severe hemolysis in G6PD-deficient individuals; G6PD testing is recommended."
+     },
+     {
+      "q": "What acute management is required for Hb 68 g/L?",
+      "a": "Exchange transfusion or simple transfusion to raise Hb above 70 g/L and monitor for renal failure; treat any concurrent infection."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming microcytosis always means iron deficiency (thalassemia trait can mimic it)",
+   "Ignoring RDW when interpreting peripheral smear",
+   "Giving folic acid as routine treatment for anemia of chronic disease without checking for coexisting deficiency",
+   "Transfusing spontaneously for Hb >70 g/L in stable, asymptomatic patients",
+   "Prescribing primaquine or dapsone without G6PD testing in a patient from an endemic area",
+   "Attributing all symptoms of anemia to 'low blood' without investigating the cause",
+   "Overlooking menorrhagia as a cause of iron deficiency in young women",
+   "Failing to check reticulocyte count to distinguish production from destruction causes"
+  ],
+  "exam": [
+   "A 60-year-old man one year after colon cancer resection has normal CEA but new iron-deficiency anemia. Which test is most appropriate? — Colonoscopy is the most appropriate test to identify the source of iron-deficiency anemia in a post-resection patient with normal CEA, to rule out synchronous malignancy or recurrence.",
+   "How do you differentiate iron deficiency anemia from thalassemia trait? — Iron deficiency shows low ferritin and high RDW; thalassemia trait shows normal/high ferritin and low RDW with microcytosis out of proportion to hypochromia on peripheral smear.",
+   "Why is folic acid supplementation important in anemia of chronic disease? — Folic acid is important because anemia of chronic disease can coexist with folate deficiency due to poor intake or malabsorption; supplementation ensures adequate erythropoiesis when erythropoietin is inappropriately low.",
+   "What sign distinguishes severe anemia from simple volume depletion? — Severe anemia may present with bounding pulses and flow murmurs out of proportion to dehydration signs; volume depletion typically has orthostatic hypotension and dry mucous membranes without the hyperdynamic circulation of severe anemia.",
+   "Which drug class is avoided in G6PD deficiency and why? — Primaquine and other 8-aminoquinolines are avoided because they cause oxidative hemolysis in G6PD-deficient red cells; dapsone also poses risk.",
+   "What is the rationale for blood transfusion threshold in stable patients? — Transfusion is typically reserved for Hb <70 g/L in stable patients because the body can compensate for gradual drops in hemoglobin, and the risks of transfusion (infection, iron overload) outweigh benefits unless symptomatic or very low.",
+   "How does chronic kidney disease cause anemia and what is the role of erythropoietin? — Chronic kidney disease reduces erythropoietin production from peritubular fibroblasts; exogenous recombinant erythropoietin stimulates marrow erythropoiesis, often supplemented with iron.",
+   "What laboratory feature suggests hemolytic anemia rather than production failure? — Reticulocytosis (elevated reticulocyte count) with peripheral smear showing spherocytes or schistocytes, increased bilirubin, and low haptoglobin suggests hemolysis; production failure shows low reticulocytes.",
+   "A patient with chronic autoimmune gastritis develops pernicious anemia due to loss of intrinsic factor. Which distinct cell type in the gastric oxyntic glands is destroyed in this condition? — Parietal cells in the gastric oxyntic glands are destroyed in chronic autoimmune gastritis, leading to loss of intrinsic factor and vitamin B12 malabsorption, causing pernicious anemia.",
+   "List and explain the rationale for using allogeneic adsorption with phenotype-matched cells in a patient with warm autoimmune hemolytic anemia (WAIHA) and a pan-reactive antibody screen. — Allogeneic adsorption removes pathogenic antibodies from the patient's plasma using donor red cells; phenotype-matched cells are then transfused to provide oxygen carrying capacity while minimizing further antibody production against mismatched antigens.",
+   "Discuss the mechanisms by which defects in DNA repair and replication pathways contribute to genomic instability and cancer predisposition, using at least three of the disorders (e.g., Xeroderma Pigmentosum, Fanconi Anemia). — Defects in DNA repair pathways (e.g., nucleotide excision repair in XP, interstrand crosslink repair in Fanconi anemia) lead to accumulation of mutations; these germline defects predispose to squamous cell carcinoma (XP) and acute myeloid leukemia (Fanconi), illustrating how genomic instability drives cancer predisposition.",
+   "Discuss the compensatory mechanisms that occur in response to hemolytic anemia and how they can affect bone marrow and skeletal radiographs. — Compensatory mechanisms include extramedullary erythropoiesis (splenomegaly, hepatomegaly), bone marrow expansion causing thinning of cortices and 'hair-on-end' appearance on radiographs, and increased intestinal iron absorption; skeletal changes include osteoporosis and marrow fibrosis.",
+   "Outline the laboratory evaluation steps for a patient suspected of having hemolytic anemia, including key tests and what they indicate. — Steps: 1) Reticulocyte count (elevated indicates marrow response), 2) Peripheral smear (spherocytes, schistocytes, bite cells), 3) Lactate dehydrogenase (elevated indicates cell destruction), 4) Haptoglobin (low indicates consumption), 5) Indirect bilirubin (elevated), 6) Coombs test (direct for WAIHA, indirect for drug-induced).",
+   "A 70-year-old woman has iron-deficiency anemia and a sessile sigmoid colon lesion on colonoscopy. What is the most likely histologic type of this cancer? — Adenocarcinoma is the most likely histologic type of sessile sigmoid colon cancer; other types like lymphoma or GIST are rare."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-22",
+  "checked": "2026-12-22"
+ }
 }
