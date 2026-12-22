@@ -222,5 +222,430 @@
   "reviewedAt": "2026-11-25",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A targeted bedside assessment narrows the differential before ordering tests. In low-resource settings, history and examination often differentiate the three main mechanistic groups of anaemia.",
+    "b": [
+     "Ask about dietary intake: low consumption of iron-rich foods (meat, dark greens) or staple-only diets suggests iron deficiency.",
+     "Menstrual and obstetric history: menorrhagia, frequent pregnancies, or lack of antenatal care increase risk of iron deficiency and blood loss.",
+     "Infection and fever history: malaria exposure, TB symptoms, or chronic HIV infection point towards haemolysis or anaemia of chronic disease.",
+     "Drug history: recent zidovudine or other antiretrovirals, traditional medicines, or iron antagonists (e.g., tetracyclines).",
+     "Blood loss history: melena, haemoptysis, menorrhagia, or recent surgery/trauma.",
+     "Examination step-by-step: (1) Conjunctival pallor – pull down lower lid; pink indicates mild, pale moderate, white severe anaemia. (2) Palmar creases – press then release; normally pink, pale suggests anaemia. (3) Nail inspection – koilonychia (spoon nails) indicates iron deficiency. (4) Jaundice – scleral or skin yellowing suggests haemolysis. (5) Splenomegaly – palpate 1 cm b",
+     "Bedside test limitations: A positive pallor sign does not quantify Hb; it only flags severity. Jaundice can be confused with carotenemia. Splenomegaly may be absent in early sickle cell disease. Do not rely on examination alone to diagnose iron deficiency or thalassaemia trait."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Laboratory investigation confirms the mechanism and severity. Where a full panel is unavailable, prioritise Hb, reticulocyte count, and blood film.",
+    "t": [
+     {
+      "a": "Haemoglobin (Hb)",
+      "b": "Measures anaemia severity. Compare to WHO cut-offs: men <130 g/L, non-pregnant women <120 g/L, pregnant women <110 g/L. A result below these confirms anaemia."
+     },
+     {
+      "a": "Reticulocyte count",
+      "b": "Assesses bone marrow response. <2.5 % indicates inadequate production (production < destruction/loss). >3 % indicates adequate response (haemolysis or blood loss)."
+     },
+     {
+      "a": "Blood film (peripheral smear)",
+      "b": "Visualises cell morphology. Microcytic hypochromic cells suggest iron deficiency or thalassaemia. Polychromasia and schistocytes suggest haemolysis. Anisopoikilocytosis with nucleated RBCs suggests severe production failure or marrow infiltration."
+     },
+     {
+      "a": "Mean Corpuscular Volume (MCV)",
+      "b": "Classifies anaemia by cell size. Microcytic <80 fL, normocytic 80‑100 fL, macrocytic >100 fL. Use MCV to group differentials before requesting iron studies."
+     },
+     {
+      "a": "Serum ferritin",
+      "b": "Best store iron test. >30 µg/L rules out iron deficiency. <12 µg/L confirms iron deficiency. Can be normal/high in inflammation/infection (anaemia of chronic disease)."
+     },
+     {
+      "a": "Serum iron and Total Iron Binding Capacity (TIBC)",
+      "b": "Serum iron low in iron deficiency; TIBC high. Transferrin saturation (serum iron / TIBC × 100) <15 % suggests iron deficiency."
+     },
+     {
+      "a": "Lactate dehydrogenase (LDH)",
+      "b": "Marker of cell turnover. High in haemolysis. Also raised in tissue damage, malignancy, or transfusion reactions."
+     },
+     {
+      "a": "Indirect bilirubin",
+      "b": "Raised in haemolysis. Conjugated (direct) bilirubin raised if there is hepatic involvement."
+     },
+     {
+      "a": "Haptoglobin",
+      "b": "Low in intravascular haemolysis (binds free haemoglobin). Not routinely available in all low-resource settings."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Classification integrates mechanism, MCV, and severity thresholds to guide urgency and treatment.",
+    "b": [
+     "Mechanistic classification: (1) Decreased production – iron deficiency, anaemia of chronic disease, thalassaemia trait. (2) Increased destruction – haemolysis (malaria, G6PD, sickle cell, autoimmune). (3) Blood loss – GI, uterine, obstetric.",
+     "Staging by Hb (WHO): Mild (110‑119 g/L in women, 110‑119 g/L in men), Moderate (80‑109 g/L), Severe (<80 g/L). In pregnancy, severe is <70 g/L.",
+     "Severity symptoms: Mild – often asymptomatic. Moderate – fatigue, dyspnoea on exertion. Severe – chest pain, syncope, confusion, tachycardia >120 bpm, hypotension, cool extremities.",
+     "MCV-guided approach: Microcytic (MCV <80 fL) → suspect iron deficiency or thalassaemia. Normocytic (80‑100 fL) → suspect haemolysis, anaemia of chronic disease, or renal failure. Macrocytic (MCV >100 fL) → suspect B12 or folate deficiency or alcoholism.",
+     "Reticulocyte index correction: If Hb <10 g/dL, correct reticulocyte count for anaemia (reticulocyte % × (patient Hb / 15)). A corrected count <2 % indicates inadequate marrow response."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions mimic anaemia or coexist, requiring specific exclusion.",
+    "t": [
+     {
+      "a": "Thalassaemia trait vs iron deficiency",
+      "b": "Both microcytic. Thalassaemia trait has disproportionately low MCV for Hb level, normal/high ferritin, and peripheral smear shows target cells. Iron deficiency has low ferritin, high TIBC, and koilonychia."
+     },
+     {
+      "a": "Anaemia of chronic disease vs iron deficiency",
+      "b": "Both can have low ferritin in early inflammation. Anaemia of chronic disease typically has normal/high ferritin, low serum iron, low TIBC, and is associated with infection, malignancy, or autoimmune disease."
+     },
+     {
+      "a": "G6PD deficiency vs malaria",
+      "b": "Both cause haemolysis. G6PD deficiency triggers haemolysis after fava beans or certain drugs (primaquine, sulfonamides). Malaria-related haemolysis is parasitaemia-dependent. Blood film confirms malaria parasites; G6PD testing confirms enzyme deficiency."
+     },
+     {
+      "a": "Sickle cell trait vs sickle cell disease",
+      "b": "Trait is usually asymptomatic with occasional hyposthenic crises. Disease causes chronic anaemia, painful crises, and dactylitis in children. Hb electrophoresis differentiates."
+     },
+     {
+      "a": "Polycythaemia vera vs relative polycythaemia",
+      "b": "Absolute polycythaemia: Hb >16.5 g/L in men, >15.5 g/L in women, with increased red cell mass. Relative polycythaemia: Hb elevated due to dehydration or high altitude; red cell mass normal. Measure serum erythropoietin and red cell mass scan."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Anaemia management follows a logical ladder that prioritises safety, identifies the cause, and replaces what is missing. In low-resource settings, simple oral therapy is tried first unless the patient is unstable or severely deficient.",
+    "b": [
+     "First things first: Assess airway, breathing, and circulation. If the patient is symptomatic (chest pain, syncope, hypotension, or confusion), give an immediate blood transfusion or high-flow oxygen before investigating the cause.",
+     "Correct the underlying deficiency: For iron-deficiency anaemia, start oral iron (ferrous sulphate) on an empty stomach with vitamin C to aid absorption. For megaloblastic anaemia due to B12 or folate, give the missing vitamin parenterally (injection) or high-dose oral tablets.",
+     "Treat the cause, not just the Hb: If malaria is active, give artemisinin-based combination therapy. If HIV is the driver, start or optimise antiretroviral therapy. If chronic kidney disease is the cause, consider erythropoiesis‑stimulating agents once iron is repleted.",
+     "Monitor response: Check a reticulocyte count 7–10 days after starting treatment. A rising count ( >2.5% or an absolute increase) means the bone marrow is responding; a flat or falling count suggests the treatment is wrong or the cause is still untreated.",
+     "Escalate or refer: If Hb does not rise by at least 10 g/L after 4 weeks of appropriate therapy, or if symptoms worsen, investigate for occult blood loss, myelodysplasia, or treatment intolerance. Refer to a higher centre if blood transfusion is needed or if bone marrow biopsy is required."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Anaemia drugs act by replacing missing nutrients, stimulating red‑cell production, or destroying pathogens that cause haemolysis. Each class has specific adverse effects and interactions that must be anticipated.",
+    "b": [
+     "Iron supplements: Commonly cause gastric irritation, nausea, and dark stools. Take with food if gut upset occurs, but avoid calcium-rich foods or tea/coffee at the same time as they block absorption. Watch for iron overload in patients with repeated transfusions or genetic haemochromatosis.",
+     "Folate and B12: High‑dose folate can mask a B12 deficiency, delaying diagnosis of subacute combined degeneration of the spinal cord. Always check B12 levels before starting massive folate replacement. B12 injections are essential if pernicious anaemia or malabsorption is suspected.",
+     "Erythropoiesis‑stimulating agents (ESAs): Increase haemoglobin but raise the risk of thromboembolic events (stroke, deep‑vein thrombosis). Use the lowest effective dose and monitor blood pressure and Hb closely. Contraindicated in uncontrolled hypertension.",
+     "Antimalarials (e.g., artemether‑lumefantrine): Cure the parasite but can cause mild transient anaemia as destroyed red cells release haem. Monitor Hb after treatment. Primaquine and tafenoquine can cause severe haemolysis in G6PD‑deficient patients; test G6PD status before use.",
+     "Zidovudine (ART): Causes bone‑marrow suppression leading to anaemia. Switching to a protease‑inhibitor‑based or integrase‑inhibitor‑based regimen often allows Hb to recover. Avoid combining with other myelosuppressive drugs."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Severe anaemia deprives tissues of oxygen, leading to organ failure. Recognising red‑flag signs early prevents mortality.",
+    "b": [
+     "High-output heart failure: The heart pumps faster and harder to deliver oxygen. Look for tachycardia, gallop rhythm, hepatomegaly, and raised JVP. Treat the anaemia; if failure persists, diuretics may be needed.",
+     "Severe tissue hypoxia: Can cause confusion, seizures, or coma (cerebral hypoxia). In pregnancy, it may precipitate preterm labour. Immediate transfusion or rapid Hb correction is required.",
+     "Iatrogenic complications: Transfusion reactions (fever, urticaria, acute haemolysis) occur if blood is mismatched. Always check patient identity and cross‑match blood. Iron overload from repeated transfusions damages the liver and heart.",
+     "Confounding metabolic derangements: Chronic anaemia can mask or worsen renal failure (low EPO) and liver disease (impaired nutrient storage). Correct the anaemia first before assessing the primary organ disease severity."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Many patient factors change how anaemia develops, how it looks on labs, and what treatment is safe. Awareness of these prevents misinterpretation.",
+    "b": [
+     "HIV infection: Inflammation (high hepcidin) blocks iron absorption, causing a mixed iron‑deficiency and anaemia‑of‑chronic‑disease picture. ART usually improves Hb, but zidovudine‑induced suppression may require a drug change.",
+     "TB and chronic inflammation: Raised hepcidin traps iron in macrophages, lowering serum ferritin‑independent iron availability. Iron studies may look 'normal' even though iron is functionally unavailable; treat the infection first.",
+     "Pregnancy: Plasma volume expands by 40–50 %, diluting Hb. The WHO defines anaemia in pregnancy as Hb <110 g/L. Iron and folate supplementation is routine, but severe anaemia (Hb <70 g/L) requires urgent assessment for placental abruption or other causes.",
+     "Malnutrition and low‑iron diet: Common in food‑insecure areas. Combine iron tablets with dietary counselling (red meat, dark greens, legumes) and vitamin C sources (fruits, tomatoes) to boost absorption.",
+     "Kidney failure: Erythropoietin production falls. Hb falls proportionally to GFR. Iron studies may be misleading because inflammation blocks iron use; give iron only if ferritin >100 µg/L or transferrin saturation >20%.",
+     "Liver failure: Impaired storage of iron and vitamins (A, B12). Coagulopathy may cause occult GI bleeding. Alcohol use compounds folate deficiency. Treat the liver disease and supplement cautiously.",
+     "Age extremes: Children have higher physiological Hb needs for growth. Elderly patients have more chronic disease and frailty; a Hb of 80 g/L may be tolerated differently. G6PD deficiency is X‑linked and more common in males; screen before giving oxidative drugs.",
+     "Herbal and traditional remedies: Some herbs (e.g., pawpaw leaves) are used for malaria but can be hepatotoxic. Others may contain heavy metals. Always ask about use before prescribing."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Anaemia management must be tailored to the patient group because physiology, causes, and treatment risks differ.",
+    "b": [
+     "Pregnancy: Expanding plasma volume dilutes Hb; physiological anaemia is common. Target Hb >110 g/L in the second trimester. Intermittent iron–folate supplementation is recommended; treat severe anaemia (Hb <80 g/L) with parenteral iron if oral is intolerant or ineffective.",
+     "Elderly: Anaemia is often multifactorial (chronic disease, malnutrition, CKD). Falls risk increases if Hb is very low due to reduced oxygen delivery to muscles. Review medications (e.g., zidovudine, NSAIDs causing GI blood loss). Treat underlying causes rather than targeting a specific Hb number.",
+     "People with HIV: Anaemia prevalence is high (up to 30%). Causes include HIV itself, opportunistic infections (malaria, TB), ART toxicity (zidovudine), and CKD. Regular Hb monitoring (every 3–6 months) is part of routine HIV care. Switch ART if zidovudine‑related.",
+     "Low‑resource settings: Rely on history, examination, and basic labs (Hb, reticulocyte, blood film). Empirical iron trial is safe and cheap. If no response after 4 weeks, reassess diagnosis. Blood transfusion is life‑saving but scarce; use judiciously and screen for infections (HIV, hepatitis) in donated blood."
+    ]
+   }
+  ],
+  "facts": [
+   "Hb <130 g/L defines anaemia in adult men",
+   "Hb <120 g/L defines anaemia in non-pregnant women",
+   "Hb <110 g/L defines anaemia in pregnant women and children 6-59 months",
+   "Reticulocyte count <2.5% indicates inadequate erythropoiesis",
+   "LDH raised, indirect bilirubin raised, haptoglobin low = haemolysis",
+   "Sickle cell disease most common severe haemolytic anaemia in East Africa",
+   "G6PD deficiency triggers acute haemolysis after fava beans or antimalarials",
+   "Zidovudine causes dose-dependent anaemia; switch to alternative NRTI"
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB treatment: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the four core drugs."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 28-year-old woman presents with Hb 68 g/L, pallor and a recent malaria episode. What is the immediate next step?",
+    "a": "Assess for severe anaemia (Hb <70 g/L) and signs of cardiac compromise; if stable, treat the underlying malaria and give packed red cells if Hb <70 g/L or symptoms of hypoxia.",
+    "hot": true
+   },
+   {
+    "q": "Explain how you would differentiate iron-deficiency anaemia from anaemia of chronic disease using laboratory results.",
+    "a": "Iron deficiency shows low serum ferritin, low transferrin saturation, high TIBC. Anaemia of chronic disease shows normal or high ferritin, low TIBC, normal/high serum iron.",
+    "hot": true
+   },
+   {
+    "q": "A patient on zidovudine presents with Hb 80 g/L. What alternative ART component should you consider?",
+    "a": "Switch from zidovudine to a tenofovir-containing regimen (e.g., tenofovir + lamivudine + efavirenz/ dolutegravir) as zidovudine causes bone marrow suppression.",
+    "hot": true
+   },
+   {
+    "q": "Why is a reticulocyte count <2.5% crucial in classifying anaemia?",
+    "a": "It indicates the bone marrow is not responding appropriately; in production problems the count is low, whereas in haemolysis or blood loss it should be elevated as the marrow attempts compensation.",
+    "hot": true
+   },
+   {
+    "q": "In a malaria-endemic area, a child has Hb 75 g/L, jaundice and splenomegaly. Which investigations are essential?",
+    "a": "Malaria smear or RDT, blood film for haemoglobinopathy, G6PD assay, and lactate dehydrogenase (LDH) to confirm haemolysis and assess severity.",
+    "hot": true
+   },
+   {
+    "q": "Describe the physiological plasma expansion in pregnancy and its effect on haemoglobin interpretation.",
+    "a": "Plasma volume increases by 40-50% while red cell mass rises only 20-30%, diluting Hb; the WHO lower limit for pregnancy is <110 g/L to account for this physiological anaemia.",
+    "hot": true
+   },
+   {
+    "q": "A patient with CKD has Hb 85 g/L. What is the first-line pharmacologic option if iron studies are normal?",
+    "a": "Erythropoiesis-stimulating agent (ESA) such as recombinant erythropoietin, initiated when Hb <100 g/L in CKD, with iron supplementation if ferritin <100 µg/L or TSAT <20%.",
+    "hot": true
+   },
+   {
+    "q": "What are three red-flag signs that would prompt urgent referral for possible bone marrow disease?",
+    "a": "Unexplained weight loss, night sweats, and lymphadenopathy; these B-symptoms raise suspicion for malignancy or lymphoma involving the marrow.",
+    "hot": true
+   },
+   {
+    "q": "A 55-year-old woman with adenomyosis is experiencing iron-deficiency anaemia. Which laboratory test is most appropriate to assess her haemoglobin status?",
+    "a": "Haemoglobin (Hb) estimation; adenomyosis causes menorrhagia leading to iron deficiency, so Hb is the primary test to quantify severity.",
+    "past": true
+   },
+   {
+    "q": "A 50-year-old man with severe anaemia (Hb 6 g/dL) has a PaO2 of 95 mmHg and an SpO2 of 99%. What is the most likely cause of his tissue hypoxia?",
+    "a": "Severely reduced oxygen-carrying capacity due to very low Hb; despite normal PaO2 and SpO2, arterial oxygen content is critically low.",
+    "past": true
+   },
+   {
+    "q": "A 60-year-old woman with severe anaemia (Hb 5 g/dL) has a PaO2 of 95 mmHg and an SpO2 of 98%. Which of the following best explains her low oxygen delivery?",
+    "a": "Markedly reduced haemoglobin concentration limiting oxygen content, independent of pulmonary gas exchange.",
+    "past": true
+   },
+   {
+    "q": "A 29-year-old woman presents with heavy, prolonged menstrual bleeding and iron-deficiency anaemia. Pelvic examination reveals an irregularly enlarged, firm uterus. Transvaginal ultrasound shows a 4 cm lesion that projects...",
+    "a": "...into the uterine cavity (submucous fibroid). The lesion is the source of menorrhagia; treatment options include hormonal therapy or surgical removal.",
+    "past": true
+   },
+   {
+    "q": "A 2-year-old child of Southeast Asian descent has chronic haemolytic anaemia, splenomegaly, and occasional jaundice. Blood film shows bite cells and Heinz bodies. Which haemoglobin disorder best explains these features?",
+    "a": "G6PD deficiency; bite cells and Heinz bodies result from oxidative stress damaging red cells in G6PD-deficient individuals.",
+    "past": true
+   },
+   {
+    "q": "A 6-year-old with known HbH disease presents with worsening anaemia after a viral infection. Which finding on peripheral smear would you expect to be most prominent?",
+    "a": "Hypochromic microcytic cells with inclusion bodies (HbH) visible with supravital staining; infection stresses the already unstable HbH.",
+    "past": true
+   },
+   {
+    "q": "A 5-year-old with alpha thalassaemia trait has microcytic anaemia. Which additional test is most useful to differentiate this from iron deficiency?",
+    "a": "Hb electrophoresis or molecular testing for alpha-globin gene deletions; alpha thalassaemia trait shows low MCV with normal or high ferritin, unlike iron deficiency.",
+    "past": true
+   },
+   {
+    "q": "A 2-year-old with malarial anaemia (Hb 4 g/dL) develops tachypnoea, bibasal crackles and hepatomegaly 30 minutes into a red cell transfusion. Temperature is normal. The most likely diagnosis is:",
+    "a": "Transfusion-related acute lung injury (TRALI) or fluid overload; consider diuretics and stop transfusion, assess for allergic or febrile reactions.",
+    "past": true
+   },
+   {
+    "q": "Describe the definition, underlying causes, and treatment principles for pre-operative anaemia.",
+    "a": "Pre-operative anaemia is Hb below surgical target (often <100 g/L). Causes include iron deficiency, chronic disease, or undetected bleeding. Treatment optimises Hb with iron, erythropoietin, or transfusion to reduce peri-operative risk.",
+    "past": true
+   },
+   {
+    "q": "Discuss the role of the reticulocyte count in the initial work-up of anaemia.",
+    "a": "Reticulocyte count classifies anaemia as hypoproliferative (low) vs. hyperproliferative/high output (high). It guides whether to investigate production vs. destruction/loss.",
+    "past": true
+   },
+   {
+    "q": "List and explain the major categories of anaemia based on mean corpuscular volume (MCV).",
+    "a": "Microcytic (MCV <80 fL): iron deficiency, thalassaemia, anaemia of chronic disease. Normocytic (80-100 fL): haemolysis, acute blood loss, CKD. Macrocytic (MCV >100 fL): B12/folate deficiency, alcohol, liver disease.",
+    "past": true
+   },
+   {
+    "q": "Explain the pathophysiology of anaemia of chronic disease.",
+    "a": "Inflammation (cytokines such as IL-6) induces hepcidin production, trapping iron in macrophages and limiting iron availability for erythropoiesis, resulting in functional iron deficiency and low Hb.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 32-year-old woman presents with fatigue, pallor, and koilonychia. Hb 95 g/L, MCV 72 fL, ferritin 12 µg/L. What is the most likely diagnosis?",
+    "o": [
+     "A. Iron deficiency anaemia",
+     "B. Anaemia of chronic disease",
+     "C. Thalassaemia trait",
+     "D. Sickle cell disease"
+    ],
+    "a": 0,
+    "e": "Low ferritin confirms depleted iron stores; koilonychia and microcytosis are classic for iron deficiency."
+   },
+   {
+    "q": "A 45-year-old man with known HIV on ART presents with Hb 82 g/L, MCV 95 fL, reticulocyte count 3.5%. Which ART drug is most likely responsible?",
+    "o": [
+     "A. Tenofovir",
+     "B. Zidovudine",
+     "C. Efavirenz",
+     "D. Lamivudine"
+    ],
+    "a": 1,
+    "e": "Zidovudine causes bone marrow suppression leading to normocytic or microcytic anaemia with inappropriately low reticulocytes."
+   },
+   {
+    "q": "A child in a malaria-endemic area has Hb 70 g/L, jaundice, and splenomegaly. Blood film confirms Plasmodium falciparum. What is the most appropriate immediate management?",
+    "o": [
+     "A. Exchange transfusion immediately",
+     "B. Artemesinin-based combination therapy alone",
+     "C. Packed red cell transfusion if Hb <70 g/L or symptoms of hypoxia",
+     "D. High-dose iron supplementation"
+    ],
+    "a": 2,
+    "e": "Exchange transfusion is reserved for severe complications (e.g., coma, severe acidosis); most severe anaemia is managed with antimalarials and transfusion if Hb threshold met."
+   },
+   {
+    "q": "A 60-year-old woman with rheumatoid arthritis has Hb 105 g/L, ferritin 250 µg/L, CRP elevated. What type of anaemia is most likely?",
+    "o": [
+     "A. Iron deficiency",
+     "B. Anaemia of chronic disease",
+     "C. Mixed iron deficiency and chronic disease",
+     "D. Thalassaemia trait"
+    ],
+    "a": 1,
+    "e": "Elevated ferritin with inflammation indicates anaemia of chronic disease; ferritin is an acute-phase reactant and falsely normal/high."
+   },
+   {
+    "q": "A 5-year-old with G6PD deficiency presents after eating fava beans with dark urine and jaundice. What is the immediate management?",
+    "o": [
+     "A. Oral iron",
+     "B. High-dose chloroquine",
+     "C. Supportive care, avoid oxidants, transfuse if severe anaemia",
+     "D. Folate supplementation alone"
+    ],
+    "a": 2,
+    "e": "G6PD deficiency haemolysis is triggered by oxidative agents; management is supportive, removing the trigger and transfusing only if Hb falls critically low."
+   },
+   {
+    "q": "A 2-year-old with alpha thalassaemia trait has Hb 110 g/L, MCV 65 fL. Which finding helps differentiate from iron deficiency?",
+    "o": [
+     "A. Low serum iron",
+     "B. High RBC count",
+     "C. Normal or high ferritin",
+     "D. Elevated RDW"
+    ],
+    "a": 2,
+    "e": "In alpha thalassaemia trait, iron stores are normal or increased; ferritin helps exclude concurrent iron deficiency."
+   },
+   {
+    "q": "A 70-year-old man with CKD stage 5 has Hb 90 g/L, ferritin 150 µg/L, TSAT 25%. Which of the following is the most appropriate next step?",
+    "o": [
+     "A. Oral iron supplementation",
+     "B. Intravenous iron only",
+     "C. Erythropoiesis-stimulating agent (ESA)",
+     "D. Blood transfusion immediately"
+    ],
+    "a": 2,
+    "e": "With ferritin >100 µg/L and TSAT >20%, iron stores are adequate; an ESA is indicated to raise Hb and reduce transfusion need."
+   },
+   {
+    "q": "A patient with severe anaemia (Hb 5 g/dL) has a PaO2 of 98 mmHg and SpO2 100%. Which statement best explains the hypoxia?",
+    "o": [
+     "A. Pulmonary fibrosis is causing low oxygenation",
+     "B. The low Hb reduces oxygen content despite normal PaO2",
+     "C. The patient has concurrent pneumonia",
+     "D. There is a right-to-left shunt"
+    ],
+    "a": 1,
+    "e": "Hypoxia in severe anaemia is due to reduced haemoglobin-bound oxygen; arterial oxygen tension (PaO2) may be normal because lung function is intact."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 2-year-old boy from a rural Kenyan community presents with pallor, poor feeding, and a 2-week history of fever. He has been sleeping more than usual. On examination, he is pale, has mild jaundice, and the spleen is palpable 3 cm below the costal margin. No lymphadenopathy.",
+    "qs": [
+     {
+      "q": "What is the most likely underlying diagnosis?",
+      "a": "Malarial anaemia with possible G6PD deficiency; the combination of fever, splenomegaly, jaundice, and pallor in a child from a malaria-endemic area is highly suggestive."
+     },
+     {
+      "q": "Which investigation would confirm the diagnosis of malaria?",
+      "a": "Rapid diagnostic test (RDT) for malaria antigens or thick and thin blood film for parasite identification."
+     },
+     {
+      "q": "If malaria is confirmed and Hb is 72 g/L, what is the immediate management step?",
+      "a": "Start artemisinin-based combination therapy (ACT) and assess for severe anaemia; if Hb <70 g/L or signs of cardiac compromise, give packed red cell transfusion."
+     }
+    ]
+   },
+   {
+    "v": "A 34-year-old woman presents with heavy menstrual bleeding for 6 months, passing clots and feeling increasingly tired. She reports dizziness on standing. Examination shows conjunctival pallor, koilonychia, and a smooth, enlarged uterus. Hb 88 g/L, MCV 70 fL, ferritin 8 µg/L.",
+    "qs": [
+     {
+      "q": "What is the most likely cause of her anaemia?",
+      "a": "Menorrhagia due to menometrorrhagia secondary to uterine fibroids (adenomyosis/leiomyomata) leading to iron deficiency."
+     },
+     {
+      "q": "Which laboratory finding best supports the diagnosis?",
+      "a": "Low ferritin (8 µg/L) confirms depleted iron stores; microcytosis (MCV 70 fL) is consistent with iron deficiency."
+     },
+     {
+      "q": "What is the first-line management to correct her anaemia?",
+      "a": "Oral iron supplementation (e.g., ferrous sulfate) and treatment of the underlying menorrhagia; if Hb remains very low or symptoms severe, consider referral for surgical options."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming a normal PaO2 rules out tissue hypoxia in severe anaemia",
+   "Using a single ferritin result to diagnose iron deficiency without interpreting inflammation",
+   "Ignoring reticulocyte count when classifying the mechanism of anaemia",
+   "Treating all microcytic anaemia as iron deficiency without excluding thalassaemia",
+   "Transfusing without assessing for transfusion indications or risks",
+   "Prescribing folate or B12 without confirming deficiency in a patient with poor diet",
+   "Failing to ask about recent antimalarial use in a patient with acute haemolysis",
+   "Overlooking G6PD deficiency when interpreting a positive malaria smear and jaundice"
+  ],
+  "exam": [
+   "A 28-year-old woman presents with Hb 68 g/L, pallor and a recent malaria episode. What is the immediate next step? — Assess for severe anaemia (Hb <70 g/L) and signs of cardiac compromise; if stable, treat the underlying malaria and give packed red cells if Hb <70 g/L or symptoms of hypoxia.",
+   "Explain how you would differentiate iron-deficiency anaemia from anaemia of chronic disease using laboratory results. — Iron deficiency shows low serum ferritin, low transferrin saturation, high TIBC. Anaemia of chronic disease shows normal or high ferritin, low TIBC, normal/high serum iron.",
+   "A patient on zidovudine presents with Hb 80 g/L. What alternative ART component should you consider? — Switch from zidovudine to a tenofovir-containing regimen (e.g., tenofovir + lamivudine + efavirenz/ dolutegravir) as zidovudine causes bone marrow suppression.",
+   "Why is a reticulocyte count <2.5% crucial in classifying anaemia? — It indicates the bone marrow is not responding appropriately; in production problems the count is low, whereas in haemolysis or blood loss it should be elevated as the marrow attempts compensation.",
+   "In a malaria-endemic area, a child has Hb 75 g/L, jaundice and splenomegaly. Which investigations are essential? — Malaria smear or RDT, blood film for haemoglobinopathy, G6PD assay, and lactate dehydrogenase (LDH) to confirm haemolysis and assess severity.",
+   "Describe the physiological plasma expansion in pregnancy and its effect on haemoglobin interpretation. — Plasma volume increases by 40-50% while red cell mass rises only 20-30%, diluting Hb; the WHO lower limit for pregnancy is <110 g/L to account for this physiological anaemia.",
+   "A patient with CKD has Hb 85 g/L. What is the first-line pharmacologic option if iron studies are normal? — Erythropoiesis-stimulating agent (ESA) such as recombinant erythropoietin, initiated when Hb <100 g/L in CKD, with iron supplementation if ferritin <100 µg/L or TSAT <20%.",
+   "What are three red-flag signs that would prompt urgent referral for possible bone marrow disease? — Unexplained weight loss, night sweats, and lymphadenopathy; these B-symptoms raise suspicion for malignancy or lymphoma involving the marrow.",
+   "A 55-year-old woman with adenomyosis is experiencing iron-deficiency anaemia. Which laboratory test is most appropriate to assess her haemoglobin status? — Haemoglobin (Hb) estimation; adenomyosis causes menorrhagia leading to iron deficiency, so Hb is the primary test to quantify severity.",
+   "A 50-year-old man with severe anaemia (Hb 6 g/dL) has a PaO2 of 95 mmHg and an SpO2 of 99%. What is the most likely cause of his tissue hypoxia? — Severely reduced oxygen-carrying capacity due to very low Hb; despite normal PaO2 and SpO2, arterial oxygen content is critically low.",
+   "A 60-year-old woman with severe anaemia (Hb 5 g/dL) has a PaO2 of 95 mmHg and an SpO2 of 98%. Which of the following best explains her low oxygen delivery? — Markedly reduced haemoglobin concentration limiting oxygen content, independent of pulmonary gas exchange.",
+   "A 29-year-old woman presents with heavy, prolonged menstrual bleeding and iron-deficiency anaemia. Pelvic examination reveals an irregularly enlarged, firm uterus. Transvaginal ultrasound shows a 4 cm lesion that projects... — ...into the uterine cavity (submucous fibroid). The lesion is the source of menorrhagia; treatment options include hormonal therapy or surgical removal.",
+   "A 2-year-old child of Southeast Asian descent has chronic haemolytic anaemia, splenomegaly, and occasional jaundice. Blood film shows bite cells and Heinz bodies. Which haemoglobin disorder best explains these features? — G6PD deficiency; bite cells and Heinz bodies result from oxidative stress damaging red cells in G6PD-deficient individuals.",
+   "A 6-year-old with known HbH disease presents with worsening anaemia after a viral infection. Which finding on peripheral smear would you expect to be most prominent? — Hypochromic microcytic cells with inclusion bodies (HbH) visible with supravital staining; infection stresses the already unstable HbH."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-22",
+  "checked": "2026-12-22"
+ }
 }
