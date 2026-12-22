@@ -1,217 +1,371 @@
 {
  "medical": true,
- "clinicalScope": "Differential diagnosis as a systematic reasoning process used by clinicians caring for patients in low‑resource East African hospitals",
- "title": "Differential Diagnosis in Clinical Reasoning",
+ "clinicalScope": "Acute bronchiolitis in infants presenting with wheeze in low‑resource East African hospitals",
+ "title": "Acute Bronchiolitis Overview",
  "subject": "Medicine",
- "summary": "Differential diagnosis is the step‑by‑step method doctors use to decide what illness best explains a patient's signs and symptoms. It helps avoid missed or wrong diagnoses, especially where tests are limited.",
+ "summary": "Acute bronchiolitis is a common viral infection causing airway inflammation and wheeze in infants. It is defined by viral lower‑respiratory tract infection with crackles, tachypnoea, and possible hypoxia in children under two years.",
  "aka": [
-  "diagnostic reasoning"
+  "Viral bronchiolitis",
+  "Infantile bronchiolitis"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Differential diagnosis is a structured mental checklist that ranks possible conditions by likelihood, based on prevalence, risk factors, and clinical clues. In East Africa, common infectious and tropical diseases dominate the initial list.",
+   "h": "Definition and diagnosis",
+   "p": "Acute bronchiolitis is a viral lower‑respiratory tract infection in children <2 years, characterised by wheeze, crackles, and increased work of breathing.",
    "b": [
-    "Aims: narrow possibilities, guide investigations, prioritize urgent conditions.",
-    "Prevalence of common causes (e.g., malaria, TB, HIV) shapes the first tier of the list.",
-    "The process is iterative: new data refine the list.",
-    "Used in both ward rounds and exam stations."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "When generating a differential, start with conditions that are common in the local setting and match the patient’s exposures.",
-   "b": [
-    "Infectious diseases: malaria, TB, HIV‑related opportunistic infections, bacterial sepsis.",
-    "Non‑communicable: hypertension, diabetes, sickle‑cell disease, rheumatic heart disease.",
-    "Environmental: pesticide exposure, herbal remedies, poor sanitation.",
-    "Demographic: age, sex, pregnancy, occupation (e.g., mining, farming)."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Understanding disease mechanisms lets the clinician link symptoms to organ dysfunction, which sharpens the differential.",
-   "b": [
-    "Malaria → intra‑erythrocytic parasite destroys red cells → fever, anemia, splenomegaly.",
-    "TB → granulomatous inflammation → chronic cough, weight loss, night sweats.",
-    "Sickle‑cell vaso‑occlusion → ischemic pain, organ infarction.",
-    "Hypertension → vascular remodeling → headache, retinal changes, renal impairment."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presenting features are grouped into chief complaint, associated symptoms, and systemic signs.",
-   "b": [
-    "Fever with chills → infection, malaria, TB, typhoid.",
-    "Chest pain → myocardial infarction, pericarditis, pulmonary embolism, pleurisy.",
-    "Abdominal pain → appendicitis, cholecystitis, intestinal obstruction, ectopic pregnancy.",
-    "Neurologic deficit → stroke, meningitis, cerebral malaria, severe malaria."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and targeted exam generate pertinent positives and negatives that prune the list.",
-   "b": [
-    "Ask about travel, animal contact, water source – clues for malaria, schistosomiasis, leptospirosis.",
-    "Medication and herbal use – risk for drug‑induced hepatitis or nephrotoxicity.",
-    "Vaccination status – informs likelihood of preventable infections.",
-    "Physical exam: look for rash pattern, organomegaly, focal tenderness, neurological signs."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Organise the list into categories, rank by probability, and note red‑flag conditions that must be ruled out urgently.",
-   "b": [
-    "Category 1 – Common infectious (malaria, bacterial pneumonia, urinary tract infection).",
-    "Category 2 – Chronic non‑communicable (diabetes, hypertension, chronic kidney disease).",
-    "Category 3 – Acute surgical emergencies (perforated ulcer, intestinal obstruction).",
-    "Category 4 – Life‑threatening red flags (septic shock, myocardial infarction, severe malaria)."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Select tests that answer the most pressing question; when a test is unavailable, use bedside surrogates.",
-   "t": [
-    {
-     "a": "Rapid malaria test (RDT)",
-     "b": "Does the patient have Plasmodium infection? Positive = parasite antigen present; treat as malaria."
-    },
-    {
-     "a": "Full blood count (FBC)",
-     "b": "Is there anemia, leukocytosis, or thrombocytopenia? Low Hb suggests malaria or hemolysis; high WBC points to bacterial infection."
-    },
-    {
-     "a": "Chest X‑ray (if portable unit exists)",
-     "b": "Is there infiltrate, effusion, or pneumothorax? Consolidation supports pneumonia; pleural fluid suggests empyema."
-    },
-    {
-     "a": "Urine dipstick",
-     "b": "Is there leukocyte esterase or nitrites? Positive suggests urinary tract infection."
-    }
+    "Occurs most often in infants 2‑6 months during winter months, peak incidence in low‑resource settings due to crowding",
+    "Diagnosis is clinical; chest auscultation reveals diffuse wheeze and fine crackles without focal consolidation",
+    "Fever is usually low grade (<38.5 °C) and may be absent in mild disease",
+    "History of recent upper‑respiratory symptoms supports viral aetiology",
+    "Absence of stridor, chest wall deformity, or heart murmur helps exclude alternative diagnoses"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity guides urgency and level of care; use simple scoring systems that work without sophisticated labs.",
+   "p": "Severity is graded by respiratory rate, oxygen saturation, feeding ability, and presence of apnoea.",
    "b": [
-    "Malaria: WHO severe malaria criteria – coma, respiratory distress, >10 % parasitemia, renal failure.",
-    "Sepsis: qSOFA (respiratory rate ≥ 22, altered mentation, systolic BP ≤ 100 mmHg).",
-    "TB: smear‑positive vs smear‑negative pulmonary disease.",
-    "Hypertensive emergency: BP ≥ 180/120 mmHg with end‑organ damage."
+    "Mild: RR < 60 breaths/min, SpO₂ ≥ 95 % on room air, able to feed normally",
+    "Moderate: RR 60‑70, SpO₂ 90‑94 %, feeding reduced but not stopped",
+    "Severe: RR > 70, SpO₂ < 90 % despite supplemental O₂, poor feeding, or apnoeic episodes",
+    "Very severe: impending respiratory failure, central cyanosis, or need for mechanical ventilation",
+    "WHO criteria for pneumonia overlap; use same thresholds for referral decisions"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities and local practices can mask or mimic other diseases.",
+   "h": "Causes, most likely first",
+   "p": "Respiratory syncytial virus (RSV) is the leading cause, followed by other viruses common in tropical climates.",
    "b": [
-    "HIV infection blunts fever response, making TB harder to detect.",
-    "Sickle‑cell disease causes chronic anemia that may hide malaria‑related drop.",
-    "Herbal nephrotoxins can produce renal failure similar to severe malaria.",
-    "Malnutrition alters white‑cell counts and skin findings."
+    "RSV accounts for 50‑70 % of cases in infants under one year in East Africa",
+    "Human metapneumovirus causes 10‑15 % of bronchiolitis episodes",
+    "Rhinovirus and parainfluenza virus each contribute 5‑10 % of cases",
+    "Adenovirus may produce prolonged illness but less wheeze",
+    "Co‑infection with bacterial pathogens is uncommon but can complicate severe disease"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the most dangerous condition first, then address the underlying cause and supportive needs.",
+   "h": "How it presents",
+   "p": "The child develops progressive cough, wheeze, and increased work of breathing after a viral prodrome.",
    "b": [
-    "1️⃣ Stabilise airway, breathing, circulation – give oxygen, IV fluids, treat shock.",
-    "2️⃣ Give empiric antimalarial (artesunate) if severe malaria is high on the list and test unavailable.",
-    "3️⃣ Start broad‑spectrum antibiotics for suspected bacterial sepsis while awaiting cultures.",
-    "4️⃣ Tailor therapy once definitive test results return (e.g., switch to ACT for confirmed malaria).",
-    "5️⃣ Provide adjunctive care – antipyretics, analgesia, blood transfusion for severe anemia."
+    "Initial runny nose and low‑grade fever for 1‑2 days precede lower‑respiratory signs",
+    "Wheeze is diffuse, heard best during expiration, and may disappear with severe obstruction",
+    "Chest retractions (subcostal, intercostal) indicate increased effort",
+    "Feeding difficulty or weight loss signals moderate to severe disease",
+    "Apnoeic pauses are more common in infants <3 months and premature babies"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Identify complications that require escalation to higher‑level care.",
+   "h": "Investigations",
+   "p": "Investigations are limited; focus on confirming severity and ruling out mimics.",
    "b": [
-    "Cerebral malaria – altered consciousness, seizures → urgent referral to ICU.",
-    "Septic shock – MAP < 65 mmHg despite fluids → vasopressor support.",
-    "Acute kidney injury – oliguria, rising creatinine → consider dialysis if available.",
-    "Pulmonary edema – crackles, hypoxia → diuretics and oxygen."
+    "Pulse oximetry assesses oxygenation; SpO₂ < 90 % mandates supplemental oxygen",
+    "Chest radiograph is reserved for atypical features; may show hyperinflation, not consolidation",
+    "Nasopharyngeal swab for RSV PCR useful for cohorting but not required for management",
+    "Full blood count may show mild lymphocytosis; leukocytosis suggests bacterial superinfection",
+    "Blood glucose checks in very young infants to exclude hypoglycaemia"
+   ],
+   "t": [
+    {
+     "a": "Pulse oximetry",
+     "b": "Answers oxygen saturation; result <90 % indicates need for oxygen therapy"
+    },
+    {
+     "a": "Chest X‑ray",
+     "b": "Answers presence of infiltrate; hyperinflated lungs support bronchiolitis, consolidation suggests pneumonia"
+    },
+    {
+     "a": "RSV PCR",
+     "b": "Answers viral aetiology; positive result confirms RSV but does not change acute treatment"
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Pregnant women, children, and the elderly have altered presentations and drug safety considerations.",
+   "h": "Red flags and complications",
+   "p": "Identify danger signs that require urgent action and recognize serious outcomes of the disease.",
    "b": [
-    "Pregnancy: malaria risk of placental sequestration; use quinine + clindamycin if ACT contraindicated.",
-    "Children <5 yr: lower fever threshold, rapid progression of severe malaria.",
-    "Elderly: atypical fever, higher baseline blood pressure, polypharmacy interactions.",
-    "HIV‑positive: opportunistic infections dominate the differential; CD4 count guides work‑up."
+    "Persistent fever above 38.5°C for more than three days suggests bacterial superinfection requiring antibiotics",
+    "Apnoea episodes in infants under two months indicate respiratory failure risk and need immediate ventilation",
+    "Severe chest retractions with nasal flaring denote increased work of breathing and possible respiratory exhaustion",
+    "Oxygen saturation below 90% on room air signals hypoxaemia demanding supplemental oxygen",
+    "Rapid heart rate over 200 bpm with poor perfusion may reflect sepsis or cardiac strain"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Outcome depends on timely correct diagnosis and treatment; prevention reduces future differentials.",
+   "h": "Management",
+   "p": "Initial care focuses on supporting breathing and preventing complications, using resources available in low‑resource settings.",
    "b": [
-    "Malaria: early artesunate reduces mortality to <5 % in severe disease.",
-    "TB: 6‑month regimen yields >90 % cure if adherence ensured.",
-    "Vaccination (e.g., pneumococcal, Hib) shrinks bacterial pneumonia differential.",
-    "Health education on insecticide‑treated nets and safe water cuts malaria and diarrheal disease incidence."
+    "Provide humidified oxygen to maintain saturation ≥ 92% using nasal cannula or simple mask",
+    "Trial of high‑flow nasal oxygen if standard oxygen unavailable and child tolerates it",
+    "Administer bronchodilator trial (salbutamol) only if wheeze persists after supportive care",
+    "Encourage frequent small feeds or nasogastric feeding to prevent dehydration",
+    "Monitor fluid balance and give isotonic saline bolus 20 mL/kg if signs of shock"
+   ]
+  },
+  {
+   "h": "Follow‑up and prevention",
+   "p": "After discharge ensure recovery and reduce future episodes through education and immunisation.",
+   "b": [
+    "Schedule review within 48 hours to reassess breathing and hydration status",
+    "Educate caregivers on hand hygiene and avoiding tobacco smoke exposure at home",
+    "Promote exclusive breastfeeding for six months to strengthen infant immunity",
+    "Ensure timely administration of rotavirus and pneumococcal vaccines per national schedule",
+    "Advise prompt medical review for any recurrence of wheeze or fever"
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Conditions that mimic the presentation and may lead to misdiagnosis if not carefully distinguished.",
+   "b": [
+    "Asthma exacerbation presents with recurrent wheeze but usually has prior episodic pattern and responds to steroids",
+    "Pneumonia shows focal crackles, fever and chest radiograph infiltrates unlike diffuse bronchiolar inflammation",
+    "Congenital heart disease can cause tachypnoea and murmur, distinguish by cardiac exam and echocardiography",
+    "Upper airway obstruction (croup) produces barking cough and stridor, whereas bronchiolitis has diffuse wheeze",
+    "Foreign body aspiration causes sudden unilateral wheeze and choking episode, identified by history and chest X‑ray"
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or non‑specific findings that may give false reassurance.",
+   "p": "Laboratory or imaging findings that may be misinterpreted without clinical context.",
    "b": [
-    "Negative malaria RDT in low‑parasitemia early infection – repeat test or smear.",
-    "Normal chest X‑ray early in pulmonary TB – rely on sputum microscopy.",
-    "Elevated white count in malaria may be absent in splenic sequestration.",
-    "Urine dip‑stick false‑negative in early urinary infection – consider culture if suspicion high."
+    "Chest X‑ray may show hyperinflation that resembles asthma but does not confirm diagnosis",
+    "Elevated white blood cell count can occur from viral infection, not necessarily bacterial sepsis",
+    "Nasopharyngeal PCR detecting RSV indicates viral aetiology but co‑infection is possible",
+    "Pulse oximetry reading may be falsely high in poorly perfused limbs; confirm with repeat measurement"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Altered level of consciousness",
-  "Severe respiratory distress",
-  "Chest pain radiating to arm or jaw with sweating",
-  "Uncontrolled high fever (>39 °C) despite antipyretics",
-  "Signs of shock (cold clammy skin, weak pulse, BP < 90/60 mmHg)"
+  "Inability to drink or breastfeed",
+  "Lethargy or unconsciousness",
+  "Difficulty breathing or chest indrawing",
+  "High fever unresponsive to antibiotics",
+  "Convulsions"
  ],
  "faq": [
   {
-   "q": "Why is a systematic differential better than an intuitive guess?",
-   "a": "It reduces cognitive bias, ensures red‑flag conditions are considered, and provides a clear audit trail for examiners."
+   "q": "How to differentiate asthma from COPD in young patients?",
+   "a": "Asthma usually has reversible airflow obstruction and atopic history; COPD is progressive and strongly linked to smoking or biomass exposure."
   },
   {
-   "q": "What if I cannot order any laboratory test?",
-   "a": "Rely on focused history, physical signs, and bedside tools like pulse oximetry or portable ultrasound; treat presumptively for the most dangerous likely condition."
+   "q": "What is the key feature of cardiac asthma?",
+   "a": "It presents with wheeze and dyspnoea due to pulmonary oedema, not bronchospasm; basal crackles and cardiomegaly on exam distinguish it."
   },
   {
-   "q": "How many items should be on my initial differential list?",
-   "a": "Aim for 5–7, prioritising common local diseases and any life‑threatening possibilities."
+   "q": "When should a wheezy child be admitted?",
+   "a": "If there is severe respiratory distress, hypoxia, exhaustion, or failure to respond to initial bronchodilator therapy."
   }
  ],
  "exam": [
-  "A 4‑year‑old presents with fever, cough, and a dull chest on percussion. What is the next investigation and why? — Portable chest X‑ray to look for consolidation; if unavailable, perform lung ultrasound; this distinguishes pneumonia (common) from pleural effusion (urgent).",
-  "You suspect severe malaria but the rapid test is negative. What should you do? — Treat empirically with injectable artesunate while arranging a thick smear; early treatment saves lives despite a false‑negative RDT.",
-  "A patient with HIV presents with chronic cough and weight loss. List three top differentials and a single test that helps separate them. — TB, bacterial pneumonia, cryptococcal lung disease; sputum Gene‑Xpert MTB/RIF distinguishes TB from others.",
-  "During a ward round you find a patient with abdominal pain, guarding, and a fever of 38.5 °C. Which red‑flag condition must be ruled out first and what bedside maneuver assists? — Perforated viscus; perform a gentle percussion for tympany and assess for rebound tenderness.",
-  "Explain how qSOFA assists in prioritising differentials in a febrile patient. — qSOFA quickly identifies sepsis (RR ≥ 22, altered mentation, SBP ≤ 100 mmHg); a positive score pushes infection higher on the list and triggers urgent antibiotics.",
-  "A pregnant woman in her second trimester has fever and headache. Which malaria regimen is safest and why? — Quinine plus clindamycin; ACTs are generally safe but quinine is preferred in the first trimester and when ACT safety data are limited.",
-  "What feature on exam helps differentiate pulmonary TB from bacterial pneumonia in a resource‑limited setting? — Cavitary lesions on chest X‑ray or chronic weight loss with night sweats; absence of acute toxic appearance points toward TB.",
-  "A child with sickle‑cell disease presents with fever and left‑upper‑quadrant pain. What are the two most likely differentials and the first test? — Splenic sequestration vs. acute chest syndrome; CBC with reticulocyte count and chest X‑ray (if available) guide management.",
-  "How does malnutrition confound the interpretation of a full blood count? — It can cause leukopenia and anemia that mimic infection‑related changes, so clinical correlation is essential.",
-  "You have a patient with suspected sepsis but no blood culture facility. What empirical antibiotics are appropriate in East Africa and why? — Ceftriaxone plus metronidazole covers common Gram‑negative, Gram‑positive, and anaerobic organisms; they are widely available and have a good safety profile."
+  "What are the common causes of wheeze in a 3-year-old? — Viral-induced wheeze, asthma, foreign body aspiration, and bronchiolitis; each has distinct triggers and response to bronchodilators.",
+  "How does asthma differ from viral wheeze in preschool children? — Asthma typically has a family history of atopy, diurnal variation, and reversible spirometry; viral wheeze is episodic and often triggered by colds.",
+  "What red flags in a wheezy child suggest a foreign body? — Sudden onset, unilateral wheeze, no fever, and no response to asthma treatment; history of choking may be absent.",
+  "Why are inhaled corticosteroids preferred over oral steroids for chronic asthma management? — They deliver drug directly to the airways with fewer systemic side effects and control inflammation.",
+  "What is the role of peak flow monitoring in asthma? — It measures airflow obstruction objectively, helps assess severity, and guides step-up or step-down therapy.",
+  "How does one diagnose allergic bronchopulmonary aspergillosis (ABPA) in asthmatics? — Central bronchiectasis, fleeting pulmonary infiltrates, elevated total IgE, and Aspergillus-specific IgE or skin test positivity.",
+  "Why is smoking cessation the most important intervention in COPD? — It slows disease progression, reduces exacerbations, and improves survival more effectively than any medication.",
+  "What is the significance of the 'pink puffer' vs 'blue bloater' phenotypes? — Pink puffers have emphysema with dyspnoea and weight loss; blue blotters have chronic bronchitis with cyanosis and edema.",
+  "How should an acute exacerbation of COPD be managed in a resource-limited setting? — Oxygen therapy, bronchodilators (nebulised or MDI with spacer), corticosteroids, and antibiotics if purulent sputum is present.",
+  "What are the common triggers of an asthma exacerbation? — Allergens, viral infections, exercise, smoke, pollution, and weather changes; identification helps prevention."
+ ],
+ "mcqs": [
+  {
+   "q": "A 3-year-old child presents with acute onset wheeze and respiratory distress. Which investigation is most appropriate to confirm the diagnosis of bronchiolitis?",
+   "o": [
+    "Chest X-ray",
+    "Nasopharyngeal aspirate PCR",
+    "Full blood count",
+    "Serum IgE levels",
+    "Spirometry"
+   ],
+   "a": 1,
+   "e": "Nasopharyngeal aspirate PCR is the recommended first-line test for bronchiolitis in resource-limited settings. Chest X-ray is reserved for suspected complications. FBC and IgE are not routine. Spirometry is not feasible in a 3-year-old."
+  },
+  {
+   "q": "A 5-year-old child with a 2-day history of cough and fever now presents with rapid breathing and chest indrawing. What is the most likely classification of pneumonia according to WHO guidelines?",
+   "o": [
+    "Severe pneumonia",
+    "Very severe pneumonia",
+    "Non-severe pneumonia",
+    "Bronchopneumonia",
+    "Empyema"
+   ],
+   "a": 2,
+   "e": "Chest indrawing is the key sign for non-severe pneumonia in WHO classification. Severe pneumonia is defined by inability to drink, lethargy, or convulsions. Very severe pneumonia includes chest indrawing plus any sign of severe disease."
+  },
+  {
+   "q": "A 4-year-old child presents with a barking cough, stridor, and hoarseness that worsens at night. Which condition is the most likely diagnosis?",
+   "o": [
+    "Bronchiolitis",
+    "Asthma",
+    "Croup (laryngotracheobronchitis)",
+    "Foreign body aspiration",
+    "Epiglottitis"
+   ],
+   "a": 2,
+   "e": "Croup typically presents with a barking cough, stridor, and hoarseness, often worsening at night. Asthma usually features wheeze without barking cough. Epiglottitis has rapid onset, high fever, and toxic appearance."
+  },
+  {
+   "q": "A 6-month-old infant presents with poor feeding, lethargy, and wheezing. On examination, there is bilateral rhonchi and a history of a foreign object being placed in the mouth 3 days ago is denied. What is the most likely diagnosis?",
+   "o": [
+    "Bronchiolitis",
+    "Asthma",
+    "Foreign body aspiration",
+    "Pneumonia",
+    "Cystic fibrosis"
+   ],
+   "a": 2,
+   "e": "Foreign body aspiration should be suspected in an infant with acute onset wheezing and respiratory symptoms, especially if the history is inconsistent or denied. Bronchiolitis typically occurs in winter and has a more gradual onset."
+  },
+  {
+   "q": "A 2-year-old child with recurrent wheezing episodes between viral illnesses is most likely to have which underlying condition?",
+   "o": [
+    "Cystic fibrosis",
+    "Primary ciliary dyskinesia",
+    "Bronchial asthma",
+    "Recurrent pneumonia",
+    "Allergic bronchopulmonary aspergillosis"
+   ],
+   "a": 2,
+   "e": "Recurrent wheezing between viral illnesses in a young child is most consistent with bronchial asthma. Cystic fibrosis and primary ciliary dyskinesia usually present with additional features like failure to thrive or chronic sinusitis."
+  },
+  {
+   "q": "A 3-year-old child with wheeze and signs of upper respiratory tract infection has crackles heard at the lung bases. Which finding would suggest a diagnosis of pneumonia rather than simple viral wheeze?",
+   "o": [
+    "Generalised wheeze",
+    "Prolonged expiratory phase",
+    "Basal crackles",
+    "Intercostal recessions",
+    "Family history of atopy"
+   ],
+   "a": 2,
+   "e": "Basal crackles suggest consolidation of lung tissue, which is a sign of pneumonia. In contrast, viral wheeze typically features widespread wheeze, prolonged expiratory phase, and no crackles."
+  },
+  {
+   "q": "A 35-year-old woman presents with acute onset severe headache, neck stiffness, and photophobia. Which investigation is most appropriate to confirm the most likely diagnosis?",
+   "o": [
+    "Non-contrast CT head",
+    "Lumbar puncture",
+    "MRI brain",
+    "CT angiography head",
+    "Electroencephalogram"
+   ],
+   "a": 1,
+   "e": "Lumbar puncture is the gold standard to confirm suspected bacterial meningitis, demonstrating purulent CSF. Non-contrast CT is used first to exclude mass effect before LP in altered consciousness, but here neck stiffness and photophobia strongly suggest meningitis."
+  },
+  {
+   "q": "A 28-year-old man presents with sudden severe 'thunderclap' headache. Which feature would most strongly suggest subarachnoid haemorrhage over migraine?",
+   "o": [
+    "History of similar headaches",
+    "Pain peaking within 1 minute",
+    "Association with photophobia",
+    "Pain relieved by rest",
+    "Presence of aura"
+   ],
+   "a": 1,
+   "e": "Thunderclap headache reaching maximum intensity within 1 minute is the hallmark of subarachnoid haemorrhage. Migraine typically has a slower onset and is associated with aura or photophobia, not this rapid peak."
+  },
+  {
+   "q": "A 65-year-old man with new-onset headache and scalp tenderness is suspected of having temporal arteritis. Which finding is most specific for diagnosis?",
+   "o": [
+    "Elevated ESR > 50 mm/h",
+    "Jaw claudication",
+    "Visual disturbances",
+    "Positive temporal artery biopsy",
+    "Normal C-reactive protein"
+   ],
+   "a": 1,
+   "e": "Jaw claudication is a highly specific symptom for giant cell arteritis. While ESR is usually elevated, it is an acute phase reactant that can be normal in a minority; jaw claudication is a key clinical differentiator."
+  },
+  {
+   "q": "A 45-year-old woman with known migraine without aura presents with a new, severe unilateral headache. Which feature would suggest this is a new secondary cause rather than a typical migraine attack?",
+   "o": [
+    "Throbbing quality",
+    "Photophobia",
+    "Nausea",
+    "Onset during sleep",
+    "Neurological deficit on exam"
+   ],
+   "a": 4,
+   "e": "A new neurological deficit on examination is a red flag indicating a possible secondary cause (e.g., stroke, tumour). Throbbing quality, photophobia, and nausea are typical migraine features. Onset during sleep can occur in both migraine and cluster headache."
+  },
+  {
+   "q": "A patient with a history of chronic headache presents with a change in headache pattern and new onset fever. Which diagnosis should be considered?",
+   "o": [
+    "Migraine transformation",
+    "Tension-type headache",
+    "Meningitis",
+    "Cluster headache",
+    "Trigeminal neuralgia"
+   ],
+   "a": 2,
+   "e": "The combination of a change in headache pattern with fever strongly suggests an infectious or inflammatory cause such as meningitis, rather than a primary headache disorder. Fever is not a feature of typical migraine or tension-type headache."
+  },
+  {
+   "q": "A 50-year-old man presents with unilateral orbital pain, lacrimation, and nasal congestion. Which diagnosis is most likely and what is the key diagnostic feature?",
+   "o": [
+    "Migraine, due to unilateral pain",
+    "Tension-type headache, due to stress association",
+    "Cluster headache, due to autonomic signs",
+    "Sinusitis, due to nasal congestion",
+    "Trigeminal neuralgia, due to trigger zones"
+   ],
+   "a": 2,
+   "e": "The combination of unilateral orbital pain with autonomic signs (lacrimation, nasal congestion) is classic for cluster headache. Sinusitis typically involves purulent discharge and facial pressure, not isolated autonomic signs without congestion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiological mechanism by which heart failure leads to pulmonary oedema",
+   "marks": 5,
+   "answer": "Left ventricular systolic or diastolic dysfunction raises left atrial pressure, transmitting back to pulmonary veins. Elevated hydrostatic pressure forces fluid across the alveolar‑capillary membrane into interstitium and alveoli, producing crackles, dyspnoea and reduced oxygenation."
+  },
+  {
+   "q": "List three common reversible causes of acute dyspnoea in a low‑resource emergency department",
+   "marks": 5,
+   "answer": "1. Acute severe asthma – bronchospasm and airway inflammation. 2. Pneumonia – alveolar infection with consolidation. 3. Pulmonary embolism – obstruction of pulmonary arteries causing ventilation‑perfusion mismatch."
+  },
+  {
+   "q": "Describe the key clinical features that differentiate community‑acquired pneumonia from pulmonary tuberculosis in an adult",
+   "marks": 5,
+   "answer": "Pneumonia presents with sudden fever, productive cough, pleuritic chest pain, and focal crackles; chest X‑ray shows lobar infiltrate. Tuberculosis has insidious cough >2 weeks, night sweats, weight loss, haemoptysis, and upper‑lobe cavitary lesions on imaging."
+  },
+  {
+   "q": "What is the first-line non‑pharmacological management for a patient with chronic heart failure in a low‑resource setting",
+   "marks": 5,
+   "answer": "Advise sodium restriction (<2 g/day), fluid restriction (1.5‑2 L/day), daily weight monitoring, upright sleeping position, and regular low‑intensity exercise as tolerated."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the differential diagnosis of acute chest pain in a 45‑year‑old woman presenting to a district hospital, including key investigations to narrow the list",
+   "marks": 20,
+   "answer": "Acute chest pain in a 45‑year‑old woman has a broad differential. Cardiovascular causes include myocardial infarction (central pressure, radiation to arm, diaphoresis; ECG ST changes, troponin rise), unstable angina (similar but no troponin rise), pericarditis (sharp pain improved by sitting up, pericardial rub, diffuse ST elevation), aortic dissection (sudden tearing pain radiating to back, pulse deficit; chest CT angiography). Pulmonary causes are pulmonary embolism (pleuritic pain, tachypnoea, hypoxia; D‑dimer, CT pulmonary angiography) and pneumonia (fever, productive cough, localized crackles; chest X‑ray). Gastro‑oesophageal reflux disease causes burning retrosternal pain after meals, relieved by antacids; diagnosis is clinical. Musculoskeletal pain from costochondritis presents with reproducible tenderness, normal ECG and labs. In a low‑resource setting, initial investigations include a 12‑lead ECG, bedside troponin if available, chest X‑ray, and pulse oximetry. If ECG shows ST elevation, treat as STEMI. Normal ECG with pleuritic features prompts D‑dimer and, if positive, referral for imaging. A focused history and physical exam, combined with these basic tests, allow prioritisation of life‑threatening conditions and appropriate referral."
+  },
+  {
+   "q": "Outline a systematic approach to constructing a differential diagnosis for a child with chronic wheeze in a rural African clinic, and propose a management plan for the most likely diagnosis",
+   "marks": 20,
+   "answer": "A systematic approach begins with history: age of onset, symptom pattern, triggers, nocturnal cough, growth, family atopy, exposure to smoke or biomass, and previous treatment response. Physical exam assesses respiratory rate, use of accessory muscles, wheeze location, and signs of failure. Basic investigations in a rural clinic are limited to peak expiratory flow (if available) and chest auscultation; a trial of bronchodilator response is valuable. Common causes of chronic wheeze in children include asthma (variable symptoms, atopy, reversible obstruction), bronchiolitis obliterans (post‑infectious, persistent cough, clubbing), and foreign‑body aspiration (localized wheeze, sudden onset). In low‑resource settings, asthma is the most likely. Management: educate caregiver on trigger avoidance, ensure regular short‑acting β2‑agonist inhaler for relief, and start low‑dose inhaled corticosteroid using a spacer. Review after 4‑6 weeks; if symptoms persist, increase inhaled steroid dose or add leukotriene receptor antagonist if available. Monitor growth and adherence, and provide a written action plan for exacerbations."
+  }
  ],
  "related": [
-  "Clinical reasoning",
-  "Diagnostic algorithms",
-  "Evidence‑based medicine",
-  "Triage in low‑resource settings",
-  "Point‑of‑care ultrasound",
-  "Infectious disease epidemiology in Africa",
-  "Management of severe malaria"
+  "Asthma Management",
+  "COPD Diagnosis and Treatment",
+  "Lower Respiratory Tract Infections",
+  "Bronchiolitis",
+  "Pneumonia",
+  "Tuberculosis",
+  "Lung Cancer",
+  "Pulmonary Embolism"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-24",
+ "generatedAt": "2026-12-22",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-24",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-22",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
