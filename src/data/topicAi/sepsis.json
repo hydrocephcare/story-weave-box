@@ -228,5 +228,377 @@
   "reviewedAt": "2026-11-17",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A focused bedside assessment identifies the infection source and organ dysfunction. In low-resource settings, a detailed history and rapid physical exam are the primary tools for triage and guiding investigations.",
+    "b": [
+     "Ask about recent fever, chills, or rigor; location and duration of symptoms.",
+     "Query cough, dyspnea, or sputum colour; dysuria, flank pain; abdominal pain or distension; wound signs (redness, swelling, pus).",
+     "Travel history and exposure to malaria, TB, or animal bites; HIV status and recent antiretroviral therapy.",
+     "Assess for risk factors: recent surgery, indwelling lines, catheters, trauma, or chronic diseases like diabetes.",
+     "Examination step-by-step: (1) Vital signs – measure temperature, heart rate, respiratory rate, and blood pressure; (2) Look for fever or hypothermia; (3) Check for tachycardia; (4) Assess respiratory pattern and look for chest wall recession or added breath sounds; (5) Palpate for abdominal tenderness, guarding, or distension; (6) Inspect and palpate wounds or skin for infectio",
+     "A bedside test cannot tell you the exact pathogen, the severity of underlying organ injury, or exclude non-infectious causes of systemic inflammation."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Investigations support the clinical diagnosis, define organ dysfunction, and guide antimicrobial selection. Where tests are unavailable, clinical severity scores guide management.",
+    "t": [
+     {
+      "a": "Urinalysis / microscopy",
+      "b": "Pyuria, bacteriuria, or nitrites suggest UTI source; if culture unavailable, empiric treatment may be guided by microscopy."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Sepsis-3 defines sepsis as life‑threatening organ dysfunction caused by a dysregulated host response. Organ dysfunction is identified by a change in the Sequential Organ Failure Assessment (SOFA) score. Septic shock is a subset of sepsis with circulatory and cellular/metabolic dysfunction.",
+    "b": [
+     "Sepsis: suspected or documented infection + increase in SOFA score ≥2 points from baseline.",
+     "Septic shock: sepsis + persisting hypotension requiring vasopressors to maintain MAP ≥65 mmHg AND serum lactate >2 mmol/L despite adequate fluid resuscitation.",
+     "qSOFA (quick SOFA): bedside tool using RR ≥22/min, SBP ≤100 mmHg, or altered mentation. A score ≥2 predicts higher risk of poor outcome outside ICU.",
+     "SOFA score: assigns 0-4 points for respiration, coagulation, liver, cardiovascular, CNS, and renal function. A rise of ≥2 from baseline defines organ dysfunction.",
+     "Mortality risk increases exponentially with SOFA score; score ≥3 indicates high risk of death.",
+     "In low-resource settings, qSOFA is useful because it requires only vital signs and level of consciousness, no lab tests."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions mimic sepsis, and sepsis can mimic other diseases. Correct differentiation avoids unnecessary antibiotics or missed diagnoses.",
+    "t": [
+     {
+      "a": "Stroke / intracranial bleed",
+      "b": "Altered mentation, focal neurological signs; imaging (CT) required to exclude."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "The initial management of sepsis follows a structured sequence designed to identify the source, restore perfusion, and target antimicrobial therapy within the first critical hour. In low-resource settings, the focus is on rapid assessment and pragmatic escalation.",
+    "b": [
+     "Immediate assessment and stabilisation: Assess airway, breathing, and circulation. Obtain vital signs including temperature, heart rate, respiratory rate, and blood pressure. Establish intravenous access with at least two large-bore cannulae.",
+     "Fluid resuscitation: Commence crystalloid (e.g., normal saline or Ringer's lactate) bolus of 30 mL/kg within the first 3 hours for sepsis with hypoperfusion (low blood pressure, altered mental status, or elevated lactate). Reassess after each bolus.",
+     "Source control: Identify and treat the infection source. This may involve incision and drainage of abscesses, removal of indwelling lines or catheters, or surgical intervention for intra-abdominal sepsis (e.g., perforated viscus).",
+     "Empiric antimicrobial therapy: Initiate broad-spectrum antibiotics as soon as possible, ideally within 1 hour of recognition. Cover likely pathogens based on likely source (e.g., community-acquired pneumonia, urinary tract infection, intra-abdominal infection). Add coverage for atypical organisms if indicated by history (e.g., malaria, TB).",
+     "Vasopressor support: If hypotension persists despite adequate fluid resuscitation (30 mL/kg), initiate a vasopressor. Norepinephrine is the first-line agent to maintain mean arterial pressure ≥65 mmHg. Do not delay fluids to start vasopressors.",
+     "Adrenal assessment: If shock is refractory to fluids and norepinephrine, consider a trial of low-dose hydrocortisone (e.g., 200 mg/day) if there is evidence of relative adrenal insufficiency (vasopressor requirement >0.25 µg/kg/min).",
+     "Monitoring and escalation: Continuous monitoring of vital signs, urine output (≥0.5 mL/kg/h), and lactate clearance. Transfer to a higher level of care if organ failure develops, vasopressor requirements increase, or source control is not achievable locally."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacological management in sepsis targets haemodynamic support, antimicrobial action, and modulation of the host response. Understanding drug effects and adverse reactions is crucial for safe prescribing, especially where laboratory monitoring may be limited.",
+    "b": [
+     "Norepinephrine: Acts primarily on alpha-adrenergic receptors to cause vasoconstriction and increase systemic vascular resistance, raising blood pressure. Adverse effects include peripheral ischemia (digital necrosis), arrhythmias, and increased myocardial oxygen demand. Titrate to effect; avoid excessive dosing that causes limb ischemia.",
+     "Vasopressin: Acts on V1 receptors to cause vasoconstriction. It is often used as a second-line agent or to spare norepinephrine dose, particularly in catecholamine-resistant shock. Adverse effects include mesenteric ischaemia and digital ischemia. Not a first-line monotherapy.",
+     "Corticosteroids (Hydrocortisone): Reduces inflammation and may improve vascular responsiveness to catecholamines in septic shock. Adverse effects include hyperglycaemia, increased risk of superinfection, and gastrointestinal bleeding. Use only if shock is refractory.",
+     "Broad-spectrum antibiotics: Target bacterial cell walls, protein synthesis, or nucleic acid synthesis depending on the class (e.g., beta-lactams, fluoroquinolones, aminoglycosides). Adverse effects range from anaphylaxis and C. difficile colitis to nephrotoxicity and ototoxicity. Adjust dosing based organ function (renal/liver failure).",
+     "Fluid choices: Crystalloids are first-line; colloids (e.g., albumin) are reserved for specific situations like severe hypoalbuminaemia or when large volumes of crystalloid are insufficient. Avoid hydroxyethyl starch (HES) due to increased risk of renal failure.",
+     "Glucose control: Insulin therapy may be required to maintain blood glucose around 8-10 mmol/L. Avoid tight control (<6 mmol/L) which increases mortality risk. Monitor blood glucose frequently, especially if on total parenteral nutrition or high-dose steroids.",
+     "Adjunctive therapies: Drotrecogin alfa (activated) is no longer recommended. Droxidopa may be used for neurogenic orthostatic hypotension but is not standard in acute sepsis."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Sepsis can progress to multi-organ dysfunction if perfusion is not restored or infection is not controlled. Early recognition of complications triggers timely escalation of care.",
+    "b": [
+     "Septic shock: Persistent hypotension requiring vasopressors to maintain MAP ≥65 mmHg despite adequate fluid resuscitation. This is a medical emergency requiring ICU care.",
+     "Acute Respiratory Distress Syndrome (ARDS): Inflammation and capillary leak cause non-cardiogenic pulmonary oedema. Present with hypoxemia refractory to oxygen. May require high-flow nasal oxygen or mechanical ventilation with low tidal volumes.",
+     "Acute Kidney Injury (AKI): Reduced renal perfusion and nephrotoxic insults (some antibiotics, contrast) lead to oliguria or anuria. Monitor urine output closely. Renal replacement therapy (dialysis) may be required if severe (e.g., severe electrolyte disturbances, fluid overload).",
+     "Coagulopathy and DIC: Endothelial injury and consumption of clotting factors lead to bleeding tendencies or microthrombi. Monitor fibrinogen, D-dimer, and PT/INR. Transfuse blood products only if clinically bleeding or severe coagulopathy.",
+     "Superinfection: Prolonged hospital stay and broad-spectrum antibiotics disrupt normal flora, leading to resistant organisms (e.g., MRSA, C. difficile) or fungal infections (e.g., Candida). Review antibiotic spectrum regularly and de-escalate when culture results are available.",
+     "Gastrointestinal bleeding: Stress ulcers can occur critically ill patients. Prophylaxis with H2-blockers or PPIs is often used, though evidence in resource-limited settings may vary.",
+     "When to escalate: Escalate to higher care if there is failure of fluid resuscitation after 30 mL/kg, new-onset oliguria, rising lactate despite fluids, worsening hypoxemia, or if the source of infection cannot be controlled locally."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient comorbidities and external factors significantly alter the presentation, diagnosis, and management of sepsis. In low-resource settings, these factors are common and can mimic or mask typical sepsis features.",
+    "b": [
+     "HIV infection: Impairs cell-mediated immunity, increasing susceptibility to atypical pathogens (e.g., TB, fungi, opportunistic viruses). Sepsis may present with atypical features or be confused with HIV-related opportunistic infections. Antiretroviral therapy status affects outcome.",
+     "Tuberculosis (TB): Disseminated TB (miliary TB) can present with fever, weight loss, and organ failure mimicking sepsis. TB should be excluded in HIV-positive patients with persistent fever and negative initial cultures. Steroids for TB-IRIS can complicate septic management.",
+     "Malaria (Plasmodium falciparum): Severe malaria can cause fever, hypotension, and multi-organ dysfunction that mimics sepsis. It must be excluded with rapid diagnostic test (RDT) or microscopy in all febrile patients, especially in endemic areas. Co-infection with bacteria is common.",
+     "Malnutrition and anaemia: Common in low-resource settings. Baseline low reserves reduce physiological reserve, making patients prone to rapid decompensation. Anaemia masks tachycardia as a sign of sepsis; rely on blood pressure and lactate instead.",
+     "Pregnancy: Physiological changes (tachycardia, increased cardiac output, relative hypotension) overlap with sepsis. Sepsis in pregnancy (e.g., chorioamnionitis, pyelonephritis) requires urgent obstetric review and safe antibiotic selection (avoid doxycycline, some quinolones).",
+     "Diabetes mellitus: Impairs immune function and wound healing. Increases risk of deep-seated infections (e.g., emphysematous cholecystitis, renal abscesses). Hyperglycaemia worsens outcomes and requires tight glucose monitoring during resuscitation.",
+     "Renal or liver failure: Alters drug clearance (antibiotics, vasopressors). Dose adjustments are necessary to avoid toxicity. Liver failure may cause coagulopathy and altered drug metabolism. Renal failure necessitates careful fluid balance and drug dose reduction.",
+     "Age extremes: The elderly have blunted fever responses and may present with confusion or falls rather than typical vital sign derailments. Very young infants have immature immune systems and rapid progression to shock. Both groups require low threshold for investigation and escalation."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the specific physiological needs and risk profiles of special patient groups. In low-resource settings, access to ICU care may be limited, requiring pragmatic, guideline-adapted approaches.",
+    "b": [
+     "Children (pediatric sepsis): Physiology differs from adults; tachycardia is the most reliable sign of sepsis in children. Use pediatric-specific resuscitation fluids (normal saline or Ringer's lactate) and calculate fluid boluses by weight (10-20 mL/kg). Early recognition of septic shock (cold or warm shock phenotypes) is vital. Mortality is higher in resource-limited settings.",
+     "Pregnancy: Sepsis is a leading cause of maternal mortality. Focus on rapid source control (e.g., uterine evacuation for abortion-related sepsis) and safe antimicrobials. Beta-lactams (penicillins, cephalosporins) are generally safe. Avoid drugs teratogenic or associated with fetal kernicterus (e.g., quinolones in third trimester).",
+     "Elderly: Present with atypical symptoms (confusion, functional decline, hypothermia). Baseline cognition must be considered. Polypharmacy increases drug interaction risk. Maintain mobility and pressure area care to prevent secondary infections. Fluid resuscitation must be cautious due to comorbidities (heart failure).",
+     "People with HIV: Risk of atypical and opportunistic infections is high. A low CD4 count (<200 cells/µL) warrants coverage for fungal (e.g., Cryptococcus, Histoplasma) and mycobacterial infections. Ensure ART is not interrupted; some antiretrovirals interact with antibiotics (e.g., rifampicin reduces drug levels).",
+     "Low-resource settings: Prioritise rapid assessment (history, vitals, simple labs). Empiric antibiotics should cover the most likely local pathogens (often Gram-negative bacilli and Staphylococcus). Blood cultures may be unavailable; treat empirically and review if the patient fails to improve. Focus on source control, fluid balance, and early referral if deterioration occurs. T"
+    ]
+   }
+  ],
+  "facts": [
+   "Sepsis = life‑threatening organ dysfunction caused by dysregulated host response to infection",
+   "Organ dysfunction = increase in SOFA score ≥2 from baseline",
+   "qSOFA ≥2 predicts poor outcome: RR ≥22/min, SBP ≤100 mmHg, altered mentation",
+   "Common sources: pneumonia, UTI, intra‑abdominal infection, skin/soft‑tissue infection",
+   "Mortality in low‑resource settings exceeds 30% when shock develops",
+   "East African pathogens differ: malaria, TB, HIV‑related infections, enteric fever",
+   "Gram‑negative bacilli (E. coli, Klebsiella) from urinary/abdominal sources",
+   "Staphylococcus aureus skin/soft‑tissue infections, especially post‑trauma",
+   "Plasmodium falciparum severe malaria can mimic sepsis",
+   "Mycobacterium tuberculosis disseminated disease in HIV‑positive patients"
+  ],
+  "mnemonics": [
+   {
+    "n": "qSOFA",
+    "t": "Quick SOFA: RR ≥22, SBP ≤100, altered mentation. Used at bedside without labs to identify septic patients who need ICU transfer."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 45‑year‑old farmer with HIV presents with fever, cough, and hypotension. What is the next immediate step in management?",
+    "a": "Obtain IV access, give 30 mL/kg crystalloid bolus, and start empiric antibiotics covering common pathogens plus coverage for malaria and TB if indicated.",
+    "hot": true
+   },
+   {
+    "q": "Explain how qSOFA helps triage patients in a district hospital without ICU facilities.",
+    "a": "qSOFA ≥2 identifies patients at high risk of poor outcome; these patients should be transferred to a higher‑level facility, given early antibiotics, and monitored closely, while low‑risk patients can be managed on the ward.",
+    "hot": true
+   },
+   {
+    "q": "A patient on ceftriaxone for sepsis develops a rash and eosinophilia. What is the likely diagnosis?",
+    "a": "Drug hypersensitivity reaction (possible ceftriaxone allergy); stop the antibiotic, treat symptoms, and switch to an alternative agent.",
+    "hot": true
+   },
+   {
+    "q": "How does the pathophysiology of endothelial glycocalyx loss contribute to hypotension in sepsis?",
+    "a": "Endothelial glycocalyx damage increases vascular permeability and promotes microvascular thrombosis, leading to relative hypovolemia and impaired tissue perfusion despite fluid resuscitation.",
+    "hot": true
+   },
+   {
+    "q": "In a low‑resource setting, blood cultures are unavailable. How would you choose empiric antibiotics?",
+    "a": "Use a broad‑spectrum regimen covering Gram‑negative bacilli (e.g., ceftriaxone or meropenem), Gram‑positive organisms, and add coverage for atypical pathogens (e.g., doxycycline) if malaria or TB is suspected based on epidemiology.",
+    "hot": true
+   },
+   {
+    "q": "What laboratory finding distinguishes septic shock from compensated sepsis?",
+    "a": "Persistent hypotension (MAP <65 mmHg) requiring vasopressors to maintain perfusion, often accompanied by lactate >2 mmol/L or rising trend, indicating tissue hypoperfusion.",
+    "hot": true
+   },
+   {
+    "q": "A pregnant woman in her second trimester develops sepsis from a urinary tract infection. Which antibiotic class is generally avoided?",
+    "a": "Fluoroquinolones are generally avoided in pregnancy; preferred agents include beta‑lactams (e.g., ceftriaxone, ampicillin) or nitrofurantoin (if term >36 weeks).",
+    "hot": true
+   },
+   {
+    "q": "Describe the role of vasopressors in septic shock and why norepinephrine is preferred.",
+    "a": "Vasopressors restore mean arterial pressure when fluids fail; norepinephrine is first‑line because it has potent alpha‑1 activity (raising MAP) with less tachycardia than dopamine and fewer arrhythmias.",
+    "hot": true
+   },
+   {
+    "q": "A 48‑year‑old man with severe sepsis is on vasopressor support. Which parameter best guides fluid responsiveness in a ventilated patient?",
+    "a": "Passive leg raise or stroke volume variation measured by continuous cardiac output monitoring; a fluid challenge with <10 % increase in stroke volume suggests the patient is fluid‑resistant.",
+    "past": true
+   },
+   {
+    "q": "A 58‑year‑old man with severe sepsis is on mechanical ventilation with FiO₂ 0.6, PEEP 12 cm H₂O, tidal volume 6 mL/kg. His PaO₂/FiO₂ ratio is 110. Which rescue strategy is indicated?",
+    "a": "Prone positioning for at least 12 hours per day; if refractory, consider inhaled pulmonary vasodilators (e.g., nitric oxide) or ECMO evaluation.",
+    "past": true
+   },
+   {
+    "q": "The source material for a sepsis note contains a list of four cardinal features. How should this be rendered in the Detailed Notes?",
+    "a": "Present the four cardinal features as: fever or hypothermia, tachycardia, tachypnea, and altered mental status, each defined by specific thresholds (Temp >38 °C or <36 °C, HR ≥90, RR ≥22, new confusion).",
+    "past": true
+   },
+   {
+    "q": "A 70‑year‑old man with severe sepsis has a lactate of 3.5 mmol/L and a urine output of 400 mL/day. Which statement best reflects his current physiology?",
+    "a": "Elevated lactate indicates tissue hypoperfusion; oliguria (400 mL/day) suggests renal dysfunction from low perfusion, consistent with septic shock physiology.",
+    "past": true
+   },
+   {
+    "q": "A 40‑year‑old man with severe sepsis has a PaO₂ of 80 mmHg and an SpO₂ of 97 %. His cardiac output is 1.5 L/min. Which parameter is most likely responsible for his low oxygen delivery?",
+    "a": "Low cardiac output (1.5 L/min) is the primary cause of reduced oxygen delivery despite near‑normal oxygen content from SpO₂ 97 %.",
+    "past": true
+   },
+   {
+    "q": "Diabetic farmer from Thailand, upper lobe cavitation, fulminant sepsis. Treatment?",
+    "a": "Identify and source‑control the cavitary lesion (e.g., tuberculosis); start multi‑drug anti‑TB therapy and broad‑spectrum antibiotics covering atypical and Gram‑negative organisms; manage shock supportively.",
+    "past": true
+   },
+   {
+    "q": "A 60‑year‑old man with sepsis has an ABG: pH 7.40, PaCO₂ 35 mmHg, HCO₃⁻ 24 mmol/L, lactate 4 mmol/L. Which of the following is most likely?",
+    "a": "Metabolic acidosis due to lactate production from tissue hypoperfusion; respiratory compensation is adequate (PaCO₂ normal).",
+    "past": true
+   },
+   {
+    "q": "A 70‑year‑old man with severe sepsis has an ABG: pH 7.38, PaCO₂ 38 mmHg, HCO₃⁻ 24 mmol/L, lactate 3.5 mmol/L. Which of the following best explains the lactate elevation?",
+    "a": "Lactate is elevated due to anaerobic metabolism from global tissue hypoperfusion in septic shock; the near‑normal pH indicates partial respiratory compensation.",
+    "past": true
+   },
+   {
+    "q": "State the Sepsis‑3 definition of septic shock, including the haemodynamic and biochemical criteria.",
+    "a": "Septic shock is a subset of sepsis where underlying circulatory and cellular/metabolic abnormalities are profound enough to substantially increase mortality. It is identified by a vasopressor requirement to maintain MAP ≥65 mmHg AND serum lactate >2 mmol/L despite fluid resuscitation.",
+    "past": true
+   },
+   {
+    "q": "Discuss the comprehensive initial management of a patient with sepsis, covering recognition, investigations, resuscitation, antimicrobial therapy and physiological targets as outlined in the Hour‑1 bundle.",
+    "a": "Recognize sepsis/qSOFA, obtain cultures (if possible), give 30 mL/kg crystalloid bolus within 3 h, start broad‑spectrum empiric antibiotics within 1 h, measure lactate, and target MAP ≥65 mmHg with vasopressors if fluids fail; monitor urine output and vasopressor dose.",
+    "past": true
+   },
+   {
+    "q": "Discuss the key differences in epidemiology and typical causative organisms between early‑onset and late‑onset neonatal sepsis.",
+    "a": "Early‑onset (≤72 h) is usually acquired intrapartum; common organisms are Group B Streptococcus and E. coli, linked to maternal risk factors. Late‑onset (>72 h) occurs in the nursery; organisms include coagulase‑negative Staphylococci, Klebsiella, and Pseudomonas, often associated with invasive devices and prolonged hospitalization.",
+    "past": true
+   },
+   {
+    "q": "List and explain the major immunological deficiencies that predispose neonates to sepsis.",
+    "a": "Neonates have immature adaptive immunity (low IgG, poor T‑cell response), reduced complement activity, and functional neutrophil defects; maternal antibodies wane, leaving the infant vulnerable to encapsulated bacteria.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 45‑year‑old man with HIV presents with fever, night sweats, and a cavitary lung lesion. Which infection is most likely?",
+    "o": [
+     "A. Tuberculosis",
+     "B. Pneumocystis pneumonia",
+     "C. Cytomegalovirus",
+     "D. Bacterial pneumonia"
+    ],
+    "a": 0,
+    "e": "TB commonly presents with cavitary lesions in HIV‑positive patients; PCP typically shows diffuse infiltrates, not cavities."
+   },
+   {
+    "q": "A patient with suspected sepsis has a qSOFA score of 1 (RR 20/min, SBP 110 mmHg, alert). What is the most appropriate action?",
+    "o": [
+     "A. Admit to ICU immediately",
+     "B. Start empiric antibiotics and observe on ward",
+     "C. Discharge home with oral antibiotics",
+     "D. Wait for blood culture results before treating"
+    ],
+    "a": 1,
+    "e": "A qSOFA of 1 indicates lower immediate risk; empiric antibiotics and close monitoring on the ward are appropriate while looking for the source."
+   },
+   {
+    "q": "Which of the following is the most common cause of sepsis in low‑resource settings when shock develops?",
+    "o": [
+     "A. Staphylococcus aureus",
+     "B. Escherichia coli",
+     "C. Plasmodium falciparum",
+     "D. Mycobacterium tuberculosis"
+    ],
+    "a": 1,
+    "e": "E. coli is the most common Gram‑negative bacillary cause of sepsis globally; in low‑resource settings, malaria and TB also contribute significantly when shock occurs."
+   },
+   {
+    "q": "A 60‑year‑old woman on ceftriaxone for sepsis develops rash and facial swelling. What is the most likely cause?",
+    "o": [
+     "A. Anaphylactic reaction",
+     "B. Stevens‑Johnson syndrome",
+     "C. Drug fever",
+     "D. Serum sickness"
+    ],
+    "a": 0,
+    "e": "Acute urticaria/swelling during antibiotic infusion is typical of anaphylactoid reaction; stop the drug immediately."
+   },
+   {
+    "q": "In septic shock, which parameter best indicates adequate resuscitation after initial fluid bolus?",
+    "o": [
+     "A. Normalization of temperature",
+     "B. Lactate <2 mmol/L or decreasing trend",
+     "C. Increase in WBC count",
+     "D. Resolution of tachycardia"
+    ],
+    "a": 1,
+    "e": "Lactate clearance is a validated marker of tissue perfusion improvement; the other options are non‑specific."
+   },
+   {
+    "q": "A pregnant woman with sepsis from UTI is found to have a penicillin allergy. Which alternative is safe?",
+    "o": [
+     "A. Vancomycin",
+     "B. Clindamycin",
+     "C. Ceftriaxone",
+     "D. Aminoglycoside"
+    ],
+    "a": 2,
+    "e": "Ceftriaxone is a third‑generation cephalosporin generally safe unless there is a severe anaphylactic penicillin allergy (cross‑reactivity <5 %)."
+   },
+   {
+    "q": "Which vasopressor is recommended as first‑line in pediatric septic shock?",
+    "o": [
+     "A. Dopamine",
+     "B. Norepinephrine",
+     "C. Epinephrine",
+     "D. Vasopressin"
+    ],
+    "a": 1,
+    "e": "Norepinephrine is the first‑line vasopressor in children with septic shock due to its potent alpha‑1 activity and favorable safety profile."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 52‑year‑old subsistence farmer from western Kenya presents with 3 days of fever, productive cough, and decreasing urine output. He is HIV‑positive, not on ART. Temperature 38.8 °C, HR 112 /min, RR 24/min, BP 95/60 mmHg. SpO₂ 94 % on room air. Exam: basal crackles in both lungs, no focal neurology.",
+    "qs": [
+     {
+      "q": "What is the most likely source of sepsis in this patient?",
+      "a": "Pneumonia is the most likely source, given cough, basal crackles, and HIV‑related immune suppression; consider TB and malaria as co‑infections in this setting."
+     },
+     {
+      "q": "Which bedside score should be calculated to assess severity?",
+      "a": "Calculate qSOFA (RR ≥22, SBP ≤100, altered mentation) and SOFA score if possible; a score ≥2 indicates high risk of poor outcome and need for ICU transfer."
+     }
+    ]
+   },
+   {
+    "v": "A 68‑year‑old woman with a history of type 2 diabetes mellitus presents with a 2‑day history of dysuria, fever, and general malaise. She is hemodynamically stable with BP 130/80 mmHg, HR 98 /min, RR 18/min. Temperature 38.2 °C. Urinalysis shows >10 WBCs/cfu/mL. No focal neurological signs.",
+    "qs": [
+     {
+      "q": "What is the most likely urinary source of sepsis in this patient?",
+      "a": "Uncomplicated cystitis that has ascended to cause pyelonephritis; the fever and pyuria confirm an upper‑tract infection."
+     },
+     {
+      "q": "Should blood cultures be obtained before starting antibiotics?",
+      "a": "Yes, obtain at least two sets of blood cultures before or concurrently with the first dose of empiric antibiotics to identify the causative organism and guide targeted therapy."
+     },
+     {
+      "q": "What is the recommended duration of antibiotic therapy for uncomplicated pyelonephritis in a non‑pregnant adult?",
+      "a": "Typically 7‑14 days of an appropriate oral or IV antibiotic (e.g., ceftriaxone or fluoroquinolone if no resistance concerns); duration may be shortened to 5‑7 days in some guidelines if clinical stability is achieved early."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Ignoring qSOFA in a patient with fever and tachycardia, assuming they are 'just septic' without assessing organ dysfunction thresholds.",
+   "Using a single blood culture set; always obtain at least two sets from different sites before antibiotics.",
+   "Delaying antibiotics beyond 1 hour after recognition; every hour of delay increases mortality.",
+   "Assuming all sepsis is caused by Gram‑negative rods; in East Africa, consider malaria, TB, and HIV‑related infections.",
+   "Over‑reliance on lactate alone to diagnose septic shock; must also have vasopressor requirement despite fluids.",
+   "Giving fluoroquinolones in pregnancy without checking gestational age; avoid if <36 weeks unless no alternative.",
+   "Stopping vasopressors too early; maintain MAP ≥65 mmHg until the patient is clinically stable and fluids are sufficient.",
+   "Failing to source‑control (e.g., drain abscess, repair perforation) while relying solely on antibiotics."
+  ],
+  "exam": [
+   "A 45‑year‑old farmer with HIV presents with fever, cough, and hypotension. What is the next immediate step in management? — Obtain IV access, give 30 mL/kg crystalloid bolus, and start empiric antibiotics covering common pathogens plus coverage for malaria and TB if indicated.",
+   "Explain how qSOFA helps triage patients in a district hospital without ICU facilities. — qSOFA ≥2 identifies patients at high risk of poor outcome; these patients should be transferred to a higher‑level facility, given early antibiotics, and monitored closely, while low‑risk patients can be managed on the ward.",
+   "A patient on ceftriaxone for sepsis develops a rash and eosinophilia. What is the likely diagnosis? — Drug hypersensitivity reaction (possible ceftriaxone allergy); stop the antibiotic, treat symptoms, and switch to an alternative agent.",
+   "How does the pathophysiology of endothelial glycocalyx loss contribute to hypotension in sepsis? — Endothelial glycocalyx damage increases vascular permeability and promotes microvascular thrombosis, leading to relative hypovolemia and impaired tissue perfusion despite fluid resuscitation.",
+   "In a low‑resource setting, blood cultures are unavailable. How would you choose empiric antibiotics? — Use a broad‑spectrum regimen covering Gram‑negative bacilli (e.g., ceftriaxone or meropenem), Gram‑positive organisms, and add coverage for atypical pathogens (e.g., doxycycline) if malaria or TB is suspected based on epidemiology.",
+   "What laboratory finding distinguishes septic shock from compensated sepsis? — Persistent hypotension (MAP <65 mmHg) requiring vasopressors to maintain perfusion, often accompanied by lactate >2 mmol/L or rising trend, indicating tissue hypoperfusion.",
+   "A pregnant woman in her second trimester develops sepsis from a urinary tract infection. Which antibiotic class is generally avoided? — Fluoroquinolones are generally avoided in pregnancy; preferred agents include beta‑lactams (e.g., ceftriaxone, ampicillin) or nitrofurantoin (if term >36 weeks).",
+   "Describe the role of vasopressors in septic shock and why norepinephrine is preferred. — Vasopressors restore mean arterial pressure when fluids fail; norepinephrine is first‑line because it has potent alpha‑1 activity (raising MAP) with less tachycardia than dopamine and fewer arrhythmias.",
+   "A 48‑year‑old man with severe sepsis is on vasopressor support. Which parameter best guides fluid responsiveness in a ventilated patient? — Passive leg raise or stroke volume variation measured by continuous cardiac output monitoring; a fluid challenge with <10 % increase in stroke volume suggests the patient is fluid‑resistant.",
+   "A 58‑year‑old man with severe sepsis is on mechanical ventilation with FiO₂ 0.6, PEEP 12 cm H₂O, tidal volume 6 mL/kg. His PaO₂/FiO₂ ratio is 110. Which rescue strategy is indicated? — Prone positioning for at least 12 hours per day; if refractory, consider inhaled pulmonary vasodilators (e.g., nitric oxide) or ECMO evaluation.",
+   "The source material for a sepsis note contains a list of four cardinal features. How should this be rendered in the Detailed Notes? — Present the four cardinal features as: fever or hypothermia, tachycardia, tachypnea, and altered mental status, each defined by specific thresholds (Temp >38 °C or <36 °C, HR ≥90, RR ≥22, new confusion).",
+   "A 70‑year‑old man with severe sepsis has a lactate of 3.5 mmol/L and a urine output of 400 mL/day. Which statement best reflects his current physiology? — Elevated lactate indicates tissue hypoperfusion; oliguria (400 mL/day) suggests renal dysfunction from low perfusion, consistent with septic shock physiology.",
+   "A 40‑year‑old man with severe sepsis has a PaO₂ of 80 mmHg and an SpO₂ of 97 %. His cardiac output is 1.5 L/min. Which parameter is most likely responsible for his low oxygen delivery? — Low cardiac output (1.5 L/min) is the primary cause of reduced oxygen delivery despite near‑normal oxygen content from SpO₂ 97 %.",
+   "Diabetic farmer from Thailand, upper lobe cavitation, fulminant sepsis. Treatment? — Identify and source‑control the cavitary lesion (e.g., tuberculosis); start multi‑drug anti‑TB therapy and broad‑spectrum antibiotics covering atypical and Gram‑negative organisms; manage shock supportively."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-22",
+  "checked": "2026-12-22"
+ }
 }

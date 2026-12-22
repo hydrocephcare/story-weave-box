@@ -420,5 +420,463 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient may have a vitamin deficiency, the clinician first asks targeted questions and then looks for characteristic signs that can be elicited at the bedside without sophisticated equipment.",
+    "b": [
+     "Dietary intake: frequency of animal products, fortified foods, sunlight exposure, and use of supplements.",
+     "Risk factors: malabsorption (celiac, bariatric surgery), chronic alcoholism, renal or hepatic disease, pregnancy, infancy, elderly.",
+     "Symptoms suggestive of specific vitamins: night blindness (A), bone pain or fractures (D), peripheral neuropathy (B1, B6, B12), easy bruising or bleeding (K), muscle weakness (E).",
+     "Recent medications: anticonvulsants, oral anticoagulants, antibiotics that affect gut flora, proton‑pump inhibitors."
+    ],
+    "t": [
+     {
+      "a": "Ocular examination for vitamin A",
+      "b": "Does the patient have night blindness or conjunctival xerosis? Look for Bitot's spots (foamy patches on bulbar conjunctiva) and assess pupillary light reflex; a positive finding suggests deficiency but cannot quantify severity."
+     },
+     {
+      "a": "Skin and mucous membrane exam for vitamin C/E/K",
+      "b": "Are there petechiae, ecchymoses, or perifollicular hemorrhages? Palpate for corkscrew hairs (vit C) and assess for dry, scaly skin (vit E). Findings indicate deficiency but do not differentiate between overlapping causes."
+     },
+     {
+      "a": "Neurological exam for B‑vitamins",
+      "b": "Is there loss of vibration sense, gait ataxia, or peripheral neuropathy? Perform Romberg and gait testing; positive results point to B1, B6, or B12 deficiency but cannot specify which without labs."
+     },
+     {
+      "a": "Bone tenderness and growth assessment for vitamin D",
+      "b": "Is there rachitic rosary, wrist widening, or bowing of legs in children? Palpate costochondral junctions; presence suggests deficiency but cannot assess serum calcium or phosphate levels."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Laboratory tests confirm the suspected deficiency, guide severity grading and help rule out mimics. In low‑resource settings, surrogate markers are often used.",
+    "b": [
+     "Serum retinol (vit A): <0.7 µmol/L indicates deficiency; 0.7‑1.05 µmol/L is marginal.",
+     "25‑hydroxy‑vitamin D: <30 nmol/L (12 ng/mL) = deficiency; 30‑50 nmol/L = insufficiency.",
+     "Serum ascorbic acid: <11 µmol/L suggests deficiency; <5 µmol/L indicates severe deficiency.",
+     "Plasma pyridoxal‑5′‑phosphate (vit B6): <20 nmol/L denotes deficiency.",
+     "Serum cobalamin (vit B12): <150 pmol/L is deficient; 150‑220 pmol/L is borderline.",
+     "Prothrombin time (PT) and INR: isolated PT prolongation >3 seconds or INR >1.5 points to vitamin K deficiency.",
+     "Urinary F2‑isoprostanes (oxidative stress marker) may be elevated in vitamin E deficiency, but not routinely available."
+    ],
+    "t": [
+     {
+      "a": "Serum retinol",
+      "b": "Is vitamin A deficient? Values <0.7 µmol/L confirm deficiency; if unavailable, assess for Bitot's spots and night blindness as clinical proxies."
+     },
+     {
+      "a": "25‑hydroxy‑vitamin D",
+      "b": "Does the patient have vitamin D deficiency? <30 nmol/L confirms; if assay not available, use serum calcium, phosphate, alkaline phosphatase, and radiographic signs of rickets/osteomalacia."
+     },
+     {
+      "a": "PT/INR",
+      "b": "Is vitamin K insufficient? Isolated PT >3 seconds or INR >1.5 with normal aPTT suggests deficiency; if coagulation reagents lacking, look for bleeding diathesis and dietary history."
+     },
+     {
+      "a": "Serum B12",
+      "b": "Is cobalamin low? <150 pmol/L confirms; if assay unavailable, use MMA (methylmalonic acid) or homocysteine levels, recognizing they may be elevated in renal failure."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Deficiency diagnoses combine clinical features with laboratory thresholds. Staging helps decide treatment intensity and need for monitoring.",
+    "b": [
+     "Vitamin A deficiency: clinical (night blindness, Bitot's spots) + serum retinol <0.7 µmol/L → mild; <0.35 µmol/L → severe.",
+     "Vitamin D deficiency: serum 25‑OH‑D <30 nmol/L → deficient; 30‑50 nmol/L → insufficient; <20 nmol/L with rickets/osteomalacia → severe.",
+     "Vitamin K deficiency: PT >3 seconds or INR >1.5 with normal aPTT → mild; PT >6 seconds or INR >2.0 with bleeding → severe.",
+     "Vitamin C deficiency: serum ascorbic acid <11 µmol/L → deficiency; <5 µmol/L → severe (scurvy).",
+     "Vitamin B12 deficiency: serum B12 <150 pmol/L or MMA >0.4 µmol/L → deficiency; neurological signs present → severe."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several disorders mimic vitamin deficiencies; careful history, targeted signs and selective tests separate them.",
+    "t": [
+     {
+      "a": "Iron‑deficiency anemia vs. vitamin B12 deficiency",
+      "b": "Both cause anemia; B12 deficiency shows macrocytosis (MCV >100 fL) and neurological signs, whereas iron deficiency shows microcytosis (MCV <80 fL) and low ferritin."
+     },
+     {
+      "a": "Hypoparathyroidism vs. severe vitamin D deficiency",
+      "b": "Both lower calcium; hypoparathyroidism has low PTH, high phosphate, and normal 25‑OH‑D, while vitamin D deficiency shows low 25‑OH‑D and secondary hyperparathyroidism."
+     },
+     {
+      "a": "Liver disease vs. vitamin K deficiency",
+      "b": "Both prolong PT; liver disease also raises bilirubin, ALT/AST, and affects multiple clotting factors, whereas isolated PT prolongation with normal liver enzymes points to vitamin K deficiency."
+     },
+     {
+      "a": "Scurvy vs. connective‑tissue disorders (e.g., Ehlers‑Danlos)",
+      "b": "Both cause bruising and poor wound healing; scurvy shows gingival swelling, corkscrew hairs, and low serum ascorbic acid, while Ehlers‑Danlos has hyperextensible skin without nutritional deficits."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures rapid correction of deficiency while preventing complications, especially in low‑resource settings.",
+    "b": [
+     "Assess severity: clinical signs, dietary history, and basic labs (e.g., PT/INR for vitamin K, serum calcium for vitamin D).",
+     "Correct acute deficiency: give the appropriate vitamin in its active or readily convertible form.",
+     "Address underlying cause: improve diet, treat malabsorption, replace lost blood or fluids, and manage co‑existing infections.",
+     "Monitor response: repeat key labs (e.g., PT, serum retinol, calcium) after 1‑2 weeks and watch for clinical improvement.",
+     "Escalate or refer if no improvement, if severe organ damage appears, or if the patient has liver/kidney failure requiring specialist care."
+    ],
+    "t": [
+     {
+      "a": "Vitamin A (retinol) for xerophthalmia",
+      "b": "High‑dose oral retinol (or water‑soluble preparation) to restore ocular surface; avoid excess in pregnancy because of teratogenicity."
+     },
+     {
+      "a": "Vitamin D for rickets/osteomalacia",
+      "b": "Give oral cholecalciferol; ensure calcium intake; avoid high doses in granulomatous disease (hypercalcaemia risk)."
+     },
+     {
+      "a": "Vitamin K for bleeding diathesis",
+      "b": "Administer phytonadione (vitamin K1) IM/IV; avoid concurrent broad‑spectrum antibiotics that suppress gut flora."
+     },
+     {
+      "a": "Vitamin B12 for megaloblastic anaemia",
+      "b": "Give intramuscular cyanocobalamin; avoid oral high‑dose in pernicious anaemia until absorption restored."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Recognising adverse reactions and interactions prevents iatrogenic harm.",
+    "b": [
+     "Hypervitaminosis A: headache, raised intracranial pressure, liver enzymes rise – stop supplementation, monitor liver function.",
+     "Vitamin D toxicity: hypercalcaemia, polyuria, nephrocalcinosis – discontinue vitamin D, hydrate, consider bisphosphonates if severe.",
+     "Vitamin K antagonism: warfarin or broad‑spectrum antibiotics reduce vitamin K recycling – give vitamin K1 if INR >4 or bleeding.",
+     "Pyridoxine (B6) excess: sensory neuropathy – reduce dose, assess dietary intake."
+    ],
+    "t": [
+     {
+      "a": "Oral contraceptives + vitamin K antagonists",
+      "b": "Increase INR; monitor clotting and consider dose adjustment of anticoagulant."
+     },
+     {
+      "a": "Antitubercular therapy (rifampicin) + vitamin D",
+      "b": "Rifampicin induces vitamin D metabolism; monitor calcium and consider higher vitamin D dose."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Prompt recognition of worsening deficiency or treatment failure guides timely referral.",
+    "b": [
+     "Persistent bleeding despite vitamin K → suspect liver failure or disseminated intravascular coagulation; refer to specialist.",
+     "Worsening night blindness after retinol therapy → consider concurrent zinc deficiency; add zinc supplementation.",
+     "Severe hypocalcaemia after vitamin D repletion → check for renal impairment; involve nephrology.",
+     "Neurological deterioration in B12 deficiency after oral therapy → switch to intramuscular route and assess for malabsorption."
+    ],
+    "t": [
+     {
+      "a": "Unexplained rise in PT/INR after vitamin K",
+      "b": "Escalate to hepatology; evaluate for acute liver injury."
+     },
+     {
+      "a": "Persistent rickets despite adequate vitamin D",
+      "b": "Investigate for renal tubular disorders or genetic vitamin D‑resistance; refer to endocrinology."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbid conditions and common exposures modify presentation and management of vitamin deficiencies.",
+    "b": [
+     "HIV infection: malabsorption and opportunistic infections increase risk of A, D, and B12 deficiencies; higher supplementation may be needed.",
+     "Tuberculosis treatment: isoniazid depletes pyridoxine; give prophylactic B6 to prevent neuropathy.",
+     "Pregnancy: increased demand for A, D, and folate; avoid excess A due to teratogenicity, monitor D levels.",
+     "Chronic kidney disease: impairs activation of vitamin D; give active analogue (calcitriol) instead of cholecalciferol.",
+     "Alcoholism: interferes with absorption of thiamine and folate; give high‑dose B1 and folic acid.",
+     "Liver failure: reduces storage of fat‑soluble vitamins; monitor A, D, E, K and replace cautiously."
+    ],
+    "t": [
+     {
+      "a": "Malnutrition + malaria treatment (artemether‑lumefantrine)",
+      "b": "Lumen‑soluble vitamins may be lost in diarrhoea; provide oral rehydration with added micronutrients."
+     },
+     {
+      "a": "Herbal remedies containing coumarins",
+      "b": "May potentiate vitamin K antagonism; check INR and advise discontinuation."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring vitamin therapy to vulnerable populations improves outcomes and respects resource constraints.",
+    "b": [
+     "Children: use age‑appropriate formulations (e.g., water‑soluble vitamin A drops); monitor growth charts and developmental milestones.",
+     "Elderly: assess for polypharmacy that may impair absorption (e.g., proton‑pump inhibitors reduce B12); screen for osteoporotic fractures.",
+     "People with HIV: provide high‑dose vitamin A for opportunistic infections, monitor for hypervitaminosis A; supplement B12 if on zidovudine.",
+     "Low‑resource settings: prioritize food‑based interventions (e.g., fortified flour, orange‑fleshed sweet potatoes) and use single‑dose oral megadoses for mass prophylaxis."
+    ],
+    "t": [
+     {
+      "a": "Neonates of vegan mothers",
+      "b": "Risk of B12 deficiency; give intramuscular B12 at birth and advise maternal supplementation."
+     },
+     {
+      "a": "Refugee camps with limited sunlight",
+      "b": "High prevalence of vitamin D deficiency; distribute oral cholecalciferol tablets during winter months."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "Vitamin A deficiency causes night blindness and xerophthalmia; WHO defines xerophthalmia as Bitot's spots or corneal ulceration.",
+   "Vitamin D deficiency is defined by serum 25‑OH vitamin D <30 nmol/L; insufficiency 30‑50 nmol/L.",
+   "Vitamin B12 deficiency presents with macrocytic anemia (MCV >100 fL) and neurological signs; serum B12 <150 pmol/L is diagnostic.",
+   "Vitamin K‑dependent clotting factors are II, VII, IX, X; PT is prolonged while aPTT remains normal.",
+   "Vitamin C deficiency (scurvy) manifests with perifollicular hemorrhage, corkscrew hairs, and poor wound healing.",
+   "Vitamin E deficiency leads to hemolytic anemia and peripheral neuropathy; plasma α‑tocopherol <5 µmol/L.",
+   "Water‑soluble vitamins are not stored; excess is excreted in urine, requiring daily intake.",
+   "Fat‑soluble vitamins are stored in liver and adipose; toxicity risk is highest for A, D, E.",
+   "Thiamine (B1) deficiency causes wet beriberi (high-output cardiac failure) and dry beriberi (peripheral neuropathy).",
+   "Folate deficiency causes megaloblastic anemia with normal B12; serum folate <7 nmol/L."
+  ],
+  "mnemonics": [
+   {
+    "n": "ABCDE",
+    "t": "A‑fat soluble, B‑water soluble, C‑antioxidant, D‑bone, E‑erythrocyte protection; helps recall major vitamin groups."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define the biochemical role of vitamin B6 as a co‑enzyme.",
+    "a": "Pyridoxal‑5′‑phosphate (PLP) acts as a co‑enzyme in transamination, decarboxylation, and glycogen phosphorylase reactions, essential for amino‑acid metabolism.",
+    "hot": true
+   },
+   {
+    "q": "What bedside test distinguishes vitamin K deficiency from other coagulopathies?",
+    "a": "Prolonged PT with normal aPTT; correction after vitamin K administration confirms deficiency.",
+    "hot": true
+   },
+   {
+    "q": "Why is vitamin A supplementation critical in severe malnutrition despite toxicity risk?",
+    "a": "It prevents irreversible blindness; short‑term high‑dose regimens are safe and outweigh toxicity concerns.",
+    "hot": true
+   },
+   {
+    "q": "How do you differentiate vitamin B12 from folate deficiency in megaloblastic anemia?",
+    "a": "Check serum B12; neurological signs point to B12; methylmalonic acid elevated only in B12 deficiency.",
+    "hot": true
+   },
+   {
+    "q": "Explain why sunlight alone often fails to prevent vitamin D deficiency in East Africa.",
+    "a": "Skin pigmentation, indoor work, clothing, and seasonal cloud cover reduce UVB conversion to vitamin D.",
+    "hot": true
+   },
+   {
+    "q": "A 25‑year‑old woman with a fetus showing neural‑tube defects – which vitamin is implicated?",
+    "a": "Folate deficiency; folic acid supplementation reduces neural‑tube defects.",
+    "past": true
+   },
+   {
+    "q": "A 6‑month‑old infant with large umbilical hernia and prolonged PT, normal aPTT – likely deficiency?",
+    "a": "Vitamin K deficiency causing reduced clotting factor VII activity.",
+    "past": true
+   },
+   {
+    "q": "List the vitamin K‑dependent clotting factors.",
+    "a": "Factors II, VII, IX, X (and proteins C and S).",
+    "past": true
+   },
+   {
+    "q": "Early vitamin K deficiency produces which clinical sign?",
+    "a": "Bleeding from the umbilical stump or prolonged PT in the newborn.",
+    "past": true
+   },
+   {
+    "q": "Which children are NOT recommended to receive vitamin A supplementation?",
+    "a": "Children with known hypervitaminosis A or chronic liver disease.",
+    "past": true
+   },
+   {
+    "q": "A breast‑fed infant of a strict vegan mother – which vitamin is at risk if mother is unsupplemented?",
+    "a": "Vitamin B12 deficiency, leading to infant anemia and neurologic delay.",
+    "past": true
+   },
+   {
+    "q": "Which finding would NOT be expected in vitamin D deficiency rickets?",
+    "a": "Elevated serum calcium; rickets typically shows low/normal calcium.",
+    "past": true
+   },
+   {
+    "q": "Which vitamin prevents neural‑tube defects?",
+    "a": "Folate (vitamin B9).",
+    "past": true
+   },
+   {
+    "q": "Name five vitamin/mineral deficiencies seen in GI disease and one manifestation each.",
+    "a": "Vitamin B12 – peripheral neuropathy; Folate – macrocytic anemia; Vitamin D – osteomalacia; Vitamin K – bleeding; Zinc – delayed wound healing."
+   },
+   {
+    "q": "Describe the clinical features of vitamin A deficiency in children.",
+    "a": "Night blindness, conjunctival xerosis, Bitot's spots, corneal ulceration, and increased infection risk."
+   },
+   {
+    "q": "List dietary sources of preformed vitamin A and provitamin A carotenoids.",
+    "a": "Preformed: liver, egg yolk, dairy; Provitamin A: carrots, sweet potatoes, mangoes, dark leafy greens."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 3‑month‑old infant presents with bleeding gums, prolonged PT, normal aPTT. Which vitamin deficiency is most likely?",
+    "o": [
+     "Vitamin A",
+     "Vitamin D",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "a": 3,
+    "e": "Vitamin K deficiency prolongs PT while aPTT remains normal.",
+    "past": true
+   },
+   {
+    "q": "Which laboratory parameter is the most specific indicator of vitamin B12 deficiency?",
+    "o": [
+     "Serum methylmalonic acid",
+     "Serum folate",
+     "Serum homocysteine",
+     "Serum ferritin"
+    ],
+    "a": 0,
+    "e": "Methylmalonic acid rises only in B12 deficiency.",
+    "past": true
+   },
+   {
+    "q": "A pregnant woman in a rural Kenyan clinic is advised to take which supplement to prevent neural‑tube defects?",
+    "o": [
+     "Vitamin A",
+     "Folic acid",
+     "Vitamin D",
+     "Vitamin E"
+    ],
+    "a": 1,
+    "e": "Folic acid (vitamin B9) prevents neural‑tube defects.",
+    "past": true
+   },
+   {
+    "q": "Which sign is pathognomonic for vitamin A deficiency?",
+    "o": [
+     "Kayser‑Fleischer ring",
+     "Koilonychia",
+     "Bitot's spots",
+     "Pellagra rash"
+    ],
+    "a": 2,
+    "e": "Bitot's spots are characteristic conjunctival lesions of vitamin A deficiency."
+   },
+   {
+    "q": "In a patient with chronic alcoholism, which vitamin deficiency most commonly causes peripheral neuropathy?",
+    "o": [
+     "Vitamin B1",
+     "Vitamin B2",
+     "Vitamin B6",
+     "Vitamin B12"
+    ],
+    "a": 0,
+    "e": "Thiamine (B1) deficiency leads to dry beriberi neuropathy."
+   },
+   {
+    "q": "Which of the following is NOT a fat‑soluble vitamin?",
+    "o": [
+     "Vitamin K",
+     "Vitamin E",
+     "Vitamin D",
+     "Vitamin C"
+    ],
+    "a": 3,
+    "e": "Vitamin C is water‑soluble."
+   },
+   {
+    "q": "A child with scurvy will most likely show which of these findings?",
+    "o": [
+     "Hyperpigmented macules",
+     "Perifollicular hemorrhage",
+     "Spontaneous bruising of the trunk",
+     "Elevated serum calcium"
+    ],
+    "a": 1,
+    "e": "Perifollicular hemorrhage is classic for vitamin C deficiency."
+   },
+   {
+    "q": "Which vitamin acts as a co‑enzyme for the enzyme glutathione peroxidase?",
+    "o": [
+     "Vitamin A",
+     "Vitamin C",
+     "Vitamin E",
+     "Vitamin K"
+    ],
+    "a": 2,
+    "e": "Vitamin E protects membranes and works with glutathione peroxidase."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 2‑year‑old boy from a maize‑based diet presents with night blindness, conjunctival xerosis, and Bitot's spots.",
+    "qs": [
+     {
+      "q": "What is the most likely deficiency?",
+      "a": "Vitamin A deficiency."
+     },
+     {
+      "q": "Name one dietary modification to prevent recurrence.",
+      "a": "Increase intake of orange‑fleshed sweet potatoes or leafy greens rich in provitamin A carotenoids."
+     }
+    ]
+   },
+   {
+    "v": "A 30‑year‑old woman with malabsorption after bariatric surgery has macrocytic anemia, peripheral neuropathy, and a serum B12 of 120 pmol/L.",
+    "qs": [
+     {
+      "q": "Which vitamin deficiency explains her findings?",
+      "a": "Vitamin B12 deficiency."
+     },
+     {
+      "q": "What is the preferred route of replacement in this setting?",
+      "a": "Intramuscular cyanocobalamin injections."
+     },
+     {
+      "q": "Which additional test helps differentiate from folate deficiency?",
+      "a": "Measure serum methylmalonic acid; it is elevated only in B12 deficiency."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing prolonged PT with prolonged aPTT; vitamin K deficiency affects PT only.",
+   "Assuming all fat‑soluble vitamins cause toxicity; only A, D, and E have clinically relevant toxicity at high doses.",
+   "Neglecting to consider B12 deficiency in macrocytic anemia without checking neurological signs.",
+   "Prescribing oral vitamin K for newborns with severe deficiency; parenteral route is required initially.",
+   "Over‑looking that vitamin C deficiency can present with anemia due to impaired iron absorption.",
+   "Failing to give the correct high‑dose vitamin A schedule; split doses are essential for efficacy.",
+   "Mistaking Bitot's spots for conjunctivitis; they are specific for vitamin A deficiency.",
+   "Using serum folate alone to rule out folate deficiency; red‑cell folate is more reliable in chronic cases."
+  ],
+  "exam": [
+   "Define the biochemical role of vitamin B6 as a co‑enzyme. — Pyridoxal‑5′‑phosphate (PLP) acts as a co‑enzyme in transamination, decarboxylation, and glycogen phosphorylase reactions, essential for amino‑acid metabolism.",
+   "What bedside test distinguishes vitamin K deficiency from other coagulopathies? — Prolonged PT with normal aPTT; correction after vitamin K administration confirms deficiency.",
+   "Why is vitamin A supplementation critical in severe malnutrition despite toxicity risk? — It prevents irreversible blindness; short‑term high‑dose regimens are safe and outweigh toxicity concerns.",
+   "How do you differentiate vitamin B12 from folate deficiency in megaloblastic anemia? — Check serum B12; neurological signs point to B12; methylmalonic acid elevated only in B12 deficiency.",
+   "Explain why sunlight alone often fails to prevent vitamin D deficiency in East Africa. — Skin pigmentation, indoor work, clothing, and seasonal cloud cover reduce UVB conversion to vitamin D.",
+   "A 25‑year‑old woman with a fetus showing neural‑tube defects – which vitamin is implicated? — Folate deficiency; folic acid supplementation reduces neural‑tube defects.",
+   "A 6‑month‑old infant with large umbilical hernia and prolonged PT, normal aPTT – likely deficiency? — Vitamin K deficiency causing reduced clotting factor VII activity.",
+   "List the vitamin K‑dependent clotting factors. — Factors II, VII, IX, X (and proteins C and S).",
+   "Early vitamin K deficiency produces which clinical sign? — Bleeding from the umbilical stump or prolonged PT in the newborn.",
+   "Which children are NOT recommended to receive vitamin A supplementation? — Children with known hypervitaminosis A or chronic liver disease.",
+   "A breast‑fed infant of a strict vegan mother – which vitamin is at risk if mother is unsupplemented? — Vitamin B12 deficiency, leading to infant anemia and neurologic delay.",
+   "Which finding would NOT be expected in vitamin D deficiency rickets? — Elevated serum calcium; rickets typically shows low/normal calcium.",
+   "Which vitamin prevents neural‑tube defects? — Folate (vitamin B9).",
+   "Name five vitamin/mineral deficiencies seen in GI disease and one manifestation each. — Vitamin B12 – peripheral neuropathy; Folate – macrocytic anemia; Vitamin D – osteomalacia; Vitamin K – bleeding; Zinc – delayed wound healing."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-22",
+  "checked": "2026-12-22"
+ }
 }

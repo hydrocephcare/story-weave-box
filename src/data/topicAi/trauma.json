@@ -215,5 +215,383 @@
   "reviewedAt": "2026-11-30",
   "fixRounds": 1
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A focused bedside assessment identifies life‑threatening injuries and guides further care. In low‑resource settings, a structured history and examination are essential when imaging is limited.",
+    "b": [
+     "Ask about the mechanism: mechanism of injury (blunt vs penetrating), location of impact, loss of consciousness, and seizure activity.",
+     "Obtain AMPLE history: Allergies, Medications (especially anticoagulants like warfarin), Past medical illnesses, Last oral intake, and Events surrounding the crash/fall.",
+     "Document vital signs early: level of consciousness (GCS), respiratory rate, heart rate, blood pressure, and oxygen saturation.",
+     "History of bleeding: any visible bleeding, melena, or recent vomiting of blood suggests internal hemorrhage.",
+     "Examination – Airway: look for facial swelling, blood in the mouth, stridor, or tracheal deviation; assess ability to speak.",
+     "Examination – Breathing: inspect chest wall symmetry, palpate for tenderness or crepitus, auscultate breath sounds bilaterally, and check for absent sounds over a collapsed lung.",
+     "Examination – Circulation: inspect for external bleeding, wounds, or bruising; palpate peripheral pulses and capillary refill time; look for signs of shock (pale, cool extremities).",
+     "Examination – Disability: perform a rapid neurological assessment (GCS, pupil size and reactivity, motor response to pain).",
+     "Exposure: remove clothing to inspect the entire body for bruising, wounds, or deformities; keep the patient warm to prevent hypothermia."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Investigations confirm the clinical diagnosis, assess injury severity, and monitor response to treatment. In district hospitals, focus on bedside and available laboratory tests.",
+    "b": [
+     "Bedside ultrasound (FAST) can be performed quickly; a positive result mandates urgent surgical review.",
+     "A normal Hb does not exclude early hemorrhage; repeat testing if the patient is still unstable.",
+     "Rising lactate with adequate fluids suggests ongoing tissue ischemia or undetected bleeding.",
+     "A negative FAST does not rule out solid organ injury; clinical suspicion must guide further imaging or exploration."
+    ],
+    "t": [
+     {
+      "a": "Base deficit",
+      "b": "Reflects metabolic acidosis from shock. More negative value indicates greater severity of hemorrhage."
+     },
+     {
+      "a": "When CT is unavailable",
+      "b": "Plain radiographs (X‑ray) have limited sensitivity for solid organ injury but can detect fractures and pneumothorax."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Trauma severity is quantified using validated scoring systems that help triage patients and predict outcome. These tools are adapted for low‑resource settings where advanced imaging is scarce.",
+    "b": [
+     "Kampala Trauma Score (KTS): a bedside score using GCS, blood pressure, and respiratory rate. A score ≤ 11 predicts high mortality and triggers priority care.",
+     "Revised Trauma Score (RTS): uses GCS, systolic BP, and respiratory rate to calculate an injury severity probability. RTS < 0.9 indicates severe injury.",
+     "Shock Index (SI): heart rate ÷ systolic BP. SI > 0.9 suggests compensated or decompensated shock and warrants aggressive resuscitation.",
+     "AAST (American Association for the Surgery of Trauma) organ injury scale: grades solid organ injuries I–V based on grade of vascular injury and grade of parenchymal disruption.",
+     "GCS 13–15: mild head injury; 9–12: moderate; ≤ 8: severe (requires intubation).",
+     "Hypotension (SBP < 90 mmHg) in adults signals hemorrhagic shock until proven otherwise.",
+     "Penetrating injuries to the neck, chest, or abdomen require immediate exploration if hemodynamic instability is present.",
+     "Compartment syndrome diagnosed by pain out of proportion, pallor, pulselessness, paresthesia, and paralysis (the 5 Ps)."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several conditions mimic trauma presentations but have different causes and treatments. Recognising these prevents unnecessary operations and guides correct management.",
+    "t": [
+     {
+      "a": "Non‑accidental injury (child or adult)",
+      "b": "Pattern of injuries inconsistent with given history; bruising in non‑mobile sites; requires social work involvement."
+     },
+     {
+      "a": "Condition",
+      "b": "How to separate it from trauma"
+     },
+     {
+      "a": "Acute abdomen (e.g., perforated ulcer)",
+      "b": "Exclude trauma mechanism; examine for surgical causes."
+     },
+     {
+      "a": "Acute coronary syndrome",
+      "b": "Exclude cardiac history; obtain ECG in all trauma patients with chest pain."
+     },
+     {
+      "a": "Spinal cord injury without radiographic abnormality (SCIWORA)",
+      "b": "Maintain spinal precautions; investigate with MRI if clinically indicated."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Trauma management follows a structured sequence to address immediate threats to life before definitive care. In low-resource settings, this sequence must be adapted to available skills and equipment.",
+    "b": [
+     "Primary survey (ABCDE): Secure the airway with cervical spine protection, assess breathing and ventilation, control catastrophic hemorrhage, establish circulation with IV access, and assess disability (neurological status).",
+     "Resuscitation: Administer warmed IV crystalloid (normal saline or Ringer's lactate) to maintain perfusion, but avoid excessive volumes that may worsen bleeding (permissive hypotension). Transfuse blood products early if available and massive hemorrhage is suspected.",
+     "Control of bleeding: Apply direct pressure to external wounds, use tourniquets for limb hemorrhage, and pack wounds if trained. For pelvic fractures, apply a pelvic binder to stabilize the ring and reduce venous bleeding.",
+     "Secondary survey: Perform a head-to-toe examination, including a detailed neurological assessment, and investigate with focused assessments (e.g., FAST ultrasound) and imaging (X-rays, CT if available).",
+     "Definitive treatment: Operate or intervene based on findings (e.g., fracture fixation, wound debridement, laparotomy for intra-abdominal bleeding). Stabilize the patient and prepare for transfer if higher-level care is needed.",
+     "Monitoring: Continuously track vital signs (BP, HR, RR, SpO2), urine output (target >0.5 mL/kg/hr), and mental status. Re-assess the patient regularly for clinical deterioration.",
+     "Escalation and referral: Escalate if the patient becomes unstable (falling BP, rising HR, changing GCS), develops new organ failure, or requires interventions unavailable at the current facility. Arrange safe transfer with stabilization en route."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacological support in trauma aims to stabilize physiology, control symptoms, and prepare for definitive care. Choices must consider the patient's comorbidities and the risk of worsening injury.",
+    "b": [
+     "Analgesia: Use IV opioids (e.g., morphine or fentanyl) for moderate-severe pain. Avoid high-dose NSAIDs in patients with hemorrhagic shock or abdominal trauma due to risk of bleeding and renal impairment.",
+     "Sedation/paralysis: If RSI is required, use a combination that provides muscle relaxation while allowing spontaneous ventilation if possible (e.g., etomidate or ketamine with a short-acting neuromuscular blocker). Avoid propofol in hypovolemic shock due to vasodilation.",
+     "Coagulation support: Administer tranexamic acid (TXA) within 3 hours of injury to reduce bleeding mortality. Give IV vitamin K if the patient is on warfarin and bleeding. Fresh frozen plasma or platelets may be required in massive transfusion.",
+     "Adrenal support: Hydrocortisone may be considered in refractory shock despite fluid and blood resuscitation, particularly if relative adrenal insufficiency is suspected.",
+     "What to avoid: Routine high-dose glucocorticoids for spinal injury (no benefit, risk of harm). Avoid routine use of mannitol without confirmed raised ICP. Do not give oral fluids if the patient is unconscious or has severe facial trauma.",
+     "Interactions: Be aware of drug interactions with traditional/herbal remedies commonly used in the region, which may affect bleeding risk or organ function."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Trauma patients are at risk of early and late complications that can reverse initial resuscitation. Early recognition and escalation are key to reducing mortality.",
+    "b": [
+     "The lethal triad: Hypothermia, acidosis, and coagulopathy feed each other, rapidly worsening shock. Prevent hypothermia by warming IV fluids and the patient; correct acidosis with balanced resuscitation.",
+     "Compartment syndrome: Increasing pain, pallor, pulselessness, and paralysis indicate raised intra-compartmental pressure. Confirm with clinical signs; if pressure >30 mmHg or clinical suspicion is high, perform fasciotomy.",
+     "Acute respiratory distress syndrome (ARDS): May develop after severe chest injury or aspiration. Manage with low tidal volume ventilation, prone positioning if available, and treat the underlying cause.",
+     "Post-traumatic brain injury: Monitor GCS and pupils. Worsening consciousness, ipsilateral pupil dilation, or Cushing's triad (bradycardia + hypertension + irregular breathing) indicate rising ICP and need urgent imaging/neurosurgical referral.",
+     "Infection: Open fractures and abdominal penetrating injuries carry a risk of wound infection and intra-abdominal abscess. Administer appropriate antibiotics and surgical debridement if necrotic tissue is present.",
+     "Fat embolism: Present with respiratory distress, petechiae, and confusion after long bone fractures. Manage supportively; steroids are not routinely recommended.",
+     "Escalation triggers: Falling systolic BP (<90 mmHg) despite fluids, GCS drop of 2 points or more, new respiratory failure, or signs of sepsis. Transfer to a facility with ICU/operative capacity."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the trauma presentation, investigation results, and treatment response. Awareness of these is essential for safe care in low-resource settings.",
+    "b": [
+     "HIV: Immunosuppression may mask typical inflammatory signs (e.g., fever may be absent) and increase risk of opportunistic infections. Wound healing may be slower; adjust antibiotic coverage accordingly.",
+     "Tuberculosis: Active TB can present with cough, weight loss, and cavitary lesions that may be mistaken for trauma-related lung injury. Ask about TB history; investigate if chest X-ray is abnormal.",
+     "Malnutrition: Common in low-resource settings; reduces physiological reserve, impairs wound healing, and increases infection risk. Provide nutritional support if the stay is prolonged.",
+     "Pregnancy: Trauma in pregnancy risks both mother and fetus. Uterine rupture, placental abruption, and fetal demise can occur. Monitor fetal heart rate; consider left uterine displacement during resuscitation.",
+     "Diabetes mellitus: Impairs wound healing and increases risk of infection. Monitor blood glucose closely; hyperglycemia worsens outcomes in head injury and critical illness.",
+     "Drugs and herbal remedies: Patients may use traditional medicines that affect coagulation (e.g., garlic, ginger) or sedation. Always ask about recent intake; it may explain unexplained bleeding or altered consciousness.",
+     "Alcohol intoxication: Impairs judgment, increases injury severity, and masks neurological signs. Assess sobriety before relying on patient history; rely on objective examination.",
+     "Kidney or liver failure: Alters drug clearance (e.g., avoid nephrotoxins like high-dose NSAIDs in renal failure; adjust sedatives in liver failure). Interpret lactate and coagulation studies with baseline in mind.",
+     "Age extremes: Children have flexible bones but higher risk of head injury and abdominal injury due to organ position. Elderly have brittle bones ( osteoporotic fractures), slower physiology, and higher mortality from the same injury mechanism."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Certain populations require modified approaches to trauma assessment and management to address unique physiological and social factors.",
+    "b": [
+     "Children: Use age-appropriate resuscitation tapes (e.g., Broselow) for drug dosing and equipment size. Prioritize cervical spine protection; children have larger head-to-body ratio increasing shear injury risk. Involve parents/guardians for history and consent.",
+     "Pregnancy: Perform trauma resuscitation with maternal positioning modified (left lateral tilt to prevent vena cava compression). Assess fetal wellbeing continuously. Be prepared for emergency cesarean section if maternal instability persists.",
+     "Elderly: Assume underlying comorbidities (e.g., osteoporosis, cardiac disease). A seemingly minor fall may cause hip fracture or intracranial hemorrhage. Focus on fall prevention and comprehensive geriatric assessment post-stabilization.",
+     "People with HIV: Screen for opportunistic infections; be aware of potential drug interactions between antiretrovirals and trauma medications (e.g., anticoagulants, analgesics). Maintain continuity of ART if possible.",
+     "Low-resource settings: Prioritize the primary survey and life-saving interventions. Use clinical decision rules (e.g., Glasgow Coma Scale, shock index) to guide who needs transfer. Utilize available imaging (X-ray, FAST) judiciously. Community health workers can aid in follow-up and transport coordination."
+    ]
+   }
+  ],
+  "facts": [
+   "Blunt trauma: motor-vehicle collisions, falls from height, crush injuries.",
+   "Penetrating trauma: stab wounds, gunshot injuries, animal bites.",
+   "High burden in low-resource settings: limited ambulance services, delayed presentation.",
+   "Male predominance (≈70% of cases) and peak incidence in young adults.",
+   "Most common mechanisms in East Africa: road-traffic crashes involving motorcycles, followed by falls.",
+   "Motor-cycle crashes – often without helmets.",
+   "Falls from ladders, trees, or rooftops – common in agricultural work.",
+   "Interpersonal violence – especially in urban slums.",
+   "Alcohol intoxication – doubles risk of severe injury."
+  ],
+  "mnemonics": [
+   {
+    "n": "AMPLE",
+    "t": "Allergies, Medications, Past illness, Last meal, Events – used to gather essential history during the primary survey."
+   },
+   {
+    "n": "ABCDE",
+    "t": "Airway, Breathing, Circulation, Disability, Exposure – the structured primary survey sequence."
+   },
+   {
+    "n": "AMPLE",
+    "t": "Allergies, Medications, Past illness, Last meal, Events – used to gather essential history during the primary survey."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define trauma and give two examples of blunt and two of penetrating injury.",
+    "a": "Trauma is tissue injury from mechanical forces. Blunt examples: motor-vehicle collision, fall from height. Penetrating examples: stab wound, gunshot injury.",
+    "hot": true
+   },
+   {
+    "q": "A 28-year-old motorcyclist without a helmet presents with hypotension, tachycardia, and a left femur fracture. What is the immediate management step?",
+    "a": "Control external bleeding and initiate rapid fluid resuscitation while preparing for definitive care.",
+    "hot": true
+   },
+   {
+    "q": "During primary survey you note absent breath sounds on the right and tracheal deviation to the left. What is the likely diagnosis and next step?",
+    "a": "Likely right-sided tension pneumothorax; immediate needle decompression followed by chest drain insertion.",
+    "hot": true
+   },
+   {
+    "q": "A patient with a penetrating stab wound to the abdomen is hemodynamically stable but FAST is negative. What is the next investigation?",
+    "a": "Diagnostic peritoneal lavage (DPL) or serial clinical observation; if peritonitis develops, proceed to laparotomy.",
+    "hot": true
+   },
+   {
+    "q": "Why is permissive hypotension used in uncontrolled hemorrhagic shock, and what is the target systolic blood pressure?",
+    "a": "To limit further bleeding by maintaining minimal perfusion without dislodging clots; target systolic 80–90 mmHg.",
+    "hot": true
+   },
+   {
+    "q": "A 65-year-old on warfarin falls and sustains a hip fracture. What specific considerations affect his management?",
+    "a": "Reverse warfarin with vitamin K/prothrombin complex concentrate; assess for head injury; consider early surgical fixation after reversal.",
+    "hot": true
+   },
+   {
+    "q": "Describe the clinical signs that differentiate compartment syndrome from simple soft-tissue swelling.",
+    "a": "Compartment syndrome: tense swelling, pain out of proportion, passive stretch pain, pulselessness late. Simple swelling: pitting edema, no tense feel.",
+    "hot": true
+   },
+   {
+    "q": "What are the key components of the secondary survey after the primary survey is complete?",
+    "a": "Head-to-toe examination, reassessment of ABCs, detailed neurological assessment, and inspection of all skin surfaces for hidden injuries.",
+    "hot": true
+   },
+   {
+    "q": "A 30-year-old trauma patient requires rapid sequence induction; the anticipated difficult airway is due to facial fractures. Which drug combination provides optimal conditions while preserving spontaneous ventilation?",
+    "a": "Propofol and ketamine; ketamine maintains airway reflexes and provides analgesia, while propofol facilitates intubation conditions.",
+    "past": true
+   },
+   {
+    "q": "In trauma assessment, how is the Shock Index calculated and what does a value >0.9 indicate?",
+    "a": "Shock Index = Heart Rate / Systolic BP; >0.9 indicates compensated or decompensated shock and warrants urgent intervention.",
+    "past": true
+   },
+   {
+    "q": "A trauma patient on the ward shows a rising lactate from 2.5 to 4.2 mmol/L over 2 hours despite adequate fluids. What does this trend most likely indicate?",
+    "a": "Ongoing tissue hypoperfusion or occult internal bleeding; reassess for surgical sources.",
+    "past": true
+   },
+   {
+    "q": "According to the DSM-5 criteria for Post-Traumatic Stress Disorder (PTSD), exposure to trauma via which route does NOT typically qualify for Criterion A (Trauma Exposure)?",
+    "a": "Indirect exposure to aversive details of the event (e.g., media coverage) does not typically qualify unless it is work-related.",
+    "past": true
+   },
+   {
+    "q": "Which medication is specifically mentioned as an adjunctive option for treating trauma-related nightmares in PTSD?",
+    "a": "Prazosin, an alpha-1 blocker, is commonly used to reduce trauma-related nightmares and improve sleep.",
+    "past": true
+   },
+   {
+    "q": "The PTSD symptom cluster that includes inability to recall key features of the trauma, negative beliefs about the world, and detachment from others is:",
+    "a": "Negative alterations in cognitions and mood.",
+    "past": true
+   },
+   {
+    "q": "Which evidence-based psychological intervention for PTSD is listed as an alternative to Trauma-Focused Cognitive Behavioural Therapy (TF-CBT)?",
+    "a": "Eye Movement Desensitization and Reprocessing (EMDR) is an alternative first-line intervention.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A trauma patient arrives after a high-speed motor-vehicle collision. He is confused, has a GCS of 8, and has unequal pupils (right 3mm, left 5mm). What is the most likely diagnosis?",
+    "o": [
+     "A. Epidural hematoma",
+     "B. Subdural hematoma",
+     "C. Intracerebral hemorrhage",
+     "D. Cerebral contusion"
+    ],
+    "a": 0,
+    "e": "Epidural hematoma classically presents with lucid interval and unilateral fixed dilated pupil; however, GCS 8 with unequal pupils suggests raised ICP, most commonly from epidural or severe contusion in this scenario."
+   },
+   {
+    "q": "Which of the following is the most appropriate initial fluid for resuscitation of a trauma patient with hemorrhagic shock in a low-resource setting?",
+    "o": [
+     "A. 5% Dextrose in water",
+     "B. Normal saline (0.9% NaCl)",
+     "C. Ringer's lactate",
+     "D. Hypertonic saline (7.5%)"
+    ],
+    "a": 1,
+    "e": "Ringer's lactate or normal saline are standard isotonic crystalloids; dextrose provides free water and is not recommended for volume resuscitation."
+   },
+   {
+    "q": "The Shock Index (SI) is calculated as heart rate divided by systolic blood pressure. A value greater than 0.9 indicates:",
+    "o": [
+     "A. Normal cardiovascular response",
+     "B. Compensated shock",
+     "C. Decompensated shock",
+     "D. Hypertensive emergency"
+    ],
+    "a": 2,
+    "e": "SI >0.9 suggests the heart rate is disproportionately high for the blood pressure, indicating compensated or early decompensated shock."
+   },
+   {
+    "q": "A trauma patient on the ward shows a rising lactate from 2.5 to 4.2 mmol/L over 2 hours despite adequate fluids. What does this trend most likely indicate?",
+    "o": [
+     "A. Resolution of shock",
+     "B. Ongoing tissue hypoperfusion or occult bleeding",
+     "C. Hypermetabolic state from fever",
+     "D. Laboratory error"
+    ],
+    "a": 1,
+    "e": "A rising lactate despite fluid resuscitation suggests persistent anaerobic metabolism, often from ongoing internal bleeding or inadequate perfusion."
+   },
+   {
+    "q": "A 65-year-old patient on warfarin sustains a hip fracture after a fall. Which of the following is the most appropriate immediate reversal strategy?",
+    "o": [
+     "A. Administration of protamine sulfate",
+     "B. Intravenous vitamin K alone",
+     "C. Prothrombin complex concentrate (PCC) or fresh frozen plasma",
+     "D. Desmopressin (DDAVP)"
+    ],
+    "a": 2,
+    "e": "Warfarin reversal requires vitamin K and rapid-acting coagulation factors; PCC provides immediate factor replacement, whereas vitamin K alone takes hours to work."
+   },
+   {
+    "q": "Which of the following is the most common mechanism of renal trauma in blunt abdominal trauma?",
+    "o": [
+     "A. Laceration from renal pelvis rupture",
+     "B. Capsular tear from deceleration",
+     "C. Penetrating injury from foreign body",
+     "D. Ischemic necrosis from hypotension"
+    ],
+    "a": 1,
+    "e": "Blunt renal trauma most commonly causes renal laceration or capsular tear due to the kidney's fixed position and surrounding retroperitoneal fat."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 24-year-old motorcycle rider without a helmet is brought to the emergency department after a collision. He is conscious but confused, has a GCS of 13, a swollen and deformed left forearm, and bruising around the navel. Vital signs: BP 100/70 mmHg, HR 110/min, RR 22/min, SpO2 96% on room air.",
+    "qs": [
+     {
+      "q": "What immediate steps should be taken during the primary survey?",
+      "a": "During the primary survey, the airway is secured with cervical spine precautions, breathing is assessed for absent breath sounds or flail chest, external bleeding is controlled, two large-bore IV lines are established, and the patient is prepared for resuscitation while simultaneously exposing the body to look for hidden injuries."
+     },
+     {
+      "q": "What finding would raise suspicion for an intra-abdominal injury?",
+      "a": "The periumbilical bruising ( Cullen's sign ) and abdominal distension/tenderness raise suspicion for intra-abdominal injury, possibly involving the bowel or solid organs, and warrant further investigation with FAST ultrasound or CT."
+     },
+     {
+      "q": "What further investigation and management would you advise if the FAST exam is positive for free fluid?",
+      "a": "A positive FAST ultrasound for free fluid in the setting of trauma mandates urgent CT scanning to characterize the injury; if the patient is unstable, immediate laparotomy is performed without delay."
+     }
+    ]
+   },
+   {
+    "v": "A 65-year-old man on long-term warfarin for atrial fibrillation falls at home and sustains a right intertrochanteric femur fracture. He is hemodynamically stable with BP 130/80 mmHg, HR 88/min. He has no other injuries noted on initial assessment.",
+    "qs": [
+     {
+      "q": "What specific coagulation considerations must be addressed before surgical fixation of the fracture?",
+      "a": "Before surgery, the INR must be corrected; this is achieved by administering vitamin K (to stop further synthesis of clotting factors) and a prothrombin complex concentrate or fresh frozen plasma for immediate factor replacement."
+     },
+     {
+      "q": "What additional assessment is important in the elderly patient with a hip fracture?",
+      "a": "In the elderly, a fall mechanism raises concern for associated head injury; if there was loss of consciousness, witnessed seizure, or focal neurological deficits, a CT head should be performed."
+     },
+     {
+      "q": "What is the typical orthopedic management pathway for an intertrochanteric fracture in this patient?",
+      "a": "Early surgical fixation (usually within 24–48 hours) using an intramedullary nail or sliding hip screw is the standard, as it mobilizes the patient quickly and reduces mortality and complications."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Failing to protect the cervical spine during the primary survey in patients with mechanism-based risk.",
+   "Assuming that a stable blood pressure excludes significant internal bleeding, especially in patients on anticoagulants.",
+   "Discharging a patient with isolated abdominal bruising without investigating for intra-abdominal injury.",
+   "Using hypotonic solutions (e.g., 5% dextrose) for resuscitation of hemorrhagic shock.",
+   "Ignoring the 'lethal triad' (acidosis, hypothermia, coagulopathy) and continuing aggressive fluid resuscitation without source control.",
+   "Misdiagnosing compartment syndrome as simple soft-tissue swelling and delaying fasciotomy.",
+   "Performing a FAST exam and discharging a hemodynamically stable patient with a negative FAST without considering other causes of pain.",
+   "Failing to document the mechanism of injury accurately, which impacts imaging choices and legal records."
+  ],
+  "exam": [
+   "Define trauma and give two examples of blunt and two of penetrating injury. — Trauma is tissue injury from mechanical forces. Blunt examples: motor-vehicle collision, fall from height. Penetrating examples: stab wound, gunshot injury.",
+   "A 28-year-old motorcyclist without a helmet presents with hypotension, tachycardia, and a left femur fracture. What is the immediate management step? — Control external bleeding and initiate rapid fluid resuscitation while preparing for definitive care.",
+   "During primary survey you note absent breath sounds on the right and tracheal deviation to the left. What is the likely diagnosis and next step? — Likely right-sided tension pneumothorax; immediate needle decompression followed by chest drain insertion.",
+   "A patient with a penetrating stab wound to the abdomen is hemodynamically stable but FAST is negative. What is the next investigation? — Diagnostic peritoneal lavage (DPL) or serial clinical observation; if peritonitis develops, proceed to laparotomy.",
+   "Why is permissive hypotension used in uncontrolled hemorrhagic shock, and what is the target systolic blood pressure? — To limit further bleeding by maintaining minimal perfusion without dislodging clots; target systolic 80–90 mmHg.",
+   "A 65-year-old on warfarin falls and sustains a hip fracture. What specific considerations affect his management? — Reverse warfarin with vitamin K/prothrombin complex concentrate; assess for head injury; consider early surgical fixation after reversal.",
+   "Describe the clinical signs that differentiate compartment syndrome from simple soft-tissue swelling. — Compartment syndrome: tense swelling, pain out of proportion, passive stretch pain, pulselessness late. Simple swelling: pitting edema, no tense feel.",
+   "What are the key components of the secondary survey after the primary survey is complete? — Head-to-toe examination, reassessment of ABCs, detailed neurological assessment, and inspection of all skin surfaces for hidden injuries.",
+   "A 30-year-old trauma patient requires rapid sequence induction; the anticipated difficult airway is due to facial fractures. Which drug combination provides optimal conditions while preserving spontaneous ventilation? — Propofol and ketamine; ketamine maintains airway reflexes and provides analgesia, while propofol facilitates intubation conditions.",
+   "In trauma assessment, how is the Shock Index calculated and what does a value >0.9 indicate? — Shock Index = Heart Rate / Systolic BP; >0.9 indicates compensated or decompensated shock and warrants urgent intervention.",
+   "A trauma patient on the ward shows a rising lactate from 2.5 to 4.2 mmol/L over 2 hours despite adequate fluids. What does this trend most likely indicate? — Ongoing tissue hypoperfusion or occult internal bleeding; reassess for surgical sources.",
+   "According to the DSM-5 criteria for Post-Traumatic Stress Disorder (PTSD), exposure to trauma via which route does NOT typically qualify for Criterion A (Trauma Exposure)? — Indirect exposure to aversive details of the event (e.g., media coverage) does not typically qualify unless it is work-related.",
+   "Which medication is specifically mentioned as an adjunctive option for treating trauma-related nightmares in PTSD? — Prazosin, an alpha-1 blocker, is commonly used to reduce trauma-related nightmares and improve sleep.",
+   "The PTSD symptom cluster that includes inability to recall key features of the trauma, negative beliefs about the world, and detachment from others is: — Negative alterations in cognitions and mood."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-22",
+  "checked": "2026-12-22"
+ }
 }
