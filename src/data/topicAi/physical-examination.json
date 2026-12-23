@@ -394,5 +394,432 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A systematic history guides the physical exam and helps focus limited time in low‑resource settings. The exam proceeds from general inspection to focused maneuvers, noting what each sign can and cannot confirm.",
+    "b": [
+     "Ask about recent fever, cough, diarrhoea, weight loss, and exposure to crowded housing or indoor smoke.",
+     "Inquire about diet, menstrual history, and any recent trauma or occupational tasks.",
+     "Screen for substance use (alcohol, tobacco, khat) and medication adherence for chronic diseases.",
+     "Record vital signs (BP, HR, RR, temperature) in sitting position after 5 min rest; note orthostatic changes if feasible."
+    ],
+    "t": [
+     {
+      "a": "General inspection",
+      "b": "Identifies overt disease (e.g., pallor, jaundice, edema). Positive pallor suggests anemia but cannot determine cause without labs."
+     },
+     {
+      "a": "Conjunctival pallor",
+      "b": "Screens for anemia; severity graded by intensity, but cannot differentiate iron‑deficiency from chronic disease."
+     },
+     {
+      "a": "Blood pressure measurement",
+      "b": "Detects hypertension; systolic ≥140 mmHg or diastolic ≥90 mmHg confirms high BP, but single reading cannot diagnose chronic hypertension."
+     },
+     {
+      "a": "Respiratory rate and chest retractions",
+      "b": "Tachypnea (>60 rpm in <2 yr) and intercostal retractions suggest lower‑respiratory infection; cannot rule out cardiac causes without auscultation."
+     },
+     {
+      "a": "Jugular venous pressure (JVP) assessment",
+      "b": "Elevated JVP (>3 cm above sternal angle) indicates possible heart failure; cannot differentiate right‑ vs left‑sided failure alone."
+     },
+     {
+      "a": "Peripheral edema grading",
+      "b": "Pitting edema to the shin suggests fluid overload or severe malnutrition; non‑pitting may indicate lymphatic obstruction."
+     },
+     {
+      "a": "Skin examination for scabies/fungal lesions",
+      "b": "Burrows or erythematous plaques confirm common skin infections; cannot determine exact organism without microscopy."
+     },
+     {
+      "a": "Mid‑upper arm circumference (MUAC)",
+      "b": "MUAC <115 mm in children 6‑59 months signals severe acute malnutrition; does not assess micronutrient status."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "When point‑of‑care tests are unavailable, rely on clinical thresholds and simple laboratory proxies. Each test answers a specific epidemiologic or diagnostic question.",
+    "b": [
+     "Hemoglobin concentration: <12 g/dL in women, <13 g/dL in men indicates anemia; severity graded by WHO cut‑offs.",
+     "Random blood glucose ≥200 mg/dL with symptoms confirms diabetes; fasting glucose ≥126 mg/dL if lab available.",
+     "Rapid antigen test for malaria: positive result confirms infection; negative does not exclude low‑parasite density.",
+     "Urine dipstick for protein: ≥1+ suggests renal involvement; confirm with microscopy if possible."
+    ],
+    "t": [
+     {
+      "a": "Blood pressure reading",
+      "b": "Answers: Is the patient hypertensive? Result ≥140/90 mmHg confirms high BP; if device unavailable, use manual sphygmomanometer."
+     },
+     {
+      "a": "Hemoglobin (Hb) measurement",
+      "b": "Answers: Is anemia present? Hb <12 g/dL (women) or <13 g/dL (men) is abnormal; severe if <8 g/dL."
+     },
+     {
+      "a": "Serum creatinine",
+      "b": "Answers: Is renal function impaired? Creatinine >1.2 mg/dL in adults suggests reduced GFR; in neonates, rising trend indicates obstructive uropathy."
+     },
+     {
+      "a": "Chest X‑ray (if accessible)",
+      "b": "Answers: Are there infiltrates, effusion, or hilar adenopathy? Bilateral hilar nodes suggest sarcoidosis; absence does not rule out early TB."
+     },
+     {
+      "a": "Rapid HIV test",
+      "b": "Answers: Is HIV infection present? Positive line indicates infection; confirm with second assay if resources allow."
+     },
+     {
+      "a": "MUAC measurement",
+      "b": "Answers: Is severe acute malnutrition present? MUAC <115 mm confirms SAM; if unavailable, use weight‑for‑height <‑3 z‑score."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Classification systems translate bedside findings into actionable categories for surveillance and treatment planning.",
+    "b": [
+     "Hypertension: Stage 1 (140‑159/90‑99 mmHg), Stage 2 (≥160/≥100 mmHg) per WHO/ISH guidelines.",
+     "Anemia: Mild (Hb 11‑11.9 g/dL women, 12‑12.9 g/dL men), Moderate (Hb 8‑10.9 g/dL), Severe (<8 g/dL).",
+     "Severe acute malnutrition (SAM): MUAC <115 mm, weight‑for‑height <‑3 z‑score, or presence of nutritional edema.",
+     "Acute respiratory infection severity: WHO IMCI fast‑breathing cut‑offs plus chest indrawing indicates severe disease.",
+     "Heart failure (NYHA functional class): I (no limitation) to IV (symptoms at rest).",
+     "Skin infection prevalence: >10 % of surveyed children triggers community treatment campaign."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several diseases share overlapping signs; a focused comparison helps avoid misclassification in field surveys.",
+    "b": [
+     "Anemia vs. chronic infection: Both cause pallor; check for fever, elevated ESR, or positive malaria test to differentiate."
+    ],
+    "t": [
+     {
+      "a": "Pallor from anemia vs. cyanosis from hypoxia",
+      "b": "Anemia: pale mucous membranes, normal oxygen saturation; Cyanosis: bluish lips, low SpO₂ on pulse oximeter."
+     },
+     {
+      "a": "Peripheral edema from heart failure vs. kwashiorkor",
+      "b": "Heart failure: pitting edema, elevated JVP; Kwashiorkor: non‑pitting edema, thin hair, low MUAC."
+     },
+     {
+      "a": "Tachypnea from pneumonia vs. metabolic acidosis",
+      "b": "Pneumonia: auscultatory crackles, fever; Metabolic acidosis: deep Kussmaul breathing, normal lung fields."
+     },
+     {
+      "a": "Elevated blood pressure from essential hypertension vs. renal disease",
+      "b": "Renal disease: proteinuria, abnormal creatinine; essential hypertension: isolated BP rise without renal markers."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach to the physical‑examination‑driven management of common community health problems (hypertension, anemia, respiratory infection, malnutrition) ensures that limited resources are used efficiently and that patients are referred appropriately.",
+    "b": [
+     "First contact: verify vital signs (BP, HR, RR, temperature) and perform focused inspection, palpation, percussion and auscultation for the presenting complaint.",
+     "If hypertension is confirmed (BP ≥140/90 mmHg on two occasions), initiate lifestyle counselling and start an ACE‑inhibitor or thiazide diuretic; avoid beta‑blockers in asthmatic patients.",
+     "For anemia suspected by conjunctival pallor, obtain hemoglobin; give oral iron (ferrous sulfate) if Hb 8‑10 g/dL and no infection; avoid iron during active malaria or severe infection.",
+     "When respiratory distress signs (tachypnea, chest retractions) appear, give supportive oxygen, assess for pneumonia and start empiric amoxicillin; refer if SpO₂ <90 % or danger signs present.",
+     "Identify severe acute malnutrition (MUAC <115 mm in 6‑59 mo) and start ready‑to‑use therapeutic food; avoid fluid overload and monitor for hypoglycaemia.",
+     "Escalate to higher‑level care if any of the following occur: uncontrolled BP >180/110 mmHg, worsening anemia (Hb <7 g/dL), respiratory failure, or inability to feed in SAM.",
+     "Document findings on standardized forms, aggregate data weekly and trigger community‑level interventions when prevalence thresholds are crossed."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Understanding the common adverse effects of first‑line medicines used in low‑resource settings helps prevent iatrogenic harm and guides timely interventions.",
+    "b": [
+     "ACE‑inhibitors may cause a dry cough or rise in serum potassium; if cough is severe, switch to a calcium‑channel blocker; monitor potassium if patient has renal disease.",
+     "Thiazide diuretics can precipitate hyponatraemia or gout; check serum sodium if patient develops confusion and consider potassium‑sparing diuretic if gout flares.",
+     "Oral iron often leads to constipation and dark stools; advise increased fluid intake and dietary fibre; stop iron if severe abdominal pain suggests ulceration.",
+     "Amoxicillin may cause diarrhoea or a rash; counsel about probiotic use; discontinue if a maculopapular rash with fever appears, suspecting a drug reaction.",
+     "Therapeutic food for SAM can cause re‑feeding syndrome; monitor electrolytes and start with low‑calorie feeds, increase gradually.",
+     "Beta‑blockers in asthmatics can worsen bronchospasm; avoid and use alternative antihypertensives.",
+     "Non‑steroidal anti‑inflammatory drugs (NSAIDs) increase bleeding risk in anemia; avoid unless needed for severe pain, and give proton‑pump inhibitor if used."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Prompt recognition of complications prevents deterioration and ensures patients receive the level of care they need.",
+    "b": [
+     "Uncontrolled hypertension with target‑organ damage (e.g., new neurological deficit) warrants urgent referral to a facility with imaging and specialist care.",
+     "Severe anemia (Hb <7 g/dL) with tachycardia or chest pain requires blood transfusion and referral to a hospital with safe blood supply.",
+     "Progressive respiratory distress, inability to maintain SpO₂ ≥ 90 % on supplemental oxygen, or development of cyanosis signals respiratory failure – refer for advanced airway support.",
+     "Signs of severe acute malnutrition worsening (MUAC <115 mm with oedema, lethargy, hypothermia) demand inpatient management for stabilization.",
+     "Development of fever, jaundice, or altered mental status in a patient on antitubercular therapy suggests drug‑induced hepatitis – stop hepatotoxic drugs and refer.",
+     "Persistent diarrhoea with dehydration in a child with SAM can lead to electrolyte imbalance – start IV rehydration and refer if not improving."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbid conditions and contextual factors often mask or modify physical findings, influencing both diagnosis and treatment decisions.",
+    "b": [
+     "HIV infection can cause generalized lymphadenopathy and skin lesions that mimic other infections; always consider opportunistic causes and adjust antimicrobial choice.",
+     "Active pulmonary TB may produce chronic cough and chest retractions that overlap with pneumonia; use sputum microscopy and consider isolation.",
+     "Malnutrition blunts fever response and may hide peripheral oedema; rely on careful anthropometry and look for subtle signs like hair loss.",
+     "Pregnancy alters cardiovascular physiology (increased HR, lower BP) and shifts abdominal organ positions; modify BP measurement technique and avoid teratogenic drugs.",
+     "Diabetes predisposes to peripheral neuropathy, reducing pain perception in foot infections; perform thorough foot inspection even if asymptomatic.",
+     "Chronic alcohol use can cause liver enlargement and spider angiomas, confounding assessment of hepatic disease; obtain liver function tests when possible.",
+     "Renal failure limits use of ACE‑inhibitors and thiazides; monitor electrolytes closely and choose alternative antihypertensives.",
+     "Elderly patients have reduced skin turgor and may present with atypical chest pain; use lower thresholds for referral."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring the physical‑examination‑based management to vulnerable populations maximises benefit while respecting resource constraints.",
+    "b": [
+     "Children under five: use age‑appropriate BP cuffs, assess growth with weight‑for‑height and MUAC; watch for rapid respiratory rates (>60/min) as a red flag for pneumonia.",
+     "Pregnant women: measure BP in seated position with appropriate cuff, assess for pedal oedema, avoid teratogenic drugs (e.g., ACE‑inhibitors), and refer hypertensive emergencies promptly.",
+     "Elderly: check for orthostatic hypotension, assess gait and balance, be vigilant for atypical presentations of infection (e.g., absent fever).",
+     "People living with HIV: perform thorough skin and oral examinations for opportunistic infections, screen for anemia, and avoid drugs that interact with antiretrovirals (e.g., certain NSAIDs).",
+     "Low‑resource settings: prioritize portable tools (manual sphygmomanometer, MUAC tape), use WHO STEPwise protocol for NCD risk factor collection, and rely on community health workers for follow‑up."
+    ]
+   }
+  ],
+  "facts": [
+   "Blood pressure ≥140/90 mmHg defines hypertension in adults; prevalence ≈30% in East Africa",
+   "Mid‑upper arm circumference <115 mm in children 6‑59 months indicates severe acute malnutrition",
+   "Conjunctival pallor is a bedside screen for anemia; sensitivity ≈70%",
+   "Respiratory rate >60/min in infants signals tachypnea and possible pneumonia",
+   "Jugular venous pressure >3 cm above the sternal angle suggests raised right‑sided pressure",
+   "Apex beat displaced laterally >2 cm indicates cardiomegaly",
+   "Clubbing graded by Schamroth’s window test; loss of diamond shape is positive",
+   "BMI <18.5 kg/m² in adults denotes undernutrition"
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "How do you correctly measure blood pressure in a sitting position?",
+    "a": "Seat the patient with back support, arm at heart level, cuff size covering 80% of arm circumference; inflate 20‑30 mmHg above the point of disappearance of the radial pulse and deflate slowly (2‑3 mmHg/sec).",
+    "hot": true
+   },
+   {
+    "q": "Describe the technique for examining jugular venous pressure (JVP).",
+    "a": "Position patient at 45°; observe the highest visible venous pulsation in the neck, measure vertical distance from the sternal angle; >3 cm is abnormal.",
+    "hot": true
+   },
+   {
+    "q": "What signs indicate an abdominal aortic aneurysm on examination?",
+    "a": "Pulsatile midline abdominal mass, expansile thrill, and a systolic murmur heard over the mass; may be accompanied by back pain."
+   },
+   {
+    "q": "How is the apex beat examined and what abnormalities are noted?",
+    "a": "Palpate the left 5th intercostal space mid‑clavicular line; displacement, sustained impulse, or double impulse suggest cardiomegaly or ventricular hypertrophy.",
+    "hot": true
+   },
+   {
+    "q": "Key features of examining skin rashes?",
+    "a": "Assess distribution, morphology (macule, papule, vesicle), border, colour, and associated signs (scaling, tenderness); note pattern for diagnosis."
+   },
+   {
+    "q": "Describe the procedure and significance of examining the thyroid gland.",
+    "a": "Inspect for swelling, palpate both lobes with the patient’s neck extended; assess size, consistency, nodularity, and tenderness; helps detect goitre or thyroiditis."
+   },
+   {
+    "q": "How do you assess for clubbing of the fingers and what does it suggest?",
+    "a": "Place dorsal surfaces together; a normal diamond‑shaped window is lost in clubbing, indicating chronic hypoxia (e.g., congenital heart disease, CF).",
+    "hot": true
+   },
+   {
+    "q": "What is the correct technique for examining joint range of motion?",
+    "a": "Compare active and passive movement, note end‑feel, pain, and symmetry; use goniometer for quantitative assessment when needed."
+   },
+   {
+    "q": "Which medical condition must be ruled out for anxiety symptoms via exam or labs?",
+    "a": "Hyperthyroidism; look for tachycardia, tremor, goitre, and confirm with TSH measurement.",
+    "past": true
+   },
+   {
+    "q": "Neonate with poor urine output, rising creatinine, enlarged bladder – likely cause?",
+    "a": "Posterior urethral valves causing obstructive uropathy; exam may reveal a palpable bladder.",
+    "past": true
+   },
+   {
+    "q": "12‑year‑old with chest pain, fever, arthralgia, rheumatic heart disease history after dental work – likely diagnosis?",
+    "a": "Infective endocarditis; look for new murmur, peripheral stigmata, and obtain blood cultures.",
+    "past": true
+   },
+   {
+    "q": "40‑year‑female with dyspnoea, normal exam, bilateral hilar adenopathy on X‑ray – next step?",
+    "a": "Consider sarcoidosis; obtain serum ACE level and pulmonary function tests.",
+    "past": true
+   },
+   {
+    "q": "14½‑year‑old with primary amenorrhea, normal exam, breast and pubic hair present – likely cause?",
+    "a": "Mullerian agenesis (Mayer‑Rokitansky‑Küster‑Hauser syndrome); absent uterus and upper vagina on imaging.",
+    "past": true
+   },
+   {
+    "q": "3‑month infant with poor feeding, tachycardia, gallop, hepatomegaly – likely diagnosis?",
+    "a": "Congestive heart failure secondary to large ventricular septal defect; murmur and cardiomegaly on X‑ray support.",
+    "past": true
+   },
+   {
+    "q": "Developmental stage most influences which physical exam feature?",
+    "a": "Head circumference measurement; it varies markedly with age in infants.",
+    "past": true
+   },
+   {
+    "q": "10‑month infant thin limbs, no oedema, weight‑for‑height <‑3 SD – classification?",
+    "a": "Severe acute malnutrition (SAM) confirmed by MUAC <115 mm.",
+    "past": true
+   },
+   {
+    "q": "Pre‑operative comprehensive approach – key components?",
+    "a": "History, focused exam, risk stratification (ASA), targeted investigations, optimisation of anemia, hypertension, diabetes, and smoking cessation.",
+    "past": true
+   },
+   {
+    "q": "Red‑flag features in jaundice and key abdominal findings?",
+    "a": "Sudden onset, pale stools, dark urine, encephalopathy; exam may show hepatomegaly, tender liver, ascites, or a palpable gallbladder (Courvoisier’s sign).",
+    "past": true
+   },
+   {
+    "q": "Clinical presentation and exam findings of pleural effusion?",
+    "a": "Dyspnoea, pleuritic chest pain; exam shows dullness to percussion, decreased tactile fremitus, reduced breath sounds, and egophony above fluid level.",
+    "past": true
+   },
+   {
+    "q": "Anorectal malformations in newborns – presentation and exam?",
+    "a": "Absent anal opening or misplaced fistula; exam reveals a flat perineum, meconium staining elsewhere, and may need a prone cross‑table X‑ray.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 7‑year‑old child from a refugee camp has a MUAC of 112 mm. Which classification is correct?",
+    "o": [
+     "Moderate acute malnutrition",
+     "Normal nutrition",
+     "Severe acute malnutrition",
+     "Overweight"
+    ],
+    "a": 2,
+    "e": "MUAC <115 mm defines severe acute malnutrition",
+    "past": true
+   },
+   {
+    "q": "Which sign is most specific for right‑sided heart failure on exam?",
+    "o": [
+     "Peripheral edema",
+     "Elevated JVP",
+     "Hepatomegaly",
+     "Pulmonary crackles"
+    ],
+    "a": 1,
+    "e": "JVP directly reflects right atrial pressure"
+   },
+   {
+    "q": "A patient presents with a new systolic murmur, fever, and recent dental extraction. What is the most likely diagnosis?",
+    "o": [
+     "Rheumatic fever",
+     "Infective endocarditis",
+     "Pericarditis",
+     "Myocarditis"
+    ],
+    "a": 1,
+    "e": "Dental work predisposes to bacteremia causing endocarditis",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a typical feature of clubbing?",
+    "o": [
+     "Increased nail curvature",
+     "Loss of Schamroth’s window",
+     "Spongy distal phalanges",
+     "Cold extremities"
+    ],
+    "a": 3,
+    "e": "Cold extremities suggest peripheral vascular disease, not clubbing"
+   },
+   {
+    "q": "In a child with suspected pneumonia, which respiratory rate threshold triggers referral?",
+    "o": [
+     ">40/min for 2‑yr‑old",
+     ">50/min for 2‑yr‑old",
+     ">60/min for 2‑yr‑old",
+     ">70/min for 2‑yr‑old"
+    ],
+    "a": 2,
+    "e": "WHO defines tachypnea >60/min in infants as severe pneumonia"
+   },
+   {
+    "q": "Which examination finding most strongly suggests sarcoidosis?",
+    "o": [
+     "Clubbing",
+     "Elevated JVP",
+     "Bilateral hilar lymphadenopathy",
+     "Peripheral edema"
+    ],
+    "a": 2,
+    "e": "Bilateral hilar adenopathy is classic radiologic sign of sarcoidosis",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "Case 1: A 6‑year‑old girl from a rural village presents with chronic cough, weight loss, and night sweats. Examination shows tachypnea (RR 48/min), dullness to percussion at the right base, and reduced breath sounds.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Pulmonary tuberculosis."
+     },
+     {
+      "q": "Which bedside test helps confirm the diagnosis?",
+      "a": "Positive sputum smear or GeneXpert for Mycobacterium tuberculosis."
+     },
+     {
+      "q": "What is the key public‑health intervention to prevent spread?",
+      "a": "Contact tracing and isoniazid preventive therapy for household members."
+     }
+    ]
+   },
+   {
+    "v": "Case 2: A 45‑year‑old man with known hypertension presents for a routine check‑up. BP 165/100 mmHg, BMI 31 kg/m², waist circumference 105 cm. Examination reveals a laterally displaced apex beat and a grade 2/6 systolic ejection murmur at the left sternal border.",
+    "qs": [
+     {
+      "q": "What does the displaced apex beat indicate?",
+      "a": "Left ventricular hypertrophy or cardiomegaly due to uncontrolled hypertension."
+     },
+     {
+      "q": "Which immediate management step is recommended?",
+      "a": "Intensify antihypertensive therapy and assess for target‑organ damage."
+     },
+     {
+      "q": "Which population‑level strategy can reduce this burden?",
+      "a": "Community‑based blood pressure screening using the WHO STEPwise approach."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Measuring blood pressure with the cuff on a bent arm or too small size, leading to falsely high readings",
+   "Confusing MUAC <115 mm as moderate rather than severe acute malnutrition",
+   "Neglecting to elevate the head of the exam table when assessing JVP, causing under‑estimation",
+   "Assuming all tachypnea in children equals pneumonia without checking for fever or chest indrawing",
+   "Missing clubbing by not performing Schamroth’s window test",
+   "Over‑interpreting a mild apex beat displacement without correlating with ECG or imaging"
+  ],
+  "exam": [
+   "How do you correctly measure blood pressure in a sitting position? — Seat the patient with back support, arm at heart level, cuff size covering 80% of arm circumference; inflate 20‑30 mmHg above the point of disappearance of the radial pulse and deflate slowly (2‑3 mmHg/sec).",
+   "Describe the technique for examining jugular venous pressure (JVP). — Position patient at 45°; observe the highest visible venous pulsation in the neck, measure vertical distance from the sternal angle; >3 cm is abnormal.",
+   "What signs indicate an abdominal aortic aneurysm on examination? — Pulsatile midline abdominal mass, expansile thrill, and a systolic murmur heard over the mass; may be accompanied by back pain.",
+   "How is the apex beat examined and what abnormalities are noted? — Palpate the left 5th intercostal space mid‑clavicular line; displacement, sustained impulse, or double impulse suggest cardiomegaly or ventricular hypertrophy.",
+   "Key features of examining skin rashes? — Assess distribution, morphology (macule, papule, vesicle), border, colour, and associated signs (scaling, tenderness); note pattern for diagnosis.",
+   "Describe the procedure and significance of examining the thyroid gland. — Inspect for swelling, palpate both lobes with the patient’s neck extended; assess size, consistency, nodularity, and tenderness; helps detect goitre or thyroiditis.",
+   "How do you assess for clubbing of the fingers and what does it suggest? — Place dorsal surfaces together; a normal diamond‑shaped window is lost in clubbing, indicating chronic hypoxia (e.g., congenital heart disease, CF).",
+   "What is the correct technique for examining joint range of motion? — Compare active and passive movement, note end‑feel, pain, and symmetry; use goniometer for quantitative assessment when needed.",
+   "Which medical condition must be ruled out for anxiety symptoms via exam or labs? — Hyperthyroidism; look for tachycardia, tremor, goitre, and confirm with TSH measurement.",
+   "Neonate with poor urine output, rising creatinine, enlarged bladder – likely cause? — Posterior urethral valves causing obstructive uropathy; exam may reveal a palpable bladder.",
+   "12‑year‑old with chest pain, fever, arthralgia, rheumatic heart disease history after dental work – likely diagnosis? — Infective endocarditis; look for new murmur, peripheral stigmata, and obtain blood cultures.",
+   "40‑year‑female with dyspnoea, normal exam, bilateral hilar adenopathy on X‑ray – next step? — Consider sarcoidosis; obtain serum ACE level and pulmonary function tests.",
+   "14½‑year‑old with primary amenorrhea, normal exam, breast and pubic hair present – likely cause? — Mullerian agenesis (Mayer‑Rokitansky‑Küster‑Hauser syndrome); absent uterus and upper vagina on imaging.",
+   "3‑month infant with poor feeding, tachycardia, gallop, hepatomegaly – likely diagnosis? — Congestive heart failure secondary to large ventricular septal defect; murmur and cardiomegaly on X‑ray support."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-23",
+  "checked": "2026-12-23"
+ }
 }

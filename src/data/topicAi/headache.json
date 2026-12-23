@@ -326,5 +326,416 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A focused interview and quick bedside exam separate primary from secondary headache and reveal red‑flags, even when imaging is unavailable.",
+    "b": [
+     "Onset: sudden (≤1 min) = thunderclap; gradual over days suggests infection or tumour.",
+     "Pattern: episodic with triggers = primary; progressive worsening or new after age 50 = secondary.",
+     "Location & quality: unilateral pulsating = migraine; band‑like pressure = tension; orbital pain with tearing = cluster.",
+     "Associated symptoms: aura (visual scintillations), nausea, photophobia = migraine; fever, neck stiffness = meningitis; visual loss or focal deficit = vascular lesion.",
+     "Red‑flag questions: recent trauma, immunosuppression, pregnancy, uncontrolled hypertension, anticoagulant use, systemic illness.",
+     "General exam: vitals, mental status, hydration; look for fever, hypertension, papilledema (late sign of raised ICP).",
+     "Neuro exam: cranial nerves, motor strength, sensation, coordination; positive focal deficit points to secondary cause.",
+     "Bedside tests that cannot replace imaging: Kernig/Brudzinski suggest meningitis but are insensitive; fundus exam cannot rule out early intracranial bleed."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Select tests that answer a single clinical question; interpret results against accepted thresholds and adapt when resources are limited.",
+    "t": [
+     {
+      "a": "Full blood count (FBC)",
+      "b": "Detect infection or anaemia; leukocytosis >12 ×10⁹/L supports bacterial meningitis; normal count does not exclude TB meningitis."
+     },
+     {
+      "a": "Blood glucose",
+      "b": "Rule out hypoglycaemia as cause of altered mental status; <2.8 mmol/L requires immediate correction."
+     },
+     {
+      "a": "Serum electrolytes (Na⁺, K⁺, Ca²⁺)",
+      "b": "Hyponatraemia (<135 mmol/L) may indicate SIADH in meningitis or malaria; correct before lumbar puncture."
+     },
+     {
+      "a": "Lumbar puncture (LP)",
+      "b": "Answers: is there meningitis or subarachnoid haemorrhage? Opening pressure >250 mmH₂O indicates raised ICP; CSF neutrophils >100 cells/µL with low glucose = bacterial meningitis."
+     },
+     {
+      "a": "CT head (non‑contrast)",
+      "b": "First imaging when thunderclap, focal deficit, or anticoagulation present; hyperdense area in basal cisterns = SAH; hypodensity in venous sinuses = CVST."
+     },
+     {
+      "a": "MRI brain with MRV",
+      "b": "Detects venous sinus thrombosis, small infarcts, or demyelination when CT is normal; absence of flow in sinus on MRV confirms CVST."
+     },
+     {
+      "a": "Fundoscopy (direct or indirect)",
+      "b": "Papilledema indicates chronic raised ICP; absence does not exclude early intracranial bleed."
+     },
+     {
+      "a": "Pregnancy‑specific: urine protein & BP",
+      "b": "Proteinuria ≥+1 and BP ≥160/110 mmHg define severe pre‑eclampsia, a cause of urgent headache."
+     },
+     {
+      "a": "When unavailable",
+      "b": "Rely on bedside clues (e.g., fever, neck stiffness) and treat empirically for meningitis if suspicion high; arrange transfer for imaging if possible."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Apply ICHD‑3 criteria adapted to low‑resource settings; stage severity by impact on function and presence of red‑flags.",
+    "b": [
+     "Migraine with aura: ≥2 attacks, unilateral pulsating pain 4–72 h, ≥1 visual aura lasting 5–60 min, photophobia, nausea; aura precedes or accompanies headache.",
+     "Tension‑type headache: ≥10 episodes, bilateral pressing quality, mild‑moderate intensity, no nausea, no photophobia; lasts 30 min–7 days.",
+     "Cluster headache: ≥1 attack, severe unilateral orbital pain, ipsilateral lacrimation or nasal congestion, attacks 15 min–3 h, occurs in bouts.",
+     "Secondary headache red‑flag staging: mild (no focal signs), moderate (functional limitation), severe/urgent (thunderclap, focal deficit, altered consciousness).",
+     "Severity grading: Mild – tolerable, no work loss; Moderate – interferes with daily activities, needs stronger analgesia; Severe – requires emergency evaluation and possible neuro‑imaging.",
+     "Classification hierarchy: first exclude secondary causes, then assign primary type using ICHD‑3 adapted criteria."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Certain non‑headache disorders mimic headache; key discriminators are history, exam and targeted tests.",
+    "t": [
+     {
+      "a": "Subarachnoid haemorrhage (SAH)",
+      "b": "Thunderclap onset, neck stiffness, photophobia; CT within 6 h shows hyperdensity; if CT negative, LP shows xanthochromia."
+     },
+     {
+      "a": "Meningitis (bacterial or TB)",
+      "b": "Fever, neck rigidity, altered mental status; CSF pleocytosis with low glucose (bacterial) or lymphocytes with high protein (TB)."
+     },
+     {
+      "a": "Cerebral venous sinus thrombosis (CVST)",
+      "b": "Headache with papilledema, seizures, focal deficit; MRV shows absent flow in sinus; risk factors: HIV, sickle cell, dehydration."
+     },
+     {
+      "a": "Hypertensive encephalopathy / pre‑eclampsia",
+      "b": "Severe headache, BP ≥160/110 mmHg, proteinuria in pregnancy; fundus may show papilledema; treat BP urgently."
+     },
+     {
+      "a": "Medication‑overuse headache",
+      "b": "Daily or >10 days/month use of analgesics for >3 months; improvement after withdrawal of overused drug."
+     },
+     {
+      "a": "Intracranial tumour",
+      "b": "Progressive, worsening headache, early morning nausea, focal deficits; MRI shows mass lesion."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A practical ladder for treating headache in low‑resource settings, moving from immediate safety to definitive therapy.",
+    "b": [
+     "1. Assess red‑flags: sudden onset, focal deficit, altered consciousness, fever, hypertension in pregnancy – if present, arrange urgent imaging or lumbar puncture.",
+     "2. Provide analgesia: paracetamol or ibuprofen if no contraindication; consider aspirin for suspected vascular headache only after ruling out bleeding risk.",
+     "3. Identify headache type: migraine (pulsating, unilateral, nausea), tension‑type (bilateral pressure), cluster (orbital pain, autonomic signs).",
+     "4. Initiate specific therapy: triptans for migraine if available; high‑dose NSAID for tension; oxygen or sumatriptan for cluster.",
+     "5. Treat secondary causes: antibiotics for meningitis, antihypertensives for hypertensive encephalopathy, anticoagulation for cerebral venous sinus thrombosis.",
+     "6. Monitor response and vitals every 2‑4 h; reassess pain score, neurological status, blood pressure.",
+     "7. Escalate: worsening pain, new focal signs, or failure of step 4 within 30 min – transfer to higher‑level facility for CT/MRI.",
+     "8. Document and arrange follow‑up: headache diary, trigger avoidance, preventive medication review."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Key adverse reactions and interactions for the most used headache medicines in this setting.",
+    "b": [
+     "Paracetamol – rare hepatotoxicity; avoid in severe liver disease or chronic alcohol use; check baseline transaminases if prolonged use.",
+     "Ibuprofen/other NSAIDs – gastrointestinal bleeding, renal impairment; give with food, avoid in chronic kidney disease or active peptic ulcer.",
+     "Triptans – vasoconstriction; contraindicated in uncontrolled hypertension, coronary artery disease, or after recent stroke; monitor blood pressure.",
+     "Aspirin – antiplatelet effect; stop before lumbar puncture or surgery; watch for bleeding in thrombocytopenia (e.g., HIV).",
+     "Antibiotics for meningitis – watch for allergic reactions, renal dosing in dehydration; ensure full 10‑day course.",
+     "Antihypertensives (e.g., labetalol) – may cause bradycardia; titrate slowly, monitor pulse and BP.",
+     "Anticoagulants for CVST – risk of intracranial bleed; check platelet count and INR if on warfarin."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications that signal failure of current management or progression to a life‑threatening state.",
+    "b": [
+     "Development of papilledema or worsening visual fields – suggests raised intracranial pressure; obtain urgent CT/MRI.",
+     "New focal neurological deficit (weakness, speech change) – possible stroke or expanding mass; immediate neuro‑imaging.",
+     "Persistent fever, neck stiffness, or altered mental status – meningitis or encephalitis; start broad‑spectrum antibiotics and arrange lumbar puncture.",
+     "Severe hypertension with headache in pregnancy – pre‑eclampsia/eclampsia; give magnesium sulfate, antihypertensives, and deliver if indicated.",
+     "Rebound headache after >15 days of regular analgesic use – medication‑overuse headache; taper analgesics and start preventive therapy.",
+     "Seizure onset – consider intracranial bleed or infection; give benzodiazepine, arrange imaging, and start antiepileptic if needed."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "How common co‑morbidities and local conditions modify presentation, investigations, and treatment.",
+    "b": [
+     "HIV – higher risk of cryptococcal meningitis, TB meningitis, and cerebral venous sinus thrombosis; low CD4 may blunt fever response.",
+     "TB – chronic meningitis presents with subacute headache, low‑grade fever; CSF shows lymphocytic pleocytosis, low glucose; treat with standard anti‑TB regimen.",
+     "Malnutrition – reduces plasma protein, altering drug binding; increase monitoring for NSAID nephrotoxicity.",
+     "Pregnancy – avoid triptans and ergotamines; use acetaminophen first, treat hypertension aggressively, consider magnesium sulfate for eclampsia.",
+     "Diabetes – hyperglycaemia can mimic infection; monitor glucose; avoid corticosteroids for migraine if uncontrolled.",
+     "Herbal remedies (e.g., St. John’s wort) – induce cytochrome P450, reducing efficacy of many drugs; ask about use.",
+     "Alcohol – can trigger migraine and increase liver toxicity of paracetamol; counsel moderation.",
+     "Renal or hepatic failure – dose‑adjust or avoid NSAIDs and acetaminophen; prefer non‑pharmacologic measures."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailored considerations for children, pregnant women, the elderly, people living with HIV, and facilities with limited resources.",
+    "b": [
+     "Children – migraine often presents with abdominal pain; use weight‑based ibuprofen; avoid triptans unless specialist input; watch for signs of increased intracranial pressure.",
+     "Pregnancy – prioritize non‑pharmacologic measures; acetaminophen first line; treat hypertension with labetalol or methyldopa; avoid radiographic imaging unless essential.",
+     "Elderly – higher risk of NSAID renal injury and stroke; start with low‑dose acetaminophen; consider vascular causes first; use CT before lumbar puncture.",
+     "People with HIV – screen for opportunistic infections; start empiric antifungal if cryptococcal meningitis suspected; adjust drug doses for renal dysfunction common in this group.",
+     "Low‑resource settings – rely on bedside fundoscopy, blood pressure, and simple CSF analysis; use point‑of‑care ultrasound for papilledema; prioritize oral analgesics and referral pathways."
+    ]
+   }
+  ],
+  "facts": [
+   "Migraine with aura requires at least two attacks, each with unilateral pulsating headache lasting 4–72 h, plus reversible visual or sensory aura lasting 5–60 min.",
+   "Tension‑type headache: bilateral pressing quality, mild‑moderate intensity, no nausea, lasting >30 min to several days.",
+   "Thunderclap headache: sudden onset, reaches maximal intensity within 1 min, mandates urgent neuro‑imaging.",
+   "Red‑flag age cut‑off: new headache after age 50 warrants imaging for secondary causes.",
+   "Papilledema appears only after sustained intracranial pressure >25 cm H₂O and is a late sign.",
+   "CSF opening pressure >250 mm H₂O suggests raised intracranial pressure; normal is 70–180 mm H₂O.",
+   "Triptans are contraindicated in uncontrolled hypertension (>180/110 mmHg) and known vascular disease.",
+   "Cerebral venous sinus thrombosis risk factors: HIV, sickle cell disease, dehydration, oral contraceptives.",
+   "Medication‑overuse headache defined as ≥10 days/month analgesic use for >3 months."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "Define a thunderclap headache and its immediate management step.",
+    "a": "Sudden maximal pain within 1 min; obtain non‑contrast CT head urgently to exclude subarachnoid haemorrhage.",
+    "hot": true
+   },
+   {
+    "q": "What are the ICHD‑3 criteria for migraine with aura?",
+    "a": "At least two attacks with reversible aura symptoms lasting 5–60 min, followed by headache lasting 4–72 h, with at least one of photophobia, phonophobia, nausea.",
+    "hot": true
+   },
+   {
+    "q": "How does papilledema develop and why is it a late sign?",
+    "a": "Raised intracranial pressure compresses the optic nerve sheath, causing axoplasmic flow stasis; it appears after sustained pressure >25 cm H₂O, thus late.",
+    "hot": true
+   },
+   {
+    "q": "Differentiate meningitis from viral encephalitis on bedside exam.",
+    "a": "Meningitis: neck stiffness, photophobia, positive Kernig/Brudzinski; encephalitis: altered consciousness, focal seizures, temporal lobe signs."
+   },
+   {
+    "q": "What is the first investigation for suspected cerebral venous sinus thrombosis in a low‑resource hospital?",
+    "a": "If CT unavailable, perform bedside fundoscopy for papilledema and start empiric anticoagulation after ruling out hemorrhage; otherwise obtain MRI/MRV when possible."
+   },
+   {
+    "q": "A 70‑year‑old man with hypertension dies of SAH; which arterial wall layer is involved?",
+    "a": "The internal elastic lamina of the tunica media is disrupted, forming a saccular aneurysm.",
+    "past": true
+   },
+   {
+    "q": "Explain why triptans are avoided in uncontrolled hypertension.",
+    "a": "Triptans cause vasoconstriction via 5‑HT1B/1D receptors, risking further elevation of blood pressure and ischemic events."
+   },
+   {
+    "q": "What bedside test helps distinguish migraine from tension‑type headache?",
+    "a": "Presence of photophobia, nausea, and unilateral pulsating quality points to migraine; bilateral pressing without nausea suggests tension type."
+   },
+   {
+    "q": "In a patient with HIV presenting with headache and fever, what is the most likely secondary cause?",
+    "a": "Cerebral toxoplasmosis or cryptococcal meningitis; CSF analysis and imaging guide diagnosis."
+   },
+   {
+    "q": "Why is a normal CT not sufficient to rule out subarachnoid haemorrhage if the scan is done >6 h after symptom onset?",
+    "a": "Small SAH may become isodense; lumbar puncture for xanthochromia is required if suspicion remains."
+   },
+   {
+    "q": "What is the management of medication‑overuse headache?",
+    "a": "Withdraw the overused analgesic, educate on limit (<10 days/month), and initiate preventive therapy if needed."
+   },
+   {
+    "q": "How does hypertensive encephalopathy present and what is the treatment target?",
+    "a": "Severe headache, visual disturbances, seizures; lower MAP by 20‑25 % within 2 h, aiming for <150 mmHg systolic."
+   },
+   {
+    "q": "What is the most appropriate imaging for a pregnant woman with new severe headache and BP 166/112 mmHg?",
+    "a": "MRI brain without gadolinium to avoid radiation; if suspicion of SAH, CT is acceptable with shielding."
+   },
+   {
+    "q": "Explain the pathophysiology of migraine aura.",
+    "a": "Cortical spreading depression: a wave of neuronal depolarisation followed by suppression, causing transient visual phenomena."
+   },
+   {
+    "q": "What is the first step in managing a head‑injured child with haemophilia A and headache?",
+    "a": "Apply firm pressure to control external bleeding, give factor VIII concentrate, and obtain CT before any invasive procedure.",
+    "past": true
+   },
+   {
+    "q": "Why is lumbar puncture contraindicated in the presence of papilledema?",
+    "a": "Risk of brain herniation due to already elevated intracranial pressure."
+   },
+   {
+    "q": "What are the red‑flag features that mandate urgent imaging?",
+    "a": "Sudden onset, age >50, focal deficit, altered consciousness, seizures, papilledema, systemic signs (fever, weight loss)."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 28‑year‑old woman with recurrent unilateral throbbing headache, photophobia, nausea, and visual aura of flashing lights presents. Which diagnosis fits best?",
+    "o": [
+     "Migraine without aura",
+     "Tension‑type headache",
+     "Migraine with aura",
+     "Cluster headache"
+    ],
+    "a": 2,
+    "e": "Visual aura defines migraine with aura."
+   },
+   {
+    "q": "A 45‑year‑old man with HIV presents with 3‑day headache, low‑grade fever, neck stiffness, and CT shows multiple ring‑enhancing lesions. Most likely diagnosis?",
+    "o": [
+     "Cerebral toxoplasmosis",
+     "Tuberculous meningitis",
+     "Bacterial meningitis",
+     "Cryptococcal meningitis"
+    ],
+    "a": 0,
+    "e": "Ring‑enhancing lesions in HIV suggest toxoplasmosis."
+   },
+   {
+    "q": "A pregnant woman at 34 weeks develops new severe headache, BP 166/112 mmHg, and proteinuria ++. What is the immediate management?",
+    "o": [
+     "Start oral nifedipine",
+     "Give IV labetalol and magnesium sulfate",
+     "Administer oral paracetamol",
+     "Arrange immediate CT scan"
+    ],
+    "a": 1,
+    "e": "Severe pre‑eclampsia requires IV antihypertensives and seizure prophylaxis."
+   },
+   {
+    "q": "A 60‑year‑old man with hypertension reports a sudden ‘worst ever’ headache. Which imaging should be obtained first?",
+    "o": [
+     "MRI brain with contrast",
+     "CT head non‑contrast",
+     "CT angiography",
+     "Lumbar puncture"
+    ],
+    "a": 1,
+    "e": "Non‑contrast CT is fastest to detect SAH.",
+    "past": true
+   },
+   {
+    "q": "A 30‑year‑old woman with known migraines presents with sudden severe headache and visual disturbances. Which study is urgent?",
+    "o": [
+     "CT head non‑contrast",
+     "MRI brain with gadolinium",
+     "Fundoscopy only",
+     "EEG"
+    ],
+    "a": 0,
+    "e": "CT quickly rules out SAH, which can mimic migraine.",
+    "past": true
+   },
+   {
+    "q": "A patient with episodic palpitations, sweating, headaches, and elevated 24‑h urinary metanephrines most likely has:",
+    "o": [
+     "Hyperthyroidism",
+     "Carcinoid syndrome",
+     "Pheochromocytoma",
+     "Cushing’s disease"
+    ],
+    "a": 2,
+    "e": "Elevated metanephrines are diagnostic for pheochromocytoma."
+   },
+   {
+    "q": "Which of the following is NOT a red‑flag feature for secondary headache?",
+    "o": [
+     "New headache after age 50",
+     "Thunderclap onset",
+     "Focal neurological deficit",
+     "Bilateral pressing quality"
+    ],
+    "a": 3,
+    "e": "Bilateral pressing quality is typical of tension‑type primary headache."
+   },
+   {
+    "q": "A boy with severe haemophilia A falls and develops headache. First step?",
+    "o": [
+     "Immediate CT scan",
+     "Start oral ibuprofen",
+     "Apply a cervical collar",
+     "Give factor VIII concentrate"
+    ],
+    "a": 3,
+    "e": "Correct clotting factor is essential before imaging or invasive procedures.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 24‑year‑old man presents after a binge of inhalant (solvent) use with sudden severe headache, vomiting, neck stiffness, and photophobia.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Acute toxic encephalopathy mimicking meningitis, likely due to solvent inhalation causing cerebral edema."
+     },
+     {
+      "q": "Which immediate investigation is indicated?",
+      "a": "Non‑contrast CT head to exclude intracranial bleed; consider lumbar puncture only after imaging."
+     },
+     {
+      "q": "Initial management steps?",
+      "a": "Support airway, give high‑flow oxygen, monitor vitals, and arrange urgent neuro‑imaging; avoid further solvent exposure."
+     }
+    ]
+   },
+   {
+    "v": "A 7‑year‑old child refuses school, reports daily stomach aches and headaches each morning for 5 weeks, with no organic findings.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Somatic symptom disorder (previously somatization) presenting with school‑avoidance."
+     },
+     {
+      "q": "Key historical clue supporting this diagnosis?",
+      "a": "Symptoms begin before school day, improve when away from school, and lack objective findings."
+     },
+     {
+      "q": "Appropriate next step in management?",
+      "a": "Provide reassurance, involve school counselor, and initiate cognitive‑behavioral therapy."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing thunderclap migraine with subarachnoid haemorrhage; thunderclap refers to sudden maximal intensity within minutes, not gradual.",
+   "Labeling migraine without aura when visual phenomena are described; aura defines migraine with aura.",
+   "Assuming a normal CT excludes SAH after 6 h; lumbar puncture may still be needed.",
+   "Prescribing triptans in uncontrolled hypertension, risking vasoconstriction complications.",
+   "Failing to recognize papilledema as a late sign and delaying imaging in raised intracranial pressure.",
+   "Over‑using analgesics leading to medication‑overuse headache; limit to <10 days/month.",
+   "Neglecting to give factor VIII before imaging in haemophilia patients with head injury.",
+   "Skipping blood pressure reduction before MRI in severe pre‑eclampsia, risking maternal complications."
+  ],
+  "exam": [
+   "Define a thunderclap headache and its immediate management step. — Sudden maximal pain within 1 min; obtain non‑contrast CT head urgently to exclude subarachnoid haemorrhage.",
+   "What are the ICHD‑3 criteria for migraine with aura? — At least two attacks with reversible aura symptoms lasting 5–60 min, followed by headache lasting 4–72 h, with at least one of photophobia, phonophobia, nausea.",
+   "How does papilledema develop and why is it a late sign? — Raised intracranial pressure compresses the optic nerve sheath, causing axoplasmic flow stasis; it appears after sustained pressure >25 cm H₂O, thus late.",
+   "Differentiate meningitis from viral encephalitis on bedside exam. — Meningitis: neck stiffness, photophobia, positive Kernig/Brudzinski; encephalitis: altered consciousness, focal seizures, temporal lobe signs.",
+   "What is the first investigation for suspected cerebral venous sinus thrombosis in a low‑resource hospital? — If CT unavailable, perform bedside fundoscopy for papilledema and start empiric anticoagulation after ruling out hemorrhage; otherwise obtain MRI/MRV when possible.",
+   "A 70‑year‑old man with hypertension dies of SAH; which arterial wall layer is involved? — The internal elastic lamina of the tunica media is disrupted, forming a saccular aneurysm.",
+   "Explain why triptans are avoided in uncontrolled hypertension. — Triptans cause vasoconstriction via 5‑HT1B/1D receptors, risking further elevation of blood pressure and ischemic events.",
+   "What bedside test helps distinguish migraine from tension‑type headache? — Presence of photophobia, nausea, and unilateral pulsating quality points to migraine; bilateral pressing without nausea suggests tension type.",
+   "In a patient with HIV presenting with headache and fever, what is the most likely secondary cause? — Cerebral toxoplasmosis or cryptococcal meningitis; CSF analysis and imaging guide diagnosis.",
+   "Why is a normal CT not sufficient to rule out subarachnoid haemorrhage if the scan is done >6 h after symptom onset? — Small SAH may become isodense; lumbar puncture for xanthochromia is required if suspicion remains.",
+   "What is the management of medication‑overuse headache? — Withdraw the overused analgesic, educate on limit (<10 days/month), and initiate preventive therapy if needed.",
+   "How does hypertensive encephalopathy present and what is the treatment target? — Severe headache, visual disturbances, seizures; lower MAP by 20‑25 % within 2 h, aiming for <150 mmHg systolic.",
+   "What is the most appropriate imaging for a pregnant woman with new severe headache and BP 166/112 mmHg? — MRI brain without gadolinium to avoid radiation; if suspicion of SAH, CT is acceptable with shielding.",
+   "Explain the pathophysiology of migraine aura. — Cortical spreading depression: a wave of neuronal depolarisation followed by suppression, causing transient visual phenomena."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-23",
+  "checked": "2026-12-23"
+ }
 }

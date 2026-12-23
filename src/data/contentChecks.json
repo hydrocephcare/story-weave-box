@@ -1315,16 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "c8f745007777",
+   "hash": "fdd3e74f4148",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 39,
-   "lastAttempt": "2026-12-22T09:29:30.389Z"
+   "repairAttempts": 40,
+   "lastAttempt": "2026-12-23T17:19:12.667Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,7 +1660,7 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "d241bfcc202d",
+   "hash": "756ea6004cca",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1668,8 +1668,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 41,
-   "lastAttempt": "2026-12-23T09:25:19.246Z"
+   "repairAttempts": 42,
+   "lastAttempt": "2026-12-23T17:21:59.222Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1708,7 +1708,7 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "6eb5524bdb80",
+   "hash": "823ac01b6738",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1716,8 +1716,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 38,
-   "lastAttempt": "2026-12-23T09:25:06.276Z"
+   "repairAttempts": 39,
+   "lastAttempt": "2026-12-23T17:21:14.472Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1834,16 +1834,23 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "a3e9a8212419",
-   "validated": true,
-   "high": 0,
+   "hash": "bfa4ca8839d4",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "9. Management of common pharmacological emergencies",
+     "problem": "Epinephrine dose for anaphylaxis is stated as 1 mg IM, which is an intravenous cardiac arrest dose and can be fatal; adult IM dose is 0.5 mg.",
+     "fix": "0.5 mg epinephrine IM (0.01 mg/kg, max 0.5 mg) for adults."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 39,
-   "lastAttempt": "2026-12-23T09:22:23.508Z"
+   "repairStatus": "held",
+   "repairAttempts": 40,
+   "lastAttempt": "2026-12-23T17:20:27.623Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
@@ -1853,16 +1860,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Clinical case, Questions, Answer 2",
-     "problem": "Ceftriaxone is administered intravenously or intramuscularly, not orally.",
-     "fix": "Begin empiric parenteral antibiotic for a complicated UTI (such as intravenous ceftriaxone or oral amoxicillin/clavulanate) pending results."
+     "where": "start oral nitrofurantoin 100 mg twice daily",
+     "problem": "Nitrofurantoin is generally contraindicated or ineffective when eGFR is reduced (typically < 30-45 mL/min), but the patient has CKD or age-related reduced clearance, and nitrofurantoin does not achieve adequate urinary concentrations in significant renal impairment.",
+     "fix": "Use an alternative empiric antibiotic appropriate for lower urinary tract infection and renal function, such as fosfomycin or a suitable cephalosporin."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "repairStatus": "held",
-   "repairAttempts": 37,
-   "lastAttempt": "2026-12-22T20:59:54.912Z"
+   "repairAttempts": 38,
+   "lastAttempt": "2026-12-23T17:19:46.725Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

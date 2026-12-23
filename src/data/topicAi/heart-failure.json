@@ -302,5 +302,420 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Take a focused history that distinguishes left‑ from right‑sided failure and identifies precipitating factors; then perform a systematic exam using bedside signs that classify the patient as warm/cold and wet/dry.",
+    "b": [
+     "Onset: acute (hours‑days) suggests decompensation; chronic (months‑years) suggests progressive disease.",
+     "Dyspnoea: orthopnoea, paroxysmal nocturnal dyspnoea, exertional breathlessness point to left‑sided congestion.",
+     "Peripheral oedema, weight gain, abdominal fullness, early satiety suggest right‑sided volume overload.",
+     "Recent infection, missed medication, high‑salt diet, anaemia, thyroid change, or renal dysfunction are common precipitants.",
+     "Medication review: ACE‑I/ARB, β‑blocker, diuretic, SGLT2‑i adherence; note any recent changes."
+    ],
+    "t": [
+     {
+      "a": "Jugular venous pressure (JVP)",
+      "b": "Estimates right‑atrial pressure; a vertical height >3 cm above the sternal angle indicates elevated filling pressure."
+     },
+     {
+      "a": "Peripheral oedema assessment",
+      "b": "Pitting on dorsum of foot or shin; grade 1‑+4. Positive pitting confirms fluid retention but does not differentiate cardiac from renal cause."
+     },
+     {
+      "a": "Lung auscultation",
+      "b": "Crackles at bases indicate pulmonary congestion; absence does not rule out early left‑sided failure."
+     },
+     {
+      "a": "Hepatojugular reflux",
+      "b": "Pressing on the liver for 10 s raises JVP >3 cm; positive test supports right‑sided failure."
+     },
+     {
+      "a": "Peripheral perfusion (capillary refill, skin temperature)",
+      "b": "Cold, clammy skin suggests low output (cold) phenotype; warm skin suggests adequate perfusion."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Select tests that answer a specific clinical question; interpret using validated cut‑offs; have alternatives when equipment is lacking.",
+    "b": [
+     "ECG: looks for ischaemia, atrial fibrillation, left‑bundle‑branch block; QRS >150 ms suggests dyssynchrony.",
+     "Chest X‑ray: cardiomegaly (CTR > 0.5), pulmonary congestion, pleural effusion; helps confirm volume overload.",
+     "BNP/NT‑proBNP: >100 pg/mL (chronic) or >300 pg/mL (acute) supports HF when other causes excluded; low values make HF unlikely.",
+     "Echocardiography: measures LVEF, wall thickness, valve disease; LVEF < 40 % defines HFrEF, ≥50 % defines HFpEF.",
+     "Serum creatinine & electrolytes: assess renal function and potassium before diuretics or ACE‑I; eGFR < 30 mL/min limits some drugs.",
+     "Full blood count: anaemia (Hb < 12 g/dL) worsens symptoms; leukocytosis may suggest infection.",
+     "Liver function tests: elevated bilirubin or transaminases indicate congestion or hypoperfusion."
+    ],
+    "t": [
+     {
+      "a": "BNP unavailable",
+      "b": "Combine clinical signs (wet, elevated JVP, crackles) with chest X‑ray findings; a score of ≥2 positive items strongly suggests HF."
+     },
+     {
+      "a": "Echocardiogram unavailable",
+      "b": "Use bedside ultrasound (focused cardiac US) to assess LV size, contractility, and IVC collapsibility; qualitative assessment guides initial therapy."
+     },
+     {
+      "a": "Serum potassium high (>5.5 mmol/L) on ACE‑I",
+      "b": "Review diuretic dose, consider potassium‑binding resin, or temporarily hold ACE‑I; re‑check in 24 h."
+     },
+     {
+      "a": "NT‑proBNP >1800 pg/mL in acute dyspnoea",
+      "b": "Strongly supports acute decompensated HF; initiate loop diuretic and oxygen while arranging definitive imaging."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Diagnosis requires symptoms, signs, and objective evidence of cardiac dysfunction; staging combines symptom class and risk stage; bedside ‘wet/dry’ and ‘warm/cold’ guide immediate management.",
+    "b": [
+     "Diagnosis: typical symptoms (dyspnoea, oedema) + at least one sign (elevated JVP, crackles, S3) + objective cardiac dysfunction (LVEF < 40 % or diastolic dysfunction on echo).",
+     "NYHA functional class I–IV categorises symptom limitation; used for prognosis and therapy escalation.",
+     "ACC/AHA stages A–D reflect disease progression from risk factors (A) to refractory HF (D).",
+     "Bedside classification: Warm‑wet (adequate perfusion, congestion) – start diuretics; Cold‑wet (low output, congestion) – consider inotropes if ICU available; Warm‑dry (stable) – maintenance therapy; Cold‑dry (low output, no congestion) – advanced therapies.",
+     "Risk scores (e.g., MAGGIC) can be calculated when labs are available; in low‑resource settings rely on NYHA and bedside phenotype."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several non‑cardiac diseases mimic HF; focus on distinguishing features in history, exam, and simple tests.",
+    "b": [
+     "Chronic obstructive pulmonary disease (COPD) exacerbation: cough with sputum, wheeze, hyperinflated chest on X‑ray; JVP usually normal.",
+     "Pulmonary embolism: sudden pleuritic chest pain, tachycardia, clear lungs, normal JVP; D‑dimer or CT if available.",
+     "Nephrotic syndrome: massive proteinuria, oedema, hypoalbuminaemia; urine dipstick positive, no pulmonary crackles.",
+     "Severe anaemia: dyspnoea on exertion, tachycardia, pale conjunctivae; hemoglobin low, no elevated JVP.",
+     "Pericardial tamponade: muffled heart sounds, pulsus paradoxus, clear lungs; bedside echo shows pericardial fluid."
+    ],
+    "t": [
+     {
+      "a": "COPD vs left HF",
+      "b": "COPD has barrel chest, wheeze, normal JVP; left HF has crackles, elevated JVP, peripheral oedema."
+     },
+     {
+      "a": "Nephrotic syndrome vs right HF",
+      "b": "Nephrotic oedema is generalized, urine protein >3.5 g/day; right HF shows JVP elevation, hepatomegaly, ascites."
+     },
+     {
+      "a": "Tamponade vs cardiogenic shock",
+      "b": "Tamponade: equalisation of diastolic pressures, pulsus paradoxus; cardiogenic shock: cold extremities, low MAP, pulmonary congestion."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Treat heart failure by first stabilising the patient, then addressing the underlying cause, and finally optimising long‑term therapy while monitoring for decompensation.",
+    "b": [
+     "1. Immediate assessment: airway, breathing, circulation; give supplemental oxygen if SpO2 < 90% and position upright.",
+     "2. Relieve congestion: loop diuretic IV (e.g., furosemide) to achieve net negative fluid balance; monitor urine output and electrolytes.",
+     "3. Identify precipitant: treat infection, correct anaemia, optimise blood pressure, stop offending drugs (e.g., NSAIDs).",
+     "4. Initiate disease‑modifying drugs for HFrEF: ACE‑I/ARB/ARNI, β‑blocker, mineralocorticoid receptor antagonist, and SGLT2‑i (add when stable).",
+     "5. For HFpEF: control blood pressure, manage volume with diuretics, treat atrial fibrillation and comorbidities.",
+     "6. Monitor: daily weight, blood pressure, renal function, potassium, and symptom status; adjust diuretics accordingly.",
+     "7. Escalate or refer: persistent hypotension, worsening renal function, refractory congestion, or cardiogenic shock → consider inotropes, vasodilators, or transfer to ICU/tertiary centre."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Recognise the most common adverse reactions of heart‑failure medicines and act promptly to avoid harm, especially where laboratory monitoring is limited.",
+    "b": [
+     "ACE‑I/ARB/ARNI: may cause hyperkalaemia and rising creatinine; if K+ >5.5 mmol/L or creatinine ↑30%, pause drug and treat hyperkalaemia.",
+     "β‑blocker: can worsen bronchospasm and precipitate bradycardia; avoid non‑cardioselective agents in asthma/COPD, reduce dose if HR <50 bpm or symptomatic hypotension.",
+     "Mineralocorticoid receptor antagonist: risk of hyperkalaemia and renal impairment; check K+ and creatinine within 1 week of start, stop if K+ >5.5 mmol/L.",
+     "Loop diuretic: may cause electrolyte loss (hypokalaemia, hyponatraemia) and ototoxicity with high doses; replace potassium with oral supplements and monitor hearing if high dose.",
+     "SGLT2‑i: can precipitate genital mycotic infection and euglycaemic ketoacidosis; advise good hygiene, stop if vomiting, dehydration, or ketoacidosis develops.",
+     "Digoxin: narrow therapeutic index; watch for nausea, visual changes, arrhythmia; hold if serum level >2 ng/mL or if potassium <3.5 mmol/L.",
+     "Nitrates (for acute decompensation): cause hypotension; reduce or stop if systolic BP <90 mmHg."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications often signal the need for higher‑level care or additional therapies.",
+    "b": [
+     "Pulmonary oedema with severe dyspnoea or SpO2 < 90%: give high‑flow oxygen, IV diuretic, consider non‑invasive ventilation; transfer if no rapid improvement.",
+     "Cardiogenic shock (cold, wet, MAP < 65 mmHg): start inotrope (e.g., dobutamine) if ICU available; urgent referral for mechanical support.",
+     "Acute kidney injury (rise in creatinine >0.3 mg/dL or urine <0.5 mL/kg/h): reduce diuretic dose, hold ACE‑I/ARB, optimise perfusion, consider nephrology input.",
+     "Life‑threatening arrhythmia (ventricular tachycardia, high‑grade AV block): treat per ACLS, consider implantable cardioverter‑defibrillator if recurrent.",
+     "Thromboembolism (AF with rapid ventricular response or LV thrombus): start anticoagulation unless contraindicated; use warfarin if NOACs unavailable.",
+     "Severe hyponatraemia (<125 mmol/L) from diuretics: pause diuretic, give hypertonic saline cautiously, monitor neurologic status."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑existing conditions common in low‑resource settings modify presentation, investigations and treatment choices.",
+    "b": [
+     "HIV infection: higher risk of myocarditis and pericardial effusion; avoid nephrotoxic drugs if on tenofovir, monitor for drug‑drug interactions with protease inhibitors.",
+     "Tuberculosis: can cause pericardial constriction mimicking HF; obtain chest X‑ray and consider pericardiocentesis; avoid high‑dose steroids unless TB pericarditis confirmed.",
+     "Malnutrition: reduces albumin, exaggerates peripheral oedema; use diuretics cautiously, supplement protein and micronutrients.",
+     "Pregnancy: physiological plasma expansion masks congestion; prefer hydralazine‑nitrate regimen over ACE‑I/ARB, avoid spironolactone in first trimester.",
+     "Diabetes: SGLT2‑i provide dual benefit; monitor for ketoacidosis if fasting or ill; adjust insulin doses as diuretics improve glucose control.",
+     "Alcohol abuse: contributes to dilated cardiomyopathy; counsel cessation, avoid acetyl‑salicylic acid if liver disease present.",
+     "Chronic kidney disease: limit ACE‑I/ARB dose, avoid high‑dose diuretics, prefer loop diuretic over thiazide, monitor electrolytes closely.",
+     "Elderly extremes: altered pharmacokinetics, higher fall risk; start all drugs at low dose, prioritize symptom control over aggressive titration."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailor heart‑failure care to the needs of children, pregnant women, the elderly, people living with HIV, and settings with limited diagnostics.",
+    "b": [
+     "Children (congenital heart disease, rheumatic valve disease): use age‑appropriate ACE‑I, β‑blocker, and diuretic doses; surgical repair often definitive.",
+     "Pregnancy: replace ACE‑I/ARB with labetalol or hydralazine‑nitrate; monitor fetal growth, avoid teratogenic drugs, plan delivery when stable.",
+     "Elderly (>75 y): prioritize low‑dose diuretics, avoid rapid up‑titration of β‑blockers, assess frailty before device therapy.",
+     "People with HIV: watch for interactions between protease inhibitors and CYP‑metabolised β‑blockers; use carvedilol (CYP2D6) cautiously, prefer metoprolol.",
+     "Low‑resource hospitals: use bedside “wet/dry, warm/cold” assessment, rely on chest X‑ray and clinical BNP surrogate (JVP + lung crackles), choose affordable drugs (e.g., generic furosemide, ACE‑I)."
+    ]
+   }
+  ],
+  "facts": [
+   "BNP/NT‑proBNP >100 pg/mL (or >300 pg/mL in acute setting) supports HF diagnosis.",
+   "NYHA class I–IV grades symptom limitation; class IV has symptoms at rest.",
+   "ACC/AHA Stage A–D: Stage D is refractory HF requiring specialized care.",
+   "HFrEF: left ventricular ejection fraction <40 %; HFpEF: EF ≥50 %.",
+   "Wet‑cold profile indicates congestion plus low perfusion; worst prognosis.",
+   "First‑line HFrEF drugs: ACE‑I/ARB/ARNI, β‑blocker, mineralocorticoid antagonist, SGLT2‑i.",
+   "Loop diuretic dose escalation is primary treatment for acute decompensation.",
+   "Serum potassium >5.5 mmol/L while on ACE‑I/ARB/ARNI warrants dose reduction or stop.",
+   "Target systolic BP ≥90 mmHg before initiating β‑blocker in decompensated HF.",
+   "In low‑resource settings, bedside “warm vs cold” and “wet vs dry” replace invasive monitoring."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "What bedside classification replaces invasive hemodynamics in low‑resource hospitals?",
+    "a": "The warm‑cold (perfusion) and wet‑dry (congestion) assessment; warm‑cold indicates perfusion, wet‑dry indicates volume status.",
+    "hot": true
+   },
+   {
+    "q": "A patient with acute decompensated HF is hypotensive (SBP 85 mmHg) and has cold extremities. What is the immediate management priority?",
+    "a": "Stabilise perfusion – give cautious IV fluids if volume‑depleted, start inotrope (e.g., dobutamine) and consider vasopressor if MAP remains <65 mmHg.",
+    "hot": true
+   },
+   {
+    "q": "Why must an echocardiogram be performed before starting a β‑blocker in acute decompensated HF?",
+    "a": "To confirm reduced EF (HFrEF) and exclude severe LV outflow obstruction; β‑blockers can worsen low output if EF is very low or if there is significant LVOT obstruction."
+   },
+   {
+    "q": "How do you differentiate right‑sided from left‑sided failure on exam?",
+    "a": "Right‑sided: raised JVP, peripheral oedema, hepatomegaly, ascites. Left‑sided: bibasal crackles, orthopnoea, PND, S3 gallop."
+   },
+   {
+    "q": "In a setting without BNP testing, which combination of findings most reliably confirms HF?",
+    "a": "Typical symptoms (dyspnoea, oedema) + signs (rales, elevated JVP) + objective evidence of cardiac dysfunction on ECG or chest X‑ray (LV enlargement, pulmonary congestion)."
+   },
+   {
+    "q": "A 72‑year‑old patient on digoxin develops postoperative potassium 3.2 mmol/L. What is the most urgent action?",
+    "a": "Give intravenous potassium to raise serum level above 4 mmol/L before any further digoxin dose, because low potassium predisposes to digoxin toxicity.",
+    "past": true
+   },
+   {
+    "q": "What is the eponym for brown‑ish hemosiderin‑laden macrophages seen in chronic left‑sided HF lungs?",
+    "a": "These are called “Haemosiderin‑laden macrophages” or “Heart‑failure cells”; the eponym is “Brown‑fatty lung” but the specific term is “Heart‑failure cells”.",
+    "past": true
+   },
+   {
+    "q": "Which compensatory mechanism primarily maintains cardiac output in a patient with a prominent S3 and elevated JVP?",
+    "a": "The Frank‑Starling mechanism – increased preload stretches myocardial fibers, augmenting stroke volume despite failing contractility.",
+    "past": true
+   },
+   {
+    "q": "What vascular change produces the nutmeg liver appearance in chronic right‑sided HF?",
+    "a": "Centrilobular (zone 3) congestion with dilation of hepatic veins and sinusoidal blood pooling, leading to mottled brown‑red appearance.",
+    "past": true
+   },
+   {
+    "q": "Which β‑blocker is safest for a COPD patient with chronic HF?",
+    "a": "Bisoprolol – a β1‑selective blocker with minimal β2 activity, reducing risk of bronchospasm.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A pleural effusion shows protein 2.5 g/dL, serum protein 6.0 g/dL. What is the correct interpretation?",
+    "a": "Pleural fluid/serum protein ratio = 0.42 (<0.5) and LDH ratio <0.6, consistent with a transudate, typical of HF.",
+    "past": true
+   },
+   {
+    "q": "A pleural effusion shows protein 2.0 g/dL, serum protein 6.5 g/dL. What is the correct interpretation?",
+    "a": "Fluid/serum protein ratio = 0.31 (<0.5) – still a transudate; low protein suggests HF‑related effusion rather than exudate.",
+    "past": true
+   },
+   {
+    "q": "Which hepatic acinar zone is most vulnerable to injury from severe right‑heart failure and why?",
+    "a": "Zone 3 (centrilobular) is most affected because it receives the lowest oxygen tension and is first to suffer congestion and hypoxia.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is hyperkalaemia (>5.5 mmol/L) a contraindication to up‑titrating ACE‑I/ARNI in HF?",
+    "a": "Elevated potassium increases risk of life‑threatening arrhythmias; ACE‑I/ARNI reduce renal excretion of potassium, so dose must be reduced or stopped."
+   },
+   {
+    "q": "What is the first pharmacologic step in acute pulmonary oedema due to HF?",
+    "a": "High‑dose IV loop diuretic (e.g., furosemide) plus supplemental oxygen; nitrates may be added if blood pressure allows."
+   },
+   {
+    "q": "When is an SGLT2‑i indicated in HFrEF patients in low‑resource hospitals?",
+    "a": "In all symptomatic HFrEF patients with eGFR ≥30 mL/min/1.73 m², regardless of diabetes status, after ACE‑I/ARB/ARNI, β‑blocker and MRA are established."
+   },
+   {
+    "q": "Explain the pathophysiology of “wet‑cold” HF phenotype.",
+    "a": "Elevated filling pressures cause congestion (wet) while reduced cardiac output leads to poor peripheral perfusion (cold); neuro‑hormonal activation worsens both."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 60‑year‑old man presents with dyspnoea, leg swelling, BP 110/70 mmHg, JVP 12 cm H₂O, crackles. Which bedside classification applies?",
+    "o": [
+     "Warm‑dry",
+     "Warm‑wet",
+     "Cold‑dry",
+     "Cold‑wet"
+    ],
+    "a": 1,
+    "e": "He is congested (wet) but perfused (warm)."
+   },
+   {
+    "q": "Which medication should be avoided in a patient with HFrEF who also has severe asthma?",
+    "o": [
+     "Bisoprolol",
+     "Metoprolol",
+     "Carvedilol",
+     "Nebivolol"
+    ],
+    "a": 2,
+    "e": "Carvedilol has non‑selective β‑blockade and can precipitate bronchospasm."
+   },
+   {
+    "q": "A patient with chronic HF has serum potassium 6.2 mmol/L while on spironolactone and ACE‑I. What is the next step?",
+    "o": [
+     "Increase ACE‑I dose",
+     "Add loop diuretic",
+     "Stop spironolactone",
+     "Give calcium gluconate"
+    ],
+    "a": 2,
+    "e": "Stopping the potassium‑sparing MRA reduces hyperkalaemia risk."
+   },
+   {
+    "q": "Which echocardiographic finding distinguishes HFpEF from HFrEF?",
+    "o": [
+     "EF 35 %",
+     "Severe mitral regurgitation",
+     "LV end‑diastolic diameter 70 mm",
+     "EF 55 %"
+    ],
+    "a": 3,
+    "e": "EF ≥50 % is the criterion for HFpEF."
+   },
+   {
+    "q": "In a patient with acute decompensated HF and systolic BP 90 mmHg, which inotrope is preferred if ICU care is available?",
+    "o": [
+     "Dobutamine",
+     "Milrinone",
+     "Dopamine",
+     "Epinephrine"
+    ],
+    "a": 0,
+    "e": "Dobutamine improves contractility with less vasoconstriction than dopamine."
+   },
+   {
+    "q": "Which sign is most specific for right‑sided HF on physical exam?",
+    "o": [
+     "Hepatomegaly",
+     "S3 gallop",
+     "Bibasal crackles",
+     "Pulmonary edema"
+    ],
+    "a": 0,
+    "e": "Hepatomegaly reflects hepatic congestion from right‑sided failure."
+   },
+   {
+    "q": "A 58‑year‑old hypertensive woman with orthopnoea has an ECG showing left ventricular hypertrophy. Which is the most likely primary cause of her HF in East Africa?",
+    "o": [
+     "Ischaemic heart disease",
+     "Rheumatic mitral stenosis",
+     "Viral myocarditis",
+     "Hypertensive heart disease"
+    ],
+    "a": 3,
+    "e": "Hypertensive heart disease is the leading cause of LV hypertrophy and diastolic dysfunction locally."
+   },
+   {
+    "q": "Which of the following is NOT a component of the ‘wet‑cold’ phenotype management?",
+    "o": [
+     "Loop diuretics",
+     "High‑dose β‑blocker initiation",
+     "Vasodilators",
+     "Inotropes"
+    ],
+    "a": 1,
+    "e": "High‑dose β‑blockers can worsen low output in cold patients; they are started later."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 65‑year‑old man from Nairobi presents with progressive dyspnoea on exertion, orthopnoea, and ankle swelling for 3 weeks. BP 140/85 mmHg, HR 92 bpm, JVP 10 cm H₂O, bibasal crackles, S3 gallop. Chest X‑ray shows cardiomegaly and pulmonary congestion. Labs: BNP 420 pg/mL, creatinine 1.4 mg/dL, potassium 4.8 mmol/L.",
+    "qs": [
+     {
+      "q": "What is the bedside classification?",
+      "a": "Warm‑wet (congested but adequately perfused)."
+     },
+     {
+      "q": "What is the immediate pharmacologic plan?",
+      "a": "Start IV loop diuretic, continue ACE‑I, add β‑blocker once euvolemic, and consider adding an SGLT2‑i if renal function permits."
+     },
+     {
+      "q": "Which long‑term drug should be added next and why?",
+      "a": "Mineralocorticoid receptor antagonist (e.g., spironolactone) to reduce mortality and control potassium if <5.0 mmol/L."
+     }
+    ]
+   },
+   {
+    "v": "A 58‑year‑old woman with known rheumatic mitral stenosis (MVA 1.2 cm²) presents with sudden severe dyspnoea, pink frothy sputum, and a blood pressure of 100/60 mmHg. Auscultation: loud P2, pulmonary crackles, no peripheral oedema. ECG shows atrial fibrillation with rapid ventricular response.",
+    "qs": [
+     {
+      "q": "What is the primary pathophysiologic mechanism of her acute pulmonary oedema?",
+      "a": "Acute rise in left atrial pressure due to mitral obstruction and tachyarrhythmia, causing rapid transudation of fluid into alveoli."
+     },
+     {
+      "q": "What immediate management steps are required?",
+      "a": "Control rate with IV digoxin or β‑blocker (if not contraindicated), give IV diuretics, and consider urgent balloon mitral valvuloplasty if facilities allow."
+     },
+     {
+      "q": "Which bedside sign would help differentiate this from primary left‑sided HF?",
+      "a": "Absence of chronic peripheral oedema and presence of a diastolic murmur with opening snap typical of mitral stenosis."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing HFpEF with HFrEF and prescribing ACE‑I/β‑blocker without confirming EF.",
+   "Starting high‑dose β‑blocker in a cold‑wet patient before stabilising perfusion.",
+   "Ignoring hyperkalaemia when up‑titrating ACE‑I/ARNI, leading to arrhythmia.",
+   "Using BNP cut‑off of 300 pg/mL in chronic stable HF (should be >100 pg/mL).",
+   "Assuming all pleural effusions in HF are exudates; many are transudates.",
+   "Failing to assess volume status (wet/dry) before adding diuretics, causing hypotension."
+  ],
+  "exam": [
+   "What bedside classification replaces invasive hemodynamics in low‑resource hospitals? — The warm‑cold (perfusion) and wet‑dry (congestion) assessment; warm‑cold indicates perfusion, wet‑dry indicates volume status.",
+   "A patient with acute decompensated HF is hypotensive (SBP 85 mmHg) and has cold extremities. What is the immediate management priority? — Stabilise perfusion – give cautious IV fluids if volume‑depleted, start inotrope (e.g., dobutamine) and consider vasopressor if MAP remains <65 mmHg.",
+   "Why must an echocardiogram be performed before starting a β‑blocker in acute decompensated HF? — To confirm reduced EF (HFrEF) and exclude severe LV outflow obstruction; β‑blockers can worsen low output if EF is very low or if there is significant LVOT obstruction.",
+   "How do you differentiate right‑sided from left‑sided failure on exam? — Right‑sided: raised JVP, peripheral oedema, hepatomegaly, ascites. Left‑sided: bibasal crackles, orthopnoea, PND, S3 gallop.",
+   "In a setting without BNP testing, which combination of findings most reliably confirms HF? — Typical symptoms (dyspnoea, oedema) + signs (rales, elevated JVP) + objective evidence of cardiac dysfunction on ECG or chest X‑ray (LV enlargement, pulmonary congestion).",
+   "A 72‑year‑old patient on digoxin develops postoperative potassium 3.2 mmol/L. What is the most urgent action? — Give intravenous potassium to raise serum level above 4 mmol/L before any further digoxin dose, because low potassium predisposes to digoxin toxicity.",
+   "What is the eponym for brown‑ish hemosiderin‑laden macrophages seen in chronic left‑sided HF lungs? — These are called “Haemosiderin‑laden macrophages” or “Heart‑failure cells”; the eponym is “Brown‑fatty lung” but the specific term is “Heart‑failure cells”.",
+   "Which compensatory mechanism primarily maintains cardiac output in a patient with a prominent S3 and elevated JVP? — The Frank‑Starling mechanism – increased preload stretches myocardial fibers, augmenting stroke volume despite failing contractility.",
+   "What vascular change produces the nutmeg liver appearance in chronic right‑sided HF? — Centrilobular (zone 3) congestion with dilation of hepatic veins and sinusoidal blood pooling, leading to mottled brown‑red appearance.",
+   "Which β‑blocker is safest for a COPD patient with chronic HF? — Bisoprolol – a β1‑selective blocker with minimal β2 activity, reducing risk of bronchospasm.",
+   "A pleural effusion shows protein 2.5 g/dL, serum protein 6.0 g/dL. What is the correct interpretation? — Pleural fluid/serum protein ratio = 0.42 (<0.5) and LDH ratio <0.6, consistent with a transudate, typical of HF.",
+   "A pleural effusion shows protein 2.0 g/dL, serum protein 6.5 g/dL. What is the correct interpretation? — Fluid/serum protein ratio = 0.31 (<0.5) – still a transudate; low protein suggests HF‑related effusion rather than exudate.",
+   "Which hepatic acinar zone is most vulnerable to injury from severe right‑heart failure and why? — Zone 3 (centrilobular) is most affected because it receives the lowest oxygen tension and is first to suffer congestion and hypoxia.",
+   "Why is hyperkalaemia (>5.5 mmol/L) a contraindication to up‑titrating ACE‑I/ARNI in HF? — Elevated potassium increases risk of life‑threatening arrhythmias; ACE‑I/ARNI reduce renal excretion of potassium, so dose must be reduced or stopped."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-23",
+  "checked": "2026-12-23"
+ }
 }
