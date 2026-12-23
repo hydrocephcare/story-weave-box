@@ -334,5 +334,405 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A systematic approach ensures no key feature is missed, especially in low-resource settings where imaging is limited. The history differentiates inflammatory, neoplastic, and benign causes; the examination localises the lesion and assesses fixation.",
+    "b": [
+     "Ask about nipple discharge (colour, spontaneity, laterality) and retraction (recent vs. long-standing).",
+     "Inquire for pain, erythema, or fever suggesting infection (mastitis/abscess).",
+     "Document family history of breast cancer and personal history of prior biopsies or radiation.",
+     "Assess menstrual history, parity, and hormonal status (age of menarche, menopause).",
+     "Elicit a lump: site (quadrant), size (compare to familiar objects like a grape), consistency (soft, firm, hard), and mobility (fixed to skin/fascia vs. mobile).",
+     "Check for peau d\"orange (skin dimpling) and ulceration, which suggest dermal lymphatic invasion.",
+     "Inspect for venous prominences (collateral circulation) indicating axillary node obstruction.",
+     "Examine the axilla for lymphadenopathy (rubbery, matted, or mobile nodes)."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations confirm the diagnosis and characterise the lesion. In low-resource settings, clinical palpation and simple imaging (where available) guide further action. A tissue diagnosis is mandatory before definitive treatment.",
+    "t": [
+     {
+      "a": "Clinical Palpation",
+      "b": "Identifies a discrete mass; a smooth, mobile mass is more likely benign, while a hard, fixed mass raises suspicion for carcinoma."
+     },
+     {
+      "a": "Ultrasound (where available)",
+      "b": "Differentiates a simple cyst (anechoic, posterior acoustic enhancement) from a solid mass (complex architecture, irregular margins)."
+     },
+     {
+      "a": "Mammography",
+      "b": "Detects microcalcifications (linear or clustered) and architectural distortion; sensitivity decreases in dense breasts (<50 years)."
+     },
+     {
+      "a": "Fine-Needle Aspiration Cytology (FNAC)",
+      "b": "Rapid bedside test; aspirate blood-tinged fluid suggests cyst; cellular smears show epithelial cells or clusters. Non-diagnostic rate is high; repeat or core biopsy may be needed."
+     },
+     {
+      "a": "Core Needle Biopsy",
+      "b": "Gold standard for diagnosis; provides tissue architecture for histology and immunohistochemistry (ER, PR, HER2)."
+     },
+     {
+      "a": "Blood Tests (CBC, LFTs, Calcium)",
+      "b": "Assess general health and screen for metastases if advanced disease is suspected; hypercalcaemia suggests bone metastases."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Histological confirmation combined with receptor status and staging systems guides treatment and prognosis. In low-resource settings, clinical staging (TNM) is often used when imaging is limited.",
+    "b": [
+     "Triple test: Clinical examination + Imaging + Histopathology. A definitive diagnosis requires all three components to agree.",
+     "Staging (TNM): T describes tumour size (T1 ≤2cm, T2 2-5cm, T3 >5cm, T4 chest wall/skin involvement); N describes nodal status (N0 no nodes, N1-3 increasing axillary/internal mammary involvement); M describes metastases.",
+     "Histological subtypes: Ductal Carcinoma In Situ (DCIS), Invasive Ductal Carcinoma (IDC), Invasive Lobular Carcinoma (ILC).",
+     "Receptor status: Estrogen Receptor (ER) and Progesterone Receptor (PR) positive tumours respond to hormonal therapy; HER2 positive tumours targeted by monoclonal antibodies.",
+     "Grade (Nottingham): Assesses tubule formation, nuclear pleomorphism and mitotic count; Grade 1 (well differentiated) to Grade 3 (poorly differentiated).",
+     "Clinical Stage Grouping: Stage 0 (DCIS), Stage I-II (early), Stage III (locally advanced), Stage IV (metastatic).",
+     "Low-resource adaptation: Clinical breast examination (CBE) and ultrasound are the primary tools; biopsy confirms diagnosis; treatment guided by available drugs (e.g., tamoxifen, chemotherapy)."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Many breast lesions mimic carcinoma; a structured differential prevents unnecessary anxiety and procedures. Clinical features and simple bedside tests help separate them.",
+    "t": [
+     {
+      "a": "Fibroadenoma",
+      "b": "Well-circumscribed, smooth, mobile \"lump\" in young women; transillumination may be positive; does not change with menstrual cycle."
+     },
+     {
+      "a": "Breast Cyst",
+      "b": "Fluctuant, tense swelling; often tender; symptoms worsen premenstrually; FNAC yields clear/ blood-stained fluid; resolves after aspiration."
+     },
+     {
+      "a": "Mastitis/Abscess",
+      "b": "Acute onset, erythema, warmth, pain, often lactating; abscess fluctuant on deep palpation; ultrasound shows complex fluid collection."
+     },
+     {
+      "a": "Fat Necrosis",
+      "b": "History of trauma or surgery; firm, irregular lump; may have peau d\"orange appearance; usually benign and self-resolving."
+     },
+     {
+      "a": "Galactocele",
+      "b": "Lactating mother; smooth, fluctuant mass; milky discharge from nipple; ultrasound shows anechoic cyst with debris."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures no critical step is missed, especially in low-resource settings where imaging or biopsy may be delayed.",
+    "b": [
+     "First things first: Exclude emergency causes. A painful, hot, tender breast with fever suggests lactational mastitis; rule out abscess by checking for a fluctuant mass. In a non-lactating woman, rule out inflammatory breast cancer ( peau d'orange, rapid edema) and acute infection.",
+     "Definitive treatment: For confirmed mastitis without abscess, continue breastfeeding or empty the breast manually; prescribe a narrow-spectrum antibiotic effective against Staphylococcus (e.g. flucloxacillin or co-trimoxazole if penicillin-allergic). For an abscess, perform incision and drainage under local anaesthesia; send aspirate for Gram stain and culture.",
+     "Monitoring: Review the patient in 48–72 hours. Improvement in fever and pain confirms the diagnosis. If symptoms worsen or a new fluctuant mass appears, suspect abscess formation. In non-infectious lumps, monitor size and consistency; arrange ultrasound if available or refer for clinical assessment.",
+     "When to escalate or refer: Refer urgently if there is systemic sepsis (high fever, tachycardia, hypotension), large or deep abscess not amenable to simple drainage, or suspected malignant lump (hard, fixed, skin changes). Low-resource hospitals should have a clear transfer protocol to a centre with ultrasound and surgical capacity."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antibiotics and analgesics are the mainstay; understanding their effects helps manage side-effects and treatment failure.",
+    "b": [
+     "Flucloxacillin: Penicillinase-stable; covers MSSA. Avoid if severe penicillin allergy. Common adverse effects: GI upset, rash, transient rise in LFTs. Drug interaction: Probenecid decreases renal excretion, increasing risk of toxicity.",
+     "Co-trimoxazole: Alternative for penicillin-allergic patients; covers staphylococci and gram-negatives. Adverse effects: Rash, hyperkalaemia, bone marrow suppression with prolonged use. Interaction: Avoid with potassium-sparing diuretics or ACE inhibitors due to hyperkalaemia risk.",
+     "Analgesics (NSAIDs or paracetamol): First-line for pain and inflammation. Avoid NSAIDs in patients with active peptic ulcer disease, severe CKD, or heart failure. Paracetamol is safer in liver impairment but dose must be limited in chronic alcohol users.",
+     "Breast‑feeding considerations: Most antibiotics (penicillins, co-trimoxazole) are compatible with breastfeeding, but monitor infant for GI upset or thrush. Advise the mother to continue feeding/emptying the breast during treatment to maintain milk flow and prevent abscess."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Untreated or inadequately managed breast conditions can lead to significant morbidity; early recognition is key.",
+    "b": [
+     "Breast abscess: Localised collection of pus; presents as a tender, fluctuant mass. Complications include septation, sinus formation, and septicaemia. Escalate if deep, multiloculated, or if the patient is systemically unwell; may require surgical drainage and IV antibiotics.",
+     "Inflammatory breast cancer: A rare, aggressive presentation with peau d'orange, erythema, and warmth covering > one-third of the breast. Often no discrete lump. Complication: rapid metastasis. Escalate immediately: urgent referral for biopsy and staging; do not treat as infection.",
+     "Fat necrosis: Usually post-traumatic or post-radiation; presents as a painless lump or oil cysts. Complication: can mimic carcinoma on imaging. Management is reassurance; biopsy if imaging or clinical features are ambiguous.",
+     "Galactocoele: A milk-filled cyst, usually painless, associated with previous lactation. Complication: secondary infection. Management: conservative; if persistent, may require aspiration or surgical excision."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter presentation, diagnosis, and treatment choices; these must be addressed for safe care.",
+    "b": [
+     "HIV: Immunosuppression increases risk of severe or recurrent infections, including atypical mycobacteria. Breast lumps in HIV-positive women should have a lower threshold for biopsy. Antiretroviral therapy should be continued; drug interactions (e.g. with co-trimoxazole) must be checked.",
+     "TB: Cutaneous or mammary TB can mimic breast abscess. Ask for night sweats, weight loss, or history of TB. Sputum/Xpert MTB-RIF if pulmonary involvement; biopsy for histology if mammary TB suspected. Treat with anti-TB regimen; abscess drainage may be needed.",
+     "Malnutrition: Low albumin and poor wound healing. Ensure nutritional support before elective procedures. In resource-limited settings, assess for kwashiorkor or marasmus contributing to poor recovery.",
+     "Pregnancy and lactation: Physiological changes cause lumpiness; however, new lumps must be excluded for cancer (triple-negative more common in young lactating women). Most infections are lactation-related; ensure breastfeeding technique is assessed.",
+     "Diabetes: Impaired immunity and wound healing. Poorly controlled blood glucose increases risk of abscess formation and poor response to antibiotics. Optimise glycaemic control; monitor for necrotising fasciitis (rare but fatal).",
+     "Drugs and herbal remedies: Some herbal supplements (e.g. fenugreek, blessed thistle) are galactagogues but may cause GI upset or allergic reactions. Some traditional remedies may delay presentation of malignancy. Always ask about use.",
+     "Alcohol: Increases risk of liver toxicity with paracetamol; may worsen malnutrition. Counsel on moderation.",
+     "Kidney or liver failure: Adjust antibiotic choices; avoid nephrotoxic drugs (e.g. aminoglycosides) in renal failure. In liver failure, avoid drugs metabolised by the liver (e.g. flucloxacillin); prefer co-trimoxazole with caution for hyperkalaemia."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the physiological state and vulnerability of the patient.",
+    "b": [
+     "Children: True breast pathology is rare in prepubertal children. Any lump in a child should be evaluated; most are benign (e.g. fibroadenoma, hamartoma). In newborns, physiological nipple discharge (witch's milk) resolves spontaneously; no treatment needed. Refer if lump is growing, hard, or associated with skin changes.",
+     "Pregnancy: Breast changes (hypertrophy, venous prominence) are normal. New lumps should be investigated with ultrasound (safe in pregnancy). Biopsy can be performed if needed, preferably in the second trimester. Lactation is suppressed; infection mastitis is uncommon unless nipples are cracked.",
+     "Elderly: Skin thinning and atrophy increase risk of infection and poor wound healing. Breast cancer risk increases with age; maintain a high index of suspicion for new lumps. Mastectomy or lumpectomy outcomes may be compromised by comorbidities; prioritise conservative treatment where possible.",
+     "People with HIV: Higher incidence of benign and malignant breast disease. Opportunistic infections (CMV, fungal) can present as breast masses. CD4 count-guided prophylaxis; ensure ART adherence. Breast lumps should be biopsied regardless of size or consistency.",
+     "Low-resource settings: Limited access to ultrasound, mammography, and pathology. Clinical examination is the cornerstone. Use the WHO \"triple test\" (clinical examination, imaging, histology) where resources allow; if imaging unavailable, refer clinically suspicious lumps. Health education on breast self-examination, early reporting of lumps, and safe breastfeeding practices is "
+    ]
+   }
+  ],
+  "facts": [
+   "Breast contains 15–20 lobes, each subdivided into lobules and TDLUs.",
+   "Cooper's ligaments maintain breast shape; loss causes ptosis.",
+   "Nipple‑areolar complex is at the 4th intercostal space, mid‑clavicular line.",
+   "Mammary ridge (milk line) extends from axilla to groin; ectopic tissue common in axilla.",
+   "Arterial supply: internal thoracic (medial) and lateral thoracic (lateral) arteries.",
+   "Venous drainage primarily to axillary vein; mirrors arterial supply.",
+   "Lymph drains to axillary levels I‑III and internal mammary nodes; guides radiotherapy.",
+   "Sensory innervation: anterior/lateral cutaneous branches of T2‑T6 and supraclavicular nerves.",
+   "Axillary tail (Spence) extends into axilla; common site for carcinoma spread.",
+   "Primary breast bud appears at ~6 weeks; most of milk line regresses leaving paired buds."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember core antituberculosis therapy."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 28‑year‑old lactating woman presents with a painful, erythematous breast quadrant and fever. What is the most likely diagnosis and immediate next step?",
+    "a": "Likely lactational mastitis; immediate next step is to start empiric antibiotics (co-amoxiclav or flucloxacillin) and advise continued breastfeeding from the affected breast.",
+    "hot": true
+   },
+   {
+    "q": "During a CBE you feel a 2‑cm firm, mobile mass in the upper outer quadrant of a 22‑year‑old. Which anatomical structure is this most likely arising from?",
+    "a": "Most likely a fibroadenoma arising from a terminal ductal lobular unit (TDLU) within the upper outer quadrant; its mobility reflects its encapsulation within fibrous tissue.",
+    "hot": true
+   },
+   {
+    "q": "A patient has an inverted nipple without discharge. Which investigation is first‑line and what does it assess?",
+    "a": "First‑line investigation is ultrasound to assess for duct ectasia or intraductal pathology; mammography may be added in women over 35 to exclude carcinoma.",
+    "hot": true
+   },
+   {
+    "q": "Explain why knowledge of internal mammary lymph drainage is essential when planning radiotherapy for breast cancer.",
+    "a": "Radiotherapy fields must include internal mammary nodes when tumour drainage is medial; omission risks regional recurrence in a dose‑critical area near the heart and great vessels.",
+    "hot": true
+   },
+   {
+    "q": "In a low‑resource clinic, ultrasound is unavailable. How would you differentiate a cyst from a solid mass clinically?",
+    "a": "Transillumination: a cyst transilluminates (lights up) with a torch, a solid mass does not; however, clinical differentiation is unreliable and clinical follow‑up is mandatory.",
+    "hot": true
+   },
+   {
+    "q": "A 45‑year‑old woman reports new nipple retraction. List three differential diagnoses and the most urgent to exclude.",
+    "a": "Differentials: duct ectasia, intraductal papilloma, and breast cancer. Most urgent to exclude is invasive ductal carcinoma; any new nipple change in women >30 warrants triple assessment.",
+    "hot": true
+   },
+   {
+    "q": "Describe the steps of a systematic breast examination and the rationale for each.",
+    "a": "1. Inspection for asymmetry, skin changes, nipple retraction. 2. Palpation in vertical strips covering all quadrants and axilla. 3. Squeeze nipple to check for discharge. 4. Axillary node assessment. Rationale: ensures complete coverage, detects masses, and assesses spread.",
+    "hot": true
+   },
+   {
+    "q": "What anatomical structure prevents the breast from sagging excessively, and how does its compromise lead to ptosis?",
+    "a": "Cooper's ligaments (suspensory fascial bands) maintain breast shape; their breakdown with age, gravity, or weight loss leads to loss of support and ptosis.",
+    "hot": true
+   },
+   {
+    "q": "A 60‑year‑old woman with metastatic breast cancer on aromatase inhibitors develops severe osteoporosis. Which agent should be started?",
+    "a": "A bisphosphonate (e.g., zoledronic acid) or denosumab should be started to prevent further bone loss and reduce skeletal-related events.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 58‑year‑old woman with metastatic breast cancer on letrozole develops osteoporosis. Which intervention should be started?",
+    "a": "Calcium and vitamin D supplementation, plus a bisphosphonate or denosumab, to manage glucocorticoid‑induced or aromatase‑inhibitor‑associated bone loss.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 55‑year‑old woman with metastatic breast cancer on trastuzumab develops cardiomyopathy. What is the next step?",
+    "a": "Stop trastuzumab immediately; assess cardiac function (echocardiogram); consider switching to a different HER2‑targeted agent or chemotherapy once cardiac function stabilises.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 55‑year‑old woman with metastatic breast cancer on aromatase inhibitors develops hot flashes and joint pain. Which adjunct therapy should be added to improve quality of life?",
+    "a": "A selective serotonin reuptake inhibitor (SSRI) or gabapentin can be added for hot flashes; calcium and vitamin D plus weight‑bearing exercise for joint pain.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 62‑year‑old woman with a history of radiation therapy for breast cancer now has a skin lesion showing atypical spindle cells with collagen deposition. Which process best describes this lesion’s development?",
+    "a": "This describes radiation‑induced sarcoma; atypical spindle cells in a collagenous stroma arising years after radiotherapy field exposure.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 48‑year‑old woman with a history of breast cancer presents with a solitary lung nodule. Biopsy shows nests of cells positive for estrogen receptor and CK7, negative for TTF‑1. What is the most likely diagnosis?",
+    "a": "Metastatic breast cancer to the lung; ER+/CK7+ and TTF‑1‑ profile is characteristic of breast origin rather than primary lung adenocarcinoma.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 16‑year‑old girl has never had a menstrual period. She has normal breast development and pubic hair. Which of the following is the most likely diagnosis?",
+    "a": "Androgen insensitivity syndrome (complete); the patient has female external genitalia, breast development (estrogen effect), but no uterus and sparse pubic hair, and will not menstruate.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Differentiate between breastfeeding‑associated jaundice and breast‑milk jaundice across clinical parameters.",
+    "a": "Breastfeeding‑associated jaundice occurs in the first week, correlates with inadequate milk intake; breast‑milk jaundice presents after day 7, resolves with temporary cessation of breastfeeding. Both are unconjugated hyperbilirubinaemia.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Discuss the clinical presentation of breast pain (mastalgia) and its underlying causes.",
+    "a": "Mastalgia is classified as cyclic (related to menstrual cycle, hormonal fluctuations) or non‑cyclic. Cyclic pain is bilateral, dull, and related to luteal phase; non‑cyclic is unilateral, sharp, and may arise from chest wall, muscle, or referred sources. Common causes include fibrocystic changes, large breast size, and extramammary sources.",
+    "hot": true,
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 28‑year‑old lactating woman presents with a painful, erythematous breast quadrant and fever. What is the most likely diagnosis?",
+    "o": [
+     "A. Breast abscess",
+     "B. Inflammatory breast cancer",
+     "C. Lactational mastitis",
+     "D. Fibroadenitis"
+    ],
+    "a": 2,
+    "e": "Lactational mastitis is the most common cause of a painful, red, hot breast quadrant in a breastfeeding woman; abscess usually presents as a fluctuant mass."
+   },
+   {
+    "q": "During a clinical breast exam a 2‑cm firm, mobile mass is felt in the upper outer quadrant of a 22‑year‑old. Which is the most likely diagnosis?",
+    "o": [
+     "A. Phyllodes tumour",
+     "B. Invasive ductal carcinoma",
+     "C. Fibroadenoma",
+     "D. Fat necrosis"
+    ],
+    "a": 2,
+    "e": "Fibroadenoma is the most common benign breast tumour in young women; it is firm, mobile, and typically located in the upper outer quadrant."
+   },
+   {
+    "q": "A patient has an inverted nipple without discharge. Which investigation is first‑line?",
+    "o": [
+     "A. Mammography",
+     "B. Ultrasound",
+     "C. Ductography",
+     "D. MRI"
+    ],
+    "a": 1,
+    "e": "Ultrasound is the first‑line imaging to assess for duct ectasia or intraductal pathology; mammography is added in women >35."
+   },
+   {
+    "q": "Knowledge of internal mammary lymph drainage is essential when planning radiotherapy for breast cancer because:",
+    "o": [
+     "A. It defines the target for chest wall irradiation only",
+     "B. It determines the need to include medial nodes to prevent regional recurrence",
+     "C. It avoids irradiating the heart completely",
+     "D. It is only relevant for lymph node biopsy"
+    ],
+    "a": 1,
+    "e": "Radiotherapy fields must include internal mammary nodes when tumour drainage is medial; omission risks regional recurrence in a dose‑critical area."
+   },
+   {
+    "q": "In a low‑resource setting without ultrasound, how can a clinician differentiate a simple cyst from a solid mass clinically?",
+    "o": [
+     "A. Cyst transilluminates with a torch; solid mass does not",
+     "B. Cyst is hard on palpation; soft is solid",
+     "C. Cyst transilluminates only with LED light",
+     "D. Clinical differentiation is not possible"
+    ],
+    "a": 0,
+    "e": "Transillumination: shining a light through the breast; fluid‑filled cysts allow light passage, solid lesions block it."
+   },
+   {
+    "q": "A 60‑year‑old woman with metastatic breast cancer on aromatase inhibitors develops severe osteoporosis. Which agent should be started?",
+    "o": [
+     "A. Calcium alone",
+     "B. Bisphosphonate",
+     "C. Tamoxifen",
+     "D. Progesterone"
+    ],
+    "a": 1,
+    "e": "Bisphosphonates (e.g., zoledronic acid) are indicated to prevent and treat aromatase‑inhibitor‑associated bone loss."
+   },
+   {
+    "q": "A 58‑year‑old woman on letrozole develops osteoporosis. Which intervention should be started?",
+    "o": [
+     "A. High‑dose vitamin C",
+     "B. Calcium and vitamin D plus bisphosphonate/denosumab",
+     "C. Iron supplementation",
+     "D. Estrogen replacement"
+    ],
+    "a": 1,
+    "e": "Calcium and vitamin D supplementation plus a bisphosphonate or denosumab addresses aromatase‑inhibitor‑associated bone loss."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 25‑year‑old nulliparous woman presents with a 3‑month history of a painless, progressively enlarging mass in the right upper outer breast. She notices no nipple changes. Examination reveals a 2 cm, smooth, mobile, firm lump. Axillary nodes are not palpable.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Fibroadenoma; the clinical picture of a young woman with a smooth, mobile, firm mass is classic."
+     },
+     {
+      "q": "Which investigation would you request first?",
+      "a": "Triple assessment starting with ultrasound to characterise the lump; mammography may be added given age >30."
+     },
+     {
+      "q": "What is the recommended initial management?",
+      "a": "Excision biopsy or core needle biopsy for histological diagnosis; most fibroadenomas are excised if growing or symptomatic, but observation is an option for simple lesions."
+     }
+    ]
+   },
+   {
+    "v": "A 42‑year‑old woman who is 6 months postpartum presents with a 2‑day history of a hot, painful, erythematous right breast. She has fever (38.5 °C) and is breastfeeding. Examination shows marked erythema and tenderness over the lower outer quadrant; the baby latches well.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Lactational mastitis; the acute onset, fever, and unilateral erythema in a breastfeeding woman are typical."
+     },
+     {
+      "q": "What is the immediate next step in management?",
+      "a": "Start empiric antibiotics effective against Staphylococcus (e.g., flucloxacillin or co‑amoxiclav) and advise continued breastfeeding from the affected breast."
+     },
+     {
+      "q": "What red‑flag feature would prompt urgent surgical review?",
+      "a": "Development of a fluctuant mass suggesting abscess formation; would require incision and drainage."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing Cooper's ligaments with suspensory Cooper's ligaments of the eye.",
+   "Describing the axillary tail as part of the tail of Spence when it is a normal anatomical extension.",
+   "Stating that breast cancer always presents as a hard fixed mass; many early cancers are mobile and soft.",
+   "Assuming that nipple discharge is always pathological; physiological discharge can occur with bilateral stimulation.",
+   "Forgetting to examine the axillary tail and axillary nodes during clinical examination.",
+   "Using mammography as the sole imaging in a lactating woman; ultrasound is first‑line.",
+   "Attributing all breast pain to fibrocystic change; non‑mammary causes (musculoskeletal, referred) must be excluded.",
+   "Omitting internal mammary node consideration when interpreting lymph‑node status or planning radiotherapy."
+  ],
+  "exam": [
+   "A 28‑year‑old lactating woman presents with a painful, erythematous breast quadrant and fever. What is the most likely diagnosis and immediate next step? — Likely lactational mastitis; immediate next step is to start empiric antibiotics (co-amoxiclav or flucloxacillin) and advise continued breastfeeding from the affected breast.",
+   "During a CBE you feel a 2‑cm firm, mobile mass in the upper outer quadrant of a 22‑year‑old. Which anatomical structure is this most likely arising from? — Most likely a fibroadenoma arising from a terminal ductal lobular unit (TDLU) within the upper outer quadrant; its mobility reflects its encapsulation within fibrous tissue.",
+   "A patient has an inverted nipple without discharge. Which investigation is first‑line and what does it assess? — First‑line investigation is ultrasound to assess for duct ectasia or intraductal pathology; mammography may be added in women over 35 to exclude carcinoma.",
+   "Explain why knowledge of internal mammary lymph drainage is essential when planning radiotherapy for breast cancer. — Radiotherapy fields must include internal mammary nodes when tumour drainage is medial; omission risks regional recurrence in a dose‑critical area near the heart and great vessels.",
+   "In a low‑resource clinic, ultrasound is unavailable. How would you differentiate a cyst from a solid mass clinically? — Transillumination: a cyst transilluminates (lights up) with a torch, a solid mass does not; however, clinical differentiation is unreliable and clinical follow‑up is mandatory.",
+   "A 45‑year‑old woman reports new nipple retraction. List three differential diagnoses and the most urgent to exclude. — Differentials: duct ectasia, intraductal papilloma, and breast cancer. Most urgent to exclude is invasive ductal carcinoma; any new nipple change in women >30 warrants triple assessment.",
+   "Describe the steps of a systematic breast examination and the rationale for each. — 1. Inspection for asymmetry, skin changes, nipple retraction. 2. Palpation in vertical strips covering all quadrants and axilla. 3. Squeeze nipple to check for discharge. 4. Axillary node assessment. Rationale: ensures complete coverage, detects masses, and assesses spread.",
+   "What anatomical structure prevents the breast from sagging excessively, and how does its compromise lead to ptosis? — Cooper's ligaments (suspensory fascial bands) maintain breast shape; their breakdown with age, gravity, or weight loss leads to loss of support and ptosis.",
+   "A 60‑year‑old woman with metastatic breast cancer on aromatase inhibitors develops severe osteoporosis. Which agent should be started? — A bisphosphonate (e.g., zoledronic acid) or denosumab should be started to prevent further bone loss and reduce skeletal-related events.",
+   "A 58‑year‑old woman with metastatic breast cancer on letrozole develops osteoporosis. Which intervention should be started? — Calcium and vitamin D supplementation, plus a bisphosphonate or denosumab, to manage glucocorticoid‑induced or aromatase‑inhibitor‑associated bone loss.",
+   "A 55‑year‑old woman with metastatic breast cancer on trastuzumab develops cardiomyopathy. What is the next step? — Stop trastuzumab immediately; assess cardiac function (echocardiogram); consider switching to a different HER2‑targeted agent or chemotherapy once cardiac function stabilises.",
+   "A 55‑year‑old woman with metastatic breast cancer on aromatase inhibitors develops hot flashes and joint pain. Which adjunct therapy should be added to improve quality of life? — A selective serotonin reuptake inhibitor (SSRI) or gabapentin can be added for hot flashes; calcium and vitamin D plus weight‑bearing exercise for joint pain.",
+   "A 62‑year‑old woman with a history of radiation therapy for breast cancer now has a skin lesion showing atypical spindle cells with collagen deposition. Which process best describes this lesion’s development? — This describes radiation‑induced sarcoma; atypical spindle cells in a collagenous stroma arising years after radiotherapy field exposure.",
+   "A 48‑year‑old woman with a history of breast cancer presents with a solitary lung nodule. Biopsy shows nests of cells positive for estrogen receptor and CK7, negative for TTF‑1. What is the most likely diagnosis? — Metastatic breast cancer to the lung; ER+/CK7+ and TTF‑1‑ profile is characteristic of breast origin rather than primary lung adenocarcinoma."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-23",
+  "checked": "2026-12-23"
+ }
 }

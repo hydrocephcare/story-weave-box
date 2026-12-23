@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T20:59:03.871Z",
+  "generatedAt": "2026-12-23T09:21:13.200Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3226,
-    "complete": 53,
-    "incomplete": 3173,
-    "completenessPercent": 1.6,
+    "complete": 55,
+    "incomplete": 3171,
+    "completenessPercent": 1.7,
     "incompleteExamples": [
       {
         "slug": "abdominal-pain",
@@ -225,62 +225,6 @@
           "teachingWords": 234,
           "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "diarrhea",
-        "name": "Diarrhea",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 637,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "renal-failure",
-        "name": "Renal Failure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 329,
-          "sections": 14,
-          "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
@@ -1376,6 +1320,66 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "diuretics",
+        "name": "Diuretics",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1473,
+          "sections": 9,
+          "weakSections": 0,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "vaccines",
+        "name": "Vaccines",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 559,
+          "sections": 12,
+          "weakSections": 5,
+          "examPrompts": 12,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1386,9 +1390,9 @@
   },
   "localGeneratedSources": {
     "total": 3226,
-    "complete": 42,
-    "incomplete": 3184,
-    "completenessPercent": 1.3,
+    "complete": 44,
+    "incomplete": 3182,
+    "completenessPercent": 1.4,
     "incompleteExamples": [
       {
         "slug": "abdominal-pain",
@@ -1607,62 +1611,6 @@
           "teachingWords": 234,
           "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "diarrhea",
-        "name": "Diarrhea",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 637,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "renal-failure",
-        "name": "Renal Failure",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 329,
-          "sections": 14,
-          "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
@@ -2763,14 +2711,74 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "diuretics",
+        "name": "Diuretics",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1473,
+          "sections": 9,
+          "weakSections": 0,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "vaccines",
+        "name": "Vaccines",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 559,
+          "sections": 12,
+          "weakSections": 5,
+          "examPrompts": 12,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 841,
-    "complete": 53,
+    "total": 843,
+    "complete": 55,
     "incomplete": 788,
-    "completenessPercent": 6.3,
+    "completenessPercent": 6.5,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3789,8 +3797,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4067,
-    "completeRecords": 106,
-    "incompleteRecords": 3961
+    "publishedTopicRecords": 4069,
+    "completeRecords": 110,
+    "incompleteRecords": 3959
   }
 }

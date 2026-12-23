@@ -1660,16 +1660,16 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "3303ae8133f5",
+   "hash": "d241bfcc202d",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 40,
-   "lastAttempt": "2026-12-22T21:07:07.316Z"
+   "repairAttempts": 41,
+   "lastAttempt": "2026-12-23T09:25:19.246Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1708,16 +1708,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "ba2aed0dba4e",
+   "hash": "6eb5524bdb80",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 37,
-   "lastAttempt": "2026-12-22T21:06:16.252Z"
+   "repairAttempts": 38,
+   "lastAttempt": "2026-12-23T09:25:06.276Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1834,23 +1834,16 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
-   "high": 1,
+   "hash": "a3e9a8212419",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Dolutegravir does not require a twice-daily dose when co-administered with rifampicin in current WHO/Kenya guidelines; instead, it requires a separate additional 50 mg dose of dolutegravir taken 12 hours apart.",
-     "fix": "Maintain efavirenz, or switch to dolutegravir with an additional 50 mg dose of dolutegravir 12 hourly during rifampicin co-administration."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-22",
-   "repairStatus": "held",
-   "repairAttempts": 38,
-   "lastAttempt": "2026-12-22T09:27:58.954Z"
+   "at": "2026-12-23",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 39,
+   "lastAttempt": "2026-12-23T09:22:23.508Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
