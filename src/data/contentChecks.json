@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "fdd3e74f4148",
+   "hash": "9a822e0e3684",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 40,
-   "lastAttempt": "2026-12-23T17:19:12.667Z"
+   "repairAttempts": 41,
+   "lastAttempt": "2026-12-23T20:50:51.102Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,7 +1660,7 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "756ea6004cca",
+   "hash": "06f963f19472",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1668,8 +1668,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 42,
-   "lastAttempt": "2026-12-23T17:21:59.222Z"
+   "repairAttempts": 43,
+   "lastAttempt": "2026-12-23T20:55:58.975Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1708,16 +1708,29 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "823ac01b6738",
-   "validated": true,
-   "high": 0,
+   "hash": "22407a99b2c3",
+   "validated": false,
+   "high": 2,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "- Onset < 50 y or > 70 y",
+     "problem": "SNOOP mnemonic incorrectly includes onset under 50 years instead of over 50 years as a red flag.",
+     "fix": "Onset > 50 y (or new onset in patients > 50 years)."
+    },
+    {
+     "severity": "high",
+     "where": "Case: 28-year-old HIV-positive female (CD4 = 180 cells/µL) presents with ... severe, diffuse headache, photophobia, neck stiffness ... papil",
+     "problem": "Fails to include empirical antifungal therapy (cryptococcal meningitis) in an HIV-positive patient presenting with subacute meningitis and papilledema.",
+     "fix": "Empirical treatment must include antifungal therapy such as IV amphotericin B and flucytosine for suspected cryptococcal meningitis alongside bacterial coverage."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 39,
-   "lastAttempt": "2026-12-23T17:21:14.472Z"
+   "repairStatus": "held",
+   "repairAttempts": 40,
+   "lastAttempt": "2026-12-23T20:53:04.299Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1834,42 +1847,41 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
-   "high": 1,
+   "hash": "51403b025288",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "9. Management of common pharmacological emergencies",
-     "problem": "Epinephrine dose for anaphylaxis is stated as 1 mg IM, which is an intravenous cardiac arrest dose and can be fatal; adult IM dose is 0.5 mg.",
-     "fix": "0.5 mg epinephrine IM (0.01 mg/kg, max 0.5 mg) for adults."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
-   "repairStatus": "held",
-   "repairAttempts": 40,
-   "lastAttempt": "2026-12-23T17:20:27.623Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 41,
+   "lastAttempt": "2026-12-23T20:52:19.631Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
    "validated": false,
-   "high": 1,
+   "high": 2,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "start oral nitrofurantoin 100 mg twice daily",
-     "problem": "Nitrofurantoin is generally contraindicated or ineffective when eGFR is reduced (typically < 30-45 mL/min), but the patient has CKD or age-related reduced clearance, and nitrofurantoin does not achieve adequate urinary concentrations in significant renal impairment.",
-     "fix": "Use an alternative empiric antibiotic appropriate for lower urinary tract infection and renal function, such as fosfomycin or a suitable cephalosporin."
+     "where": "Clinical case Question 2",
+     "problem": "Nitrofurantoin is contraindicated in significant renal impairment (eGFR < 30-45 mL/min) and concentrates poorly in the urinary tract, making it inappropriate for acute pyelonephritis or complicated UTI presenting with fever and systemic symptoms.",
+     "fix": "Use a systemic antibiotic appropriate for complicated UTI or pyelonephritis according to local guidelines, such as amoxicillin-clavulanate or a cephalosporin, avoiding nitrofurantoin."
+    },
+    {
+     "severity": "high",
+     "where": "Practice questions Question 1",
+     "problem": "Intertrochanteric hip fractures are managed with sliding hip screw (dynamic hip screw) or intramedullary nail, not total hip arthroplasty or closed reduction with percutaneous pinning alone, and choice D mentions starting LMWH rather than surgical fixation as the immediate priority alongside VTE pro",
+     "fix": "The correct surgical management for an intertrochanteric fracture is internal fixation (e.g., dynamic hip screw or intramedullary nail) performed within 48 hours alongside VTE prophylaxis."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23",
    "repairStatus": "held",
-   "repairAttempts": 38,
-   "lastAttempt": "2026-12-23T17:19:46.725Z"
+   "repairAttempts": 39,
+   "lastAttempt": "2026-12-23T20:51:38.020Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

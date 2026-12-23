@@ -434,5 +434,388 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused assessment begins with a targeted history to identify the mechanism and acuity of oedema, followed by a systematic physical examination to characterise distribution and severity. In low-resource settings, assessing for hypoalbuminaemia and cardiac failure is prioritised.",
+    "b": [
+     "Ask about the onset and duration: acute onset suggests cardiac, renal, or allergic causes; chronic onset suggests hepatic, lymphatic, or nutritional causes.",
+     "Query the distribution: lower limb oedema worse at evening suggests venous or cardiac causes; generalised oedema (anasarca) suggests hypoalbuminaemia or nephrotic syndrome.",
+     "Identify associated symptoms: dyspnoea (cardiac), oliguria or anuria (renal), abdominal distension and jaundice (hepatic), fever or rash (allergic/lymphatic).",
+     "Examine for pallor (anaemia of chronic disease) and cyanosis (cardiac failure).",
+     "Ask about risk factors: recent surgery, immobility, hypertension, diabetes, alcohol use, dietary protein intake, and pregnancy.",
+     "Examination - Pitting test: Press thumb firmly over the swollen area for 5 seconds; a pit that persists indicates pitting oedema (e.g., cardiac, renal).",
+     "Examination - Jugular Venous Pressure (JVP): Observe the neck veins with the head elevated 45 degrees; a raised JVP (> 3-4 cm above sternal angle) suggests elevated venous pressure from cardiac failure.",
+     "Examination - Ascites: Shifting dullness: Percuss the abdomen from the flanks; the dependent flank becomes dull while the upper flank is resonant. Fluid wave: Tap the flank; a wave felt on the opposite side confirms fluid.",
+     "Examination - Periorbital oedema: Check the eyes early morning; puffiness may indicate renal disease or severe hypoalbuminaemia.",
+     "Bedside test limitation: A positive pitting test confirms fluid presence but cannot differentiate the underlying cause (cardiac vs renal vs hepatic)."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations aim to identify the underlying mechanism (hydrostatic, oncotic, permeability, or lymphatic). In low-resource hospitals, simple bedside and laboratory tests guide therapy when advanced imaging is unavailable.",
+    "b": [
+     "Urine dipstick for protein: 3+ or 4+ protein suggests nephrotic syndrome; trace or 1+ may indicate renal inflammation.",
+     "Full blood count: Look for anaemia (chronic disease) or eosinophilia (allergic/lymphatic).",
+     "Electrolytes: Hyponatremia may indicate syndrome of inappropriate antidiuretic hormone (SIADH) or renal loss; hypernatremia suggests sodium retention.",
+     "Liver function tests (ALT, AST, bilirubin, ALP): Elevated markers suggest hepatic cause of oedema (cirrhosis).",
+     "When advanced tests (e.g., serum protein electrophoresis, cardiac catheterisation) are unavailable: Diagnose clinically using the combination of history, examination, UACR, serum albumin, and BNP. Treat the most likely cause (e.g., diuretics for cardiac, albumin infusion for severe hypoalbuminaemia) and refer if no improvement.",
+     "Bedside test limitation: Urine dipstick quantifies protein qualitatively; semi-quantitative estimation (trace, 1+, 2+, 3+, 4+) is used when a centrifuge is unavailable."
+    ],
+    "t": [
+     {
+      "a": "Abdominal Ultrasound",
+      "b": "Question: Is there ascites or liver disease? Result: Free fluid in the peritoneal cavity; liver size and nodularity suggest cirrhosis as cause of oedema."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Diagnosis is confirmed by identifying the underlying cause through history, examination, and targeted investigations. Staging assesses severity based on distribution, pitting status, and organ involvement, guiding the intensity of treatment.",
+    "b": [
+     "Cardiac Oedema (Congestive Cardiac Failure): Diagnosed by presence of oedema plus elevated JVP, basal crackles on lung auscultation, and elevated BNP. Orthopnoea (dyspnoea when lying flat) is a key feature.",
+     "Hepatic Oedema (Cirrhosis): Diagnosed by history of chronic liver disease, ascites (shifting dullness), and peripheral oedema; exclude other causes of hypoalbuminaemia.",
+     "Nutritional Oedema (Kwashiorkor): Diagnosed by severe malnutrition (weight-for-height < -3 SD or MUAC < 115 mm in children) plus bilateral pitting oedema of nutritional origin.",
+     "Lymphoedema: Staging based on severity: Stage 0 (latent), Stage 1 (pitting, reducible), Stage 2 (non-pitting, fibrotic, irreversible), Stage 3 (elephantiasis, skin changes).",
+     "Severity classification of oedema distribution: Mild (dependent pitting oedema of ankles/feet only), Moderate (extending to calves/knees), Severe (generalised/anasarca involving face and trunk).",
+     "Red flag severity: Rapid onset, respiratory distress, altered consciousness, or oedema with haemorrhage requires immediate investigation and stabilisation.",
+     "In children: Use WHO growth standards; severe acute malnutrition (SAM) with oedema is classified as kwashiorkor; SAM without oedema is marasmus."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "b": [
+     "Always compare bilateral vs unilateral: Unilateral oedema strongly suggests local causes (DVT, cellulitis, lipoedma) whereas generalised oedema suggests systemic causes (cardiac, renal, hepatic, nutritional).",
+     "Assess pitting status: Pitting oedema is typical of cardiac, renal, and nutritional causes; non-pitting suggests lymphatic obstruction or myxedema.",
+     "Look for skin changes: Hyperkeratosis, scaling, or ulceration suggests chronic lymphatic obstruction or venous stasis; shiny tight skin suggests acute oedema.",
+     "Check for associated organ signs: JVP and basal crepitations (cardiac), proteinuria and haematuria (renal), ascites and jaundice (hepatic). These differentiate the aetiology.",
+     "If unsure: Empiric trial of a low-salt diet and a short course of diuretics (if no contraindication like severe hypoalbuminaemia without albumin support) can help confirm the mechanism if oedema resolves."
+    ],
+    "t": [
+     {
+      "a": "How to separate it: Non-pitting consistency, history of thyroid disease, and thyroid function tests (TSH elevated).",
+      "b": "What points to it: Non-pitting oedema of face and extremities, dry skin, hair loss, fatigue, bradycardia."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Oedema management follows a structured ladder to address the underlying cause, relieve symptoms, and prevent complications. In low-resource settings, prioritize identifying the mechanism and correcting reversible factors before initiating medication.",
+    "b": [
+     "First things first: Assess airway, breathing, and circulation. Look for emergency signs such as severe dyspnoea, chest pain, or reduced consciousness. Rule out cardiac failure or renal crisis as the immediate cause.",
+     "Definitive treatment: Target the underlying aetiology. For cardiac oedema, use diuretics and afterload reduction. For nephrotic syndrome, manage proteinuria and correct hypoalbuminaemia if severe. For hepatic oedema, address ascites with salt restriction and treat the liver disease. For lymphatic obstruction, compression and skin care are key.",
+     "Monitoring: Daily weight, input/output charts, and clinical assessment of oedema. Monitor electrolytes (especially potassium) and renal function after starting diuretics. In pregnancy, monitor blood pressure and proteinuria to pre-eclampsia thresholds.",
+     "When to escalate or refer: Refer urgently if oedema is rapidly worsening, if there is features of heart failure unresponsive to initial diuretics, if there is anuria or oliguria, or if there is suspected deep vein thrombosis. Refer to a higher facility for ascites that is tense, painful, or associated with fever."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacotherapy for oedema primarily targets fluid balance via the kidneys or vascular tone. The choice of drug depends on the mechanism of oedema and patient-specific factors such as renal function and electrolyte levels.",
+    "b": [
+     "Loop diuretics (e.g., furosemide): Act on the thick ascending limb of the loop of Henle to inhibit sodium and chloride reabsorption. Used for most types of oedema, especially cardiac and renal. Avoid or use with extreme caution in anuria or severe renal impairment.",
+     "Thiazide diuretics (e.g., hydrochlorothiazide): Act on the distal convoluted tubule. Often used in combination with loop diuretics for synergistic effect. Less effective if GFR is very low (<30 mL/min).",
+     "Potassium-sparing diuretics (e.g., spironolactone): Block aldosterone action in the collecting duct, reducing sodium reabsorption and potassium excretion. Useful in cardiac oedema with hypokalaemia risk, but contraindicated in hyperkalaemia or renal failure without monitoring.",
+     "What to avoid: Do not use NSAIDs concurrently with diuretics as they promote sodium retention and reduce diuretic efficacy. Avoid high-dose aspirin in renal impairment. Be cautious with herbal remedies that may affect blood pressure or kidney function.",
+     "Action for adverse effects: Monitor potassium levels regularly. If hypokalaemia occurs, review diet and consider potassium supplementation or adjust diuretic type. If acute kidney injury suspected, stop diuretics and reassess fluid status."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Oedema itself can lead to significant morbidity through skin changes, infection, and respiratory compromise. Systemic complications arise from the underlying disease process. Early recognition of red flags is essential for safe management.",
+    "b": [
+     "Skin complications: Chronic oedema causes skin thickening, hyperkeratosis, and stasis dermatitis. Risk of cellulitis and lymphangitis is increased due to impaired tissue perfusion and skin barrier breakdown.",
+     "Respiratory complications: Pulmonary oedema can cause orthopnoea, paroxysmal nocturnal dyspnoea, and hypoxaemia. Re-expansion pulmonary oedema is a rare but severe complication after relief of urinary or biliary obstruction.",
+     "Renal complications: Nephrotic syndrome carries a risk of thromboembolism due to urinary loss of antithrombin III. Acute kidney injury may result from diuretic overuse or underlying glomerulonephritis.",
+     "Cardiac complications: Persistent volume overload leads to cardiac dilatation, arrhythmias, and forward failure. Systemic hypertension may develop or worsen due to renal sodium retention.",
+     "When to escalate: Escalate care if oedema becomes non-pitting and firm (suggesting lymphatic obstruction or myxedema), if there is sudden breathlessness, if JVP remains elevated despite diuretics, or if urine output drops significantly."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient comorbidities and external factors significantly alter the presentation and management of oedema. Awareness of these factors is crucial for safe and effective care, especially in low-resource settings where multiple conditions often coexist.",
+    "b": [
+     "HIV: Patients may develop oedema due to Kaposi sarcoma, lymphadenopathy, or antiretroviral therapy side effects. Oedema in HIV requires exclusion of infection (TB) and assessment of ART toxicity.",
+     "Tuberculosis: TB can cause pleural effusion and ascites mimicking cardiac or hepatic oedema. A history of cough, night sweats, and weight loss should prompt investigation for TB.",
+     "Malnutrition: Kwashiorkor features generalized pitting oedema, moon face, and hepatomegaly due to protein deficiency. Marasmus features severe wasting without oedema. Mixed forms are common. Oedema in malnutrition signals severe protein-energy deficiency.",
+     "Diabetes: Can cause oedema through diabetic nephropathy (proteinuria, renal failure) or cardiac autonomic neuropathy. Look for peripheral neuropathy, retinopathy, and poor glycaemic control as contributing factors.",
+     "Drugs and herbal remedies: Calcium channel blockers, NSAIDs, and some herbal teas can cause or worsen oedema. Always review medication list. Some traditional remedies contain sodium or affect vascular tone.",
+     "Alcohol: Liver cirrhosis from alcoholism is a major cause of oedema and ascites. Alcohol cessation is a key part of management. Assess for encephalopathy and bleeding risk.",
+     "Age extremes: In the elderly, oedema may be masked by comorbidities and reduced mobility, increasing fall risk. In children, nutritional oedema (kwashiorkor) must be distinguished from cardiac or renal causes. Drug dosing requires adjustment based on weight and organ function."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management of oedema must be tailored to the specific needs and vulnerabilities of special patient groups. Considerations include safety of therapy, diagnostic challenges, and impact on quality of life.",
+    "b": [
+     "Children: Assess nutritional status (weight-for-height, MUAC). Kwashiorkor is treated with gradual refeeding and antibiotics for infection. Cardiac oedema in children may present as failure to thrive and respiratory distress. Always rule out rheumatic heart disease history.",
+     "Pregnancy: Differentiate physiological from pathological oedema. Pre-eclampsia requires immediate blood pressure control and magnesium sulfate to prevent seizures. Diuretics are generally avoided unless clearly indicated for severe hypertension with fluid overload.",
+     "The elderly: Start diuretics at lower doses due to reduced renal clearance and increased risk of electrolyte disturbances. Assess for orthostatic hypotension and drug interactions (e.g., with digoxin). Prevent skin breakdown from chronic oedema.",
+     "People with HIV: Screen for opportunistic infections (TB, fungal) that can cause oedema. Review ART regimen for metabolic lipodystrophy or fluid retention. Co-trimoxazole may cause rash and hypersensitivity reactions mistaken for drug-induced oedema.",
+     "Low-resource settings: Prioritize low-cost diagnostics (urine dipstick, chest X-ray if available). Use oral diuretics where possible. Emphasize non-pharmacological measures: leg elevation, compression stockings, salt restriction, and skin care to prevent complications. Refer when facilities for monitoring electrolytes or cardiac status are unavailable."
+    ]
+   }
+  ],
+  "facts": [
+   "Oedema = abnormal fluid accumulation in interstitial space.",
+   "Pitting oedema: transient indentation >5 seconds after firm pressure.",
+   "Non-pitting oedema: firm, seen in lymphedema or myxedema.",
+   "Starling forces govern fluid movement: hydrostatic vs oncotic pressure.",
+   "Congestive cardiac failure: raised venous hydrostatic pressure.",
+   "Nephrotic syndrome: proteinuria >3.5 g/day + hypoalbuminaemia <30 g/L.",
+   "Acute glomerulonephritis: hypertension + haematuria + oedema.",
+   "Cirrhosis: portal hypertension + hypoalbuminaemia cause ascites.",
+   "Kwashiorkor: severe malnutrition with oedema + fatty liver.",
+   "Diuretics avoided in nephrotic syndrome with severe hypoalbuminaemia due to poor efficacy."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember core antituberculosis therapy."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define oedema and state its two main classifications by distribution.",
+    "a": "Oedema is abnormal fluid accumulation in the interstitial space. Classified by distribution as peripheral (lower limbs) or generalized (anasarca involving face, trunk, and limbs.)",
+    "hot": true
+   },
+   {
+    "q": "A patient has pitting oedema of the ankles. What does this sign indicate on examination?",
+    "a": "Pitting oedema indicates fluid accumulation that can be displaced by pressure, suggesting cardiac, renal, or hepatic causes rather than pure lymphatic obstruction.",
+    "hot": true
+   },
+   {
+    "q": "What is the significance of a raised jugular venous pressure (JVP) in a patient with oedema?",
+    "a": "A raised JVP indicates elevated central venous pressure, supporting a diagnosis of cardiac oedema or volume overload rather than renal or hepatic origin.",
+    "hot": true
+   },
+   {
+    "q": "Which bedside test confirms ascites in a patient with lower-abdominal swelling?",
+    "a": "Shifting dullness: the fluid level falls to the dependent flank when the patient is supersonic, making that flank dull and the upper flank resonant.",
+    "hot": true
+   },
+   {
+    "q": "Why is diuretic therapy often avoided or used cautiously in nephrotic syndrome with severe hypoalbuminaemia?",
+    "a": "Severe low albumin reduces the oncotic gradient needed for diuretics to mobilise fluid, making them ineffective and potentially causing electrolyte disturbances.",
+    "hot": true
+   },
+   {
+    "q": "How does orthopnoea help identify cardiac oedema?",
+    "a": "Orthopnoea (shortness of breath when lying flat) results from increased venous return and pulmonary capillary pressure when the patient recumbant, unmasking left ventricular failure.",
+    "hot": true
+   },
+   {
+    "q": "What imaging finding is typical of chronic liver disease-related oedema/ascites?",
+    "a": "Ultrasound shows a coarse liver, nodular surface, and portal vein hypertension with ascites; clinical exam may reveal shifting dullness and a fluid thrill.",
+    "hot": true
+   },
+   {
+    "q": "Differentiate peripheral oedema from generalized oedema (anasarca) on examination.",
+    "a": "Peripheral oedema affects lower limbs and is pitting; anasarca involves the whole body including face and trunk, with severe subcutaneous fluid accumulation and often non-pitting in chronic cases.",
+    "hot": true
+   },
+   {
+    "q": "A 2-year-old has bilateral pitting oedema of nutritional origin. How should nutritional status be classified?",
+    "a": "This represents kwashiorkor-type severe acute malnutrition, classified by the presence of bilateral pitting oedema regardless of weight-for-height z-score.",
+    "past": true
+   },
+   {
+    "q": "A child presents with generalised oedema, heavy proteinuria and low serum albumin. Which syndrome is present?",
+    "a": "Nephrotic syndrome; the triad of generalised oedema, heavy proteinuria, and hypoalbuminaemia defines the condition.",
+    "past": true
+   },
+   {
+    "q": "A child develops cola-coloured urine, oedema and hypertension two weeks after a sore throat. What is the likely diagnosis?",
+    "a": "Post-streptococcal acute glomerulonephritis; the latent period, haematuria, hypertension, and oedema are classic.",
+    "past": true
+   },
+   {
+    "q": "A 10 year old girl diagnosed to have rheumatic heart disease presents with difficulty in breathing, swollen legs and periorbital oedema. On examination, she has a gallop rhythm. What is the most likely diagnosis?",
+    "a": "Acute-on-chronic cardiac failure secondary to rheumatic heart disease; the gallop rhythm, peripheral and periorbital oedema, and dyspnoea indicate decompensation.",
+    "past": true
+   },
+   {
+    "q": "A severely malnourished child is brought to the ward showing severe muscle wasting, loss of subcutaneous fat, and no bilateral pitting oedema. What is the most likely diagnosis?",
+    "a": "Marasmus; this is severe acute malnutrition characterised by muscle and fat loss without oedema, contrasting with kwashiorkor.",
+    "past": true
+   },
+   {
+    "q": "An 18‑month‑old presents with bilateral pitting oedema, hair discoloration and relatively preserved weight. Which severe acute malnutrition type is most likely?",
+    "a": "Kwashiorkor; the oedema, hair changes (flag sign), and preserved weight are characteristic, though weight may be low for height.",
+    "past": true
+   },
+   {
+    "q": "A 10-month-old infant is brought for growth assessment. Examination shows thin limbs and diminished subcutaneous fat, but no bilateral pitting oedema. Anthropometry shows weight-for-height below -2 SD. What is the diagnosis?",
+    "a": "Marasmus; thin limbs, loss of fat, and no oedema with anthropometric criteria confirm the diagnosis.",
+    "past": true
+   },
+   {
+    "q": "List the key clinical signs that favour a diagnosis of lymphoedema over other causes of limb oedema.",
+    "a": "Signs include non-pitting swelling, skin thickening (hyperkeratosis), recurrent cellulitis, and pitting that is minimal or absent; often unilateral and develops after infection, surgery, or radiation.",
+    "hot": true
+   },
+   {
+    "q": "Discuss the clinical approach, safe treatments, and differential red flags for leg cramps and varicose veins/oedema.",
+    "a": "Assess for DVT red flags (unilateral swelling, warmth, Homan's sign). Varicose veins show visible tortuous veins; manage conservatively with compression; leg cramps are muscular, treated with stretching. Always exclude DVT first.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 45-year-old man with known hypertension presents with sudden onset breathlessness and generalised oedema. BP 160/100 mmHg, JVP elevated, bilateral basal crepitations. What is the most likely cause?",
+    "o": [
+     "A. Nephrotic syndrome",
+     "B. Acute glomerulonephritis",
+     "C. Congestive cardiac failure",
+     "D. Cirrhosis"
+    ],
+    "a": 2,
+    "e": "Elevated JVP, basal crepitations, and hypertension point to cardiac failure as the cause of oedema."
+   },
+   {
+    "q": "A child has generalised oedema, proteinuria >3.5 g/day, and serum albumin 22 g/L. Which investigation confirms nephrotic syndrome?",
+    "o": [
+     "A. Urine microscopy for casts",
+     "B. 24-hour urine protein estimation",
+     "C. Renal biopsy",
+     "D. Serum creatinine only"
+    ],
+    "a": 1,
+    "e": "A 24-hour urine protein estimation quantifies the heavy protein loss diagnostic of nephrotic syndrome."
+   },
+   {
+    "q": "Which of the following is a feature of non-pitting oedema?",
+    "o": [
+     "A. Leaves a pit lasting >5 seconds on pressure",
+     "B. Common in cardiac failure",
+     "C. Seen in lymphedema and myxedema",
+     "D. Pits immediately and resolves"
+    ],
+    "a": 2,
+    "e": "Non-pitting oedema is firm and does not pit significantly, characteristic of lymphatic obstruction or myxedema."
+   },
+   {
+    "q": "A patient with cirrhosis develops ascites. Which imaging finding is typical?",
+    "o": [
+     "A. Hepatomegaly only",
+     "B. Coarse liver with portal hypertension",
+     "C. Pulmonary edema",
+     "D. Kidney enlargement"
+    ],
+    "a": 1,
+    "e": "Ultrasound typically shows a coarse, nodular liver and portal vein changes in chronic liver disease with ascites."
+   },
+   {
+    "q": "Orthopnoea is most useful in differentiating which cause of oedema?",
+    "o": [
+     "A. Renal oedema",
+     "B. Hepatic oedema",
+     "C. Cardiac oedema",
+     "D. Lymphatic oedema"
+    ],
+    "a": 2,
+    "e": "Orthopnoea results from increased pulmonary venous pressure when lying flat, specific to cardiac failure."
+   },
+   {
+    "q": "A 2-year-old with bilateral pitting oedema, hair discoloration (flag sign), and weight-for-height < -2 SD. What is the diagnosis?",
+    "o": [
+     "A. Marasmus",
+     "B. Kwashiorkor",
+     "C. Marasmic kwashiorkor",
+     "D. Simple malnutrition"
+    ],
+    "a": 1,
+    "e": "The presence of bilateral pitting oedema defines kwashiorkor, even if weight-for-height is low."
+   },
+   {
+    "q": "Which laboratory finding supports a diagnosis of acute glomerulonephritis?",
+    "o": [
+     "A. Heavy proteinuria >3.5 g/day",
+     "B. Hypertension and haematuria",
+     "C. Low serum albumin",
+     "D. Urine specific gravity >1.020"
+    ],
+    "a": 1,
+    "e": "Hypertension and haematuria are key features, but heavy proteinuria is the lab finding that supports the diagnosis alongside clinical oedema."
+   },
+   {
+    "q": "Diuretic therapy is avoided in nephrotic syndrome with severe hypoalbuminaemia because?",
+    "o": [
+     "A. It causes severe hypotension",
+     "B. It increases urine output excessively",
+     "C. Poor efficacy due to low oncotic gradient",
+     "D. It worsens proteinuria"
+    ],
+    "a": 2,
+    "e": "Severe low albumin reduces the effectiveness of diuretics that rely on oncotic pressure gradients to mobilise fluid."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 5-year-old boy presents with 2 weeks of generalised swelling of the face and legs, dark urine, and reduced urine output. He has no fever. Examination shows puffy face, bilateral pitting oedema of the legs, and blood pressure 110/70 mmHg. Investigations: urine dipstick 3+, serum albumin 24 g/L, creatinine 45 µmol/L.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Nephrotic syndrome; the triad of generalised oedema, heavy proteinuria (urine dip 3+), and hypoalbuminaemia (serum albumin <30 g/L) confirms the diagnosis."
+     },
+     {
+      "q": "Which investigation would you request next to assess renal function?",
+      "a": "Serum creatinine and eGFR to assess baseline renal function and exclude acute kidney injury."
+     },
+     {
+      "q": "What is the first-line management principle for this condition?",
+      "a": "Manage with sodium restriction and cautious use of ACE inhibitors or diuretics if oedema is severe; avoid high-dose diuretics if albumin is very low due to poor efficacy."
+     }
+    ]
+   },
+   {
+    "v": "A 62-year-old woman with a 5-year history of rheumatic heart disease presents with a 3-day history of increasing breathlessness, especially when lying flat, and swelling of both legs and periorbital areas. She has a blood pressure of 145/90 mmHg. Examination reveals a blood pressure of 145/90 mmHg, a loud S3 gallop rhythm, bilateral basal crepitations, and pitting oedema up to the calves.",
+    "qs": [
+     {
+      "q": "What is the most likely acute diagnosis?",
+      "a": "Acute decompensated heart failure secondary to rheumatic heart disease; the gallop rhythm, orthopnoea-like breathlessness, and peripheral/periorbital oedema indicate fluid overload."
+     },
+     {
+      "q": "Which finding on examination localises the problem to the left heart?",
+      "a": "Basal crepitations (fine end-inspiratory crackles) suggest pulmonary congestion from left ventricular failure."
+     },
+     {
+      "q": "What is the immediate management step?",
+      "a": "Admit for diuretic therapy (e.g., furosemide) and afterload reduction; monitor input/output and electrolytes closely."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing pitting and non-pitting oedema: pitting suggests cardiac/renal/hepatic causes; non-pitting suggests lymphedema or myxedema.",
+   "Attributing all oedema to cardiac failure without excluding renal or hepatic causes.",
+   "Using high-dose diuretics in nephrotic syndrome with severe hypoalbuminaemia, which are ineffective.",
+   "Overlooking post-streptococcal glomerulonephritis in a child with haematuria, hypertension, and oedema after a sore throat.",
+   "Failing to measure JVP in a patient with leg oedema, missing the diagnosis of cardiac involvement.",
+   "Misclassifying marasmus as kwashiorkor when oedema is absent; kwashiorkor requires bilateral pitting oedema.",
+   "Ignoring lymphoedema signs (skin thickening, recurrent cellulitis) and treating as simple venous oedema.",
+   "Not checking for shifting dullness or fluid thrill when assessing abdominal swelling, missing ascites."
+  ],
+  "exam": [
+   "Define oedema and state its two main classifications by distribution. — Oedema is abnormal fluid accumulation in the interstitial space. Classified by distribution as peripheral (lower limbs) or generalized (anasarca involving face, trunk, and limbs.)",
+   "A patient has pitting oedema of the ankles. What does this sign indicate on examination? — Pitting oedema indicates fluid accumulation that can be displaced by pressure, suggesting cardiac, renal, or hepatic causes rather than pure lymphatic obstruction.",
+   "What is the significance of a raised jugular venous pressure (JVP) in a patient with oedema? — A raised JVP indicates elevated central venous pressure, supporting a diagnosis of cardiac oedema or volume overload rather than renal or hepatic origin.",
+   "Which bedside test confirms ascites in a patient with lower-abdominal swelling? — Shifting dullness: the fluid level falls to the dependent flank when the patient is supersonic, making that flank dull and the upper flank resonant.",
+   "Why is diuretic therapy often avoided or used cautiously in nephrotic syndrome with severe hypoalbuminaemia? — Severe low albumin reduces the oncotic gradient needed for diuretics to mobilise fluid, making them ineffective and potentially causing electrolyte disturbances.",
+   "How does orthopnoea help identify cardiac oedema? — Orthopnoea (shortness of breath when lying flat) results from increased venous return and pulmonary capillary pressure when the patient recumbant, unmasking left ventricular failure.",
+   "What imaging finding is typical of chronic liver disease-related oedema/ascites? — Ultrasound shows a coarse liver, nodular surface, and portal vein hypertension with ascites; clinical exam may reveal shifting dullness and a fluid thrill.",
+   "Differentiate peripheral oedema from generalized oedema (anasarca) on examination. — Peripheral oedema affects lower limbs and is pitting; anasarca involves the whole body including face and trunk, with severe subcutaneous fluid accumulation and often non-pitting in chronic cases.",
+   "A 2-year-old has bilateral pitting oedema of nutritional origin. How should nutritional status be classified? — This represents kwashiorkor-type severe acute malnutrition, classified by the presence of bilateral pitting oedema regardless of weight-for-height z-score.",
+   "A child presents with generalised oedema, heavy proteinuria and low serum albumin. Which syndrome is present? — Nephrotic syndrome; the triad of generalised oedema, heavy proteinuria, and hypoalbuminaemia defines the condition.",
+   "A child develops cola-coloured urine, oedema and hypertension two weeks after a sore throat. What is the likely diagnosis? — Post-streptococcal acute glomerulonephritis; the latent period, haematuria, hypertension, and oedema are classic.",
+   "A 10 year old girl diagnosed to have rheumatic heart disease presents with difficulty in breathing, swollen legs and periorbital oedema. On examination, she has a gallop rhythm. What is the most likely diagnosis? — Acute-on-chronic cardiac failure secondary to rheumatic heart disease; the gallop rhythm, peripheral and periorbital oedema, and dyspnoea indicate decompensation.",
+   "A severely malnourished child is brought to the ward showing severe muscle wasting, loss of subcutaneous fat, and no bilateral pitting oedema. What is the most likely diagnosis? — Marasmus; this is severe acute malnutrition characterised by muscle and fat loss without oedema, contrasting with kwashiorkor.",
+   "An 18‑month‑old presents with bilateral pitting oedema, hair discoloration and relatively preserved weight. Which severe acute malnutrition type is most likely? — Kwashiorkor; the oedema, hair changes (flag sign), and preserved weight are characteristic, though weight may be low for height."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-23",
+  "checked": "2026-12-23"
+ }
 }

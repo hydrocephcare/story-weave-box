@@ -153,395 +153,368 @@
   "sections": [
    {
     "h": "Bedside: history and how to examine",
-    "p": "Focused history and a step‑wise physical exam allow you to narrow the differential before the chest X‑ray is even taken.",
+    "p": "A focused bedside assessment is the foundation of chest X-ray interpretation, especially where imaging is limited. In low-resource settings, a careful history and examination can often differentiate pneumonia from effusion or collapse before a radiograph is even available.",
     "b": [
-     "Onset, duration and progression of cough, dyspnoea, chest pain, fever or night sweats",
-     "Recent travel, exposure to TB, livestock, birds or asbestos",
-     "HIV status, diabetes, pregnancy, malnutrition, alcohol use",
-     "Medication history – especially antibiotics, diuretics, anticoagulants",
-     "Vaccination history – pneumococcal, influenza, COVID‑19",
-     "Occupational exposure – silica, coal, stone cutting",
-     "Recent immobilisation, surgery or leg swelling suggesting DVT"
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for chest wall asymmetry, use of accessory muscles, cyanosis, clubbing; a positive finding suggests chronic lung disease or hypoxaemia but cannot quantify severity"
-     },
-     {
-      "a": "Palpation – tactile fremitus",
-      "b": "Palpate mid‑clavicular line; increased fremitus indicates consolidation, decreased suggests pleural effusion or pneumothorax; cannot differentiate cause of consolidation"
-     },
-     {
-      "a": "Percussion",
-      "b": "Dullness over lung fields suggests fluid or consolidation; hyperresonance suggests air‑filled space; cannot distinguish fluid from solid mass"
-     },
-     {
-      "a": "Auscultation – breath sounds",
-      "b": "Crackles (rales) point to pneumonia or pulmonary oedema; bronchial breath sounds suggest consolidation; absent breath sounds suggest large effusion or pneumothorax; cannot assess size of effusion"
-     },
-     {
-      "a": "Percussion – shifting dullness",
-      "b": "Patient sits, percusses flanks; dullness shifts to dependent side indicating free pleural fluid; cannot quantify exact volume"
-     },
-     {
-      "a": "Percussion – egophony",
-      "b": "E‑to‑A change over consolidation; positive egophony supports pneumonia; not present in simple effusion"
-     }
+     "Ask about the onset and duration of fever, cough, and breathlessness; note whether symptoms are unilateral or bilateral.",
+     "Characterise the sputum: colour, volume, presence of blood, and whether it is foul-smelling (suggesting aspiration or abscess).",
+     "Identify risk factors: recent TB contact, HIV status, travel history, immobility (bedridden patients), occupational exposure to dust or smoke, and known heart disease.",
+     "Ask about the timing of symptoms relative to meals or posture (suggesting reflux or aspiration).",
+     "Examination step: Inspect the chest for symmetry of movement, scars, and respiratory pattern (use of accessory muscles).",
+     "Examination step: Palpate for tactile fremitus (vibration felt through the chest wall) – increased over consolidation, decreased over collapse or pneumothorax.",
+     "Examination step: Percuss the chest – note resonant (air),stony dull (fluid), or hyper-resonant (air trapping/collapse) notes; map the boundaries.",
+     "Examination step: Listen to breath sounds with a stethoscope – bronchial breathing, crackles (fine or coarse), wheeze, or absent sounds; document location and character.",
+     "Bedside test cannot tell you: the exact aetiology (bacterial vs TB vs fungal) or the precise extent of disease; imaging and laboratory tests remain essential for confirmation."
     ]
    },
    {
     "h": "Investigations and how to read them",
-    "p": "In low‑resource settings the chest X‑ray is central, but complementary tests refine the diagnosis and guide management.",
+    "p": "In the absence of a CT scan or advanced laboratory facilities, the chest X-ray and basic bedside investigations remain the cornerstone of diagnosis. Understanding how to systematically read the film and interpret simple tests is vital for the front-line clinician.",
     "b": [
-     "Chest X‑ray (PA preferred, AP if supine) – assess infiltrates, effusion, cardiothoracic ratio, mediastinal shift; meniscus sign with shift AWAY from fluid indicates large pleural effusion",
-     "Ultrasound of thorax – bedside detection of fluid, loculations, and guidance for thoracentesis; absence of lung sliding suggests pneumothorax",
-     "Full blood count – neutrophilia supports bacterial pneumonia; lymphocytosis may suggest TB or atypical infection",
-     "C‑reactive protein – elevated in bacterial infection; low in viral or TB but not definitive",
-     "Sputum microscopy and GeneXpert – detects Mycobacterium tuberculosis; positive result confirms TB",
-     "Serum electrolytes, urea, creatinine – assess renal function before diuretics or contrast",
-     "Arterial blood gas – PaO2/FiO2 ratio; <300 mmHg indicates moderate hypoxaemia; guide oxygen therapy",
-     "D‑dimer (age‑adjusted) – if > (age×10) ng/mL in patients >50 y with low pre‑test probability, proceed to CT pulmonary angiography; otherwise rule out PE",
-     "ECG – right‑axis deviation, S1Q3T3 pattern may suggest PE but not diagnostic",
-     "Echocardiography – assess cardiac size, function, pericardial effusion; EF <40 % supports heart failure as cause of cardiomegaly"
-    ],
-    "t": [
-     {
-      "a": "Chest X‑ray interpretation table",
-      "b": "Question: What is the radiographic pattern? Read: Consolidation = homogeneous opacity with air bronchograms; Effusion = meniscus sign, blunted costophrenic angle, mediastinal shift AWAY; Cardiomegaly = CTR >0.5; Pneumothorax = absent lung markings peripherally, visceral pleural line"
-     },
-     {
-      "a": "Ultrasound fluid index",
-      "b": "Question: Is there pleural fluid? Read: Anechoic space >1 cm depth confirms effusion; septations suggest empyema; absent sliding sign confirms pneumothorax"
-     },
-     {
-      "a": "Age‑adjusted D‑dimer",
-      "b": "Question: Is PE likely? Read: Calculate age×10 ng/mL; if result ≤ cutoff, PE unlikely; if > cutoff, obtain CT‑PA; if CT unavailable, consider V/Q scan or bedside echo"
-     },
-     {
-      "a": "GeneXpert MTB/RIF",
-      "b": "Question: Is TB present? Read: Positive MTB signal confirms TB; rifampicin resistance detected if present; if unavailable, use sputum smear and clinical picture"
-     }
+     "Chest X-ray: assess the four zones (apices, mid-zones, bases, costophrenic angles) for opacity, lucency, or shift; evaluate the heart size (cardiothoracic ratio) and the diaphragm contour.",
+     "CTR calculation: measure the maximal cardiac diameter and maximal thoracic diameter on the PA view; CTR = cardiac / thoracic. Normal ≤ 0.5; > 0.5 suggests cardiomegaly.",
+     "Pleural effusion: look for blunted costophrenic angles, meniscus sign, and fluid level; if large, note mediastinal shift away from the side of the effusion.",
+     "Pneumonia: look for focal or diffuse consolidation, air bronchograms, and patchy infiltrates; assess for pleural effusion as a complication.",
+     "Pneumothorax: look for a visceral pleural line with peripheral lung opacity (comet-tail artifacts) and absent lung markings peripheral to the line.",
+     "Bedside oxygen saturation: measures oxygenation but does not localise the lung lesion; a low reading in a patient with dyspnoea supports the need for supplemental oxygen and further investigation.",
+     "Bedside temperature and heart rate: fever and tachycardia point towards infection or sepsis; however, many patients with pulmonary embolism or large effusion may also be tachycardic.",
+     "When a test is unavailable: rely on the clinical picture and basic X-ray signs. If a large effusion or tension pneumothorax is suspected clinically but the film is equivocal, perform a diagnostic ultrasound or bedside echo if available; otherwise, refer for specialist review."
     ]
    },
    {
     "h": "Diagnosis, staging and severity",
-    "p": "Classification systems translate radiographic and clinical data into actionable stages for common chest‑X‑ray pathologies encountered in East Africa.",
+    "p": "Diagnosis is confirmed by integrating the history, examination findings, and chest X-ray appearances. Severity is stratified to guide urgency of treatment and referral, particularly in settings where ICU care is not immediately available.",
     "b": [
-     "Pneumonia – WHO severity: no danger signs (outpatient), one danger sign (inpatient), ≥2 danger signs or severe respiratory distress (ICU)",
-     "Pleural effusion – Light’s criteria (if thoracentesis possible): exudate if pleural/serum protein >0.5 or LDH >0.6; size grading: small <10 % hemithorax, moderate 10‑30 %, large >30 % or mediastinal shift"
-    ],
-    "t": [
-     {
-      "a": "Cardiomegaly severity",
-      "b": "CTR 0.5‑0.55 mild, 0.55‑0.6 moderate, >0.6 severe; correlate with NYHA class and need for diuretics"
-     },
-     {
-      "a": "Pulmonary oedema radiographic score (RALE)",
-      "b": "Score each lung 0‑4 based on alveolar infiltrates; total 0‑8; >4 indicates severe oedema requiring aggressive diuresis"
-     }
+     "Pneumonia severity: use the CURB-65 score (Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 30, Blood pressure < 90/60). Score 0–1: treat as outpatient; 2–3: consider short-stay or high-flow oxygen; 4–5: severe, require hospital/ICU admission.",
+     "TB staging: a primary complex may be asymptomatic; post-primary (reactivation) TB typically shows upper lobe cavitation or infiltrates with possible pleural effusion. Sputum smear and Xpert MTB/RIF are the diagnostic gold standard.",
+     "Heart failure severity: Class I (no limitation on activity), Class II (mild limitation, comfortable at rest, symptoms with ordinary activity), Class III (marked limitation, symptoms at less than ordinary activity), Class IV (symptoms at rest). CTR > 0.6 with peripheral oedema often indicates decompensated failure.",
+     "Effusion severity: small effusions may be asymptomatic; moderate to large effusions cause dyspnoea and blunted costophrenic angles. If the effusion is tense, there may be mediastinal shift and tracheal deviation away from the side of the effusion.",
+     "Consolidation vs collapse: consolidation (pneumonia) typically shows air bronchograms and does not shift the mediastinum; collapse (atelectasis) often causes mediastinal shift towards the affected side and may produce air bronchograms if the bronchus is patent.",
+     "Empyema suspicion: progressive infiltrates despite adequate antibiotics, associated fever and toxicity, and ultrasound showing septations or loculations. Requires drainage in addition to antibiotics.",
+     "Radiographic resolution: repeat CXR 4–6 weeks after treatment of pneumonia or effusion to confirm clearance; persistent opacities may suggest unresolved infection, fibrosis, or malignancy."
     ]
    },
    {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic each other on a chest X‑ray; systematic comparison prevents misdiagnosis.",
+    "h": "Look-alike conditions",
+    "p": "Several conditions can mimic the radiographic features of common diseases on a chest X-ray. A systematic differential is essential to avoid misdiagnosis and inappropriate treatment, especially where confirmatory tests are limited.",
     "b": [
-     "Pleural effusion vs. massive consolidation – both cause opacity; effusion shows meniscus sign and loss of peripheral markings, shift AWAY; consolidation shows air bronchograms, no shift",
-     "Cardiomegaly vs. pericardial effusion – both enlarge silhouette; pericardial effusion gives ‘water‑bottle’ shape, sharp cardiac borders, may have pulsus paradoxus; cardiomegaly shows smooth enlargement, CTR >0.5",
-     "Pulmonary TB vs. lung cancer – upper‑lobe cavitary lesion; TB often thin wall, irregular margins, associated lymphadenopathy; cancer tends to have thicker wall, mass effect, may have hilar enlargement"
-    ],
-    "t": [
-     {
-      "a": "Effusion vs. consolidation",
-      "b": "Points to effusion: blunted costophrenic angle, meniscus sign, mediastinal shift AWAY; Points to consolidation: air bronchograms, preserved lung markings, no shift"
-     },
-     {
-      "a": "Cardiomegaly vs. pericardial effusion",
-      "b": "Points to cardiomegaly: CTR >0.5, smooth cardiac silhouette, pulmonary venous congestion; Points to pericardial effusion: globular ‘water‑bottle’ silhouette, clear lung fields, possible electrical alternans on ECG"
-     }
+     "Lung collapse (atelectasis): may present as a white opacity with mediastinal shift towards the opacity; differentiate from consolidation by the presence of volume loss and tracheal deviation.",
+     "Pleural thickening: often post-TB or asbestos-related; appears as a linear opacity along the chest wall, may restrict lung expansion but typically does not cause air bronchograms.",
+     "Pulmonary oedema: typically shows bat-wing (perihilar) opacities, Kerley B lines (interlobular septal thickening), and cephalisation of vessels; differs from pneumonia by the bilateral, symmetric distribution and presence of cardiomegaly.",
+     "Foreign body aspiration: may cause localized hyperinflation, atelectasis, or an air-fluid level depending on the timing; history of choking episode is a key clue.",
+     "Lung cancer: a new solitary opacity, especially in a smoker, with possible mediastinal lymphadenopathy; differentiate from infection by lack of response to antibiotics and presence of weight loss or haemoptysis.",
+     "Tuberculous pleurisy: exudative pleural effusion with low glucose and high adenosine deaminase; CXR may show pleural thickening or basal infiltrates; differentiate from parapneumonic effusion by the chronicity and associated systemic TB symptoms.",
+     "Empyema vs parapneumonic effusion: both cause blunted costophrenic angles; empyema typically has higher fever, toxic appearance, and fluid with low pH and high neutrophils on aspiration."
     ]
    },
    {
     "h": "Management step by step",
-    "p": "A systematic ladder ensures the most urgent problems are addressed first, then definitive therapy, monitoring, and timely escalation or referral.",
+    "p": "A systematic approach ensures no critical step is missed, especially in low-resource settings where imaging and lab support may be limited.",
     "b": [
-     "2. Identify the radiographic abnormality that explains the clinical picture (e.g., large effusion, consolidation, cardiomegaly).",
-     "3. Initiate empiric therapy based on the most likely cause: pneumonia → β‑lactam ± macrolide; heart failure → loop diuretic, ACE‑I, β‑blocker; empyema → chest tube drainage plus antibiotics.",
-     "4. Obtain targeted investigations (sputum microscopy, Gene‑Xpert, ECG, BNP, renal function) to confirm aetiology and guide definitive drugs.",
-     "5. Monitor response: clinical (fever, dyspnoea, urine output), radiographic (repeat CXR 4‑6 weeks for pneumonia/effusion), and laboratory (CRP, electrolytes).",
-     "6. Escalate if no improvement in 48‑72 h, if respiratory distress worsens, or if new signs appear (e.g., mediastinal shift, hypotension).",
-     "7. Refer to higher‑level centre for thoracentesis, video‑assisted thoracoscopy, or intensive care when large tension physiology, massive effusion, or refractory heart failure is present."
-    ],
-    "t": []
+     "First things first: Assess airway, breathing, and circulation. Give high-flow oxygen if saturations are below 90% or the patient is breathless. Treat tension physiology (large air leak or massive effusion) with immediate needle decompression or large-bore chest drain before investigating further.",
+     "Definitive treatment: Target the underlying cause. For bacterial pneumonia, start empiric antibiotics covering the likely organisms (e.g., amoxicillin‑clavulanate or a respiratory fluoroquinolone) after taking sputum samples. For TB-related infiltrates, start a standard 6‑month regimen of isoniazid, rifampicin, pyrazinamide and ethambutol. For heart failure with CTR > 0.6, opti",
+     "Monitoring: Repeat a portable CXR within 48–72 hours of starting treatment to check for clinical improvement or worsening. Monitor vital signs, oxygen saturation, and if on diuretics, monitor urine output and serum electrolytes (especially potassium). Check sputum or blood cultures if available and results will change management.",
+     "When to escalate or refer: Failure to improve after 48–72 hours of appropriate antibiotics, development of new fever, rising white cell count, or increasing opacity suggests empyema, abscess, or drug‑resistant disease and requires escalation to IV antibiotics or surgical review. Large or tense effusions causing hemodynamic compromise need urgent intercostal drain insertion. Any"
+    ]
    },
    {
     "h": "Drug effects and what to do",
-    "p": "Awareness of common adverse effects and interactions prevents harm and allows rapid correction.",
+    "p": "Understanding pharmacology helps choose the right agent and avoid harmful interactions, particularly when polypharmacy is common in chronic disease.",
     "b": [
-     "β‑lactam antibiotics – may cause rash or diarrhoea; stop if severe allergic reaction, switch to a non‑β‑lactam.",
-     "Macrolides – risk of QT prolongation; avoid with known arrhythmia or concurrent fluoroquinolones.",
-     "Loop diuretics – can cause hypokalaemia and renal impairment; monitor electrolytes and renal function, replace potassium if low.",
-     "ACE inhibitors – may cause cough or angio‑edema; discontinue if angio‑edema develops, consider ARB.",
-     "Spironolactone – hyperkalaemia risk, especially with renal failure; check potassium, avoid if eGFR <30 mL/min.",
-     "Corticosteroids (for severe asthma or COPD exacerbation) – hyperglycaemia, infection risk; monitor glucose and watch for secondary infection."
-    ],
-    "t": []
+     "Beta‑lactam antibiotics (e.g., amoxicillin‑clavulanate) work by inhibiting bacterial cell‑wall synthesis. Important adverse effect: type‑I hypersensitivity (rash, anaphylaxis). Avoid in patients with documented severe IgE‑mediated penicillin allergy. Drug interaction: probenecid can increase serum levels by reducing renal secretion.",
+     "Macrolides (e.g., azithromycin) inhibit bacterial protein synthesis. Important adverse effect: QT‑interval prolongation and hepatotoxicity. Avoid combining with other QT‑prolonging drugs (e.g., certain antifungals, antiarrhythmics) in patients with baseline QT prolongation. Use with caution in hepatic impairment.",
+     "Loop diuretics (e.g., furosemide) promote sodium and water excretion. Important adverse effect: electrolyte loss (hypokalaemia, hypomagnesaemia) and ototoxicity at high doses. Interaction: avoid combining with ACE‑I without monitoring potassium; the combination can unmask renal impairment. Use cautiously in anuria.",
+     "ACE‑inhibitors (e.g., ramipril) block conversion of angiotensin I to II, causing vasodilation and reducing aldosterone. Important adverse effect: first‑dose hypotension and raised serum potassium. Interaction: avoid combining with potassium‑sparing diuretics (e.g., spironolactone) without close monitoring of serum potassium, as hyperkalaemia may result.",
+     "Corticosteroids (e.g., prednisone) suppress inflammation and immune response. Important adverse effect: hyperglycaemia, fluid retention, and increased susceptibility to infection. Contraindicated as routine treatment for simple pneumonia; only use in specific inflammatory conditions (e.g., severe CAP with high inflammatory markers under specialist guidance)."
+    ]
    },
    {
     "h": "Complications and when to escalate",
-    "p": "Recognise early signs of deterioration to trigger higher‑level care.",
+    "p": "Recognising complications early allows timely intervention and prevents mortality, especially in resource‑limited settings where delayed care is common.",
     "b": [
-     "Progressive dyspnoea with rising respiratory rate >30/min and use of accessory muscles – consider tension pneumothorax or large effusion; urgent decompression or thoracentesis.",
-     "New hypotension (SBP <90 mmHg) with mediastinal shift – suggests tension physiology; immediate needle thoracostomy.",
-     "Persistent fever >48 h despite appropriate antibiotics – evaluate for empyema, resistant organism, or TB; obtain pleural fluid analysis.",
-     "Worsening oedema, rising BNP, and CTR >0.6 after diuretics – consider refractory heart failure; arrange transfer for inotropic support.",
-     "Development of haemoptysis with cavitary lesion – rule out TB or necrotising infection; arrange bronchoscopy and possible isolation."
-    ],
-    "t": []
+     "Empyema and lung abscess: Progressive consolidation despite appropriate antibiotics, new‑onset fever, or rising inflammatory markers suggest pus formation. Requires imaging‑guided drain or surgical referral.",
+     "Respiratory failure: Persistent hypoxia (SpO₂ < 90% on oxygen), rising CO₂, or altered consciousness indicates the need for high‑flow nasal cannula or mechanical ventilation. In low‑resource settings, this may require transfer to a higher‑level hospital.",
+     "Tension physiology: A large pleural effusion or pneumothorax can shift the mediastinum and compromise venous return, causing hypotension and tracheal deviation. Immediate large‑bore drain or needle decompression is life‑saving.",
+     "Drug‑induced harm: Hepatotoxicity from anti‑TB drugs, QT prolongation from antibiotics, or renal failure from contrast or nephrotoxic antibiotics. Monitor liver enzymes, ECG, and creatinine as indicated.",
+     "Failure to resolve: Infiltrates that persist beyond 4–6 weeks despite treatment raise suspicion for TB, fungal infection, or underlying malignancy and warrant specialist investigation."
+    ]
    },
    {
     "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and contextual factors modify presentation, investigations and treatment choices.",
+    "p": "Patient-specific factors alter disease presentation, interpretation of the CXR, and choice of treatment. Being aware of these ensures safer clinical decision‑making.",
     "b": [
-     "HIV – higher risk of TB, atypical pneumonia, and opportunistic infections; obtain Gene‑Xpert and consider broader antimicrobial coverage.",
-     "Malnutrition – blunted fever and leukocytosis; use clinical judgment and lower threshold for imaging repeat.",
-     "Pregnancy – avoid ionising radiation when possible; use AP supine film only if essential, shield abdomen, and prefer ultrasound for effusion.",
-     "Diabetes – predisposes to severe bacterial pneumonia and fungal infection; monitor glucose closely when steroids are used.",
-     "Alcohol abuse – risk of aspiration pneumonia; consider anaerobic coverage and assess liver function before hepatotoxic drugs.",
-     "Renal failure – limit nephrotoxic antibiotics, adjust diuretic dosing, avoid contrast CT unless essential.",
-     "Liver failure – avoid acetaminophen overdose, adjust dosing of drugs metabolised hepatically, monitor coagulation.",
-     "Extreme ages – infants have higher heart rates and different normal CTR; elderly may have reduced cough reflex and atypical presentations."
-    ],
-    "t": []
+     "HIV infection: Impairs immune control of TB and opportunistic infections. CXR may show atypical patterns (e.g., lower‑zone predominance, cavitation). Treatment may require longer courses and prophylaxis for PCP. Always ask about HIV status; a CD4 count < 200 cells/µL changes preventive strategies.",
+     "TB and malnutrition: Underweight or marasmic patients have reduced respiratory reserve. TB can present with minimal CXR changes in severely immunocompromised hosts. Nutritional support is part of TB treatment. Look for apical infiltrates and cavitation, but be aware that HIV may alter these signs.",
+     "Pregnancy: Physiological changes increase oxygen consumption and shift the diaphragm upward. CXR must be interpreted with gestation‑adjusted norms. Shield the fetus with lead apron if possible; a single PA view delivers a low dose but is generally considered safe when clinically indicated.",
+     "Diabetes mellitus: Impairs immune function and wound healing. Increases risk of severe pneumonia and complicated empyema. Monitor for atypical organisms (e.g., Gram‑negative) and ensure good glycaemic control during treatment.",
+     "Renal or liver failure: Alters drug clearance. Loop diuretics and ACE‑I require dose adjustment and careful potassium monitoring. Avoid NSAIDs in renal failure. In liver disease, avoid macrolides if bilirubin is markedly raised.",
+     "Drugs and herbal remedies: Traditional herbs may interact with prescribed medications (e.g., St. John’s wort inducing CYP450 and reducing drug levels). Always review the patient’s full medication list, including over‑the‑counter and herbal products.",
+     "Alcohol excess: Causes malnutrition, liver disease, and impaired cough reflex. Increases risk of aspiration pneumonia. Management should address alcohol dependence alongside antimicrobial treatment.",
+     "Age extremes: In the elderly, pneumonia may present without fever or crackles (silent pneumonia); rely on new confusion or functional decline. In children, tachypnea and chest indrawing are key signs; CXR may show more diffuse disease than expected for the clinical severity."
+    ]
    },
    {
     "h": "Special groups",
-    "p": "Tailor assessment and management to the physiological and resource constraints of each population.",
+    "p": "Tailoring approach to specific populations improves outcomes and avoids harm.",
     "b": [
-     "Children – use age‑appropriate CXR positioning; look for primary TB hilar lymphadenopathy; dosing of antibiotics follows weight‑based guidelines; avoid radiation excess.",
-     "Pregnant women – prioritize bedside ultrasound for effusion; give β‑lactam antibiotics (penicillins, cephalosporins) which are safe; avoid tetracyclines and fluoroquinolones.",
-     "Elderly – expect co‑existing cardiac enlargement; start low‑dose diuretics cautiously; watch for delirium with hypoxia.",
-     "People with HIV – screen for TB with sputum Gene‑Xpert regardless of CXR; consider prophylactic cotrimoxazole; monitor for drug‑drug interactions with antiretrovirals.",
-     "Low‑resource settings – when CXR unavailable, rely on clinical signs (dullness, egophony, crackles) and bedside ultrasound; use WHO‑recommended antibiotic regimens; arrange referral for thoracentesis if large effusion suspected."
-    ],
-    "t": []
+     "Children: Dose‑weighted antibiotics; amoxicillin‑clavulanate is first‑line for typical pneumonia. Watch for fast breathing (> 50/min in < 2 months, > 40/min in 2‑12 months) and chest indrawing. BCG vaccine scar may be used as an epidemiological clue for TB exposure but is not diagnostic.",
+     "Pregnancy: Safe antibiotics include penicillins and cephalosporins. Avoid tetracyclines (affect fetal bone) and fluoroquinolones (joint cartilage risk). CXR should only be done if benefits outweigh radiation risk; AP view reduces scatter to the abdomen. Fetal monitoring is advised if treatment alters physiology.",
+     "The elderly: Increased susceptibility to complications (empyema, respiratory failure). Atypical presentation (confusion, falls). Pneumococcal vaccine (PPSV23) is recommended for those > 65. Screen for comorbidities (COPD, heart failure) that modify CXR appearance and treatment.",
+     "People with HIV: Co‑infection with TB is common; isoniazid preventive therapy (IPT) should be offered if CD4 > 200. Prophylaxis for PCP (co‑trimoxazole) if CD4 < 200. CXR may show basal predominance or cavitation; sputum GeneXpert is preferred over microscopy. Antiretroviral therapy should be started within 2 weeks of TB treatment if CD4 < 50.",
+     "Low‑resource settings: Where microscopy is unavailable, use Xpert MTB/RIF or line‑probe assays if budget allows. Empiric TB treatment can be started clinically if two of: weight loss, night sweats, fever, and CXR consistent with TB. Ensure infection‑control measures (ventilation, masks) to reduce transmission. Follow‑up CXR at 2 and 5 months to document treatment response."
+    ]
    }
   ],
   "facts": [
-   "CTR ≤ 0.5 normal; >0.5 suggests cardiomegaly; >0.6 strongly indicates pathology.",
-   "Age‑adjusted D‑dimer cut‑off = age × 10 ng/mL for patients >50 yr.",
-   "Target SpO2 ≥ 90% (≥88‑92% in COPD) for hypoxaemia management.",
-   "Meniscus‑shaped opacity with blunted costophrenic angle indicates pleural effusion; large effusion shifts mediastinum AWAY.",
-   "Air bronchograms within a homogeneous opacity point to consolidation (pneumonia).",
-   "Four to six anterior ribs visible above diaphragm confirms adequate inspiratory effort.",
-   "In supine CXR, fluid layers posteriorly; the “fluid level” or “costophrenic angle obliteration” may still be seen.",
-   "Empyema suggested by persistent loculated fluid with split pleura sign on CT after failed antibiotics."
+   "CTR normal is 0.50 or less; > 0.50 suggests cardiomegaly.",
+   "Pneumonia: fever, cough, focal crackles, and new infiltrate on CXR.",
+   "Pleural effusion: blunted costophrenic angle; meniscus sign; mediastinal shift away from side of fluid.",
+   "Consolidation: opacification with preserved bronchovascular markings; air bronchograms may be present.",
+   "Lung collapse (atelectasis): volume loss; mediastinal shift toward the opacity; fissural lines straightened.",
+   "Empyema: progressive infiltrates despite adequate antibiotics; pleural fluid pH < 7.20.",
+   "Decompensated heart failure: CTR > 0.60 with peripheral oedema; Kerley B lines; cephalisation of vessels.",
+   "Tension pneumothorax: mediastinal shift away from the side of air; absent lung markings peripherally; tracheal deviation.",
+   "Avoid loop diuretics in anuria or severe kidney failure without renal replacement therapy.",
+   "Avoid combining ACE inhibitors with potassium-sparing diuretics without close monitoring of serum potassium."
   ],
   "mnemonics": [
    {
     "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line TB regimen."
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Ensures effective treatment of tuberculosis."
    },
    {
-    "n": "VINDICATE",
-    "t": "Vascular, Infectious, Neoplastic, Degenerative, Iatrogenic, Congenital, Autoimmune, Trauma, Endocrine – systematic differential for CXR abnormalities."
+    "n": "WHISTLE",
+    "t": "Signs of tension pneumothorax: Wind (tracheal deviation), Hyperresonance, Inequality of breath sounds, Shock, Tachycardia, Lungs collapsed, Expanding pulse."
+   },
+   {
+    "n": "SMOG",
+    "t": "Pneumonia severity warning signs: S putum purulence, M altered mental status, O oxygen requirement > 2L/min, G age > 65 years."
    }
   ],
   "vivas": [
    {
-    "q": "Define the cardiothoracic ratio and its clinical significance.",
-    "a": "CTR is the maximal horizontal cardiac diameter divided by maximal thoracic diameter on a PA film; ≤0.5 is normal, >0.5 suggests enlargement, >0.6 indicates likely heart failure or pericardial disease.",
+    "q": "A 65-year-old presents with fever, cough, and right-sided dullness on percussion. What is the next radiograph finding you would expect?",
+    "a": "New right-sided consolidation or infiltrate; may also see blunted costophrenic angle if associated effusion.",
     "hot": true
    },
    {
-    "q": "What is the next step after a normal AP chest X‑ray in a young adult with suspected pulmonary embolism?",
-    "a": "Proceed to a CT pulmonary angiogram if D‑dimer is elevated (age‑adjusted) or use bedside ultrasound for right‑heart strain when CT unavailable.",
+    "q": "A patient’s CXR shows a unilateral white-out with mediastinal shift to the opposite side. What is the most likely diagnosis?",
+    "a": "Large pleural effusion on the affected side; the shift occurs away from the fluid.",
     "hot": true
    },
    {
-    "q": "Explain why a large pleural effusion shifts the mediastinum away from the side of the fluid.",
-    "a": "The accumulating fluid exerts pressure, pushing the lung and mediastinal structures toward the opposite hemithorax; this is a key sign distinguishing effusion from collapse.",
+    "q": "You see a meniscus-shaped opacity with the mediastinum shifted toward the opacity. What alternative diagnosis should you consider?",
+    "a": "Lung collapse (atelectasis) on the side of the opacity; the shift is toward the collapsed lung.",
     "hot": true
    },
    {
-    "q": "How does an AP film in a bedridden child limit interpretation of heart size?",
-    "a": "AP projection magnifies the heart, overestimates CTR, and may hide posterior effusions; PA film is preferred for accurate size assessment."
+    "q": "In a bedridden child with suspected pneumonia, only an AP film is available. What limitation does this impose on interpretation?",
+    "a": "Heart size cannot be accurately measured; the film may underestimate the size of pleural effusion; PA view is preferred for comparison.",
+    "hot": true
    },
    {
-    "q": "A 67‑year‑old man with chronic cough shows left upper lobe changes. Which anatomical feature is unique to the left upper lobe?",
-    "a": "The left upper lobe has the lingula, a tongue‑like extension of the upper lobe that corresponds to the right middle lobe.",
+    "q": "A patient with known rheumatic heart disease has a CTR of 0.58. What does this tell you and what follow-up is indicated?",
+    "a": "Mild cardiomegaly is present; investigate for decompensated heart failure or active valve disease; repeat CXR in 6–12 months or if symptoms change.",
+    "hot": true
+   },
+   {
+    "q": "Why might a supine chest X-ray miss a moderate pleural effusion and what sign can still be seen?",
+    "a": "Gravity-dependent fluid may not blunted costophrenic angles; the dependent lung may show opacification or loss of diaphragmatic silhouette.",
+    "hot": true
+   },
+   {
+    "q": "A smoker over 50 has a new peripheral opacity on CXR. What follow-up is recommended?",
+    "a": "Urgent exclusion of lung cancer with CT chest; correlate with clinical history and risk factors.",
+    "hot": true
+   },
+   {
+    "q": "What radiographic feature distinguishes pulmonary oedema from pneumonia?",
+    "a": "Pulmonary oedema typically shows bilateral Kerley B lines, cephalisation of vessels, and perihilar bat-wing opacities; pneumonia is often focal with air bronchograms.",
+    "hot": true
+   },
+   {
+    "q": "A 58-year-old postoperative patient develops tachypnea, hypoxia, and diffuse infiltrates on chest X-ray on day 3. Which diagnosis is most likely?",
+    "a": "Postoperative atelectasis or early pneumonia; consider pulmonary embolism if risk factors are present.",
     "past": true
    },
    {
-    "q": "A 25‑year‑old woman with sudden dyspnoea, pleuritic pain and normal CXR – what is the most appropriate next diagnostic step?",
-    "a": "Obtain a CT pulmonary angiogram after confirming an elevated age‑adjusted D‑dimer; if CT unavailable, perform a ventilation‑perfusion scan.",
+    "q": "A 70-year-old with longstanding hypertension has a chest X-ray showing a prominent right-side basal dullness. Percussion confirms a dull area extending from the right sternum to the mid-axillary line. Which diagnosis is most likely?",
+    "a": "Right-sided pleural effusion, likely due to heart failure secondary to chronic hypertension.",
     "past": true
    },
    {
-    "q": "Describe the radiographic appearance of silicosis in a stone cutter.",
-    "a": "Multiple small rounded opacities in upper zones with eggshell calcification of hilar lymph nodes; indicates chronic silica exposure.",
+    "q": "A 55-year-old woman with known COPD presents with sudden pleuritic chest pain and dyspnea. Chest X-ray shows a new lucent line without lung markings peripherally. What is the next best step?",
+    "a": "Diagnose spontaneous pneumothorax; arrange chest tube insertion if large or symptomatic.",
     "past": true
    },
    {
-    "q": "What condition is suggested by diffuse ground‑glass opacities after hay exposure and BAL lymphocytosis?",
-    "a": "Hypersensitivity pneumonitis (farmer’s lung) – immune‑mediated reaction to inhaled organic antigens.",
+    "q": "A 58-year-old man with COPD presents with a new fever, pleuritic chest pain, and a right-sided pleural effusion on chest X-ray. Thoracentesis yields exudative fluid with low pH. Which organism is most likely responsible?",
+    "a": "Empyema usually caused by Streptococcus pneumoniae or Mycobacterium tuberculosis; low pH suggests anaerobic infection.",
     "past": true
    },
    {
-    "q": "How is a positive tuberculin test with normal CXR and no symptoms classified?",
-    "a": "Latent tuberculosis infection – requires treatment to prevent progression.",
+    "q": "A 58-year-old woman with COPD presents with fever, increased sputum purulence, and a new infiltrate on chest X-ray. Sputum culture grows Haemophilus influenzae resistant to ampicillin. Which antibiotic regimen is most appropriate?",
+    "a": "Use a beta-lactam/beta-lactamase inhibitor or a respiratory fluoroquinolone; avoid ampicillin due to resistance.",
     "past": true
    },
    {
-    "q": "Which CXR finding is most consistent with primary TB in a 3‑year‑old child?",
-    "a": "Hilar or mediastinal lymphadenopathy with possible segmental collapse (Ghon focus) and over‑inflated lung fields.",
+    "q": "A 70-year-old man with COPD presents with new onset fever, productive cough, and a chest X-ray showing a cavitary lesion in the right upper lobe. Sputum culture grows Mycobacterium avium complex. Which host factor predisposed him?",
+    "a": "Advanced COPD and prior lung damage predispose to nontuberculous mycobacterial infection.",
     "past": true
    },
    {
-    "q": "A cavitary lesion with air‑fluid level in the right upper lobe – likely etiology?",
-    "a": "Tuberculous cavity with secondary infection (empyema) or lung abscess; in TB‑endemic areas, TB is most likely.",
+    "q": "A 28-year-old man with sickle cell disease presents with acute chest pain and dyspnea. Chest X-ray shows a new infiltrate. Which pathophysiologic mechanism most likely explains the pulmonary findings?",
+    "a": "Sickling of red blood cells in pulmonary vasculature causing infarction and inflammation (acute chest syndrome).",
     "past": true
    },
    {
-    "q": "What technical quality does counting five to six anterior ribs above the diaphragm verify?",
-    "a": "Adequate inspiratory effort (≥90% maximal inspiration) ensuring sufficient lung expansion for interpretation.",
+    "q": "A 68-year-old man presents with progressive dyspnea; chest X-ray shows diffuse interstitial infiltrates. Lung biopsy reveals honey-combing with fibroblastic foci. Which cytokine is most implicated in this fibrotic process?",
+    "a": "Transforming growth factor-beta (TGF-β) drives fibroblast proliferation and extracellular matrix deposition in idiopathic pulmonary fibrosis.",
     "past": true
-   },
-   {
-    "q": "List the steps to assess image quality before interpreting a chest X‑ray.",
-    "a": "Check patient identification, film orientation, exposure (no over‑/under‑penetration), inspiratory depth (≥5 ribs), rotation (spine central), and presence of artefacts."
-   },
-   {
-    "q": "Differentiate consolidation from lung collapse on CXR.",
-    "a": "Consolidation shows homogeneous opacity with air bronchograms; collapse shows volume loss, tracheal shift toward the opacity, and elevation of the diaphragm."
-   },
-   {
-    "q": "Key radiographic signs of pleural effusion.",
-    "a": "Blunted costophrenic angle, meniscus sign, loss of peripheral lung markings, mediastinal shift away if large, and possible fluid level in supine film."
-   },
-   {
-    "q": "Outline the ABCDE systematic approach to chest X‑ray interpretation.",
-    "a": "A‑Airways (trachea, carina), B‑Breast shadow, C‑Cardiac silhouette/CTR, D‑Diaphragm (position, costophrenic angles), E‑Edges/Extrathoracic structures (ribs, clavicles, soft tissues). Each step narrows differential."
    }
   ],
   "mcqs": [
    {
-    "q": "A 70‑year‑old with known heart failure presents with dyspnoea. CXR shows CTR 0.62, bilateral Kerley B lines, and blunted costophrenic angles. What is the most likely primary diagnosis?",
+    "q": "A 65-year-old man with fever, cough, and right basal consolidation on CXR. Which finding would most strongly suggest empyema rather than simple parapneumonic effusion?",
     "o": [
-     "Congestive heart failure",
-     "Pulmonary embolism",
-     "Pneumonia",
-     "Pleural effusion"
-    ],
-    "a": 0,
-    "e": "CTR >0.6, Kerley B lines and bilateral blunting are classic for pulmonary oedema from heart failure."
-   },
-   {
-    "q": "Which of the following is NOT a typical feature of tuberculosis on a PA chest X‑ray?",
-    "o": [
-     "Upper‑zone cavitation",
-     "Miliary nodules",
-     "Eggshell calcification of hilar nodes",
-     "Ghon focus with hilar adenopathy"
-    ],
-    "a": 2,
-    "e": "Eggshell calcification is characteristic of silicosis, not TB."
-   },
-   {
-    "q": "A patient with COPD has an SpO2 of 89% on room air. What is the appropriate oxygen target?",
-    "o": [
-     "≥ 92%",
-     "≥ 88‑92%",
-     "≥ 90%",
-     "≥ 95%"
+     "A. Blunted costophrenic angle",
+     "B. Pleural fluid pH < 7.20",
+     "C. Opacification of the entire hemithorax",
+     "D. Kerley B lines"
     ],
     "a": 1,
-    "e": "COPD patients are targeted to 88‑92% to avoid CO₂ retention."
+    "e": "A pleural fluid pH below 7.20 is a key biochemical indicator of empyema, distinguishing it from a simple parapneumonic effusion."
    },
    {
-    "q": "Which bedside test can reliably differentiate pleural effusion from lung consolidation?",
+    "q": "A patient with suspected tension pneumothorax is hypotensive with tracheal deviation away from the affected side. What is the immediate management?",
     "o": [
-     "Percussion dullness",
-     "Auscultation of bronchial breath sounds",
-     "Chest wall expansion symmetry",
-     "None – imaging required"
+     "A. High-flow oxygen",
+     "B. Needle decompression followed by chest tube insertion",
+     "C. Administration of IV furosemide",
+     "D. Urgent chest physiotherapy"
     ],
-    "a": 3,
-    "e": "Physical exam cannot definitively distinguish; imaging is needed."
+    "a": 1,
+    "e": "Needle decompression relieves the tension physiology immediately, followed by definitive chest tube drainage."
    },
    {
-    "q": "A 45‑year‑old stone cutter’s CXR shows upper‑zone nodules and eggshell hilar calcification. Which occupational disease is most likely?",
+    "q": "Which of the following CXR findings is most characteristic of pulmonary oedema?",
     "o": [
-     "Asbestosis",
-     "Coal worker’s pneumoconiosis",
-     "Silicosis",
-     "Berylliosis"
+     "A. Focal consolidation with air bronchograms",
+     "B. Bilateral Kerley B lines and cephalisation of vessels",
+     "C. Unilateral blunted costophrenic angle",
+     "D. Lucent peripheral line without lung markings"
     ],
-    "a": 2,
-    "e": "Eggshell calcification of hilar nodes with upper‑zone nodules is classic silicosis."
+    "a": 1,
+    "e": "Kerley B lines and cephalisation are classic radiographic signs of interstitial pulmonary oedema."
+   },
+   {
+    "q": "A 50-year-old smoker has a new 2 cm peripheral opacity on CXR. What is the most appropriate next step?",
+    "o": [
+     "A. Repeat CXR in 6 months",
+     "B. CT chest with contrast",
+     "C. Empiric antibiotics for pneumonia",
+     "D. Bronchoscopy immediately"
+    ],
+    "a": 1,
+    "e": "Given the smoking history and age, a CT scan is required to exclude lung cancer before proceeding to biopsy."
+   },
+   {
+    "q": "A patient with known rheumatoid arthritis presents with shortness of breath. CXR shows bilateral apical fibrosis and upper lobe volume loss. What complication should you suspect?",
+    "o": [
+     "A. Pulmonary hypertension",
+     "B. Rheumatoid lung disease with fibrosis",
+     "C. Congestive heart failure",
+     "D. Bronchiectasis"
+    ],
+    "a": 1,
+    "e": "Rheumatoid arthritis can cause interstitial lung disease with apical fibrosis and volume loss; this pattern is characteristic."
+   },
+   {
+    "q": "Which of the following is an absolute contraindication to ACE inhibitor therapy?",
+    "o": [
+     "A. History of mild asthma",
+     "B. Bilateral renal artery stenosis",
+     "C. Well-controlled hypertension",
+     "D. History of allergic rhinitis"
+    ],
+    "a": 1,
+    "e": "Bilateral renal artery stenosis can precipitate acute kidney injury when ACE inhibitors reduce glomerular filtration pressure."
+   },
+   {
+    "q": "A 70-year-old woman with COPD is started on high-dose inhaled corticosteroids. Which complication should be monitored for?",
+    "o": [
+     "A. Osteoporosis and cataracts",
+     "B. Hyperkalemia",
+     "C. Tachycardia",
+     "D. Hypotension"
+    ],
+    "a": 0,
+    "e": "Systemic effects of high-dose ICS include increased risk of osteoporosis and cataracts with long-term use."
    }
   ],
   "cases": [
    {
-    "v": "A 58‑year‑old man with known rheumatic heart disease presents with worsening dyspnoea, peripheral oedema and orthopnoea. CXR (PA) shows CTR 0.58, bilateral pleural effusions, and Kerley B lines.",
+    "v": "A 58-year-old postoperative man develops tachypnea, hypoxia, and diffuse infiltrates on chest X-ray on day 3 after abdominal surgery.",
     "qs": [
      {
-      "q": "What is the most likely primary pathology?",
-      "a": "Decompensated left‑sided heart failure with secondary pleural effusions."
+      "q": "What is the most likely diagnosis?",
+      "a": "Postoperative atelectasis or early pneumonia; consider pulmonary embolism if risk factors are present."
      },
      {
-      "q": "What radiographic feature helps differentiate the effusions from pulmonary oedema?",
-      "a": "Blunted costophrenic angles with meniscus sign indicate effusion; Kerley B lines and perihilar haze suggest interstitial oedema."
+      "q": "Which investigation would help differentiate atelectasis from pneumonia?",
+      "a": "Blood cultures and sputum Gram stain; CT chest if diagnosis remains uncertain."
+     },
+     {
+      "q": "What is the initial management step?",
+      "a": "Encourage deep breathing and incentive spirometry; treat underlying cause (antibiotics if pneumonia confirmed)."
      }
     ]
    },
    {
-    "v": "A 22‑year‑old woman presents with sudden pleuritic chest pain, dyspnoea, and unilateral leg swelling. CXR (AP) is normal. D‑dimer is 620 ng/mL (age‑adjusted cut‑off 440 ng/mL).",
+    "v": "A 70-year-old woman with known rheumatic heart disease presents with increasing dyspnoea, orthopnoea, and a chest X-ray showing cardiothoracic ratio of 0.62 with peripheral cephalisation of vessels.",
     "qs": [
      {
-      "q": "What is the next diagnostic investigation?",
-      "a": "CT pulmonary angiography to confirm or exclude pulmonary embolism."
+      "q": "What does a CTR of 0.62 indicate?",
+      "a": "Decompensated heart failure with cardiomegaly; the ratio is > 0.50 and peripheral oedema is present."
      },
      {
-      "q": "If CT is unavailable, what alternative test can be used?",
-      "a": "Ventilation‑perfusion (V/Q) scan, interpreting mismatched defects as suggestive of PE."
+      "q": "Which drug class should be optimised first?",
+      "a": "ACE inhibitors or ARBs to reduce afterload and improve survival in heart failure."
      },
      {
-      "q": "Which bedside finding would support the diagnosis of PE?",
-      "a": "Tachycardia with a clear chest, pleural rub, and possible right‑sided pleural effusion; however, physical signs are often non‑specific."
+      "q": "What lifestyle measure is essential alongside pharmacotherapy?",
+      "a": "Strict sodium restriction and daily weight monitoring to detect early fluid retention."
      }
     ]
    }
   ],
   "mistakes": [
-   "Confusing mediastinal shift toward a large pleural effusion; it actually shifts away.",
-   "Using an AP film to assess heart size without noting magnification error.",
-   "Assuming a normal D‑dimer excludes PE in low‑pretest probability without age adjustment.",
-   "Relying on air bronchograms to diagnose effusion; they indicate consolidation.",
-   "Counting fewer than five anterior ribs and still declaring adequate inspiration.",
-   "Prescribing macrolides for community‑acquired pneumonia in areas with high macrolide resistance.",
-   "Missing a small posterior effusion on supine film because the fluid layers posteriorly.",
-   "Interpreting a blunted costophrenic angle as collapse rather than effusion."
+   "Assuming a normal CTR excludes heart failure; CTR can be normal in early or compensated disease.",
+   "Misinterpreting a blunted costophrenic angle as pneumonia when it is actually a small effusion.",
+   "Failing to recognise mediastinal shift direction: shift away = effusion; shift toward = collapse.",
+   "Ignoring the clinical context (fever, cough, crackles) and relying solely on CXR pattern.",
+   "Prescribing macrolides empirically without checking local macrolide resistance patterns in pneumonia.",
+   "Using loop diuretics in anuric patients without renal replacement, leading to electrolyte imbalance.",
+   "Combining ACE inhibitors with potassium-sparing diuretics without potassium monitoring, risking hyperkalaemia.",
+   "Discharging a patient with a new peripheral opacity without excluding lung cancer in a smoker over 50."
   ],
   "exam": [
-   "Define the cardiothoracic ratio and its clinical significance. — CTR is the maximal horizontal cardiac diameter divided by maximal thoracic diameter on a PA film; ≤0.5 is normal, >0.5 suggests enlargement, >0.6 indicates likely heart failure or pericardial disease.",
-   "What is the next step after a normal AP chest X‑ray in a young adult with suspected pulmonary embolism? — Proceed to a CT pulmonary angiogram if D‑dimer is elevated (age‑adjusted) or use bedside ultrasound for right‑heart strain when CT unavailable.",
-   "Explain why a large pleural effusion shifts the mediastinum away from the side of the fluid. — The accumulating fluid exerts pressure, pushing the lung and mediastinal structures toward the opposite hemithorax; this is a key sign distinguishing effusion from collapse.",
-   "How does an AP film in a bedridden child limit interpretation of heart size? — AP projection magnifies the heart, overestimates CTR, and may hide posterior effusions; PA film is preferred for accurate size assessment.",
-   "A 67‑year‑old man with chronic cough shows left upper lobe changes. Which anatomical feature is unique to the left upper lobe? — The left upper lobe has the lingula, a tongue‑like extension of the upper lobe that corresponds to the right middle lobe.",
-   "A 25‑year‑old woman with sudden dyspnoea, pleuritic pain and normal CXR – what is the most appropriate next diagnostic step? — Obtain a CT pulmonary angiogram after confirming an elevated age‑adjusted D‑dimer; if CT unavailable, perform a ventilation‑perfusion scan.",
-   "Describe the radiographic appearance of silicosis in a stone cutter. — Multiple small rounded opacities in upper zones with eggshell calcification of hilar lymph nodes; indicates chronic silica exposure.",
-   "What condition is suggested by diffuse ground‑glass opacities after hay exposure and BAL lymphocytosis? — Hypersensitivity pneumonitis (farmer’s lung) – immune‑mediated reaction to inhaled organic antigens.",
-   "How is a positive tuberculin test with normal CXR and no symptoms classified? — Latent tuberculosis infection – requires treatment to prevent progression.",
-   "Which CXR finding is most consistent with primary TB in a 3‑year‑old child? — Hilar or mediastinal lymphadenopathy with possible segmental collapse (Ghon focus) and over‑inflated lung fields.",
-   "A cavitary lesion with air‑fluid level in the right upper lobe – likely etiology? — Tuberculous cavity with secondary infection (empyema) or lung abscess; in TB‑endemic areas, TB is most likely.",
-   "What technical quality does counting five to six anterior ribs above the diaphragm verify? — Adequate inspiratory effort (≥90% maximal inspiration) ensuring sufficient lung expansion for interpretation.",
-   "List the steps to assess image quality before interpreting a chest X‑ray. — Check patient identification, film orientation, exposure (no over‑/under‑penetration), inspiratory depth (≥5 ribs), rotation (spine central), and presence of artefacts.",
-   "Differentiate consolidation from lung collapse on CXR. — Consolidation shows homogeneous opacity with air bronchograms; collapse shows volume loss, tracheal shift toward the opacity, and elevation of the diaphragm."
+   "A 65-year-old presents with fever, cough, and right-sided dullness on percussion. What is the next radiograph finding you would expect? — New right-sided consolidation or infiltrate; may also see blunted costophrenic angle if associated effusion.",
+   "A patient’s CXR shows a unilateral white-out with mediastinal shift to the opposite side. What is the most likely diagnosis? — Large pleural effusion on the affected side; the shift occurs away from the fluid.",
+   "You see a meniscus-shaped opacity with the mediastinum shifted toward the opacity. What alternative diagnosis should you consider? — Lung collapse (atelectasis) on the side of the opacity; the shift is toward the collapsed lung.",
+   "In a bedridden child with suspected pneumonia, only an AP film is available. What limitation does this impose on interpretation? — Heart size cannot be accurately measured; the film may underestimate the size of pleural effusion; PA view is preferred for comparison.",
+   "A patient with known rheumatic heart disease has a CTR of 0.58. What does this tell you and what follow-up is indicated? — Mild cardiomegaly is present; investigate for decompensated heart failure or active valve disease; repeat CXR in 6–12 months or if symptoms change.",
+   "Why might a supine chest X-ray miss a moderate pleural effusion and what sign can still be seen? — Gravity-dependent fluid may not blunted costophrenic angles; the dependent lung may show opacification or loss of diaphragmatic silhouette.",
+   "A smoker over 50 has a new peripheral opacity on CXR. What follow-up is recommended? — Urgent exclusion of lung cancer with CT chest; correlate with clinical history and risk factors.",
+   "What radiographic feature distinguishes pulmonary oedema from pneumonia? — Pulmonary oedema typically shows bilateral Kerley B lines, cephalisation of vessels, and perihilar bat-wing opacities; pneumonia is often focal with air bronchograms.",
+   "A 58-year-old postoperative patient develops tachypnea, hypoxia, and diffuse infiltrates on chest X-ray on day 3. Which diagnosis is most likely? — Postoperative atelectasis or early pneumonia; consider pulmonary embolism if risk factors are present.",
+   "A 70-year-old with longstanding hypertension has a chest X-ray showing a prominent right-side basal dullness. Percussion confirms a dull area extending from the right sternum to the mid-axillary line. Which diagnosis is most likely? — Right-sided pleural effusion, likely due to heart failure secondary to chronic hypertension.",
+   "A 55-year-old woman with known COPD presents with sudden pleuritic chest pain and dyspnea. Chest X-ray shows a new lucent line without lung markings peripherally. What is the next best step? — Diagnose spontaneous pneumothorax; arrange chest tube insertion if large or symptomatic.",
+   "A 58-year-old man with COPD presents with a new fever, pleuritic chest pain, and a right-sided pleural effusion on chest X-ray. Thoracentesis yields exudative fluid with low pH. Which organism is most likely responsible? — Empyema usually caused by Streptococcus pneumoniae or Mycobacterium tuberculosis; low pH suggests anaerobic infection.",
+   "A 58-year-old woman with COPD presents with fever, increased sputum purulence, and a new infiltrate on chest X-ray. Sputum culture grows Haemophilus influenzae resistant to ampicillin. Which antibiotic regimen is most appropriate? — Use a beta-lactam/beta-lactamase inhibitor or a respiratory fluoroquinolone; avoid ampicillin due to resistance.",
+   "A 70-year-old man with COPD presents with new onset fever, productive cough, and a chest X-ray showing a cavitary lesion in the right upper lobe. Sputum culture grows Mycobacterium avium complex. Which host factor predisposed him? — Advanced COPD and prior lung damage predispose to nontuberculous mycobacterial infection."
   ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-11",
-  "checked": "2026-11-11",
-  "trimmed": 3
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-23",
+  "checked": "2026-12-23"
  }
 }
