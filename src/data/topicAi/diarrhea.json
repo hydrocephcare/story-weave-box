@@ -1,216 +1,382 @@
 {
  "medical": true,
- "clinicalScope": "Acute and persistent diarrhoea in children under five presenting to low‑resource hospitals in East Africa",
- "title": "Paediatric Diarrhoea",
+ "clinicalScope": "Diarrhea in under-5 children presenting to low-resource hospitals in East Africa and similar settings.",
+ "title": "Diarrhea in Children",
  "subject": "Paediatrics",
- "summary": "Diarrhoea is the passage of loose or watery stools more frequently than normal. In East African children it is often caused by viral or bacterial infections and can quickly lead to dehydration and death if not recognised and treated promptly.",
+ "summary": "Diarrhea is defined as passing loose or watery stools more frequently than is normal for the individual. In children under five, it is a leading cause of morbidity and mortality, primarily due to dehydration and electrolyte loss. Persistent diarrhea lasts 14 days or more, while severe acute watery diarrhea can kill within hours if fluids are not replaced.",
  "aka": [
-  "Acute gastroenteritis",
-  "Persistent diarrhoea"
+  "Gastroenteritis",
+  "Infectious diarrhea"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Diarrhoea is defined as ≥3 loose stools per day or a change in stool consistency lasting <14 days (acute) or ≥14 days (persistent). It is the second leading cause of death in children under five worldwide, with the highest burden in sub‑Saharan Africa.",
+   "h": "Definition and diagnosis",
+   "p": "Diarrhea is defined by the World Health Organization as passage of three or more loose or watery stools per day, or more frequent than normal for the individual. In resource-limited settings, diagnosis relies primarily on clinical assessment of stool frequency and consistency rather than laboratory confirmation.",
    "b": [
-    "Acute: <14 days; Persistent: ≥14 days",
-    "Incidence in East Africa: ~3 episodes/child‑year",
-    "Peak age: 6‑24 months, coinciding with weaning",
-    "Seasonality: viral peaks in rainy season, bacterial in dry season"
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings infectious agents dominate, but non‑infectious contributors are common and often coexist.",
-   "b": [
-    "Viral: Rotavirus (most common <2 y), Norovirus",
-    "Bacterial: Enterotoxigenic E. coli, Shigella, Salmonella, Campylobacter",
-    "Parasitic: Giardia lamblia, Cryptosporidium (especially HIV‑positive)",
-    "Non‑infectious: Lactose intolerance, cow‑milk protein allergy, malnutrition, recent antibiotics, herbal remedies"
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Pathogens disrupt intestinal fluid balance by increasing secretion, decreasing absorption, or damaging the mucosal barrier, leading to net fluid loss into the lumen.",
-   "b": [
-    "Enterotoxins (e.g., cholera toxin) raise intracellular cAMP → Cl‑ secretion",
-    "Invasive bacteria cause mucosal ulceration → blood and mucus loss",
-    "Malabsorption (e.g., lactase deficiency) leaves osmotic load in lumen",
-    "Inflammation increases intestinal permeability → protein‑rich fluid loss"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "The clinical picture varies with aetiology, duration and dehydration status.",
-   "b": [
-    "Watery, non‑bloody stools → viral or toxin‑mediated",
-    "Bloody, mucoid stools → dysentery (Shigella, invasive E. coli)",
-    "High fever (>38.5 °C) → bacterial infection",
-    "Vomiting, abdominal cramps, irritability common in all forms"
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and quick physical exam identify aetiology clues and dehydration severity.",
-   "b": [
-    "Onset, duration, stool frequency, consistency, blood/mucus",
-    "Recent travel, food/water source, sick contacts, antibiotics, HIV status",
-    "Signs of dehydration: sunken eyes, skin pinch >2 s, capillary refill >2 s, lethargy",
-    "Weight change (≥5 % loss in 48 h = severe dehydration)"
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Consider other conditions that mimic diarrhoea or coexist with it.",
-   "b": [
-    "Intussusception (colicky pain, red‑currant jelly stool)",
-    "Celiac disease (chronic, malabsorptive, family history)",
-    "Inflammatory bowel disease (persistent blood, weight loss)",
-    "Urinary tract infection (may present with loose stools in infants)"
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "In low‑resource settings, investigations are guided by severity and suspicion of invasive disease.",
-   "t": [
-    {
-     "a": "Stool microscopy & rapid antigen (rotavirus, adenovirus)",
-     "b": "Is an infectious pathogen present? → Positive guides supportive care; bacterial detection prompts antibiotics"
-    },
-    {
-     "a": "Stool culture (if dysentery suspected)",
-     "b": "Identifies bacterial species & susceptibility → Targeted antibiotics"
-    },
-    {
-     "a": "Serum electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻)",
-     "b": "Assess dehydration severity and metabolic acidosis → Guides IV fluid choice"
-    },
-    {
-     "a": "HIV rapid test (if risk factors)",
-     "b": "Detects immunosuppression that predisposes to chronic/parasitic diarrhoea → alters antimicrobial selection"
-    }
+    "Passage of three or more loose or watery stools per day",
+    "Stools more frequent than the individual's usual pattern",
+    "Presence of blood or mucus may indicate invasive bacterial infection",
+    "Dehydration signs take priority over identifying the exact cause",
+    "Persistent diarrhea defined as lasting 14 days or more",
+    "Dysentery implies visible blood and mucus in the stool"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "WHO dehydration classification is used worldwide and drives rehydration strategy.",
+   "p": "Severity is classified based on the degree of dehydration using the WHO 7-point plan. Mild dehydration has some thirst and skin pinch goes back slowly. Moderate dehydration has sunken eyes, dry mouth, and skin pinch goes back very slowly. Severe dehydration includes lethargy, sunken fontanelle in infants, and inability to drink or drink poorly.",
    "b": [
-    "No dehydration: normal hydration, no signs",
-    "Some dehydration: ≥2 signs (e.g., sunken eyes, skin pinch >2 s) → Plan A oral rehydration",
-    "Severe dehydration: ≥3 signs (e.g., lethargy, weak pulse, >5 % weight loss) → Plan B IV fluids",
-    "Shock: cold extremities, capillary refill >3 s, tachycardia → immediate IV bolus"
+    "Mild: thirsty, skin pinch returns slowly",
+    "Moderate: sunken eyes, dry mouth, skin pinch returns very slowly",
+    "Severe: lethargic or unconscious, sunken fontanelle, unable to drink",
+    "Weight loss of greater than 5% suggests dehydration",
+    "Sunken fontanelle indicates severe dehydration in infants",
+    "Capillary refill time greater than 3 seconds indicates severe dehydration"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities can worsen outcomes or mask typical signs.",
+   "h": "Causes, most likely first",
+   "p": "In children under five in low-resource settings, the most common causes are viral, bacterial, and parasitic infections transmitted via the fecal-oral route. Rotavirus is the leading cause of severe acute watery diarrhea globally, while cholera causes dramatic acute watery outbreaks. Other important causes include shigellosis, which often presents with blood and mucus, and cryptosporidiosis in immunocompromised children.",
    "b": [
-    "Malnutrition reduces gut barrier, increases bacterial translocation",
-    "HIV infection predisposes to chronic opportunistic diarrhoea",
-    "Concurrent malaria can cause diarrhoea and dehydration",
-    "Use of traditional herbal laxatives may cause electrolyte loss"
+    "Rotavirus is the leading cause of severe acute watery diarrhea in children",
+    "Cholera causes profuse watery diarrhea with 'rice-water' stools",
+    "Shigella typically presents with dysentery (blood and mucus)",
+    "Enterotoxigenic E. coli is a common cause of traveler's and infant diarrhea",
+    "Cryptosporidium is important in HIV-infected or malnourished children",
+    "Adenovirus types 40 and 41 cause significant gastroenteritis"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treatment follows a three‑tiered approach: rehydration, nutrition, and aetiology‑directed therapy.",
+   "h": "How it presents",
+   "p": "The presentation varies depending on the causative agent and the child's age and nutritional status. Acute watery diarrhea typically starts suddenly and may be accompanied by vomiting. Dysentery presents with frequent passage of small stools containing blood and mucus, often with tenesmus. Some children may present with fever, while others may have predominantly pale, foul-smelling stools suggesting malabsorption.",
    "b": [
-    "Plan A: ORS 75 ml/kg over 4 h for some dehydration; give in small frequent sips",
-    "Plan B: IV Ringer’s lactate 100 ml/kg over 3 h for severe dehydration; reassess after 30 min",
-    "Antibiotics only for dysentery (e.g., ciprofloxacin) or confirmed bacterial infection; avoid in pure viral disease",
-    "Continue age‑appropriate feeding; do not withhold milk unless lactose intolerance proven"
+    "Acute watery diarrhea starts suddenly, often with vomiting",
+    "Dysentery features frequent small stools with blood and mucus",
+    "Fever is common with bacterial causes like Shigella",
+    "Pale, foul-smelling stools may indicate malabsorption",
+    "Tenesmus suggests rectal inflammation, as in dysentery",
+    "Dehydration signs may appear before the infectious cause is clear"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Early recognition of complications prevents mortality.",
+   "h": "Investigations",
+   "p": "In most low-resource settings, investigations are guided by the severity of dehydration and the clinical suspicion of specific pathogens. Routine stool culture is reserved for severe cases, those with dysentery, or those not responding to rehydration. Rapid diagnostic tests for cholera and rotavirus may be available. Blood tests are guided by the need to assess dehydration severity and look for complications such as electrolyte imbalances or sepsis.",
    "b": [
-    "Severe dehydration → shock, acute kidney injury",
-    "Electrolyte imbalance (hyponatraemia, hypokalaemia) → cardiac arrhythmia",
-    "Sepsis from invasive bacteria → fever, tachycardia, hypotension",
-    "Persistent diarrhoea >14 days → consider chronic infection, IBD, celiac disease"
+    "Stool microscopy for leukocytes and erythrocytes if dysentery suspected",
+    "Rapid rotavirus antigen test where available",
+    "Cholera rapid diagnostic test in outbreak settings",
+    "Blood glucose in severely dehydrated children to assess energy status",
+    "Electrolyte measurement in severe dehydration or shock",
+    "HIV testing considered in children with persistent diarrhea"
+   ],
+   "t": [
+    {
+     "a": "Stool culture",
+     "b": "Identifies bacterial pathogens like Shigella, Salmonella, Campylobacter; requested for dysentery, severe disease, or outbreaks"
+    },
+    {
+     "a": "Rapid cholera test",
+     "b": "Detects Vibrio cholerae antigen in stool; used during outbreaks or for severe acute watery diarrhea"
+    },
+    {
+     "a": "Rotavirus antigen detection",
+     "b": "Rapid test for Rotavirus A; guides supportive care and infection control decisions"
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Certain populations need tailored assessment.",
+   "h": "Red flags and complications",
+   "p": "In children with diarrhea, severe dehydration, persistent vomiting, or blood in stool require urgent assessment. Look for sunken eyes, dry mouth, and skin pinch that returns slowly. Watch for signs of shock, high fever, or failure to improve after 6 hours of rehydration.",
    "b": [
-    "Premature infants: higher risk of necrotising enterocolitis; monitor abdominal distension",
-    "HIV‑positive children: screen for Cryptosporidium, treat with nitazoxanide if available",
-    "Sickle‑cell disease: risk of vaso‑occlusive crisis with dehydration; give cautious fluid replacement",
-    "Malnourished children: use low‑osmolar ORS and monitor for re‑feeding syndrome"
+    "Sunken eyes or fontanelle indicate moderate to severe dehydration",
+    "Dry mucous membranes and poor skin turgor signal fluid deficit",
+    "Blood in stool suggests invasive bacterial or parasitic infection",
+    "High fever (>38.5°C) with diarrhea raises typhoid concern",
+    "Lethargy or unconsciousness indicates severe dehydration or sepsis",
+    "Failure to drink or persistent vomiting risks rapid deterioration"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most acute episodes resolve within 5‑7 days with proper rehydration; persistent cases need further work‑up.",
+   "h": "Management",
+   "p": "The cornerstone of diarrhea management in children is prompt rehydration using oral rehydration solution (ORS). Continue feeding, including breast milk, and avoid unnecessary fasting. Antibiotics are reserved for confirmed bacterial causes or severe dysentery.",
    "b": [
-    "Re‑assess hydration status after each rehydration plan",
-    "Schedule follow‑up within 48 h for persistent diarrhoea or malnutrition",
-    "Vaccinate against rotavirus; promote exclusive breastfeeding for 6 months",
-    "Improve water, sanitation and hygiene (WASH) to cut transmission"
+    "Give ORS at 75 ml/kg over 4 hours for some dehydration",
+    "Continue age-appropriate feeding including breast milk",
+    "Avoid antidiarrheal drugs; they may prolong infection",
+    "Zinc supplementation reduces duration and severity",
+    "Antibiotics only for suspected shigellosis or invasive disease",
+    "IV fluids if signs of severe dehydration or shock"
+   ]
+  },
+  {
+   "h": "Follow-up and prevention",
+   "p": "Most children recover fully with appropriate rehydration. Advise carers to seek help if diarrhea persists beyond 7 days, or if the child becomes sicker. Prevention relies on safe water, handwashing, and rotavirus vaccination where available.",
+   "b": [
+    "Return if diarrhea lasts more than 7 days without improvement",
+    "Seek help for blood in stool or worsening dehydration",
+    "Promote handwashing with soap after defecation and before eating",
+    "Ensure safe water sources and proper disposal of feces",
+    "Rotavirus vaccine is part of routine immunization schedules",
+    "Breastfeeding protects infants against diarrheal disease"
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Acute gastroenteritis can mimic other conditions. Infectious colitis, food poisoning, and non-infectious causes like intussusception or inflammatory bowel disease may present similarly. A careful history and examination help distinguish these entities.",
+   "b": [
+    "Intussusception: intermittent colicky pain and a palpable mass",
+    "Food poisoning: rapid onset vomiting within hours of eating",
+    "Inflammatory bowel disease: chronic symptoms, growth failure",
+    "Lactose intolerance: bloating and wind without fever",
+    "Giardiasis: foul-smelling, greasy stool, often chronic",
+    "Malignancy: persistent symptoms warrant exclusion"
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Laboratory and clinical findings may be falsely reassuring.",
+   "p": "Laboratory and imaging findings in diarrhea are often non-specific and may distract from the clinical diagnosis. Stool cultures can be contaminated; microscopy may miss parasites. Rely on the clinical picture rather than isolated test results.",
    "b": [
-    "Normal stool microscopy does not exclude viral aetiology",
-    "Serum sodium may be normal early in severe dehydration (pseudohyponatraemia)",
-    "Absence of fever does not rule out bacterial dysentery in immunocompromised children",
-    "Weight loss may be masked by fluid overload from IV therapy"
+    "Stool culture may grow commensals, not necessarily pathogens",
+    "Microscopy for ova and parasites has variable sensitivity",
+    "Elevated WBC may reflect inflammation or concurrent infection",
+    "Rapid antigen tests can have false-negative results",
+    "Imaging usually normal; bowel wall thickening suggests other causes",
+    "Electrolyte abnormalities common but correct with rehydration"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Lethargy or unconsciousness",
-  "Persistent vomiting >24 h",
-  "Signs of severe dehydration (≥3 WHO signs)",
-  "Blood or pus in stool with fever"
+  "Sunken eyes, sunken fontanelle, or inability to drink",
+  "Blood in stool or persistent vomiting",
+  "Lethargy, convulsions, or inability to move",
+  "High fever (38.5°C or above) lasting more than 3 days",
+  "Signs of severe dehydration: very dry mouth, no urine for 8+ hours",
+  "Bilious vomiting or bilious aspirate on nasogastric tube"
  ],
  "faq": [
   {
-   "q": "Why is oral rehydration preferred over IV fluids for mild dehydration?",
-   "a": "ORS replaces water and electrolytes using the intact sodium‑glucose co‑transport, is cheap, safe, and avoids IV‑related complications."
+   "q": "What defines acute diarrhea in children?",
+   "a": "Sudden onset of three or more loose or watery stools per day lasting less than 14 days"
   },
   {
-   "q": "When should antibiotics be given for diarrhoea?",
-   "a": "Only when dysentery is suspected (blood/mucus) or a bacterial pathogen is identified; routine use in viral diarrhoea increases resistance."
+   "q": "When should oral rehydration solution be started?",
+   "a": "Immediately at the onset of diarrhea, before any other feeds or fluids"
   },
   {
-   "q": "What role does zinc play in diarrhoea management?",
-   "a": "Zinc shortens the duration of diarrhoea, reduces stool volume, and improves immune function; it is given to all children with acute diarrhoea."
+   "q": "Which foods should continue during diarrhea?",
+   "a": "Continue age-appropriate foods; breastfeed more frequently; introduce bland foods after rehydration"
   }
  ],
  "exam": [
-  "A 10‑month‑old presents with 5 watery stools/day for 2 days, sunken eyes and skin pinch >2 s. What is the WHO dehydration classification and initial rehydration plan? — Some dehydration; give ORS 75 ml/kg over 4 h (Plan A).",
-  "A 3‑year‑old has bloody mucoid stools, fever 39 °C, and abdominal cramps. Which investigation is essential and why? — Stool culture (and sensitivity) to identify invasive bacteria and guide antibiotic choice.",
-  "In a child with severe dehydration, why is Ringer’s lactate preferred over normal saline? — It provides a more physiologic electrolyte composition, reducing risk of hyperchloraemic acidosis.",
-  "Explain how rotavirus causes watery diarrhoea at the cellular level. — Viral infection damages enterocytes, reducing absorptive surface and increasing chloride secretion via NSP4 toxin, leading to osmotic water loss.",
-  "A malnourished child with diarrhoea shows normal serum sodium. How could this be misleading? — Early severe dehydration may cause pseudohyponatraemia; clinical signs remain essential.",
-  "When is it appropriate to start antidiarrheal agents in a paediatric patient? — Generally never; they can precipitate toxic megacolon and are contraindicated in infectious diarrhoea.",
-  "List three non‑infectious causes of persistent diarrhoea in East African children and a key distinguishing feature for each. — Lactose intolerance (symptoms improve with lactose‑free diet), cow‑milk protein allergy (eosinophilia, improves with formula change), celiac disease (positive anti‑tTG antibodies, growth failure).",
-  "A child with HIV presents with watery diarrhoea lasting 3 weeks. Which pathogen is most likely and what is the first‑line treatment? — Cryptosporidium; nitazoxanide if available, otherwise supportive care and optimisation of ART.",
-  "Describe the WHO ‘Plan B’ fluid regimen and the monitoring required after the first 30 minutes. — 100 ml/kg Ringer’s lactate over 3 h; reassess pulse, capillary refill, urine output; give a 30‑ml/kg bolus if shock persists.",
-  "What red‑flag symptom would prompt immediate referral to a higher‑level facility? — Lethargy or seizures indicating possible electrolyte disturbance or sepsis."
+  "What is the most common cause of acute watery diarrhea in children in this setting? — Rotavirus infection, confirmed by stool antigen or electron microscopy if available",
+  "How do you distinguish dysentery from simple gastroenteritis? — Dysentery has visible blood and mucus in stool without fever predominance; gastroenteritis usually lacks blood",
+  "Why is antimotility medication (e.g. loperamide) generally avoided in children with diarrhea? — Risk of toxic megacolon and masking of underlying invasive infection",
+  "What stool findings suggest invasive bacterial infection? — Gross blood, pus cells on microscopy, or positive stool culture for Salmonella, Shigella, or Campylobacter",
+  "Which dehydration classification uses the presence of sunken eyes and slow skin pinch? — Plan A (no dehydration), Plan B (some dehydration), Plan C (severe dehydration) from WHO guidelines",
+  "What clinical sign indicates severe dehydration with shock? — Pulse rate 160 or more per minute, weak and rapid, with cold extremities and altered consciousness",
+  "How do you assess hydration status in a child who cannot stand? — Look for thirst, eye sunkeness, skin pinch going back to tent, and urine output",
+  "What distinguishes persistent diarrhea from acute? — Diarrhea lasting 14 days or more, often with weight loss or malnutrition",
+  "When should a nasogastric tube be considered? — If child cannot drink ORS, has repeated vomiting, or signs of severe dehydration with shock"
+ ],
+ "mcqs": [
+  {
+   "q": "A 3-year-old presents with acute watery diarrhea and dehydration. Which clinical sign indicates severe dehydration requiring urgent IV rehydration?",
+   "o": [
+    "Sunken fontanelle",
+    "Mild thirst",
+    "Skin pinch goes back in <2 seconds",
+    "Passes urine 3 times/day",
+    "Normal eye appearance"
+   ],
+   "a": 0,
+   "e": "Sunken fontanelle indicates severe dehydration. A skin pinch going back in <2 seconds indicates some dehydration. Passing urine 3 times/day and normal eyes suggest mild dehydration or no dehydration."
+  },
+  {
+   "q": "In a child with acute watery diarrhea, which finding suggests a bacterial cause rather than viral gastroenteritis?",
+   "o": [
+    "Watery stools without mucus",
+    "Stools containing blood and mucus",
+    "Low-grade fever only",
+    "Duration of 3 days",
+    "No vomiting present"
+   ],
+   "a": 1,
+   "e": "Blood and mucus in stools suggests invasive bacterial dysentery. Watery stools without blood/mucus are typical of viral gastroenteritis. Low-grade fever, 3-day duration and no vomiting can occur in both."
+  },
+  {
+   "q": "A 5-year-old with diarrhea has the following: sunken eyes, skin pinch goes back in 2 seconds, thirsty, drinks eagerly. What is the dehydration status?",
+   "o": [
+    "Severe dehydration",
+    "Some dehydration",
+    "No dehydration",
+    "Hyperhydration",
+    "Unknown"
+   ],
+   "a": 1,
+   "e": "Skin pinch going back in 2 seconds indicates some dehydration. Sunken eyes and thirst are consistent with some dehydration. Drinking eagerly is a good sign. Severe dehydration would have sunken fontanelle, very lethargic, skin pinch >2 seconds."
+  },
+  {
+   "q": "Which stool finding in a child with diarrhea would prompt testing for ova and parasites?",
+   "o": [
+    "Acute watery diarrhea of 3 days duration",
+    "Diarrhea lasting over 2 weeks",
+    "Sudden onset with vomiting",
+    "Fever of 38.5°C",
+    "Loose stools with mucus only"
+   ],
+   "a": 1,
+   "e": "Chronic diarrhea lasting over two weeks suggests parasitic causes like Cryptosporidium, Microsporidia or Isospora belli. Acute watery diarrhea of 3 days is typically viral. Sudden onset with fever can be bacterial."
+  },
+  {
+   "q": "A child with acute diarrhea has rice-water stools. Which infection is most likely?",
+   "o": [
+    "Rotavirus",
+    "Cholera",
+    "Shigella",
+    "Campylobacter",
+    "Salmonella"
+   ],
+   "a": 1,
+   "e": "Rice-water stools are characteristic of cholera. Rotavirus causes watery diarrhea but not typically rice-water stools. Shigella, Campylobacter and Salmonella typically cause bloody stools or different patterns."
+  },
+  {
+   "q": "In a child with diarrhea and dehydration, which electrolyte abnormality is most commonly associated with severe dehydration in resource-limited settings?",
+   "o": [
+    "Hypernatremia",
+    "Hypokalemia",
+    "Hyponatremia",
+    "Hypercalcemia",
+    "Hypomagnesemia"
+   ],
+   "a": 2,
+   "e": "Hyponatremia is the most common electrolyte abnormality in severe diarrhea dehydration. Hypernatremia is less common. Hypokalemia can occur but hyponatremia is the predominant finding in severe dehydration from diarrhea."
+  },
+  {
+   "q": "A 3-year-old child presents with acute watery diarrhea and signs of severe dehydration. Which intervention is the immediate priority?",
+   "o": [
+    "Administer intravenous antibiotics",
+    "Start nasogastric rehydration with ORS",
+    "Give a single dose of antidiarrheal",
+    "Order stool culture before any treatment",
+    "Restrict fluids to prevent fluid overload"
+   ],
+   "a": 1,
+   "e": "Oral rehydration solution (ORS) via nasogastric tube is the first-line intervention for severe dehydration when intravenous access is delayed or unavailable. Antibiotics are not routinely indicated for acute watery diarrhea. Antidiarrheals are contraindicated in invasive disease. Stool culture delays rehydration. Fluid restriction is dangerous in dehydration."
+  },
+  {
+   "q": "Which clinical feature reliably distinguishes dysentery (bloody diarrhea) from simple watery diarrhea in children?",
+   "o": [
+    "Duration of illness exceeding 14 days",
+    "Presence of mucus and blood in stool",
+    "History of recent antibiotic use",
+    "Temperature above 38.5°C",
+    "Ability to tolerate oral fluids"
+   ],
+   "a": 1,
+   "e": "The presence of visible blood and mucus in the stool is the hallmark of dysentery, typically caused by invasive pathogens like Shigella. Watery diarrhea without blood is typically due to non-invasive viruses or bacteria. Duration, fever, and antibiotic history are supportive but not definitive discriminators."
+  },
+  {
+   "q": "A 6-month-old infant presents with acute watery diarrhea. Which finding suggests a need for hospitalization?",
+   "o": [
+    "Mild thirst and slightly sunken eyes",
+    "Passing 6-8 watery stools per day",
+    "Persistent vomiting preventing ORS intake",
+    "Occasional watery vomit",
+    "Weight of 7kg"
+   ],
+   "a": 2,
+   "e": "Persistent vomiting that prevents the child from keeping oral rehydration solution down is a standard indication for hospitalization to allow intravenous rehydration. Mild thirst, a small number of stools, and occasional vomiting do not typically require inpatient care if oral rehydration is tolerated."
+  },
+  {
+   "q": "In a child with diarrhea lasting more than 14 days, which investigation is most appropriate to identify the cause?",
+   "o": [
+    "Stool microscopy for ova and parasites",
+    "Routine blood culture",
+    "Chest X-ray",
+    "Ultrasound abdomen",
+    "Immediate empirical antibiotics"
+   ],
+   "a": 0,
+   "e": "Stool microscopy for ova and parasites is the recommended investigation for chronic diarrhea lasting more than 14 days, as it identifies parasites such as Giardia, Cryptosporidium, or helminths. Blood culture is not routinely indicated without systemic signs. Chest X-ray and ultrasound are not first-line for diarrhea. Empirical antibiotics are not recommended without evidence of bacterial infection."
+  },
+  {
+   "q": "A malnourished child with diarrhea is at greatest risk of developing which complication?",
+   "o": [
+    "Hypernatremia",
+    "Severe dehydration",
+    "Hypothermia",
+    "Metabolic acidosis",
+    "Seizures"
+   ],
+   "a": 3,
+   "e": "Malnourished children have depleted reserves and are at high risk of developing metabolic acidosis due to impaired buffering capacity and ongoing losses. While dehydration is a risk, acidosis is the specific life-threatening metabolic complication that demands urgent correction in this group. Hypernatremia is less common than isotonic or hyponatremia in acute diarrhea."
+  },
+  {
+   "q": "Which of the following is an absolute indication to stop oral rehydration solution and start intravenous fluids in a child with diarrhea?",
+   "o": [
+    "The child passes more than 10 stools per day",
+    "The child has mild muscle weakness",
+    "The child is unable to drink or retain fluids",
+    "The stool is watery and green",
+    "The child is teething"
+   ],
+   "a": 2,
+   "e": "Inability to drink or retain oral fluids is a standard absolute indication for intravenous rehydration, as oral therapy cannot be effective if the child is vomiting or unconscious. The number of stools, stool color, teething, and mild muscle weakness are not indications to switch to intravenous therapy if oral rehydration is tolerated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three red-flag signs requiring immediate assessment in a child with acute diarrhea.",
+   "marks": 5,
+   "answer": "Presence of blood or mucus in stool, bilious vomiting, and signs of severe dehydration (sunken eyes, dry mouth, skin pinch goes back immediately)."
+  },
+  {
+   "q": "Describe the clinical features of dysentery in a child.",
+   "marks": 5,
+   "answer": "Dysentery is defined by the passage of frequent small stools containing blood and mucus, often with tenesmus (urgency to defecate), and may be associated with fever and abdominal pain."
+  },
+  {
+   "q": "What is the most common cause of acute watery diarrhea in children in low-resource settings?",
+   "marks": 5,
+   "answer": "Rotavirus is the most common cause of acute watery diarrhea in children globally, including low-resource settings, often accompanied by fever and vomiting."
+  },
+  {
+   "q": "Outline the initial fluid management plan for a 5-year-old with severe dehydration and diarrhea.",
+   "marks": 5,
+   "answer": "Start with 30 ml/kg of Ringer's Lactate or Normal Saline given over 30 minutes for severe dehydration with shock, reassess, and repeat if necessary, then switch to maintenance fluids."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the approach to a child with persistent diarrhea lasting more than 14 days in a low-resource setting.",
+   "marks": 20,
+   "answer": "Persistent diarrhea in children requires assessment for malnutrition, malabsorption, and specific infections. History should elicit duration, frequency, blood/mucus, and associated symptoms. Look for signs of kwashiorkor or marasmus. Stool microscopy for ova, parasites, and Giardia antigen is essential. Common causes include Giardia lamblia, Cryptosporidium, and bacterial overgrowth. Zinc supplementation is recommended. Exclude coeliac disease if chronic. Rehydration with ORS is cornerstone. Refer for HIV testing if risk factors exist. Nutritional rehabilitation with continued feeding is vital to prevent growth faltering."
+  },
+  {
+   "q": "Explain the pathophysiology of dehydration in acute diarrhea and the principles of oral rehydration therapy.",
+   "marks": 20,
+   "answer": "Acute diarrhea causes fluid loss through the stool, exceeding oral intake, leading to dehydration. The gut retains the ability to absorb sodium and water via SGLT1 cotransport even when glucose absorption is impaired. Oral rehydration therapy (ORT) uses a solution of glucose (75 mmol/L), sodium (75 mmol/L), and chloride (65 mmol/L) in water. Glucose facilitates sodium and water absorption through the SGLT1 mechanism, allowing effective rehydration even with some mucosal damage. The osmolarity should be around 245 mOsm/L. Continue feeding during ORT. If the child cannot drink or vomits frequently, switch to intravenous fluids. ORT reduces mortality and is the first-line treatment for mild to moderate dehydration."
+  }
  ],
  "related": [
+  "Dehydration assessment",
+  "Oral rehydration therapy",
   "Acute gastroenteritis",
-  "Acute malnutrition",
+  "Dysentery management",
+  "Malnutrition and diarrhea",
+  "Intestinal parasites",
   "Rotavirus vaccination",
-  "Water‑borne infections",
-  "HIV‑associated diarrhoea",
-  "Intussusception",
-  "Severe dehydration management"
+  "Zinc supplementation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-21",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-23",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-21",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-23",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
