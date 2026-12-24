@@ -977,6 +977,9 @@ const DEEP_PARTS = {
   },
 };
 
+DEEP_PARTS.examA = { ...DEEP_PARTS.exam, ask: DEEP_PARTS.exam.ask + ' FOR THIS REQUEST write ONLY "facts", "mnemonics" and "vivas" (14 to 16 viva questions with answers); return "mcqs", "cases" and "mistakes" as empty arrays.' };
+DEEP_PARTS.examB = { ...DEEP_PARTS.exam, ask: DEEP_PARTS.exam.ask + ' FOR THIS REQUEST write ONLY "mcqs" (8 questions), "cases" (2 or 3) and "mistakes" (6 to 8 common errors); return "facts", "mnemonics" and "vivas" as empty arrays.' };
+
 export function buildDeepPrompt({ name, category, base, part = "clinical", past = [], fixes = [] }) {
   const have = (Array.isArray(base?.sections) ? base.sections : []).map((x) => String(x?.h ?? "")).filter(Boolean).join("; ");
   const points = (Array.isArray(base?.sections) ? base.sections : []).flatMap((x) => [x?.p, ...(Array.isArray(x?.b) ? x.b : [])]).filter(Boolean).map((x) => clip(x, 110)).slice(0, 24).join(" | ");
@@ -1018,7 +1021,12 @@ export function sanitizeDeep(parts, name = "this topic") {
   for (const raw of list) {
     if (!raw || typeof raw !== "object") continue;
     try { sections.push(...cleanSections(raw.sections, name)); } catch { /* a part with too few sections adds nothing */ }
-    if (raw.vivas || raw.mcqs || raw.facts || raw.cases) exam = raw;
+    if (raw.vivas || raw.mcqs || raw.facts || raw.cases) {
+      // two exam requests are merged: an empty list never wipes a full one
+      const merged = { ...exam };
+      for (const key of ["facts", "mnemonics", "vivas", "mcqs", "cases", "mistakes"]) if (Array.isArray(raw[key]) && raw[key].length) merged[key] = raw[key];
+      exam = merged;
+    }
     // the first version of the deep notes only had "exam": strings "question — answer"
     if (!exam.vivas && Array.isArray(raw.exam)) exam = { ...exam, vivas: raw.exam.map((x) => { const [q, ...r] = String(x).split(" — "); return { q, a: r.join(" — ") }; }) };
   }
@@ -1048,12 +1056,12 @@ export function sanitizeDeep(parts, name = "this topic") {
 
 export async function generateDeepNotes({ name, category, base, past = [], fixes = [], env, fetchImpl = fetch, timeoutMs }) {
   const run = async (part) => {
-    const { text, model } = await askGroqDraft(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 55000, maxTokens: 6000 });
+    const { text, model } = await askGroqDraft(buildDeepPrompt({ name, category, base, part, past, fixes }), { env, fetchImpl, timeoutMs: timeoutMs ?? 80000, maxTokens: 4500 });
     const json = extractJson(text);
     if (!json) throw new Error("no JSON in the reply");
     return { json, model };
   };
-  const done = await Promise.all(["clinical", "management", "exam"].map(run));
+  const done = await Promise.all(["clinical", "management", "examA", "examB"].map(run));
   return { ...sanitizeDeep(done.map((d) => d.json), name), model: done[0].model, generatedAt: new Date().toISOString().slice(0, 10) };
 }
 
@@ -1063,7 +1071,7 @@ export async function generateDeepWithFallback(input, env) {
   if (env.OMPATH_SUPABASE_AI_REQUIRED !== "true" && !groqKeys.length) {
     throw new Error("Groq drafting is not configured for deep-note generation.");
   }
-  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 55000, env });
+  return generateDeepNotes({ ...input, timeoutMs: input.timeoutMs ?? 80000, env });
 }
 /** The first complete JSON object in a model's reply (text before or after it, or a second object, is ignored). Returns null when there is none. */
 export function extractJson(text) {
