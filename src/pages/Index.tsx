@@ -181,6 +181,33 @@ export default function Index() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-12" aria-labelledby="exam-time">
+        <div className="mb-5">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Exam coming up?</p>
+          <h2 id="exam-time" className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-3xl">Revise the way you will be examined</h2>
+        </div>
+        <div className="grid gap-4 md:grid-cols-3">
+          <Link to="/exam-revision" className="group rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
+            <p className="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">Real past papers</p>
+            <h3 className="mt-2 font-serif text-xl font-bold text-foreground">Revise by CAT</h3>
+            <p className="mt-1 text-sm text-muted-foreground">CAT 1, CAT 2, CAT 3 and the end exam for your unit, set out for this semester.</p>
+            <span className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary">Open <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden /></span>
+          </Link>
+          <Link to="/contribute" className="group rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
+            <p className="text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">Share and help</p>
+            <h3 className="mt-2 font-serif text-xl font-bold text-foreground">Add a past paper</h3>
+            <p className="mt-1 text-sm text-muted-foreground">Upload a PDF or Word file. We file it for everyone and never keep your file.</p>
+            <span className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary">Add one <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden /></span>
+          </Link>
+          <Link to="/anki-card-maker" className="group rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Free tool</p>
+            <h3 className="mt-2 font-serif text-xl font-bold text-foreground">Anki Card Maker</h3>
+            <p className="mt-1 text-sm text-muted-foreground">Turn lecture PDFs and slides into Anki flashcards automatically.</p>
+            <span className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary">Get it <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden /></span>
+          </Link>
+        </div>
+      </section>
+
       {/* Year selection changes academic relevance, not assumed university affiliation. */}
       {homeYear && (
         <section className="mx-auto max-w-6xl px-5 py-10 sm:py-12" aria-labelledby="year-focus">

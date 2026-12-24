@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, Brain, Download, FileText, FolderOpen, KeyRound, Layers, RefreshCw, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { updateMetaTags } from "@/lib/seo";
+import { ANKI_FAQ } from "./AnkiForMedicalStudents";
 
 const REPO = "https://github.com/hydrocephcare/anki-card-maker";
 const INSTALLER_URL = `${REPO}/releases/download/v1.0.0/AnkiCardMaker-Setup.exe`;
@@ -31,6 +32,11 @@ export default function AnkiCardMaker() {
       description:
         "A free Windows app that turns your PDFs, slides and notes into Anki flashcards in minutes. Built by a medical student for medical students.",
       url: "https://www.ompathstudy.com/anki-card-maker",
+      keywords: ["Anki card maker", "make Anki cards from PDF", "Anki flashcard generator", "AI Anki cards free", "PDF to Anki", "PowerPoint to Anki", "Anki for medical students"],
+      jsonLd: [
+        { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Anki Card Maker", applicationCategory: "EducationalApplication", operatingSystem: "Windows 10, Windows 11", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, description: "A free Windows app that turns PDFs, slides and notes into Anki flashcards." },
+        { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: ANKI_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+      ],
     });
   }, []);
 
@@ -104,6 +110,19 @@ export default function AnkiCardMaker() {
             </ul>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto mt-14 max-w-2xl">
+        <h2 className="text-center font-serif text-3xl font-bold text-foreground">Questions students ask</h2>
+        <div className="mt-6 space-y-3">
+          {ANKI_FAQ.map((f) => (
+            <details key={f.q} className="rounded-2xl border border-border bg-card p-4">
+              <summary className="cursor-pointer font-bold text-foreground">{f.q}</summary>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
+            </details>
+          ))}
+        </div>
+        <p className="mt-4 text-center text-sm text-muted-foreground">New to Anki? Read <Link to="/anki-for-medical-students" className="font-semibold text-primary hover:underline">Anki for medical students</Link>.</p>
       </section>
 
       <section className="mt-14 text-center">
