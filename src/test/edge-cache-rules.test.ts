@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isAnonymousToken, isShareableRead } from "@/lib/edge-cache-rules";
+import { isAnonymousToken, isShareableRead, readPlan } from "@/lib/edge-cache-rules";
 
 const token = (claims: object) => "x." + btoa(JSON.stringify(claims)) + ".y";
 const q = (s: string) => new URLSearchParams(s);
@@ -28,5 +28,23 @@ describe("edge cache rules", () => {
     expect(isAnonymousToken("Bearer " + token({ role: "anon" }))).toBe(true);
     expect(isAnonymousToken("Bearer " + token({ role: "authenticated", sub: "u1" }))).toBe(false);
     expect(isAnonymousToken("")).toBe(true);
+  });
+});
+
+describe("readPlan", () => {
+  const jwt = (claims: object) => "Bearer a." + btoa(JSON.stringify(claims)) + ".c";
+  const q = (s: string) => new URLSearchParams(s);
+  it("files signed-in catalogue reads under the caller's own token", () => {
+    expect(readPlan("units", q("select=id"), jwt({ role: "authenticated", sub: "u1" }))).toEqual({ scope: "token", freshSeconds: 90 });
+  });
+  it("shares the same read for anonymous visitors", () => {
+    expect(readPlan("units", q("select=id"), jwt({ role: "anon" }))?.scope).toBe("shared");
+  });
+  it("keeps personal rows per token and always asks Neon first", () => {
+    expect(readPlan("user_state", q("limit=1000"), jwt({ role: "authenticated", sub: "u1" }))).toEqual({ scope: "token", freshSeconds: 0 });
+  });
+  it("never caches personal rows for anonymous callers or unknown tables", () => {
+    expect(readPlan("user_state", q("limit=1"), jwt({ role: "anon" }))).toBeNull();
+    expect(readPlan("payments", q("limit=1"), jwt({ role: "authenticated", sub: "u1" }))).toBeNull();
   });
 });
