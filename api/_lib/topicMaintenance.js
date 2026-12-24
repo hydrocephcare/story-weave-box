@@ -108,7 +108,7 @@ const MCQ_FOCUS = ["definition, causes and pathophysiology", "clinical features 
 const CARD_FOCUS = ["definition, causes and pathophysiology", "clinical features and classification", "investigations and differentials", "management, pharmacology, complications and prognosis"];
 async function generateNoteMcqs(article, env, count=16, avoid=[]) {
   const text=cleanStudyNote(article.content);
-  const perPiece=4, pieces=Array.from({length:Math.ceil(count/perPiece)},(_,i)=>Math.min(perPiece,count-i*perPiece));
+  const perPiece=Math.max(3,Math.ceil(count/6)), pieces=Array.from({length:Math.ceil(count/perPiece)},(_,i)=>Math.min(perPiece,count-i*perPiece));
   const make=(n,i)=>`Write exactly ${n} challenging single-best-answer MCQs for medical students from this study note. Focus on: ${MCQ_FOCUS[i%MCQ_FOCUS.length]}.
 Most should be short clinical vignettes. Each question must have exactly four plausible options, one best answer, a 0-based correct_answer index, and a concise explanation.
 Do not use all/none of the above. Do not make the correct option conspicuously longer. Use only supported facts; never invent doses or diagnostic criteria.
