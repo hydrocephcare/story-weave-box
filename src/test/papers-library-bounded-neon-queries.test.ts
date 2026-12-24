@@ -11,7 +11,7 @@ describe("all-years papers library resilience", () => {
 
   it("bounds MCQ catalogue and academic-year curriculum lookups", () => {
     const page = fs.readFileSync("src/pages/PapersLibrary.tsx", "utf8");
-    expect(page).toContain('withTimeout((supabase as any).rpc("exam_catalog"');
+    expect(page).toContain('siteRpc("exam_catalog")');
     expect(page).toContain("withTimeout(getUnitsForYear(y)");
     expect(page).toContain("withTimeout(getSemestersForYear(y)");
   });

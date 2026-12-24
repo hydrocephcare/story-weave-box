@@ -1,4 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
+import { siteRpc } from "@/lib/site-data";
 import { extractFirstImageFromContent, stripRichText, autoIndexUrls, SITE_URL } from "@/lib/seo";
 import { getYear3Semester } from "@/lib/year3Semesters";
 import { buildUnitResourceFilter, buildYearResourceFilter } from "@/lib/year-resource-filter";
@@ -1305,6 +1306,10 @@ export async function getAllCategories(): Promise<CategoryCounts[]> {
   const request = (async (): Promise<CategoryCounts[]> => {
       // Aggregate in the database — the browser used to download every published
       // row's category just to count them, which dominated homepage load time.
+      const direct = await siteRpc<any>("category_counts");
+      if (direct && direct.length) {
+        return direct.map((r) => ({ name: r.name as string, articles: Number(r.articles) || 0, flashcards: Number(r.flashcards) || 0, mcqs: Number(r.mcqs) || 0 }));
+      }
       const rpc = await withTimeout(
         (supabase as any).rpc("category_counts"),
         2500,

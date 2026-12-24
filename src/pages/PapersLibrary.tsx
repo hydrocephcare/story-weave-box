@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { siteRows, siteRpc } from "@/lib/site-data";
 import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, BookOpen, CalendarDays, ClipboardList, FileQuestion, FileText, Layers, Search } from "lucide-react";
@@ -56,6 +57,8 @@ const curriculumSemester = (map: Map<string, number>, year: number | null, unit:
 const kindOf = (title: string, examType = "", contentType = "", contentKind = "", source: Source): Kind =>
   classifyAssessmentKind(title, examType, contentType, contentKind, source as AssessmentSource);
 const queryRows = async (table: string, columns: string, order = "updated_at") => {
+  const direct = await siteRows(table, columns, order, 1800);
+  if (direct) return direct;
   let q = (supabase as any).from(table).select(columns).eq("published", true).is("deleted_at", null);
   if (order === "updated_at") q = q.order("updated_at", { ascending: false, nullsFirst: false }).order("created_at", { ascending: false });
   else q = q.order(order, { ascending: false });
@@ -116,7 +119,7 @@ export default function PapersLibrary() {
       const [articles, mcqs, catalogRows, essays, papers, curriculum] = await Promise.all([
         queryRows("articles", "id,title,slug,category,unit_id,content_type,content_kind,exam_type,exam_year,unit,semester_number,source_type,created_at,updated_at"),
         queryRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,created_at,updated_at,source_type,owner_id"),
-        withTimeout((supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || []).catch(() => []), 2500, [] as any[]),
+        siteRpc("exam_catalog").then((d) => d ?? (supabase as any).rpc("exam_catalog", undefined, { get: true }).then((r: any) => r.error ? [] : r.data || [])).catch(() => []),
         queryRows("essays", "id,title,slug,article_id,category,created_at,updated_at,short_answer_questions,long_answer_questions"),
         queryRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,duration_minutes,created_at,updated_at,mcqs,essay_questions,short_answer_questions,long_answer_questions"),
         Promise.all([1,2,3,4,5,6].map(async (y) => {

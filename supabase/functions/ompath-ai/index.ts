@@ -20,6 +20,7 @@ const split=(v:unknown)=>[...new Set(String(v??"").split(/[\s,]+/).map(k=>k.trim
 let turn=0;
 const cooldown=new Map<string,number>();
 const publicAssistHits=new Map<string,number[]>();
+const publicTidyHits=new Map<string,number[]>();
 const publicTopicHits=new Map<string,number[]>();
 const publicTranscribeHits=new Map<string,number[]>();
 // Coalesce simultaneous requests for the same topic within this warm edge-function isolate.
@@ -195,6 +196,33 @@ Deno.serve(async(req:Request)=>{
     } catch(e) {
       console.warn("Public story-assist unavailable",String(e).slice(0,160));
       return reply({error:"assist_unavailable",message:"The writing helper is temporarily unavailable. Please try again."},503,origin);
+    }
+  }
+  if(body.task==="public_tidy") {
+    // Rebuilds one chunk of a contributed past paper (noisy OCR text) into clean, structured questions.
+    const ip=req.headers.get("x-ompath-guest-ip")||req.headers.get("cf-connecting-ip")||String(req.headers.get("x-forwarded-for")||"").split(",")[0]||"unknown";
+    const now=Date.now(),recent=(publicTidyHits.get(ip)||[]).filter(t=>now-t<3600000);
+    if(recent.length>=40)return reply({error:"rate_limited"},429,origin);
+    const lastHour=[...publicTidyHits.values()].flat().filter(t=>now-t<3600000).length;
+    if(lastHour>=300)return reply({error:"busy"},429,origin);
+    recent.push(now);publicTidyHits.set(ip,recent);if(publicTidyHits.size>5000)publicTidyHits.clear();
+    const clip=(v:any,n:number)=>String(v??"").replace(/\r/g,"").trim().slice(0,n);
+    const text=clip(body.text,9000);if(text.length<40)return reply({error:"text_required"},400,origin);
+    const unit=clip(body.unit,80)||"the unit",exam=clip(body.exam,120),uni=clip(body.university,80);
+    const system='You are a medical examiner rebuilding a university exam paper from noisy OCR text'+(uni?' ('+uni+')':'')+'. Unit/topic: '+unit+(exam?'; paper: '+exam:'')+'. The text below has OCR errors, page-header junk, stamps, stray symbols and broken lines. For EVERY numbered question you can find, output a clean question. Rules: (1) Fix spelling and OCR mistakes and write the full stem as a clear sentence or short clinical vignette. (2) Multiple-choice questions keep their original options (A, B, C, D, E as many as the paper has, at least 4); do not shuffle. (3) If a stem or option is missing or unreadable, REPLACE it with what the examiner most plausibly asked or offered, based on the topic, the unit and the other options, and set "repaired":true. (4) "correct" is the 0-based index of the single best answer, chosen by you from medical knowledge; "explanation" is one or two sentences. (5) If a question is a written question (essay, short answer, long answer) set "type":"written", leave "options" empty, give the cleaned question in "q", marks if shown in "marks" (else null) and a concise model answer outline in "explanation". (6) Never merge questions, never invent questions that are not in the text, keep the original question number in "n". (7) No URLs, phone numbers or names of people. Return ONLY JSON: {"questions":[{"n":1,"type":"mcq","q":"...","options":["...","...","...","..."],"correct":0,"explanation":"...","repaired":false}]}.';
+    try {
+      const result=await askModel(system+"\n\nTEXT:\n"+text,{env,fetchImpl:fetch,timeoutMs:55000,maxTokens:5000,plain:false,temperature:0.2});
+      const parsed=JSON.parse(result.text);
+      const questions=(Array.isArray(parsed?.questions)?parsed.questions:[]).map((x:any)=>{
+        const written=String(x?.type||"")==="written"||!Array.isArray(x?.options)||x.options.length<2;
+        const options=written?[]:x.options.map((o:any)=>clip(o,300)).filter(Boolean).slice(0,6);
+        const correct=Number.isInteger(x?.correct)&&x.correct>=0&&x.correct<options.length?x.correct:0;
+        return {n:Number(x?.n)||null,type:written?"written":"mcq",q:clip(x?.q,1200),options,correct,explanation:clip(x?.explanation,700),marks:x?.marks==null?null:Number(x.marks)||null,repaired:Boolean(x?.repaired)};
+      }).filter((x:any)=>x.q.length>8&&(x.type==="written"||x.options.length>=2));
+      return questions.length?reply({questions},200,origin):reply({error:"nothing_found"},422,origin);
+    } catch(e) {
+      console.warn("Public tidy unavailable",String(e).slice(0,160));
+      return reply({error:"tidy_unavailable"},503,origin);
     }
   }
   if(body.task==="public_topic") {

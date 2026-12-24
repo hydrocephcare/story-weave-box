@@ -9,8 +9,8 @@ describe("homepage catalogue failure state", () => {
     expect(store).toContain("Number((rpc.error as any).status) === 402");
     expect(store).toContain("if (failed?.error) throw failed.error");
     expect(page).toContain("setCategoryLoadError(true)");
-    expect(page).toContain("loadingCategories || categoryLoadError");
-    expect(page).toContain("Live catalogue totals are temporarily unavailable");
-    expect(page).toContain('categoryLoadError ? "Counts temporarily unavailable"');
+    // totals are only drawn when the load succeeded and is non-zero, so a failure never shows as "0"
+    expect(page).toContain("const haveCounts = !loadingCategories && !categoryLoadError");
+    expect(page).toContain("{haveCounts && (");
   });
 });
