@@ -6,7 +6,7 @@ import { neon } from "@neondatabase/serverless";
 
 const TABLES = new Set(["articles", "mcq_sets", "flashcard_sets", "essays", "full_papers"]);
 const RPCS = { category_counts: "SELECT * FROM public.category_counts()", exam_catalog: "SELECT * FROM public.exam_catalog()" };
-const BLOCKED = new Set(["owner_id", "user_id", "created_by", "email", "token", "secret"]);
+const BLOCKED = new Set(["user_id", "created_by", "email", "token", "secret"]);
 const FRESH = 300;
 
 const json = (body, status = 200, state = "none") => new Response(JSON.stringify(body), {
