@@ -35,12 +35,14 @@ export async function maintenanceRequest(task, fields = {}) {
         body: JSON.stringify({ task, ...fields }),
         signal: AbortSignal.timeout(timeout),
       });
-      const result = await response.json().catch(() => ({}));
+      const raw = await response.text().catch(() => "");
+      let result = {};
+      try { result = JSON.parse(raw); } catch { /* not JSON: the platform answered, not our handler */ }
       if (response.ok) return result;
-      const detail = result.detail ? `: ${String(result.detail).slice(0, 180)}` : "";
+      const detail = result.detail ? `: ${String(result.detail).slice(0, 180)}` : (raw ? ` [${raw.replace(/\s+/g, " ").slice(0, 160)}]` : "");
       lastError = new Error((result.error || `Topic maintenance API returned HTTP ${response.status}`) + detail);
       if (!retryable.has(response.status) || attempt === maxAttempts - 1) throw lastError;
-      console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}`);
+      console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}${detail}`);
     } catch (error) {
       lastError = error instanceof Error ? error : new Error(String(error));
       if (attempt === maxAttempts - 1 || /HTTP 400|HTTP 401|HTTP 403|HTTP 404|HTTP 409|HTTP 422|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|Gemini review failed \(429\)|Groq generation failed \(429\)/i.test(lastError.message)) throw lastError;
