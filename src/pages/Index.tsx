@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
-  ArrowRight, BookOpen, BookMarked, BriefcaseMedical, CalendarDays,
+  ArrowRight, Download, BookOpen, BookMarked, BriefcaseMedical, CalendarDays,
   ClipboardList, FileText, FlaskConical, GraduationCap, Library,
   ListChecks, Microscope, Pill, Search, Stethoscope,
 } from "lucide-react";
@@ -57,6 +57,7 @@ const QUICK_LINKS = [
 ];
 
 const MORE_LINKS = [
+  { to: "/anki-card-maker", label: "Anki Card Maker (free)", detail: "Turn lecture files into Anki flashcards", icon: Download },
   { to: "/clinical", label: "Clinical cases", detail: "Apply knowledge to patient scenarios", icon: Stethoscope },
   { to: "/clinical/osce", label: "OSCE practice", detail: "Stations, examinations and clinical skills", icon: BriefcaseMedical },
   { to: "/clinical/osce-2019", label: "Internal Medicine OSCE bank", detail: "Past stations with clinical images, ECGs and model answers", icon: ClipboardList },
