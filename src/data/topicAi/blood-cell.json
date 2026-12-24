@@ -392,5 +392,423 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a child or adult presents with possible severe anaemia, the clinician first gathers focused history and then performs a systematic physical exam to identify the cause and the urgency of treatment.",
+    "b": [
+     "Onset: sudden (hours) suggests acute haemorrhage or hemolysis; gradual (weeks‑months) points to nutritional deficiency or chronic disease.",
+     "Fever, chills, recent malaria exposure, or sickle‑cell crisis indicate infectious or hemolytic triggers.",
+     "Dietary history: iron‑poor foods, vegetarian diet >2 years, or heavy helminthic infestation raise suspicion for iron‑deficiency.",
+     "Bleeding history: menorrhagia, gastrointestinal loss, trauma, or recent surgery.",
+     "Family history of sickle cell, thalassaemia, G6PD deficiency, or hereditary spherocytosis.",
+     "Drug exposure: sulfa drugs, antimalarials, or recent transfusion (possible allo‑immune hemolysis).",
+     "Examination – general: pallor of conjunctivae, palms, tongue; note whether it is uniform (normocytic) or patchy (micro‑/macro‑cytic).",
+     "Cardiovascular: measure heart rate; tachycardia >160 bpm in infants or >120 bpm in older children suggests compensatory response.",
+     "Respiratory: observe for tachypnea, chest indrawing, or nasal flaring – signs of inadequate oxygen delivery.",
+     "Neurologic: irritability, lethargy, or altered mental status may signal cerebral hypoxia.",
+     "Peripheral signs: capillary refill >3 s, cool extremities, or delayed peripheral pulses indicate shock.",
+     "Bedside test limitation: a capillary hemoglobin (HemoCue) gives a numeric value but cannot differentiate between iron‑deficiency and hemolysis."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Laboratory tests confirm the severity, type, and aetiology of anaemia. In low‑resource settings, prioritize those that are affordable and give the most diagnostic yield.",
+    "b": [
+     "Full blood count (FBC) – answers: overall haemoglobin level, red cell indices, white cell and platelet counts. Hb < 5 g/dL = severe; MCV < 80 fL suggests microcytic (iron‑deficiency or thalassaemia); MCV > 100 fL suggests macrocytic (folate/B12).",
+     "Reticulocyte count – answers: marrow response. Retic > 2 % (or absolute >75 × 10⁹/L) = peripheral loss/hemolysis; Retic < 2 % = production problem.",
+     "Peripheral smear – answers: morphology. Spherocytes → hereditary spherocytosis or immune hemolysis; Schistocytes → microangiopathic hemolysis; Basophilic stippling → lead poisoning; Teardrop cells → marrow infiltration.",
+     "Serum ferritin – answers: iron stores. Ferritin < 30 µg/L = iron‑deficiency; > 300 µg/L with inflammation suggests anemia of chronic disease.",
+     "Serum B12 and folate – answers: macrocytic anaemia aetiology. B12 < 150 pg/mL or folate < 4 ng/mL confirms deficiency.",
+     "Blood film for malaria parasites – answers: malaria‑induced hemolysis. Positive rapid test or thick smear confirms infection.",
+     "G6PD assay – answers: susceptibility to oxidative hemolysis. Deficient result explains hemolysis after sulfa drugs or fava beans.",
+     "When a test is unavailable: use clinical surrogates (e.g., severe pallor + high retic = likely hemolysis; microcytosis + dietary risk = presumptive iron‑deficiency)."
+    ],
+    "t": [
+     {
+      "a": "Hemoglobin (Hb)",
+      "b": "Is the anaemia severe? Hb < 5 g/dL confirms severe anaemia regardless of age under 12 y."
+     },
+     {
+      "a": "Hematocrit (Hct)",
+      "b": "Correlates with Hb; Hct ≤ 15 % matches severe threshold."
+     },
+     {
+      "a": "Mean corpuscular volume (MCV)",
+      "b": "Classifies size: <80 fL microcytic, 80‑100 fL normocytic, >100 fL macrocytic."
+     },
+     {
+      "a": "Reticulocyte percentage",
+      "b": "Distinguishes marrow response: >2 % suggests peripheral loss; <2 % suggests production failure."
+     },
+     {
+      "a": "Serum ferritin",
+      "b": "Assesses iron stores: <30 µg/L = iron‑deficiency; >300 µg/L with high CRP = anemia of chronic disease."
+     },
+     {
+      "a": "Peripheral smear",
+      "b": "Identifies morphological clues: spherocytes, schistocytes, teardrop cells, nucleated RBCs."
+     },
+     {
+      "a": "Malaria rapid diagnostic test / thick smear",
+      "b": "Detects Plasmodium infection; positive result indicates malaria‑related hemolysis."
+     },
+     {
+      "a": "G6PD quantitative assay",
+      "b": "Detects enzyme deficiency; low activity explains oxidative hemolysis."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Combine clinical and laboratory data to place the patient into a recognised severity stage, which guides urgency of transfusion and monitoring.",
+    "b": [
+     "Severe anaemia definition: Hb ≤ 5 g/dL or Hct ≤ 15 % (any age).",
+     "WHO criteria for children 6‑59 months: severe Hb < 7.0 g/dL; moderate 7.0‑9.9 g/dL; mild 10.0‑10.9 g/dL.",
+     "Stage 1: Hb 4‑5 g/dL, mild tachycardia, no respiratory distress.",
+     "Stage 2: Hb < 4 g/dL, tachypnea, chest indrawing, or altered mental status.",
+     "Stage 3: Hb < 4 g/dL plus shock signs – cold extremities, capillary refill > 3 s.",
+     "Stage 4: Hb < 3 g/dL with cardiac failure or coma – immediate transfusion required.",
+     "Stage 5: Hb < 3 g/dL with multi‑organ failure – high mortality, intensive care needed.",
+     "Red‑cell transfusion threshold in stable children: Hb < 5 g/dL or symptomatic anaemia; in shock, transfuse regardless of exact value."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several disorders mimic severe anaemia clinically but have distinct laboratory patterns or management needs.",
+    "b": [
+     "Acute blood loss vs. hemolysis – both cause sudden pallor and tachycardia; smear shows schistocytes in hemolysis, normal cells in blood loss; retic high in hemolysis."
+    ],
+    "t": [
+     {
+      "a": "Acute blood loss",
+      "b": "History of trauma or GI bleed; normocytic smear; retic low early; treat with volume resuscitation and stop source."
+     },
+     {
+      "a": "Immune hemolytic anaemia",
+      "b": "Positive Direct Antiglobulin Test (DAT); spherocytes on smear; high retic; stop offending drug, consider steroids."
+     },
+     {
+      "a": "Sickle cell crisis",
+      "b": "Known SCD, vaso‑occlusive pain, sickled cells on smear; Hb may drop acutely; give oxygen, analgesia, possible transfusion."
+     },
+     {
+      "a": "Thalassaemia major",
+      "b": "Microcytic, target cells, high RBC count; history of transfusion dependence; iron overload risk; manage with regular transfusion and chelation."
+     },
+     {
+      "a": "G6PD deficiency hemolysis",
+      "b": "Trigger exposure (fava beans, sulfa); bite cells, Heinz bodies; low G6PD assay; avoid oxidant drugs."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Severe anaemia is a medical emergency. The immediate goal is to restore oxygen delivery while avoiding complications from rapid volume expansion.",
+    "b": [
+     "Assess airway, breathing, and circulation immediately; look for shock signs (cold extremities, capillary refill >3 s, tachycardia).",
+     "Give high-flow oxygen if available and the patient is hypoxic; this is the first step before any fluids or blood.",
+     "If the patient is haemodynamically stable (no shock), observe closely and prepare for blood transfusion if Hb remains <5 g/dL or symptoms worsen.",
+     "If the patient has shock or Hb <4 g/dL, give a slow packed red cell transfusion (over 2-4 hours) rather than large fluid boluses.",
+     "Avoid giving a standard 20 mL/kg fluid bolus in severe anaemia with shock; use smaller 10 mL/kg boluses or proceed directly to transfusion.",
+     "Treat the underlying cause: antimalarials for malaria, iron supplementation for deficiency, antibiotics for sepsis, and stop any offending drugs.",
+     "Monitor vital signs, Hb, and clinical response every 1-2 hours initially; escalate if there is no improvement or if fluid overload develops.",
+     "Refer urgently to a higher facility if there is cardiac failure, coma, multi-organ failure, or if blood is unavailable and the patient deteriorates."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Specific drug therapy targets the cause of anaemia. Supportive care focuses on avoiding agents that worsen haemolysis or suppress marrow.",
+    "b": [
+     "Antimalarials (e.g., artemisinin-based combination therapy) are first-line for malaria-induced haemolysis; they clear the parasite and stop ongoing destruction.",
+     "Iron supplements (oral or parenteral) treat iron-deficiency anaemia; avoid in thalassaemia or anaemia of chronic disease where iron accumulates.",
+     "Folate and vitamin B12 are given if megaloblastic anaemia is confirmed; they support red cell production but do not fix the underlying cause.",
+     "Corticosteroids (e.g., prednisone) are used in immune-mediated haemolysis (e.g., warm AIHA) to suppress antibody production.",
+     "Avoid aspirin and NSAIDs in G6PD deficiency or severe anaemia because they can precipitate haemolysis or worsen renal function.",
+     "Blood transfusion is indicated for severe symptomatic anaemia (Hb <5 g/dL, shock, cardiac failure) and is the definitive life-saving measure.",
+     "Avoid high-dose iron injections in patients with active infection or liver failure unless deficiency is proven, as it can worsen oxidative stress.",
+     "Check G6PD status before giving certain drugs (e.g., primaquine, dapsone, sulphonamides) as they can trigger acute haemolytic crisis."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Severe anaemia affects every organ system. Early recognition of complications prevents mortality.",
+    "b": [
+     "High-output cardiac failure can develop as the heart compensates for low oxygen-carrying capacity; watch for hepatomegaly, raised JVP, and pulmonary oedema.",
+     "Seizures may occur from cerebral hypoxia; guard against hypoglycaemia which lowers seizure threshold in severely anaemic children.",
+     "Respiratory distress (tachypnea, chest indrawing) signals that cardiac output is failing to meet oxygen demand; may require ventilatory support.",
+     "Coagulopathy can arise from dilutional effects of inappropriate fluid resuscitation or underlying liver disease; monitor PT/APTT if large volumes given.",
+     "Acute kidney injury can result from haemolysis, hypotension, or nephrotoxic drugs; maintain adequate perfusion and avoid nephrotoxins.",
+     "Severe metabolic acidosis may develop from tissue hypoperfusion; assess breathing pattern and consider bicarbonate if pH is very low and the patient is unstable.",
+     "Transfusion reactions (Febrile non-hemolytic, allergic, acute haemolytic) must be screened for by checking vital signs at the start of every transfusion.",
+     "Escalate to intensive care if there is shock unresponsive to fluids/transfusion, cardiac failure, coma, or multi-organ failure."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the anaemia picture and dictate how you investigate and treat. Ignoring these leads to misdiagnosis.",
+    "b": [
+     "HIV infection: chronic inflammation suppresses marrow, and opportunistic infections (e.g., TB, CMV) are common causes of anaemia; ART may improve counts over weeks.",
+     "Tuberculosis: can cause anaemia of chronic disease, marrow infiltration, or GI blood loss from intestinal TB; treat TB and reassess Hb.",
+     "Malnutrition (protein-energy deficiency, zinc deficiency): impairs erythropoiesis and masks deficiencies; provide balanced nutrition alongside specific therapy.",
+     "Pregnancy: plasma volume expands more than red cell mass, diluting Hb; physiological anaemia of pregnancy is Hb <11 g/dL, but severe <7 g/dL needs intervention.",
+     "Diabetes: may coexist with anaemia from renal failure (low EPO) or medication effects (e.g., NSAIDs); check creatinine and urine protein.",
+     "Drugs and herbal remedies: many traditional herbs (e.g., certain weight-loss teas) and medications (e.g., chloramphenicol, antiretrovirals) cause marrow suppression or haemolysis; always review the drug list.",
+     "Alcohol use: causes nutritional deficiencies (folate, B12) and liver disease-related anaemia; counsel on reduction and treat deficiencies.",
+     "Kidney or liver failure: reduced erythropoietin production (kidney) or shortened red cell survival (liver disease); manage the underlying organ disease."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the patient group because physiology, causes, and risks differ.",
+    "b": [
+     "Children (6-59 months): WHO defines severe anaemia as Hb <7.0 g/dL. Common causes are malaria, iron deficiency, and sickle cell. Avoid 20 mL/kg fluid boluses in shock; use 10 mL/kg or transfuse.",
+     "Pregnancy: Expanding plasma volume dilutes Hb; physiological anaemia is common. Severe anaemia (Hb <7 g/dL) increases risk of postpartum haemorrhage and preterm birth; treat cause and consider transfusion if symptomatic.",
+     "Elderly: Anaemia is often multifactorial (chronic disease, iron deficiency, occult GI loss). Lower physiological reserve means smaller Hb drops cause symptoms; investigate aggressively for treatable causes.",
+     "People with HIV: Anaemia is common due to chronic disease, marrow suppression, or opportunistic infections. Regular Hb monitoring on ART is essential; treat reversible causes first.",
+     "Low-resource settings: Capillary Hb (HemoCue) is the practical tool for screening. IV iron may be used if oral is not tolerated or absorbed. Blood transfusion availability is limited; ration and use clinically indicated units only.",
+     "Sickle cell disease: Chronic haemolysis and vaso-occlusive crises; avoid dehydration, high altitude, and oxidative drugs. Transfusion decisions are complex and guided by baseline Hb and complication context."
+    ]
+   }
+  ],
+  "facts": [
+   "Severe anaemia in children is Hb <7.0 g/dL (WHO) and Hb ≤5 g/dL defines life‑threatening anaemia.",
+   "Reticulocyte count >2 % indicates peripheral loss (hemolysis or bleeding); <2 % suggests marrow failure.",
+   "Capillary HemoCue Hb ≤5 g/dL is an acceptable trigger for immediate transfusion in low‑resource settings.",
+   "Malaria‑induced hemolysis is the leading cause of severe anaemia in East African children under 5 years.",
+   "Iron‑deficiency anaemia shows microcytic, hypochromic RBCs, low ferritin, high transferrin‑saturation <15 %.",
+   "Sickle cell disease presents with normocytic anaemia, target cells, and acute vaso‑occlusive crises.",
+   "G6PD deficiency contraindicates oxidant drugs (e.g., primaquine, sulfonamides) because they precipitate hemolysis.",
+   "Positive Direct Antiglobulin Test (DAT) indicates immune‑mediated hemolysis (IgG or C3 on RBCs).",
+   "In severe anaemia with shock, give 10 mL/kg isotonic crystalloid or proceed directly to blood; avoid 20 mL/kg bolus.",
+   "Red cell casts in urine signify intrarenal hemolysis or glomerular bleeding, not simple hematuria."
+  ],
+  "mnemonics": [],
+  "vivas": [
+   {
+    "q": "What Hb level defines severe anaemia in a 4‑year‑old according to WHO?",
+    "a": "Hb less than 7.0 g/dL.",
+    "hot": true
+   },
+   {
+    "q": "Which cause is most common for severe anaemia in a febrile Kenyan child?",
+    "a": "Plasmodium falciparum malaria causing rapid hemolysis.",
+    "hot": true
+   },
+   {
+    "q": "How does a reticulocyte count help differentiate hemolysis from marrow failure?",
+    "a": ">2 % retics = peripheral loss; <2 % = production problem.",
+    "hot": true
+   },
+   {
+    "q": "Why is a 20 mL/kg fluid bolus dangerous in a child with severe anaemia and shock?",
+    "a": "It can precipitate fluid overload and cardiac failure; give 10 mL/kg or transfuse first.",
+    "hot": true
+   },
+   {
+    "q": "What bedside test rapidly assesses severity of anaemia where labs are limited?",
+    "a": "Capillary HemoCue Hb measurement; values ≤5 g/dL demand urgent transfusion.",
+    "hot": true
+   },
+   {
+    "q": "Interpret a peripheral smear showing teardrop cells and nucleated RBCs in a child. What is the likely diagnosis?",
+    "a": "Myelophthisic process such as acute leukemia; urgent bone‑marrow evaluation needed."
+   },
+   {
+    "q": "Why is aspirin avoided in children with sickle cell disease?",
+    "a": "It impairs platelet function and can worsen vaso‑occlusive crises; watch for bleeding signs."
+   },
+   {
+    "q": "How do you distinguish iron‑deficiency anaemia from anaemia of chronic disease on iron studies?",
+    "a": "Fe‑deficiency: low ferritin, high TIBC; ACD: normal/high ferritin, low TIBC."
+   },
+   {
+    "q": "What does a positive Direct Antiglobulin Test (DAT) indicate in a newborn with jaundice?",
+    "a": "Coating of RBCs with IgG or complement, suggesting immune hemolysis (e.g., HDN).",
+    "past": true
+   },
+   {
+    "q": "Transfusion of one unit PRBC to a stable patient with Hb 7.5 g/dL most directly improves which parameter?",
+    "a": "Oxygen‑carrying capacity (increase in Hb by ~1 g/dL).",
+    "past": true
+   },
+   {
+    "q": "Which statement about fetal red blood cells is correct?",
+    "a": "They contain Hb F, which has higher affinity for oxygen than adult Hb.",
+    "past": true
+   },
+   {
+    "q": "A 30‑year‑old develops severe hemolytic anaemia after an incompatible transfusion. How is this classified?",
+    "a": "Acute intravascular hemolytic transfusion reaction (IgM‑mediated, complement).",
+    "past": true
+   },
+   {
+    "q": "What is the significance of red cell casts in urine?",
+    "a": "They indicate intrarenal hemolysis or glomerular bleeding, not just lower‑tract haematuria."
+   },
+   {
+    "q": "Why are oxidant drugs contraindicated in G6PD deficiency?",
+    "a": "They generate oxidative stress that the deficient enzyme cannot neutralise, leading to hemolysis."
+   },
+   {
+    "q": "List the WHO anaemia categories for children 6‑59 months.",
+    "a": "Mild 10.0‑10.9 g/dL, moderate 7.0‑9.9 g/dL, severe <7.0 g/dL."
+   },
+   {
+    "q": "What clinical sign suggests cerebral hypoxia in severe anaemia?",
+    "a": "Irritability or lethargy with a Glasgow Coma Scale <15."
+   },
+   {
+    "q": "How would you manage a child with Hb 4.5 g/dL, tachypnea, and chest indrawing?",
+    "a": "Give 10 mL/kg isotonic fluid if shocked, then urgent PRBC transfusion and monitor vitals."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 5‑year‑old with Hb 4.8 g/dL, tachycardia 170 bpm, no respiratory distress. What is the next best step?",
+    "o": [
+     "Transfuse 10 mL/kg PRBCs",
+     "Give oral iron tablets",
+     "Observe and repeat CBC in 24 h",
+     "Start 20 mL/kg crystalloid bolus"
+    ],
+    "a": 0,
+    "e": "Severe anaemia (<5 g/dL) requires urgent PRBC transfusion; fluids alone risk overload."
+   },
+   {
+    "q": "Which finding on blood film most strongly points to acute leukemia?",
+    "o": [
+     "Microcytic hypochromic cells",
+     "Target cells",
+     "Spherocytes",
+     "Auer rods"
+    ],
+    "a": 3,
+    "e": "Auer rods are needle‑like inclusions in myeloblasts, pathognomonic for AML."
+   },
+   {
+    "q": "A child with sickle cell disease presents with severe pain, pallor, and Hb 6 g/dL. Which drug is contraindicated?",
+    "o": [
+     "Hydroxyurea",
+     "Folic acid",
+     "Penicillin",
+     "Aspirin"
+    ],
+    "a": 3,
+    "e": "Aspirin impairs platelet function and can worsen vaso‑occlusion; avoid in SCD."
+   },
+   {
+    "q": "Which laboratory result differentiates iron‑deficiency anaemia from anaemia of chronic disease?",
+    "o": [
+     "Low ferritin",
+     "High ferritin",
+     "Low transferrin saturation",
+     "All of the above"
+    ],
+    "a": 2,
+    "e": "Low ferritin is characteristic of iron deficiency; ACD shows normal/high ferritin."
+   },
+   {
+    "q": "Which drug class is unsafe in G6PD deficiency because it can precipitate hemolysis?",
+    "o": [
+     "Beta‑blockers",
+     "Sulfonamides",
+     "ACE inhibitors",
+     "Calcium channel blockers"
+    ],
+    "a": 1,
+    "e": "Sulfonamides are oxidative agents that trigger hemolysis in G6PD deficiency."
+   },
+   {
+    "q": "A newborn with jaundice has a positive DAT. What does this indicate?",
+    "o": [
+     "Immune‑mediated hemolysis",
+     "Breast‑milk jaundice",
+     "Physiologic jaundice",
+     "Hemolysis due to G6PD deficiency"
+    ],
+    "a": 0,
+    "e": "DAT positivity shows IgG or complement coating RBCs, typical of immune hemolysis (HDN).",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a typical sign of compensated severe anaemia?",
+    "o": [
+     "Pallor of conjunctivae",
+     "Tachycardia >160 bpm",
+     "Chest indrawing",
+     "Cool extremities"
+    ],
+    "a": 2,
+    "e": "Chest indrawing indicates decompensation (respiratory distress)."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 3‑year‑old boy from a malaria‑endemic area presents with fever, pallor, Hb 4.2 g/dL, tachypnea 45/min, and a capillary refill of 4 s.",
+    "qs": [
+     {
+      "q": "What is the most likely primary cause of his anaemia?",
+      "a": "Plasmodium falciparum malaria causing rapid hemolysis."
+     },
+     {
+      "q": "What immediate management should be instituted?",
+      "a": "Give 10 mL/kg isotonic crystalloid if in shock, then urgent PRBC transfusion; start antimalarial therapy."
+     },
+     {
+      "q": "Which bedside test can confirm severity quickly?",
+      "a": "Capillary HemoCue Hb measurement; ≤5 g/dL mandates transfusion."
+     }
+    ]
+   },
+   {
+    "v": "A 12‑year‑old girl with known sickle cell disease arrives with severe abdominal pain, pallor, Hb 5.5 g/dL, and a peripheral smear showing target cells and occasional sickled cells.",
+    "qs": [
+     {
+      "q": "What complication is most likely causing her current presentation?",
+      "a": "Acute vaso‑occlusive crisis with hemolytic anaemia."
+     },
+     {
+      "q": "Which medication should be avoided and why?",
+      "a": "Aspirin, because it impairs platelet function and may worsen vaso‑occlusion."
+     },
+     {
+      "q": "What transfusion threshold applies in her case?",
+      "a": "Hb <7 g/dL in SCD with acute crisis warrants PRBC transfusion to raise Hb to ~7‑8 g/dL."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Giving a 20 mL/kg fluid bolus to a child with severe anaemia and shock, leading to fluid overload.",
+   "Using Hb <9 g/dL as the WHO severe anaemia cut‑off for children 6‑59 months.",
+   "Confusing microcytic hypochromic cells (iron deficiency) with target cells (sickle cell) on smear.",
+   "Prescribing sulfonamides or primaquine to a patient with undocumented G6PD status.",
+   "Failing to perform a DAT when immune hemolysis is suspected, missing the diagnosis.",
+   "Transfusing PRBCs without checking for compatible blood, risking acute hemolytic reaction.",
+   "Relying solely on clinical pallor without confirming Hb, leading to under‑ or over‑treatment.",
+   "Neglecting to start antimalarial therapy in a febrile child with severe anaemia in endemic areas."
+  ],
+  "exam": [
+   "What Hb level defines severe anaemia in a 4‑year‑old according to WHO? — Hb less than 7.0 g/dL.",
+   "Which cause is most common for severe anaemia in a febrile Kenyan child? — Plasmodium falciparum malaria causing rapid hemolysis.",
+   "How does a reticulocyte count help differentiate hemolysis from marrow failure? — >2 % retics = peripheral loss; <2 % = production problem.",
+   "Why is a 20 mL/kg fluid bolus dangerous in a child with severe anaemia and shock? — It can precipitate fluid overload and cardiac failure; give 10 mL/kg or transfuse first.",
+   "What bedside test rapidly assesses severity of anaemia where labs are limited? — Capillary HemoCue Hb measurement; values ≤5 g/dL demand urgent transfusion.",
+   "Interpret a peripheral smear showing teardrop cells and nucleated RBCs in a child. What is the likely diagnosis? — Myelophthisic process such as acute leukemia; urgent bone‑marrow evaluation needed.",
+   "Why is aspirin avoided in children with sickle cell disease? — It impairs platelet function and can worsen vaso‑occlusive crises; watch for bleeding signs.",
+   "How do you distinguish iron‑deficiency anaemia from anaemia of chronic disease on iron studies? — Fe‑deficiency: low ferritin, high TIBC; ACD: normal/high ferritin, low TIBC.",
+   "What does a positive Direct Antiglobulin Test (DAT) indicate in a newborn with jaundice? — Coating of RBCs with IgG or complement, suggesting immune hemolysis (e.g., HDN).",
+   "Transfusion of one unit PRBC to a stable patient with Hb 7.5 g/dL most directly improves which parameter? — Oxygen‑carrying capacity (increase in Hb by ~1 g/dL).",
+   "Which statement about fetal red blood cells is correct? — They contain Hb F, which has higher affinity for oxygen than adult Hb.",
+   "A 30‑year‑old develops severe hemolytic anaemia after an incompatible transfusion. How is this classified? — Acute intravascular hemolytic transfusion reaction (IgM‑mediated, complement).",
+   "What is the significance of red cell casts in urine? — They indicate intrarenal hemolysis or glomerular bleeding, not just lower‑tract haematuria.",
+   "Why are oxidant drugs contraindicated in G6PD deficiency? — They generate oxidative stress that the deficient enzyme cannot neutralise, leading to hemolysis."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-24",
+  "checked": "2026-12-24"
+ }
 }

@@ -1710,27 +1710,21 @@
   "headache": {
    "hash": "22407a99b2c3",
    "validated": false,
-   "high": 2,
-   "medium": 0,
+   "high": 0,
+   "medium": 1,
    "issues": [
     {
-     "severity": "high",
-     "where": "- Onset < 50 y or > 70 y",
-     "problem": "SNOOP mnemonic incorrectly includes onset under 50 years instead of over 50 years as a red flag.",
-     "fix": "Onset > 50 y (or new onset in patients > 50 years)."
-    },
-    {
-     "severity": "high",
-     "where": "Case: 28-year-old HIV-positive female (CD4 = 180 cells/µL) presents with ... severe, diffuse headache, photophobia, neck stiffness ... papil",
-     "problem": "Fails to include empirical antifungal therapy (cryptococcal meningitis) in an HIV-positive patient presenting with subacute meningitis and papilledema.",
-     "fix": "Empirical treatment must include antifungal therapy such as IV amphotericin B and flucytosine for suspected cryptococcal meningitis alongside bacterial coverage."
+     "severity": "medium",
+     "where": "overall structure",
+     "problem": "This study note is too thin for the comprehensive library standard.",
+     "fix": "Expand to at least 8 substantive sections with topic-specific physiology, mechanisms, clinical relevance, investigations, management and pharmacology where relevant."
     }
    ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-23",
+   "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 40,
-   "lastAttempt": "2026-12-23T20:53:04.299Z"
+   "repairAttempts": 41,
+   "lastAttempt": "2026-12-24T16:35:04.618Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1847,41 +1841,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "51403b025288",
+   "hash": "d7505ccdfd66",
    "validated": true,
    "high": 0,
    "medium": 0,
    "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-23",
+   "at": "2026-12-24",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 41,
-   "lastAttempt": "2026-12-23T20:52:19.631Z"
+   "repairAttempts": 42,
+   "lastAttempt": "2026-12-24T16:33:41.489Z"
   },
   "geriatrics": {
-   "hash": "6448b046795e",
-   "validated": false,
-   "high": 2,
+   "hash": "462dafa2c983",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Clinical case Question 2",
-     "problem": "Nitrofurantoin is contraindicated in significant renal impairment (eGFR < 30-45 mL/min) and concentrates poorly in the urinary tract, making it inappropriate for acute pyelonephritis or complicated UTI presenting with fever and systemic symptoms.",
-     "fix": "Use a systemic antibiotic appropriate for complicated UTI or pyelonephritis according to local guidelines, such as amoxicillin-clavulanate or a cephalosporin, avoiding nitrofurantoin."
-    },
-    {
-     "severity": "high",
-     "where": "Practice questions Question 1",
-     "problem": "Intertrochanteric hip fractures are managed with sliding hip screw (dynamic hip screw) or intramedullary nail, not total hip arthroplasty or closed reduction with percutaneous pinning alone, and choice D mentions starting LMWH rather than surgical fixation as the immediate priority alongside VTE pro",
-     "fix": "The correct surgical management for an intertrochanteric fracture is internal fixation (e.g., dynamic hip screw or intramedullary nail) performed within 48 hours alongside VTE prophylaxis."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-23",
-   "repairStatus": "held",
-   "repairAttempts": 39,
-   "lastAttempt": "2026-12-23T20:51:38.020Z"
+   "at": "2026-12-24",
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 40,
+   "lastAttempt": "2026-12-24T16:33:13.898Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
