@@ -58,7 +58,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
   const groups: Group[] = [
     { label: "Study", items: [
       { to: "/blog", label: "Notes", icon: BookOpen, children: [{ to: "/blog", label: "All notes" }, ...years.map((y) => ({ to: `/year/${y}`, label: `Year ${y}` }))] },
-      { to: "/papers", label: "Past papers", icon: ListChecks },
+      { to: "/papers", label: "Past papers", icon: ListChecks, children: [{ to: "/papers", label: "All past papers" }, { to: "/exam-revision", label: "Revise by CAT" }, { to: "/contribute", label: "Add a paper" }] },
       { to: "/pharmacology", label: "Pharmacology", icon: Pill, children: [{ to: "/pharmacology", label: "Drug cards" }, { to: "/pharmacology/quiz", label: "Drug quiz" }] },
       { to: "/topics", label: "Topics A–Z", icon: Network },
     ] },
@@ -83,6 +83,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
     { to: "/contests", label: "Mega Contest", icon: Trophy },
     { to: "/books", label: "Books", icon: BookMarked },
     { to: "/account", label: "Account", icon: UserRound },
+    { to: "/anki-card-maker", label: "Anki card maker", icon: GraduationCap },
     { to: "/download-app", label: "Download APK", icon: Smartphone },
   ];
   if (isAdmin) more.push({ to: "/admin", label: "Admin", icon: Database, children: [{ to: "/admin", label: "Dashboard" }, { to: "/admin/study-system", label: "Study System" }, { to: "/admin/contests", label: "Contest Admin" }] });

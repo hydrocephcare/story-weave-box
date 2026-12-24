@@ -179,6 +179,10 @@ const ContestCertificate = lazy(() => import("./pages/ContestCertificate"));
 const ContestAppealsAdmin = lazy(() => import("./pages/ContestAppealsAdmin"));
 const AppDownload = lazy(() => import("./pages/AppDownload"));
 const AnkiCardMaker = lazy(() => import("./pages/AnkiCardMaker"));
+const AnkiForMedicalStudents = lazy(() => import("./pages/AnkiForMedicalStudents"));
+const ExamRevisionHub = lazy(() => import("./pages/ExamRevisionHub"));
+const Contribute = lazy(() => import("./pages/Contribute"));
+const ContributedPaper = lazy(() => import("./pages/ContributedPaper"));
 const AnkiCardMakerBlog = lazy(() => import("./pages/AnkiCardMakerBlog"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
@@ -418,6 +422,10 @@ const AnimatedRoutes = () => {
             <Route path="/saved" element={<SignedInRoute><SavedPages /></SignedInRoute>} />
             <Route path="/topic/:slug" element={<TopicPage />} />
             <Route path="/download-app" element={<AppDownload />} />
+            <Route path="/exam-revision" element={<RailLayout><ExamRevisionHub /></RailLayout>} />
+            <Route path="/contribute" element={<Contribute />} />
+            <Route path="/contributed/:slug" element={<ContributedPaper />} />
+            <Route path="/anki-for-medical-students" element={<AnkiForMedicalStudents />} />
             <Route path="/anki-card-maker" element={<AnkiCardMaker />} />
             <Route path="/anki-card-maker/blog" element={<AnkiCardMakerBlog />} />
             <Route path="*" element={<NotFound />} />
