@@ -6,10 +6,9 @@
  * site config exposes) are identical for everyone, so Cloudflare keeps one copy for a
  * short time and, when the Data API is failing, serves the last good copy instead.
  */
-import { isShareableRead, isAnonymousToken } from "../../src/lib/edge-cache-rules.ts";
+import { readPlan } from "../../src/lib/edge-cache-rules.ts";
 
 const UPSTREAM = "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1";
-const FRESH_SECONDS = 90;
 const KEEP_SECONDS = 7 * 24 * 60 * 60;
 
 const json = (status: number, body: unknown) =>
@@ -20,10 +19,17 @@ export async function handleDataApiCache(request: Request): Promise<Response> {
   const url = new URL(request.url);
   const table = url.pathname.replace(/^\/api\/data-cache\/?/, "");
   const authorization = request.headers.get("authorization") || "";
-  if (!table || !isShareableRead(table, url.searchParams, isAnonymousToken(authorization))) return json(403, { message: "This read is not cached." });
+  const plan = table ? readPlan(table, url.searchParams, authorization) : null;
+  if (!plan) return json(403, { message: "This read is not cached." });
+  // A signed-in copy is filed under a hash of the whole token, so nobody else can ever read it.
+  let scope = "shared";
+  if (plan.scope === "token") {
+    const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(authorization));
+    scope = "t" + Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+  }
 
   const cache = (caches as unknown as { default: Cache }).default;
-  const cacheKey = new Request(`https://data-cache.ompathstudy.invalid/${table}${url.search}`);
+  const cacheKey = new Request(`https://data-cache.ompathstudy.invalid/${scope}/${table}${url.search}`);
   const saved = await cache.match(cacheKey);
   const ageSeconds = saved ? (Date.now() - Number(saved.headers.get("x-cached-at") || 0)) / 1000 : Infinity;
   const serve = (response: Response, state: string) => {
@@ -32,7 +38,7 @@ export async function handleDataApiCache(request: Request): Promise<Response> {
     out.headers.set("Cache-Control", "no-store");
     return out;
   };
-  if (saved && ageSeconds < FRESH_SECONDS) return serve(saved, "hit");
+  if (saved && ageSeconds < plan.freshSeconds) return serve(saved, "hit");
 
   try {
     const headers = new Headers({ Accept: "application/json" });
@@ -47,7 +53,8 @@ export async function handleDataApiCache(request: Request): Promise<Response> {
       await cache.put(cacheKey, stored.clone());
       return serve(stored, "miss");
     }
-    if (saved) return serve(saved, "stale");
+    // Keep serving the last copy only for server trouble, never after a refusal such as 401.
+    if (saved && upstream.status >= 500) return serve(saved, "stale");
     return new Response(upstream.body, { status: upstream.status, headers: { "Content-Type": upstream.headers.get("content-type") || "application/json", "Cache-Control": "no-store", "x-data-cache": "error" } });
   } catch {
     if (saved) return serve(saved, "stale");

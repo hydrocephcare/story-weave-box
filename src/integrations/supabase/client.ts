@@ -7,7 +7,7 @@
 import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
-import { isShareableRead, isAnonymousToken } from "@/lib/edge-cache-rules";
+import { readPlan } from "@/lib/edge-cache-rules";
 import { fallbackKey, freshRead, recallRead, rememberRead } from "@/lib/read-fallback";
 
 // Cloudflare Pages evaluates server bundles in a restricted global scope.
@@ -76,7 +76,7 @@ const retryTransientRead: typeof fetch = async (input, init) => {
       if (!url.startsWith(NEON_DATA_API_URL + "/")) return false;
       const parsed = new URL(url);
       const table = parsed.pathname.split("/rest/v1/")[1] || "";
-      return isShareableRead(table, parsed.searchParams, isAnonymousToken(headerOf(input, init, "authorization")));
+      return readPlan(table, parsed.searchParams, headerOf(input, init, "authorization")) !== null;
     } catch { return false; }
   })();
   const viaEdge = saveKey && shareable && typeof location !== "undefined" && url.startsWith(NEON_DATA_API_URL + "/") && /^https?:/.test(location.origin);
