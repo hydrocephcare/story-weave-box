@@ -1315,16 +1315,23 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "f001e9083a8f",
-   "validated": true,
-   "high": 0,
+   "hash": "a0901af7fadb",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
+     "problem": "Intravenous lactulose does not exist and is not used clinically; lactulose is administered orally or rectally.",
+     "fix": "Oral or enema lactulose, aggressive infection control"
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 42,
-   "lastAttempt": "2026-12-24T09:25:10.117Z"
+   "repairStatus": "held",
+   "repairAttempts": 43,
+   "lastAttempt": "2026-12-24T17:03:31.850Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,16 +1667,23 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "06f963f19472",
-   "validated": true,
-   "high": 0,
+   "hash": "20d05da1c367",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Question 2 answer",
+     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
+     "fix": "Change the answer for Question 2 to Autonomic instability or dysfunction."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-23",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 43,
-   "lastAttempt": "2026-12-23T20:55:58.975Z"
+   "at": "2026-12-24",
+   "repairStatus": "held",
+   "repairAttempts": 44,
+   "lastAttempt": "2026-12-24T17:02:30.817Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1710,21 +1724,21 @@
   "headache": {
    "hash": "22407a99b2c3",
    "validated": false,
-   "high": 0,
-   "medium": 1,
+   "high": 1,
+   "medium": 0,
    "issues": [
     {
-     "severity": "medium",
-     "where": "overall structure",
-     "problem": "This study note is too thin for the comprehensive library standard.",
-     "fix": "Expand to at least 8 substantive sections with topic-specific physiology, mechanisms, clinical relevance, investigations, management and pharmacology where relevant."
+     "severity": "high",
+     "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
+     "problem": "Cryptococcal meningitis characteristically presents with a high cerebrospinal fluid opening pressure, not a low one.",
+     "fix": "Cryptococcal meningitis characteristically presents with an elevated cerebrospinal fluid opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 41,
-   "lastAttempt": "2026-12-24T16:35:04.618Z"
+   "repairAttempts": 42,
+   "lastAttempt": "2026-12-24T17:07:11.467Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,28 +1855,54 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "d7505ccdfd66",
-   "validated": true,
-   "high": 0,
+   "hash": "bfa4ca8839d4",
+   "validated": false,
+   "high": 1,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "How will you modify his ART during TB treatment?",
+     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin severely lowers PI levels; current guidelines switch or keep efavirenz/dolutegravir-based ART with appropriate dosing.",
+     "fix": "Maintain or adjust the ART regimen (such as doubling dolutegravir or using efavirenz) rather than switching to a protease-based regimen alongside rifampicin."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 42,
-   "lastAttempt": "2026-12-24T16:33:41.489Z"
+   "repairStatus": "held",
+   "repairAttempts": 43,
+   "lastAttempt": "2026-12-24T17:06:10.402Z"
   },
   "geriatrics": {
-   "hash": "462dafa2c983",
-   "validated": true,
-   "high": 0,
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 3,
    "medium": 0,
-   "issues": [],
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30–59 (stage 2), <30 (stage 3).",
+     "problem": "The CKD staging and eGFR thresholds are incorrectly defined according to KDIGO guidelines.",
+     "fix": "Renal – eGFR ≥90 mL/min/1.73 m² (stage 1), 60–89 (stage 2), 45–59 (stage 3a), 30–44 (stage 3b), 15–29 (stage 4), <15 (stage 5)."
+    },
+    {
+     "severity": "high",
+     "where": "Clinical case, Question 2 answer",
+     "problem": "Nitrofurantoin is contraindicated or ineffective for systemic/upper UTIs (like pyelonephritis or urosepsis presenting with fever and confusion) and has poor renal clearance when eGFR is reduced.",
+     "fix": "Use a systemic empiric antibiotic appropriate for complicated UTI, such as ceftriaxone or co-amoxiclav, according to local guidelines."
+    },
+    {
+     "severity": "high",
+     "where": "Practice questions, Question 1 answer/explanation",
+     "problem": "Intertrochanteric hip fractures are managed with internal fixation (e.g., dynamic hip screw or intramedullary nail), not low-molecular-weight heparin as the primary surgical intervention.",
+     "fix": "Arrange urgent surgical fixation (such as sliding hip screw or cephalomedullary nail) within 48 hours alongside VTE prophylaxis."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 40,
-   "lastAttempt": "2026-12-24T16:33:13.898Z"
+   "repairStatus": "held",
+   "repairAttempts": 41,
+   "lastAttempt": "2026-12-24T17:04:58.586Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
