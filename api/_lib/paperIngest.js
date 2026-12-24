@@ -82,18 +82,28 @@ const UNIT_HINTS = [
   [/nursing|midwif/i, "Nursing"],
 ];
 
+const DEGREE_NAMES = /bachelor(?:s)? of (?:medicine|pharmacy|dental surgery|science)[^.\n]{0,60}|medicine and surgery|school of medicine|\bmbchb\b|\bmbbs\b|degree of [^.\n]{0,80}/gi;
+
+/** Scores every unit by how often its words appear (the file name counts triple); a unit needs three hits (or its name in the file name), otherwise "General". Degree names never count. */
 export function guessUnit(text, fileName = "") {
-  const head = `${fileName}\n${String(text).slice(0, 1800)}`;
-  for (const [pattern, name] of UNIT_HINTS) if (pattern.test(head)) return name;
-  for (const [pattern, name] of UNIT_HINTS) if (pattern.test(String(text).slice(0, 8000))) return name;
-  return "General";
+  const body = String(text).slice(0, 4000).replace(DEGREE_NAMES, " ").replace(/[-_]+/g, " ");
+  const name = String(fileName).replace(DEGREE_NAMES, " ").replace(/[-_]+/g, " ");
+  let best = "General", bestScore = 2;
+  for (const [pattern, unit] of UNIT_HINTS) {
+    const g = new RegExp(pattern.source, "gi");
+    const score = (body.match(g) || []).length + 3 * (name.match(g) || []).length;
+    if (score > bestScore) { best = unit; bestScore = score; }
+  }
+  return best;
 }
 
 /** Year of study: "Year 4" in the title, or the first digit after a course code such as MBSG 4640. */
 export function guessYear(text, fileName = "") {
   const head = `${fileName}\n${String(text).slice(0, 1500)}`;
-  const explicit = /\b(?:year|yr)\s*([1-6])\b/i.exec(head) || /\b([1-6])(?:st|nd|rd|th)\s+year\b/i.exec(head);
+  const explicit = /\b(?:year|yr|level)\s*([1-6])\b/i.exec(head) || /\b([1-6])(?:st|nd|rd|th)\s+year\b/i.exec(head);
   if (explicit) return Number(explicit[1]);
+  const worded = /\b(first|second|third|fourth|fifth|sixth)\s+year\b/i.exec(head);
+  if (worded) return ["first", "second", "third", "fourth", "fifth", "sixth"].indexOf(worded[1].toLowerCase()) + 1;
   const code = /\b[A-Z]{3,5}\s?([1-6])\d{3}[a-z]?\b/.exec(head);
   return code ? Number(code[1]) : null;
 }
@@ -130,7 +140,7 @@ export function guessTitle(text, fileName, unit, assessment, examYear) {
 /** Looks at the text and returns a decision plus everything needed to file it. Never throws. */
 export function assessContribution({ text, fileName = "" }) {
   const clean = cleanContribution(text);
-  if (clean.length < 400) return { ok: false, reason: "That file has very little readable text. Scanned photos are not supported yet; please upload a text PDF or a Word file." };
+  if (clean.length < 400) return { ok: false, reason: "That file has very little readable text. If it is a scan or photo, please make sure it is clear and straight, or upload a text PDF or Word file." };
   if (clean.length > 220_000) return { ok: false, reason: "That file is too large. Please upload a single paper (under about 200,000 characters)." };
   const questions = countQuestions(clean);
   const looksLikePaper = questions >= 4 || /\b(?:answer all|attempt all|time allowed|instructions to candidates|marks?\)|multiple choice|single best answer|section [a-c])\b/i.test(clean.slice(0, 3000)) && questions >= 2;
