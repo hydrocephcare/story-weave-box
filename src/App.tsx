@@ -179,6 +179,7 @@ const ContestCertificate = lazy(() => import("./pages/ContestCertificate"));
 const ContestAppealsAdmin = lazy(() => import("./pages/ContestAppealsAdmin"));
 const AppDownload = lazy(() => import("./pages/AppDownload"));
 const AnkiCardMaker = lazy(() => import("./pages/AnkiCardMaker"));
+const AnkiCardMakerBlog = lazy(() => import("./pages/AnkiCardMakerBlog"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient({
@@ -418,6 +419,7 @@ const AnimatedRoutes = () => {
             <Route path="/topic/:slug" element={<TopicPage />} />
             <Route path="/download-app" element={<AppDownload />} />
             <Route path="/anki-card-maker" element={<AnkiCardMaker />} />
+            <Route path="/anki-card-maker/blog" element={<AnkiCardMakerBlog />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
