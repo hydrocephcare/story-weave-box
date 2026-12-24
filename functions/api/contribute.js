@@ -51,7 +51,7 @@ export async function onRequest({ request }) {
   if (request.method === "OPTIONS") return new Response(null, { status: 204 });
   const url = new URL(request.url);
   let sql;
-  try { sql = database(); await ensureTable(sql); } catch (error) { return json({ error: "The library is unavailable right now. Please try again shortly." }, 503); }
+  try { sql = database(); await ensureTable(sql); } catch (error) { console.error("[contribute] setup failed:", String(error?.message || error).slice(0, 300)); return json({ error: "The library is unavailable right now. Please try again shortly.", reason: /not configured/i.test(String(error?.message)) ? "database-not-configured" : String(error?.message || "setup-failed").replace(/postgres(?:ql)?:\/\/\S+/gi, "[redacted]").slice(0, 160) }, 503); }
 
   if (request.method === "GET") {
     try {
