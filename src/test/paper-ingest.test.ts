@@ -45,6 +45,10 @@ describe("duplicate detection", () => {
 describe("guessers", () => {
   it("reads year from a course code", () => expect(guessYear("MBOG 4211 paper", "")).toBe(4));
   it("reads the end exam", () => expect(guessAssessment("End of semester examination", "")).toBe("End of semester exam"));
+  it("does not file everything under Internal Medicine because of the school name", async () => {
+    const r = assessContribution({ text: "SCHOOL OF MEDICINE\nChemical Pathology MCQs for exam preparation\n" + Array.from({ length: 10 }, (_, i) => `${i + 1}. Which enzyme is raised in case ${i}?`).join("\n"), fileName: "chemical-pathology-mcqs.pdf" });
+    expect(r.unit).toBe("Chemical Pathology");
+  });
   it("tells written from mcq", () => expect(classifyKind("1. Explain shock?\n2. Discuss sepsis?\n3. Outline burns care?")).toBe("written"));
 });
 

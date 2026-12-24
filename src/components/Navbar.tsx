@@ -84,6 +84,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
     { to: "/books", label: "Books", icon: BookMarked },
     { to: "/account", label: "Account", icon: UserRound },
     { to: "/anki-card-maker", label: "Anki card maker", icon: GraduationCap },
+    { to: `/${SECTIONS[0].slug}`, label: "Other faculties", icon: Network, children: SECTIONS.map((sec) => ({ to: `/${sec.slug}`, label: sec.name })) },
     { to: "/download-app", label: "Download APK", icon: Smartphone },
   ];
   if (isAdmin) more.push({ to: "/admin", label: "Admin", icon: Database, children: [{ to: "/admin", label: "Dashboard" }, { to: "/admin/study-system", label: "Study System" }, { to: "/admin/contests", label: "Contest Admin" }] });
