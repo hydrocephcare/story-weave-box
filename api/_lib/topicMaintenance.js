@@ -306,18 +306,26 @@ ${context}`;
         try {
           const text = String(raw || "");
           const parsed = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
-          return (parsed.questions || []).filter((item) => item && item.q && Array.isArray(item.options)
-            && item.options.length >= 3 && item.options.length <= 6
+          const list = Array.isArray(parsed) ? parsed : (parsed.questions || parsed.items || []);
+          return list.map((item) => {
+            if (!item) return null;
+            const options = (item.options || item.choices || item.answers || []).map((option) => String(option).replace(/^\s*[A-Fa-f][\).:]\s+/, "").slice(0, 200));
+            let correct = item.correct ?? item.answer ?? item.correct_index ?? item.correctIndex;
+            if (typeof correct === "string") {
+              const letter = /^\s*([A-Fa-f])\b/.exec(correct);
+              correct = /^\d+$/.test(correct.trim()) ? Number(correct) : letter ? letter[1].toUpperCase().charCodeAt(0) - 65 : options.findIndex((option) => option.toLowerCase() === correct.trim().toLowerCase());
+            }
+            return { q: String(item.q || item.question || item.stem || "").slice(0, 700), options, correct, explanation: String(item.explanation || item.rationale || "").slice(0, 400) };
+          }).filter((item) => item && item.q && item.options.length >= 3 && item.options.length <= 6
             && Number.isInteger(item.correct) && item.correct >= 0 && item.correct < item.options.length
-            && new Set(item.options.map(String)).size === item.options.length)
-            .map((item) => ({ q: String(item.q).slice(0, 700), options: item.options.map((option) => String(option).slice(0, 200)),
-              correct: item.correct, explanation: String(item.explanation || "").slice(0, 400), ai: true,
-              kind: kind === "case" ? "case" : kind === "drug" ? "drug" : "mcq" }));
+            && new Set(item.options).size === item.options.length)
+            .map((item) => ({ ...item, ai: true, kind: kind === "case" ? "case" : kind === "drug" ? "drug" : "mcq" }));
         } catch { return []; }
       };
-      const prompt = prompts[kind] + " Reply with ONLY a JSON object containing a questions array. Each question must have four options, one clearly best answer, a correct index and a one-sentence explanation. No all-of-the-above. Use standard medical terminology and accepted medical facts only.";
+      const prompt = prompts[kind] + " Reply with ONLY a JSON object of this exact shape: {\"questions\":[{\"q\":\"question text\",\"options\":[\"option 1\",\"option 2\",\"option 3\",\"option 4\"],\"correct\":0,\"explanation\":\"one sentence\"}]}. \"correct\" is the zero-based index of the best option. Each question has four options and one clearly best answer. No all-of-the-above. Use standard medical terminology and accepted medical facts only.";
       const draft = await askGroqDraft(prompt, { env: groqEnv, plain: true, timeoutMs: 45000, maxTokens: 5000 });
       let questions = parse(draft.text);
+      if (questions.length < 5) questions = parse((await askGroqDraft(prompt, { env: groqEnv, plain: true, timeoutMs: 40000, maxTokens: 5000 })).text);
       if (questions.length < 5) return res.status(422).json({ validated: false, error: "The AI returned too few valid questions." });
       let review = await checkContent({ title: name + " " + label, kind: "medical MCQ, clinical case and pharmacology questions", text: JSON.stringify(questions), env: geminiEnv, timeoutMs: 45000 });
       if (!review.validated) {
