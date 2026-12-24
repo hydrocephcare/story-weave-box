@@ -1,0 +1,56 @@
+/**
+ * Edge cache in front of Neon's Data API for public catalogue reads.
+ *
+ * The Data API is a separate service from the database and sometimes answers 502/503/504
+ * even when the database is healthy. Public lists (units, published sets, settings the
+ * site config exposes) are identical for everyone, so Cloudflare keeps one copy for a
+ * short time and, when the Data API is failing, serves the last good copy instead.
+ */
+import { isShareableRead, isAnonymousToken } from "../../src/lib/edge-cache-rules.ts";
+
+const UPSTREAM = "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1";
+const FRESH_SECONDS = 90;
+const KEEP_SECONDS = 7 * 24 * 60 * 60;
+
+const json = (status: number, body: unknown) =>
+  new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+
+export async function handleDataApiCache(request: Request): Promise<Response> {
+  if (request.method !== "GET") return json(405, { message: "Reads only." });
+  const url = new URL(request.url);
+  const table = url.pathname.replace(/^\/api\/data-cache\/?/, "");
+  const authorization = request.headers.get("authorization") || "";
+  if (!table || !isShareableRead(table, url.searchParams, isAnonymousToken(authorization))) return json(403, { message: "This read is not cached." });
+
+  const cache = (caches as unknown as { default: Cache }).default;
+  const cacheKey = new Request(`https://data-cache.ompathstudy.invalid/${table}${url.search}`);
+  const saved = await cache.match(cacheKey);
+  const ageSeconds = saved ? (Date.now() - Number(saved.headers.get("x-cached-at") || 0)) / 1000 : Infinity;
+  const serve = (response: Response, state: string) => {
+    const out = new Response(response.body, response);
+    out.headers.set("x-data-cache", state);
+    out.headers.set("Cache-Control", "no-store");
+    return out;
+  };
+  if (saved && ageSeconds < FRESH_SECONDS) return serve(saved, "hit");
+
+  try {
+    const headers = new Headers({ Accept: "application/json" });
+    for (const name of ["authorization", "apikey", "accept-profile", "range", "prefer"]) {
+      const value = request.headers.get(name);
+      if (value) headers.set(name, value);
+    }
+    const upstream = await fetch(`${UPSTREAM}/${table}${url.search}`, { headers, signal: AbortSignal.timeout(9000) });
+    if (upstream.ok) {
+      const body = await upstream.text();
+      const stored = new Response(body, { status: 200, headers: { "Content-Type": upstream.headers.get("content-type") || "application/json", "Cache-Control": `public, max-age=${KEEP_SECONDS}`, "x-cached-at": String(Date.now()), ...(upstream.headers.get("content-range") ? { "Content-Range": upstream.headers.get("content-range") as string } : {}) } });
+      await cache.put(cacheKey, stored.clone());
+      return serve(stored, "miss");
+    }
+    if (saved) return serve(saved, "stale");
+    return new Response(upstream.body, { status: upstream.status, headers: { "Content-Type": upstream.headers.get("content-type") || "application/json", "Cache-Control": "no-store", "x-data-cache": "error" } });
+  } catch {
+    if (saved) return serve(saved, "stale");
+    return json(503, { message: "Data API unavailable." });
+  }
+}
