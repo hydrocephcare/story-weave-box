@@ -1318,20 +1318,26 @@
    "hash": "a0901af7fadb",
    "validated": false,
    "high": 1,
-   "medium": 0,
+   "medium": 1,
    "issues": [
     {
      "severity": "high",
      "where": "- 3: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "IV lactulose does not exist and is not used clinically; lactulose is administered orally or rectally (enema).",
-     "fix": "Administer lactulose orally, via nasogastric tube, or as a retention enema."
+     "problem": "Lactulose is administered orally or via nasogastric tube; intravenous lactulose does not exist and is dangerous.",
+     "fix": "Oral or nasogastric lactulose should be used for Grade 3 hepatic encephalopathy."
+    },
+    {
+     "severity": "medium",
+     "where": "Uremic encephalopathy | Advanced renal failure, high BUN, no liver disease | Improves with dialysis; no asterixis",
+     "problem": "Uremic encephalopathy frequently presents with asterixis.",
+     "fix": "Uremic encephalopathy can present with asterixis and improves with dialysis."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 45,
-   "lastAttempt": "2026-12-24T18:13:51.334Z"
+   "repairAttempts": 46,
+   "lastAttempt": "2026-12-24T20:57:12.223Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1674,16 +1680,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Question 2",
-     "problem": "Autonomic dysreflexia is a specific syndrome of spinal cord injury above T6, not GBS autonomic dysfunction.",
-     "fix": "Change the answer to autonomic instability or autonomic dysfunction."
+     "where": "Question 2 answer",
+     "problem": "Autonomic lability in GBS is called autonomic instability or dysfunction, not autonomic dysreflexia which occurs with spinal cord injuries above T6.",
+     "fix": "Change the answer and explanation to autonomic instability or dysfunction rather than autonomic dysreflexia."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 46,
-   "lastAttempt": "2026-12-24T18:12:52.799Z"
+   "repairAttempts": 47,
+   "lastAttempt": "2026-12-24T20:56:13.891Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1855,42 +1861,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
-   "high": 1,
+   "hash": "276e55b46133",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin reduces protease inhibitor levels; standard Kenyan and WHO guidelines recommend continuing efavirenz or switching to dolutegravir with dose-adjusted/double-dose.",
-     "fix": "Maintain efavirenz or switch to a dolutegravir-based regimen with appropriate dosing adjustments for rifampicin co-administration."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
-   "repairStatus": "held",
-   "repairAttempts": 45,
-   "lastAttempt": "2026-12-24T18:15:52.312Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 46,
+   "lastAttempt": "2026-12-24T20:57:45.762Z"
   },
   "geriatrics": {
-   "hash": "6448b046795e",
-   "validated": false,
-   "high": 1,
+   "hash": "96993d4ad812",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
-     "problem": "The KDIGO chronic kidney disease staging thresholds and categories are incorrectly defined.",
-     "fix": "Stage 1 is ≥90, Stage 2 is 60‑89, Stage 3a is 45‑59, Stage 3b is 30‑44, and Stage 4 is 15‑29 mL/min/1.73 m²."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
-   "repairStatus": "held",
-   "repairAttempts": 43,
-   "lastAttempt": "2026-12-24T18:14:52.604Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 44,
+   "lastAttempt": "2026-12-24T20:57:34.069Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
