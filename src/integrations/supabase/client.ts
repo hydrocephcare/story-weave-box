@@ -7,6 +7,7 @@
 import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
+import { isShareableRead, isAnonymousToken } from "@/lib/edge-cache-rules";
 import { fallbackKey, freshRead, recallRead, rememberRead } from "@/lib/read-fallback";
 
 // Cloudflare Pages evaluates server bundles in a restricted global scope.
@@ -69,11 +70,27 @@ const retryTransientRead: typeof fetch = async (input, init) => {
   const inflight = inflightReads.get(key);
   if (inflight) return (await inflight).clone();
 
+  // Public catalogue reads go through Cloudflare's shared copy, which also covers a failing Data API.
+  const shareable = (() => {
+    try {
+      if (!url.startsWith(NEON_DATA_API_URL + "/")) return false;
+      const parsed = new URL(url);
+      const table = parsed.pathname.split("/rest/v1/")[1] || "";
+      return isShareableRead(table, parsed.searchParams, isAnonymousToken(headerOf(input, init, "authorization")));
+    } catch { return false; }
+  })();
+  const viaEdge = saveKey && shareable && typeof location !== "undefined" && url.startsWith(NEON_DATA_API_URL + "/") && /^https?:/.test(location.origin);
+  const edgeUrl = viaEdge ? url.replace(NEON_DATA_API_URL + "/", `${location.origin}/api/data-cache/`) : "";
+  const send = (): Promise<Response> => {
+    if (!viaEdge) return fetch(input, init);
+    return fetch(typeof input === "string" || input instanceof URL ? edgeUrl : new Request(edgeUrl, input), init);
+  };
+
   const request = (async (): Promise<Response> => {
     let response: Response | null = null;
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
-        response = await fetch(input, init);
+        response = await send();
       } catch (error) {
         transientFailures += 1;
         if (attempt === 2) {

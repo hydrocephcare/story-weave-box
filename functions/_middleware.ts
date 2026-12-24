@@ -10,6 +10,7 @@ import { onRequest as aiHistory } from "./api/ai-history.js";
 import { onRequest as publishingMcp } from "./api/mcp.js";
 import { onRequest as topicWriteRoute } from "./api/topic-write.js";
 import aiHandler from "../api/ai.js";
+import { handleDataApiCache } from "./_lib/dataApiCache.ts";
 
 type StoriesEnv = { DATABASE_URL?: string };
 type PagesContext = { request: Request; env: StoriesEnv; next: () => Promise<Response> };
@@ -43,6 +44,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested
   // function matcher accidentally omits /api/* routes.
+  if (path.startsWith("/api/data-cache/")) return handleDataApiCache(request);
   if (path === "/api/ensure-user") return runCloudflarePagesHandler(ensureUser, request);
   if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);
   // /api/ai (Ompath AI chat, topic writing and the publication status poll) is the
