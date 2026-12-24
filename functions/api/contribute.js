@@ -143,7 +143,7 @@ async function tidyAction(sql, body, request) {
   // Details the first read could not work out may be filled in once, never overwritten.
   const unit = UNIT_FALLBACK.test(paper.unit || "") && body?.unit ? String(body.unit).slice(0, 80) : paper.unit;
   const university = !paper.university && body?.university ? String(body.university).slice(0, 80) : paper.university;
-  const year = paper.year || Number(body?.year) || null;
+  const year = (/\bmku\b|mount kenya/i.test(university || "") && MKU_UNIT_YEAR[unit]) || paper.year || Number(body?.year) || null;
   const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "contribute";
   const tidy = await tidyPaper({ content: paper.content, unit, exam: paper.title, university }, ip);
   if (tidy.mcqs.length < 3 && tidy.written.length < 3) return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
