@@ -1,499 +1,702 @@
 {
- "date": "2026-11-24",
+ "date": "2026-12-24",
  "games": [
   {
-   "id": "2026-11-24-1",
-   "title": "The Heme and Liver: quick quiz",
+   "id": "2026-12-24-1",
+   "title": "Calcium Homeostasis and Disorders: quick quiz",
    "game": "quiz",
-   "topic": "The Heme and Liver",
+   "topic": "Calcium Homeostasis and Disorders",
+   "year": 1,
+   "blurb": "Quiz for Year 1 and above, reviewed before release.",
+   "questions": [
+    {
+     "q": "Which hormone is the primary regulator of calcium absorption in the small intestine?",
+     "options": [
+      "Parathyroid hormone (PTH)",
+      "Calcitonin",
+      "Vitamin D (calcitriol)",
+      "Thyroxine (T4)"
+     ],
+     "correct": 2,
+     "explanation": "Vitamin D (calcitriol) is the main hormone that increases intestinal calcium absorption by upregulating calcium transport proteins in enterocytes.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "What is the primary mechanism by which calcitonin lowers serum calcium levels?",
+     "options": [
+      "Increases renal calcium excretion",
+      "Inhibits osteoclast activity",
+      "Stimulates osteoblast activity",
+      "Increases intestinal calcium absorption"
+     ],
+     "correct": 1,
+     "explanation": "Calcitonin decreases serum calcium mainly by inhibiting osteoclast-mediated bone resorption, thereby reducing calcium release from bone.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which laboratory finding is most characteristic of hypoparathyroidism?",
+     "options": [
+      "Low serum calcium, low PTH",
+      "Low serum calcium, high PTH",
+      "High serum calcium, low PTH",
+      "High serum calcium, high PTH"
+     ],
+     "correct": 0,
+     "explanation": "Hypoparathyroidism is defined by hypocalcemia with low or inappropriately normal PTH levels.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In chronic kidney disease, which mechanism contributes to secondary hyperparathyroidism?",
+     "options": [
+      "Decreased phosphate excretion",
+      "Decreased calcium absorption",
+      "Decreased PTH synthesis",
+      "Decreased vitamin D activation"
+     ],
+     "correct": 3,
+     "explanation": "CKD reduces the kidney’s ability to activate vitamin D, leading to hypocalcemia and secondary hyperparathyroidism.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which condition is associated with the development of renal calculi (kidney stones)?",
+     "options": [
+      "Hypoparathyroidism",
+      "Primary hyperparathyroidism",
+      "Vitamin D deficiency",
+      "Hypothyroidism"
+     ],
+     "correct": 1,
+     "explanation": "Primary hyperparathyroidism causes hypercalcemia, which increases urinary calcium excretion and predisposes to calcium-containing kidney stones.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "What is the most common cause of hypercalcemia in hospitalized patients?",
+     "options": [
+      "Malignant disease",
+      "Primary hyperparathyroidism",
+      "Vitamin D toxicity",
+      "Milk-alkali syndrome"
+     ],
+     "correct": 0,
+     "explanation": "Malignancy, especially squamous cell carcinoma and multiple myeloma, is the leading cause of hypercalcemia in hospitalized patients.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best describes the effect of loop diuretics on calcium homeostasis?",
+     "options": [
+      "Increase urinary calcium excretion",
+      "Decrease urinary calcium excretion",
+      "Increase bone resorption",
+      "Decrease intestinal calcium absorption"
+     ],
+     "correct": 1,
+     "explanation": "Loop diuretics inhibit the Na⁺/K⁺/2Cl⁻ cotransporter in the thick ascending limb, increasing calcium reabsorption and thereby decreasing urinary calcium excretion.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In which disorder is there a defect in the calcium-sensing receptor (CaSR) leading to inappropriate PTH secretion?",
+     "options": [
+      "Hypoparathyroidism",
+      "Primary hyperparathyroidism",
+      "Familial hypocalciuric hypercalcemia",
+      "Vitamin D resistance"
+     ],
+     "correct": 2,
+     "explanation": "Familial hypocalciuric hypercalcemia is caused by inactivating mutations in the CaSR, which raise the threshold for PTH secretion and result in hypercalcemia with low urinary calcium excretion.",
+     "ai": true,
+     "kind": "mcq"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-2",
+   "title": "Molecular Biology: Core Concepts and Principles — Notes: quick quiz",
+   "game": "quiz",
+   "topic": "Molecular Biology: Core Concepts and Principles — Notes",
    "year": 2,
-   "blurb": "Quiz for Year 2 and above, written fresh today.",
-   "questions": {
-    "questions": [
-     {
-      "q": "Which of the following is the primary site of heme synthesis in adults?",
-      "options": [
-       "Bone marrow",
-       "Liver",
-       "Spleen",
-       "Kidney"
-      ],
-      "correct": 0,
-      "explanation": "In adults, about 85 % of heme synthesis occurs in the bone marrow, with the liver accounting for the remainder.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "What is the most common cause of acute hepatic failure in patients with chronic alcoholism?",
-      "options": [
-       "Acetaminophen toxicity",
-       "Viral hepatitis B",
-       "Alcoholic hepatitis",
-       "Ischemic hepatitis"
-      ],
-      "correct": 2,
-      "explanation": "Alcoholic hepatitis is the leading cause of acute hepatic failure among chronic alcohol users.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "Which enzyme deficiency leads to porphyria cutanea tarda, characterized by photosensitivity and blistering?",
-      "options": [
-       "ALA synthase",
-       "Porphobilinogen deaminase",
-       "Uroporphyrinogen decarboxylase",
-       "Coproporphyrinogen oxidase"
-      ],
-      "correct": 2,
-      "explanation": "Uroporphyrinogen decarboxylase deficiency causes porphyria cutanea tarda.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "In the context of liver function tests, a markedly elevated alanine aminotransferase (ALT) with a normal alkaline phosphatase (ALP) most likely indicates:",
-      "options": [
-       "Cholestasis",
-       "Acute hepatocellular injury",
-       "Portal hypertension",
-       "Hepatic steatosis"
-      ],
-      "correct": 1,
-      "explanation": "ALT elevation with normal ALP suggests hepatocellular injury rather than cholestasis.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "Which of the following is NOT a typical feature of Wilson disease?",
-      "options": [
-       "Kayser-Fleischer rings",
-       "Coombs-negative hemolytic anemia",
-       "Low ceruloplasmin",
-       "Elevated serum alkaline phosphatase"
-      ],
-      "correct": 3,
-      "explanation": "Elevated serum alkaline phosphatase is not a classic feature of Wilson disease; the disease is characterized by Kayser‑Fleischer rings, hemolytic anemia, and low ceruloplasmin.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "The most sensitive laboratory test for detecting acute hepatic necrosis is:",
-      "options": [
-       "Serum AST",
-       "Serum ALT",
-       "Serum bilirubin",
-       "Serum alkaline phosphatase"
-      ],
-      "correct": 1,
-      "explanation": "Serum ALT rises earlier and is more specific for hepatocellular necrosis.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "Which of the following best explains the mechanism of bilirubin conjugation in the liver?",
-      "options": [
-       "Oxidative addition of glucuronic acid",
-       "Reduction of bilirubin to biliverdin",
-       "Methylation of bilirubin",
-       "Phosphorylation of bilirubin"
-      ],
-      "correct": 0,
-      "explanation": "Hepatocytes conjugate bilirubin with glucuronic acid via UDP‑glucuronosyltransferase.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "In a patient with chronic hepatitis C, which of the following is the most appropriate first‑line antiviral therapy?",
-      "options": [
-       "Pegylated interferon plus ribavirin",
-       "Sofosbuvir plus ledipasvir",
-       "Daclatasvir plus asunaprevir",
-       "Interferon monotherapy"
-      ],
-      "correct": 1,
-      "explanation": "Sofosbuvir plus ledipasvir is a highly effective direct‑acting antiviral regimen for HCV.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "Which of the following is a major risk factor for developing hepatocellular carcinoma in a patient with cirrhosis?",
-      "options": [
-       "Chronic hepatitis B infection",
-       "Alcoholic liver disease",
-       "Non‑alcoholic fatty liver disease",
-       "All of the above"
-      ],
-      "correct": 3,
-      "explanation": "All listed conditions are independent risk factors for HCC in cirrhosis.",
-      "ai": true,
-      "kind": "mcq"
-     },
-     {
-      "q": "The ratio of prothrombin time (PT) to international normalized ratio (INR) is used to monitor which of the following treatments?",
-      "options": [
-       "Vitamin K deficiency",
-       "Warfarin therapy",
-       "Heparin therapy",
-       "Antiplatelet therapy"
-      ],
-      "correct": 1,
-      "explanation": "PT/INR monitoring is essential for patients on warfarin to maintain therapeutic anticoagulation.",
-      "ai": true,
-      "kind": "mcq"
-     }
-    ],
-    "reviewModel": "gemini-3.5-flash-lite"
-   }
+   "blurb": "Quiz for Year 2 and above, reviewed before release.",
+   "questions": [
+    {
+     "q": "Which enzyme is responsible for synthesizing a complementary DNA strand from an RNA template during reverse transcription?",
+     "options": [
+      "DNA polymerase I",
+      "RNA polymerase II",
+      "Reverse transcriptase",
+      "Helicase"
+     ],
+     "correct": 2,
+     "explanation": "Reverse transcriptase is the viral enzyme that synthesizes DNA from an RNA template.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "During transcription, which RNA polymerase in eukaryotes synthesizes messenger RNA (mRNA)?",
+     "options": [
+      "RNA polymerase I",
+      "RNA polymerase II",
+      "RNA polymerase III",
+      "RNA polymerase IV"
+     ],
+     "correct": 1,
+     "explanation": "RNA polymerase II is responsible for transcribing protein-coding genes into mRNA.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "What is the primary function of the 5' cap structure added to eukaryotic mRNA?",
+     "options": [
+      "Initiate translation",
+      "Stabilize the mRNA molecule",
+      "Facilitate splicing",
+      "Promote nuclear export"
+     ],
+     "correct": 1,
+     "explanation": "The 5' cap protects the mRNA from degradation and facilitates its export from the nucleus.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best describes the process of alternative splicing?",
+     "options": [
+      "Removal of introns from pre-mRNA",
+      "Joining of exons in different combinations to produce variant mRNAs",
+      "Addition of a poly-A tail to mRNA",
+      "Cleavage of mRNA by ribonucleases"
+     ],
+     "correct": 1,
+     "explanation": "Alternative splicing allows a single gene to code for multiple protein variants by joining exons in different combinations.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the lac operon model of gene regulation in bacteria, which molecule acts as the inducer?",
+     "options": [
+      "Lactose",
+      "Glucose",
+      "cAMP",
+      "Repressor protein"
+     ],
+     "correct": 0,
+     "explanation": "Lactose (or allolactose) acts as the inducer that binds to the repressor, inactivating it and allowing transcription.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "What is the role of the Shine-Dalgarno sequence in prokaryotic translation?",
+     "options": [
+      "Binding site for the 5' cap",
+      "Recognition site for the ribosome to initiate translation",
+      "Signal for transcription termination",
+      "Binding site for tRNA anticodons"
+     ],
+     "correct": 1,
+     "explanation": "The Shine-Dalgarno sequence base-pairs with the 16S rRNA of the ribosome to position the start codon for translation initiation.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which process involves the conversion of a DNA sequence into RNA by the enzyme RNA polymerase?",
+     "options": [
+      "Replication",
+      "Transcription",
+      "Translation",
+      "Reverse transcription"
+     ],
+     "correct": 1,
+     "explanation": "Transcription is the synthesis of RNA from a DNA template by RNA polymerase.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "What is the function of the poly-A tail added to the 3' end of eukaryotic mRNA?",
+     "options": [
+      "Initiate transcription",
+      "Stabilize the mRNA and aid in export",
+      "Code for a specific amino acid",
+      "Bind to the Shine-Dalgarno sequence"
+     ],
+     "correct": 1,
+     "explanation": "The poly-A tail protects the mRNA from exonuclease degradation and assists in nuclear export and translation initiation.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "During DNA replication, which enzyme relieves the torsional strain ahead of the replication fork?",
+     "options": [
+      "DNA polymerase",
+      "Primase",
+      "Helicase",
+      "Topoisomerase"
+     ],
+     "correct": 3,
+     "explanation": "Topoisomerase introduces transient breaks in the DNA strands to relieve supercoiling tension ahead of the replication fork.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following statements accurately describes the genetic code?",
+     "options": [
+      "The genetic code is ambiguous and varies between species",
+      "The genetic code is degenerate, with multiple codons coding for the same amino acid",
+      "The genetic code is overlapping, with nucleotides belonging to more than one codon",
+      "The genetic code is non-universal and differs in prokaryotes and eukaryotes"
+     ],
+     "correct": 1,
+     "explanation": "The genetic code is degenerate, meaning most amino acids are specified by more than one codon, which provides robustness against mutations.",
+     "ai": true,
+     "kind": "mcq"
+    }
+   ]
   },
   {
-   "id": "2026-11-24-2",
-   "title": "Chemicals and pesticides: case showdown",
+   "id": "2026-12-24-3",
+   "title": "Immunopathology: case showdown",
    "game": "case",
-   "topic": "Chemicals and pesticides",
-   "year": 4,
-   "blurb": "Case Showdown for Year 4 and above, written fresh today.",
-   "questions": {
-    "questions": [
-     {
-      "q": "A 42‑year‑old woman presents with a 3‑day history of nausea, vomiting, and a metallic taste. She reports that she was gardening yesterday and used a commercial herbicide containing glyphosate. Examination shows mild tachycardia and a dry mucous membrane. What is the most likely diagnosis?",
-      "options": [
-       "A. Acute glyphosate poisoning",
-       "B. Acute organophosphate poisoning",
-       "C. Acute carbamate poisoning",
-       "D. Acute paraquat poisoning"
-      ],
-      "correct": 0,
-      "explanation": "Glyphosate causes GI upset and metallic taste; organophosphates give cholinergic signs.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 27‑year‑old farmer develops sudden onset of muscle weakness, difficulty swallowing, and a dry cough after handling a spray containing chlorpyrifos. His pupils are pinpoint. Which antidote should be administered first?",
-      "options": [
-       "A. Atropine",
-       "B. Pralidoxime",
-       "C. Naloxone",
-       "D. Activated charcoal"
-      ],
-      "correct": 0,
-      "explanation": "Organophosphate toxicity is treated first with atropine to counter muscarinic effects.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 55‑year‑old man presents with a 2‑week history of fatigue, weight loss, and a diffuse rash. He works in a pesticide factory and reports frequent exposure to organochlorine pesticides. Which laboratory finding would most support the diagnosis of chronic organochlorine poisoning?",
-      "options": [
-       "A. Elevated serum cholinesterase",
-       "B. Low serum cholinesterase",
-       "C. Elevated serum acetylcholinesterase",
-       "D. Low serum acetylcholinesterase"
-      ],
-      "correct": 1,
-      "explanation": "Chronic organochlorine exposure leads to low serum cholinesterase levels.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 35‑year‑old woman presents with sudden onset of severe headache, vomiting, and a left-sided hemiparesis. She reports that she was applying a pesticide containing paraquat to her garden 12 hours ago. What is the next best step in management?",
-      "options": [
-       "A. Immediate whole‑body decontamination and supportive care",
-       "B. Administer pralidoxime",
-       "C. Give intravenous methylprednisolone",
-       "D. Initiate hemodialysis"
-      ],
-      "correct": 0,
-      "explanation": "Paraquat causes pulmonary toxicity; early decontamination and supportive care are essential.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 60‑year‑old man presents with a 1‑month history of progressive memory loss and gait instability. He works as a pesticide applicator and has been exposed to organophosphates for 30 years. Which imaging finding is most characteristic of chronic organophosphate neurotoxicity?",
-      "options": [
-       "A. Bilateral basal ganglia hyperintensity on T2 MRI",
-       "B. Diffuse cortical atrophy on CT",
-       "C. White matter hyperintensities on MRI",
-       "D. Normal imaging"
-      ],
-      "correct": 2,
-      "explanation": "Chronic organophosphate exposure is associated with white matter changes.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 22‑year‑old woman presents with burning pain in her eyes, throat, and skin after handling a new pesticide product. Her pupils are dilated and she has a dry cough. Which of the following is the most appropriate initial treatment?",
-      "options": [
-       "A. Atropine",
-       "B. Pralidoxime",
-       "C. Activated charcoal",
-       "D. Antihistamine"
-      ],
-      "correct": 0,
-      "explanation": "Organophosphate poisoning presents with muscarinic symptoms; atropine is first line.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 48‑year‑old man presents with a 2‑day history of abdominal pain, diarrhea, and a metallic taste. He reports that he cleaned a pesticide container with a solvent. Which laboratory test would most likely be abnormal?",
-      "options": [
-       "A. Serum potassium elevated",
-       "B. Serum calcium low",
-       "C. Serum magnesium low",
-       "D. Serum sodium low"
-      ],
-      "correct": 0,
-      "explanation": "Organophosphate poisoning can cause hyperkalemia due to cellular leakage.",
-      "ai": true,
-      "kind": "case"
-     },
-     {
-      "q": "A 30‑year‑old woman presents with sudden onset of blurred vision, headache, and a metallic taste after using a new herbicide. Her pupils are normal. Which of the following is the most likely diagnosis?",
-      "options": [
-       "A. Acute glyphosate poisoning",
-       "B. Acute organophosphate poisoning",
-       "C. Acute carbamate poisoning",
-       "D. Acute paraquat poisoning"
-      ],
-      "correct": 0,
-      "explanation": "Glyphosate exposure causes metallic taste and GI symptoms without cholinergic signs.",
-      "ai": true,
-      "kind": "case"
-     }
-    ],
-    "reviewModel": "gemini-3.5-flash-lite"
-   }
+   "topic": "Immunopathology",
+   "year": 3,
+   "blurb": "Case Showdown for Year 3 and above, reviewed before release.",
+   "questions": [
+    {
+     "q": "A 28-year-old woman presents with recurrent sinopulmonary infections, chronic diarrhea, and low serum IgG and IgA levels. Physical examination reveals no lymphadenopathy. Which immunodeficiency is most likely?",
+     "options": [
+      "X-linked agammaglobulinemia",
+      "Common variable immunodeficiency",
+      "Severe combined immunodeficiency",
+      "Hyper-IgE syndrome"
+     ],
+     "correct": 1,
+     "explanation": "Low IgG and IgA with recurrent infections in an adult suggest Common variable immunodeficiency, whereas X-linked agammaglobulinemia typically presents in infancy.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 45-year-old man with a history of severe eczema since childhood now presents with recurrent Staphylococcus aureus skin infections and pneumonia. Laboratory studies show elevated IgE levels. Which condition is most likely?",
+     "options": [
+      "Wiskott-Aldrich syndrome",
+      "Hyper-IgE syndrome (Job syndrome)",
+      "Chronic granulomatous disease",
+      "Ataxia-telangiectasia"
+     ],
+     "correct": 1,
+     "explanation": "The combination of eczema, recurrent staphylococcal infections, and markedly elevated IgE is classic for Hyper-IgE syndrome (Job syndrome).",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 3-year-old boy develops widespread BCG-itis following neonatal BCG vaccination. He also has persistent candidiasis and molluscum contagiosum. Which T-cell defect is most likely?",
+     "options": [
+      "IL-12/IFN-γ pathway deficiency",
+      "Common gamma chain deficiency",
+      "Bruton's tyrosine kinase deficiency",
+      "CD40 ligand deficiency"
+     ],
+     "correct": 0,
+     "explanation": "Disseminated BCG infection and mucocutaneous candidiasis indicate a defect in the IL-12/IFN-γ pathway, which is critical for defense against intracellular pathogens.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 60-year-old woman with rheumatoid arthritis on methotrexate presents with fever, cough, and diffuse infiltrates on chest X-ray. Sputum cultures are negative for typical pathogens. Which opportunistic infection is most concerning?",
+     "options": [
+      "Pneumocystis jirovecii pneumonia",
+      "Tuberculosis",
+      "Aspergillosis",
+      "Cytomegalovirus pneumonitis"
+     ],
+     "correct": 0,
+     "explanation": "Methotrexate impairs cell-mediated immunity, placing the patient at high risk for Pneumocystis jirovecii pneumonia, which often presents with diffuse infiltrates and negative bacterial cultures.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 25-year-old man with acute onset of painful testicular swelling and fever 10 days after recovering from viral upper respiratory symptoms. Which immune mechanism is primarily responsible for the testicular damage?",
+     "options": [
+      "Antibody-dependent cellular cytotoxicity",
+      "Type II hypersensitivity",
+      "Type IV hypersensitivity",
+      "Immune complex deposition"
+     ],
+     "correct": 2,
+     "explanation": "Post-infectious orchitis is a Type IV (cell-mediated) hypersensitivity reaction directed against testicular antigens exposed during viral infection.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A newborn infant develops widespread vesicular skin lesions and fails to thrive. Mother reports a history of primary herpetic gingivostomatitis during the third trimester of pregnancy. Which mechanism best explains the neonatal disease?",
+     "options": [
+      "Transplacental viral transmission with immature fetal immunity",
+      "Breach of the placental barrier by maternal T-cells",
+      "Autoimmune destruction of neonatal skin",
+      "Passive antibody enhancement of viral entry"
+     ],
+     "correct": 0,
+     "explanation": "Neonatal herpes simplex virus infection results from transplacental transmission when the mother acquires primary infection late in gestation, and the fetus has an immature adaptive immune response.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 55-year-old man with multiple myeloma on chemotherapy develops fever and pancytopenia. Bone marrow biopsy shows infiltration by plasma cells. Which immune defect most contributes to his susceptibility?",
+     "options": [
+      "Defective neutrophil chemotaxis",
+      "Impaired T-cell surveillance",
+      "Hypogammaglobulinemia",
+      "Complement deficiency"
+     ],
+     "correct": 2,
+     "explanation": "Multiple myeloma and its treatments lead to production of dysfunctional or absent normal immunoglobulins, resulting in hypogammaglobulinemia and increased susceptibility to encapsulated bacteria.",
+     "ai": true,
+     "kind": "case"
+    }
+   ]
   },
   {
-   "id": "2026-11-24-3",
-   "title": "Post-operative Care and Complications of Surgery: drug duel",
-   "game": "drug",
-   "topic": "Post-operative Care and Complications of Surgery",
+   "id": "2026-12-24-4",
+   "title": "3.COPD and bronchiectasis: case showdown",
+   "game": "case",
+   "topic": "3.COPD and bronchiectasis",
    "year": 4,
-   "blurb": "Drug Duel for Year 4 and above, written fresh today.",
-   "questions": {
-    "questions": [
-     {
-      "q": "Which drug is most commonly used to prevent postoperative nausea and vomiting in patients undergoing laparoscopic cholecystectomy?",
-      "options": [
-       "A) Metoclopramide",
-       "B) Ondansetron",
-       "C) Promethazine",
-       "D) Dexamethasone"
-      ],
-      "correct": 1,
-      "explanation": "Ondansetron, a 5‑HT3 antagonist, is the first‑line antiemetic for postoperative nausea and vomiting.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the mechanism of action of tranexamic acid in reducing postoperative bleeding after cardiac surgery?",
-      "options": [
-       "A) Inhibition of platelet aggregation",
-       "B) Inhibition of fibrinolysis by lysine‑binding to plasminogen",
-       "C) Activation of the coagulation cascade",
-       "D) Direct inhibition of thrombin"
-      ],
-      "correct": 1,
-      "explanation": "Tranexamic acid blocks lysine sites on plasminogen, preventing fibrin clot breakdown.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which drug is indicated for prophylaxis against deep vein thrombosis in patients after hip replacement surgery?",
-      "options": [
-       "A) Aspirin",
-       "B) Enoxaparin",
-       "C) Warfarin",
-       "D) Clopidogrel"
-      ],
-      "correct": 1,
-      "explanation": "Low‑molecular‑weight heparin (enoxaparin) is the standard prophylaxis for DVT after hip arthroplasty.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the characteristic side effect of cefazolin when used for prophylaxis in abdominal surgery?",
-      "options": [
-       "A) Hypersensitivity rash",
-       "B) Nephrotoxicity",
-       "C) Ototoxicity",
-       "D) Hemolytic anemia"
-      ],
-      "correct": 0,
-      "explanation": "Cefazolin can cause a type I hypersensitivity rash, especially in patients with a β‑lactam allergy.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which drug is most appropriate to treat postoperative pain after thoracotomy when the patient has a history of asthma?",
-      "options": [
-       "A) Morphine",
-       "B) Hydromorphone",
-       "C) Fentanyl",
-       "D) Ketorolac"
-      ],
-      "correct": 2,
-      "explanation": "Fentanyl is a short‑acting opioid with minimal respiratory depression, suitable for asthmatic patients.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the main indication for administering dexamethasone intraoperatively in patients undergoing major abdominal surgery?",
-      "options": [
-       "A) Reduce postoperative nausea and vomiting",
-       "B) Prevent anaphylaxis",
-       "C) Treat postoperative pain",
-       "D) Reduce postoperative edema and inflammation"
-      ],
-      "correct": 3,
-      "explanation": "Dexamethasone decreases postoperative inflammation and edema, improving recovery.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which drug is contraindicated in patients with a history of pancreatitis undergoing postoperative care after pancreaticoduodenectomy?",
-      "options": [
-       "A) Acetaminophen",
-       "B) Ibuprofen",
-       "C) Ketorolac",
-       "D) Naproxen"
-      ],
-      "correct": 2,
-      "explanation": "Ketorolac, a potent NSAID, can precipitate pancreatitis and is contraindicated.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the mechanism of action of droperidol in preventing postoperative nausea and vomiting?",
-      "options": [
-       "A) Dopamine D2 receptor antagonist",
-       "B) 5‑HT3 receptor antagonist",
-       "C) Opioid receptor antagonist",
-       "D) Histamine H1 receptor antagonist"
-      ],
-      "correct": 0,
-      "explanation": "Droperidol blocks dopamine D2 receptors in the chemoreceptor trigger zone, reducing nausea.",
-      "ai": true,
-      "kind": "drug"
-     }
-    ],
-    "reviewModel": "gemini-3.5-flash-lite"
-   }
+   "blurb": "Case Showdown for Year 4 and above, reviewed before release.",
+   "questions": [
+    {
+     "q": "A 68‑year‑old man with a 45‑pack‑year smoking history presents with chronic productive cough and dyspnoea on exertion. Chest X‑ray shows hyperinflation but no focal infiltrates. What is the most likely diagnosis?",
+     "options": [
+      "Bronchiectasis",
+      "Asthma",
+      "Chronic obstructive pulmonary disease",
+      "Pulmonary embolism"
+     ],
+     "correct": 2,
+     "explanation": "Long smoking history and chronic productive cough with hyperinflation point to COPD.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 55‑year‑old woman with a history of cystic fibrosis now presents with worsening cough and sputum purulence. High‑resolution CT shows cylindrical bronchiectasis predominantly in the right lower lobe. Which is the next best step in management?",
+     "options": [
+      "Start oral macrolide therapy",
+      "Obtain sputum culture for Pseudomonas",
+      "Begin inhaled corticosteroids",
+      "Order a bronchoscopy"
+     ],
+     "correct": 1,
+     "explanation": "Pseudomonas is common in CF bronchiectasis; sputum culture guides targeted therapy.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 72‑year‑old ex‑smoker has chronic cough and sputum production. Pulmonary function tests reveal a FEV1/FVC ratio of 0.55 and a residual volume of 150% predicted. Which condition best explains these findings?",
+     "options": [
+      "Bronchiectasis",
+      "Asthma",
+      "Chronic obstructive pulmonary disease",
+      "Interstitial lung disease"
+     ],
+     "correct": 2,
+     "explanation": "FEV1/FVC <0.7 with increased RV indicates obstructive disease, most likely COPD.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 60‑year‑old man with a history of chronic bronchitis presents with recurrent exacerbations. Chest CT shows dilated bronchi with thickened walls. Which of the following is the most appropriate long‑term therapy?",
+     "options": [
+      "Long‑acting muscarinic antagonist (LAMA) only",
+      "Inhaled corticosteroid (ICS) only",
+      "Triple inhaled therapy (ICS/LABA/LAMA)",
+      "Oral macrolide prophylaxis"
+     ],
+     "correct": 3,
+     "explanation": "Triple inhaled therapy improves symptoms and reduces exacerbations in severe COPD with bronchiectasis.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 45‑year‑old woman presents with chronic cough and sputum that is foul‑smelling. She has a history of recurrent sinusitis. High‑resolution CT shows bronchial wall thickening and tree‑in‑bud opacities. What is the most likely diagnosis?",
+     "options": [
+      "Bronchiectasis",
+      "COPD",
+      "Bronchiolitis obliterans",
+      "Pulmonary fibrosis"
+     ],
+     "correct": 0,
+     "explanation": "Tree‑in‑bud pattern and history of sinusitis are classic for bronchiectasis.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 70‑year‑old man with COPD is admitted for an acute exacerbation. His sputum culture grows Haemophilus influenzae. Which antibiotic regimen is most appropriate?",
+     "options": [
+      "Amoxicillin‑clavulanate",
+      "Azithromycin",
+      "Ciprofloxacin",
+      "Clindamycin"
+     ],
+     "correct": 0,
+     "explanation": "Amoxicillin‑clavulanate is first‑line for H. influenzae in COPD exacerbations.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 58‑year‑old man with a long history of smoking presents with chronic productive cough. Pulmonary function tests show a FEV1 of 45% predicted and a DLCO of 60% predicted. Which comorbidity is most likely to coexist?",
+     "options": [
+      "Pulmonary hypertension",
+      "Interstitial lung disease",
+      "Bronchiectasis",
+      "Lung cancer"
+     ],
+     "correct": 2,
+     "explanation": "COPD patients often develop bronchiectasis, especially with chronic sputum production.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 65‑year‑old ex‑smoker with COPD has a persistent cough and purulent sputum. Bronchoscopy reveals purulent secretions but no endobronchial lesions. Which diagnostic test would best confirm bronchiectasis?",
+     "options": [
+      "Pulmonary function test",
+      "Chest X‑ray",
+      "High‑resolution CT scan",
+      "Bronchial lavage culture"
+     ],
+     "correct": 2,
+     "explanation": "High‑resolution CT is the gold standard for diagnosing bronchiectasis.",
+     "ai": true,
+     "kind": "case"
+    }
+   ]
   },
   {
-   "id": "2026-11-24-4",
-   "title": "Anemia of Inadequate production: drug duel",
+   "id": "2026-12-24-5",
+   "title": "Public Health: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Anemia of Inadequate production",
-   "year": 4,
-   "blurb": "Drug Duel for Year 4 and above, written fresh today.",
-   "questions": {
-    "questions": [
-     {
-      "q": "Which drug is most commonly used to treat iron‑deficiency anemia in children with inadequate erythropoiesis?",
-      "options": [
-       "A. Ferrous sulfate",
-       "B. Hydroxyurea",
-       "C. Erythropoietin",
-       "D. Vitamin B12"
-      ],
-      "correct": 0,
-      "explanation": "Ferrous sulfate is the first‑line oral iron supplement for iron‑deficiency anemia.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the primary mechanism of action of recombinant human erythropoietin in treating anemia of inadequate production?",
-      "options": [
-       "A. Stimulates iron absorption in the gut",
-       "B. Increases red cell survival by inhibiting apoptosis",
-       "C. Stimulates erythroid progenitor proliferation in the bone marrow",
-       "D. Enhances hemoglobin oxygen affinity"
-      ],
-      "correct": 2,
-      "explanation": "Erythropoietin binds to erythroid progenitors, promoting their proliferation and differentiation.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which side effect is most characteristic of high‑dose iron therapy in children?",
-      "options": [
-       "A. Hyperpigmentation of skin",
-       "B. Hypothyroidism",
-       "C. Iron overload leading to hepatotoxicity",
-       "D. Nephrocalcinosis"
-      ],
-      "correct": 2,
-      "explanation": "Excess iron can accumulate in the liver, causing hepatotoxicity and cirrhosis.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which drug is indicated for anemia of chronic disease in children when iron therapy is ineffective?",
-      "options": [
-       "A. Ferrous gluconate",
-       "B. Erythropoietin",
-       "C. Vitamin C",
-       "D. Folic acid"
-      ],
-      "correct": 1,
-      "explanation": "Erythropoietin is used when iron deficiency is not the cause of anemia.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the most common adverse effect of hydroxyurea used in sickle cell disease?",
-      "options": [
-       "A. Myelosuppression",
-       "B. Hyperglycemia",
-       "C. Alopecia",
-       "D. Hypertension"
-      ],
-      "correct": 0,
-      "explanation": "Hydroxyurea can cause dose‑dependent myelosuppression.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which vitamin deficiency can lead to megaloblastic anemia in children?",
-      "options": [
-       "A. Vitamin B6",
-       "B. Vitamin B12",
-       "C. Vitamin A",
-       "D. Vitamin D"
-      ],
-      "correct": 1,
-      "explanation": "Vitamin B12 deficiency causes megaloblastic anemia due to impaired DNA synthesis.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "Which drug is used to treat anemia of chronic kidney disease in children when erythropoietin therapy fails?",
-      "options": [
-       "A. L-thyroxine",
-       "B. Erythropoietin",
-       "C. Recombinant human erythropoietin analog",
-       "D. Iron dextran"
-      ],
-      "correct": 2,
-      "explanation": "Recombinant human erythropoietin analogs (e.g., darbepoetin) are used when standard erythropoietin is ineffective.",
-      "ai": true,
-      "kind": "drug"
-     },
-     {
-      "q": "What is the main indication for folic acid supplementation in paediatric anemia?",
-      "options": [
-       "A. Treating iron‑deficiency anemia",
-       "B. Correcting folate‑deficiency anemia",
-       "C. Reducing hemolysis in sickle cell disease",
-       "D. Enhancing iron absorption"
-      ],
-      "correct": 1,
-      "explanation": "Folic acid is indicated for folate‑deficiency anemia, which can cause macrocytosis.",
-      "ai": true,
-      "kind": "drug"
-     }
-    ],
-    "reviewModel": "gemini-3.5-flash-lite"
-   }
+   "topic": "Public Health: Clinical Revision Guide",
+   "year": 5,
+   "blurb": "Drug Duel for Year 5 and above, reviewed before release.",
+   "questions": [
+    {
+     "q": "Which drug class is primarily used for the prophylaxis of migraine attacks in adults?",
+     "options": [
+      "NSAIDs",
+      "Triptans",
+      "Beta-blockers",
+      "Opioids"
+     ],
+     "correct": 2,
+     "explanation": "Beta-blockers are first-line agents for migraine prophylaxis.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the primary mechanism of action of colchicine in the treatment of acute gout?",
+     "options": [
+      "Inhibition of xanthine oxidase",
+      "Inhibition of microtubule polymerization",
+      "Blockade of COX-2 enzymes",
+      "Antagonism of purine receptors"
+     ],
+     "correct": 1,
+     "explanation": "Colchicine inhibits microtubule polymerization, preventing neutrophil migration.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following is a characteristic adverse effect of long-term corticosteroid use?",
+     "options": [
+      "Hypoglycemia",
+      "Osteoporosis",
+      "Bradycardia",
+      "Hypotension"
+     ],
+     "correct": 1,
+     "explanation": "Osteoporosis is a well-characteristic adverse effect of long-term corticosteroid therapy.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug class is indicated for the treatment of benign prostatic hyperplasia (BPH) by relaxing bladder neck smooth muscle?",
+     "options": [
+      "5-alpha reductase inhibitors",
+      "Alpha-1 adrenoceptor antagonists",
+      "Anticholinergics",
+      "Phosphodiesterase-5 inhibitors"
+     ],
+     "correct": 1,
+     "explanation": "Alpha-1 adrenoceptor antagonists relax bladder neck smooth muscle to improve urinary outflow.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the main indication for the use of azathioprine in clinical practice?",
+     "options": [
+      "Organ transplantation",
+      "Type 2 diabetes",
+      "Hypertension",
+      "Chronic pain"
+     ],
+     "correct": 0,
+     "explanation": "Azathioprine is primarily used as an immunosuppressant in organ transplantation.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following adverse effects is most characteristic of statin therapy?",
+     "options": [
+      "Renal failure",
+      "Hepatotoxicity",
+      "Myopathy",
+      "Agranulocytosis"
+     ],
+     "correct": 2,
+     "explanation": "Myopathy is the most characteristic adverse effect associated with statin therapy.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug class does methotrexate belong to, and what is its primary mechanism in rheumatoid arthritis?",
+     "options": [
+      "Antimetabolite; inhibition of dihydrofolate reductase",
+      "Antibiotic; bacterial cell wall synthesis",
+      "NSAID; cyclooxygenase inhibition",
+      "Biologic; TNF-alpha blockade"
+     ],
+     "correct": 0,
+     "explanation": "Methotrexate is an antimetabolite that inhibits dihydrofolate reductase, reducing inflammation.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following is a characteristic adverse effect of direct oral anticoagulants (DOACs)?",
+     "options": [
+      "Elevated LFTs",
+      "Bleeding",
+      "QT prolongation",
+      "Neutropenia"
+     ],
+     "correct": 1,
+     "explanation": "Bleeding is the characteristic adverse effect associated with DOAC therapy.",
+     "ai": true,
+     "kind": "drug"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-6",
+   "title": "Therapeutics: Clinical Revision Guide: drug duel",
+   "game": "drug",
+   "topic": "Therapeutics: Clinical Revision Guide",
+   "year": 6,
+   "blurb": "Drug Duel for Year 6 and above, reviewed before release.",
+   "questions": [
+    {
+     "q": "Which of the following best describes the primary mechanism of action of statins in the management of hyperlipidaemia?",
+     "options": [
+      "Inhibition of HMG-CoA reductase",
+      "Activation of LDL receptors on hepatocytes",
+      "Inhibition of intestinal cholesterol absorption",
+      "Increased clearance of VLDL particles"
+     ],
+     "correct": 0,
+     "explanation": "Statins competitively inhibit HMG-CoA reductase, the rate-limiting enzyme in the mevalonate pathway of cholesterol biosynthesis.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A 65-year-old patient with heart failure and reduced ejection fraction is prescribed an ACE inhibitor. Which of the following is the most characteristic adverse effect requiring monitoring?",
+     "options": [
+      "Hyperkalaemia",
+      "Hypotension",
+      "Cough",
+      "Angio-oedema"
+     ],
+     "correct": 0,
+     "explanation": "ACE inhibitors reduce aldosterone secretion, leading to potassium retention and a risk of hyperkalaemia, particularly in patients with renal impairment.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug class is primarily used for the acute termination of atrial fibrillation?",
+     "options": [
+      "Class I antiarrhythmics",
+      "Beta-blockers",
+      "Digoxin",
+      "Amiodarone"
+     ],
+     "correct": 0,
+     "explanation": "Class I antiarrhythmics, such as flecainide or propafenone, are used for the pharmacological cardioversion of recent-onset atrial fibrillation.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A patient with type 2 diabetes mellitus is started on a DPP-4 inhibitor. Which of the following is a characteristic feature of this drug class?",
+     "options": [
+      "Significant weight gain",
+      "Low risk of hypoglycaemia when used as monotherapy",
+      "Potent insulin secretion independent of glucose levels",
+      "First-line therapy for newly diagnosed diabetes"
+     ],
+     "correct": 1,
+     "explanation": "DPP-4 inhibitors enhance incretin activity, promoting glucose-dependent insulin secretion and carrying a low risk of hypoglycaemia when used alone.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following is the primary indication for the use of bisphosphonates?",
+     "options": [
+      "Osteoporary prevention and treatment",
+      "Paget's disease of bone",
+      "Hypercalcaemia of malignancy",
+      "Bone metastases pain"
+     ],
+     "correct": 0,
+     "explanation": "Bisphosphonates are the mainstay of therapy for the prevention and treatment of osteoporosis and related bone loss.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A patient presents with an acute gout flare. Which of the following is the recommended first-line pharmacological treatment?",
+     "options": [
+      "Colchicine",
+      "NSAIDs",
+      "Corticosteroids",
+      "Allopurinol"
+     ],
+     "correct": 0,
+     "explanation": "Colchicine is a first-line option for the acute treatment of gout flares, particularly when NSAIDs are contraindicated.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following best describes the mechanism of action of direct oral anticoagulants (DOACs) such as apixaban?",
+     "options": [
+      "Inhibition of thrombin (IIa)",
+      "Inhibition of Factor Xa",
+      "Direct activation of antithrombin III",
+      "Inhibition of platelet aggregation"
+     ],
+     "correct": 1,
+     "explanation": "Apixaban and other factor Xa inhibitors directly inhibit Factor Xa in the coagulation cascade, preventing the conversion of prothrombin to thrombin.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A patient with hypertension is prescribed a calcium channel blocker. Which of the following is a characteristic adverse effect of this drug class?",
+     "options": [
+      "Reflex tachycardia",
+      "Bronchospasm",
+      "Gout flare",
+      "Hyperkalaemia"
+     ],
+     "correct": 0,
+     "explanation": "Dihydropyridine calcium channel blockers can cause peripheral vasodilation, which may lead to a compensatory reflex tachycardia.",
+     "ai": true,
+     "kind": "drug"
+    }
+   ]
   }
  ]
 }
