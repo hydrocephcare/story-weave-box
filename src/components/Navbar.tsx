@@ -92,6 +92,48 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
   return groups;
 }
 
+const PRIMARY = [
+  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/flashcards", label: "Flashcards" }, { to: "/exams", label: "Exams" },
+];
+
+/** One flat panel instead of four dropdowns with fly-out submenus: every destination is visible at once. */
+function MegaMenu({ groups, isActive }: { groups: Group[]; isActive: (to: string) => boolean }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("mousedown", close); document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("mousedown", close); document.removeEventListener("keydown", esc); };
+  }, [open]);
+  return (
+    <div className="relative" ref={ref}>
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu" className={`inline-flex items-center gap-1 rounded-full px-3.5 py-1.5 text-sm font-semibold transition-colors ${open ? "bg-white text-[hsl(174,62%,22%)]" : "bg-white/10 text-white hover:bg-white/20"}`}>
+        Explore <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} aria-hidden />
+      </button>
+      {open && (
+        <div className="absolute right-0 top-full z-50 pt-2">
+          <div role="menu" className="grid w-[min(860px,92vw)] grid-cols-4 gap-x-6 gap-y-5 rounded-2xl border border-white/10 bg-[hsl(174,62%,16%)] p-6 shadow-2xl">
+            {groups.map((g) => (
+              <div key={g.label}>
+                <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#5eead4]">{g.label}</p>
+                <ul className="space-y-0.5">
+                  {g.items.map((i) => (
+                    <li key={i.to + i.label}>
+                      <Link to={i.to} role="menuitem" onClick={() => setOpen(false)} className={`flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm font-medium ${isActive(i.to) ? "bg-white/15 text-white" : "text-white/80 hover:bg-white/10 hover:text-white"}`}><i.icon className="h-4 w-4 shrink-0 opacity-70" aria-hidden /> {i.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 const panel = "rounded-xl border border-white/10 bg-[hsl(174,62%,18%)] p-1.5 shadow-xl";
 const row = (on: boolean) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium ${on ? "bg-white/20" : "text-white/80 hover:bg-white/10 hover:text-white"}`;
 
@@ -237,31 +279,31 @@ export default function Navbar() {
           </Link>
 
           <div className="hidden min-w-0 items-center gap-1 whitespace-nowrap lg:flex">
-            <div className="mr-2 flex items-center gap-0.5 rounded-lg bg-white/10 p-0.5">
-              {(scopedYear ? [scopedYear] : YEAR_OPTIONS).map((yr) => (
-                <button
-                  key={yr}
-                  onClick={() => selectYear(activeYear === yr ? null : yr)}
-                  className={`rounded-md px-2.5 py-1 text-xs font-semibold transition-all ${
-                    activeYear === yr
-                      ? "bg-white text-[hsl(174,62%,22%)] shadow-sm"
-                      : "text-white/70 hover:text-white hover:bg-white/10"
-                  }`}
-                >
-                  Y{yr}
-                </button>
-              ))}
-              {myYear && (
-                <button type="button" onClick={() => setAllYears(!allYears)} className="ml-0.5 rounded-md px-2 py-1 text-[11px] font-semibold text-white/80 underline-offset-2 hover:bg-white/10 hover:text-white hover:underline" title={allYears ? `Show only Year ${myYear}` : "Browse every year"}>
-                  {allYears ? `Only Y${myYear}` : "All years"}
-                </button>
-              )}
-            </div>
+            <label className="relative mr-1 flex items-center">
+              <span className="sr-only">Academic year</span>
+              <select
+                value={activeYear ?? ""}
+                onChange={(e) => selectYear(e.target.value ? Number(e.target.value) : null)}
+                className="h-9 cursor-pointer appearance-none rounded-full bg-white/10 py-0 pl-3.5 pr-8 text-sm font-semibold text-white outline-none transition hover:bg-white/15 focus-visible:ring-2 focus-visible:ring-white/50"
+              >
+                <option value="" className="text-slate-900">All years</option>
+                {(scopedYear ? [scopedYear] : YEAR_OPTIONS).map((yr) => <option key={yr} value={yr} className="text-slate-900">Year {yr}</option>)}
+              </select>
+              <ChevronDown className="pointer-events-none absolute right-2.5 h-3.5 w-3.5 text-white/70" aria-hidden />
+            </label>
+            {myYear && (
+              <button type="button" onClick={() => setAllYears(!allYears)} className="mr-1 rounded-full px-2.5 py-1 text-[11px] font-semibold text-white/75 underline-offset-2 hover:text-white hover:underline" title={allYears ? `Show only Year ${myYear}` : "Browse every year"}>
+                {allYears ? `Only Y${myYear}` : "All years"}
+              </button>
+            )}
 
             <HeaderSearch variant="desktop" />
             <TrackSwitch />
 
-            {menu.map((g, i) => <HoverMenu key={g.label} group={g} isActive={isActive} last={i === menu.length - 1} />)}
+            {PRIMARY.map((l) => (
+              <Link key={l.to} to={l.to} className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${isActive(l.to) ? "bg-white/20 text-white" : "text-white/80 hover:bg-white/10 hover:text-white"}`}>{l.label}</Link>
+            ))}
+            <MegaMenu groups={menu} isActive={isActive} />
             <NotificationsBell />
             <ThemeToggle />
           </div>

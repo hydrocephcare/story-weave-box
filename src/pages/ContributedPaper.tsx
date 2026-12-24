@@ -7,7 +7,7 @@ type Mcq = { n: number | null; q: string; options: string[]; correct: number; ex
 type Written = { n: number | null; q: string; marks: number | null; explanation: string; repaired?: boolean };
 type Paper = {
   slug: string; title: string; unit: string; year: number | null; university: string | null; assessment: string; exam_year: string; kind: string; question_count: number;
-  content: string; page_count?: number; mcq_path?: string | null; tidy?: { mcqs: Mcq[]; written: Written[]; repaired: number } | null;
+  content: string; page_count?: number; mcq_path?: string | null; tidy?: { mcqs: Mcq[]; written: Written[]; repaired: number; essayPath?: string | null } | null;
 };
 
 export default function ContributedPaper() {
@@ -96,60 +96,34 @@ export default function ContributedPaper() {
             </div>
           )}
 
-          {view === "practice" && paper.mcq_path && (
-            <Link to={paper.mcq_path} className="mt-5 flex items-center justify-between rounded-2xl bg-primary px-5 py-4 text-primary-foreground transition hover:opacity-95">
-              <span><span className="block text-xs font-bold uppercase tracking-wider opacity-80">Interactive</span><span className="block font-serif text-lg font-bold">Practise these as an MCQ set</span></span>
-              <span aria-hidden className="text-xl">→</span>
-            </Link>
+          {view === "practice" && (
+            <div className="mt-5 space-y-3">
+              {paper.mcq_path && (
+                <Link to={paper.mcq_path} className="flex items-center justify-between rounded-2xl bg-primary px-5 py-4 text-primary-foreground transition hover:opacity-95">
+                  <span><span className="block text-xs font-bold uppercase tracking-wider opacity-80">MCQ practice</span><span className="block font-serif text-lg font-bold">{t?.mcqs.length || ""} questions with answers and explanations</span></span>
+                  <span aria-hidden className="text-xl">→</span>
+                </Link>
+              )}
+              {t?.essayPath && (
+                <Link to={t.essayPath} className="flex items-center justify-between rounded-2xl border border-border bg-card px-5 py-4 transition hover:border-primary/50">
+                  <span><span className="block text-xs font-bold uppercase tracking-wider text-muted-foreground">Written questions</span><span className="block font-serif text-lg font-bold text-foreground">{t.written.length} essay and short-answer questions</span></span>
+                  <span aria-hidden className="text-xl text-primary">→</span>
+                </Link>
+              )}
+              {t && <p className="text-xs text-muted-foreground">Cleaned up automatically from the original. Where a question or option could not be read, an examiner-style one was written for the same topic{t.repaired ? ` (${t.repaired} here)` : ""}. Answers are suggestions, so check them against your notes.</p>}
+            </div>
           )}
 
           {view === "practice" && !t && (
             <div className="mt-6 rounded-2xl border border-border bg-card p-5">
-              <p className="font-semibold text-foreground">This paper is still in its raw form.</p>
-              <p className="mt-1 text-sm text-muted-foreground">We can clean up the questions, fix reading errors, add the missing options and give answers with explanations.</p>
+              <p className="font-semibold text-foreground">The practice version is being prepared.</p>
+              <p className="mt-1 text-sm text-muted-foreground">We are cleaning up the questions, fixing reading errors and writing answers with explanations. This takes about a minute.</p>
               <button type="button" onClick={tidy} disabled={tidying} className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground disabled:opacity-60">
-                {tidying ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : <Sparkles className="h-4 w-4" aria-hidden />} {tidying ? "Tidying… this takes about a minute" : "Tidy this paper"}
+                {tidying ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : <Sparkles className="h-4 w-4" aria-hidden />} {tidying ? "Preparing…" : "Prepare it now"}
               </button>
               {tidyError && <p role="alert" className="mt-2 text-sm text-destructive">{tidyError}</p>}
             </div>
           )}
-
-          {view === "practice" && t && t.mcqs.length > 0 && (
-            <section className="mt-8" aria-label="Multiple choice questions">
-              <h2 className="font-serif text-xl font-bold text-foreground">Multiple choice</h2>
-              <ol className="mt-4 space-y-4">
-                {t.mcqs.map((q, i) => (
-                  <li key={i} className="rounded-2xl border border-border bg-card p-4 sm:p-5">
-                    <p className="font-semibold leading-relaxed text-foreground"><span className="mr-2 text-primary">{q.n || i + 1}.</span>{q.q}</p>
-                    <ul className="mt-3 space-y-1.5 text-[15px]">
-                      {q.options.map((o, k) => <li key={k} className="flex gap-2 text-foreground/90"><span className="w-5 shrink-0 font-bold text-muted-foreground">{String.fromCharCode(65 + k)}</span><span>{o}</span></li>)}
-                    </ul>
-                    <details className="mt-3 text-sm">
-                      <summary className="cursor-pointer font-semibold text-primary">Show answer</summary>
-                      <p className="mt-2 text-foreground"><strong>{String.fromCharCode(65 + q.correct)}.</strong> {q.options[q.correct]}</p>
-                      {q.explanation && <p className="mt-1 text-muted-foreground">{q.explanation}</p>}
-                    </details>
-                  </li>
-                ))}
-              </ol>
-            </section>
-          )}
-
-          {view === "practice" && t && t.written.length > 0 && (
-            <section className="mt-10" aria-label="Written questions">
-              <h2 className="font-serif text-xl font-bold text-foreground">Written questions</h2>
-              <ol className="mt-4 space-y-4">
-                {t.written.map((q, i) => (
-                  <li key={i} className="rounded-2xl border border-border bg-card p-4 sm:p-5">
-                    <p className="font-semibold leading-relaxed text-foreground"><span className="mr-2 text-primary">{q.n || i + 1}.</span>{q.q}{q.marks ? <span className="ml-2 text-xs font-bold text-muted-foreground">({q.marks} marks)</span> : null}</p>
-                    {q.explanation && <details className="mt-3 text-sm"><summary className="cursor-pointer font-semibold text-primary">Model answer outline</summary><p className="mt-2 whitespace-pre-line text-muted-foreground">{q.explanation}</p></details>}
-                  </li>
-                ))}
-              </ol>
-            </section>
-          )}
-
-          {view === "practice" && t && <p className="mt-6 text-xs text-muted-foreground">Questions were cleaned up automatically. Where a question or option could not be read, an examiner-style one was written for the same topic{t.repaired ? ` (${t.repaired} here)` : ""}. Answers are AI suggestions, so check them against your notes.</p>}
 
           {view === "practice" && <details className="mt-8 rounded-2xl border border-border p-4 text-sm">
             <summary className="cursor-pointer font-semibold text-muted-foreground">Original text as read from the file</summary>

@@ -11,7 +11,7 @@ async function get<T>(query: string): Promise<T[] | null> {
   }
 }
 
-export const siteRows = <T = any>(table: string, columns: string, order = "created_at", limit = 1800) =>
-  get<T>(new URLSearchParams({ table, columns, order, limit: String(limit) }).toString());
+export const siteRows = <T = any>(table: string, columns: string, order = "created_at", limit = 1800, extra: Record<string, string> = {}) =>
+  get<T>(new URLSearchParams({ table, columns, order, limit: String(limit), ...extra }).toString());
 
 export const siteRpc = <T = any>(name: "category_counts" | "exam_catalog") => get<T>(new URLSearchParams({ rpc: name }).toString());
