@@ -15,7 +15,7 @@ export function isShareableRead(table: string, params: URLSearchParams, anonymou
   if (table === "contest_universities") return params.get("active") === "eq.true";
   if (table === "medical_concepts" || table === "medical_concept_aliases") return params.get("approved") === "eq.true";
   if (table === "blog_polish" || table === "article_comments") return (params.get("article_id") || "").startsWith("eq.");
-  if (table === "app_settings") return PUBLIC_SETTINGS.has((params.get("key") || "").replace(/^eq\./, ""));
+  if (table === "app_settings") { const key = (params.get("key") || "").replace(/^eq\./, ""); return PUBLIC_SETTINGS.has(key) || key.startsWith("page_template_quality_"); }
   return false;
 }
 

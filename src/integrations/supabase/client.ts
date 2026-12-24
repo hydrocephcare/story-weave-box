@@ -79,7 +79,7 @@ const retryTransientRead: typeof fetch = async (input, init) => {
       return readPlan(table, parsed.searchParams, headerOf(input, init, "authorization")) !== null;
     } catch { return false; }
   })();
-  const viaEdge = saveKey && shareable && typeof location !== "undefined" && url.startsWith(NEON_DATA_API_URL + "/") && /^https?:/.test(location.origin);
+  const viaEdge = shareable && typeof location !== "undefined" && url.startsWith(NEON_DATA_API_URL + "/") && /^https?:/.test(location.origin);
   const edgeUrl = viaEdge ? url.replace(NEON_DATA_API_URL + "/", `${location.origin}/api/data-cache/`) : "";
   const send = (): Promise<Response> => {
     if (!viaEdge) return fetch(input, init);
