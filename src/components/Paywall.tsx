@@ -339,6 +339,10 @@ export function Paywall({
               <button type="button" role="tab" aria-selected={mode === "buy"} onClick={() => setMode("buy")} className={`relative z-10 min-h-10 rounded-md px-3 text-sm font-semibold transition-colors duration-300 ${mode === "buy" ? "text-background" : "text-muted-foreground"}`}>Pay securely</button>
               <button type="button" role="tab" aria-selected={mode === "code"} onClick={() => setMode("code")} className={`relative z-10 min-h-10 rounded-md px-3 text-sm font-semibold transition-colors duration-300 ${mode === "code" ? "text-background" : "text-muted-foreground"}`}>I have a code</button>
             </div>
+            <Link to="/contribute" className="mt-3 flex items-center justify-between gap-3 rounded-xl border border-primary/30 bg-primary/5 px-4 py-3 transition hover:bg-primary/10">
+              <span><span className="block text-sm font-semibold text-foreground">No payment? Upload to unlock</span><span className="block text-xs text-muted-foreground">Add 3 past papers and get premium free for 2 weeks.</span></span>
+              <span aria-hidden className="text-primary">→</span>
+            </Link>
             {mode === "buy" && <div className="paywall-slide-in">
             <div className="mt-6">
               <div className="flex items-center justify-between gap-3"><h3 className="text-sm font-semibold text-foreground">Choose your subscription</h3><span className="text-xs text-muted-foreground">Select one plan</span></div>

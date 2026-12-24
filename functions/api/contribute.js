@@ -37,8 +37,9 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
-    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
+    await sql`CREATE TABLE IF NOT EXISTS public.contributed_unlocks (ip_hash text NOT NULL, code text NOT NULL, created_at timestamptz NOT NULL DEFAULT now())`;
     await sql`CREATE INDEX IF NOT EXISTS contributed_papers_listing ON public.contributed_papers (status, year, unit)`;
   })().catch((error) => { ready = null; throw error; });
   return ready;
@@ -92,6 +93,7 @@ export async function onRequest({ request }) {
   if (body?.action === "tidy") return tidyAction(sql, body, request);
   if (body?.action === "page") return pageAction(sql, body);
   if (body?.action === "refile") return refileAction(sql, body);
+  if (body?.action === "unlock") return unlockAction(sql, body, request);
   if (body?.action === "retidy") return tidyAction(sql, body, request, true);
 
   const decision = assessContribution({ text: body?.text, fileName: String(body?.fileName || "").slice(0, 160) });
@@ -204,4 +206,33 @@ async function refileAction(sql, body) {
   await sql`UPDATE public.contributed_papers SET year = ${year} WHERE slug = ${slug}`;
   if (paper.mcq_set_id) await sql`UPDATE public.mcq_sets SET category = ${"Year " + year + ": " + paper.unit}, updated_at = now() WHERE id = ${paper.mcq_set_id}`;
   return json({ status: "refiled", year });
+}
+
+const UNLOCK_NEEDED = 3, UNLOCK_DAYS = 14, MIN_QUESTIONS = 8;
+const codeChars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+/** Counts the papers this browser added that really count (read, tidied, enough questions, not used before) and, with three, issues a free pass. */
+async function unlockAction(sql, body, request) {
+  const items = Array.isArray(body?.items) ? body.items.slice(0, 40) : [];
+  const good = [];
+  let processing = 0;
+  for (const it of items) {
+    const slug = String(it?.slug || "").slice(0, 120);
+    const rows = await sql`SELECT slug,page_token,tidy,unlock_used,question_count,created_at FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
+    const r = rows[0];
+    if (!r || !r.page_token || r.page_token !== it?.token || r.unlock_used || new Date(r.created_at).getTime() < Date.now() - 30 * 86400000) continue;
+    if (!r.tidy) { processing += 1; continue; }
+    if ((r.tidy.mcqs?.length || 0) + (r.tidy.written?.length || 0) >= MIN_QUESTIONS) good.push(r.slug);
+  }
+  if (!body?.claim) return json({ counted: Math.min(good.length, UNLOCK_NEEDED), have: good.length, needed: UNLOCK_NEEDED, processing });
+  if (good.length < UNLOCK_NEEDED) return json({ error: `Three accepted papers are needed. ${good.length} so far.`, have: good.length, needed: UNLOCK_NEEDED }, 403);
+  const who = await digest(request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "");
+  const prior = await sql`SELECT count(*)::int AS n FROM public.contributed_unlocks WHERE ip_hash = ${who} AND created_at > now() - interval '14 days'`;
+  if ((prior[0]?.n || 0) >= 1) return json({ error: "A free pass was already issued from this connection in the last two weeks." }, 429);
+  const code = "OM-" + Array.from(crypto.getRandomValues(new Uint8Array(8))).map((b) => codeChars[b % codeChars.length]).join("");
+  const expires = new Date(Date.now() + UNLOCK_DAYS * 86400000).toISOString();
+  await sql`INSERT INTO public.access_grants (code,plan,scope,expires_at,amount,allow_download,redeem_count,currency) VALUES (${code},'upload','all',${expires},0,false,0,'KES')`;
+  for (const slug of good.slice(0, UNLOCK_NEEDED)) await sql`UPDATE public.contributed_papers SET unlock_used = true WHERE slug = ${slug}`;
+  await sql`INSERT INTO public.contributed_unlocks (ip_hash,code) VALUES (${who},${code})`;
+  return json({ status: "unlocked", code, expires_at: expires, days: UNLOCK_DAYS });
 }
