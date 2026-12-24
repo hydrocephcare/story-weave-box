@@ -91,6 +91,7 @@ export async function onRequest({ request }) {
 
   if (body?.action === "tidy") return tidyAction(sql, body, request);
   if (body?.action === "page") return pageAction(sql, body);
+  if (body?.action === "refile") return refileAction(sql, body);
 
   const decision = assessContribution({ text: body?.text, fileName: String(body?.fileName || "").slice(0, 160) });
   if (!decision.ok) return json({ status: "declined", error: decision.reason }, 422);
@@ -176,4 +177,18 @@ async function pageAction(sql, body) {
   await sql`INSERT INTO public.contributed_pages (slug,n,image_b64) VALUES (${slug},${n},${image}) ON CONFLICT (slug,n) DO UPDATE SET image_b64 = EXCLUDED.image_b64`;
   await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${n}) WHERE slug = ${slug}`;
   return json({ ok: true });
+}
+
+// At MKU these units are always taught in Year 4, so a wrong guess from the paper header is corrected from the unit.
+const MKU_UNIT_YEAR = { "Paediatrics and Child Health": 4, "General Surgery": 4, "Obstetrics and Gynaecology": 4 };
+async function refileAction(sql, body) {
+  const slug = String(body?.slug || "").slice(0, 120);
+  const rows = await sql`SELECT unit,year,university,mcq_set_id FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
+  const paper = rows[0];
+  if (!paper) return json({ error: "Paper not found." }, 404);
+  const year = /\bmku\b|mount kenya/i.test(paper.university || "") ? MKU_UNIT_YEAR[paper.unit] : null;
+  if (!year || year === paper.year) return json({ status: "unchanged", year: paper.year });
+  await sql`UPDATE public.contributed_papers SET year = ${year} WHERE slug = ${slug}`;
+  if (paper.mcq_set_id) await sql`UPDATE public.mcq_sets SET category = ${"Year " + year + ": " + paper.unit}, updated_at = now() WHERE id = ${paper.mcq_set_id}`;
+  return json({ status: "refiled", year });
 }
