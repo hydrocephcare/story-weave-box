@@ -45,6 +45,16 @@ describe("duplicate detection", () => {
 describe("guessers", () => {
   it("reads year from a course code", () => expect(guessYear("MBOG 4211 paper", "")).toBe(4));
   it("reads the end exam", () => expect(guessAssessment("End of semester examination", "")).toBe("End of semester exam"));
+  it("does not file everything under Internal Medicine because of the school name", async () => {
+    const r = assessContribution({ text: "SCHOOL OF MEDICINE\nChemical Pathology MCQs for exam preparation\n" + Array.from({ length: 10 }, (_, i) => `${i + 1}. Which enzyme is raised in case ${i}?`).join("\n"), fileName: "chemical-pathology-mcqs.pdf" });
+    expect(r.unit).toBe("Chemical Pathology");
+  });
+  it("ignores the degree name and reads written years", () => {
+    const r = assessContribution({ text: "UNIVERSITY OF NAIROBI\nFIRST YEAR MID-SEMESTER EXAMINATIONS FOR THE DEGREE OF BACHELOR OF MEDICINE AND SURGERY\nHuman Physiology\n" + Array.from({ length: 10 }, (_, i) => `${i + 1}. Explain the role of the nephron in physiology topic ${i}?`).join("\n"), fileName: "mid sem 2019.pdf" });
+    expect(r.unit).toBe("Physiology");
+    expect(r.year).toBe(1);
+    expect(r.university).toBe("University of Nairobi (UoN)");
+  });
   it("tells written from mcq", () => expect(classifyKind("1. Explain shock?\n2. Discuss sepsis?\n3. Outline burns care?")).toBe("written"));
 });
 
