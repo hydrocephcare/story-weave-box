@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Check, X } from "lucide-react";
+import { siteRows } from "@/lib/site-data";
 import { supabase } from "@/integrations/supabase/client";
 import { buildMcqPath } from "@/lib/store";
 import { useScopedYear } from "@/hooks/useMyYear";
@@ -16,6 +17,19 @@ function loadDailyPick(year: number | null, day: number): Promise<Pick | null> {
   if (cached) return cached;
   const request = (async (): Promise<Pick | null> => {
     try {
+      const direct = await siteRows<{ id: string; category: string }>("mcq_sets", "id,category", "id", 700, { source: "note_generated" });
+      if (direct && direct.length) {
+        const pool = year ? direct.filter((r) => String(r.category || "").startsWith(`Year ${year}:`)) : direct;
+        const list = pool.length ? pool : direct;
+        for (let t = 0; t < 5; t++) {
+          const id = list[(day * 31 + t * 7) % list.length].id;
+          const one = await siteRows<any>("mcq_sets", "id,title,slug,questions", "id", 1, { id });
+          const set = one?.[0];
+          if (!set || !Array.isArray(set.questions)) continue;
+          const ok: Q[] = (set.questions as Q[]).filter((x) => x?.question && Array.isArray(x.options) && x.options.length === 4 && Number.isInteger(x.correct_answer) && !/!\[|figure|image|shown/i.test(x.question) && !weakness(x).filter((w: string) => w !== "recall").length);
+          if (ok.length) return { q: ok[(day * 13) % ok.length], path: buildMcqPath(set), title: String(set.title).replace(/:?\s*MCQs?$/i, "") };
+        }
+      }
       let idq = (supabase as any).from("mcq_sets").select("id").eq("published", true).is("deleted_at", null).eq("source_type", "note_generated").order("id", { ascending: true }).limit(700);
       if (year) idq = idq.like("category", `Year ${year}:%`);
       const { data: ids } = await idq;

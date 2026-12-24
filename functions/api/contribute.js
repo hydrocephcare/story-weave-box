@@ -92,6 +92,7 @@ export async function onRequest({ request }) {
   if (body?.action === "tidy") return tidyAction(sql, body, request);
   if (body?.action === "page") return pageAction(sql, body);
   if (body?.action === "refile") return refileAction(sql, body);
+  if (body?.action === "retidy") return tidyAction(sql, body, request, true);
 
   const decision = assessContribution({ text: body?.text, fileName: String(body?.fileName || "").slice(0, 160) });
   if (!decision.ok) return json({ status: "declined", error: decision.reason }, 422);
@@ -130,16 +131,18 @@ export async function onRequest({ request }) {
   }
 }
 
+const TIDY_VERSION = 3;
 const UNIT_FALLBACK = /^(general|unclassified)?$/i;
 const cleanText = (value) => String(value || "").replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
 
 /** Rebuilds a stored paper as a clean, published MCQ set (plus tidied written questions). Safe to call twice. */
-async function tidyAction(sql, body, request) {
+async function tidyAction(sql, body, request, again = false) {
   const slug = String(body?.slug || "").slice(0, 120);
   const rows = await sql`SELECT * FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
   const paper = rows[0];
   if (!paper) return json({ error: "Paper not found." }, 404);
-  if (paper.mcq_path) return json({ status: "tidied", path: paper.mcq_path, tidy: paper.tidy });
+  const rebuild = again && paper.tidy && (paper.tidy.v || 1) < TIDY_VERSION;
+  if (paper.mcq_path && !rebuild) return json({ status: "tidied", path: paper.mcq_path, tidy: paper.tidy });
   // Details the first read could not work out may be filled in once, never overwritten.
   const unit = UNIT_FALLBACK.test(paper.unit || "") && body?.unit ? String(body.unit).slice(0, 80) : paper.unit;
   const university = !paper.university && body?.university ? String(body.university).slice(0, 80) : paper.university;
@@ -147,23 +150,33 @@ async function tidyAction(sql, body, request) {
   const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "contribute";
   const tidy = await tidyPaper({ content: paper.content, unit, exam: paper.title, university }, ip);
   if (tidy.mcqs.length < 3 && tidy.written.length < 3) return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
-  const out = { mcqs: tidy.mcqs, written: tidy.written, repaired: [...tidy.mcqs, ...tidy.written].filter((q) => q.repaired).length };
-  let path = null, setId = null;
+  const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
+  const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
+  const category = year ? `Year ${year}: ${unit}` : unit;
+  const setSlug = `${slugify(label)}-${slug.slice(-6)}`;
+  const essaySlug = `${slugify(label)}-written-${slug.slice(-6)}`;
+  const questions = tidy.mcqs.map((q) => ({ question: cleanText(q.q), options: q.options.map(cleanText), correct_answer: q.correct, explanation: cleanText(q.explanation) }));
+  const writtenItems = tidy.written.map((q) => ({ question: cleanText(q.q), answer: String(q.explanation || "").replace(/\s+/g, " ").trim(), marks: q.marks || null }));
+  const shortQ = writtenItems.filter((q) => !q.marks || q.marks < 10), longQ = writtenItems.filter((q) => q.marks && q.marks >= 10);
+  const out = { v: TIDY_VERSION, mcqs: tidy.mcqs, written: tidy.written, essayPath: writtenItems.length ? `/essays/${essaySlug}` : null, repaired: [...tidy.mcqs, ...tidy.written].filter((q) => q.repaired).length };
+  let path = paper.mcq_path || null, setId = paper.mcq_set_id || null;
   if (tidy.mcqs.length >= 3) {
-    const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
-    const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
-    const title = `${label} · ${tidy.mcqs.length} MCQs`.replace(/\s+/g, " ").trim();
-    const setSlug = `${slugify(label)}-${slug.slice(-6)}`;
-    const category = year ? `Year ${year}: ${unit}` : unit;
-    const questions = tidy.mcqs.map((q) => ({ question: cleanText(q.q), options: q.options.map(cleanText), correct_answer: q.correct, explanation: cleanText(q.explanation) }));
-    const created = await sql`INSERT INTO public.mcq_sets (title,slug,category,questions,published,source_type,university,exam_year,exam_type,publication_destinations,content_type,meta_description,original_notes,updated_at)
-      VALUES (${title},${setSlug},${category},${JSON.stringify(questions)}::jsonb,true,'contributed_paper',${university || null},${paper.exam_year || null},${paper.assessment || "Past paper"},'["mcq_library","past_papers"]'::jsonb,'MCQ Bank',${`${tidy.mcqs.length} questions from a ${shortUni || "university"} ${unit} ${paper.assessment || "paper"}, tidied for practice with answers and explanations.`},'',now())
-      ON CONFLICT DO NOTHING RETURNING id`.catch(() => []);
-    setId = created[0]?.id || null;
-    path = setId ? `/mcqs/${setSlug}` : null;
+    if (setId) {
+      await sql`UPDATE public.mcq_sets SET questions = ${JSON.stringify(questions)}::jsonb, title = ${`${label} · ${tidy.mcqs.length} MCQs`}, category = ${category}, updated_at = now() WHERE id = ${setId}`;
+    } else {
+      const created = await sql`INSERT INTO public.mcq_sets (title,slug,category,questions,published,source_type,university,exam_year,exam_type,publication_destinations,content_type,meta_description,original_notes,updated_at)
+        VALUES (${`${label} · ${tidy.mcqs.length} MCQs`},${setSlug},${category},${JSON.stringify(questions)}::jsonb,true,'contributed_paper',${university || null},${paper.exam_year || null},${paper.assessment || "Past paper"},'["mcq_library","past_papers"]'::jsonb,'MCQ Bank',${`${tidy.mcqs.length} questions from a ${shortUni || "university"} ${unit} ${paper.assessment || "paper"}, tidied for practice with answers and explanations.`},'',now())
+        ON CONFLICT DO NOTHING RETURNING id`.catch(() => []);
+      setId = created[0]?.id || null;
+      path = setId ? `/mcqs/${setSlug}` : null;
+    }
+  }
+  if (writtenItems.length) {
+    const updated = await sql`UPDATE public.essays SET short_answer_questions = ${JSON.stringify(shortQ)}::jsonb, long_answer_questions = ${JSON.stringify(longQ)}::jsonb, updated_at = now() WHERE slug = ${essaySlug} RETURNING id`.catch(() => []);
+    if (!updated.length) await sql`INSERT INTO public.essays (title,slug,category,short_answer_questions,long_answer_questions,published,updated_at) VALUES (${`${label} · written questions`},${essaySlug},${category},${JSON.stringify(shortQ)}::jsonb,${JSON.stringify(longQ)}::jsonb,true,now()) ON CONFLICT DO NOTHING`.catch(() => []);
   }
   await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify(out)}::jsonb, mcq_set_id = ${setId}, mcq_path = ${path}, unit = ${unit}, university = ${university}, year = ${year}, kind = ${tidy.mcqs.length ? "mcq" : paper.kind}, question_count = ${tidy.mcqs.length + tidy.written.length} WHERE slug = ${slug}`;
-  return json({ status: "tidied", path, tidy: out });
+  return json({ status: rebuild ? "retidied" : "tidied", path, tidy: out });
 }
 
 /** Stores one small watermarked page image. Only the browser that added the paper holds the token. */

@@ -27,9 +27,13 @@ export async function onRequestGet({ request }) {
     if (!cols.length || cols.length > 40 || cols.some((c) => !/^[a-z_][a-z0-9_]*$/.test(c) || BLOCKED.has(c))) return json({ error: "Bad columns." }, 400);
     const order = /^[a-z_][a-z0-9_]*$/.test(url.searchParams.get("order") || "") ? url.searchParams.get("order") : "created_at";
     const limit = Math.min(Math.max(Number(url.searchParams.get("limit")) || 1800, 1), 3000);
+    const only = String(url.searchParams.get("id") || "");
+    if (only && !/^[0-9a-f-]{36}$/i.test(only)) return json({ error: "Bad id." }, 400);
+    const source = String(url.searchParams.get("source") || "");
+    if (source && !/^[a-z_]{3,30}$/.test(source)) return json({ error: "Bad source." }, 400);
     const quoted = cols.map((c) => `"${c}"`).join(", ");
-    text = `SELECT ${quoted} FROM public."${table}" WHERE published AND deleted_at IS NULL ORDER BY "${order}" DESC NULLS LAST LIMIT ${limit}`;
-    label = `${table}|${cols.join(",")}|${order}|${limit}`;
+    text = `SELECT ${quoted} FROM public."${table}" WHERE published AND deleted_at IS NULL${only ? ` AND id = '${only}'` : ""}${source && table === "mcq_sets" ? ` AND source_type = '${source}'` : ""} ORDER BY "${order}" DESC NULLS LAST LIMIT ${limit}`;
+    label = `${table}|${cols.join(",")}|${order}|${limit}|${only}|${source}`;
   }
   const cache = caches.default;
   const key = new Request("https://site-data.ompathstudy.invalid/" + encodeURIComponent(label));

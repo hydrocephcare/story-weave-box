@@ -40,13 +40,8 @@ async function askPiece(text, meta, guestIp) {
 export async function tidyPaper({ content, unit, exam, university }, guestIp) {
   const pieces = chunkQuestions(content);
   const results = await Promise.all(pieces.slice(0, 14).map((piece) => askPiece(piece, { unit, exam, university }, guestIp)));
-  const byNumber = new Map();
-  let loose = 0;
-  for (const q of results.flat()) {
-    const key = q.n || `x${loose++}`;
-    const prior = byNumber.get(key);
-    if (!prior || String(q.q).length > String(prior.q).length) byNumber.set(key, q);
-  }
-  const all = [...byNumber.values()].sort((a, b) => (a.n || 999) - (b.n || 999));
+  // pieces never overlap, so questions are kept as they come; a paper that holds two exams (each restarting at 1) keeps both
+  const all = [];
+  results.forEach((piece) => { for (const q of piece) all.push(q); });
   return { mcqs: all.filter((q) => q.type === "mcq"), written: all.filter((q) => q.type === "written"), pieces: pieces.length };
 }
