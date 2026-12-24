@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T20:49:57.611Z",
+  "generatedAt": "2026-12-24T09:22:39.959Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3226,
-    "complete": 55,
-    "incomplete": 3171,
-    "completenessPercent": 1.7,
+    "complete": 57,
+    "incomplete": 3169,
+    "completenessPercent": 1.8,
     "incompleteExamples": [
       {
         "slug": "abdominal-pain",
@@ -113,42 +113,6 @@
         }
       },
       {
-        "slug": "chest-x-ray",
-        "name": "Chest X-Ray",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 520,
-          "sections": 10,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 2,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "tachycardia",
         "name": "Tachycardia",
         "publishedReady": false,
@@ -225,32 +189,6 @@
           "teachingWords": 234,
           "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "lymphoma",
-        "name": "Lymphoma",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 939,
-          "sections": 14,
-          "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
@@ -1385,13 +1323,67 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "hypoxia",
+        "name": "Hypoxia",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 521,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 12,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "stomach",
+        "name": "Stomach",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1588,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3226,
-    "complete": 44,
-    "incomplete": 3182,
+    "complete": 46,
+    "incomplete": 3180,
     "completenessPercent": 1.4,
     "incompleteExamples": [
       {
@@ -1499,42 +1491,6 @@
         }
       },
       {
-        "slug": "chest-x-ray",
-        "name": "Chest X-Ray",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:5",
-          "fewer_than_700_teaching_words",
-          "fewer_than_3_useful_faqs",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 520,
-          "sections": 10,
-          "weakSections": 5,
-          "examPrompts": 8,
-          "faqs": 2,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "tachycardia",
         "name": "Tachycardia",
         "publishedReady": false,
@@ -1611,32 +1567,6 @@
           "teachingWords": 234,
           "sections": 12,
           "weakSections": 1,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "lymphoma",
-        "name": "Lymphoma",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 939,
-          "sections": 14,
-          "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
@@ -2771,14 +2701,68 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "hypoxia",
+        "name": "Hypoxia",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 521,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 12,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "stomach",
+        "name": "Stomach",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1588,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 843,
-    "complete": 55,
+    "total": 845,
+    "complete": 57,
     "incomplete": 788,
-    "completenessPercent": 6.5,
+    "completenessPercent": 6.7,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3797,8 +3781,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4069,
-    "completeRecords": 110,
-    "incompleteRecords": 3959
+    "publishedTopicRecords": 4071,
+    "completeRecords": 114,
+    "incompleteRecords": 3957
   }
 }
