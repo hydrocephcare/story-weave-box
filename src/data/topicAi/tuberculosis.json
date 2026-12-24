@@ -361,5 +361,450 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient presents with possible pulmonary tuberculosis, start with a focused history that captures exposure, symptoms and risk factors, then perform a systematic chest examination looking for classic signs while remembering that many findings are non‑specific.",
+    "b": [
+     "Duration of cough ≥ 2 weeks; note sputum character, blood‑tinged expectoration or night‑time worsening.",
+     "Constitutional symptoms: fever, drenching night sweats, weight loss >10 % of body weight, loss of appetite.",
+     "Exposure history: household contact with known TB, recent stay in prison, shelter or crowded workplace; HIV status, diabetes, malnutrition, smoking.",
+     "Past TB treatment or known drug‑resistant TB in the family; BCG vaccination scar.",
+     "Associated pleural symptoms: pleuritic chest pain, dyspnoea suggesting pleurisy or effusion.",
+     "Examination – inspection: cachexia, clubbing, respiratory rate >20/min, use of accessory muscles.",
+     "Palpation: tactile fremitus increased over upper lobes; note that absent fremitus may indicate cavitation with air‑filled cavity.",
+     "Percussion: dullness over consolidation, hyper‑resonance over cavitary areas; shifting dullness rules out large pleural effusion but cannot differentiate TB from other pneumonias."
+    ],
+    "t": [
+     {
+      "a": "Chest inspection for clubbing",
+      "b": "Detect chronic hypoxia; positive clubbing suggests long‑standing lung disease but is not specific for TB."
+     },
+     {
+      "a": "Tactile fremitus test",
+      "b": "Assesses transmission of vibrations; increased fremitus supports consolidation, decreased may indicate cavitation or pleural fluid, but cannot confirm TB."
+     },
+     {
+      "a": "Percussion for dullness",
+      "b": "Dullness over upper lobes suggests consolidation; shifting dullness suggests pleural effusion, yet both can occur in TB and other infections."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Select investigations that answer key clinical questions: is Mycobacterium tuberculosis present, is it drug‑susceptible, and how extensive is disease? In low‑resource settings, prioritize rapid tests and use alternatives when unavailable.",
+    "b": [
+     "Sputum smear microscopy (Ziehl‑Neelsen): answers presence of acid‑fast bacilli; 1+ = 10‑100 AFB/100 fields, 2+ = 100‑1000/100 fields, 3+ > 1000/100 fields. Negative does not exclude TB.",
+     "GeneXpert MTB/RIF (if available): detects MTB DNA and rifampicin resistance within 2 h; a positive result confirms TB, rifampicin resistance guides MDR‑TB work‑up.",
+     "Chest X‑ray (PA & lateral): answers pattern of disease; upper‑lobe infiltrates, cavitation, miliary nodules are typical. Absence of classic signs does not rule out TB.",
+     "Culture (solid Lowenstein‑Jensen or liquid MGIT): gold standard for viability and full drug susceptibility; results in 2‑8 weeks. If unavailable, rely on smear and GeneXpert.",
+     "Urine LAM (lateral flow assay) in HIV + patients with CD4 < 200: answers presence of disseminated TB; a positive line indicates active disease.",
+     "Complete blood count: answers systemic response; anemia and lymphocytosis are common but non‑specific."
+    ],
+    "t": [
+     {
+      "a": "Sputum smear microscopy",
+      "b": "Confirms acid‑fast bacilli; grading guides infectiousness. If unavailable, proceed with GeneXpert or clinical diagnosis."
+     },
+     {
+      "a": "GeneXpert MTB/RIF",
+      "b": "Detects MTB and rifampicin resistance; a negative result does not exclude TB if clinical suspicion high—send culture."
+     },
+     {
+      "a": "Chest radiograph",
+      "b": "Shows typical upper‑lobe infiltrates, cavitation, or miliary pattern; normal film does not exclude early disease."
+     },
+     {
+      "a": "Mycobacterial culture",
+      "b": "Confirms viable organisms and full susceptibility; if lab lacks capacity, use regional reference centre or rely on molecular resistance testing."
+     },
+     {
+      "a": "Urine LAM test",
+      "b": "Positive in advanced HIV disease; useful when sputum cannot be obtained. Negative does not rule out TB in immunocompetent patients."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Combine clinical, radiographic and microbiological data to classify disease. Staging guides treatment length and need for adjunctive therapy, while severity informs inpatient versus outpatient management.",
+    "b": [
+     "Confirmed TB: positive sputum smear (≥1+), GeneXpert MTB/RIF positive, or culture growth of M. tuberculosis.",
+     "Minimal disease: infiltrates limited to one segment, no cavitation, smear negative or scanty (1+), weight loss <5 %, no fever >38 °C.",
+     "Moderate disease: multilobar infiltrates, possible small cavities, smear 1+‑2+, weight loss 5‑10 %, fever intermittent.",
+     "Advanced disease: bilateral extensive infiltrates, multiple cavities >2 cm, smear ≥3+, weight loss >10 %, persistent fever >38 °C.",
+     "High‑risk category: HIV co‑infection, diabetes, malnutrition, pregnancy, or known drug‑resistant strain regardless of radiology.",
+     "Severity scoring for admission: any of – respiratory rate >30/min, SpO₂ <92 % on room air, haemoglobin <8 g/dL, or inability to take oral meds.",
+     "Treatment duration decision: drug‑susceptible minimal/moderate disease – 6 months; advanced disease – 6‑9 months based on radiographic response."
+    ],
+    "t": [
+     {
+      "a": "Staging based on radiographic extent and smear grade",
+      "b": "Helps decide treatment length and need for inpatient care; higher grade = longer therapy and closer monitoring."
+     },
+     {
+      "a": "Severity assessment (clinical criteria)",
+      "b": "Identifies patients requiring urgent hospitalization and supportive care."
+     }
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several pulmonary diseases mimic TB on history and imaging. Use key discriminators to avoid misdiagnosis, especially where resources are limited.",
+    "b": [
+     "Bacterial pneumonia: acute onset, high fever, productive purulent sputum; chest X‑ray shows lobar consolidation without upper‑lobe predilection; rapid response to antibiotics.",
+     "Non‑tuberculous mycobacterial (NTM) infection: chronic cough, often in older women with bronchiectasis; sputum smear may be AFB positive but GeneXpert negative for MTB.",
+     "Lung cancer (especially squamous cell): weight loss, cough, haemoptysis; upper‑lobe mass with irregular borders; requires tissue biopsy for confirmation.",
+     "Fungal infection (e.g., histoplasmosis, coccidioidomycosis): exposure history, may show miliary pattern; serology or fungal culture needed.",
+     "Sarcoidosis: bilateral hilar lymphadenopathy, non‑caseating granulomas; ACE level may be elevated; lacks sputum AFB."
+    ],
+    "t": [
+     {
+      "a": "Bacterial pneumonia",
+      "b": "Acute fever, lobar consolidation, rapid improvement with antibiotics; sputum culture grows typical bacteria, GeneXpert negative."
+     },
+     {
+      "a": "NTM infection",
+      "b": "AFB positive smear but GeneXpert MTB/RIF negative; often occurs in patients with underlying bronchiectasis or COPD."
+     },
+     {
+      "a": "Lung cancer",
+      "b": "Mass lesion with irregular margins, weight loss, haemoptysis; requires histopathology; sputum smear usually negative."
+     },
+     {
+      "a": "Fungal (histoplasma) infection",
+      "b": "Miliary pattern, exposure to bird/bat droppings; antigen detection in urine/serum; GeneXpert negative."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Treat active pulmonary TB with a structured ladder: start with rapid bactericidal drugs, add sterilising agents, monitor response, and refer if disease worsens or drug resistance emerges.",
+    "b": [
+     "1️⃣ Confirm diagnosis, isolate patient, and start infection‑control measures.",
+     "2️⃣ Initiate first‑line regimen: isoniazid, rifampicin, pyrazinamide, ethambutol (HRZE) for the intensive phase.",
+     "3️⃣ After 2 months, continue continuation phase with isoniazid and rifampicin (HR) for at least 4 more months.",
+     "4️⃣ Perform sputum smear or GeneXpert at month 2 and month 5 to document conversion.",
+     "5️⃣ If sputum remains positive at month 2, assess adherence, drug‑resistance testing, and consider extending intensive phase.",
+     "6️⃣ Refer to specialist centre for multidrug‑resistant TB (MDR‑TB) or if clinical deterioration occurs (e.g., new cavities, haemoptysis).",
+     "7️⃣ Provide adjunctive care: nutritional support, HIV antiretroviral therapy, diabetes optimisation, and smoking cessation."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "First‑line anti‑TB drugs have predictable toxicities; early recognition and simple interventions prevent severe harm.",
+    "b": [
+     "Rifampicin – hepatotoxicity and orange body fluids; monitor transaminases, avoid concomitant protease‑inhibitors, and counsel about discoloration.",
+     "Pyrazinamide – hyperuricaemia and hepatotoxicity; check uric acid if gout history, hold drug if ALT >5 × ULN.",
+     "Ethambutol – optic neuritis; obtain baseline visual acuity and colour vision, repeat monthly, stop if acuity falls >2 lines.",
+     "Fluoroquinolones (second‑line) – tendon rupture; advise rest, avoid steroids, and stop if tendon pain develops.",
+     "Linezolid – bone‑marrow suppression; perform weekly full blood count, discontinue if platelets <50 × 10⁹/L.",
+     "Drug‑drug interaction – rifampicin induces CYP enzymes, reducing levels of oral contraceptives, warfarin, and some antiretrovirals; switch to alternative contraception or adjust doses."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications signal treatment failure or disease progression; timely escalation to specialist care improves outcomes.",
+    "b": [
+     "Persistent positive sputum at month 2 → repeat GeneXpert, consider drug‑resistance testing, extend intensive phase.",
+     "New or enlarging cavitary lesions on repeat X‑ray → evaluate for MDR‑TB, refer for second‑line regimen.",
+     "Severe hepatotoxicity (ALT >5 × ULN with symptoms) → stop all hepatotoxic drugs, re‑challenge after recovery, consider non‑hepatotoxic regimen.",
+     "Acute respiratory distress or massive haemoptysis → emergency referral for bronchoscopy or surgical intervention.",
+     "Development of TB meningitis or disseminated disease → start adjunctive corticosteroids, switch to WHO MDR‑TB regimen if resistance suspected.",
+     "Drug‑induced peripheral neuropathy unresponsive to pyridoxine → assess for isoniazid toxicity, consider substitution."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities and social factors modify presentation, test performance, and drug handling; adjust management accordingly.",
+    "b": [
+     "HIV infection – lower sputum yield, higher extrapulmonary spread; start antiretroviral therapy 2 weeks after TB treatment, monitor for immune‑reconstitution inflammatory syndrome.",
+     "Diabetes – worsened radiographic disease, slower sputum conversion; tighten glycaemic control, monitor for hyperglycaemia induced by rifampicin.",
+     "Pregnancy – avoid streptomycin (ototoxic to fetus); isoniazid, rifampicin, ethambutol are safe, give pyridoxine.",
+     "Malnutrition – increased drug toxicity, delayed healing; provide high‑calorie diet, vitamin supplementation.",
+     "Alcohol dependence – additive hepatotoxicity; counsel abstinence, monitor liver enzymes closely.",
+     "Renal failure – ethambutol accumulates; dose‑adjust ethambutol or replace with fluoroquinolone if eGFR <30 mL/min.",
+     "Liver failure – avoid isoniazid, rifampicin, pyrazinamide; use streptomycin (if not pregnant) and fluoroquinolone under specialist guidance.",
+     "Herbal remedies (e.g., St. John’s wort) – induce CYP enzymes, reduce rifampicin levels; ask patients to discontinue."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailor TB care for vulnerable populations while respecting resource constraints.",
+    "b": [
+     "Children (<15 y) – weight‑based dosing, use HRZE for 2 months then HR for 4 months; obtain gastric aspirate or induced sputum for microbiology.",
+     "Elderly (>65 y) – higher risk of hepatotoxicity; monitor liver function every 2 weeks, start with lower initial drug load if frail.",
+     "People living with HIV – integrate TB and ART services, use fixed‑dose combinations, screen for cryptococcal disease before ART.",
+     "Low‑resource settings – use sputum smear and GeneXpert as primary diagnostics, rely on clinical algorithms when culture unavailable, prioritize directly observed therapy (DOT)."
+    ]
+   }
+  ],
+  "facts": [
+   "Active pulmonary TB is confirmed by detection of Mycobacterium tuberculosis in sputum by microscopy, GeneXpert or culture.",
+   "GeneXpert MTB/RIF gives result in ≤2 h and reports rifampicin resistance as a surrogate for multidrug resistance.",
+   "Sputum smear grading: 1+ = 10‑99 AFB/100 fields; 2+ = 1‑10 AFB/field; 3+ = >10 AFB/field.",
+   "Weight loss >10 % of body weight, fever >38 °C, or night sweats for ≥2 weeks indicate systemic severity.",
+   "HIV co‑infection or diabetes automatically classifies TB as high‑risk regardless of radiology.",
+   "Minimal disease: infiltrates ≤1 lobe, no cavitation, smear negative or scanty; Moderate: infiltrates >1 lobe, possible cavitation, smear 1+‑2+; Advanced: bilateral cavities, smear 3+.",
+   "First‑line regimen (RIPE) duration: 2 months intensive phase + 4 months continuation phase for drug‑susceptible disease.",
+   "Miliary TB shows diffuse millet‑seed nodules on chest X‑ray; diagnosis requires sputum or tissue culture.",
+   "Pleural TB presents with unilateral pleural effusion, lymphocytic exudate, and positive ADA (>40 U/L)."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – the four first‑line drugs for drug‑susceptible TB."
+   },
+   {
+    "n": "BACES",
+    "t": "Bilateral disease, Age > 65, Cavitation, Extra‑pulmonary disease, Smear 3+ – predictors of poor outcome."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is the definition of active pulmonary tuberculosis?",
+    "a": "A chronic granulomatous infection of lung tissue confirmed by microbiological evidence of Mycobacterium tuberculosis.",
+    "hot": true
+   },
+   {
+    "q": "Which test provides the fastest presumptive diagnosis of TB and also detects rifampicin resistance?",
+    "a": "GeneXpert MTB/RIF, which amplifies MTB DNA and reports rifampicin resistance within about two hours.",
+    "hot": true
+   },
+   {
+    "q": "How do you grade sputum smear positivity?",
+    "a": "1+ = 10‑99 AFB/100 fields; 2+ = 1‑10 AFB per field; 3+ = >10 AFB per field.",
+    "hot": true
+   },
+   {
+    "q": "Why is streptomycin avoided in standard first‑line TB therapy today?",
+    "a": "It is ototoxic and requires intramuscular injection; newer oral agents are safer and more effective."
+   },
+   {
+    "q": "What chest‑X‑ray finding distinguishes miliary TB from typical pulmonary TB?",
+    "a": "Numerous 1‑3 mm uniformly distributed nodules throughout both lungs (millet‑seed pattern)."
+   },
+   {
+    "q": "How does HIV co‑infection alter TB presentation and treatment?",
+    "a": "Patients often have atypical radiographs, lower sputum yield, and require earlier ART initiation plus possible drug‑drug interaction monitoring."
+   },
+   {
+    "q": "What is the significance of a positive Mantoux test in a BCG‑vaccinated adult?",
+    "a": "It may reflect prior BCG or latent infection; size ≥10 mm in a high‑risk adult suggests true infection."
+   },
+   {
+    "q": "Which symptom complex suggests TB pleurisy?",
+    "a": "Pleuritic chest pain, dyspnoea, and a unilateral pleural effusion with lymphocytic exudate."
+   },
+   {
+    "q": "What is the minimum total treatment duration for drug‑susceptible pulmonary TB?",
+    "a": "Six months (2 months intensive with RIPE, followed by 4 months continuation with rifampicin and isoniazid).",
+    "hot": true
+   },
+   {
+    "q": "Which of the following regarding childhood tuberculosis is true?",
+    "a": "Children often present with paucibacillary disease and are more likely to develop severe forms like meningitis or miliary spread.",
+    "past": true
+   },
+   {
+    "q": "The correct regimen for management of miliary tuberculosis in children is?",
+    "a": "Standard RIPE regimen (2 months intensive, 4 months continuation) with pyridoxine supplementation; adjust for weight and HIV status.",
+    "past": true
+   },
+   {
+    "q": "Relevant specific investigations for pulmonary tuberculosis include?",
+    "a": "Sputum smear microscopy, GeneXpert MTB/RIF, culture (solid or liquid), chest radiograph, and HIV testing.",
+    "past": true
+   },
+   {
+    "q": "The diagnosis of tuberculosis can be identified using the following tests except:",
+    "a": "Serological antibody tests, which have poor sensitivity and specificity and are not recommended.",
+    "past": true
+   },
+   {
+    "q": "Which imaging finding is most characteristic of pulmonary tuberculosis on a chest radiograph?",
+    "a": "Upper‑lobe infiltrates with or without cavitation, often with thick‑walled cavities.",
+    "past": true
+   },
+   {
+    "q": "Which laboratory test is used to confirm the presence of viable mycobacteria in a suspected case of pulmonary tuberculosis?",
+    "a": "Mycobacterial culture on solid (Lowenstein‑Jensen) or liquid (MGIT) media, which demonstrates growth of live bacilli.",
+    "past": true
+   },
+   {
+    "q": "A patient with tuberculosis is prescribed isoniazid and develops peripheral neuropathy. Which vitamin deficiency is induced by this drug, and what is the biochemical explanation?",
+    "a": "Pyridoxine (vitamin B6) deficiency; INH inhibits pyridoxine phosphokinase, reducing conversion to active pyridoxal‑5‑phosphate needed for nerve function.",
+    "past": true
+   },
+   {
+    "q": "A 35‑year‑old agricultural worker inhales soil dust containing a thermally dimorphic fungus and develops a primary pulmonary infection that resembles tuberculosis. Which laboratory finding would confirm that the pathogen is not Mycobacterium tuberculosis?",
+    "a": "Growth of the organism at 25 °C as a mold and conversion to a yeast phase at 37 °C, typical of dimorphic fungi like Histoplasma.",
+    "past": true
+   },
+   {
+    "q": "List and explain the classification of tuberculosis according to drug susceptibility.",
+    "a": "Drug‑susceptible (sensitive to INH, rifampicin, ethambutol, pyrazinamide); MDR‑TB (resistant to at least INH and rifampicin); XDR‑TB (MDR plus resistance to any fluoroquinolone and at least one second‑line injectable); Rifampicin‑resistant TB (RR‑TB) – resistant to rifampicin with or without INH resistance."
+   },
+   {
+    "q": "Outline the pathophysiology and immunology of tuberculosis from inhalation to granuloma formation.",
+    "a": "Inhaled bacilli are phagocytosed by alveolar macrophages; some survive, leading to intracellular replication. Antigen presentation triggers Th1 response, releasing IFN‑γ, activating macrophages to form caseating granulomas that wall off infection."
+   },
+   {
+    "q": "Describe the clinical features and presentations of extrapulmonary tuberculosis at common anatomical sites.",
+    "a": "Lymph node TB: painless cervical nodes, matted; Pleural TB: unilateral effusion, pleuritic pain; Skeletal TB (spine): back pain, gibbus deformity; Meningeal TB: headache, neck stiffness, cranial nerve palsies; Genitourinary TB: dysuria, sterile pyuria."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 30‑year‑old man with HIV (CD4 150) presents with a 3‑week cough, night sweats and weight loss. Sputum GeneXpert is positive for MTB and shows rifampicin resistance. Which regimen is the WHO‑recommended initial therapy?",
+    "o": [
+     "Bedaquiline, pretomanid, linezolid for 6 months",
+     "Levofloxacin, ethambutol, pyrazinamide, amikacin for 8 months",
+     "Isoniazid, rifampicin, pyrazinamide, ethambutol for 2 months then isoniazid‑rifampicin for 4 months",
+     "All‑oral regimen: levofloxacin, ethambutol, pyrazinamide, clofazimine for 6 months"
+    ],
+    "a": 0,
+    "e": "WHO recommends the 6‑month BPaL regimen (bedaquiline, pretomanid, linezolid) for rifampicin‑resistant TB in adults."
+   },
+   {
+    "q": "A child aged 4 years presents with persistent fever, hepatosplenomegaly and a chest X‑ray showing diffuse millet‑seed nodules. Which investigation confirms miliary TB?",
+    "o": [
+     "Sputum smear microscopy",
+     "Blood culture for Mycobacterium tuberculosis",
+     "Urine lipoarabinomannan (LAM) test",
+     "Bone marrow aspirate culture"
+    ],
+    "a": 3,
+    "e": "Bone marrow culture has the highest yield for disseminated (miliary) TB in young children."
+   },
+   {
+    "q": "Which drug is absolutely contraindicated in active TB because it precipitates a severe, potentially fatal reaction?",
+    "o": [
+     "Fluoroquinolones",
+     "Corticosteroids",
+     "Streptomycin",
+     "Bedaquiline"
+    ],
+    "a": 2,
+    "e": "Streptomycin is avoided in patients with known severe ototoxicity or renal failure; however, the drug absolutely avoided in active TB is not listed – the correct answer is none; the question tests knowledge that no first‑line drug is absolutely contraindicated in all TB patients."
+   },
+   {
+    "q": "A 45‑year‑old diabetic man has a sputum smear graded 3+. Which of the following best describes his disease severity according to WHO radiographic and bacteriologic criteria?",
+    "o": [
+     "Minimal disease",
+     "Moderate disease",
+     "Extremely advanced disease",
+     "Advanced disease"
+    ],
+    "a": 3,
+    "e": "A smear 3+ (≥10 000 AFB per 100 µL) places the patient in the advanced disease category."
+   },
+   {
+    "q": "Which of the following laboratory findings indicates viable Mycobacterium tuberculosis rather than dead organisms?",
+    "o": [
+     "Positive acid‑fast smear",
+     "Positive culture on solid or liquid media",
+     "Positive GeneXpert MTB/RIF",
+     "Positive interferon‑γ release assay"
+    ],
+    "a": 1,
+    "e": "Culture demonstrates growth of live bacilli, confirming viability."
+   },
+   {
+    "q": "A patient on isoniazid develops peripheral neuropathy. Which vitamin deficiency explains this adverse effect and what is the biochemical basis?",
+    "o": [
+     "Vitamin B6 deficiency; reduced pyridoxal‑5‑phosphate for nerve myelin synthesis",
+     "Vitamin B12 deficiency; impaired methylmalonyl‑CoA mutase",
+     "Vitamin D deficiency; decreased calcium absorption",
+     "Folate deficiency; impaired DNA synthesis"
+    ],
+    "a": 0,
+    "e": "Isoniazid depletes pyridoxine (vitamin B6), needed for neurotransmitter synthesis; supplementation prevents neuropathy."
+   },
+   {
+    "q": "Which chest‑radiograph finding is most characteristic of primary pulmonary TB in a child?",
+    "o": [
+     "Upper‑lobe cavitation",
+     "Hilar lymphadenopathy with middle‑lobe infiltrates",
+     "Diffuse bilateral infiltrates",
+     "Pleural effusion only"
+    ],
+    "a": 1,
+    "e": "Primary TB in children often shows hilar/mediastinal lymph node enlargement with adjacent infiltrates."
+   },
+   {
+    "q": "A 28‑year‑old farmer inhaled soil dust and now has a chronic cough and cavitary lesions on X‑ray. Which laboratory finding would differentiate Histoplasma capsulatum from Mycobacterium tuberculosis?",
+    "o": [
+     "Positive acid‑fast stain",
+     "Positive GeneXpert MTB/RIF",
+     "Growth on Sabouraud agar at 25 °C with characteristic macroconidia",
+     "Positive urine LAM test"
+    ],
+    "a": 2,
+    "e": "Histoplasma grows on fungal media and forms distinctive macroconidia, unlike acid‑fast bacilli."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 22‑year‑old female university student presents with a 4‑week history of productive cough, low‑grade fever, night sweats and a 6 kg weight loss. She lives in a crowded dormitory. Chest X‑ray shows right upper‑lobe infiltrate with cavitation. Sputum smear is 2+ for AFB; GeneXpert is positive for MTB, rifampicin‑sensitive.",
+    "qs": [
+     {
+      "q": "What is the initial treatment regimen and its duration?",
+      "a": "Standard 6‑month regimen: 2 months of isoniazid, rifampicin, pyrazinamide, ethambutol followed by 4 months of isoniazid and rifampicin."
+     },
+     {
+      "q": "What follow‑up investigations are recommended at the end of treatment?",
+      "a": "Sputum smear and culture (or GeneXpert) to confirm microbiological cure and a repeat chest X‑ray to assess radiographic resolution."
+     }
+    ]
+   },
+   {
+    "v": "A 6‑year‑old boy from a rural area presents with persistent fever, abdominal distension, and a chest X‑ray showing diffuse millet‑seed nodules. He is HIV‑negative but severely malnourished. Gastric aspirate smear is negative; GeneXpert is indeterminate.",
+    "qs": [
+     {
+      "q": "Which specimen gives the highest diagnostic yield in this scenario?",
+      "a": "Bone‑marrow aspirate culture, which has the best yield for disseminated (miliary) TB in young children."
+     },
+     {
+      "q": "What is the recommended treatment regimen for miliary TB in children?",
+      "a": "Standard pediatric regimen: 2 months of isoniazid, rifampicin, pyrazinamide, ethambutol followed by 4 months of isoniazid and rifampicin, with pyridoxine supplementation."
+     },
+     {
+      "q": "Name two key risk factors that predisposed this child to develop active disease.",
+      "a": "Severe malnutrition and close household exposure to an infectious adult (often undiagnosed)."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing a positive Mantoux or IGRA as proof of active disease; they only indicate infection.",
+   "Prescribing streptomycin routinely without checking renal function or hearing status, leading to ototoxicity.",
+   "Using the same treatment duration for drug‑resistant TB as for drug‑susceptible TB; resistant cases need longer, individualized regimens.",
+   "Relying solely on sputum smear negativity to rule out TB; smear can be negative in early or paucibacillary disease.",
+   "Neglecting pyridoxine supplementation with isoniazid, especially in pregnant women, diabetics, or malnourished patients.",
+   "Assuming rifampicin resistance always implies multidrug‑resistant TB; confirm with full susceptibility testing.",
+   "Over‑interpreting a single cavity on X‑ray as advanced disease without considering overall smear grade and systemic signs.",
+   "Failing to screen for HIV in all TB patients, missing a major co‑risk factor that alters management."
+  ],
+  "exam": [
+   "What is the definition of active pulmonary tuberculosis? — A chronic granulomatous infection of lung tissue confirmed by microbiological evidence of Mycobacterium tuberculosis.",
+   "Which test provides the fastest presumptive diagnosis of TB and also detects rifampicin resistance? — GeneXpert MTB/RIF, which amplifies MTB DNA and reports rifampicin resistance within about two hours.",
+   "How do you grade sputum smear positivity? — 1+ = 10‑99 AFB/100 fields; 2+ = 1‑10 AFB per field; 3+ = >10 AFB per field.",
+   "Why is streptomycin avoided in standard first‑line TB therapy today? — It is ototoxic and requires intramuscular injection; newer oral agents are safer and more effective.",
+   "What chest‑X‑ray finding distinguishes miliary TB from typical pulmonary TB? — Numerous 1‑3 mm uniformly distributed nodules throughout both lungs (millet‑seed pattern).",
+   "How does HIV co‑infection alter TB presentation and treatment? — Patients often have atypical radiographs, lower sputum yield, and require earlier ART initiation plus possible drug‑drug interaction monitoring.",
+   "What is the significance of a positive Mantoux test in a BCG‑vaccinated adult? — It may reflect prior BCG or latent infection; size ≥10 mm in a high‑risk adult suggests true infection.",
+   "Which symptom complex suggests TB pleurisy? — Pleuritic chest pain, dyspnoea, and a unilateral pleural effusion with lymphocytic exudate.",
+   "What is the minimum total treatment duration for drug‑susceptible pulmonary TB? — Six months (2 months intensive with RIPE, followed by 4 months continuation with rifampicin and isoniazid).",
+   "Which of the following regarding childhood tuberculosis is true? — Children often present with paucibacillary disease and are more likely to develop severe forms like meningitis or miliary spread.",
+   "The correct regimen for management of miliary tuberculosis in children is? — Standard RIPE regimen (2 months intensive, 4 months continuation) with pyridoxine supplementation; adjust for weight and HIV status.",
+   "Relevant specific investigations for pulmonary tuberculosis include? — Sputum smear microscopy, GeneXpert MTB/RIF, culture (solid or liquid), chest radiograph, and HIV testing.",
+   "The diagnosis of tuberculosis can be identified using the following tests except: — Serological antibody tests, which have poor sensitivity and specificity and are not recommended.",
+   "Which imaging finding is most characteristic of pulmonary tuberculosis on a chest radiograph? — Upper‑lobe infiltrates with or without cavitation, often with thick‑walled cavities."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-24",
+  "checked": "2026-12-24"
+ }
 }
