@@ -91,18 +91,33 @@ function dedupeNoteMcqs(items, existing=[]) {
   const seen=new Set(existing.map(q=>String(q.question||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().slice(0,60)));
   return items.filter(q=>{const key=q.question.toLowerCase().replace(/[^a-z0-9]+/g," ").trim().slice(0,60);if(seen.has(key))return false;seen.add(key);return true;});
 }
+
+// Free AI tiers write about 60 tokens a second and one request may last under a minute, so a long list is
+// asked for in small pieces that run side by side, then merged. Each piece is tried twice.
+async function askInPieces(pieces, ask, parse) {
+  const run = async (piece, index) => {
+    await new Promise((resolve) => setTimeout(resolve, index * 300));
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try { const found = parse((await ask(piece, index)).text); if (found.length) return found; } catch { /* try once more */ }
+    }
+    return [];
+  };
+  return (await Promise.all(pieces.map(run))).flat();
+}
+const MCQ_FOCUS = ["definition, causes and pathophysiology", "clinical features and diagnosis", "investigations and differential diagnosis", "management, pharmacology and complications"];
+const CARD_FOCUS = ["definition, causes and pathophysiology", "clinical features and classification", "investigations and differentials", "management, pharmacology, complications and prognosis"];
 async function generateNoteMcqs(article, env, count=16, avoid=[]) {
   const text=cleanStudyNote(article.content);
-  const prompt=`Write exactly ${count} challenging single-best-answer MCQs for medical students from this study note.
-At least two thirds should be short clinical vignettes. Each question must have exactly four plausible options, one best answer, a 0-based correct_answer index, and a concise explanation.
+  const perPiece=4, pieces=Array.from({length:Math.ceil(count/perPiece)},(_,i)=>Math.min(perPiece,count-i*perPiece));
+  const make=(n,i)=>`Write exactly ${n} challenging single-best-answer MCQs for medical students from this study note. Focus on: ${MCQ_FOCUS[i%MCQ_FOCUS.length]}.
+Most should be short clinical vignettes. Each question must have exactly four plausible options, one best answer, a 0-based correct_answer index, and a concise explanation.
 Do not use all/none of the above. Do not make the correct option conspicuously longer. Use only supported facts; never invent doses or diagnostic criteria.
 Return ONLY a JSON array of objects: {"question":"...","options":["...","...","...","..."],"correct_answer":0,"explanation":"..."}.
 TOPIC: ${article.title} | ${article.category}
 AVOID REPEATING: ${avoid.slice(0,30).map(q=>String(q).slice(0,120)).join("\n")}
 SOURCE NOTE:
 ${text}`;
-  const draft=await askGroqDraft(prompt,{env,plain:true,timeoutMs:55000,maxTokens:6500});
-  let questions=parseNoteMcqs(draft.text);
+  let questions=await askInPieces(pieces,(n,i)=>askGroqDraft(make(n,i),{env,plain:true,timeoutMs:50000,maxTokens:2200}),parseNoteMcqs);
   if(questions.length<Math.max(8,Math.floor(count*0.55)))throw new Error("MCQ generation returned too few valid questions.");
   const weak=questions.map((q,i)=>weakness(q).some(w=>w!=="recall")?i:-1).filter(i=>i>=0).slice(0,8);
   if(weak.length){try{const fixed=await hardenBatch(env,weak.map(i=>questions[i]),{subject:article.title+" ("+article.category+")"});weak.forEach((i,k)=>{if(fixed[k])questions[i]={...fixed[k]};});}catch{}}
@@ -114,15 +129,17 @@ ${text}`;
 async function generateNoteFlashcards(article, env) {
   const text=cleanStudyNote(article.content).slice(0,10000);
   const count=Math.max(10,Math.min(22,Math.round(text.length/450)));
-  const prompt=`Create ${count} high-yield revision flashcards for medical students from this study note.
-Each card covers one distinct angle: definition, causes, pathophysiology, clinical features, classification, investigations, differentials, management/pharmacology, complications, ward-round points, prognosis or prevention. Use only angles supported by the note.
-Each answer is 35–60 words: a direct answer, then 3–4 short explanatory lines, and a final Related line. Do not repeat facts across cards. No invented doses or criteria.
+  const perPiece=6, pieces=Array.from({length:Math.ceil(count/perPiece)},(_,i)=>Math.min(perPiece,count-i*perPiece));
+  const make=(n,i)=>`Create ${n} high-yield revision flashcards for medical students from this study note. Focus on: ${CARD_FOCUS[i%CARD_FOCUS.length]}.
+Each card covers one distinct angle supported by the note.
+Each answer is 35–60 words: a direct answer, then 3–4 short explanatory lines, and a final Related line. No invented doses or criteria.
 Return ONLY JSON array: [{"question":"...","answer":"..."}].
 TOPIC: ${article.title} | ${article.category}
 SOURCE NOTE:
 ${text}`;
-  const draft=await askGroqDraft(prompt,{env,plain:true,timeoutMs:55000,maxTokens:7000});
-  const cards=parseNoteCards(draft.text);
+  const seenQ=new Set();
+  const cards=(await askInPieces(pieces,(n,i)=>askGroqDraft(make(n,i),{env,plain:true,timeoutMs:50000,maxTokens:2600}),parseNoteCards))
+    .filter(c=>{const k=String(c.question||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().slice(0,60);if(!k||seenQ.has(k))return false;seenQ.add(k);return true;});
   if(cards.length<8)throw new Error("Flashcard generation returned too few distinct usable cards.");
   const review=await checkContent({title:article.title,kind:"medical revision flashcards",text:JSON.stringify(cards),env,timeoutMs:45000});
   if(!review.validated)throw new Error("Flashcards failed independent medical review: "+(review.issues||[]).slice(0,3).map(x=>x.problem).join("; "));
@@ -544,7 +561,8 @@ PAGE TEXT:
           "NOTE: " + title, "ISSUES:", first.issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" | Correction: "+x.fix).join("\n"),
           "ORIGINAL NOTE:", original
         ].join("\n\n");
-        const draft = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 55000, maxTokens: 10000, plain: true });
+        let draft = { text: "" };
+        try { draft = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 55000, maxTokens: 10000, plain: true }); } catch { repairStatus = "held"; }
         let fixed = String(draft.text || "").replace(/^\x60{3}(?:markdown|md)?\s*/i, "").replace(/\x60{3}\s*$/, "").trim();
         fixed = fixed.replace(/^---[\s\S]*?---\r?\n?/, "");
         if (fixed && fixed.length >= Math.min(500, original.length * 0.65)) {
