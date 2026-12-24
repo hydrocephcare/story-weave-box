@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { siteRows, siteRpc } from "@/lib/site-data";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, BookOpenCheck, CalendarClock, FileText, ListChecks, Search, Sparkles, Upload } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -62,13 +63,13 @@ export default function ExamRevisionHub() {
 
   useEffect(() => {
     let live = true;
-    (supabase as any).rpc("exam_catalog", undefined, { get: true }).then(({ data, error }: { data: CatalogRow[] | null; error: unknown }) => {
+    siteRpc<CatalogRow>("exam_catalog").then((d) => (d ? { data: d, error: null } : (supabase as any).rpc("exam_catalog", undefined, { get: true }))).then(({ data, error }: { data: CatalogRow[] | null; error: unknown }) => {
       if (!live) return;
       if (error || !data) { setFailed(true); setRows([]); return; }
       setRows(data.filter(isPublicMcqSet).filter((r) => r.question_count > 0));
     });
-    (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,mcqs,essay_questions,short_answer_questions,long_answer_questions")
-      .eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(400)
+    siteRows("full_papers", "id,title,slug,category,academic_year,exam_year,exam_type,mcqs,essay_questions,short_answer_questions,long_answer_questions", "created_at", 600)
+      .then((d) => (d ? { data: d, error: null } : (supabase as any).from("full_papers").select("id,title,slug,category,academic_year,exam_year,exam_type,mcqs,essay_questions,short_answer_questions,long_answer_questions").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(400)))
       .then(({ data, error }: { data: any[] | null; error: unknown }) => { if (live && !error) setPapers(data || []); });
     fetch("/api/contribute").then((r) => (r.ok ? r.json() : { papers: [] })).then((d) => { if (live) setShared(d.papers || []); }).catch(() => undefined);
     return () => { live = false; };

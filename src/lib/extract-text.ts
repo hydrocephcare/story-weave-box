@@ -97,3 +97,64 @@ export async function extractText(file: File, onProgress?: Progress): Promise<st
   if (name.endsWith(".txt") || name.endsWith(".md") || file.type.startsWith("text/")) return file.text();
   throw new Error("Please upload a PDF, Word (.docx), photo or text file.");
 }
+
+const VIEW_WIDTH = 900;
+const MAX_VIEW_PAGES = 30;
+
+function stamp(canvas: HTMLCanvasElement) {
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  ctx.save();
+  ctx.globalAlpha = 0.09;
+  ctx.fillStyle = "#0f766e";
+  ctx.font = `bold ${Math.round(canvas.width / 9)}px sans-serif`;
+  ctx.textAlign = "center";
+  ctx.translate(canvas.width / 2, canvas.height / 2);
+  ctx.rotate(-Math.PI / 6);
+  ctx.fillText("OmpathStudy", 0, 0);
+  ctx.restore();
+  ctx.fillStyle = "rgba(15,118,110,0.92)";
+  ctx.fillRect(0, canvas.height - 26, canvas.width, 26);
+  ctx.fillStyle = "#fff";
+  ctx.font = "bold 13px sans-serif";
+  ctx.textAlign = "center";
+  ctx.fillText("ompathstudy.com · free past papers", canvas.width / 2, canvas.height - 9);
+}
+
+const toWebp = (canvas: HTMLCanvasElement) => {
+  stamp(canvas);
+  const url = canvas.toDataURL("image/webp", 0.5);
+  canvas.width = canvas.height = 0;
+  return url.startsWith("data:image/webp") ? url : "";
+};
+
+/** Small, watermarked copies of the pages (never the original file), so the paper can be shown as it was uploaded. */
+export async function renderPageImages(file: File): Promise<string[]> {
+  const name = file.name.toLowerCase();
+  const out: string[] = [];
+  if (name.endsWith(".pdf") || file.type === "application/pdf") {
+    const doc = await openPdf(file);
+    for (let n = 1; n <= Math.min(doc.numPages, MAX_VIEW_PAGES); n++) {
+      const page = await doc.getPage(n);
+      const base = page.getViewport({ scale: 1 });
+      const viewport = page.getViewport({ scale: VIEW_WIDTH / base.width });
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.ceil(viewport.width); canvas.height = Math.ceil(viewport.height);
+      const context = canvas.getContext("2d");
+      if (!context) break;
+      context.fillStyle = "#fff"; context.fillRect(0, 0, canvas.width, canvas.height);
+      await page.render({ canvasContext: context, viewport } as never).promise;
+      const url = toWebp(canvas);
+      if (url) out.push(url);
+    }
+  } else if (/\.(png|jpe?g|webp|bmp)$/.test(name) || file.type.startsWith("image/")) {
+    const bitmap = await createImageBitmap(file);
+    const scale = Math.min(1, VIEW_WIDTH / bitmap.width);
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bitmap.width * scale); canvas.height = Math.round(bitmap.height * scale);
+    canvas.getContext("2d")?.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    const url = toWebp(canvas);
+    if (url) out.push(url);
+  }
+  return out;
+}

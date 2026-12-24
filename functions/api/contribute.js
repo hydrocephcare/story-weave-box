@@ -1,4 +1,5 @@
 import { neon } from "@neondatabase/serverless";
+import { tidyPaper } from "../../api/_lib/paperTidy.js";
 import { assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
 
 // Contributed past papers. The browser reads the text out of the PDF or Word file and sends only that text, so the
@@ -36,6 +37,8 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
+    await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
     await sql`CREATE INDEX IF NOT EXISTS contributed_papers_listing ON public.contributed_papers (status, year, unit)`;
   })().catch((error) => { ready = null; throw error; });
   return ready;
@@ -53,18 +56,27 @@ export async function onRequest({ request }) {
   let sql;
   try { sql = database(); await ensureTable(sql); } catch (error) { console.error("[contribute] setup failed:", String(error?.message || error).slice(0, 300)); return json({ error: "The library is unavailable right now. Please try again shortly.", reason: /not configured/i.test(String(error?.message)) ? "database-not-configured" : String(error?.message || "setup-failed").replace(/postgres(?:ql)?:\/\/\S+/gi, "[redacted]").slice(0, 160) }, 503); }
 
+  if (request.method === "GET" && url.searchParams.get("page")) {
+    try {
+      const rows = await sql`SELECT image_b64 FROM public.contributed_pages WHERE slug = ${url.searchParams.get("page")} AND n = ${Number(url.searchParams.get("n")) || 1} LIMIT 1`;
+      if (!rows[0]) return new Response("Not found", { status: 404 });
+      const bytes = Uint8Array.from(atob(rows[0].image_b64), (c) => c.charCodeAt(0));
+      return new Response(bytes, { headers: { "Content-Type": "image/webp", "Cache-Control": "public, max-age=31536000, immutable" } });
+    } catch { return new Response("Unavailable", { status: 503 }); }
+  }
+
   if (request.method === "GET") {
     try {
       const slug = url.searchParams.get("slug");
       if (slug) {
-        const rows = await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,content FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
+        const rows = await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,content,tidy,mcq_path,page_count FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
         if (!rows[0]) return json({ error: "Paper not found." }, 404);
         return json({ paper: rows[0] }, 200, { "Cache-Control": "public, max-age=60, s-maxage=300" });
       }
       const year = Number(url.searchParams.get("year")) || null;
       const rows = year
-        ? await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at FROM public.contributed_papers WHERE status = 'published' AND year = ${year} ORDER BY created_at DESC LIMIT 400`
-        : await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at FROM public.contributed_papers WHERE status = 'published' ORDER BY created_at DESC LIMIT 400`;
+        ? await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' AND year = ${year} ORDER BY created_at DESC LIMIT 400`
+        : await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,mcq_path FROM public.contributed_papers WHERE status = 'published' ORDER BY created_at DESC LIMIT 400`;
       return json({ papers: rows }, 200, { "Cache-Control": "public, max-age=30, s-maxage=120, stale-while-revalidate=600" });
     } catch { return json({ error: "Could not load papers." }, 503); }
   }
@@ -77,8 +89,13 @@ export async function onRequest({ request }) {
     body = JSON.parse(raw);
   } catch { return json({ error: "Please send the paper text as JSON." }, 400); }
 
+  if (body?.action === "tidy") return tidyAction(sql, body, request);
+  if (body?.action === "page") return pageAction(sql, body);
+
   const decision = assessContribution({ text: body?.text, fileName: String(body?.fileName || "").slice(0, 160) });
   if (!decision.ok) return json({ status: "declined", error: decision.reason }, 422);
+  const chosen = String(body?.university || "").trim().slice(0, 80);
+  if (chosen) decision.university = chosen;
 
   const who = await digest(request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "");
   try {
@@ -100,13 +117,63 @@ export async function onRequest({ request }) {
         VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who})`;
       return json({ status: "dry-run-ok", slug, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions } });
     }
-    await sql`INSERT INTO public.contributed_papers (slug,title,unit,year,university,assessment,exam_year,kind,question_count,content,text_hash,sketch,status,submitter_hash)
-      VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who})`;
+    const pageToken = crypto.randomUUID();
+    await sql`INSERT INTO public.contributed_papers (slug,title,unit,year,university,assessment,exam_year,kind,question_count,content,text_hash,sketch,status,submitter_hash,page_token)
+      VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who},${pageToken})`;
     return json({
-      status: "published", slug, title: decision.title, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions },
+      status: "published", slug, pageToken, title: decision.title, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions },
     }, 201);
   } catch (error) {
     if (/duplicate key|unique/i.test(String(error?.message))) return json({ status: "duplicate", error: "This paper is already on the site." }, 409);
     return json({ error: "Could not save the paper. Please try again." }, 503);
   }
+}
+
+const UNIT_FALLBACK = /^(general|unclassified)?$/i;
+const cleanText = (value) => String(value || "").replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
+
+/** Rebuilds a stored paper as a clean, published MCQ set (plus tidied written questions). Safe to call twice. */
+async function tidyAction(sql, body, request) {
+  const slug = String(body?.slug || "").slice(0, 120);
+  const rows = await sql`SELECT * FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
+  const paper = rows[0];
+  if (!paper) return json({ error: "Paper not found." }, 404);
+  if (paper.mcq_path) return json({ status: "tidied", path: paper.mcq_path, tidy: paper.tidy });
+  // Details the first read could not work out may be filled in once, never overwritten.
+  const unit = UNIT_FALLBACK.test(paper.unit || "") && body?.unit ? String(body.unit).slice(0, 80) : paper.unit;
+  const university = !paper.university && body?.university ? String(body.university).slice(0, 80) : paper.university;
+  const year = paper.year || Number(body?.year) || null;
+  const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "contribute";
+  const tidy = await tidyPaper({ content: paper.content, unit, exam: paper.title, university }, ip);
+  if (tidy.mcqs.length < 3 && tidy.written.length < 3) return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
+  const out = { mcqs: tidy.mcqs, written: tidy.written, repaired: [...tidy.mcqs, ...tidy.written].filter((q) => q.repaired).length };
+  let path = null, setId = null;
+  if (tidy.mcqs.length >= 3) {
+    const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
+    const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
+    const title = `${label} · ${tidy.mcqs.length} MCQs`.replace(/\s+/g, " ").trim();
+    const setSlug = `${slugify(label)}-${slug.slice(-6)}`;
+    const category = year ? `Year ${year}: ${unit}` : unit;
+    const questions = tidy.mcqs.map((q) => ({ question: cleanText(q.q), options: q.options.map(cleanText), correct_answer: q.correct, explanation: cleanText(q.explanation) }));
+    const created = await sql`INSERT INTO public.mcq_sets (title,slug,category,questions,published,source_type,university,exam_year,exam_type,publication_destinations,content_type,meta_description,original_notes,updated_at)
+      VALUES (${title},${setSlug},${category},${JSON.stringify(questions)}::jsonb,true,'contributed_paper',${university || null},${paper.exam_year || null},${paper.assessment || "Past paper"},'["mcq_library","past_papers"]'::jsonb,'MCQ Bank',${`${tidy.mcqs.length} questions from a ${shortUni || "university"} ${unit} ${paper.assessment || "paper"}, tidied for practice with answers and explanations.`},'',now())
+      ON CONFLICT DO NOTHING RETURNING id`.catch(() => []);
+    setId = created[0]?.id || null;
+    path = setId ? `/mcqs/${setSlug}` : null;
+  }
+  await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify(out)}::jsonb, mcq_set_id = ${setId}, mcq_path = ${path}, unit = ${unit}, university = ${university}, year = ${year}, kind = ${tidy.mcqs.length ? "mcq" : paper.kind}, question_count = ${tidy.mcqs.length + tidy.written.length} WHERE slug = ${slug}`;
+  return json({ status: "tidied", path, tidy: out });
+}
+
+/** Stores one small watermarked page image. Only the browser that added the paper holds the token. */
+async function pageAction(sql, body) {
+  const slug = String(body?.slug || "").slice(0, 120);
+  const n = Math.floor(Number(body?.n));
+  const image = String(body?.image || "").replace(/^data:image\/webp;base64,/, "");
+  if (!(n >= 1 && n <= 30) || image.length < 200 || image.length > 260_000 || !/^[A-Za-z0-9+/=]+$/.test(image)) return json({ error: "Bad page." }, 400);
+  const rows = await sql`SELECT page_token FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
+  if (!rows[0] || !rows[0].page_token || rows[0].page_token !== body?.token) return json({ error: "Not allowed." }, 403);
+  await sql`INSERT INTO public.contributed_pages (slug,n,image_b64) VALUES (${slug},${n},${image}) ON CONFLICT (slug,n) DO UPDATE SET image_b64 = EXCLUDED.image_b64`;
+  await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${n}) WHERE slug = ${slug}`;
+  return json({ ok: true });
 }
