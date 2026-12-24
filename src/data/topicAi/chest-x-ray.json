@@ -311,5 +311,469 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "When a patient presents with a new chest X‑ray abnormality, start with a focused history and a systematic physical exam to narrow the differential before relying on imaging.",
+    "b": [
+     "Onset and duration of dyspnoea – sudden suggests pneumothorax or embolism; gradual points to infection or effusion.",
+     "Associated chest pain – pleuritic (sharp, worsens with breathing) favours pleural disease; dull, constant pain suggests pneumonia or malignancy.",
+     "Fever, chills, sputum colour and volume – helps differentiate bacterial pneumonia from viral or non‑infective causes.",
+     "Recent surgery, trauma or central line placement – raises suspicion for iatrogenic pneumothorax or empyema.",
+     "Past history of heart failure, TB, COPD or malignancy – guides likely aetiology of effusion or infiltrates."
+    ],
+    "t": [
+     {
+      "a": "Inspection",
+      "b": "Look for respiratory rate, use of accessory muscles, cyanosis, chest wall asymmetry; a raised shoulder or tracheal deviation suggests tension pneumothorax or large effusion."
+     },
+     {
+      "a": "Palpation – tactile fremitus",
+      "b": "Patient says \"99\" while examiner feels vibrations; decreased fremitus over an area indicates fluid or air (effusion or pneumothorax). Cannot differentiate fluid from air alone."
+     },
+     {
+      "a": "Percussion",
+      "b": "Dullness over a region suggests fluid or consolidation; hyper‑resonance suggests air (pneumothorax). Cannot quantify volume of fluid."
+     },
+     {
+      "a": "Auscultation – breath sounds",
+      "b": "Absent breath sounds over a large area point to pneumothorax or massive effusion; bronchial breath sounds over consolidation; crackles over interstitial disease. Does not identify causative organism."
+     },
+     {
+      "a": "Special bedside tests – eg, shifting dullness, fluid wave",
+      "b": "Performed with patient seated; shifting dullness confirms free‑flowing pleural fluid; fluid wave suggests large effusion. Cannot detect loculated empyema."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In low‑resource settings, a limited set of bedside and laboratory tests can confirm the radiographic impression and guide treatment.",
+    "b": [
+     "Chest X‑ray (PA preferred, AP if supine) – primary tool; look for meniscus sign, mediastinal shift, air‑fluid level.",
+     "Ultrasound of the thorax – bedside; confirms fluid, differentiates septated empyema from simple effusion, detects pneumothorax (lung sliding).",
+     "Arterial blood gas (ABG) – assesses oxygenation and acid‑base; PaO2 < 60 mmHg indicates significant impairment.",
+     "Full blood count – leukocytosis supports infection; eosinophilia may suggest parasitic pleural disease.",
+     "Pleural fluid analysis (if effusion) – Light’s criteria, pH, glucose, LDH, Gram stain, culture.",
+     "Sputum Gram stain and culture – when pneumonia suspected; guide antibiotic choice.",
+     "HIV test – in TB‑prevalent regions, influences differential for cavitary lesions."
+    ],
+    "t": [
+     {
+      "a": "Chest X‑ray",
+      "b": "Answers: presence and type of opacity, volume loss, mediastinal shift. Read: meniscus sign = fluid; visceral pleural line without lung markings = pneumothorax; air‑fluid level upright = empyema."
+     },
+     {
+      "a": "Thoracic ultrasound",
+      "b": "Answers: is fluid free or loculated, is there lung sliding. Read: anechoic space with septations = empyema; absent sliding = pneumothorax."
+     },
+     {
+      "a": "Pleural fluid Light’s criteria",
+      "b": "Answers: exudate vs transudate. Read: exudate if pleural/serum protein > 0.5, LDH > 0.6, or pleural LDH > 2/3 upper normal serum LDH."
+     },
+     {
+      "a": "Pleural fluid pH",
+      "b": "Answers: need for drainage. Read: pH < 7.2 suggests empyema requiring chest tube."
+     },
+     {
+      "a": "ABG",
+      "b": "Answers: severity of hypoxaemia. Read: PaO2 < 60 mmHg = moderate, < 55 mmHg = severe; consider supplemental O₂."
+     },
+     {
+      "a": "Sputum culture",
+      "b": "Answers: causative bacteria. Read: growth of typical pathogens; resistance patterns guide antibiotics."
+     },
+     {
+      "a": "When a test is unavailable",
+      "b": "Rely on clinical picture and bedside ultrasound; use empiric therapy based on most likely organisms (e.g., ceftriaxone for community pneumonia)."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "The final diagnosis integrates history, exam, imaging and laboratory data; severity guides urgency of intervention.",
+    "b": [
+     "Pleural effusion – diagnosis confirmed by meniscus sign on CXR and fluid on ultrasound; classify as transudate vs exudate by Light’s criteria.",
+     "Massive effusion – occupies > 50 % of hemithorax, mediastinal shift away, flattening of diaphragm; urgent drainage needed.",
+     "Empyema – exudative fluid with pH < 7.2, glucose < 60 mg/dL, positive Gram stain/culture; stage I (exudative), II (fibropurulent), III (organized).",
+     "Pneumothorax – visceral pleural line with absent peripheral markings; tension if mediastinal shift to opposite side, hypotension.",
+     "Lobar pneumonia – alveolar consolidation with air bronchograms; severity by CURB‑65 (confusion, urea, respiratory rate, BP, age ≥ 65).",
+     "Tuberculous effusion – lymphocytic predominance, high ADA (> 40 U/L), culture or GeneXpert positive.",
+     "Heart‑failure related effusion – transudate, bilateral, associated with elevated BNP (> 100 pg/mL)."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Several pathologies mimic pleural effusion on a plain film; a focused table helps separate them.",
+    "t": [
+     {
+      "a": "Lung collapse (atelectasis)",
+      "b": "Points: volume loss, tracheal shift toward opacity, elevation of hemidiaphragm, crowding of ribs. Separate by presence of mediastinal shift toward the lesion and lack of meniscus."
+     },
+     {
+      "a": "Large pulmonary consolidation",
+      "b": "Points: homogeneous opacity, air bronchograms, no meniscus, bronchial displacement outward. Distinguish by preserved lung markings within opacity."
+     },
+     {
+      "a": "Pleural thickening/fibrosis",
+      "b": "Points: linear dense opacity adherent to chest wall, no fluid level, may cause blunted costophrenic angle. Ultrasound shows echogenic rind, no anechoic fluid."
+     },
+     {
+      "a": "Mediastinal mass",
+      "b": "Points: central opacity, may cause lateral displacement of mediastinum, not dependent on gravity. CT required for confirmation."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures the patient with a pleural effusion receives timely care, from stabilisation to definitive therapy and safe escalation.",
+    "b": [
+     "1. Assess airway, breathing, circulation; give supplemental O₂ to keep SpO₂ ≥ 94 % and position upright if possible.",
+     "2. Perform bedside thoracentesis if the effusion is large, symptomatic, or the fluid is needed for diagnosis; use sterile technique and ultrasound guidance.",
+     "3. Send fluid for cell count, protein, LDH, glucose, pH, Gram stain, culture and, in high‑TB prevalence, GeneXpert.",
+     "4. Start empiric antibiotics for suspected parapneumonic or empyema effusion: a β‑lactam/β‑lactamase inhibitor or a third‑generation cephalosporin plus a macrolide if atypical coverage is needed.",
+     "5. If fluid is exudative with pH < 7.2, glucose < 60 mg/dL or loculated, insert a chest tube (large‑bore) and consider intrapleural fibrinolytics.",
+     "6. For transudative effusions due to heart failure, optimise diuretics and treat underlying cardiac disease; no chest tube needed.",
+     "7. Monitor daily clinical status, repeat CXR after drainage, and check fluid output; watch for re‑accumulation or infection.",
+     "8. Escalate to thoracic surgery or referral to a higher‑level centre if drainage fails, there is persistent sepsis, or the patient cannot tolerate the procedure."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antibiotics and adjunctive drugs used for pleural infections have predictable adverse effects; recognising them early avoids harm.",
+    "b": [
+     "β‑lactam/β‑lactamase inhibitors – may cause diarrhoea, rash, or C. difficile colitis; stop if severe colitis develops and switch to a carbapenem if needed.",
+     "Third‑generation cephalosporins – risk of hepatotoxicity and allergic reactions; monitor liver enzymes and discontinue if transaminases rise > 3 × ULN.",
+     "Macrolides – can prolong QT interval and interact with anti‑arrhythmics; obtain baseline ECG in patients with known cardiac disease.",
+     "Intrapleural fibrinolytics (tPA/DNase) – may cause bleeding; hold if platelet count < 50 × 10⁹/L or INR > 1.5 and correct coagulopathy before repeat dosing.",
+     "Diuretics for transudative effusion – may cause electrolyte loss; check serum potassium and creatinine daily, replace potassium if < 3.5 mmol/L.",
+     "Analgesics (opioids) for procedural pain – risk respiratory depression in COPD; use the lowest effective dose and monitor respiratory rate."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Prompt recognition of complications prevents progression to severe morbidity and guides timely referral.",
+    "b": [
+     "Persistent fever or rising inflammatory markers after chest‑tube drainage → suspect ongoing infection; consider repeat imaging and surgical decortication.",
+     "Re‑accumulation of fluid within 48 h of drainage → assess tube patency, consider fibrinolytics or larger‑bore tube.",
+     "Tube dislodgement or blockage → replace tube immediately; ensure secure fixation.",
+     "Hemothorax or massive bleeding from thoracentesis → apply pressure, transfuse if needed, and arrange urgent surgical review.",
+     "Bronchopleural fistula (air leak > 48 h) → consult thoracic surgery for possible endobronchial valve or repair.",
+     "Empyema progression to fibrothorax (rigid pleural peel) → refer for video‑assisted thoracoscopic surgery (VATS) decortication."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities common in low‑resource settings can mask or modify pleural disease presentation and affect treatment choices.",
+    "b": [
+     "HIV infection – higher risk of TB pleural effusion and atypical organisms; send fluid for acid‑fast bacilli and consider early anti‑TB therapy.",
+     "Malnutrition – impairs wound healing and immune response; provide nutritional support and monitor for drug toxicity.",
+     "Pregnancy – avoid radiation unless essential; use shielding and consider ultrasound‑guided drainage; choose antibiotics safe in pregnancy (e.g., ceftriaxone).",
+     "Diabetes mellitus – predisposes to empyema with gram‑negative organisms; ensure tight glycaemic control and broaden antimicrobial coverage.",
+     "Chronic alcohol use – may cause liver dysfunction affecting drug metabolism; adjust doses of hepatically cleared antibiotics.",
+     "Renal failure – accumulation of β‑lactam antibiotics; use dose‑adjusted regimens and avoid nephrotoxic agents.",
+     "Liver cirrhosis – reduced synthesis of clotting factors increasing bleeding risk during thoracentesis; correct coagulopathy before procedure.",
+     "Age extremes – children need age‑appropriate tube sizes; the elderly have reduced physiological reserve, requiring gentler fluid removal."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring assessment and therapy to vulnerable populations improves outcomes where resources are limited.",
+    "b": [
+     "Children – use smaller‑bore needles, limit radiation exposure, and consider viral pleural effusions; antibiotics guided by age‑specific pathogens.",
+     "Pregnant women – prioritize bedside ultrasound, limit X‑ray to essential cases, and select pregnancy‑category B antibiotics.",
+     "Elderly – start with low‑volume drainage to avoid re‑expansion pulmonary oedema; monitor for delirium and fluid shifts.",
+     "People living with HIV – screen for TB and fungal causes; start anti‑TB therapy promptly if fluid is lymphocytic with high adenosine deaminase.",
+     "Low‑resource settings – rely on clinical exam, bedside ultrasound, and plain CXR; use generic antibiotics (e.g., amoxicillin‑clavulanate) and simple chest‑tube kits."
+    ]
+   }
+  ],
+  "facts": [
+   "Meniscus sign indicates free‑flowing fluid; a straight horizontal line on upright film suggests loculated empyema.",
+   "Deep sulcus sign on a supine AP film is a radiolucent crescent at the lateral costophrenic angle, indicating posterior effusion.",
+   "Mediastinal shift away from a large effusion or tension pneumothorax; shift toward collapse.",
+   "BTS defines a small effusion as < 10 mm rim on lateral decubitus, moderate 10‑20 mm, large > 20 mm.",
+   "Air bronchograms are visible when alveoli are filled but bronchi remain air‑filled – classic for consolidation.",
+   "In a supine film, a pneumothorax may appear as a deep sulcus sign rather than a visceral pleural line.",
+   "Cardiothoracic ratio > 0.5 on PA film suggests cardiomegaly, but may be falsely high on AP film.",
+   "Shift of the trachea > 2 cm on a frontal film is significant for tension physiology.",
+   "A horizontal fluid level on upright CXR confirms fluid density > 0.9 g/mL (e.g., pleural fluid, not air)."
+  ],
+  "mnemonics": [
+   {
+    "n": "BTS",
+    "t": "British Thoracic Society size cut‑offs for pleural effusion rim: <10 mm small, 10‑20 mm moderate, >20 mm large."
+   },
+   {
+    "n": "CXR",
+    "t": "Air‑Bronchogram, eXtra‑pleural fluid, Right‑left shift – quick reminder of three key patterns."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What radiographic feature distinguishes a large pleural effusion from a massive pneumothorax?",
+    "a": "Effusion shows blunted costophrenic angles and possible mediastinal shift away; pneumothorax shows a visceral pleural line with absent lung markings beyond it.",
+    "hot": true
+   },
+   {
+    "q": "How do you recognise a loculated empyema on a chest X‑ray?",
+    "a": "Look for a horizontal fluid level that does not change with patient position and a lenticular opacity with a thickened pleural line.",
+    "hot": true
+   },
+   {
+    "q": "Explain the deep sulcus sign and when it is useful.",
+    "a": "On a supine AP film the lateral costophrenic angle becomes hyperlucent because fluid collects posteriorly; it helps detect posterior effusions when the patient cannot sit."
+   },
+   {
+    "q": "When should a repeat chest X‑ray be ordered in a smoker over 50 with a new solitary nodule?",
+    "a": "If the nodule is > 8 mm, has spiculated margins, or shows growth on a 3‑month interval, repeat imaging is indicated."
+   },
+   {
+    "q": "Why is an AP view less reliable for assessing heart size?",
+    "a": "The heart is magnified by the increased source‑to‑image distance, artificially raising the cardiothoracic ratio."
+   },
+   {
+    "q": "What is the next best step after identifying a new lucent line without peripheral markings in a COPD patient with sudden pleuritic pain?",
+    "a": "Obtain an urgent upright chest X‑ray or bedside ultrasound to confirm pneumothorax and arrange needle decompression if tension is suspected.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A postoperative patient on day 3 develops diffuse infiltrates, tachypnea and hypoxia. What is the most likely diagnosis?",
+    "a": "Acute respiratory distress syndrome (ARDS) secondary to postoperative inflammation or infection.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How do you differentiate pleural effusion from lung collapse on a frontal chest X‑ray?",
+    "a": "Effusion causes blunted costophrenic angles and possible mediastinal shift away; collapse shows volume loss, tracheal shift toward the side, and elevation of the hemidiaphragm.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What organism is most likely in an exudative, low‑pH pleural effusion in a COPD patient?",
+    "a": "Anaerobic bacteria from aspiration, commonly Bacteroides species, are typical; consider also Streptococcus pneumoniae.",
+    "past": true
+   },
+   {
+    "q": "Which antibiotic regimen is appropriate for Haemophilus influenzae resistant to ampicillin in a COPD exacerbation?",
+    "a": "A second‑generation cephalosporin (e.g., cefuroxime) or a macrolide if no contraindication.",
+    "past": true
+   },
+   {
+    "q": "What host factor predisposes to Mycobacterium avium complex cavitary disease in a COPD patient?",
+    "a": "Underlying structural lung disease with bronchiectasis and chronic immunosuppression (e.g., steroids).",
+    "past": true
+   },
+   {
+    "q": "Explain the pathophysiology of acute chest syndrome in sickle cell disease seen as a new infiltrate.",
+    "a": "Infarction of pulmonary microvasculature from sickled cells leads to alveolar hemorrhage and inflammation, producing a radiographic infiltrate.",
+    "past": true
+   },
+   {
+    "q": "Which cytokine drives fibroblast activation in idiopathic pulmonary fibrosis seen as honey‑comb lung?",
+    "a": "Transforming growth factor‑beta (TGF‑β) is the key profibrotic cytokine.",
+    "past": true
+   },
+   {
+    "q": "List the steps to assess image quality before interpreting a chest X‑ray.",
+    "a": "Check patient positioning (PA vs AP), inspiration depth (> 9 ribs visible), rotation (spinous processes centered), exposure (no over‑ or under‑exposure), and presence of artefacts."
+   },
+   {
+    "q": "Discuss the systematic ABCDE approach to chest X‑ray interpretation.",
+    "a": "A‑Airways (trachea, mediastinum), B‑Breast shadows, C‑Cardiac silhouette, D‑Diaphragm (position, costophrenic angles), E‑Edges (lung fields, pleura, bones). Each step narrows differential diagnoses."
+   },
+   {
+    "q": "Why is a supine chest X‑ray less sensitive for detecting small pleural effusions?",
+    "a": "Fluid layers posteriorly and does not produce a visible meniscus; the costophrenic angle may appear normal.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 58‑year‑old postoperative patient on day 3 develops tachypnoea, hypoxia and diffuse bilateral infiltrates on CXR. Which diagnosis is most likely?",
+    "o": [
+     "Pulmonary embolism",
+     "Hospital‑acquired pneumonia",
+     "Pleural effusion",
+     "Acute respiratory distress syndrome (ARDS)"
+    ],
+    "a": 3,
+    "e": "Diffuse infiltrates with rapid hypoxia after surgery fit the Berlin definition of ARDS.",
+    "past": true
+   },
+   {
+    "q": "A 70‑year‑old hypertensive man has a right‑basal dullness on percussion extending from the sternum to the mid‑axillary line. What is the most likely CXR diagnosis?",
+    "o": [
+     "Right lower lobe pneumonia",
+     "Right pleural effusion",
+     "Right lower lobe collapse",
+     "Right diaphragmatic elevation"
+    ],
+    "a": 1,
+    "e": "Dullness over the entire basal hemithorax with a meniscus on upright film indicates pleural fluid.",
+    "past": true
+   },
+   {
+    "q": "A 55‑year‑old COPD patient presents with sudden pleuritic chest pain and a new peripheral lucent line without lung markings on CXR. What is the next best step?",
+    "o": [
+     "Start high‑flow oxygen",
+     "Insert a chest tube",
+     "Perform needle thoracostomy",
+     "Obtain a CT pulmonary angiogram"
+    ],
+    "a": 2,
+    "e": "A tension pneumothorax is suspected; immediate needle decompression is required before imaging.",
+    "past": true
+   },
+   {
+    "q": "A COPD patient with a right pleural effusion yields exudative fluid, pH 7.2. Which organism is most likely?",
+    "o": [
+     "Staphylococcus aureus",
+     "Streptococcus pneumoniae",
+     "Pseudomonas aeruginosa",
+     "Anaerobic bacteria"
+    ],
+    "a": 0,
+    "e": "Low‑pH exudate in COPD often reflects empyema caused by Staphylococcus aureus.",
+    "past": true
+   },
+   {
+    "q": "A COPD patient with fever, purulent sputum and a new infiltrate grows ampicillin‑resistant Haemophilus influenzae. Which antibiotic regimen is most appropriate?",
+    "o": [
+     "Amoxicillin‑clavulanate",
+     "Ceftriaxone",
+     "Levofloxacin",
+     "Azithromycin"
+    ],
+    "a": 2,
+    "e": "Fluoroquinolones cover resistant H. influenzae and are recommended for severe exacerbations.",
+    "past": true
+   },
+   {
+    "q": "A 70‑year‑old COPD patient has a cavitary right upper lobe lesion; sputum grows Mycobacterium avium complex. Which host factor predisposes to this infection?",
+    "o": [
+     "Smoking",
+     "Bronchiectasis",
+     "Severe emphysema",
+     "Chronic steroid use"
+    ],
+    "a": 3,
+    "e": "Chronic systemic steroids impair macrophage function, increasing risk of MAC disease.",
+    "past": true
+   },
+   {
+    "q": "A 28‑year‑old man with sickle cell disease develops acute chest pain, dyspnoea and a new infiltrate on CXR. What pathophysiologic mechanism explains the infiltrate?",
+    "o": [
+     "Pulmonary embolism",
+     "Pleural effusion",
+     "Bacterial pneumonia",
+     "Acute chest syndrome (in‑situ sickling)"
+    ],
+    "a": 3,
+    "e": "Acute chest syndrome is caused by vaso‑occlusion of pulmonary microvasculature leading to infarction and infiltrates.",
+    "past": true
+   },
+   {
+    "q": "A 68‑year‑old man has diffuse interstitial infiltrates; biopsy shows honey‑comb fibrosis. Which cytokine is most implicated in this fibrotic process?",
+    "o": [
+     "TGF‑β",
+     "TNF‑α",
+     "IL‑1",
+     "IL‑6"
+    ],
+    "a": 0,
+    "e": "Transforming growth factor‑beta (TGF‑β) drives fibroblast activation and collagen deposition in idiopathic pulmonary fibrosis.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is the BTS size cut‑off for a pleural effusion rim on a PA chest X‑ray?",
+    "o": [
+     "<10 mm",
+     "10‑20 mm",
+     "20‑30 mm",
+     ">30 mm"
+    ],
+    "a": 1,
+    "e": "The British Thoracic Society defines a small effusion as a rim of 10‑20 mm on a PA film."
+   },
+   {
+    "q": "On a supine chest X‑ray, which sign suggests a small posterior pleural effusion?",
+    "o": [
+     "Silhouette sign",
+     "Deep sulcus sign",
+     "Kerley B lines",
+     "Air bronchogram"
+    ],
+    "a": 1,
+    "e": "The deep sulcus sign is a radiolucent costophrenic angle deepening on supine films, indicating fluid."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 62‑year‑old man with known COPD presents with sudden left‑sided chest pain, dyspnoea and a feeling of fullness. On exam, breath sounds are absent on the left, and the trachea is midline. Supine CXR shows a deep sulcus sign on the left.",
+    "qs": [
+     {
+      "q": "What is the most likely radiographic diagnosis?",
+      "a": "Left‑sided pneumothorax (supine film shows deep sulcus sign)."
+     },
+     {
+      "q": "What immediate bedside intervention is required?",
+      "a": "Perform needle thoracostomy in the second intercostal space, mid‑clavicular line, followed by chest tube insertion."
+     },
+     {
+      "q": "Why is a supine film less sensitive for pneumothorax?",
+      "a": "Air rises to the anterior chest and may not create a visible pleural line; the deep sulcus sign is a subtle indirect clue."
+     }
+    ]
+   },
+   {
+    "v": "A 48‑year‑old woman with a history of treated breast cancer presents with progressive dyspnoea. CXR shows a right‑sided pleural effusion with a meniscus, blunted costophrenic angle and mediastinal shift to the left.",
+    "qs": [
+     {
+      "q": "What is the most likely cause of the effusion?",
+      "a": "Malignant pleural effusion secondary to metastatic breast cancer."
+     },
+     {
+      "q": "What is the next diagnostic step after confirming the effusion on CXR?",
+      "a": "Therapeutic thoracentesis with fluid analysis (cell count, protein, LDH, cytology)."
+     },
+     {
+      "q": "Which fluid characteristic would confirm an exudate according to Light’s criteria?",
+      "a": "Pleural fluid protein/serum protein >0.5, LDH ratio >0.6, or pleural LDH > two‑thirds of the upper normal serum LDH."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing a deep sulcus sign with a normal costophrenic angle on supine films; always correlate with clinical suspicion of pneumothorax.",
+   "Assuming mediastinal shift always indicates tension pneumothorax; shift can also occur with large effusions or atelectasis.",
+   "Reading an AP bedside film as if it were PA; heart size appears enlarged and lung fields are magnified, leading to over‑estimation of cardiomegaly.",
+   "Missing the silhouette sign by focusing only on lung fields; loss of cardiac or diaphragmatic borders often points to adjacent consolidation.",
+   "Reporting a small pleural effusion without measuring the rim; BTS cut‑offs (10‑20 mm) guide classification and management.",
+   "Failing to check image quality (rotation, inspiration, exposure) before interpretation, resulting in mis‑diagnosis of atelectasis as consolidation.",
+   "Interpreting Kerley B lines as interstitial fibrosis without considering pulmonary oedema; correlate with clinical context and other signs.",
+   "Neglecting to compare both sides systematically (ABCDE) leading to missed unilateral pathology such as early pneumothorax."
+  ],
+  "exam": [
+   "What radiographic feature distinguishes a large pleural effusion from a massive pneumothorax? — Effusion shows blunted costophrenic angles and possible mediastinal shift away; pneumothorax shows a visceral pleural line with absent lung markings beyond it.",
+   "How do you recognise a loculated empyema on a chest X‑ray? — Look for a horizontal fluid level that does not change with patient position and a lenticular opacity with a thickened pleural line.",
+   "Explain the deep sulcus sign and when it is useful. — On a supine AP film the lateral costophrenic angle becomes hyperlucent because fluid collects posteriorly; it helps detect posterior effusions when the patient cannot sit.",
+   "When should a repeat chest X‑ray be ordered in a smoker over 50 with a new solitary nodule? — If the nodule is > 8 mm, has spiculated margins, or shows growth on a 3‑month interval, repeat imaging is indicated.",
+   "Why is an AP view less reliable for assessing heart size? — The heart is magnified by the increased source‑to‑image distance, artificially raising the cardiothoracic ratio.",
+   "What is the next best step after identifying a new lucent line without peripheral markings in a COPD patient with sudden pleuritic pain? — Obtain an urgent upright chest X‑ray or bedside ultrasound to confirm pneumothorax and arrange needle decompression if tension is suspected.",
+   "A postoperative patient on day 3 develops diffuse infiltrates, tachypnea and hypoxia. What is the most likely diagnosis? — Acute respiratory distress syndrome (ARDS) secondary to postoperative inflammation or infection.",
+   "How do you differentiate pleural effusion from lung collapse on a frontal chest X‑ray? — Effusion causes blunted costophrenic angles and possible mediastinal shift away; collapse shows volume loss, tracheal shift toward the side, and elevation of the hemidiaphragm.",
+   "What organism is most likely in an exudative, low‑pH pleural effusion in a COPD patient? — Anaerobic bacteria from aspiration, commonly Bacteroides species, are typical; consider also Streptococcus pneumoniae.",
+   "Which antibiotic regimen is appropriate for Haemophilus influenzae resistant to ampicillin in a COPD exacerbation? — A second‑generation cephalosporin (e.g., cefuroxime) or a macrolide if no contraindication.",
+   "What host factor predisposes to Mycobacterium avium complex cavitary disease in a COPD patient? — Underlying structural lung disease with bronchiectasis and chronic immunosuppression (e.g., steroids).",
+   "Explain the pathophysiology of acute chest syndrome in sickle cell disease seen as a new infiltrate. — Infarction of pulmonary microvasculature from sickled cells leads to alveolar hemorrhage and inflammation, producing a radiographic infiltrate.",
+   "Which cytokine drives fibroblast activation in idiopathic pulmonary fibrosis seen as honey‑comb lung? — Transforming growth factor‑beta (TGF‑β) is the key profibrotic cytokine.",
+   "List the steps to assess image quality before interpreting a chest X‑ray. — Check patient positioning (PA vs AP), inspiration depth (> 9 ribs visible), rotation (spinous processes centered), exposure (no over‑ or under‑exposure), and presence of artefacts."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-24",
+  "checked": "2026-12-24"
+ }
 }

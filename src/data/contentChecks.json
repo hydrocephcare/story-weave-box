@@ -1318,26 +1318,20 @@
    "hash": "a0901af7fadb",
    "validated": false,
    "high": 1,
-   "medium": 1,
+   "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "IV lactulose does not exist and is not used; lactulose is administered orally or via nasogastric tube.",
-     "fix": "Oral or nasogastric lactulose, aggressive infection control"
-    },
-    {
-     "severity": "medium",
-     "where": "- **Uremic encephalopathy** | Advanced renal failure, high BUN, no liver disease | Improves with dialysis; no asterixis",
-     "problem": "Uremic encephalopathy frequently presents with asterixis, contrary to the claim that there is no asterixis.",
-     "fix": "Improves with dialysis; asterixis may be present"
+     "where": "- 3: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
+     "problem": "IV lactulose does not exist and is not used clinically; lactulose is administered orally or rectally (enema).",
+     "fix": "Administer lactulose orally, via nasogastric tube, or as a retention enema."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 44,
-   "lastAttempt": "2026-12-24T17:40:25.898Z"
+   "repairAttempts": 45,
+   "lastAttempt": "2026-12-24T18:13:51.334Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1680,16 +1674,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
-     "fix": "Change the answer to autonomic dysfunction."
+     "where": "Question 2",
+     "problem": "Autonomic dysreflexia is a specific syndrome of spinal cord injury above T6, not GBS autonomic dysfunction.",
+     "fix": "Change the answer to autonomic instability or autonomic dysfunction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 45,
-   "lastAttempt": "2026-12-24T17:39:25.213Z"
+   "repairAttempts": 46,
+   "lastAttempt": "2026-12-24T18:12:52.799Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1736,15 +1730,15 @@
     {
      "severity": "high",
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis is classically associated with high CSF opening pressure, not low opening pressure.",
-     "fix": "Cryptococcal meningitis is classically associated with a high CSF opening pressure."
+     "problem": "Cryptococcal meningitis characteristically presents with a high, not low, CSF opening pressure.",
+     "fix": "Cryptococcal meningitis characteristically presents with a high CSF opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 43,
-   "lastAttempt": "2026-12-24T17:43:27.414Z"
+   "repairAttempts": 44,
+   "lastAttempt": "2026-12-24T18:16:52.052Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1869,15 +1863,15 @@
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically reduces protease inhibitor levels; instead, efavirenz is continued or switched to dolutegravir with a double dose.",
-     "fix": "Continue the efavirenz-based regimen or switch to dolutegravir with dose-adjusted or separate dolutegravir supplementation to overcome rifampicin induction."
+     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin reduces protease inhibitor levels; standard Kenyan and WHO guidelines recommend continuing efavirenz or switching to dolutegravir with dose-adjusted/double-dose.",
+     "fix": "Maintain efavirenz or switch to a dolutegravir-based regimen with appropriate dosing adjustments for rifampicin co-administration."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 44,
-   "lastAttempt": "2026-12-24T17:42:29.225Z"
+   "repairAttempts": 45,
+   "lastAttempt": "2026-12-24T18:15:52.312Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
@@ -1888,15 +1882,15 @@
     {
      "severity": "high",
      "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
-     "problem": "The KDIGO staging for chronic kidney disease (CKD) stages 1 through 3 is incorrectly defined.",
-     "fix": "Stage 1 is ≥90, Stage 2 is 60-89, Stage 3a is 45-59, and Stage 3b is 30-44 mL/min/1.73m²."
+     "problem": "The KDIGO chronic kidney disease staging thresholds and categories are incorrectly defined.",
+     "fix": "Stage 1 is ≥90, Stage 2 is 60‑89, Stage 3a is 45‑59, Stage 3b is 30‑44, and Stage 4 is 15‑29 mL/min/1.73 m²."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24",
    "repairStatus": "held",
-   "repairAttempts": 42,
-   "lastAttempt": "2026-12-24T17:41:30.974Z"
+   "repairAttempts": 43,
+   "lastAttempt": "2026-12-24T18:14:52.604Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",

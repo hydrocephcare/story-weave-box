@@ -365,5 +365,372 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused history identifies the onset, duration, and progression of symptoms, while examination looks for signs of marrow failure or alternative diagnoses.",
+    "b": [
+     "Ask about fatigue, shortness of breath, and easy bruising or bleeding. In low-resource settings, also inquire about fevers, weight loss, and exposure to sick contacts.",
+     "Screen for risk factors: recent infections (malaria, HIV, TB), new medications (chloramphenicol, anti-TB drugs), dietary habits (vegetarianism, poor intake of greens), and family history of anemia or bleeding disorders.",
+     "Examine pallor of conjunctiva, skin, and nail beds. Look for jaundice which suggests hemolysis rather than pure failure.",
+     "Check for signs of bleeding: petechiae, purpura, or mucosal bleeding (gums, nose). Assess for bruising after minor trauma.",
+     "Inspect the mouth for ulcers and the throat for erythema. Look at the skin for rashes or infections.",
+     "Palpate the spleen and liver. In pure aplasia, the spleen is usually not enlarged; hepatomegaly suggests infiltration (e.g., lymphoma, myelofibrosis).",
+     "Check for signs of infection: oral ulcers, skin lesions, or lymphadenopathy, which suggest an underlying infection or HIV.",
+     "Bedside test limitation: A peripheral blood smear can suggest marrow failure (large platelets, nucleated red cells) but cannot confirm the diagnosis or differentiate causes; a marrow aspirate is required."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Laboratory investigation confirms the diagnosis, assesses severity, and helps differentiate causes. In low-resource settings, simple tests are prioritized.",
+    "b": [
+     "Full blood count (FBC): Hemoglobin <10 g/dL in adults, or age-adjusted thresholds in children. ANC <1.5 ×10⁹/L, platelets <100 ×10⁹/L. Pancytopenia is defined by low Hb, low WBC, and low platelets simultaneously.",
+     "Peripheral blood smear: Look for large platelets, nucleated red blood cells (NRBCs) in circulation, and poikilocytosis. NRBCs suggest compensatory erythropoiesis or stress.",
+     "Bone marrow aspirate: Gold standard. Hypocellularity (<25-30% cellularity) with fatty replacement and reduced precursors of all three lineages. A \"dry tap\" may occur if fibrosis is present.",
+     "Bone marrow biopsy (trephine): Required if aspiration is dry or to assess fibrosis. Shows increased fibrosis (reticulin stain) or cellular infiltration.",
+     "Reticulocyte count: Low or inappropriately normal in the face of anemia, indicating inadequate marrow response (hallmark of failure).",
+     "Vitamin levels: Serum B12 and folate to rule out megaloblastic anemia. Copper studies if suspected deficiency.",
+     "Infectious serology: HIV test, malaria smear/rapid test, hepatitis serology. Treat reversible causes first.",
+     "When tests are unavailable: Diagnosis relies on peripheral smear findings (cytopenias + NRBCs), clinical history, and response to removing offending drugs or treating infections. Empirical treatment for suspected infection or nutritional support may be initiated."
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Severity is graded by the depth of cytopenias and marrow cellularity. This guides urgency of treatment and transplant eligibility.",
+    "b": [
+     "Mild: Single lineage cytopenia (e.g., isolated anemia). Marrow cellularity >30%. Often due to reversible causes (B12/folate deficiency, early drug effect).",
+     "Moderate: Two lineages below thresholds (e.g., anemia + thrombocytopenia). Marrow cellularity 10-30%. Requires investigation for inherited syndromes or chronic disease.",
+     "Severe: Pancytopenia with Hb <8 g/dL, ANC <0.5 ×10⁹/L, platelets <20 ×10⁹/L. Marrow cellularity <10%. High risk of life-threatening infections and bleeding. Urgent referral for transplant assessment if available.",
+     "Very severe / Fulminant: Rapidly progressive pancytopenia over days/weeks. Often triggered by Parvovirus B19 in sickle cell disease or acute viral infections.",
+     "Camitta scoring: Uses severity (mild/moderate/severe) plus patient age to predict survival and guide transplant timing. Younger patients with severe disease have better outcomes.",
+     "Inherited syndromes (e.g., Fanconi anemia): Present in younger patients, often with physical anomalies (skin pigmentation, radial ray defects). Genetic counseling and chromosome breakage testing are indicated.",
+     "Exclusion of reversible causes: A diagnosis of aplastic anemia is confirmed only after excluding infections, drugs, and nutritional deficiencies. Response to treatment (e.g., stopping chloramphenicol) confirms the diagnosis.",
+     "Staging for management: Mild/moderate may be managed observationally or with supportive care. Severe warrants urgent immunosuppression (anti-thymocyte globulin, cyclosporine) or transplant referral."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions mimic bone marrow failure but have different mechanisms and treatments. Correct differentiation is essential to avoid mismanagement.",
+    "b": [
+     "Hypersplenism: Splenomegaly with cytopenias. Peripheral smear shows spur cells. Marrow is hypercellular. Treated by splenectomy, not immunosuppression.",
+     "Myelodysplastic Syndromes (MDS): Dysplastic features on marrow biopsy (abnormal cell morphology, ringed sideroblasts). Usually hypercellular marrow. Affects older adults. Risk of transformation to AML.",
+     "Megaloblastic anemia (B12/folate deficiency): Large red cells (macrocytosis), hypersegmented neutrophils on smear. Marrow is hypercellular. Reversible with vitamin replacement.",
+     "Myelophthisic anemia: Marrow infiltration by fibrosis or tumor (e.g., metastatic cancer, myelofibrosis). Marrow biopsy shows fibrosis or abnormal cells. Peripheral smear shows teardrop cells (dacryocytes).",
+     "Parvovirus B19 crisis: Acute drop in Hb in sickle cell disease. Marrow shows erythroid hypoplasia (absence of erythroid precursors) while other lineages are normal. Usually transient.",
+     "Drug-induced marrow suppression: History of recent drug exposure (chloramphenicol, antiretrovirals, anti-TB drugs). Reversible upon drug withdrawal. Marrow may show hypoplasia that recovers.",
+     "How to separate: Key differentiators are splenomegaly (hypersplenism), dysplasia/hypercellularity (MDS/megaloblastic), teardrop cells (myelophthisis), and transient erythroid loss (Parvovirus)."
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "The management of bone marrow failure is a structured process that begins with identifying and removing the cause, followed by supportive care to stabilize the patient, and ends with definitive therapy for eligible patients. In low-resource settings, the focus is often on safety and treating complications while arranging transfer for definitive care.",
+    "b": [
+     "First: Remove the cause and treat reversible factors. Stop any suspect drugs (e.g., chloramphenicol, anti-TB drugs) immediately; address nutritional deficiencies with supplements; treat underlying infections (malaria, HIV, TB).",
+     "Second: Stabilize with supportive care. Transfuse packed red cells for symptomatic anemia (Hb <7 g/dL or active bleeding), platelet concentrates for bleeding or platelets <20 ×10⁹/L, and broad-spectrum antibiotics for fever neutropenia (ANC <0.5 ×10⁹/L).",
+     "Third: Specific disease-modifying therapy. For inherited aplastic anemia, consider immunosuppressive therapy (anti-thymocyte globulin + cyclosporine) or transplant referral. For MDS, manage with growth factors (e.g., erythropoietin) or hypomethylating agents if available.",
+     "Fourth: Monitor response and complications. Repeat peripheral blood counts every 2-3 days; monitor for infection, bleeding, and organ toxicity from treatment. Assess marrow cellularity and blasts if transfusions are refractory.",
+     "Fifth: Escalate or refer when needed. Urgent referral for hematopoietic stem-cell transplant if severe pancytopenia (Hb <8, ANC <0.5, platelets <20) persists despite 3-6 months of immunosuppressive therapy, or if inherited syndrome is confirmed. Arrange genetic counseling for familial cases."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Many agents used to treat infections, cancer, or chronic disease can suppress the bone marrow. Recognizing the temporal relationship between drug exposure and cytopenias is key to prevention and management. The mechanism often involves direct toxicity to hematopoietic stem cells or interference with maturation.",
+    "b": [
+     "Chloramphenicol: Can cause dose-dependent or idiosyncratic aplastic anemia by damaging marrow stem cells. Action: Stop immediately at first sign of pancytopenia; do not rechallenge. Alternative: Use macrolides or other antibiotics when possible.",
+     "Anti-tuberculosis drugs (e.g., isoniazid, pyrazinamide): Can cause marrow suppression, often idiosyncratic. Action: Monitor CBC monthly during treatment; stop drugs if severe cytopenias develop; ensure adequate pyridoxine supplementation.",
+     "Benzene and organic solvents: Cause chromosomal damage to stem cells leading to aplastic anemia or MDS. Action: Eliminate occupational exposure; monitor workers with periodic blood counts.",
+     "Chemotherapy agents (e.g., methotrexate, cyclophosphamide): Designed to kill rapidly dividing cells, including marrow precursors. Action: Use growth factor support (G-CSF, erythropoietin); dose reductions or delays may be needed; rescue with leucovorin for methotrexate toxicity.",
+     "Immunosuppressants (e.g., azathioprine, ciclosporin): Used in aplastic anemia but can cause bone marrow suppression if levels are too high. Action: Monitor drug levels (where available); hold dose if counts drop; monitor for infections.",
+     "Key principle: Always take a detailed drug history. If cytopenias occur, the first step is stopping the suspect agent before starting immunosuppression."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Bone marrow failure carries high mortality if complications are not recognized and treated early. The most immediate threats are infection and bleeding, but treatment-related complications and transformation to leukemia are also important long-term concerns.",
+    "b": [
+     "Severe infection: Neutropenia (ANC <0.5 ×10⁹/L) combined with mucosal barrier damage leads to rapid-onset sepsis. Fever in a neutropenic patient is an emergency; obtain blood cultures and start empiric broad-spectrum antibiotics immediately; add antifungals if fever persists >4-7 days.",
+     "Bleeding: Thrombocytopenia (platelets <20 ×10⁹/L) can cause spontaneous mucosal bleeding or intracranial hemorrhage. Transfuse platelets to maintain >10 ×10⁹/L for prophylaxis and >20-50 ×10⁹/L for active bleeding; avoid intramuscular injections.",
+     "MDS/AML transformation: Patients with inherited marrow failure or MDS have a risk of progression to acute myeloid leukemia. Action: Peripheral blood smear and bone marrow biopsy for blasts if cytopenias worsen or unexplained anemia develops after a stable period.",
+     "Graft-versus-host disease (GVHD): After allogeneic transplant, donor immune cells attack the recipient. Action: Monitor for rash, diarrhea, liver enzyme rise; treat with immunosuppressants (steroids, calcineurin inhibitors) if grade ≥2.",
+     "When to escalate: Any patient with persistent fever >48 hours despite antibiotics, hemodynamic instability, or worsening cytopenias despite treatment should be escalated to intensive care or transplant center."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "The clinical picture of bone marrow failure is frequently modified by other patient factors. In low-resource settings, these confounders are common and can mimic or worsen marrow failure, requiring a high index of suspicion and targeted interventions.",
+    "b": [
+     "HIV infection: Direct viral toxicity and opportunistic infections (e.g., PCP, CMV) can suppress the marrow. Action: Start antiretroviral therapy (ART) early; use ART-sparing regimens if marrow suppression is severe; treat specific infections per guidelines.",
+     "Tuberculosis: Can cause marrow infiltration or suppression mimicking aplastic anemia. Action: Request Xpert MTB/RIF or culture from bone marrow if suspected; treat with standard anti-TB regimen; monitor counts as TB improves.",
+     "Nutritional deficiencies: Vitamin B12, folate, or copper deficiency can cause ineffective hematopoiesis and cytopenias that reverse with supplementation. Action: Check serum B12/folate; treat empirically with supplements if deficiency suspected (e.g., in malnutrition, gastric bypass).",
+     "Pregnancy: Physiologic anemia of pregnancy can mask underlying marrow failure; however, pregnancy also increases risk of immune-mediated cytopenias (e.g., ITP, HELLP). Action: Distinguish physiologic dilution from pathological marrow failure; manage underlying cause safely in pregnancy.",
+     "Diabetes and renal failure: Uremia can cause platelet dysfunction; renal disease may accompany myelodysplasia. Action: Correct reversible factors (e.g., treat anemia of chronic kidney disease with ESA if Hb <10 g/dL); adjust drug doses for renal clearance.",
+     "Age extremes: Elderly patients have reduced marrow reserve and higher risk of MDS; children with inherited syndromes (e.g., Fanconi anemia) present with congenital anomalies and cancer risk. Action: Tailor investigations (chromosomal breakage tests in children); consider transplant eligibility based on organ function and performance status.",
+     "Alcohol and herbal remedies: Chronic alcohol use causes direct marrow toxicity and folate deficiency; some herbal medicines (e.g., traditional remedies) may contain nephrotoxic or myelosuppressive contaminants. Action: Ask explicitly about all exposures; counsel on alcohol reduction; verify source of herbal products."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be individualized for patients in special circumstances. The approach to a child with inherited aplastic anemia differs from that of an elderly patient with therapy-related MDS, and pregnant patients require careful balancing of fetal and maternal risks.",
+    "b": [
+     "Children (especially inherited syndromes): Inherited bone marrow failure syndromes (e.g., Fanconi anemia, Diamond-Blackfan) often present in infancy or childhood with congenital anomalies (thumb radius hypoplasia, short stature). Action: Perform chromosomal breakage testing (Fanconi) or genetic screening; early identification enables surveillance for solid tumors and timely tra",
+     "Pregnancy: Bone marrow failure during pregnancy is rare but high-risk. Physiologic anemia worsens, and thrombocytopenia may indicate HELLP syndrome or ITP. Action: Treat the underlying cause (e.g., steroids for ITP); avoid drugs like chloramphenicol and ACE inhibitors; coordinate with obstetrics; consider early delivery if maternal counts are critical.",
+     "Elderly patients: Age-related decline in marrow cellularity and increased fibrosis make diagnosis harder; MDS is more common and may present with isolated cytopenias. Action: Focus on quality of life; use hypomethylating agents if fit; assess transplant fitness carefully (comorbidities often exclude elderly from intensive regimens).",
+     "People with HIV: ART is foundational; marrow suppression often improves after viral suppression. Action: Rule out ART toxicity (especially AZT-ddI combination); treat opportunistic infections; maintain CD4 count monitoring. Prophylactic antibiotics (co-trimoxazole) are essential.",
+     "Low-resource settings: Diagnostic tools like flow cytometry and cytogenetics may be unavailable. Action: Rely on peripheral smear morphology and simple marrow touch preparations. Treat empirically for infections and nutrition; refer to tertiary centers for transplant when severe pancytopenia persists. Blood transfusion safety is critical; screen for HIV and hepatitis in all don"
+    ]
+   }
+  ],
+  "facts": [
+   "Aplastic anemia is defined by pancytopenia with bone‑marrow cellularity <30 % and fatty infiltration.",
+   "Severe aplastic anemia: Hb < 8 g/dL, ANC < 0.5 ×10⁹/L, platelets < 20 ×10⁹/L, marrow cellularity < 10 %.",
+   "Camitta severity score: points = (age > 40 yr ? 1 : 0) + (severe cytopenia ? 1 : 0); ≥2 predicts poor survival without transplant.",
+   "Parvovirus B19 causes transient aplastic crisis in sickle‑cell disease; reticulocytopenia with normal marrow cellularity.",
+   "Copper deficiency produces a sideroblastic‑type anemia with neutropenia and low ceruloplasmin; marrow shows ringed sideroblasts.",
+   "Drug‑induced aplasia: chloramphenicol, benzene, anti‑TB drugs (rifampicin, isoniazid), and alkylating agents.",
+   "In low‑resource settings, a dry tap plus peripheral smear showing pancytopenia strongly suggests aplastic failure when infection screens are negative.",
+   "MDS (myelodysplastic syndrome) presents with cytopenias but marrow is hypercellular with dysplastic erythroid, granulocytic, or megakaryocytic precursors.",
+   "Fanconi anemia: congenital anomalies (thumb defects, café‑au‑lait), chromosome breakage test positive, progresses to aplastic anemia in childhood.",
+   "rK39 rapid test detects Leishmania antibodies; a positive result in marrow aspirate supports visceral leishmaniasis‑related marrow suppression."
+  ],
+  "mnemonics": [
+   {
+    "n": "CAMITTA",
+    "t": "C = age > 40, A = severe anemia, M = marrow cellularity <30 %, I = infection excluded, T = transfusion dependence, T = thrombocytopenia <20 ×10⁹/L, A = ANC <0.5 ×10⁹/L; scores ≥2 indicate poor prognosis."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What are the diagnostic laboratory criteria for aplastic anemia?",
+    "a": "Peripheral blood pancytopenia (Hb < 10 g/dL, ANC < 1.5 ×10⁹/L, platelets < 100 ×10⁹/L) plus marrow cellularity < 30 % with fatty infiltration and no infiltrative disease.",
+    "hot": true
+   },
+   {
+    "q": "How do you differentiate aplastic anemia from hypersplenism on bedside examination?",
+    "a": "Aplastic anemia shows a small or absent spleen; hypersplenism often has splenomegaly with a palpable spleen and may show portal hypertension signs.",
+    "hot": true
+   },
+   {
+    "q": "A 19‑year‑old with pancytopenia has stopped chloramphenicol. What is the next step?",
+    "a": "Start immunosuppressive therapy (e.g., antithymocyte globulin + cyclosporine) if no matched donor is available and severity is moderate‑severe.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT an idiosyncratic cause of bone‑marrow failure? (chloramphenicol, benzene, radiation, iron deficiency)",
+    "a": "Iron deficiency is a nutritional cause, not an idiosyncratic drug‑induced marrow failure.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why can a patient with myelodysplastic syndrome have pancytopenia despite a hypercellular marrow?",
+    "a": "MDS marrow is hypercellular but contains dysplastic, ineffective precursors that undergo apoptosis, leading to peripheral cytopenias.",
+    "past": true
+   },
+   {
+    "q": "Which demographic is at highest risk for severe CMV disease after allogeneic stem‑cell transplant?",
+    "a": "Recipients who are CMV‑seronegative receiving grafts from CMV‑seropositive donors, especially adults over 40 years.",
+    "past": true
+   },
+   {
+    "q": "During heavy‑chain gene rearrangement, which segment joins first to form the partial V‑DJ complex?",
+    "a": "D (diversity) segment joins to J (joining) segment first; then V joins to the DJ complex.",
+    "past": true
+   },
+   {
+    "q": "What is the surrogate light chain called that pairs with the heavy chain after successful rearrangement?",
+    "a": "The pre‑B cell receptor includes the surrogate light chain composed of VpreB and λ5 proteins.",
+    "past": true
+   },
+   {
+    "q": "Which rescue agent is given after high‑dose methotrexate to prevent marrow suppression?",
+    "a": "Leucovorin (folinic acid) bypasses dihydrofolate reductase blockade, rescuing normal cells.",
+    "past": true
+   },
+   {
+    "q": "Explain the compensatory mechanisms in chronic hemolytic anemia and their effect on bone marrow radiographs.",
+    "a": "Increased erythropoietin drives marrow hyperplasia, producing ‘crew‑cut’ appearance on long‑bone X‑rays due to expanded hematopoietic marrow."
+   },
+   {
+    "q": "Describe the typical peripheral‑blood picture of myelodysplastic syndrome.",
+    "a": "Macrocytic anemia, neutropenia with dysplastic neutrophils (pseudo‑Pelger‑Huët), and thrombocytopenia with large platelets; occasional blasts <20 %."
+   },
+   {
+    "q": "What bone‑marrow findings support a diagnosis of Fanconi anemia?",
+    "a": "Hypocellular marrow with absent megakaryocytes, chromosome breakage test positive, and often associated congenital anomalies."
+   },
+   {
+    "q": "When is hematopoietic stem‑cell transplantation indicated in aplastic anemia?",
+    "a": "In severe or very severe disease (Camitta score ≥ 2) or in patients <40 years with a matched sibling donor; also refractory to immunosuppression."
+   },
+   {
+    "q": "Why should high‑dose steroids be avoided in marrow infiltration by infection?",
+    "a": "Steroids suppress immune response, worsening the underlying infection and may mask fever, delaying diagnosis."
+   },
+   {
+    "q": "What imaging sign suggests marrow infiltration rather than pure aplasia?",
+    "a": "Diffuse low‑density signal on MRI or ‘pepper‑corn’ appearance on CT indicating cellular infiltration."
+   },
+   {
+    "q": "How does parvovirus B19 cause an aplastic crisis in sickle‑cell disease?",
+    "a": "It infects erythroid progenitors, halting red‑cell production; reticulocyte count falls dramatically while other lineages remain normal."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 19‑year‑old presents with pancytopenia, hypocellular marrow and no drug exposure. Which therapy is indicated first line in a resource‑limited setting?",
+    "o": [
+     "High‑dose steroids",
+     "Cyclosporine alone",
+     "Antithymocyte globulin (ATG) plus cyclosporine",
+     "Immediate bone‑marrow transplant"
+    ],
+    "a": 2,
+    "e": "ATG + cyclosporine is the standard immunosuppressive regimen for severe aplastic anemia where transplant is not immediately available."
+   },
+   {
+    "q": "Which of the following is NOT an idiosyncratic cause of bone‑marrow failure?",
+    "o": [
+     "Chloramphenicol",
+     "Benzene exposure",
+     "Anti‑TB drugs",
+     "Parvovirus B19 infection"
+    ],
+    "a": 3,
+    "e": "Parvovirus B19 causes a transient aplastic crisis, not an idiosyncratic drug‑induced marrow failure."
+   },
+   {
+    "q": "A child has weight loss, night sweats, WBC 80 ×10⁹/L, platelets 600 ×10⁹/L, and a clonal stem‑cell abnormality. What is the most likely diagnosis?",
+    "o": [
+     "Chronic myeloid leukaemia",
+     "Acute lymphoblastic leukaemia",
+     "Aplastic anemia",
+     "Myelodysplastic syndrome"
+    ],
+    "a": 0,
+    "e": "The picture fits chronic myeloid leukaemia with marked leukocytosis and thrombocytosis and a clonal Philadelphia chromosome."
+   },
+   {
+    "q": "Why can myelodysplastic syndrome (MDS) present with pancytopenia despite a hypercellular marrow?",
+    "o": [
+     "Marrow fibrosis destroys cells",
+     "Auto‑antibody mediated destruction",
+     "Sequestration in spleen",
+     "Ineffective haematopoiesis with high apoptosis"
+    ],
+    "a": 3,
+    "e": "MDS is characterised by dysplastic, ineffective haematopoiesis leading to cell death despite increased cellularity."
+   },
+   {
+    "q": "Which demographic has the highest risk of severe CMV disease after allogeneic stem‑cell transplant?",
+    "o": [
+     "Children under 5 years",
+     "Seronegative recipients of seropositive donor grafts",
+     "Adults over 60 years",
+     "Patients receiving reduced‑intensity conditioning"
+    ],
+    "a": 1,
+    "e": "CMV seronegative recipients receiving a graft from a CMV seropositive donor are at greatest risk for severe CMV disease."
+   },
+   {
+    "q": "During heavy‑chain gene rearrangement, which segment joins first to form the partial V‑DJ complex?",
+    "o": [
+     "D to J",
+     "V to D",
+     "V to J",
+     "C to D"
+    ],
+    "a": 0,
+    "e": "The first step is D‑to‑J joining; V joins later to create the complete V‑DJ rearrangement."
+   },
+   {
+    "q": "What is the surrogate light chain called that pairs with the heavy chain after successful heavy‑chain rearrangement?",
+    "o": [
+     "Lambda chain",
+     "Kappa chain",
+     "VpreB‑λ5 complex,VpreB‑λ5 complex",
+     "TdT"
+    ],
+    "a": 2,
+    "e": "The VpreB‑λ5 complex (surrogate light chain) pairs with the μ heavy chain to form the pre‑B‑cell receptor."
+   },
+   {
+    "q": "A patient on high‑dose methotrexate develops severe marrow suppression. Which rescue agent is given to bypass the blocked pathway?",
+    "o": [
+     "Vitamin B12",
+     "Leucovorin (folinic acid)",
+     "Granulocyte colony‑stimulating factor",
+     "Erythropoietin"
+    ],
+    "a": 1,
+    "e": "Leucovorin provides reduced folate, rescuing normal cells from methotrexate‑induced dihydrofolate reductase inhibition."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 25‑year‑old male farmer presents with progressive fatigue, easy bruising and petechiae for 3 weeks. Hb 7 g/dL, ANC 0.4 ×10⁹/L, platelets 15 ×10⁹/L. Peripheral smear shows normocytic normochromic cells, no blasts. Bone‑marrow aspirate is dry; touch‑preparation reveals few hematopoietic cells and abundant fat.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Severe aplastic anemia (pancytopenia with hypocellular, fatty marrow)."
+     },
+     {
+      "q": "What immediate investigation helps exclude a reversible cause before starting immunosuppression?",
+      "a": "Serology for hepatitis viruses, HIV, and parvovirus B19; also review drug history and nutritional labs (B12, folate, copper)."
+     },
+     {
+      "q": "What is the preferred first‑line treatment in a centre without transplant facilities?",
+      "a": "Antithymocyte globulin (ATG) plus cyclosporine, with supportive transfusions and infection prophylaxis."
+     }
+    ]
+   },
+   {
+    "v": "A 60‑year‑old woman from a malaria‑endemic area reports weight loss, night sweats and splenomegaly. CBC: Hb 9 g/dL, WBC 90 ×10⁹/L, platelets 650 ×10⁹/L. Bone‑marrow biopsy is hypercellular with dysplastic erythroid precursors and >20 % blasts. Cytogenetics show del(5q).",
+    "qs": [
+     {
+      "q": "What is the most appropriate diagnosis?",
+      "a": "High‑risk myelodysplastic syndrome (MDS) with excess blasts and del(5q) cytogenetic abnormality."
+     },
+     {
+      "q": "Why does this patient have pancytopenia despite a hypercellular marrow?",
+      "a": "MDS causes ineffective haematopoiesis; dysplastic precursors undergo apoptosis, leading to cytopenias."
+     },
+     {
+      "q": "Which disease‑modifying drug is indicated for del(5q) MDS if transplant is not feasible?",
+      "a": "Lenalidomide, which improves cytopenias and reduces transfusion dependence in del(5q) MDS."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing a dry tap due to fibrosis with aplastic anemia; always consider myelofibrosis and obtain a trephine biopsy.",
+   "Starting high‑dose steroids in suspected infectious marrow infiltration (e.g., TB) without ruling out infection, which can worsen disease.",
+   "Using the same hemoglobin cut‑off for all severity grades; Camitta scoring requires <8 g/dL for severe disease.",
+   "Assuming a normal spleen rules out hypersplenism; splenic sequestration can be present with a near‑normal size spleen.",
+   "Prescribing iron supplements in aplastic anemia without confirming iron deficiency, risking overload.",
+   "Neglecting to screen for viral hepatitis before immunosuppressive therapy, leading to reactivation.",
+   "Over‑relying on flow cytometry in low‑resource settings; peripheral smear and simple marrow touch prep are often sufficient for initial diagnosis.",
+   "Failing to differentiate MDS from acute leukaemia by not counting blasts; ≥20 % blasts defines acute leukaemia, not MDS."
+  ],
+  "exam": [
+   "What are the diagnostic laboratory criteria for aplastic anemia? — Peripheral blood pancytopenia (Hb < 10 g/dL, ANC < 1.5 ×10⁹/L, platelets < 100 ×10⁹/L) plus marrow cellularity < 30 % with fatty infiltration and no infiltrative disease.",
+   "How do you differentiate aplastic anemia from hypersplenism on bedside examination? — Aplastic anemia shows a small or absent spleen; hypersplenism often has splenomegaly with a palpable spleen and may show portal hypertension signs.",
+   "A 19‑year‑old with pancytopenia has stopped chloramphenicol. What is the next step? — Start immunosuppressive therapy (e.g., antithymocyte globulin + cyclosporine) if no matched donor is available and severity is moderate‑severe.",
+   "Which of the following is NOT an idiosyncratic cause of bone‑marrow failure? (chloramphenicol, benzene, radiation, iron deficiency) — Iron deficiency is a nutritional cause, not an idiosyncratic drug‑induced marrow failure.",
+   "Why can a patient with myelodysplastic syndrome have pancytopenia despite a hypercellular marrow? — MDS marrow is hypercellular but contains dysplastic, ineffective precursors that undergo apoptosis, leading to peripheral cytopenias.",
+   "Which demographic is at highest risk for severe CMV disease after allogeneic stem‑cell transplant? — Recipients who are CMV‑seronegative receiving grafts from CMV‑seropositive donors, especially adults over 40 years.",
+   "During heavy‑chain gene rearrangement, which segment joins first to form the partial V‑DJ complex? — D (diversity) segment joins to J (joining) segment first; then V joins to the DJ complex.",
+   "What is the surrogate light chain called that pairs with the heavy chain after successful rearrangement? — The pre‑B cell receptor includes the surrogate light chain composed of VpreB and λ5 proteins.",
+   "Which rescue agent is given after high‑dose methotrexate to prevent marrow suppression? — Leucovorin (folinic acid) bypasses dihydrofolate reductase blockade, rescuing normal cells.",
+   "Explain the compensatory mechanisms in chronic hemolytic anemia and their effect on bone marrow radiographs. — Increased erythropoietin drives marrow hyperplasia, producing ‘crew‑cut’ appearance on long‑bone X‑rays due to expanded hematopoietic marrow.",
+   "Describe the typical peripheral‑blood picture of myelodysplastic syndrome. — Macrocytic anemia, neutropenia with dysplastic neutrophils (pseudo‑Pelger‑Huët), and thrombocytopenia with large platelets; occasional blasts <20 %.",
+   "What bone‑marrow findings support a diagnosis of Fanconi anemia? — Hypocellular marrow with absent megakaryocytes, chromosome breakage test positive, and often associated congenital anomalies.",
+   "When is hematopoietic stem‑cell transplantation indicated in aplastic anemia? — In severe or very severe disease (Camitta score ≥ 2) or in patients <40 years with a matched sibling donor; also refractory to immunosuppression.",
+   "Why should high‑dose steroids be avoided in marrow infiltration by infection? — Steroids suppress immune response, worsening the underlying infection and may mask fever, delaying diagnosis."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-24",
+  "checked": "2026-12-24"
+ }
 }
