@@ -2,7 +2,7 @@
 ## Product vision, architecture, implementation brief and acceptance criteria
 
 **Status:** Product/engineering brief — implementation has not yet been performed.  
-**Primary application repository:** `2023mkumbchb-source/story-weave-box`  
+**Primary application repository:** `hydrocephcare/story-weave-box`  
 **Working product name:** OmpathStudy Learning Intelligence (OLI)  
 **Primary integration:** Anki Desktop through AnkiConnect, using the existing OmpathStudy Anki Card Maker Windows application as the distribution/companion starting point.
 
@@ -374,18 +374,18 @@ If the existing card-maker app is not suitable for a background service, evaluat
 
 ## 9.2 Cloud application/backend
 
-Inspect and reuse the current Supabase setup if present:
-- Supabase Auth for student identity;
-- Postgres for users, devices, decks, card metadata, events, topics, resources, jobs, and notifications;
+Inspect and reuse the actual production backend. The repository README identifies Neon Postgres and Cloudflare Pages as the current architecture; do not assume Supabase. Use the existing Neon database, migrations, Cloudflare Pages Functions, and approved scheduling/queue infrastructure where appropriate:
+- Existing OmpathStudy authentication/session system for student identity; extend it rather than introducing a second identity system;
+- Neon Postgres for users, devices, decks, card metadata, events, topics, resources, jobs, and notifications, following existing schema and migration conventions;
 - Row Level Security for all student-owned data;
-- Edge Functions or a suitable backend service for authenticated ingestion and orchestration;
-- scheduled jobs/cron for daily processing and weekly synthesis;
+- Cloudflare Pages Functions or the repository's established server-side services for authenticated ingestion and orchestration;
+- Cloudflare-supported scheduled jobs/cron or the existing approved scheduler for daily processing and weekly synthesis;
 - Storage for permitted media/resource files;
 - queues or a robust job table with claiming/lease/retry semantics.
 
 Never trust a user_id supplied by the desktop client. Derive identity from the verified token/device registration. Validate payload size, schema, rate, ownership, and permissions. Keep privileged service keys server-side only.
 
-If the current Supabase project or environment configuration is unavailable, do not invent credentials or silently create a second production backend. Build against documented interfaces and report the missing configuration.
+If Neon/Cloudflare project access or environment configuration is unavailable, do not invent credentials or silently create a second production backend. Build against documented interfaces and report the missing configuration.
 
 ## 9.3 AI orchestration
 
@@ -434,7 +434,7 @@ These are conceptual entities, not a demand to create every table exactly as wri
 
 # 11. Security, privacy and compliance requirements
 
-- Enforce Supabase RLS for every user-owned row and storage object.
+- Enforce the existing database authorization model and application-level row ownership controls for every user-owned row and storage object.
 - Test that Student A cannot read/update/delete Student B's data by guessing IDs or changing request payloads.
 - Device credentials must be revocable, scoped, stored securely, and never logged.
 - Encrypt transport with HTTPS; minimize sensitive data at rest.
