@@ -31,7 +31,8 @@ export async function onRequestGet({ request }) {
     if (only && !/^[0-9a-f-]{36}$/i.test(only)) return json({ error: "Bad id." }, 400);
     const source = String(url.searchParams.get("source") || "");
     if (source && !/^[a-z_]{3,30}$/.test(source)) return json({ error: "Bad source." }, 400);
-    const quoted = cols.map((c) => `"${c}"`).join(", ");
+    // "<column>__len" returns just the number of items in a JSON list, so a page that only counts questions does not download them all
+    const quoted = cols.map((c) => c.endsWith("__len") ? `CASE WHEN jsonb_typeof(to_jsonb("${c.slice(0, -5)}")) = 'array' THEN jsonb_array_length(to_jsonb("${c.slice(0, -5)}")) ELSE 0 END AS "${c}"` : `"${c}"`).join(", ");
     text = `SELECT ${quoted} FROM public."${table}" WHERE published AND deleted_at IS NULL${only ? ` AND id = '${only}'` : ""}${source && table === "mcq_sets" ? ` AND source_type = '${source}'` : ""} ORDER BY "${order}" DESC NULLS LAST LIMIT ${limit}`;
     label = `${table}|${cols.join(",")}|${order}|${limit}|${only}|${source}`;
   }
