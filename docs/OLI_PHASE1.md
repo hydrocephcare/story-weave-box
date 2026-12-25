@@ -14,3 +14,7 @@ Status: implemented and unit-tested locally; **not applied to Neon, not deployed
 - Added: per-device upload rate limit (120 batches/h), secret-gated `weekly-run` + `.github/workflows/oli-weekly.yml` (Wed 21:00 UTC; skips if `OLI_CRON_SECRET` is unset), digest/export/erase on `/learning`.
 - Phase 6: `export`, `delete-data` (confirm:"DELETE"), audit log, feature flag. Not done: notifications, rate limits/cost caps, Card Maker integration, production rollout.
 Apply both migrations only to a reviewed Neon branch, then set `OLI_ENABLED=1`.
+
+## Card Maker and notifications
+- Anki Card Maker (local, `C:\HUMANLY\anki-cardmaker`, not a git repo) now has a "Learning" page backed by `oli_companion.py`; verified only by compile + opening the window headlessly. Needs a new build/release (not done) before students get it.
+- Notifications: the weekly digest is shown on `/learning`. Pushing it into `user_notifications` needs a `notification_campaigns` row per week and a schema check against live Neon; deliberately not done blind.
