@@ -1,6 +1,6 @@
 import { useTrack, type Track } from "@/lib/courseTrack";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical } from "lucide-react";
+import { BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
@@ -61,6 +61,8 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
       { to: "/papers", label: "Past papers", icon: ListChecks, children: [{ to: "/papers", label: "All past papers" }, { to: "/exam-revision", label: "Revise by CAT" }, { to: "/my-uploads", label: "My uploads" }, { to: "/contribute", label: "Add a paper" }] },
       { to: "/pharmacology", label: "Pharmacology", icon: Pill, children: [{ to: "/pharmacology", label: "Drug cards" }, { to: "/pharmacology/quiz", label: "Drug quiz" }] },
       { to: "/topics", label: "Topics A–Z", icon: Network },
+      { to: "/contribute", label: "Upload papers · unlock free", icon: CloudUpload },
+      { to: "/my-uploads", label: "My uploads", icon: CloudUpload },
     ] },
     { label: "Practice", items: [
       { to: "/mcqs", label: "MCQs", icon: ListChecks, children: [{ to: "/mcqs", label: "All MCQs" }, { to: "/smart-practice", label: "Smart practice" }] },
@@ -303,6 +305,7 @@ export default function Navbar() {
             {PRIMARY.map((l) => (
               <Link key={l.to} to={l.to} className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${isActive(l.to) ? "bg-white/20 text-white" : "text-white/80 hover:bg-white/10 hover:text-white"}`}>{l.label}</Link>
             ))}
+            <Link to="/contribute" className="inline-flex items-center gap-1.5 rounded-full bg-[#5eead4] px-3.5 py-1.5 text-sm font-bold text-[hsl(174,62%,16%)] transition hover:bg-white"><CloudUpload className="h-4 w-4" aria-hidden /> Upload</Link>
             <MegaMenu groups={menu} isActive={isActive} />
             <NotificationsBell />
             <ThemeToggle />
