@@ -85,3 +85,24 @@ export function buildProfile(rows, now = new Date()) {
   topics.sort((a, b) => order[a.status] - order[b.status] || b.reviews - a.reviews);
   return { topics, totalReviews: topics.reduce((s, t) => s + t.reviews, 0), note: "Based on your Anki ratings only; treat as a guide, not a grade." };
 }
+
+// Weekly digest: deterministic, grounded only in the student's own profile (no AI claims).
+export function buildDigest(profile, win) {
+  const focus = profile.topics.filter((t) => t.status === "weak" || t.status === "shaky").slice(0, 3);
+  return {
+    window: win.key, generatedFrom: "own_anki_reviews", totalReviews: profile.totalReviews,
+    focus: focus.map((t) => ({ topic: t.topic, deck: t.deck, status: t.status, evidence: t.why })),
+    message: focus.length ? `This week, revisit ${focus.map((t) => t.topic).join(", ")}.` : profile.totalReviews ? "No weak topics found this week. Keep your routine." : "No reviews synced yet.",
+    note: profile.note,
+  };
+}
+
+// Prompt for an optional AI study aid. Grounding rule: only the student's own topic names and
+// evidence are supplied; the model must not state clinical facts, only point to the student's notes/cards.
+export function groundedPrompt(digest) {
+  return {
+    system: "You write a short, encouraging study plan. Use ONLY the topics and evidence given. Do NOT state any medical facts, doses or diagnoses. Suggest study actions (review cards, redo MCQs, summarise notes) only.",
+    user: JSON.stringify({ focus: digest.focus }),
+    provenance: { source: "oli_digest", window: digest.window, version: 1 },
+  };
+}

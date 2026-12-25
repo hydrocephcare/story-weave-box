@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 // @ts-ignore plain JS modules
 import { createOliHandler } from "../../api/_lib/oli.js";
 // @ts-ignore
-import { buildProfile, validateBatch, weeklyWindow, sha256Hex, pairingCode, normaliseCode } from "../../api/_lib/oliCore.js";
+import { buildDigest, groundedPrompt, buildProfile, validateBatch, weeklyWindow, sha256Hex, pairingCode, normaliseCode } from "../../api/_lib/oliCore.js";
 
 const A = "11111111-1111-1111-1111-111111111111";
 const B = "22222222-2222-2222-2222-222222222222";
@@ -29,6 +29,11 @@ function fakeDb() {
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id")) { s.devices.forEach((d) => d.user_id === p[0] && (d.revoked_at = 1)); return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE id")) { const d = s.devices.find((x) => x.id === p[0] && x.user_id === p[1] && !x.revoked_at); if (!d) return []; d.revoked_at = 1; return [{ id: d.id }]; }
     if (text.includes("FROM public.oli_review_events WHERE user_id")) return [...s.events.values()].filter((e: any) => e.user === p[0]).length ? [{ deck_name: "Year 4::Surgery", reviews: 20, again: 8, recent_reviews: 5, recent_again: 2, avg_ms: 4200, last_at: "2026-12-24T00:00:00Z" }] : [];
+    if (text.startsWith("INSERT INTO public.oli_weekly_digests")) { const k = p[0] + p[1]; if (!(s as any).dg) (s as any).dg = new Map(); if (!(s as any).dg.has(k)) (s as any).dg.set(k, JSON.parse(p[2])); return []; }
+    if (text.includes("FROM public.oli_weekly_digests")) return [{ digest: (s as any).dg.get(p[0] + p[1]) }];
+    if (text.includes("SELECT deck_name,card_id")) return [...s.events.values()].filter((e: any) => e.user === p[0]);
+    if (text.startsWith("DELETE FROM public.oli_review_events")) { for (const [k, e] of s.events) if ((e as any).user === p[0]) s.events.delete(k); return []; }
+    if (text.startsWith("DELETE")) return [];
     if (text.includes("FROM public.oli_devices WHERE user_id")) return s.devices.filter((d) => d.user_id === p[0]).map((d) => ({ id: d.id }));
     throw new Error("unexpected sql: " + text.slice(0, 60));
   };
@@ -142,5 +147,30 @@ describe("Learning Intelligence foundation", () => {
   it("profile marks sparse topics as not enough data", () => {
     const p = buildProfile([{ deck_name: "X::Y", reviews: 3, again: 3 }, { deck_name: "X::Z", reviews: 40, again: 2 }]);
     expect(p.topics.map((t: any) => t.status)).toEqual(["steady", "not_enough_data"]);
+  });
+
+  it("weekly digest is idempotent per window and grounded in the profile", async () => {
+    const { h } = setup();
+    const d = await pair(h, "Bearer A");
+    await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${d.deviceToken}`);
+    const a = (await call(h, { action: "digest" }, "Bearer A")).json.digest;
+    const b = (await call(h, { action: "digest" }, "Bearer A")).json.digest;
+    expect(b).toEqual(a);
+    expect(a.focus[0].topic).toBe("Surgery");
+    const p = groundedPrompt(a);
+    expect(p.system).toMatch(/Do NOT state any medical facts/);
+    expect(p.provenance.window).toBe(a.window);
+    expect(buildDigest({ topics: [], totalReviews: 0, note: "" }, { key: "k" }).message).toBe("No reviews synced yet.");
+  });
+  it("export returns only own data and delete-data needs confirmation and erases events", async () => {
+    const { h, s } = setup();
+    const d = await pair(h, "Bearer A");
+    await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${d.deviceToken}`);
+    expect((await call(h, { action: "export" }, "Bearer B")).json.export.events).toHaveLength(0);
+    expect((await call(h, { action: "export" }, "Bearer A")).json.export.events).toHaveLength(1);
+    expect((await call(h, { action: "delete-data" }, "Bearer A")).status).toBe(400);
+    expect((await call(h, { action: "delete-data", confirm: "DELETE" }, "Bearer A")).status).toBe(200);
+    expect(s.events.size).toBe(0);
+    expect((await call(h, { action: "ingest", batchId: "batch-0002", events: [ev(2)] }, `Bearer ${d.deviceToken}`)).status).toBe(401);
   });
 });

@@ -7,3 +7,9 @@ Status: implemented and unit-tested locally; **not applied to Neon, not deployed
 - Pure logic: `api/_lib/oliCore.js` (hashing, pairing codes, batch validation, Thursday 00:00 Africa/Nairobi window).
 - Tests: `src/test/learning-intelligence.test.ts` (flag, consent, pairing single-use, idempotent batches, event dedupe, revocation, cross-user isolation, window boundaries).
 - Not yet: deck selection storage, companion (Phase 2), topic map, AI generation, weekly job, notifications, export/delete.
+
+## Later phases (local, same branch)
+- Phase 2: `companion/oli_companion.py` (+ unittest). Phase 3: `buildProfile`, `/learning` page.
+- Phase 4/5: `buildDigest` (deterministic weekly digest, idempotent per Thursday 00:00 Nairobi window, table `oli_weekly_digests`), `groundedPrompt` (provenance-tagged, no clinical facts). The digest is produced on request via `action: digest`; **no scheduler or AI call is wired yet** (needs approval + a secrets-managed cron and gateway call).
+- Phase 6: `export`, `delete-data` (confirm:"DELETE"), audit log, feature flag. Not done: notifications, rate limits/cost caps, Card Maker integration, production rollout.
+Apply both migrations only to a reviewed Neon branch, then set `OLI_ENABLED=1`.
