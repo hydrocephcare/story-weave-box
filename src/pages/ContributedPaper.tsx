@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, Loader2, Sparkles } from "lucide-react";
+import { ArrowLeft, CalendarDays, FolderOpen, Landmark, Loader2, Sparkles } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 
 type Mcq = { n: number | null; q: string; options: string[]; correct: number; explanation: string; repaired?: boolean };
@@ -80,14 +80,21 @@ export default function ContributedPaper() {
       {state === "error" && <p role="alert" className="mt-8 text-foreground">The paper could not be loaded just now. Please try again in a moment.</p>}
       {state === "ok" && paper && (
         <article className="mt-4">
-          <p className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-            {paper.university && <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-primary">{paper.university.match(/\(([^)]+)\)/)?.[1] || paper.university}</span>}
-            <span>{paper.assessment}</span>{paper.exam_year && <span>{paper.exam_year}</span>}{paper.year && <span>Year {paper.year}</span>}<span>{paper.unit}</span>
-          </p>
-          <h1 className="mt-2 font-serif text-3xl font-bold leading-tight text-foreground">{paper.title}</h1>
-          {uploadedAs && <p className="mt-1 text-xs text-muted-foreground">Your file: {uploadedAs}</p>}
-          <p className="mt-1 text-sm text-muted-foreground">
-            {t ? `${t.mcqs.length} MCQs${t.written.length ? ` and ${t.written.length} written questions` : ""}, tidied from a student's upload.` : `${paper.question_count} questions, shared by a student.`}
+          <h1 className="text-2xl font-bold leading-tight text-foreground sm:text-3xl">{paper.title}</h1>
+          <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
+            <span className="inline-flex items-center gap-1.5"><FolderOpen className="h-4 w-4 text-foreground" aria-hidden /> Course: <span className="font-medium text-primary">{paper.unit}</span></span>
+            {paper.university && <span className="inline-flex items-center gap-1.5"><Landmark className="h-4 w-4 text-foreground" aria-hidden /> University: <span className="font-medium text-primary">{paper.university.replace(/\s*\([^)]*\)/, "")}</span></span>}
+            {paper.year && <span>Year {paper.year}</span>}
+            <span className="inline-flex items-center gap-1.5"><CalendarDays className="h-4 w-4 text-foreground" aria-hidden /> {paper.exam_year || new Date().getFullYear()}</span>
+            <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs font-semibold">{paper.assessment}</span>
+          </div>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            {paper.mcq_path ? <Link to={paper.mcq_path} className="inline-flex items-center gap-2 rounded-full bg-emerald-600 px-6 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700"><Sparkles className="h-4 w-4" aria-hidden /> Practise MCQs</Link> : <span className="inline-flex items-center gap-2 rounded-full bg-muted px-6 py-2.5 text-sm font-semibold text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" aria-hidden /> Preparing practice</span>}
+            {t?.essayPath && <Link to={t.essayPath} className="inline-flex items-center rounded-full border border-border px-5 py-2.5 text-sm font-semibold text-foreground hover:border-primary">Written questions</Link>}
+          </div>
+          <p className="mt-4 rounded-xl border border-border bg-muted/40 px-4 py-3 text-sm text-muted-foreground">
+            {t ? `This paper has ${t.mcqs.length} multiple-choice questions${t.written.length ? ` and ${t.written.length} written questions` : ""} with answers and explanations, tidied automatically from a student's upload.` : `${paper.question_count} questions, shared by a student. The practice version is being prepared.`}
+            {uploadedAs && <span className="block text-xs">Your file: {uploadedAs}</span>}
           </p>
 
           {pages > 0 && (

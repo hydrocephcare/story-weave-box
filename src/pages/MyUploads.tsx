@@ -1,6 +1,6 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { Link } from "react-router-dom";
-import { CheckCircle2, Loader2, Plus } from "lucide-react";
+import { FileText, Loader2, Plus, Sparkles } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 import { getJobs, initQueue, subscribe } from "@/lib/upload-queue";
 import { JobRow } from "@/pages/Contribute";
@@ -38,30 +38,33 @@ export default function MyUploads() {
   }, [key]);
 
   return (
-    <main className="mx-auto w-full max-w-2xl px-4 pb-24 pt-10 sm:px-6">
-      <div className="flex items-end justify-between gap-3">
-        <div><p className="text-xs font-bold uppercase tracking-widest text-primary">Your library</p><h1 className="mt-1 font-serif text-3xl font-bold text-foreground">My uploads</h1></div>
-        <Link to="/contribute" className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><Plus className="h-4 w-4" aria-hidden /> Add papers</Link>
+    <main className="mx-auto w-full max-w-4xl px-4 pb-44 pt-8 sm:px-6">
+      <div className="flex items-center justify-between gap-3">
+        <h1 className="text-2xl font-bold text-foreground sm:text-3xl">My uploads</h1>
+        <Link to="/contribute" className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground shadow-sm"><Plus className="h-4 w-4" aria-hidden /> Add papers</Link>
       </div>
-      <UnlockPanel compact />
-      {active.length > 0 && <ul className="mt-6 space-y-3">{active.map((j) => <JobRow key={j.id} job={j} />)}</ul>}
-      <ul className="mt-6 space-y-3">
+      {active.length > 0 && <ul className="mt-6 grid gap-4 sm:grid-cols-2">{active.map((j) => <JobRow key={j.id} job={j} />)}</ul>}
+      <ul className="mt-6 divide-y divide-border border-y border-border">
         {uploaded.map((j) => {
           const m = meta[j.slug as string];
           return (
             <li key={j.id}>
-              <Link to={`/contributed/${j.slug}`} className="block rounded-2xl border border-border bg-card p-4 transition hover:border-primary/50 hover:shadow-sm">
-                <p className="truncate font-semibold text-foreground">{j.name}</p>
-                <p className="mt-0.5 truncate text-sm text-muted-foreground">{m ? [m.university?.match(/\(([^)]+)\)/)?.[1], m.unit, m.year ? `Year ${m.year}` : ""].filter(Boolean).join(" · ") : "Added"}</p>
-                <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold">
-                  {m?.ready ? <><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" aria-hidden /> <span className="text-emerald-700 dark:text-emerald-400">Ready · MCQ practice available</span></> : <><Loader2 className="h-3.5 w-3.5 animate-spin text-muted-foreground" aria-hidden /> <span className="text-muted-foreground">Original ready · practice version on its way</span></>}
-                </p>
+              <Link to={`/contributed/${j.slug}`} className="flex items-center gap-3 py-4 transition hover:bg-muted/40">
+                <FileText className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+                <span className="min-w-0 flex-1 sm:flex sm:items-baseline sm:gap-3">
+                  <span className="block truncate font-semibold text-foreground">{m?.title || j.name}</span>
+                  <span className="block truncate text-sm text-muted-foreground">{m ? [m.university?.match(/\(([^)]+)\)/)?.[1], m.unit, m.year ? `Year ${m.year}` : ""].filter(Boolean).join(" · ") : "Added"}</span>
+                </span>
+                {m?.ready
+                  ? <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary"><Sparkles className="h-3.5 w-3.5" aria-hidden /> Practice ready</span>
+                  : <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-muted-foreground"><Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden /> Preparing</span>}
               </Link>
             </li>
           );
         })}
       </ul>
       {!uploaded.length && !active.length && <p className="mt-10 text-center text-muted-foreground">Nothing yet. <Link to="/contribute" className="font-semibold text-primary underline">Add your first paper</Link>.</p>}
+      <UnlockPanel bar />
     </main>
   );
 }

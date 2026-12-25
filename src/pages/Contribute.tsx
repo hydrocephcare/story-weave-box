@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { CheckCircle2, CloudUpload, Copy, FileText, Loader2, RotateCcw, ShieldCheck, X } from "lucide-react";
+import { CheckCircle2, CloudUpload, Copy, FileText, Loader2, RotateCcw, ShieldCheck, Trash2, Plus, Lock, Eye, Download } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 import { UNIVERSITIES, getUniversity } from "@/lib/university";
 import { addFiles, cancelJob, getJobs, initQueue, retryJob, subscribe, type Job } from "@/lib/upload-queue";
@@ -13,28 +13,26 @@ export function JobRow({ job }: { job: Job }) {
   const live = job.state === "working" || job.state === "queued";
   const tone = job.state === "uploaded" ? "text-emerald-600" : job.state === "duplicate" ? "text-sky-600" : job.state === "declined" || job.state === "error" ? "text-destructive" : "text-muted-foreground";
   return (
-    <li className="rounded-2xl border border-border bg-card p-4">
-      <div className="flex items-start gap-3">
-        <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary"><FileText className="h-5 w-5" aria-hidden /></span>
-        <div className="min-w-0 flex-1">
-          <p className="truncate font-semibold text-foreground">{job.name}</p>
-          <p className="text-xs text-muted-foreground">{size(job.size)}</p>
-        </div>
-        <div className="flex shrink-0 items-center gap-2">
-          {job.state === "working" && <Loader2 className="h-4 w-4 animate-spin text-primary" aria-hidden />}
-          {job.state === "uploaded" && <CheckCircle2 className="h-5 w-5 text-emerald-600" aria-hidden />}
-          <span className={`text-sm font-bold tabular-nums ${tone}`}>{job.state === "working" ? `${pct}%` : job.stage}</span>
-          {live && <button type="button" onClick={() => cancelJob(job.id)} aria-label={`Cancel ${job.name}`} className="rounded-full p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground"><X className="h-4 w-4" /></button>}
-          {job.state === "error" && <button type="button" onClick={() => retryJob(job.id)} className="inline-flex items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground"><RotateCcw className="h-3 w-3" /> Retry</button>}
-        </div>
+    <li className="flex flex-col rounded-2xl border border-border bg-card p-3">
+      <div className="relative flex aspect-[16/10] items-center justify-center rounded-xl bg-muted/60">
+        <FileText className="h-9 w-9 text-muted-foreground/50" aria-hidden />
+        <span className="absolute bottom-2 left-2 rounded-full bg-foreground/70 px-2.5 py-0.5 text-[11px] font-bold text-background">{(job.name.split(".").pop() || "FILE").slice(0, 4).toUpperCase()}</span>
+        {(live || job.state === "error") && <button type="button" onClick={() => cancelJob(job.id)} aria-label={`Remove ${job.name}`} className="absolute right-2 top-2 rounded-full bg-card p-1.5 text-muted-foreground shadow hover:text-foreground"><Trash2 className="h-4 w-4" /></button>}
+        {job.state === "uploaded" && <CheckCircle2 className="absolute right-2 top-2 h-6 w-6 rounded-full bg-card text-emerald-600" aria-hidden />}
       </div>
-      {(job.state === "working" || job.state === "queued") && (
-        <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
-          <div className="h-full rounded-full bg-gradient-to-r from-primary to-emerald-400 transition-[width] duration-500" style={{ width: `${Math.max(pct, 3)}%` }} />
+      <p className="mt-3 truncate text-sm font-semibold text-foreground" title={job.name}>{job.name}</p>
+      <p className="text-xs text-muted-foreground">{size(job.size)}</p>
+      {live && (
+        <div className="mt-2 flex items-center gap-2">
+          <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+            <div className="h-full rounded-full bg-primary transition-[width] duration-500" style={{ width: `${Math.max(pct, 3)}%` }} />
+          </div>
+          <span className="text-xs font-semibold tabular-nums text-muted-foreground">{job.state === "working" ? `Uploading · ${pct}%` : "Waiting"}</span>
         </div>
       )}
-      {job.message && job.state !== "uploaded" && <p className={`mt-2 text-sm ${tone}`}>{job.message}</p>}
-      {job.state === "duplicate" && job.slug && <Link to={`/contributed/${job.slug}`} className="mt-1 inline-block text-sm font-bold text-primary underline">See the existing copy</Link>}
+      {!live && <p className={`mt-2 text-xs font-semibold ${tone}`}>{job.state === "uploaded" ? "Uploaded" : job.message || job.stage}</p>}
+      {job.state === "error" && <button type="button" onClick={() => retryJob(job.id)} className="mt-2 inline-flex w-fit items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground"><RotateCcw className="h-3 w-3" /> Retry</button>}
+      {job.state === "duplicate" && job.slug && <Link to={`/contributed/${job.slug}`} className="mt-1 inline-block text-xs font-bold text-primary underline">See the existing copy</Link>}
     </li>
   );
 }
@@ -69,41 +67,60 @@ export default function Contribute() {
   const pick = (list: FileList | null) => { const files = Array.from(list || []); if (files.length) void addFiles(files, university); };
   const total = mine.length, done = mine.filter((j) => j.state !== "queued" && j.state !== "working").length;
 
+  const steps = ["Upload", "Details", "Done"];
+  const step = !total ? 0 : pending ? 1 : 2;
+  const addTile = (
+    <div
+      onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
+      onDrop={(e) => { e.preventDefault(); setDrag(false); pick(e.dataTransfer.files); }}
+      className={`flex min-h-[15rem] flex-col items-center justify-center rounded-2xl border border-dashed p-6 text-center transition-colors ${drag ? "border-primary bg-primary/5" : "border-border bg-muted/30"}`}
+    >
+      <button type="button" onClick={() => input.current?.click()} aria-label="Add papers" className="flex h-14 w-14 items-center justify-center rounded-full border border-border bg-card text-foreground shadow-sm transition hover:border-primary hover:text-primary"><Plus className="h-6 w-6" /></button>
+      <p className="mt-3 font-semibold text-foreground">Add papers</p>
+      <p className="mt-1 max-w-[16rem] text-sm text-muted-foreground">Add as many files as you like · PDF, Word or photos · up to 40 MB each</p>
+      <input ref={input} type="file" multiple accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp,application/pdf,image/*" className="sr-only" aria-label="Choose papers to add" onChange={(e) => { pick(e.target.files); e.target.value = ""; }} />
+    </div>
+  );
   return (
-    <main className="mx-auto w-full max-w-2xl px-4 pb-24 pt-10 sm:px-6">
-      <p className="text-xs font-bold uppercase tracking-widest text-primary">Share a paper</p>
-      <h1 className="mt-1 font-serif text-3xl font-bold leading-tight text-foreground sm:text-4xl">Add past papers, unlock premium free</h1>
-      <p className="mt-3 text-muted-foreground">Upload past papers, CATs or exam papers: PDF, Word or photos, as many as you like. Three accepted papers unlock premium for two weeks. Your files can go up on a slow connection, and carry on if you refresh.</p>
+    <main className="mx-auto w-full max-w-5xl px-4 pb-44 pt-8 sm:px-6">
+      <ol className="mx-auto flex max-w-md items-center justify-center gap-3 text-sm" aria-label="Steps">
+        {steps.map((t, i) => (
+          <li key={t} className="flex items-center gap-3">
+            <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${i === step ? "bg-foreground text-background" : i < step ? "bg-primary text-primary-foreground" : "bg-muted text-muted-foreground"}`}>{i < step ? <CheckCircle2 className="h-4 w-4" /> : i + 1}</span>
+            <span className={i === step ? "font-semibold text-foreground" : "text-muted-foreground"}>{t}</span>
+            {i < steps.length - 1 && <span className="h-px w-10 bg-border" aria-hidden />}
+          </li>
+        ))}
+      </ol>
 
-      <UnlockPanel />
+      <h1 className="mt-10 text-center text-2xl font-bold text-foreground sm:text-3xl">Share your papers, help other students</h1>
+      <p className="mt-2 text-center text-muted-foreground">Every accepted paper also earns you free Premium.</p>
 
-      <label className="mt-6 block text-sm font-semibold text-foreground">Which university set these papers?
-        <select value={university} onChange={(e) => setUniversity(e.target.value)} className="mt-1.5 block w-full rounded-xl border border-border bg-card px-3 py-2.5 text-sm font-normal">
+      <div className="mx-auto mt-6 flex max-w-sm flex-col items-center gap-1.5">
+        <label htmlFor="uni" className="text-xs font-semibold text-muted-foreground">Which university set these papers?</label>
+        <select id="uni" value={university} onChange={(e) => setUniversity(e.target.value)} className="w-full rounded-full border border-border bg-card px-4 py-2 text-center text-sm">
           {UNIVERSITIES.map((u) => <option key={u} value={u}>{u}</option>)}
           <option value="">Not sure / other</option>
         </select>
-      </label>
-
-      <div
-        onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
-        onDrop={(e) => { e.preventDefault(); setDrag(false); pick(e.dataTransfer.files); }}
-        className={`mt-4 flex flex-col items-center rounded-3xl border-2 border-dashed p-10 text-center transition-colors ${drag ? "border-primary bg-primary/5" : "border-border bg-card"}`}
-      >
-        <CloudUpload className="h-10 w-10 text-primary" aria-hidden />
-        <p className="mt-3 font-semibold text-foreground">Drop your files here</p>
-        <p className="mt-1 text-sm text-muted-foreground">PDF (scans too), Word, photos · up to 40 MB each · pick many at once</p>
-        <button type="button" onClick={() => input.current?.click()} className="mt-5 rounded-full bg-primary px-6 py-2.5 text-sm font-bold text-primary-foreground shadow-sm transition hover:opacity-90">Choose files</button>
-        <input ref={input} type="file" multiple accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp,application/pdf,image/*" className="sr-only" aria-label="Choose papers to add" onChange={(e) => { pick(e.target.files); e.target.value = ""; }} />
       </div>
 
-      {total > 0 && (
-        <section className="mt-6" aria-live="polite" aria-label="Upload progress">
-          <div className="mb-2 flex items-center justify-between text-sm"><span className="font-semibold text-foreground">{pending ? `Uploading ${done + 1} of ${total}` : `${done} of ${total} finished`}</span><Link to="/my-uploads" className="font-semibold text-primary underline">My uploads</Link></div>
-          <ul className="space-y-3">{mine.map((j) => <JobRow key={j.id} job={j} />)}</ul>
-        </section>
-      )}
-
-      <p className="mt-8 flex items-start gap-2 text-xs text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /> We keep a small watermarked copy of each page, never your original file. Papers the site already has are recognised and not added twice. <Copy className="hidden" /></p>
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-2 text-sm">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 font-medium text-muted-foreground"><Eye className="h-4 w-4" aria-hidden /> Premium reading</span>
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/15 px-3 py-1 font-semibold text-primary"><Download className="h-4 w-4" aria-hidden /> Read + practise · 14 days</span>
+      </div>
+      <section className="mt-3" aria-live="polite" aria-label="Upload progress">
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {mine.map((j) => <JobRow key={j.id} job={j} />)}
+          <li className="contents">{addTile}</li>
+          <li className="flex min-h-[15rem] flex-col items-center justify-center rounded-2xl border border-dashed border-primary/30 bg-primary/5 p-6 text-center">
+            <Lock className="h-8 w-8 text-primary/50" aria-hidden />
+            <p className="mt-3 font-semibold text-foreground">Unlocks with your 3rd paper</p>
+          </li>
+        </ul>
+      </section>
+      <p className="mt-4 text-center text-sm text-muted-foreground">Premium unlocks with 3 new papers in total. Copies of papers already on the site do not count. {total > 0 && <Link to="/my-uploads" className="font-semibold text-primary underline">My uploads</Link>}</p>
+      <p className="mx-auto mt-8 flex max-w-xl items-start gap-2 text-center text-xs text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /> We keep a small watermarked copy of each page, never your original file. By uploading you confirm you may share these papers.</p>
+      <UnlockPanel bar />
     </main>
   );
 }
