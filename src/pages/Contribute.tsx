@@ -55,7 +55,7 @@ export default function Contribute() {
     void initQueue();
   }, []);
 
-  const mine = useMemo(() => jobs.filter((j) => j.addedAt >= sessionStart.current), [jobs]);
+  const mine = useMemo(() => jobs.filter((j) => j.addedAt >= sessionStart.current || j.state === "queued" || j.state === "working" || j.state === "error"), [jobs]);
   const pending = mine.some((j) => j.state === "queued" || j.state === "working");
   useEffect(() => {
     if (mine.length) everQueued.current = true;
