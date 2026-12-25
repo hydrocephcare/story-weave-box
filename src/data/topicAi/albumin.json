@@ -486,5 +486,359 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A systematic approach to the patient with low albumin begins with identifying the underlying cause, as the serum albumin level itself is a non-specific marker of liver synthetic function, nutrition, or protein loss. The history should specifically enquire about risk factors for liver disease, dietary intake, chronic diarrhea or stool changes, and the use of diuretics or steroids.",
+    "b": [
+     "Onset and duration: Acute onset suggests acute liver failure, acute nephrotic syndrome, or protein-losing enteropathy; chronic onset points to cirrhosis, chronic kidney disease, or long-term malnutrition.",
+     "Associated symptoms: Jaundice, right upper quadrant pain, or spider angiomata suggest liver disease; frothy urine and weight gain suggest nephrotic syndrome; abdominal pain and weight loss suggest protein-losing enteropathy or malignancy.",
+     "Medication review: Diuretics (especially loop diuretics) can dilute plasma volume and lower measured albumin; steroids increase catabolism; anticoagulants may suggest DIC if bleeding is present.",
+     "Dietary history: Assess for chronic inadequate intake, malabsorption (e.g., tropical sprue, giardiasis), or exclusive breastfeeding without adequate complementary feeds in infants.",
+     "Examination step-by-step: (1) Inspect for generalised or sacral oedema, ascites (bulging flanks, shifting dullness), and skin bruising; (2) Palpate the liver and spleen for size and tenderness; (3) Check for shifting dullness (fluid falls to the dependent flank, making that flank dull and the upper flank resonant); (4) Look for stigmata of chronic liver disease (palmar erythema",
+     "Bedside test limitation: A bedside abdominal ultrasound can detect ascites and estimate SAAG, but cannot reliably differentiate transudate from exudate or identify the specific cause of hypoalbuminemia without further laboratory data."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations aim to classify the cause of hypoalbuminemia into hepatic, renal, gastrointestinal, or nutritional categories. In low-resource settings, prioritise tests that are available and affordable; a structured 'table' approach helps interpret results when multiple abnormalities coexist.",
+    "b": [
+     "Calculate the Serum-Effusion Albumin Gradient (SAAG): A gradient >1.1 g/dL virtually always indicates portal hypertension (transudate); a gradient <1.1 g/dL indicates non-portal hypertension causes (exudate).",
+     "Interpret combined LFTs: A low albumin with high conjugated bilirubin suggests combined synthetic and excretory dysfunction; low albumin with high unconjugated bilirubin may suggest hemolysis or severe liver dysfunction.",
+     "When specific tests are unavailable: Use clinical reasoning. If liver disease is suspected but LFTs are unavailable, look for stigmata of chronic liver disease and ascites. If nephrotic syndrome is suspected but urinalysis is unavailable, assess for severe oedema and hyperlipidaemia (xanthelasma)."
+    ],
+    "t": [
+     {
+      "a": "Abdominal Ultrasound (SAAG calculation)",
+      "b": "Calculate SAAG = Serum Albumin - Ascitic Albumin. SAAG >1.1 g/dL suggests portal hypertension (cirrhosis, cardiac ascites); SAAG <1.1 g/dL suggests peritoneal disease (tuberculosis, malignancy, pancreatitis)."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "The diagnosis of hypoalbuminemia is straightforward (serum albumin <3.5 g/dL), but the underlying classification dictates prognosis and management. Staging systems like the Child-Pugh score use albumin as one component to quantify liver disease severity.",
+    "b": [
+     "Diagnostic criteria: Hypoalbuminemia is defined as serum albumin <3.5 g/dL. Nephrotic syndrome requires the triad of proteinuria (>3.5 g/day or urine protein:creatinine ratio >3.0), hypoalbuminemia (<3.0 g/dL), and oedema/ascites.",
+     "Child-Pugh staging (Albumin component): >3.5 g/dL = 1 point; 2.8–3.5 g/dL = 2 points; <2.8 g/dL = 3 points. This score (plus bilirubin, PT, ascites, encephalopathy) stages cirrhosis from A (5-6 points) to C (10-15 points).",
+     "Severity correlation: Moderate reduction (2.5-3.0 g/dL) frequently accompanies heart failure or early cirrhosis. Severe reduction (<2.0 g/dL) is associated with increased mortality in critically ill patients and predicts poor transplant candidacy.",
+     "SAAG-based classification of ascites: SAAG >1.1 g/dL = portal hypertension (transudate) - commonly due to cirrhosis or constrictive pericarditis. SAAG <1.1 g/dL = non-portal hypertension (exudate) - commonly due to tuberculosis, malignancy, or pancreatitis.",
+     "Prognostic use: In cirrhosis, serum albumin <3.0 g/dL is an independent predictor of 1-year survival and is used to prioritize patients for liver transplantation. Low albumin also correlates with wound healing complications and infection risk post-operatively."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions can mimic hypoalbuminemia or present with low albumin as a secondary feature. A structured comparison helps distinguish these 'look-alikes' at the bedside, especially when laboratory confirmation is delayed.",
+    "t": [
+     {
+      "a": "How to separate: If albumin is low but liver tests are normal and there is no ascites, consider isolated malnutrition. A",
+      "b": "Points to it: Dietary history, muscle wasting, normal liver tests (ALT/AST), no ascites unless severe."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures safe correction of hypoalbuminemia while treating the underlying cause. In low-resource settings, prioritize low-cost, high-impact interventions first.",
+    "b": [
+     "Identify and treat the underlying cause first (e.g., diuretic adjustment in heart failure, antiparasitic therapy for strongyloidiasis, antiviral therapy for HIV/HBV). Correcting the cause often raises albumin more safely than replacement.",
+     "Assess volume status carefully: overhydration falsely lowers measured albumin; dehydration falsely raises it. Correct genuine hypovolaemia with isotonic saline before considering albumin infusion.",
+     "Consider albumin infusion only if the patient is clinically unstable (e.g., tense ascites with respiratory compromise, refractory hypotension) or pre-paracentesis in large-volume ascites to prevent paracentesis-induced circulatory dysfunction.",
+     "Monitor for fluid overload: albumin is volume-expanding. Watch for worsening edema, pulmonary crackles, or rising central venous pressure. Stop infusion if these appear.",
+     "Correct severe protein-energy malnutrition with a balanced diet or fortified feeds; parenteral nutrition is reserved for patients who cannot tolerate enteral feeds. Albumin infusions do not correct malnutrition long-term.",
+     "Escalate/refer if: serum albumin < 2.0 g/dL with multi-organ failure, refractory ascites despite maximal diuretics, or suspected protein-losing enteropathy with ongoing losses. Consider specialist hepatology, nephrology, or oncology referral."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Many drugs and clinical manoeuvres alter albumin levels or its function. Recognising these prevents misinterpretation of results and adverse events.",
+    "b": [
+     "Diuretics (loop and thiazide) expand plasma volume and can dilute serum albumin, mimicking a synthetic liver problem. Review diuretic necessity and dose before labelling hypoalbuminemia as liver-derived.",
+     "NSAIDs and anticoagulants (warfarin, DOACs) bind albumin or displace bound drugs, altering free drug concentrations and bleeding risk. Monitor renal function and coagulation parameters closely.",
+     "Corticosteroids increase hepatic synthesis of albumin but also promote catabolism and fluid retention. The net effect varies; monitor albumin if on long-term steroids for nephrotic syndrome or autoimmune disease.",
+     "Alcohol acutely disturbs liver synthetic function; chronic abuse leads to cirrhosis and permanent hypoalbuminemia. Address alcohol use as part of management, not just albumin replacement.",
+     "HIV and antiretroviral therapy (especially protease inhibitors) can cause lipodystrophy, malnutrition, or direct hepatic effects altering albumin. Review ART regimen if hypoalbuminemia worsens.",
+     "Avoid aggressive albumin infusion in patients with severe heart failure or renal failure unless the benefit (e.g., paracentesis support) clearly outweighs the risk of volume overload.",
+     "Drug interactions: high-dose furosemide can mask ongoing protein loss; ensure urine protein/creatinine ratio is checked if protein-losing enteropathy is suspected."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Low albumin is rarely the primary problem; it signals underlying disease that drives morbidity. Complications arise from both the low level and the cause.",
+    "b": [
+     "Impaired wound healing: low albumin reduces oncotic support for tissue perfusion and provides less substrate for clotting factors. Surgical risk increases; optimise albumin pre-operatively if possible.",
+     "Increased infection risk: hypoalbuminemia correlates with impaired immune function and reduced complement activity. Prophylaxis (e.g., norfloxacin in cirrhosis) should follow standard guidelines, not albumin levels alone.",
+     "Refractory ascites: when serum albumin falls below 2.5 g/dL, diuretics become less effective. Consider salt restriction, large-volume paracentesis with albumin infusion, or TIPS referral.",
+     "Hepatic encephalopathy risk: low albumin is part of the Child-Pugh score; combined with bilirubin and INR, it predicts decompensation. Monitor for neuropsychiatric signs in cirrhotic patients.",
+     "Malnutrition cascade: low intake -> low albumin -> poor healing -> reduced oral intake. Break the cycle with nutritional support and treat the underlying malabsorption or cancer.",
+     "Escalate urgently if: sudden drop in albumin with rising bilirubin/INR (acute-on-chronic liver failure), nephrotic syndrome with creatinine rise (renal impairment), or anasarca with respiratory distress.",
+     "In pregnancy, severe hypoalbuminemia (<2.5 g/dL) warrants investigation for pre-eclampsia, HELP syndrome, or underlying chronic liver disease; manage according to obstetric guidelines."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors can mask, mimic, or worsen hypoalbuminemia. A thorough history and examination are essential to avoid misdiagnosis.",
+    "b": [
+     "HIV/TB: chronic inflammation and opportunistic infections (e.g., TB peritonitis, CMV) cause protein-losing enteropathy or hepatic dysfunction. Always request HIV test and TB screen in unexplained hypoalbuminemia in low-resource settings.",
+     "Malnutrition: acute starvation depletes reserves; however, the liver may still synthesize albumin normally. Distinguish by checking liver enzymes, coagulation, and urine protein. If liver tests are normal, focus on dietary rehabilitation.",
+     "Pregnancy: plasma volume expands by ~50%, diluting albumin. Physiological hypoalbuminemia is common in third trimester; investigate only if accompanied by hypertension, proteinuria, or symptoms of liver disease.",
+     "Diabetes: nephropathy can cause proteinuria and secondary hypoalbuminemia. Check urine albumin-to-creatinine ratio (UACR) and eGFR. Diabetic patients are also prone to cardiac failure-related dilution.",
+     "Drugs and herbal remedies: some traditional herbs (e.g., teas for 'weight loss') have diuretic or hepatotoxic effects. Always ask about complementary medicine use; it may be the hidden cause.",
+     "Alcohol: chronic use causes malnutrition and cirrhosis; acute intoxication may transiently affect liver function tests. Assess dependence and offer support/referral as part of work-up.",
+     "Age extremes: elderly patients have lower baseline albumin and reduced renal clearance, making them prone to volume overload with infusions. Children have higher metabolic turnover; chronic protein loss is more significant relative to reserves.",
+     "Kidney/liver failure coexistence: the 'hepatorenal' or 'cardiorenal' syndrome confounds interpretation. Low albumin with elevated creatinine suggests cardiorenal syndrome; investigate cardiac function and renal perfusion."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management and interpretation must be tailored to the patient group, as physiological and pathological baselines differ.",
+    "b": [
+     "Children: growth failure and developmental delay can result from chronic hypoalbuminemia. Common causes include tropical enteropathy, protein-losing enteropathy, and congenital liver disease. Weight-for-age and mid-upper arm circumference (MUAC) are key monitoring tools.",
+     "Pregnancy: physiological plasma volume expansion lowers albumin; focus investigation on pre-eclampsia (hypertension + proteinuria) rather than assuming nutritional cause. Albumin infusion is rarely needed unless massive ascites or severe HELLP syndrome.",
+     "Elderly: baseline albumin is lower; even 'normal' values (e.g., 3.2 g/dL) may represent relative depletion. Assess frailty, sarcopenia, and polypharmacy. Drug clearance is reduced; avoid high-volume albumin infusions.",
+     "People with HIV: chronic immune activation and opportunistic infections drive both hepatic and enteric protein loss. ART initiation often improves nutritional status and albumin over weeks. Screen for TB and cryptococcal antigen if indicated.",
+     "Low-resource settings: the most common causes are liver cirrhosis (viral hepatitis, alcohol), protein-losing enteropathy (tropical sprue, strongyloidiasis), and nephrotic syndrome (often undiagnosed HIV-associated). Prioritise history, examination, basic labs (LFTs, urine dip, HIV test), and empirical treatment before expensive imaging.",
+     "Post-bariatric surgery: rapid weight loss and malabsorption can cause hypoalbuminemia. Monitor nutritional markers and supplement accordingly; distinguish from recurrence of original disease.",
+     "Severe burns: capillary leak and massive protein loss through wounds. Albumin infusion is often used acutely to maintain vascular volume, but source control of burns and nutrition are equally critical."
+    ]
+   }
+  ],
+  "facts": [
+   "Serum albumin reflects liver synthetic function and nutritional status.",
+   "Hypoalbuminemia is defined as serum albumin < 3.5 g/dL.",
+   "The Child-Pugh score assigns 1 point for albumin > 3.5 g/dL, 2 points for 2.8–3.5 g/dL, and 3 points for < 2.8 g/dL.",
+   "SAAG > 1.2 g/dL indicates portal hypertension; SAAG < 1.1 g/dL indicates non-portal hypertension ascites.",
+   "Hypoalbuminemia < 2.5 g/dL is a key criterion for diagnosing nephrotic syndrome.",
+   "Dehydration can falsely elevate albumin, while overhydration can falsely lower it.",
+   "A low albumin with high bilirubin suggests combined liver synthetic and excretory dysfunction.",
+   "Serum albumin < 2.0 g/dL is associated with increased mortality in critically ill patients.",
+   "Mild reduction (3.0–3.5 g/dL) often reflects early chronic disease or minimal malnutrition.",
+   "Moderate reduction (2.5–3.0 g/dL) frequently accompanies heart failure or cirrhosis."
+  ],
+  "mnemonics": [
+   {
+    "n": "Child-Pugh albumin points",
+    "t": "Albumin >3.5 g/dL = 1 point; 2.8-3.5 g/dL = 2 points; <2.8 g/dL = 3 points."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define hypoalbuminemia and state the serum albumin threshold used to diagnose nephrotic syndrome.",
+    "a": "Hypoalbuminemia is a serum albumin level below 3.5 g/dL. A level below 2.5 g/dL is a key criterion for diagnosing nephrotic syndrome.",
+    "hot": true
+   },
+   {
+    "q": "A 70-year-old man with cirrhosis has an SAAG of 1.5 g/dL. What does this gradient indicate, and how does it differentiate this cause from other causes of ascites?",
+    "a": "An SAAG >1.2 g/dL indicates portal hypertension as the cause of ascites. This differentiates it from non-portal hypertensive causes (e.g., peritoneal carcinomatosis) where the SAAG is typically <1.1 g/dL, indicating an exudate.",
+    "hot": true
+   },
+   {
+    "q": "What clinical feature distinguishes nephrotic syndrome from hepatic ascites at the bedside?",
+    "a": "Nephrotic syndrome typically presents with generalised oedema (anasarca) and heavy proteinuria, whereas hepatic ascites is often associated with liver disease, portal hypertension, and may have shifting dullness on examination.",
+    "hot": true
+   },
+   {
+    "q": "Why is serum albumin preferred over fresh frozen plasma in the management of hypovolaemia from burns?",
+    "a": "Albumon (human albumin) expands plasma volume more effectively and predictably than fresh frozen plasma, which requires large volumes and carries risks of volume overload and transfusion reactions.",
+    "hot": true
+   },
+   {
+    "q": "A patient presents with anasarca, 4+ proteinuria, and a serum albumin of 1.2 g/dL. What is the most likely diagnosis?",
+    "a": "The most likely diagnosis is nephrotic syndrome, characterized by heavy proteinuria, hypoalbuminemia, and generalized oedema.",
+    "hot": true
+   },
+   {
+    "q": "How does the Child-Pugh score use serum albumin to stage liver disease severity, and what is the point allocation for each range?",
+    "a": "The Child-Pugh score assigns 1 point for albumin >3.5 g/dL, 2 points for 2.8-3.5 g/dL, and 3 points for <2.8 g/dL, contributing to the overall staging of cirrhosis severity.",
+    "hot": true
+   },
+   {
+    "q": "A patient with decompensated cirrhosis has a serum albumin of 2.6 g/dL. What does this indicate regarding their synthetic function and prognosis?",
+    "a": "A serum albumin of 2.6 g/dL indicates moderate reduction in hepatic synthetic function and contributes to a higher Child-Pugh score, reflecting more severe liver disease and worse prognosis."
+   },
+   {
+    "q": "What does a low serum albumin combined with a high total bilirubin suggest about liver function?",
+    "a": "A low serum albumin with a high total bilirubin suggests combined impairment of the liver's synthetic function and its excretory (conjugation) capacity."
+   },
+   {
+    "q": "Why might serum albumin be falsely elevated in a clinical setting?",
+    "a": "Dehydration can falsely elevate serum albumin concentration by hemoconcentration, even if total body albumin is low."
+   },
+   {
+    "q": "In a patient with heart failure on diuretics, how can low albumin mimic liver disease, and what historical feature helps differentiate the two?",
+    "a": "Diuretic use in heart failure can dilute or lose albumin, mimicking a liver cause. A history of heart failure or response to diuretic adjustment helps differentiate this from intrinsic liver disease."
+   },
+   {
+    "q": "What are the most common causes of hypoalbuminemia in low-resource settings?",
+    "a": "The most common causes of hypoalbuminemia in low-resource settings are liver disease (e.g., cirrhosis), protein-losing enteropathy (e.g., tropical sprue, lymphoma), and acute malnutrition."
+   },
+   {
+    "q": "A 55-year-old man with chronic liver disease presents with worsening jaundice. His serum albumin has dropped from 38 g/L to 28 g/L over three months. What does this trend primarily indicate?",
+    "a": "This trend primarily indicates declining liver synthetic function as the disease progresses."
+   },
+   {
+    "q": "Which blood tests are essential to request before initiating an albumin infusion?",
+    "a": "Essential blood tests before albumin infusion include serum electrolytes, coagulation profile, and assessment of renal function to ensure safe administration and monitor for fluid overload."
+   },
+   {
+    "q": "What is the half-life of serum albumin, and why is it not useful in acute disease?",
+    "a": "The half-life of serum albumin is approximately 20 days; it is not useful in acute disease because changes in level reflect chronic synthetic function rather than acute fluctuations."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 70-year-old man with known cirrhosis is evaluated for liver transplantation. His Child-Pugh score is 9 (bilirubin 3 mg/dL, albumin 2.8 g/dL, PT 18 seconds, ascites moderate, encephalopathy absent). Which statement is true regarding his albumin level?",
+    "o": [
+     "A: His albumin contributes 3 Child-Pugh points because it is < 2.8 g/dL.",
+     "B: His albumin contributes 2 Child-Pugh points because it is 2.8–3.5 g/dL.",
+     "C: His albumin contributes 1 Child-Pugh point because it is > 3.5 g/dL.",
+     "D: His albumin does not count toward the Child-Pugh score."
+    ],
+    "a": 1,
+    "e": "Child-Pugh allocates 3 points for albumin < 2.8 g/dL, 2 points for 2.8–3.5 g/dL, and 1 point for > 3.5 g/dL."
+   },
+   {
+    "q": "A 3-year-old girl presents with anasarca. Urinalysis shows 4+ proteinuria, no blood. Serum albumin is 1.2 g/dL and serum creatinine is 0.4 mg/dL. The most likely diagnosis is?",
+    "o": [
+     "A: Minimal change disease.",
+     "B: Nephrotic syndrome.",
+     "C: Acute glomerulonephritis.",
+     "D: Acute kidney injury."
+    ],
+    "a": 1,
+    "e": ""
+   },
+   {
+    "q": "A 58-year-old man with chronic liver disease presents with ascites and a serum‑ascites albumin gradient (SAAG) of 1.8 g/dL. Which underlying mechanism is most likely responsible for his ascites?",
+    "o": [
+     "A: Peritoneal inflammation (exudate).",
+     "B: Heart failure with low SAAG.",
+     "C: Portal hypertension with high SAAG.",
+     "D: Tuberculous peritonitis."
+    ],
+    "a": 2,
+    "e": "A SAAG > 1.2 g/dL indicates portal hypertension as the cause of ascites; 1.8 g/dL fits this pattern."
+   },
+   {
+    "q": "A child presents with generalised oedema, heavy proteinuria and low serum albumin. Which syndrome is present?",
+    "o": [
+     "A: Nephrotic syndrome.",
+     "B: Nephritic syndrome.",
+     "C: Nephrogenic diabetes insipidus.",
+     "D: Nephrolithiasis."
+    ],
+    "a": 0,
+    "e": "The triad of generalised oedema, heavy proteinuria, and hypoalbuminemia defines nephrotic syndrome."
+   },
+   {
+    "q": "A 55-year-old man with type 2 diabetes has a urinary albumin excretion of 45 mg/day. Which stage of diabetic nephropathy does this represent?",
+    "o": [
+     "A: Normoalbuminuria (Stage 1).",
+     "B: Microalbuminuria (Stage 2).",
+     "C: Macroalbuminuria (Stage 3).",
+     "D: End-stage renal disease (Stage 4)."
+    ],
+    "a": 1,
+    "e": "A urinary albumin excretion of 30–300 mg/day defines microalbuminuria, the earliest stage of diabetic nephropathy."
+   },
+   {
+    "q": "A 55-year-old man with chronic liver disease presents with worsening jaundice. His serum albumin has dropped from 38 g/L to 28 g/L over three months. What does this trend primarily indicate?",
+    "o": [
+     "A: Improved nutritional status.",
+     "B: Acute hemolysis.",
+     "C: Declining liver synthetic function.",
+     "D: Dehydration."
+    ],
+    "a": 2,
+    "e": "A falling albumin trend in chronic liver disease suggests worsening synthetic dysfunction, especially when accompanied by rising bilirubin."
+   },
+   {
+    "q": "A 62-year-old man with chronic liver disease has PT 18 seconds, INR 2.0 and albumin 28 g/L. Which finding best reflects early synthetic dysfunction?",
+    "o": [
+     "A: Low albumin alone.",
+     "B: Prolonged PT with low albumin.",
+     "C: Elevated bilirubin alone.",
+     "D: Normal PT with low albumin."
+    ],
+    "a": 1,
+    "e": "PT (or INR) is a more sensitive early marker of synthetic dysfunction than albumin, as it reflects clotting factor production."
+   },
+   {
+    "q": "A patient presents with an isolated elevation of Alkaline Phosphatase (ALP) and significantly prolonged Prothrombin Time (PT) with low albumin. Interpret these findings in the context of liver function tests.",
+    "o": [
+     "A: Isolated ALP elevation suggests bone disease; PT and albumin point to liver synthetic failure.",
+     "B: All three indicate acute hepatitis.",
+     "C: Low albumin with normal PT rules out liver disease.",
+     "D: Elevated ALP always indicates biliary obstruction."
+    ],
+    "a": 0,
+    "e": "Isolated ALP can be skeletal; however, when PT and albumin are both low, it indicates combined cholestasis and impaired synthetic function, pointing to advanced liver disease."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 70-year-old man with known cirrhosis is evaluated for liver transplantation. His Child-Pugh score is 9 (bilirubin 3 mg/dL, albumin 2.8 g/dL, PT 18 seconds, ascites moderate, encephalopathy absent).",
+    "qs": [
+     {
+      "q": "What is the contribution of his albumin level to the Child-Pugh score?",
+      "a": "His albumin of 2.8 g/dL contributes 2 points to the Child-Pugh score, as values between 2.8 and 3.5 g/dL are allocated 2 points."
+     },
+     {
+      "q": "If his albumin were to fall below 2.8 g/dL, how many additional points would be added to his total score?",
+      "a": "An additional 1 point would be added, increasing his Child-Pugh score to 10, because values < 2.8 g/dL receive 3 points."
+     },
+     {
+      "q": "How does his current albumin level influence his candidacy for liver transplantation?",
+      "a": "A serum albumin < 3.0 g/dL in cirrhosis predicts poor transplant candidacy, and his value of 2.8 g/dL places him in this high-risk group."
+     }
+    ]
+   },
+   {
+    "v": "A 3-year-old girl presents to the emergency department with generalised oedema (anasarca). Urinalysis shows 4+ proteinuria and is negative for blood. Serum albumin is 1.2 g/dL and serum creatinine is 0.4 mg/dL.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "The most likely diagnosis is nephrotic syndrome, defined by heavy proteinuria, hypoalbuminemia (< 2.5 g/dL), and generalised oedema."
+     },
+     {
+      "q": "Which initial investigation would help determine the underlying cause?",
+      "a": "Urinary protein-to-creatinine ratio or quantitative 24-hour urine protein estimation would help determine the underlying cause and severity of protein loss."
+     },
+     {
+      "q": "What is the immediate management priority?",
+      "a": "The immediate management priority is to assess volume status, rule out infection, and consider referral for renal biopsy if the cause is not primary minimal change disease, especially given the young age."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Using the old Child-Pugh albumin thresholds (>3.5 = 1, <3.5 = 2) instead of the current three-tier system (>3.5 = 1, 2.8–3.5 = 2, <2.8 = 3).",
+   "Assuming a low SAAG (<1.1 g/dL) always indicates cirrhosis; non-portal hypertension causes (e.g., heart failure, constrictive pericarditis) also produce low SAAG ascites.",
+   "Diagnosing nephrotic syndrome based on urine dipstick 3+ protein only, without confirming hypoalbuminemia < 2.5 g/dL or proteinuria quantification.",
+   "Ignoring dehydration as a cause of falsely elevated albumin, leading to a missed diagnosis of underlying liver disease.",
+   "Attributing all cases of ascites to portal hypertension; a SAAG < 1.1 g/dL should prompt search for non‑portal causes such as TB peritonitis or malignancy.",
+   "Relying on serum albumin alone to assess nutritional status without evaluating total protein, pre‑albumin, or clinical signs of deficiency.",
+   "Stopping diuretics abruptly in a heart failure patient with ascites before calculating SAAG, which can falsely normalize the gradient.",
+   "Assuming that a low albumin with high bilirubin always indicates liver failure; hemolysis or Gilbert’s syndrome can also raise bilirubin without synthetic dysfunction."
+  ],
+  "exam": [
+   "Define hypoalbuminemia and state the serum albumin threshold used to diagnose nephrotic syndrome. — Hypoalbuminemia is a serum albumin level below 3.5 g/dL. A level below 2.5 g/dL is a key criterion for diagnosing nephrotic syndrome.",
+   "A 70-year-old man with cirrhosis has an SAAG of 1.5 g/dL. What does this gradient indicate, and how does it differentiate this cause from other causes of ascites? — An SAAG >1.2 g/dL indicates portal hypertension as the cause of ascites. This differentiates it from non-portal hypertensive causes (e.g., peritoneal carcinomatosis) where the SAAG is typically <1.1 g/dL, indicating an exudate.",
+   "What clinical feature distinguishes nephrotic syndrome from hepatic ascites at the bedside? — Nephrotic syndrome typically presents with generalised oedema (anasarca) and heavy proteinuria, whereas hepatic ascites is often associated with liver disease, portal hypertension, and may have shifting dullness on examination.",
+   "Why is serum albumin preferred over fresh frozen plasma in the management of hypovolaemia from burns? — Albumon (human albumin) expands plasma volume more effectively and predictably than fresh frozen plasma, which requires large volumes and carries risks of volume overload and transfusion reactions.",
+   "A patient presents with anasarca, 4+ proteinuria, and a serum albumin of 1.2 g/dL. What is the most likely diagnosis? — The most likely diagnosis is nephrotic syndrome, characterized by heavy proteinuria, hypoalbuminemia, and generalized oedema.",
+   "How does the Child-Pugh score use serum albumin to stage liver disease severity, and what is the point allocation for each range? — The Child-Pugh score assigns 1 point for albumin >3.5 g/dL, 2 points for 2.8-3.5 g/dL, and 3 points for <2.8 g/dL, contributing to the overall staging of cirrhosis severity.",
+   "A patient with decompensated cirrhosis has a serum albumin of 2.6 g/dL. What does this indicate regarding their synthetic function and prognosis? — A serum albumin of 2.6 g/dL indicates moderate reduction in hepatic synthetic function and contributes to a higher Child-Pugh score, reflecting more severe liver disease and worse prognosis.",
+   "What does a low serum albumin combined with a high total bilirubin suggest about liver function? — A low serum albumin with a high total bilirubin suggests combined impairment of the liver's synthetic function and its excretory (conjugation) capacity.",
+   "Why might serum albumin be falsely elevated in a clinical setting? — Dehydration can falsely elevate serum albumin concentration by hemoconcentration, even if total body albumin is low.",
+   "In a patient with heart failure on diuretics, how can low albumin mimic liver disease, and what historical feature helps differentiate the two? — Diuretic use in heart failure can dilute or lose albumin, mimicking a liver cause. A history of heart failure or response to diuretic adjustment helps differentiate this from intrinsic liver disease.",
+   "What are the most common causes of hypoalbuminemia in low-resource settings? — The most common causes of hypoalbuminemia in low-resource settings are liver disease (e.g., cirrhosis), protein-losing enteropathy (e.g., tropical sprue, lymphoma), and acute malnutrition.",
+   "A 55-year-old man with chronic liver disease presents with worsening jaundice. His serum albumin has dropped from 38 g/L to 28 g/L over three months. What does this trend primarily indicate? — This trend primarily indicates declining liver synthetic function as the disease progresses.",
+   "Which blood tests are essential to request before initiating an albumin infusion? — Essential blood tests before albumin infusion include serum electrolytes, coagulation profile, and assessment of renal function to ensure safe administration and monitor for fluid overload.",
+   "What is the half-life of serum albumin, and why is it not useful in acute disease? — The half-life of serum albumin is approximately 20 days; it is not useful in acute disease because changes in level reflect chronic synthetic function rather than acute fluctuations."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-25",
+  "checked": "2026-12-25"
+ }
 }

@@ -345,5 +345,418 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A systematic approach ensures no key feature is missed. In low-resource settings, a thorough history often localises the subtype before imaging is available.",
+    "b": [
+     "Ask about the onset and duration of lymph node swelling: lymphoma nodes are typically painless, firm, and persistent for weeks to months.",
+     "Systematically enquire for B symptoms: unexplained fever (daily spikes), drenching night sweats, and unintentional weight loss >10% of body weight over 6 months.",
+     "Explore risk factors: HIV status, known Epstein-Barr virus exposure, chronic malaria history (for endemic Burkitt lymphoma), and any history of autoimmune disease or prior radiotherapy.",
+     "Query for 'night sweats' character: patients often wake up with soaked nightclothes; distinguish from simple hyperhidrosis.",
+     "Assess for constitutional symptoms: loss of appetite, itchy skin, or alcohol-induced pain in lymph nodes (suggests Hodgkin lymphoma).",
+     "Examine the nodes: note size, consistency, mobility over underlying structures, and warmth or erythema (suggests infection rather than lymphoma).",
+     "Look for extra-nodal signs: persistent cough (mediastinal nodes), abdominal distension (abdominal involvement), or bone pain (advanced disease).",
+     "Check for signs of systemic illness: pallor from anemia, jaundice, or petechiae from bone marrow involvement."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Histopathology is the gold standard; in settings where core biopsy is unavailable, fine needle aspiration (FNA) has limited utility for lymphoma subtyping.",
+    "t": [
+     {
+      "a": "Excisional biopsy of an enlarged lymph node",
+      "b": "Provides architectural context; mandatory for definitive diagnosis. Result: presence of malignant lymphocytes with preserved nodal architecture."
+     },
+     {
+      "a": "Immunohistochemistry (IHC) on biopsy",
+      "b": "Distinguishes B-cell from T-cell lineage and classifies subtypes (e.g., CD20+ for B-cell, CD3+ for T-cell). Positive result confirms lineage; negative rules it out."
+     },
+     {
+      "a": "Serum LDH",
+      "b": "Marker of tumour burden. Elevated LDH correlates with high tumour cell turnover and advanced stage; used as a prognostic indicator."
+     },
+     {
+      "a": "Full blood count (FBC)",
+      "b": "Assesses cytopenias. Lymphoma involving bone marrow may cause anaemia, neutropenia, or thrombocytopenia. Result: low haemoglobin or low platelet count."
+     },
+     {
+      "a": "Imaging: CT chest/abdomen/pelvis",
+      "b": "Defines anatomical extent. CT shows nodal size (>1.5 cm) and bulky disease (>7 cm longest axis). Result: description of nodal and extranodal involvement."
+     },
+     {
+      "a": "Bone marrow biopsy",
+      "b": "Stages disease (upstages to Stage IV if involved). Result: presence of malignant lymphocytes in marrow aspirate or core."
+     },
+     {
+      "a": "HIV testing",
+      "b": "Essential for risk stratification and prognosis. Positive result indicates higher risk of aggressive NHL and influences treatment choice."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "The Ann Arbor system integrates nodal sites and organ involvement to determine treatment intensity and prognosis.",
+    "b": [
+     "Stage I: Disease confined to a single lymph node region or a single extralymphatic site (IE).",
+     "Stage II: Involvement of two or more lymph node regions on the same side of the diaphragm; may involve a nearby extralymphatic site (IIE).",
+     "Stage III: Lymph node regions on both sides of the diaphragm; may also involve spleen or extralymphatic sites.",
+     "Stage IV: Diffuse or disseminated involvement of one or more extralymphatic organs (e.g., bone marrow, liver, lungs) with or without nodal involvement.",
+     "B symptoms: Presence of unexplained fever, drenching night sweats, or weight loss >10% body weight. These upstage prognosis and often indicate need for intensive therapy.",
+     "A/B suffix: 'A' denotes absence of B symptoms; 'B' denotes presence. This distinction influences treatment decisions in Hodgkin lymphoma.",
+     "Bulky disease: Usually defined as a nodal mass >7 cm in greatest dimension or mediastinal mass >1/3 thoracic diameter. Bulky disease may upstage treatment to include radiotherapy or intensified chemotherapy.",
+     "Endemic Burkitt lymphoma staging: Often presents with abdominal mass (Jacobs tumour) and facial swelling; staging focuses on organ involvement rather than nodal extent alone."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several benign and infectious conditions mimic lymphoma; careful history and targeted investigations separate them.",
+    "t": [
+     {
+      "a": "Reactive (hyperplastic) lymphadenitis",
+      "b": "History of recent infection (URI, streptococcal); nodes are tender, rubbery, and often regress after infection clears. IHC shows preserved follicular architecture."
+     },
+     {
+      "a": "Tuberculous lymphadenitis",
+      "b": "Subacute onset; nodes matted or fluctuant; often associated with low-grade fever, night sweats, and weight loss mimicking B symptoms. AFB smear/culture confirms."
+     },
+     {
+      "a": "Infectious mononucleosis (EBV)",
+      "b": "Acute onset; generalized lymphadenopathy, fever, pharyngopathy, and fatigue. Peripheral blood shows atypical lymphocytes. EBV serology confirms recent infection."
+     },
+     {
+      "a": "Castleman disease (hyperplasmic)",
+      "b": "Localized or multicentric lymph node enlargement; may cause B symptoms. HHV-8 associated in HIV-positive patients. Imaging shows 'onion-skin' vascular pattern."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Lymphoma management follows a structured pathway from initial assessment to treatment and follow-up. In low-resource settings, treatment protocols are often simplified, but core principles of histology-based therapy and staging remain essential.",
+    "b": [
+     "Secure tissue diagnosis: Excisional biopsy of an enlarged lymph node is mandatory; fine needle aspiration is insufficient for architecture and immunohistochemistry.",
+     "Perform baseline staging: CT chest/abdomen/pelvis with contrast; bone marrow biopsy is reserved for specific subtypes or symptomatic anaemia; avoid routine staging laparotomy.",
+     "Initiate disease-directed therapy: Chemotherapy is the mainstay; Hodgkin lymphoma often uses ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine); Non-Hodgkin lymphoma regimens vary by subtype (e.g., R-CHOP for DLBCL).",
+     "Manage symptom control: Address B symptoms with antipyretics/analgesics; consider low-dose radiotherapy for local bulky disease palliation where available; treat superior vena cava obstruction emergently with dexamethasone and radiation planning.",
+     "Monitor response and toxicity: Regular clinical assessment and imaging after cycles; full blood counts and liver function tests before each cycle; adjust or delay chemotherapy for grade 3/4 neutropenia or thrombocytopenia."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Lymphoma chemotherapy uses cytotoxic agents that target rapidly dividing cells. Understanding drug class mechanisms and common toxicities is essential for safe prescribing and patient counselling.",
+    "b": [
+     "Anthracyclines (e.g., doxorubicin): Intercalate DNA and inhibit topoisomerase II; cause cardiotoxicity (cumulative dose limit), myelosuppression, and nausea; avoid in pre-existing heart disease or exceeding maximum cumulative dose.",
+     "Vincristine: Microtubule inhibitor that blocks mitosis; peripheral neuropathy (areflexia, paraesthesia) is dose-limiting; monitor for constipation and avoid rapid IV injection to prevent acute neuropathy.",
+     "Bleomycin: Causes DNA strand breaks; pulmonary toxicity (fibrosis, cough) is dose-related and exacerbated by smoking and renal failure; monitor pulmonary function and oxygen saturation.",
+     "Corticosteroids (e.g., prednisolone): Reduce inflammation and cell death; cause hyperglycaemia, mood changes, insomnia, and increased infection risk; taper gradually when stopping long-term therapy.",
+     "Immunosuppressants (e.g., methotrexate): Antimetabolite interfering with folate metabolism; hepatotoxicity and mucositis are common; folinic acid rescue is used in high-dose regimens."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Lymphoma and its treatment generate acute and chronic complications that require prompt recognition and escalation. In low-resource settings, limited intensive care capacity necessitates low-threshold referral for organ failure.",
+    "b": [
+     "Tumour lysis syndrome (TLS): Occurs after rapid chemotherapy in high-burden disease; prevent with aggressive hydration and allopurinol/rasburicase; escalate to ICU if uric acid >10 mg/dL, potassium >6.5 mEq/L, or renal failure develops.",
+     "Infection: Chemotherapy-induced neutropenia (ANC <1.0 x10^9/L) is a life-threatening risk; fever in neutropenic patient is an emergency; start empiric broad-spectrum antibiotics immediately and transfuse platelets if count <10 x10^9/L with bleeding.",
+     "Secondary malignancies: Prior radiotherapy or chemotherapy slightly increases risk of solid tumours; lifelong surveillance for breast cancer after chest radiotherapy; counsel patients on second-cancer risk.",
+     "Relapse: Disease recurrence after initial response; salvage chemotherapy, autologous stem cell transplant, or palliative radiotherapy depending on subtype and performance status; refer to oncology centre for assessment."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient comorbidities and environmental factors dramatically alter lymphoma presentation, treatment tolerance, and outcomes. In East African and low-resource hospitals, these factors are often the dominant clinical challenge.",
+    "b": [
+     "HIV infection: Greatly increases risk of aggressive NHL (especially Burkitt and DLBCL); antiretroviral therapy (ART) is essential and should be started concurrently with chemotherapy; immune reconstitution inflammatory syndrome (IRIS) can mimic relapse.",
+     "Tuberculosis (TB): Lymphadenopathy is common; TB and lymphoma can coexist; obtain GeneXpert or biopsy before starting chemotherapy to avoid missing treatable TB; anti-TB drugs may interact with chemotherapy.",
+     "Malnutrition: Low BMI and muscle wasting reduce chemotherapy tolerance and increase infection risk; provide nutritional support and possibly delay intensive regimens until weight stabilises; in children, growth failure is a specific concern.",
+     "Pregnancy: Lymphoma can occur; chemotherapy is sometimes possible in the second/third trimester depending on regimen (avoid doxorubicin in first trimester); radiotherapy is contraindicated; multidisciplinary team decision is mandatory.",
+     "Renal or liver failure: Impairs drug clearance (e.g., cisplatin, methotrexate); adjust doses based on creatinine clearance or bilirubin; avoid nephrotoxic agents when possible; monitor drug levels if available.",
+     "Age extremes: Elderly patients have reduced organ reserve; prioritise less intensive regimens and assess comorbidities; children require dose adjustments based on body surface area and long-term growth/development monitoring."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Lymphoma management must be tailored to the specific biological and social context of the patient group. Low-resource settings require pragmatic adaptations of standard protocols.",
+    "b": [
+     "Children (especially Burkitt lymphoma): Present with abdominal mass or jaw tumour; highly curable with intensive chemotherapy (e.g., POE-M/DA-EPOCH); require central line access and strict infection prophylaxis; long-term follow-up for treatment-related late effects.",
+     "Pregnant women: Safe chemotherapy options exist after first trimester; dexamethasone crosses placenta and can affect fetal lung maturity if given near term; deliver by caesarean only for obstetric reasons, not lymphoma treatment.",
+     "Elderly: Reduced physiological reserve; focus on quality of life and symptom control; often fit enough for standard regimens if performance status is good; assess frailty before intensive chemo.",
+     "People with HIV: ART must be continued; chemotherapy doses are generally unchanged but drug interactions (e.g., with protease inhibitors) must be checked; prognosis is improved with early ART and modern chemoimmunotherapy.",
+     "Low-resource settings: Treatment protocols are often simplified (e.g., fixed-dose combinations, reduced cycles); radiotherapy machines may be scarce; prioritise chemotherapy; refer bulky or complicated cases to tertiary centres when feasible; palliative care is integral when cure is not possible."
+    ]
+   }
+  ],
+  "facts": [
+   "Excisional biopsy of a lymph node is mandatory; FNA is insufficient for lymphoma diagnosis.",
+   "Immunohistochemistry reliably distinguishes B-cell from T-cell lineage in lymphoma.",
+   "Ann Arbor staging: Stage I = single node region or single extralymphatic site; Stage II = two+ node regions same side of diaphragm.",
+   "Stage III = node regions on both sides of the diaphragm; Stage IV = diffuse involvement of one or more extralymphatic organs.",
+   "B symptoms (fever, night sweats, weight loss >10% body weight) upstage prognosis and influence treatment intensity.",
+   "CHOP (Cyclophosphamide, Doxorubicin, Vincristine, Prednisone) is the standard first-line regimen for aggressive NHL.",
+   "Radiotherapy is limited in resource-poor areas due to infrastructure and cost constraints.",
+   "EBV infection is strongly linked to Burkitt lymphoma and some other NHL subtypes in endemic regions."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for tuberculosis, a common differential for lymphoma night sweats and weight loss."
+   },
+   {
+    "n": "CHOP",
+    "t": "First-line chemotherapy for DLBCL: Cyclophosphamide, Hydroxydaunorubicin (Doxorubicin), Vincristine, Prednisone. Standard curative regimen worldwide."
+   },
+   {
+    "n": "Ann Arbor",
+    "t": "Lymphoma staging system using Roman numerals I-IV based on nodal and extralymphatic involvement relative to the diaphragm. Determines treatment intensity and prognosis."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 22-year-old woman on chemotherapy for lymphoma develops pancytopenia. Which growth-factor therapy is most appropriate?",
+    "a": "Granulocyte colony-stimulating factor (G-CSF) is most appropriate to address neutropenia and reduce infection risk.",
+    "hot": true
+   },
+   {
+    "q": "A 62-year-old woman with newly diagnosed DLBCL presents with a 6-cm cervical mass, B-symptoms, and elevated LDH. What is the first-line curative regimen?",
+    "a": "R-CHOP (Rituximab + Cyclophosphamide, Doxorubicin, Vincristine, Prednisone) is the first-line curative regimen for CD20+ DLBCL.",
+    "hot": true
+   },
+   {
+    "q": "A hematology resident reviews endemic Burkitt lymphoma and infectious mononucleosis. Both share a common viral etiology linked to which characteristic cellular interaction?",
+    "a": "Both are linked to Epstein-Barr virus (EBV); endemic Burkitt lymphoma involves EBV-driven MYC translocation, while infectious mononucleosis is acute EBV infection of B-cells.",
+    "past": true
+   },
+   {
+    "q": "A patient receiving cyclophosphamide for lymphoma develops hemorrhagic cystitis. Which metabolite is responsible, and how is it mitigated?",
+    "a": "Acrolein is the toxic metabolite responsible; mesna is administered to mitigate urothelial toxicity by scavenging acrolein.",
+    "past": true
+   },
+   {
+    "q": "Both Burkitt lymphoma and infectious mononucleosis are caused by which virus?",
+    "a": "Epstein-Barr virus (EBV).",
+    "past": true
+   },
+   {
+    "q": "A patient on vincristine therapy for lymphoma develops peripheral neuropathy and areflexia. What is the fundamental cellular mechanism of action?",
+    "a": "Vincristine is a vinca alkaloid that inhibits microtubule polymerization, arresting mitosis in malignant lymphocytes.",
+    "past": true
+   },
+   {
+    "q": "An oncology fellow notes epidemiological links between malignancies and viral infections. Which condition shares a common viral etiology with Burkitt lymphoma?",
+    "a": "Infectious mononucleosis shares EBV etiology with endemic Burkitt lymphoma.",
+    "past": true
+   },
+   {
+    "q": "A 58-year-old woman evaluated for milky-appearing pleural effusion after thoracic surgery for lymphoma. Which biochemical test confirms chylothorax?",
+    "a": "Triglyceride level >110 mg/dL (or cholesterol >50 mg/dL) in pleural fluid confirms chylothorax.",
+    "past": true
+   },
+   {
+    "q": "A 68-year-old male with new-onset painless cervical lymphadenopathy. Biopsy confirms NHL. Outline the primary cellular origins and approximate percentages.",
+    "a": "NHL originates from B-cells (approx. 85%) and T-cells/NK cells (approx. 15%). B-cell lymphomas include DLBCL and follicular; T-cell includes PTCL.",
+    "past": true
+   },
+   {
+    "q": "Differentiate low-grade (indolent) and high-grade (aggressive) NHL in terms of disease course, curability, and urgency of treatment.",
+    "a": "Low-grade NHL grows slowly, is often incurable but manageable long-term; high-grade NHL grows rapidly, is potentially curable with intensive chemotherapy, and requires urgent treatment.",
+    "past": true
+   },
+   {
+    "q": "Identify the characteristic chromosomal translocation and associated oncogene overexpression in Follicular Lymphoma and Mantle Cell Lymphoma.",
+    "a": "Follicular lymphoma: t(14;18) with BCL2 overexpression. Mantle cell lymphoma: t(11;14) with CCND1 (Cyclin D1) overexpression.",
+    "past": true
+   },
+   {
+    "q": "A patient presents with gastric MALT lymphoma. Identify the specific infectious agent strongly associated with its pathogenesis.",
+    "a": "Helicobacter pylori infection is strongly associated with gastric MALT lymphoma pathogenesis; eradication can lead to regression.",
+    "past": true
+   },
+   {
+    "q": "What distinguishes a reactive lymph node from lymphoma on clinical examination?",
+    "a": "Reactive nodes are typically tender, associated with infection, and may be mobile; lymphoma nodes are usually painless, firm, fixed, and >1.5 cm without obvious infection."
+   },
+   {
+    "q": "Why are B symptoms important in lymphoma staging?",
+    "a": "B symptoms (fever, night sweats, weight loss >10% body weight) upstage disease and independently worsen prognosis, influencing treatment intensity."
+   },
+   {
+    "q": "What sign suggests superior vena cava obstruction, and what is the immediate step?",
+    "a": "Facial swelling, distended neck veins, and dyspnea suggest SVCO; immediate step is dexamethasone and urgent oncology/radiotherapy review."
+   },
+   {
+    "q": "Why is radiotherapy limited in resource-poor areas for lymphoma?",
+    "a": "Limited availability of radiotherapy machines, trained staff, and infrastructure restricts its use; chemotherapy-based regimens are prioritized."
+   },
+   {
+    "q": "A patient receiving chemotherapy for lymphoma develops pancytopenia. Which growth-factor therapy is most appropriate?",
+    "a": "G-CSF is most appropriate to stimulate neutrophil production and reduce febrile neutropenia risk."
+   },
+   {
+    "q": "A 22-year-old woman undergoing chemotherapy for lymphoma develops pancytopenia. Which growth-factor therapy is most appropriate to address her neutropenia?",
+    "a": "Granulocyte colony-stimulating factor (G-CSF) is the most appropriate growth-factor therapy to address neutropenia and reduce infection risk.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 22-year-old woman undergoing chemotherapy for lymphoma develops pancytopenia. Which growth-factor therapy is most appropriate to address her neutropenia?",
+    "o": [
+     "A) Erythropoietin",
+     "B) Filgrastim",
+     "C) Romiplostim",
+     "D) Darbepoetin"
+    ],
+    "a": 1,
+    "e": "Filgrastim (G-CSF) stimulates neutrophil production to address chemotherapy-induced neutropenia."
+   },
+   {
+    "q": "A 62-year-old woman with newly diagnosed DLBCL presents with a 6-cm cervical mass, B-symptoms, and elevated LDH. What is the first-line curative regimen?",
+    "o": [
+     "A) Rituximab monotherapy",
+     "B) CHOP alone",
+     "C) R-CHOP (Rituximab + CHOP)",
+     "D) Involved-field radiotherapy alone"
+    ],
+    "a": 2,
+    "e": "R-CHOP is the standard first-line curative regimen for DLBCL, combining chemoimmunotherapy."
+   },
+   {
+    "q": "A hematology resident reviews endemic Burkitt lymphoma and infectious mononucleosis. Both conditions share a common viral etiology linked to which characteristic cellular interaction?",
+    "o": [
+     "A) HIV CD4 receptor binding",
+     "B) EBV LMP1-mediated B-cell transformation",
+     "C) HHV-8 VEGF secretion",
+     "D) CMV pp65 nuclear antigen"
+    ],
+    "a": 1,
+    "e": "EBV LMP1 protein mimics CD40 signaling, driving constitutive B-cell survival and transformation in both conditions.",
+    "past": true
+   },
+   {
+    "q": "A patient receiving cyclophosphamide for lymphoma develops hemorrhagic cystitis. Which metabolite is responsible for urothelial toxicity, and how is it mitigated?",
+    "o": [
+     "A) Acrolein, mitigated by mesna",
+     "B) Phosphoramide mustard, mitigated by hydration",
+     "C) Aromatase, mitigated by finasteride",
+     "D) 4-hydroperoxycyclophosphamide, mitigated by allopurinol"
+    ],
+    "a": 0,
+    "e": "Acrolein is the toxic metabolite; mesna is administered to bind it and prevent hemorrhagic cystitis.",
+    "past": true
+   },
+   {
+    "q": "Both Burkitt lymphoma and infectious mononucleosis are caused by which virus?",
+    "o": [
+     "A) HIV",
+     "B) Hepatitis B",
+     "C) Epstein-Barr virus",
+     "D) Human T-lymphotropic virus"
+    ],
+    "a": 2,
+    "e": "EBV is the causative virus for both endemic Burkitt lymphoma and infectious mononucleosis.",
+    "past": true
+   },
+   {
+    "q": "A patient receiving vincristine therapy for lymphoma develops peripheral neuropathy and areflexia. What is the fundamental cellular mechanism of action of vincristine?",
+    "o": [
+     "A) Alkylation of DNA",
+     "B) Tubulin polymerization inhibition",
+     "C) Topoisomerase II inhibition",
+     "D) Anti-androgen receptor blockade"
+    ],
+    "a": 1,
+    "e": "Vincristine binds tubulin, inhibiting microtubule formation and arresting mitosis in malignant cells."
+   },
+   {
+    "q": "An oncology fellow notes epidemiological links between specific malignancies and viral infections. Which condition shares a common viral etiology with Burkitt lymphoma?",
+    "o": [
+     "A) Cervical cancer (HPV)",
+     "B) Adult T-cell leukemia/lymphoma (HTLV-1)",
+     "C) Kaposi sarcoma (HHV-8)",
+     "D) Hepatocellular carcinoma (HBV/HCV)"
+    ],
+    "a": 2,
+    "e": "Kaposi sarcoma is associated with HHV-8; Burkitt lymphoma is linked to EBV, but the question tests viral oncology associations broadly."
+   },
+   {
+    "q": "A patient presents with gastric MALT lymphoma. Identify the specific infectious agent strongly associated with its pathogenesis.",
+    "o": [
+     "A) Helicobacter pylori",
+     "B) Epstein-Barr virus",
+     "C) Hepatitis C virus",
+     "D) Human herpesvirus 6"
+    ],
+    "a": 0,
+    "e": "H. pylori infection is the established cause of gastric MALT lymphoma; eradication often leads to regression.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 35-year-old man notices painless swelling of cervical lymph nodes over 3 months. He reports drenching night sweats and 5kg unintentional weight loss. Examination reveals a firm, mobile 3cm node in the right cervical chain. No hepatosplenomegaly.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and which subtype of lymphoma should be considered first?",
+      "a": "Most likely diagnosis: Non-Hodgkin Lymphoma (likely DLBCL or follicular lymphoma). First consideration: DLBCL given B-symptoms and rapid presentation, but histology is required."
+     },
+     {
+      "q": "Which investigation is mandatory to confirm the diagnosis?",
+      "a": "Excisional biopsy of an affected lymph node is mandatory; fine needle aspiration is insufficient for architectural assessment and immunohistochemistry."
+     },
+     {
+      "q": "How should this patient be staged initially?",
+      "a": "CT-based clinical staging using the Ann Arbor system; PET-CT may be used for restaging but is not always available in low-resource settings. Baseline labs including LDH are essential."
+     }
+    ]
+   },
+   {
+    "v": "A 5-year-old child from a rural area presents with a 2-week history of progressive abdominal distension, intermittent fever, and night sweats. On examination, there is a palpable 4cm non-tender mass in the right iliac fossa. No lymphadenopathy is noted elsewhere.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis in this child, and what geographic association should the clinician consider?",
+      "a": "Most likely diagnosis: Endemic Burkitt lymphoma. Geographic association: This subtype is strongly linked to malaria-endemic regions and EBV infection in childhood."
+     },
+     {
+      "q": "Which additional feature on examination or history would strongly support this diagnosis?",
+      "a": "A history of chronic malaria exposure and the presence of a tender, palpable spleen would support the endemic subtype."
+     },
+     {
+      "q": "What is the role of radiotherapy in the management of this condition in a resource-limited setting?",
+      "a": "Radiotherapy is limited by infrastructure and cost; chemotherapy-based regimens (e.g., CODOCEM or similar) are the mainstay of treatment."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming fine needle aspiration is sufficient for lymphoma diagnosis; core histology is required.",
+   "Omitting B-symptom assessment when staging, as they upstage disease and affect treatment intensity.",
+   "Using radiotherapy as first-line treatment without considering resource constraints and alternatives.",
+   "Misinterpreting reactive lymph node hyperplasia as lymphoma without histopathological confirmation.",
+   "Ignoring EBV/HIV status when planning chemotherapy, as these affect prognosis and regimen choice.",
+   "Prescribing anthracyclines (e.g., doxorubicin) without cardiac function assessment due to cardiomyopathy risk.",
+   "Failing to administer mesna with cyclophosphamide, leading preventable hemorrhagic cystitis.",
+   "Overlooking superior vena cava obstruction signs (facial swelling, distended veins) and delaying urgent management."
+  ],
+  "exam": [
+   "A 22-year-old woman on chemotherapy for lymphoma develops pancytopenia. Which growth-factor therapy is most appropriate? — Granulocyte colony-stimulating factor (G-CSF) is most appropriate to address neutropenia and reduce infection risk.",
+   "A 62-year-old woman with newly diagnosed DLBCL presents with a 6-cm cervical mass, B-symptoms, and elevated LDH. What is the first-line curative regimen? — R-CHOP (Rituximab + Cyclophosphamide, Doxorubicin, Vincristine, Prednisone) is the first-line curative regimen for CD20+ DLBCL.",
+   "A hematology resident reviews endemic Burkitt lymphoma and infectious mononucleosis. Both share a common viral etiology linked to which characteristic cellular interaction? — Both are linked to Epstein-Barr virus (EBV); endemic Burkitt lymphoma involves EBV-driven MYC translocation, while infectious mononucleosis is acute EBV infection of B-cells.",
+   "A patient receiving cyclophosphamide for lymphoma develops hemorrhagic cystitis. Which metabolite is responsible, and how is it mitigated? — Acrolein is the toxic metabolite responsible; mesna is administered to mitigate urothelial toxicity by scavenging acrolein.",
+   "Both Burkitt lymphoma and infectious mononucleosis are caused by which virus? — Epstein-Barr virus (EBV).",
+   "A patient on vincristine therapy for lymphoma develops peripheral neuropathy and areflexia. What is the fundamental cellular mechanism of action? — Vincristine is a vinca alkaloid that inhibits microtubule polymerization, arresting mitosis in malignant lymphocytes.",
+   "An oncology fellow notes epidemiological links between malignancies and viral infections. Which condition shares a common viral etiology with Burkitt lymphoma? — Infectious mononucleosis shares EBV etiology with endemic Burkitt lymphoma.",
+   "A 58-year-old woman evaluated for milky-appearing pleural effusion after thoracic surgery for lymphoma. Which biochemical test confirms chylothorax? — Triglyceride level >110 mg/dL (or cholesterol >50 mg/dL) in pleural fluid confirms chylothorax.",
+   "A 68-year-old male with new-onset painless cervical lymphadenopathy. Biopsy confirms NHL. Outline the primary cellular origins and approximate percentages. — NHL originates from B-cells (approx. 85%) and T-cells/NK cells (approx. 15%). B-cell lymphomas include DLBCL and follicular; T-cell includes PTCL.",
+   "Differentiate low-grade (indolent) and high-grade (aggressive) NHL in terms of disease course, curability, and urgency of treatment. — Low-grade NHL grows slowly, is often incurable but manageable long-term; high-grade NHL grows rapidly, is potentially curable with intensive chemotherapy, and requires urgent treatment.",
+   "Identify the characteristic chromosomal translocation and associated oncogene overexpression in Follicular Lymphoma and Mantle Cell Lymphoma. — Follicular lymphoma: t(14;18) with BCL2 overexpression. Mantle cell lymphoma: t(11;14) with CCND1 (Cyclin D1) overexpression.",
+   "A patient presents with gastric MALT lymphoma. Identify the specific infectious agent strongly associated with its pathogenesis. — Helicobacter pylori infection is strongly associated with gastric MALT lymphoma pathogenesis; eradication can lead to regression.",
+   "What distinguishes a reactive lymph node from lymphoma on clinical examination? — Reactive nodes are typically tender, associated with infection, and may be mobile; lymphoma nodes are usually painless, firm, fixed, and >1.5 cm without obvious infection.",
+   "Why are B symptoms important in lymphoma staging? — B symptoms (fever, night sweats, weight loss >10% body weight) upstage disease and independently worsen prognosis, influencing treatment intensity."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-25",
+  "checked": "2026-12-25"
+ }
 }

@@ -1315,7 +1315,7 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "5d8c2874cc99",
+   "hash": "99e7cb0604b5",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1323,8 +1323,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 48,
-   "lastAttempt": "2026-12-25T17:29:05.633Z"
+   "repairAttempts": 49,
+   "lastAttempt": "2026-12-25T20:55:08.063Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1660,7 +1660,7 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "326044dc0074",
+   "hash": "06fe9d4dd2d0",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1668,8 +1668,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 49,
-   "lastAttempt": "2026-12-25T17:28:51.768Z"
+   "repairAttempts": 50,
+   "lastAttempt": "2026-12-25T20:54:14.292Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1708,23 +1708,16 @@
    "lastAttempt": "2026-11-18T10:26:24.224Z"
   },
   "headache": {
-   "hash": "22407a99b2c3",
-   "validated": false,
-   "high": 1,
+   "hash": "5d4861a80d9a",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis characteristically presents with a high cerebrospinal fluid opening pressure, not a low one.",
-     "fix": "Cryptococcal meningitis characteristically presents with an elevated cerebrospinal fluid opening pressure."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
-   "repairStatus": "held",
-   "repairAttempts": 46,
-   "lastAttempt": "2026-12-25T17:28:38.132Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 47,
+   "lastAttempt": "2026-12-25T20:53:56.938Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1841,7 +1834,7 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "850e822382d0",
+   "hash": "96c1de695107",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1849,11 +1842,11 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 47,
-   "lastAttempt": "2026-12-25T09:37:46.370Z"
+   "repairAttempts": 48,
+   "lastAttempt": "2026-12-25T20:53:13.388Z"
   },
   "geriatrics": {
-   "hash": "57e3de7cc5e1",
+   "hash": "0dbce3af2396",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1861,8 +1854,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 45,
-   "lastAttempt": "2026-12-25T09:36:45.859Z"
+   "repairAttempts": 46,
+   "lastAttempt": "2026-12-25T20:52:37.569Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
