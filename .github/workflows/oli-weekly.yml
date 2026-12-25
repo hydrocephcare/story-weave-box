@@ -1,0 +1,20 @@
+name: Learning Intelligence weekly digests
+
+on:
+  schedule:
+    # Thursday 00:00 Africa/Nairobi (UTC+3, no DST) = Wednesday 21:00 UTC.
+    - cron: "0 21 * * 3"
+  workflow_dispatch:
+
+jobs:
+  digests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create this week's digests
+        env:
+          OLI_CRON_SECRET: ${{ secrets.OLI_CRON_SECRET }}
+        run: |
+          if [ -z "$OLI_CRON_SECRET" ]; then echo "OLI_CRON_SECRET not set; skipping."; exit 0; fi
+          curl -fsS --retry 3 --max-time 120 -X POST https://www.ompathstudy.com/api/oli \
+            -H "Authorization: Bearer $OLI_CRON_SECRET" -H "Content-Type: application/json" \
+            -d '{"action":"weekly-run"}'
