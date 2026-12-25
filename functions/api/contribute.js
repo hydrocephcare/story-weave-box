@@ -104,7 +104,7 @@ export async function onRequest({ request }) {
   const who = await digest(request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "");
   try {
     const recent = await sql`SELECT count(*)::int AS n FROM public.contributed_papers WHERE submitter_hash = ${who} AND created_at > now() - interval '1 hour'`;
-    if ((recent[0]?.n || 0) >= 12) return json({ status: "slow-down", error: "You have added a lot of papers in the last hour. Please try again later." }, 429);
+    if ((recent[0]?.n || 0) >= 60) return json({ status: "slow-down", error: "You have added a lot of papers in the last hour. Please try again later." }, 429);
 
     const hash = textHash(decision.content);
     const sketch = sketchOf(decision.content);
