@@ -87,6 +87,27 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
         return res.status(200).json({ success: true, window: win.key, created: made });
       }
 
+      // One-click linking. The companion starts a request and keeps polling with its secret; the student approves in the browser.
+      if (action === "link-start") {
+        const burst = (await q("SELECT count(*)::int AS n FROM public.oli_link_requests WHERE created_at > $1::timestamptz - interval '1 minute'", [now().toISOString()]))[0];
+        if ((burst?.n ?? 0) >= 120) return res.status(429).json({ error: "Too many link attempts. Try again shortly." });
+        const requestId = randomToken("lnk").slice(4, 36), pollSecret = randomToken("sec");
+        await q("INSERT INTO public.oli_link_requests (id,secret_hash,expires_at) VALUES ($1,$2,$3)", [requestId, await sha256Hex(pollSecret), new Date(now().getTime() + PAIRING_TTL_MS).toISOString()]);
+        return res.status(200).json({ success: true, requestId, pollSecret, expiresInSeconds: PAIRING_TTL_MS / 1000 });
+      }
+      if (action === "link-poll") {
+        const row = (await q("SELECT id,user_id,approved_at,used_at,expires_at FROM public.oli_link_requests WHERE id=$1 AND secret_hash=$2 LIMIT 1", [String(body.requestId || ""), await sha256Hex(body.pollSecret || "")]))[0];
+        if (!row || row.used_at || new Date(row.expires_at) <= now()) return res.status(410).json({ error: "This link request has expired. Start again." });
+        if (!row.approved_at) return res.status(200).json({ success: true, status: "pending" });
+        const used = await q("UPDATE public.oli_link_requests SET used_at=$2 WHERE id=$1 AND used_at IS NULL RETURNING user_id", [row.id, now().toISOString()]);
+        if (!used.length) return res.status(410).json({ error: "This link request was already used." });
+        const token = randomToken("oli");
+        const label = String(body.label || "Windows companion").slice(0, 60);
+        const dev = (await q("INSERT INTO public.oli_devices (user_id,label,token_hash) VALUES ($1,$2,$3) RETURNING id", [used[0].user_id, label, await sha256Hex(token)]))[0];
+        await audit(used[0].user_id, "device_linked", dev.id);
+        return res.status(200).json({ success: true, status: "approved", deviceId: dev.id, deviceToken: token });
+      }
+
       // Student-session actions.
       const user = await verifyUser(req.headers.authorization || "");
       if (!user) return res.status(401).json({ error: "A verified session is required." });
@@ -112,6 +133,13 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
       if (action === "devices") {
         const rows = await q("SELECT id,label,created_at,last_seen_at,revoked_at FROM public.oli_devices WHERE user_id=$1 ORDER BY created_at DESC", [user.id]);
         return res.status(200).json({ success: true, devices: rows });
+      }
+      if (action === "link-approve") {
+        await q("INSERT INTO public.oli_consents (user_id) VALUES ($1) ON CONFLICT (user_id) DO UPDATE SET revoked_at=NULL, granted_at=CASE WHEN public.oli_consents.revoked_at IS NULL THEN public.oli_consents.granted_at ELSE now() END", [user.id]);
+        const ok = await q("UPDATE public.oli_link_requests SET user_id=$2, approved_at=$3 WHERE id=$1 AND approved_at IS NULL AND used_at IS NULL AND expires_at > $3 RETURNING id", [String(body.requestId || ""), user.id, now().toISOString()]);
+        if (!ok.length) return res.status(404).json({ error: "This link request is invalid or expired. Start again from Card Maker." });
+        await audit(user.id, "link_approved");
+        return res.status(200).json({ success: true });
       }
       if (action === "status") {
         const c = (await q("SELECT 1 FROM public.oli_consents WHERE user_id=$1 AND revoked_at IS NULL LIMIT 1", [user.id]))[0];
