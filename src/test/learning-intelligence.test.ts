@@ -13,6 +13,11 @@ function fakeDb() {
   const query = async (text: string, p: any[]) => {
     if (text.startsWith("DELETE FROM public.oli_review_events")) { for (const [k, e] of s.events) if ((e as any).user === p[0]) s.events.delete(k); return []; }
     if (text.startsWith("DELETE")) return [];
+    if (text.includes("count(*)::int AS n FROM public.oli_link_requests")) return [{ n: 0 }];
+    if (text.startsWith("INSERT INTO public.oli_link_requests")) { ((s as any).lr ??= new Map()).set(p[0], { secret: p[1], expires: p[2] }); return []; }
+    if (text.includes("FROM public.oli_link_requests WHERE id")) { const r = (s as any).lr?.get(p[0]); return r && r.secret === p[1] ? [{ id: p[0], user_id: r.user, approved_at: r.approved, used_at: r.used, expires_at: r.expires }] : []; }
+    if (text.startsWith("UPDATE public.oli_link_requests SET used_at")) { const r = (s as any).lr.get(p[0]); if (r.used) return []; r.used = p[1]; return [{ user_id: r.user }]; }
+    if (text.startsWith("UPDATE public.oli_link_requests SET user_id")) { const r = (s as any).lr?.get(p[0]); if (!r || r.approved || r.used || r.expires <= p[2]) return []; r.user = p[1]; r.approved = p[2]; return [{ id: p[0] }]; }
     if (text.startsWith("INSERT INTO public.oli_audit")) { s.audit.push({ user: p[0], action: p[1] }); return []; }
     if (text.includes("FROM public.oli_devices WHERE token_hash")) return s.devices.filter((d) => d.token_hash === p[0] && !d.revoked_at).map((d) => ({ id: d.id, user_id: d.user_id }));
     if (text.includes("SELECT 1 FROM public.oli_consents")) { const c = s.consents.get(p[0]); return c && !c.revoked ? [{}] : []; }
@@ -192,5 +197,22 @@ describe("Learning Intelligence foundation", () => {
     expect((await call(h, { action: "weekly-run" }, "Bearer cron-secret-test")).json.created).toBe(0);
     delete process.env.OLI_CRON_SECRET;
     expect((await call(h, { action: "weekly-run" }, "Bearer ")).status).toBe(401);
+  });
+
+  it("one-click link: start, approve in browser, collect device token exactly once", async () => {
+    const { h, s } = setup();
+    const st = (await call(h, { action: "link-start" })).json;
+    expect((await call(h, { action: "link-poll", requestId: st.requestId, pollSecret: st.pollSecret })).json.status).toBe("pending");
+    expect((await call(h, { action: "link-poll", requestId: st.requestId, pollSecret: "wrong" })).status).toBe(410);
+    expect((await call(h, { action: "link-approve", requestId: st.requestId })).status).toBe(401);
+    expect((await call(h, { action: "link-approve", requestId: "nope" }, "Bearer A")).status).toBe(404);
+    expect((await call(h, { action: "link-approve", requestId: st.requestId }, "Bearer A")).status).toBe(200);
+    expect((await call(h, { action: "link-approve", requestId: st.requestId }, "Bearer B")).status).toBe(404);
+    const got = (await call(h, { action: "link-poll", requestId: st.requestId, pollSecret: st.pollSecret })).json;
+    expect(got.status).toBe("approved");
+    expect(s.devices[0].user_id).toBe(A);
+    expect(s.devices[0].token_hash).toBe(await sha256Hex(got.deviceToken));
+    expect((await call(h, { action: "link-poll", requestId: st.requestId, pollSecret: st.pollSecret })).status).toBe(410);
+    expect((await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${got.deviceToken}`)).status).toBe(200);
   });
 });

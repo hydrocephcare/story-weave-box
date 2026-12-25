@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Loader2, ShieldCheck } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { updateMetaTags } from "@/lib/seo";
@@ -17,8 +17,16 @@ export default function LearningIntelligence() {
   const [topics, setTopics] = useState<Topic[]>([]);
   const [digest, setDigest] = useState<string>("");
   const [code, setCode] = useState<string | null>(null);
+  const [params] = useSearchParams();
+  const [linkId, setLinkId] = useState<string | null>(null);
+  const [linked, setLinked] = useState(false);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState("");
+  useEffect(() => {
+    const fromUrl = params.get("link");
+    if (fromUrl && /^[A-Za-z0-9]{16,64}$/.test(fromUrl)) { sessionStorage.setItem("oli-link", fromUrl); setLinkId(fromUrl); }
+    else setLinkId(sessionStorage.getItem("oli-link"));
+  }, [params]);
   useEffect(() => { updateMetaTags({ title: "Learning Intelligence", description: "Link Anki to see which topics need work." }); }, []);
 
   const call = useCallback(async (body: Record<string, unknown>) => {
@@ -43,13 +51,26 @@ export default function LearningIntelligence() {
 
   const run = async (fn: () => Promise<void>) => { setBusy(true); setMsg(""); try { await fn(); } catch (e) { setMsg(e instanceof Error ? e.message : "Failed."); } finally { setBusy(false); } };
 
+  const approve = () => run(async () => {
+    await call({ action: "link-approve", requestId: linkId });
+    sessionStorage.removeItem("oli-link"); setLinkId(null); setLinked(true); await refresh();
+  });
+  const linkCard = linkId && !linked ? (
+    <section className="rounded-xl border-2 border-teal-600 bg-card p-5">
+      <h2 className="font-semibold">Connect Anki Card Maker on your PC?</h2>
+      <p className="mt-1 text-sm text-muted-foreground">It will send your Anki review ratings and timings (never card text) so this page can show which topics need work. You can unlink it or erase the data any time.</p>
+      <button disabled={busy || !user} className="mt-3 rounded-lg bg-teal-600 px-4 py-2 text-sm font-medium text-white disabled:opacity-50" onClick={approve}>Allow and connect</button>
+    </section>
+  ) : linked ? <p className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-800">Connected. You can go back to Card Maker: it finishes linking by itself.</p> : null;
+
   if (loading) return <div className="p-10 text-center"><Loader2 className="mx-auto animate-spin" /></div>;
-  if (!user) return <main className="mx-auto max-w-xl p-8"><h1 className="text-2xl font-bold">Learning Intelligence</h1><p className="mt-2 text-muted-foreground">Sign in to link Anki.</p><Link className="mt-4 inline-block underline" to="/auth">Sign in</Link></main>;
+  if (!user) return <main className="mx-auto max-w-xl p-8"><h1 className="text-2xl font-bold">Learning Intelligence</h1><p className="mt-2 text-muted-foreground">Sign in to link Anki.</p><Link className="mt-4 inline-block underline" to="/auth">Sign in</Link>{linkId && <p className="mt-3 text-sm">After signing in, come back to this page to finish connecting Card Maker.</p>}</main>;
 
   return (
     <main className="mx-auto max-w-3xl space-y-6 p-4 sm:p-8">
       <header><h1 className="text-2xl font-bold">Learning Intelligence</h1>
         <p className="text-sm text-muted-foreground">See which topics need work, from your own Anki reviews. <Link className="underline" to="/learning-intelligence">How it works</Link></p></header>
+      {linkCard}
       {msg && <p role="alert" className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-700">{msg}</p>}
 
       {consent === false && (
