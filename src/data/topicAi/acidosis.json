@@ -205,5 +205,403 @@
   "reviewedAt": "2026-12-01",
   "fixRounds": 1
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused history identifies the primary cause and assesses compensation. In low-resource settings, ask about acute events (diarrhoea, vomiting, toxin ingestion) and chronic conditions (diabetes, kidney disease, HIV).",
+    "b": [
+     "Onset and duration: Acute (hours-days) suggests lactic acidosis, DKA, or toxin ingestion; chronic (weeks-months) suggests renal failure or tubular acidosis.",
+     "Diarrhoea/vomiting: Assess volume and duration; severe watery diarrhoea causes bicarbonate-rich stool loss (normal gap acidosis).",
+     "Diabetes symptoms: Polyuria, polydipsia, weight loss point to DKA; missed insulin doses are a key risk.",
+     "Toxin exposure: Methanol (visual disturbances), ethylene glycol (abdominal pain, renal failure), salicylates (tinnitus, hyperventilation).",
+     "HIV/ART history: Poor adherence, new infections (malaria, TB), or NRTI-associated lactic acidosis.",
+     "Examination step-by-step: (1) General appearance – Kussmaul breathing (deep, rapid) suggests metabolic acidosis; Cheyne-Stokes suggests severe CNS depression; (2) Skin – pallor (anaemia/renal failure), petechiae (sepsis), xanthelasma (hyperlipidaemia); (3) Oral cavity – dry mucous membranes (dehydration), acetone breath (DKA); (4) Cardiovascular – tachycardia, hypotension (shoc",
+     "Bedside test limitation: A bedside ABG or strip test tells you the pH and direction but cannot identify the specific aetiology (e.g., it cannot distinguish DKA from renal failure)."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations confirm the type, severity, and cause of acidosis. In settings where arterial blood gas (ABG) machines are unavailable, venous blood gas (VBG) or strip testing can estimate pH and PaCO₂, though VBG underestimates PaCO₂.",
+    "b": [
+     "If ABG machine unavailable: Use venous blood gas (VBG) as a rough guide; central venous oxygen saturation (ScvO₂) can help assess tissue perfusion in sepsis.",
+     "When basic tests unavailable: Empirical treatment guided by history (e.g., insulin for suspected DKA; fluids and antibiotics for septic shock).",
+     "Urine anion gap: Can help differentiate RTA (positive) from diarrhoea (negative) when urine electrolytes are available."
+    ],
+    "t": [
+     {
+      "a": "Urine pH and Osmolality",
+      "b": "In RTA, urine pH is inappropriately high (> 5.5) despite systemic acidosis. In diarrhoeal acidosis, urine pH is low (< 5.5) as kidneys try to conserve bicarbonate."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Severity is graded by arterial pH and the degree of physiological derangement. Classification depends on the primary disturbance (metabolic vs respiratory) and the anion gap.",
+    "b": [
+     "Metabolic acidosis: Primary fall in serum HCO₃⁻ below 22 mmol/L. pH < 7.35.",
+     "Respiratory acidosis: Primary rise in PaCO₂ above 45 mmHg. pH < 7.35.",
+     "Mixed acid-base disorder: Simultaneous metabolic and respiratory disturbances (e.g., sepsis with hypoventilation).",
+     "Anion gap classification: High AG metabolic acidosis (lactate, ketones, toxins); Normal AG metabolic acidosis (diarrhoea, RTA, uremia).",
+     "Severity grading by pH: Mild acidosis pH 7.30-7.34; Moderate acidosis pH 7.20-7.29; Severe acidosis pH < 7.20.",
+     "Compensation assessment: In acute metabolic acidosis, expected PaCO₂ = 1.5 × HCO₃⁻ + 8 (± 2). In chronic, expected PaCO₂ = 1.5 × HCO₃⁻ + 15 (± 2).",
+     "Renal Tubular Acidosis (RTA) staging: Type 1 (distal) presents with inability to acidify urine (pH > 5.5), hypokalaemia, normal AG. Type 2 (proximal) presents with low threshold for bicarbonate reabsorption, often with glycosuria/proteinuria.",
+     "Uremic acidosis: Occurs in chronic kidney disease when GFR < 30 mL/min; characterised by high AG and fluid overload."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions mimic acidosis or produce abnormal ABGs that require differentiation. A structured table helps separate them at the bedside.",
+    "b": [
+     "Lactic acidosis vs. DKA: Both high AG; DKA has high glucose and ketones; lactic acidosis often has normal or low glucose and a history of shock/sepsis.",
+     "RTA vs. Uremia: Both can cause normal AG acidosis. RTA has alkaline urine (pH > 5.5) and hypokalaemia; uremia has high AG, elevated creatinine, and oliguria.",
+     "Toxin ingestion (methanol/ethylene glycol) can cause high AG acidosis; methanol classically causes visual symptoms; ethylene glycol causes renal failure and calcium oxalate crystals.",
+     "Salicylate overdose: High AG acidosis with respiratory alkalosis early (hyperventilation) then respiratory acidosis later; history of tinnitus and hyperpnoea."
+    ],
+    "t": [
+     {
+      "a": "Mixed Disorder",
+      "b": "e.g., Sepsis with COPD exacerbation. Key separator: ABG shows pH, high/low HCO₃⁻, and high/low PaCO₂ outside expected compensation ranges."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Acidosis management prioritises treating the underlying cause while supporting physiology. In low-resource settings, rapid assessment and targeted intervention are key to preventing deterioration.",
+    "b": [
+     "First things first: Secure airway, breathing, and circulation. Obtain an ABG and bedside glucose. If the patient is unconscious or haemodynamically unstable, initiate basic life support and prepare for possible intubation.",
+     "Definitive treatment: Address the primary aetiology. For DKA, initiate insulin infusion once fluids are started. For lactic acidosis from sepsis, start broad-spectrum antibiotics and source control. For renal failure, optimise volume status and consider dialysis if severe or refractory.",
+     "Monitoring: Check ABG, lactate, electrolytes, and glucose every 2-4 hours initially. Monitor urine output and mental status. Correct potassium carefully, as shifts occur during treatment.",
+     "When to escalate or refer: Failure to improve pH after 2 hours of appropriate therapy, rising lactate, worsening renal function, or development of coma. Refer to a higher facility for dialysis or intensive care if available.",
+     "Drug classes and choices: Sodium bicarbonate is reserved for severe acidosis (pH < 7.10) or refractory symptoms, as it may worsen intracellular acidosis and volume overload. Insulin (regular IV) treats DKA; sodium bicarbonate may be co-administered only if pH remains very low. Avoid sodium bicarbonate in respiratory acidosis. Loop diuretics may help volume overload but do not d",
+     "What to avoid: Do not give bicarbonate empirically. Do not delay antibiotics in septic shock. Avoid high-dose opioids or sedatives that depress respiration. Do not assume normal kidney function when dosing fluids or drugs."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Many drugs used in critical care or chronic disease can alter acid-base balance or cause acidosis as an adverse effect. Recognising these patterns prevents misdiagnosis and guides safe prescribing.",
+    "b": [
+     "Biguanides (e.g., metformin): Rarely cause lactic acidosis, especially in renal failure, dehydration, or acute illness. Action: Hold metformin if eGFR falls, if the patient is dehydrated, or before radiocontrast administration.",
+     "NRTIs (e.g., stavudine, didanosine): Associated with mitochondrial toxicity and lactic acidosis in HIV patients. Action: Switch to safer regimens; monitor lactate if symptomatic.",
+     "Salicylates: Cause a mixed high-anion-gap metabolic acidosis and respiratory alkalosis initially. Action: Treat the overdose; expect hyperventilation. Avoid alkalinisation unless potassium is severely low.",
+     "Methanol/Ethylene glycol: Osmolar gap acidosis; methanol causes visual disturbances, ethylene glycol causes renal failure and calcium oxalate crystals. Action: Fomepizole or ethanol to block metabolism; dialysis for severe poisoning.",
+     "Loop/thiazide diuretics: Can cause hypochloraemic, hypokalaemic metabolic alkalosis, not acidosis. Action: Replace electrolytes if depleted; monitor ABG in diuretic-treated patients.",
+     "What to do: If a drug-induced acidosis is suspected, stop the offending agent, correct volume status, and reassess the ABG. Supplement potassium if low, as insulin-driven shifts can worsen hypokalaemia during treatment of DKA."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Acidosis itself compounds the pathophysiology of the underlying disease. Severe or prolonged acidemia leads to multi-organ failure if not corrected promptly.",
+    "b": [
+     "Cardiovascular: Acidosis sensitises the heart to catecholamines, causing hypotension and arrhythmias. Severe acidosis (pH < 7.20) depresses myocardial contractility.",
+     "Respiratory: The brain stimulates Kussmaul breathing to blow off CO₂. Fatigue of respiratory muscles can lead to respiratory failure, particularly in patients with underlying lung disease or opioid use.",
+     "Renal: Uremic acidosis worsens kidney injury by reducing ammoniagenesis and impairing tubular function, creating a vicious cycle. Dialysis may be required to break the cycle.",
+     "Metabolic: Hypokalaemia is common during treatment (insulin drives K⁺ into cells). This can precipitate cardiac arrhythmias. Hyperkalaemia may occur if renal failure is present and treatment is delayed.",
+     "Neurological: Acidosis causes confusion, lethargy, and coma. Cerebral vasodilation may increase intracranial pressure. Rapid correction can cause central pontine myelinolysis if sodium rises too quickly.",
+     "When to escalate: Intubate if GCS drops, if respiratory fatigue is evident, or if pH remains < 7.15 despite maximal medical therapy. Urgent dialysis is indicated for pH < 7.10, refractory hyperkalaemia, severe volume overload, or uremic symptoms."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors modify the presentation, interpretation, and treatment of acidosis. Awareness of these is essential for safe care in diverse populations.",
+    "b": [
+     "HIV: Patients may have lactic acidosis from NRTIs or from severe opportunistic infections (CMV, TB). Drug interactions (e.g., with ganciclovir) increase toxicity. ABG interpretation must account for baseline respiratory patterns.",
+     "Tuberculosis: Severe pulmonary TB can cause respiratory acidosis from hypoventilation; miliary TB or peritoneal TB can cause high-anion-gap metabolic acidosis. Night sweats and weight loss should prompt investigation.",
+     "Malnutrition: Low protein stores reduce the body's buffering capacity. Patients may present with more severe acid-base disturbance for the same acid load. Thiamine deficiency may precipitate lactic acidosis.",
+     "Pregnancy: The placenta produces CO₂, lowering maternal PaCO₂ to ~32 mmHg (expected pH ~7.40). Any pH below 7.35 is abnormal. Lactic acidosis from sepsis or obstetric complications (e.g., amniotic fluid embolism) is an emergency.",
+     "Diabetes: DKA is the classic cause of high-anion-gap acidosis. Euglycaemic DKA can occur with SGLT2 inhibitors or insulin omission despite normal glucose. Always check ketones.",
+     "Drugs and herbal remedies: Traditional remedies may contain heavy metals (lead, arsenic) causing renal failure and acidosis. Some herbal diuretics cause hypokalaemia. Always ask about self-medication.",
+     "Alcohol: Chronic abuse causes lactic acidosis (poor perfusion, liver failure) and alcoholic ketoacidosis. Acute intoxication depresses respiration, causing respiratory acidosis.",
+     "Age extremes: Preterm infants have immature renal compensation and are prone to lactic acidosis from feeding intolerance. The elderly have reduced renal reserve, are on multiple nephrotoxic drugs, and may present with atypical symptoms (e.g., confusion instead of Kussmaul breathing)."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the physiological and pathological context of these groups. What is 'normal' for one group may be pathological for another.",
+    "b": [
+     "Children: Weight-based dosing of fluids and drugs is mandatory. Neonates are at risk of lactic acidosis from sepsis or congenital heart disease. Kussmaul breathing may be subtle; look for tachypnoea and grunting. Correct electrolytes carefully; children dehydrate faster.",
+     "Pregnancy: Physiological respiratory alkalosis (low PaCO₂) protects the fetus. Metabolic acidosis is poorly tolerated and can lead to fetal distress. Emergency caesarean may be needed if acidosis is severe and delivery is imminent. Avoid medications teratogenic to the fetus.",
+     "The elderly: Baseline renal function is lower; a 'normal' creatinine may mask significant acidosis. Drug metabolism is slower; avoid cumulative dosing. Look for falls or delirium as presentations of acidosis. Polypharmacy increases risk of drug-induced acidosis.",
+     "People with HIV: Lactic acidosis from NRTIs has a distinct presentation (often with steatosis, hepatomegaly). CD4 count and viral load guide infection risk. Antiretroviral switching may be required if toxicity is suspected. Co-trimoxazole can cause rare metabolic acidosis.",
+     "Low-resource settings: Prioritise identifying and treating the most common local causes (malaria, sepsis, DKA, severe diarrhoea). Bicarbonate is rarely available or indicated; focus on fluids, antibiotics, and insulin. Transport to a centre with dialysis capacity is essential for severe uremic or lactic acidosis."
+    ]
+   }
+  ],
+  "facts": [
+   "Metabolic acidosis: primary fall in serum bicarbonate (HCO3-) below 22 mmol/L.",
+   "Respiratory acidosis: primary rise in PaCO2 above 6.0 kPa (45 mmHg).",
+   "High anion gap metabolic acidosis: AG > 12 mmol/L (normal 8-12).",
+   "Normal anion gap (hyperchloremic) metabolic acidosis: AG normal, Cl- elevated.",
+   "Lactic acidosis causes: sepsis, severe malaria, hypovolaemic shock, NRTI toxicity.",
+   "Ketoacidosis causes: DKA (insulin deficiency), alcoholic ketoacidosis, starvation.",
+   "Renal failure acidosis: due to inability to excrete H+ or reabsorb HCO3-.",
+   "Toxin causes: methanol, ethylene glycol, salicylates, and some antiretrovirals.",
+   "Diarrhoea causes: bicarbonate loss in stool, normal anion gap acidosis.",
+   "Compensation: metabolic acidosis -> hyperventilation (Kussmaul); respiratory acidosis -> no effective compensation."
+  ],
+  "mnemonics": [
+   {
+    "n": "MUDPILES",
+    "t": "High anion gap causes: Methanol, Uremia, DKA, Paraldehyde/Isoniazid, Propylene glycol, Ingestion of salicylates, Lactic acidosis, Ethylene glycol, Salicylates."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define acidosis and state the arterial pH threshold.",
+    "a": "Acidosis is a pathological state where arterial pH falls below 7.35. The threshold for defining acidosis is pH < 7.35.",
+    "hot": true
+   },
+   {
+    "q": "A 28-year-old HIV patient on tenofovir presents with rapid breathing and pH 7.18. What is the most likely acid-base disorder and immediate next step?",
+    "a": "The disorder is severe metabolic acidosis (likely lactic from tenofovir toxicity or sepsis). Immediate next step is to obtain a full ABG, check glucose, and start treatment of the underlying cause; bicarbonate is not routinely recommended.",
+    "hot": true
+   },
+   {
+    "q": "Explain the compensatory mechanism in metabolic acidosis and its limits.",
+    "a": "Compensatory hyperventilation (Kussmaul breathing) reduces PaCO2 to lower carbonic acid. The limit is reached when respiratory muscles fatigue or the PaCO2 cannot fall below ~10-15 kPa.",
+    "hot": true
+   },
+   {
+    "q": "A child with severe malaria has a lactate of 5 mmol/L and pH 7.24. Which investigations are essential at the bedside?",
+    "a": "Essential investigations are repeat ABG, blood glucose, and urine microscopy for haemoglobin to assess for haemolysis; malaria rapid test and film confirmation are also required.",
+    "hot": true
+   },
+   {
+    "q": "Explain how you would differentiate diarrhoeal (normal-gap) metabolic acidosis from DKA at the bedside.",
+    "a": "Diarrhoea acidosis has a normal anion gap, urine pH is typically >5.5, and there is a history of stool loss. DKA has a high anion gap, urine ketones positive, and usually hyperglycaemia.",
+    "hot": true
+   },
+   {
+    "q": "A patient with COPD exacerbation has pH 7.33, PaCO2 55 mmHg. What is the classification and expected renal compensation?",
+    "a": "This is acute-on-chronic respiratory acidosis. Expected renal compensation is a modest rise in HCO3- (~1 mmol/L for every 10 mmHg rise in PaCO2 above 40).",
+    "hot": true
+   },
+   {
+    "q": "Why is bicarbonate therapy potentially harmful in chronic respiratory acidosis?",
+    "a": "In chronic respiratory acidosis, the kidneys have already retained bicarbonate; giving more can cause severe volume overload and worsen CO2 retention, further lowering pH.",
+    "hot": true
+   },
+   {
+    "q": "List three tropical infections that can precipitate lactic acidosis and the key bedside clue for each.",
+    "a": "1) Severe malaria - high parasite count and lactate; 2) Sepsis/shock - hypotension and tachycardia; 3) Cholera - profuse watery diarrhoea and rapid dehydration.",
+    "hot": true
+   },
+   {
+    "q": "A patient on methanol ingestion shows visual disturbances; what acid-base abnormality do you expect?",
+    "a": "Methanol causes high anion gap metabolic acidosis; visual disturbances suggest retinal toxicity and expect an osmolar gap.",
+    "hot": true
+   },
+   {
+    "q": "A 70-year-old man with chronic kidney disease has ABG: pH 7.30, PaCO2 40 mmHg, HCO3- 16 mmol/L. What is the expected PaCO2 if the metabolic acidosis is chronic?",
+    "a": "In chronic metabolic acidosis, PaCO2 rises appropriately by about 1.5 mmHg for every 1 mmol/L fall in HCO3-; here expected PaCO2 is ~40 mmHg (already normal, indicating compensation is inadequate or mixed).",
+    "hot": true
+   },
+   {
+    "q": "A 30-year-old patient with severe asthma on high-dose opioids has ABG: pH 7.25, PaCO2 70 mmHg, HCO3- 22 mmol/L. What is the expected compensatory change in bicarbonate if the respiratory acidosis is acute?",
+    "a": "In acute respiratory acidosis, HCO3- rises by ~1 mmol/L for every 10 mmHg rise in PaCO2 above 40; here expected HCO3- is ~27 mmol/L, so the actual 22 suggests a mixed picture.",
+    "hot": true
+   },
+   {
+    "q": "A 70-year-old man with CKD has ABG: pH 7.30, PaCO2 40 mmHg, HCO3- 16 mmol/L. What is the expected PaCO2 if the metabolic acidosis is chronic?",
+    "a": "For chronic metabolic acidosis, PaCO2 should be elevated (~1.5 mmHg per 1 mmol/L HCO3- drop); here PaCO2 40 is inappropriately normal, suggesting either acute on chronic or poor compensation.",
+    "hot": true
+   },
+   {
+    "q": "A 50-year-old man with high-dose aspirin overdose has ABG: pH 7.30, PaCO2 35 mmHg, HCO3- 18 mmol/L. Which is the most likely cause of the metabolic acidosis?",
+    "a": "The primary cause is a high anion gap metabolic acidosis from uncoupling of oxidative phosphorylation (direct toxic effect); respiratory compensation is already present (low PaCO2).",
+    "hot": true
+   },
+   {
+    "q": "A 60-year-old man with a high-output fistula has ABG: pH 7.36, PaCO2 40 mmHg, HCO3- 19 mmol/L. Which best describes the expected PaCO2 if the metabolic acidosis is chronic?",
+    "a": "Expected PaCO2 would be low (~35 mmHg) to compensate for the low HCO3-; the actual 40 indicates inadequate respiratory compensation.",
+    "hot": true
+   },
+   {
+    "q": "Which causes a normal anion gap metabolic acidosis?",
+    "a": "Conditions causing normal anion gap metabolic acidosis include diarrhoea, renal tubular acidosis (RTA), ureteroenteric anastomosis, and factitious acid ingestion.",
+    "hot": true
+   },
+   {
+    "q": "A child with metabolic acidosis has HCO3 10 mmol/L and a measured PaCO2 of 40 mmHg. This indicates:",
+    "a": "Inadequate respiratory compensation; the expected PaCO2 for HCO3- 10 is ~25-30 mmHg, so a PaCO2 of 40 suggests respiratory acidosis component or poor effort.",
+    "hot": true
+   },
+   {
+    "q": "An arterial blood gas shows pH 7.31, pO2 11.5, pCO2 4.1 kPa, bicarbonate 24 mmol/L and lactate 6.0. Which of the following is not a cause of lactic acidosis?",
+    "a": "The ABG shows mild acidemia with hypoxia; causes not associated with lactic acidosis include pure respiratory disease without tissue hypoperfusion, but the question requires selecting the option that is not a cause (e.g., chronic stable COPD without acute exacerbation).",
+    "hot": true
+   },
+   {
+    "q": "A 70-year-old man with sepsis has a pH of 7.18. Which statement about metabolic acidosis is true?",
+    "a": "In sepsis-induced lactic acidosis, the anion gap is typically elevated (>16 mmol/L) and lactate correlates with mortality; treatment is source control and fluids, not routine bicarbonate.",
+    "hot": true
+   },
+   {
+    "q": "Explain how to calculate the anion gap and classify metabolic acidosis based on its anion gap values.",
+    "a": "Anion gap = Na+ - (Cl- + HCO3-). If AG > 16 mmol/L classify as high gap; if AG normal (<=16) classify as normal gap metabolic acidosis.",
+    "hot": true
+   },
+   {
+    "q": "Discuss the classification, underlying mechanisms, and clinical features of Renal Tubular Acidosis (RTA) alongside uremic acidosis.",
+    "a": "RTA is a group of disorders with normal anion gap acidosis due to renal H+ excretion defect; types 1 (distal), 2 (proximal), and 4 (hyperkalaemic). Uremic acidosis occurs in CKD when kidneys cannot excrete acid or reabsorb bicarbonate; both present with normal AG but different potassium patterns.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 30‑year‑old patient with severe asthma on high‑dose opioids has an ABG: pH 7.25, PaCO₂ 70 mmHg, HCO₃⁻ 22 mmol/L. What is the expected compensatory change in bicarbonate if the respiratory acidosis is acute?",
+    "o": [
+     "A. Increase by 1 mmol/L for every 10 mmHg rise in PaCO₂",
+     "B. Decrease by 2 mmol/L for every 10 mmHg rise in PaCO₂",
+     "C. No change occurs in acute respiratory acidosis",
+     "D. Increase by 5 mmol/L for every 10 mmHg rise in PaCO₂"
+    ],
+    "a": 0,
+    "e": "Acute respiratory acidosis compensates by increasing bicarbonate by approximately 1 mmol/L for every 10 mmHg rise in PaCO₂."
+   },
+   {
+    "q": "A 70‑year‑old man with chronic kidney disease has an ABG: pH 7.30, PaCO₂ 40 mmHg, HCO₃⁻ 16 mmol/L. What is the expected PaCO₂ if the metabolic acidosis is chronic?",
+    "o": [
+     "A. 40 mmHg (no change)",
+     "B. 30 mmHg",
+     "C. 50 mmHg",
+     "D. 20 mmHg"
+    ],
+    "a": 2,
+    "e": "In chronic metabolic acidosis, the kidneys retain bicarbonate and the respiratory system compensates by lowering PaCO₂; expected PaCO₂ is approximately 1.5 × [HCO₃⁻] + 8 ± 2, which here is about 32 mmHg; thus 40 mmHg is inappropriately high."
+   },
+   {
+    "q": "A 50‑year‑old man with a high‑dose aspirin overdose has an ABG: pH 7.30, PaCO₂ 35 mmHg, HCO₃⁻ 18 mmol/L. Which of the following is the most likely cause of the metabolic acidosis?",
+    "o": [
+     "A. Lactic acidosis from tissue hypoperfusion",
+     "B. Ketoacidosis from starvation",
+     "C. Renal tubular acidosis",
+     "D. Normal anion gap acidosis from diarrhoea"
+    ],
+    "a": 0,
+    "e": "Aspirin causes a high anion gap metabolic acidosis primarily due to uncoupling of oxidative phosphorylation and organic acid accumulation."
+   },
+   {
+    "q": "A 60‑year‑old man with a high‑output fistula has an ABG: pH 7.36, PaCO₂ 40 mmHg, HCO₃⁻ 19 mmol/L. Which of the following best describes the expected PaCO₂ if the metabolic acidosis is chronic?",
+    "o": [
+     "A. 40 mmHg",
+     "B. 35 mmHg",
+     "C. 30 mmHg",
+     "D. 25 mmHg"
+    ],
+    "a": 2,
+    "e": "Chronic metabolic acidosis triggers respiratory compensation lowering PaCO₂; expected PaCO₂ is roughly 1.5 × HCO₃⁻ + 8, which calculates to about 37 mmHg; 40 mmHg suggests incomplete compensation."
+   },
+   {
+    "q": "Which causes a normal anion gap metabolic acidosis?",
+    "o": [
+     "A. Diabetic ketoacidosis",
+     "B. Lactic acidosis from sepsis",
+     "C. Diarrhoea",
+     "D. Methanol ingestion"
+    ],
+    "a": 2,
+    "e": "Diarrhoea causes bicarbonate loss in the stool without an increase in unmeasured anions, resulting in a normal anion gap (hyperchloremic) metabolic acidosis."
+   },
+   {
+    "q": "A child with metabolic acidosis has HCO3 10 mmol/L and a measured PaCO2 of 40 mmHg. This indicates:",
+    "o": [
+     "A. Pure metabolic acidosis with no respiratory compensation",
+     "B. Metabolic acidosis with appropriate respiratory compensation",
+     "C. Metabolic alkalosis with mixed respiratory acidosis",
+     "D. Respiratory acidosis with metabolic compensation"
+    ],
+    "a": 0,
+    "e": "With HCO3 of 10 mmol/L, expected PaCO₂ for full compensation is ~25 mmHg; a PaCO₂ of 40 mmHg indicates inadequate respiratory compensation."
+   },
+   {
+    "q": "An arterial blood gas shows pH 7.31, pO2 11.5, pCO2 4.1 kPa, bicarbonate 24 mmol/L and lactate 6.0. Which of the following is not a cause of lactic acidosis?",
+    "o": [
+     "A. Severe pneumonia",
+     "B. Opioid overdose",
+     "C. Acute glomerulonephritis",
+     "D. Septic shock"
+    ],
+    "a": 2,
+    "e": "Acute glomerulonephritis typically presents with renal failure and haematuria; it is not a direct cause of lactic acidosis unless complicated by shock."
+   },
+   {
+    "q": "A 70‑year‑old man with sepsis has a pH of 7.18. Which statement about metabolic acidosis is true?",
+    "o": [
+     "A. The primary problem is respiratory failure",
+     "B. Lactic acidosis is the most common cause in sepsis",
+     "C. Bicarbonate therapy should be given immediately to raise pH",
+     "D. The anion gap is always normal in sepsis"
+    ],
+    "a": 1,
+    "e": "Sepsis induces tissue hypoperfusion and anaerobic glycolysis, leading to lactate accumulation and high anion gap metabolic acidosis."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28‑year‑old woman with HIV on tenofovir presents with rapid breathing and a pH of 7.18.",
+    "qs": [
+     {
+      "q": "What is the most likely acid‑base abnormality and its classification?",
+      "a": "Severe high anion gap metabolic acidosis, likely due to tenofovir‑associated lactic acidosis; pH < 7.35 classifies as acidosis."
+     },
+     {
+      "q": "Which bedside investigation is essential next?",
+      "a": "Serum lactate measurement to confirm lactic acidosis and assess severity."
+     },
+     {
+      "q": "What additional history would help differentiate the cause?",
+      "a": "Review antiretroviral regimen for recent changes, assess for opportunistic infections (e.g., severe malaria, TB) and volume status."
+     }
+    ]
+   },
+   {
+    "v": "A child with severe malaria has a lactate of 5 mmol/L and pH 7.24.",
+    "qs": [
+     {
+      "q": "Which investigations are essential besides ABG?",
+      "a": "Blood film for malaria parasites, renal function tests, and blood glucose to rule out concomitant DKA or hypoglycaemia."
+     },
+     {
+      "q": "How should the acidosis be managed initially?",
+      "a": "Treat the underlying malaria with artemisinin-based combination therapy; support ventilation if respiratory distress persists; avoid rapid bicarbonate infusion unless pH < 7.10."
+     },
+     {
+      "q": "What is the key bedside clue suggesting lactic acidosis in malaria?",
+      "a": "Markedly elevated serum lactate out of proportion to the degree of anaemia or hypoxia."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Ignoring the anion gap when interpreting ABG, leading to misclassification of high vs normal gap acidosis.",
+   "Assuming all metabolic acidosis requires immediate bicarbonate therapy; in chronic respiratory acidosis or compensated metabolic acidosis it can be harmful.",
+   "Failing to consider toxin ingestion (methanol, ethylene glycol) in a patient with high anion gap acidosis and visual symptoms.",
+   "Overlooking renal causes (uremia, RTA) in a patient with normal anion gap acidosis and hypokalaemia.",
+   "Misinterpreting compensation: expecting PaCO₂ to fall by 1.2 mmHg per 1 mmol/L fall in HCO₃⁻ in chronic metabolic acidosis instead of the formula 1.5 × HCO₃⁻ + 8.",
+   "Confusing normal anion gap (hyperchloremic) acidosis with respiratory acidosis due to similar pH values.",
+   "Not asking about stool loss or diarrhoea history when evaluating a normal anion gap metabolic acidosis.",
+   "Using a single ABG value without correlating clinical context, leading to missed mixed acid‑base disorders."
+  ],
+  "exam": [
+   "Define acidosis and state the arterial pH threshold. — Acidosis is a pathological state where arterial pH falls below 7.35. The threshold for defining acidosis is pH < 7.35.",
+   "A 28-year-old HIV patient on tenofovir presents with rapid breathing and pH 7.18. What is the most likely acid-base disorder and immediate next step? — The disorder is severe metabolic acidosis (likely lactic from tenofovir toxicity or sepsis). Immediate next step is to obtain a full ABG, check glucose, and start treatment of the underlying cause; bicarbonate is not routinely recommended.",
+   "Explain the compensatory mechanism in metabolic acidosis and its limits. — Compensatory hyperventilation (Kussmaul breathing) reduces PaCO2 to lower carbonic acid. The limit is reached when respiratory muscles fatigue or the PaCO2 cannot fall below ~10-15 kPa.",
+   "A child with severe malaria has a lactate of 5 mmol/L and pH 7.24. Which investigations are essential at the bedside? — Essential investigations are repeat ABG, blood glucose, and urine microscopy for haemoglobin to assess for haemolysis; malaria rapid test and film confirmation are also required.",
+   "Explain how you would differentiate diarrhoeal (normal-gap) metabolic acidosis from DKA at the bedside. — Diarrhoea acidosis has a normal anion gap, urine pH is typically >5.5, and there is a history of stool loss. DKA has a high anion gap, urine ketones positive, and usually hyperglycaemia.",
+   "A patient with COPD exacerbation has pH 7.33, PaCO2 55 mmHg. What is the classification and expected renal compensation? — This is acute-on-chronic respiratory acidosis. Expected renal compensation is a modest rise in HCO3- (~1 mmol/L for every 10 mmHg rise in PaCO2 above 40).",
+   "Why is bicarbonate therapy potentially harmful in chronic respiratory acidosis? — In chronic respiratory acidosis, the kidneys have already retained bicarbonate; giving more can cause severe volume overload and worsen CO2 retention, further lowering pH.",
+   "List three tropical infections that can precipitate lactic acidosis and the key bedside clue for each. — 1) Severe malaria - high parasite count and lactate; 2) Sepsis/shock - hypotension and tachycardia; 3) Cholera - profuse watery diarrhoea and rapid dehydration.",
+   "A patient on methanol ingestion shows visual disturbances; what acid-base abnormality do you expect? — Methanol causes high anion gap metabolic acidosis; visual disturbances suggest retinal toxicity and expect an osmolar gap.",
+   "A 70-year-old man with chronic kidney disease has ABG: pH 7.30, PaCO2 40 mmHg, HCO3- 16 mmol/L. What is the expected PaCO2 if the metabolic acidosis is chronic? — In chronic metabolic acidosis, PaCO2 rises appropriately by about 1.5 mmHg for every 1 mmol/L fall in HCO3-; here expected PaCO2 is ~40 mmHg (already normal, indicating compensation is inadequate or mixed).",
+   "A 30-year-old patient with severe asthma on high-dose opioids has ABG: pH 7.25, PaCO2 70 mmHg, HCO3- 22 mmol/L. What is the expected compensatory change in bicarbonate if the respiratory acidosis is acute? — In acute respiratory acidosis, HCO3- rises by ~1 mmol/L for every 10 mmHg rise in PaCO2 above 40; here expected HCO3- is ~27 mmol/L, so the actual 22 suggests a mixed picture.",
+   "A 70-year-old man with CKD has ABG: pH 7.30, PaCO2 40 mmHg, HCO3- 16 mmol/L. What is the expected PaCO2 if the metabolic acidosis is chronic? — For chronic metabolic acidosis, PaCO2 should be elevated (~1.5 mmHg per 1 mmol/L HCO3- drop); here PaCO2 40 is inappropriately normal, suggesting either acute on chronic or poor compensation.",
+   "A 50-year-old man with high-dose aspirin overdose has ABG: pH 7.30, PaCO2 35 mmHg, HCO3- 18 mmol/L. Which is the most likely cause of the metabolic acidosis? — The primary cause is a high anion gap metabolic acidosis from uncoupling of oxidative phosphorylation (direct toxic effect); respiratory compensation is already present (low PaCO2).",
+   "A 60-year-old man with a high-output fistula has ABG: pH 7.36, PaCO2 40 mmHg, HCO3- 19 mmol/L. Which best describes the expected PaCO2 if the metabolic acidosis is chronic? — Expected PaCO2 would be low (~35 mmHg) to compensate for the low HCO3-; the actual 40 indicates inadequate respiratory compensation."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-25",
+  "checked": "2026-12-25"
+ }
 }

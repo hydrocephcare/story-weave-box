@@ -1315,23 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "a0901af7fadb",
-   "validated": false,
-   "high": 1,
+   "hash": "5d8c2874cc99",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "Intravenous lactulose does not exist and is not used for hepatic encephalopathy; lactulose is administered orally or via nasogastric tube.",
-     "fix": "Oral or nasogastric lactulose should be used across all grades where enteral administration is possible."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
-   "repairStatus": "held",
-   "repairAttempts": 47,
-   "lastAttempt": "2026-12-25T09:34:49.266Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 48,
+   "lastAttempt": "2026-12-25T17:29:05.633Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1667,7 +1660,7 @@
    "lastAttempt": "2026-11-18T10:23:00.857Z"
   },
   "neuropathy": {
-   "hash": "20884a71ee37",
+   "hash": "326044dc0074",
    "validated": true,
    "high": 0,
    "medium": 0,
@@ -1675,8 +1668,8 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
    "repairStatus": "auto-repaired",
-   "repairAttempts": 48,
-   "lastAttempt": "2026-12-25T09:33:45.922Z"
+   "repairAttempts": 49,
+   "lastAttempt": "2026-12-25T17:28:51.768Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1722,16 +1715,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Onset < 50 y or > 70 y",
-     "problem": "The SNOOP mnemonic typically lists onset after age 50 (or 40/50), not under 50 or over 70.",
-     "fix": "Onset over 50 years (new-onset or progressive headache in older adults)."
+     "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
+     "problem": "Cryptococcal meningitis characteristically presents with a high cerebrospinal fluid opening pressure, not a low one.",
+     "fix": "Cryptococcal meningitis characteristically presents with an elevated cerebrospinal fluid opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25",
    "repairStatus": "held",
-   "repairAttempts": 45,
-   "lastAttempt": "2026-12-25T09:32:47.514Z"
+   "repairAttempts": 46,
+   "lastAttempt": "2026-12-25T17:28:38.132Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
