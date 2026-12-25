@@ -37,7 +37,7 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
-    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_unlocks (ip_hash text NOT NULL, code text NOT NULL, created_at timestamptz NOT NULL DEFAULT now())`;
     await sql`CREATE INDEX IF NOT EXISTS contributed_papers_listing ON public.contributed_papers (status, year, unit)`;
@@ -143,6 +143,10 @@ async function tidyAction(sql, body, request, again = false) {
   const rows = await sql`SELECT * FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
   const paper = rows[0];
   if (!paper) return json({ error: "Paper not found." }, 404);
+  // one run at a time per paper: a second visitor just waits for the first to finish
+  const claimed = await sql`UPDATE public.contributed_papers SET tidy_started_at = now() WHERE slug = ${slug} AND (tidy_started_at IS NULL OR tidy_started_at < now() - interval '3 minutes') RETURNING slug`;
+  const alreadyDone = !!paper.mcq_path || !!paper.tidy;
+  if (!claimed.length && !alreadyDone) return json({ status: "working" }, 202);
   const rebuild = again && paper.tidy && (paper.tidy.v || 1) < TIDY_VERSION;
   if (paper.mcq_path && !rebuild) return json({ status: "tidied", path: paper.mcq_path, tidy: paper.tidy });
   // Details the first read could not work out may be filled in once, never overwritten.
@@ -163,6 +167,10 @@ async function tidyAction(sql, body, request, again = false) {
   const out = { v: TIDY_VERSION, mcqs: tidy.mcqs, written: tidy.written, essayPath: writtenItems.length ? `/essays/${essaySlug}` : null, repaired: [...tidy.mcqs, ...tidy.written].filter((q) => q.repaired).length };
   let path = paper.mcq_path || null, setId = paper.mcq_set_id || null;
   if (tidy.mcqs.length >= 3) {
+    if (!setId) {
+      const same = await sql`SELECT id FROM public.mcq_sets WHERE slug = ${setSlug} AND deleted_at IS NULL ORDER BY created_at ASC LIMIT 1`;
+      if (same[0]) { setId = same[0].id; path = `/mcqs/${setSlug}`; }
+    }
     if (setId) {
       await sql`UPDATE public.mcq_sets SET questions = ${JSON.stringify(questions)}::jsonb, title = ${`${label} · ${tidy.mcqs.length} MCQs`}, category = ${category}, updated_at = now() WHERE id = ${setId}`;
     } else {
@@ -202,6 +210,7 @@ async function refileAction(sql, body) {
   const paper = rows[0];
   if (!paper) return json({ error: "Paper not found." }, 404);
   // read the unit again with the current rules, then place MKU units in their teaching year
+  if (paper.mcq_set_id) await sql`UPDATE public.mcq_sets SET deleted_at = now(), published = false WHERE slug = (SELECT slug FROM public.mcq_sets WHERE id = ${paper.mcq_set_id}) AND id <> ${paper.mcq_set_id} AND source_type = 'contributed_paper' AND deleted_at IS NULL`.catch(() => undefined);
   const guessed = guessUnit(paper.content, paper.title);
   const unit = guessed !== "General" && guessed !== paper.unit ? guessed : paper.unit;
   const year = (/\bmku\b|mount kenya/i.test(paper.university || "") && MKU_UNIT_YEAR[unit]) || paper.year;
