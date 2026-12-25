@@ -61,7 +61,6 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
       { to: "/papers", label: "Past papers", icon: ListChecks, children: [{ to: "/papers", label: "All past papers" }, { to: "/exam-revision", label: "Revise by CAT" }, { to: "/my-uploads", label: "My uploads" }, { to: "/contribute", label: "Add a paper" }] },
       { to: "/pharmacology", label: "Pharmacology", icon: Pill, children: [{ to: "/pharmacology", label: "Drug cards" }, { to: "/pharmacology/quiz", label: "Drug quiz" }] },
       { to: "/topics", label: "Topics A–Z", icon: Network },
-      { to: "/contribute", label: "Upload papers · unlock free", icon: CloudUpload },
       { to: "/my-uploads", label: "My uploads", icon: CloudUpload },
     ] },
     { label: "Practice", items: [
@@ -86,7 +85,6 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
     { to: "/books", label: "Books", icon: BookMarked },
     { to: "/account", label: "Account", icon: UserRound },
     { to: "/anki-card-maker", label: "Anki card maker", icon: GraduationCap },
-    { to: `/${SECTIONS[0].slug}`, label: "Other faculties", icon: Network, children: SECTIONS.map((sec) => ({ to: `/${sec.slug}`, label: sec.name })) },
     { to: "/download-app", label: "Download APK", icon: Smartphone },
   ];
   if (isAdmin) more.push({ to: "/admin", label: "Admin", icon: Database, children: [{ to: "/admin", label: "Dashboard" }, { to: "/admin/study-system", label: "Study System" }, { to: "/admin/contests", label: "Contest Admin" }] });
@@ -95,7 +93,7 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
 }
 
 const PRIMARY = [
-  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" }, { to: "/flashcards", label: "Flashcards" }, { to: "/exams", label: "Exams" },
+  { to: "/blog", label: "Notes" }, { to: "/mcqs", label: "MCQs" }, { to: "/papers", label: "Past papers" },
 ];
 
 /** One flat panel instead of four dropdowns with fly-out submenus: every destination is visible at once. */
@@ -121,7 +119,7 @@ function MegaMenu({ groups, isActive }: { groups: Group[]; isActive: (to: string
               <div key={g.label}>
                 <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#5eead4]">{g.label}</p>
                 <ul className="space-y-0.5">
-                  {g.items.map((i) => (
+                  {g.items.filter((i) => !PRIMARY.some((p) => p.to === i.to) && i.to !== "/contribute").map((i) => (
                     <li key={i.to + i.label}>
                       <Link to={i.to} role="menuitem" onClick={() => setOpen(false)} className={`flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm font-medium ${isActive(i.to) ? "bg-white/15 text-white" : "text-white/80 hover:bg-white/10 hover:text-white"}`}><i.icon className="h-4 w-4 shrink-0 opacity-70" aria-hidden /> {i.label}</Link>
                     </li>
