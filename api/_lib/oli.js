@@ -2,6 +2,7 @@ import { neon } from "@neondatabase/serverless";
 import { verifyNeonToken } from "./neonAdmin.js";
 import { PAIRING_TTL_MS, bearer, buildDigest, buildProfile, weeklyWindow, normaliseCode, pairingCode, randomToken, sha256Hex, validateBatch } from "./oliCore.js";
 
+export const MAX_BATCHES_PER_HOUR = 120;
 const defaultSql = () => {
   const url = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
   if (!url) throw new Error("DATABASE_URL is not configured.");
@@ -9,6 +10,16 @@ const defaultSql = () => {
 };
 
 // Feature flag: the endpoint is inert unless OLI_ENABLED=1 (keeps production untouched until reviewed).
+async function profileForUser(q, uid, now) {
+  const rows = await q(
+    `SELECT deck_name, count(*)::int AS reviews, count(*) FILTER (WHERE ease=1)::int AS again,
+            count(*) FILTER (WHERE reviewed_at > $2::timestamptz - interval '7 days')::int AS recent_reviews,
+            count(*) FILTER (WHERE ease=1 AND reviewed_at > $2::timestamptz - interval '7 days')::int AS recent_again,
+            avg(duration_ms) AS avg_ms, max(reviewed_at) AS last_at
+     FROM public.oli_review_events WHERE user_id=$1 GROUP BY deck_name`, [uid, now().toISOString()]);
+  return buildProfile(rows, now());
+}
+
 export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => verifyNeonToken(h), now = () => new Date(), enabled = () => process.env.OLI_ENABLED === "1" } = {}) {
   return async function handler(req, res) {
     res.setHeader("Cache-Control", "no-store");
@@ -30,6 +41,8 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
         if (!dev) return res.status(401).json({ error: "Device token is invalid or revoked." });
         const consent = (await q("SELECT 1 FROM public.oli_consents WHERE user_id=$1 AND revoked_at IS NULL LIMIT 1", [dev.user_id]))[0];
         if (!consent) return res.status(403).json({ error: "Consent has not been granted." });
+        const recent = (await q("SELECT count(*)::int AS n FROM public.oli_ingest_batches WHERE device_id=$1 AND received_at > $2::timestamptz - interval '1 hour'", [dev.id, now().toISOString()]))[0];
+        if ((recent?.n ?? 0) >= MAX_BATCHES_PER_HOUR) return res.status(429).json({ error: "Too many uploads. Try again later." });
         const v = validateBatch(body);
         if (!v.ok) return res.status(400).json({ error: v.error });
         const fresh = await q("INSERT INTO public.oli_ingest_batches (device_id,batch_id,user_id) VALUES ($1,$2,$3) ON CONFLICT DO NOTHING RETURNING batch_id", [dev.id, v.batchId, dev.user_id]);
@@ -57,6 +70,21 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
         const row = (await q("INSERT INTO public.oli_devices (user_id,label,token_hash) VALUES ($1,$2,$3) RETURNING id", [used[0].user_id, label, await sha256Hex(token)]))[0];
         await audit(used[0].user_id, "device_paired", row.id);
         return res.status(200).json({ success: true, deviceId: row.id, deviceToken: token });
+      }
+
+      // Scheduled weekly run (GitHub Actions). Secret-gated; one digest per user per window, safe to repeat.
+      if (action === "weekly-run") {
+        const secret = process.env.OLI_CRON_SECRET || "";
+        if (!secret || bearer(req.headers.authorization) !== secret) return res.status(401).json({ error: "Unauthorized." });
+        const win = weeklyWindow(now());
+        const users = await q("SELECT c.user_id FROM public.oli_consents c WHERE c.revoked_at IS NULL AND NOT EXISTS (SELECT 1 FROM public.oli_weekly_digests d WHERE d.user_id=c.user_id AND d.window_key=$1) LIMIT 500", [win.key]);
+        let made = 0;
+        for (const u of users) {
+          const digest = buildDigest(await profileForUser(q, u.user_id, now), win);
+          const ins = await q("INSERT INTO public.oli_weekly_digests (user_id,window_key,digest) VALUES ($1,$2,$3::jsonb) ON CONFLICT DO NOTHING RETURNING user_id", [u.user_id, win.key, JSON.stringify(digest)]);
+          made += ins.length;
+        }
+        return res.status(200).json({ success: true, window: win.key, created: made });
       }
 
       // Student-session actions.
@@ -89,15 +117,7 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
         const c = (await q("SELECT 1 FROM public.oli_consents WHERE user_id=$1 AND revoked_at IS NULL LIMIT 1", [user.id]))[0];
         return res.status(200).json({ success: true, consent: !!c });
       }
-      const profileFor = async (uid) => {
-        const rows = await q(
-          `SELECT deck_name, count(*)::int AS reviews, count(*) FILTER (WHERE ease=1)::int AS again,
-                  count(*) FILTER (WHERE reviewed_at > $2::timestamptz - interval '7 days')::int AS recent_reviews,
-                  count(*) FILTER (WHERE ease=1 AND reviewed_at > $2::timestamptz - interval '7 days')::int AS recent_again,
-                  avg(duration_ms) AS avg_ms, max(reviewed_at) AS last_at
-           FROM public.oli_review_events WHERE user_id=$1 GROUP BY deck_name`, [uid, now().toISOString()]);
-        return buildProfile(rows, now());
-      };
+      const profileFor = (uid) => profileForUser(q, uid, now);
       if (action === "profile") return res.status(200).json({ success: true, profile: await profileFor(user.id) });
       if (action === "digest") {
         const win = weeklyWindow(now());

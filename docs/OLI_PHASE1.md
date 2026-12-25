@@ -11,5 +11,6 @@ Status: implemented and unit-tested locally; **not applied to Neon, not deployed
 ## Later phases (local, same branch)
 - Phase 2: `companion/oli_companion.py` (+ unittest). Phase 3: `buildProfile`, `/learning` page.
 - Phase 4/5: `buildDigest` (deterministic weekly digest, idempotent per Thursday 00:00 Nairobi window, table `oli_weekly_digests`), `groundedPrompt` (provenance-tagged, no clinical facts). The digest is produced on request via `action: digest`; **no scheduler or AI call is wired yet** (needs approval + a secrets-managed cron and gateway call).
+- Added: per-device upload rate limit (120 batches/h), secret-gated `weekly-run` + `.github/workflows/oli-weekly.yml` (Wed 21:00 UTC; skips if `OLI_CRON_SECRET` is unset), digest/export/erase on `/learning`.
 - Phase 6: `export`, `delete-data` (confirm:"DELETE"), audit log, feature flag. Not done: notifications, rate limits/cost caps, Card Maker integration, production rollout.
 Apply both migrations only to a reviewed Neon branch, then set `OLI_ENABLED=1`.

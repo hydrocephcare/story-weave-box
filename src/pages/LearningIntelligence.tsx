@@ -15,6 +15,7 @@ export default function LearningIntelligence() {
   const [consent, setConsent] = useState<boolean | null>(null);
   const [devices, setDevices] = useState<Device[]>([]);
   const [topics, setTopics] = useState<Topic[]>([]);
+  const [digest, setDigest] = useState<string>("");
   const [code, setCode] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState("");
@@ -34,6 +35,7 @@ export default function LearningIntelligence() {
       if (s.consent) {
         setDevices((await call({ action: "devices" })).devices);
         setTopics((await call({ action: "profile" })).profile.topics);
+        setDigest((await call({ action: "digest" })).digest?.message || "");
       }
     } catch (e) { setMsg(e instanceof Error ? e.message : "Unavailable."); setConsent(false); }
   }, [call]);
@@ -75,6 +77,7 @@ export default function LearningIntelligence() {
             </ul>
           </section>
 
+          {digest && <section className="rounded-xl border bg-card p-5"><h2 className="font-semibold">This week</h2><p className="mt-1 text-sm">{digest}</p></section>}
           <section className="rounded-xl border bg-card p-5">
             <h2 className="font-semibold">Your topics</h2>
             {topics.length === 0 ? <p className="mt-2 text-sm text-muted-foreground">Nothing yet. Sync from your PC and your topics appear here.</p> : (
@@ -90,6 +93,10 @@ export default function LearningIntelligence() {
             )}
             <p className="mt-3 text-xs text-muted-foreground">Based on your Anki ratings only. A guide, not a grade.</p>
           </section>
+          <div className="flex flex-wrap gap-4 text-sm">
+            <button className="underline" onClick={() => run(async () => { const j = await call({ action: "export" }); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(j.export, null, 2)], { type: "application/json" })); a.download = "my-learning-data.json"; a.click(); })}>Download my data</button>
+            <button className="text-red-600 underline" onClick={() => { if (window.confirm("Erase all synced review data and unlink every computer? This cannot be undone.")) void run(async () => { await call({ action: "delete-data", confirm: "DELETE" }); setCode(null); await refresh(); }); }}>Erase my data</button>
+          </div>
           <button className="text-sm text-red-600 underline" onClick={() => run(async () => { await call({ action: "consent", grant: false }); setCode(null); await refresh(); })}>Turn off and unlink all computers</button>
         </>
       )}

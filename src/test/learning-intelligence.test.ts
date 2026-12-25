@@ -30,8 +30,10 @@ function fakeDb() {
     if (text.startsWith("UPDATE public.oli_consents")) { const c = s.consents.get(p[0]); if (c) c.revoked = true; return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id")) { s.devices.forEach((d) => d.user_id === p[0] && (d.revoked_at = 1)); return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE id")) { const d = s.devices.find((x) => x.id === p[0] && x.user_id === p[1] && !x.revoked_at); if (!d) return []; d.revoked_at = 1; return [{ id: d.id }]; }
+    if (text.includes("FROM public.oli_ingest_batches WHERE device_id")) return [{ n: (s as any).hourBatches ?? 0 }];
+    if (text.includes("FROM public.oli_consents c")) return [...s.consents.entries()].filter(([k, v]: any) => !v.revoked && !((s as any).dg && [...(s as any).dg.keys()].some((x: string) => x.startsWith(k)))).map(([k]) => ({ user_id: k }));
     if (text.includes("FROM public.oli_review_events WHERE user_id")) return [...s.events.values()].filter((e: any) => e.user === p[0]).length ? [{ deck_name: "Year 4::Surgery", reviews: 20, again: 8, recent_reviews: 5, recent_again: 2, avg_ms: 4200, last_at: "2026-12-24T00:00:00Z" }] : [];
-    if (text.startsWith("INSERT INTO public.oli_weekly_digests")) { const k = p[0] + p[1]; if (!(s as any).dg) (s as any).dg = new Map(); if (!(s as any).dg.has(k)) (s as any).dg.set(k, JSON.parse(p[2])); return []; }
+    if (text.startsWith("INSERT INTO public.oli_weekly_digests")) { const k = p[0] + p[1]; if (!(s as any).dg) (s as any).dg = new Map(); if (!(s as any).dg.has(k)) { (s as any).dg.set(k, JSON.parse(p[2])); return [{ user_id: p[0] }]; } return []; }
     if (text.includes("FROM public.oli_weekly_digests")) return [{ digest: (s as any).dg.get(p[0] + p[1]) }];
     if (text.includes("SELECT deck_name,card_id")) return [...s.events.values()].filter((e: any) => e.user === p[0]);
     if (text.includes("FROM public.oli_devices WHERE user_id")) return s.devices.filter((d) => d.user_id === p[0]).map((d) => ({ id: d.id }));
@@ -172,5 +174,23 @@ describe("Learning Intelligence foundation", () => {
     expect((await call(h, { action: "delete-data", confirm: "DELETE" }, "Bearer A")).status).toBe(200);
     expect(s.events.size).toBe(0);
     expect((await call(h, { action: "ingest", batchId: "batch-0002", events: [ev(2)] }, `Bearer ${d.deviceToken}`)).status).toBe(401);
+  });
+
+  it("rate limits uploads per device", async () => {
+    const { h, s } = setup();
+    const d = await pair(h, "Bearer A");
+    (s as any).hourBatches = 120;
+    expect((await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${d.deviceToken}`)).status).toBe(429);
+  });
+  it("weekly-run needs the secret, is idempotent, and only covers consenting users", async () => {
+    const { h } = setup();
+    process.env.OLI_CRON_SECRET = "cron-secret-test";
+    await pair(h, "Bearer A");
+    expect((await call(h, { action: "weekly-run" }, "Bearer wrong")).status).toBe(401);
+    const first = await call(h, { action: "weekly-run" }, "Bearer cron-secret-test");
+    expect(first.json.created).toBe(1);
+    expect((await call(h, { action: "weekly-run" }, "Bearer cron-secret-test")).json.created).toBe(0);
+    delete process.env.OLI_CRON_SECRET;
+    expect((await call(h, { action: "weekly-run" }, "Bearer ")).status).toBe(401);
   });
 });
