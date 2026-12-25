@@ -42,9 +42,19 @@ export default function ContributedPaper() {
 
   useEffect(() => {
     // the person who added the paper never has to ask: the clean version is built quietly while they look at the original
-    if (state === "ok" && paper && !paper.tidy && uploadedAs && !autoTried.current) { autoTried.current = true; void tidy(); }
+    if (state === "ok" && paper && !paper.tidy && !autoTried.current) { autoTried.current = true; void tidy(); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state, paper]);
+
+  useEffect(() => {
+    if (state !== "ok" || !paper || paper.tidy) return;
+    const timer = window.setInterval(async () => {
+      const fresh = await load().catch(() => "error" as const);
+      if (typeof fresh !== "string" && fresh.paper.tidy) setPaper(fresh.paper);
+    }, 8000);
+    return () => window.clearInterval(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state, paper?.tidy]);
 
   const tidy = async () => {
     setTidying(true); setTidyError("");
