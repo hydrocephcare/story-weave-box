@@ -11,6 +11,8 @@ function fakeDb() {
   const s = { consents: new Map<string, any>(), codes: new Map<string, any>(), devices: [] as any[], batches: new Map<string, any>(), events: new Map<string, any>(), audit: [] as any[] };
   let n = 0;
   const query = async (text: string, p: any[]) => {
+    if (text.startsWith("DELETE FROM public.oli_review_events")) { for (const [k, e] of s.events) if ((e as any).user === p[0]) s.events.delete(k); return []; }
+    if (text.startsWith("DELETE")) return [];
     if (text.startsWith("INSERT INTO public.oli_audit")) { s.audit.push({ user: p[0], action: p[1] }); return []; }
     if (text.includes("FROM public.oli_devices WHERE token_hash")) return s.devices.filter((d) => d.token_hash === p[0] && !d.revoked_at).map((d) => ({ id: d.id, user_id: d.user_id }));
     if (text.includes("SELECT 1 FROM public.oli_consents")) { const c = s.consents.get(p[0]); return c && !c.revoked ? [{}] : []; }
@@ -32,8 +34,6 @@ function fakeDb() {
     if (text.startsWith("INSERT INTO public.oli_weekly_digests")) { const k = p[0] + p[1]; if (!(s as any).dg) (s as any).dg = new Map(); if (!(s as any).dg.has(k)) (s as any).dg.set(k, JSON.parse(p[2])); return []; }
     if (text.includes("FROM public.oli_weekly_digests")) return [{ digest: (s as any).dg.get(p[0] + p[1]) }];
     if (text.includes("SELECT deck_name,card_id")) return [...s.events.values()].filter((e: any) => e.user === p[0]);
-    if (text.startsWith("DELETE FROM public.oli_review_events")) { for (const [k, e] of s.events) if ((e as any).user === p[0]) s.events.delete(k); return []; }
-    if (text.startsWith("DELETE")) return [];
     if (text.includes("FROM public.oli_devices WHERE user_id")) return s.devices.filter((d) => d.user_id === p[0]).map((d) => ({ id: d.id }));
     throw new Error("unexpected sql: " + text.slice(0, 60));
   };
