@@ -71,7 +71,7 @@ export function classifyKind(text) {
 }
 
 const UNIT_HINTS = [
-  [/behaviou?ral (?:science|health)|psycholog|sociolog|medical ethics|communication skills|\bbsc\b/i, "Behavioural Sciences"],
+  [/behaviou?ral|psycholog|sociolog|medical ethics|communication skills|\bbsc\b/i, "Behavioural Sciences"],
   [/chemical pathology|clinical chemistry|chem(?:ical)? path/i, "Chemical Pathology"], [/haematolog|hematolog/i, "Haematology"],
   [/\bsurg(?:ery|ical)\b(?!\s+(?:degree|\())|\bmbsg\b/i, "General Surgery"], [/obstet|gynae?cology|\bmbog\b|labou?r|pregnan/i, "Obstetrics and Gynaecology"],
   [/paediatric|pediatric|\bpaeds?\b|\bpeds\b|\bmbpe\b|child health/i, "Paediatrics and Child Health"], [/psychiatr|\bmbps\b|mental health/i, "Psychiatry"],
