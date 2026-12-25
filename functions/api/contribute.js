@@ -1,6 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { tidyPaper } from "../../api/_lib/paperTidy.js";
-import { assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
+import { guessUnit, assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
 
 // Contributed past papers. The browser reads the text out of the PDF or Word file and sends only that text, so the
 // original file never reaches the server and nothing has to be deleted afterwards.
@@ -198,14 +198,21 @@ async function pageAction(sql, body) {
 const MKU_UNIT_YEAR = { "Paediatrics and Child Health": 4, "General Surgery": 4, "Obstetrics and Gynaecology": 4 };
 async function refileAction(sql, body) {
   const slug = String(body?.slug || "").slice(0, 120);
-  const rows = await sql`SELECT unit,year,university,mcq_set_id FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
+  const rows = await sql`SELECT unit,year,university,mcq_set_id,content,title,assessment,exam_year FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
   const paper = rows[0];
   if (!paper) return json({ error: "Paper not found." }, 404);
-  const year = /\bmku\b|mount kenya/i.test(paper.university || "") ? MKU_UNIT_YEAR[paper.unit] : null;
-  if (!year || year === paper.year) return json({ status: "unchanged", year: paper.year });
-  await sql`UPDATE public.contributed_papers SET year = ${year} WHERE slug = ${slug}`;
-  if (paper.mcq_set_id) await sql`UPDATE public.mcq_sets SET category = ${"Year " + year + ": " + paper.unit}, updated_at = now() WHERE id = ${paper.mcq_set_id}`;
-  return json({ status: "refiled", year });
+  // read the unit again with the current rules, then place MKU units in their teaching year
+  const guessed = guessUnit(paper.content, paper.title);
+  const unit = guessed !== "General" && guessed !== paper.unit ? guessed : paper.unit;
+  const year = (/\bmku\b|mount kenya/i.test(paper.university || "") && MKU_UNIT_YEAR[unit]) || paper.year;
+  if (unit === paper.unit && year === paper.year) return json({ status: "unchanged", unit, year });
+  await sql`UPDATE public.contributed_papers SET unit = ${unit}, year = ${year} WHERE slug = ${slug}`;
+  if (paper.mcq_set_id) {
+    const shortUni = (paper.university || "").match(/\(([^)]+)\)/)?.[1] || paper.university || "";
+    const label = [shortUni, unit, paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
+    await sql`UPDATE public.mcq_sets SET category = ${year ? "Year " + year + ": " + unit : unit}, title = regexp_replace(title, '^.* · ', ${label + " · "}), updated_at = now() WHERE id = ${paper.mcq_set_id}`;
+  }
+  return json({ status: "refiled", unit, year });
 }
 
 const UNLOCK_NEEDED = 3, UNLOCK_DAYS = 14, MIN_QUESTIONS = 8;
