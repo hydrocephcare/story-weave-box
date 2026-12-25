@@ -1,6 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import { verifyNeonToken } from "./neonAdmin.js";
-import { PAIRING_TTL_MS, bearer, normaliseCode, pairingCode, randomToken, sha256Hex, validateBatch } from "./oliCore.js";
+import { PAIRING_TTL_MS, bearer, buildProfile, normaliseCode, pairingCode, randomToken, sha256Hex, validateBatch } from "./oliCore.js";
 
 const defaultSql = () => {
   const url = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
@@ -84,6 +84,19 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
       if (action === "devices") {
         const rows = await q("SELECT id,label,created_at,last_seen_at,revoked_at FROM public.oli_devices WHERE user_id=$1 ORDER BY created_at DESC", [user.id]);
         return res.status(200).json({ success: true, devices: rows });
+      }
+      if (action === "status") {
+        const c = (await q("SELECT 1 FROM public.oli_consents WHERE user_id=$1 AND revoked_at IS NULL LIMIT 1", [user.id]))[0];
+        return res.status(200).json({ success: true, consent: !!c });
+      }
+      if (action === "profile") {
+        const rows = await q(
+          `SELECT deck_name, count(*)::int AS reviews, count(*) FILTER (WHERE ease=1)::int AS again,
+                  count(*) FILTER (WHERE reviewed_at > $2::timestamptz - interval '7 days')::int AS recent_reviews,
+                  count(*) FILTER (WHERE ease=1 AND reviewed_at > $2::timestamptz - interval '7 days')::int AS recent_again,
+                  avg(duration_ms) AS avg_ms, max(reviewed_at) AS last_at
+           FROM public.oli_review_events WHERE user_id=$1 GROUP BY deck_name`, [user.id, now().toISOString()]);
+        return res.status(200).json({ success: true, profile: buildProfile(rows, now()) });
       }
       if (action === "revoke") {
         const r = await q("UPDATE public.oli_devices SET revoked_at=now() WHERE id=$1 AND user_id=$2 AND revoked_at IS NULL RETURNING id", [String(body.deviceId || ""), user.id]);

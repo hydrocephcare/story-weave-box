@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 // @ts-ignore plain JS modules
 import { createOliHandler } from "../../api/_lib/oli.js";
 // @ts-ignore
-import { validateBatch, weeklyWindow, sha256Hex, pairingCode, normaliseCode } from "../../api/_lib/oliCore.js";
+import { buildProfile, validateBatch, weeklyWindow, sha256Hex, pairingCode, normaliseCode } from "../../api/_lib/oliCore.js";
 
 const A = "11111111-1111-1111-1111-111111111111";
 const B = "22222222-2222-2222-2222-222222222222";
@@ -28,6 +28,7 @@ function fakeDb() {
     if (text.startsWith("UPDATE public.oli_consents")) { const c = s.consents.get(p[0]); if (c) c.revoked = true; return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id")) { s.devices.forEach((d) => d.user_id === p[0] && (d.revoked_at = 1)); return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE id")) { const d = s.devices.find((x) => x.id === p[0] && x.user_id === p[1] && !x.revoked_at); if (!d) return []; d.revoked_at = 1; return [{ id: d.id }]; }
+    if (text.includes("FROM public.oli_review_events WHERE user_id")) return [...s.events.values()].filter((e: any) => e.user === p[0]).length ? [{ deck_name: "Year 4::Surgery", reviews: 20, again: 8, recent_reviews: 5, recent_again: 2, avg_ms: 4200, last_at: "2026-12-24T00:00:00Z" }] : [];
     if (text.includes("FROM public.oli_devices WHERE user_id")) return s.devices.filter((d) => d.user_id === p[0]).map((d) => ({ id: d.id }));
     throw new Error("unexpected sql: " + text.slice(0, 60));
   };
@@ -126,5 +127,20 @@ describe("Learning Intelligence foundation", () => {
     expect(w.end.toISOString()).toBe("2026-12-30T21:00:00.000Z");
     expect(weeklyWindow(new Date("2026-12-23T20:59:59Z")).start.toISOString()).toBe("2026-12-16T21:00:00.000Z");
     expect(weeklyWindow(new Date("2026-12-23T21:00:00Z")).start.toISOString()).toBe("2026-12-23T21:00:00.000Z");
+  });
+
+  it("builds an explainable profile and only from the caller's own events", async () => {
+    const { h } = setup();
+    const d = await pair(h, "Bearer A");
+    await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${d.deviceToken}`);
+    const mine = (await call(h, { action: "profile" }, "Bearer A")).json.profile;
+    expect(mine.topics[0]).toMatchObject({ topic: "Surgery", status: "weak" });
+    expect(mine.topics[0].why).toContain("8 of 20");
+    expect((await call(h, { action: "profile" }, "Bearer B")).json.profile.topics).toHaveLength(0);
+    expect((await call(h, { action: "status" }, "Bearer A")).json.consent).toBe(true);
+  });
+  it("profile marks sparse topics as not enough data", () => {
+    const p = buildProfile([{ deck_name: "X::Y", reviews: 3, again: 3 }, { deck_name: "X::Z", reviews: 40, again: 2 }]);
+    expect(p.topics.map((t: any) => t.status)).toEqual(["steady", "not_enough_data"]);
   });
 });

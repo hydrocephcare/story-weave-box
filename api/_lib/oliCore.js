@@ -62,3 +62,26 @@ export function weeklyWindow(now = new Date()) {
   const start = new Date(startLocal - NAIROBI_MS);
   return { start, end: new Date(start.getTime() + 7 * 864e5), key: start.toISOString().slice(0, 10) };
 }
+
+// Explainable per-topic profile from per-deck aggregates. Anki ratings are an imperfect proxy
+// for understanding, so every verdict carries its evidence and a "not enough data" state.
+export const MIN_REVIEWS = 10;
+export function buildProfile(rows, now = new Date()) {
+  const topics = rows.map((r) => {
+    const reviews = Number(r.reviews) || 0, again = Number(r.again) || 0;
+    const parts = String(r.deck_name).split("::");
+    const rate = reviews ? again / reviews : 0;
+    const recent = Number(r.recent_reviews) || 0, recentAgain = Number(r.recent_again) || 0;
+    let status = "not_enough_data";
+    if (reviews >= MIN_REVIEWS) status = rate >= 0.3 ? "weak" : rate >= 0.15 ? "shaky" : "steady";
+    const days = r.last_at ? Math.max(0, Math.floor((now - new Date(r.last_at)) / 864e5)) : null;
+    const why = reviews < MIN_REVIEWS
+      ? `Only ${reviews} review${reviews === 1 ? "" : "s"} so far; at least ${MIN_REVIEWS} are needed before judging this topic.`
+      : `${again} of ${reviews} reviews (${Math.round(rate * 100)}%) were rated Again` + (recent ? `; ${recentAgain} of ${recent} in the last 7 days.` : "; none in the last 7 days.");
+    return { topic: parts[parts.length - 1], group: parts.slice(0, -1).join(" › "), deck: r.deck_name, reviews, againRate: Math.round(rate * 100) / 100,
+      recentReviews: recent, lastReviewedDaysAgo: days, avgSeconds: r.avg_ms ? Math.round(Number(r.avg_ms) / 100) / 10 : null, status, why };
+  });
+  const order = { weak: 0, shaky: 1, steady: 2, not_enough_data: 3 };
+  topics.sort((a, b) => order[a.status] - order[b.status] || b.reviews - a.reviews);
+  return { topics, totalReviews: topics.reduce((s, t) => s + t.reviews, 0), note: "Based on your Anki ratings only; treat as a guide, not a grade." };
+}
