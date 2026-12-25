@@ -1,0 +1,130 @@
+import { describe, expect, it } from "vitest";
+// @ts-ignore plain JS modules
+import { createOliHandler } from "../../api/_lib/oli.js";
+// @ts-ignore
+import { validateBatch, weeklyWindow, sha256Hex, pairingCode, normaliseCode } from "../../api/_lib/oliCore.js";
+
+const A = "11111111-1111-1111-1111-111111111111";
+const B = "22222222-2222-2222-2222-222222222222";
+
+function fakeDb() {
+  const s = { consents: new Map<string, any>(), codes: new Map<string, any>(), devices: [] as any[], batches: new Map<string, any>(), events: new Map<string, any>(), audit: [] as any[] };
+  let n = 0;
+  const query = async (text: string, p: any[]) => {
+    if (text.startsWith("INSERT INTO public.oli_audit")) { s.audit.push({ user: p[0], action: p[1] }); return []; }
+    if (text.includes("FROM public.oli_devices WHERE token_hash")) return s.devices.filter((d) => d.token_hash === p[0] && !d.revoked_at).map((d) => ({ id: d.id, user_id: d.user_id }));
+    if (text.includes("SELECT 1 FROM public.oli_consents")) { const c = s.consents.get(p[0]); return c && !c.revoked ? [{}] : []; }
+    if (text.startsWith("INSERT INTO public.oli_ingest_batches")) { const k = p[0] + p[1]; if (s.batches.has(k)) return []; s.batches.set(k, {}); return [{ batch_id: p[1] }]; }
+    if (text.startsWith("INSERT INTO public.oli_review_events")) {
+      const out: any[] = [];
+      p[2].forEach((k: string) => { const key = p[0] + k; if (!s.events.has(key)) { s.events.set(key, { user: p[0] }); out.push({ event_key: k }); } });
+      return out;
+    }
+    if (text.startsWith("UPDATE public.oli_ingest_batches") || text.includes("SET last_seen_at")) return [];
+    if (text.startsWith("UPDATE public.oli_pairing_codes")) { const c = s.codes.get(p[0]); if (!c || c.used || c.expires <= p[1]) return []; c.used = true; return [{ user_id: c.user }]; }
+    if (text.startsWith("INSERT INTO public.oli_devices")) { const d = { id: `dev-${++n}`, user_id: p[0], token_hash: p[2] }; s.devices.push(d); return [{ id: d.id }]; }
+    if (text.startsWith("INSERT INTO public.oli_pairing_codes")) { s.codes.set(p[0], { user: p[1], expires: p[2] }); return []; }
+    if (text.startsWith("INSERT INTO public.oli_consents")) { s.consents.set(p[0], { revoked: false }); return []; }
+    if (text.startsWith("UPDATE public.oli_consents")) { const c = s.consents.get(p[0]); if (c) c.revoked = true; return []; }
+    if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id")) { s.devices.forEach((d) => d.user_id === p[0] && (d.revoked_at = 1)); return []; }
+    if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE id")) { const d = s.devices.find((x) => x.id === p[0] && x.user_id === p[1] && !x.revoked_at); if (!d) return []; d.revoked_at = 1; return [{ id: d.id }]; }
+    if (text.includes("FROM public.oli_devices WHERE user_id")) return s.devices.filter((d) => d.user_id === p[0]).map((d) => ({ id: d.id }));
+    throw new Error("unexpected sql: " + text.slice(0, 60));
+  };
+  return { s, sql: { query } };
+}
+
+function call(handler: any, body: any, auth = "") {
+  return new Promise<{ status: number; json: any }>((resolve) => {
+    const res: any = { status(c: number) { this.code = c; return this; }, json(j: any) { resolve({ status: this.code ?? 200, json: j }); }, end() { resolve({ status: this.code ?? 200, json: null }); }, setHeader() {} };
+    handler({ method: "POST", body, headers: { authorization: auth } }, res);
+  });
+}
+
+const reviewId = Date.now() - 60000;
+const ev = (i: number) => ({ deck: "Year 4", cardId: 1000 + i, reviewId: reviewId + i, ease: 3, interval: 4, timeMs: 5000 });
+
+function setup(enabled = true) {
+  const { s, sql } = fakeDb();
+  const h = createOliHandler({ getSql: () => sql, enabled: () => enabled, verifyUser: async (a: string) => (a === "Bearer A" ? { id: A } : a === "Bearer B" ? { id: B } : null) });
+  return { s, h };
+}
+async function pair(h: any, auth: string) {
+  await call(h, { action: "consent" }, auth);
+  const { json } = await call(h, { action: "pair-start" }, auth);
+  return (await call(h, { action: "pair-complete", code: json.code })).json;
+}
+
+describe("Learning Intelligence foundation", () => {
+  it("is inert unless the feature flag is on", async () => {
+    const { h } = setup(false);
+    expect((await call(h, { action: "consent" }, "Bearer A")).status).toBe(404);
+  });
+  it("requires a verified session and consent before pairing", async () => {
+    const { h } = setup();
+    expect((await call(h, { action: "pair-start" })).status).toBe(401);
+    expect((await call(h, { action: "pair-start" }, "Bearer A")).status).toBe(403);
+  });
+  it("pairing codes work once, expire, and tokens are stored hashed", async () => {
+    const { h, s } = setup();
+    await call(h, { action: "consent" }, "Bearer A");
+    const { json } = await call(h, { action: "pair-start" }, "Bearer A");
+    const done = await call(h, { action: "pair-complete", code: json.code.toLowerCase() });
+    expect(done.status).toBe(200);
+    expect(s.devices[0].token_hash).toBe(await sha256Hex(done.json.deviceToken));
+    expect(JSON.stringify(s.devices)).not.toContain(done.json.deviceToken);
+    expect((await call(h, { action: "pair-complete", code: json.code })).status).toBe(400);
+    const stale = createOliHandler({ getSql: () => ({ query: async () => [] }), enabled: () => true });
+    expect((await call(stale, { action: "pair-complete", code: "ABCD-2345" })).status).toBe(400);
+  });
+  it("ingests, dedupes events and replays batches idempotently", async () => {
+    const { h, s } = setup();
+    const d = await pair(h, "Bearer A");
+    const auth = `Bearer ${d.deviceToken}`;
+    const r1 = await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1), ev(2)] }, auth);
+    expect(r1.json).toMatchObject({ accepted: 2, duplicates: 0 });
+    expect((await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1), ev(2)] }, auth)).json.replay).toBe(true);
+    const r3 = await call(h, { action: "ingest", batchId: "batch-0002", events: [ev(2), ev(3)] }, auth);
+    expect(r3.json).toMatchObject({ accepted: 1, duplicates: 1 });
+    expect(s.events.size).toBe(3);
+  });
+  it("rejects bad tokens, malformed batches and revoked consent", async () => {
+    const { h } = setup();
+    const d = await pair(h, "Bearer A");
+    const auth = `Bearer ${d.deviceToken}`;
+    expect((await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, "Bearer nope")).status).toBe(401);
+    expect((await call(h, { action: "ingest", batchId: "x", events: [ev(1)] }, auth)).status).toBe(400);
+    expect((await call(h, { action: "ingest", batchId: "batch-0003", events: [{ ...ev(1), ease: 9 }] }, auth)).status).toBe(400);
+    await call(h, { action: "consent", grant: false }, "Bearer A");
+    expect((await call(h, { action: "ingest", batchId: "batch-0004", events: [ev(1)] }, auth)).status).toBe(401);
+  });
+  it("isolates users: B cannot revoke or see A's device; revoked tokens stop working", async () => {
+    const { h, s } = setup();
+    const d = await pair(h, "Bearer A");
+    expect((await call(h, { action: "revoke", deviceId: d.deviceId }, "Bearer B")).status).toBe(404);
+    expect((await call(h, { action: "devices" }, "Bearer B")).json.devices).toHaveLength(0);
+    expect((await call(h, { action: "revoke", deviceId: d.deviceId }, "Bearer A")).status).toBe(200);
+    expect((await call(h, { action: "ingest", batchId: "batch-0009", events: [ev(1)] }, `Bearer ${d.deviceToken}`)).status).toBe(401);
+    expect(s.audit.map((a) => a.action)).toContain("device_revoked");
+  });
+  it("validates batches and ignores any client-supplied user id", () => {
+    const v = validateBatch({ batchId: "batch-0001", userId: B, events: [ev(1)] });
+    expect(v.ok).toBe(true);
+    expect(JSON.stringify(v)).not.toContain(B);
+    expect(validateBatch({ batchId: "batch-0001", events: [] }).ok).toBe(false);
+    expect(validateBatch({ batchId: "batch-0001", events: Array(501).fill(ev(1)) }).ok).toBe(false);
+    expect(validateBatch({ batchId: "batch-0001", events: [{ ...ev(1), reviewId: 5 }] }).ok).toBe(false);
+  });
+  it("pairing codes are readable and normalise", () => {
+    expect(pairingCode()).toMatch(/^[A-Z2-9]{4}-[A-Z2-9]{4}$/);
+    expect(normaliseCode("k7qm-3xpd")).toBe("K7QM3XPD");
+  });
+  it("weekly window starts Thursday 00:00 Africa/Nairobi", () => {
+    // Thu 2026-12-24 00:00 Nairobi == Wed 2026-12-23 21:00 UTC
+    const w = weeklyWindow(new Date("2026-12-25T10:00:00Z"));
+    expect(w.start.toISOString()).toBe("2026-12-23T21:00:00.000Z");
+    expect(w.end.toISOString()).toBe("2026-12-30T21:00:00.000Z");
+    expect(weeklyWindow(new Date("2026-12-23T20:59:59Z")).start.toISOString()).toBe("2026-12-16T21:00:00.000Z");
+    expect(weeklyWindow(new Date("2026-12-23T21:00:00Z")).start.toISOString()).toBe("2026-12-23T21:00:00.000Z");
+  });
+});
