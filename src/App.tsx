@@ -184,6 +184,7 @@ const ExamRevisionHub = lazy(() => import("./pages/ExamRevisionHub"));
 const Contribute = lazy(() => import("./pages/Contribute"));
 const MyUploads = lazy(() => import("./pages/MyUploads"));
 const LearningIntelligence = lazy(() => import("./pages/LearningIntelligence"));
+const LearningIntelligenceAbout = lazy(() => import("./pages/LearningIntelligenceAbout"));
 const ContributedPaper = lazy(() => import("./pages/ContributedPaper"));
 const AnkiCardMakerBlog = lazy(() => import("./pages/AnkiCardMakerBlog"));
 const NotFound = lazy(() => import("./pages/NotFound"));
@@ -428,6 +429,7 @@ const AnimatedRoutes = () => {
             <Route path="/contribute" element={<Contribute />} />
             <Route path="/my-uploads" element={<MyUploads />} />
             <Route path="/learning" element={<LearningIntelligence />} />
+            <Route path="/learning-intelligence" element={<LearningIntelligenceAbout />} />
             <Route path="/contributed/:slug" element={<ContributedPaper />} />
             <Route path="/anki-for-medical-students" element={<AnkiForMedicalStudents />} />
             <Route path="/anki-card-maker" element={<AnkiCardMaker />} />

@@ -49,7 +49,7 @@ export default function LearningIntelligence() {
   return (
     <main className="mx-auto max-w-3xl space-y-6 p-4 sm:p-8">
       <header><h1 className="text-2xl font-bold">Learning Intelligence</h1>
-        <p className="text-sm text-muted-foreground">See which topics need work, from your own Anki reviews.</p></header>
+        <p className="text-sm text-muted-foreground">See which topics need work, from your own Anki reviews. <Link className="underline" to="/learning-intelligence">How it works</Link></p></header>
       {msg && <p role="alert" className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-700">{msg}</p>}
 
       {consent === false && (
