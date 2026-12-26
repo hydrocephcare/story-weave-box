@@ -583,7 +583,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
               </div>
             </section>
           )}
-          <UnitWrittenQuestions category={set.category} />
+          <UnitWrittenQuestions category={set.category} setId={set.id} />
         </div>
       </div>
     </div>
