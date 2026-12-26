@@ -19,7 +19,7 @@ BATCH = 400
 
 
 def _post(url, payload, headers=None, timeout=30):
-    req = urllib.request.Request(url, json.dumps(payload).encode(), {"Content-Type": "application/json", **(headers or {})})
+    req = urllib.request.Request(url, json.dumps(payload).encode(), {"Content-Type": "application/json", "User-Agent": "AnkiCardMaker/1.0 (+https://www.ompathstudy.com)", **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode())
 
@@ -29,6 +29,20 @@ def anki(action, **params):
     if out.get("error"):
         raise RuntimeError("AnkiConnect: %s" % out["error"])
     return out["result"]
+
+
+def link_with_browser(post=None, openurl=None, sleep=None, site=None, attempts=200, label="Windows PC"):
+    """One-click link: start a request, open the browser for the student to press Allow, then collect the token."""
+    import time, webbrowser
+    post = post or _post; openurl = openurl or webbrowser.open; sleep = sleep or time.sleep; site = site or SITE
+    started = post(site + "/api/oli", {"action": "link-start"})
+    openurl("%s/learning?link=%s" % (site, started["requestId"]))
+    for _ in range(attempts):
+        sleep(3)
+        r = post(site + "/api/oli", {"action": "link-poll", "requestId": started["requestId"], "pollSecret": started["pollSecret"], "label": label})
+        if r.get("status") == "approved":
+            return {"deviceToken": r["deviceToken"], "deviceId": r["deviceId"]}
+    raise RuntimeError("Linking timed out. Press Connect and allow it in the browser within 10 minutes.")
 
 
 def load_state(path=None):
@@ -68,15 +82,16 @@ def batch_id(deck, events):
 
 def sync(state, post=_post, ankifn=anki, site=SITE):
     if not state.get("deviceToken"):
-        raise RuntimeError("Not linked. Run: pair CODE")
-    decks = state.get("decks") or []
-    if not decks:
-        raise RuntimeError("No decks selected. Run: select DECK")
+        raise RuntimeError("Not linked yet. Press Connect to OmpathStudy.")
+    decks = state.get("decks") or []  # empty means "all my decks"
     cursors = state.setdefault("cursors", {})
     sent = dup = 0
     # cardReviews is not recursive: expand each selected deck to itself plus its sub-decks.
     names = ankifn("deckNames")
-    decks = [n for n in names if any(n == d or n.startswith(d + "::") for d in decks)]
+    if decks:
+        decks = [n for n in names if any(n == d or n.startswith(d + "::") for d in decks)]
+    else:
+        decks = [n for n in names if n != "Default"]
     for deck in decks:
         rows = ankifn("cardReviews", deck=deck, startID=int(cursors.get(deck, 0)))
         events = sorted(to_events(deck, rows), key=lambda e: e["reviewId"])
@@ -87,6 +102,8 @@ def sync(state, post=_post, ankifn=anki, site=SITE):
             sent += res.get("accepted", 0)
             dup += res.get("duplicates", 0)
             cursors[deck] = chunk[-1]["reviewId"]  # advance only after the server accepted the batch
+    import time
+    state["lastSync"] = int(time.time())
     return {"accepted": sent, "duplicates": dup}
 
 

@@ -10,6 +10,15 @@ const defaultSql = () => {
 };
 
 // Feature flag: the endpoint is inert unless OLI_ENABLED=1 (keeps production untouched until reviewed).
+// In-app notification only (email_status "skipped"): one campaign per user per window, created only when the digest is new.
+async function notifyDigest(q, userId, digest) {
+  const title = "Your weekly study focus";
+  const camp = await q("INSERT INTO public.notification_campaigns (title,message,action_url,audience,status,recipient_count,delivered_count,created_by,sent_at) VALUES ($1,$2,$3,'all_users','sent',1,1,$4,now()) RETURNING id",
+    [title, digest.message, "https://www.ompathstudy.com/learning", userId]);
+  await q("INSERT INTO public.user_notifications (campaign_id,user_id,title,message,action_url,email_status) VALUES ($1,$2,$3,$4,$5,'skipped')",
+    [camp[0].id, userId, title, digest.message, "https://www.ompathstudy.com/learning"]);
+}
+
 async function profileForUser(q, uid, now) {
   const rows = await q(
     `SELECT deck_name, count(*)::int AS reviews, count(*) FILTER (WHERE ease=1)::int AS again,
@@ -83,6 +92,7 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
           const digest = buildDigest(await profileForUser(q, u.user_id, now), win);
           const ins = await q("INSERT INTO public.oli_weekly_digests (user_id,window_key,digest) VALUES ($1,$2,$3::jsonb) ON CONFLICT DO NOTHING RETURNING user_id", [u.user_id, win.key, JSON.stringify(digest)]);
           made += ins.length;
+          if (ins.length && digest.focus.length) await notifyDigest(q, u.user_id, digest);
         }
         return res.status(200).json({ success: true, window: win.key, created: made });
       }
