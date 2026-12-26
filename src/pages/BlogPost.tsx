@@ -1,3 +1,4 @@
+import { cn } from "@/lib/utils";
 import { useState, useEffect, useMemo, useLayoutEffect, useRef, forwardRef, memo } from "react";
 import DOMPurify from "dompurify";
 import { useReadLog } from "@/lib/readLog";
@@ -24,7 +25,6 @@ import drugIndex from "@/data/drugIndex.json";
 import { findDrugIds, matchConditions } from "@/lib/noteLinks";
 import { setNoteReturn } from "@/lib/noteReturn";
 import SearchHighlightBar from "@/components/SearchHighlightBar";
-import StudyPanel from "@/components/StudyPanel";
 import { useParams, Link, useNavigate, useLocation } from "react-router-dom";
 import {
   ArrowLeft, Check, Loader2, GraduationCap, ListChecks,
@@ -36,8 +36,11 @@ import { Countdown, HtmlEmbed, VimeoEmbed, PasswordGate, ContentToc } from "@/co
 import { motion, AnimatePresence } from "framer-motion";
 import { getArticleBySlugOrId, getPublishedArticleSummaries, getRelatedContent, getCategoryDisplayName, getYearFromCategory, buildBlogPath, buildMcqPath, buildFlashcardPath, type Article } from "@/lib/store";
 import { extractFirstImageFromContent, SITE_URL, stripRichText, readableSummary, updateMetaTags } from "@/lib/seo";
-import { isGenericThumbnail, useTopicThumbnail, useTopicThumbnailInfo } from "@/lib/topicThumbnail";
-import { useWebMedia } from "@/lib/webMedia";
+import { isGenericThumbnail } from "@/lib/topicThumbnail";
+import { useOwnPictures, usePictures, type OwnPicture } from "@/lib/pictures";
+import { illustrate } from "@/lib/illustrate";
+import OwnFigure from "@/components/OwnFigure";
+import PictureThumb from "@/components/PictureThumb";
 import NoteTopics from "@/components/NoteTopics";
 import TopicGame from "@/components/TopicGame";
 import { KeywordLinkProvider, useKeywordLinks, linkifyText } from "@/lib/keyword-link";
@@ -58,7 +61,7 @@ import ArticleMcqOption from "@/components/ArticleMcqOption";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
 import {
-  splitLeakedAnswer, cleanMetaTitle, cleanMetaDescription,
+  splitLeakedAnswer, cleanMetaTitle, cleanMetaDescription, articleLead,
   articleHaystack, inferExamType, inferUnit,
   type PreviewMcq, type PreviewEssay, inferArticleLayout,
   cleanDisplayText, formatSequence, spaceOptionMarkers, countOptionMarkers,
@@ -72,6 +75,7 @@ import {
   mergeAnswerKeys, looksLikeUpcomingMcqOptions,
   groupQuestionSections,
 } from "@/lib/blog-content";
+import { cleanNote, cleanNoteTitle } from "@/lib/noteClean";
 
 /**
  * Mounts the subscription prompt for articles that carry MCQs: guests read the
@@ -209,7 +213,7 @@ style={{ minWidth: colCount <= 2 ? "min(420px, 100%)" : `${Math.max(560, colCoun
               <th
                 key={i}
                 scope="col"
-                className="px-4 py-3 text-left text-xs font-bold uppercase tracking-wider text-foreground"
+                className="px-4 py-3 text-left text-sm font-bold text-foreground"
               >
                 <Inline text={headers[i] || ""} />
               </th>
@@ -348,7 +352,7 @@ function renderProse(t: string, key: string) {
   if (!cleaned) return [];
   const { text, answer } = splitLeakedAnswer(cleaned);
   const out = [
-    <p key={key} className="mb-5 text-[1.0625rem] leading-[1.7] text-foreground/85 sm:text-[1.3125rem]"><Inline text={text} /></p>,
+    <p key={key} className="mb-5 max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={text} /></p>,
   ];
   if (answer) out.push(<McqAnswerBlock key={`${key}-ans`} raw={answer} />);
   return out;
@@ -458,65 +462,35 @@ function InlineAnswerBlock({ raw }: { raw: string }) {
       </button>
       {open && !locked && <div className="mt-2 space-y-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3">
         {cleaned.map((line, i) => (
-          <p key={i} className="text-[1.0625rem] leading-[1.7] text-foreground/85 sm:text-[1.3125rem]"><Inline text={line} /></p>
+          <p key={i} className="max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={line} /></p>
         ))}
       </div>}
     </div>
   );
 }
 
-function RelatedArticleCard({ article, compact = false }: { article: any; compact?: boolean }) {
-  // the page's own picture if it has a good one (never a scanned exam page); else the topic's picture from the free image library; else a coloured tile
-  const own = usableImage(article);
-  const paper = isPaperTitle(String(article.title ?? ""));
-  const found = useTopicThumbnail(article.title ?? "", article.category, !own && !paper);
-  const image = own || found || "";
-  const summary = readableSummary(article.meta_description, article.content, compact ? 95 : 135);
+/** Six notes to read next, each with its own picture. */
+function RelatedNotes({ articles }: { articles: any[] }) {
+  const pictures = usePictures("article");
+  const list = Array.from(new Map(articles.filter((a) => a?.id).map((a) => [String(a.title || a.id).trim().toLowerCase(), a])).values()).slice(0, 6);
   return (
-    <Link
-      to={buildBlogPath(article)}
-      className={`${compact ? "w-[82vw] max-w-[340px] sm:w-80" : "w-full"} group grid shrink-0 snap-start overflow-hidden rounded-lg border border-border bg-card transition-colors hover:border-primary/40 sm:grid-cols-[132px_1fr]`}
-    >
-      <div className="aspect-[16/9] bg-muted sm:aspect-auto">
-        {image ? (
-          <img src={image} alt={article.title} loading="lazy" className="h-full w-full object-cover" />
-        ) : (
-          <div className="flex h-full min-h-24 items-center justify-center bg-muted text-muted-foreground">
-            <FileText className="h-6 w-6" aria-hidden />
-          </div>
-        )}
-      </div>
-      <div className="min-w-0 p-3.5">
-        <p className="mb-1 text-[10px] font-semibold uppercase tracking-wider text-primary">{getCategoryDisplayName(article.category)}</p>
-        <h3 className="line-clamp-2 text-sm font-bold leading-snug text-foreground group-hover:text-primary">{article.title}</h3>
-        {summary && <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-muted-foreground">{summary}</p>}
-      </div>
-    </Link>
-  );
-}
-
-function InArticleRelated({ articles }: { articles: any[] }) {
-  if (!articles.length) return null;
-  return (
-    <aside className="not-prose my-8 border-y border-border py-5">
-      <div className="mb-3 flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <FileText className="h-4 w-4 text-primary" />
-          <p className="text-xs font-semibold uppercase tracking-wider text-primary">Continue Reading</p>
-        </div>
-        <span className="text-[11px] text-muted-foreground">Swipe</span>
-      </div>
-      <div className="-mx-5 overflow-x-auto px-5 pb-1">
-        <div className="flex snap-x snap-mandatory gap-3">
-          {articles.slice(0, 8).map((a) => <RelatedArticleCard key={a.id} article={a} compact />)}
-        </div>
-      </div>
-    </aside>
+    <section className="mt-14" aria-labelledby="read-next">
+      <h2 id="read-next" className="font-serif text-2xl font-bold">Read next</h2>
+      <ul className="mt-4 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+        {list.map((a) => (
+          <li key={a.id}><Link to={buildBlogPath(a)} className="group block">
+            <PictureThumb picture={pictures?.(a.id) ?? null} title={`${a.title} ${a.category}`} size={500} className="aspect-[16/10] w-full rounded-xl" />
+            <span className="mt-2.5 block font-semibold leading-snug group-hover:text-primary">{decodeEntities(a.title || "")}</span>
+            <span className="mt-0.5 block text-xs text-muted-foreground">{getCategoryDisplayName(a.category)}</span>
+          </Link></li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
 /* ─── Classic magazine-style article hero ─── */
-function ClassicHero(props: { imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; paperLine?: string; band?: boolean; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
+function ClassicHero(props: { cover?: OwnPicture | null; imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; paperLine?: string; band?: boolean; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
   return <ClassicHeroInner {...props} />;
 }
 
@@ -553,12 +527,9 @@ async function findClosestArticle(slugOrParam: string): Promise<{ id: string; ti
 
 /* ─── Classic hero: cinematic image with title + description overlaid ─── */
 function ClassicHeroInner({
-  title, image, imageHint, date, unit, shareUrl, description: rawDescription, category, summaryId, studyText, studyPath, articleId, minutes, paperLine, band, aiReviewStatus, aiReviewCount, verificationStatus,
-}: { band?: boolean; paperLine?: string; imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
-  const specificImage = image && !isGenericThumbnail(image) ? image : "";
-  const topicImage = useTopicThumbnailInfo(title, category, !specificImage, imageHint || null);
-  const heroImage = paperLine ? "" : specificImage || topicImage?.url || ""; // a past paper is a working page: no stock picture, straight to the questions
-  const reviewer = "";
+  title, image, imageHint, date, unit, shareUrl, description: rawDescription, category, summaryId, studyText, studyPath, articleId, minutes, paperLine, band, cover, aiReviewStatus, aiReviewCount, verificationStatus,
+}: { cover?: OwnPicture | null; band?: boolean; paperLine?: string; imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
+  const own = image && !isGenericThumbnail(image) ? image : "";
   // a description that starts with "Summary" or stops in the middle of a word reads as unfinished: tidy it and end it at a sentence
   const description = paperLine || (() => {
     const t = String(rawDescription || "").replace(/^\s*summary\s*[:\-–—]?\s*/i, "").replace(/\s+/g, " ").trim();
@@ -569,58 +540,31 @@ function ClassicHeroInner({
   })();
   const year = yearOfCategory(category);
 
+  const picture = cover ? <OwnFigure picture={cover} title={title} hero /> : own && !paperLine ? <img src={own} alt={title} decoding="async" className="aspect-[4/3] w-full rounded-xl bg-white object-cover" /> : null;
   return (
-    <header className={band ? "relative isolate overflow-hidden border-b border-border/60" : "relative isolate -mx-4 mb-10 overflow-hidden border-b border-border/60 px-4 pb-8 pt-6 sm:mx-0 sm:rounded-3xl sm:border sm:px-10 sm:pb-12 sm:pt-12"}>
-      
-      <div className={band ? "mx-auto grid max-w-[76rem] items-center gap-10 px-5 pb-8 pt-6 sm:px-6 sm:pb-10 sm:pt-8 md:grid-cols-[minmax(0,1fr)_22rem]" : ""}>
-      <div className="min-w-0">
-        {unit && <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{unit}</p>}
-        <h1 id={slugify(title)} className={paperLine ? "mt-2 scroll-mt-20 font-serif text-[1.6rem] font-bold leading-[1.15] tracking-tight text-foreground sm:text-[2.1rem]" : title.length > 55 ? "mt-2 scroll-mt-20 font-serif text-[1.85rem] font-bold leading-[1.1] tracking-tight text-foreground [overflow-wrap:anywhere] sm:text-4xl lg:text-[2.6rem]" : "mt-2 scroll-mt-20 font-serif text-[2.2rem] font-bold leading-[1.06] tracking-tight text-foreground [overflow-wrap:anywhere] sm:text-5xl lg:text-6xl"}>{title}</h1>
-        {description && <p className={paperLine ? "mt-3 max-w-[68ch] text-[15px] font-medium text-foreground/70" : "mt-5 max-w-[68ch] text-xl leading-[1.65] text-foreground/85 sm:text-[1.4rem] sm:leading-[1.65]"}>{description}</p>}
-        {summaryId && <PageSummary id={summaryId} className="mt-5" />}
-        {studyText && studyText.length > 600 && studyPath && <StudyTools className="mt-5" title={title} path={studyPath} text={studyText} articleId={articleId} category={category} />}
-        <OutlineLine title={title} year={yearOfCategory(category)} className="mt-4 max-w-[68ch]" />
-        <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium text-foreground/75">
-          <span className="inline-flex items-center gap-1.5"><Check className="h-4 w-4 text-emerald-500" aria-hidden /> Updated {date}</span>
-          {minutes ? <span>· {minutes} min read</span> : null}
-          {year ? <span>· Year {year}</span> : null}
-          {aiReviewStatus === "passed" && Number(aiReviewCount || 0) > 0 ? <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-2.5 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300"><Check className="h-3.5 w-3.5" aria-hidden /> Content checked</span> : null}
-          {aiReviewStatus === "held" && Number(aiReviewCount || 0) > 0 ? <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/5 px-2.5 py-1 text-xs font-semibold text-amber-700 dark:text-amber-300">Correction pending</span> : null}
-          {verificationStatus === "pending_review" ? <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/5 px-2.5 py-1 text-xs font-semibold text-amber-700 dark:text-amber-300">Pending academic review</span> : null}
-        </p>
-        <ShareButtons url={shareUrl} title={title} description={description} variant="full" className="mt-5" />
-      </div>
-      {heroImage && (
-        <figure className={band ? "md:mt-0" : "mt-6"}>
-          <div className="overflow-hidden rounded-2xl border border-border bg-muted">
-            <img src={heroImage} alt={title} loading="eager" decoding="async" className="h-44 w-full object-cover object-center sm:h-64 lg:h-72" />
-          </div>
-          {!specificImage && topicImage?.pageUrl && <figcaption className="mt-1.5 text-[11px] text-muted-foreground">Picture: {topicImage.credit}, {topicImage.license}</figcaption>}
-        </figure>
-      )}
+    <header className={band ? "bg-[hsl(var(--ink))] text-white" : "-mx-4 mb-10 bg-[hsl(var(--ink))] px-4 text-white sm:mx-0 sm:rounded-xl sm:px-8"}>
+      <div className={cn("mx-auto grid max-w-6xl items-center gap-x-12 gap-y-7 pb-9 pt-6 sm:pb-11 sm:pt-8", band && "px-5", picture && "md:grid-cols-[minmax(0,1fr)_21rem]")}>
+        <div className="min-w-0">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-sm text-white/70">
+            <Link to="/blog" className="hover:text-white hover:underline">Notes</Link>
+            {year ? <><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={`/blog?year=${encodeURIComponent(`Year ${year}`)}`} className="hover:text-white hover:underline">Year {year}</Link></> : null}
+            {unit && <><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={`/blog?${new URLSearchParams({ ...(year ? { year: `Year ${year}` } : {}), unit })}`} className="hover:text-white hover:underline">{unit}</Link></>}
+          </nav>
+          <h1 id={slugify(title)} className={cn("mt-2 scroll-mt-20 font-serif font-bold leading-[1.12] tracking-tight [overflow-wrap:anywhere]", title.length > 55 || paperLine ? "text-[1.75rem] sm:text-4xl" : "text-4xl sm:text-5xl")}>{title}</h1>
+          {description && <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/85">{description}</p>}
+          <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-white/65">
+            <span>Updated {date}</span>
+            {minutes ? <span>{minutes} min read</span> : null}
+            {aiReviewStatus === "passed" && Number(aiReviewCount || 0) > 0 ? <span>Content checked</span> : null}
+            {aiReviewStatus === "held" && Number(aiReviewCount || 0) > 0 ? <span className="text-amber-300">Correction pending</span> : null}
+            {verificationStatus === "pending_review" ? <span className="text-amber-300">Pending academic review</span> : null}
+          </p>
+        </div>
+        {picture}
       </div>
     </header>
   );
 }
-
-/* ─── Medically Reviewed badge (Cleveland-style) ─── */
-
-
-function ReviewedBadge({ reviewer, date, onDark }: { reviewer: string; date: string; onDark?: boolean }) {
-  const text = onDark ? "text-white/90" : "text-foreground";
-  const sub = onDark ? "text-white/70" : "text-muted-foreground";
-  return (
-    <div className={`mt-5 flex items-start gap-2.5 text-sm ${text}`}>
-      <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white">
-        <svg viewBox="0 0 20 20" className="h-3 w-3" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0L3.3 9.7a1 1 0 011.4-1.4l3.8 3.8 6.8-6.8a1 1 0 011.4 0z"/></svg>
-      </span>
-      <div className="leading-tight">
-        <p className="font-semibold">Last updated {date}</p>
-      </div>
-    </div>
-  );
-}
-
 
 function SourceAttribution({ article }: { article: any }) {
   const examType = inferExamType(article);
@@ -692,8 +636,8 @@ function ExamPreviewModal({ article, open, onClose }: { article: any; open: bool
         <div className="clear-both px-6 sm:px-10 py-8 sm:py-12 font-serif">
           {/* Cover */}
           <div className="mb-8 border-b-2 border-neutral-900 pb-6 text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-neutral-800">Ompath Study</p>
-            {unit && <p className="mt-1 text-xs uppercase tracking-widest text-neutral-500">Department of {unit}</p>}
+            <p className="text-sm font-bold text-neutral-800">Ompath Study</p>
+            {unit && <p className="mt-1 text-sm  text-neutral-500">Department of {unit}</p>}
             <h1 className="mt-4 text-2xl sm:text-3xl font-bold leading-tight">{title}</h1>
             <div className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-neutral-600">
               {examType && <span>{examType}{examYear ? ` · ${examYear}` : ""}</span>}
@@ -705,7 +649,7 @@ function ExamPreviewModal({ article, open, onClose }: { article: any; open: bool
 
           {data.mcqs.length > 0 && (
             <section className="mb-10">
-              <h2 className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-neutral-700 border-b border-neutral-300 pb-2">Section A: Multiple Choice</h2>
+              <h2 className="mb-4 text-sm font-bold text-neutral-700 border-b border-neutral-300 pb-2">Section A: Multiple Choice</h2>
               <ol className="space-y-6">
                 {data.mcqs.map((q, index) => (
                   <li key={q.n} className="text-[15px] leading-relaxed">
@@ -728,7 +672,7 @@ function ExamPreviewModal({ article, open, onClose }: { article: any; open: bool
 
           {data.essays.length > 0 && (
             <section>
-              <h2 className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-neutral-700 border-b border-neutral-300 pb-2">Section B: Essay Questions</h2>
+              <h2 className="mb-4 text-sm font-bold text-neutral-700 border-b border-neutral-300 pb-2">Section B: Essay Questions</h2>
               <ol className="space-y-5">
                 {data.essays.map((q, index) => (
                   <li key={q.n} className="text-[15px] leading-relaxed">
@@ -776,7 +720,7 @@ function LockedSection({ lines }: { lines: string[] }) {
   const body = lines.map((l) => l.trim()).filter(Boolean);
   const placeholder = body.every((l) => /hidden until payment/i.test(l));
   if (access.canReveal && !placeholder) {
-    return <div className="my-4 space-y-3">{body.map((l, k) => <p key={k} className="text-[1.0625rem] leading-[1.7] text-foreground/85 sm:text-[1.3125rem]"><Inline text={l} /></p>)}</div>;
+    return <div className="my-4 space-y-3">{body.map((l, k) => <p key={k} className="max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={l} /></p>)}</div>;
   }
   if (access.canReveal) return null;
   return (
@@ -894,7 +838,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     if (!listBuf) return;
     // the "Key points" list at the top of a note is shown as a highlighted card, so a student on a phone sees the essentials first
     // (only the one list right under the heading, with a rule down its side instead of a box; the flag used to stay on for the rest of the page, which boxed every list)
-    els.push(<ul key={`list-${els.length}`} className={keyCard ? "mb-7 space-y-3 border-l-[3px] border-primary/50 pl-4" : "mb-7 space-y-3 pl-1"}>{listBuf.items}</ul>);
+    els.push(<ul key={`list-${els.length}`} className={keyCard ? "mb-7 space-y-2.5 border-l-[3px] border-primary/50 pl-4" : "mb-7 space-y-2.5"}>{listBuf.items}</ul>);
     keyCard = false;
     listBuf = null;
   };
@@ -905,7 +849,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
   const flushFlow = () => {
     const meaningful = flowBuf.filter((l) => l.trim() && !/^(↓|v|\|)$/i.test(l.trim()));
     if (meaningful.length >= 2) els.push(<FlowBlock key={`flow-${els.length}`} lines={[...flowBuf]} />);
-    else meaningful.forEach((l, idx) => els.push(<p key={`flow-p-${els.length}-${idx}`} className="mb-4 text-[1.0625rem] leading-[1.7] text-foreground/85 sm:text-[1.3125rem]"><Inline text={l} /></p>));
+    else meaningful.forEach((l, idx) => els.push(<p key={`flow-p-${els.length}-${idx}`} className="mb-4 max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={l} /></p>));
     flowBuf = [];
   };
   const flushPractice = () => {
@@ -914,7 +858,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       <div key={`pq-${els.length}`} className="my-6">
         <div className="flex items-center gap-2 mb-3">
           <HelpCircle className="h-4 w-4 text-primary" />
-          <span className="text-xs font-semibold uppercase tracking-wider text-primary">Practice Questions</span>
+          <span className="text-sm font-semibold text-primary">Practice Questions</span>
         </div>
         <div className="space-y-2">{pqs.map((q, k) => <PracticeQuestion key={k} number={q.number} question={q.question} answer={q.answer} />)}</div>
       </div>
@@ -922,11 +866,11 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     pqs.length = 0;
   };
 
-  const pushBullet = (text: string, key: string) => {
+  const pushBullet = (text: string, key: string, deep = false) => {
     if (!listBuf || listBuf.type !== "ul") { flushList(); listBuf = { type: "ul", items: [] }; }
     listBuf.items.push(
-      <li key={key} className="flex items-start gap-3.5 text-[1.0625rem] leading-[1.65] text-foreground/85 sm:text-[1.3125rem]">
-        <span className="mt-[0.7em] h-2 w-2 rounded-full bg-primary shrink-0" />
+      <li key={key} className={cn("flex items-start gap-3.5 max-w-[46rem] text-[1.0625rem] leading-[1.65] text-foreground/85 sm:text-[1.1875rem]", deep && "ml-6")}>
+        <span className={cn("mt-[0.68em] h-1.5 w-1.5 shrink-0 rounded-full", deep ? "border border-primary" : "bg-primary")} aria-hidden />
         <span className="flex-1"><Inline text={text} /></span>
       </li>
     );
@@ -941,7 +885,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     if (!pendingChoicesLabel) return;
     pendingChoicesLabel = false;
     els.push(
-      <p key={key} className="not-prose mt-4 mb-2 text-[11px] font-bold uppercase tracking-[0.14em] text-muted-foreground">Choices</p>
+      <p key={key} className="not-prose mt-4 mb-2 text-sm font-bold text-muted-foreground">Choices</p>
     );
   };
   for (let i = 0; i < lines.length; i++) {
@@ -1110,7 +1054,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
           >
             {rows.map((r, n) => (
               <div key={`meta-row-${i}-${n}`} className="min-w-0">
-                <dt className="text-[11px] font-semibold uppercase tracking-wider text-primary/80">{r.label}</dt>
+                <dt className="text-sm font-semibold text-primary/80">{r.label}</dt>
                 <dd className="mt-0.5 text-[15px] font-medium leading-snug text-foreground break-words">
                   <Inline text={r.value} />
                 </dd>
@@ -1154,11 +1098,11 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       els.push(
         <div key={`q-${i}`} id={`section-${_sec}`} data-article-question="true" data-question-key={qNum} className="not-prose mt-8 scroll-mt-24 border-t border-border pt-6">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-primary-foreground">
+            <span className="inline-flex items-center rounded-md bg-primary px-2.5 py-1 text-sm font-bold text-primary-foreground">
               Question {qNum}
             </span>
             {topic && (
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">{topic}</span>
+              <span className="text-sm font-semibold text-muted-foreground">{topic}</span>
             )}
           </div>
         </div>
@@ -1184,7 +1128,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     // A long numbered stem is prose, not a display heading — keep it readable.
     if (/^\*{0,2}\s*(?:Question\s*)?\d+[a-z]?[.)]\s+.{4,}/i.test(t) && examMode === "essay") {
       flushList(); underSubheading = false;
-      els.push(<p key={`essay-q-long-${i}`} className="mb-4 text-[1.0625rem] leading-[1.7] text-foreground/85 sm:text-[1.3125rem]"><Inline text={cleanDisplayText(t)} /></p>);
+      els.push(<p key={`essay-q-long-${i}`} className="mb-4 max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={cleanDisplayText(t)} /></p>);
       continue;
     }
 
@@ -1280,7 +1224,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     if (/^#{1,2}\s/.test(t)) {
       flushList(); underSubheading = false;
       const heading = t.replace(/^#+\s+/, "").replace(/\*+/g, "").replace(/⭐+/g, "").replace(/^\d+\.\s*/, "").replace(/^[IVXLC]+\.\s+/, "").trim();
-      if (i < 12 && isDuplicateArticleHeading(heading, title)) continue;
+      if (i < 3 && isDuplicateArticleHeading(heading, title)) continue;
       if (/\b(section\s+a|multiple\s+choice|mcqs?)\b/i.test(heading)) examMode = "mcq";
       if (/\b(section\s+b|section\s+c|essay|short\s+answer|long\s+answer|answer\s+any)\b/i.test(heading)) examMode = "essay";
       if (heading.toLowerCase().includes("practice")) { inPractice = true; continue; }
@@ -1288,7 +1232,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       keyCard = /^(key\s+points?|at\s+a\s+glance|summary|learning\s+objectives?|high[- ]yield)\b/i.test(heading);
       _sec++;
       els.push(
-        <h2 key={`h2-${i}`} id={slugify(heading) || `section-${_sec}`} data-section={`section-${_sec}`} className="not-prose mt-12 mb-6 scroll-mt-24 rounded-r-xl border-l-4 border-primary bg-muted/35 px-4 py-3.5 font-serif !text-2xl !font-bold leading-tight tracking-tight text-foreground shadow-sm sm:mt-16 sm:mb-8 sm:px-6 sm:py-5 sm:!text-3xl">
+        <h2 key={`h2-${i}`} id={slugify(heading) || `section-${_sec}`} data-section={`section-${_sec}`} className="not-prose mt-11 mb-4 scroll-mt-24 font-serif !text-[1.6rem] !font-bold leading-tight tracking-tight text-foreground first:mt-2 sm:mt-14 sm:mb-5 sm:!text-[2rem]">
           {heading}
         </h2>
       );
@@ -1299,7 +1243,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       flushList(); underSubheading = true;
       const split = splitMalformedHeading(t.replace(/^#+\s+/, ""));
       const txt = split.heading;
-      if (txt) els.push(<h3 key={`h3-${i}`} id={slugify(txt)} className="not-prose mt-9 mb-4 scroll-mt-24 border-b border-border pb-2 font-serif !text-xl !font-bold leading-snug text-foreground sm:mt-11 sm:!text-2xl">{txt}</h3>);
+      if (txt) els.push(<h3 key={`h3-${i}`} id={slugify(txt)} className="not-prose mt-8 mb-3 scroll-mt-24 font-serif !text-[1.25rem] !font-bold leading-snug text-foreground sm:mt-9 sm:!text-[1.4rem]">{txt}</h3>);
       split.extras.forEach((extra, extraIndex) => els.push(...renderProse(extra, `h3-extra-${i}-${extraIndex}`)));
       continue;
     }
@@ -1326,22 +1270,24 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
 
     // "- ", "* " and "• " all start a bullet (the AI writer used "* "); a line of only stars or dashes is a divider, not a bullet
     const bulletAt = /^[-*•]\s+(\S.*)$/.exec(t);
-    if (bulletAt && !/^[-*•\s]+$/.test(t)) { pushBullet(bulletAt[1], `li-${i}`); continue; }
+    if (bulletAt && !/^[-*•\s]+$/.test(t)) { pushBullet(bulletAt[1], `li-${i}`, /^\s{2,}/.test(line)); continue; }
 
     if (/^\d+(?:\.\d+)?$/.test(t)) continue;
 
     if (/^\d+\.\s/.test(t) && !t.includes("→") && !inPractice) {
       const num = t.match(/^(\d+)/)?.[1] ?? "";
       const stepText = t.replace(/^\d+\.\s/, "").replace(/\*+/g, "").trim();
-      if (stepText.length <= 48 && !/[.:;!?]$/.test(stepText)) {
+      const nextLine = lines.slice(i + 1).find((x) => x.trim()) ?? "";
+      const inList = listBuf?.type === "ol" || /^\s*\d+\.\s/.test(nextLine);
+      if (!inList && stepText.length <= 48 && !/[.:;!?]$/.test(stepText)) {
         flushList(); underSubheading = false;
         els.push(<h4 key={`step-${i}`} className="mb-3 mt-10 flex items-center gap-3 font-serif text-[1.35rem] font-bold leading-snug text-foreground sm:text-[1.6rem]"><span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/15 font-sans text-sm font-bold text-primary">{num}</span>{stepText}</h4>);
         continue;
       }
       if (!listBuf || listBuf.type !== "ol") { flushList(); listBuf = { type: "ol", items: [] }; }
       listBuf.items.push(
-        <li key={`ol-${i}`} className="flex items-start gap-3.5 text-[1.0625rem] leading-[1.65] text-foreground/85 sm:text-[1.3125rem]">
-          <span className="mt-[0.35em] flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-sm font-bold text-primary">{num}</span>
+        <li key={`ol-${i}`} className="flex items-start gap-3.5 max-w-[46rem] text-[1.0625rem] leading-[1.65] text-foreground/85 sm:text-[1.1875rem]">
+          <span className="w-6 shrink-0 font-bold text-primary">{num}.</span>
           <span className="flex-1"><Inline text={t.replace(/^\d+\.\s/, "")} /></span>
         </li>
       );
@@ -1352,7 +1298,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     if (boldLabelMatch) {
       flushList();
       const blText = boldLabelMatch[1].replace(/:$/, "").trim();
-      els.push(<h3 key={`bl-${i}`} id={slugify(blText)} className="mt-6 mb-2 scroll-mt-20 font-semibold text-base text-foreground">{blText}</h3>);
+      els.push(<h3 key={`bl-${i}`} id={slugify(blText)} className="not-prose mb-2.5 mt-7 scroll-mt-24 text-[1.0625rem] font-bold leading-snug text-foreground sm:text-[1.1875rem]">{blText}</h3>);
       underSubheading = false;
       continue;
     }
@@ -1458,7 +1404,7 @@ function QuestionIndex() {
   if (!count) return null;
   return (
     <nav className="rounded-xl border border-border bg-card p-3" aria-label="Jump to question">
-      <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Questions ({count})</p>
+      <p className="mb-2 text-sm font-semibold text-muted-foreground">Questions ({count})</p>
       <div className="grid grid-cols-5 gap-1.5">
         {Array.from({ length: count }).map((_, k) => (
           <button key={k} type="button" onClick={() => document.querySelectorAll('[data-article-question="true"]')[k]?.scrollIntoView({ behavior: "smooth", block: "start" })} className="rounded-md border border-border bg-background py-1 text-xs font-semibold text-foreground hover:border-primary hover:text-primary">{k + 1}</button>
@@ -1473,7 +1419,7 @@ function SidebarToc({ items, activeId }: { items: TocItem[]; activeId: string })
   if (items.length < 1) return null;
   return (
     <nav className="space-y-0.5">
-      <p className="mb-3 pl-4 text-xs font-bold uppercase tracking-wider text-muted-foreground">On this page</p>
+      <p className="mb-3 pl-4 text-sm font-bold text-muted-foreground">On this page</p>
       {items.map(item => (
         <a
           key={item.id}
@@ -1492,41 +1438,6 @@ function SidebarToc({ items, activeId }: { items: TocItem[]; activeId: string })
 }
 
 
-/** Adds relevant, openly licensed clinical visuals to medical notes that do not already contain the same image. */
-function ArticleVisualReferences({ title, content, enabled }: { title: string; content: string; enabled: boolean }) {
-  const media = useWebMedia(title, [], enabled);
-  const embedded = [...content.matchAll(/!\[[^\]]*\]\(([^)]+)\)|<img[^>]+src=["']([^"']+)["']/gi)]
-    .map((m) => (m[1] || m[2] || "").toLowerCase());
-  const pictures = [ ...(media?.hero ? [media.hero] : []), ...(media?.more ?? []) ]
-    .filter((image) => {
-      const refs = [image.u, image.full].map((url) => decodeURIComponent(url.split("/").pop()?.split("?")[0] ?? "").toLowerCase()).filter(Boolean);
-      return !embedded.some((src) => refs.some((ref) => src.includes(ref)));
-    })
-    .slice(0, 4);
-  if (!pictures.length) return null;
-  return (
-    <section className="not-prose my-10 rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Clinical visual references for ${title}`}>
-      <div className="mb-4">
-        <h2 className="font-serif text-xl font-bold text-foreground">Visual references</h2>
-        <p className="mt-1 text-xs text-muted-foreground">Clinical images and diagrams to support this topic.</p>
-      </div>
-      <div className="grid gap-4 sm:grid-cols-2">
-        {pictures.map((image) => (
-          <figure key={image.full} className="min-w-0 overflow-hidden rounded-xl border border-border bg-background">
-            <a href={image.page} target="_blank" rel="noreferrer" className="block bg-white p-2">
-              <img src={image.u} alt={image.title || title} loading="lazy" decoding="async" className="mx-auto max-h-72 w-full object-contain" />
-            </a>
-            <figcaption className="border-t border-border px-3 py-2">
-              <p className="text-sm font-semibold text-foreground">{image.title}</p>
-              <a href={image.page} target="_blank" rel="noreferrer" className="mt-1 block text-[10px] text-muted-foreground underline underline-offset-2">{image.credit} · {image.licence}</a>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 /* ─── Main BlogPost component ─── */
 export default function BlogPost() {
   const { slug } = useParams();
@@ -1540,7 +1451,10 @@ export default function BlogPost() {
   const access = useAccess();
   useHashFlash();
 
-  const [article, setArticle] = useState<Article | null>(null);
+  const [stored, setArticle] = useState<Article | null>(null);
+  // Readers never see the stored text as it is: every note is tidied first (src/lib/noteClean.js). Admin tools that save the page keep using `stored`.
+  const article = useMemo<Article | null>(() => (stored ? { ...stored, title: cleanNoteTitle(stored.title), content: cleanNote(stored.content || "", { title: stored.title, kind: stored.content_kind || "" }) } : null), [stored]);
+  const pictures = useOwnPictures("article", article?.id);
   const [notFound, setNotFound] = useState(false);
   const [isOffline, setIsOffline] = useState(typeof navigator !== "undefined" ? !navigator.onLine : false);
   const [suggestion, setSuggestion] = useState<{ id: string; title: string; path: string } | null>(null);
@@ -1585,7 +1499,7 @@ export default function BlogPost() {
   };
 
   // A paper that was only scanned: the page pictures are stored apart from the text (they are heavy), so they are fetched now and shown instead of reading noise.
-  const scanId = article && looksScanned(article) && !String((article as { original_notes?: string }).original_notes ?? "").includes("![") ? article.id : null;
+  const scanId = stored && looksScanned(stored) && !String((stored as { original_notes?: string }).original_notes ?? "").includes("![") ? stored.id : null;
   useEffect(() => {
     if (!scanId) return;
     let on = true;
@@ -1725,18 +1639,18 @@ export default function BlogPost() {
   };
 
   const runGeminiUpgrade = async (type: "format" | "expand") => {
-    if (!article) return;
+    if (!article || !stored) return;
     setActionLoading(type);
     try {
       const { data, error } = await supabase.functions.invoke("content-upgrade", { body: { action: "upgrade", id: article.id, type } });
       if (error) throw new Error(error.message);
       if (!data?.improved_content) throw new Error("No upgraded content returned");
       // a reply shorter than the page means the AI was cut off or dropped text: never replace the page with it
-      if (String(data.improved_content).length < article.content.length * 0.9) throw new Error("The AI's answer was shorter than the page, so it was not applied. Nothing changed.");
+      if (String(data.improved_content).length < stored.content.length * 0.9) throw new Error("The AI's answer was shorter than the page, so it was not applied. Nothing changed.");
       // keep the old text so this can be put back from Written papers
-      await (supabase as any).from("paper_fixes").upsert({ article_id: article.id, status: "approved", old_title: article.title, new_title: article.title, old_content: article.content, new_content: data.improved_content, first_content: article.content, issues: [type === "expand" ? "Expanded with Gemini" : "Reformatted with Gemini"], pass: 2, decided_at: new Date().toISOString() }, { onConflict: "article_id" });
+      await (supabase as any).from("paper_fixes").upsert({ article_id: article.id, status: "approved", old_title: stored.title, new_title: stored.title, old_content: stored.content, new_content: data.improved_content, first_content: stored.content, issues: [type === "expand" ? "Expanded with Gemini" : "Reformatted with Gemini"], pass: 2, decided_at: new Date().toISOString() }, { onConflict: "article_id" });
       const { error: applyError } = await supabase.functions.invoke("content-upgrade", {
-        body: { action: "apply", id: article.id, content: data.improved_content, title: article.title },
+        body: { action: "apply", id: article.id, content: data.improved_content, title: stored.title },
       });
       if (applyError) throw new Error(applyError.message);
       await reloadCurrentArticle(article.id);
@@ -1749,11 +1663,11 @@ export default function BlogPost() {
   };
 
   const runGenerateSaqs = async () => {
-    if (!article) return;
+    if (!article || !stored) return;
     setActionLoading("saq");
     try {
       const { data, error } = await supabase.functions.invoke("generate-content", {
-        body: { notes: article.content, type: "essay-qa" },
+        body: { notes: stored.content, type: "essay-qa" },
       });
       if (error) throw new Error(error.message);
 
@@ -1767,7 +1681,7 @@ export default function BlogPost() {
       ].join("\n\n");
 
       const { error: applyError } = await supabase.functions.invoke("content-upgrade", {
-        body: { action: "apply", id: article.id, title: article.title, content: `${article.content}\n${section}` },
+        body: { action: "apply", id: article.id, title: stored.title, content: `${stored.content}\n${section}` },
       });
       if (applyError) throw new Error(applyError.message);
 
@@ -1781,7 +1695,7 @@ export default function BlogPost() {
   };
 
   const runGenerateCoverImage = async () => {
-    if (!article) return;
+    if (!article || !stored) return;
     setActionLoading("image");
     try {
       const { data, error } = await supabase.functions.invoke("content-upgrade", {
@@ -1791,8 +1705,8 @@ export default function BlogPost() {
       const imageDataUrl = data?.image_data_url as string | undefined;
       if (!imageDataUrl) throw new Error("No image returned");
 
-      const contentWithoutTopImage = article.content.replace(/^!\[[^\]]*\]\([^)]+\)\s*\n*/m, "").trimStart();
-      const imageAlt = article.title.replace(/\s+/g, " ").trim() || "Medical illustration";
+      const contentWithoutTopImage = stored.content.replace(/^!\[[^\]]*\]\([^)]+\)\s*\n*/m, "").trimStart();
+      const imageAlt = stored.title.replace(/\s+/g, " ").trim() || "Medical illustration";
       const newContent = `
 
 ![${imageAlt}](${imageDataUrl})
@@ -1800,7 +1714,7 @@ export default function BlogPost() {
 \n\n${contentWithoutTopImage}`;
 
       const { error: applyError } = await supabase.functions.invoke("content-upgrade", {
-        body: { action: "apply", id: article.id, title: article.title, content: newContent },
+        body: { action: "apply", id: article.id, title: stored.title, content: newContent },
       });
       if (applyError) throw new Error(applyError.message);
 
@@ -1814,11 +1728,11 @@ export default function BlogPost() {
   };
 
   const runTitleAndSubtitleCleanup = async () => {
-    if (!article) return;
+    if (!article || !stored) return;
     setActionLoading("titles");
     try {
-      const normalizedTitle = article.title.replace(/^#+\s*/, "").replace(/\s+/g, " ").trim();
-      const normalizedContent = article.content
+      const normalizedTitle = stored.title.replace(/^#+\s*/, "").replace(/\s+/g, " ").trim();
+      const normalizedContent = stored.content
         .split("\n")
         .map((line) => {
           if (!/^#{1,3}\s+/.test(line.trim())) return line;
@@ -2194,22 +2108,23 @@ export default function BlogPost() {
   const essaySaqs: any[] = (Array.isArray(articleEssay?.short_answer_questions) ? articleEssay.short_answer_questions : []).filter(realEssay);
   const essayLaqs: any[] = (Array.isArray(articleEssay?.long_answer_questions) ? articleEssay.long_answer_questions : []).filter(realEssay);
 
+  // a picture already shown beside the title is not shown a second time in the text
+  const heroImage = paperLine || pictures[0] ? "" : usableImage(article);
+  const fileOf = (url: string) => url.split(/[?#]/)[0].split("/").pop()!.replace(/^\d+px-/, "").toLowerCase();
+  const bodyText = heroImage ? (article.content || "").replace(/!\[[^\]]*\]\(([^)\s]+)\)/g, (m, url: string) => (fileOf(url) === fileOf(heroImage) ? "" : m)) : article.content || "";
   const bandHero = !slideDeck && !(article as any).password_protected;
   const heroEl = (
     <ClassicHero
       band={bandHero}
       minutes={Math.max(1, Math.round(stripRichText(article.content || "").replace(/!\[[^\]]*\]\([^)]+\)/g, " ").split(/\s+/).filter(Boolean).length / 210))}
-      summaryId={article.slug ? `a:${article.slug}` : undefined}
-      articleId={article.id}
-      studyPath={buildBlogPath(article)}
-      studyText={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)}
       title={decodeEntities(article.title || "").replace(/^#+\s*/, "").replace(/\s+/g, " ").trim() || cleanMetaTitle(article)}
       image={usableImage(article)}
+      cover={paperLine ? null : pictures[0] ?? null}
       imageHint={(article as { image_query?: string }).image_query}
       date={date}
       unit={unitName && unitName !== "Uncategorized" ? unitName : ""}
       shareUrl={`${SITE_URL}${buildBlogPath(article)}`}
-      description={cleanMetaDescription(article)}
+      description={articleLead(article)}
       category={article.category}
       paperLine={paperLine}
       aiReviewStatus={(article as any).ai_review_status}
@@ -2234,34 +2149,11 @@ export default function BlogPost() {
         </div>
       ))}
 
-      {/* Breadcrumbs */}
-      <div className="border-b border-border bg-muted/30">
-        <div className="mx-auto max-w-6xl px-5 py-3 flex items-center gap-2 text-sm text-muted-foreground overflow-x-auto">
-          <button onClick={handleBack} className="shrink-0 hover:text-foreground transition-colors">
-            <ArrowLeft className="h-3.5 w-3.5" />
-          </button>
-          <ChevronRight className="h-3 w-3 shrink-0" />
-          <Link to="/blog" className="shrink-0 hover:text-foreground transition-colors">Study Notes</Link>
-          {yearName && (
-            <>
-              <ChevronRight className="h-3 w-3 shrink-0" />
-              <Link to={`/blog?year=${encodeURIComponent(yearName)}`} className="shrink-0 hover:text-foreground transition-colors">{yearName}</Link>
-            </>
-          )}
-          {unitName && unitName !== "Uncategorized" && (
-            <>
-              <ChevronRight className="h-3 w-3 shrink-0" />
-              <span className="truncate text-foreground font-medium">{unitName}</span>
-            </>
-          )}
-        </div>
-      </div>
-
       {/* Admin toolbar */}
       {isAdmin && (
         <div className="border-b-2 border-primary/30 bg-primary/5">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-5 py-3">
-            <span className="mr-1 text-xs font-bold uppercase tracking-wider text-primary">Admin</span>
+            <span className="mr-1 text-sm font-bold text-primary">Admin</span>
             {aiNote && <span className="text-xs font-semibold text-muted-foreground" role="status">{aiNote}</span>}
 
             <DropdownMenu>
@@ -2299,17 +2191,18 @@ export default function BlogPost() {
       {bandHero && heroEl}
 
       {/* Main layout */}
-      <div className="mx-auto max-w-[76rem] px-4 py-5 pb-20 sm:px-6 sm:py-10 lg:pb-12">
-        <div className={slideDeck ? "" : "lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-14"}>
-          {!slideDeck && (
+      <div className="mx-auto max-w-6xl px-5 py-5 pb-20 sm:py-8 lg:pb-12">
+        <div className={slideDeck || toc.length < 3 ? "" : "lg:grid lg:grid-cols-[12.5rem_minmax(0,1fr)] lg:gap-12"}>
+          {!slideDeck && toc.length >= 3 && (
             <aside className="hidden lg:block">
               <div className="sticky top-24 max-h-[calc(100dvh-7rem)] space-y-4 overflow-y-auto pr-1">
-                {toc.length > 0 ? <SidebarToc items={toc} activeId={activeSection} /> : <QuestionIndex />}
+                <SidebarToc items={toc} activeId={activeSection} />
               </div>
             </aside>
           )}
 
-          <article id="section-top" className={slideDeck ? "min-w-0" : "min-w-0 px-1 py-3 sm:py-6"}>
+          <article id="section-top" className={slideDeck ? "min-w-0" : "min-w-0"}>
+            {toc.length < 3 && !slideDeck && <div className="mb-5"><QuestionIndex /></div>}
             <Countdown data={(article as any).countdown} />
             <PasswordGate
               enabled={(article as any).password_protected}
@@ -2325,9 +2218,31 @@ export default function BlogPost() {
             )}
             {!bandHero && heroEl}
 
-            <SourceAttribution article={article} />
+            {!slideDeck && <OutlineLine title={article.title || ""} year={yearOfCategory(article.category)} className="mb-4" />}
+            {article.slug && <PageSummary id={`a:${article.slug}`} className="mb-6 max-sm:hidden [&_p:first-child]:text-sm [&_p:first-child]:normal-case [&_p:first-child]:tracking-normal" />}
+            {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} />}
 
-            <div className="not-prose mb-5 flex flex-wrap items-center gap-2">
+            <HtmlEmbed data={(article as any).html_embed} position="top" />
+            <VimeoEmbed url={(article as any).html_embed?.vimeo_url} />
+
+            {(article as any).toc_enabled && toc.length < 2 && <ContentToc content={article.content} />}
+
+            {!slideDeck && canCondense(article) && <div className="mb-6"><NoteModeSwitch quick={quickView} onChange={setQuickView} /></div>}
+            <div className="prose-custom article-reader">
+              <KeywordLinkProvider currentPath={buildBlogPath(article)} currentCategory={article.category} currentTitle={article.title}>
+                {slideDeck
+                  ? <SlideDeckView
+                      deck={slideDeck}
+                      articleId={article.id}
+                      title={cleanMetaTitle(article)}
+                      university="Ompath Study"
+                      onPreview={() => setPreviewOpen(true)}
+                    />
+                  : <ArticleContent content={quickView && canCondense(article) ? condenseNote(article.content) : isPastPaperPage ? article.content : illustrate(bodyText, pictures.slice(1))} articleId={article.id} category={article.category || ""} title={article.title || ""} contentKind={article.content_kind || ""} />}
+              </KeywordLinkProvider>
+            </div>
+
+            <div className="not-prose mt-10 mb-6 flex flex-wrap items-center gap-2">
               <StudyControls resourceType="article" resourceId={article.id} title={cleanMetaTitle(article)} />
               {(access.hasPass || isAdmin) && !(article as any).password_protected && (
                 <Button
@@ -2344,31 +2259,9 @@ export default function BlogPost() {
               )}
             </div>
 
-            <HtmlEmbed data={(article as any).html_embed} position="top" />
-            <VimeoEmbed url={(article as any).html_embed?.vimeo_url} />
-
-            {(article as any).toc_enabled && <ContentToc content={article.content} />}
-
             {!slideDeck && !isPastPaperPage && pharm && (pharm.conds.length > 0 || pharm.ids.length >= 2) && (
               <PharmacologyConnections ids={pharm.ids} conditionIds={pharm.conds} leave={leaveToPharm} className="mb-5" />
             )}
-
-            {!slideDeck && canCondense(article) && <NoteModeSwitch quick={quickView} onChange={setQuickView} />}
-            <div className="prose-custom article-reader">
-              <KeywordLinkProvider currentPath={buildBlogPath(article)} currentCategory={article.category} currentTitle={article.title}>
-                {slideDeck
-                  ? <SlideDeckView
-                      deck={slideDeck}
-                      articleId={article.id}
-                      title={cleanMetaTitle(article)}
-                      university="Ompath Study"
-                      onPreview={() => setPreviewOpen(true)}
-                    />
-                  : <ArticleContent content={quickView && canCondense(article) ? condenseNote(article.content) : article.content} articleId={article.id} category={article.category || ""} title={article.title || ""} contentKind={article.content_kind || ""} />}
-              </KeywordLinkProvider>
-            </div>
-
-            {!slideDeck && <ArticleVisualReferences title={article.title || ""} content={article.content || ""} enabled={!isPaperTitle(article.title || "") && !/(?:past paper|question paper|mcq bank|exam paper)/i.test(article.title || "")} />}
 
             {!slideDeck && (
               <>
@@ -2382,17 +2275,11 @@ export default function BlogPost() {
             <HtmlEmbed data={(article as any).html_embed} position="bottom" />
 
             {Array.isArray((article as any).tags) && (article as any).tags.length > 0 && (
-              <div className="mt-8 flex flex-wrap gap-2 border-t border-border pt-5">
+              <div className="mt-8 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-border pt-5">
                 {(article as any).tags.slice(0, 8).map((tag: string) => (
-                  <a
-                    key={tag}
-                    href={`https://www.google.com/search?q=${encodeURIComponent(`${tag} site:ompathstudy.com`)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary transition-colors hover:bg-primary/15"
-                  >
-                    #{tag}
-                  </a>
+                  <Link key={tag} to={`/search?q=${encodeURIComponent(tag)}`} className="text-sm font-semibold text-primary hover:underline">
+                    {tag}
+                  </Link>
                 ))}
               </div>
             )}
@@ -2415,7 +2302,7 @@ export default function BlogPost() {
                 </div>
                 {essaySaqs.length > 0 && (
                   <div className="mb-6">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3">Short Answer Questions</p>
+                    <p className="text-sm font-semibold text-muted-foreground mb-3">Short Answer Questions</p>
                     <div className="space-y-2">
                       {essaySaqs.map((q: any, i: number) => (
                         <EssayQuestion
@@ -2430,7 +2317,7 @@ export default function BlogPost() {
                 )}
                 {essayLaqs.length > 0 && (
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3">Long Answer Questions</p>
+                    <p className="text-sm font-semibold text-muted-foreground mb-3">Long Answer Questions</p>
                     <div className="space-y-2">
                       {essayLaqs.map((q: any, i: number) => (
                         <EssayQuestion
@@ -2461,7 +2348,7 @@ export default function BlogPost() {
                 <div className="space-y-4">
                   {related.flashcards.length > 0 && (
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2">Flashcards</p>
+                      <p className="text-sm font-semibold text-muted-foreground mb-2">Flashcards</p>
                       <div className="space-y-1.5">
                         {related.flashcards.map((f: any) => (
                           <Link key={f.id} to={buildFlashcardPath(f)} className="flex items-center gap-3 rounded-lg border border-border p-3 hover:border-primary/40 hover:bg-muted/30 transition-colors">
@@ -2475,7 +2362,7 @@ export default function BlogPost() {
                   )}
                   {related.mcqs.length > 0 && (
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-2">MCQ Quizzes</p>
+                      <p className="text-sm font-semibold text-muted-foreground mb-2">MCQ Quizzes</p>
                       <div className="space-y-1.5">
                         {related.mcqs.map((m: any) => (
                           <Link key={m.id} to={buildMcqPath(m)} className="flex items-center gap-3 rounded-lg p-2.5 hover:bg-muted/40 transition-colors">
@@ -2491,26 +2378,12 @@ export default function BlogPost() {
               </div>
             )}
 
-            {related.articles && related.articles.length > 0 && (
-              <section className="mt-12 border-t border-border pt-8">
-                <div className="mb-4 flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-2">
-                  <FileText className="h-4 w-4 text-primary" />
-                  <h2 className="font-serif text-xl font-bold text-foreground">Related Articles</h2>
-                  </div>
-                  <span className="text-xs text-muted-foreground">Tap or hover to pause · swipe</span>
-                </div>
-                <RelatedMarquee articles={related.articles} />
-              </section>
-            )}
+            {related.articles && related.articles.length > 0 && <RelatedNotes articles={related.articles} />}
 
             {!slideDeck && <ArticleNav id={article.id} category={article.category} createdAt={(article as any).created_at} />}
             {(article as any).comments_enabled !== false && <ArticleComments articleId={article.id} />}
             {!slideDeck && !isPastPaperPage && (
-              <div className="mt-14 grid gap-6 border-t border-border pt-8 lg:grid-cols-2">
-                <StudyPanel year={Number(/Years*([1-6])/i.exec(yearName || "")?.[1]) || null} />
-                <ConnectedLearning target={{ id: `note:${article.id}`, title: article.title, where: article.category, year: Number((yearName || "").match(/[1-6]/)?.[0]) || null }} />
-              </div>
+              <ConnectedLearning className="mt-14" target={{ id: `note:${article.id}`, title: article.title, where: article.category, year: Number((yearName || "").match(/[1-6]/)?.[0]) || null }} />
             )}
             </PasswordGate>
           </article>
@@ -2528,32 +2401,5 @@ export default function BlogPost() {
         </div>
       </div>
     </>
-  );
-}
-
-function RelatedMarquee({ articles }: { articles: any[] }) {
-  const [paused, setPaused] = useState(false);
-  const unique = Array.from(new Map(articles.filter((a) => a?.id).map((a) => [String(a.title || a.slug || a.id).trim().toLowerCase(), a])).values());
-  const firstPage = unique.slice(0, 12);
-  const list = firstPage.length > 1 ? [...firstPage, ...firstPage] : firstPage;
-  return (
-    <div
-      className="group relative -mx-5 overflow-x-auto overflow-y-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      onTouchStart={() => setPaused(true)}
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onClick={() => setPaused((p) => !p)}
-    >
-      <div
-        className="flex w-max gap-3 px-5 animate-marquee-slow"
-        style={{ animationPlayState: paused ? "paused" : "running" }}
-      >
-        {list.map((a: any, i: number) => (
-          <RelatedArticleCard key={`${a.id}-${i}`} article={a} compact />
-        ))}
-      </div>
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-background to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-background to-transparent" />
-    </div>
   );
 }

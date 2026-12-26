@@ -2,6 +2,7 @@ import { getCategoryDisplayName, type Article } from "@/lib/store";
 import { readableSummary, stripRichText } from "@/lib/seo";
 import { slugify } from "@/lib/deep-link";
 import { joinTableRows } from "@/lib/tableRows";
+import { isGenericLead, isQuestionPage, leadSentence } from "@/lib/noteClean";
 
 /**
  * Pure text/data helpers extracted from BlogPost.tsx: OCR/markdown cleanup,
@@ -43,11 +44,19 @@ export function shortenTitle(raw: string, max = 60): string {
   return `${t}${part}`;
 }
 
+/** The line under a note's title: its stored description when that says something, otherwise the first real sentence of the note. */
+export function articleLead(article: { meta_description?: string | null; content?: string | null; content_kind?: string | null }, max = 230): string {
+  const own = (article.meta_description || "").trim();
+  if (own.length >= 50 && !isGenericLead(own)) return decodeEntities(readableSummary(own, article.content, max));
+  if (isQuestionPage(article.content || "", article.content_kind || "")) return decodeEntities(readableSummary("", article.content, max));
+  return leadSentence(article.content || "", max) || decodeEntities(readableSummary("", article.content, max));
+}
+
 export function cleanMetaDescription(article: Article): string {
   const title = decodeEntities(stripRichText(article.title || "")).replace(/\s+/g, " ").trim();
   const cat = article.category ? article.category.replace(/^Year\s*\d+:\s*/i, "").trim() : "";
   // the stored description if it is clean prose, otherwise the first real sentences of the note (never "### SECTION A", page numbers or table rows)
-  let desc = decodeEntities(readableSummary(article.meta_description, article.content, 170)).replace(/\s*[-–—]{2,}\s*/g, " — ").trim();
+  let desc = articleLead(article, 170).replace(/\s*[-–—]{2,}\s*/g, " — ").trim();
   if (title && desc.toLowerCase().startsWith(title.toLowerCase())) {
     desc = desc.slice(title.length).replace(/^\s*[|:;,.–—-]+\s*/, "").trim();
   }
@@ -422,7 +431,10 @@ export function dropEmptySections(lines: string[]): string[] {
     if (/^#{1,6}\s/.test(t)) {
       let j = i + 1;
       let hasBody = false;
-      while (j < lines.length && !/^#{1,6}\s/.test(lines[j].trim())) {
+      const depth = t.match(/^#+/)![0].length;
+      while (j < lines.length) {
+        const sub = lines[j].trim().match(/^(#{1,6})\s/);
+        if (sub) { hasBody = sub[1].length > depth; break; } // a heading with its own sub-headings is not empty
         const b = lines[j].trim();
         if (b && !isOcrNoiseLine(b)) { hasBody = true; break; }
         j++;
@@ -775,7 +787,7 @@ export function preprocessContent(raw: string): string {
     if (/^-\s*$/.test(t)) continue;
     if (/^[-*_]{3,}$/.test(t)) { out.push(""); continue; }
     if (/^\d+$/.test(t)) continue;
-    if (/^-?\s*.+\s\d+\.$/.test(t) && !/^(?:Question|Q)\s*\d+/i.test(t) && !t.includes("→") && !t.startsWith("|")) continue;
+    if (/^-?\s*(?:page|slide|pg\.?)\s\d+\.$/i.test(t)) continue; // (this used to drop every line that ended in a number, such as "The normal pH is 7.")
 
     if (/^#{1,6}\s*/.test(t)) {
       const hashes = t.match(/^#{1,6}/)?.[0] || "##";
@@ -903,7 +915,7 @@ export function preprocessContent(raw: string): string {
       }
     }
 
-    out.push(t);
+    out.push(/^ {2,}[-*] /.test(rawLine) && t.startsWith("- ") ? `    ${t}` : t); // a point under a point keeps its place
   }
 
   return dropEmptySections(out).join("\n");

@@ -1,0 +1,615 @@
+// Every note, old or new, passes through here before anyone reads it. It takes out what a slide deck or a scan leaves behind
+// (team credits, folder paths, slide numbers, odd bullet symbols, broken lines) and gives the text real headings, lists and paragraphs.
+// It never changes the medicine: words are only removed when the whole line is not study material.
+// Used by the page, the search-engine copy and the publishing checks, so all three show the same text.
+
+const SYMBOL_FONT = { "\uf061": "α", "\uf062": "β", "\uf067": "γ", "\uf064": "δ", "\uf06d": "μ", "\uf0b0": "°", "\uf0b1": "±", "\uf0a3": "≤", "\uf0b3": "≥", "\uf0ad": "↑", "\uf0af": "↓", "\uf0ae": "→", "\uf0ac": "←", "\uf0e0": "→", "\uf0e8": "→", "\uf0de": "→", "\uf0dd": "↑", "\uf0df": "↓", "\uf0db": "↔" };
+const TOP_BULLET = "[●•■▪◆❖➔➢➤►▶⚫✓✔❏❑□◬⇨☞◼⬛\\ue000-\\uf8ff]";
+const SUB_BULLET = "[○◦▫◇◯⚬]";
+// letters that a symbol font or a scan leaves where a bullet was
+const FAKE_BULLET = /^(?:[üØ§¥©€¢»›‹¤¨]|o(?=\s+[A-Z]))\s+(?=[A-Za-z(“"])/;
+
+const ACRONYMS = new Set("UNAIDS HAART IMED ENT CNS CSF PNS CVS GIT RS RBC WBC RBCS WBCS CBC FBC LFT LFTS UEC TB MDR XDR HIV AIDS ART ARV ARVS DNA RNA MRNA PCR ECG EKG EEG EMG CT MRI PET ICU ITP TTP HUS DIC AML ALL CML CLL MDS GVHD G6PD COPD ARDS DKA HHS SLE JIA RA OA IBD IBS UC GERD GORD PUD HCC HAV HBV HCV HDV HEV UTI UTIS URTI LRTI AKI ARF CKD ESRD GFR GN NS ABG DVT PE MI ACS CHF CCF HF AF VT VF SVT VSD ASD PDA TOF TGA AVSD RHD VHD MVP IE BP HR SBP DBP IV IM SC PO NG ORS ORT SAM MAM MUAC BMI WHO IMCI KEPI EPI BCG OPV IPV DPT MMR RSV EBV CMV HSV VZV HPV STI STIS STD STDS PID NSAID NSAIDS ACE ARB ARBS SSRI DMARD DMARDS ANA ANCA RF CRP ESR INR PT PTT APTT LP ICP CPP GCS SOL GBS MS ALS TIA CVA SAH SDH EDH TSH T3 T4 PTH ADH SIADH ACTH GH LH FSH HCG DM T1DM T2DM MODY OGTT HBA1C BMD PTB EPTB PCP OI OIS ROM IUGR SGA LGA PROM NEC RDS HIE NICU TPN MCQ MCQS SAQ SAQS LAQ LAQS OSCE CAT USA UK MKU MBCHB ABO RH AP PA XR CXR AXR US ERCP MRCP PTC CBD OGD SIRS SOFA QSOFA VHF CPPD CPD COVID SARS EASS WASS ATI TIN ATN PPE LGL KDIGO NYHA GINA GOLD AHA II III IV VI VII VIII IX XI XII XIII XIV".split(" "));
+
+const isBlank = (l) => l.trim() === "";
+const bare = (l) => l.replace(/^\s*>+\s*(?=[A-Za-z*])/, "").replace(/\*+|_{2,}|^#+\s*|`/g, " ").replace(/^\s*[-+]\s+/, "").replace(/\s+/g, " ").trim();
+const words = (s) => s.split(/\s+/).filter(Boolean).length;
+const isItem = (l) => /^\s*(?:[-*+]|\d{1,2}[.)])\s+\S/.test(l);
+const isHeading = (l) => /^#{1,6}\s/.test(l);
+const isFixed = (l) => /^\s*(?:\||!\[|```|>\s*[A-Za-z*"“]|\[\/?locked|<\/?[a-z])/i.test(l);
+const isOption = (l) => /^\s*\(?[A-Ea-e][.)]\s*\S/.test(l);
+const isTable = (l) => /^\s*\|/.test(l);
+
+/**
+ * "NORMAL CSF FINDINGS" -> "Normal CSF findings". `known` holds the short forms and names this note itself uses in ordinary sentences.
+ * @param {string} text
+ * @param {Map<string, string>} [known]
+ */
+export function calmCaps(text, known) {
+  const letters = text.replace(/[^A-Za-z]/g, "");
+  if (/^DEFN?\.?$/.test(text.trim())) return "Definition";
+  if (letters.length < 5) return text;
+  // small words in brackets do not make a shouted title calm: "SIRS(systemic inflammatory response)" is left alone, "MITRAL STENOSIS cont" is not a case here
+  if (letters !== letters.toUpperCase() && !(letters.length >= 10 && (letters.match(/[a-z]/g) ?? []).length <= 1)) return text;
+  let first = true;
+  return text.replace(/\d*[A-Za-z][A-Za-z0-9'’]*/g, (w) => {
+    const seen = known?.get(w.toUpperCase());
+    const keep = ACRONYMS.has(w) || (w.length > 1 && w.length <= 5 && !/[AEIOUY]/.test(w)) || /[A-Z]\d/.test(w) || w !== w.toUpperCase();
+    // plural short forms keep a small s: "LFTS" is LFTs; "5TH" is 5th
+    const out = seen ?? (/^\d+(?:ST|ND|RD|TH)$/.test(w) ? w.toLowerCase() : keep ? (w.length > 2 && w.endsWith("S") && ACRONYMS.has(w.slice(0, -1)) ? `${w.slice(0, -1)}s` : w) : w.toLowerCase());
+    const shown = first && out === out.toLowerCase() ? out[0].toUpperCase() + out.slice(1) : out;
+    first = false;
+    return shown;
+  });
+}
+
+/** Short forms (HAART) and names (Crohn) the note writes in the middle of ordinary sentences: a calmed title keeps them as they are. */
+function knownWords(text) {
+  const count = new Map();
+  for (const line of text.split("\n")) {
+    if (!/[a-z]{3}.*[a-z]{3}/.test(line) || line.length < 25) continue;
+    for (const m of line.slice(0, 1200).matchAll(/[a-z,(] ?\(?([A-Z][A-Za-z0-9’']{1,14})\b|\b[a-z]{3,}\b/g)) {
+      const w = m[1] ?? m[0], up = w.toUpperCase();
+      const kind = w === up ? "caps" : w[0] === w[0].toUpperCase() ? "name" : "low";
+      const c = count.get(up) ?? { caps: 0, name: 0, low: 0, as: w };
+      c[kind]++;
+      if (kind !== "low") c.as = w;
+      count.set(up, c);
+    }
+  }
+  const known = new Map();
+  for (const [up, c] of count) {
+    if (c.low) known.set(up, up.toLowerCase());
+    else if (c.caps >= 2 && c.caps > c.name && up.length <= 7) known.set(up, up);
+    else if (c.name >= 2 && c.name > c.caps) known.set(up, c.as);
+  }
+  for (const a of ACRONYMS) if (known.get(a) === a.toLowerCase() && a.length < 5 && !/^(?:ALL|ART|CAT|RA|US|SAM|PET|SOL|AP|PA|PO|ACE|GOLD)$/.test(a)) known.delete(a);
+  return known;
+}
+
+const SUP = { 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹", "+": "⁺", "-": "⁻", n: "ⁿ" };
+const SUBS = { 0: "₀", 1: "₁", 2: "₂", 3: "₃", 4: "₄", 5: "₅", 6: "₆", 7: "₇", 8: "₈", 9: "₉", "+": "₊", "-": "₋" };
+const TEX = { alpha: "α", beta: "β", gamma: "γ", delta: "δ", Delta: "Δ", mu: "μ", pi: "π", sigma: "σ", Sigma: "Σ", lambda: "λ", theta: "θ", omega: "ω", kappa: "κ", epsilon: "ε", chi: "χ", rho: "ρ", tau: "τ", eta: "η", times: "×", cdot: "·", div: "÷", pm: "±", geq: "≥", ge: "≥", leq: "≤", le: "≤", neq: "≠", approx: "≈", sim: "~", rightarrow: "→", to: "→", leftarrow: "←", uparrow: "↑", downarrow: "↓", leftrightarrow: "↔", rightleftharpoons: "⇌", Rightarrow: "→", infty: "∞", degree: "°", circ: "°", sum: "Σ", percent: "%" };
+
+/** $\frac{140 - age}{72}$ is how a formula is typed for a printer; a reader needs (140 - age) / 72. */
+function plainFormula(tex) {
+  let t = tex;
+  for (let i = 0; i < 4; i++) {
+    t = t.replace(/\\(?:text|mathrm|mathbf|mathit|operatorname|ce|textbf)\s*\{([^{}]*)\}/g, "$1")
+      .replace(/\\(?:bar|overline)\s*\{?([A-Za-z])\}?/g, "$1\u0304")
+      .replace(/\\d?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, (_, a, b) => `${/[\s+\-−]/.test(a.trim()) ? `(${a.trim()})` : a.trim()} / ${/[\s+\-−*×]/.test(b.trim()) ? `(${b.trim()})` : b.trim()}`)
+      .replace(/\\sqrt\s*\{([^{}]*)\}/g, "√($1)")
+      .replace(/\^\s*\{?\\circ\s*('?)\}?/g, "°$1")
+      .replace(/\\([A-Za-z]+)(?![A-Za-z])/g, (m, name) => TEX[name] ?? (/^(?:left|right|displaystyle|quad|qquad|limits)$/.test(name) ? " " : m))
+      .replace(/([\^_])(?:\{([^{}]*)\}|([0-9+\-A-Za-z]))/g, (m, mark, a, b) => {
+        const body = a ?? b, map = mark === "^" ? SUP : SUBS;
+        return [...body].every((ch) => map[ch]) ? [...body].map((ch) => map[ch]).join("") : a === undefined ? (mark === "^" ? m : body) : mark === "^" ? `^${/^[A-Za-z]{1,3}$/.test(body) ? body : `(${body})`}` : ` ${body}`;
+      });
+  }
+  return t.replace(/\\[,;:! ]/g, " ").replace(/\\%/g, "%").replace(/[{}]/g, "").replace(/\s{2,}/g, " ").trim();
+}
+
+const AR = "\\u0600-\\u06ff\\u0750-\\u077f\\ufb50-\\ufdff\\ufe70-\\ufefc";
+
+function cleanCharacters(raw) {
+  let t = String(raw ?? "").replace(/\r\n?/g, "\n");
+  // one PDF font wrote every letter 29 places too low and the space as code 3: "'RVHV\x03DUH" is "Doses are"
+  // eslint-disable-next-line no-control-regex
+  if (t.includes("\u0003")) t = t.replace(/[\u0003!-~]*\u0003[\u0003!-~]*/g, (run) => run.replace(/\\n/g, "\n").replace(/[\u0003-b]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 29)));
+  return t
+    // a PDF that lost its "ti" letter pair: "infec�ons"
+    .replace(/(^|[A-Za-z])\ufffd(?=[a-z])/gm, "$1ti")
+    .replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff\u00ad\ufffd]/g, "")
+    // a handwriting font whose letters cannot be read back
+    .replace(/[\u{f0000}-\u{10ffff}]/gu, "")
+    // eslint-disable-next-line no-control-regex
+    .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u0080-\u009f]/g, "")
+    .replace(/[\u00a0\u2000-\u200a\u202f\u3000]|&nbsp;/g, " ")
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+    .replace(/<\/?(?:b|i|u|em|strong|span|font)(?:\s[^<>]*)?>/gi, "")
+    // a side remark in Arabic from the students who made the slides
+    .replace(new RegExp(`[${AR}](?:[${AR}\\s،؟]*[${AR}،؟])?`, "g"), " ")
+    // a typed "\n": a new line before an item or an option, otherwise only the end of a line on the slide
+    .replace(/(?:\\r)?\\n(?!(?:eq|abla)\b)\s*(?=(?:[-*•●○▪]|\d{1,2}[.)]|\(?[A-Ea-e][.)])\s|#{1,6} |\*{0,2}(?:Answer|Explanation|Question)\b|\\n|\n|$)/g, "\n")
+    .replace(/(?:\\r)?\\n(?!(?:eq|abla)\b)/g, " ")
+    .replace(/\$\$?([^$\n]{1,300}?)\$\$?/g, (m, f) => (/\\[A-Za-z]|[\^_]/.test(f) && !/^\s*\d[\d,. ]*(?:million|per|and)\b/.test(f) ? plainFormula(f) : m));
+}
+
+// Lines that are about the slides, not about medicine.
+const JUNK = [
+  /^collections?\s*:/i,
+  /^(?:mbchb\s+)?year\s+(?:\d|one|two|three|four|five|six)\s*[·•|–—-]\s*[A-Za-z][A-Za-z &,·]{2,60}$/i,
+  /\bcolou?rs?\s+(?:index|guide|code)\s*[:：|]/i,
+  /^\W*(?:colou?rs?\s+(?:index|guide|code))\W*$/i,
+  /\bediting\s+file\b/i,
+  /share your notes?|shared? notes?\s*(?:[|\]]|$)/i,
+  /^\W*(?:important|notes|extra|slides)(?:\W+(?:important|notes|extra|slides|book|females?|males?|doctor['’]?s notes?|original text|text ?book|golden notes?|editing file)){2,}\W*$/i,
+  /^(?:this lecture was\s+)?(?:done|edited|revised|reviewed|prepared|presented|made|written|compiled|corrected|designed|facilitated|summari[sz]ed|collected)(?:\s*(?:and|&|\/|also)\s*\w*)?\s+by\s*(?::.{0,160})?$/i,
+  /^(?:[Dd]one|[Ee]dited|[Rr]evised|[Rr]eviewed|[Pp]repared|[Pp]resented|[Cc]ompiled|[Cc]orrected|[Ff]acilitated)(?:\s*(?:and|&|\/)\s*\w+)?\s+[Bb]y\s*:?\s*(?:(?:Dr|Prof|Mr|Mrs|Ms)\.?\s+)?[A-Z][\w'’-]+(?:[ ,&-]+(?:and\s+)?[A-Z][\w'’-]+){0,10}\s*\.?$/,
+  /^(?:females?|males?)\s+(?:co-?)?leaders?\b.{0,60}$/i,
+  /^(?:team[’']?s?\s*[-–]?\s*(?:sub\s*-?\s*)?(?:leaders?|members?)|sub\s*-?\s*leaders?|leaders?|note\s*takers?|group members|presenters?|lecturers?|facilitators?|moderators?|supervisors?)\s*(?:[:：].{0,160})?$/i,
+  /^(?:medicine|surgery|pediatrics?|paediatrics?)\s*\d{3}\s*team\b.{0,40}$/i,
+  /^\d{3}\s*(?:medicine|surgery|pediatrics?|paediatrics?)\s*team.{0,60}$/i,
+  /^(?:from\s+)?\d{3}\s*(?:slides?|team|medicine team)?\s*(?:(?:[+&,]|and)\s*\d{3}\s*)*(?:slides?|teams?|medicine team|notes?)(?:\s+(?:and|&)\s+notes?)?\.?(?:\s*(?:for )?further reading:?\s*here)?$/i,
+  /^\d{3}\s*slides?\b.{0,20}\bteams?\b.{0,80}$/i,
+  /^(?:medicine|surgery)\s*team\s*work?$/i,
+  /^(?:resources?|references?)\s*:?\s*(?:doctor[’']?s?[’']?\s*slides?.{0,80})?$/i,
+  /^(?:from\s+)?(?:doctor[’']?s?[’']?|dr\.?[’']?s?|lecture)\s*(?:slides?|notes?)(?:\s*(?:\+|&|and|,)\s*(?:slides?|notes?))?[\s.\]]*$/i,
+  /^slides?\.?$/i, /^(?:found )?in (?:girls|boys)[’'] slides?$/i, /^(?:girls|boys|females?|males?)[’']?\s*slides?(?:\s*\d+)?$/i, /^found in (?:girls|boys)[’'] slides$/i,
+  /^(?:the )?doctor didn[’']t go through/i,
+  /don[’']t have time to study this lecture/i, /^send us your feedback/i, /^for (?:any )?(?:mistakes?|suggestions?|feedback)\b.{0,90}@/i,
+  /^(?:slides?|pages?)\s*(?:no\.?|number)?\s*\d+(?:\s*(?:of|\/|-)\s*\d+)?\s*[.:]?$/i,
+  /^\d+\s*(?:doctor'?s?\s+)?slides?\.?$/i,
+  /^(?:page|mbchb|mbcb|mbchb\s+[ivx\d]+|(?:year|yr)\s*[-:]?\s*[ivx\d]+|imed,? mbchb [ivx\d]+|mku)\s*:?$/i,
+  /^section\s+\d+\s+of\s+\d+$/i,
+  /^(?:thank\s*(?:s|you)|thanks?|the end|end|any questions?|questions?\s*[?]+|questions?\s*[/&]\s*comments?\s*\??)(?:\s+(?:very much|so much|for (?:listening|your attention)|all))*\s*[.!?…]*$/i,
+  /^all\s+\d+\s+source\s+pages\b/i,
+  /^complete\s+review\s+bank\b/i,
+  /^this complete .+ is split into \d+ parts?\b/i,
+  /^(?:programme|program|level|unit code|course code)\s*:\s*.{0,90}$/i,
+  /^file type\s*:.{0,60}$/i,
+  /\b[A-Z]{2,6}\/\d{4}\/\d{3,}\b/,
+  /^(?:[Bb][Yy]:?\s+)?(?:D[Rr]|P[Rr][Oo][Ff](?:essor|ESSOR)?|M[Rr]|M[Rr]?[Ss]|Sr)(?:\.\s*|\s+)[A-Z][\w.'’-]*(?:\s+[A-Z][\w.'’-]*){0,4}\s*[.,]?$/,
+  /^(?:consultant|senior|specialist)\s+(?:physician|p(?:a)?ediatrician|surgeon|lecturer|nephrologist|cardiologist|neurologist|gastroenterologist|obstetrician)(?:\s*[,&/].{0,60})?$/i,
+  /^(?:lecturer|tutorial fellow|registrar)\b.{0,50}$/i,
+  /^(?:mount kenya university|mku|university of nairobi|kenyatta university|moi university|school of medicine|college of health sciences|department of [a-z &]+)\s*[.,]?$/i,
+  /^(?:https?:\/\/|www\.)\S+$/i,
+  /(?:t\.me\/|chat\.whatsapp|telegram (?:channel|group)|whatsapp group)/i,
+  /^\S+@\S+\.\w+$/,
+  /^©\s*(?:copyright\s*)?(?:\d{4}|[A-Z][a-z]+ [A-Z]).{0,110}(?:\b(?:19|20)\d{2}\b|initiative|foundation|society|available from|rights).{0,60}$/i,
+  /^(?:awaiting edit|unpublished|draft|untitled|click to (?:add|edit).*|lorem ipsum.*|image|picture|diagram|figure)\s*[.…]*$/i,
+  /^(?:cont(?:inued|inuation|['’]?d|\.{1,3})?|ct['’]?d|ct)\s*[.…:]*$/i,
+  /^[.…·•\-–—_=~*|,:;'"/\\()[\]{}<>+?!\s]+$/,
+];
+// These names and headings are normal at the top of an exam paper, so papers keep them.
+const PAPER_JUNK = [JUNK[0], /^section\s+\d+\s+of\s+\d+$/i, /\bediting\s+file\b/i, /^all\s+\d+\s+source\s+pages\b/i, /^complete\s+review\s+bank\b/i, /^this complete .+ is split into \d+ parts?\b/i, /^(?:slide|page)\s*\d+\s*(?:of\s*\d+)?$/i, /^(?:thank\s*you|the end|good luck)\s*[.!]*$/i, /(?:t\.me\/|chat\.whatsapp)/i, /^©\s*(?:copyright\s*)?(?:\d{4}|[A-Z][a-z]+ [A-Z]).{0,110}(?:\b(?:19|20)\d{2}\b|initiative|foundation|society|available from|rights).{0,60}$/i];
+
+/** True when a line says nothing a student could learn. */
+export function isJunkLine(line, paper = false) {
+  if (/^\s*(?:\||!\[|```|\[\/?locked|---\s*$)/i.test(line)) return false;
+  const t = bare(line);
+  if (!t) return line.trim() !== "" && !/^#+$/.test(line.trim());
+  if (t.length > 220) return false;
+  return (paper ? PAPER_JUNK : JUNK).some((re) => re.test(t));
+}
+
+const TOP_RE = new RegExp(`^(?:[-*]\\s+)?${TOP_BULLET}\\s*(?=\\S)`, "u"), SUB_RE = new RegExp(`^(?:[-*]\\s+)?${SUB_BULLET}\\s*(?=\\S)`, "u");
+const ALONE_BULLET = new RegExp(`^\\s*(?:${TOP_BULLET}|${SUB_BULLET}|[-–—])\\s*$`, "u");
+const INLINE_BULLET = new RegExp(`\\s*(?=[●■❖➢⚫➔]\\s*\\S)|\\s*(?=•\\s*[A-Za-z(“"‘])`, "u");
+
+function bullets(line) {
+  const at = line.match(/^\s*/)[0];
+  let t = line.slice(at.length);
+  if (TOP_RE.test(t)) t = "- " + t.replace(TOP_RE, "").replace(/^[-–]\s+/, "");
+  else if (SUB_RE.test(t)) return "    - " + t.replace(SUB_RE, "");
+  else if (FAKE_BULLET.test(t)) t = "- " + t.replace(FAKE_BULLET, "");
+  else if (/^[-–—][A-Za-z(“"]/.test(t)) t = "- " + t.slice(1);
+  else if (/^[-–—]\d+(?:\.\d+)?\s*(?:%|to\b|-\d)/.test(t)) t = "- " + t.slice(1);
+  else if (/^[–—]\s+\S/.test(t)) t = "- " + t.replace(/^[–—]\s+/, "");
+  else if (/^\d{1,2}-\s*[A-Z]/.test(t)) t = t.replace(/^(\d{1,2})-\s*/, "$1. ");
+  else if (/^\d{1,2}\.[A-Z][a-z]/.test(t)) t = t.replace(/^(\d{1,2})\./, "$1. ");
+  else if (/^[><≥≤]\s*\d/.test(t)) t = "- " + t; // "> 20 kg: 20 ml/kg" is a value, not a quotation
+  else return line.replace(/^\s*[★⭐☆]+\s*/u, "");
+  return at.length > 3 && t.startsWith("- ") ? "    " + t : t;
+}
+
+const plainRun = (l) => !isBlank(l) && !isItem(l) && !isHeading(l) && !isFixed(l) && !isOption(l);
+const JOINER = /(?:[,/–]|\b(?:and|or|of|the|with|by|to|in|for|from|a|an|is|are|as|than|which|that|into|be|on|at|was|were|has|have|may|can|if|when|not|causing|due))$/i;
+const openBracket = (s) => (s.match(/\(/g) ?? []).length > (s.match(/\)/g) ?? []).length;
+
+/** A line the page cut in half is joined to the half before it. In slides a new line is a new point, so only clear cuts are joined there. */
+function joinBroken(lines, wrapped) {
+  const out = [];
+  let gap = false;
+  for (const l of lines) {
+    if (isBlank(l)) { gap = true; out.push(l); continue; }
+    let at = out.length - 1;
+    while (at >= 0 && isBlank(out[at])) at--;
+    const prev = at >= 0 ? out[at] : undefined;
+    const inBracket = prev !== undefined && /^\s*\d+\)/.test(l) && openBracket(prev.slice(-160));
+    if (prev !== undefined && prev.length < 1500 && !isHeading(prev) && !isFixed(prev) && (plainRun(l) || inBracket)) {
+      const p = prev.trimEnd(), t = l.trim(), tail = p.slice(-200);
+      const cut = !/[.!?:;]\*{0,2}$/.test(p);
+      const low = /^[a-z(,;]/.test(t) && !/^[a-z]?[A-Z]/.test(t), hang = JOINER.test(tail) || openBracket(tail);
+      const joins = gap ? cut && low && hang && p.length > 24
+        : wrapped ? cut && (low || hang || (p.length >= 78 && t.length > 2)) && !(p.length < 24 && !low)
+          : cut && hang && (low || /(?:[,/–]|\b(?:and|or|of|the|with|by))$/i.test(tail)) && t.length > 2;
+      if (joins) {
+        out.length = at + 1;
+        out[at] = `${p} ${t}`;
+        gap = false;
+        continue;
+      }
+    }
+    gap = false;
+    out.push(l);
+  }
+  return out;
+}
+
+const looksLikeTitle = (t) => t.length >= 3 && t.length <= 90 && words(t) <= 12 && !/[,;]$/.test(t) && !/[.!?]\s+\S/.test(t.replace(/\b(?:vs|Dr|St|No|e\.g|i\.e)\./gi, "")) && (!/[.!?]$/.test(t) || words(t) <= 5) && !/^[-–—(<>≤≥+]/.test(t) && !/^[a-z](?![A-Z])/.test(t) && !/^\d+(?:[.,]\d+)?\s*(?:%|mg|ml|g|kg|mmol|cm|mm|l|\/|-|–|days?|weeks?|months?|years?)\b/i.test(t) && !isItem(t) && !isFixed(t) && !isOption(t) && !/[→=|]/.test(t) && /[A-Za-z]{3}/.test(t);
+const squash = (a) => a.toLowerCase().replace(/[^a-z0-9]/g, "");
+const sameWords = (a, b) => squash(a) === squash(b) || squash(a).replace(/s$/, "") === squash(b).replace(/s$/, "");
+const CONT = /\s*[-–—(]*\s*\b(?:cont(?:inued|inuation|['’]?d|\.{1,3}|…)?|ct['’]?d)\b[\s.)…]*$/i;
+const numbersOf = (t) => (t.match(/\d+(?:[.,]\d+)?/g) ?? []).length;
+
+function asTitle(text, known) {
+  const t = bare(text).replace(/[\s.:–—-]+$/, "").replace(CONT, "").replace(/^(?:ct|cont)[.’']?d?\.?\s*(?=[A-Z])/i, "").replace(/^\d{1,2}[.)]\s*(?=[A-Za-z])/, "").replace(/([A-Za-z])\((?=[A-Za-z])/g, "$1 (").replace(/[\s:–—-]+$/, "").trim();
+  const calm = calmCaps(t, known);
+  return calm ? calm[0].toUpperCase() + calm.slice(1) : calm;
+}
+
+// Section names every medical note uses.
+const SECTION = /^(?:(?:lecture |learning )?objectives?|(?:lecture )?outline|introduction|overview|background|definitions?|epidemiology|incidence|prevalence|a?etiology|(?:a?etiology|causes?|risk factors) (?:and|&) (?:a?etiology|pathogenesis|pathophysiology|risk factors)|causes?|risk factors|predisposing factors|pathogenesis|pathophysiology|pathology|classification|types|stages|staging|grading|severity|clinical (?:features|presentation|manifestations?|findings|assessment|significance|picture|staging)|(?:signs?|symptoms?)(?:\s*(?:and|&)\s*(?:signs?|symptoms?))?|presentation|history|(?:physical |general )?examination|evaluation|investigations?|work ?-?up|diagnosis|diagnostic (?:criteria|tests?|approach|work ?-?up)|differential(?: diagnos[ie]s)?|laboratory (?:findings|tests?|studies|diagnosis|investigations)|imaging|radiology|management|treatment(?: options)?|therapy|supportive (?:care|treatment)|complications?|prognosis|prevention|control|follow[- ]?up|summary|conclusions?|indications?|contraindications?|side effects|adverse effects|mechanism of action|anatomy|physiology|functions?|morphology|life cycle|transmission|screening|monitoring|key points|references)$/i;
+
+/** The cover of a slide deck (who made it, colour guides) ends where the objectives or the first real section start. */
+function dropCover(lines) {
+  let seen = 0;
+  for (let i = 0; i < lines.length && seen < 26; i++) {
+    if (isBlank(lines[i])) continue;
+    seen++;
+    if (!/^(?:learning |lecture )?(?:objectives?|outlines?|introduction|definition|contents?)\b/i.test(bare(lines[i]).replace(/^[^A-Za-z]+/, ""))) continue;
+    return [...lines.slice(0, i).filter((l) => /^#\s/.test(l) || isFixed(l) || isItem(l) || words(bare(l)) > 12), "", ...lines.slice(i)];
+  }
+  return lines;
+}
+
+/** Splits lines into blocks at the empty lines. */
+function toBlocks(lines) {
+  const blocks = [];
+  let b = [];
+  for (const l of lines) { if (isBlank(l)) { if (b.length) blocks.push(b); b = []; } else b.push(l); }
+  if (b.length) blocks.push(b);
+  return blocks;
+}
+
+const LABEL = /^\**([A-Z][^.!?:]{1,80}?)\s*\**\s*:\s*\**$/;
+const TERM = /^([A-Z][A-Za-z0-9 ,&/()’'+-]{1,48}?)\s*:\s*(?=\S)|^([A-Z][A-Za-z ,&/()’']{1,48}?)\s[-–—]\s+(?=[A-Za-z])/;
+const SENTENCE = /[.!?)”"]$/;
+
+/** One block of loose lines becomes a paragraph when its lines are sentences, a list when they are points. */
+function shapeBlock(block, known) {
+  const out = [];
+  let part = [];
+  const flush = () => {
+    if (!part.length) return;
+    if (part.length === 1) out.push("", calmCaps(part[0], known), "");
+    else if (part.every((l) => l.length > 45 && SENTENCE.test(l)) && part.filter((l) => TERM.test(l)).length < 2) {
+      out.push("");
+      for (let k = 0; k < part.length; k += 3) out.push(part.slice(k, k + 3).join(" "), "");
+    } else {
+      out.push("");
+      const terms = part.filter((l) => TERM.test(l)).length >= 2;
+      for (const l of part) out.push(`- ${terms ? l.replace(TERM, (m, a, b) => (words(a ?? b) <= 6 ? `**${(a ?? b).trim()}:** ` : m)) : calmCaps(l, known)}`);
+      out.push("");
+    }
+    part = [];
+  };
+  for (const raw of block) {
+    const l = raw.trim();
+    if (!plainRun(raw)) {
+      if (part.length === 1 && isItem(raw) && looksLikeTitle(part[0]) && words(part[0]) <= 9 && numbersOf(part[0]) < 2) { const name = asTitle(part[0], known); part = []; out.push("", `### ${name}`, ""); }
+      flush(); out.push(raw); continue;
+    }
+    const label = l.match(LABEL);
+    if (label && words(label[1]) <= 12) {
+      flush();
+      const name = asTitle(label[1], known);
+      out.push("", SECTION.test(name) ? `### ${name}` : `**${name}:**`, "");
+    } else part.push(l);
+  }
+  flush();
+  return out;
+}
+
+/** The body of a slide or a page: single short lines that follow each other are the points of a list or the labels of a drawing. */
+function shapeBody(blocks, known, headings) {
+  const out = [];
+  let run = [];
+  const flush = () => {
+    if (run.length > 1) { out.push(""); run.forEach((l) => out.push(`- ${calmCaps(l, known)}`)); out.push(""); }
+    else if (run.length) out.push("", calmCaps(run[0], known), "");
+    run = [];
+  };
+  blocks.forEach((b, k) => {
+    const one = b.length === 1 && plainRun(b[0]) ? b[0].trim() : "";
+    const small = (x) => x && x.length === 1 && plainRun(x[0]) && words(x[0]) <= 9 && !/[.!?:]$/.test(x[0].trim());
+    if (one && headings && !LABEL.test(one) && looksLikeTitle(one) && words(one) <= 9 && numbersOf(one) < 2 && blocks[k + 1] && !small(blocks[k + 1]) && !run.length && !(small(blocks[k - 1]) && k > 0 && out[out.length - 1] !== "\u0001")) {
+      out.push("", `${SECTION.test(asTitle(one, known)) ? "##" : "###"} ${asTitle(one, known)}`, "");
+    } else if (small(b) && (small(blocks[k + 1]) || run.length)) run.push(one);
+    else { flush(); out.push(...shapeBlock(b, known)); }
+  });
+  flush();
+  return out;
+}
+
+/** A slide deck becomes a note: each slide's title is a heading, a slide without one carries on the last section. */
+function fromSlides(lines, title, known) {
+  const slides = [[]];
+  for (const l of lines) {
+    const m = l.match(/^#{1,4}\s*(?:slide|page)\s+\d+\s*[:.–-]?\s*(.*)$/i);
+    if (m) slides.push(m[1].trim() ? [m[1].trim(), ""] : []);
+    else slides[slides.length - 1].push(l);
+  }
+  const preface = slides.shift();
+  const parsed = slides.map((s) => toBlocks(s.filter((l) => !isFixed(l) || isTable(l))));
+  const pictures = slides.map((s) => s.filter((l) => isFixed(l) && !isTable(l)));
+  const titleBlock = (b) => b && b.length === 1 && plainRun(b[0]) && looksLikeTitle(b[0].trim()) && numbersOf(b[0]) < 3;
+  // many decks store the title box last
+  let head = 0, tail = 0;
+  for (const p of parsed) { if (p.length < 2) continue; const a = titleBlock(p[0]), z = titleBlock(p[p.length - 1]); if (a && !z) head++; else if (z && !a) tail++; }
+  const out = [...preface];
+  let last = "", before = "";
+  parsed.forEach((blocks, k) => {
+    // the cover: a name, a date, a department
+    if (k === 0 && parsed.length > 3 && blocks.flat().every((l) => !isItem(l) && words(l) <= 12 && !/[.;]\s*$/.test(l.trim()))) blocks = [];
+    const text = squash(blocks.flat().join(" "));
+    if (text.length > 80 && text === before) blocks = [];
+    if (text) before = text;
+    let name = "";
+    const first = titleBlock(blocks[0]), end = blocks.length > 1 && titleBlock(blocks[blocks.length - 1]);
+    if (end && (!first || (tail > head * 1.5 && words(blocks[0][0]) > 0))) name = blocks.pop()[0];
+    else if (first) name = blocks.shift()[0];
+    else if (blocks[0]?.length > 1 && plainRun(blocks[0][0]) && looksLikeTitle(blocks[0][0].trim()) && words(blocks[0][0]) <= 6 && (SECTION.test(asTitle(blocks[0][0], known)) || blocks[0][0] === blocks[0][0].toUpperCase())) { name = blocks[0][0]; blocks[0] = blocks[0].slice(1); }
+    const heading = name ? asTitle(name, known) : "";
+    const body = [...pictures[k], "", ...shapeBody(blocks, known, false)];
+    if (heading.length > 2 && !sameWords(heading, last) && !sameWords(heading, title)) { out.push("", `## ${heading}`, ""); last = heading; }
+    out.push("", ...body, "");
+  });
+  return out;
+}
+
+/** Text copied from a PDF: titles stand alone or end in a colon, bullets are already marked. */
+function fromPages(lines, title, known) {
+  const out = [];
+  let last = "";
+  const say = (level, name) => {
+    const h = asTitle(name, known);
+    if (h.length < 3) return;
+    if (!sameWords(h, last) && !sameWords(h, title)) { out.push("", `${level} ${h}`, ""); last = h; }
+  };
+  const text = (i, step) => { let j = i + step; while (j >= 0 && j < lines.length && isBlank(lines[j])) j += step; return lines[j] ?? ""; };
+  const pass = [];
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i], t = l.trim();
+    // "- Causes:" with points under it is a label, not a point
+    const item = l.match(/^- \**([A-Z][^:]{1,60}?)\**\s*:\**$/);
+    if (item && isItem(lines[i + 1] ?? "")) { pass.push("", `${item[1].trim()}:`, ""); continue; }
+    // "Causes: - Up to 50% are idiopathic"
+    const led = plainRun(l) && t.match(/^([A-Z][A-Za-z &/()-]{2,44}):\s*-\s*(\S.*)$/);
+    if (led) { pass.push("", `${led[1]}:`, "", `- ${led[2]}`); continue; }
+    const numbered = t.match(/^\d{1,2}[.)]\s*([A-Z].*?):?$/)?.[1];
+    const no = Number(t.match(/^\d{1,2}/)?.[0]), nn = Number(text(i, 1).match(/^\s*(\d{1,2})[.)]/)?.[1] ?? -1), pn = Number(text(i, -1).match(/^\s*(\d{1,2})[.)]/)?.[1] ?? -1);
+    if (numbered && words(numbered) <= 9 && looksLikeTitle(numbered) && numbersOf(numbered) < 2 && text(i, 1) && nn !== no + 1 && pn !== no - 1) { pass.push("", `\u0002${numbered}`, ""); continue; }
+    pass.push(l);
+  }
+  const blocks = toBlocks(pass);
+  for (let k = 0; k < blocks.length; k++) {
+    const b = blocks[k], one = b.length === 1 ? b[0].trim() : "", next = blocks[k + 1];
+    if (one.startsWith("\u0002")) { say("##", one.slice(1)); continue; }
+    if (isHeading(one)) { out.push("", one, ""); last = one.replace(/^#+\s*/, ""); continue; }
+    const label = b[0].trim().match(LABEL);
+    if (label && plainRun(b[0]) && words(label[1]) <= 9 && (b.length > 1 || next)) {
+      const name = asTitle(label[1], known);
+      if (SECTION.test(name)) say("##", name); else out.push("", `**${name}:**`, "");
+      if (b.length > 1) out.push(...shapeBlock(b.slice(1), known));
+      continue;
+    }
+    const alone = (x) => x && x.length === 1 && !x[0].startsWith("\u0002") && plainRun(x[0]) && !LABEL.test(x[0].trim()) && looksLikeTitle(x[0].trim()) && words(x[0]) <= 8 && numbersOf(x[0]) < 2;
+    if (alone(b) && next && !(next.length === 1 && numbersOf(next[0]) > 2)) {
+      if (SECTION.test(asTitle(one, known)) || (!alone(next) && !alone(blocks[k - 1]))) { say("##", one); continue; }
+      // several short lines in a row are the labels of a lost drawing or table
+      const run = [];
+      while (k < blocks.length && alone(blocks[k]) && !SECTION.test(asTitle(blocks[k][0], known))) run.push(blocks[k++][0].trim());
+      k--;
+      if (run.length > 1 && blocks[k + 1] && !alone(blocks[k + 1]) && isItem(blocks[k + 1][0])) { const h = run.pop(); if (run.length > 1) out.push("", ...run.map((r) => `- ${calmCaps(r, known)}`), ""); else out.push("", calmCaps(run[0], known), ""); say("##", h); continue; }
+      if (run.length > 1) out.push("", ...run.map((r) => `- ${calmCaps(r, known)}`), ""); else out.push("", calmCaps(run[0], known), "");
+      continue;
+    }
+    out.push(...shapeBlock(b, known));
+  }
+  return out;
+}
+
+/** A heading with nothing under it is either a parent (the next one steps down a level) or the trace of a lost picture. */
+function settleHeadings(lines) {
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    const h = lines[i].match(/^(#{2,4})\s+(.*)$/);
+    if (!h) { out.push(lines[i]); continue; }
+    let j = i + 1;
+    while (j < lines.length && isBlank(lines[j])) j++;
+    const n = (lines[j] ?? "").match(/^(#{1,4})\s/);
+    if (j >= lines.length || (n && n[1].length <= h[1].length)) continue;
+    out.push(lines[i]);
+  }
+  return out;
+}
+
+/** Headings an old generator glued to the text around them. */
+function splitHeadings(t) {
+  return t
+    .replace(/^(#{1,6}[ \t]+[^\n]*?\S)[ \t]*(#{2,6}[ \t]+\S)/gm, "$1\n\n$2")
+    .replace(/^(#{1,6}[ \t]+[^\n]*?\S)[ \t]*(#{2,6}[ \t]+\S)/gm, "$1\n\n$2")
+    .replace(/^\s*[-*]\s+(#{2,4}\s+\S)/gm, "$1")
+    .replace(/^(#{1,6}[ \t][^\n]*?)[ \t]*-{3,}[ \t]*$/gm, "$1\n")
+    .replace(/^(#{1,6}[ \t][^\n!]*?)[ \t]*(!\[[^\]\n]*\]\([^)\n]+\))/gm, "$1\n\n$2\n")
+    .replace(/^(#{1,6}[ \t]+[^\n]{3,80}?[a-z)*])[-–][ \t]+(?=[A-Z*])/gm, "$1\n- ")
+    .replace(/^(#{1,6}[ \t]+[^\n]{2,90}?(?:[a-z)?]|[a-z)]\*\*))(["“]?[A-Z][a-z]*[ ,'’][^\n]{40,})$/gm, "$1\n\n$2")
+    .replace(/^(#{1,6}[ \t]+[^\n*]{3,90}?[A-Za-z)])(\*\*[A-Z0-9][^\n]*)$/gm, "$1\n\n$2")
+    .replace(/^(#{1,6}[ \t]+[^\n]{6,90}?)[ \t]*(\*\([^\n]{12,}\)\*)[ \t]*$/gm, "$1\n\n$2");
+}
+
+const QUESTION_KIND = /mcq|essay|paper|exam|question|bank|quiz|osce|spot/i;
+export function isQuestionPage(content, kind = "") {
+  if (QUESTION_KIND.test(kind)) return true;
+  // a note that ends with a few practice questions is still a note
+  const lines = String(content ?? "").replace(/\\n/g, " ").split("\n").filter((l) => l.trim());
+  const options = lines.filter((l) => /^\s*(?:[-*]\s+)?\(?[A-Ea-e][.)]\s*\S/.test(l)).length;
+  const answers = lines.filter((l) => /^\W*(?:Correct |Model )?Answers?\W*:/i.test(l)).length;
+  return (options >= 12 && options / lines.length > 0.3) || (answers >= 4 && answers / lines.length > 0.06);
+}
+const TOP_LINES = new RegExp(`^\\s*${TOP_BULLET}`, "gmu");
+/** Text lifted from slides or a scan, not written as an article. */
+export function isRawSlides(content) {
+  const c = String(content ?? "");
+  return /^\W*collection\s*:/im.test(c) || /^#{1,4}\s*slide\s+\d+\s*$/im.test(c) || (c.match(TOP_LINES) ?? []).length >= 5;
+}
+
+const PICTOGRAPH = /[\u{1F000}-\u{1FAFF}\u2600-\u26ff\u2702-\u2712\u2716-\u27bf\u2b50\u2b55\ufe0f\u20e3]/gu;
+
+/** An odd number of ** in a line leaves stars on the page: the one without a partner goes. */
+function pairStars(l) {
+  const n = (l.match(/\*\*/g) ?? []).length;
+  if (n % 2 === 0) return l;
+  const at = /^\s*(?:[-*]\s+|\d+[.)]\s+)?\*\*/.test(l) && n === 1 ? l.indexOf("**") : l.lastIndexOf("**");
+  return l.slice(0, at) + l.slice(at + 2);
+}
+
+const MISSPELT = [[/\bshedule/g, "schedule"], [/\bcirrosis/g, "cirrhosis"], [/\bacquried/gi, "acquired"], [/\bdevelopement/g, "development"], [/\breplacemnt/g, "replacement"]];
+
+/**
+ * "10. OSTEOPOROSIS PRESENTATION-1" -> "Osteoporosis", "L12-Malaria" -> "Malaria". Only file-name clutter goes.
+ * @param {string} title
+ */
+export function cleanNoteTitle(title) {
+  const t = String(title ?? "").replace(/^#+\s*/, "").replace(/\s+/g, " ").trim();
+  let c = t.replace(/\.(?:pptx?|pdf|docx?)\b/gi, "")
+    .replace(/^\d{1,2}(?:[.)]\s*|\s*-\s*|\s(?!(?:key|high|must|top|best|steps?|marks?|cases?|essays?|mcqs?|saqs?|questions?|[a-z]+ (?:mcqs?|questions?))\b))(?:[a-c]\)\s*)?(?=[A-Za-z]{2})|^\d[a-c]\s+(?=[A-Za-z])/, "")
+    .replace(/^(?:l|lecture\s?)\d{1,2}\s*-?\s*(?=[A-Za-z]{2})/i, "").replace(/^wk\s*\d+\s+/i, "");
+  const tail = /\s*(?:\((?:\d)\)|\b(?:mku\s+)?p[pt]t(?:\s+mku)?|\bmb\s?chb(?:\s+(?:iv|v|\d{4}))?|[\s-]presentation|\bfinal\s?\d{4}|\bngugi)\s*$|(?<name>[A-Za-z)])\s*-\s*\d(?:-\d)*$/i;
+  for (let i = 0; i < 4; i++) c = c.replace(tail, "$<name>");
+  c = c.replace(/([A-Za-z]{2,})\s*&\s*(?=[A-Za-z]{2})/g, "$1 & ").trim();
+  if (c.replace(/[^A-Za-z]/g, "").length < 2) c = t;
+  if (c === c.toUpperCase()) c = calmCaps(c);
+  for (const [wrong, right] of MISSPELT) c = c.replace(wrong, right);
+  return c && c[0].toUpperCase() + c.slice(1);
+}
+
+/**
+ * @param {string} content
+ * @param {{ title?: string, kind?: string }} [about]
+ */
+export function cleanNote(content, about = {}) {
+  const src = String(content ?? "");
+  if (!src.trim() || /<\/(?:p|h[1-6]|table|section|figure)>/i.test(src)) return src;
+  const { kind = "" } = about, title = cleanNoteTitle(about.title);
+  const paper = isQuestionPage(src, kind), raw = isRawSlides(src);
+  let t = cleanCharacters(src.replace(/<\/?div[^>]*>/gi, "\n").replace(/<br\s*\/?>/gi, (_, at) => (/^\s*\|/.test(src.slice(src.lastIndexOf("\n", at) + 1, at)) ? "; " : "\n")));
+  t = t.replace(/^(\s*)(https?:\/\/\S+\.(?:jpe?g|png|webp))\s*$/gim, "$1![Page of the original paper]($2)");
+
+  if (!paper) {
+    // an old generator printed the whole note twice: once broken under "Key Points", once properly under "Detailed Notes"
+    const cut = t.search(/^#{1,3}\s*Detailed Notes\s*(?:$|#)/im);
+    if (cut > 0 && /^\s*-\s+#{1,4}\s/m.test(t.slice(0, cut))) t = t.slice(cut).replace(/^#{1,3}\s*Detailed Notes\s*/i, "");
+  }
+  t = splitHeadings(t);
+  if (/[\uf000-\uf0ff]/.test(t)) t = t.replace(/[\uf000-\uf0ff]/g, (c, at) => (/(?:^|\n)\s*$/.test(t.slice(Math.max(0, at - 12), at)) ? c : SYMBOL_FONT[c] ?? " "));
+
+  let lines = t.split("\n").map((l) => l.replace(/[ \t]+$/, "")).filter((l) => /^#{1,4}\s*slide\s+\d+/i.test(l) || !isJunkLine(l, paper));
+  const known = knownWords(t);
+  if (paper) return finish(lines.map((l) => (raw ? bullets(l) : l)), known, true);
+
+  if (raw) {
+    const slides = /^#{1,4}\s*slide\s+\d+\s*$/im.test(t);
+    // a bullet on its own line belongs to the next line
+    for (let i = 0; i < lines.length; i++) {
+      if (!ALONE_BULLET.test(lines[i])) continue;
+      let j = i + 1; while (j < lines.length && isBlank(lines[j])) j++;
+      if (j < lines.length && plainRun(lines[j])) lines[j] = `- ${lines[j].trim()}`;
+      lines[i] = "";
+    }
+    // "Wilson's disease ● Less copper leaves the body": the label, then its points
+    lines = lines.flatMap((l) => (isFixed(l) ? [l] : l.split(INLINE_BULLET))).filter((l) => !/^\s*\d{1,3}\s*$/.test(l));
+    if (!slides) lines = dropCover(lines);
+    // words that lost the space between them when the slide was read: "PathophysiologyEarly changes"
+    lines = lines.map((l) => (isFixed(l) ? l : l.replace(/([a-z]{3,}|[a-z]\))(?=[A-Z][a-z]{3,})/g, (m, w, at) => (/(?:^|[^A-Za-z])(?:Mac|Mc|Fibro|Quanti|Cyber|You|Power|Whats|Stat|Medline|Ompath)$/.test(l.slice(Math.max(0, at - 1), at + w.length)) ? m : `${w} `)).replace(/\b(?:of|in|with|and|for|to|by)the\b/g, (m) => `${m.slice(0, -3)} the`)));
+    lines = joinBroken(lines.map((l) => (isFixed(l) || isHeading(l) ? l : bullets(l).replace(/^\s{1,3}(?=\S)/, "").replace(/(\S)[ \t]{2,}/g, "$1 "))), !slides);
+    lines = (slides ? fromSlides(lines, title, known) : fromPages(lines, title, known)).filter((l) => isBlank(l) || (!/^\s*[-*]\s*$/.test(l) && !isJunkLine(l)));
+    // deeper points only make sense under a point
+    let under = false;
+    lines = lines.map((l) => { if (isBlank(l)) return l; const deep = /^ {4}- /.test(l); const shown = deep && !under ? l.trim() : l; under = /^- /.test(l) || (deep && under); return shown; });
+    lines = settleHeadings(lines);
+    if (lines.filter((l) => /^##\s/.test(l)).length < 3) lines = lines.map((l) => l.replace(/^###\s/, "## "));
+  }
+  // the page already shows the title
+  if (raw && title) lines = lines.map((l) => (plainRun(l) && l.length < 90 && sameWords(l, title) ? "" : l));
+  const top = lines.findIndex((l) => !isBlank(l));
+  if (top >= 0 && /^#{1,2}\s/.test(lines[top]) && title && sameWords(lines[top].replace(/^#+\s*/, ""), title)) lines[top] = "";
+  return finish(lines, known, false);
+}
+
+function finish(lines, known, paper) {
+  let fence = false;
+  const shown = lines.map((l) => {
+    if (/^\s*```/.test(l)) { fence = !fence; return l; }
+    if (fence) return l;
+    if (isTable(l)) return paper ? l : l.replace(/\|\s*(?:✅|✔️?|✓)\s*(?=\|)/gu, "| Yes ").replace(/\|\s*(?:❌|✗|✖️?)\s*(?=\|)/gu, "| No ").replace(PICTOGRAPH, "");
+    const h = l.match(/^(#{1,6})\s+(.*)$/);
+    if (h) {
+      const text = calmCaps(h[2].replace(PICTOGRAPH, "").replace(/\*\*/g, "").replace(/\s*:$/, "").replace(/\s{2,}/g, " ").trim(), known);
+      if (!/[A-Za-z0-9]/.test(text)) return "";
+      // a heading that is really a sentence reads as one
+      if (!paper && ((words(text) > 16 && !/\?$/.test(text)) || (words(text) > 9 && /[a-z]\.$/.test(text)))) return `\n${text}\n`;
+      return `${h[1]} ${text}`;
+    }
+    let s = pairStars(l);
+    if (!paper) s = s.replace(PICTOGRAPH, "").replace(/^(\s*)[★☆]+\s*/, "$1").replace(/^(\s*)\*\*([^*]+)\*\*(:?)\s*$/, (_, at, body, colon) => `${at}**${calmCaps(body, known)}**${colon}`);
+    return s;
+  });
+  return shown.join("\n")
+    .replace(/(\*\*[^*\n]+?\*\*:|\*\*[^*\n]+?:\*\*)(?=[A-Za-z0-9(])/g, "$1 ")
+    .replace(/[ \t]+([,;])(?=\s)/g, "$1")
+    .replace(/\([ \t]+(?=\S)/g, "(").replace(/([^\s|])[ \t]+\)/g, "$1)")
+    .replace(/^([ ]*- .*)\n\n+(?=[ ]*- )/gm, "$1\n")
+    .replace(/^(#{1,6}\s.*)\n(?=\S)/gm, "$1\n\n")
+    .replace(/([^\n])\n(?=#{1,6}\s)/g, "$1\n\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim() + "\n";
+}
+
+const GENERIC_LEAD = /study notes:|structured coverage of|structured study notes|structured exam questions|organi[sz]ed questions, answers|study resource for|clear notes, key points|including the learning outcomes|^clinical revision guide covering|download the file|^year \d .{3,60}: (?:practice|saqs|laqs|mcqs)|full notes on|free study material|study notes(?: on .{0,60})? with key points|^(?:notes|study material|revision notes) (?:on|for)\b.{0,80}$|ompath\s?study/i;
+/** True when a stored description says nothing about the topic ("Full notes on OmpathStudy. Free study material..."). */
+export const isGenericLead = (text) => GENERIC_LEAD.test(String(text ?? ""));
+
+/**
+ * The first real sentence of a cleaned note, for the line under its title and for search results. Never a heading, an objective, a label or a question.
+ * @param {string} cleaned
+ */
+export function leadSentence(cleaned, max = 230) {
+  let skip = false, spare = "";
+  const topics = [];
+  for (const l of String(cleaned ?? "").split("\n")) {
+    const h = l.match(/^#{1,6}\s+(.*)$/);
+    if (h) { skip = /objectives?|outline|contents|references|key words|abbreviations/i.test(h[1]); if (!skip && /^##\s/.test(l)) topics.push(h[1].replace(/^\d+[.)]\s*/, "")); continue; }
+    if (skip || isBlank(l) || isFixed(l) || /^\s*>|^\s*\*\*[^*]+\*\*:?\s*$/.test(l)) continue;
+    const item = isItem(l), t = l.replace(/^\s*(?:[-*+]|\d{1,2}[.)])\s+/, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*+/g, "").replace(/\s+/g, " ").trim();
+    if (t.length < 50 || !/^[A-Z“"]/.test(t) || /[?:]$/.test(t) || isOption(t) || /^(?:by the end|at the end|describe|define|discuss|explain|list|outline|to (?:know|understand|describe)|answer|explanation|note|instructions|question|part \d|continuing|full guide|source|reference)\b/i.test(t) || numbersOf(t) > 6) continue;
+    let out = t;
+    if (t.length > max) { const cut = t.slice(0, max), end = cut.lastIndexOf(". "); out = end > 50 ? cut.slice(0, end + 1) : `${cut.replace(/[\s,;:(–-]+\S*$/, "")}…`; }
+    if (!/[.!…)”"]$/.test(out)) out += ".";
+    if (!item) return out;
+    spare ||= out;
+  }
+  if (spare) return spare;
+  return topics.length > 2 ? `Covers ${topics.slice(0, 4).map((x) => x.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())).join(", ")}.` : "";
+}
+
+/** What is still wrong with a cleaned note. New posts must come back empty before they are published. */
+export function noteFaults(content, about = {}) {
+  const c = cleanNote(content, about), paper = isQuestionPage(content, about.kind), faults = [];
+  const lines = c.split("\n").filter((l) => l.trim());
+  const count = (re) => (c.match(re) ?? []).length;
+  if (/<\/(?:p|h[1-6]|table)>/i.test(c)) return faults; // written as a web page, shown by its own renderer
+  if (count(/[\ue000-\uf8ff\ufffd]/g) || (String(content ?? "").match(/[\u{f0000}-\u{10ffff}]/gu) ?? []).length > 5) faults.push("symbols that do not show");
+  if (count(/\\n/g) > 2) faults.push("typed line breaks");
+  if (count(/^#{1,6}\s*$/gm)) faults.push("empty headings");
+  if (count(/\\(?:frac|text|mathrm|rightarrow|times)\b/g)) faults.push("formulas left as code");
+  if (!paper && c.length > 3000 && count(/^#{2,4}\s/gm) < 2) faults.push("no headings");
+  if (!paper && lines.some((l) => !/^\s*(?:\||!\[)/.test(l) && l.length > 1500)) faults.push("a wall of text");
+  if (!paper && words(c) < 60) faults.push("almost nothing to read");
+  const prose = c.replace(/!\[[^\]]*\]\([^)]*\)|\]\([^)]*\)|https?:\/\/\S+/g, " ");
+  const scan = (prose.match(/\b[a-z]+[A-Z][a-z]+[A-Z]\w*|\b[b-df-hj-np-tv-xz]{5,}\b|[A-Za-z][|¢€¥«»][A-Za-z]|[~^]{2,}/g) ?? []).length;
+  if (scan > 8 && scan / Math.max(1, words(prose)) > 0.006) faults.push("badly read scan");
+  return faults;
+}
