@@ -4,6 +4,14 @@ import { isJunkTopic } from "../src/lib/topicMeta.js";
 const BUILTIN_CASES = ["med-acs","med-aki","med-dka","med-gibleed","med-hf","med-malaria","med-mening","med-pe","med-stroke","med-tb","ob-aph","ob-ectopic","ob-labour","ob-pe","ob-pid","ob-pph","pd-asthma","pd-dehyd","pd-malaria","pd-neo","pd-pneu","pd-sam","pd-scd","ps-adhd","ps-delirium","ps-depr","ps-dts","ps-mania","ps-panic","ps-schiz","sg-appy","sg-breast","sg-burn","sg-foot","sg-obstruct","sg-trauma"];
 
 const REMOVED_404 = [
+  // Found by the live audit (26 Dec 2026): listed in a sitemap but answering 410 or redirecting.
+  "/blog/medical-bacteriology-and-parasitology-end-year-20242025",
+  "/blog/1-microbial-biochemistry-amp-energy-acquisition",
+  "/blog/eukaryotic-transcription-amp-translation",
+  "/mcqs/spina-bifida-and-neural-tube-defects-meningocele-and-myelomeningocele",
+  "/essays/respiratory-system-pathology-1a-practice-questions-essay-questions",
+  "/essays/non-hodgkin-lymphoma-classification-symptoms-diagnosis-and-treatment-practice-questions-essay-questions",
+  "/essays/liver-histology-physiology-and-pathology-practice-questions-essay-questions",
   // Confirmed dead URLs and obsolete URLs without published content from GSC exports (15 Nov 2026).
   // Keep these stale addresses out of generated sitemaps until their content is restored
   // or a verified replacement URL is available.
