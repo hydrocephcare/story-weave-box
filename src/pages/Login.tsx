@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate, Link, useLocation } from "react-router-dom";
-import { LogIn, Loader2, ShieldCheck, Sparkles, BookOpen, Trophy, Target } from "lucide-react";
+import { LogIn, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
@@ -96,7 +96,7 @@ export default function Login() {
   };
 
   return (
-    <div className="flex min-h-[calc(100vh-73px)] w-full min-w-0 items-center justify-center px-4 sm:px-6">
+    <div className="w-full min-w-0">
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
@@ -109,46 +109,27 @@ export default function Login() {
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
       </Helmet>
-      <div className="grid w-full min-w-0 max-w-6xl grid-cols-1 items-center gap-8 py-8 sm:gap-12 sm:py-10 lg:grid-cols-2">
-        <div className="hidden space-y-6 lg:block">
-          <span className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-            <Sparkles className="h-3.5 w-3.5" /> {isStoriesSite ? "Your Stories account" : "Your medical study workspace"}
-          </span>
-          <h2 className="font-serif text-4xl font-bold leading-tight text-foreground">{isStoriesSite ? "Read, write and share stories with the world." : "Read, practise and revise — all in one place."}</h2>
-          <p className="text-sm leading-relaxed text-muted-foreground">{isStoriesSite ? "One account keeps your writing, saved stories and conversations with you on every device." : "One account keeps your subscription, saved files and study progress with you on every device."}</p>
-          <div className="grid gap-3">
-            {[
-              { icon: BookOpen, t: "Notes for Year 1–6", d: "Unit-by-unit study notes, slides and past papers." },
-              { icon: Trophy, t: "Timed exams & CATs", d: "Proctored MCQ papers with instant scoring." },
-              { icon: Target, t: "Revision that follows you", d: "Streaks, bookmarks and your revision planner stay synced." },
-              { icon: ShieldCheck, t: "Your pass, everywhere", d: "Subscription and pass code tied to your email." },
-            ].map((p) => (
-              <div key={p.t} className="flex items-start gap-3 rounded-xl border border-border bg-card p-3.5">
-                <div className="shrink-0 rounded-lg bg-primary/10 p-2 text-primary"><p.icon className="h-4 w-4" /></div>
-                <div><p className="text-sm font-semibold text-foreground">{p.t}</p><p className="mt-0.5 text-xs text-muted-foreground">{p.d}</p></div>
-              </div>
-            ))}
+      <div className="grid min-h-[calc(100vh-73px)] w-full lg:grid-cols-[1.05fr_1fr]">
+        <div className="relative hidden overflow-hidden bg-[hsl(var(--ink))] text-white lg:block">
+          <img src="/unit-img/medicine.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" onError={(e) => { e.currentTarget.style.display = "none"; }} />
+          <span className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--ink))] via-[hsl(var(--ink)/0.75)] to-[hsl(var(--ink)/0.35)]" aria-hidden />
+          <div className="relative flex h-full max-w-xl flex-col justify-end px-12 pb-16 pt-24">
+            <h2 className="font-serif text-4xl font-bold leading-[1.15] tracking-tight xl:text-5xl">{isStoriesSite ? "Read, write and share stories with the world." : "Pick up where you stopped."}</h2>
+            <p className="mt-4 text-[17px] leading-relaxed text-white/80">{isStoriesSite ? "One account keeps your writing, saved stories and conversations with you on every device." : "Your scores, mistakes, saved files and revision plan follow you from phone to laptop."}</p>
+            {!isStoriesSite && <ul className="mt-8 border-t border-white/15 text-[15px]">{["Question banks with the explanation under each answer", "Real CATs and past papers, timed or untimed", "Flashcards and a short review every day"].map((t) => <li key={t} className="border-b border-white/15 py-3">{t}</li>)}</ul>}
           </div>
         </div>
-      <div className="mx-auto w-full min-w-0 max-w-md">
-        <div className="w-full min-w-0 rounded-3xl border border-border/80 bg-card p-5 shadow-xl shadow-black/5 sm:p-8" style={{ boxShadow: "var(--shadow-elevated)" }}>
-          <div className="mb-6 flex flex-col items-center text-center">
-            <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-primary/15 bg-primary/10 text-primary shadow-sm">
-              <ShieldCheck className="h-8 w-8" />
-            </div>
-            <span className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-[11px] font-semibold tracking-wide text-primary">
-              <Sparkles className="h-3 w-3" /> {isStoriesSite ? "STORIES ACCOUNT" : "OMPATHSTUDY ACCOUNT"}
-            </span>
-          </div>
-          <h1 className="mb-2 text-center font-serif text-2xl font-bold text-foreground">
-            {sent ? "Check your email" : mode === "signup" ? isStoriesSite ? "Create your writer account" : "Create your student account" : "Welcome back"}
+      <div className="flex min-w-0 items-center justify-center px-5 py-10 sm:px-10">
+        <div className="w-full min-w-0 max-w-sm">
+          <h1 className="font-serif text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+            {sent ? "Check your email" : mode === "signup" ? isStoriesSite ? "Create your writer account" : "Create your account" : "Sign in"}
           </h1>
-          <p className="mb-6 break-words text-center text-sm leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
+          <p className="mb-7 mt-2 text-[15px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
             {sent
               ? "We sent a link to confirm your email. Open it, then sign in here. If your admission number could not be matched, the admin will review your request."
               : new URLSearchParams(location.search).get("mku")
-                ? "Books, timetables, course outlines and past papers are for Mount Kenya University students. Sign in with your student account."
-                : isStoriesSite ? "Continue with Google to create or access your Stories account." : "Continue with Google to create or access your OmpathStudy account. Search, MCQs, flashcards, exams and personal study tools require sign-in; public notes remain open. Visitor analytics counts usage in aggregate and does not store your search terms or reading history."}
+                ? "Books, timetables and course files are for Mount Kenya University students. Sign in with your student account."
+                : isStoriesSite ? "Continue with Google to create or open your Stories account." : "Free with a Google account. New here? The same button creates your account."}
           </p>
           {sent && (
             <Button type="button" className="w-full" onClick={() => { setSent(false); setMode("signin"); setReaderPassword(""); setConfirmPassword(""); }}>Go to sign in</Button>
@@ -157,40 +138,34 @@ export default function Login() {
           {!sent && <>
           <Button type="button" onClick={google} disabled={busy} className="mb-4 h-auto min-h-12 w-full min-w-0 whitespace-normal px-3 py-3 text-center text-sm font-bold leading-snug sm:text-base">
             {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : (
-              <span aria-hidden className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white shadow-sm">
-                <svg viewBox="0 0 24 24" className="h-6 w-6" role="img" aria-label="Gmail logo">
-                  <path fill="#4285F4" d="M3 6.7v11.1c0 .7.5 1.2 1.2 1.2h2.3V9.1L3 6.7z" />
-                  <path fill="#34A853" d="M17.5 19h2.3c.7 0 1.2-.5 1.2-1.2V6.7l-3.5 2.4V19z" />
-                  <path fill="#EA4335" d="M4.2 5.1c-.7-.5-1.2-.1-1.2.7v.9l9 6.4 9-6.4v-.9c0-.8-.5-1.2-1.2-.7L12 10.3 4.2 5.1z" />
-                  <path fill="#FBBC04" d="M17.5 9.1v9.9h-3.1v-7.7l3.1-2.2z" />
-                </svg>
+              <span aria-hidden className="grid h-8 w-8 shrink-0 place-items-center rounded-md bg-white">
+                <svg viewBox="0 0 48 48" className="h-5 w-5"><path fill="#EA4335" d="M24 9.5c3.5 0 6.7 1.2 9.2 3.6l6.9-6.9C35.9 2.4 30.5 0 24 0 14.6 0 6.5 5.4 2.6 13.2l8 6.2C12.4 13.7 17.7 9.5 24 9.5z" /><path fill="#4285F4" d="M47 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.9c-.6 3-2.2 5.5-4.8 7.2l7.7 6C44.400 38 47 31.900 47 24.600z" /><path fill="#FBBC05" d="M10.500 28.600a14.500 14.500 0 0 1 0-9.200l-8-6.200a24 24 0 0 0 0 21.600l8-6.200z" /><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.700-6c-2.200 1.400-4.900 2.300-8.200 2.300-6.300 0-11.600-4.200-13.500-9.900l-8 6.200C6.500 42.600 14.600 48 24 48z" /></svg>
               </span>
             )}
             <span className="min-w-0">Continue with Google</span>
-            <span className="ml-auto hidden rounded-full bg-white/15 px-2.5 py-1 text-[10px] font-semibold tracking-wide sm:inline-flex">RECOMMENDED</span>
           </Button>
 
           {!showEmailAuth ? (
             <Button type="button" variant="outline" className="w-full" onClick={() => setShowEmailAuth(true)}>Use email instead</Button>
           ) : <>
-          <div className="mb-4 flex items-center gap-3 text-[11px] uppercase tracking-wider text-muted-foreground">
-            <span className="h-px flex-1 bg-border" /> email fallback <span className="h-px flex-1 bg-border" />
+          <div className="mb-4 flex items-center gap-3 text-sm text-muted-foreground">
+            <span className="h-px flex-1 bg-border" /> with your email <span className="h-px flex-1 bg-border" />
           </div>
 
           <form onSubmit={emailAuth}>
-            <label htmlFor="login-email" className="mb-1 block text-xs font-medium text-foreground">Email</label>
+            <label htmlFor="login-email" className="mb-1 block text-sm font-medium text-foreground">Email</label>
             <Input id="login-email" type="email" placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} className="mb-3" required />
             {mode === "signup" && (
               <>
-                <label htmlFor="login-admission" className="mb-1 block text-xs font-medium text-foreground">MKU admission number</label>
+                <label htmlFor="login-admission" className="mb-1 block text-sm font-medium text-foreground">MKU admission number</label>
                 <Input id="login-admission" type="text" autoComplete="off" placeholder="Your admission number" value={admission} onChange={(e) => setAdmission(e.target.value)} className="mb-3" required />
               </>
             )}
-            <label htmlFor="login-password" className="mb-1 block text-xs font-medium text-foreground">Password</label>
+            <label htmlFor="login-password" className="mb-1 block text-sm font-medium text-foreground">Password</label>
             <Input id="login-password" type="password" placeholder="Password" value={readerPassword} onChange={(e) => setReaderPassword(e.target.value)} className="mb-3" minLength={mode === "signup" ? 8 : undefined} required />
             {mode === "signup" && (
               <>
-                <label htmlFor="login-confirm" className="mb-1 block text-xs font-medium text-foreground">Confirm password</label>
+                <label htmlFor="login-confirm" className="mb-1 block text-sm font-medium text-foreground">Confirm password</label>
                 <Input id="login-confirm" type="password" placeholder="Type the password again" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} className="mb-4" minLength={8} required />
               </>
             )}
@@ -209,16 +184,15 @@ export default function Login() {
           <button
             type="button"
             onClick={() => setMode((m) => (m === "signup" ? "signin" : "signup"))}
-            className="mt-4 w-full text-center text-xs font-semibold text-primary underline underline-offset-4"
+            className="mt-4 w-full text-center text-sm font-semibold text-primary underline underline-offset-4"
           >
             {mode === "signup" ? "I already have an account" : "New here? Create an account"}
           </button>
-          {mode === "signup" && <p className="mt-3 text-center text-[11px] text-muted-foreground">Signing up with Google instead? You will be asked for your admission number once.</p>}
+          {mode === "signup" && <p className="mt-3 text-center text-[13px] text-muted-foreground">Signing up with Google instead? You will be asked for your admission number once.</p>}
           <Button type="button" variant="ghost" className="mt-2 w-full text-xs" onClick={() => setShowEmailAuth(false)}>Back to Google sign-in</Button>
           </>}</>}
-          <div className="mt-4 text-center">
-            <Link to="/" className="text-xs text-muted-foreground hover:underline">← Browse public notes without an account</Link>
-          </div>
+          <p className="mt-6 text-[15px]"><Link to="/blog" className="font-semibold text-primary hover:underline">Read the notes without an account</Link></p>
+          {!isStoriesSite && <p className="mt-6 border-t border-border pt-4 text-[13px] leading-relaxed text-muted-foreground">We count visits in total only. Your searches and reading history are not stored in visitor statistics. <Link to="/privacy" className="underline">Privacy</Link></p>}
         </div>
       </div>
       </div>
