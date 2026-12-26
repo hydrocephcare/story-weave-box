@@ -111,6 +111,8 @@ export async function onRequest({ request }) {
 
   if (body?.action === "tidy") return tidyAction(sql, body, request);
   if (body?.action === "page") return pageAction(sql, body);
+  // safe for anyone to call: it only removes pictures no question needs
+  if (body?.action === "sweep") { await sweepPages(sql, 60); return json({ ok: true }); }
   if (body?.action === "refile") return refileAction(sql, body);
   if (body?.action === "unlock") return unlockAction(sql, body, request);
   if (body?.action === "retidy") return tidyAction(sql, body, request, true);
@@ -220,9 +222,9 @@ const PAGE_BUDGET_BYTES = 30 * 1024 * 1024;
 
 /** Keeps storage small without anyone deleting anything: once a paper is converted to text and questions, only the
  * pictures its figure questions need are kept, and the oldest pictures go first if the budget is ever passed. */
-async function sweepPages(sql) {
+async function sweepPages(sql, batch = 6) {
   const papers = await sql`SELECT p.slug, p.content, p.tidy, p.page_count FROM public.contributed_papers p
-    WHERE p.tidy IS NOT NULL AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = p.slug) ORDER BY p.created_at LIMIT 6`;
+    WHERE p.tidy IS NOT NULL AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = p.slug) ORDER BY p.created_at LIMIT ${batch}`;
   for (const p of papers) {
     const figures = estimateFigures(p.content, p.tidy?.mcqs, p.page_count);
     const keep = [...new Set(figures.flatMap((f) => [f.page, f.page + 1]))].slice(0, 6);

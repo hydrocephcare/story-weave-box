@@ -98,7 +98,7 @@ export async function extractText(file: File, onProgress?: Progress): Promise<st
   throw new Error("Please upload a PDF, Word (.docx), photo or text file.");
 }
 
-const VIEW_WIDTH = 760;
+const VIEW_WIDTH = 640;
 const MAX_VIEW_PAGES = 30;
 
 function stamp(canvas: HTMLCanvasElement) {
@@ -123,7 +123,7 @@ function stamp(canvas: HTMLCanvasElement) {
 
 const toWebp = (canvas: HTMLCanvasElement) => {
   stamp(canvas);
-  const url = canvas.toDataURL("image/webp", 0.4);
+  const url = canvas.toDataURL("image/webp", 0.35);
   canvas.width = canvas.height = 0;
   return url.startsWith("data:image/webp") ? url : "";
 };
