@@ -10,11 +10,12 @@ import BooksForPage from "@/components/BooksForPage";
 import SponsorLine from "@/components/SponsorLine";
 import AdSlot from "@/components/AdSlot";
 import StudyTools from "@/components/StudyTools";
-import SideAds from "@/components/SideAds";
+import OwnFigure from "@/components/OwnFigure";
+import { useOwnPictures } from "@/lib/pictures";
 import OutlineLine from "@/components/OutlineLine";
-import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ArrowLeft, Check, ClipboardCheck, Link2, Share2, Stethoscope, ChevronDown, ChevronRight, Info, Loader2, RefreshCw, Sparkles, X, Zap, Printer, ThumbsUp, ThumbsDown, Lock } from "lucide-react";
+import { Check, ClipboardCheck, Link2, Share2, ChevronDown, ChevronRight, Info, Loader2, RefreshCw, Sparkles, X, Zap, Printer, ThumbsUp, ThumbsDown, Lock } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { aiPaused, looksLikeBot } from "@/lib/topicWriter";
 import { useAccess } from "@/lib/access";
@@ -33,14 +34,15 @@ import DidYouMean from "@/components/DidYouMean";
 import LibrarySearchHits from "@/components/LibrarySearchHits";
 
 const SITE = "https://www.ompathstudy.com";
+const darkButton = "inline-flex items-center gap-2 rounded-lg border border-white/25 px-4 text-[15px] font-semibold text-white transition-colors hover:bg-white/10";
 const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 /** One section of the article: a large serif heading and text that flows. No boxes, no rules, no colour bars: space and type do the work. */
 function Section({ id, title, children, first, deep }: { id: string; title: string; children: ReactNode; first?: boolean; deep?: boolean }) {
   return (
-    <section id={id} data-deep={deep ? "1" : undefined} className={cn("topic-section scroll-mt-28", first ? "pt-1" : "mt-14 sm:mt-20")}>
-      <div className="topic-section-heading"><span className="topic-section-mark" aria-hidden /><h2>{title}</h2></div>
-      <div className="topic-prose flow mt-5 max-w-[70ch] space-y-4 text-[16px] leading-[1.78] text-foreground/85 sm:space-y-5 sm:text-[18px] sm:leading-[1.82] [&_strong]:font-semibold [&_strong]:text-foreground">{children}</div>
+    <section id={id} data-deep={deep ? "1" : undefined} className={cn("topic-section scroll-mt-28", first ? "pt-1" : "mt-12 sm:mt-14")}>
+      <div className="topic-section-heading"><h2>{title}</h2></div>
+      <div className="topic-prose flow mt-4 space-y-4 text-[16px] leading-[1.78] text-foreground/85 sm:space-y-5 sm:text-[17px] sm:leading-[1.75] [&_strong]:font-semibold [&_strong]:text-foreground">{children}</div>
     </section>
   );
 }
@@ -356,9 +358,7 @@ function HelpfulVote({ slug }: { slug: string }) {
 }
 
 function Writing({ name }: { name: string }) {
-  // while the page is being written, the free pictures of the subject are already shown, so the wait is not blank
   const media = useWebMedia(name);
-  const pics = [media?.hero, ...(media?.more ?? [])].filter(Boolean).slice(0, 3) as { u: string; title: string; credit: string; licence: string }[];
   return (
     <div role="status" aria-live="polite" aria-label={`Loading ${name}`} className="space-y-8">
       {media?.extract && (
@@ -367,11 +367,6 @@ function Writing({ name }: { name: string }) {
           <p className="mt-2 text-[15px] leading-relaxed text-foreground/85">{media.extract}</p>
           <p className="mt-2 text-xs text-muted-foreground">A brief introduction while the complete OmpathStudy topic page is prepared.</p>
         </section>
-      )}
-      {pics.length > 0 && (
-        <div className="flex gap-3 overflow-x-auto pb-1">
-          {pics.map((p) => <figure key={p.u} className="w-56 shrink-0"><img src={p.u} alt={p.title} loading="lazy" className="h-36 w-full rounded-xl object-cover" /><figcaption className="mt-1 line-clamp-2 text-[11px] leading-snug text-muted-foreground">{p.title} · {p.credit}, {p.licence}</figcaption></figure>)}
-        </div>
       )}
       {[0, 1, 2].map((i) => (
         <div key={i} aria-hidden><div className="h-1 w-12 rounded-full bg-primary/40" /><div className="mt-4 h-8 w-2/5 animate-pulse rounded bg-foreground/10" /><div className="mt-5 space-y-3"><div className="h-4 w-full animate-pulse rounded bg-foreground/10" /><div className="h-4 w-11/12 animate-pulse rounded bg-foreground/10" /><div className="h-4 w-4/5 animate-pulse rounded bg-foreground/10" /></div></div>
@@ -438,12 +433,9 @@ function TopicRail({ toc }: { toc: { id: string; t: string }[] }) {
 export default function TopicPage() {
   const { slug = "" } = useParams();
   const [shared, setShared] = useState("");
-  const navigate = useNavigate();
   const { topic, page, phase, fresh, redirectTo, retry, writing, name } = useTopicPage(slug);
   useReadLog(topic?.n ?? name);
   const [zoom, setZoom] = useState<number | null>(null);
-  const [webZoom, setWebZoom] = useState<number | null>(null);
-  const [heroZoom, setHeroZoom] = useState(false);
   const { isAdmin } = useAuth();
   const [adminMsg, setAdminMsg] = useState("");
   const [showFresh, setShowFresh] = useState(false);
@@ -461,22 +453,10 @@ export default function TopicPage() {
     const base = (topic?.qs ?? []).map((q) => ({ ...q, q: q.q.replace(/\s*[-–—]{2,}\s*$/, ""), question: q.q, options: q.o.map((o) => o.replace(tail, "").trim()), correct_answer: q.a, explanation: q.e }));
     return rebalanceMcqAnswerLetters(base).map((b) => ({ q: b.q, o: b.options as string[], a: b.correct_answer as number, e: b.e, u: b.u, s: b.s }));
   }, [topic]);
-  const fetchedMedia = useWebMedia(name, [...(topic?.a ?? []), ...(page?.aka ?? [])], phase !== "loading" && !(page?.visuals?.length));
-  const media = useMemo(() => {
-    const visuals = page?.visuals ?? [];
-    if (!visuals.length) return fetchedMedia;
-    const hero = visuals[0];
-    const known = new Set(visuals.map((image) => image.full));
-    const more = [
-      ...visuals.slice(1),
-      ...(fetchedMedia?.more ?? []).filter((image) => !known.has(image.full)),
-    ].slice(0, 12);
-    return {
-      title: name, description: "", extract: "", intro: "", sections: [],
-      url: hero.page, hero, more,
-    };
-  }, [fetchedMedia, page?.visuals, name]);
-
+  // the online encyclopaedia is asked for words only, and only while a topic has no page of its own; pictures come from the register
+  const media = useWebMedia(name, [...(topic?.a ?? []), ...(page?.aka ?? [])], phase !== "loading" && !page?.sections?.length);
+  const pictures = useOwnPictures("topic", slug);
+  const hero = pictures[0] ?? null;
   const subject = topic?.c ?? (page as { subject?: string } | null)?.subject ?? "";
   const style = DOMAIN_STYLE[subject] ?? DOMAIN_STYLE.Medicine;
   const isDisease = ["Pathology", "Medicine", "Psychiatry", "Paediatrics", "Obstetrics & gynaecology", "Surgery", "Pharmacology"].includes(topic?.c ?? "") || page?.kind === "disease";
@@ -578,6 +558,9 @@ export default function TopicPage() {
 
   const aiSections = page?.sections ?? [];
   // with no written article yet, the introduction found online is the overview, followed by its sections
+  const parts = aiSections.length || media?.sections.length || 0;
+  // the other pictures are spread through the article: after the first section, then further down
+  const figureAfter = (i: number) => { const rest = pictures.slice(1); const step = Math.max(1, Math.floor(parts / Math.max(1, rest.length))); return i % step === 0 ? rest[i / step] : undefined; };
   const intro = (!aiSections.length && media?.intro ? media.intro.split(/\n+/).filter(Boolean) : []).map((p, i) => (i === 0 && summary && p.startsWith(summary) ? p.slice(summary.length).trim() : p)).filter(Boolean);
   const wikiSections = !aiSections.length ? (media?.sections ?? []) : [];
   const manage = aiSections.find((s) => /manage|treat/i.test(s.h));
@@ -592,7 +575,6 @@ export default function TopicPage() {
     ...wikiSections.map((w) => ({ id: anchor(w.h), t: w.h })),
     ...(page?.exam?.length ? [{ id: "examiner", t: "Examiner questions" }] : []),
     ...(page?.whenToSeekHelp?.length ? [{ id: "seek-help", t: "When to seek help" }] : []),
-    ...(media?.more.length ? [{ id: "web-images", t: "Pictures" }] : []),
     ...(topic?.sec?.length ? [{ id: "notes-say", t: "In our notes" }] : []),
     ...((topic && (topic.qs.length || topic.es.length)) || (page?.mcqs?.length || page?.saqs?.length || page?.essays?.length) ? [{ id: "practice", t: "Test yourself" }] : []),
     ...(page?.faq?.length ? [{ id: "faq", t: "Common questions" }] : []),
@@ -615,55 +597,35 @@ export default function TopicPage() {
         {!indexable && <meta name="robots" content="noindex,follow" />}
         <meta property="og:title" content={title} />
         <meta property="og:description" content={desc} />
-        {(topic?.imgs[0] || media?.hero) && <meta property="og:image" content={topic?.imgs[0]?.u ?? media?.hero?.u} />}
+        {hero && <meta property="og:image" content={hero.url(960)} />}
         {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
       </Helmet>
 
-      <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
-        
-        <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 pb-10 pt-7 sm:gap-12 sm:pb-14 sm:pt-10 md:grid-cols-[minmax(0,1fr)_22rem] lg:px-8">
+      <header className="bg-[hsl(var(--ink))] text-white">
+        <div className={cn("mx-auto grid max-w-6xl items-center gap-x-12 gap-y-7 px-5 pb-9 pt-6 sm:pb-12 sm:pt-8", hero && "md:grid-cols-[minmax(0,1fr)_21rem]")}>
           <div className="min-w-0">
-            <nav aria-label="Breadcrumb" className="topic-breadcrumb flex items-center gap-1.5 text-sm text-muted-foreground"><button type="button" onClick={() => (window.history.length > 1 ? navigate(-1) : navigate("/topics"))} className="mr-2 inline-flex items-center gap-1 rounded-full border border-border bg-background px-3 py-1 text-xs font-bold text-foreground/80 hover:border-primary/60"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Back</button><Link to="/topics" className="hover:text-primary hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5" /><span>{style.label}</span></nav>
-            <h1 className={cn("mt-5 font-serif font-bold leading-[1.05] tracking-tight text-foreground [overflow-wrap:anywhere]", Math.max(...name.split(/\s+/).map((w) => w.length)) > 12 ? "text-[2.15rem] sm:text-6xl lg:text-7xl" : "text-5xl sm:text-6xl lg:text-7xl")}>{name}</h1>
-            {aka.length > 0 && <p className="mt-3 text-lg text-muted-foreground">Also called {aka.join(", ")}</p>}
-            {(page as any)?.aiReview?.status === "passed" && <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/5 px-3 py-1.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300"><Check className="h-4 w-4" aria-hidden />Quality check passed</p>}
-            {summary ? <p className="mt-6 max-w-2xl text-xl leading-[1.65] text-foreground/85 sm:text-[1.4rem] sm:leading-[1.65]">{summary}</p> : writing ? <div className="mt-6 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-foreground/10" /><div className="h-5 w-11/12 animate-pulse rounded bg-foreground/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-foreground/10" /></div> : null}
-            <OutlineLine title={name} className="mt-5 max-w-2xl" />
-            {(summary || aiSections.length > 0) && <div className="topic-tools mt-6 max-w-2xl"><p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">Study tools</p><StudyTools className="max-w-2xl" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((s) => [s.h, s.p, ...(s.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} /></div>}
-            <div className="topic-actions mt-6 flex flex-wrap gap-2 sm:gap-2.5">
-              {topic && topic.qs.length > 0 && <a href="#practice" className="inline-flex h-10 items-center gap-2 rounded-full px-4 text-[14px] font-bold transition active:scale-[.97] bg-primary text-primary-foreground shadow-md shadow-primary/25 hover:brightness-110"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
-              <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className="inline-flex h-10 items-center gap-2 rounded-full px-4 text-[14px] font-bold transition active:scale-[.97] border border-primary/40 bg-primary/10 text-foreground hover:bg-primary/15"><Sparkles className="h-4 w-4 text-primary" aria-hidden /> Ask Ompath AI</button>
-              {manage && <a href={`#${anchor(manage.h)}`} className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-[15px] font-bold transition active:scale-[.97] border border-border/70 bg-background/85 hover:border-primary/60 hover:bg-background"><Stethoscope className="h-4 w-4" aria-hidden /> Management</a>}
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-sm text-white/70"><Link to="/topics" className="hover:text-white hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={subject ? `/topics?subject=${encodeURIComponent(subject)}` : "/topics"} className="hover:text-white hover:underline">{style.label}</Link></nav>
+            <h1 className="mt-2 font-serif text-4xl font-bold leading-[1.08] tracking-tight [overflow-wrap:anywhere] sm:text-5xl">{name}</h1>
+            {aka.length > 0 && <p className="mt-2 text-[15px] text-white/65">Also called {aka.join(", ")}</p>}
+            {summary ? <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/90 sm:text-lg">{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
+            <div className="mt-6 flex flex-wrap items-center gap-2.5 [&_button]:min-h-11 [&_a]:min-h-11">
+              {topic && topic.qs.length > 0 && <a href="#practice" className="inline-flex items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-[15px] font-bold text-slate-950 hover:brightness-105"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
+              <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className={darkButton}><Sparkles className="h-4 w-4" aria-hidden /> Ask Ompath AI</button>
+              <Link to={`/revision-pack?topic=${encodeURIComponent(name)}`} className={darkButton}>Revision pack</Link>
               <button type="button" onClick={async () => {
                 const url = `${SITE}${topicPath(slug)}`;
                 try { if (navigator.share) { await navigator.share({ title: `${name} | Ompath Study`, url }); return; } } catch { return; }
                 try { await navigator.clipboard.writeText(url); setShared("Link copied"); } catch { setShared(url); }
                 setTimeout(() => setShared(""), 2500);
-              }} className="inline-flex h-12 items-center gap-2 rounded-full px-5 text-[15px] font-bold transition active:scale-[.97] border border-border/70 bg-background/85 hover:border-primary/60 hover:bg-background">{shared ? <Link2 className="h-4 w-4" aria-hidden /> : <Share2 className="h-4 w-4" aria-hidden />}{shared || "Share"}</button>
-              <SaveTopicButton slug={slug} name={name} />
+              }} className={darkButton}>{shared ? <Link2 className="h-4 w-4" aria-hidden /> : <Share2 className="h-4 w-4" aria-hidden />}{shared || "Share"}</button>
+              <span className="[&_button]:border-white/25 [&_button]:bg-transparent [&_button]:text-white [&_button]:rounded-lg"><SaveTopicButton slug={slug} name={name} /></span>
             </div>
           </div>
-          {media?.hero && (
-            <figure className="topic-hero-figure -mt-2 md:mt-0 md:justify-self-end">
-              <button type="button" onClick={() => setHeroZoom(true)} aria-label={`Enlarge the picture of ${name}`} className="topic-hero-image block w-full overflow-hidden rounded-2xl bg-white p-2 shadow-md ring-1 ring-black/5 md:rounded-3xl md:p-3">
-                <img src={media.hero.u} alt={name} loading="eager" decoding="async" className="mx-auto aspect-[4/3] h-auto max-h-72 w-full rounded-xl bg-white object-contain sm:max-h-80 md:max-h-[22rem]" />
-              </button>
-              <figcaption className="mt-2 text-right text-[10px] text-muted-foreground"><a href={media.hero.page} target="_blank" rel="noreferrer" className="hover:underline">{media.hero.credit} · {media.hero.licence}</a></figcaption>
-              <Dialog open={heroZoom} onOpenChange={setHeroZoom}>
-                <DialogContent className="max-h-[92dvh] overflow-y-auto sm:max-w-3xl">
-                  <DialogTitle className="text-base">{name}</DialogTitle>
-                  <DialogDescription className="sr-only">Enlarged picture with its author and licence</DialogDescription>
-                  <img src={media.hero.full.includes("/thumb/") ? media.hero.u : media.hero.u} alt={name} className="mx-auto max-h-[68dvh] w-auto rounded-lg bg-white" />
-                  <p className="text-xs text-muted-foreground">Picture credit: {[media.hero.credit, media.hero.licence].filter(Boolean).join(", ")}.</p>
-                </DialogContent>
-              </Dialog>
-            </figure>
-          )}
+          {hero && <OwnFigure picture={hero} title={name} hero />}
         </div>
       </header>
 
-      <div data-ad-anchor className="topic-layout mx-auto grid max-w-7xl gap-8 px-5 pt-8 sm:gap-10 sm:pt-10 lg:grid-cols-[13rem_minmax(0,1fr)] lg:px-8">
-        <SideAds title={name} />
+      <div className="topic-layout mx-auto grid max-w-6xl gap-10 px-5 pt-6 sm:pt-8 lg:grid-cols-[12.5rem_minmax(0,1fr)] lg:gap-12">
         <TopicRail toc={toc} />
 
         <div className="topic-article min-w-0">
@@ -676,7 +638,9 @@ export default function TopicPage() {
             </div>
           )}
 
-          <div className="topic-content-start mt-6 space-y-4">
+          <OutlineLine title={name} className="mb-5" />
+          {(summary || aiSections.length > 0) && <StudyTools className="mb-6" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((x) => [x.h, x.p, ...(x.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
+          <div className="topic-content-start space-y-4">
             {writing && <Writing name={name} />}
             {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !intro.length && (
               <div className="py-6">
@@ -687,7 +651,7 @@ export default function TopicPage() {
             )}
           </div>
 
-          <div className={cn("mt-6", view === "deep" && "deep-view")}>
+          <div className={cn("mt-2", view === "deep" && "deep-view")}>
             {page && (
               <div className="no-print mb-8 flex flex-wrap items-end gap-x-7 gap-y-2 border-b border-border">
                 <div role="tablist" aria-label="Which notes" className="flex gap-7">
@@ -713,17 +677,7 @@ export default function TopicPage() {
                   {s.t && s.t.length > 0 && <TestTable rows={s.t} />}
                   {s.b && s.b.length > 0 && <Bullets items={s.b} self={slug} />}
                 </Section>
-                {media?.more[i] && (
-                  <figure className="topic-figure my-8 overflow-hidden rounded-2xl border border-border bg-card">
-                    <a href={media.more[i].page} target="_blank" rel="noreferrer" className="block w-full bg-white p-2">
-                      <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="topic-figure-image mx-auto max-h-[30rem] w-full object-contain" />
-                    </a>
-                    <figcaption className="topic-figure-caption flex flex-wrap items-center justify-between gap-2 border-t border-border px-4 py-3 text-xs text-muted-foreground">
-                      <span>{media.more[i].title}</span>
-                      <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
-                    </figcaption>
-                  </figure>
-                )}
+                {figureAfter(i) && <OwnFigure picture={figureAfter(i)!} title={`${name}: ${s.h}`} className="mt-8" />}
                 {i === Math.floor((aiSections.length - 1) / 2) && <div className="mt-12"><Disclaimer disease={isDisease} /></div>}
                 {/* the warning signs come right after the treatment, where a worried reader needs them */}
                 {i === seekAfter && page?.whenToSeekHelp && page.whenToSeekHelp.length > 0 && (
@@ -741,15 +695,7 @@ export default function TopicPage() {
                 <Section id={anchor(w.h)} title={w.h}>
                   {w.p.map((p, j) => <Paras key={j} text={p} self={slug} />)}
                 </Section>
-                {media?.more[i] && (
-                  <figure className="topic-figure my-8 overflow-hidden rounded-2xl border border-border bg-card">
-                    <img src={media.more[i].u} alt={media.more[i].title} loading="lazy" decoding="async" className="topic-figure-image mx-auto max-h-[30rem] w-full bg-white object-contain p-2" />
-                    <figcaption className="topic-figure-caption flex flex-wrap items-center justify-between gap-2 border-t border-border px-4 py-3 text-xs text-muted-foreground">
-                      <span>{media.more[i].title}</span>
-                      <a href={media.more[i].page} target="_blank" rel="noreferrer" className="font-medium underline underline-offset-2">{media.more[i].credit} · {media.more[i].licence}</a>
-                    </figcaption>
-                  </figure>
-                )}
+                {figureAfter(i) && <OwnFigure picture={figureAfter(i)!} title={`${name}: ${w.h}`} className="mt-8" />}
               </div>
             ))}
 
@@ -760,27 +706,6 @@ export default function TopicPage() {
               </Section>
             )}
 
-
-            {media && media.more.length > (aiSections.length || wikiSections.length) && (
-              <Section id="web-images" title={`Pictures of ${name}`}>
-                <ul className="-mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden">
-                  {media.more.slice(aiSections.length || wikiSections.length).map((im, i) => (
-                    <li key={im.full} className="w-[74%] shrink-0 snap-start sm:w-60"><button type="button" onClick={() => setWebZoom(i)} className="group block w-full overflow-hidden rounded-2xl border border-border bg-white text-left">
-                      <img src={im.u} alt={im.title} loading="lazy" decoding="async" className="aspect-square w-full object-contain p-1 transition duration-300 group-hover:scale-105" />
-                      <span className="line-clamp-2 block border-t border-border bg-background p-2.5 text-xs font-medium leading-snug text-muted-foreground">{im.title}</span>
-                    </button></li>
-                  ))}
-                </ul>
-                <p className="text-xs text-muted-foreground">Tap a picture to enlarge it.</p>
-                <Dialog open={webZoom !== null} onOpenChange={(o) => !o && setWebZoom(null)}>
-                  <DialogContent className="max-h-[92dvh] overflow-y-auto sm:max-w-3xl">
-                    <DialogTitle className="text-base">{webZoom !== null ? media.more[(aiSections.length || wikiSections.length) + webZoom].title : ""}</DialogTitle>
-                    <DialogDescription className="sr-only">Enlarged picture with its author and licence</DialogDescription>
-                    {webZoom !== null && <><img src={media.more[(aiSections.length || wikiSections.length) + webZoom].u} alt={media.more[(aiSections.length || wikiSections.length) + webZoom].title} className="mx-auto max-h-[65dvh] w-auto rounded-lg bg-white" /><p className="text-xs text-muted-foreground">Picture credit: {[media.more[(aiSections.length || wikiSections.length) + webZoom].credit, media.more[(aiSections.length || wikiSections.length) + webZoom].licence].filter(Boolean).join(", ")}.</p></>}
-                  </DialogContent>
-                </Dialog>
-              </Section>
-            )}
 
             {topic?.rx && !aiSections.length && (
               <Section id="treatment" title="Treatment at a glance">
@@ -900,7 +825,7 @@ export default function TopicPage() {
             <footer className="mt-14 pt-2 text-sm leading-relaxed text-muted-foreground">
               <SponsorLine className="mb-3" />
               <p className="font-bold text-foreground">Sources</p>
-              <p className="mt-1.5">Ompath Study notes{topic ? ` (${topic.docs} ${topic.docs === 1 ? "page" : "pages"} mention ${name})` : ""} and standard medical references. Picture credits are shown when you enlarge a picture. Found a mistake? <a className="font-bold text-primary hover:underline" href={`mailto:ompathstudy@gmail.com?subject=${encodeURIComponent(`Correction: ${name}`)}`}>Tell us</a>. <Link to="/topics" className="font-bold text-primary hover:underline">Browse all topics</Link>.</p>
+              <p className="mt-1.5">Ompath Study notes{topic ? ` (${topic.docs} ${topic.docs === 1 ? "page" : "pages"} mention ${name})` : ""} and standard medical references. Every picture is credited beside it. Found a mistake? <a className="font-bold text-primary hover:underline" href={`mailto:ompathstudy@gmail.com?subject=${encodeURIComponent(`Correction: ${name}`)}`}>Tell us</a>. <Link to="/topics" className="font-bold text-primary hover:underline">Browse all topics</Link>.</p>
             </footer>
           </div>
         </div>

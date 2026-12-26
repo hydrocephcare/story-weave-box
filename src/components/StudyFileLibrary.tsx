@@ -1,12 +1,15 @@
 import { useEffect, useMemo, useState } from "react";
 import LoadMoreButton from "@/components/LoadMoreButton";
-import { Link, useSearchParams } from "react-router-dom";
-import { AlertTriangle, BadgeCheck, ChevronRight, Download, File, FileText, Film, FolderOpen, Image as ImageIcon, Loader2, Presentation, Search, Archive, Eye, EyeOff, Pencil, Star } from "lucide-react";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { AlertTriangle, ChevronRight, Download, File, FileText, Film, FolderOpen, Image as ImageIcon, Loader2, Presentation, Archive, Eye, EyeOff, Pencil, Star } from "lucide-react";
 import registry from "@/data/libraries.json";
 import { updateMetaTags, SITE_URL } from "@/lib/seo";
 import { startDownload } from "@/lib/driveDownload";
 import { countFiles, folderMeta, libraryPath, resolveSlugs } from "@/lib/libraryMeta";
 import ShareButton from "@/components/ShareButton";
+import PageBand from "@/components/PageBand";
+import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { photosOnce } from "@/components/UnitTile";
 import FileThumb from "@/components/FileThumb";
 import ConnectedLearning from "@/components/ConnectedLearning";
 import { useAuth } from "@/hooks/useAuth";
@@ -39,6 +42,8 @@ function searchAll(root: DriveFolder[], q: string): { file: DriveFile; where: st
   walk(root, []);
   return out;
 }
+
+const folderDetail = (f: DriveFolder) => { const n = countFiles(f); return `${n} ${n === 1 ? "file" : "files"}${f.d?.length ? `, ${f.d.length} ${f.d.length === 1 ? "folder" : "folders"}` : ""}`; };
 
 export default function StudyFileLibrary({ def, slugs }: { def: LibraryDef; slugs: string[] }) {
   const [params] = useSearchParams();
@@ -83,43 +88,27 @@ export default function StudyFileLibrary({ def, slugs }: { def: LibraryDef; slug
 
   useEffect(() => { window.scrollTo({ top: 0 }); }, [slugKey]);
 
+  const navigate = useNavigate();
+  const photos = useMemo(() => photosOnce(folders.map((f) => f.n)), [folders]);
   const heading = meta?.h1 ?? def.title;
   const trailText = [def.label, ...chain.map((n) => n.n)].join(" > ");
 
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
-          <div className="flex flex-wrap items-start justify-between gap-4">
-            <div className="min-w-0 flex-1">
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{def.label} · MBChB</p>
-              <h1 className="mt-2 font-serif text-2xl font-bold leading-tight text-foreground sm:text-4xl">{heading}</h1>
-            </div>
-            {meta && <ShareButton url={`${SITE_URL}${meta.path}`} title={meta.title} text={meta.shareText} />}
-          </div>
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            {def.tagline}. Books, notes, slides, videos and past papers, sorted so they are easy to find. Tap a file to read it here or download it.
-            {total > 0 && <> <span className="font-semibold text-foreground">{total.toLocaleString()}</span> files in this year.</>}
-          </p>
-          <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs font-bold text-primary">
-            <BadgeCheck className="h-3.5 w-3.5" /> {registry.credit}
-          </p>
-          <div className="relative mt-6 max-w-xl">
-            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-            <input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder={`Search every ${def.label} file by name…`}
-              aria-label={`Search the ${def.label} library`}
-              className="h-11 w-full rounded-xl border border-border bg-card pl-10 pr-4 text-sm text-foreground outline-none ring-primary/30 placeholder:text-muted-foreground focus:ring-2"
-            />
-          </div>
-        </div>
-      </section>
+    <main className="min-h-dvh pb-20">
+      <PageBand
+        crumbs={[{ label: "Books and files", to: "/books" }, { label: `${def.label} files`, to: chain.length ? libraryPath(def) : undefined }, ...chain.map((part, i) => ({ label: part.n, to: i === chain.length - 1 ? undefined : libraryPath(def, slugs.slice(0, i + 1)) }))]}
+        title={heading}
+        lead={<>Books, notes, slides, videos and past papers{total > 0 && <>: {total.toLocaleString()} files for {def.label}</>}. Tap a file to read it here or download it.</>}
+        search={{ value: query, onChange: setQuery, placeholder: `Search every ${def.label} file by name` }}
+        tabs={registry.libraries.map((l, i) => ({ value: i, label: l.label }))}
+        tab={registry.libraries.findIndex((l) => l.slug === def.slug)}
+        onTab={(v) => { if (v !== null) { setQuery(""); navigate(libraryPath(registry.libraries[v])); } }}
+        aside={meta && <ShareButton url={`${SITE_URL}${meta.path}`} title={meta.title} text={meta.shareText} />}
+      />
 
-      <div className="mx-auto max-w-5xl px-5 py-8">
+      <div className="mx-auto max-w-6xl px-5 py-8 sm:py-10">
         {error && (
-          <p className="rounded-xl border border-border bg-card p-5 text-sm text-muted-foreground">
+          <p className="py-6 text-base text-muted-foreground">
             The library could not be loaded. Check your connection and refresh the page.
           </p>
         )}
@@ -128,7 +117,7 @@ export default function StudyFileLibrary({ def, slugs }: { def: LibraryDef; slug
         )}
 
         {lib && notFound && (
-          <p className="rounded-xl border border-border bg-card p-5 text-sm text-muted-foreground">
+          <p className="py-6 text-base text-muted-foreground">
             That folder is not in the {def.label} library. <Link to={libraryPath(def)} className="font-semibold text-primary hover:underline">Back to all {def.rootLabel}</Link>
           </p>
         )}
@@ -144,46 +133,37 @@ export default function StudyFileLibrary({ def, slugs }: { def: LibraryDef; slug
 
         {lib && !results && !notFound && (
           <>
-            <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-1 text-sm">
-              {chain.length ? <Link to={libraryPath(def)} className="font-semibold text-primary hover:underline">All {def.rootLabel}</Link> : <span className="font-semibold text-foreground">All {def.rootLabel}</span>}
-              {chain.map((part, i) => (
-                <span key={part.s} className="flex items-center gap-1">
-                  <ChevronRight className="h-3.5 w-3.5 text-muted-foreground" />
-                  {i === chain.length - 1
-                    ? <span className="font-semibold text-foreground">{part.n}</span>
-                    : <Link to={libraryPath(def, slugs.slice(0, i + 1))} className="font-semibold text-primary hover:underline">{part.n}</Link>}
-                </span>
-              ))}
-            </nav>
-
-            {folders.length > 0 && (
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {folders.map((f) => (
-                  <Link
-                    key={f.s}
-                    to={libraryPath(def, [...slugs, f.s])}
-                    className="group flex min-w-0 items-center gap-3 rounded-2xl border border-border bg-card p-4 text-left transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-[var(--shadow-elevated)]"
-                  >
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary"><FolderOpen className="h-5 w-5" /></span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-sm font-bold text-foreground">{f.n}</span>
-                      <span className="block text-xs text-muted-foreground">{countFiles(f)} file{countFiles(f) === 1 ? "" : "s"}{f.d?.length ? ` · ${f.d.length} folder${f.d.length === 1 ? "" : "s"}` : ""}</span>
-                    </span>
-                    <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                ))}
+            {folders.length > 0 && !chain.length && (
+              <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+                {folders.map((f) => <UnitPhotoTile key={f.s} name={f.n} photo={photos.get(f.n)} to={libraryPath(def, [f.s])} detail={folderDetail(f)} />)}
               </div>
+            )}
+            {folders.length > 0 && chain.length > 0 && (
+              <ul className="grid gap-x-12 border-t border-border md:grid-cols-2">
+                {folders.map((f) => (
+                  <li key={f.s} className="border-b border-border">
+                    <Link to={libraryPath(def, [...slugs, f.s])} className="group flex min-w-0 items-center gap-3 py-4">
+                      <FolderOpen className="h-5 w-5 shrink-0 text-primary" aria-hidden />
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-semibold leading-snug group-hover:text-primary">{f.n}</span>
+                        <span className="block text-xs text-muted-foreground">{folderDetail(f)}</span>
+                      </span>
+                      <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" aria-hidden />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             )}
 
             {files.length > 0 && (
-              <section className={folders.length ? "mt-8" : ""}>
-                {folders.length > 0 && <h2 className="mb-3 font-serif text-lg font-bold text-foreground">Files in this folder</h2>}
+              <section className={folders.length ? "mt-10" : ""}>
+                {folders.length > 0 && <h2 className="mb-3 font-serif text-2xl font-bold text-foreground">Files in this folder</h2>}
                 <FileList rows={files.map((file) => ({ file }))} broken={broken} trail={trailText} />
               </section>
             )}
 
             {folders.length === 0 && files.length === 0 && (
-              <p className="rounded-xl border border-border bg-card p-5 text-sm text-muted-foreground">
+              <p className="py-6 text-base text-muted-foreground">
                 Nothing here yet. <Link to={libraryPath(def)} className="font-semibold text-primary hover:underline">Back to all {def.rootLabel}</Link>
               </p>
             )}
@@ -194,11 +174,11 @@ export default function StudyFileLibrary({ def, slugs }: { def: LibraryDef; slug
           <ConnectedLearning className="mt-8" target={{ title: chain.filter((n) => !/lecture slides|notes|handouts|textbooks|reference|questions|past papers|videos|practicals|lab manuals|images|atlas/i.test(n.n)).map((n) => n.n).join(" ") || chain[0].n, where: `${def.label} › ${chain.map((n) => n.n).join(" › ")}`, year: def.year }} />
         )}
 
-        <p className="mt-10 border-t border-border pt-4 text-center text-xs text-muted-foreground">
-          {registry.credit} · shared for {registry.audience}. Know a file that is missing? Send it to us and we will add it.
+        <p className="mt-12 text-sm text-muted-foreground">
+          {registry.credit} for {registry.audience}. Is a file missing? <Link to="/contribute" className="font-semibold text-primary hover:underline">Send it to us</Link> and we will add it.
         </p>
       </div>
-    </div>
+    </main>
   );
 }
 
@@ -277,7 +257,7 @@ function FileList({ rows: allRows, broken, trail }: { rows: Row[]; broken: Set<s
       )}
 
       {docs.length > 0 && (
-        <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
+        <ul className="divide-y divide-border border-y border-border">
           {docs.map(({ file, where }) => {
             const [id, name, kind] = file;
             const saved = isSaved(id);
@@ -295,7 +275,7 @@ function FileList({ rows: allRows, broken, trail }: { rows: Row[]; broken: Set<s
               );
             }
             return (
-              <li key={id} className={`group flex flex-wrap items-center [content-visibility:auto] [contain-intrinsic-size:auto_76px] gap-x-3 gap-y-2 px-3 py-3 transition-colors hover:bg-primary/5 sm:flex-nowrap sm:px-4 ${hidden.has(id) ? "bg-amber-500/5 opacity-60" : ""}`}>
+              <li key={id} className={`group flex flex-wrap items-center [content-visibility:auto] [contain-intrinsic-size:auto_76px] gap-x-3 gap-y-2 px-3 py-3 transition-colors hover:bg-primary/5 sm:flex-nowrap ${hidden.has(id) ? "bg-amber-500/5 opacity-60" : ""}`}>
                 <button
                   type="button"
                   onClick={() => { if (viewable) setViewing(indexOf.get(id) ?? null); else { addRecent(file, trail); startDownload(id, name); } }}

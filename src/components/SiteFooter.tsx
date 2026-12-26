@@ -65,11 +65,11 @@ export default function SiteFooter() {
   if (/^\/exams\/[^/]+\/start/.test(location.pathname)) return null;
 
   const icon = "flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-background text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary";
-  const head = "text-[11px] font-bold uppercase tracking-[0.16em] text-foreground";
+  const head = "text-[15px] font-bold text-foreground";
   const link = "block py-1 text-[15px] text-muted-foreground transition-colors hover:text-primary";
   return (
     <footer ref={foot} className="mt-16 border-t border-border bg-muted/30 pb-24 sm:pb-8">
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-8 px-5 py-9 lg:grid-cols-[1.3fr_1fr_1.4fr_1fr] lg:gap-10 lg:py-12">
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-8 px-5 py-9 lg:grid-cols-[15rem_minmax(0,1fr)_minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-10 lg:py-12">
         <div className="col-span-2 lg:col-span-1">
           <Link to="/" aria-label="Ompath Study" className="inline-flex items-center gap-2.5">
             <img src="/brand/mark-light.png" alt="" width="44" height="44" className="h-11 w-auto object-contain" decoding="async" />
@@ -86,15 +86,15 @@ export default function SiteFooter() {
         <nav aria-label="Study" className="order-2 lg:order-none">
           <p className={head}>Study</p>
           <ul className="mt-3">{(dental ? [{ to: `/${track}`, label: "Papers home" }, { to: `/${track}/papers`, label: "All past papers" }, ...(track === "dental" ? DENTAL_STUDY.slice(2) : [{ to: "/topics", label: "Topics A–Z (MBChB)" }])] : STUDY).map((l) => <li key={l.to}><Link to={l.to} className={link}>{l.label}</Link></li>)}</ul>
-          {!myYearFooter && <p className={`${head} mt-6`}>By year</p>}
-          <ul className={`mt-3 flex flex-wrap gap-2 ${myYearFooter || dental ? "hidden" : ""}`}>{[1, 2, 3, 4, 5, 6].map((y) => <li key={y}><Link to={`/year/${y}`} className="inline-flex h-9 min-w-9 items-center justify-center rounded-lg border border-border bg-background px-2.5 text-sm font-bold text-foreground/80 hover:border-primary/60 hover:text-primary">Y{y}</Link></li>)}</ul>
+          {!myYearFooter && <p className={`${head} mt-6`}>Your year</p>}
+          <ul className={`mt-3 flex flex-wrap gap-2 ${myYearFooter || dental ? "hidden" : ""}`}>{[1, 2, 3, 4, 5, 6].map((y) => <li key={y}><Link to={`/year/${y}`} aria-label={`Year ${y}`} className="inline-flex h-9 min-w-9 items-center justify-center rounded-lg border border-border bg-background px-2.5 text-sm font-bold text-foreground/80 hover:border-primary/60 hover:text-primary">{y}</Link></li>)}</ul>
         </nav>
 
         {!dental && <div className="order-4 col-span-2 lg:order-none lg:col-span-1">
           <p className={head}>Recently updated</p>
           <ul className="mt-3 space-y-0.5">
             {recent.filter((n) => !myYearFooter || n.year === myYearFooter).slice(0, 5).map((n, i) => (
-              <li key={n.slug} className={i >= 3 ? "hidden sm:block" : undefined}><Link to={n.to} className="group flex items-baseline gap-2 py-1 text-[15px] leading-snug text-muted-foreground hover:text-primary"><span className="shrink-0 rounded bg-primary/10 px-1.5 py-0.5 text-[10px] font-bold text-primary">Y{n.year}</span><span className="min-w-0 truncate">{n.title}</span></Link></li>
+              <li key={n.slug} className={i >= 3 ? "hidden sm:block" : undefined}><Link to={n.to} className="block py-1 text-[15px] leading-snug text-muted-foreground hover:text-primary">{n.title}<span className="block text-[13px] text-muted-foreground/80">Year {n.year}</span></Link></li>
             ))}
           </ul>
           <Link to="/recent" className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">See everything new <ArrowRight className="h-4 w-4" aria-hidden /></Link>

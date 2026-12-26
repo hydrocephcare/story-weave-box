@@ -34,7 +34,7 @@ export default function WeeklyReport({ className = "" }: { className?: string })
   const stat = (v: string | number, l: string) => <div><p className="font-serif text-3xl font-bold tabular-nums">{v}</p><p className="text-xs text-muted-foreground">{l}</p></div>;
   return (
     <section className={className} aria-label="Your week">
-      <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Your week</p>
+      <h2 className="font-serif text-2xl font-bold">Your week</h2>
       <div className="mt-2 grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-4">
         {stat(cards, "cards revised")}
         {stat(`${active}/7`, "days studied")}

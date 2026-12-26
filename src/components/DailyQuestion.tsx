@@ -11,14 +11,14 @@ export default function DailyQuestion({ className = "" }: { className?: string }
   if (!q) return null;
   const done = picked !== null;
   return (
-    <section aria-label="Question of the day" className={`rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/10 via-background to-violet-400/10 p-5 ${className}`}>
-      <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><CalendarCheck className="h-4 w-4" aria-hidden /> Question of the day</p>
-      <p className="mt-2 font-serif text-lg font-bold leading-snug">{q.stem}</p>
-      <div className="mt-3 space-y-2">
+    <section aria-label="Question of the day" className={`rounded-xl bg-muted/60 p-5 sm:p-7 ${className}`}>
+      <h2 className="flex items-center gap-2 font-serif text-2xl font-bold"><CalendarCheck className="h-5 w-5 text-primary" aria-hidden /> Question of the day</h2>
+      <p className="mt-2 max-w-3xl text-[17px] font-semibold leading-snug">{q.stem}</p>
+      <div className="mt-4 grid gap-2 md:grid-cols-2">
         {q.options.map((o, i) => {
           const right = i === q.answer;
           return (
-            <button key={i} type="button" disabled={done} onClick={() => setPicked(i)} className={`flex w-full gap-3 rounded-xl border px-3 py-2.5 text-left text-[15px] transition-colors ${done && right ? "border-emerald-500 bg-emerald-500/10" : done && picked === i ? "border-destructive bg-destructive/10" : "border-border bg-background hover:border-primary/60"}`}>
+            <button key={i} type="button" disabled={done} onClick={() => setPicked(i)} className={`flex w-full gap-3 rounded-lg border bg-background px-3.5 py-3 text-left text-[15px] transition-colors ${done && right ? "border-emerald-500 bg-emerald-500/10" : done && picked === i ? "border-destructive bg-destructive/10" : "border-border bg-background hover:border-primary/60"}`}>
               <b className="shrink-0">{"ABCDE"[i]}</b><span>{o}</span>
             </button>
           );

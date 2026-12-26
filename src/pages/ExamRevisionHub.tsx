@@ -1,7 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { siteRows, siteRpc } from "@/lib/site-data";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, BookOpenCheck, CalendarClock, FileText, ListChecks, Search, Sparkles, Upload } from "lucide-react";
+import { Upload } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import PictureRow, { MoreButton, rowGrid } from "@/components/PictureRow";
+import { usePictures } from "@/lib/pictures";
+import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
@@ -52,6 +56,8 @@ export default function ExamRevisionHub() {
   const [papers, setPapers] = useState<any[]>([]);
   const [shared, setShared] = useState<any[]>([]);
   const [failed, setFailed] = useState(false);
+  const [open, setOpen] = useState<Set<CutSlot>>(new Set());
+  const pictures = usePictures("mcq");
 
   useEffect(() => {
     updateMetaTags({
@@ -130,97 +136,62 @@ export default function ExamRevisionHub() {
   }, [visible]);
   const realCount = visible.filter((i) => i.real).length;
   const set = (key: string, value: string | null) => { const next = new URLSearchParams(params); if (value) next.set(key, value); else next.delete(key); if (key === "year") next.delete("unit"); setParams(next, { replace: true }); };
-  const chip = (on: boolean) => `shrink-0 rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors ${on ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card text-muted-foreground hover:text-foreground"}`;
+  const choice = (on: boolean) => cn("rounded-full px-3.5 py-1.5 text-sm font-semibold transition-colors", on ? "bg-foreground text-background" : "text-muted-foreground hover:text-foreground");
 
   return (
-    <main className="mx-auto w-full max-w-5xl px-4 pb-20 pt-8 sm:px-6">
-      <header className="mb-6">
-        <p className="text-xs font-bold uppercase tracking-widest text-primary">Exam revision</p>
-        <h1 className="mt-1 font-serif text-3xl font-bold leading-tight text-foreground sm:text-4xl">Revise by CAT, from real past papers</h1>
-        <p className="mt-2 max-w-2xl text-muted-foreground">Pick your year and unit. Every real past paper and practice set is laid out as CAT 1, CAT 2, CAT 3 and the end-of-semester exam, so you can work through them in the order you will sit them.</p>
-        <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-sm font-semibold text-primary"><CalendarClock className="h-4 w-4" aria-hidden /> Showing semester {sem || "all"}{sem === autoSem ? " (this semester)" : ""}</p>
-      </header>
-
-      <section aria-label="Filters" className="space-y-3 rounded-2xl border border-border bg-card p-4">
-        <div className="flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Year">
-          {YEARS.map((y) => <button key={y} type="button" role="tab" aria-selected={y === year} className={chip(y === year)} onClick={() => set("year", String(y))}>Year {y}</button>)}
-        </div>
-        <div className="flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Semester">
-          {([1, 2, 3] as const).map((s) => <button key={s} type="button" role="tab" aria-selected={s === sem} className={chip(s === sem)} onClick={() => set("sem", String(s))}>Semester {s}{s === autoSem ? " · now" : ""}</button>)}
-          <button type="button" role="tab" aria-selected={sem === 0} className={chip(sem === 0)} onClick={() => set("sem", "all")}>All semesters</button>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <label className="relative min-w-[220px] flex-1">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a unit, topic or year, e.g. surgery 2024" aria-label="Search papers" className="h-10 w-full rounded-xl border border-border bg-background pl-9 pr-3 text-sm outline-none focus:border-primary" />
-          </label>
-          <select value={unit} onChange={(e) => set("unit", e.target.value || null)} aria-label="Unit" className="h-10 rounded-xl border border-border bg-background px-3 text-sm">
-            <option value="">All units ({scoped.length})</option>
+    <main>
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "Past papers", to: "/papers" }, { label: "Revise by CAT" }]}
+        title="Revise by CAT"
+        lead="Real past papers and practice sets in the order you sit them: CAT 1, CAT 2, CAT 3, then the end of semester exam."
+        search={{ value: q, onChange: setQ, placeholder: "Search a unit, topic or year, for example surgery 2024" }}
+        tabs={YEARS.map((y) => ({ value: y, label: `Year ${y}` }))} tab={year} onTab={(y) => set("year", String(y))}
+      />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+        <section aria-label="Filters" className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap rounded-full bg-muted p-1" role="group" aria-label="Semester">
+            {([1, 2, 3] as const).map((s) => <button key={s} type="button" aria-pressed={s === sem} className={choice(s === sem)} onClick={() => set("sem", String(s))}>Semester {s}</button>)}
+            <button type="button" aria-pressed={sem === 0} className={choice(sem === 0)} onClick={() => set("sem", "all")}>All</button>
+          </div>
+          <select value={unit} onChange={(e) => set("unit", e.target.value || null)} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72">
+            <option value="">All units</option>
             {units.map(([u, n]) => <option key={u} value={u}>{u} ({n})</option>)}
           </select>
-          <button type="button" className={chip(!allUniversities)} onClick={() => setAllUniversities(!allUniversities)} aria-pressed={!allUniversities}>{allUniversities ? "All universities" : "MKU material"}</button>
-        </div>
-      </section>
+          <label className="inline-flex h-10 items-center gap-2 text-sm"><input type="checkbox" checked={!allUniversities} onChange={() => setAllUniversities(!allUniversities)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Only Mount Kenya University papers</label>
+        </section>
 
-      {rows === null && <div className="mt-6 space-y-3" aria-busy="true">{[0, 1, 2].map((n) => <div key={n} className="h-24 animate-pulse rounded-2xl border border-border bg-muted/40" />)}</div>}
+        {rows === null && <div className={`mt-6 ${rowGrid}`} aria-busy="true">{Array.from({ length: 8 }, (_, i) => <div key={i} className="flex items-center gap-3.5 border-b border-border py-3"><span className="h-14 w-14 animate-pulse rounded-lg bg-muted" /><span className="h-4 flex-1 animate-pulse rounded bg-muted" /></div>)}</div>}
 
-      {rows !== null && failed && papers.length === 0 && (
-        <div role="alert" className="mt-6 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-5 text-sm text-foreground">
-          The library could not be loaded just now. Nothing was deleted; please try again in a moment.
-          <button type="button" onClick={() => window.location.reload()} className="ml-3 font-bold text-primary underline">Try again</button>
-        </div>
-      )}
+        {rows !== null && failed && papers.length === 0 && (
+          <p role="alert" className="mt-8">The papers could not be loaded just now. <button type="button" onClick={() => window.location.reload()} className="font-bold text-primary underline">Try again</button></p>
+        )}
 
-      {rows !== null && !(failed && papers.length === 0) && (
-        <>
-          <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
-            <span className="inline-flex items-center gap-1.5"><FileText className="h-4 w-4" aria-hidden /> {realCount} real past paper{realCount === 1 ? "" : "s"}</span>
-            <span className="inline-flex items-center gap-1.5"><Sparkles className="h-4 w-4" aria-hidden /> {visible.length - realCount} practice set{visible.length - realCount === 1 ? "" : "s"}</span>
-          </p>
-          {visible.length === 0 && (
-            <div className="mt-4 rounded-2xl border border-dashed border-border p-8 text-center">
-              <BookOpenCheck className="mx-auto h-8 w-8 text-muted-foreground" aria-hidden />
-              <p className="mt-3 font-semibold text-foreground">Nothing here yet for this selection</p>
-              <p className="mt-1 text-sm text-muted-foreground">Try “All semesters”, another unit, or add a paper you have so your classmates can revise from it.</p>
-              <Link to="/contribute" className="mt-4 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><Upload className="h-4 w-4" aria-hidden /> Add a past paper</Link>
-            </div>
-          )}
-          <div className="mt-4 space-y-8">
+        {rows !== null && !(failed && papers.length === 0) && (
+          <>
+            <p className="mt-5 text-[15px] text-muted-foreground">{realCount} real past paper{realCount === 1 ? "" : "s"} and {visible.length - realCount} practice set{visible.length - realCount === 1 ? "" : "s"}{sem ? ` for semester ${sem}${sem === autoSem ? ", the one you are in now" : ""}` : ""}.</p>
+            {visible.length === 0 && <p className="mt-10 text-center text-muted-foreground">Nothing here yet. Choose “All” semesters or another unit.</p>}
             {SLOTS.map((slot) => {
               const list = bySlot.get(slot) || [];
               if (!list.length) return null;
+              const few = open.has(slot) ? list : list.slice(0, 10);
               return (
-                <section key={slot} aria-labelledby={`slot-${slot}`}>
-                  <h2 id={`slot-${slot}`} className="mb-3 flex items-baseline gap-2 font-serif text-xl font-bold text-foreground">{slot}<span className="text-sm font-sans font-semibold text-muted-foreground">{list.length}</span></h2>
-                  <ul className="grid gap-3 sm:grid-cols-2">
-                    {list.slice(0, 24).map((i) => (
-                      <li key={i.id}>
-                        <Link to={i.href} className="group flex h-full flex-col rounded-2xl border border-border bg-card p-4 transition hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
-                          <span className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider">
-                            <span className={i.real ? "rounded-full bg-amber-500/15 px-2 py-0.5 text-amber-700 dark:text-amber-300" : "rounded-full bg-sky-500/15 px-2 py-0.5 text-sky-700 dark:text-sky-300"}>{i.real ? "Real past paper" : "Practice"}</span>
-                            {i.examYear && <span className="text-muted-foreground">{i.examYear}</span>}
-                          </span>
-                          <span className="mt-2 font-serif text-base font-bold leading-snug text-foreground">{i.title}</span>
-                          <span className="mt-auto flex items-center justify-between pt-3 text-xs font-semibold text-muted-foreground">
-                            <span className="inline-flex items-center gap-1"><ListChecks className="h-3.5 w-3.5" aria-hidden /> {i.questions} question{i.questions === 1 ? "" : "s"} · {i.unit}</span>
-                            <ArrowRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-0.5" aria-hidden />
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
+                <section key={slot} aria-labelledby={`slot-${slot}`} className="mt-9">
+                  <h2 id={`slot-${slot}`} className="font-serif text-2xl font-bold">{slot} <span className="font-sans text-base font-normal text-muted-foreground">{list.length}</span></h2>
+                  <ul className={`mt-1 ${rowGrid}`}>
+                    {few.map((i) => <li key={i.id} className="min-w-0"><PictureRow to={i.href} title={i.title} picture={pictures?.(i.id) ?? null} iconFrom={`${i.unit} ${i.title}`} detail={<><span className={i.real ? "font-semibold text-amber-700 dark:text-amber-300" : ""}>{i.real ? "Real past paper" : "Practice"}</span>{[i.unit, i.examYear, `${i.questions} question${i.questions === 1 ? "" : "s"}`].filter(Boolean).map((x) => ` · ${x}`).join("")}</>} /></li>)}
                   </ul>
+                  <MoreButton left={list.length - few.length} onClick={() => setOpen((o) => new Set(o).add(slot))} />
                 </section>
               );
             })}
-          </div>
-        </>
-      )}
+          </>
+        )}
 
-      <aside className="mt-12 rounded-2xl border border-border bg-gradient-to-br from-primary/10 to-transparent p-6">
-        <h2 className="font-serif text-xl font-bold text-foreground">Got a paper we do not have?</h2>
-        <p className="mt-1 text-sm text-muted-foreground">Add it as a PDF or Word file. We read the questions, check it is not already here, file it under the right unit and CAT, and delete your file. Your classmates get the text.</p>
-        <Link to="/contribute" className="mt-4 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><Upload className="h-4 w-4" aria-hidden /> Add a paper</Link>
-      </aside>
+        <section className="mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 border-t border-border pt-8">
+          <div className="max-w-2xl"><h2 className="font-serif text-2xl font-bold">Have a paper we do not?</h2><p className="mt-1 text-muted-foreground">Add it as a photo, PDF or Word file. We read the questions, put them under the right unit and CAT, and delete your file.</p></div>
+          <Link to="/contribute" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 font-bold text-primary-foreground hover:opacity-90"><Upload className="h-4 w-4" aria-hidden /> Add a paper</Link>
+        </section>
+      </div>
     </main>
   );
 }

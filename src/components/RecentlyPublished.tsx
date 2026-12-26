@@ -1,26 +1,21 @@
-import { useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
 import { isPublicMcqSet } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { buildStoryPath } from "@/lib/seo";
 import { STATIC_NOTES } from "@/data/staticNotes";
 import { looksLikeScan } from "@/lib/blogImage";
-import { cn } from "@/lib/utils";
 import { getUnitsForYear } from "@/lib/academic";
 import { withTimeout } from "@/lib/withTimeout";
 import { siteRows } from "@/lib/site-data";
+import { tidyTitle } from "@/lib/examMeta";
+import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
 import { kindFrom, type ResourceKind } from "@/lib/resource-kind";
-import { sameExamUnit } from "@/lib/examMeta";
-import { useCurrentUnit } from "@/hooks/useCurrentUnit";
 export type { ResourceKind } from "@/lib/resource-kind";
 
 export interface ResourceRow {
   key: string; title: string; to: string; kind: ResourceKind; year: number | null; unit: string;
   at: number; image: string | null; description?: string | null; semester: number | null; mergeKey?: string;
 }
-const DAY = 86_400_000;
 const timestamp = (...values: (string | null | undefined)[]) => {
   for (const value of values) { const n = value ? Date.parse(value) : 0; if (Number.isFinite(n) && n > 0) return n; }
   return 0;
@@ -109,7 +104,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       rows.push({ key: "static:" + n.slug, title: n.title, to: "/notes/" + n.slug, kind, year: n.year, unit: n.unit, at: timestamp(n.updated), image: null, semester: null });
     }
     const unique = new Map<string, ResourceRow>();
-    for (const row of rows.filter((r) => r.title && r.to && r.at > 0).sort((a, b) => b.at - a.at)) {
+    for (const row of rows.filter((r) => r.title && r.to && r.at > 0).map((r) => ({ ...r, title: r.kind === "Flashcards" ? cleanTopicTitle(r.title.replace(/\s*[:—–-]?\s*Flashcards?$/i, "").replace(/(?:,|\s+(?:and|of|the|with|,))+\s*$/i, "")) : tidyTitle(r.title) })).sort((a, b) => b.at - a.at)) {
       const key = row.mergeKey || row.to;
       if (!unique.has(key)) unique.set(key, row);
     }
@@ -117,116 +112,4 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
   })().catch(() => []);
   memo = { promise, expires: Date.now() + 5 * 60_000 };
   return promise;
-}
-const ago = (at: number) => {
-  const days = Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(at).setHours(0, 0, 0, 0)) / DAY);
-  if (days <= 0) return "Today";
-  if (days === 1) return "Yesterday";
-  if (days < 7) return days + " days ago";
-  return new Date(at).toLocaleDateString(undefined, { day: "numeric", month: "short" });
-};
-const TYPE_FILTERS: { value: "all" | ResourceKind; label: string }[] = [
-  { value: "all", label: "All resources" }, { value: "Study note", label: "Notes" }, { value: "MCQ bank", label: "MCQs" },
-  { value: "CAT", label: "CATs" }, { value: "Timed exam", label: "Timed exams" }, { value: "Past paper", label: "Past papers" },
-  { value: "Essay / SAQ", label: "Essays & SAQs" }, { value: "Flashcards", label: "Flashcards" },
-  { value: "Clinical case", label: "Clinical cases" }, { value: "OSCE", label: "OSCEs" },
-];
-
-function ResourceCard({ row, compact = false }: { row: ResourceRow; compact?: boolean }) {
-  return <Link to={row.to} className={cn("group flex min-w-0 overflow-hidden rounded-xl border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary", compact ? "gap-3 p-3" : "flex-col")}>
-    <span className={cn("flex min-w-0 flex-1 flex-col", compact ? "py-0.5 pr-1" : "p-3.5")}>
-      <span className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
-        <span className="text-primary">{row.kind}</span><span>·</span><span>{row.year ? "Y" + row.year : row.unit}</span>
-        {row.semester && <><span>·</span><span>Semester {row.semester}</span></>}
-      </span>
-      <span className="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-foreground">{row.title}</span>
-      <span className="mt-1 flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
-        <span className="truncate">{row.unit}</span><span className="shrink-0">{ago(row.at)}</span>
-      </span>
-    </span>
-  </Link>;
-}
-
-/** The homepage/year view is grouped by academic unit; the full library view exposes year, unit and resource-type filters. */
-export default function RecentlyPublished({ year, limit = 12, className, showAll = false }: { year?: number; limit?: number; className?: string; directNavigation?: boolean; showAll?: boolean }) {
-  const [db, setDb] = useState<ResourceRow[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [type, setType] = useState<"all" | ResourceKind>("all");
-  const [params, setParams] = useSearchParams();
-  const [currentUnit, setCurrentUnit] = useCurrentUnit();
-  const [unit, setUnit] = useState(() => params.get("unit") || currentUnit);
-  const [query, setQuery] = useState("");
-  const [page, setPage] = useState(1);
-  useEffect(() => { setPage(1); }, [year, type, unit, query]);
-  useEffect(() => {
-    setCurrentUnit(unit || null);
-    const next = new URLSearchParams(params);
-    if (unit) next.set("unit", unit); else next.delete("unit");
-    if (next.toString() !== params.toString()) setParams(next, { replace: true });
-  }, [unit]);
-  useEffect(() => {
-    let active = true;
-    void loadPublishedResources().then((rows) => { if (active) setDb(rows); }).finally(() => { if (active) setLoading(false); });
-    return () => { active = false; };
-  }, []);
-  const inYear = useMemo(() => db.filter((r) => !year || r.year === year), [db, year]);
-  const units = useMemo(() => {
-    const sorted = [...new Set(inYear.map((r) => r.unit).filter(Boolean))].sort();
-    return sorted.filter((value, index) => !sorted.slice(0, index).some((prior) => sameExamUnit(value, prior)));
-  }, [inYear]);
-  const unitRows = useMemo(() => unit ? inYear.filter((r) => sameExamUnit(r.unit, unit)) : inYear, [inYear, unit]);
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return unitRows.filter((r) => (type === "all" || r.kind === type) &&
-      (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
-  }, [unitRows, type, query]);
-  const grouped = useMemo(() => {
-    const map = new Map<string, ResourceRow[]>();
-    for (const row of unitRows) map.set(row.unit, [...(map.get(row.unit) || []), row]);
-    return [...map.entries()].map(([name, rows]) => ({ name, rows: rows.sort((a, b) => b.at - a.at) }))
-      .sort((a, b) => b.rows[0].at - a.rows[0].at).slice(0, limit);
-  }, [unitRows, limit]);
-  const scopedRows = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return unitRows.filter((r) => (!q || `${r.title} ${r.unit} ${r.kind}`.toLowerCase().includes(q)));
-  }, [unitRows, query]);
-  const counts = useMemo(() => TYPE_FILTERS.map((f) => ({ ...f, count: f.value === "all" ? scopedRows.length : scopedRows.filter((r) => r.kind === f.value).length })), [scopedRows]);
-  const pageSize = 18;
-  const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
-  const visibleRows = filtered.slice((page - 1) * pageSize, page * pageSize);
-  const chip = (active: boolean) => cn("shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors", active ? "border-foreground bg-foreground text-background" : "border-border bg-background text-muted-foreground hover:border-primary hover:text-primary");
-  if (loading) return <section className={cn("mx-auto max-w-6xl", className)}><div className="h-7 w-56 animate-pulse rounded bg-muted" /><div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({ length: 6 }, (_, i) => <div key={i} className="h-44 animate-pulse rounded-xl bg-muted/50" />)}</div></section>;
-  if (!inYear.length) return null;
-
-  if (showAll) return <section className={cn("mx-auto max-w-6xl", className)}>
-    <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
-      <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">OmpathStudy library</p><h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{year ? `Year ${year} · Latest resources` : "Latest across all years"}</h2><p className="mt-1 text-sm text-muted-foreground">Updated resources from every published content collection, ordered by original publication date, newest first.</p></div>
-      <span className="text-xs text-muted-foreground">{filtered.length.toLocaleString()} resources</span>
-    </div>
-    <div className="mb-3 flex flex-wrap gap-1.5">{counts.map((f) => <button key={String(f.value)} type="button" onClick={() => setType(f.value)} aria-pressed={type === f.value} className={chip(type === f.value)}>{f.label} <span className="ml-1 opacity-65">{f.count}</span></button>)}</div>
-    <div className="mb-5 grid gap-2 sm:grid-cols-[minmax(0,1fr)_220px]">
-      <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search titles, units or resource types…" className="h-10 rounded-lg border border-input bg-card px-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/15" aria-label="Search latest resources" />
-      <select value={unit} onChange={(e) => setUnit(e.target.value)} className="h-10 rounded-lg border border-input bg-card px-3 text-sm" aria-label="Filter by unit"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>
-    </div>
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{visibleRows.length ? visibleRows.map((row) => <ResourceCard key={row.key} row={row} />) : <p className="rounded-xl border border-dashed border-border p-8 text-center text-sm text-muted-foreground sm:col-span-2 lg:col-span-3">No published resources match this unit and filter yet.</p>}</div>
-    {pageCount > 1 && <div className="mt-6 flex items-center justify-center gap-3">
-      <button type="button" disabled={page === 1} onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Previous</button>
-      <span className="text-xs tabular-nums text-muted-foreground">Page {page} of {pageCount}</span>
-      <button type="button" disabled={page === pageCount} onClick={() => setPage((p) => Math.min(pageCount, p + 1))} className="rounded-lg border border-border px-3 py-2 text-xs font-semibold disabled:opacity-40">Next</button>
-    </div>}
-  </section>;
-
-  return <section className={cn("mx-auto max-w-6xl", className)}>
-    <div className="mb-5 flex items-end justify-between gap-3">
-      <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">{year ? `Year ${year} · By subject` : "Across all six academic years"}</p><h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{year ? "Latest in each unit" : "Latest by subject"}</h2><p className="mt-1 text-sm text-muted-foreground">Each subject shows its newest published note, question bank, CAT, paper or revision resource.</p></div>
-      <Link to={year ? `/recent?year=${year}${unit ? `&unit=${encodeURIComponent(unit)}` : ""}` : `/recent${unit ? `?unit=${encodeURIComponent(unit)}` : ""}`} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">View all <ArrowRight className="h-4 w-4" /></Link>
-    </div>
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {grouped.map((group) => <div key={group.name} className="min-w-0 rounded-xl border border-border bg-card p-3.5 transition-shadow duration-300 hover:shadow-md">
-        <div className="mb-2 flex items-center justify-between gap-2"><h3 className="truncate text-sm font-bold">{group.name}</h3><span className="shrink-0 text-[10px] text-muted-foreground">{group.rows.length} resources</span></div>
-        <ResourceCard row={group.rows[0]} />
-        {group.rows.length > 1 && <div className="mt-2 space-y-1.5">{group.rows.slice(1, 3).map((r) => <ResourceCard key={r.key} row={r} compact />)}</div>}
-      </div>)}
-    </div>
-  </section>;
 }
