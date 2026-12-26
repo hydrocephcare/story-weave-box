@@ -111,9 +111,7 @@ export default function Login() {
       </Helmet>
       <div className="grid min-h-[calc(100vh-73px)] w-full lg:grid-cols-[1.05fr_1fr]">
         <div className="relative hidden overflow-hidden bg-[hsl(var(--ink))] text-white lg:block">
-          <img src="/unit-img/medicine.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" onError={(e) => { e.currentTarget.style.display = "none"; }} />
-          <span className="absolute inset-0 bg-gradient-to-t from-[hsl(var(--ink))] via-[hsl(var(--ink)/0.75)] to-[hsl(var(--ink)/0.35)]" aria-hidden />
-          <div className="relative flex h-full max-w-xl flex-col justify-end px-12 pb-16 pt-24">
+          <div className="relative flex h-full max-w-xl flex-col justify-center px-12 py-16">
             <h2 className="font-serif text-4xl font-bold leading-[1.15] tracking-tight xl:text-5xl">{isStoriesSite ? "Read, write and share stories with the world." : "Pick up where you stopped."}</h2>
             <p className="mt-4 text-[17px] leading-relaxed text-white/80">{isStoriesSite ? "One account keeps your writing, saved stories and conversations with you on every device." : "Your scores, mistakes, saved files and revision plan follow you from phone to laptop."}</p>
             {!isStoriesSite && <ul className="mt-8 border-t border-white/15 text-[15px]">{["Question banks with the explanation under each answer", "Real CATs and past papers, timed or untimed", "Flashcards and a short review every day"].map((t) => <li key={t} className="border-b border-white/15 py-3">{t}</li>)}</ul>}

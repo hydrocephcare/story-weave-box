@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { iconFor, photoFor } from "@/components/UnitTile";
+import { iconFor } from "@/components/UnitTile";
 import { cn } from "@/lib/utils";
 
 /** A unit as a picture: the subject's photograph with its name and size on it. Units with no photograph get the subject's icon. */
-export default function UnitPhotoTile({ name, detail, to, className }: { name: string; detail: string; to: string; className?: string }) {
-  const photo = photoFor(name);
+export default function UnitPhotoTile({ name, detail, to, photo, className }: { name: string; /** from photosOnce(), so that no picture is repeated on the page */ photo?: string; detail: string; to: string; className?: string }) {
   const Icon = iconFor(name);
   return (
     <Link to={to} className={cn("group relative flex aspect-[4/3] min-w-0 flex-col justify-end overflow-hidden rounded-xl bg-[hsl(var(--ink-soft))] text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--highlight))] focus-visible:ring-offset-2 focus-visible:ring-offset-background", className)}>

@@ -12,6 +12,7 @@ import { getAllCategories } from "@/lib/store";
 import { updateMetaTags } from "@/lib/seo";
 import { unitsOfYear, type CategoryCount } from "@/lib/unitGroups";
 import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { photosOnce } from "@/components/UnitTile";
 import { cn } from "@/lib/utils";
 import { openAI } from "@/lib/aiEvents";
 
@@ -114,6 +115,7 @@ export default function Index() {
   }, []);
 
   const units = useMemo(() => unitsOfYear(categories, year), [categories, year]);
+  const photos = useMemo(() => photosOnce(units.slice(0, 8).map((u) => u.name)), [units]);
   const allCounts = categories.reduce((sum, category) => ({
     notes: sum.notes + category.articles,
     mcqs: sum.mcqs + category.mcqs,
@@ -151,7 +153,7 @@ export default function Index() {
               </dl>
             )}
           </div>
-          <div className="relative flex min-h-[15rem] flex-col justify-end overflow-hidden rounded-2xl bg-cover bg-center p-3 sm:p-5 lg:min-h-[27rem]" style={{ backgroundImage: "url(/unit-img/medicine.jpg)" }}>
+          <div className="relative flex flex-col justify-center">
             <div className="rounded-xl bg-background p-5 text-foreground shadow-xl empty:hidden">
             <Suspense fallback={<div aria-hidden className="h-72 animate-pulse rounded-xl bg-muted" />}><QuestionOfTheDay /></Suspense>
             </div>
@@ -174,7 +176,7 @@ export default function Index() {
           <>
             <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
               {units.slice(0, 8).map((u) => (
-                <UnitPhotoTile key={u.key} name={u.name} to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} detail={[u.articles && `${u.articles} notes`, u.mcqs && `${u.mcqs} MCQ sets`].filter(Boolean).join(", ") || `${u.flashcards} flashcard sets`} />
+                <UnitPhotoTile key={u.key} name={u.name} photo={photos.get(u.name)} to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} detail={[u.articles && `${u.articles} notes`, u.mcqs && `${u.mcqs} MCQ sets`].filter(Boolean).join(", ") || `${u.flashcards} flashcard sets`} />
               ))}
             </div>
             {units.length > 8 && <p className="mt-4 text-sm leading-7 text-muted-foreground">Also in Year {year}: {units.slice(8, 20).map((u, i) => <span key={u.key}>{i > 0 && ", "}<Link to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">{u.name}</Link></span>)}</p>}

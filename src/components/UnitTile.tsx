@@ -33,6 +33,12 @@ const PHOTOS: [RegExp, string][] = [
   [/internal medicine|^medicine|clinical medicine/i, "medicine"],
 ];
 export const photoFor = (title: string) => { const k = PHOTOS.find(([re]) => re.test(title))?.[1]; return k ? `/unit-img/${k}.jpg` : ""; };
+/** Pictures for a page of units, each used once: the first unit it fits keeps it and the others show their icon. A picture is never shown twice on a page. */
+export function photosOnce(names: string[]): Map<string, string> {
+  const taken = new Set<string>(), out = new Map<string, string>();
+  for (const name of names) { const photo = photoFor(name); if (!photo || taken.has(photo) || out.has(name)) continue; taken.add(photo); out.set(name, photo); }
+  return out;
+}
 export const iconFor = (title: string): LucideIcon => ICONS.find(([re]) => re.test(title))?.[1] ?? BookOpen;
 
 export default function UnitTile({

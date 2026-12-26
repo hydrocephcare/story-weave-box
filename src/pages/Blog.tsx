@@ -17,7 +17,7 @@ import NoteItem from "@/components/NoteItem";
 import NoteCard from "@/components/NoteCard";
 import PageBand from "@/components/PageBand";
 import UnitPhotoTile from "@/components/UnitPhotoTile";
-import { photoFor } from "@/components/UnitTile";
+import { photoFor, photosOnce } from "@/components/UnitTile";
 import { sameUnit, unitLabel, unitsOfYear } from "@/lib/unitGroups";
 import { getRecentArticles, type RecentArticle } from "@/lib/progress-store";
 import { updateMetaTags } from "@/lib/seo";
@@ -365,6 +365,13 @@ export default function Blog() {
   const searching = search.trim().length > 0;
   const unitName = selectedUnit ? unitLabel(selectedUnit) : "";
   const yearQuery = encodeURIComponent(selectedYear);
+  const unitPhotos = useMemo(() => photosOnce(unitsForSelection.map((u) => u.name)), [unitsForSelection]);
+  // the shelves share one page, so a picture used for one year is not used again for another
+  const shelfPhotos = useMemo(() => {
+    const taken = new Set<string>(), out = new Map<string, string>();
+    for (const s of shelves) for (const u of s.units.slice(0, 3)) { const photo = photoFor(u.name); if (photo && !taken.has(photo)) { taken.add(photo); out.set(`${s.year}:${u.name}`, photo); } }
+    return out;
+  }, [shelves]);
   const totalNotes = shelves.reduce((n, s) => n + s.notes, 0);
   const yearLinks = yearNum ? [
     { to: `/mcqs?year=${yearQuery}${unitName ? `&unit=${encodeURIComponent(unitName)}` : ""}`, label: "MCQs", icon: ListChecks },
@@ -404,7 +411,7 @@ export default function Blog() {
                   <Link to={`/blog?year=Year%20${s.year}`} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">Open <ArrowRight className="h-4 w-4" aria-hidden /></Link>
                 </div>
                 <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                  {s.units.slice(0, 3).map((u, i) => <UnitPhotoTile key={u.key} name={u.name} detail={`${u.articles} notes`} to={unitLink(u.category, `Year ${s.year}`)} className={cn("aspect-[16/10]", i === 2 && "hidden sm:flex")} />)}
+                  {s.units.slice(0, 3).map((u, i) => <UnitPhotoTile key={u.key} name={u.name} photo={shelfPhotos.get(`${s.year}:${u.name}`)} detail={`${u.articles} notes`} to={unitLink(u.category, `Year ${s.year}`)} className={cn("aspect-[16/10]", i === 2 && "hidden sm:flex")} />)}
                 </div>
                 {s.units.length > 3 && (
                   <ul className="mt-2 grid gap-x-8 sm:grid-cols-2">
@@ -487,7 +494,7 @@ export default function Blog() {
               <section aria-label="Units" className="mb-11">
                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
                   {loading && !unitsForSelection.length ? Array.from({ length: 6 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)
-                    : unitsForSelection.map((u) => <UnitPhotoTile key={u.category} name={u.name} detail={`${u.count} ${u.count === 1 ? "note" : "notes"}`} to={unitLink(u.category) + (selectedSemester ? `&sem=${selectedSemester}` : "")} />)}
+                    : unitsForSelection.map((u) => <UnitPhotoTile key={u.category} name={u.name} photo={unitPhotos.get(u.name)} detail={`${u.count} ${u.count === 1 ? "note" : "notes"}`} to={unitLink(u.category) + (selectedSemester ? `&sem=${selectedSemester}` : "")} />)}
                 </div>
               </section>
             )}

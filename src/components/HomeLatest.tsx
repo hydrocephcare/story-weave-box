@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { loadPublishedResources, type ResourceRow } from "@/components/RecentlyPublished";
-import { iconFor, photoFor } from "@/components/UnitTile";
+import { iconFor } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
 import { cn } from "@/lib/utils";
 
@@ -50,11 +50,11 @@ export default function HomeLatest({ year, className = "mx-auto max-w-6xl px-5 p
       ) : (
         <ul className="grid grid-cols-1 gap-x-10 lg:grid-cols-2">
           {shown.map((r) => {
-            const unit = unitLabel(r.unit), photo = photoFor(unit), Icon = iconFor(unit);
+            const unit = unitLabel(r.unit), Icon = iconFor(unit);
             return (
               <li key={r.key} className="min-w-0 border-b border-border/70">
                 <Link to={r.to} className="group flex items-center gap-4 py-3.5">
-                  {photo ? <img src={photo} alt="" loading="lazy" className="h-12 w-[4.5rem] shrink-0 rounded-md object-cover" /> : <span className="flex h-12 w-[4.5rem] shrink-0 items-center justify-center rounded-md bg-muted text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>}
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon className="h-5 w-5" aria-hidden /></span>
                   <span className="min-w-0 flex-1">
                     <span className="line-clamp-2 text-[15px] font-semibold leading-snug group-hover:text-primary">{r.title}</span>
                     <span className="mt-0.5 block truncate text-[13px] text-muted-foreground">{r.kind} · {unit} · {ago(r.at)}</span>

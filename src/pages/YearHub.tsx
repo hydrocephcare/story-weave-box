@@ -6,6 +6,7 @@ import { getAllCategories } from "@/lib/store";
 import HomeLatest from "@/components/HomeLatest";
 import PageBand from "@/components/PageBand";
 import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { photosOnce } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowRight, FileText, BookMarked, ChevronDown, BookOpen, ClipboardCheck, GraduationCap, ListChecks, Pill, Flame, Stethoscope, Trophy } from "lucide-react";
@@ -171,6 +172,7 @@ export default function YearHub() {
   })();
 
   const pictured = mergedUnits.filter((u) => u.total > 0).slice(0, 8);
+  const photos = photosOnce(pictured.map((u) => u.name));
   const listed = mergedUnits.filter((u) => !pictured.includes(u));
   const detail = (u: { total: number; read: number }) => (u.total ? `${u.total} notes${u.read ? `, ${u.read} read` : ""}` : "Open unit");
 
@@ -210,7 +212,7 @@ export default function YearHub() {
             <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4" aria-hidden="true">{Array.from({ length: 8 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)}</div>
           ) : (
             <>
-              <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">{pictured.map((u) => <UnitPhotoTile key={u.name} name={u.name} detail={detail(u)} to={u.to} />)}</div>
+              <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">{pictured.map((u) => <UnitPhotoTile key={u.name} name={u.name} photo={photos.get(u.name)} detail={detail(u)} to={u.to} />)}</div>
               {!!listed.length && <ul className="mt-4 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{listed.map((u) => <li key={u.name} className="border-b border-border/70"><Link to={u.to} className="flex items-baseline justify-between gap-3 py-2.5 text-[15px] font-semibold hover:text-primary"><span className="min-w-0">{u.name}</span>{u.total > 0 && <span className="shrink-0 text-xs font-normal text-muted-foreground">{detail(u)}</span>}</Link></li>)}</ul>}
             </>
           )}
