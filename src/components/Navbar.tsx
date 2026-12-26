@@ -1,6 +1,7 @@
+import { openReadingTools } from "@/components/AccessibilityTools";
 import { useTrack, type Track } from "@/lib/courseTrack";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload } from "lucide-react";
+import { Accessibility, BookOpen, GraduationCap, Home, LayoutDashboard, Network, Stethoscope, Menu, Trophy, ChevronRight, UserRound, Target, Database, Smartphone, ListChecks, Pill, Flame, ChevronDown, ChevronLeft, BookMarked, PenLine, TrendingUp, Sparkles, Swords, Gamepad2, FlaskConical, CloudUpload } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
@@ -340,7 +341,7 @@ export default function Navbar() {
                   </div>
 
                   <div className="border-b border-white/10 px-3 py-3">
-                    <p className="mb-2 px-1 text-[10px] font-bold uppercase tracking-wider text-white/40">{scopedYear ? "Your year" : "Academic years"}</p>
+                    <p className="mb-2 px-1 text-xs font-semibold text-white/60">{scopedYear ? "Your year" : "Academic years"}</p>
                     <div className={scopedYear ? "grid grid-cols-1 gap-1.5" : "grid grid-cols-6 gap-1.5"}>
                       {(scopedYear ? [scopedYear] : YEAR_OPTIONS).map((yr) => (
                         <Link
@@ -361,6 +362,9 @@ export default function Navbar() {
                     )}
                   </div>
 
+                  <div className="px-3 py-3">
+                    <button type="button" onClick={() => { setSidebarOpen(false); window.setTimeout(openReadingTools, 250); }} className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-white/80 hover:bg-white/10 hover:text-white"><Accessibility className="h-4 w-4" aria-hidden /> Reading tools: text size, contrast, read aloud</button>
+                  </div>
                 </div>
               </SheetContent>
             </Sheet>

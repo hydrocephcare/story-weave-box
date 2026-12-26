@@ -35,7 +35,6 @@ import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
 import AccessibilityTools from "@/components/AccessibilityTools";
 import TopicPeekHost from "@/components/TopicPeek";
-import PageHelpers from "@/components/PageHelpers";
 import PageQualityMonitor from "@/components/PageQualityMonitor";
 import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRoute";
 import AdminShell from "@/components/admin/AdminShell";
@@ -461,7 +460,6 @@ const App = () => {
             <LearnerProfileGate />
             <AccessibilityTools />
             <TopicPeekHost />
-            <PageHelpers />
             <PageQualityMonitor />
             <AnnouncementBar />
             <ContestStrip />

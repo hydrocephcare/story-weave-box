@@ -7,10 +7,10 @@ type Crumb = { label: string; to?: string };
 type Tab = { value: number | null; label: string; count?: ReactNode };
 
 /** The dark band that opens Notes, MCQs and Past papers: where you are, what the page is, its search box, and the years along the bottom edge. */
-export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab, aside, photo }: {
+export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab, tabsLabel = "Year", aside, photo }: {
   crumbs?: Crumb[]; title: string; lead?: ReactNode;
   search?: { value: string; onChange: (v: string) => void; placeholder: string; id?: string; inputRef?: RefObject<HTMLInputElement> };
-  tabs?: Tab[]; tab?: number | null; onTab?: (v: number | null) => void;
+  tabs?: Tab[]; tab?: number | null; onTab?: (v: number | null) => void; tabsLabel?: string;
   aside?: ReactNode; photo?: string;
 }) {
   return (
@@ -40,7 +40,7 @@ export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab
           </label>
         )}
         {tabs && onTab
-          ? <div className="-mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} role="group" aria-label="Year">
+          ? <div className="-mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} role="group" aria-label={tabsLabel}>
               {tabs.map((t) => <button key={t.label} type="button" aria-pressed={tab === t.value} onClick={() => onTab(t.value)} className={cn("shrink-0 border-b-[3px] px-3.5 pb-2.5 pt-2 text-sm font-semibold transition-colors sm:px-4", tab === t.value ? "border-[hsl(var(--highlight))] text-white" : "border-transparent text-white/70 hover:text-white")}>{t.label}{t.count !== undefined && <span className="ml-1.5 font-normal opacity-70">{t.count}</span>}</button>)}
             </div>
           : <div className="h-6 sm:h-8" />}

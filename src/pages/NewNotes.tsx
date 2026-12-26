@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { ChevronDown, Download, FolderOpen, Loader2, RefreshCw, Search } from "lucide-react";
+import { Download, RefreshCw } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import { MoreButton, rowGrid } from "@/components/PictureRow";
 import DriveFileViewer, { cleanName, downloadUrl, type DriveFile } from "@/components/DriveFileViewer";
 import FileThumb, { KIND_LABEL } from "@/components/FileThumb";
 import { useAuth } from "@/hooks/useAuth";
 import { useMyYear, yearOfCategory } from "@/hooks/useMyYear";
+import { tidyTitle } from "@/lib/examMeta";
 import { startDownload } from "@/lib/driveDownload";
 import { countFiles, flattenDrive, loadDriveIndex, loadDriveNotes, type DriveIndex, type DriveNotes, type DriveRow } from "@/lib/driveNotes";
 
@@ -23,7 +26,7 @@ export default function NewNotes() {
   /** Which year to show: the student's own by default, so a Year 1 does not wade through Year 4 notes. */
   const [pick, setPick] = useState<number | "all" | null>(null);
   const yearShown = pick ?? myYear ?? "all";
-  const [shut, setShut] = useState<Set<string>>(new Set());
+  const [full, setFull] = useState<Set<string>>(new Set());
   const [viewer, setViewer] = useState<{ items: DriveFile[]; index: number | null }>({ items: [], index: null });
 
   const load = (force = false) => { setData(null); void Promise.all([loadDriveNotes(force), loadDriveIndex()]).then(([d, i]) => { setIndex(i); setData(d); }); };
@@ -49,75 +52,59 @@ export default function NewNotes() {
 
   const open = (r: DriveRow) => setViewer({ items: shown.map((x) => x.file), index: Math.max(0, shown.indexOf(r)) });
 
+  const total = data?.ok ? countFiles(data.tree) : 0;
+  const reason = data && !data.ok ? (data as { reason?: string }).reason : undefined;
   return (
-    <main className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
-      <Helmet><title>Latest notes | Ompath Study</title><meta name="description" content="The newest study notes added to Ompath Study, straight from our notes folder." /></Helmet>
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">Ompath Study</p>
-      <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
-        <h1 className="font-serif text-3xl font-bold sm:text-4xl">Latest notes</h1>
-        <button type="button" onClick={() => load(true)} className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-bold hover:border-primary hover:text-primary"><RefreshCw className="h-3.5 w-3.5" /> Refresh</button>
-      </div>
-      <p className="mt-2 max-w-xl text-sm text-muted-foreground">Straight from the Ompath notes folder. When new notes are added, they appear here on their own, usually within a few minutes.</p>
-
-      {data === null ? (
-        <p className="mt-12 flex items-center justify-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Loading the notes…</p>
-      ) : !data.ok ? (
-        <div className="mt-8 rounded-2xl border border-dashed border-border bg-card p-8 text-center">
-          <FolderOpen className="mx-auto h-9 w-9 text-muted-foreground/40" />
-          <p className="mt-3 font-serif text-lg font-bold">{(data as { reason?: string }).reason === "private" ? "The notes folder is not shared yet" : "The notes could not be loaded"}</p>
-          <p className="mx-auto mt-1 max-w-md text-sm text-muted-foreground">{isAdmin && (data as { reason?: string }).reason === "private" ? "Open the folder in Google Drive, choose Share, then General access: “Anyone with the link” as Viewer. The notes appear here by themselves a minute later." : "Please try again in a moment. If it keeps happening, tell us on the contact page."}</p>
-        </div>
-      ) : rows.length === 0 ? (
-        <div className="mt-8 rounded-2xl border border-dashed border-border bg-card p-8 text-center"><p className="font-serif text-lg font-bold">No notes in the folder yet</p><p className="mt-1 text-sm text-muted-foreground">New files will show up here as soon as they are added.</p></div>
-      ) : (
-        <>
-          <div className="mt-6 flex items-center rounded-xl border border-border bg-background focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/20">
-            <Search className="ml-3.5 h-4 w-4 shrink-0 text-muted-foreground" />
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={`Search ${countFiles(data.tree)} notes…`} aria-label="Search the latest notes" className="w-full bg-transparent px-3 py-3 text-base outline-none placeholder:text-muted-foreground sm:text-sm" />
-          </div>
-          {years.length > 1 && (
-            <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="Show notes for">
-              {years.map((y) => <button key={y} type="button" onClick={() => setPick(y)} aria-pressed={yearShown === y} className={`rounded-full border px-3 py-1 text-xs font-bold ${yearShown === y ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary"}`}>Year {y}{y === myYear ? " · yours" : ""}</button>)}
-              <button type="button" onClick={() => setPick("all")} aria-pressed={yearShown === "all"} className={`rounded-full border px-3 py-1 text-xs font-bold ${yearShown === "all" ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary"}`}>All years</button>
-            </div>
-          )}
-          {data.partial && <p className="mt-3 text-xs text-muted-foreground">The folder is large, so the newest part is shown. Use search to find an older note.</p>}
-
-          <div className="mt-6 space-y-4">
-            {groups.length === 0 && <p className="py-8 text-center text-sm text-muted-foreground">Nothing matches “{q}”.</p>}
+    <main>
+      <Helmet><title>New lecture files | Ompath Study</title><meta name="description" content="The newest lecture notes and slides added to Ompath Study, by year and unit." /></Helmet>
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "Study notes", to: "/notes" }, { label: "New lecture files" }]}
+        title="New lecture files"
+        lead="Notes and slides shared by the class. New files show here a few minutes after they are added."
+        search={rows.length ? { value: q, onChange: setQ, placeholder: `Search ${total} files` } : undefined}
+        tabs={years.length > 1 ? [...years.map((y) => ({ value: y as number | null, label: `Year ${y}` })), { value: null, label: "All years" }] : undefined}
+        tab={yearShown === "all" ? null : yearShown} onTab={(y) => setPick(y ?? "all")}
+        aside={<button type="button" onClick={() => load(true)} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10"><RefreshCw className="h-4 w-4" aria-hidden /> Refresh</button>}
+      />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+        {data === null ? (
+          <div className={rowGrid} aria-busy="true" aria-label="Loading">{Array.from({ length: 8 }, (_, i) => <div key={i} className="flex items-center gap-3.5 border-b border-border py-3"><span className="h-14 w-11 animate-pulse rounded-md bg-muted" /><span className="h-4 flex-1 animate-pulse rounded bg-muted" /></div>)}</div>
+        ) : !data.ok ? (
+          <section className="py-10 text-center"><h2 className="font-serif text-2xl font-bold">{reason === "private" ? "The folder is not shared yet" : "The files could not be loaded"}</h2>
+            <p className="mx-auto mt-1 max-w-md text-muted-foreground">{isAdmin && reason === "private" ? "In Google Drive open the folder, choose Share, then set “Anyone with the link” to Viewer. The files appear here a minute later." : <>Please try again in a moment. Meanwhile, the <Link to="/notes" className="font-semibold text-primary hover:underline">study notes</Link> are all here.</>}</p></section>
+        ) : rows.length === 0 ? (
+          <p className="py-10 text-center text-muted-foreground">No files yet. Read the <Link to="/notes" className="font-semibold text-primary hover:underline">study notes</Link> meanwhile.</p>
+        ) : (
+          <>
+            {data.partial && <p className="mb-6 text-[15px] text-muted-foreground">Only the newest files are listed. Search to find an older one.</p>}
+            {groups.length === 0 && <p className="py-10 text-center text-muted-foreground">Nothing matches “{q}”.</p>}
             {groups.map(([name, list]) => {
-              const closed = shut.has(name) && !term;
+              const some = full.has(name) || term ? list : list.slice(0, 8);
               return (
-                <section key={name} className="overflow-hidden rounded-2xl border border-border bg-card">
-                  <button type="button" onClick={() => setShut((s) => { const n = new Set(s); if (n.has(name)) n.delete(name); else n.add(name); return n; })} aria-expanded={!closed} className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left hover:bg-muted/50">
-                    <span className="flex min-w-0 items-center gap-2"><FolderOpen className="h-5 w-5 shrink-0 text-primary" /><span className="truncate font-serif text-lg font-bold">{name}</span></span>
-                    <span className="flex shrink-0 items-center gap-2 text-xs font-semibold text-muted-foreground">{list.length}<ChevronDown className={`h-4 w-4 transition-transform ${closed ? "" : "rotate-180"}`} /></span>
-                  </button>
-                  {!closed && (
-                    <ul className="divide-y divide-border border-t border-border">
-                      {list.map((r) => (
-                        <li key={r.file[0]} className="flex items-center gap-3 px-4 py-3">
-                          <button type="button" onClick={() => open(r)} className="flex min-w-0 flex-1 items-center gap-3 text-left">
-                            <FileThumb id={r.file[0]} kind={r.file[2]} className="h-12 w-10" />
-                            <span className="min-w-0 flex-1">
-                              <span className="line-clamp-2 block text-sm font-semibold hover:text-primary">{r.cat?.title || cleanName(r.file[1])}</span>
-                              <span className="block truncate text-xs text-muted-foreground">{KIND_LABEL[r.file[2]]}{r.cat?.sorted ? ` · ${r.cat.type}` : r.where.length > 1 ? ` · ${r.where.slice(1).join(" › ")}` : ""}{isNew(r) ? " · New" : ""}</span>
-                              {r.cat?.summary && <span className="line-clamp-2 block text-xs text-muted-foreground/90">{r.cat.summary}</span>}
-                            </span>
-                          </button>
-                          <a href={downloadUrl(r.file[0])} onClick={(e) => { e.preventDefault(); startDownload(r.file[0], r.file[1]); }} aria-label={`Download ${cleanName(r.file[1])}`} className="shrink-0 rounded-lg p-2 text-muted-foreground hover:bg-primary/10 hover:text-primary"><Download className="h-4 w-4" /></a>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
+                <section key={name} className="mb-10">
+                  <h2 className="font-serif text-2xl font-bold">{name} <span className="font-sans text-base font-normal text-muted-foreground">{list.length}</span></h2>
+                  <ul className={`mt-1 ${rowGrid}`}>
+                    {some.map((r) => (
+                      <li key={r.file[0]} className="flex min-w-0 items-center gap-2 border-b border-border py-3">
+                        <button type="button" onClick={() => open(r)} className="group flex min-w-0 flex-1 items-center gap-3.5 text-left">
+                          <FileThumb id={r.file[0]} kind={r.file[2]} className="h-14 w-11" />
+                          <span className="min-w-0 flex-1">
+                            <span className="block break-words text-[15px] font-semibold leading-snug group-hover:text-primary">{tidyTitle(r.cat?.title || cleanName(r.file[1]))}</span>
+                            <span className="mt-0.5 block text-[13px] text-muted-foreground">{KIND_LABEL[r.file[2]]}{r.cat?.sorted ? ` · ${r.cat.type}` : r.where.length > 1 ? ` · ${r.where.slice(1).join(", ")}` : ""}{isNew(r) && <> · <span className="font-semibold text-primary">New</span></>}</span>
+                          </span>
+                        </button>
+                        <a href={downloadUrl(r.file[0])} onClick={(e) => { e.preventDefault(); startDownload(r.file[0], r.file[1]); }} aria-label={`Download ${cleanName(r.file[1])}`} className="shrink-0 rounded-lg p-2.5 text-muted-foreground hover:bg-primary/10 hover:text-primary"><Download className="h-4 w-4" aria-hidden /></a>
+                      </li>
+                    ))}
+                  </ul>
+                  <MoreButton left={list.length - some.length} onClick={() => setFull((s) => new Set(s).add(name))} />
                 </section>
               );
             })}
-          </div>
-        </>
-      )}
-
-      <DriveFileViewer items={viewer.items} index={viewer.index} onIndexChange={(i) => setViewer((v) => ({ ...v, index: i }))} onDownload={(f) => startDownload(f[0], f[1])} where="Latest notes" />
+          </>
+        )}
+      </div>
+      <DriveFileViewer items={viewer.items} index={viewer.index} onIndexChange={(i) => setViewer((v) => ({ ...v, index: i }))} onDownload={(f) => startDownload(f[0], f[1])} where="New lecture files" />
     </main>
   );
 }

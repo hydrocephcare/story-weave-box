@@ -1,3 +1,4 @@
+import { openReadingTools } from "@/components/AccessibilityTools";
 import { useEffect, useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
@@ -102,7 +103,7 @@ export default function SiteFooter() {
 
         <nav aria-label="Company" className="order-3 lg:order-none">
           <p className={head}>Ompath Study</p>
-          <ul className="mt-3">{COMPANY.map((l) => <li key={l.to}><Link to={l.to} className={link}>{l.label}</Link></li>)}</ul>
+          <ul className="mt-3">{COMPANY.map((l) => <li key={l.to}><Link to={l.to} className={link}>{l.label}</Link></li>)}<li><button type="button" onClick={openReadingTools} className={`${link} text-left`}>Reading tools</button></li></ul>
         </nav>
       </div>
 

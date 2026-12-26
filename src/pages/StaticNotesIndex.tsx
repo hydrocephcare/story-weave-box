@@ -1,9 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, Check, FolderOpen, Search } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import { rowGrid } from "@/components/PictureRow";
+import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { photosOnce } from "@/components/UnitTile";
 import { STATIC_NOTES as ALL_NOTES, groupNotes, type StaticNote } from "@/data/staticNotes";
 import { updateMetaTags } from "@/lib/seo";
-import ContentCredit from "@/components/ContentCredit";
 import { useMyYear } from "@/hooks/useMyYear";
 import { useAuth } from "@/hooks/useAuth";
 import { allReads } from "@/lib/readLog";
@@ -25,7 +28,7 @@ export default function StaticNotesIndex() {
   const { user } = useAuth();
   const fromUrl = Number(params.get("year")) || null;
   const [year, setYear] = useState<number>(fromUrl ?? myYear ?? 4);
-  const [unit, setUnit] = useState<string | null>(params.get("unit"));
+  const unit = params.get("unit");
   const [q, setQ] = useState("");
   useEffect(() => { if (fromUrl) setYear(fromUrl); }, [fromUrl]);
   useEffect(() => { updateMetaTags({ title: "Medical Study Notes by Year and Unit | Ompath Study", description: "Study notes organised by year and unit: internal medicine by system, psychiatry, paediatrics, obstetrics and gynaecology, surgery and clinical pharmacology, each with a contents list and practice questions." }); }, []);
@@ -44,143 +47,87 @@ export default function StaticNotesIndex() {
   const units = useMemo(() => groupNotes(ofYear), [ofYear]);
   const matches = useMemo(() => (searching ? NOTES.filter((n) => needles.every((w) => `${n.title} ${n.unit} ${n.group ?? ""} ${n.description}`.toLowerCase().includes(w))) : []), [q]); // eslint-disable-line react-hooks/exhaustive-deps
   const open = unit ? units.filter((u) => u.unit === unit) : [];
-  const pick = (u: string | null) => { setUnit(u); const p = new URLSearchParams(params); p.set("year", String(year)); if (u) p.set("unit", u); else p.delete("unit"); setParams(p, { replace: true }); };
-  const switchYear = (y: number) => { setYear(y); setUnit(null); setQ(""); setParams({ year: String(y) }, { replace: true }); };
+  const photos = useMemo(() => photosOnce(units.map((u) => u.unit)), [units]);
+  const switchYear = (y: number) => { setYear(y); setQ(""); setParams({ year: String(y) }, { replace: true }); };
 
   const resume = useMemo(() => unfinished(user?.id), [user?.id]);
   const shelf = useMemo(() => savedNotes(user?.id).map((slug) => NOTES.find((n) => n.slug === slug)).filter((n): n is StaticNote => Boolean(n)).slice(0, 6), [user?.id]);
-  const fresh = useMemo(() => [...NOTES].sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 5), []);
+  const fresh = useMemo(() => [...NOTES].sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 6), []);
   const imedWritten = IMED.reduce((a, s) => a + s.topics.filter(isPublished).length, 0);
   const imedTotal = IMED.reduce((a, s) => a + s.topics.length, 0);
 
-  const NoteRow = ({ n }: { n: StaticNote }) => (
-    <li>
-      <Link to={`/notes/${n.slug}`} className="group flex items-start gap-3 rounded-xl border border-border bg-card px-4 py-3 transition-colors hover:border-primary/60 hover:bg-primary/5">
-        <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${done(n) ? "bg-emerald-600 text-white" : "border border-border"}`} aria-label={done(n) ? "Read" : "Not read yet"}>{done(n) && <Check className="h-3.5 w-3.5" aria-hidden />}</span>
+  const noteRow = (n: StaticNote, where = false) => (
+    <li key={n.slug} className="min-w-0">
+      <Link to={`/notes/${n.slug}`} className="group flex h-full items-start gap-3.5 border-b border-border py-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
         <span className="min-w-0 flex-1">
-          <span className="block font-semibold leading-snug text-foreground group-hover:text-primary">{n.title}</span>
-          <span className="mt-0.5 line-clamp-2 block text-[13px] leading-5 text-muted-foreground">{n.description}</span>
+          <span className="block text-[15px] font-semibold leading-snug group-hover:text-primary">{n.title}</span>
+          <span className="mt-0.5 block text-[13px] leading-relaxed text-muted-foreground">{where ? `Year ${n.year} · ${n.group ?? n.unit}` : n.description}</span>
         </span>
-        {isBank(n) && <span className="shrink-0 rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary">Questions</span>}
+        {done(n) ? <span className="mt-0.5 inline-flex shrink-0 items-center gap-1 text-[13px] font-semibold text-emerald-700 dark:text-emerald-400"><Check className="h-4 w-4" aria-hidden /> Read</span> : isBank(n) ? <span className="mt-0.5 shrink-0 text-[13px] text-muted-foreground">Questions</span> : <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-muted-foreground/60 group-hover:text-primary" aria-hidden />}
       </Link>
     </li>
   );
-
-  const courseGrid = courseUnits.length === 0 ? null : (
-    <section aria-label={`Year ${year} course units`}>
-      <h2 className="font-serif text-2xl font-bold">Year {year} course units</h2>
-      <p className="mt-1 text-sm text-muted-foreground">Every unit of the year, with its lectures, notes, MCQs, essays and past papers on one page.</p>
-      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-        {courseUnits.map((u) => (
-          <li key={u.id}>
-            <Link to={unitPath(year, u.slug)} className="flex h-full items-start gap-3 rounded-xl border border-border bg-card px-4 py-3 transition-colors hover:border-primary/60 hover:bg-primary/5">
-              <span className="min-w-0 flex-1"><span className="block font-semibold leading-snug">{u.name}</span>{u.course_code && <span className="block text-xs text-muted-foreground">{u.course_code}</span>}</span>
-              <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden />
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
+  const h2 = "font-serif text-2xl font-bold";
+  const current = open[0];
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-10">
-      <nav aria-label="Breadcrumb" className="text-xs font-semibold text-muted-foreground"><Link to="/" className="hover:text-primary">Home</Link> › <span className="text-foreground">Notes</span></nav>
-      <h1 className="mt-3 font-serif text-3xl font-bold text-foreground sm:text-4xl">Study notes</h1>
-      <p className="mt-2 text-sm text-muted-foreground">{NOTES.length} notes, each with a contents list and practice questions. Past papers are on <Link to="/papers" className="font-bold text-primary hover:underline">their own page</Link>.</p>
-      <ContentCredit />
-
-      {resume.length > 0 && (
-        <section className="mt-5 rounded-2xl border border-primary/30 bg-primary/5 p-4" aria-label="Continue reading">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">Continue where you stopped</p>
-          <ul className="mt-2 grid min-w-0 gap-1.5 sm:grid-cols-2">{resume.map((p) => <li key={p.slug} className="min-w-0"><Link to={`/notes/${p.slug}`} className="flex w-full min-w-0 items-start justify-between gap-3 rounded-lg bg-background px-3 py-2 text-sm font-semibold hover:text-primary"><span className="min-w-0 flex-1 break-words [overflow-wrap:anywhere]">{p.title}</span><span className="shrink-0 pt-0.5 text-xs font-bold text-muted-foreground">{p.progress}%</span></Link></li>)}</ul>
-        </section>
-      )}
-
-      {shelf.length > 0 && (
-        <section className="mt-5 rounded-2xl border border-border bg-card p-4" aria-label="Saved for later">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">Saved for later</p>
-          <ul className="mt-2 grid min-w-0 gap-1.5 sm:grid-cols-2">{shelf.map((n) => <li key={n.slug} className="min-w-0"><Link to={`/notes/${n.slug}`} className="block w-full min-w-0 break-words rounded-lg bg-background px-3 py-2 text-sm font-semibold hover:text-primary [overflow-wrap:anywhere]">{n.title}</Link></li>)}</ul>
-        </section>
-      )}
-
-      <DailyQuestion className="mt-5" />
-
-      <section className="mt-5" aria-label="New and updated">
-        <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">New and updated</p>
-        <ul className="mt-2 flex gap-2 overflow-x-auto pb-1">{fresh.map((n) => <li key={n.slug} className="shrink-0"><Link to={`/notes/${n.slug}`} className="block max-w-[15rem] rounded-xl border border-border bg-card px-3 py-2 hover:border-primary/60"><span className="block text-[10px] font-bold uppercase tracking-wide text-muted-foreground">Year {n.year} · {n.group ?? n.unit}</span><span className="line-clamp-2 block text-sm font-semibold leading-snug">{n.title}</span></Link></li>)}</ul>
-      </section>
-
-      <div className="mt-5 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Year">
-        {YEARS.map((y) => (
-          <button key={y} type="button" role="tab" aria-selected={year === y} onClick={() => switchYear(y)} className={`shrink-0 rounded-full border px-4 py-2 text-sm font-bold transition-colors ${year === y ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/60"}`}>
-            Year {y}<span className={`ml-1.5 text-xs font-semibold ${year === y ? "text-primary-foreground/80" : "text-muted-foreground"}`}>{count(y)}</span>
-          </button>
-        ))}
-      </div>
-
-      <div className="relative mt-4 max-w-md">
-        <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search every note, e.g. asthma, malaria" aria-label="Search notes" className="w-full rounded-lg border border-border bg-card py-2.5 pl-9 pr-3 text-sm outline-none focus:border-primary" />
-      </div>
-
-      {searching ? (
-        <section className="mt-6" aria-label="Search results">
-          <p className="text-sm text-muted-foreground">{matches.length} note{matches.length === 1 ? "" : "s"} found</p>
-          {matches.length === 0 ? <p className="mt-3 rounded-lg border border-dashed border-border p-6 text-center text-sm text-muted-foreground">No notes match. Try a shorter search.</p> : (
-            <ul className="mt-3 grid gap-2">{matches.map((n) => <NoteRow key={n.slug} n={n} />)}</ul>
-          )}
-        </section>
-      ) : units.length === 0 ? (
-        <div className="mt-6">{courseGrid}</div>
-      ) : (
-        <>
-          <section className="mt-6" aria-label={`Year ${year} units`}>
-            <div className="flex items-baseline justify-between"><h2 className="font-serif text-2xl font-bold">Year {year} units</h2>{unit && <button type="button" onClick={() => pick(null)} className="text-sm font-bold text-primary hover:underline">All units</button>}</div>
-            <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-              {units.map((u) => {
-                const list = u.groups.flatMap((g) => g.notes);
-                const d = list.filter(done).length;
-                const on = unit === u.unit;
-                return (
-                  <li key={u.unit}>
-                    <button type="button" onClick={() => pick(on ? null : u.unit)} aria-pressed={on} className={`flex h-full w-full items-start gap-3 rounded-2xl border p-4 text-left transition-colors ${on ? "border-primary bg-primary/5" : "border-border bg-card hover:border-primary/60"}`}>
-                      <FolderOpen className="mt-0.5 h-6 w-6 shrink-0 text-primary" aria-hidden />
-                      <span className="min-w-0 flex-1">
-                        <span className="block font-serif text-lg font-bold leading-tight">{u.unit}</span>
-                        <span className="mt-0.5 block text-xs text-muted-foreground">{u.groups.length} section{u.groups.length === 1 ? "" : "s"} · {list.length} note{list.length === 1 ? "" : "s"}{d ? ` · ${d} read` : ""}</span>
-                        <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-muted"><span className="block h-full rounded-full bg-primary" style={{ width: `${list.length ? Math.round((d / list.length) * 100) : 0}%` }} /></span>
-                      </span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-            {year === 4 && (
-              <Link to="/imed" className="mt-3 flex items-center gap-3 rounded-2xl border border-primary/40 bg-primary/5 p-4 hover:bg-primary/10">
-                <span className="min-w-0 flex-1"><span className="block font-serif text-lg font-bold">Internal medicine, system by system</span><span className="block text-sm text-muted-foreground">{imedWritten} of {imedTotal} topics written, with ticks, links between topics and an exam roadmap.</span></span>
-                <ArrowRight className="h-5 w-5 shrink-0 text-primary" aria-hidden />
-              </Link>
-            )}
+    <main>
+      <PageBand
+        crumbs={current && !searching ? [{ label: "Home", to: "/" }, { label: "Study notes", to: `/notes?year=${year}` }, { label: current.unit }] : [{ label: "Home", to: "/" }, { label: "Study notes" }]}
+        title={current && !searching ? current.unit : "Study notes"}
+        lead={current && !searching ? `Year ${year}. ${current.groups.flatMap((g) => g.notes).length} notes, each with a contents list and practice questions.` : `${NOTES.length} notes, each with a contents list and practice questions.`}
+        search={{ value: q, onChange: setQ, placeholder: "Search every note, for example asthma or malaria" }}
+        tabs={YEARS.map((y) => ({ value: y, label: `Year ${y}`, count: count(y) || undefined }))} tab={year} onTab={(y) => switchYear(y ?? 4)}
+      />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+        {searching ? (
+          <section aria-label="Search results">
+            <h2 className={h2}>{matches.length} note{matches.length === 1 ? "" : "s"} found</h2>
+            {matches.length === 0 ? <p className="mt-2 text-muted-foreground">Try a shorter word, or <Link to={`/search?q=${encodeURIComponent(q)}`} className="font-semibold text-primary hover:underline">search the whole site</Link>.</p> : <ul className={`mt-1 ${rowGrid}`}>{matches.map((n) => noteRow(n, true))}</ul>}
           </section>
-
-          <div className="mt-8">{courseGrid}</div>
-
-          {open.length === 0 ? (
-            <p className="mt-6 text-sm text-muted-foreground">Choose a unit to see its notes.</p>
-          ) : open.map((u) => (
-            <section key={u.unit} className="mt-8" aria-label={u.unit}>
-              <h2 className="font-serif text-2xl font-bold">{u.unit}</h2>
-              {u.groups.map((g) => (
-                <div key={g.group} className="mt-5">
-                  <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">{g.group} <span className="font-semibold text-muted-foreground">· {g.notes.length}</span></h3>
-                  <ul className="mt-2 grid gap-2">{g.notes.map((n) => <NoteRow key={n.slug} n={n} />)}</ul>
-                </div>
-              ))}
-            </section>
-          ))}
-        </>
-      )}
-    </div>
+        ) : current ? (
+          <>
+            {current.groups.map((g) => (
+              <section key={g.group} className="mb-10">
+                {(current.groups.length > 1 || g.group !== current.unit) && <h2 className={h2}>{g.group} <span className="font-sans text-base font-normal text-muted-foreground">{g.notes.length}</span></h2>}
+                <ul className={`mt-1 ${rowGrid}`}>{g.notes.map((n) => noteRow(n))}</ul>
+              </section>
+            ))}
+            {units.length > 1 && <Link to={`/notes?year=${year}`} className="font-semibold text-primary hover:underline">All Year {year} units</Link>}
+          </>
+        ) : (
+          <div className="space-y-12">
+            {resume.length > 0 && (
+              <section aria-label="Continue reading">
+                <h2 className={h2}>Continue reading</h2>
+                <ul className={`mt-1 ${rowGrid}`}>{resume.map((p) => <li key={p.slug} className="min-w-0"><Link to={`/notes/${p.slug}`} className="group block border-b border-border py-3.5"><span className="flex items-baseline justify-between gap-3"><span className="min-w-0 text-[15px] font-semibold leading-snug group-hover:text-primary">{p.title}</span><span className="shrink-0 text-[13px] text-muted-foreground">{p.progress}%</span></span><span className="mt-2 block h-1 overflow-hidden rounded-full bg-muted"><span className="block h-full bg-primary" style={{ width: `${p.progress}%` }} /></span></Link></li>)}</ul>
+              </section>
+            )}
+            {units.length > 0 && (
+              <section aria-label={`Year ${year} notes`}>
+                <h2 className={h2}>Year {year} notes</h2>
+                <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+                  {units.map((u) => {
+                    const list = u.groups.flatMap((g) => g.notes), d = list.filter(done).length;
+                    return <li key={u.unit} className="min-w-0"><UnitPhotoTile name={u.unit} photo={photos.get(u.unit)} to={`/notes?year=${year}&unit=${encodeURIComponent(u.unit)}`} detail={`${list.length} note${list.length === 1 ? "" : "s"}${d ? `, ${d} read` : ""}`} /></li>;
+                  })}
+                </ul>
+                {year === 4 && <p className="mt-4"><Link to="/imed" className="font-semibold text-primary hover:underline">Internal medicine, system by system</Link> <span className="text-muted-foreground">{imedWritten} of {imedTotal} topics written, with an exam roadmap.</span></p>}
+              </section>
+            )}
+            {courseUnits.length > 0 && (
+              <section aria-label={`Year ${year} course units`}>
+                <h2 className={h2}>Year {year} course units</h2>
+                <p className="mt-1 text-muted-foreground">Lectures, notes, MCQs, essays and past papers for a unit on one page.</p>
+                <ul className={`mt-2 ${rowGrid}`}>{courseUnits.map((u) => <li key={u.id} className="min-w-0"><Link to={unitPath(year, u.slug)} className="group flex h-full items-center gap-3 border-b border-border py-3.5"><span className="min-w-0 flex-1"><span className="block text-[15px] font-semibold leading-snug group-hover:text-primary">{u.name}</span>{u.course_code && <span className="block text-[13px] text-muted-foreground">{u.course_code}</span>}</span><ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground/60 group-hover:text-primary" aria-hidden /></Link></li>)}</ul>
+              </section>
+            )}
+            {shelf.length > 0 && <section aria-label="Saved for later"><h2 className={h2}>Saved for later</h2><ul className={`mt-1 ${rowGrid}`}>{shelf.map((n) => noteRow(n, true))}</ul></section>}
+            <DailyQuestion />
+            <section aria-label="New and updated"><h2 className={h2}>New and updated</h2><ul className={`mt-1 ${rowGrid}`}>{fresh.map((n) => noteRow(n, true))}</ul></section>
+          </div>
+        )}
+      </div>
+    </main>
   );
 }
