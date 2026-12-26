@@ -73,8 +73,11 @@ export async function onRequest({ request }) {
       if (!/^[0-9a-f-]{36}$/i.test(id)) return json({ figures: [] }, 200);
       const rows = await sql`SELECT slug,page_count,content,tidy FROM public.contributed_papers WHERE mcq_set_id = ${id} AND status = 'published' LIMIT 1`;
       const r = rows[0];
-      if (!r || !r.page_count) return json({ figures: [] }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
-      return json({ slug: r.slug, pages: r.page_count, figures: estimateFigures(r.content, r.tidy?.mcqs, r.page_count) }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
+      const cache = { "Cache-Control": "public, max-age=300, s-maxage=3600" };
+      if (!r) return json({ figures: [] }, 200, cache);
+      const essayPath = typeof r.tidy?.essayPath === "string" && r.tidy.essayPath.startsWith("/essays/") ? r.tidy.essayPath : null;
+      const written = Array.isArray(r.tidy?.written) ? r.tidy.written.length : 0;
+      return json({ slug: r.slug, pages: r.page_count || 0, essayPath, written, figures: r.page_count ? estimateFigures(r.content, r.tidy?.mcqs, r.page_count) : [] }, 200, cache);
     } catch { return json({ figures: [] }, 200); }
   }
 

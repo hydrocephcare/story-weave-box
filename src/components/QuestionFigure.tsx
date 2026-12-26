@@ -14,7 +14,7 @@ export function usePaperFigures(setId: string | undefined): PaperFigures | null 
     fetch(`/api/contribute?forSet=${encodeURIComponent(setId)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => {
-        if (!live || !j?.slug || !Array.isArray(j.figures) || !j.figures.length) return;
+        if (!live || !j?.slug || !Array.isArray(j.figures) || !j.figures.length || !j.pages) return;
         setFigures({ slug: j.slug, pages: j.pages, byQuestion: new Map(j.figures.map((f: { q: string; page: number }) => [f.q, f.page])) });
       })
       .catch(() => undefined);

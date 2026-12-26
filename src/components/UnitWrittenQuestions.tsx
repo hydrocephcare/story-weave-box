@@ -14,7 +14,14 @@ export const canonUnit = (name: string) => {
 type Row = { id: string; slug: string | null; title: string; category: string | null; short_answer_questions__len?: number; long_answer_questions__len?: number };
 
 /** Written (essay / short-answer) questions for the same unit and year as an MCQ set, shown right after the MCQs. */
-export default function UnitWrittenQuestions({ category }: { category: string }) {
+export default function UnitWrittenQuestions({ category, setId }: { category: string; setId?: string }) {
+  const [own, setOwn] = useState<{ path: string; count: number } | null>(null);
+  useEffect(() => {
+    if (!setId) return;
+    let live = true;
+    fetch(`/api/contribute?forSet=${encodeURIComponent(setId)}`).then((r) => (r.ok ? r.json() : null)).then((j) => { if (live && j?.essayPath) setOwn({ path: j.essayPath, count: j.written || 0 }); }).catch(() => undefined);
+    return () => { live = false; };
+  }, [setId]);
   const [rows, setRows] = useState<Row[]>([]);
   const [all, setAll] = useState(false);
   useEffect(() => {
@@ -27,11 +34,16 @@ export default function UnitWrittenQuestions({ category }: { category: string })
       });
     return () => { live = false; };
   }, [category]);
-  if (!rows.length) return null;
+  if (!rows.length && !own) return null;
   return (
     <section className="mt-8 rounded-2xl border bg-card p-5" aria-label="Written questions for this unit">
       <h2 className="flex items-center gap-2 text-lg font-bold"><FileText className="h-5 w-5 text-primary" /> Written questions for this unit</h2>
       <p className="mt-1 text-sm text-muted-foreground">Essay and short-answer practice on the same topics as the MCQs above.</p>
+      {own && (
+        <Link to={own.path} className="mt-3 flex items-center justify-between gap-3 rounded-xl border-2 border-primary/40 bg-primary/5 px-4 py-3 text-sm font-semibold hover:bg-primary/10">
+          <span>Written questions from this same paper</span><span className="shrink-0 text-xs text-primary">{own.count ? `${own.count} questions →` : "Open →"}</span>
+        </Link>
+      )}
       <ul className="mt-3 divide-y">
         {(all ? rows : rows.slice(0, 8)).map((r) => {
           const n = (r.short_answer_questions__len || 0) + (r.long_answer_questions__len || 0);
