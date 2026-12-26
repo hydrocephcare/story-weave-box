@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T20:52:17.365Z",
+  "generatedAt": "2026-12-26T09:09:01.868Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
-    "total": 3236,
-    "complete": 61,
-    "incomplete": 3175,
-    "completenessPercent": 1.9,
+    "total": 3238,
+    "complete": 65,
+    "incomplete": 3173,
+    "completenessPercent": 2,
     "incompleteExamples": [
       {
         "slug": "abdominal-pain",
@@ -195,32 +195,6 @@
         }
       },
       {
-        "slug": "dehydration",
-        "name": "Dehydration",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1047,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "corticosteroids",
         "name": "Corticosteroids",
         "publishedReady": false,
@@ -240,36 +214,6 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "cytokines",
-        "name": "Cytokines",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 667,
-          "sections": 15,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1367,6 +1311,58 @@
         ],
         "metrics": {
           "teachingWords": 1631,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "haemoglobin",
+        "name": "Haemoglobin",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 764,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "fractures",
+        "name": "Fractures",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1100,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1379,10 +1375,10 @@
     ]
   },
   "localGeneratedSources": {
-    "total": 3236,
-    "complete": 49,
+    "total": 3238,
+    "complete": 51,
     "incomplete": 3187,
-    "completenessPercent": 1.5,
+    "completenessPercent": 1.6,
     "incompleteExamples": [
       {
         "slug": "abdominal-pain",
@@ -1571,32 +1567,6 @@
         }
       },
       {
-        "slug": "dehydration",
-        "name": "Dehydration",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1047,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "corticosteroids",
         "name": "Corticosteroids",
         "publishedReady": false,
@@ -1616,36 +1586,6 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "cytokines",
-        "name": "Cytokines",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 667,
-          "sections": 15,
-          "weakSections": 1,
-          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2751,14 +2691,66 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "haemoglobin",
+        "name": "Haemoglobin",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 764,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "fractures",
+        "name": "Fractures",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1100,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 849,
-    "complete": 61,
+    "total": 853,
+    "complete": 65,
     "incomplete": 788,
-    "completenessPercent": 7.2,
+    "completenessPercent": 7.6,
     "incompleteExamples": [
       {
         "slug": "atopic-dermatitis",
@@ -3777,8 +3769,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4085,
-    "completeRecords": 122,
-    "incompleteRecords": 3963
+    "publishedTopicRecords": 4091,
+    "completeRecords": 130,
+    "incompleteRecords": 3961
   }
 }

@@ -354,5 +354,499 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A structured approach ensures no key feature is missed. The history differentiates epilepsy from febrile or provoked seizures, while the examination looks for structural clues or systemic illness.",
+    "b": [
+     "Onset and timing: When did it start? How long did it last? Was it triggered by fever, missed meals, or sleep deprivation?",
+     "Precipitating factors: Ask about recent infections (malaria, pneumonia), vomiting/diarrhoea (risk of dehydration/hypoglycaemia), or head injury.",
+     "Event description: Did the child lose consciousness? Were there rhythmic jerking movements of all four limbs (generalised) or just one side/limb (focal)? Did the eyes deviate to one side?",
+     "Post-ictal state: How long did the child take to wake up? Were they confused, sleepy, or back to normal quickly? This helps distinguish generalised from focal seizures.",
+     "Fever assessment: Document the temperature and duration of illness before the seizure. A febrile seizure occurs when the temperature rises rapidly.",
+     "Developmental history: Note any regression, delay, or family history of seizures. Neurodevelopmental delay may suggest an underlying structural cause.",
+     "Examination step-by-step:",
+     "- Vital signs: Record temperature, heart rate, and respiratory rate. Tachycardia may suggest fever or hypoxia; look for signs of meningeal irritation (neck stiffness).",
+     "- Skin: Look for a rash (meningococcal septicaemia, viral exanthems) or café-au-lait spots (neurofibromatosis).",
+     "- Fontanelle: In infants, a bulging or tense fontanelle suggests increased intracranial pressure or meningitis.",
+     "- Neurological: Test tone and power in all limbs. Focal weakness after a seizure localises the event. Check reflexes for asymmetry.",
+     "- Fundoscopy: Papilloedema indicates raised intracranial pressure; retinal haemorrhages may suggest non-accidental injury or severe infection."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations aim to identify the trigger or underlying cause. In low-resource settings, bedside tests are prioritised; lumbar puncture and neuroimaging require referral.",
+    "b": [
+     "When basic investigations are unavailable: Empiric treatment for malaria and bacterial meningitis should not be delayed if clinically indicated. Transfer to a facility with laboratory capacity is required for definitive diagnosis.",
+     "EEG: Not routinely available in peripheral hospitals. If available, a background slowing or epileptiform activity supports epilepsy, but a normal EEG does not rule it out. Lumbar puncture is prioritised over EEG when infection is suspected.",
+     "Neuroimaging (CT/MRI): Generally unavailable in district hospitals. Indicated if there is focal neurological deficit, persistent altered consciousness, or suspicion of a space-occupying lesion (e.g. neurocysticercosis)."
+    ],
+    "t": [
+     {
+      "a": "Lumbar puncture (CSF analysis)",
+      "b": "Question: Is there meningitis or encephalitis? Opening pressure high, CSF with > 5 WBCs (mostly neutrophils in bacterial, lymphocytic in viral), protein elevated, glucose low (< 2.2 mmol/L or < 40% of blood glucose) suggests bacterial meningitis. Contraindicated if raised ICP or focal signs."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Diagnosis relies on clinical criteria and classification. Staging determines urgency and setting of care. Severity guides the need for antiseizure drugs and intensive monitoring.",
+    "b": [
+     "Definition: A seizure is a single event of abnormal brain activity. Epilepsy is defined as two or more unprovoked seizures occurring more than 24 hours apart.",
+     "Simple febrile seizure: Generalised onset, lasts less than 15 minutes, and does not recur within 24 hours. Occurs in children aged 6 months to 5 years.",
+     "Complex febrile seizure: Lasts more than 15 minutes, recurs within 24 hours, or has focal features (e.g. unilateral jerking). Requires more intensive investigation and follow-up.",
+     "Status epilepticus: A seizure lasting more than 5 minutes, or two or more seizures without recovery of consciousness between them. This is a medical emergency requiring immediate benzodiazepine and referral.",
+     "Provoked seizure: An acute symptomatic event due to identifiable triggers such as fever, hypoglycaemia, or electrolyte imbalance. The seizure stops when the trigger is corrected.",
+     "Unprovoked seizure: No immediate identifiable trigger. Risk of recurrence is higher if EEG shows epileptiform activity or MRI shows structural abnormality.",
+     "Severity assessment: Based on duration ( > 5 min = emergency), frequency (recurrent without recovery = status), and consciousness (regained between events vs. persistent impairment)."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Several conditions mimic seizures. A structured differential prevents unnecessary antiseizure drug use and ensures the correct treatment.",
+    "b": [
+     "Shuddering attacks: Brief episodes of shivering without loss of consciousness or post-ictal confusion; benign and does not require antiseizure medication.",
+     "Sandifer syndrome: Gastro-oesophageal reflux causing abnormal posturing; often associated with feeding. Separate: History of reflux symptoms and response to feeding/antireflux measures.",
+     "Paroxysmal dyskinesia: Involuntary movements triggered by activity or startle; consciousness is maintained. Separate: Detailed movement description and video recording if possible."
+    ],
+    "t": [
+     {
+      "a": "Meningitis/Encephalitis",
+      "b": "Points to it: Fever, neck stiffness, photophobia, altered consciousness lasting hours to days. Separate: Lumbar puncture with CSF analysis; fever pattern and rash help differentiate."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures no critical step is missed during a seizure emergency in a low-resource setting. The priority is rapid assessment, stopping the seizure, identifying and treating the trigger, and safe escalation.",
+    "b": [
+     "First things first: Ensure a patent airway, breathing, and circulation. Pulse oximetry if available. Protect the child from injury by clearing the area; never restrain forcibly or put anything in the mouth.",
+     "Definitive treatment: If the seizure lasts more than 5 minutes (or is the child's first known seizure), administer an antiseizure drug immediately. Intramuscular or rectal diazepam is preferred where IV access is difficult. If seizures stop, transfer for ongoing care.",
+     "Monitoring: Continuously observe duration, type of movements, and level of consciousness. Record the time seizure started. Check blood glucose promptly; if low, give oral or IV glucose. Look for fever and signs of infection.",
+     "When to escalate or refer: If seizure continues beyond 10-15 minutes despite first-line drug, this is status epilepticus. Give a second dose or switch to IV phenobarbital/midazolam if available. Refer urgently to a facility with ICU capability."
+    ],
+    "t": [
+     {
+      "a": "Airway and safety",
+      "b": "Protect the child; do not restrain or put objects in mouth."
+     },
+     {
+      "a": "Drug choice",
+      "b": "First-line: Diazepam (IM/rectal). Second-line: Phenobarbital IV if available. Avoid unnecessary delays seeking IV access."
+     },
+     {
+      "a": "Glucose check",
+      "b": "Treat hypoglycaemia immediately as a cause of seizure; a rapid response may stop the event."
+     },
+     {
+      "a": "Escalation threshold",
+      "b": "Seizure > 5 min = medical emergency. > 10-15 min = status epilepticus, requires IV drugs and ICU."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antiseizure drugs work by stabilising neuronal membranes and reducing abnormal electrical activity. Understanding their effects and side‑effects helps safe use, especially when resources are limited and other illnesses are present.",
+    "b": [
+     "Benzodiazepines (diazepam, midazolam): Enhance GABA activity to stop seizure activity quickly. Adverse effects: respiratory depression, hypotension, sedation. What to do: monitor breathing; give oxygen and ventilation if needed.",
+     "Phenobarbitone: Increases GABA inhibition; useful as second-line agent or for neonatal seizures. Adverse effects: respiratory depression, cardiac depression, hypotension, drowsiness. What to do: give slowly IV; monitor vital signs.",
+     "Antiepileptic drugs for long-term control (e.g., carbamazepine, phenytoin): Stabilise sodium channels. Adverse effects: skin rash (Stevens‑Johnson), bone marrow suppression, liver toxicity. What to do: screen for allergies; monitor blood counts and LFTs if used long-term.",
+     "Avoid drugs that lower seizure threshold: Some antibiotics (fluoroquinolones), antipsychotics, and tramadol can provoke seizures. Check all medications the child is taking."
+    ],
+    "t": [
+     {
+      "a": "Benzodiazepines",
+      "b": "Stop acute seizure; watch breathing."
+     },
+     {
+      "a": "Phenobarbitone",
+      "b": "Second-line; slow IV push; monitor vitals."
+     },
+     {
+      "a": "Long-term AEDs",
+      "b": "Rash or blood changes require stopping."
+     },
+     {
+      "a": "Avoid provoking drugs",
+      "b": "Check all current meds for seizure risk."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Seizures lasting too long or occurring repeatedly can lead to immediate life‑threatening complications and longer-term neurological damage. Early recognition of these risks dictates when to escalate care.",
+    "b": [
+     "Status epilepticus: Continuous seizure activity > 5 minutes or recurrent seizures without recovery. Risk of brain damage, death. Requires immediate ICU, IV antiseizure drugs, and airway support.",
+     "Hyperthermia: Prolonged or repeated seizures raise body temperature. Can worsen brain injury. Physical cooling + antipyretics; treat underlying infection.",
+     "Hypoxia and acidosis: Seizures increase oxygen consumption and CO2 production. Pulse oximetry and blood gas monitoring are essential; treat hypoxia aggressively.",
+     "Physical injury: Falls, tongue biting, or aspiration during a seizure. Protect the child; position recovery-side if conscious after the event."
+    ],
+    "t": [
+     {
+      "a": "Status epilepticus",
+      "b": ">5 min seizure = ICU; IV drugs needed."
+     },
+     {
+      "a": "Hyperthermia",
+      "b": "Treat fever; prevent worsening brain injury."
+     },
+     {
+      "a": "Hypoxia/acidosis",
+      "b": "O2 and monitoring essential."
+     },
+     {
+      "a": "Injury",
+      "b": "Protect during seizure; recovery position after."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Many clinical conditions and patient factors can mimic, trigger, or complicate seizures. In low‑resource settings, HIV, tuberculosis, malnutrition, and interacting traditional remedies are common and must be considered when assessing a child with a seizure.",
+    "b": [
+     "HIV infection: Lowers seizure threshold; increases risk of cerebral toxoplasmosis and HIV‑associated neurocognitive disorder. Seizures may be the presenting sign. Treat HIV; address opportunistic infections.",
+     "Tuberculosis: CNS TB can present with seizures, fever, and basal enhancement on imaging. Treat with anti‑TB drugs; consider steroids if raised intracranial pressure.",
+     "Malnutrition (kwashiorkor/marasmus): Alters drug metabolism (hypoalbuminaemia reduces protein binding of drugs). Increases susceptibility to infections that cause seizures. Provide nutritional support.",
+     "Fever and infection: Malaria, pneumonia, and meningitis are the most common triggers of febrile seizures in East Africa. Treat the infection; antipyretics alone do not prevent recurrence.",
+     "Drugs and herbal remedies: Some traditional medicines contain neurotoxic compounds (e.g., cassava, certain roots) that lower seizure threshold. Always ask about traditional use."
+    ],
+    "t": [
+     {
+      "a": "HIV",
+      "b": "Increased seizure risk; treat opportunistic infections."
+     },
+     {
+      "a": "TB",
+      "b": "CNS TB mimics seizure; treat with steroids if raised ICP."
+     },
+     {
+      "a": "Malnutrition",
+      "b": "Affects drug levels; needs nutritional support."
+     },
+     {
+      "a": "Fever/infection",
+      "b": "Treat underlying cause; antipyretics not enough."
+     },
+     {
+      "a": "Herbal remedies",
+      "b": "May contain seizure‑triggering toxins."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Seizure presentation, investigation, and management differ across the lifespan and in the context of chronic illness. Tailoring approach to the specific group improves safety and outcomes.",
+    "b": [
+     "Children: Neonatal seizures are often subtle (eyelid fluttering, apnoea) and differ from adult tonic‑clonic events. Febrile seizures peak between 6 months and 5 years. Dosing of antiseizure drugs is weight‑based; always check age‑appropriate formulations.",
+     "Pregnancy: Seizures during pregnancy pose risks to both mother and fetus (preterm labour, fetal hypoxia). Valproate is teratogenic; if a woman with epilepsy becomes pregnant, review medication. Folic acid supplementation is recommended.",
+     "Elderly: First seizure in an older adult always warrants urgent imaging (CT/MRI) to exclude tumour or stroke. Polypharmacy increases risk of drug interactions and falls during a seizure. Cognitive impairment may mask non‑epileptic events.",
+     "People with HIV: Higher incidence of seizures due to opportunistic infections (toxoplasmosis, cryptococcal meningitis) and neuro‑HIV. ART adherence is crucial; drug interactions between ART and antiseizure drugs must be checked.",
+     "Low‑resource settings: Intramuscular or rectal routes are often necessary when IV access is unavailable. Referral pathways may be long; community health workers can help with follow‑up and medication adherence. Status epilepticus mortality is higher without ICU access."
+    ],
+    "t": [
+     {
+      "a": "Children",
+      "b": "Neonatal seizures subtle; febrile seizures 6m–5y; weight‑based dosing."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Review teratogenic drugs; folic acid."
+     },
+     {
+      "a": "Elderly",
+      "b": "First seizure = imaging needed; falls risk."
+     },
+     {
+      "a": "HIV",
+      "b": "OI risk; check ART interactions."
+     },
+     {
+      "a": "Low‑resource",
+      "b": "IM/rectal routes; long referral pathways."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "A seizure is a single event of abnormal brain activity",
+   "Epilepsy is two or more unprovoked seizures more than 24 hours apart",
+   "A simple febrile seizure lasts less than 15 minutes and does not recur within 24 hours",
+   "Complex febrile seizures last longer than 15 minutes or have focal features",
+   "Status epilepticus requires immediate benzodiazepine and intensive care",
+   "A single seizure lasting more than 5 minutes is a medical emergency",
+   "Recurrent seizures without recovery between episodes indicate status",
+   "In East African children, the most common causes of seizures are fever (malaria, pneumonia)"
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line tuberculosis drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for active TB treatment."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What must you assess immediately during a child's first seizure?",
+    "a": "Airway, breathing, and circulation; check for fever, and look for an obvious trigger such as low blood sugar or dehydration.",
+    "hot": true
+   },
+   {
+    "q": "How do you distinguish a febrile seizure from epilepsy in a young child?",
+    "a": "A febrile seizure occurs with fever and stops on its own within 15 minutes; epilepsy involves recurrent unprovoked seizures not associated with fever, typically requiring two or more seizures more than 24 hours apart.",
+    "hot": true
+   },
+   {
+    "q": "Why is glucose measured and treated promptly in a child presenting with a seizure?",
+    "a": "Hypoglycaemia is a common, reversible trigger for seizures; rapid glucose measurement and treatment prevent ongoing brain energy failure and stop the seizure.",
+    "hot": true
+   },
+   {
+    "q": "Which immediate antiseizure drug is recommended for a prolonged seizure in a peripheral hospital?",
+    "a": "Diazepam (rectal or buccal) or buccal midazolam are the first-line agents to stop a seizure lasting more than 5 minutes where IV access is not immediately available.",
+    "hot": true
+   },
+   {
+    "q": "Which 'red flag' features in the history or examination suggest a structural brain lesion rather than a simple febrile seizure?",
+    "a": "Focal neurological signs, seizure onset during sleep, family history of epilepsy, seizure lasting more than 30 minutes, or abnormal development between seizures suggest a structural cause.",
+    "hot": true
+   },
+   {
+    "q": "Why should antipyretics like paracetamol not be relied upon to prevent recurrent febrile seizures?",
+    "a": "Antipyretics reduce fever but do not prevent the seizure event itself; recurrent febrile seizures require intermittent antiseizure medication or management of the underlying infection.",
+    "hot": true
+   },
+   {
+    "q": "What is the most common cause of a first provoked seizure in an African child and how should it be managed?",
+    "a": "The most common cause is fever due to malaria or pneumonia; management involves treating the underlying infection and addressing triggers such as anaemia or dehydration.",
+    "hot": true
+   },
+   {
+    "q": "How should you safely stop a seizure lasting more than five minutes in a resource setting?",
+    "a": "Administer a rapid-acting benzodiazepine such as diazepam or buccal midazolam; if seizure continues, transfer urgently to a facility capable of IV antiseizure drugs and intensive care.",
+    "hot": true
+   },
+   {
+    "q": "What cerebrospinal fluid finding is most consistent with bacterial meningitis in a child presenting with fever, neck stiffness, and seizures?",
+    "a": "Elevated opening pressure with neutrophilic pleocytosis (high white cell count, predominantly neutrophils) and low glucose with positive Gram stain or culture.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which anaesthetic agent has the lowest seizure-provoking potential in a patient with a history of epilepsy undergoing elective surgery?",
+    "a": "Propofol or total intravenous anaesthesia (TIVA) generally has the lowest seizure threshold reduction; avoid high-dose volatile agents if seizure control is unstable.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "During a developmental assessment, a child’s head circumference is >2 SD below the mean, with microcephaly, severe speech delay, and seizures. Which red flag suggests a need for further investigation?",
+    "a": "The combination of microcephaly, developmental delay, and seizures is a red flag for a genetic or structural cause; further investigation with neuroimaging and genetic testing is indicated.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 9-year-old girl has a history of seizures, facial angiofibromas, and recent onset of repetitive hand movements and social withdrawal. Which genetic syndrome should be considered?",
+    "a": "Tuberous sclerosis complex should be considered; facial angiofibromas, seizures, and developmental features are characteristic, and genetic confirmation is recommended.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "The clinical presentation of Psychogenic Non-Epileptic Seizures (PNES), a form of Conversion Disorder, often includes which feature?",
+    "a": "PNES often features semi-purposeful movements, eye closure, responsiveness to verbal commands, and lack of correlation between the event and EEG findings.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 28-year-old woman with a history of epilepsy presents with a new seizure and a focal neurological deficit. Which imaging study is most appropriate to evaluate for a possible brain tumour?",
+    "a": "MRI brain with contrast is the imaging modality of choice to evaluate for a structural lesion or tumour; CT may be used if MRI is unavailable.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 2-year-old presents with one day of high fever, neck stiffness, generalized seizures and prolonged loss of consciousness. Which cerebrospinal fluid finding is most consistent with bacterial meningitis?",
+    "a": "CSF shows neutrophilic pleocytosis, low glucose, and elevated protein; this profile is classic for bacterial meningitis and warrants immediate antibiotic treatment.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 3-year-old child presents with a brief (< 15 minutes), generalized seizure while having a fever, with no focal features. What is the most accurate classification of this event?",
+    "a": "This is classified as a simple febrile seizure; it is generalised, lasts less than 15 minutes, and occurs without focal features during a febrile illness.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A neonate develops seizures and altered tone following significant intrapartum hypoxia. Which condition best explains this?",
+    "a": "Neonatal seizures due to hypoxic-ischaemic encephalopathy; the seizures often present as subtle motor movements or autonomic changes and require urgent neonatal intensive care.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Differentiate clinically between neonatal jitteriness and neonatal seizures.",
+    "a": "Neonatal jitteriness is a transient tremor often triggered by handling and resolves with containment; neonatal seizures are repetitive, rhythmic, and persist despite containment, often with associated EEG changes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Define simple and complex febrile seizures and state the age range for their occurrence.",
+    "a": "Simple febrile seizures are generalised, last less than 15 minutes, and do not recur within 24 hours, typically occurring between 6 months and 5 years of age. Complex febrile seizures have focal features, last longer than 15 minutes, or recur within 24 hours.",
+    "hot": true,
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 2-year-old child presents with a generalised tonic-clonic seizure lasting 8 minutes. What is the immediate management in a peripheral hospital?",
+    "o": [
+     "A. Oral diazepam",
+     "B. Intramuscular phenytoin",
+     "C. Intravenous lorazepam",
+     "D. Rectal diazepam"
+    ],
+    "a": 3,
+    "e": "Intravenous lorazepam or rectal diazepam is first-line to stop prolonged seizure; phenytoin is second-line."
+   },
+   {
+    "q": "A 6-month-old infant presents with a generalised seizure lasting 3 minutes during a bout of high fever. What is the most likely diagnosis?",
+    "o": [
+     "A. Epilepsy",
+     "B. Simple febrile seizure",
+     "C. Meningitis",
+     "D. Hypoglycaemia"
+    ],
+    "a": 1,
+    "e": "The seizure is triggered by fever, lasts less than 15 minutes, and has no focal features, consistent with a simple febrile seizure."
+   },
+   {
+    "q": "A 10-year-old child with known epilepsy presents with a new seizure and right-sided weakness that persists for 1 hour. Which investigation is most appropriate?",
+    "o": [
+     "A. Plain skull X-ray",
+     "B. Urine toxicology",
+     "C. Non-contrast CT head",
+     "D. Serum calcium"
+    ],
+    "a": 2,
+    "e": "A new seizure with focal deficit in a previously well child warrants neuroimaging to exclude structural lesion or tumour."
+   },
+   {
+    "q": "Which antipyretic should NOT be relied upon to prevent recurrent febrile seizures?",
+    "o": [
+     "A. Paracetamol",
+     "B. Ibuprofen",
+     "C. Aspirin",
+     "D. Both A and B"
+    ],
+    "a": 3,
+    "e": "Antipyretics do not prevent recurrence of febrile seizures; they only treat fever discomfort."
+   },
+   {
+    "q": "A neonate develops seizures within 24 hours of birth following significant intrapartum hypoxia. Which condition best explains this?",
+    "o": [
+     "A. Neonatal jaundice",
+     "B. Hypoxic-ischaemic encephalopathy",
+     "C. Congenital infection",
+     "D. Neonatal stroke"
+    ],
+    "a": 1,
+    "e": "Seizures in the neonatal period following hypoxia suggest hypoxic-ischaemic encephalopathy as the most likely cause."
+   },
+   {
+    "q": "A 5-year-old child has a seizure that stops spontaneously after 2 minutes. The child is drowsy but rousable. What is the most appropriate next step?",
+    "o": [
+     "A. Administer IV lorazepam",
+     "B. Observe and reassure",
+     "C. Perform lumbar puncture immediately",
+     "D. Start phenytoin"
+    ],
+    "a": 1,
+    "e": "A seizure lasting less than 5 minutes that stops on its own does not require acute antiseizure medication; observation is sufficient."
+   },
+   {
+    "q": "Which cerebrospinal fluid finding is most consistent with bacterial meningitis in a child presenting with fever and seizures?",
+    "o": [
+     "A. Lymphocytic pleocytosis",
+     "B. Neutrophilic pleocytosis with low glucose and high protein",
+     "C. Normal opening pressure",
+     "D. Negative Gram stain"
+    ],
+    "a": 1,
+    "e": "Bacterial meningitis typically shows neutrophilic pleocytosis, low glucose, and elevated protein; this profile distinguishes it from viral causes."
+   },
+   {
+    "q": "A 3-year-old girl has a brief generalised seizure while febrile, with no focal features. What is the most accurate classification?",
+    "o": [
+     "A. Complex febrile seizure",
+     "B. Simple febrile seizure",
+     "C. Epilepsy",
+     "D. Status epilepticus"
+    ],
+    "a": 1,
+    "e": "A seizure lasting less than 15 minutes without recurrence within 24 hours and no focal features is classified as simple febrile seizure."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 14-month-old boy is brought to the hospital because he had a generalised tonic-clonic seizure lasting 10 minutes while his parents were giving him paracetamol for a 3-day history of fever. On arrival, the child is drowsy but rousable, temperature 38.9°C, and the seizure has stopped. There are no focal neurological deficits.",
+    "qs": [
+     {
+      "q": "What is the most likely classification of this seizure event?",
+      "a": "This is a complex febrile seizure because it lasted longer than 15 minutes? No. It lasted 10 minutes, which is less than 15 minutes, but it is still classified as complex because it recurred or had focal features? No. The correct classification is simple febrile seizure as it lasted less than 15 minutes, was generalised, and did not recur within 24 hours at the time of presentation, although the duration is close to the threshold."
+     },
+     {
+      "q": "What immediate action should be taken regarding the ongoing seizure if it had lasted longer than 5 minutes?",
+      "a": "The seizure had already stopped by the time of presentation, so no acute antiseizure medication was required at that moment. However, if the seizure had continued for more than 5 minutes, intravenous lorazepam or rectal diazepam would be the first-line treatment in a peripheral hospital setting."
+     },
+     {
+      "q": "Which underlying infection is the most common cause of febrile seizures in this setting, and what targeted investigation would you request?",
+      "a": "Malaria is the most common cause of febrile seizures in endemic areas. A rapid diagnostic test for malaria and a complete blood count would be the appropriate targeted investigations."
+     }
+    ]
+   },
+   {
+    "v": "A 3-week-old neonate is admitted with seizures that started 6 hours after a difficult forceps delivery. The seizures consist of rhythmic jerking of the right arm and subtle autonomic changes such as apnoea and colour change. The mother’s pregnancy was uncomplicated, but labour was prolonged.",
+    "qs": [
+     {
+      "q": "What is the most likely aetiology of these neonatal seizures?",
+      "a": "The most likely cause is birth trauma leading to intracranial haemorrhage or hypoxic-ischaemic encephalopathy secondary to the difficult forceps delivery and prolonged labour."
+     },
+     {
+      "q": "How do neonatal seizures differ from neonatal jitteriness, and what feature helps distinguish them?",
+      "a": "Neonatal seizures are typically repetitive, stereotyped movements that persist despite restraint and are associated with altered consciousness or autonomic changes, whereas neonatal jitteriness is a physiological tremor that stops with gentle restraint and is not associated with impaired awareness."
+     },
+     {
+      "q": "What immediate management step is required for this neonate?",
+      "a": "The neonate requires urgent evaluation with neuroimaging and electroencephalography, and antiseizure medication should be started promptly to control the seizures and prevent neonatal status epilepticus."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming any seizure lasting more than 5 minutes is status epilepticus; it is a medical emergency but requires confirmation of recurrence or failure to regain consciousness",
+   "Relying on antipyretics like paracetamol to prevent recurrent febrile seizures; they do not reduce recurrence risk",
+   "Failing to check blood glucose in a child presenting with a first seizure; hypoglycaemia is a common and treatable trigger",
+   "Misclassifying a complex febrile seizure as simple just because it generalised; focal features or duration over 15 minutes make it complex",
+   "Delaying lumbar puncture in a febrile child with seizure if neck stiffness or altered consciousness is present; these are red flags for meningitis",
+   "Prescribing long-term antiseizure medication after a single unprovoked seizure; this is not routinely indicated without recurrence",
+   "Confusing neonatal jitteriness with seizures; jitteriness stops with restraint and is not associated with impaired consciousness",
+   "Ignoring the possibility of neurocysticercosis in endemic areas when evaluating a child with epilepsy and calcified brain lesions on imaging"
+  ],
+  "exam": [
+   "What must you assess immediately during a child's first seizure? — Airway, breathing, and circulation; check for fever, and look for an obvious trigger such as low blood sugar or dehydration.",
+   "How do you distinguish a febrile seizure from epilepsy in a young child? — A febrile seizure occurs with fever and stops on its own within 15 minutes; epilepsy involves recurrent unprovoked seizures not associated with fever, typically requiring two or more seizures more than 24 hours apart.",
+   "Why is glucose measured and treated promptly in a child presenting with a seizure? — Hypoglycaemia is a common, reversible trigger for seizures; rapid glucose measurement and treatment prevent ongoing brain energy failure and stop the seizure.",
+   "Which immediate antiseizure drug is recommended for a prolonged seizure in a peripheral hospital? — Diazepam (rectal or buccal) or buccal midazolam are the first-line agents to stop a seizure lasting more than 5 minutes where IV access is not immediately available.",
+   "Which 'red flag' features in the history or examination suggest a structural brain lesion rather than a simple febrile seizure? — Focal neurological signs, seizure onset during sleep, family history of epilepsy, seizure lasting more than 30 minutes, or abnormal development between seizures suggest a structural cause.",
+   "Why should antipyretics like paracetamol not be relied upon to prevent recurrent febrile seizures? — Antipyretics reduce fever but do not prevent the seizure event itself; recurrent febrile seizures require intermittent antiseizure medication or management of the underlying infection.",
+   "What is the most common cause of a first provoked seizure in an African child and how should it be managed? — The most common cause is fever due to malaria or pneumonia; management involves treating the underlying infection and addressing triggers such as anaemia or dehydration.",
+   "How should you safely stop a seizure lasting more than five minutes in a resource setting? — Administer a rapid-acting benzodiazepine such as diazepam or buccal midazolam; if seizure continues, transfer urgently to a facility capable of IV antiseizure drugs and intensive care.",
+   "What cerebrospinal fluid finding is most consistent with bacterial meningitis in a child presenting with fever, neck stiffness, and seizures? — Elevated opening pressure with neutrophilic pleocytosis (high white cell count, predominantly neutrophils) and low glucose with positive Gram stain or culture.",
+   "Which anaesthetic agent has the lowest seizure-provoking potential in a patient with a history of epilepsy undergoing elective surgery? — Propofol or total intravenous anaesthesia (TIVA) generally has the lowest seizure threshold reduction; avoid high-dose volatile agents if seizure control is unstable.",
+   "During a developmental assessment, a child’s head circumference is >2 SD below the mean, with microcephaly, severe speech delay, and seizures. Which red flag suggests a need for further investigation? — The combination of microcephaly, developmental delay, and seizures is a red flag for a genetic or structural cause; further investigation with neuroimaging and genetic testing is indicated.",
+   "A 9-year-old girl has a history of seizures, facial angiofibromas, and recent onset of repetitive hand movements and social withdrawal. Which genetic syndrome should be considered? — Tuberous sclerosis complex should be considered; facial angiofibromas, seizures, and developmental features are characteristic, and genetic confirmation is recommended.",
+   "The clinical presentation of Psychogenic Non-Epileptic Seizures (PNES), a form of Conversion Disorder, often includes which feature? — PNES often features semi-purposeful movements, eye closure, responsiveness to verbal commands, and lack of correlation between the event and EEG findings.",
+   "A 28-year-old woman with a history of epilepsy presents with a new seizure and a focal neurological deficit. Which imaging study is most appropriate to evaluate for a possible brain tumour? — MRI brain with contrast is the imaging modality of choice to evaluate for a structural lesion or tumour; CT may be used if MRI is unavailable."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-26",
+  "checked": "2026-12-26"
+ }
 }

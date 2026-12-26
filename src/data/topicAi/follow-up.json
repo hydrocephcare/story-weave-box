@@ -215,5 +215,403 @@
   "reviewedAt": "2026-12-01",
   "fixRounds": 1
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A focused follow‑up history looks for recurrence, adherence problems, and social barriers. The examination targets the system relevant to the original illness but also screens for new problems.",
+    "b": [
+     "Ask about the original symptom (e.g., fever, cough, abdominal pain) and whether it has returned, changed, or persisted since treatment ended.",
+     "Ask specifically about medication adherence: missed doses, vomiting after drugs, traditional remedies taken alongside prescribed medicines, and reasons for stopping early.",
+     "Ask about diet, weight changes, growth, and feeding difficulties, especially in infants and young children where faltering growth signals relapse or chronic disease.",
+     "Ask about social factors: distance to clinic, ability to take time off work or school, caregiver health literacy, and availability of transport for the planned review.",
+     "Examine vitals (temperature, pulse, respiratory rate, blood pressure) looking for persistent tachycardia, tachypnoea, or fever spikes that suggest incomplete treatment or relapse.",
+     "Perform a targeted system review: chest auscultation for residual crackles or new wheeze; abdominal palpation for organomegaly, tenderness, or wound dehiscence; joint examination for swelling in septic or inflammatory arthritis.",
+     "Measure weight and height/length on a growth chart; plot the result and compare to previous measurements – a drop across centiles is a red flag even if vitals are stable.",
+     "Check for specific bedside signs relevant to the index diagnosis (e.g., pallor for anaemia, jaundice for liver involvement, rash pattern for infection, or wound healing assessment post‑surgery)."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Investigations in follow‑up aim to confirm cure, detect organ toxicity, or identify relapse. In low‑resource settings, many tests are unavailable; clinical assessment remains the backbone.",
+    "t": [
+     {
+      "a": "Weight/height plot on growth chart",
+      "b": "Question: Is the child growing normally? A result below the 3rd centile or a downward crossing of centiles signals faltering growth, malnutrition, or chronic disease activity."
+     },
+     {
+      "a": "Temperature chart / diary",
+      "b": "Question: Has the fever resolved? Persistent or intermittent fever >38 °C after treatment suggests incomplete eradication, drug resistance, or new infection."
+     },
+     {
+      "a": "C-reactive protein (CRP) or ESR",
+      "b": "Question: Is there ongoing inflammation? An rising CRP after therapy may indicate relapse, abscess formation, or treatment failure; a falling CRP suggests response."
+     },
+     {
+      "a": "Blood film / malaria rapid test",
+      "b": "Question: Is malaria parasite still present? A positive RDT or thick film after treatment indicates treatment failure or recrudescence, not just lingering antigens."
+     },
+     {
+      "a": "Urine dipstick or microscopy",
+      "b": "Question: Are there signs of renal involvement (protein, haematuria, casts)? Important in post‑streptococcal glomerulonephritis, sickle‑cell nephropathy, or aminoglycoside toxicity."
+     },
+     {
+      "a": "Chest X‑ray (where available)",
+      "b": "Question: Are lung fields clear? New or persistent infiltrates may signal TB relapse, unresolved pneumonia, or foreign body; a clear film supports recovery."
+     },
+     {
+      "a": "Liver function tests (AST/ALT, bilirubin)",
+      "b": "Question: Is there drug‑induced hepatotoxicity? Rising transaminases after starting TB, antiretroviral, or antimalarial therapy require prompt review and possible switch."
+     },
+     {
+      "a": "Sickle‑cell genotype or solubility test",
+      "b": "Question: Is the child homozygous for sickle‑cell trait and at risk of complications? Confirms diagnosis and guides prophylaxis."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Severity and staging in paediatric follow‑up are usually defined by growth parameters, clinical signs, and organ function rather than TNM systems. The goal is to classify the child’s current state to guide further management.",
+    "b": [
+     "Mild disease: Symptoms present but vitals stable; weight/height within or above the 3rd centile; no organ enlargement; treatment oral and tolerated.",
+     "Moderate disease: Intermittent fever or cough; weight crossing down one centile; mild organomegaly; may require supervised oral therapy or short hospital stay.",
+     "Severe disease: Persistent high fever >38.5 °C for >5 days, inability to feed, severe malnutrition (weight‑for‑height <‑3 Z‑score), profound pallor, respiratory distress, or altered consciousness.",
+     "Relapse: Return of original symptoms after an initial improvement period, or new symptoms with positive investigation (e.g., new infiltrate on chest X‑ray, positive blood culture).",
+     "Chronic/active: In diseases like sickle‑cell disease or chronic HIV, severity is staged by organ involvement (e.g., stroke risk, CD4 percentage, frequency of vaso‑occlusive crises).",
+     "IMCI classification (outpatient): Classify as ‘sick’ if any general danger sign, severe pneumonia, severe dehydration, or severe anaemia is present; otherwise ‘not sick’ but may need specific treatment.",
+     "Growth‑related severity: A drop of ≥2 centile channels on the growth chart in a child under 2 years, or failure to regain birth weight by 10–14 days, signals pathological process requiring investigation."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "During follow‑up, many conditions can mimic a recovering illness. A structured differential prevents unnecessary treatment or missed diagnoses.",
+    "t": [
+     {
+      "a": "Post‑viral wheeze / asthma",
+      "b": "Points to it: New wheeze or cough after a viral illness, worse at night or with exercise, responsive to bronchodilator trial."
+     },
+     {
+      "a": "Malnutrition vs relapse",
+      "b": "Points to it: Weight below 3rd centile, oedema, thin hair, dry skin, and low MUAC; history of poor intake, food insecurity, or chronic diarrhoea."
+     },
+     {
+      "a": "Drug toxicity vs disease recurrence",
+      "b": "Points to it: New symptoms (vomiting, rash, hearing loss) within days of starting a new medicine (e.g., aminoglycoside, cotrimoxazole, ARVs); labs show rising creatinine or transaminases."
+     },
+     {
+      "a": "Sickle‑cell crisis vs simple anaemia",
+      "b": "Points to it: Painful swelling of hands/feet, dactylitis, acute chest syndrome features (fever, cough, desaturation), or splenic sequestration (abdominal distension)."
+     },
+     {
+      "a": "Post‑surgical wound infection vs normal healing",
+      "b": "Points to it: Increasing pain, erythema spreading beyond the incision, purulent discharge, fever, or wound dehiscence; normal healing has minimal redness, no discharge, and gradual pain decrease."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Follow-up management in paediatrics is a structured process that moves from initial assessment to definitive care and safe discharge or escalation. It ensures that treatment is effective, toxicity is caught early, and the child returns to health without complications.",
+    "b": [
+     "First things first: Perform a focused clinical re‑assessment. Check vitals (temperature, pulse, respiratory rate, oxygen saturation), compare current weight/height to the growth chart, and ask specifically about symptom recurrence, medication adherence, and any new danger signs.",
+     "Definitive treatment: If the initial problem is resolved, confirm completion of the prescribed course. If symptoms persist or recur, restart or switch therapy based on the likely cause (e.g., change antibiotic if resistance suspected, add antipyretic for persistent fever).",
+     "Monitoring: Schedule repeat clinical review at defined intervals (e.g., 48‑72 hours for severe infection, 2 weeks for pneumonia, 6 weeks for TB). At each visit record weight, length/height, MUAC, and any laboratory parameters relevant to the drug used (e.g., liver function for hepatotoxic drugs).",
+     "When to escalate or refer: Any child who deteriorates clinically, develops new respiratory distress, fails to gain weight, or has persistent fever beyond the expected timeframe must be escalated to a higher level of care. Refer urgently if danger signs (lethargy, convulsions, inability to feed) appear."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Medications used in follow‑up care (antibiotics, antimalarials, chronic disease drugs) can cause adverse effects that mimic or mask disease recurrence. Recognising these early prevents unnecessary treatment changes and harm.",
+    "b": [
+     "Gastro‑intestinal effects: Nausea, vomiting, or diarrhoea are common with many antibiotics (e.g., amoxicillin, cotrimoxazole). If severe or persistent, check adherence and consider switching to a different drug class rather than stopping all therapy.",
+     "Hepatotoxicity: Drugs such as cotrimoxazole, isoniazid, and some antiretrovirals can raise transaminases. Monitor liver function tests if treatment extends beyond 2 weeks; stop the drug and seek specialist advice if ALT/AST exceeds 3 times the upper limit of normal.",
+     "Renal toxicity: Aminoglycosides and some antimalarials can affect kidney function. Ensure the child is well‑hydrated before and during treatment; request urine output monitoring and consider a creatinine check if the child has signs of dehydration or reduced feeding.",
+     "Haematological effects: Cotrimoxazole and chloramphenicol can cause bone marrow suppression. Look for pallor, bruising, or fever; if present, perform a full blood count and halt the offending drug.",
+     "Interaction with food or other drugs: Some antimalarials should be taken with food to reduce stomach upset; cotrimoxazole may interact with folic acid supplements. Always ask about traditional medicines and herbal remedies the caregiver may be giving."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications during follow‑up can arise from the original disease, the treatment, or social factors. Identifying them quickly and knowing when to escalate to a higher level of care is essential for patient safety.",
+    "b": [
+     "Disease‑specific relapse: In malaria, a fever returning after initial improvement may indicate recrudescence or re‑infection. In pneumonia, persistent cough or fast breathing beyond 72 hours suggests treatment failure. In TB, new symptoms after 2 months may signal drug resistance.",
+     "Drug‑related toxicity: Severe skin rash, Stevens‑Johnson syndrome, or angio‑oedema require immediate drug stoppage and emergency care. Hepatotoxicity presenting as jaundice or severe vomiting warrants urgent referral.",
+     "Surgical complications: After any operation, watch for wound infection (increasing redness, discharge, fever), dehiscence (wound edges separating), or intra‑abdominal sepsis (abdominal distension, absent bowel sounds).",
+     "Growth faltering: Failure to regain birth weight or cross centiles on the growth chart during follow‑up may indicate ongoing malnutrition, chronic infection, or feeding problems. Refer for nutrition assessment and social support.",
+     "When to escalate: Any child who becomes lethargic, unconscious, has difficulty breathing, or fails to drink/feed for >8 hours must be referred immediately to a facility with inpatient capacity."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Several patient‑ and system‑level factors modify the presentation, treatment response, and follow‑up outcome in paediatrics. Understanding these helps tailor the plan and avoid missed diagnoses.",
+    "b": [
+     "HIV infection: Children on ART may have immune reconstitution inflammatory syndrome (IRIS) presenting as new or worsening symptoms after starting treatment. Check CD4 count and viral load if symptoms appear despite adherence.",
+     "Tuberculosis: Co‑existing TB can present with low‑grade fever, weight loss, and night sweats that mimic disease recurrence. A history of TB or a positive Mantoux test should prompt investigation before assuming treatment failure.",
+     "Malnutrition (underweight, stunting, low MUAC): Malnourished children have reduced drug clearance, higher risk of toxicity, and slower recovery. Always assess weight‑for‑age and MUAC; adjust expectations for growth and consider nutritional rehabilitation alongside treatment.",
+     "Poverty and distance to health facility: These are the most common reasons for missed follow‑up. Provide appointment cards, arrange community health worker visits, or offer transport vouchers where possible. Schedule follow‑up at a location closer to home if feasible.",
+     "Caregiver health literacy: Low literacy can lead to misunderstanding dosing instructions or danger signs. Use simple language, visual aids (pictograms), and ask the caregiver to teach back what they need to do."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Follow‑up care must be adapted for children of different ages, those with chronic illness, and those in specific clinical situations. A one‑size‑fits‑all approach misses age‑specific vulnerabilities.",
+    "b": [
+     "Infants (<1 year): Immature liver and kidney function means drugs clear more slowly; dosing errors are more dangerous. Monitor closely for feeding difficulties, jaundice, and temperature stability. Growth faltering is a red flag for underlying pathology.",
+     "Children with sickle‑cell disease: These children are prone to acute crises (pain, acute chest syndrome, stroke) even during routine follow‑up. Check for pallor, respiratory symptoms, and pain; ensure penicillin prophylaxis is continued and vaccinations are up to date.",
+     "Pregnant adolescents: Follow‑up must consider both the mother’s and fetus’s health. Many drugs (e.g., certain antimalarials, ACE‑inhibitors) are contraindicated in pregnancy. Review all medications against pregnancy safety categories.",
+     "Children with HIV: Require lifelong ART and regular monitoring for treatment failure (viral load >1000 copies/mL), opportunistic infections, and growth. Follow‑up should include CD4 count, weight, and assessment for adherence barriers.",
+     "Low‑resource settings: Stock‑outs of first‑line drugs are common. Have a clear protocol for second‑line alternatives. Use community health workers to bridge the gap between hospital and home, and rely on clinical algorithms rather than lab results when equipment is unavailable."
+    ]
+   }
+  ],
+  "facts": [
+   "Follow-up in paediatrics means any planned re-evaluation after discharge or completion of a treatment episode",
+   "Planned review after discharge, surgery, or chronic disease monitoring",
+   "Aims: detect relapse, monitor growth, assess drug toxicity, reinforce education",
+   "High readmission rates in low-resource hospitals drive need for structured follow-up",
+   "Community health workers often act as the link between hospital and home",
+   "Failure to schedule or attend follow-up is driven by socioeconomic, health-system and disease-specific factors",
+   "Poverty and distance to health centre are the most common barriers to follow-up attendance",
+   "Low caregiver health literacy contributes to poor adherence and missed appointments",
+   "High disease burden (malaria, pneumonia, diarrhoea, sickle-cell disease) competes for clinic capacity",
+   "Limited clinic capacity and stock-outs of essential medicines delay or prevent follow-up reviews"
+  ],
+  "mnemonics": [
+   {
+    "n": "IMCI",
+    "t": "Inability to drink, Mental status change, Convulsions, Inability to feed, Chest indrawing – core danger signs for paediatric follow‑up."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What are the three main objectives of a paediatric follow‑up visit after discharge?",
+    "a": "Detect relapse or new infection, monitor growth and nutrition, and assess drug toxicity or adherence.",
+    "hot": true
+   },
+   {
+    "q": "A 4‑year‑old treated for severe malaria returns 10 days later with fever 38.7 °C but unchanged weight. What is your next step?",
+    "a": "Review antimalarial adherence, repeat malaria rapid test, and assess for secondary bacterial infection; arrange repeat full course if test positive.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "During a post‑operative wound review you note a 1 cm area of erythema without discharge. How do you manage it?",
+    "a": "Observe, reinforce wound hygiene, and schedule review in 48 h; start oral antibiotics only if erythema expands or systemic signs appear.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A child with sickle‑cell disease has MUAC 12 cm (below 5th percentile). What does this indicate and what action is required?",
+    "a": "Severe acute malnutrition; initiate therapeutic feeding program and review nutritional plan within one week.",
+    "past": true
+   },
+   {
+    "q": "A caregiver reports missed the last two doses of oral amoxicillin for pneumonia. What should you do?",
+    "a": "Re‑educate on importance of full course, assess for clinical improvement, and restart antibiotics if still within therapeutic window.",
+    "past": true
+   },
+   {
+    "q": "In a clinic without laboratory facilities, how would you assess possible renal impairment after aminoglycoside therapy?",
+    "a": "Check urine output, look for peripheral edema, measure blood pressure, and use bedside dipstick for proteinuria; refer for labs if abnormal.",
+    "past": true
+   },
+   {
+    "q": "How do you apply WHO IMCI danger signs during a routine follow‑up for a recovering child?",
+    "a": "Systematically ask about feeding ability, vomiting, seizures, consciousness level, and observe for chest indrawing; any positive sign mandates urgent referral.",
+    "past": true
+   },
+   {
+    "q": "What growth parameters are most important for a 2‑month‑old infant after neonatal sepsis?",
+    "a": "Weight gain (≥ 20 g/day) and head circumference growth (≥ 0.5 cm/month) are key indicators of recovery.",
+    "past": true
+   },
+   {
+    "q": "During a community health‑worker home visit, a caregiver mentions using traditional herbs for fever. How should you respond?",
+    "a": "Acknowledge cultural practice, explain potential drug interactions, and advise continuing prescribed antimalarial while monitoring temperature."
+   },
+   {
+    "q": "Why is it important to schedule the first follow‑up within 7 days after discharge for severe pneumonia?",
+    "a": "Most treatment failures or complications (e.g., empyema) become clinically evident within the first week."
+   },
+   {
+    "q": "What is the significance of a falling weight centile despite normal vitals in a child on chronic therapy?",
+    "a": "It may indicate drug‑induced anorexia, malabsorption, or underlying disease activity requiring regimen review."
+   },
+   {
+    "q": "How can socioeconomic factors impede follow‑up attendance and what mitigation strategies work in low‑resource settings?",
+    "a": "Cost of transport and caregiver time are barriers; providing transport vouchers, mobile phone reminders, and CHW‑led home visits improve attendance."
+   },
+   {
+    "q": "What laboratory result would most strongly prompt a change in management after aminoglycoside therapy?",
+    "a": "Serum creatinine rising to >1.5 × age‑adjusted upper limit signals nephrotoxicity and requires dose reduction or drug cessation."
+   },
+   {
+    "q": "Explain how you would differentiate relapse of malaria from a new bacterial infection in a child returning with fever.",
+    "a": "Repeat malaria rapid test; if negative, assess for bacterial signs (elevated WBC, localized symptoms) and consider full blood count and urine analysis."
+   },
+   {
+    "q": "What are the key components of counselling caregivers during a follow‑up visit for chronic disease?",
+    "a": "Medication adherence, nutrition, danger sign recognition, appointment scheduling, and when to seek urgent care."
+   },
+   {
+    "q": "When is it appropriate to refer a child back to the hospital from a routine follow‑up?",
+    "a": "If any IMCI danger sign is present, rapid weight loss (>10 % in a week), wound dehiscence, or drug toxicity signs appear."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 4-year-old child treated for severe malaria returns 10 days later with fever of 38.7 °C and weight unchanged. What is the most likely diagnosis?",
+    "o": [
+     "A. Recrudescent malaria",
+     "B. New malaria infection",
+     "C. Post-malaria fatigue syndrome",
+     "D. Viral illness unrelated to malaria"
+    ],
+    "a": 0,
+    "e": "Recrudescence means parasites survived treatment and caused a new episode within 14 days; weight unchanged suggests no chronic illness"
+   },
+   {
+    "q": "During a post-operative wound review you note a small area of erythema but no discharge. How should you document and manage this finding?",
+    "o": [
+     "A. Record as wound infection and start oral antibiotics",
+     "B. Record as normal healing erythema and reassure",
+     "C. Record as wound dehiscence and re-suture",
+     "D. Record as cellulitis and admit"
+    ],
+    "a": 1,
+    "e": "Mild erythema without purulence or fever is often normal wound healing; antibiotics are not indicated without signs of infection"
+   },
+   {
+    "q": "A child with sickle-cell disease presents for routine follow-up; MUAC is 12 cm (below 5th percentile). What does this indicate and what action should be taken?",
+    "o": [
+     "A. Normal growth for age in sickle-cell disease",
+     "B. Moderate acute malnutrition requiring therapeutic feeding",
+     "C. Severe acute malnutrition requiring inpatient care",
+     "D. Chronic energy deficiency needing only dietary advice"
+    ],
+    "a": 1,
+    "e": "MUAC below 5th percentile for age indicates moderate acute malnutrition; in sickle-cell disease this increases risk of crisis and warrants nutritional support"
+   },
+   {
+    "q": "A caregiver reports that the child missed the last two doses of oral amoxicillin for pneumonia. What is the most appropriate management?",
+    "o": [
+     "A. Restart the full course of amoxicillin from the beginning",
+     "B. Continue the remaining doses and complete the prescribed course",
+     "C. Switch to injectable penicillin",
+     "D. Stop antibiotics as the course is incomplete"
+    ],
+    "a": 1,
+    "e": "Completing the prescribed course is key; restarting from the beginning is not recommended and may increase antibiotic pressure"
+   },
+   {
+    "q": "In a clinic with no laboratory, a child with suspected renal impairment after aminoglycoside therapy: which bedside sign should prompt urgent referral?",
+    "o": [
+     "A. Dry mucous membranes",
+     "B. Oliguria (reduced urine output)",
+     "C. Mild thirst",
+     "D. Normal skin turgor"
+    ],
+    "a": 1,
+    "e": "Oliguria suggests reduced kidney output and possible acute kidney injury; in resource-limited settings this is a red flag for renal damage"
+   },
+   {
+    "q": "Explain how you would use the WHO IMCI danger signs during a follow-up visit for a child recovering from pneumonia.",
+    "o": [
+     "A. Check only temperature and respiratory rate",
+     "B. Look for inability to feed/breastfeed, severe chest indrawing, or lethargy",
+     "C. Measure only weight and length",
+     "D. Ask only about cough duration"
+    ],
+    "a": 1,
+    "e": "WHO IMCI danger signs include inability to feed, severe chest indrawing, and lethargy; their presence indicates severe disease and need for urgent referral"
+   },
+   {
+    "q": "A 2-month-old infant is due for a follow-up after neonatal sepsis; what growth parameters are most important to assess?",
+    "o": [
+     "A. Head circumference only",
+     "B. Weight, length/height, and weight-for-length",
+     "C. Mid-upper arm circumference only",
+     "D. Sitting height and leg length"
+    ],
+    "a": 1,
+    "e": "Weight, length/height, and weight-for-length are the standard growth parameters used to assess catch-up growth and nutrition status in infancy"
+   },
+   {
+    "q": "During a community health-worker home visit, a caregiver mentions using a traditional enema for the child's diarrhoea. What is the most appropriate response?",
+    "o": [
+     "A. Advise immediately to stop the enema and explain risks of dehydration and perforation",
+     "B. Ask the caregiver to continue as it is cultural",
+     "C. Prescribe an antidiarrhoeal to accompany the enema",
+     "D. Refer the child to hospital for enema administration"
+    ],
+    "a": 0,
+    "e": "Traditional enemas can cause dehydration, electrolyte imbalance, or rectal perforation; the caregiver should be counselled to stop and use oral rehydration therapy instead"
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 3-year-old boy, previously healthy, completed treatment for severe pneumonia 7 days ago. Mother reports the child has had a mild cough since finishing antibiotics but is otherwise feeding well and playing. Temperature is 37.2 °C, respiratory rate 28/min, chest indrawing absent, and weight is unchanged from discharge.",
+    "qs": [
+     {
+      "q": "What is the most likely explanation for the persistent mild cough?",
+      "a": "Post-infectious cough can persist for up to 4 weeks after pneumonia resolution; absence of fever, indrawing, or poor feeding suggests it is not a new infection."
+     },
+     {
+      "q": "Should the child be re-prescribed antibiotics at this visit?",
+      "a": "No, because there are no signs of bacterial infection (no fever, no indrawing, child is well); antibiotics are not indicated for post-infectious cough."
+     },
+     {
+      "q": "What advice should be given regarding follow-up and red flags?",
+      "a": "Advise the mother to return if the child develops fever >38 °C, increased breathing difficulty, poor feeding, or if the cough worsens or lasts beyond 4 weeks."
+     }
+    ]
+   },
+   {
+    "v": "A 6-year-old girl with known sickle-cell disease presents for routine follow-up. She is well, but her mother reports she has been missing school frequently. Weight is at the 3rd percentile, height at the 15th percentile, and MUAC is 13 cm. No acute symptoms referable to sickle-cell disease.",
+    "qs": [
+     {
+      "q": "What does the weight and MUAC finding indicate?",
+      "a": "Weight at the 3rd percentile and MUAC 13 cm (below 5th percentile) indicate moderate acute malnutrition, which is common in sickle-cell disease and increases risk of complications."
+     },
+     {
+      "q": "What management steps should be taken at this follow-up visit?",
+      "a": "Provide nutritional counselling, refer for dietary assessment, ensure penicillin prophylaxis is up to date, and schedule regular growth monitoring every 3 months."
+     },
+     {
+      "q": "Should hydroxycarbamide be started at this visit?",
+      "a": "No, hydroxycarbamide is indicated for children with sickle-cell disease who have had recurrent vaso-occlusive crises or acute chest syndrome; this child is currently asymptomatic."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming that a child who looks well and has stable vitals does not need follow-up, even when weight or growth parameters are abnormal",
+   "Failing to ask about medication adherence; missed doses are common and can lead to treatment failure or resistance",
+   "Ignoring the distance and transport barriers that prevent caregivers from attending scheduled follow-up appointments",
+   "Not measuring MUAC or weight at follow-up, relying only on clinical assessment and missing malnutrition or growth faltering",
+   "Prescribing antibiotics for post-infectious cough without looking for red flags such as fever or respiratory distress",
+   "Failing to counsel caregivers on danger signs to watch for after discharge, leading to delayed presentation when conditions worsen",
+   "Assuming that a normal temperature excludes infection; some serious infections present with subtle or absent fever in young infants",
+   "Failing to document and address social factors (poverty, literacy, distance) that affect follow-up attendance and treatment success"
+  ],
+  "exam": [
+   "What are the three main objectives of a paediatric follow‑up visit after discharge? — Detect relapse or new infection, monitor growth and nutrition, and assess drug toxicity or adherence.",
+   "A 4‑year‑old treated for severe malaria returns 10 days later with fever 38.7 °C but unchanged weight. What is your next step? — Review antimalarial adherence, repeat malaria rapid test, and assess for secondary bacterial infection; arrange repeat full course if test positive.",
+   "During a post‑operative wound review you note a 1 cm area of erythema without discharge. How do you manage it? — Observe, reinforce wound hygiene, and schedule review in 48 h; start oral antibiotics only if erythema expands or systemic signs appear.",
+   "A child with sickle‑cell disease has MUAC 12 cm (below 5th percentile). What does this indicate and what action is required? — Severe acute malnutrition; initiate therapeutic feeding program and review nutritional plan within one week.",
+   "A caregiver reports missed the last two doses of oral amoxicillin for pneumonia. What should you do? — Re‑educate on importance of full course, assess for clinical improvement, and restart antibiotics if still within therapeutic window.",
+   "In a clinic without laboratory facilities, how would you assess possible renal impairment after aminoglycoside therapy? — Check urine output, look for peripheral edema, measure blood pressure, and use bedside dipstick for proteinuria; refer for labs if abnormal.",
+   "How do you apply WHO IMCI danger signs during a routine follow‑up for a recovering child? — Systematically ask about feeding ability, vomiting, seizures, consciousness level, and observe for chest indrawing; any positive sign mandates urgent referral.",
+   "What growth parameters are most important for a 2‑month‑old infant after neonatal sepsis? — Weight gain (≥ 20 g/day) and head circumference growth (≥ 0.5 cm/month) are key indicators of recovery.",
+   "During a community health‑worker home visit, a caregiver mentions using traditional herbs for fever. How should you respond? — Acknowledge cultural practice, explain potential drug interactions, and advise continuing prescribed antimalarial while monitoring temperature.",
+   "Why is it important to schedule the first follow‑up within 7 days after discharge for severe pneumonia? — Most treatment failures or complications (e.g., empyema) become clinically evident within the first week.",
+   "What is the significance of a falling weight centile despite normal vitals in a child on chronic therapy? — It may indicate drug‑induced anorexia, malabsorption, or underlying disease activity requiring regimen review.",
+   "How can socioeconomic factors impede follow‑up attendance and what mitigation strategies work in low‑resource settings? — Cost of transport and caregiver time are barriers; providing transport vouchers, mobile phone reminders, and CHW‑led home visits improve attendance.",
+   "What laboratory result would most strongly prompt a change in management after aminoglycoside therapy? — Serum creatinine rising to >1.5 × age‑adjusted upper limit signals nephrotoxicity and requires dose reduction or drug cessation.",
+   "Explain how you would differentiate relapse of malaria from a new bacterial infection in a child returning with fever. — Repeat malaria rapid test; if negative, assess for bacterial signs (elevated WBC, localized symptoms) and consider full blood count and urine analysis."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-26",
+  "checked": "2026-12-26"
+ }
 }
