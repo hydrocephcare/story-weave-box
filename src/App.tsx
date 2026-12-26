@@ -48,7 +48,6 @@ const Index = lazy(() => import("./pages/Index"));
 const Brand = lazy(() => import("./pages/Brand"));
 const NewNotes = lazy(() => import("./pages/NewNotes"));
 const RecentlyAdded = lazy(() => import("./pages/RecentlyAdded"));
-const Timetable2026 = lazy(() => import("./pages/Timetable2026"));
 const FlashcardsToday = lazy(() => import("./pages/FlashcardsToday"));
 const AdminCopilot = lazy(() => import("@/components/AdminCopilot"));
 
@@ -138,7 +137,6 @@ const DentalUnit = lazy(() => import("./pages/dental/DentalHub").then((m) => ({ 
 const MustKnows = lazy(() => import("./pages/MustKnows"));
 const DailyDose = lazy(() => import("./pages/DailyDose"));
 const WeekReview = lazy(() => import("./pages/WeekReview"));
-const TopicRevise = lazy(() => import("./pages/TopicRevise"));
 import DailyReminder from "./components/DailyReminder";
 import ClinicalGate from "./components/ClinicalGate";
 const Books = lazy(() => import("./pages/Books"));
@@ -152,7 +150,6 @@ const StudySystemAdmin = lazy(() => import("./pages/StudySystemAdmin"));
 const AdminRevisionMappings = lazy(() => import("./pages/AdminRevisionMappings"));
 const AdminRevisionResourceMappings = lazy(() => import("./pages/AdminRevisionResourceMappings"));
 const CategoryManager = lazy(() => import("./pages/CategoryManager"));
-const About = lazy(() => import("./pages/About"));
 const Partners = lazy(() => import("./pages/Partners"));
 const AboutUs = lazy(() => import("./pages/InfoPages").then((m) => ({ default: m.AboutUs })));
 const Contact = lazy(() => import("./pages/InfoPages").then((m) => ({ default: m.Contact })));
@@ -259,7 +256,7 @@ const AnimatedRoutes = () => {
         <Suspense fallback={<RouteLoader />}>
           <Routes location={location}>
             <Route path="/" element={<Index />} />
-            <Route path="/timetable-2026" element={<StudentRoute what="The timetable"><Timetable2026 /></StudentRoute>} />
+            <Route path="/timetable-2026" element={<Navigate to="/timetable" replace />} />
             <Route path="/library/:year/*" element={<RailLayout><Library /></RailLayout>} />
             <Route path="/year-1-library" element={<LegacyLibraryRedirect slug="year-1" />} />
             <Route path="/year-2-library" element={<LegacyLibraryRedirect slug="year-2" />} />
@@ -327,7 +324,6 @@ const AnimatedRoutes = () => {
             <Route path="/must-knows/:unit" element={<SignedInRoute><MustKnows /></SignedInRoute>} />
             <Route path="/daily" element={<SignedInRoute><DailyDose /></SignedInRoute>} />
             <Route path="/daily/week" element={<SignedInRoute><WeekReview /></SignedInRoute>} />
-            <Route path="/revision-pack" element={<SignedInRoute><TopicRevise /></SignedInRoute>} />
             <Route path="/papers/archive" element={<SignedInRoute><PastPapers /></SignedInRoute>} />
             <Route path="/papers/:slug" element={<FullPaperPage />} />
             <Route path="/full-papers/:slug" element={<FullPaperPage />} />
@@ -415,7 +411,7 @@ const AnimatedRoutes = () => {
             <Route path="/source-library" element={<AdminRoute><SourceLibrary /></AdminRoute>} />
             <Route path="/source-library/:slug" element={<AdminRoute><SourceLibrary /></AdminRoute>} />
             <Route path="/research/*" element={<ResearchHub />} />
-            <Route path="/about" element={<About />} />
+            <Route path="/about" element={<Navigate to="/about-us" replace />} />
             <Route path="/partners" element={<Partners />} />
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/contact" element={<Contact />} />

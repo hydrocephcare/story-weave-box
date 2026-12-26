@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowRight, Mail, MessageCircle, ShieldCheck } from "lucide-react";
-import { STATIC_NOTES } from "@/data/staticNotes";
 
 const SITE = "https://www.ompathstudy.com";
 const EMAIL = "ompathstudy@gmail.com";
@@ -37,12 +36,13 @@ const Dots = ({ items }: { items: string[] }) => (
 );
 
 export function AboutUs() {
-  const notes = STATIC_NOTES.filter((n) => !n.paper).length;
-  const papers = STATIC_NOTES.filter((n) => n.paper).length;
   return (
     <Shell title="About Ompath Study | Free medical notes, past papers and MCQs" description="Ompath Study is a free place to study medicine: notes, past papers, MCQs, flashcards and a page on every topic, organised by year and unit." path="/about-us" eyebrow="About Ompath Study" heading="One place for your medical notes" lead="Notes, past papers, questions and a page on every topic, sorted by year and unit, so you spend your time studying and not searching.">
       <H2>What it is</H2>
       <p className="mt-4">Ompath Study is a free study site for medical students. It started as a student's own collection of notes and grew from there. Everything is organised the way a course is: by year, by unit, by topic.</p>
+
+      <H2>Why it exists</H2>
+      <p className="mt-4">In medical school the notes are everywhere: some in lecture slides, some in a chat group, some in a photo of a past paper on a friend's phone. Before an exam I spent more time finding things than reading them. So I put them in one place, sorted by year and unit, with the questions next to the notes and the answers explained.</p>
 
       <H2>What you can do here</H2>
       <Dots items={[
@@ -54,7 +54,7 @@ export function AboutUs() {
       ]} />
 
       <H2>What is on the site today</H2>
-      <p className="mt-4">About <strong>{notes}</strong> study notes, <strong>{papers}</strong> past papers and question banks, plus MCQ sets, essays, flashcards and more than a thousand topic pages, across Years 1 to 6. New things appear under <Link to="/new-notes" className="font-semibold text-primary hover:underline">Recently added</Link>.</p>
+      <p className="mt-4">More than a thousand study notes, real CATs and past papers, question banks, flashcards and a page on every topic, across Years 1 to 6. New things appear under <Link to="/recent" className="font-semibold text-primary hover:underline">Recently added</Link>.</p>
 
       <H2>How the pages are made</H2>
       <p className="mt-4">Notes come from lectures, standard textbooks and past papers, rewritten into short, clear pages with questions after them. Topic pages draw on the same notes. Every picture is credited to its author. Pages are checked and corrected as readers and lecturers send in mistakes.</p>
@@ -64,7 +64,6 @@ export function AboutUs() {
 
       <div className="mt-12 flex flex-wrap gap-3">
         <Link to="/topics" className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 text-[15px] font-bold text-primary-foreground">Browse topics <ArrowRight className="h-4 w-4" aria-hidden /></Link>
-        <Link to="/about" className="inline-flex h-12 items-center rounded-full border border-border px-6 text-[15px] font-bold hover:border-primary/60">Behind the site</Link>
         <Link to="/contact" className="inline-flex h-12 items-center rounded-full border border-border px-6 text-[15px] font-bold hover:border-primary/60">Contact</Link>
       </div>
     </Shell>

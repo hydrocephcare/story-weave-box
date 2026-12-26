@@ -99,7 +99,7 @@ const PLACES: [RegExp, string, string][] = [
   [/\b(contests?|competition)\b/, "Contests", "/contests"],
   [/\b(account|profile|login|log in|sign in)\b/, "Your account", "/account"],
   [/\b(download|install|app)\b/, "Get the app", "/download-app"],
-  [/\b(about|who made|owner|creator)\b/, "About Ompath Study", "/about"],
+  [/\b(about|who made|owner|creator)\b/, "About Ompath Study", "/about-us"],
 ];
 
 export function personalReply(input: string, c: PersonalCtx): PersonalReply | null {

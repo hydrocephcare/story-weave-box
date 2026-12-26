@@ -10,6 +10,7 @@ import { onRequest as aiHistory } from "./api/ai-history.js";
 import { onRequest as publishingMcp } from "./api/mcp.js";
 import { onRequest as topicWriteRoute } from "./api/topic-write.js";
 import aiHandler from "../api/ai.js";
+import mergedContent from "./_lib/mergedContent.json";
 import { handleDataApiCache } from "./_lib/dataApiCache.ts";
 
 type StoriesEnv = { DATABASE_URL?: string };
@@ -33,6 +34,14 @@ function documentHtml(title:string,description:string,canonical:string,body:stri
   const schemaTag = schema ? '<script type="application/ld+json">'+schemaJson+'</script>' : "";
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escapeHtml(title)+'</title><meta name="description" content="'+escapeHtml(description)+'"><meta name="google-site-verification" content="WQ-oZVkclIKT-OInvOJdwY300YAl1L5qb2WVv1aERfw"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+escapeHtml(canonical)+'"><meta property="og:type" content="article"><meta property="og:site_name" content="Stories"><meta property="og:title" content="'+escapeHtml(title)+'"><meta property="og:description" content="'+escapeHtml(description)+'"><meta property="og:url" content="'+escapeHtml(canonical)+'"><meta name="twitter:card" content="summary_large_image">'+imageTag+schemaTag+'<style>body{max-width:850px;margin:40px auto;padding:0 20px;font:18px/1.75 Georgia,serif;color:#263b30}a{color:#315e47}h1{font-size:2.5rem;line-height:1.1}small{color:#64746a;font:13px Arial}</style></head><body><header><a href="/" style="font-weight:bold;font-size:24px;text-decoration:none">Stories.</a></header>'+body+'<footer><p><a href="/stories">Explore more stories</a> · <a href="/share-your-story">Share your story</a></p></footer></body></html>';
 }
+const MERGED_PAGES: Record<string, string> = { "/about": "/about-us" };
+export function keptAddress(path: string): string | null {
+  let plain = path;
+  try { plain = decodeURIComponent(path); } catch { /* a badly encoded address is looked up as it is */ }
+  const merged = mergedContent as Record<string, string>;
+  return Object.hasOwn(MERGED_PAGES, plain) ? MERGED_PAGES[plain] : Object.hasOwn(merged, plain) ? merged[plain].split("/").map(encodeURIComponent).join("/") : null;
+}
+
 export const onRequest = async (context:PagesContext):Promise<Response> => {
   const request = context.request;
   const url = new URL(request.url);
@@ -55,6 +64,12 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   if (path === "/api/ai-chat") return aiChat(context as any);
   if (path === "/api/ai-history") return aiHistory(context as any);
   if (path === "/api/mcp") return publishingMcp(context as any);
+
+  // Repeated posts that were taken down on 26 Dec 2026, and pages merged into another, send the reader to the copy that was kept.
+  if (host !== "stories.ompathstudy.com" && (request.method === "GET" || request.method === "HEAD")) {
+    const kept = keptAddress(path);
+    if (kept) return new Response(null, { status: 301, headers: { location: new URL(kept, request.url).toString(), "cache-control": "public, max-age=3600" } });
+  }
 
   // Browsers that visited before 25 Dec 2026 hold a permanent redirect from /papers to /papers/. The asset server now sends
   // /papers/ back to /papers, which loops for them, so a visitor asking for the slashed address is given the page itself.
