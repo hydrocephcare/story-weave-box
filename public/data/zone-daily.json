@@ -1,698 +1,737 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-26",
  "games": [
   {
-   "id": "2026-12-24-1",
-   "title": "Calcium Homeostasis and Disorders: quick quiz",
+   "id": "2026-12-26-1",
+   "title": "Anatomy and Biochemistry of the Eye: quick quiz",
    "game": "quiz",
-   "topic": "Calcium Homeostasis and Disorders",
+   "topic": "Anatomy and Biochemistry of the Eye",
    "year": 1,
    "blurb": "Quiz for Year 1 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which hormone is the primary regulator of calcium absorption in the small intestine?",
+     "q": "Which retinal cell type primarily utilizes aerobic glycolysis (the Warburg effect) to meet its energy demands?",
      "options": [
-      "Parathyroid hormone (PTH)",
-      "Calcitonin",
-      "Vitamin D (calcitriol)",
-      "Thyroxine (T4)"
-     ],
-     "correct": 2,
-     "explanation": "Vitamin D (calcitriol) is the main hormone that increases intestinal calcium absorption by upregulating calcium transport proteins in enterocytes.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "What is the primary mechanism by which calcitonin lowers serum calcium levels?",
-     "options": [
-      "Increases renal calcium excretion",
-      "Inhibits osteoclast activity",
-      "Stimulates osteoblast activity",
-      "Increases intestinal calcium absorption"
-     ],
-     "correct": 1,
-     "explanation": "Calcitonin decreases serum calcium mainly by inhibiting osteoclast-mediated bone resorption, thereby reducing calcium release from bone.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which laboratory finding is most characteristic of hypoparathyroidism?",
-     "options": [
-      "Low serum calcium, low PTH",
-      "Low serum calcium, high PTH",
-      "High serum calcium, low PTH",
-      "High serum calcium, high PTH"
+      "Rod photoreceptors",
+      "Cone photoreceptors",
+      "Müller glial cells",
+      "Retinal ganglion cells"
      ],
      "correct": 0,
-     "explanation": "Hypoparathyroidism is defined by hypocalcemia with low or inappropriately normal PTH levels.",
+     "explanation": "Rod photoreceptors rely heavily on aerobic glycolysis (the Warburg effect) to generate ATP and biosynthetic precursors even in the presence of oxygen.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "In chronic kidney disease, which mechanism contributes to secondary hyperparathyroidism?",
+     "q": "The enzyme that catalyzes the conversion of glucose-6-phosphate to fructose-6-phosphate in the retinal glycolytic pathway is:",
      "options": [
-      "Decreased phosphate excretion",
-      "Decreased calcium absorption",
-      "Decreased PTH synthesis",
-      "Decreased vitamin D activation"
+      "Hexokinase",
+      "Phosphoglucose isomerase",
+      "Phosphofructokinase-1",
+      "Aldolase"
+     ],
+     "correct": 1,
+     "explanation": "Phosphoglucose isomerase interconverts glucose-6-phosphate and fructose-6-phosphate.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "During phototransduction, the rapid decrease in intracellular cGMP leads to closure of which ion channel?",
+     "options": [
+      "Voltage‑gated Na⁺ channel",
+      "Cyclic nucleotide‑gated (CNG) channel",
+      "L-type Ca²⁺ channel",
+      "K⁺ leak channel"
+     ],
+     "correct": 1,
+     "explanation": "CNG channels close when cGMP levels fall, hyperpolarising the photoreceptor.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which mitochondrial enzyme complex is the primary site of NADH oxidation in the inner segment of photoreceptors?",
+     "options": [
+      "Complex I (NADH:ubiquinone oxidoreductase)",
+      "Complex II (succinate dehydrogenase)",
+      "Complex III (cytochrome bc1 complex)",
+      "Complex IV (cytochrome c oxidase)"
+     ],
+     "correct": 0,
+     "explanation": "Complex I oxidizes NADH, feeding electrons into the respiratory chain.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the context of ocular metabolism, the pentose phosphate pathway (PPP) is important because it generates:",
+     "options": [
+      "ATP for photoreceptor contraction",
+      "NADPH for antioxidant defense",
+      "Glycogen for storage",
+      "Urea for nitrogen excretion"
+     ],
+     "correct": 1,
+     "explanation": "The PPP produces NADPH, which helps maintain glutathione in its reduced form.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following transporters is responsible for the uptake of glucose into the inner retina under normal physiological conditions?",
+     "options": [
+      "SGLT1",
+      "GLUT1",
+      "GLUT4",
+      "Na⁺/K⁺‑ATPase"
+     ],
+     "correct": 1,
+     "explanation": "GLUT1 is the constitutive glucose transporter expressed in retinal endothelial and neuronal cells.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "During periods of prolonged darkness, photoreceptors increase their consumption of which substrate to sustain ATP production?",
+     "options": [
+      "Fatty acids",
+      "Lactate",
+      "Glucose",
+      "Amino acids"
+     ],
+     "correct": 2,
+     "explanation": "Dark adaptation raises the demand for glucose to fuel the Na⁺/K⁺‑ATPase activity.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which co‑factor is required for the activity of pyruvate dehydrogenase complex in the retinal inner segment?",
+     "options": [
+      "Thiamine pyrophosphate (TPP)",
+      "Biotin",
+      "Pyridoxal phosphate",
+      "FAD"
+     ],
+     "correct": 0,
+     "explanation": "Thiamine pyrophosphate is a essential co‑factor for pyruvate dehydrogenase.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The primary source of lactate that fuels the outer retina is:",
+     "options": [
+      "Blood plasma",
+      "Müller cell glycolysis",
+      "Choroidal circulation",
+      "Retinal pigment epithelium (RPE) oxidative metabolism"
+     ],
+     "correct": 1,
+     "explanation": "Müller cells produce lactate via glycolysis, which is then used by photoreceptors.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the retina, the enzyme hexokinase II is regulated primarily by:",
+     "options": [
+      "Allosteric inhibition by ATP",
+      "Phosphorylation by protein kinase A",
+      "Feedback inhibition by glucose‑6‑phosphate",
+      "Transcriptional up‑regulation by hypoxia‑inducible factor (HIF‑1α)"
      ],
      "correct": 3,
-     "explanation": "CKD reduces the kidney’s ability to activate vitamin D, leading to hypocalcemia and secondary hyperparathyroidism.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which condition is associated with the development of renal calculi (kidney stones)?",
-     "options": [
-      "Hypoparathyroidism",
-      "Primary hyperparathyroidism",
-      "Vitamin D deficiency",
-      "Hypothyroidism"
-     ],
-     "correct": 1,
-     "explanation": "Primary hyperparathyroidism causes hypercalcemia, which increases urinary calcium excretion and predisposes to calcium-containing kidney stones.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "What is the most common cause of hypercalcemia in hospitalized patients?",
-     "options": [
-      "Malignant disease",
-      "Primary hyperparathyroidism",
-      "Vitamin D toxicity",
-      "Milk-alkali syndrome"
-     ],
-     "correct": 0,
-     "explanation": "Malignancy, especially squamous cell carcinoma and multiple myeloma, is the leading cause of hypercalcemia in hospitalized patients.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following best describes the effect of loop diuretics on calcium homeostasis?",
-     "options": [
-      "Increase urinary calcium excretion",
-      "Decrease urinary calcium excretion",
-      "Increase bone resorption",
-      "Decrease intestinal calcium absorption"
-     ],
-     "correct": 1,
-     "explanation": "Loop diuretics inhibit the Na⁺/K⁺/2Cl⁻ cotransporter in the thick ascending limb, increasing calcium reabsorption and thereby decreasing urinary calcium excretion.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In which disorder is there a defect in the calcium-sensing receptor (CaSR) leading to inappropriate PTH secretion?",
-     "options": [
-      "Hypoparathyroidism",
-      "Primary hyperparathyroidism",
-      "Familial hypocalciuric hypercalcemia",
-      "Vitamin D resistance"
-     ],
-     "correct": 2,
-     "explanation": "Familial hypocalciuric hypercalcemia is caused by inactivating mutations in the CaSR, which raise the threshold for PTH secretion and result in hypercalcemia with low urinary calcium excretion.",
+     "explanation": "HIF‑1α increases hexokinase II expression under hypoxic conditions, common in the retina.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2026-12-24-2",
-   "title": "Molecular Biology: Core Concepts and Principles — Notes: quick quiz",
+   "id": "2026-12-26-2",
+   "title": "Medical Physiology IV (CNS): quick quiz",
    "game": "quiz",
-   "topic": "Molecular Biology: Core Concepts and Principles — Notes",
+   "topic": "Medical Physiology IV (CNS)",
    "year": 2,
    "blurb": "Quiz for Year 2 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which enzyme is responsible for synthesizing a complementary DNA strand from an RNA template during reverse transcription?",
+     "q": "Which ion channel is primarily responsible for the rapid depolarization phase of the neuronal action potential?",
      "options": [
-      "DNA polymerase I",
-      "RNA polymerase II",
-      "Reverse transcriptase",
-      "Helicase"
+      "Voltage‑gated potassium (K⁺) channels",
+      "Voltage‑gated sodium (Na⁺) channels",
+      "Ligand‑gated chloride (Cl⁻) channels",
+      "Hyperpolarization‑activated cyclic nucleotide‑gated (HCN) channels"
+     ],
+     "correct": 1,
+     "explanation": "Voltage‑gated Na⁺ channels open quickly at threshold, causing the rapid upstroke of the action potential.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "In the CNS, the primary excitatory neurotransmitter is:",
+     "options": [
+      "Gamma‑aminobutyric acid (GABA)",
+      "Acetylcholine (ACh)",
+      "Glutamate",
+      "Glycine"
      ],
      "correct": 2,
-     "explanation": "Reverse transcriptase is the viral enzyme that synthesizes DNA from an RNA template.",
+     "explanation": "Glutamate mediates the majority of excitatory synaptic transmission in the brain.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "During transcription, which RNA polymerase in eukaryotes synthesizes messenger RNA (mRNA)?",
+     "q": "Which of the following best describes the function of the blood‑brain barrier (BBB)?",
      "options": [
-      "RNA polymerase I",
-      "RNA polymerase II",
-      "RNA polymerase III",
-      "RNA polymerase IV"
+      "Facilitates free diffusion of all plasma proteins into the brain interstitium",
+      "Prevents entry of all ions while allowing glucose passage via passive diffusion",
+      "Restricts passage of most polar molecules while permitting selective transport of nutrients and waste",
+      "Allows unrestricted passage of immune cells into the CNS"
      ],
-     "correct": 1,
-     "explanation": "RNA polymerase II is responsible for transcribing protein-coding genes into mRNA.",
+     "correct": 2,
+     "explanation": "The BBB limits entry of polar substances but uses specific transporters for glucose, amino acids, and waste removal.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "What is the primary function of the 5' cap structure added to eukaryotic mRNA?",
+     "q": "During synaptic transmission at the neuromuscular junction, the presynaptic action potential triggers release of:",
      "options": [
-      "Initiate translation",
-      "Stabilize the mRNA molecule",
-      "Facilitate splicing",
-      "Promote nuclear export"
-     ],
-     "correct": 1,
-     "explanation": "The 5' cap protects the mRNA from degradation and facilitates its export from the nucleus.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which of the following best describes the process of alternative splicing?",
-     "options": [
-      "Removal of introns from pre-mRNA",
-      "Joining of exons in different combinations to produce variant mRNAs",
-      "Addition of a poly-A tail to mRNA",
-      "Cleavage of mRNA by ribonucleases"
-     ],
-     "correct": 1,
-     "explanation": "Alternative splicing allows a single gene to code for multiple protein variants by joining exons in different combinations.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "In the lac operon model of gene regulation in bacteria, which molecule acts as the inducer?",
-     "options": [
-      "Lactose",
-      "Glucose",
-      "cAMP",
-      "Repressor protein"
+      "Acetylcholine stored in synaptic vesicles",
+      "Dopamine stored in synaptic vesicles",
+      "GABA stored in synaptic vesicles",
+      "Glutamate stored in synaptic vesicles"
      ],
      "correct": 0,
-     "explanation": "Lactose (or allolactose) acts as the inducer that binds to the repressor, inactivating it and allowing transcription.",
+     "explanation": "Acetylcholine is the neurotransmitter released from motor nerve terminals at the NMJ.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "What is the role of the Shine-Dalgarno sequence in prokaryotic translation?",
+     "q": "Which brainstem nucleus is primarily responsible for the generation of the respiratory rhythm?",
      "options": [
-      "Binding site for the 5' cap",
-      "Recognition site for the ribosome to initiate translation",
-      "Signal for transcription termination",
-      "Binding site for tRNA anticodons"
-     ],
-     "correct": 1,
-     "explanation": "The Shine-Dalgarno sequence base-pairs with the 16S rRNA of the ribosome to position the start codon for translation initiation.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "Which process involves the conversion of a DNA sequence into RNA by the enzyme RNA polymerase?",
-     "options": [
-      "Replication",
-      "Transcription",
-      "Translation",
-      "Reverse transcription"
-     ],
-     "correct": 1,
-     "explanation": "Transcription is the synthesis of RNA from a DNA template by RNA polymerase.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "What is the function of the poly-A tail added to the 3' end of eukaryotic mRNA?",
-     "options": [
-      "Initiate transcription",
-      "Stabilize the mRNA and aid in export",
-      "Code for a specific amino acid",
-      "Bind to the Shine-Dalgarno sequence"
-     ],
-     "correct": 1,
-     "explanation": "The poly-A tail protects the mRNA from exonuclease degradation and assists in nuclear export and translation initiation.",
-     "ai": true,
-     "kind": "mcq"
-    },
-    {
-     "q": "During DNA replication, which enzyme relieves the torsional strain ahead of the replication fork?",
-     "options": [
-      "DNA polymerase",
-      "Primase",
-      "Helicase",
-      "Topoisomerase"
+      "Nucleus ambiguus",
+      "Dorsal respiratory group (DRG)",
+      "Ventrolateral medulla (VLM)",
+      "Pre-Bötzinger complex"
      ],
      "correct": 3,
-     "explanation": "Topoisomerase introduces transient breaks in the DNA strands to relieve supercoiling tension ahead of the replication fork.",
+     "explanation": "The pre‑Bötzinger complex in the ventrolateral medulla is considered the central pattern generator for respiration.",
      "ai": true,
      "kind": "mcq"
     },
     {
-     "q": "Which of the following statements accurately describes the genetic code?",
+     "q": "A patient with a lesion in the lateral corticospinal tract would most likely exhibit:",
      "options": [
-      "The genetic code is ambiguous and varies between species",
-      "The genetic code is degenerate, with multiple codons coding for the same amino acid",
-      "The genetic code is overlapping, with nucleotides belonging to more than one codon",
-      "The genetic code is non-universal and differs in prokaryotes and eukaryotes"
+      "Loss of pain and temperature sensation below the lesion",
+      "Spastic paralysis with increased tone and hyperreflexia",
+      "Flaccid paralysis with absent reflexes",
+      "Loss of proprioception and vibration sense"
      ],
      "correct": 1,
-     "explanation": "The genetic code is degenerate, meaning most amino acids are specified by more than one codon, which provides robustness against mutations.",
+     "explanation": "Damage to the lateral corticospinal tract produces upper motor neuron signs such as spasticity and hyperreflexia.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which ion gradient is primarily maintained by the Na⁺/K⁺‑ATPase pump in neurons?",
+     "options": [
+      "High intracellular Na⁺, high extracellular K⁺",
+      "High intracellular K⁺, high extracellular Na⁺",
+      "High intracellular Ca²⁺, high extracellular Mg²⁺",
+      "High intracellular Cl⁻, high extracellular H⁺"
+     ],
+     "correct": 1,
+     "explanation": "The Na⁺/K⁺‑ATPase pumps 3 Na⁺ out and 2 K⁺ in, keeping intracellular K⁺ high and Na⁺ low.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following best characterises the afterhyperpolarization (AHP) that follows a neuronal action potential?",
+     "options": [
+      "Opening of voltage‑gated Na⁺ channels",
+      "Inactivation of voltage‑gated K⁺ channels",
+      "Opening of voltage‑gated K⁺ channels leading to K⁺ efflux",
+      "Activation of ligand‑gated Cl⁻ channels"
+     ],
+     "correct": 2,
+     "explanation": "AHP is caused by prolonged opening of voltage‑gated K⁺ channels, allowing K⁺ to leave the cell and hyperpolarize the membrane.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "The primary site of cerebrospinal fluid (CSF) production is:",
+     "options": [
+      "Subarachnoid space",
+      "Choroid plexus of the lateral ventricles",
+      "Ependymal lining of the fourth ventricle",
+      "Central canal of the spinal cord"
+     ],
+     "correct": 1,
+     "explanation": "The choroid plexus, especially in the lateral ventricles, secretes the majority of CSF.",
+     "ai": true,
+     "kind": "mcq"
+    },
+    {
+     "q": "Which of the following neurotransmitter receptors is ionotropic and mediates fast inhibitory synaptic transmission in the spinal cord?",
+     "options": [
+      "NMDA receptor",
+      "GABA_A receptor",
+      "Metabotropic glutamate receptor (mGluR)",
+      "Muscarinic acetylcholine receptor"
+     ],
+     "correct": 1,
+     "explanation": "GABA_A receptors are ligand‑gated Cl⁻ channels that produce rapid inhibitory postsynaptic potentials.",
      "ai": true,
      "kind": "mcq"
     }
    ]
   },
   {
-   "id": "2026-12-24-3",
-   "title": "Immunopathology: case showdown",
+   "id": "2026-12-26-3",
+   "title": "Hematologic Malignancies and Bleeding Disorders — Notes: case showdown",
    "game": "case",
-   "topic": "Immunopathology",
+   "topic": "Hematologic Malignancies and Bleeding Disorders — Notes",
    "year": 3,
    "blurb": "Case Showdown for Year 3 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 28-year-old woman presents with recurrent sinopulmonary infections, chronic diarrhea, and low serum IgG and IgA levels. Physical examination reveals no lymphadenopathy. Which immunodeficiency is most likely?",
+     "q": "A 62‑year‑old man presents with fatigue, night sweats, and a peripheral smear showing 30% circulating blasts. Bone marrow biopsy reveals >20% myeloblasts with CD34 and CD117 positivity. What is the most likely diagnosis?",
      "options": [
-      "X-linked agammaglobulinemia",
-      "Common variable immunodeficiency",
-      "Severe combined immunodeficiency",
-      "Hyper-IgE syndrome"
+      "Chronic myeloid leukemia in blast crisis",
+      "Acute myeloid leukemia",
+      "Acute lymphoblastic leukemia",
+      "Myelodysplastic syndrome"
      ],
      "correct": 1,
-     "explanation": "Low IgG and IgA with recurrent infections in an adult suggest Common variable immunodeficiency, whereas X-linked agammaglobulinemia typically presents in infancy.",
+     "explanation": "The presence of >20% myeloblasts with myeloid markers defines acute myeloid leukemia.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 45-year-old man with a history of severe eczema since childhood now presents with recurrent Staphylococcus aureus skin infections and pneumonia. Laboratory studies show elevated IgE levels. Which condition is most likely?",
+     "q": "A 45‑year‑old woman with a history of systemic lupus erythematosus develops easy bruising and a prolonged activated partial thromboplastin time (aPTT) that does not correct on mixing studies. Which test should be performed next?",
      "options": [
-      "Wiskott-Aldrich syndrome",
-      "Hyper-IgE syndrome (Job syndrome)",
-      "Chronic granulomatous disease",
-      "Ataxia-telangiectasia"
+      "Serum fibrinogen level",
+      "Lupus anticoagulant assay",
+      "Factor VIII activity assay",
+      "Platelet function analysis"
      ],
      "correct": 1,
-     "explanation": "The combination of eczema, recurrent staphylococcal infections, and markedly elevated IgE is classic for Hyper-IgE syndrome (Job syndrome).",
+     "explanation": "A non‑correcting prolonged aPTT suggests an inhibitor, most commonly lupus anticoagulant, which should be tested.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 3-year-old boy develops widespread BCG-itis following neonatal BCG vaccination. He also has persistent candidiasis and molluscum contagiosum. Which T-cell defect is most likely?",
+     "q": "A 28‑year‑old man presents with painless cervical lymphadenopathy, night sweats, and a lymph node biopsy showing Reed‑Sternberg cells that are CD15+ and CD30+. What is the most likely diagnosis?",
      "options": [
-      "IL-12/IFN-γ pathway deficiency",
-      "Common gamma chain deficiency",
-      "Bruton's tyrosine kinase deficiency",
-      "CD40 ligand deficiency"
-     ],
-     "correct": 0,
-     "explanation": "Disseminated BCG infection and mucocutaneous candidiasis indicate a defect in the IL-12/IFN-γ pathway, which is critical for defense against intracellular pathogens.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 60-year-old woman with rheumatoid arthritis on methotrexate presents with fever, cough, and diffuse infiltrates on chest X-ray. Sputum cultures are negative for typical pathogens. Which opportunistic infection is most concerning?",
-     "options": [
-      "Pneumocystis jirovecii pneumonia",
-      "Tuberculosis",
-      "Aspergillosis",
-      "Cytomegalovirus pneumonitis"
-     ],
-     "correct": 0,
-     "explanation": "Methotrexate impairs cell-mediated immunity, placing the patient at high risk for Pneumocystis jirovecii pneumonia, which often presents with diffuse infiltrates and negative bacterial cultures.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 25-year-old man with acute onset of painful testicular swelling and fever 10 days after recovering from viral upper respiratory symptoms. Which immune mechanism is primarily responsible for the testicular damage?",
-     "options": [
-      "Antibody-dependent cellular cytotoxicity",
-      "Type II hypersensitivity",
-      "Type IV hypersensitivity",
-      "Immune complex deposition"
+      "Diffuse large B‑cell lymphoma",
+      "Hodgkin lymphoma, nodular sclerosis subtype",
+      "Hodgkin lymphoma, mixed cellularity subtype",
+      "Burkitt lymphoma"
      ],
      "correct": 2,
-     "explanation": "Post-infectious orchitis is a Type IV (cell-mediated) hypersensitivity reaction directed against testicular antigens exposed during viral infection.",
+     "explanation": "Reed‑Sternberg cells with CD15 and CD30 positivity are characteristic of mixed cellularity Hodgkin lymphoma.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A newborn infant develops widespread vesicular skin lesions and fails to thrive. Mother reports a history of primary herpetic gingivostomatitis during the third trimester of pregnancy. Which mechanism best explains the neonatal disease?",
+     "q": "A 70‑year‑old patient on warfarin for atrial fibrillation presents with an INR of 5.8 and a minor cutaneous bleed. What is the most appropriate next step?",
      "options": [
-      "Transplacental viral transmission with immature fetal immunity",
-      "Breach of the placental barrier by maternal T-cells",
-      "Autoimmune destruction of neonatal skin",
-      "Passive antibody enhancement of viral entry"
+      "Administer 10 mg vitamin K orally",
+      "Give 4‑factor prothrombin complex concentrate (PCC)",
+      "Transfuse fresh frozen plasma (FFP)",
+      "Hold warfarin and observe"
      ],
      "correct": 0,
-     "explanation": "Neonatal herpes simplex virus infection results from transplacental transmission when the mother acquires primary infection late in gestation, and the fetus has an immature adaptive immune response.",
+     "explanation": "For an INR >5 with minor bleeding, oral vitamin K is recommended to reverse anticoagulation.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 55-year-old man with multiple myeloma on chemotherapy develops fever and pancytopenia. Bone marrow biopsy shows infiltration by plasma cells. Which immune defect most contributes to his susceptibility?",
+     "q": "A 55‑year‑old woman presents with anemia, thrombocytopenia, and splenomegaly. Bone marrow aspirate shows a hypercellular marrow with a left‑shifted myeloid series and >20% abnormal eosinophils containing basophilic granules. Which cytogenetic abnormality is most commonly associated?",
      "options": [
-      "Defective neutrophil chemotaxis",
-      "Impaired T-cell surveillance",
-      "Hypogammaglobulinemia",
-      "Complement deficiency"
+      "t(9;22) BCR‑ABL1",
+      "inv(16) CBFB‑MYH11",
+      "t(15;17) PML‑RARA",
+      "t(8;21) RUNX1‑RUNX1T1"
      ],
-     "correct": 2,
-     "explanation": "Multiple myeloma and its treatments lead to production of dysfunctional or absent normal immunoglobulins, resulting in hypogammaglobulinemia and increased susceptibility to encapsulated bacteria.",
+     "correct": 1,
+     "explanation": "Inv(16) is classically linked to acute myeloid leukemia with abnormal eosinophils.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 19‑year‑old male with a recent diagnosis of acute lymphoblastic leukemia develops a sudden severe headache and a platelet count of 12 × 10⁹/L. Which intervention should be performed first?",
+     "options": [
+      "Administer intravenous methylprednisolone",
+      "Transfuse platelet concentrates",
+      "Start prophylactic low‑molecular‑weight heparin",
+      "Perform emergent CT scan of the head"
+     ],
+     "correct": 3,
+     "explanation": "A severe headache in thrombocytopenia raises concern for intracranial bleed; imaging should precede transfusion.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 34‑year‑old woman presents with menorrhagia, easy bruising, and a prolonged bleeding time but normal PT/INR and aPTT. Platelet aggregation studies show absent response to ADP and collagen. What is the most likely diagnosis?",
+     "options": [
+      "Bernard‑Soulier syndrome",
+      "Glanzmann thrombasthenia",
+      "von Willebrand disease type 2A",
+      "Platelet-type pseudo‑von Willebrand disease"
+     ],
+     "correct": 1,
+     "explanation": "Glanzmann thrombasthenia is characterized by defective GPIIb/IIIa, leading to absent aggregation to ADP and collagen.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 62‑year‑old man with known chronic lymphocytic leukemia (CLL) develops a rapidly enlarging cervical node. Biopsy shows sheets of large cells with vesicular chromatin, prominent nucleoli, and a Ki‑67 index >90%. Which diagnosis best fits?",
+     "options": [
+      "Richter transformation to diffuse large B‑cell lymphoma",
+      "Progression to prolymphocytic leukemia",
+      "Transformation to mantle cell lymphoma",
+      "Development of Hodgkin lymphoma"
+     ],
+     "correct": 0,
+     "explanation": "Richter transformation is the conversion of CLL to an aggressive diffuse large B‑cell lymphoma with high Ki‑67.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2026-12-24-4",
-   "title": "3.COPD and bronchiectasis: case showdown",
+   "id": "2026-12-26-4",
+   "title": "Pulmonary tuberculosis: case showdown",
    "game": "case",
-   "topic": "3.COPD and bronchiectasis",
+   "topic": "Pulmonary tuberculosis",
    "year": 4,
    "blurb": "Case Showdown for Year 4 and above, reviewed before release.",
    "questions": [
     {
-     "q": "A 68‑year‑old man with a 45‑pack‑year smoking history presents with chronic productive cough and dyspnoea on exertion. Chest X‑ray shows hyperinflation but no focal infiltrates. What is the most likely diagnosis?",
+     "q": "A 3‑year‑old boy presents with a 3‑week history of low‑grade fever, weight loss and a persistent cough. Chest X‑ray shows a right hilar lymph node enlargement with a parenchymal infiltrate. He has received BCG at birth. What is the most likely diagnosis?",
      "options": [
-      "Bronchiectasis",
-      "Asthma",
-      "Chronic obstructive pulmonary disease",
-      "Pulmonary embolism"
-     ],
-     "correct": 2,
-     "explanation": "Long smoking history and chronic productive cough with hyperinflation point to COPD.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 55‑year‑old woman with a history of cystic fibrosis now presents with worsening cough and sputum purulence. High‑resolution CT shows cylindrical bronchiectasis predominantly in the right lower lobe. Which is the next best step in management?",
-     "options": [
-      "Start oral macrolide therapy",
-      "Obtain sputum culture for Pseudomonas",
-      "Begin inhaled corticosteroids",
-      "Order a bronchoscopy"
+      "Acute bacterial pneumonia",
+      "Primary pulmonary tuberculosis",
+      "Bronchiolitis",
+      "Asthma exacerbation"
      ],
      "correct": 1,
-     "explanation": "Pseudomonas is common in CF bronchiectasis; sputum culture guides targeted therapy.",
+     "explanation": "Primary pulmonary TB commonly presents in young children with hilar lymphadenopathy and systemic symptoms.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 72‑year‑old ex‑smoker has chronic cough and sputum production. Pulmonary function tests reveal a FEV1/FVC ratio of 0.55 and a residual volume of 150% predicted. Which condition best explains these findings?",
+     "q": "A 7‑year‑old girl with a known household contact with active TB develops a night‑time cough and mild fever. Her tuberculin skin test (TST) is 12 mm induration. What is the next best step?",
      "options": [
-      "Bronchiectasis",
-      "Asthma",
-      "Chronic obstructive pulmonary disease",
-      "Interstitial lung disease"
+      "Start standard 4‑drug anti‑TB therapy immediately",
+      "Obtain sputum smear and culture before treatment",
+      "Begin isoniazid preventive therapy for 6 months",
+      "Perform chest CT to assess disease extent"
      ],
      "correct": 2,
-     "explanation": "FEV1/FVC <0.7 with increased RV indicates obstructive disease, most likely COPD.",
+     "explanation": "A positive TST in a child with exposure warrants isoniazid preventive therapy if active disease is not confirmed.",
      "ai": true,
      "kind": "case"
     },
     {
-     "q": "A 60‑year‑old man with a history of chronic bronchitis presents with recurrent exacerbations. Chest CT shows dilated bronchi with thickened walls. Which of the following is the most appropriate long‑term therapy?",
+     "q": "A 5‑year‑old boy presents with fever, weight loss, and a productive cough. Sputum smear is positive for acid‑fast bacilli. Which regimen is recommended for treatment?",
      "options": [
-      "Long‑acting muscarinic antagonist (LAMA) only",
-      "Inhaled corticosteroid (ICS) only",
-      "Triple inhaled therapy (ICS/LABA/LAMA)",
-      "Oral macrolide prophylaxis"
+      "Isoniazid and rifampicin for 6 months",
+      "Isoniazid, rifampicin, pyrazinamide, and ethambutol for 2 months followed by isoniazid and rifampicin for 4 months",
+      "Rifampicin monotherapy for 9 months",
+      "Streptomycin and ethambutol for 12 months"
+     ],
+     "correct": 1,
+     "explanation": "The standard 2HRZE/4HR regimen is recommended for drug‑susceptible pulmonary TB in children.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 2‑year‑old child with confirmed pulmonary TB is started on first‑line therapy. After 2 weeks, the child develops a rash and fever. Which drug is the most likely cause?",
+     "options": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol"
+     ],
+     "correct": 0,
+     "explanation": "Isoniazid is the most common cause of hypersensitivity reactions such as rash and fever in children.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 9‑year‑old girl with pulmonary TB is adherent to therapy but develops persistent night sweats after 4 months of treatment. Her sputum smear is now negative. What is the most appropriate next step?",
+     "options": [
+      "Extend the intensive phase by 2 months",
+      "Add a fluoroquinolone to the regimen",
+      "Continue the current regimen to complete 6 months total",
+      "Discontinue therapy as she is clinically improving"
+     ],
+     "correct": 2,
+     "explanation": "Even with residual symptoms, completing the planned 6‑month regimen is appropriate if sputum is negative.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 6‑month‑old infant presents with failure to thrive, a chronic cough, and a chest X‑ray showing a miliary pattern. Which diagnostic test provides the quickest confirmation?",
+     "options": [
+      "Gastric aspirate acid‑fast bacilli smear",
+      "Interferon‑gamma release assay (IGRA)",
+      "Chest CT scan",
+      "Mantoux test"
+     ],
+     "correct": 0,
+     "explanation": "Gastric aspirate AFB smear is the fastest way to detect Mycobacterium tuberculosis in infants.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 10‑year‑old boy on anti‑TB therapy develops orange discoloration of urine and mild hepatitis (ALT 120 U/L). Which drug is responsible and what is the recommended action?",
+     "options": [
+      "Isoniazid – stop drug immediately",
+      "Rifampicin – continue therapy, monitor liver enzymes",
+      "Pyrazinamide – discontinue pyrazinamide and continue other drugs",
+      "Ethambutol – reduce dose"
+     ],
+     "correct": 2,
+     "explanation": "Pyrazinamide commonly causes hepatotoxicity; it should be stopped while continuing the remaining drugs.",
+     "ai": true,
+     "kind": "case"
+    },
+    {
+     "q": "A 4‑year‑old child with pulmonary TB is found to have a positive HIV test. Which modification to the anti‑TB regimen is indicated?",
+     "options": [
+      "Add streptomycin for the entire treatment duration",
+      "Increase the dose of rifampicin",
+      "Replace ethambutol with levofloxacin",
+      "No change; standard regimen is sufficient"
      ],
      "correct": 3,
-     "explanation": "Triple inhaled therapy improves symptoms and reduces exacerbations in severe COPD with bronchiectasis.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 45‑year‑old woman presents with chronic cough and sputum that is foul‑smelling. She has a history of recurrent sinusitis. High‑resolution CT shows bronchial wall thickening and tree‑in‑bud opacities. What is the most likely diagnosis?",
-     "options": [
-      "Bronchiectasis",
-      "COPD",
-      "Bronchiolitis obliterans",
-      "Pulmonary fibrosis"
-     ],
-     "correct": 0,
-     "explanation": "Tree‑in‑bud pattern and history of sinusitis are classic for bronchiectasis.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 70‑year‑old man with COPD is admitted for an acute exacerbation. His sputum culture grows Haemophilus influenzae. Which antibiotic regimen is most appropriate?",
-     "options": [
-      "Amoxicillin‑clavulanate",
-      "Azithromycin",
-      "Ciprofloxacin",
-      "Clindamycin"
-     ],
-     "correct": 0,
-     "explanation": "Amoxicillin‑clavulanate is first‑line for H. influenzae in COPD exacerbations.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 58‑year‑old man with a long history of smoking presents with chronic productive cough. Pulmonary function tests show a FEV1 of 45% predicted and a DLCO of 60% predicted. Which comorbidity is most likely to coexist?",
-     "options": [
-      "Pulmonary hypertension",
-      "Interstitial lung disease",
-      "Bronchiectasis",
-      "Lung cancer"
-     ],
-     "correct": 2,
-     "explanation": "COPD patients often develop bronchiectasis, especially with chronic sputum production.",
-     "ai": true,
-     "kind": "case"
-    },
-    {
-     "q": "A 65‑year‑old ex‑smoker with COPD has a persistent cough and purulent sputum. Bronchoscopy reveals purulent secretions but no endobronchial lesions. Which diagnostic test would best confirm bronchiectasis?",
-     "options": [
-      "Pulmonary function test",
-      "Chest X‑ray",
-      "High‑resolution CT scan",
-      "Bronchial lavage culture"
-     ],
-     "correct": 2,
-     "explanation": "High‑resolution CT is the gold standard for diagnosing bronchiectasis.",
+     "explanation": "HIV‑infected children receive the same first‑line TB regimen; no drug substitution is required.",
      "ai": true,
      "kind": "case"
     }
    ]
   },
   {
-   "id": "2026-12-24-5",
-   "title": "Public Health: Clinical Revision Guide: drug duel",
+   "id": "2026-12-26-5",
+   "title": "Health Informatics and Electronics: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Public Health: Clinical Revision Guide",
+   "topic": "Health Informatics and Electronics: Clinical Revision Guide",
    "year": 5,
    "blurb": "Drug Duel for Year 5 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which drug class is primarily used for the prophylaxis of migraine attacks in adults?",
+     "q": "Which class of antihypertensive drugs is most commonly associated with a cough as an adverse effect?",
      "options": [
-      "NSAIDs",
-      "Triptans",
-      "Beta-blockers",
-      "Opioids"
+      "Calcium channel blockers",
+      "Angiotensin‑converting enzyme (ACE) inhibitors",
+      "Beta‑blockers",
+      "Thiazide diuretics"
+     ],
+     "correct": 1,
+     "explanation": "ACE inhibitors can cause a dry, persistent cough due to accumulation of bradykinin.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "What is the primary mechanism of action of the anticoagulant dabigatran?",
+     "options": [
+      "Direct factor Xa inhibition",
+      "Indirect inhibition of vitamin K epoxide reductase",
+      "Direct thrombin (factor IIa) inhibition",
+      "Activation of antithrombin III"
      ],
      "correct": 2,
-     "explanation": "Beta-blockers are first-line agents for migraine prophylaxis.",
+     "explanation": "Dabigatran directly inhibits thrombin, preventing conversion of fibrinogen to fibrin.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "What is the primary mechanism of action of colchicine in the treatment of acute gout?",
+     "q": "Which medication is indicated for the acute treatment of migraine and acts as a serotonin 5‑HT1B/1D receptor agonist?",
      "options": [
-      "Inhibition of xanthine oxidase",
-      "Inhibition of microtubule polymerization",
-      "Blockade of COX-2 enzymes",
-      "Antagonism of purine receptors"
+      "Sumatriptan",
+      "Propranolol",
+      "Topiramate",
+      "Ergotamine"
+     ],
+     "correct": 0,
+     "explanation": "Sumatriptan is a selective 5‑HT1B/1D agonist used to abort migraine attacks.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A patient on long‑term therapy with amiodarone develops a blue‑gray discoloration of the skin. This adverse effect is due to:",
+     "options": [
+      "Photosensitivity leading to melanin deposition",
+      "Accumulation of iodine in dermal tissues",
+      "Immune‑mediated lichenoid reaction",
+      "Oxidative damage to collagen"
      ],
      "correct": 1,
-     "explanation": "Colchicine inhibits microtubule polymerization, preventing neutrophil migration.",
+     "explanation": "Amiodarone contains iodine; chronic use can cause a blue‑gray skin discoloration from iodine deposition.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which of the following is a characteristic adverse effect of long-term corticosteroid use?",
+     "q": "Which drug class reduces gastric acid secretion by blocking the H2 histamine receptor?",
      "options": [
-      "Hypoglycemia",
-      "Osteoporosis",
-      "Bradycardia",
-      "Hypotension"
-     ],
-     "correct": 1,
-     "explanation": "Osteoporosis is a well-characteristic adverse effect of long-term corticosteroid therapy.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which drug class is indicated for the treatment of benign prostatic hyperplasia (BPH) by relaxing bladder neck smooth muscle?",
-     "options": [
-      "5-alpha reductase inhibitors",
-      "Alpha-1 adrenoceptor antagonists",
+      "Proton pump inhibitors",
       "Anticholinergics",
-      "Phosphodiesterase-5 inhibitors"
-     ],
-     "correct": 1,
-     "explanation": "Alpha-1 adrenoceptor antagonists relax bladder neck smooth muscle to improve urinary outflow.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "What is the main indication for the use of azathioprine in clinical practice?",
-     "options": [
-      "Organ transplantation",
-      "Type 2 diabetes",
-      "Hypertension",
-      "Chronic pain"
-     ],
-     "correct": 0,
-     "explanation": "Azathioprine is primarily used as an immunosuppressant in organ transplantation.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which of the following adverse effects is most characteristic of statin therapy?",
-     "options": [
-      "Renal failure",
-      "Hepatotoxicity",
-      "Myopathy",
-      "Agranulocytosis"
+      "H2‑receptor antagonists",
+      "Bile acid sequestrants"
      ],
      "correct": 2,
-     "explanation": "Myopathy is the most characteristic adverse effect associated with statin therapy.",
+     "explanation": "H2‑receptor antagonists (e.g., ranitidine) inhibit histamine‑stimulated gastric acid secretion.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which drug class does methotrexate belong to, and what is its primary mechanism in rheumatoid arthritis?",
+     "q": "What is the main pharmacological action of metformin in type 2 diabetes?",
      "options": [
-      "Antimetabolite; inhibition of dihydrofolate reductase",
-      "Antibiotic; bacterial cell wall synthesis",
-      "NSAID; cyclooxygenase inhibition",
-      "Biologic; TNF-alpha blockade"
-     ],
-     "correct": 0,
-     "explanation": "Methotrexate is an antimetabolite that inhibits dihydrofolate reductase, reducing inflammation.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which of the following is a characteristic adverse effect of direct oral anticoagulants (DOACs)?",
-     "options": [
-      "Elevated LFTs",
-      "Bleeding",
-      "QT prolongation",
-      "Neutropenia"
+      "Stimulates pancreatic insulin release",
+      "Inhibits hepatic gluconeogenesis",
+      "Blocks intestinal glucose absorption",
+      "Enhances peripheral insulin sensitivity via PPAR‑γ activation"
      ],
      "correct": 1,
-     "explanation": "Bleeding is the characteristic adverse effect associated with DOAC therapy.",
+     "explanation": "Metformin primarily suppresses hepatic gluconeogenesis, lowering fasting glucose.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which of the following antibiotics is known for causing dose‑related ototoxicity, especially in patients with renal impairment?",
+     "options": [
+      "Ciprofloxacin",
+      "Gentamicin",
+      "Azithromycin",
+      "Clindamycin"
+     ],
+     "correct": 1,
+     "explanation": "Aminoglycosides like gentamicin can accumulate in the inner ear, leading to ototoxicity.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A 65‑year‑old patient with atrial fibrillation is started on warfarin. Which laboratory test is used to monitor its anticoagulant effect?",
+     "options": [
+      "Activated partial thromboplastin time (aPTT)",
+      "Prothrombin time (PT) expressed as INR",
+      "Platelet count",
+      "Serum fibrinogen level"
+     ],
+     "correct": 1,
+     "explanation": "Warfarin therapy is monitored using the INR, derived from the prothrombin time.",
      "ai": true,
      "kind": "drug"
     }
    ]
   },
   {
-   "id": "2026-12-24-6",
-   "title": "Therapeutics: Clinical Revision Guide: drug duel",
+   "id": "2026-12-26-6",
+   "title": "Oncology and Palliative Care: Clinical Revision Guide: drug duel",
    "game": "drug",
-   "topic": "Therapeutics: Clinical Revision Guide",
+   "topic": "Oncology and Palliative Care: Clinical Revision Guide",
    "year": 6,
    "blurb": "Drug Duel for Year 6 and above, reviewed before release.",
    "questions": [
     {
-     "q": "Which of the following best describes the primary mechanism of action of statins in the management of hyperlipidaemia?",
+     "q": "Which class of drug does temozolomide belong to?",
      "options": [
-      "Inhibition of HMG-CoA reductase",
-      "Activation of LDL receptors on hepatocytes",
-      "Inhibition of intestinal cholesterol absorption",
-      "Increased clearance of VLDL particles"
+      "Alkylating agent",
+      "Antimetabolite",
+      "Tyrosine kinase inhibitor",
+      "Monoclonal antibody"
      ],
      "correct": 0,
-     "explanation": "Statins competitively inhibit HMG-CoA reductase, the rate-limiting enzyme in the mevalonate pathway of cholesterol biosynthesis.",
+     "explanation": "Temozolomide is an oral alkylating agent used primarily for glioblastoma.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "A 65-year-old patient with heart failure and reduced ejection fraction is prescribed an ACE inhibitor. Which of the following is the most characteristic adverse effect requiring monitoring?",
+     "q": "What is the primary mechanism of action of bisphosphonates such as zoledronic acid in cancer patients?",
      "options": [
-      "Hyperkalaemia",
-      "Hypotension",
-      "Cough",
-      "Angio-oedema"
+      "Inhibition of osteoclast-mediated bone resorption",
+      "Stimulation of osteoblast activity",
+      "Blockade of VEGF receptors",
+      "Activation of immune checkpoint pathways"
      ],
      "correct": 0,
-     "explanation": "ACE inhibitors reduce aldosterone secretion, leading to potassium retention and a risk of hyperkalaemia, particularly in patients with renal impairment.",
+     "explanation": "Bisphosphonates bind to bone hydroxyapatite and induce osteoclast apoptosis, reducing skeletal-related events.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which drug class is primarily used for the acute termination of atrial fibrillation?",
+     "q": "Which adverse effect is most characteristic of high‑dose methotrexate therapy in oncology?",
      "options": [
-      "Class I antiarrhythmics",
-      "Beta-blockers",
-      "Digoxin",
-      "Amiodarone"
+      "Mucositis and myelosuppression",
+      "Peripheral neuropathy",
+      "Cardiotoxicity",
+      "Pulmonary fibrosis"
      ],
      "correct": 0,
-     "explanation": "Class I antiarrhythmics, such as flecainide or propafenone, are used for the pharmacological cardioversion of recent-onset atrial fibrillation.",
+     "explanation": "Methotrexate commonly causes mucosal ulceration and bone marrow suppression, especially at high doses.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "A patient with type 2 diabetes mellitus is started on a DPP-4 inhibitor. Which of the following is a characteristic feature of this drug class?",
+     "q": "For which indication is the opioid morphine most appropriately used in palliative care?",
      "options": [
-      "Significant weight gain",
-      "Low risk of hypoglycaemia when used as monotherapy",
-      "Potent insulin secretion independent of glucose levels",
-      "First-line therapy for newly diagnosed diabetes"
-     ],
-     "correct": 1,
-     "explanation": "DPP-4 inhibitors enhance incretin activity, promoting glucose-dependent insulin secretion and carrying a low risk of hypoglycaemia when used alone.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "Which of the following is the primary indication for the use of bisphosphonates?",
-     "options": [
-      "Osteoporary prevention and treatment",
-      "Paget's disease of bone",
-      "Hypercalcaemia of malignancy",
-      "Bone metastases pain"
+      "Severe cancer‑related pain requiring strong analgesia",
+      "Mild breakthrough pain",
+      "Pre‑operative sedation",
+      "Antiemetic prophylaxis"
      ],
      "correct": 0,
-     "explanation": "Bisphosphonates are the mainstay of therapy for the prevention and treatment of osteoporosis and related bone loss.",
+     "explanation": "Morphine is the prototypical strong opioid indicated for moderate to severe cancer pain.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "A patient presents with an acute gout flare. Which of the following is the recommended first-line pharmacological treatment?",
+     "q": "What is the mechanism by which pembrolizumab exerts its anticancer effect?",
      "options": [
-      "Colchicine",
-      "NSAIDs",
-      "Corticosteroids",
+      "Blocks PD‑1 receptor, enhancing T‑cell mediated immunity",
+      "Inhibits DNA synthesis by thymidylate synthase blockade",
+      "Disrupts microtubule polymerisation",
+      "Chelates intracellular calcium"
+     ],
+     "correct": 0,
+     "explanation": "Pembrolizumab is a PD‑1 checkpoint inhibitor that restores anti‑tumour T‑cell activity.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "Which drug is the first‑line treatment for hormone‑receptor positive metastatic breast cancer in post‑menopausal women?",
+     "options": [
+      "Aromatase inhibitor (e.g., letrozole)",
+      "Cisplatin",
+      "Vincristine",
+      "Etoposide"
+     ],
+     "correct": 0,
+     "explanation": "Aromatase inhibitors suppress estrogen synthesis and are standard first‑line therapy in this setting.",
+     "ai": true,
+     "kind": "drug"
+    },
+    {
+     "q": "A patient receiving high‑dose cyclophosphamide develops hemorrhagic cystitis. Which prophylactic measure is most effective?",
+     "options": [
+      "Mesna administration",
+      "Prophylactic antibiotics",
+      "Intravenous hydration only",
       "Allopurinol"
      ],
      "correct": 0,
-     "explanation": "Colchicine is a first-line option for the acute treatment of gout flares, particularly when NSAIDs are contraindicated.",
+     "explanation": "Mesna binds acrolein, the toxic metabolite of cyclophosphamide, preventing bladder irritation.",
      "ai": true,
      "kind": "drug"
     },
     {
-     "q": "Which of the following best describes the mechanism of action of direct oral anticoagulants (DOACs) such as apixaban?",
+     "q": "Which characteristic adverse effect is most associated with the use of the anti‑emetic ondansetron in palliative care?",
      "options": [
-      "Inhibition of thrombin (IIa)",
-      "Inhibition of Factor Xa",
-      "Direct activation of antithrombin III",
-      "Inhibition of platelet aggregation"
-     ],
-     "correct": 1,
-     "explanation": "Apixaban and other factor Xa inhibitors directly inhibit Factor Xa in the coagulation cascade, preventing the conversion of prothrombin to thrombin.",
-     "ai": true,
-     "kind": "drug"
-    },
-    {
-     "q": "A patient with hypertension is prescribed a calcium channel blocker. Which of the following is a characteristic adverse effect of this drug class?",
-     "options": [
-      "Reflex tachycardia",
-      "Bronchospasm",
-      "Gout flare",
-      "Hyperkalaemia"
+      "QT interval prolongation",
+      "Nephrotoxicity",
+      "Severe constipation",
+      "Hypoglycaemia"
      ],
      "correct": 0,
-     "explanation": "Dihydropyridine calcium channel blockers can cause peripheral vasodilation, which may lead to a compensatory reflex tachycardia.",
+     "explanation": "Ondansetron can cause QT prolongation, especially when combined with other QT‑prolonging agents.",
      "ai": true,
      "kind": "drug"
     }
