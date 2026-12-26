@@ -6,9 +6,7 @@ import { ArrowRight, BookOpen, CalendarDays, ClipboardList, FileQuestion, FileTe
 import { supabase } from "@/integrations/supabase/client";
 import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
-import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
 import { getSemestersForYear, getUnitsForYear } from "@/lib/academic";
-import { looksLikeScan } from "@/lib/blogImage";
 import { withTimeout } from "@/lib/withTimeout";
 import { classifyAssessmentKind, type AssessmentKind, type AssessmentSource } from "@/lib/assessment-kind";
 
@@ -75,30 +73,19 @@ const queryRows = async (table: string, columns: string, order = "updated_at") =
   return result.data || [];
 };
 
-function Photo({ resource }: { resource: ExamResource }) {
-  const photo = useTopicThumbnailInfo(resource.unit, resource.unit, true, resource.unit);
-  if (!photo) return null;
-  return <div className="relative aspect-[16/9] overflow-hidden rounded-lg bg-muted">
-    <img src={photo.url} alt={resource.unit} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-    <a href={photo.pageUrl} target="_blank" rel="noreferrer" className="absolute bottom-1 right-1 rounded bg-black/65 px-1.5 py-0.5 text-[9px] text-white">Image source</a>
-  </div>;
-}
-function Card({ resource, showImage = true }: { resource: ExamResource; showImage?: boolean }) {
-  const icon = resource.kind === "MCQ bank" || resource.kind === "MCQ paper" ? FileQuestion : resource.kind === "Written practice" || resource.kind === "SAQ" || resource.kind === "LAQ" ? BookOpen : ClipboardList;
-  const Icon = icon;
-  return <article className="group flex min-w-0 flex-col rounded-xl border border-border bg-card p-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
-    {showImage && <Photo resource={resource} />}
-    <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">
-      <span className="text-primary">{resource.kind}</span><span>·</span><span>Year {resource.year || "—"}</span>
-      {resource.semester && <><span>·</span><span>Semester {resource.semester}</span></>}
-    </div>
-    <h3 className="mt-1.5 line-clamp-3 text-sm font-bold leading-snug text-foreground">{resource.title}</h3>
-    <p className="mt-1 text-xs text-muted-foreground">{resource.unit}{resource.examYear ? ` · ${resource.examYear}` : ""}</p>
-    <div className="mt-auto flex items-center justify-between gap-2 pt-3">
-      <span className="text-[10px] text-muted-foreground">{resource.detail}</span>
-      <Link to={resource.href} className="inline-flex shrink-0 items-center gap-1 text-xs font-bold text-primary hover:underline">Open <ArrowRight className="h-3.5 w-3.5" /></Link>
-    </div>
-  </article>;
+function Card({ resource }: { resource: ExamResource }) {
+  const Icon = resource.kind === "MCQ bank" || resource.kind === "MCQ paper" ? FileQuestion : resource.kind === "Written practice" || resource.kind === "SAQ" || resource.kind === "LAQ" ? BookOpen : ClipboardList;
+  return <li>
+    <Link to={resource.href} className="group flex items-center gap-4 px-4 py-3.5 transition-colors hover:bg-primary/5 sm:px-5">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon className="h-5 w-5" aria-hidden /></span>
+      <span className="min-w-0 flex-1">
+        <span className="block truncate text-[15px] font-semibold text-foreground group-hover:text-primary">{resource.title}</span>
+        <span className="mt-0.5 block truncate text-xs text-muted-foreground">{resource.kind} · {resource.unit}{resource.examYear ? ` · ${resource.examYear}` : ""} · {resource.detail}</span>
+      </span>
+      <span className="hidden shrink-0 text-xs font-medium text-muted-foreground sm:block">{resource.year ? `Year ${resource.year}` : ""}{resource.semester ? ` · Sem ${resource.semester}` : ""}</span>
+      <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground transition group-hover:translate-x-0.5 group-hover:text-primary" aria-hidden />
+    </Link>
+  </li>;
 }
 
 export default function PapersLibrary() {
@@ -218,8 +205,11 @@ export default function PapersLibrary() {
   }, [yearRows, kind, semester, unit, query]);
   const counts = useMemo(() => {
     const types: ("all" | Kind)[] = ["all", "CAT", "End-semester exam", "Timed exam", "Past paper", "MCQ paper", "MCQ bank", "SAQ", "LAQ", "Written practice"];
-    return types.map((t) => ({ type: t, count: t === "all" ? yearRows.length : yearRows.filter((r) => r.kind === t).length }));
-  }, [yearRows]);
+    // counts follow every other filter, so a number on a tab always matches the list under it
+    const q = query.trim().toLowerCase();
+    const base = yearRows.filter((r) => (!semester || r.semester === semester) && (!unit || r.unit === unit) && (!q || `${r.title} ${r.unit} ${r.kind} ${r.examYear}`.toLowerCase().includes(q)));
+    return types.map((t) => ({ type: t, count: t === "all" ? base.length : base.filter((r) => r.kind === t).length }));
+  }, [yearRows, semester, unit, query]);
   const pageSize = 24;
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
   const visibleRows = filtered.slice((page - 1) * pageSize, page * pageSize);
@@ -240,17 +230,15 @@ export default function PapersLibrary() {
       <meta name="description" content="Browse medical CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs by academic year, semester and unit." />
       <link rel="canonical" href="https://www.ompathstudy.com/papers" />
     </Helmet>
-    <header className="border-b border-border bg-card">
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-11">
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">OmpathStudy · Exam library</p>
-        <div className="mt-2 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-3xl">
-            <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-4xl">CATs, examinations & past papers</h1>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">One place for every published assessment: CATs, end-semester exams, past papers, MCQ papers and banks, SAQs and LAQs. Filter by year, semester, unit and assessment type.</p>
-          </div>
-          <div className="grid grid-cols-3 gap-2 text-center">
-            {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam" || r.kind==="End-semester exam").length],["Papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><div key={String(label)} className="min-w-[82px] rounded-lg border border-border px-3 py-2.5"><p className="text-xl font-bold tabular-nums">{loading || loadError ? "—" : n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{label}</p></div>)}
-          </div>
+    <header className="border-b border-border bg-background">
+      <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-7 sm:px-6 lg:flex-row lg:items-end lg:justify-between">
+        <div className="max-w-2xl">
+          <h1 className="font-serif text-3xl font-bold tracking-tight sm:text-4xl">Exams & past papers</h1>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">CATs, end-semester exams and past papers, each with MCQ and written practice. Pick your year, then narrow by unit or type.</p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2 text-sm">
+          {[["CATs",yearRows.filter(r=>r.kind==="CAT").length],["Exams",yearRows.filter(r=>r.kind==="Timed exam" || r.kind==="End-semester exam").length],["Past papers",yearRows.filter(r=>r.kind==="Past paper").length]].map(([label,n])=><span key={String(label)} className="rounded-full border border-border bg-card px-4 py-1.5"><b className="tabular-nums text-foreground">{loading || loadError ? "–" : n}</b> <span className="text-muted-foreground">{label}</span></span>)}
+          <Link to="/contribute" className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-1.5 font-semibold text-primary-foreground">Add a paper</Link>
         </div>
       </div>
     </header>
@@ -267,15 +255,15 @@ export default function PapersLibrary() {
           <Link to="/papers/archive" className="inline-flex h-10 items-center gap-1 rounded-lg border border-border px-3 text-xs font-semibold hover:border-primary"><Layers className="h-3.5 w-3.5" /> Scanned archive</Link>
         </div>
         <div className="flex gap-1.5 overflow-x-auto pb-0.5">
-          {counts.map(({type:t,count})=><button key={t} disabled={loading || loadError} onClick={()=>setFilter("type",t==="all"?"all":t)} className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold ${kind===t ? "bg-primary text-primary-foreground" : "border border-border text-muted-foreground hover:border-primary"} disabled:cursor-not-allowed disabled:opacity-60`}>{t==="all"?"All":t} <span className="ml-1 opacity-70">{loading || loadError ? "—" : count}</span></button>)}
+          {counts.filter(({type:t,count})=>t==="all"||count>0||kind===t).map(({type:t,count})=><button key={t} disabled={loading || loadError} onClick={()=>setFilter("type",t==="all"?"all":t)} className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold ${kind===t ? "bg-primary text-primary-foreground" : "border border-border text-muted-foreground hover:border-primary"} disabled:cursor-not-allowed disabled:opacity-60`}>{t==="all"?"All":t} <span className="ml-1 opacity-70">{loading || loadError ? "—" : count}</span></button>)}
         </div>
       </div>
     </section>
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
       <div className="mb-5 flex items-center justify-between gap-3"><h2 className="font-serif text-xl font-bold">{year ? `Year ${year} assessments` : "Assessments across all years"}</h2><span className="text-xs text-muted-foreground">{loading ? "Loading…" : loadError ? "Temporarily unavailable" : `${filtered.length.toLocaleString()} resources`}</span></div>
-      {loading ? <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{Array.from({length:6},(_,i)=><div key={i} className="h-48 animate-pulse rounded-xl bg-muted/50" />)}</div>
+      {loading ? <div className="space-y-2">{Array.from({length:8},(_,i)=><div key={i} className="h-16 animate-pulse rounded-lg bg-muted/50" />)}</div>
       : loadError ? <div role="alert" className="rounded-xl border border-amber-500/30 bg-amber-500/5 px-5 py-14 text-center"><h3 className="font-serif text-lg font-bold">The assessment library could not be loaded</h3><p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">Published assessments have not been deleted. The library service is temporarily unavailable, so the page is not treating a failed data request as an empty catalogue.</p><button type="button" onClick={retryLoad} className="mt-4 rounded-lg bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground">Try again</button></div>
-      : grouped.length ? <div className="space-y-8">{grouped.map(([semesterName,list])=><section key={semesterName}><div className="mb-3 flex items-center justify-between border-b border-border pb-2"><h3 className="font-serif text-lg font-bold">{semesterName}</h3><span className="text-xs text-muted-foreground">{list.length} resources</span></div><div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{list.map((r,i)=><Card key={r.key} resource={r} showImage={i === 0} />)}</div></section>)}</div>
+      : grouped.length ? <div className="space-y-8">{grouped.map(([semesterName,list])=><section key={semesterName}><div className="mb-3 flex items-center justify-between border-b border-border pb-2"><h3 className="font-serif text-lg font-bold">{semesterName}</h3><span className="text-xs text-muted-foreground">{list.length} resources</span></div><ul className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">{list.map((r)=><Card key={r.key} resource={r} />)}</ul></section>)}</div>
 
       : <div className="rounded-xl border border-dashed border-border px-5 py-14 text-center"><FileText className="mx-auto h-8 w-8 text-muted-foreground" /><h3 className="mt-3 font-serif text-lg font-bold">No matching assessments</h3><p className="mt-1 text-sm text-muted-foreground">Try another year, semester, unit or resource type.</p><button onClick={()=>{setQuery("");setParams(new URLSearchParams());}} className="mt-4 rounded-lg border border-border px-4 py-2 text-xs font-semibold hover:border-primary">Clear filters</button></div>}
       {pageCount > 1 && <div className="mt-7 flex items-center justify-center gap-3">
