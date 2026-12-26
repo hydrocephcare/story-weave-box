@@ -69,6 +69,12 @@ jobs:
         run: node scripts/workflows/report-run.mjs started
       - name: Verify Ompath topic maintenance API
         run: node scripts/topics/verify-maintenance.mjs
+      - name: Hide pages that teach nothing (near-empty notes, copied quiz screens, tiny question sets)
+        id: sweep
+        if: github.event_name != 'schedule' || github.event.schedule == '0 2 * * *'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: node scripts/content-sweep.mjs
       - name: Restore yesterday's reading of the library
         uses: actions/cache@v4
         with:
@@ -200,5 +206,5 @@ jobs:
         env:
           JOB_STATUS: ${{ job.status }}
           SUMMARY_JSON: >-
-            {"rebuild":"${{ steps.rebuild.outcome }}","topics":"${{ steps.topic_pages.outcome }}","legacy_review":"${{ steps.legacy_review.outcome }}","live_deep":"${{ steps.live_deep.outcome }}","static_deep":"${{ steps.static_deep.outcome }}","note_check":"${{ steps.note_check.outcome }}","year_units":"${{ steps.year_units.outcome }}","year_coverage":"${{ steps.year_coverage.outcome }}","note_mcqs":"${{ steps.note_mcqs.outcome }}","note_flashcards":"${{ steps.note_flashcards.outcome }}","merge_new":"${{ steps.merge_new_topics.outcome }}","merge_deep":"${{ steps.merge_deep.outcome }}","image_initial":"${{ steps.image_sitemap.outcome }}","image_new":"${{ steps.image_sitemap_after_topics.outcome }}","image_final":"${{ steps.final_image_sitemap.outcome }}","topic_audit":"${{ steps.topic_audit.outcome }}","summaries":"${{ steps.summaries.outcome }}"}
+            {"sweep":"${{ steps.sweep.outputs.state || steps.sweep.outcome }}","rebuild":"${{ steps.rebuild.outcome }}","topics":"${{ steps.topic_pages.outputs.state || steps.topic_pages.outcome }}","legacy_review":"${{ steps.legacy_review.outputs.state || steps.legacy_review.outcome }}","live_deep":"${{ steps.live_deep.outputs.state || steps.live_deep.outcome }}","static_deep":"${{ steps.static_deep.outputs.state || steps.static_deep.outcome }}","note_check":"${{ steps.note_check.outputs.state || steps.note_check.outcome }}","year_units":"${{ steps.year_units.outputs.state || steps.year_units.outcome }}","year_coverage":"${{ steps.year_coverage.outcome }}","note_mcqs":"${{ steps.note_mcqs.outputs.state || steps.note_mcqs.outcome }}","note_flashcards":"${{ steps.note_flashcards.outputs.state || steps.note_flashcards.outcome }}","merge_new":"${{ steps.merge_new_topics.outcome }}","merge_deep":"${{ steps.merge_deep.outcome }}","image_initial":"${{ steps.image_sitemap.outcome }}","image_new":"${{ steps.image_sitemap_after_topics.outcome }}","image_final":"${{ steps.final_image_sitemap.outcome }}","topic_audit":"${{ steps.topic_audit.outcome }}","summaries":"${{ steps.summaries.outcome }}"}
         run: node scripts/workflows/report-run.mjs completed

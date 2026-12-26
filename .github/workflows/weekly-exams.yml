@@ -4,6 +4,9 @@ on:
   schedule:
     # Monday 08:00 East Africa Time (05:00 UTC), after daily games.
     - cron: "0 5 * * 1"
+    # Wednesday and Friday: write only the papers a busy AI provider left out on Monday.
+    - cron: "0 5 * * 3"
+    - cron: "0 5 * * 5"
   workflow_dispatch:
     inputs:
       units:
@@ -52,6 +55,8 @@ jobs:
           UNITS: ${{ github.event.inputs.units || '1' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.dry_run || 'true') || 'false' }}
+          CATCH_UP: ${{ (github.event.schedule == '0 5 * * 3' || github.event.schedule == '0 5 * * 5') && 'true' || 'false' }}
+          LAST_CHANCE: ${{ github.event.schedule == '0 5 * * 5' && 'true' || 'false' }}
           YEAR: ${{ github.event.inputs.year || '' }}
           UNIT_ID: ${{ github.event.inputs.unit_id || '' }}
           REPLACE_EXAM_ID: ${{ github.event.inputs.replace_exam_id || '' }}
@@ -104,7 +109,9 @@ jobs:
           failures=0
           YEARS=(1 2 3 4 5 6)
           if [[ -n "$YEAR" ]]; then YEARS=("$YEAR"); fi
-          for year in "${YEARS[@]}"; do
+          SPOT_YEARS=("${YEARS[@]}")
+          if [[ "$CATCH_UP" == "true" ]]; then SPOT_YEARS=(); fi
+          for year in ${SPOT_YEARS[@]+"${SPOT_YEARS[@]}"}; do
             echo "Planning Year $year image spot papers"
             spot_units=1
             if [[ "$year" == "1" ]]; then spot_units=3; fi
@@ -139,6 +146,10 @@ jobs:
               failures=1
               continue
             fi
+            if [[ "$CATCH_UP" == "true" && "$covered_count" -ge 1 ]]; then
+              echo "Year $year already has its paper for this week."
+              continue
+            fi
             if [[ "$DRY_RUN" == "true" ]]; then
               if [[ "$eligible_count" -lt 1 ]]; then
                 echo "Year $year already has $covered_count current weekly exam unit(s)."
@@ -153,7 +164,11 @@ jobs:
                 if [[ "$unit_count" -lt 1 && "$covered_count" -lt 1 ]]; then
                   echo "Year $year returned no new exam and has no current weekly exam."
                   jq -c '{skipped,tried,already_covered}' <<< "$result"
-                  failures=1
+                  if [[ "$LAST_CHANCE" != "true" ]] && jq -r '.skipped[]?' <<< "$result" | grep -qiE 'quota|time ?out|aborted|unavailable|429|503'; then
+                    echo "::warning title=Weekly exams::Year $year is waiting for AI capacity; the next catch-up run will write it."
+                  else
+                    failures=1
+                  fi
                 fi
               else
                 failures=1

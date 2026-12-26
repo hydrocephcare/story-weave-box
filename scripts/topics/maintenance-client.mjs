@@ -40,7 +40,7 @@ export async function maintenanceRequest(task, fields = {}) {
       try { result = JSON.parse(raw); } catch { /* not JSON: the platform answered, not our handler */ }
       if (response.ok) return result;
       const detail = result.detail ? `: ${String(result.detail).slice(0, 180)}` : (raw ? ` [${raw.replace(/\s+/g, " ").slice(0, 160)}]` : "");
-      lastError = new Error((result.error || `Topic maintenance API returned HTTP ${response.status}`) + detail);
+      lastError = new Error((result.code === "AI_BUSY" ? "AI_BUSY " : "") + (result.error ? `${result.error} (HTTP ${response.status})` : result.reason ? `${result.reason} (HTTP ${response.status})` : `Topic maintenance API returned HTTP ${response.status}`) + detail);
       if (!retryable.has(response.status) || attempt === maxAttempts - 1) throw lastError;
       console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}${detail}`);
     } catch (error) {

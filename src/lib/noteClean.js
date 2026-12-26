@@ -520,6 +520,8 @@ function unrollTable(l) {
 
 /** Give a note real headings when it only has bold labels or very small ones, and break walls of text at the end of a sentence. */
 function layOut(lines) {
+  // a whole passage stored as a heading is a passage
+  lines = lines.map((l) => (isHeading(l) && l.length > 400 ? l.replace(/^#+\s+/, "").replace(/\*\*/g, "") : l));
   const heads = lines.filter(isHeading);
   if (heads.length && !heads.some((l) => /^#{1,3}\s/.test(l))) {
     const up = Math.min(...heads.map((l) => l.indexOf(" "))) - 2;
@@ -532,7 +534,7 @@ function layOut(lines) {
   lines = lines.flatMap((l) => {
     if (l.length < 400 || isFixed(l) || isHeading(l)) return [l];
     const items = l.trim().split(/\s+-\s+(?=(?:\*\*|["“])?[A-Z][^\n]{8,})/);
-    if (items.length < 4) return [l];
+    if (items.length < 3) return [l];
     return items.map((x, i) => (i || /^- /.test(x) ? `- ${x.replace(/^- /, "")}` : x));
   });
   return lines.flatMap((l) => {

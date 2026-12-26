@@ -1,4 +1,4 @@
-import { isJunkTopic, topicTitle } from "@/lib/topicMeta";
+import { topicIndexable, topicTitle } from "@/lib/topicMeta";
 import "@/styles/topic-editorial.css";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useReadLog } from "@/lib/readLog";
@@ -583,7 +583,7 @@ export default function TopicPage() {
   ];
   const title = topicTitle(name, topic?.c);
   // a page that has no written overview yet, or a phrase that is not a subject, is kept out of search results until it has real content
-  const indexable = (!!page || hasStudy) && !isJunkTopic(name);
+  const indexable = topicIndexable(name, { ...topic, ai: page ?? topic?.ai });
   const desc = (summary || `Everything on ${name} from Ompath Study: notes, images, practice questions and related topics.`).slice(0, 155);
   const aka = [...new Set([...(topic?.a ?? []), ...(page?.aka ?? [])])].slice(0, 6);
   const firstNote = topic?.src[0];

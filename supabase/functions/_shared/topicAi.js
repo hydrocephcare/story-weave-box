@@ -219,6 +219,16 @@ const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens 
  * reviews what it writes. Returns null when no NVIDIA
  * key is configured or none could answer.
  */
+// A model that keeps running out of time is rested for a short while. Without this every
+// request waited out its whole allowance on NVIDIA, and the caller gave up first.
+const nvidiaTimeouts = new Map();
+const NVIDIA_REST_MS = 120_000;
+const nvidiaResting = (model) => (nvidiaTimeouts.get(model)?.until || 0) > Date.now();
+function noteNvidiaTimeout(model) {
+  const misses = (nvidiaTimeouts.get(model)?.misses || 0) + 1;
+  nvidiaTimeouts.set(model, { misses, until: misses >= 2 ? Date.now() + NVIDIA_REST_MS : 0 });
+}
+
 export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = providerKeys(env, "NVIDIA");
   const models = String(env.NVIDIA_MODELS ?? "nvidia/nemotron-3.5-lightning-30b-a3b,qwen/qwen4-35b-a3b").split(",").map((m) => m.trim()).filter(Boolean);
@@ -229,7 +239,7 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("nvidia", key)) continue;
     for (const model of models) {
-      if (modelIsCooling("nvidia", key, model)) continue;
+      if (modelIsCooling("nvidia", key, model) || nvidiaResting(model)) continue;
       const left = deadline - Date.now();
       if (left <= 0) return null;
       const controller = new AbortController();
@@ -255,9 +265,11 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
         }
         const reply = String((await response.json())?.choices?.[0]?.message?.content ?? "").trim();
         const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
+        nvidiaTimeouts.delete(model);
         if (text) return { text, model: "nvidia/" + model };
       } catch (error) {
         console.warn("NVIDIA attempt failed", model, String(error).slice(0, 100));
+        if (controller.signal.aborted) noteNvidiaTimeout(model);
       } finally {
         clearTimeout(timer);
       }

@@ -1,4 +1,6 @@
 import { topicTitle } from "../src/lib/topicMeta.js";
+import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/pageMeta.js";
+import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
 
 /** Which subject picture (public/unit-img) goes on a share card, by the words of the unit or the page. */
@@ -217,17 +219,8 @@ function cleanResourceBaseTitle(input: string): string {
     .trim() || "Medical revision";
 }
 
-function resourceMetaTitle(input: string, slug: string | null | undefined, category: string | null | undefined, kind: "MCQs" | "Flashcards"): string {
-  const base = cleanResourceBaseTitle(input);
-  const baseTokens = slugify(base).split("-").filter(Boolean);
-  const excluded = new Set(["mcq", "mcqs", "quiz", "questions", "flashcard", "flashcards", "and", "the", "for", "of", "in", "on", "to", "set"]);
-  const extras = String(slug || "").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).filter((token) => !baseTokens.includes(token) && !excluded.has(token));
-  const rawCategory = String(category || "").trim();
-  const year = rawCategory.match(/^Year\s*([1-6])\s*:?\s*(.*)$/i);
-  const categoryLabel = year ? `Y${year[1]} ${year[2]}`.trim() : rawCategory;
-  const descriptor = (extras.length ? `Set ${extras.join(" ")}` : categoryLabel || "Revision").slice(0, 18);
-  const shortBase = base.length > 32 ? base.slice(0, 32).replace(/\s+\S*$/, "") : base;
-  return `${shortBase} (${descriptor}) ${kind} | Ompath Study`;
+function resourceMetaTitle(input: string, _slug: string | null | undefined, category: string | null | undefined, kind: "MCQs" | "Flashcards"): string {
+  return searchTitle(input, category, kind === "MCQs" ? "mcqs" : "flashcards");
 }
 
 function toMetaDescription(input: string, fallback: string): string {
@@ -241,24 +234,7 @@ function toMetaDescription(input: string, fallback: string): string {
 }
 
 function articleMetaTitle(article: Record<string, string>): string {
-  const raw = article.meta_title && !(article.meta_title.length >= 58 && String(article.title || "").startsWith(article.meta_title))
-    ? article.meta_title
-    : article.title;
-  const base = cleanForMetaSnippet(raw || article.title || "Medical study notes")
-    .replace(/\s*[|–—-]\s*Ompath\s*Study(?:\s*Kenya)?\s*$/i, "")
-    .replace(/\s*[|–—:]\s*part\s*$/i, "")
-    .replace(/\s+/g, " ")
-    .trim() || "Medical study notes";
-  const slug = String(article.slug || "").toLowerCase();
-  const part = slug.match(/(?:^|-)part-(\d+)(?:-|$)/i);
-  const stop = new Set(["the", "and", "for", "of", "in", "on", "to", "a", "an", "with", "blog", "notes", "note", "study", "medical", "mcq", "mcqs", "past", "paper", "article"]);
-  const baseTokens = new Set(slugify(base).split("-").filter(Boolean));
-  const extras = slug.split(/[^a-z0-9]+/).filter((token) => token && !baseTokens.has(token) && !stop.has(token) && !/^[0-9a-f]{8}$/.test(token));
-  const descriptor = part ? `Part ${part[1]}` : extras.length ? extras.slice(-2).map((x) => x.charAt(0).toUpperCase() + x.slice(1)).join(" ") : `Ref ${String(article.id || slug).replace(/[^a-z0-9]/gi, "").slice(-6).toUpperCase()}`;
-  const suffix = ` — ${descriptor} | OmpathStudy`;
-  const maxBase = Math.max(20, 62 - suffix.length);
-  const shortBase = base.length > maxBase ? base.slice(0, maxBase).replace(/\s+\S*$/, "") : base;
-  return `${shortBase}${suffix}`;
+  return searchTitle(article.title || article.meta_title, article.category, "note");
 }
 
 function articleDescription(article: Record<string, string>): string {
@@ -268,8 +244,9 @@ function articleDescription(article: Record<string, string>): string {
   if (title && provided.toLowerCase().startsWith(title.toLowerCase())) {
     provided = provided.slice(title.length).replace(/^\s*[|:;,.–—-]+\s*/, "").trim();
   }
-  const fromContent = cleanForMetaSnippet(article.content || "");
-  return toMetaDescription(provided || fromContent, fallback);
+  // the note as readers see it: its first real sentence, not a file heading or a slide number
+  const fromContent = provided.length >= 50 ? "" : cleanForMetaSnippet(leadSentence(cleanNote(String(article.content || ""), { title: article.title }), 230) || "");
+  return toMetaDescription(provided.length >= 50 ? provided : fromContent, fallback);
 }
 
 function htmlEscape(s: string): string {
@@ -281,6 +258,28 @@ function htmlEscape(s: string): string {
     .replace(/'/g, "&#39;");
 }
 
+
+/** The cleaned note as simple HTML with its headings and lists, so a search engine sees the structure readers see. */
+function noteBodyHtml(markdown: string, max = 12000): string {
+  const out: string[] = [];
+  let list = false, size = 0;
+  const inline = (t: string) => htmlEscape(t.replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]{1,3}/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+  const close = () => { if (list) { out.push("</ul>"); list = false; } };
+  for (const line of markdown.split("\n")) {
+    if (size > max) break;
+    const t = line.trim();
+    if (!t || /^[-*_|:\s]+$/.test(t)) { if (!t) close(); continue; }
+    const heading = t.match(/^(#{1,6})\s+(.+)$/), item = t.match(/^(?:[-*•]|\d+[.)])\s+(.+)$/);
+    const text = inline(heading ? heading[2] : item ? item[1] : t.replace(/^>\s*/, "").replace(/^\||\|$/g, "").replace(/\s*\|\s*/g, ": "));
+    if (!text) continue;
+    size += text.length;
+    if (heading) { close(); const tag = heading[1].length <= 2 ? "h2" : "h3"; out.push(`<${tag}>${text}</${tag}>`); }
+    else if (item) { if (!list) { out.push("<ul>"); list = true; } out.push(`<li>${text}</li>`); }
+    else { close(); out.push(`<p>${text}</p>`); }
+  }
+  close();
+  return `<article>${out.join("")}</article>`;
+}
 
 function storyPlainText(raw: string): string {
   return String(raw || "")
@@ -955,14 +954,9 @@ function getCardBack(c: unknown): string {
   return cleanForMetaSnippet(raw);
 }
 
-const NOINDEX_PATH_PREFIXES = [
-  "/admin", "/login", "/account", "/auth/", "/my-revision",
-  "/revision-planner", "/source-library", "/submit-story", "/search", "/zone/",
-];
-
 function isNoindexPath(path: string): boolean {
   const clean = (path || "/").split("?")[0].replace(/\/+$/, "") || "/";
-  if (NOINDEX_PATH_PREFIXES.some((prefix) => clean === prefix || clean.startsWith(prefix))) return true;
+  if (isPrivatePath(clean)) return true;
   const parts = clean.split("/").filter(Boolean);
   // Clinical simulator sessions are interactive learning tools, not stable public articles.
   // Keep individual case-runner URLs out of the index while leaving /clinical discoverable.
@@ -1100,6 +1094,11 @@ export default async function handler(req: Request): Promise<Response> {
   if (requestHost !== "stories.ompathstudy.com" && (normalizedPath === "/stories" || normalizedPath.startsWith("/stories/") || normalizedPath === "/share-your-story" || normalizedPath.startsWith("/share-your-story/") || normalizedPath === "/finalists")) {
     return Response.redirect(new URL(originalPath, "https://stories.ompathstudy.com").toString(), 301);
   }
+  if (isCrawler(ua) && requestHost !== "stories.ompathstudy.com" && !isKnownPath(normalizedPath)) {
+    // no page answers this address: a copy of the home page here would be indexed as a duplicate
+    const missing = buildHtml({ title: "Page not found | Ompath Study", description: "There is no page at this address. Use the links below to find notes, questions and past papers.", url: `https://www.ompathstudy.com${normalizedPath}`, ogImage: OG_FALLBACK_IMAGE });
+    return new Response(missing.replace("</title>", '</title><meta name="robots" content="noindex,follow" />'), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex, follow", "cache-control": "public, max-age=300" } });
+  }
   if (isCrawler(ua) && requestedPath !== normalizedPath) {
     return permanentRedirect(normalizedPath);
   }
@@ -1192,6 +1191,14 @@ export default async function handler(req: Request): Promise<Response> {
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
       bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
       if (pathKey === "/papers") bodyExtra += await buildLiveIndexLinks("papers");
+    } else if (PAGE_META[normalizedPath] && !isStoriesHost) {
+      const known = PAGE_META[normalizedPath];
+      title = known.title;
+      description = known.description;
+      schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: "Ompath Study", url: origin } });
+      const label = (path: string) => (PAGE_META[path]?.title || STATIC_PAGE_META[path]?.title || "Year study materials").replace(/\s*\|.*$/, "");
+      bodyExtra = `<section><h2>Go on to</h2><ul>${known.links.filter((path) => path !== normalizedPath).map((path) => `<li><a href="${path}">${htmlEscape(label(path))}</a></li>`).join("")}</ul></section>`;
+      if (["/new-notes", "/recent", "/notes"].includes(normalizedPath)) bodyExtra += await buildLiveIndexLinks("blog");
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams", "papers"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
         blog: {
@@ -1352,7 +1359,7 @@ export default async function handler(req: Request): Promise<Response> {
         // the tidied text, when there is one, is what readers see: crawlers should see the same
         let shown = article.content;
         try { const r = await fetch(`${origin}/blog-fixes/${article.id}.md`); if (r.ok && !(r.headers.get("content-type") || "").includes("html")) { const t = await r.text(); if (t.length > 300) shown = t; } } catch { /* the stored text is used */ }
-        bodyExtra = `<div>${htmlEscape(cleanForMetaSnippet(shown).slice(0, 5000))}</div>`;
+        bodyExtra = noteBodyHtml(cleanNote(shown, { title: article.title }));
       }
 
     } else if (section === "mcqs" && param) {

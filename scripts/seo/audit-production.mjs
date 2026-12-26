@@ -189,7 +189,13 @@ for (const [title, urls] of titleOwners) {
 }
 const bad = pageResults.filter((r) => !r.ok).length;
 console.log(`Page checks: ${selected.length - bad} passed; ${bad} failed`);
-for (const e of errors.slice(0, 100)) console.error("SEO AUDIT:", e.message);
+const kinds = new Map();
+for (const e of errors) {
+  const kind = e.message.replace(/https?:\/\/\S+/g, "URL").replace(/"[^"]*"/g, "TITLE").replace(/\d+/g, "N").replace(/ appears on:.*| declares a different canonical:.*/, "").slice(0, 90);
+  kinds.set(kind, (kinds.get(kind) || 0) + 1);
+}
+for (const [kind, n] of [...kinds].sort((a, b) => b[1] - a[1])) console.log(`  ${n} x ${kind}`);
+for (const e of errors.slice(0, Number(process.env.SEO_AUDIT_PRINT || 100))) console.error("SEO AUDIT:", e.message);
 if (errors.length) {
   console.error(`SEO audit failed with ${errors.length} issue(s).`);
   process.exit(1);

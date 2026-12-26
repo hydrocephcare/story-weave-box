@@ -435,7 +435,7 @@ export function dropEmptySections(lines: string[]): string[] {
       const depth = t.match(/^#+/)![0].length;
       while (j < lines.length) {
         const sub = lines[j].trim().match(/^(#{1,6})\s/);
-        if (sub) { hasBody = sub[1].length >= depth; break; } // a heading followed by another of its rank or below still names a part of the note
+        if (sub) { hasBody = sub[1].length >= depth || sub[1].length > 2; break; } // a heading followed by another of its rank or below still names a part of the note
         const b = lines[j].trim();
         if (b && !isOcrNoiseLine(b)) { hasBody = true; break; }
         j++;

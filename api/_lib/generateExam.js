@@ -18,7 +18,12 @@ const db = () => {
 };
 
 async function generateText(prompt, maxTokens = 5000, aiEnv) {
-  const result = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 60000, maxTokens, plain: true });
+  let result;
+  for (let attempt = 0; ; attempt++) {
+    try { result = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: attempt ? 80000 : 60000, maxTokens, plain: true }); break; }
+    // one slow answer must not cost a year its weekly paper; a spent quota will not recover in seconds
+    catch (error) { if (attempt || Number(error?.status) === 429) throw error; }
+  }
   if (!result?.text?.trim()) throw new Error("The AI writer returned an empty response.");
   return result.text;
 }
@@ -562,7 +567,8 @@ export default async function handler(req, res) {
         'Schema: {"saqs":[{"question":"...","model_answer":"..."}],"laqs":[{"question":"...","model_answer":"..."}]}',
       ].join("\n");
       let essays = { saqs: [], laqs: [] };
-      try { essays = parseEssays(await generateText(essayPrompt, 4500, aiEnv)); } catch {}
+      try { essays = parseEssays(await generateText(essayPrompt, 4500, aiEnv)); }
+      catch (error) { skipped.push(unit + ": " + (error instanceof Error ? error.message : String(error))); continue; }
       if (essays.saqs.length < 4 || essays.laqs.length < 1) { skipped.push(unit + ": written paper did not pass format validation."); continue; }
       let essayReview;
       try {

@@ -96,9 +96,12 @@ async function extraSitemap(req, res, mode, env = {}) {
         const rows = await db`SELECT slug, updated_at FROM public.topic_pages
           WHERE status = 'published' AND ai_review_status = 'passed'
           ORDER BY updated_at DESC LIMIT 5000`;
+        // topics that already have a built page are listed in library-sitemap.xml: one address, one sitemap
+        const built = await fetch(`https://${req.headers.host || "www.ompathstudy.com"}/library-sitemap.xml`, { signal: AbortSignal.timeout(8000) })
+          .then((r) => (r.ok ? r.text() : "")).catch(() => "");
         databaseReady = true;
         for (const row of rows) {
-          if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug) && !isJunkTopic(row.slug.replace(/-/g, " "))) entries.push(row);
+          if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug) && !isJunkTopic(row.slug.replace(/-/g, " ")) && !built.includes(`/topic/${row.slug}</loc>`)) entries.push(row);
         }
       }
     } catch (error) {

@@ -9,6 +9,7 @@ import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarde
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
+import { sweepBatch } from "./contentSweep.js";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
@@ -450,7 +451,7 @@ ${context}`;
       if (existing?.status === "published" && !isComprehensiveTopicPage(existing.content)) {
         // The same queue must repair legacy thin pages, not count them as successful publications.
         const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
-          WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
+          WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${existing.updated_at}::timestamptz
           RETURNING slug`;
         if (!claimed.length) return res.status(202).json({ ok: false, reason: "already_generating" });
         legacyClaimed = true;
@@ -513,9 +514,9 @@ PAGE TEXT:
 """${sourceText}"""`;
       const result = await askGroqDraft(prompt, { env: aiEnv, timeoutMs: 40000, maxTokens: 900 });
       const match = String(result?.text || "").match(/\{[\s\S]*\}/);
-      if (!match) return res.status(502).json({ error: "The AI summary was not valid JSON." });
+      if (!match) return res.status(500).json({ error: "The AI summary was not valid JSON." });
       let parsed;
-      try { parsed = JSON.parse(match[0]); } catch { return res.status(502).json({ error: "The AI summary could not be parsed." }); }
+      try { parsed = JSON.parse(match[0]); } catch { return res.status(500).json({ error: "The AI summary could not be parsed." }); }
       const summary = String(parsed.summary || "").replace(/\s+/g, " ").trim();
       const terms = (Array.isArray(parsed.terms) ? parsed.terms : []).map((term) => String(term).trim()).filter((term) => term.length >= 3 && term.length <= 40).slice(0, 7);
       if (summary.length < 40 || summary.length > 420 || terms.length < 4 || /\d+\s?(mg|mcg|g)\b/i.test(summary)) return res.status(422).json({ error: "The generated summary did not meet the content checks." });
@@ -608,9 +609,14 @@ PAGE TEXT:
             reviewed = false, updated_at = now(), generator_model = ${page.model || "groq"},
             ai_review_status = 'passed', ai_review_model = ${String(result.review.model || "gemini")},
             ai_reviewed_at = now(), ai_review_fix_rounds = ${Number(result.review.rounds) || 0}
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${row.updated_at}
+        WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${row.updated_at}::timestamptz
         RETURNING slug`;
       return res.status(200).json({ status: saved.length ? "reviewed" : "conflict", slug });
+    }
+
+    if (task === "content-sweep") {
+      const room = Math.max(0, Math.min(25, Number(body.room ?? 25) || 0));
+      return res.status(200).json(await sweepBatch(getDb(), { kind: String(body.kind || ""), after: String(body.after || ""), dryRun: body.dryRun === true, room }));
     }
 
     if (task === "deep-topic") {
@@ -628,7 +634,7 @@ PAGE TEXT:
       const content = { ...(row.content || {}), deep };
       const saved = await getDb()`UPDATE public.topic_pages
         SET content = ${JSON.stringify(content)}::jsonb, updated_at = now()
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${row.updated_at}
+        WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${row.updated_at}::timestamptz
         RETURNING slug`;
       return res.status(200).json({ status: saved.length ? "deep_saved" : "conflict", slug });
     }
@@ -650,7 +656,7 @@ PAGE TEXT:
             ai_review_model = ${String(body.reviewModel || page.aiReview.model || "gemini")},
             ai_reviewed_at = now(),
             ai_review_fix_rounds = ${Number(body.reviewRounds) || 0}
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${body.updatedAt}
+        WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${body.updatedAt}::timestamptz
         RETURNING slug`;
       return res.status(200).json({ status: saved.length ? "reviewed" : "conflict", slug });
     }
@@ -664,14 +670,14 @@ PAGE TEXT:
         return res.status(400).json({ error: "Deep-note payload did not pass the required structure checks." });
       }
       const rows = await getDb()`SELECT content FROM public.topic_pages
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${body.updatedAt} LIMIT 1`;
+        WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${body.updatedAt}::timestamptz LIMIT 1`;
       const row = rows[0];
       if (!row) return res.status(200).json({ status: "conflict", slug });
       if (deepReady(row.content?.deep)) return res.status(200).json({ status: "existing", slug });
       const content = { ...(row.content || {}), deep };
       const saved = await getDb()`UPDATE public.topic_pages
         SET content = ${JSON.stringify(content)}::jsonb, updated_at = now()
-        WHERE slug = ${slug} AND status = 'published' AND updated_at = ${body.updatedAt}
+        WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${body.updatedAt}::timestamptz
         RETURNING slug`;
       return res.status(200).json({ status: saved.length ? "deep_saved" : "conflict", slug });
     }
@@ -683,7 +689,7 @@ PAGE TEXT:
       .replace(/\b(?:gsk_|AIza|sk-)[A-Za-z0-9_-]{12,}\b/g, "[redacted]").slice(0, 220);
     console.error("[topic-maintenance]", task || "unknown", detail);
     const upstreamStatus = Number(error?.status);
-    const status = [408, 425, 429, 500, 502, 503, 504].includes(upstreamStatus) ? 503 : 502;
-    return res.status(status).json({ error: "Topic maintenance could not complete this task.", task: task || "unknown", code: "TASK_FAILED", detail });
+    const status = [408, 425, 429, 500, 502, 503, 504].includes(upstreamStatus) ? 503 : 500; // Cloudflare replaces a 502 with its own page, which hides the reason
+    return res.status(status).json({ error: "Topic maintenance could not complete this task.", task: task || "unknown", code: status === 503 || /quota|timed? ?out|timeout|aborted|unavailable|\b429\b/i.test(detail) ? "AI_BUSY" : "TASK_FAILED", detail });
   }
 }
