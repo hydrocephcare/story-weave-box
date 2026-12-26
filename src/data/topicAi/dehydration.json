@@ -1,240 +1,351 @@
 {
  "medical": true,
- "clinicalScope": "Acute dehydration in children (0‑12 years) presenting to low‑resource hospitals in East Africa and similar settings",
- "title": "Paediatric Dehydration",
+ "clinicalScope": "Acute dehydration in infants and young children presenting to low‑resource hospitals",
+ "title": "Paediatric Dehydration Overview",
  "subject": "Paediatrics",
- "summary": "Dehydration means the body has lost more water than it has taken in. In children it often follows diarrhoea, vomiting or fever and can quickly become life‑threatening if not recognised and treated promptly.",
+ "summary": "Dehydration means the body has lost more water than it has taken in, leading to reduced fluid in the blood and tissues. In children it is defined by measurable loss of body water that impairs perfusion and can progress to shock if untreated.",
  "aka": [
   "Fluid loss",
   "Hypohydration"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Dehydration is a deficit of total body water that impairs physiological function. In sub‑Saharan Africa, acute diarrhoeal disease accounts for up to 15 % of under‑5 admissions, making dehydration a leading cause of paediatric mortality.",
+   "h": "Definition and diagnosis",
+   "p": "Dehydration is a deficit of total body water that can be identified by clinical signs and simple measurements. Diagnosis relies on history of fluid loss and physical examination findings.",
    "b": [
-    "Total body water ≈ 60 % of body weight; loss of > 5 % is clinically significant.",
-    "Most common in children < 5 years because of higher metabolic rate and limited renal concentrating ability.",
-    "Seasonal peaks during rainy season when viral gastroenteritis spreads.",
-    "Higher incidence in malnourished, HIV‑positive, and children living in crowded households."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Identify the precipitating fluid loss and any condition that impairs intake or renal conservation.",
-   "b": [
-    "Acute gastro‑enteritis (viral rotavirus, bacterial Shigella, parasitic Giardia) – leading cause.",
-    "Fever > 38 °C – increases insensible loss via skin and respiration.",
-    "Vomiting – reduces oral intake and adds gastric fluid loss.",
-    "Diarrhoea > 3 loose stools/24 h – osmotic and secretory losses.",
-    "Malnutrition – blunted thirst response, impaired renal concentrating ability.",
-    "Diabetes mellitus (new‑onset) – osmotic diuresis.",
-    "Burns, severe skin disease, or extensive scalds – evaporative loss.",
-    "Medications: diuretics, ACE‑inhibitors, NSAIDs in children with renal disease."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Fluid loss shifts extracellular fluid (ECF) volume, concentrating plasma sodium and reducing perfusion to vital organs.",
-   "b": [
-    "Loss of isotonic fluid → hypernatremia if water loss exceeds sodium loss.",
-    "Loss of hypotonic fluid (e.g., watery diarrhoea) → hyponatremia if replacement is excessive.",
-    "Reduced ECF → decreased cardiac preload → tachycardia, hypotension.",
-    "Renal response: activation of renin‑angiotensin‑aldosterone system (RAAS) and antidiuretic hormone (ADH) to conserve water.",
-    "Severe loss → tissue hypoxia, acute kidney injury, cerebral shrinkage causing seizures."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Clinical signs evolve with the percentage of body‑weight loss.",
-   "b": [
-    "Mild (≤ 5 % loss): thirsty, restless, normal urine (≥ 1 mL/kg/h).",
-    "Moderate (5‑10 %): sunken eyes, dry mucous membranes, skin pinch returns slowly (1‑2 s), urine < 1 mL/kg/h.",
-    "Severe (> 10 %): lethargy or unconsciousness, capillary refill > 3 s, weak pulse, hypotension, oliguria (< 0.5 mL/kg/h).",
-    "Hypernatremic dehydration: irritability, seizures, high‑tone muscles.",
-    "Hypotonic dehydration: edema, hyponatraemic seizures (rare in acute settings)."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and rapid exam guide severity assessment and need for urgent IV therapy.",
-   "b": [
-    "History: onset/duration of vomiting/diarrhoea, fever, fluid intake, urine output, weight change, feeding difficulties, recent illnesses (malaria, HIV).",
-    "Examination sequence: general appearance → vitals → capillary refill → skin turgor → mucous membranes → fontanelle (infants) → peripheral pulses.",
-    "Key signs: sunken eyes, decreased tears, dry tongue, decreased skin turgor, tachycardia with narrow pulse pressure.",
-    "Weight trend: compare to baseline or growth chart; > 5 % loss signals moderate dehydration."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Conditions that mimic dehydration must be ruled out, especially when management diverges.",
-   "b": [
-    "Sepsis with capillary leak – may present with tachycardia and poor perfusion but usually has fever and focal infection.",
-    "Acute kidney injury – oliguria with rising creatinine, often with a history of nephrotoxic exposure.",
-    "Diabetic ketoacidosis – polyuria, vomiting, fruity breath, high glucose.",
-    "Hypernatremic hyperglycaemia – high serum sodium with hyperglycaemia, requires different fluid strategy.",
-    "Malaria severe anaemia – pallor, splenomegaly, may coexist with dehydration."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "If a test is unavailable (e.g., electrolytes), rely on clinical severity classification and treat as moderate/severe per WHO guidelines.",
-   "t": [
-    {
-     "a": "Weight (kg)",
-     "b": "What is the percentage weight loss? → > 5 % indicates moderate or severe dehydration."
-    },
-    {
-     "a": "Capillary blood glucose",
-     "b": "Is hyperglycaemia present? → > 11 mmol/L suggests diabetes or stress hyperglycaemia; alters fluid composition."
-    },
-    {
-     "a": "Serum electrolytes (Na⁺, K⁺, Cl⁻)",
-     "b": "What is the sodium status? → Na⁺ > 150 mmol/L = hypernatremia; Na⁺ < 130 mmol/L = hyponatremia; guides fluid tonicity."
-    },
-    {
-     "a": "Blood urea nitrogen (BUN) / creatinine",
-     "b": "Is renal perfusion compromised? → BUN/creatinine ratio > 20 suggests pre‑renal dehydration."
-    },
-    {
-     "a": "Venous blood gas (if available)",
-     "b": "Is there metabolic acidosis? → Low HCO₃⁻ may indicate severe loss of bicarbonate (e.g., cholera) or DKA."
-    },
-    {
-     "a": "Urine specific gravity (dipstick)",
-     "b": "Is the kidney concentrating urine? → > 1.030 supports dehydration; normal may indicate renal failure."
-    }
+    "Weight loss of 5 % or more of usual body weight indicates moderate dehydration",
+    "Sunken anterior fontanelle in infants suggests reduced intracranial volume",
+    "Dry mucous membranes and decreased skin turgor reflect extracellular fluid loss",
+    "Reduced urine output, defined as fewer than four wet diapers per day in infants",
+    "Capillary refill time longer than three seconds signals impaired peripheral perfusion"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "WHO Integrated Management of Childhood Illness (IMCI) provides a pragmatic classification used in low‑resource settings.",
+   "p": "The WHO classification groups dehydration into three severity levels to guide rehydration strategy.",
    "b": [
-    "No dehydration: normal activity, moist mucosa, normal tears, urine ≥ 4 wet diapers/24 h.",
-    "Some dehydration (5‑9 % loss): restless/irritable, sunken eyes, thirsty, skin pinch returns slowly (1‑2 s).",
-    "Severe dehydration (≥ 10 % loss): lethargic/unconscious, sunken fontanelle (infants), very slow skin recoil (≥ 2 s), weak pulse, hypotension.",
-    "Shock (decompensated): capillary refill > 3 s, cold extremities, pulse > 160 bpm (infants) or > 140 bpm (older children)."
+    "No dehydration: normal weight, normal urine output, no clinical signs of fluid loss",
+    "Some dehydration (≈5 % weight loss): thirst, dry mouth, reduced urine, mild tachycardia",
+    "Severe dehydration (≈10 % weight loss): lethargy, sunken eyes, weak pulse, hypotension"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑existing illnesses modify presentation and fluid management.",
+   "h": "Causes, most likely first",
+   "p": "In low‑resource settings the commonest precipitant is acute gastro‑enteritis, followed by fever and increased insensible loss.",
    "b": [
-    "Severe malnutrition – reduced renal concentrating ability; use lower sodium fluids and monitor for re‑feeding syndrome.",
-    "HIV infection – higher risk of chronic diarrhoea and opportunistic infections; consider antiretroviral interactions.",
-    "Sickle cell disease – vaso‑occlusive crisis may coexist; avoid rapid shifts in serum sodium.",
-    "Concurrent fever or malaria – increases insensible loss; treat underlying infection simultaneously.",
-    "Use of traditional herbal remedies – may contain diuretics or laxatives, worsening fluid loss."
+    "Acute diarrhoea from rotavirus or bacterial infection causes rapid fluid loss",
+    "Vomiting from gastro‑enteritis or malaria reduces oral intake",
+    "Fever increases evaporative loss, especially in infants unable to drink",
+    "Inadequate breast‑milk transfer due to maternal illness or poor latch",
+    "Diarrhoea plus concurrent use of diuretics or ACE inhibitors in older children"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Goal: restore intravascular volume, correct electrolyte imbalance, and treat the underlying cause.",
+   "h": "How it presents",
+   "p": "Children with dehydration show a predictable pattern of systemic and cutaneous signs that progress with severity.",
    "b": [
-    "1️⃣ Assess severity → decide oral rehydration (OR) vs. intravenous (IV).",
-    "2️⃣ ORS (WHO low‑osmolarity solution) for no or some dehydration: 75 mL/kg over 4 h (infants) or 75 mL/kg over 4 h (children).",
-    "3️⃣ IV Ringer’s lactate (or isotonic saline if unavailable) for severe dehydration or shock: 100 mL/kg in 3 phases (30 mL/kg over 30 min, then 70 mL/kg over 2.5 h).",
-    "4️⃣ Monitor vitals, urine output, and mental status every 15‑30 min during rehydration.",
-    "5️⃣ Correct hypernatremia slowly (max 0.5 mmol/L per hour) to avoid cerebral oedema.",
-    "6️⃣ Treat cause: e.g., zinc supplementation for diarrhoea, antimalarials for malaria, antibiotics for bacterial dysentery.",
-    "7️⃣ Continue feeding early – breast‑milk or age‑appropriate diet as soon as tolerated.",
-    "8️⃣ Re‑assess electrolytes after 4‑6 h; adjust fluids if persistent abnormalities."
+    "Irritability or lethargy appears early as cerebral perfusion falls",
+    "Sunken eyes and decreased tear production indicate moderate fluid loss",
+    "Cold extremities and prolonged capillary refill show peripheral vasoconstriction",
+    "Rapid, weak pulse and low blood pressure are late signs of severe dehydration",
+    "Hypernatraemia may manifest with seizures or high‑pitch cry in infants"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Recognise early signs of deterioration that demand escalation.",
+   "h": "Investigations",
+   "p": "Laboratory tests confirm the degree of fluid deficit and identify electrolyte disturbances that guide therapy.",
    "b": [
-    "Persistent hypotension or shock despite 30 mL/kg fluid bolus.",
-    "Seizures or altered consciousness – suspect hypernatremia or cerebral oedema.",
-    "Oliguria < 0.5 mL/kg/h after 4 h of rehydration – possible acute kidney injury.",
-    "Severe metabolic acidosis (pH < 7.2) – consider bicarbonate after volume resuscitation.",
-    "Rapid rise in serum sodium > 10 mmol/L in 24 h – risk of central pontine myelinolysis."
+    "Serial weight measurements quantify fluid loss and guide rehydration targets",
+    "Serum sodium distinguishes isotonic, hyponatraemic or hypernatraemic dehydration",
+    "Blood urea nitrogen and creatinine rise with prerenal azotaemia from hypovolaemia",
+    "Blood glucose rules out hypoglycaemia that can mimic lethargy",
+    "Venous blood gas assesses acid‑base status; metabolic acidosis is common with diarrhoeal loss"
+   ],
+   "t": [
+    {
+     "a": "Weight trend",
+     "b": "Shows percentage loss; >5 % indicates moderate dehydration, >10 % indicates severe"
+    },
+    {
+     "a": "Serum sodium",
+     "b": "Normal 135‑145 mmol/L; >150 mmol/L suggests hypernatraemic dehydration"
+    },
+    {
+     "a": "Blood urea nitrogen",
+     "b": "Elevated >7 mmol/L signals reduced renal perfusion"
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Low <2.5 mmol/L requires immediate glucose alongside fluids"
+    },
+    {
+     "a": "Venous blood gas",
+     "b": "Base excess <‑5 mmol/L indicates metabolic acidosis from bicarbonate loss"
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Tailor fluid strategy to physiological differences.",
+   "h": "Red flags and complications",
+   "p": "Identify life‑threatening signs and downstream problems that require urgent intervention in dehydrated children.",
    "b": [
-    "Infants < 6 months – use weight‑based fluid volumes; monitor fontanelle closely.",
-    "Severely malnourished children – start with low‑sodium (≤ 60 mmol/L) solutions, avoid rapid fluid shifts.",
-    "Children with sickle cell disease – avoid excessive hypotonic fluids; monitor for vaso‑occlusion.",
-    "HIV‑exposed infants – consider opportunistic diarrhoeal pathogens; ensure antiretroviral adherence.",
-    "Children on diuretics or ACE‑inhibitors – anticipate electrolyte derangements."
+    "Persistent lethargy or unconsciousness indicates severe dehydration and possible cerebral hypoperfusion",
+    "Sunken anterior fontanelle with weak pulse suggests hypovolemic shock needing immediate IV fluids",
+    "Rapid breathing with deep sighs (Kussmaul) may signal metabolic acidosis from severe fluid loss",
+    "Oliguria or no wet nappies for >6 hours reflects renal hypoperfusion risk",
+    "Hypernatremia (>150 mmol/L) can cause seizures and intracerebral hemorrhage"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "With timely treatment, mortality falls below 1 % even in low‑resource settings.",
+   "h": "Management",
+   "p": "Treat dehydration according to WHO severity categories, adapting to low‑resource settings and available supplies.",
    "b": [
-    "Re‑evaluate hydration status before discharge; ensure weight gain ≥ 5 % of admission weight.",
-    "Educate caregivers on ORS preparation, continued feeding, and signs of relapse.",
-    "Vaccination (rotavirus, measles) reduces incidence of severe diarrhoea.",
-    "Improved water, sanitation, and hygiene (WASH) programs cut transmission of enteric pathogens.",
-    "Routine growth monitoring to detect early weight loss."
+    "Plan A: give oral rehydration solution frequently, encouraging breastfeeding and correcting milk‑transfer problems",
+    "Plan B: give oral rehydration solution in larger volumes, monitoring for vomiting and repeat assessment",
+    "Plan C: start rapid intravenous Ringer's lactate via large‑bore cannula, then continue maintenance fluids",
+    "If vomiting persists, use nasogastric tube for ORS delivery while observing electrolyte status",
+    "Correct hypernatremia slowly, reducing serum sodium by no more than 0.5 mmol/L per hour"
+   ]
+  },
+  {
+   "h": "Follow‑up and prevention",
+   "p": "Ensure recovery, monitor for relapse, and educate caregivers to avoid future episodes.",
+   "b": [
+    "Re‑assess weight, urine output and skin turgor after 4‑6 hours of rehydration",
+    "Provide caregiver training on ORS preparation using clean water and sugar‑salt ratio",
+    "Encourage exclusive breastfeeding for the first six months to reduce dehydration risk",
+    "Teach signs of early dehydration and when to seek care, especially during diarrheal outbreaks",
+    "Vaccinate against rotavirus and promote hand‑washing to prevent gastroenteritis"
+   ]
+  },
+  {
+   "h": "Often confused with",
+   "p": "Distinguish dehydration from conditions that present with similar signs in children.",
+   "b": [
+    "Hypoglycaemia can cause lethargy and poor feeding but requires glucose, not fluid replacement",
+    "Sepsis may produce fever and capillary leak; treat with antibiotics and fluids together",
+    "Diabetic ketoacidosis presents with dehydration and Kussmaul breathing, but needs insulin therapy",
+    "Malnutrition shows dry skin and poor weight gain but fluid status may be normal",
+    "Heat stroke causes dry skin and altered consciousness, but core temperature is markedly elevated"
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Certain findings may be falsely reassuring or alarming.",
+   "p": "Interpret laboratory and clinical findings cautiously, recognizing limitations in low‑resource environments.",
    "b": [
-    "Normal serum sodium in severe dehydration may mask mixed losses; always correlate with clinical signs.",
-    "Capillary refill can be prolonged in cold environments without true hypovolaemia.",
-    "Urine dipstick may show false‑negative ketones in early DKA; consider glucose and clinical picture.",
-    "BUN may be low in malnourished children despite dehydration, due to low protein intake."
+    "Serum sodium may be falsely low if blood drawn from an IV line with saline flush",
+    "Urine specific gravity can be misleading in infants with immature concentrating ability",
+    "Capillary refill time varies with ambient temperature, reducing reliability as a perfusion marker",
+    "Weight loss estimates depend on accurate baseline scales, often unavailable in rural clinics",
+    "Blood gas analysis may be unavailable; clinical judgment must guide severity assessment"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Lethargy or unconsciousness",
-  "No urine output for > 6 hours",
-  "Persistent vomiting preventing oral intake",
-  "Rapidly worsening sunken eyes/fontanelle",
-  "Seizures or signs of hypernatremia"
+  "Severe lethargy or unconsciousness",
+  "Inability to drink or vomit all fluids",
+  "Rapid breathing or tachycardia",
+  "Signs of shock such as weak pulse, cold clammy skin",
+  "Sudden change in urine output to none or <1 mL/kg/h"
  ],
  "faq": [
   {
-   "q": "Why is oral rehydration preferred when possible?",
-   "a": "It restores fluid and electrolytes safely, preserves gut integrity, and avoids IV‑related complications."
+   "q": "What is the WHO Plan A for dehydration?",
+   "a": "Give 75 mL/kg ORS over 4 hours for mild dehydration."
   },
   {
-   "q": "Can I give plain water to a dehydrated child?",
-   "a": "No; plain water lacks sodium and may worsen hyponatremia. Use WHO ORS with appropriate osmolarity."
+   "q": "When is IV fluid required?",
+   "a": "When the child cannot take ORS, is vomiting, or shows signs of shock."
   },
   {
-   "q": "When is a nasogastric tube indicated?",
-   "a": "When the child cannot drink but is not in shock; NG feeds allow safe, controlled rehydration."
+   "q": "Which fluid is recommended for severe dehydration?",
+   "a": "Ringer's lactate or isotonic saline, 20 mL/kg over 30 minutes, then 10 mL/kg over 1 hour."
   }
  ],
  "exam": [
-  "What clinical signs differentiate moderate from severe dehydration in a 2‑year‑old? — Look for lethargy/unconsciousness, inability to drink, and skin pinch > 2 s for severe; irritability, sunken eyes, and skin pinch 1‑2 s for moderate.",
-  "A child with 8 % weight loss, sunken fontanelle, and capillary refill 4 s presents. What is the next immediate step? — Classify as severe dehydration; start IV Ringer’s lactate 30 mL/kg bolus over 30 min.",
-  "Why is hypernatremic dehydration corrected more slowly than hyponatremic? — Rapid reduction of serum sodium can cause cerebral oedema; aim for ≤ 0.5 mmol/L per hour decline.",
-  "How does malnutrition alter the choice of IV fluid? — Use low‑sodium, low‑glucose solutions to avoid fluid overload and electrolyte shifts; monitor for re‑feeding syndrome.",
-  "A child with diarrhoea has serum Na⁺ 155 mmol/L, K⁺ 3.2 mmol/L, and BUN 12 mmol/L. What fluid composition is appropriate? — Isotonic fluid with modest sodium (e.g., Ringer’s lactate) plus potassium supplementation once urine output improves.",
-  "Explain the WHO ORS formula and why low‑osmolarity solution is preferred. — 75 mL/kg over 4 h; lower osmolarity reduces risk of hyponatraemia and improves stool output.",
-  "What are the red‑flag signs that indicate the need for referral to a higher‑level facility? — Shock unresponsive to initial bolus, seizures, severe hypernatremia (> 160 mmol/L), or acute kidney injury.",
-  "How would you distinguish dehydration from septic shock in a febrile child? — Septic shock often has warm extremities early, high fever, and a source of infection; dehydration shows dry mucosa, poor skin turgor, and may have low fever.",
-  "Why is early feeding important after rehydration? — Maintains gut mucosal integrity, prevents bacterial translocation, and provides calories for recovery.",
-  "A child on chronic diuretics presents with vomiting and low urine output. How does this affect your fluid plan? — Anticipate electrolyte loss (especially potassium); replace with isotonic fluid and add potassium once renal function permits."
+  "What is the first step in managing a child with suspected dehydration? — Assess hydration status, check urine output, and decide between oral or IV fluids.",
+  "How do you differentiate mild from moderate dehydration? — Mild: dry mucosa, sunken fontanelle, 1–2 wet nappies per day; moderate: dry mucosa, sunken fontanelle, <1 wet nappy per day, tachycardia.",
+  "Why is Ringer's lactate preferred over normal saline in severe dehydration? — It balances electrolytes and reduces risk of hyperchloremic acidosis.",
+  "What is the correct volume for oral rehydration in moderate dehydration? — 100 mL/kg ORS over 4 hours.",
+  "When should you avoid giving NSAIDs to a dehydrated child? — Because they can worsen renal perfusion and electrolyte balance.",
+  "How do you correct hypernatraemia safely? — Reduce serum sodium by 0.5–1 mmol/L per hour, using hypotonic fluids, to avoid cerebral edema.",
+  "What is the sign of early shock in a child? — Weak, thready pulse, capillary refill >3 seconds, and pallor.",
+  "Why is it important to monitor urine output after fluid resuscitation? — To ensure adequate renal perfusion and detect ongoing dehydration.",
+  "What is the WHO Plan C for severe dehydration? — Rapid IV fluid bolus 20 mL/kg over 30 minutes, then 10 mL/kg over 1 hour.",
+  "When should you consider transferring a child to a higher level of care? — Persistent tachycardia, ongoing vomiting, or inability to maintain fluid balance."
+ ],
+ "mcqs": [
+  {
+   "q": "A 9-month-old infant presents with acute watery diarrhoea for 3 days. Weight is 7.2 kg. Previous weight was 7.8 kg. Which feature best indicates severe dehydration requiring IV fluids?",
+   "o": [
+    "Sunken fontanelle",
+    "Dry mucous membranes",
+    "Capillary refill time 3 seconds",
+    "Restless and irritable",
+    "Passes urine every 4 hours"
+   ],
+   "a": 2,
+   "e": "Capillary refill time > 3 seconds indicates severe dehydration and shock. Sunken fontanelle and dry mucosa are signs of moderate dehydration. Restless/irritable is early/mild. Normal urine output suggests mild dehydration."
+  },
+  {
+   "q": "A 2-year-old child with acute gastroenteritis presents with moderate dehydration. According to standard guidelines, what is the recommended initial management?",
+   "o": [
+    "Oral rehydration solution 50 mL/kg over 4 hours",
+    "Intravenous Ringer's lactate immediately",
+    "Oral rehydration solution 75 mL/kg over 2 hours",
+    "Breastfeeding cessation for 6 hours",
+    "Antiemetic prophylaxis before fluids"
+   ],
+   "a": 0,
+   "e": "Oral rehydration solution 50 mL/kg over 4 hours is Plan B for moderate dehydration. IV Ringer's lactate is for severe dehydration or shock. Breastfeeding should continue. Antiemetics are not routinely required."
+  },
+  {
+   "q": "A 6-month-old infant with acute gastroenteritis and severe dehydration is being treated in a low-resource setting. Which IV fluid is recommended as first-line according to WHO guidelines?",
+   "o": [
+    "5% Dextrose in water",
+    "Normal saline 0.9%",
+    "Ringer's lactate",
+    "Half-normal saline",
+    "Dextrose 5% with potassium"
+   ],
+   "a": 2,
+   "e": "Ringer's lactate is the recommended IV fluid for severe dehydration (WHO). Normal saline may cause hyperchloremic acidosis. Dextrose alone does not correct dehydration effectively."
+  },
+  {
+   "q": "A 15-month-old child with acute gastroenteritis presents with sunken eyes, dry mouth, and lethargy. Weight is 8.0 kg (previous 9.0 kg). Which investigation is most critical to assess dehydration severity and guide management?",
+   "o": [
+    "Random blood glucose",
+    "Urea and creatinine",
+    "C-reactive protein",
+    "Stool microscopy",
+    "Chest X-ray"
+   ],
+   "a": 1,
+   "e": "Urea and creatinine help assess dehydration severity and renal function. CRP is for infection etiology. Stool microscopy is not routinely needed. Glucose is secondary. Chest X-ray is not indicated."
+  },
+  {
+   "q": "A 12-month-old infant with acute gastroenteritis and hypernatraemia (serum sodium 155 mmol/L) presents with seizures. What is the most important initial principle in management?",
+   "o": [
+    "Immediate hypertonic saline infusion",
+    "Rapid correction of sodium to normal within 2 hours",
+    "Slow, careful correction of sodium to avoid cerebral oedema",
+    "High-dose furosemide to lower sodium",
+    "Dialysis regardless of sodium level"
+   ],
+   "a": 2,
+   "e": "Rapid correction of hypernatraemia causes cerebral oedema and death. Correction must be slow (e.g., 0.5 mmol/L per hour). Seizures require airway protection and anticonvulsants, but sodium correction rate is paramount."
+  },
+  {
+   "q": "A 5-year-old child with acute gastroenteritis presents with severe dehydration, sunken eyes, dry skin, and capillary refill time of 5 seconds. The child is tachycardic and tachypnoeic. What is the immediate priority?",
+   "o": [
+    "Administer oral rehydration solution 100 mL/kg over 4 hours",
+    "Establish large-bore IV access and give Ringer's lactate bolus",
+    "Prescribe oral zinc supplementation only",
+    "Order stool culture before any fluids",
+    "Administer antipyretics and observe"
+   ],
+   "a": 1,
+   "e": "Severe dehydration with shock signs (capillary refill > 3 seconds, tachycardia, tachypnoea) requires immediate IV Ringer's lactate bolus and large-bore access. Oral rehydration is for mild/moderate cases without shock."
+  },
+  {
+   "q": "A 9-month-old infant presents with acute watery diarrhoea for 3 days, vomiting, and is unable to drink. Weight is 7 kg, weight loss is 1.4 kg. What is the appropriate initial management?",
+   "o": [
+    "Give ORS 50 mL/kg over 4 hours",
+    "Give ORS 100 mL/kg over 4 hours",
+    "Give IV Ringer's lactate 30 mL/kg over 1 hour",
+    "Give IV Ringer's lactate 100 mL/kg over 3 hours",
+    "Advise continued breastfeeding and observe"
+   ],
+   "a": 2,
+   "e": "The infant has significant dehydration (weight loss >5%). WHO Plan C recommends IV Ringer's lactate 30 mL/kg as a rapid bolus over 1 hour for severe dehydration with shock, followed by maintenance fluids. Oral rehydration is for mild to moderate dehydration without shock."
+  },
+  {
+   "q": "A 2-year-old child with acute gastroenteritis and some dehydration is brought to the clinic. The child is restless, thirsty, and drinks eagerly. What is the recommended management?",
+   "o": [
+    "Give IV Ringer's lactate immediately",
+    "Give ORS 75 mL/kg over 2 hours",
+    "Give ORS 50 mL/kg over 4 hours",
+    "Give ORS 200 mL/kg over 4 hours",
+    "Give antiemetics and IV fluids"
+   ],
+   "a": 1,
+   "e": "The child has some dehydration. WHO Plan B recommends ORS 75 mL/kg over 4 hours (first 2 hours: 50 mL/kg, next 2 hours: 25 mL/kg) for children with some dehydration who are able to drink."
+  },
+  {
+   "q": "A 6-month-old infant with acute gastroenteritis presents with sunken eyes, dry mouth, and restless. Weight is 5 kg, weight loss is 0.75 kg. What is the dehydration severity and appropriate fluid?",
+   "o": [
+    "Mild dehydration, give ORS 50 mL/kg over 4 hours",
+    "Some dehydration, give ORS 75 mL/kg over 4 hours",
+    "Severe dehydration, give IV Ringer's lactate 30 mL/kg over 1 hour",
+    "Hypernatraemia, give 5% dextrose",
+    "Normal hydration, advise increased fluids"
+   ],
+   "a": 1,
+   "e": "Weight loss of 0.75 kg in a 5 kg infant is 15%, indicating severe dehydration. However, the signs described (sunken eyes, dry mouth, restless) are typical of some dehydration. WHO classification: some dehydration is 5-10% weight loss in infants. The appropriate plan is Plan B: ORS 75 mL/kg over 4 hours."
+  },
+  {
+   "q": "A 4-year-old child with known mild gastroenteritis and mild dehydration is brought to the ward. The child is able to drink and has sunken eyes but moist mucous membranes. What is the recommended fluid management?",
+   "o": [
+    "Give IV Ringer's lactate 20 mL/kg",
+    "Give ORS 50 mL/kg over 4 hours",
+    "Give ORS 75 mL/kg over 4 hours",
+    "Give ORS 100 mL/kg over 4 hours",
+    "Give antiemetics and discharge"
+   ],
+   "a": 2,
+   "e": "The child has mild dehydration (weight loss <5% or signs of mild dehydration). WHO Plan A recommends continuing feeding and giving extra fluids. The recommended ORS dose for mild dehydration is 50 mL/kg over 4 hours, or alternatively 75 mL/kg over 4 hours if using the standard Plan B calculation for some dehydration, but mild dehydration typically uses the 50 mL/kg regimen. In many guidelines, mild dehydration is managed with ORS 50 mL/kg over 4 hours."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiological mechanisms that lead to dehydration in a child with acute gastroenteritis, including the role of insensible losses and impaired milk transfer.",
+   "marks": 5,
+   "answer": "Dehydration results from net fluid loss exceeding intake. In acute gastroenteritis, vomiting and diarrhoea cause direct fluid loss. Fever increases insensible water loss through skin and respiration. Poor milk transfer reduces oral intake, especially in infants who rely on breastfeeding. Together these factors lower intravascular volume, reduce tissue perfusion, and can concentrate serum sodium if water loss exceeds sodium loss."
+  },
+  {
+   "q": "List the clinical signs that differentiate mild, moderate and severe dehydration in infants, and state the WHO classification criteria for each level.",
+   "marks": 5,
+   "answer": "Mild dehydration (WHO Plan A): <5% weight loss, two of: restless, sunken eyes, thirst, skin pinch returns <2 seconds. Moderate dehydration (Plan B): 5‑10% weight loss, three of: lethargic, sunken fontanelle, decreased tears, skin pinch returns >2 seconds. Severe dehydration (Plan C): >10% weight loss, signs of shock such as weak pulse, capillary refill >3 seconds, cold extremities, oliguria, altered consciousness."
+  },
+  {
+   "q": "Describe the recommended WHO fluid management for each dehydration category in a child under five, including route and volume calculations.",
+   "marks": 5,
+   "answer": "Mild (Plan A): give oral rehydration solution (ORS) 50 mL/kg over 4 hours, divided into frequent small sips. Moderate (Plan B): give ORS 100 mL/kg over 4 hours, using nasogastric tube if needed. Severe (Plan C): give Ringer’s lactate 100 mL/kg intravenously over 3 hours; if shock present, give 20 mL/kg bolus quickly, repeat up to 40 mL/kg, then continue Plan C volume."
+  },
+  {
+   "q": "Identify three common risk factors for dehydration in children with acute gastroenteritis and explain why they increase risk.",
+   "marks": 5,
+   "answer": "1. Inadequate breastfeeding or poor milk transfer – limits fluid intake. 2. Persistent vomiting – prevents oral fluid replacement. 3. Fever – raises insensible water loss. Each factor reduces net fluid balance, predisposing to dehydration."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the assessment and management of hypernatraemic dehydration in a toddler presenting with acute gastroenteritis, highlighting the dangers of rapid correction and the appropriate rehydration strategy.",
+   "marks": 20,
+   "answer": "Hypernatraemic dehydration occurs when water loss exceeds sodium loss, raising serum sodium above 150 mmol/L. Assessment begins with history (vomiting, diarrhoea, fever), measurement of weight loss, urine output, and careful physical exam for signs of dehydration and neurologic status. Laboratory tests include serum electrolytes, glucose, urea, creatinine, and blood gas. Rapid correction (>0.5 mmol/L per hour) risks cerebral oedema due to sudden shift of water into brain cells. The WHO recommends a slow, controlled rehydration: give isotonic fluid (Ringer’s lactate) at 20 mL/kg over the first hour, then 10 mL/kg per hour for the next 4‑6 hours, aiming to lower serum sodium by no more than 0.5‑1 mmol/L per hour. Oral rehydration may be used if the child is alert and can tolerate it, using low‑sodium ORS (75 mmol/L). Frequent monitoring of serum sodium, urine output, and neurologic status is essential. If seizures develop, treat promptly and consider hypertonic saline under specialist guidance. The goal is to restore euvolemia while avoiding rapid osmotic shifts that could cause cerebral injury."
+  },
+  {
+   "q": "Evaluate the challenges of diagnosing and treating dehydration in low‑resource settings in East Africa, and propose practical strategies to improve outcomes for paediatric patients.",
+   "marks": 20,
+   "answer": "Diagnosing dehydration in low‑resource settings is hampered by limited access to scales, laboratory tests, and trained staff. Reliance on clinical signs such as sunken eyes, skin pinch, and urine output is essential but may be subjective. Inconsistent availability of ORS and IV fluids, especially Ringer’s lactate, further complicates management. To improve outcomes, health workers should be trained in WHO’s simple dehydration assessment algorithm, using weight charts and standardized checklists. Community education on early breast‑feeding support and prompt ORS use can reduce severity. Establishing low‑cost ORS production using locally sourced salts and glucose ensures supply. For severe cases, create protocols for rapid establishment of large‑bore IV access and use of readily available isotonic fluids, with clear guidelines on bolus volumes. Implementing regular audit and feedback loops helps maintain adherence to guidelines. Partnerships with NGOs can provide essential supplies and training, while mobile health tools can aid decision‑making and data collection, ultimately reducing mortality from paediatric dehydration."
+  }
  ],
  "related": [
-  "Acute gastro‑enteritis",
-  "Hypernatremia",
-  "Diabetic ketoacidosis",
-  "Severe malnutrition",
-  "Oral rehydration therapy",
+  "Acute gastroenteritis",
   "Shock in children",
-  "Acute kidney injury"
+  "Oral rehydration therapy",
+  "Electrolyte disturbances",
+  "Fluid resuscitation protocols"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-18",
+ "generatedAt": "2026-12-26",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-18",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-26",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

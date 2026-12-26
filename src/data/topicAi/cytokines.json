@@ -1,308 +1,355 @@
 {
  "medical": true,
- "clinicalScope": "Cytokines in the context of infectious and inflammatory disease in low‑resource, East African hospitals",
- "title": "Cytokines in Infectious and Inflammatory Disease",
+ "clinicalScope": "Cytokines in low-resource hospital medicine for Year 4 students",
+ "title": "Cytokines in Clinical Practice",
  "subject": "Medicine",
- "summary": "Cytokines are tiny proteins that act as messengers during infection and inflammation. In low‑resource settings they drive the severity of sepsis, malaria, TB and HIV complications, guiding diagnosis, treatment and monitoring.",
+ "summary": "Plain language: Cytokines are messenger proteins that cells use to talk to each other during infection or injury. Technical: Small proteins secreted by immune cells that mediate and regulate immunity, inflammation, and hematopoiesis.",
  "aka": [
   "Interleukins",
-  "TNF‑α",
-  "IL‑1",
-  "IL‑6"
+  "Interferons",
+  "Tumor necrosis factors"
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Cytokines are small proteins secreted by immune cells that modulate inflammation and immune responses. In East Africa, they are key mediators of severe infections such as sepsis, malaria, TB and HIV‑related opportunistic infections.",
+   "h": "Definition and diagnosis",
+   "p": "Cytokines are glycoproteins or peptides produced mainly by leukocytes, endothelial cells, and fibroblasts in response to pathogens, tissue damage, or immune stimuli. They act as autocrine, paracrine, or systemic signals to coordinate the acute-phase response and adaptive immunity.",
    "b": [
-    "Small proteins (5–20 kDa) produced by leukocytes, endothelial cells and others",
-    "Act locally or systemically to recruit cells, activate inflammation",
-    "Elevated levels correlate with disease severity in sepsis, malaria, TB"
-   ],
-   "t": [
-    {
-     "a": "IL‑6",
-     "b": "High in severe malaria and sepsis; >10 pg/mL indicates poor prognosis"
-    }
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings, cytokine storms are most often triggered by infections that are common and untreated.",
-   "b": [
-    "Bacterial sepsis (pneumonia, meningitis, urinary tract infection)",
-    "Severe falciparum malaria",
-    "Pulmonary TB",
-    "HIV‑related opportunistic infections (e.g., cryptococcal meningitis)",
-    "Sickle cell crises",
-    "Herbal remedies that provoke immune activation"
-   ],
-   "t": [
-    {
-     "a": "Rapid malaria test",
-     "b": "Detects parasitemia; guides antimalarial therapy"
-    }
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Cytokines orchestrate a cascade that increases vascular permeability, recruits immune cells and activates coagulation, leading to organ dysfunction.",
-   "b": [
-    "IL‑1, IL‑6, TNF‑α stimulate endothelial cells to express adhesion molecules",
-    "Endothelial glycocalyx degradation increases capillary leak",
-    "Coagulation activation leads to microthrombi and organ ischemia"
-   ],
-   "t": [
-    {
-     "a": "Lactate",
-     "b": ">2 mmol/L suggests hypoperfusion"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Clinical features reflect systemic inflammation and organ dysfunction driven by cytokines.",
-   "b": [
-    "High fever >38.5°C",
-    "Tachycardia >120/min",
-    "Hypotension",
-    "Oedema, ascites, pleural effusion",
-    "Respiratory distress (fine crackles, tachypnoea)",
-    "Altered mental status"
-   ],
-   "t": [
-    {
-     "a": "Heart rate",
-     "b": ">120/min suggests sepsis or severe malaria"
-    }
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "History focuses on infection source, recent travel, HIV status and herbal use. Examination looks for signs of capillary leak and organ dysfunction.",
-   "b": [
-    "Ask about fever pattern, cough, dysuria, recent insect bites",
-    "Check for HIV status, TB exposure, malaria endemicity",
-    "Assess capillary refill, skin turgor, oedema",
-    "Look for JVD, ascites, pleural rubs, lung crackles"
-   ],
-   "t": [
-    {
-     "a": "Skin turgor",
-     "b": "Loss suggests dehydration"
-    }
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Conditions that mimic cytokine‑driven inflammation but have different underlying causes.",
-   "b": [
-    "Severe bacterial sepsis",
-    "Malaria",
-    "TB meningitis",
-    "Sickle cell crisis",
-    "Drug reaction with eosinophilia and systemic symptoms (DRESS)",
-    "Autoimmune flare (e.g., SLE)"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Cavitary lesions point to TB"
-    }
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Tests are chosen to confirm infection, assess organ function and guide therapy. Availability may be limited.",
-   "b": [
-    "CBC with differential – anemia, leukocytosis",
-    "CRP and pro‑calcitonin – infection severity",
-    "LFTs, RFTs – organ injury",
-    "Blood cultures – pathogen identification",
-    "Rapid malaria test – parasitemia",
-    "Chest X‑ray – infiltrates, effusion"
-   ],
-   "t": [
-    {
-     "a": "Renal function",
-     "b": "Creatinine >1.5× baseline signals AKI"
-    }
+    "Proteins released by immune cells to signal other cells",
+    "Act via cell surface receptors with associated JAK-STAT pathways",
+    "Include interleukins, interferons, and tumor necrosis factors",
+    "Induce fever, acute-phase proteins, and leukocyte recruitment",
+    "Elevated in sepsis, autoimmune disease, and malignancy",
+    "Measured in pg/mL; rapid point-of-care assays limited in low-resource settings"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded using the SOFA score and lactate levels, guiding escalation of care.",
+   "p": "Cytokine levels correlate with disease severity but are non-specific; patterns rather than single values guide clinical assessment. Extreme elevations suggest hyperinflammatory states.",
    "b": [
-    "SOFA 0–1: mild",
-    "SOFA 2–3: moderate",
-    "SOFA ≥4: severe"
-   ],
-   "t": [
-    {
-     "a": "Platelets",
-     "b": "<50k/µL suggests coagulopathy"
-    }
+    "Cytokine storm: extreme IL-6, TNF-α surge in sepsis or COVID-19",
+    "Procalcitonin helps distinguish bacterial vs viral triggers",
+    "High IL-6 predicts mortality in severe malaria",
+    "Ferritin > 500 µg/L suggests macrophage activation syndrome",
+    "Dynamic trends matter more than single static measurements"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities and resource limits can mask or mimic cytokine effects.",
+   "h": "Causes, most likely first",
+   "p": "Infection is the predominant trigger of cytokine release in clinical practice. Pathogen-associated molecular patterns activate pattern recognition receptors on immune cells, initiating cascades.",
    "b": [
-    "HIV‑related immunosuppression blunts cytokine rise",
-    "Malnutrition reduces inflammatory response",
-    "Limited lab access delays diagnosis",
-    "Antibiotic overuse can alter culture results"
-   ],
-   "t": [
-    {
-     "a": "BMI",
-     "b": "<18.5 kg/m² indicates malnutrition"
-    }
+    "Bacterial sepsis: LPS triggers TNF-α and IL-1β release",
+    "Viral infections: IFN-α/β and IL-6 dominate the response",
+    "Malaria: Parasite antigens drive TNF-α and IFN-γ production",
+    "Autoimmune disorders: Loss of self-tolerance chronically activates cytokines",
+    "Tissue injury: Trauma or surgery releases DAMPs activating pathways",
+    "Hypoxia: Tissue ischemia amplifies inflammatory cytokine synthesis"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause, support organ function and monitor cytokine‑driven complications.",
+   "h": "How it presents",
+   "p": "Systemic cytokine release manifests as the acute-phase response. Patients present with fever, malaise, and organ-specific signs depending on the trigger and magnitude of the response.",
    "b": [
-    "Empiric broad‑spectrum antibiotics for sepsis",
-    "IV artesunate for severe malaria",
-    "Fluid resuscitation with crystalloids (30 mL/kg bolus)",
-    "Vasopressors (norepinephrine) if MAP <65 mmHg",
-    "Blood transfusion for severe anaemia",
-    "Antipyretics (acetaminophen); avoid NSAIDs"
-   ],
-   "t": [
-    {
-     "a": "Fluid type",
-     "b": "Crystalloids preferred over colloids in low‑resource settings"
-    }
+    "Fever: Pyrogenic cytokines (IL-1, TNF-α) act on hypothalamic set-point",
+    "Rigors and shaking chills: Often precede fever in bacterial sepsis",
+    "Hypotension: Capillary leak from endothelial activation",
+    "Tachycardia: Compensatory response to sepsis-induced vasodilation",
+    "Organ failure: High IL-6/TNF-α correlate with ARDS or renal dysfunction",
+    "Anemia of chronic disease: Erythropoiesis suppressed by IL-6"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Early recognition of organ failure prevents mortality.",
+   "h": "Investigations",
+   "p": "Laboratory assessment of cytokines is research-grade in most low-resource hospitals; acute-phase reactants and functional assays are used instead. Imaging and targeted tests identify the underlying trigger.",
    "b": [
-    "Persistent hypotension despite fluids",
-    "Rapidly rising lactate",
-    "Coagulopathy (INR >1.5, platelets <50k)",
-    "Respiratory failure (PaO₂/FiO₂ <200)",
-    "Altered consciousness"
-   ],
-   "t": [
-    {
-     "a": "Respiratory failure",
-     "b": "Consider mechanical ventilation if SpO₂ <90% on oxygen"
-    }
+    "PCT: Helps differentiate bacterial from viral etiology",
+    "Full blood count: Leukocytosis or leukopenia guide sepsis workup",
+    "Malaria rapid test or blood smear if endemic area",
+    "Blood cultures: Essential before antibiotics in febrile illness",
+    "Chest X-ray: Look for pneumonia or ARDS in respiratory compromise"
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Certain populations require tailored approaches.",
+   "h": "Red flags and complications",
+   "p": "In severe cytokine storm, uncontrolled inflammation damages endothelium and organs. Early recognition prevents multi-system failure.",
    "b": [
-    "Children – lower fluid tolerance, higher infection risk",
-    "Pregnancy – altered pharmacokinetics, fetal safety",
-    "Elderly – comorbidities, polypharmacy"
-   ],
-   "t": [
-    {
-     "a": "Pregnancy",
-     "b": "Avoid teratogenic drugs; use ceftriaxone safely"
-    }
+    "New confusion or delirium suggests CNS involvement from cytokine encephalopathy.",
+    "Rapidly dropping SpO2 with fine crackles indicates acute respiratory distress syndrome.",
+    "Oliguria or rising creatinine signals acute kidney injury from hypoperfusion.",
+    "Hemodynamic collapse with warm extremities points to distributive shock.",
+    "Persistent high fever unresponsive to antipyretics reflects uncontrolled inflammation.",
+    "Unexplained bleeding or bruising may indicate disseminated intravascular coagulation."
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Prognosis depends on early recognition and resource availability. Prevention focuses on infection control and vaccination.",
+   "h": "Management",
+   "p": "Treatment targets the underlying trigger and modulates the excessive inflammatory response. Supportive care is the cornerstone in resource-limited settings.",
    "b": [
-    "Mortality 30–50% in severe sepsis without ICU",
-    "Regular monitoring of vitals and urine output",
-    "Vaccination against pneumococcus, meningococcus, influenza",
-    "Prompt malaria prophylaxis in endemic areas"
-   ],
-   "t": [
-    {
-     "a": "Vaccination schedule",
-     "b": "Pneumococcal conjugate vaccine at 2, 4, 6 months"
-    }
+    "Identify and treat the inciting infection with appropriate antibiotics or antivirals.",
+    "Oxygen therapy via nasal cannula or simple face mask for hypoxaemia.",
+    "Fluid resuscitation with balanced crystalloid; avoid excessive volumes in cardiac dysfunction.",
+    "Corticosteroids reserved for severe refractory inflammation or specific indications.",
+    "Monitor vitals continuously; escalate to ICU if organ failure develops.",
+    "Empiric antimicrobials adjusted based on culture results and local resistance patterns."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false negatives or positives in low‑resource settings.",
+   "h": "Follow-up and prevention",
+   "p": "Long-term outcomes depend on organ recovery and addressing the initial trigger. Public health measures reduce recurrence.",
    "b": [
-    "Blood cultures may be negative if antibiotics started early",
-    "Rapid malaria tests may miss low parasitemia",
-    "CRP can be normal in early sepsis or in malnourished patients"
-   ],
-   "t": [
-    {
-     "a": "Rapid malaria test",
-     "b": "Confirm with microscopy if clinical picture fits"
-    }
+    "Serial CRP and clinical assessment to track resolution of inflammation.",
+    "Reassess organ function at 4-6 weeks if initial derangement was present.",
+    "Counsel on nutrition and hydration to combat cytokine-driven cachexia.",
+    "Vaccination according to schedule prevents many infectious triggers.",
+    "Health education on early presentation of fever or respiratory symptoms.",
+    "Infection control measures in ward settings limit transmission to staff and other patients."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Other conditions that share systemic inflammation but differ in pathogenesis.",
+   "p": "Other systemic inflammatory conditions can mimic a cytokine storm clinically. A structured differential is essential.",
    "b": [
-    "Severe bacterial sepsis vs. viral sepsis – viral lacks neutrophilia",
-    "Malaria vs. dengue – dengue has thrombocytopenia, plasma leakage",
-    "Sickle cell crisis vs. infection – crisis has pain crisis, no fever"
-   ],
-   "t": [
-    {
-     "a": "Dengue",
-     "b": "Platelets <100k/µL, abdominal pain, plasma leakage"
-    },
-    {
-     "a": "Sickle cell crisis",
-     "b": "Painful vaso‑occlusive episodes, no systemic cytokine surge"
-    }
+    "Sepsis shares fever and hypotension but usually has a documented infection focus.",
+    "Adult-onset Still's disease presents with salmon-pink rash and joint swelling.",
+    "Macrophage activation syndrome features profound cytopenias and hyperferritinaemia.",
+    "Serious bacterial infection in immunocompromised hosts may look identical clinically.",
+    "Drug reaction with eosinophilia and systemic symptoms can overlap with cytokine features.",
+    "Tropical infections like malaria or dengue may cause similar systemic inflammation."
+   ]
+  },
+  {
+   "h": "Where results can mislead",
+   "p": "Laboratory and imaging findings in cytokine dysregulation are non-specific and require clinical correlation. Over-reliance without context causes errors.",
+   "b": [
+    "Markedly elevated ferritin can occur in inflammation alone, not only haemophagocytosis.",
+    "Procalcitonin may be normal in viral cytokine storms, limiting its rule-out value.",
+    "Chest X-ray may show bilateral opacities from atelectasis rather than true ARDS.",
+    "CBC leucocytosis is common in infection but may be blunted in severe sepsis.",
+    "Troponin elevation may reflect demand ischemia rather than myocardial necrosis.",
+    "Improving CRP does not always correlate with clinical improvement in chronic inflammation."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypotension despite fluids",
-  "Rapidly rising lactate",
-  "Coagulopathy (INR >1.5, platelets <50k)",
-  "Respiratory failure (SpO₂ <90% on oxygen)",
-  "Altered consciousness"
+  "Difficulty breathing or rapid breathing",
+  "High fever unresponsive to paracetamol",
+  "Severe dehydration (sunken eyes, unable to drink)",
+  "Confusion or inability to walk"
  ],
  "faq": [
   {
-   "q": "What is the main role of IL‑6 in sepsis?",
-   "a": "IL‑6 drives acute‑phase response, fever, and vascular permeability, contributing to organ dysfunction."
+   "q": "What are cytokines and why are they important in infection?",
+   "a": "Proteins that signal immune cells; they drive fever, inflammation, and can cause organ damage if uncontrolled."
   },
   {
-   "q": "Why avoid NSAIDs in septic patients?",
-   "a": "NSAIDs can worsen renal perfusion and increase bleeding risk in coagulopathy."
+   "q": "How do cytokines contribute to sepsis pathophysiology?",
+   "a": "They increase capillary permeability, cause fluid leak into tissues, and drive hypotension and multi-organ failure."
   },
   {
-   "q": "When is a blood culture negative but sepsis still likely?",
-   "a": "If antibiotics were started before sampling, or in early sepsis with low bacterial load."
+   "q": "Can cytokine levels guide treatment in resource-limited settings?",
+   "a": "Not routinely; clinical assessment and basic labs guide care. Anti-cytokine drugs are not standard."
   }
  ],
  "exam": [
-  "What is the first step in managing a patient with suspected septic shock in a low‑resource setting? — Start empiric broad‑spectrum antibiotics and give a 30 mL/kg crystalloid bolus; monitor MAP and lactate.",
-  "Which cytokine is most useful as a prognostic marker in severe malaria? — IL‑6; levels >10 pg/mL predict mortality.",
-  "Why is norepinephrine preferred over dopamine in septic shock? — Norepinephrine has less arrhythmogenicity and better MAP maintenance.",
-  "What laboratory finding would prompt you to suspect DIC in a septic patient? — INR >1.5 with platelets <50k/µL.",
-  "How would you differentiate malaria from dengue in a febrile patient with thrombocytopenia? — Dengue shows platelets <100k/µL, abdominal pain, plasma leakage; malaria shows parasitemia on smear.",
-  "When should you consider mechanical ventilation in a patient with cytokine‑mediated respiratory failure? — SpO₂ <90% on 100% O₂ or PaO₂/FiO₂ <200.",
-  "What is the rationale for avoiding NSAIDs in a patient with sepsis and AKI? — NSAIDs reduce prostaglandin‑mediated renal perfusion, worsening AKI.",
-  "Which infection is most likely to cause a cytokine storm in an HIV‑positive patient in East Africa? — Cryptococcal meningitis or TB meningitis.",
-  "How does endothelial glycocalyx degradation contribute to capillary leak? — It removes the barrier, allowing plasma proteins and fluid to escape into interstitium.",
-  "What is the significance of a lactate >4 mmol/L in a septic patient? — It indicates severe hypoperfusion and predicts higher mortality."
+  "What is the hallmark pulmonary sign of severe cytokine-driven lung injury — bilateral fine crackles indicating alveolar flooding?",
+  "Why are fluid boluses given cautiously in sepsis — capillary leak can worsen pulmonary oedema and mask true volume status?",
+  "What distinguishes cytokine storm from simple infection — extreme tachycardia, refractory hypotension, and rapid clinical deterioration despite antibiotics?",
+  "Why is high-flow oxygen or prone positioning used in severe cytokine-mediated ARDS — to recruit collapsed alveoli despite surfactant damage?",
+  "Which acute-phase reactant is most useful to monitor inflammation severity — C-reactive protein, which rises within 6-12 hours of cytokine release?",
+  "Why are corticosteroids reserved for specific cytokine-driven syndromes — they suppress inflammation but increase risk of secondary infection?",
+  "What skin sign suggests macrophage activation syndrome — generalised rash with fever and organ enlargement in setting of uncontrolled cytokines?",
+  "Why is empiric antifungal therapy sometimes added in severe cytokine syndromes — to cover opportunistic infections when immune regulation is disrupted?",
+  "What laboratory finding suggests secondary amyloidosis in chronic inflammation — proteinuria or peripheral neuropathy in long-standing untreated inflammation?",
+  "Why should NSAIDs be used cautiously in dehydrated patients with cytokine-mediated hypotension — they reduce renal blood flow already compromised by capillary leak?",
+  "What is the most common cause of death in severe cytokine-mediated shock — multi-organ failure secondary to persistent vascular leak and hypotension"
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with HIV presents with fever, weight loss, and dry cough. Chest X-ray shows bilateral interstitial infiltrates. Which cytokine is most directly responsible for the alveolar collapse seen in this presentation?",
+   "o": [
+    "IL-1",
+    "IL-6",
+    "TNF-α",
+    "TGF-β",
+    "IFN-γ"
+   ],
+   "a": 3,
+   "e": "TGF-β released from damaged type II pneumocytes promotes fibroblast proliferation and extracellular matrix deposition, leading to architectural distortion and alveolar collapse. IL-1, IL-6, and TNF-α primarily drive acute inflammation and fever; IFN-γ is key in intracellular pathogen control."
+  },
+  {
+   "q": "A 28-year-old woman from a rural area presents with 2 weeks of fever, night sweats, and progressive dyspnea. She is found to have bilateral pleural effusions. Which cytokine mediator most directly contributes to pleural irritation and pleuritic chest pain in this context?",
+   "o": [
+    "IL-1",
+    "IL-6",
+    "TNF-α",
+    "IL-8",
+    "IFN-γ"
+   ],
+   "a": 0,
+   "e": "IL-1 is a potent inducer of acute-phase proteins and mediates pleural inflammation, causing pleural irritation and pleuritic pain. IL-6 and TNF-α drive systemic inflammation; IL-8 primarily attracts neutrophils; IFN-γ is central to granulomatous immunity."
+  },
+  {
+   "q": "A 52-year-old man with chronic HIV infection presents with worsening dyspnea and fine basal crackles on examination. Chest CT shows ground-glass opacities. Which cytokine-driven mechanism best explains the pulmonary edema in this setting?",
+   "o": [
+    "Increased capillary permeability due to endothelial glycocalyx disruption",
+    "Decreased alveolar surfactant production",
+    "Direct viral cytotoxicity to type II pneumocytes",
+    "Autoantibody-mediated alveolar damage",
+    "Lymphangitic spread of tumor"
+   ],
+   "a": 0,
+   "e": "Inflammatory cytokines such as TNF-α and IL-1 disrupt the endothelial glycocalyx, increasing capillary permeability and causing pulmonary edema. While HIV can infect type II pneumocytes, the predominant mechanism for edema in this clinical context is cytokine-driven increased vascular leak."
+  },
+  {
+   "q": "A 60-year-old woman with long-standing rheumatoid arthritis presents with fatigue, weight loss, and anemia. Laboratory studies show elevated CRP and ferritin. Which cytokine, when chronically elevated, is most directly implicated in the pathogenesis of anemia of chronic disease in this patient?",
+   "o": [
+    "IL-1",
+    "IL-6",
+    "TNF-α",
+    "IL-10",
+    "TGF-β"
+   ],
+   "a": 1,
+   "e": "IL-6 is the principal cytokine inducing hepcidin production in the liver, which blocks iron export and causes functional iron deficiency anemia of chronic disease. IL-1 and TNF-α also contribute to anemia but IL-6–hepcidin axis is the dominant pathway."
+  },
+  {
+   "q": "A 40-year-old man presents with recurrent oral ulcers, genital ulcers, and uveitis. He is found to have elevated inflammatory markers and evidence of end-organ damage. Which cytokine profile is most characteristic of this clinical syndrome?",
+   "o": [
+    "Dominant IL-17 with elevated TNF-α",
+    "Dominant IL-4 with elevated IL-10",
+    "Dominant IFN-γ with elevated IL-12",
+    "Dominant IL-5 with elevated IL-13",
+    "Dominant TGF-β with elevated IL-1"
+   ],
+   "a": 0,
+   "e": "This presentation is most consistent with Behçet's disease, characterized by a Th17 cytokine profile with dominant IL-17 and elevated TNF-α. The other options describe profiles associated with Th2 (allergic/parasitic), Th1 (intracellular infections), or regulatory mechanisms not typical of this vasculitic syndrome."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, weight loss, and night sweats in a low-resource setting. Which cytokine profile is most characteristic of the underlying chronic infection?",
+   "o": [
+    "Dominant IL-4 and IL-10 production",
+    "Markedly elevated IL-6 and TNF-α with anemia",
+    "Isolated IFN-γ elevation without other cytokines",
+    "High IL-17 with neutrophilia",
+    "Low cytokine levels with normal acute-phase reactants"
+   ],
+   "a": 1,
+   "e": "Elevated IL-6 and TNF-α drive anemia of chronic disease and weight loss in persistent infection. IL-4/IL-10 dominate helminth responses. IL-17 is key in extracellular bacterial/fungal immunity. Isolated IFN-γ is not the main driver of anemia."
+  },
+  {
+   "q": "A patient with severe malaria develops acute respiratory distress. Which cytokine-mediated mechanism best explains the pulmonary edema?",
+   "o": [
+    "Decreased alveolar fluid clearance due to surfactant deficiency",
+    "Increased capillary permeability from endothelial activation",
+    "Bronchoconstriction from mast cell degranulation",
+    "Lymphangitic spread of infection",
+    "Direct viral cytopathic effect on pneumocytes"
+   ],
+   "a": 1,
+   "e": "Malaria triggers inflammatory cytokines (TNF-α, IFN-γ) that increase vascular permeability, causing pulmonary edema. Surfactant deficiency is primary in neonatal RDS. Bronchoconstriction is not the main mechanism in malaria ARDS."
+  },
+  {
+   "q": "A 5-year-old child presents with massive hepatosplenomegaly and ascites. Laboratory studies show nephrotic-range proteinuria. Which cytokine imbalance is most directly linked to this pathology?",
+   "o": [
+    "Excess IL-10 causing immune suppression",
+    "Deficiency of regulatory T-cell cytokines",
+    "Overproduction of TGF-β driving fibrosis",
+    "Excess VEGF increasing vascular permeability",
+    "Insufficient IFN-γ production"
+   ],
+   "a": 3,
+   "e": "VEGF excess increases vascular permeability, contributing to ascites and proteinuria in conditions like kaposi sarcoma or severe inflammation. TGF-β drives fibrosis, not acute ascites/proteinuria. IL-10 excess causes immunosuppression, not this presentation."
+  },
+  {
+   "q": "A patient with suspected typhoid fever is started on antibiotics. Which cytokine is most useful as a prognostic marker for treatment response and complication risk?",
+   "o": [
+    "IL-17",
+    "TNF-α",
+    "IL-10",
+    "IFN-γ",
+    "IL-4"
+   ],
+   "a": 1,
+   "e": "TNF-α correlates with disease severity and treatment response in enteric fever. IL-10 is anti-inflammatory and may rise with recovery. IL-17 and IFN-γ are not the primary prognostic cytokines in typhoid."
+  },
+  {
+   "q": "A HIV-positive patient on ART presents with new-onset dry cough and weight loss. Chest X-ray shows bilateral interstitial infiltrates. Which cytokine profile suggests an opportunistic infection rather than ART-related immune reconstitution inflammatory syndrome?",
+   "o": [
+    "High IL-6 and TNF-α with low CD4 count",
+    "High IL-10 and TGF-β",
+    "High IFN-γ and IL-2",
+    "High IL-4 and IL-5",
+    "Undetectable cytokines with rising CD4 count"
+   ],
+   "a": 0,
+   "e": "High IL-6 and TNF-α with low CD4 suggests ongoing opportunistic infection. High IL-10/TGF-β may indicate immune suppression. High IFN-γ/IL-2 can occur in IRIS. High IL-4/IL-5 suggests helminth co-infection. Undetectable cytokines with rising CD4 is unlikely in pathology."
+  },
+  {
+   "q": "A 25-year-old refugee from a conflict-affected area presents with fever, hepatosplenomegaly, and pancytopenia. Which cytokine is most characteristically elevated in the suspected diagnosis?",
+   "o": [
+    "IL-17",
+    "TNF-α",
+    "IL-10",
+    "IFN-α",
+    "IL-6"
+   ],
+   "a": 4,
+   "e": "IFN-α is characteristically elevated in visceral leishmaniasis, the likely diagnosis given fever, hepatosplenomegaly, and pancytopenia in a refugee from an endemic area. TNF-α and IL-6 are elevated in many infections but not specific. IL-17 and IL-10 are not the hallmark."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how inflammatory cytokines increase capillary permeability in sepsis.",
+   "marks": 5,
+   "answer": "Inflammatory cytokines such as TNF-α and IL-1 disrupt the endothelial glycocalyx, widening intercellular gaps. This increases vascular permeability, allowing fluid and proteins to leak into the interstitium, contributing to hypotension and organ dysfunction in sepsis."
+  },
+  {
+   "q": "Describe the pulmonary complications of cytokine-mediated lung injury.",
+   "marks": 5,
+   "answer": "Cytokine damage to type II pneumocytes reduces surfactant production, causing alveolar collapse (atelectasis) and stiff lungs. Inflammation causes pleural irritation (pleuritic pain) and fluid exudation leading to fine crackles. Fibrotic cytokine pathways may lead to architectural distortion."
+  },
+  {
+   "q": "Outline the systemic effects of persistent cytokine elevation in chronic infection.",
+   "marks": 5,
+   "answer": "Persistent cytokine release contributes to weight loss, anorexia, and fatigue (cachexia). It drives anemia of chronic disease via hepcidin-mediated iron sequestration. In severe prolonged inflammation, secondary amyloidosis may develop due to chronic acute-phase protein deposition."
+  },
+  {
+   "q": "Discuss the role of cytokines in the pathogenesis of minimal change disease.",
+   "marks": 5,
+   "answer": "In minimal change disease, T-cell derived cytokines disrupt podocyte structure, causing foot process effacement. This barrier dysfunction allows protein leakage into urine, resulting in nephrotic syndrome without structural glomerular changes on light microscopy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology of capillary leak syndrome in severe infection and its clinical consequences.",
+   "marks": 20,
+   "answer": "Severe infection triggers a cytokine cascade (TNF-α, IL-1, IL-6) that damages the endothelial glycocalyx and tight junctions. This increases vascular permeability, causing fluid and protein to leak into the interstitium. The resulting hypovolemia precipitates hypotension and shock. Interstitial fluid accumulation leads to pulmonary oedema (fine crackles, possible pleural effusion causing pleuritic pain) and peripheral edema. In the lungs, surfactant dysfunction from type II cell injury worsens ventilation-perfusion mismatch. Systemically, capillary leak compounds dehydration and impairs organ perfusion, contributing to multi-organ failure. Chronic repetitive insults may lead to organ fibrosis via profibrotic cytokine pathways."
+  },
+  {
+   "q": "Explain the role of cytokines in the development of anemia and weight loss in chronic inflammatory conditions.",
+   "marks": 20,
+   "answer": "Persistent elevation of inflammatory cytokines (notably IL-6 and TNF-α) drives anemia of chronic disease by upregulating hepcidin, which sequesters iron in macrophages and enterocytes, limiting erythropoiesis. Cytokines also suppress erythropoietin production and shorten red cell survival. For weight loss and cachexia, cytokines act on the hypothalamus to increase satiety and decrease appetite, while simultaneously increasing resting energy expenditure. Muscle wasting is promoted by cytokine-induced activation of ubiquitin-proteasome pathways and inhibition of protein synthesis, leading to progressive fatigue and malnutrition."
+  }
+ ],
+ "related": [
+  "Sepsis Management",
+  "Acute Respiratory Distress Syndrome",
+  "Cachexia and Chronic Disease",
+  "Secondary Amyloidosis",
+  "Malnutrition and Micronutrient Deficiency",
+  "Fluid Resuscitation in Shock",
+  "Immunomodulatory Therapy",
+  "Tuberculosis Immunopathology"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-19",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-26",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-19",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-26",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
