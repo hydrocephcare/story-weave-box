@@ -206,7 +206,10 @@ export default function Blog() {
         groups[y].push(bucket);
       }
       const count = c.articles + c.mcqs + c.flashcards;
-      bucket.units.push({ category: c.name, name: getCategoryDisplayName(c.name), count });
+      const unitName = getCategoryDisplayName(c.name);
+      // the same unit can exist under several category labels (weekly exams, spot exams); show it once
+      const twin = bucket.units.find((x) => x.name.toLowerCase() === unitName.toLowerCase());
+      if (twin) twin.count += count; else bucket.units.push({ category: c.name, name: unitName, count });
       bucket.count += count;
     });
     Object.entries(groups).forEach(([y, list]) => {
@@ -595,26 +598,32 @@ export default function Blog() {
                           <Link to={`/timetable/year-${yearN}`} className="flex items-center gap-2 rounded-md px-2 py-1.5 text-xs font-semibold text-foreground hover:bg-muted"><CalendarDays className="h-3.5 w-3.5 text-primary" /> Timetable</Link>
                           {coreGroups.length === 0 && !libDef && <p className="px-2 pt-1 text-[11px] text-muted-foreground">Notes for {y} are on the way.</p>}
                         </li>
-                        {coreGroups.map(group => (
-                          <li key={group.group} className="py-1">
-                            <div className="mb-1 flex items-center justify-between px-2 text-[10px] font-bold uppercase tracking-wider text-foreground/70">
+                        {coreGroups.map(group => {
+                          const tidy = (n: string) => (/^year\s*\d$/i.test(n.trim()) ? "General notes" : n);
+                          const same = (x: string, y2: string) => x.trim().toLowerCase() === y2.trim().toLowerCase();
+                          // a header that only repeats its single row, or just the year again, adds nothing
+                          const showHeader = !(group.units.length === 1 && same(group.group, group.units[0].name)) && !/^year\s*\d$/i.test(group.group.trim());
+                          return (
+                          <li key={group.group} className="py-0.5">
+                            {showHeader && <div className="mb-1 mt-1 flex items-center justify-between px-2 text-[10px] font-bold uppercase tracking-wider text-foreground/70">
                               <span className="truncate">{group.group}</span>
                               <span>{group.count}</span>
-                            </div>
-                            <div className="space-y-0.5 pl-2">
+                            </div>}
+                            <div className={`space-y-0.5 ${showHeader ? "pl-2" : ""}`}>
                               {group.units.map(u => (
                                 <button
                                   key={u.category}
                                   onClick={() => setUnit(selectedUnit === u.category ? null : u.category)}
                                   className={`flex w-full items-center justify-between rounded-md px-2 py-1.5 text-left text-xs transition-all duration-200 ${selectedUnit === u.category ? "bg-primary/15 text-primary font-semibold shadow-sm" : "text-muted-foreground hover:bg-muted hover:text-foreground hover:shadow-sm"}`}
                                 >
-                                  <span className="truncate">{u.name}</span>
+                                  <span className="truncate">{tidy(u.name)}</span>
                                   <span className="ml-2 shrink-0 text-[10px] text-muted-foreground">{u.count}</span>
                                 </button>
                               ))}
                             </div>
                           </li>
-                        ))}
+                          );
+                        })}
                       </motion.ul>
                     )}
                   </AnimatePresence>

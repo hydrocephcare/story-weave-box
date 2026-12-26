@@ -365,6 +365,8 @@ export function getYearNumber(category: string): number {
 export function getCategoryDisplayName(category: string): string {
   if (!category || category === "Uncategorized") return category;
   const parts = category.split(":");
+  // "Weekly Exam: Year 4: Internal Medicine" is the unit "Internal Medicine", not "Year 4"
+  if (parts.length > 2) return parts[parts.length - 1].trim();
   return parts.length > 1 ? parts[1].trim() : category;
 }
 
