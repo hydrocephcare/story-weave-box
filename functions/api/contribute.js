@@ -1,3 +1,4 @@
+import { cleanMcqs } from "../../api/_lib/paperQuality.js";
 import { neon } from "@neondatabase/serverless";
 import { tidyPaper } from "../../api/_lib/paperTidy.js";
 import { guessUnit, assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
@@ -74,7 +75,10 @@ export async function onRequest({ request }) {
       const rows = await sql`SELECT slug,page_count,content,tidy FROM public.contributed_papers WHERE mcq_set_id = ${id} AND status = 'published' LIMIT 1`;
       const r = rows[0];
       if (!r || !r.page_count) return json({ figures: [] }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
-      return json({ slug: r.slug, pages: r.page_count, figures: estimateFigures(r.content, r.tidy?.mcqs, r.page_count) }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
+      const have = new Set((await sql`SELECT n FROM public.contributed_pages WHERE slug = ${r.slug}`).map((x) => Number(x.n)));
+      // a figure is only offered where its page picture was kept, or the page after it
+      const figures = estimateFigures(r.content, r.tidy?.mcqs, r.page_count).filter((f) => have.has(f.page));
+      return json({ slug: r.slug, pages: r.page_count, have: [...have].sort((a, b) => a - b), figures }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
     } catch { return json({ figures: [] }, 200); }
   }
 
@@ -167,6 +171,7 @@ async function tidyAction(sql, body, request, again = false) {
   const year = (/\bmku\b|mount kenya/i.test(university || "") && MKU_UNIT_YEAR[unit]) || paper.year || Number(body?.year) || null;
   const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "contribute";
   const tidy = await tidyPaper({ content: paper.content, unit, exam: paper.title, university }, ip);
+  tidy.mcqs = cleanMcqs(tidy.mcqs);
   if (tidy.mcqs.length < 3 && tidy.written.length < 3) return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
   const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
   const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
@@ -206,11 +211,12 @@ async function pageAction(sql, body) {
   const slug = String(body?.slug || "").slice(0, 120);
   const n = Math.floor(Number(body?.n));
   const image = String(body?.image || "").replace(/^data:image\/webp;base64,/, "");
-  if (!(n >= 1 && n <= 30) || image.length < 200 || image.length > 260_000 || !/^[A-Za-z0-9+/=]+$/.test(image)) return json({ error: "Bad page." }, 400);
+  const total = Math.min(200, Math.max(n || 1, Math.floor(Number(body?.total)) || n || 1));
+  if (!(n >= 1 && n <= 200) || image.length < 200 || image.length > 260_000 || !/^[A-Za-z0-9+/=]+$/.test(image)) return json({ error: "Bad page." }, 400);
   const rows = await sql`SELECT page_token FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
   if (!rows[0] || !rows[0].page_token || rows[0].page_token !== body?.token) return json({ error: "Not allowed." }, 403);
   await sql`INSERT INTO public.contributed_pages (slug,n,image_b64) VALUES (${slug},${n},${image}) ON CONFLICT (slug,n) DO UPDATE SET image_b64 = EXCLUDED.image_b64`;
-  await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${n}) WHERE slug = ${slug}`;
+  await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${total}) WHERE slug = ${slug}`;
   return json({ ok: true });
 }
 

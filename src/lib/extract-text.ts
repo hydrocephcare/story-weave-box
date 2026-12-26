@@ -98,7 +98,7 @@ export async function extractText(file: File, onProgress?: Progress): Promise<st
   throw new Error("Please upload a PDF, Word (.docx), photo or text file.");
 }
 
-const VIEW_WIDTH = 900;
+const VIEW_WIDTH = 760;
 const MAX_VIEW_PAGES = 30;
 
 function stamp(canvas: HTMLCanvasElement) {
@@ -123,18 +123,27 @@ function stamp(canvas: HTMLCanvasElement) {
 
 const toWebp = (canvas: HTMLCanvasElement) => {
   stamp(canvas);
-  const url = canvas.toDataURL("image/webp", 0.5);
+  const url = canvas.toDataURL("image/webp", 0.4);
   canvas.width = canvas.height = 0;
   return url.startsWith("data:image/webp") ? url : "";
 };
 
-/** Small, watermarked copies of the pages (never the original file), so the paper can be shown as it was uploaded. */
-export async function renderPageImages(file: File): Promise<string[]> {
+const isPdf = (file: File) => file.name.toLowerCase().endsWith(".pdf") || file.type === "application/pdf";
+
+/** How many pages the file has (a picture counts as one). */
+export async function pdfPageCount(file: File): Promise<number> {
+  if (!isPdf(file)) return 1;
+  try { return (await openPdf(file)).numPages; } catch { return 1; }
+}
+
+/** Small, watermarked copies of just the pages asked for (never the original file). Pictures give their one page. */
+export async function renderPageImages(file: File, only?: number[]): Promise<{ n: number; image: string }[]> {
   const name = file.name.toLowerCase();
-  const out: string[] = [];
-  if (name.endsWith(".pdf") || file.type === "application/pdf") {
+  const out: { n: number; image: string }[] = [];
+  if (isPdf(file)) {
     const doc = await openPdf(file);
-    for (let n = 1; n <= Math.min(doc.numPages, MAX_VIEW_PAGES); n++) {
+    const wanted = (only ?? Array.from({ length: Math.min(doc.numPages, MAX_VIEW_PAGES) }, (_, i) => i + 1)).filter((n) => n >= 1 && n <= doc.numPages);
+    for (const n of wanted) {
       const page = await doc.getPage(n);
       const base = page.getViewport({ scale: 1 });
       const viewport = page.getViewport({ scale: VIEW_WIDTH / base.width });
@@ -145,7 +154,7 @@ export async function renderPageImages(file: File): Promise<string[]> {
       context.fillStyle = "#fff"; context.fillRect(0, 0, canvas.width, canvas.height);
       await page.render({ canvasContext: context, viewport } as never).promise;
       const url = toWebp(canvas);
-      if (url) out.push(url);
+      if (url) out.push({ n, image: url });
     }
   } else if (/\.(png|jpe?g|webp|bmp)$/.test(name) || file.type.startsWith("image/")) {
     const bitmap = await createImageBitmap(file);
@@ -154,7 +163,7 @@ export async function renderPageImages(file: File): Promise<string[]> {
     canvas.width = Math.round(bitmap.width * scale); canvas.height = Math.round(bitmap.height * scale);
     canvas.getContext("2d")?.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
     const url = toWebp(canvas);
-    if (url) out.push(url);
+    if (url) out.push({ n: 1, image: url });
   }
   return out;
 }
