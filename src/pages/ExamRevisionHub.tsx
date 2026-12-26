@@ -5,7 +5,7 @@ import { ArrowRight, BookOpenCheck, CalendarClock, FileText, ListChecks, Search,
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { examUnit, examYear, isWeekly, setPath, shortTitle, type CatalogRow } from "@/lib/examMeta";
+import { canonicalUnit, examUnit, examYear, isWeekly, setPath, shortTitle, type CatalogRow } from "@/lib/examMeta";
 import { useMyYear } from "@/hooks/useMyYear";
 import { isMku, useUniversity } from "@/lib/university";
 
@@ -84,7 +84,7 @@ export default function ExamRevisionHub() {
       const y = examYear(r.category, r.title);
       out.push({
         id: r.id, title: shortTitle(r.title, r.category), href: r.kind === "bank" ? `/mcqs/${(r.slug || "").trim() || r.id}` : setPath(r),
-        slot: cutOf(r.title, r.category, r.kind), unit: examUnit(r.category), year: y, sem: semesterOf(r.title, r.category),
+        slot: cutOf(r.title, r.category, r.kind), unit: canonicalUnit(examUnit(r.category)), year: y, sem: semesterOf(r.title, r.category),
         real: r.kind === "past_paper" && !isWeekly(r.title, r.category), questions: r.question_count, examYear: r.exam_year || "", university: r.university,
       });
     }
@@ -94,14 +94,14 @@ export default function ExamRevisionHub() {
       const count = [p.mcqs, p.essay_questions, p.short_answer_questions, p.long_answer_questions].reduce((n, l) => n + (Array.isArray(l) ? l.length : 0), 0);
       out.push({
         id: p.id, title: shortTitle(p.title, p.category || ""), href: `/papers/${p.slug || p.id}`, slot: cutOf(`${p.title} ${p.exam_type || ""}`, p.category || "", "past_paper"),
-        unit: examUnit(p.category || "General"), year: Number(p.academic_year) || examYear(p.category || "", p.title), sem: semesterOf(p.title, p.category || ""),
+        unit: canonicalUnit(examUnit(p.category || "General")), year: Number(p.academic_year) || examYear(p.category || "", p.title), sem: semesterOf(p.title, p.category || ""),
         real: true, questions: count, examYear: String(p.exam_year || ""), university: null,
       });
     }
     for (const c of shared) {
       out.push({
         id: `shared-${c.slug}`, title: c.title, href: `/contributed/${c.slug}`, slot: cutOf(`${c.assessment} ${c.title}`, "", "past_paper"),
-        unit: c.unit, year: c.year, sem: semesterOf(c.title, ""), real: true, questions: c.question_count, examYear: c.exam_year || "", university: c.university,
+        unit: canonicalUnit(c.unit), year: c.year, sem: semesterOf(c.title, ""), real: true, questions: c.question_count, examYear: c.exam_year || "", university: c.university,
       });
     }
     return out;

@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { CheckCircle2, CloudUpload, Copy, FileText, Loader2, RotateCcw, ShieldCheck, Trash2, Plus, Lock, Eye, Download } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 import { UNIVERSITIES, getUniversity } from "@/lib/university";
+import { canonicalUnit } from "@/lib/examMeta";
 import { addFiles, cancelJob, getJobs, initQueue, retryJob, subscribe, type Job } from "@/lib/upload-queue";
 import UnlockPanel from "@/components/UnlockPanel";
 
@@ -59,8 +60,18 @@ export default function Contribute() {
     if (mine.length) everQueued.current = true;
     // once the whole batch has gone up, take the person to their uploads
     if (everQueued.current && mine.length && !pending && mine.some((j) => j.state === "uploaded")) {
-      const t = window.setTimeout(() => navigate("/my-uploads"), 1200);
-      return () => window.clearTimeout(t);
+      // take the person to the unit's revision page (every CAT and exam for that unit), falling back to their uploads
+      let live = true;
+      const slug = mine.find((j) => j.state === "uploaded" && j.slug)?.slug;
+      const t = window.setTimeout(async () => {
+        let to = "/my-uploads";
+        try {
+          const p = slug ? (await (await fetch(`/api/contribute?slug=${encodeURIComponent(slug)}`)).json()).paper : null;
+          if (p?.year && p?.unit) to = `/exam-revision?year=${p.year}&unit=${encodeURIComponent(canonicalUnit(p.unit))}&sem=all`;
+        } catch { /* fall back to uploads */ }
+        if (live) navigate(to);
+      }, 1200);
+      return () => { live = false; window.clearTimeout(t); };
     }
   }, [mine, pending, navigate]);
 
