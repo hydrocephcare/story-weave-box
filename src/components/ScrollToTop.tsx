@@ -22,7 +22,9 @@ export default function ScrollToTop() {
   const { pathname, search, hash, state, key } = useLocation();
   const navigationType = useNavigationType();
   const currentPath = pathname + search;
-  const entryKey = key || currentPath;
+  // the first page of every visit has the key "default", so it is remembered by its address: otherwise one page opens at another's position
+  const firstEntry = !key || key === "default";
+  const entryKey = firstEntry ? currentPath : key;
   useEffect(() => {
     const old = window.history.scrollRestoration;
     window.history.scrollRestoration = "manual";
@@ -54,10 +56,12 @@ export default function ScrollToTop() {
     // as the reader scrolls. The position recorded when the link was clicked is exact, so it wins over the saved one.
     const ret = getNoteReturn();
     const fromLink = Boolean(ret && ret.path === currentPath && (navigationType === "POP" || (state as { restore?: boolean } | null)?.restore));
-    const isReload = typeof performance !== "undefined" && performance.getEntriesByType("navigation").some((entry) => (entry as PerformanceNavigationTiming).type === "reload");
+    // a page opened from an address or an outside link starts at the top; only a reload or the Back button returns to a position
+    const load = typeof performance !== "undefined" ? (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined)?.type : undefined;
+    const goingBack = firstEntry ? load === "reload" || load === "back_forward" : navigationType === "POP";
     const positions = readPositions();
     const savedY = positions[entryKey] ?? positions[currentPath] ?? 0;
-    const target = fromLink && ret ? ret.y : navigationType === "POP" || isReload ? savedY : 0;
+    const target = fromLink && ret ? ret.y : goingBack ? savedY : 0;
     const startedAt = Date.now();
     let cancelled = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -77,7 +81,7 @@ export default function ScrollToTop() {
       if (timer) clearTimeout(timer);
       events.forEach((e) => window.removeEventListener(e, stop));
     };
-  }, [currentPath, entryKey, hash, navigationType]);
+  }, [currentPath, entryKey, firstEntry, hash, navigationType]);
 
   return null;
 }

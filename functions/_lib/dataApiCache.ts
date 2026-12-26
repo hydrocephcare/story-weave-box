@@ -14,7 +14,7 @@ const KEEP_SECONDS = 7 * 24 * 60 * 60;
 const json = (status: number, body: unknown) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
 
-export async function handleDataApiCache(request: Request): Promise<Response> {
+export async function handleDataApiCache(request: Request, waitUntil?: (work: Promise<unknown>) => void): Promise<Response> {
   if (request.method !== "GET") return json(405, { message: "Reads only." });
   const url = new URL(request.url);
   const table = url.pathname.replace(/^\/api\/data-cache\/?/, "");
@@ -40,7 +40,7 @@ export async function handleDataApiCache(request: Request): Promise<Response> {
   };
   if (saved && ageSeconds < plan.freshSeconds) return serve(saved, "hit");
 
-  try {
+  const read = async (): Promise<Response> => {
     const headers = new Headers({ Accept: "application/json" });
     for (const name of ["authorization", "apikey", "accept-profile", "range", "prefer"]) {
       const value = request.headers.get(name);
@@ -56,6 +56,15 @@ export async function handleDataApiCache(request: Request): Promise<Response> {
     // Keep serving the last copy only for server trouble, never after a refusal such as 401.
     if (saved && upstream.status >= 500) return serve(saved, "stale");
     return new Response(upstream.body, { status: upstream.status, headers: { "Content-Type": upstream.headers.get("content-type") || "application/json", "Cache-Control": "no-store", "x-data-cache": "error" } });
+  };
+
+  // a public list that is a little old is sent at once and renewed behind the reader; a signed-in copy is always read again
+  if (saved && waitUntil && plan.scope === "shared" && ageSeconds < 24 * 3600) {
+    waitUntil(read().catch(() => undefined));
+    return serve(saved.clone(), "stale");
+  }
+  try {
+    return await read();
   } catch {
     if (saved) return serve(saved, "stale");
     return json(503, { message: "Data API unavailable." });

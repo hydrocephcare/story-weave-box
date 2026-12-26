@@ -14,4 +14,13 @@ async function get<T>(query: string): Promise<T[] | null> {
 export const siteRows = <T = any>(table: string, columns: string, order = "created_at", limit = 1800, extra: Record<string, string> = {}) =>
   get<T>(new URLSearchParams({ table, columns, order, limit: String(limit), ...extra }).toString());
 
-export const siteRpc = <T = any>(name: "category_counts" | "exam_catalog") => get<T>(new URLSearchParams({ rpc: name }).toString());
+const shared = new Map<string, { at: number; rows: Promise<unknown[] | null> }>();
+/** The list pages, the bell and the exam hall ask for the same catalogue: one download serves them all for five minutes. */
+export const siteRpc = <T = any>(name: "category_counts" | "exam_catalog"): Promise<T[] | null> => {
+  const held = shared.get(name);
+  if (held && Date.now() - held.at < 5 * 60_000) return held.rows as Promise<T[] | null>;
+  const rows = get<T>(new URLSearchParams({ rpc: name }).toString());
+  shared.set(name, { at: Date.now(), rows });
+  void rows.then((r) => { if (!r) shared.delete(name); });
+  return rows;
+};

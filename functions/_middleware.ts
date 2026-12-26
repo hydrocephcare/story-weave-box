@@ -44,7 +44,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested
   // function matcher accidentally omits /api/* routes.
-  if (path.startsWith("/api/data-cache/")) return handleDataApiCache(request);
+  if (path.startsWith("/api/data-cache/")) return handleDataApiCache(request, (work) => context.waitUntil(work));
   if (path === "/api/ensure-user") return runCloudflarePagesHandler(ensureUser, request);
   if (path === "/api/neon-functions") return runCloudflarePagesHandler(neonFunctions, request);
   // /api/ai (Ompath AI chat, topic writing and the publication status poll) is the

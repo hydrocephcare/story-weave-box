@@ -1,3 +1,4 @@
+import { siteRpc } from "@/lib/site-data";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Bell, BookOpen, FileQuestion, Megaphone, Trophy, UserCheck, X } from "lucide-react";
@@ -39,7 +40,7 @@ async function load(): Promise<Notice[]> {
   const recent = (t: "articles") =>
     supabase.from(t).select("id,title,slug,category,created_at").eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(60);
   const [exams, notes, contests] = await Promise.all([
-    Promise.resolve((supabase as any).rpc("exam_catalog", undefined, { get: true })).catch(() => ({ data: [] })),
+    siteRpc<any>("exam_catalog").then((data) => ({ data: data ?? [] })),
     Promise.resolve(recent("articles")).catch(() => ({ data: [] })),
     loadContestPlatform().catch(() => ({ contests: [] })),
   ]);
@@ -79,7 +80,8 @@ export default function NotificationsBell() {
   const ref = useRef<HTMLDivElement>(null);
   const { announcement: a } = useSiteConfig();
 
-  useEffect(() => { load().then(setItems).catch(() => setItems([])); }, []);
+  // the page itself comes first: the bell fills in a few seconds later
+  useEffect(() => { const t = window.setTimeout(() => { load().then(setItems).catch(() => setItems([])); }, 3000); return () => window.clearTimeout(t); }, []);
 
   // messages the admin sent to this student (already sent to their year or to everyone)
   useEffect(() => {
