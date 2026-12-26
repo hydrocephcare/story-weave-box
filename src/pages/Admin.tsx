@@ -1261,9 +1261,13 @@ function ArticlesList({
   };
 
   const togglePublish = async (a: Article) => { 
-    await saveArticle({ ...a, published: !a.published }); 
-    refresh(); 
-    toast({ title: a.published ? "Unpublished" : "Published!" }); 
+    try {
+      await saveArticle({ ...a, published: !a.published });
+    } catch (err) {
+      return void toast({ title: "Not published", description: err instanceof Error ? err.message : "This note is not ready.", variant: "destructive" });
+    }
+    refresh();
+    toast({ title: a.published ? "Unpublished" : "Published!" });
   };
 
   const handleSaveEdit = async () => { 

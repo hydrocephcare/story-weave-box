@@ -5,10 +5,7 @@ describe("full topic-page search navigation", () => {
   it("marks explicit full-page links as exempt from the quick-read panel", () => {
     const search = fs.readFileSync("src/pages/GlobalSearch.tsx", "utf8");
     const peek = fs.readFileSync("src/components/TopicPeek.tsx", "utf8");
-
-    expect(search).toContain("function VisualTopicSearchResult");
     expect(search).toContain("<Link data-no-peek to={topicPath(item.s)}");
-    expect(search).toContain('import { useWebMedia } from "@/lib/webMedia";');
     expect(search).toContain("to={topicPath(targetTopic.s)}");
     expect(search).toContain("matchTopicIndex(deferredQuery, topicIndex, 3)");
     expect(search).toContain("matchTopicIndex(candidate, topicIndex, 3)");

@@ -45,7 +45,7 @@ export default function TopicsIndex() {
 
   const needle = q.trim().toLowerCase();
   const list = useMemo(() => {
-    const base = (items ?? []).filter((t) => (!subject || t.c === subject) && (!needle || t.n.toLowerCase().includes(needle) || t.a.some((a) => a.toLowerCase() === needle)));
+    const base = (items ?? []).filter((t) => (needle || (t.w ?? 999) >= 60) && (!subject || t.c === subject) && (!needle || t.n.toLowerCase().includes(needle) || t.a.some((a) => a.toLowerCase() === needle)));
     return needle
       ? base.sort((a, b) => Number(b.n.toLowerCase().startsWith(needle)) - Number(a.n.toLowerCase().startsWith(needle)) || b.d - a.d)
       : base.sort((a, b) => a.n.localeCompare(b.n));

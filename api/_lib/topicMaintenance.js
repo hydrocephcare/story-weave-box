@@ -10,6 +10,7 @@ import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 import { sweepBatch } from "./contentSweep.js";
+import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
@@ -224,6 +225,7 @@ Do not invent Kenyan or institutional protocols, statistics, references, drug do
 Include relevant anatomy/physiology, classification, assessment, clinical presentation, differential diagnosis, investigations with interpretation, management principles, pharmacology and safety, complications, prevention/follow-up, and clinical cases as appropriate to the unit. Adapt headings to the subject; do not force irrelevant sections.
 Write at least 1,400 useful words, at least 7 numbered level-two headings (## 1. ...), and at least 6 practice questions with answers and explanations (### Question 1, **Answer:**, **Explanation:**). Avoid filler and duplicate headings.
 Preserve accuracy over breadth. Output only the finished Markdown article, with no title line and no code fences.
+${LAYOUT_RULES}
 
 UNIT CONTEXT:
 ${context}`;
@@ -258,6 +260,9 @@ ${context}`;
         metrics = quality(content);
       }
       if (!review?.validated || !review?.model) throw new Error("Independent Gemini clinical review was not completed.");
+      const ready = prepareNote(content, { title });
+      if (ready.reasons.length) return res.status(422).json({ error: "held: " + ready.reasons.join(", ") });
+      content = ready.content;
       const slug = ("year-" + unit.year_number + "-" + String(unit.slug || unit.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-clinical-revision-guide").slice(0, 110).replace(/-+$/g, "");
       const metaDescription = "Clinical revision guide covering assessment, investigations, management principles and practice questions for " + unit.name + ".";
       const originalNotes = JSON.stringify({ source: "academic_unit", unit_id: unit.id, generator: draft.model || "AI", reviewer: review.model, reviewed_at: review.at || new Date().toISOString() });

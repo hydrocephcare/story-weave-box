@@ -7,7 +7,7 @@ import { writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } 
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 
-export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
+export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number; /** words the page itself teaches */ w?: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
 export interface TopicSet { t: string; u: string; k: "mcq" | "essay"; y: number | null; n: string }
 export interface TopicSnippet { t: string; u: string; s: string }

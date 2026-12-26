@@ -1,3 +1,4 @@
+import { prepareNote } from "@/lib/noteClean";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Check, Clipboard, Download, FileQuestion, Loader2, Save, ScanText, Search } from "lucide-react";
@@ -57,8 +58,10 @@ export default function SourceLibrary() {
     if (!selected) return;
     const content = normalize(draft);
     if (content.length < 80) return toast({ title: "Text is too short", description: "Paste the complete OCR or Claude response first.", variant: "destructive" });
+    const ready = prepareNote(content, { title: selected.title, existing: true });
+    if (markEdited && ready.reasons.length) return toast({ title: "Not ready to publish", description: ready.reasons.join("; "), variant: "destructive" });
     setBusy(true);
-    const { error } = await supabase.from("articles").update({ content, is_raw: !markEdited, published: true, updated_at: new Date().toISOString() }).eq("id", selected.id);
+    const { error } = await supabase.from("articles").update({ content: markEdited ? ready.content : content, is_raw: !markEdited, published: true, updated_at: new Date().toISOString() }).eq("id", selected.id);
     setBusy(false);
     if (error) return toast({ title: "Save failed", description: error.message, variant: "destructive" });
     toast({ title: markEdited ? "Saved as an edited study article" : "OCR draft saved" });

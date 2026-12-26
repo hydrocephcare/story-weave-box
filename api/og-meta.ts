@@ -229,8 +229,12 @@ function toMetaDescription(input: string, fallback: string): string {
     .replace(/\s+/g, " ")
     .trim();
   const value = clean.length >= 50 ? clean : fallback;
-  const enriched = /\b(Kenya|Africa|MBChB|medical students)\b/i.test(value) ? value : `${value.replace(/[.\s]+$/, "")}. Free notes for medical students worldwide.`;
-  return enriched.length <= 155 ? enriched : enriched.slice(0, 152).trimEnd() + "...";
+  const longer = `${value.replace(/[.\s]+$/, "")}. Free for medical students.`;
+  if (value.length < 110 && longer.length <= 155 && !/medical students/i.test(value)) return longer;
+  if (value.length <= 155) return value;
+  // end on a whole sentence when a good part of the text fits, otherwise on a whole word
+  const head = value.slice(0, 155), stop = Math.max(head.lastIndexOf(". "), head.lastIndexOf("? "));
+  return stop >= 90 ? head.slice(0, stop + 1) : `${value.slice(0, 152).replace(/\s+\S*$/, "").replace(/[\s,:;–-]+$/, "")}...`;
 }
 
 function articleMetaTitle(article: Record<string, string>): string {
@@ -244,6 +248,8 @@ function articleDescription(article: Record<string, string>): string {
   if (title && provided.toLowerCase().startsWith(title.toLowerCase())) {
     provided = provided.slice(title.length).replace(/^\s*[|:;,.–—-]+\s*/, "").trim();
   }
+  // stock phrases stored by an old tool say nothing about the note
+  if (/clear, structured coverage|full notes on ompath|with organi[sz]ed questions|structured exam questions and available|structured study notes covering|study resource for medical students|clear notes, key points and exam-style|exam-focused explanations and revision support|comprehensive (?:study )?(?:notes|guide) (?:on|covering)/i.test(provided)) provided = "";
   // the note as readers see it: its first real sentence, not a file heading or a slide number
   const fromContent = provided.length >= 50 ? "" : cleanForMetaSnippet(leadSentence(cleanNote(String(article.content || ""), { title: article.title }), 230) || "");
   return toMetaDescription(provided.length >= 50 ? provided : fromContent, fallback);
@@ -1198,7 +1204,7 @@ export default async function handler(req: Request): Promise<Response> {
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: "Ompath Study", url: origin } });
       const label = (path: string) => (PAGE_META[path]?.title || STATIC_PAGE_META[path]?.title || "Year study materials").replace(/\s*\|.*$/, "");
       bodyExtra = `<section><h2>Go on to</h2><ul>${known.links.filter((path) => path !== normalizedPath).map((path) => `<li><a href="${path}">${htmlEscape(label(path))}</a></li>`).join("")}</ul></section>`;
-      if (["/new-notes", "/recent", "/notes"].includes(normalizedPath)) bodyExtra += await buildLiveIndexLinks("blog");
+      if (["/new-notes", "/recent", "/notes"].includes(normalizedPath)) bodyExtra += (await buildLiveIndexLinks("blog")).split("\n").slice(0, normalizedPath === "/notes" ? 1000 : 80).join("\n").replace(/(<\/li>)$/, "$1</ul></section>");
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams", "papers"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
         blog: {
@@ -1570,7 +1576,7 @@ ${explanationLine}
       if (canonicalEssayPath !== `/essays/${param}`) return permanentRedirect(canonicalEssayPath);
       const saq = Array.isArray(essay.short_answer_questions) ? essay.short_answer_questions : [];
       const laq = Array.isArray(essay.long_answer_questions) ? essay.long_answer_questions : [];
-      title = `${essay.title} | Essay Questions | Ompath Study`;
+      title = searchTitle(essay.title, essay.category, "essays");
       description = to160(`Practice ${saq.length + laq.length} structured short- and long-answer medical questions on ${essay.title}. Review model answers for exam revision.`);
       keywords = `OmpathStudy, essay questions Kenya, SAQ, LAQ, ${essay.category || ""}, medical exams Kenya`;
       type = "article";
