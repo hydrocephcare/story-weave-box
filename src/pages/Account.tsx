@@ -1,10 +1,8 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import {
-  Loader2, ShieldCheck, Pencil, Check, LogOut, KeyRound, GraduationCap, X,
-  LayoutDashboard, FileEdit, FolderTree, Database, BookOpen, Target, Sparkles, Bell,
-} from "lucide-react";
+import { Loader2 } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
 import {
@@ -23,6 +21,20 @@ interface StudyProfile {
 }
 
 const EMPTY_PROFILE: StudyProfile = { display_name: "", university: "", course: "", study_year: "" };
+
+const field = "min-h-11 w-full rounded-xl border border-border bg-background px-3.5 text-[15px] text-foreground outline-none focus:border-primary";
+const solid = "inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-primary px-5 font-bold text-primary-foreground hover:opacity-90 disabled:opacity-50";
+const plain = "inline-flex min-h-11 items-center justify-center rounded-xl border border-border px-5 font-semibold hover:border-primary";
+
+/** One setting: what it is on the left, the setting itself on the right. */
+function Setting({ title, note, children }: { title: string; note?: ReactNode; children: ReactNode }) {
+  return (
+    <section className="grid gap-x-12 gap-y-4 border-b border-border py-8 first:pt-0 last:border-b-0 md:grid-cols-[260px_minmax(0,1fr)]">
+      <div><h2 className="font-serif text-2xl font-bold">{title}</h2>{note && <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">{note}</p>}</div>
+      <div className="min-w-0 max-w-xl">{children}</div>
+    </section>
+  );
+}
 
 /** Subscriber account page: plan, pass code, study profile and sign-out. */
 export default function Account() {
@@ -159,271 +171,98 @@ export default function Account() {
     load();
   };
 
+  const day = (d?: string | null) => (d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "");
+  const pick = (id: keyof StudyProfile, label: string, options: [string, string][]) => (
+    <label className="block text-sm font-semibold">{label}
+      <select value={profileDraft[id]} onChange={(e) => setProfileDraft((d) => ({ ...d, [id]: e.target.value }))} required className={`mt-1 font-normal ${field}`}>
+        <option value="">Choose</option>{options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+      </select>
+    </label>
+  );
+
   return (
-    <div className="mx-auto min-h-[65vh] max-w-2xl px-5 pb-32 pt-10">
+    <main className="min-h-[65vh]">
       <Helmet>
-        <title>My account | Ompath Study</title>
-        <meta name="description" content="Manage your Ompath Study subscription and pass code." />
+        <title>My account | OmpathStudy</title>
+        <meta name="description" content="Your OmpathStudy profile, subscription and settings." />
         <meta name="robots" content="noindex" />
       </Helmet>
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "My account" }]} title={profile.display_name || "My account"} lead={user?.email ? `Signed in as ${user.email}` : "You are not signed in."}
+        aside={user
+          ? <button type="button" onClick={async () => { await signOut(); toast({ title: "Signed out" }); }} className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold hover:bg-white/10">Sign out</button>
+          : <Link to="/login?redirect=/account" className="rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 text-sm font-bold text-[hsl(var(--ink))] hover:opacity-90">Sign in</Link>} />
 
-      <h1 className="font-serif text-3xl font-bold text-foreground">My account</h1>
-      <p className="mt-1 text-sm text-muted-foreground">
-        {user?.email ? `Signed in as ${user.email}` : "You are browsing as a guest."}
-      </p>
+      <div className="mx-auto max-w-6xl px-5 py-8 pb-24">
+        {!user && <Setting title="Why sign in?" note="You can read without an account, but your progress stays on this device only.">
+          <ul className="space-y-2 text-[15px] leading-relaxed">
+            <li>Your progress and question results are kept on every device.</li>
+            <li>Notes and questions are chosen for your year.</li>
+            <li>Your subscription stays linked to your email.</li>
+          </ul>
+        </Setting>}
 
-      {!user && (
-        <>
-          <Link
-            to="/login"
-            className="mt-4 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"
-          >
-            <ShieldCheck className="h-4 w-4" /> Sign in with Google or email
-          </Link>
+        {user && <Setting title="Study profile" note="Used to show you the right year and units.">
+          {!profileLoaded ? <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" />
+            : editingProfile ? (
+              <form onSubmit={saveProfile} className="grid gap-4 sm:grid-cols-2">
+                <label className="block text-sm font-semibold sm:col-span-2">Name
+                  <input value={profileDraft.display_name} onChange={(e) => setProfileDraft((d) => ({ ...d, display_name: e.target.value }))} required className={`mt-1 font-normal ${field}`} />
+                </label>
+                <div className="sm:col-span-2">{pick("university", "University", UNIVERSITIES.map((x) => [x, x]))}</div>
+                {pick("course", "Course", COURSES.map((x) => [x, x]))}
+                {pick("study_year", "Current year", [1, 2, 3, 4, 5, 6].map((x) => [String(x), `Year ${x}`]))}
+                <div className="flex gap-3 sm:col-span-2">
+                  <button type="submit" disabled={savingProfile} className={solid}>{savingProfile && <Loader2 className="h-4 w-4 animate-spin" />}Save</button>
+                  <button type="button" onClick={cancelEditProfile} className={plain}>Cancel</button>
+                </div>
+              </form>
+            ) : profile.display_name ? <>
+              <dl className="text-[15px]">
+                {[["Name", profile.display_name], ["University", profile.university], ["Course", profile.course], ["Year", profile.study_year ? `Year ${profile.study_year}` : ""]].map(([k, v]) => (
+                  <div key={k} className="flex justify-between gap-6 border-b border-border py-2.5"><dt className="text-muted-foreground">{k}</dt><dd className="text-right font-semibold">{v || "Not set"}</dd></div>
+                ))}
+              </dl>
+              <button type="button" onClick={startEditProfile} className={`mt-4 ${plain}`}>Edit profile</button>
+            </> : <button type="button" onClick={startEditProfile} className={solid}>Set up my profile</button>}
+        </Setting>}
 
-          <section className="mt-6 rounded-2xl border border-dashed border-border bg-card/60 p-5">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
-              <Sparkles className="h-3.5 w-3.5 text-primary" /> Why sign in?
-            </p>
-            <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
-              <li className="flex items-start gap-2"><GraduationCap className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> A study profile that tailors recommendations to your course and year</li>
-              <li className="flex items-start gap-2"><Target className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> Progress and MCQ attempts saved to your account, not just this device</li>
-              <li className="flex items-start gap-2"><BookOpen className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> Pass codes and subscriptions linked permanently to your email</li>
-            </ul>
-            <p className="mt-3 text-xs text-muted-foreground">Guest browsing still works — progress is just kept on this device only, and is lost if you clear your browser data.</p>
-          </section>
-        </>
-      )}
+        {user && <AuthorProfileCard name={profile.display_name} university={profile.university} year={profile.study_year} />}
 
-      {user && (
-        <section className="mt-6 rounded-2xl border border-border bg-card p-5">
-          <div className="flex items-center justify-between gap-2">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
-              <GraduationCap className="h-3.5 w-3.5 text-primary" /> Study profile
-            </p>
-            {profileLoaded && !editingProfile && (
-              <button type="button" onClick={startEditProfile} className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline">
-                <Pencil className="h-3 w-3" /> Edit
-              </button>
+        <Setting title="Subscription" note={info?.found ? undefined : "Already paid? Enter your pass code once and it is linked to this account."}>
+          {loading ? <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" />
+            : info?.found ? <>
+              <p className="text-lg font-bold">{info.plan}</p>
+              <p className="mt-0.5 text-[15px] text-muted-foreground">{info.expires_at ? `${info.expired ? "Ended on" : "Active until"} ${day(info.expires_at)}` : ""}{info.allow_download ? ". PDF handouts included." : ""}</p>
+              <label className="mt-5 block text-sm font-semibold" htmlFor="acc-code">Your pass code</label>
+              <div className="mt-1 flex gap-2">
+                <input id="acc-code" value={newCode} onChange={(e) => setNewCode(normalizePassCode(e.target.value))} className={`font-mono font-bold ${field}`} />
+                <button type="button" onClick={rename} disabled={busy || !newCode || newCode === info.code} className={solid}>Save</button>
+              </div>
+              <p className="mt-2 text-[13px] text-muted-foreground">Capitals, spaces and dashes do not matter when you enter it.</p>
+            </> : (
+              <div className="flex gap-2">
+                <input value={codeInput} onChange={(e) => setCodeInput(normalizePassCode(e.target.value))} placeholder="OM-XXXXXXXX" aria-label="Pass code" className={`font-mono ${field}`} />
+                <button type="button" onClick={link} disabled={busy || !codeInput} className={solid}>{busy && <Loader2 className="h-4 w-4 animate-spin" />}Link</button>
+              </div>
             )}
-          </div>
+          {access.hasPass && <button type="button" onClick={() => { access.signOutPass(); toast({ title: "Saved pass cleared" }); load(); }} className="mt-4 text-sm font-semibold text-muted-foreground hover:text-foreground hover:underline">Remove the pass saved on this device</button>}
+        </Setting>
 
-          {!profileLoaded ? (
-            <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-3.5 w-3.5 animate-spin" /> Loading…</div>
-          ) : editingProfile ? (
-            <form onSubmit={saveProfile} className="mt-3 space-y-3">
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-muted-foreground" htmlFor="acc-profile-name">Name</label>
-                <input
-                  id="acc-profile-name"
-                  value={profileDraft.display_name}
-                  onChange={(e) => setProfileDraft((d) => ({ ...d, display_name: e.target.value }))}
-                  required
-                  className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary"
-                />
-              </div>
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-muted-foreground" htmlFor="acc-profile-university">University</label>
-                <select
-                  id="acc-profile-university"
-                  value={profileDraft.university}
-                  onChange={(e) => setProfileDraft((d) => ({ ...d, university: e.target.value }))}
-                  required
-                  className="min-h-11 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground"
-                >
-                  <option value="">Select university</option>{UNIVERSITIES.map((x) => <option key={x}>{x}</option>)}
-                </select>
-              </div>
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-muted-foreground" htmlFor="acc-profile-course">Course</label>
-                <select
-                  id="acc-profile-course"
-                  value={profileDraft.course}
-                  onChange={(e) => setProfileDraft((d) => ({ ...d, course: e.target.value }))}
-                  required
-                  className="min-h-11 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground"
-                >
-                  <option value="">Select course</option>{COURSES.map((x) => <option key={x}>{x}</option>)}
-                </select>
-              </div>
-              <div>
-                <label className="mb-1 block text-xs font-semibold text-muted-foreground" htmlFor="acc-profile-year">Current year</label>
-                <select
-                  id="acc-profile-year"
-                  value={profileDraft.study_year}
-                  onChange={(e) => setProfileDraft((d) => ({ ...d, study_year: e.target.value }))}
-                  required
-                  className="min-h-11 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground"
-                >
-                  <option value="">Select year</option>{[1, 2, 3, 4, 5, 6].map((x) => <option key={x} value={x}>Year {x}</option>)}
-                </select>
-              </div>
-              <div className="flex gap-2 pt-1">
-                <button type="submit" disabled={savingProfile} className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-xs font-bold text-primary-foreground disabled:opacity-50">
-                  {savingProfile ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Check className="h-3.5 w-3.5" />} Save
-                </button>
-                <button type="button" onClick={cancelEditProfile} className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-semibold text-foreground">
-                  <X className="h-3.5 w-3.5" /> Cancel
-                </button>
-              </div>
-            </form>
-          ) : profile.display_name ? (
-            <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
-              <dt className="text-muted-foreground">Name</dt><dd className="text-foreground">{profile.display_name}</dd>
-              <dt className="text-muted-foreground">University</dt><dd className="text-foreground">{profile.university}</dd>
-              <dt className="text-muted-foreground">Course</dt><dd className="text-foreground">{profile.course}</dd>
-              <dt className="text-muted-foreground">Year</dt><dd className="text-foreground">Year {profile.study_year}</dd>
-            </dl>
-          ) : (
-            <div className="mt-3">
-              <p className="text-sm text-muted-foreground">You haven't set up a study profile yet.</p>
-              <button type="button" onClick={startEditProfile} className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-xs font-bold text-primary-foreground">
-                <GraduationCap className="h-3.5 w-3.5" /> Set up study profile
-              </button>
-            </div>
-          )}
-        </section>
-      )}
-
-      {user && <AuthorProfileCard name={profile.display_name} university={profile.university} year={profile.study_year} />}
-
-      {user && (
-        <section className="mt-4 rounded-2xl border border-border bg-card p-5">
-          <div className="flex items-center justify-between gap-4">
-            <div>
-              <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground"><Bell className="h-3.5 w-3.5 text-primary" /> Notifications</p>
-              <p className="mt-1 text-sm text-muted-foreground">Receive important study-resource and account updates by email.</p>
-            </div>
-            <button type="button" role="switch" aria-checked={emailNotifications} disabled={savingNotifications} onClick={() => void updateEmailNotifications(!emailNotifications)} className={`relative h-7 w-12 shrink-0 rounded-full transition-colors disabled:opacity-50 ${emailNotifications ? "bg-primary" : "bg-muted"}`}>
-              <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-transform ${emailNotifications ? "translate-x-6" : "translate-x-1"}`} />
+        {user && <Setting title="Email" note="Important updates about your account and new study material.">
+          <div className="flex items-center justify-between gap-6">
+            <span id="acc-mail" className="text-[15px] font-semibold">Send me emails</span>
+            <button type="button" role="switch" aria-labelledby="acc-mail" aria-checked={emailNotifications} disabled={savingNotifications} onClick={() => void updateEmailNotifications(!emailNotifications)} className={`relative h-7 w-12 shrink-0 rounded-full transition-colors disabled:opacity-50 ${emailNotifications ? "bg-primary" : "bg-muted-foreground/40"}`}>
+              <span className={`absolute left-0 top-1 h-5 w-5 rounded-full bg-white shadow transition-transform ${emailNotifications ? "translate-x-6" : "translate-x-1"}`} />
             </button>
           </div>
-        </section>
-      )}
+        </Setting>}
 
-      {isAdmin && (
-        <section className="mt-4 rounded-2xl border border-border bg-card p-5">
-          <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
-            <LayoutDashboard className="h-3.5 w-3.5 text-primary" /> Admin
-          </p>
-          {adminStats && (
-            <div className="mb-3 grid grid-cols-2 gap-3">
-              <div className="rounded-xl bg-muted/50 p-3">
-                <p className="font-serif text-xl font-bold text-foreground">{adminStats.articles}</p>
-                <p className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">published articles</p>
-              </div>
-              <div className="rounded-xl bg-muted/50 p-3">
-                <p className="font-serif text-xl font-bold text-foreground">{adminStats.students}</p>
-                <p className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">student profiles</p>
-              </div>
-            </div>
-          )}
-          <div className="grid grid-cols-2 gap-2">
-            <Link to="/admin" className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-xs font-semibold text-foreground hover:bg-muted/40">
-              <LayoutDashboard className="h-3.5 w-3.5 text-primary" /> Dashboard
-            </Link>
-            <Link to="/admin/editor" className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-xs font-semibold text-foreground hover:bg-muted/40">
-              <FileEdit className="h-3.5 w-3.5 text-primary" /> Editor
-            </Link>
-            <Link to="/admin/categories" className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-xs font-semibold text-foreground hover:bg-muted/40">
-              <FolderTree className="h-3.5 w-3.5 text-primary" /> Categories
-            </Link>
-            <Link to="/admin/study-system" className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-xs font-semibold text-foreground hover:bg-muted/40">
-              <Database className="h-3.5 w-3.5 text-primary" /> Study System
-            </Link>
+        {isAdmin && <Setting title="Admin" note={adminStats ? `${adminStats.articles.toLocaleString()} published notes, ${adminStats.students.toLocaleString()} student profiles.` : undefined}>
+          <div className="flex flex-wrap gap-x-6 gap-y-3 text-[15px] font-semibold text-primary">
+            {[["/admin", "Dashboard"], ["/admin/editor", "Editor"], ["/admin/categories", "Categories"], ["/admin/study-system", "Study system"]].map(([to, l]) => <Link key={to} to={to} className="hover:underline">{l}</Link>)}
           </div>
-        </section>
-      )}
-
-      {loading ? (
-        <div className="flex min-h-[30vh] items-center justify-center"><Loader2 className="h-5 w-5 animate-spin text-muted-foreground" /></div>
-      ) : info?.found ? (
-        <>
-          <section className="mt-6 rounded-2xl border border-border bg-card p-5">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
-              <ShieldCheck className="h-3.5 w-3.5 text-primary" /> Subscription
-            </p>
-            <p className="mt-2 font-serif text-xl font-bold text-foreground">{info.plan}</p>
-            <p className="mt-1 text-sm text-muted-foreground">
-              {info.expired
-                ? `Expired on ${new Date(info.expires_at!).toLocaleDateString()}`
-                : `Active until ${new Date(info.expires_at!).toLocaleDateString()}`}
-              {info.allow_download ? " · PDF handouts included" : ""}
-            </p>
-          </section>
-
-          <section className="mt-4 rounded-2xl border border-border bg-card p-5">
-            <p className="mb-2 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
-              <Pencil className="h-3.5 w-3.5" /> Your pass code
-            </p>
-            <div className="flex gap-2">
-              <input
-                value={newCode}
-                onChange={(e) => setNewCode(normalizePassCode(e.target.value))}
-                className="flex-1 rounded-lg border border-border bg-background px-3 py-2 font-mono text-sm font-bold text-foreground outline-none focus:border-primary"
-              />
-              <button
-                type="button"
-                onClick={rename}
-                disabled={busy || !newCode || newCode === info.code}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-xs font-bold text-primary-foreground disabled:opacity-50"
-              >
-                <Check className="h-3.5 w-3.5" /> Save
-              </button>
-            </div>
-            <p className="mt-2 text-[11px] text-muted-foreground">
-              Codes are matched loosely — capitals, spaces and dashes don’t matter when you sign in.
-            </p>
-          </section>
-
-        </>
-      ) : (
-        <section className="mt-6 rounded-2xl border border-border bg-card p-5">
-          <p className="mb-2 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">
-            <KeyRound className="h-3.5 w-3.5" /> No subscription found on this account
-          </p>
-          <p className="mb-3 text-sm text-muted-foreground">
-            Already paid? Enter your pass code once to link it to this email account.
-          </p>
-          <div className="flex gap-2">
-            <input
-              value={codeInput}
-              onChange={(e) => setCodeInput(normalizePassCode(e.target.value))}
-              placeholder="OM-XXXXXXXX"
-              className="flex-1 rounded-lg border border-border bg-background px-3 py-2 font-mono text-sm text-foreground outline-none focus:border-primary"
-            />
-            <button
-              type="button"
-              onClick={link}
-              disabled={busy || !codeInput}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-xs font-bold text-primary-foreground disabled:opacity-50"
-            >
-              {busy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Check className="h-3.5 w-3.5" />} Link
-            </button>
-          </div>
-        </section>
-      )}
-
-      <div className="mt-6 flex flex-wrap gap-3">
-        {access.hasPass && (
-          <button
-            type="button"
-            onClick={() => { access.signOutPass(); toast({ title: "Saved pass cleared" }); load(); }}
-            className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-xs font-semibold text-foreground"
-          >
-            <LogOut className="h-3.5 w-3.5" /> Clear saved pass
-          </button>
-        )}
-        {user && (
-          <button
-            type="button"
-            onClick={async () => { await signOut(); toast({ title: "Signed out" }); }}
-            className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-xs font-semibold text-foreground"
-          >
-            <LogOut className="h-3.5 w-3.5" /> Sign out of my account
-          </button>
-        )}
+        </Setting>}
       </div>
-    </div>
+    </main>
   );
 }

@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
-import { Sparkles, Trophy } from "lucide-react";
+import StudySpace, { Nothing } from "@/components/StudySpace";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
-import { useMyYear, yearOfCategory } from "@/hooks/useMyYear";
+import { useMyYear } from "@/hooks/useMyYear";
 import { visibleToYear } from "@/lib/noteRank";
 import { Skeleton } from "@/components/ui/skeleton";
 import QuizRunner, { toItems, type QItem } from "@/components/QuizRunner";
@@ -49,38 +48,30 @@ export default function SmartPractice() {
         for (const q of pool) { if (picked.length >= SIZE) break; seen.add(q.key); picked.push(q); }
       }
       if (!on) return;
-      setWhy(weak.length ? `Built from your mistakes and your weakest units: ${weak.map((w) => w.category).join(", ")}.` : mistakes.length ? "Built from questions you got wrong." : "");
+      setWhy(weak.length ? `From your mistakes and your weakest units: ${weak.map((w) => w.category.replace(/^Year \d\s*:\s*/, "")).join(", ")}.` : mistakes.length ? "From questions you got wrong." : "");
       setItems(picked.length ? shuffle(picked) : null);
     })().catch(() => on && setItems(null));
     return () => { on = false; };
   }, [round, year]);
 
   return (
-    <main className="mx-auto max-w-2xl px-4 py-8 sm:px-6 sm:py-12">
-      <Helmet><title>Smart practice | Ompath Study</title><meta name="robots" content="noindex" /></Helmet>
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">Ompath Study</p>
-      <h1 className="mt-1 flex items-center gap-2 font-serif text-3xl font-bold sm:text-4xl"><Sparkles className="h-7 w-7 text-primary" aria-hidden /> Smart practice</h1>
-      <p className="mt-2 text-sm text-muted-foreground">Ten questions picked for you{year ? ` from Year ${year}` : ""}: the ones you missed, plus your weakest units. {why}</p>
-
-      {!user && <p className="mt-8 rounded-xl border border-dashed border-border p-6 text-center text-sm text-muted-foreground">Sign in and answer some MCQs first. Smart practice learns from your answers. <Link to="/login" className="font-bold text-primary hover:underline">Sign in</Link></p>}
-      {user && items === undefined && <div className="mt-8 space-y-3"><Skeleton className="h-6 w-full" /><Skeleton className="h-64 w-full" /></div>}
-      {user && items === null && <p className="mt-8 rounded-xl border border-dashed border-border p-6 text-center text-sm text-muted-foreground">Nothing to build from yet. Answer a few questions in <Link to="/mcqs" className="font-bold text-primary hover:underline">MCQs</Link>, then come back.</p>}
-
-      {user && items && !result && <div className="mt-6"><QuizRunner key={round} items={items} onDone={(score, wrong) => setResult({ score, wrong })} /></div>}
+    <StudySpace here="/smart-practice" title="Ten questions for you" lead={why || `Questions you missed and your weakest units come first${year ? `, all from Year ${year}` : ""}.`}>
+      {!user && <Nothing title="Sign in to practise" to="/login?redirect=/smart-practice" action="Sign in">These ten questions are picked from your own answers, so we need to know who you are.</Nothing>}
+      {user && items === undefined && <div className="mx-auto max-w-3xl space-y-3"><Skeleton className="h-6 w-full" /><Skeleton className="h-64 w-full" /></div>}
+      {user && items === null && <Nothing title="Nothing to pick from yet" to="/mcqs" action="Choose questions">Answer a few multiple-choice questions first, then come back.</Nothing>}
+      {user && items && !result && <div className="mx-auto max-w-3xl"><QuizRunner key={round} items={items} onDone={(score, wrong) => setResult({ score, wrong })} /></div>}
 
       {result && items && (
-        <div className="mt-6 rounded-2xl border border-primary/30 bg-primary/5 p-6 text-center">
-          <Trophy className="mx-auto h-9 w-9 text-primary" aria-hidden />
-          <p className="mt-2 font-serif text-3xl font-bold">{result.score} / {items.length}</p>
-          <p className="text-sm text-muted-foreground">{result.score >= 8 ? "Excellent. These topics are getting solid." : result.score >= 5 ? "Good progress. Review what you missed." : "Keep going: every miss is saved to your notebook."}</p>
-          <div className="mt-5 flex flex-wrap justify-center gap-2">
-            <button type="button" onClick={() => setRound((r) => r + 1)} className="rounded-xl bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground hover:opacity-90">Another ten</button>
-            <Link to="/mistakes" className="rounded-xl border border-border px-4 py-2.5 text-sm font-bold hover:border-primary">My mistakes</Link>
-            <Link to="/performance" className="rounded-xl border border-border px-4 py-2.5 text-sm font-bold hover:border-primary">My performance</Link>
-            <Link to="/friend-zone" className="rounded-xl border border-border px-4 py-2.5 text-sm font-bold hover:border-primary">Challenge a friend</Link>
+        <div className="mx-auto max-w-3xl">
+          <p className="font-serif text-5xl font-bold tabular-nums">{result.score}<span className="text-2xl text-muted-foreground"> out of {items.length}</span></p>
+          <p className="mt-2 text-[15px] text-muted-foreground">{result.score >= items.length * 0.8 ? "Excellent. You know these topics." : result.score >= items.length * 0.5 ? "Good progress. Go over what you missed." : "Each question you missed is now in your mistakes."}</p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+            <button type="button" onClick={() => setRound((r) => r + 1)} className="rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Another ten</button>
+            <Link to="/mistakes" className="font-semibold text-primary hover:underline">Go over my mistakes</Link>
+            <Link to="/friend-zone" className="font-semibold text-primary hover:underline">Challenge a friend</Link>
           </div>
         </div>
       )}
-    </main>
+    </StudySpace>
   );
 }

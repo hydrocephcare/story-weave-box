@@ -9,7 +9,13 @@ export function NodeIcon({ n, className = "h-4 w-4" }: { n: GNode; className?: s
   return <Icon className={`${className} shrink-0 text-primary`} aria-hidden="true" />;
 }
 
-export function NodeRow({ n, onNavigate }: { n: GNode; onNavigate?: () => void }) {
+export function NodeRow({ n, onNavigate, big }: { n: GNode; onNavigate?: () => void; /** a full line of a page rather than of a small panel */ big?: boolean }) {
+  if (big) return (
+    <Link to={n.href} onClick={onNavigate} className="group flex items-start gap-3 border-b border-border py-3">
+      <NodeIcon n={n} className="mt-0.5 h-4 w-4" />
+      <span className="min-w-0"><span className="block break-words text-[15px] font-semibold leading-snug group-hover:text-primary">{n.title}</span><span className="mt-0.5 block text-[13px] text-muted-foreground">{[n.label, n.year && `Year ${n.year}`, n.where.replace(/^Year \d\s*[:›]\s*/, "")].filter(Boolean).join(" · ")}</span></span>
+    </Link>
+  );
   return (
     <Link to={n.href} onClick={onNavigate} className="group flex items-center gap-2.5 rounded-lg px-2 py-1.5 transition-colors hover:bg-primary/5">
       <NodeIcon n={n} />

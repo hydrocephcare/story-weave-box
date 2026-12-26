@@ -7,18 +7,19 @@ type Crumb = { label: string; to?: string };
 type Tab = { value: number | null; label: string; count?: ReactNode };
 
 /** The dark band that opens Notes, MCQs and Past papers: where you are, what the page is, its search box, and the years along the bottom edge. */
-export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab, tabsLabel = "Year", aside, photo }: {
+export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab, tabsLabel = "Year", aside, photo, links, here }: {
   crumbs?: Crumb[]; title: string; lead?: ReactNode;
   search?: { value: string; onChange: (v: string) => void; placeholder: string; id?: string; inputRef?: RefObject<HTMLInputElement> };
   tabs?: Tab[]; tab?: number | null; onTab?: (v: number | null) => void; tabsLabel?: string;
   aside?: ReactNode; photo?: string;
+  /** neighbouring pages along the bottom edge, in place of tabs */ links?: { to: string; label: string }[]; here?: string;
 }) {
   // on a phone the tabs run off the edge: bring the chosen one into view
-  const strip = useRef<HTMLDivElement>(null);
+  const strip = useRef<any>(null);
   useEffect(() => {
-    const box = strip.current, on = box?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    const box = strip.current as HTMLElement | null, on = box?.querySelector<HTMLElement>('[aria-pressed="true"],[aria-current="page"]');
     if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
-  }, [tab, tabs?.length]);
+  }, [tab, tabs?.length, here]);
   return (
     <header className="relative overflow-hidden bg-[hsl(var(--ink))] text-white">
       {photo && <>
@@ -49,6 +50,10 @@ export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab
           ? <div ref={strip} className="relative -mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} role="group" aria-label={tabsLabel}>
               {tabs.map((t) => <button key={t.label} type="button" aria-pressed={tab === t.value} onClick={() => onTab(t.value)} className={cn("shrink-0 border-b-[3px] px-3.5 pb-2.5 pt-2 text-sm font-semibold transition-colors sm:px-4", tab === t.value ? "border-[hsl(var(--highlight))] text-white" : "border-transparent text-white/70 hover:text-white")}>{t.label}{t.count !== undefined && <span className="ml-1.5 font-normal opacity-70">{t.count}</span>}</button>)}
             </div>
+          : links
+          ? <nav ref={strip} className="relative -mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} aria-label="My study pages">
+              {links.map((l) => <Link key={l.to} to={l.to} aria-current={l.to === here ? "page" : undefined} className={cn("shrink-0 border-b-[3px] px-3.5 pb-2.5 pt-2 text-sm font-semibold transition-colors sm:px-4", l.to === here ? "border-[hsl(var(--highlight))] text-white" : "border-transparent text-white/70 hover:text-white")}>{l.label}</Link>)}
+            </nav>
           : <div className="h-6 sm:h-8" />}
       </div>
     </header>

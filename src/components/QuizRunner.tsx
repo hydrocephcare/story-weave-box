@@ -42,8 +42,8 @@ export default function QuizRunner({ items, track = true, onDone, onScore }: { i
       </div>
       <div className="mb-5 h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct}><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${pct}%` }} /></div>
 
-      <div className="rounded-2xl border border-border bg-card p-4 sm:p-6">
-        {q.category && <p className="text-[11px] font-bold uppercase tracking-wide text-muted-foreground">{q.category}</p>}
+      <div>
+        {q.category && <p className="text-[13px] text-muted-foreground">{q.category.replace(/^Year \d\s*:\s*/, "")}</p>}
         <p className="mt-1 text-[17px] font-semibold leading-snug sm:text-lg">{q.question}</p>
         <ul className="mt-4 space-y-2">
           {q.options.map((o, n) => {

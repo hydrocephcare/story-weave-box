@@ -96,7 +96,7 @@ export function TodayClasses({ year, wide = false }: { year: number; wide?: bool
             })}
           </ul>
           {wide && !showAll && found.rows.reduce((n, r) => n + r.entries.length, 0) > 6 && <button type="button" onClick={() => setShowAll(true)} className="mt-2 text-[13px] font-bold text-primary hover:underline">Show all {found.rows.reduce((n, r) => n + r.entries.length, 0)} sessions</button>}
-          {!wide && found.rows.reduce((n, r) => n + r.entries.length, 0) > 3 && <p className="mt-1 text-xs text-muted-foreground">+{found.rows.reduce((n, r) => n + r.entries.length, 0) - 3} more — open the full timetable.</p>}
+          {!wide && found.rows.reduce((n, r) => n + r.entries.length, 0) > 3 && <p className="mt-1 text-xs text-muted-foreground">+{found.rows.reduce((n, r) => n + r.entries.length, 0) - 3} more in the full timetable.</p>}
         </div>
       )}
       <Link to={`/timetable/year-${year}`} className="mt-2 inline-flex items-center gap-1 text-[13px] font-bold text-primary hover:underline"><CalendarDays className="h-3 w-3" /> Full Year {year} timetable</Link>

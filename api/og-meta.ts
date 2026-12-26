@@ -687,11 +687,10 @@ async function resolveCanonicalDetailPath(section: string, param: string): Promi
       return mcq ? `/mcqs/${cleanPublicSlug(mcq.slug, mcq.title, "quiz")}` : "/mcqs";
     }
     if (section === "papers") {
-    const rows = (await sbFetch("full_papers", "select=id,title,slug,category,exam_year&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
-    const links = rows.map((row: Record<string, string>) => link(`/papers/${cleanPublicSlug(row.slug, row.title, "paper")}`, row.title, [row.category, row.exam_year].filter(Boolean).join(" · ")));
-    return links.length ? `<section><h2>Complete examination papers</h2><ul>${links.join("\n")}</ul></section>` : "";
-  }
-  if (section === "flashcards") {
+      const paper = await fetchFullPaperBySlug(param);
+      return paper ? `/papers/${cleanPublicSlug(paper.slug, paper.title, "paper")}` : "/papers";
+    }
+    if (section === "flashcards") {
       const set = await fetchFlashcardSetBySlugOrId(param);
       return set ? `/flashcards/${cleanPublicSlug(set.slug, set.title, "flashcards")}` : "/flashcards";
     }
@@ -725,6 +724,11 @@ async function buildLiveIndexLinks(section: string, year?: string): Promise<stri
     const rows = (await sbFetch("flashcard_sets", "select=id,title,slug,category&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
     const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/flashcards/${cleanPublicSlug(row.slug, row.title, "flashcards")}`, row.title, row.category));
     return links.length ? `<section><h2>Live flashcards</h2><ul>${links.join("\n")}</ul></section>` : "";
+  }
+  if (section === "papers") {
+    const rows = (await sbFetch("full_papers", "select=id,title,slug,category,exam_year&published=eq.true&deleted_at=is.null&order=updated_at.desc&limit=1000")) || [];
+    const links = rows.filter(filterYear).map((row: Record<string, string>) => link(`/papers/${cleanPublicSlug(row.slug, row.title, "paper")}`, row.title, [row.category, row.exam_year].filter(Boolean).join(" · ")));
+    return links.length ? `<section><h2>Complete examination papers</h2><ul>${links.join("\n")}</ul></section>` : "";
   }
   if (section === "stories") {
     const rows = (await sbFetch("stories", "select=id,title,slug,category,published,deleted_at,password_protected,scheduled_at&published=eq.true&deleted_at=is.null&order=created_at.desc&limit=1000")) || [];

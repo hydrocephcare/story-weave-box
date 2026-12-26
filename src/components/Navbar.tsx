@@ -73,10 +73,10 @@ function buildMenu(isAdmin: boolean, years: readonly number[] = YEAR_OPTIONS, tr
       { to: "/clinical", label: "Clinical", icon: Stethoscope, children: [{ to: "/clinical", label: "Cases" }, { to: "/clinical?tab=round", label: "Ward round" }, { to: "/clinical/osce", label: "OSCE circuit" }] },
     ] },
     { label: "My study", items: [
-      { to: "/dashboard", label: "My day", icon: LayoutDashboard },
-      { to: "/performance", label: "My progress", icon: TrendingUp, children: [{ to: "/performance", label: "Performance" }, { to: "/mistakes", label: "My mistakes" }] },
-      { to: "/my-revision", label: "Revision", icon: Target, children: [{ to: "/my-revision", label: "My revision" }, { to: "/must-knows", label: "Must-knows" }, { to: "/study-map", label: "Study map" }] },
-      { to: "/revision-pack", label: "Revision Pack · Premium", icon: BookMarked },
+      { to: "/dashboard", label: "My study", icon: LayoutDashboard, children: [{ to: "/dashboard", label: "Overview" }, { to: "/revise", label: "Due today" }, { to: "/revision-planner", label: "Exam plan" }] },
+      { to: "/performance", label: "My progress", icon: TrendingUp, children: [{ to: "/performance", label: "Scores" }, { to: "/mistakes", label: "Mistakes" }, { to: "/smart-practice", label: "Practice" }] },
+      { to: "/study-map", label: "Body systems", icon: Target, children: [{ to: "/study-map", label: "Study by system" }, { to: "/must-knows", label: "Must-knows" }] },
+      { to: "/revision-pack", label: "Revision pack", icon: BookMarked },
     ] },
   ];
   const more: Leaf[] = [

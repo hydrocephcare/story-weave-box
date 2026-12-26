@@ -206,7 +206,7 @@ export default function RevisionPack() {
         lead="Pick a unit, tick off its topics as you revise, and open its notes, MCQs and papers from one page."
         search={{ value: query, onChange: setQuery, placeholder: "Search a unit or topic" }}
         tabs={[{ value: null, label: "All years" }, ...(years.length ? years.map((y) => y.year_number) : [1, 2, 3, 4, 5, 6]).map((y) => ({ value: y, label: `Year ${y}` }))]} tab={year === "all" ? null : year} onTab={(y) => { setYear(y ?? "all"); setSemester("all"); }}
-        aside={<div className="flex flex-wrap gap-2"><Link to="/revision-planner" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Study planner</Link><Link to="/my-revision" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">My revision</Link></div>}
+        aside={<div className="flex flex-wrap gap-2"><Link to="/revision-planner" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Study planner</Link><Link to="/dashboard" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">My revision</Link></div>}
       />
       <div className="mx-auto max-w-6xl space-y-12 px-5 py-6 sm:py-8">
         <div className="grid gap-3 sm:grid-cols-[1fr_16rem]">

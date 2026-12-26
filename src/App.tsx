@@ -107,7 +107,6 @@ const AdminPaperFixes = lazy(() => import("./pages/AdminPaperFixes"));
 const AdminActivity = lazy(() => import("./pages/AdminActivity"));
 const YearTimetable = lazy(() => import("./pages/YearTimetable"));
 const UnitPage = lazy(() => import("./pages/UnitPage"));
-const MyRevision = lazy(() => import("./pages/MyRevision"));
 const MyPerformance = lazy(() => import("./pages/MyPerformance"));
 const MyMistakes = lazy(() => import("./pages/MyMistakes"));
 const SmartPractice = lazy(() => import("./pages/SmartPractice"));
@@ -117,7 +116,6 @@ const GamesLanding = lazy(() => import("./pages/GamesLanding"));
 const ZoneRoom = lazy(() => import("./pages/ZoneRoom"));
 const RevisionPlanner = lazy(() => import("./pages/RevisionPlanner"));
 const RevisionPack = lazy(() => import("./pages/RevisionPack"));
-const RevisionIndex = lazy(() => import("./pages/RevisionIndex"));
 const SmartRevision = lazy(() => import("./pages/SmartRevision"));
 const Dashboard = lazy(() => import("./pages/Dashboard"));
 const StudyMap = lazy(() => import("./pages/StudyMap"));
@@ -267,7 +265,7 @@ const AnimatedRoutes = () => {
             <Route path="/course-outlines/:dept" element={<RailLayout><CourseOutlines /></RailLayout>} />
             <Route path="/year/:yearNumber" element={<RailLayout><YearHub /></RailLayout>} />
             <Route path="/year/:yearNumber/unit/:unitSlug" element={<UnitPage />} />
-            <Route path="/my-revision" element={<SignedInRoute><MyRevision /></SignedInRoute>} />
+            <Route path="/my-revision" element={<Navigate to="/dashboard" replace />} />
             <Route path="/performance" element={<SignedInRoute><MyPerformance /></SignedInRoute>} />
             <Route path="/mistakes" element={<SignedInRoute><MyMistakes /></SignedInRoute>} />
             <Route path="/smart-practice" element={<SignedInRoute><SmartPractice /></SignedInRoute>} />
@@ -278,14 +276,14 @@ const AnimatedRoutes = () => {
             <Route path="/challenge/:id" element={<SignedInRoute><Challenge /></SignedInRoute>} />
             <Route path="/revision-pack" element={<RevisionPack />} />
             <Route path="/revision-planner" element={<SignedInRoute><RevisionPlanner /></SignedInRoute>} />
-            <Route path="/supplementary-revision" element={<Navigate to="/revision-index" replace />} />
-            <Route path="/revision-index" element={<SignedInRoute><RevisionIndex /></SignedInRoute>} />
+            <Route path="/supplementary-revision" element={<Navigate to="/revision-planner" replace />} />
+            <Route path="/revision-index" element={<Navigate to="/revision-planner" replace />} />
             <Route path="/imed" element={<RailLayout><Imed /></RailLayout>} />
             <Route path="/year-4/semester-one-exam-hub" element={<RailLayout><SemesterOneExamHub /></RailLayout>} />
-            <Route path="/my-week" element={<SignedInRoute><RailLayout><MyWeek /></RailLayout></SignedInRoute>} />
-            <Route path="/revise" element={<SignedInRoute><RailLayout><SmartRevision /></RailLayout></SignedInRoute>} />
+            <Route path="/my-week" element={<SignedInRoute><MyWeek /></SignedInRoute>} />
+            <Route path="/revise" element={<SignedInRoute><SmartRevision /></SignedInRoute>} />
             <Route path="/dashboard" element={<SignedInRoute><Dashboard /></SignedInRoute>} />
-            <Route path="/study-map" element={<SignedInRoute><RailLayout><StudyMap /></RailLayout></SignedInRoute>} />
+            <Route path="/study-map" element={<SignedInRoute><StudyMap /></SignedInRoute>} />
             <Route element={<SignedInRoute><ClinicalGate /></SignedInRoute>}>
             <Route path="/clinical" element={<ClinicalHub />} />
             <Route path="/clinical/case/:id" element={<ClinicalCase />} />
@@ -336,7 +334,7 @@ const AnimatedRoutes = () => {
             <Route path="/books" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
             <Route path="/books/:shelf" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
             <Route path="/books/:shelf/:subject" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
-            <Route path="/study-map/:system" element={<SignedInRoute><RailLayout><StudyMap /></RailLayout></SignedInRoute>} />
+            <Route path="/study-map/:system" element={<SignedInRoute><StudyMap /></SignedInRoute>} />
             <Route path="/search" element={<SignedInRoute><RailLayout><GlobalSearch /></RailLayout></SignedInRoute>} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />

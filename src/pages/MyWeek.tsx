@@ -1,8 +1,8 @@
 import { supabase } from "@/integrations/supabase/client";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
-import { Loader2, Sparkles } from "lucide-react";
+import { Loader2 } from "lucide-react";
+import StudySpace, { Nothing } from "@/components/StudySpace";
 import { useAiStore } from "@/lib/ompathAiStore";
 import { useAuth } from "@/hooks/useAuth";
 import { Answer } from "@/components/ai/AnswerText";
@@ -122,75 +122,73 @@ export default function MyWeek() {
   const breakdown = saved ? (["asked", "read"] as const).map((p) => { const idx = saved.mcqs.map((m, i) => ({ m, i })).filter((x) => (x.m.part ?? "asked") === p); return { label: p === "read" ? "Notes you read" : "What you asked", n: idx.length, ok: idx.filter((x) => picked[x.i] === x.m.answer).length }; }).filter((x) => x.n > 0) : [];
   const done = saved ? Object.keys(picked).length === saved.mcqs.length : false;
 
+  const enough = topics.length + reads.length >= MIN_QUESTIONS;
   return (
-    <main className="mx-auto max-w-2xl px-5 py-10">
-      <Helmet><title>My week — Ompath Study</title><meta name="robots" content="noindex" /></Helmet>
-      <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Your week</p>
-      <h1 className="mt-1 font-serif text-4xl font-bold">What you studied, tested</h1>
-
-      <StudyTimeCard />
-
-      {due.length > 0 && (
-        <section className="mt-6 rounded-xl border border-amber-500/40 bg-amber-500/5 p-4" aria-label="Revise today">
-          <h2 className="font-serif text-xl font-bold">Revise today</h2>
-          <p className="text-sm text-muted-foreground">Questions you missed, coming back on a schedule (1, 3, 7 and 14 days) until you know them.</p>
-          <ul className="mt-3 space-y-3">
-            {due.slice(0, 5).map((w) => (
-              <li key={w.q} className="rounded-lg bg-background p-3">
-                <p className="font-semibold">{w.q}</p>
-                <div className="mt-2 flex flex-wrap gap-2 text-sm">
-                  <button type="button" onClick={() => openAI(`Explain simply: ${w.q}`)} className="rounded-full border border-primary/40 px-3 py-1 font-bold text-primary">Explain it to me</button>
-                  <button type="button" onClick={() => { review(user?.id, w.q, true); setTick((n) => n + 1); }} className="rounded-full bg-emerald-600 px-3 py-1 font-bold text-white">I know it now</button>
-                  <button type="button" onClick={() => { review(user?.id, w.q, false); setTick((n) => n + 1); }} className="rounded-full border border-border px-3 py-1 font-semibold">Still unsure</button>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {topics.length + reads.length < MIN_QUESTIONS && !saved ? (
-        <div className="mt-6">
-          <p className="text-[17px] text-muted-foreground">Ask Ompath AI a few questions, or read a few notes for a couple of minutes each, and an assessment on exactly those will appear here. So far this week: <b>{topics.length}</b> asked, <b>{reads.length}</b> read.</p>
-          <Link to="/search" className="mt-4 inline-block font-bold text-primary hover:underline">Search a topic →</Link>
-        </div>
-      ) : (
-        <>
-          <p className="mt-3 text-[17px] text-muted-foreground">Made from what you asked Ompath AI and the notes you read for more than a couple of minutes, in the last seven days. Only you see this.</p>
-          <ul className="mt-3 flex flex-wrap gap-2">{(saved?.topics ?? topics).slice(0, 12).map((t) => <li key={t} className="rounded-full border border-border px-3 py-1 text-sm">{t}</li>)}</ul>
-          {!saved && <button type="button" disabled={busy} onClick={() => void make()} className="mt-6 inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 font-bold text-primary-foreground disabled:opacity-60">{busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />} Make my assessment</button>}
-          {err && <p className="mt-3 text-sm text-destructive" role="status">{err}</p>}
-          {saved && (
-            <div className="mt-8 space-y-6">
-              {saved.mcqs.map((m, i) => (
-                <section key={i} className="rounded-xl border border-border p-4" aria-label={`Question ${i + 1}`}>
-                  {(i === 0 || (m.part ?? "asked") !== (saved.mcqs[i - 1].part ?? "asked")) && <p className="mb-2 text-xs font-bold uppercase tracking-[0.14em] text-primary">{(m.part ?? "asked") === "read" ? "From notes you read" : "From what you asked"}</p>}
-                  <p className="font-semibold">{i + 1}. {m.q}</p>
-                  <div className="mt-2 space-y-1.5">
-                    {m.options.map((o, k) => {
-                      const has = picked[i] !== undefined; const right = k === m.answer; const mine = picked[i] === k;
-                      return <button key={k} type="button" disabled={has} onClick={() => { setPicked((p) => ({ ...p, [i]: k })); if (k !== m.answer) { addWeak(user?.id, { q: m.q, why: m.why, part: m.part }); setTick((n) => n + 1); } }} className={`flex w-full gap-2 rounded-lg border px-3 py-2 text-left text-[15px] ${has && right ? "border-emerald-500 bg-emerald-500/10" : has && mine ? "border-destructive bg-destructive/10" : "border-border hover:border-primary/60"}`}><b>{"ABCDE"[k]}</b><span>{o}</span></button>;
-                    })}
-                  </div>
-                  {picked[i] !== undefined && m.why && <p className="mt-2 text-sm text-muted-foreground">{m.why}</p>}
-                </section>
-              ))}
-              {done && <p className="rounded-xl bg-primary/10 p-4 text-lg font-bold text-primary" role="status">You scored {score} out of {saved.mcqs.length}.{breakdown.length > 1 && <span className="mt-1 block text-sm font-semibold text-foreground/80">{breakdown.map((x) => `${x.label}: ${x.ok}/${x.n}`).join(" · ")}</span>}</p>}
-              {saved.essays.length > 0 && <section aria-label="Short answer questions"><h2 className="font-serif text-2xl font-bold">Short answer</h2><div className="mt-2"><Answer text={saved.essays.map((e, i) => `${i + 1}. ${e}`).join("\n")} /></div><p className="mt-2 text-sm text-muted-foreground">Write your answer on paper, then ask Ompath AI to mark it.</p></section>}
-              <p className="text-sm text-muted-foreground">A new assessment is made each week, from that week's questions.</p>
-            </div>
+    <StudySpace here="/my-week" title="Weekly test" lead="A short test made from what you asked Ompath AI and the notes you read in the last seven days. Only you see it.">
+      <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div className="min-w-0">
+          {due.length > 0 && (
+            <section className="mb-10" aria-label="Revise today">
+              <h2 className="font-serif text-2xl font-bold">Revise today</h2>
+              <p className="mt-1 text-[15px] text-muted-foreground">Questions you missed come back after 1, 3, 7 and 14 days until you know them.</p>
+              <ul className="mt-1">
+                {due.slice(0, 5).map((w) => (
+                  <li key={w.q} className="border-b border-border py-4">
+                    <p className="text-[15px] font-semibold leading-snug">{w.q}</p>
+                    <div className="mt-2.5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+                      <button type="button" onClick={() => { review(user?.id, w.q, true); setTick((n) => n + 1); }} className="rounded-lg bg-primary px-4 py-2 font-semibold text-primary-foreground hover:opacity-90">I know it now</button>
+                      <button type="button" onClick={() => { review(user?.id, w.q, false); setTick((n) => n + 1); }} className="rounded-lg border border-border px-4 py-2 font-semibold hover:border-primary">Still unsure</button>
+                      <button type="button" onClick={() => openAI(`Explain simply: ${w.q}`)} className="font-semibold text-primary hover:underline">Explain it to me</button>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
-        </>
-      )}
-      <section className="mt-12 border-t border-border pt-6" aria-label="What Ompath AI knows about you">
-        <h2 className="font-serif text-xl font-bold">What Ompath AI remembers about you</h2>
-        <p className="text-sm text-muted-foreground">This is all of it. It stays on this device and your account, and it is how answers are matched to you.</p>
-        <dl className="mt-3 space-y-2 text-sm">
-          <div><dt className="font-bold">Asked this week</dt><dd className="text-muted-foreground">{topics.length ? topics.slice(0, 8).join(" · ") : "Nothing yet."}</dd></div>
-          <div><dt className="font-bold">Read properly this week</dt><dd className="text-muted-foreground">{reads.length ? reads.slice(0, 8).join(" · ") : "Nothing yet."}</dd></div>
-          <div><dt className="font-bold">Missed, being revised</dt><dd className="text-muted-foreground">{weakAll.length ? weakAll.slice(0, 6).map((w) => w.q).join(" · ") : "Nothing."}</dd></div>
-        </dl>
-        <button type="button" onClick={forget} className="mt-3 rounded-full border border-border px-4 py-1.5 text-sm font-semibold text-muted-foreground hover:text-destructive">Forget all of this</button>
-      </section>
-    </main>
+
+          {!enough && !saved && <Nothing title="Not enough to test yet" to="/blog" action="Read a note">Ask Ompath AI a few questions, or read a few notes for a couple of minutes each, and a test on exactly those appears here. This week: {topics.length} asked, {reads.length} read.</Nothing>}
+
+          {enough && !saved && <section>
+            <h2 className="font-serif text-2xl font-bold">Your test is ready to make</h2>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">It will cover: {[...topics, ...reads].slice(0, 12).join(", ")}.</p>
+            <button type="button" disabled={busy} onClick={() => void make()} className="mt-5 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90 disabled:opacity-60">{busy && <Loader2 className="h-4 w-4 animate-spin" />}{busy ? "Writing your questions" : "Make my test"}</button>
+          </section>}
+          {err && <p className="mt-3 text-sm text-destructive" role="status">{err}</p>}
+
+          {saved && <>
+            {saved.mcqs.map((m, i) => (
+              <section key={i} className="border-b border-border py-6 first:pt-0" aria-label={`Question ${i + 1}`}>
+                {(i === 0 || (m.part ?? "asked") !== (saved.mcqs[i - 1].part ?? "asked")) && <h2 className="mb-4 font-serif text-2xl font-bold">{(m.part ?? "asked") === "read" ? "From notes you read" : "From what you asked"}</h2>}
+                <p className="text-[17px] font-semibold leading-snug">{i + 1}. {m.q}</p>
+                <div className="mt-3 space-y-2">
+                  {m.options.map((o, k) => {
+                    const has = picked[i] !== undefined; const right = k === m.answer; const mine = picked[i] === k;
+                    return <button key={k} type="button" disabled={has} onClick={() => { setPicked((p) => ({ ...p, [i]: k })); if (k !== m.answer) { addWeak(user?.id, { q: m.q, why: m.why, part: m.part }); setTick((n) => n + 1); } }} className={`flex w-full gap-3 rounded-xl border px-3.5 py-3 text-left text-[15px] leading-snug ${has && right ? "border-emerald-500/60 bg-emerald-500/10" : has && mine ? "border-rose-500/60 bg-rose-500/10" : "border-border enabled:hover:border-primary/60"}`}><b>{"ABCDE"[k]}</b><span>{o}</span></button>;
+                  })}
+                </div>
+                {picked[i] !== undefined && m.why && <p className="mt-3 text-[15px] leading-relaxed text-muted-foreground"><strong className="text-foreground">Why:</strong> {m.why}</p>}
+              </section>
+            ))}
+            {done && <p className="mt-6 font-serif text-2xl font-bold" role="status">You scored {score} out of {saved.mcqs.length}.{breakdown.length > 1 && <span className="mt-1 block font-sans text-[15px] font-normal text-muted-foreground">{breakdown.map((x) => `${x.label}: ${x.ok} of ${x.n}`).join(". ")}.</span>}</p>}
+            {saved.essays.length > 0 && <section className="mt-8" aria-label="Short answer questions"><h2 className="font-serif text-2xl font-bold">Short answer</h2><div className="mt-2"><Answer text={saved.essays.map((e, i) => `${i + 1}. ${e}`).join("\n")} /></div><p className="mt-2 text-sm text-muted-foreground">Write your answer on paper, then ask Ompath AI to mark it.</p></section>}
+            <p className="mt-6 text-sm text-muted-foreground">You get a new test each week.</p>
+          </>}
+        </div>
+
+        <aside className="space-y-8 max-lg:border-t max-lg:border-border max-lg:pt-8">
+          <StudyTimeCard />
+          <section aria-label="What Ompath AI knows about you">
+            <h2 className="font-serif text-2xl font-bold">What is remembered</h2>
+            <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">This is all of it. It is used to match answers to you.</p>
+            <dl className="mt-3 space-y-3 text-sm">
+              {([["Asked this week", topics.slice(0, 8)], ["Read this week", reads.slice(0, 8)], ["Missed, being revised", weakAll.slice(0, 6).map((w) => w.q)]] as [string, string[]][]).map(([label, list]) => (
+                <div key={label}><dt className="font-semibold">{label}</dt>{list.length ? list.map((x) => <dd key={x} className="mt-0.5 leading-snug text-muted-foreground">{x}</dd>) : <dd className="text-muted-foreground">Nothing yet</dd>}</div>
+              ))}
+            </dl>
+            {topics.length + reads.length + weakAll.length > 0 && <button type="button" onClick={forget} className="mt-4 text-sm font-semibold text-muted-foreground hover:text-destructive hover:underline">Forget all of this</button>}
+          </section>
+        </aside>
+      </div>
+    </StudySpace>
   );
 }
