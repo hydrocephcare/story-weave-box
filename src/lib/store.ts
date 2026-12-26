@@ -8,6 +8,7 @@ import { balanceBank, correctIndex as mcqCorrectIndex } from "../../supabase/fun
 import { mergeVisualSourceImages } from "@/lib/legacy-content";
 import { dedupeResourceSummaries, hasEssayContent, isPublicMcqSet, isPublicStudyTitle } from "@/lib/content-policy";
 import { withTimeout } from "@/lib/withTimeout";
+import { prepareNote } from "@/lib/noteClean";
 
 export interface Article {
   id: string;
@@ -958,6 +959,14 @@ export function truncateOnWordBoundary(text: string, maxLength: number): string 
 }
 
 export async function saveArticle(article: Omit<Article, "id"> & { id?: string }): Promise<Article> {
+  // Nothing messy or empty goes live. The text is cleaned first; what still fails is kept as a draft when it is new, and refused with the reason when it already exists.
+  if (article.published) {
+    const about = { title: article.title, kind: String((article as { content_kind?: string | null }).content_kind || (article as { content_type?: string | null }).content_type || ""), existing: Boolean(article.id) };
+    const ready = prepareNote(article.content || "", about);
+    if (ready.reasons.length && article.id) throw new Error(`Not published: ${ready.reasons.join(", ")}.`);
+    article = { ...article, content: ready.content, ...(ready.reasons.length ? { published: false, is_raw: true } : {}) };
+    if (ready.reasons.length) console.warn(`[publish gate] kept as a draft: ${ready.reasons.join(", ")}`);
+  }
   const normalizedSlug = (article.slug || slugifyTitle(article.title)).trim();
   const cat = article.category ? article.category.replace(/^Year\s*\d+:\s*/i, "").trim() : "";
   const normalizedMetaTitle = (article.meta_title?.trim() || article.title || "Study Notes").slice(0, 60);

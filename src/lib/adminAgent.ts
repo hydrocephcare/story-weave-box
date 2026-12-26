@@ -6,6 +6,7 @@ import {
 import type { ContestStage } from "@/lib/contest";
 import type { PosterSpec } from "@/lib/statusPoster";
 import { loadCategories, removeItem } from "@/lib/adminWriter";
+import { prepareNote } from "@/lib/noteClean";
 
 export interface AgentAction { tool: "create_contest" | "delete_contest" | "set_stage" | "go_to" | "set_autopilot_mode" | "run_autopilot" | "seo_scan" | "seo_fix" | "site_stats" | "contest_report" | "publish_note" | "make_mcqs" | "remove_item" | "create_flashcards" | "write_article" | "find_content" | "clean_notifications" | "notification_report" | "send_notification" | "remember" | "forget" | "site_health" | "update_post" | "publish_post" | "restore_post" | "briefing" | "import_mcqs" | "generate_exam" | "check_questions" | "pending_summary" | "approve_paper_fixes" | "approve_drafts" | "job_control" | "set_subscriptions" | "billing_report" | "set_prices" | "grant_access" | "revoke_access" | "set_paywall" | "merge_posts" | "send_to_raw" | "delete_post" | "move_posts" | "set_published" | "prepare_curriculum_plan" | "manage_curriculum_plans"; args: Record<string, any> }
 export interface AgentContext { memory?: string[]; autorun?: boolean; categories?: string[]; page?: string; problems?: { at: string; what: string }[]; now: string; universities: { slug: string; name: string }[]; exams: string[]; contests: { slug: string; title: string; stage: string }[] }
@@ -170,6 +171,8 @@ export async function runAction(action: AgentAction, w: AgentWorld): Promise<Act
     let ok = 0; const failed: string[] = [];
     for (const d of data || []) {
       try {
+        const held = prepareNote(d.content, { title: d.title }).reasons;
+        if (held.length) throw new Error(`held back: ${held.join(", ")}`);
         const art = await saveArticle({ title: d.title, content: d.content, created_at: new Date().toISOString(), published: true, original_notes: "", category: `Year ${d.year ?? 4}: ${d.title}` } as any);
         await db.from("ai_drafts").update({ status: "approved", article_id: art.id, decided_at: new Date().toISOString() }).eq("id", d.id);
         ok++;
@@ -273,6 +276,8 @@ export async function runAction(action: AgentAction, w: AgentWorld): Promise<Act
       const strip = (c: string) => String(c || "").replace(/^## [^\n]*part \d+ of \d+\s*\n+/im, "").replace(/\n*\*\*Next: part \d+ of \d+\*\*[^\n]*\s*$/im, "").trim();
       const merged = rows.map((r: any) => strip(r.content)).join("\n\n").replace(/\n{3,}/g, "\n\n");
       const title = String(a.title).trim().slice(0, 120);
+      const held = prepareNote(merged, { title, existing: true }).reasons;
+      if (held.length) throw new Error(`The merged note cannot go live yet: ${held.join(", ")}.`);
       const slug = title.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9\s-]/g, "").trim().replace(/\s+/g, "-").replace(/-+/g, "-").slice(0, 90);
       const first = rows[0];
       const category = String(a.category || "").trim() || first.category;

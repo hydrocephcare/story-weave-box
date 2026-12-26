@@ -692,6 +692,7 @@ const NOTICE = /\bnotice to\b|\b(?:exam(?:ination)?s?|class|teaching|lecture|war
 
 /**
  * Why a text must not be published at all, as short reasons; an empty list means it may go on to the layout check (noteFaults).
+ * Pass existing: true for a page that is already stored: a raw file dump is refused only when it is new, because the page now shows the old ones cleaned.
  * This is the one gate for every way in: uploads, Drive files, generated posts, repairs and the admin tools.
  */
 export function refuseNote(content, about = {}) {
@@ -699,7 +700,7 @@ export function refuseNote(content, about = {}) {
   const text = (/<\/(?:p|h[1-6]|table|li)>/i.test(src) ? src.replace(/<[^>]+>/g, " ") : cleanNote(src, about))
     .replace(/!\[[^\]]*\]\([^)]*\)|https?:\/\/\S+/g, " ");
   const real = (text.match(/[A-Za-z][A-Za-z'’-]+/g) ?? []).length;
-  if (DUMP_MARK.test(src) || (src.match(/^#{1,4}\s*slide\s+\d+\s*$/gim) ?? []).length >= 3) reasons.push("raw file dump");
+  if (!about.existing && (DUMP_MARK.test(src) || (src.match(/^#{1,4}\s*slide\s+\d+\s*$/gim) ?? []).length >= 3)) reasons.push("raw file dump");
   if (MOODLE.test(src)) reasons.push("copied from an online quiz page");
   if (AI_REPLY.test(title) || AI_REPLY.test(src.slice(0, 600))) reasons.push("a reply from an AI, not a note");
   if (NOTICE.test(title) || NOTICE.test(src.trim().split("\n")[0].slice(0, 90))) reasons.push("a notice or timetable");
@@ -709,3 +710,20 @@ export function refuseNote(content, about = {}) {
   if (real < 350) reasons.push("under 350 real words");
   return reasons;
 }
+
+/** Text ready to store, and every reason it may not go live. Used wherever a note is created or published. */
+export function prepareNote(content, about = {}) {
+  return { content: cleanNote(content, about), reasons: [...new Set([...refuseNote(content, about), ...noteFaults(content, about)])] };
+}
+
+/** The layout every writer is asked for, so new notes arrive clean. */
+export const LAYOUT_RULES = [
+  "LAYOUT (follow exactly):",
+  "- Open with a short introduction of two or three plain sentences that say what the topic is and why it matters. No title line.",
+  "- Use \"## \" headings of two to seven words in sentence case, and \"### \" only inside a long section. A heading is never a full sentence, never in capitals and never empty.",
+  "- Write short paragraphs of at most four sentences. Use \"- \" lists for real lists only, one idea to a line; never one bullet holding a whole paragraph.",
+  "- Use a Markdown table, one row to a line, only to compare things.",
+  "- Write joined words out: \"and\" or \"or\" instead of a slash, and a sentence instead of a chain of brackets. Units such as mg/kg and ratios keep their slash.",
+  "- Never print slide or page numbers, lecturer or team names, file names, collection names, \"Year 4 · Subject\" lines, emoji, LaTeX code or HTML.",
+  "- Return the note only: no greeting and no comment about the task.",
+].join("\n");

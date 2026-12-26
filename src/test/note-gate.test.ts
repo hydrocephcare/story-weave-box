@@ -20,6 +20,11 @@ describe("refuseNote: what may never be published", () => {
     ["a list of answer letters", Array.from({ length: 40 }, (_, i) => `${i + 1}. ${"ABCDE"[i % 5]}`).join("\n"), "PAT answers"],
     ["under 350 real words", `## Malaria\n\n${sentence.repeat(3)}`, "Malaria"],
   ])("refuses: %s", (reason, text, title) => expect(refuseNote(text, { title })).toContain(reason));
+  it("refuses a raw dump only when it is new", () => {
+    const dump = `*Collection: 4TH YEAR ALL NOTES / PAEDS*\n\n${good}`;
+    expect(refuseNote(dump, { title: "Meningitis" })).toEqual(["raw file dump"]);
+    expect(refuseNote(dump, { title: "Meningitis", existing: true })).toEqual([]);
+  });
   it("does not mistake medicine for a notice or an AI reply", () => {
     expect(refuseNote(`${good}\n\nPlease provide the patient with written advice on the vaccination schedule.`, { title: "Immunisation schedule" })).toEqual([]);
   });

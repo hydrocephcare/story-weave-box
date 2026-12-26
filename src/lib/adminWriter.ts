@@ -146,7 +146,7 @@ export async function publishDraft(d: Draft, publish: boolean, destinations?: st
       meta_title: d.meta_title, meta_description: d.meta_description, tags: d.tags,
     } as any);
     const href = buildBlogPath(saved);
-    return { id: saved.id, href, url: SITE + href, thumb: thumbFor(d.title, "Notes", d.year, d.category.replace(/^Year\s*\d+:\s*/i, "")), title: d.title, table: "articles", published: publish };
+    return { id: saved.id, href, url: SITE + href, thumb: thumbFor(d.title, "Notes", d.year, d.category.replace(/^Year\s*\d+:\s*/i, "")), title: d.title, table: "articles", published: Boolean(saved.published) };
   }
   if (d.type === "cards") {
     const saved = await saveFlashcardSet({ title: d.title, cards: d.cards, published: publish, original_notes: "", category: d.category || "", is_raw: false, ...publicationUnit } as any);

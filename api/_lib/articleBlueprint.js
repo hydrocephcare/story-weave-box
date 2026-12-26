@@ -1,3 +1,4 @@
+import { LAYOUT_RULES } from "../../src/lib/noteClean.js";
 const DISEASE_TERMS = /\b(disease|disorder|syndrome|cancer|carcinoma|malignancy|infection|failure|ulcer|pneumonia|hepatitis|nephritis|stroke|diabetes|asthma|tuberculosis|pre-?eclampsia|eclampsia|sepsis|shock|PUD|COPD|CKD|AKI|CHF|ACS|MI|TB|HIV)\b/i;
 const FOCUSED_TERMS = /\b(score|scale|sign|symptom|tenderness|rigidity|guarding|reflex|test|criteria|grading|staging|index|formula|range|maneuver|manoeuvre|single procedure|single investigation|interpretation|comparison)\b/i;
 
@@ -166,8 +167,9 @@ export function getArticleBlueprint(title, category = "") {
   };
 }
 
-export function formatArticleBlueprint(blueprint) {
+export function formatArticleBlueprint(blueprint, { layout = false } = {}) {
   return [
+    ...(layout ? [LAYOUT_RULES] : []),
     "Primary subject: " + blueprint.domain + ". Scope: " + blueprint.scope + ".",
     "Minimum quality gate: " + blueprint.minimumWords + " meaningful words, " + blueprint.minimumSections + " substantive numbered sections and " + blueprint.minimumQuestions + " answered exam questions.",
     "Cover the relevant areas: " + blueprint.requiredAreas.join("; ") + ".",
