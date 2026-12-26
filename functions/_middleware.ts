@@ -60,7 +60,17 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // inside Cloudflare Pages Functions, with no external deployment rewrites.
   if (host !== "stories.ompathstudy.com") {
     // Serve full build-time HTML directly to crawlers on routes that are already prerendered.
-    if (!bot || url.searchParams.has("write") || isPrerenderedStaticPath(path) || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?|html)$/i.test(path) || path.startsWith("/google")) return context.next();
+    // A page under a prerendered root only counts as prerendered if a built file really exists for it: new topics and papers
+    // are created after the build, and the app shell that answers for them names the home page as its canonical.
+    if (bot && !url.searchParams.has("write") && isPrerenderedStaticPath(path) && path.replace(/\/+$/, "") !== "" && !/^\/(library|notes|topics|course-outlines|timetable|papers|dental)\/?$/.test(path)) {
+      const built = await context.next();
+      const html = built.status === 200 && /text\/html/i.test(built.headers.get("content-type") || "") ? await built.text() : "";
+      const own = new URL(path.replace(/\/+$/, ""), request.url).toString();
+      if (!html || html.includes(`rel="canonical" href="${own}"`)) {
+        return html ? new Response(html, { status: built.status, statusText: built.statusText, headers: built.headers }) : built;
+      }
+      // not built: fall through to the database-backed crawler page below
+    } else if (!bot || url.searchParams.has("write") || isPrerenderedStaticPath(path) || path.startsWith("/api/") || path.startsWith("/assets/") || /\.(xml|txt|json|js|css|png|jpe?g|webp|svg|ico|woff2?|html)$/i.test(path) || path.startsWith("/google")) return context.next();
     const target = new URL("/api/og-meta", request.url);
     target.searchParams.set("path", path + url.search);
     const rendered = await mainOgMeta(new Request(target, request));
