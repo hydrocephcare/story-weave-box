@@ -3,6 +3,7 @@ import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
 import { ArrowLeft, Loader2, FileText, BookOpen, CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
+import { siteRows } from "@/lib/site-data";
 import { getArticleById, getCategoryDisplayName, buildBlogPath } from "@/lib/store";
 import { SITE_URL, updateMetaTags } from "@/lib/seo";
 import PaperBody from "@/components/PaperBody";
@@ -153,10 +154,14 @@ export default function EssayStudy() {
   const navigate = useNavigate();
   const [essay, setEssay] = useState<Essay | null>(null);
   const [loading, setLoading] = useState(true);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [retryKey, setRetryKey] = useState(0);
   const [linkedArticlePath, setLinkedArticlePath] = useState<string | null>(null);
 
   useEffect(() => {
     if (!slug) return;
+    setLoading(true);
+    setLoadFailed(false);
 
     const slugify = (value: string) => String(value || "").toLowerCase().trim()
       .replace(/&/g, " and ")
@@ -174,6 +179,15 @@ export default function EssayStudy() {
     };
 
     const lookup = async (): Promise<Essay[]> => {
+      // Our own SQL endpoint first (the Data API is the part that keeps answering 504); the Data API is the fallback.
+      const wantedSlug = slug.toLowerCase();
+      const cand = await siteRows<any>("essays", "id,slug,title", "created_at", 3000);
+      if (cand) {
+        const hit = cand.filter((row) => cleanPublicSlug(row.slug, row.title) === wantedSlug || slugify(row.title || "") === wantedSlug || String(row.slug || "").toLowerCase() === wantedSlug || wantedSlug.includes(String(row.id)));
+        if (!hit.length) return [];
+        const full = await Promise.all(hit.map((row) => siteRows<any>("essays", "id,slug,title,category,short_answer_questions,long_answer_questions,article_id", "created_at", 1, { id: row.id })));
+        if (full.every((r) => r !== null)) return full.flatMap((r) => r as Essay[]);
+      }
       const uuid = slug.match(/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/i)?.[0];
       if (uuid) {
         const byId = await supabase.from("essays").select("*").eq("id", uuid).eq("published", true).is("deleted_at", null).maybeSingle();
@@ -252,9 +266,10 @@ export default function EssayStudy() {
       })
       .catch(() => {
         setEssay(null);
+        setLoadFailed(true);
         setLoading(false);
       });
-  }, [slug, location.pathname, navigate]);
+  }, [slug, location.pathname, navigate, retryKey]);
 
   useEffect(() => {
     let mounted = true;
@@ -288,8 +303,12 @@ export default function EssayStudy() {
   if (!essay) {
     return (
       <div className="mx-auto max-w-3xl px-6 py-20 text-center">
-        <h1 className="mb-4 font-serif text-3xl font-bold text-foreground">Essay not found</h1>
-        <Button asChild variant="outline"><Link to="/essays"><ArrowLeft className="mr-2 h-4 w-4" /> Back</Link></Button>
+        <h1 className="mb-4 font-serif text-3xl font-bold text-foreground">{loadFailed ? "This page could not load" : "Essay not found"}</h1>
+        {loadFailed && <p className="mb-4 text-muted-foreground">The connection dropped. Your essay is still there.</p>}
+        <div className="flex justify-center gap-3">
+          {loadFailed && <Button onClick={() => setRetryKey((k) => k + 1)}>Try again</Button>}
+          <Button asChild variant="outline"><Link to="/mcqs"><ArrowLeft className="mr-2 h-4 w-4" /> Back to MCQs</Link></Button>
+        </div>
       </div>
     );
   }
@@ -297,7 +316,7 @@ export default function EssayStudy() {
   return (
     <div className="mx-auto max-w-3xl px-4 pb-20 pt-8 sm:px-6 sm:py-12">
       <Button asChild variant="ghost" size="sm" className="-ml-1 mb-4 gap-2 text-muted-foreground">
-        <Link to="/essays"><ArrowLeft className="h-4 w-4" /> Back to Essays</Link>
+        <Link to="/mcqs"><ArrowLeft className="h-4 w-4" /> Back to MCQs</Link>
       </Button>
 
       <div className="mb-6">
