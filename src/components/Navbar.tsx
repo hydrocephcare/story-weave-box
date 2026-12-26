@@ -282,21 +282,15 @@ export default function Navbar() {
             <label className="relative mr-1 flex items-center">
               <span className="sr-only">Academic year</span>
               <select
-                value={activeYear ?? ""}
+                value={activeYear ?? scopedYear ?? ""}
                 onChange={(e) => selectYear(e.target.value ? Number(e.target.value) : null)}
                 className="h-9 cursor-pointer appearance-none rounded-full bg-white/10 py-0 pl-3.5 pr-8 text-sm font-semibold text-white outline-none transition hover:bg-white/15 focus-visible:ring-2 focus-visible:ring-white/50"
               >
                 <option value="" className="text-slate-900">All years</option>
-                {(scopedYear ? [scopedYear] : YEAR_OPTIONS).map((yr) => <option key={yr} value={yr} className="text-slate-900">Year {yr}</option>)}
+                {YEAR_OPTIONS.map((yr) => <option key={yr} value={yr} className="text-slate-900">Year {yr}{yr === myYear ? " (my year)" : ""}</option>)}
               </select>
               <ChevronDown className="pointer-events-none absolute right-2.5 h-3.5 w-3.5 text-white/70" aria-hidden />
             </label>
-            {myYear && (
-              <button type="button" onClick={() => setAllYears(!allYears)} className="mr-1 rounded-full px-2.5 py-1 text-[11px] font-semibold text-white/75 underline-offset-2 hover:text-white hover:underline" title={allYears ? `Show only Year ${myYear}` : "Browse every year"}>
-                {allYears ? `Only Y${myYear}` : "All years"}
-              </button>
-            )}
-
             <HeaderSearch variant="desktop" />
             <TrackSwitch />
 

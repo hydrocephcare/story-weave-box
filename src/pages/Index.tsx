@@ -1,28 +1,29 @@
-import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
-  ArrowRight, Download, BookOpen, BookMarked, BriefcaseMedical, CalendarDays,
-  ClipboardList, FileText, FlaskConical, GraduationCap, Library,
-  ListChecks, Microscope, Pill, Search, Stethoscope,
+  ArrowRight, BarChart3, BookMarked, BookOpen, CalendarCheck, CalendarDays, ClipboardList, CloudUpload, Download, FileText,
+  FlaskConical, Gamepad2, GraduationCap, Images, Layers, ListChecks, NotebookPen, PenLine, Pill, RotateCcw, Search, Sparkles,
+  Stethoscope, Swords, Target, Timer, Trophy, Users, type LucideIcon,
 } from "lucide-react";
 import { useScopedYear } from "@/hooks/useMyYear";
 import { canonicalUnit, examUnit } from "@/lib/examMeta";
 import { useAuth } from "@/hooks/useAuth";
-import { getAllCategories, getCategoryDisplayName, getYearFromCategory, YEAR_CATEGORIES } from "@/lib/store";
+import { getAllCategories } from "@/lib/store";
 import { updateMetaTags } from "@/lib/seo";
-import { notesForYear } from "@/data/staticNotes";
+import { unitsOfYear, type CategoryCount } from "@/lib/unitGroups";
+import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { cn } from "@/lib/utils";
+import { openAI } from "@/lib/aiEvents";
 
 const ContinueReading = lazy(() => import("@/components/ContinueReading"));
 const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
 const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
-const RecentlyPublished = lazy(() => import("@/components/RecentlyPublished"));
+const HomeLatest = lazy(() => import("@/components/HomeLatest"));
 const HomeStories = lazy(() => import("@/components/HomeStories"));
 const ContestPromo = lazy(() => import("@/components/ContestPromo"));
 const FriendZoneTeaser = lazy(() => import("@/components/FriendZoneTeaser"));
 const CoursePicker = lazy(() => import("@/components/CoursePicker"));
-
-type Category = { name: string; articles: number; flashcards: number; mcqs: number };
 
 /** Defer lower-page modules so they do not compete with the homepage's first render. */
 function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode; minHeight?: number }) {
@@ -45,34 +46,59 @@ function DeferredHomeSection({ children, minHeight = 80 }: { children: ReactNode
   );
 }
 
-const staticUnitsFor = (year: number) => [...new Set(notesForYear(year).map((note) => note.unit))];
+type Tool = { to: string; label: string; detail: string; icon: LucideIcon };
 
-const TOOLS = [
-  { to: "/blog", label: "Study notes", detail: "Clear notes for every unit", icon: BookOpen },
-  { to: "/mcqs", label: "MCQ banks", detail: "Practise with instant answers", icon: ListChecks },
-  { to: "/exam-revision", label: "Revise by CAT", detail: "CAT 1, 2, 3 and the end exam", icon: ClipboardList },
-  { to: "/papers", label: "Past papers", detail: "Every paper in one library", icon: FileText },
-  { to: "/flashcards", label: "Flashcards", detail: "Active recall, spaced", icon: GraduationCap },
-  { to: "/exams", label: "Timed exams", detail: "Sit a full practice paper", icon: CalendarDays },
-  { to: "/clinical", label: "Clinical & OSCE", detail: "Cases and stations", icon: Stethoscope },
-  { to: "/anki-card-maker", label: "Anki Card Maker", detail: "Free: lectures to cards", icon: Download },
+/** Everything the site can do, by what a student is trying to get done. */
+const FEATURES: { title: string; tools: Tool[] }[] = [
+  { title: "Learn", tools: [
+    { to: "/blog", label: "Study notes", detail: "Every unit, year by year", icon: BookOpen },
+    { to: "/topics", label: "Topics A–Z", detail: "One page per condition or drug", icon: Layers },
+    { to: "/pharmacology", label: "Pharmacology", detail: "Drug cards and a drug quiz", icon: Pill },
+    { to: "/books", label: "Books", detail: "Textbooks by year and subject", icon: BookMarked },
+    { to: "/course-outlines", label: "Course outlines", detail: "What each unit expects of you", icon: ClipboardList },
+    { to: "/new-notes", label: "New notes", detail: "The latest notes published", icon: NotebookPen },
+  ] },
+  { title: "Practise", tools: [
+    { to: "/mcqs", label: "MCQ banks", detail: "An explanation on every answer", icon: ListChecks },
+    { to: "/papers", label: "Past papers", detail: "CATs and end-of-semester exams", icon: FileText },
+    { to: "/exams", label: "Timed exams", detail: "Sit a full paper against the clock", icon: Timer },
+    { to: "/essays", label: "Essays and SAQs", detail: "Written questions, model answers", icon: PenLine },
+    { to: "/flashcards", label: "Flashcards", detail: "Cards that come back when due", icon: GraduationCap },
+    { to: "/clinical", label: "Clinical cases", detail: "Patients to work through", icon: Stethoscope },
+    { to: "/clinical/osce-2019", label: "OSCE bank", detail: "Stations with mark schemes", icon: FlaskConical },
+    { to: "/clinical/osce-stations", label: "Image stations", detail: "X-rays, ECGs and spot tests", icon: Images },
+  ] },
+  { title: "Plan and track", tools: [
+    { to: "/exam-revision", label: "Revise by CAT", detail: "CAT 1, 2, 3 and the end exam", icon: Target },
+    { to: "/revision-planner", label: "Revision planner", detail: "A day-by-day plan to your exam", icon: CalendarCheck },
+    { to: "/timetable", label: "Timetable", detail: "Classes for your year and group", icon: CalendarDays },
+    { to: "/performance", label: "My performance", detail: "Your strong and weak units", icon: BarChart3 },
+    { to: "/mistakes", label: "My mistakes", detail: "Every question you got wrong", icon: RotateCcw },
+    { to: "/recent", label: "Recently added", detail: "What is new on the site", icon: Sparkles },
+  ] },
+  { title: "Together", tools: [
+    { to: "/friend-zone", label: "Friend Zone", detail: "Race friends on real questions", icon: Swords },
+    { to: "/contests", label: "Contests", detail: "Compete for your university", icon: Trophy },
+    { to: "/games", label: "Study games", detail: "Short games on your units", icon: Gamepad2 },
+    { to: "/stories", label: "Student stories", detail: "Life in medical school", icon: Users },
+    { to: "/contribute", label: "Upload a paper", detail: "Share yours, unlock answers", icon: CloudUpload },
+    { to: "/research", label: "Research hub", detail: "Help with your proposal", icon: FlaskConical },
+  ] },
 ];
 
-const MORE = [
-  { to: "/topics", label: "Topics A–Z" }, { to: "/essays", label: "Essays & SAQs" }, { to: "/pharmacology", label: "Pharmacology" }, { to: "/daily", label: "Daily learning" },
-  { to: "/clinical/osce-2019", label: "OSCE bank" }, { to: "/clinical/osce-stations", label: "Image stations" }, { to: "/games", label: "Study games" }, { to: "/contests", label: "Contests" },
-  { to: "/research", label: "Research hub" }, { to: "/books", label: "Books" }, { to: "/course-outlines", label: "Course outlines" }, { to: "/new-notes", label: "New notes" },
-  { to: "/recent", label: "Recently added" }, { to: "/contribute", label: "Add a past paper" }, { to: "/stories", label: "Student stories" },
-];
+const YEARS = [1, 2, 3, 4, 5, 6];
+const H2 = "font-serif text-2xl font-bold tracking-tight sm:text-3xl";
 
 export default function Index() {
   const { year: homeYear } = useScopedYear();
   const { user } = useAuth();
   const navigate = useNavigate();
-  const [categories, setCategories] = useState<Category[]>([]);
+  const [categories, setCategories] = useState<CategoryCount[]>([]);
   const [loadingCategories, setLoadingCategories] = useState(true);
   const [categoryLoadError, setCategoryLoadError] = useState(false);
   const [query, setQuery] = useState("");
+  const [pickedYear, setPickedYear] = useState<number | null>(null);
+  const year = pickedYear ?? homeYear ?? 4;
 
   useEffect(() => {
     updateMetaTags({
@@ -87,182 +113,147 @@ export default function Index() {
     return () => { active = false; };
   }, []);
 
-  const selectedYearCategories = homeYear
-    ? categories
-        .filter((category) => getYearFromCategory(category.name) === "Year " + homeYear)
-        .sort((a, b) => {
-          const order = YEAR_CATEGORIES["Year " + homeYear] || [];
-          const ai = order.indexOf(getCategoryDisplayName(a.name));
-          const bi = order.indexOf(getCategoryDisplayName(b.name));
-          if (ai >= 0 && bi >= 0) return ai - bi;
-          if (ai >= 0) return -1;
-          if (bi >= 0) return 1;
-          return (b.articles + b.mcqs + b.flashcards) - (a.articles + a.mcqs + a.flashcards);
-        })
-    : [];
-
-  const yearGroups = Array.from({ length: 6 }, (_, index) => {
-    const year = index + 1;
-    const yearCategories = categories.filter((category) => getYearFromCategory(category.name) === "Year " + year);
-    const names = [...new Set([
-      ...yearCategories.map((category) => getCategoryDisplayName(category.name)),
-      ...staticUnitsFor(year),
-    ])];
-    const totals = yearCategories.reduce((sum, category) => ({
-      notes: sum.notes + category.articles,
-      mcqs: sum.mcqs + category.mcqs,
-      flashcards: sum.flashcards + category.flashcards,
-    }), { notes: 0, mcqs: 0, flashcards: 0 });
-    return { year, names, totals };
-  });
-
+  const units = useMemo(() => unitsOfYear(categories, year), [categories, year]);
   const allCounts = categories.reduce((sum, category) => ({
     notes: sum.notes + category.articles,
     mcqs: sum.mcqs + category.mcqs,
     flashcards: sum.flashcards + category.flashcards,
   }), { notes: 0, mcqs: 0, flashcards: 0 });
-
   const haveCounts = !loadingCategories && !categoryLoadError && allCounts.notes + allCounts.mcqs + allCounts.flashcards > 0;
-  const heading = (kicker: string, title: string, id: string, link?: ReactNode) => (
-    <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
-      <div><p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{kicker}</p><h2 id={id} className="mt-1 font-serif text-2xl font-bold tracking-tight text-foreground sm:text-[28px]">{title}</h2></div>
-      {link}
-    </div>
-  );
+  const yearParam = encodeURIComponent("Year " + year);
+
   return (
     <div className="min-h-dvh bg-background">
-      <section className="relative overflow-hidden bg-[hsl(var(--ink))] text-white">
-        <div className="mx-auto max-w-6xl px-5 pb-9 pt-10 sm:pb-12 sm:pt-14">
-          <div className="max-w-3xl">
-            <h1 className="font-serif text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl">
-              Learn it. Practise it. <span className="whitespace-nowrap text-[hsl(var(--highlight))]">Remember it.</span>
+      <section className="bg-[hsl(var(--ink))] text-white">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 pb-12 pt-10 sm:pb-16 sm:pt-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:items-center lg:gap-14">
+          <div>
+            <h1 className="font-serif text-[2.6rem] font-bold leading-[1.05] tracking-tight sm:text-6xl">
+              Learn it.<br />Practise it.<br /><span className="text-[hsl(var(--highlight))]">Remember it.</span>
             </h1>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/75">Notes, question banks, past papers and flashcards for medical students, in one place.</p>
+            <p className="mt-5 max-w-lg text-[17px] leading-relaxed text-white/80">Notes, question banks, past papers and flashcards for medical students, sorted by your year and unit.</p>
             <form
               onSubmit={(event) => {
                 event.preventDefault();
                 navigate(user ? (query.trim() ? "/search?q=" + encodeURIComponent(query.trim()) : "/search") : (query.trim() ? "/blog?q=" + encodeURIComponent(query.trim()) : "/blog"));
               }}
               role="search"
-              className="mt-6 flex min-h-14 max-w-2xl overflow-hidden rounded-xl bg-white shadow-xl ring-1 ring-white/20 focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
+              className="mt-7 flex h-14 max-w-xl items-center rounded-xl bg-white focus-within:ring-2 focus-within:ring-[hsl(var(--highlight))]"
             >
-              <span className="flex items-center pl-4 text-slate-500"><Search className="h-5 w-5" aria-hidden /></span>
-              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search any topic, drug or question" aria-label="Search learning resources" className="min-w-0 flex-1 bg-transparent px-3 py-3.5 text-[15px] text-slate-900 placeholder:text-slate-500 focus:outline-none" />
-              <button type="submit" className="m-1 inline-flex items-center gap-2 rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground hover:opacity-90">Search <ArrowRight className="h-4 w-4" aria-hidden /></button>
+              <Search className="ml-4 h-5 w-5 shrink-0 text-slate-500" aria-hidden />
+              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a topic, drug or question" aria-label="Search learning resources" className="h-full min-w-0 flex-1 bg-transparent px-3 text-[15px] text-slate-900 placeholder:text-slate-500 focus:outline-none" />
+              <button type="submit" className="mr-1.5 h-11 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105">Search</button>
             </form>
-            <nav aria-label="Choose your year" className="mt-5 flex flex-wrap items-center gap-2">
-              <span className="mr-1 text-sm text-white/60">Your year</span>
-              {[1, 2, 3, 4, 5, 6].map((y) => (
-                <Link key={y} to={"/year/" + y} className={"flex h-9 min-w-9 items-center justify-center rounded-full px-3 text-sm font-bold transition " + (homeYear === y ? "bg-[hsl(var(--highlight))] text-slate-900" : "bg-white/10 text-white hover:bg-white/20")}>{y}</Link>
-              ))}
-            </nav>
             {haveCounts && (
-              <p className="mt-5 text-sm text-white/60">
-                <span className="font-semibold text-white">{allCounts.notes.toLocaleString()}</span> notes · <span className="font-semibold text-white">{allCounts.mcqs.toLocaleString()}</span> MCQ sets · <span className="font-semibold text-white">{allCounts.flashcards.toLocaleString()}</span> flashcard sets
-              </p>
+              <dl className="mt-8 flex flex-wrap gap-x-9 gap-y-3">
+                {([["notes", allCounts.notes, "/blog"], ["MCQ sets", allCounts.mcqs, "/mcqs"], ["flashcard sets", allCounts.flashcards, "/flashcards"]] as const).map(([label, n, to]) => (
+                  <Link key={label} to={to} className="group flex flex-col-reverse"><dt className="text-sm text-white/70 group-hover:text-white group-hover:underline">{label}</dt><dd className="font-serif text-2xl font-bold tabular-nums">{n.toLocaleString()}</dd></Link>
+                ))}
+              </dl>
             )}
           </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-12" aria-labelledby="tools">
-        {heading("Everything in one place", "Start studying", "tools")}
-        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {TOOLS.map((item) => (
-            <Link key={item.to} to={item.to} className="group rounded-xl border border-border bg-card p-4 transition hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
-              <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary"><item.icon className="h-5 w-5" aria-hidden /></span>
-              <span className="mt-3 block text-[15px] font-bold text-foreground">{item.label}</span>
-              <span className="mt-0.5 block text-xs leading-snug text-muted-foreground">{item.detail}</span>
-            </Link>
-          ))}
-        </div>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {MORE.map(({ to, label }) => <Link key={to} to={to} className="rounded-full border border-border px-3 py-1.5 text-xs font-semibold text-muted-foreground transition hover:border-primary hover:text-primary">{label}</Link>)}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-12" aria-labelledby="exam-season">
-        <div className="rounded-2xl border border-primary/30 bg-primary/5 p-5 sm:p-6">
-          <p className="text-xs font-bold uppercase tracking-widest text-primary">Exam revision</p>
-          <h2 id="exam-season" className="mt-1 font-serif text-2xl font-bold">Every CAT and exam, unit by unit</h2>
-          <p className="mt-1 max-w-2xl text-sm text-muted-foreground">Real past papers laid out as CAT 1, CAT 2, CAT 3 and the end-of-semester exam, with MCQs and written questions together. Updated whenever a paper is added.</p>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <Link to={"/exam-revision?year=" + (homeYear || 4) + "&sem=all"} className="inline-flex items-center gap-1 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">Open Year {homeYear || 4} revision</Link>
-            {selectedYearCategories.slice(0, 6).map((category) => (
-              <Link key={category.name} to={"/exam-revision?year=" + (homeYear || 4) + "&unit=" + encodeURIComponent(canonicalUnit(examUnit(category.name))) + "&sem=all"} className="rounded-full border border-border bg-card px-3 py-2 text-sm font-semibold hover:border-primary">{getCategoryDisplayName(category.name)}</Link>
-            ))}
-            <Link to="/contribute" className="rounded-full border border-dashed border-primary/50 px-3 py-2 text-sm font-semibold text-primary">Have a paper? Upload it</Link>
+          <div className="relative flex min-h-[15rem] flex-col justify-end overflow-hidden rounded-2xl bg-cover bg-center p-3 sm:p-5 lg:min-h-[27rem]" style={{ backgroundImage: "url(/unit-img/medicine.jpg)" }}>
+            <div className="rounded-xl bg-background p-5 text-foreground shadow-xl empty:hidden">
+            <Suspense fallback={<div aria-hidden className="h-72 animate-pulse rounded-xl bg-muted" />}><QuestionOfTheDay /></Suspense>
+            </div>
           </div>
         </div>
       </section>
 
-      {homeYear && (
-        <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-12" aria-labelledby="year-focus">
-          {heading("Your selected year", "Year " + homeYear + " units", "year-focus", <Link to={"/year/" + homeYear} className="inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">All Year {homeYear} units <ArrowRight className="h-4 w-4" /></Link>)}
-          {loadingCategories ? (
-            <div className="h-28 animate-pulse rounded-xl bg-muted/40" />
-          ) : selectedYearCategories.length > 0 ? (
-            <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-              {selectedYearCategories.slice(0, 9).map((category) => (
-                <Link key={category.name} to={"/blog?year=" + encodeURIComponent("Year " + homeYear) + "&unit=" + encodeURIComponent(category.name)} className="rounded-lg border border-border bg-card px-4 py-3 transition-colors hover:border-primary/50">
-                  <span className="block font-semibold text-foreground">{getCategoryDisplayName(category.name)}</span>
-                  <span className="mt-1 block text-xs text-muted-foreground">{category.articles} notes · {category.mcqs} MCQ sets · {category.flashcards} flashcard sets</span>
-                </Link>
+      <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-14" aria-labelledby="home-units">
+        <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
+          <h2 id="home-units" className={H2}>Pick up your unit</h2>
+          <div className="flex w-full rounded-lg bg-muted p-1 sm:w-auto" role="group" aria-label="Choose your year">
+            {YEARS.map((y) => (
+              <button key={y} type="button" aria-pressed={year === y} onClick={() => setPickedYear(y)} className={cn("h-9 flex-1 rounded-md text-sm font-semibold transition-colors sm:flex-none sm:px-4", year === y ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground")}><span className="hidden sm:inline">Year </span>{y}</button>
+            ))}
+          </div>
+        </div>
+        {loadingCategories ? (
+          <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">{Array.from({ length: 8 }, (_, i) => <div key={i} className="aspect-[4/3] animate-pulse rounded-xl bg-muted" />)}</div>
+        ) : units.length > 0 ? (
+          <>
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+              {units.slice(0, 8).map((u) => (
+                <UnitPhotoTile key={u.key} name={u.name} to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} detail={[u.articles && `${u.articles} notes`, u.mcqs && `${u.mcqs} MCQ sets`].filter(Boolean).join(", ") || `${u.flashcards} flashcard sets`} />
               ))}
             </div>
-          ) : (
-            <p className="rounded-lg border border-dashed border-border p-4 text-sm text-muted-foreground">Open the Year {homeYear} page to browse its units.</p>
-          )}
-          <div className="mt-4 flex flex-wrap gap-4 text-sm">
-            <Link to={"/mcqs?year=Year%20" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} MCQs</Link>
-            <Link to={"/papers?year=" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} past papers</Link>
-            <Link to={"/flashcards?year=Year%20" + homeYear} className="font-semibold text-primary hover:underline">Year {homeYear} flashcards</Link>
-          </div>
-        </section>
-      )}
-
-      <DeferredHomeSection minHeight={420}><RecentlyPublished className="mx-auto max-w-6xl px-5 py-10 sm:py-12" limit={6} year={homeYear ?? undefined} directNavigation /></DeferredHomeSection>
+            {units.length > 8 && <p className="mt-4 text-sm leading-7 text-muted-foreground">Also in Year {year}: {units.slice(8, 20).map((u, i) => <span key={u.key}>{i > 0 && ", "}<Link to={`/blog?year=${yearParam}&unit=${encodeURIComponent(u.category)}`} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">{u.name}</Link></span>)}</p>}
+          </>
+        ) : (
+          <p className="mt-5 text-sm text-muted-foreground">{categoryLoadError ? "The unit list could not be loaded just now. " : `Units for Year ${year} are on the way. `}<Link to={"/year/" + year} className="font-semibold text-primary hover:underline">Open the Year {year} page</Link></p>
+        )}
+        <nav aria-label={`Year ${year} shortcuts`} className="mt-5 flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-4 text-sm font-semibold">
+          {[["Year page", "/year/" + year], ["All notes", "/blog?year=" + yearParam], ["MCQs", "/mcqs?year=" + yearParam], ["Past papers", "/papers?year=" + year], ["Flashcards", "/flashcards?year=" + yearParam], ["Timetable", "/timetable/year-" + year], ["Books", "/books/year-" + year]].map(([label, to]) => <Link key={label} to={to} className="text-primary hover:underline">{label}</Link>)}
+        </nav>
+      </section>
 
       <section className="mx-auto max-w-6xl px-5" aria-label="Recent study activity">
-        <div className="grid gap-8 empty:hidden lg:grid-cols-2 lg:gap-10">
+        <div className="grid gap-8 empty:hidden lg:grid-cols-2 lg:gap-12 [&:has(section)]:pt-12">
           <DeferredHomeSection minHeight={0}><ContinueReading year={homeYear ?? undefined} /></DeferredHomeSection>
           {user && <DeferredHomeSection minHeight={0}><MyDecksCard /></DeferredHomeSection>}
         </div>
       </section>
 
-      <section className="border-y border-border bg-muted/25" aria-labelledby="browse-years">
-        <div className="mx-auto max-w-6xl px-5 py-10 sm:py-12">
-          {heading("Browse the curriculum", "Explore by year", "browse-years")}
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-            {yearGroups.map((group) => (
-              <Link key={group.year} to={"/year/" + group.year} className={"group rounded-xl border bg-card p-4 transition hover:-translate-y-0.5 hover:border-primary/50 " + (homeYear === group.year ? "border-primary/60 ring-1 ring-primary/20" : "border-border")}>
-                <span className="font-serif text-3xl font-bold text-foreground">{group.year}</span>
-                <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-muted-foreground">Year</span>
-                <span className="mt-3 block min-h-4 text-xs text-muted-foreground">{haveCounts && group.totals.notes + group.totals.mcqs > 0 ? group.totals.notes + " notes · " + group.totals.mcqs + " MCQs" : group.names.length ? group.names.length + " units" : ""}</span>
-              </Link>
-            ))}
+      <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
+
+      <section className="mx-auto mt-14 max-w-6xl px-5 sm:mt-20" aria-labelledby="exam-season">
+        <div className="overflow-hidden rounded-2xl bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
+          <div className="p-6 sm:p-9">
+            <h2 id="exam-season" className={H2}>Revise for the exam you are about to sit</h2>
+            <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">Real papers laid out as CAT 1, CAT 2, CAT 3 and the end-of-semester exam, with the MCQs and written questions together.</p>
+            <ul className="mt-5 grid gap-x-8 sm:grid-cols-2">
+              {units.slice(0, 6).map((u) => (
+                <li key={u.key}><Link to={"/exam-revision?year=" + year + "&unit=" + encodeURIComponent(canonicalUnit(examUnit(u.category))) + "&sem=all"} className="group flex items-center justify-between gap-3 border-b border-white/15 py-3 text-[15px] font-semibold hover:text-[hsl(var(--highlight))]">{u.name}<ArrowRight className="h-4 w-4 shrink-0 text-white/40 transition-transform group-hover:translate-x-0.5" aria-hidden /></Link></li>
+              ))}
+            </ul>
+            <Link to={"/exam-revision?year=" + year + "&sem=all"} className="mt-6 inline-flex h-11 items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105">Open Year {year} revision</Link>
+          </div>
+          <div className="border-t border-white/10 bg-white/[0.06] p-6 sm:p-9 lg:border-l lg:border-t-0">
+            <CloudUpload className="h-8 w-8 text-[hsl(var(--highlight))]" aria-hidden />
+            <h3 className="mt-3 font-serif text-xl font-bold">Have a paper we don't?</h3>
+            <p className="mt-2 text-[15px] leading-relaxed text-white/75">Upload a CAT or past paper as a PDF or photos. It becomes questions with answers, and it unlocks more answers for you.</p>
+            <Link to="/contribute" className="mt-5 inline-flex h-11 items-center rounded-lg border border-white/30 px-5 text-sm font-bold hover:bg-white/10">Upload a paper</Link>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-10 sm:py-12" aria-labelledby="daily-revision">
-        {heading("Five minutes a day", "Daily revision", "daily-revision")}
-        <div className="grid gap-6 rounded-xl border border-border bg-card p-4 sm:p-6 lg:grid-cols-2">
-          <DeferredHomeSection minHeight={80}><QuestionOfTheDay /></DeferredHomeSection>
-          <DeferredHomeSection minHeight={80}><DrugOfTheDay /></DeferredHomeSection>
+      <section className="mx-auto max-w-6xl px-5 pt-14 sm:pt-20" aria-labelledby="home-features">
+        <h2 id="home-features" className={H2}>Everything you can do here</h2>
+        <div className="mt-6 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-4">
+          {FEATURES.map((group) => (
+            <div key={group.title}>
+              <h3 className="border-b-2 border-foreground pb-2 text-[15px] font-bold">{group.title}</h3>
+              <ul className="mt-1.5">
+                {group.tools.map((t) => (
+                  <li key={t.to}><Link to={t.to} className="group -mx-2 flex items-start gap-3 rounded-lg px-2 py-2.5 hover:bg-muted">
+                    <t.icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
+                    <span className="min-w-0"><span className="block text-[15px] font-semibold leading-tight">{t.label}</span><span className="mt-0.5 block text-[13px] leading-snug text-muted-foreground">{t.detail}</span></span>
+                  </Link></li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
-        {user && (
-          <div className="mt-4 flex flex-wrap gap-4 text-sm">
-            <Link to="/flashcards/today" className="font-semibold text-primary hover:underline">Review today's flashcards</Link>
-            <Link to="/daily/week" className="font-semibold text-primary hover:underline">Weekly review</Link>
-            <Link to="/smart-practice" className="font-semibold text-primary hover:underline">Smart practice</Link>
-            <Link to="/dashboard" className="font-semibold text-primary hover:underline">Dashboard</Link>
-          </div>
-        )}
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 pb-6">
-        <DeferredHomeSection minHeight={100}><ContestPromo /></DeferredHomeSection>
+      <section className="mx-auto grid max-w-6xl gap-4 px-5 pt-14 sm:pt-20 lg:grid-cols-3" aria-label="Study tools">
+        <div className="rounded-2xl border border-border bg-card p-6"><DeferredHomeSection minHeight={200}><DrugOfTheDay /></DeferredHomeSection></div>
+        <div className="flex flex-col rounded-2xl bg-primary/10 p-6">
+          <Download className="h-7 w-7 text-primary" aria-hidden />
+          <h2 className="mt-3 font-serif text-2xl font-bold">Anki Card Maker</h2>
+          <p className="mt-2 flex-1 text-[15px] leading-relaxed text-foreground/80">A free Windows app that turns your lecture slides and notes into Anki cards.</p>
+          <Link to="/anki-card-maker" className="mt-5 inline-flex h-11 items-center self-start rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground hover:opacity-90">Get the app</Link>
+        </div>
+        <div className="flex flex-col rounded-2xl bg-[hsl(var(--highlight)/0.14)] p-6">
+          <Sparkles className="h-7 w-7 text-[hsl(var(--highlight))]" aria-hidden />
+          <h2 className="mt-3 font-serif text-2xl font-bold">Ask Ompath AI</h2>
+          <p className="mt-2 flex-1 text-[15px] leading-relaxed text-foreground/80">Stuck on something? Ask it to explain a topic, a drug or a question the way an examiner wants it.</p>
+          <button type="button" onClick={() => openAI("")} className="mt-5 inline-flex h-11 items-center self-start rounded-lg bg-foreground px-5 text-sm font-bold text-background hover:opacity-90">Ask a question</button>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-5 pt-10">
+        <DeferredHomeSection minHeight={0}><ContestPromo /></DeferredHomeSection>
         <DeferredHomeSection minHeight={120}><FriendZoneTeaser title="Study with others" blurb="Challenge a friend, join a game or revise together using questions from the learning library." /></DeferredHomeSection>
       </div>
 

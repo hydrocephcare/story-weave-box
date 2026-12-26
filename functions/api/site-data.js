@@ -13,7 +13,7 @@ const json = (body, status = 200, state = "none") => new Response(JSON.stringify
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "x-site-data": state },
 });
 
-export async function onRequestGet({ request }) {
+export async function onRequestGet({ request, waitUntil }) {
   const url = new URL(request.url);
   const rpc = url.searchParams.get("rpc");
   const table = url.searchParams.get("table");
@@ -42,13 +42,18 @@ export async function onRequestGet({ request }) {
   const age = saved ? (Date.now() - Number(saved.headers.get("x-cached-at") || 0)) / 1000 : Infinity;
   const reply = (r, state) => { const o = new Response(r.body, r); o.headers.set("x-site-data", state); o.headers.set("Cache-Control", "public, max-age=60"); return o; };
   if (saved && age < FRESH) return reply(saved, "hit");
-  try {
+  const refresh = async () => {
     const url2 = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
     if (!url2) throw new Error("Database is not configured.");
     const rows = await neon(url2).query(text);
     const stored = new Response(JSON.stringify({ rows }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=604800", "x-cached-at": String(Date.now()) } });
     await cache.put(key, stored.clone());
-    return reply(stored, "miss");
+    return stored;
+  };
+  // an older copy is sent at once and renewed behind the reader, so nobody waits for the database
+  if (saved && waitUntil && age < 24 * 3600) { waitUntil(refresh().catch(() => undefined)); return reply(saved, "stale"); }
+  try {
+    return reply(await refresh(), "miss");
   } catch (error) {
     if (saved) return reply(saved, "stale");
     return json({ error: "Unavailable.", reason: String(error?.message || error).slice(0, 120) }, 503);

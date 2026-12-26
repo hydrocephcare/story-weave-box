@@ -8,7 +8,7 @@ const ICONS: [RegExp, LucideIcon][] = [
   [/physiolog|renal|respirat|gastro|git\b|endocrin/i, Activity],
   [/biochem|chemi|molecular biology/i, FlaskConical],
   [/immun|virolog|serolog/i, ShieldCheck],
-  [/microbio|bacteri|parasit|entomolog|infect/i, Bug],
+  [/microbio|bacteri|mycolog|parasit|entomolog|infect/i, Bug],
   [/patholog|haemat|hemat|histopath|cytolog/i, Microscope],
   [/pharmac|drug|toxic/i, Pill],
   [/genetic|cytogenet|dna|genom/i, Dna],
@@ -25,15 +25,15 @@ const ICONS: [RegExp, LucideIcon][] = [
 /** A real picture of the subject (Wikimedia Commons, checked by eye, credits in docs/unit-image-credits.json). Units with no entry get the icon tile. */
 const PHOTOS: [RegExp, string][] = [
   [/embryo/i, "embryology"], [/histolog/i, "histology"], [/anatom|aponeur/i, "anatomy"],
-  [/immun/i, "immunology"], [/microbio|bacteri/i, "microbiology"], [/parasit|entomolog/i, "parasitology"], [/virolog/i, "virology"],
+  [/immun/i, "immunology"], [/microbio|bacteri|mycolog/i, "microbiology"], [/parasit|entomolog/i, "parasitology"], [/virolog/i, "virology"],
   [/biochem|metabol/i, "biochemistry"], [/genetic|cytogenet|molecular/i, "genetics"],
   [/physiolog|git/i, "physiology"], [/haemat|hemat|blood/i, "haematology"], [/patholog/i, "pathology"], [/pharmac/i, "pharmacology"],
   [/epidemi|statist|public health|community health/i, "epidemiology"], [/communication/i, "communication"],
   [/surg|orthop|trauma/i, "surgery"], [/obstet|gynae|gynec/i, "obstetrics"], [/paed|pediatr/i, "paediatrics"], [/psych|neuro/i, "psychiatry"],
   [/internal medicine|^medicine|clinical medicine/i, "medicine"],
 ];
-const photoFor = (title: string) => { const k = PHOTOS.find(([re]) => re.test(title))?.[1]; return k ? `/unit-img/${k}.jpg` : ""; };
-const iconFor = (title: string): LucideIcon => ICONS.find(([re]) => re.test(title))?.[1] ?? BookOpen;
+export const photoFor = (title: string) => { const k = PHOTOS.find(([re]) => re.test(title))?.[1]; return k ? `/unit-img/${k}.jpg` : ""; };
+export const iconFor = (title: string): LucideIcon => ICONS.find(([re]) => re.test(title))?.[1] ?? BookOpen;
 
 export default function UnitTile({
   title,

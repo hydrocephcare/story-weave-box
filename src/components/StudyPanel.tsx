@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { BookOpen, CalendarDays, ClipboardList, Flame, ListChecks, Pill, Download, Network, Stethoscope, Target, FileQuestion, FolderOpen, GraduationCap, Hourglass, MapPin, PenLine, Star, Timer, Trophy } from "lucide-react";
+import { BookOpen, CalendarDays, Flame, ListChecks, Download, Network, Stethoscope, FileQuestion, GraduationCap, MapPin, Timer } from "lucide-react";
 import registry from "@/data/libraries.json";
 import { useAuth } from "@/hooks/useAuth";
 import { chooseYear, useMyYear as useAcademicYear } from "@/hooks/useMyYear";
@@ -65,49 +65,49 @@ export function TodayClasses({ year, wide = false }: { year: number; wide?: bool
   const pick = (g: string) => { setGroup(g); safeSet(`ompath_group_y${year}`, g); };
   const label = found ? (found.offset === 0 ? "Today" : found.offset === 1 ? "Tomorrow" : found.day) : "";
 
-  if (!tables.length) return <p className="text-xs text-muted-foreground">No timetable published for Year {year} yet.</p>;
+  if (!tables.length) return <p className="text-[13px] text-muted-foreground">No timetable published for Year {year} yet.</p>;
 
   return (
     <div>
       {groups.length > 1 && (
         <div className="mb-2 flex flex-wrap items-center gap-1.5" role="group" aria-label="Choose your group">
-          <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">My group</span>
+          <span className="text-[13px] text-muted-foreground">My group</span>
           {["", ...groups].map((g) => (
-            <button key={g || "all"} type="button" onClick={() => pick(g)} aria-pressed={group === g} className={`rounded-full border px-2.5 py-0.5 text-[11px] font-bold transition-colors ${group === g ? "border-primary bg-primary text-primary-foreground" : "border-border bg-background text-foreground hover:border-primary/50"}`}>{g || "All"}</button>
+            <button key={g || "all"} type="button" onClick={() => pick(g)} aria-pressed={group === g} className={`rounded-full border px-2.5 py-0.5 text-[13px] font-bold transition-colors ${group === g ? "border-primary bg-primary text-primary-foreground" : "border-border bg-background text-foreground hover:border-primary/50"}`}>{g || "All"}</button>
           ))}
         </div>
       )}
       {teachingOver ? (
-        <p className="text-xs text-muted-foreground">Trimester 1 teaching ended on 4 Dec. End-of-semester CATs run 8–12 Dec 2026.</p>
+        <p className="text-[13px] text-muted-foreground">{daysBetween(today, new Date(2026, 11, 12)) >= 0 ? "Trimester 1 teaching ended on 4 Dec. End-of-semester CATs run 8–12 Dec 2026." : "Trimester 1 is finished. New classes show here once the next timetable is published."}</p>
       ) : !found ? (
-        <p className="text-xs text-muted-foreground">No sessions listed for {group ? `group ${group}` : "this year"} this week.</p>
+        <p className="text-[13px] text-muted-foreground">No sessions listed for {group ? `group ${group}` : "this year"} this week.</p>
       ) : (
         <div>
-          <p className="mb-1.5 text-[11px] font-bold text-foreground">{notStarted ? "First week · " : ""}{label}{found.offset > 1 ? "" : ` · ${found.day}`}</p>
+          <p className="mb-1.5 text-[13px] font-bold text-foreground">{notStarted ? "First week · " : ""}{label}{found.offset > 1 ? "" : ` · ${found.day}`}</p>
           <ul className={`space-y-1.5 ${wide ? "sm:grid sm:grid-cols-2 sm:gap-2 sm:space-y-0" : ""}`}>
             {found.rows.flatMap((r, i) => r.entries.map((e, k) => ({ r, i, e, k }))).filter(({ e }) => !/change ?over|lunch/i.test(e)).slice(0, wide ? (showAll ? 60 : 6) : 3).map(({ r, i, e, k }, n) => {
               const { title, sub } = formatUnitEntry(e, names);
               return (
-                <li key={`${i}-${k}`} className={`items-start gap-2 rounded-lg border border-border bg-background px-2.5 py-1.5 ${wide && !showAll && n >= 3 ? "hidden sm:flex" : "flex"}`}>
+                <li key={`${i}-${k}`} className={`items-start gap-2 rounded-lg bg-muted/60 px-3 py-2 ${wide && !showAll && n >= 3 ? "hidden sm:flex" : "flex"}`}>
                   <Timer className="mt-0.5 h-3 w-3 shrink-0 text-primary" />
-                  <span className="min-w-0 text-[11px] leading-snug"><span className="font-bold text-foreground">{title}</span>{sub && <span className="flex items-center gap-1 text-muted-foreground"><MapPin className="h-2.5 w-2.5 shrink-0" />{sub}</span>}{r.group ? <span className="text-primary"> · group {r.group}</span> : null}</span>
+                  <span className="min-w-0 text-[13px] leading-snug"><span className="font-bold text-foreground">{title}</span>{sub && <span className="flex items-center gap-1 text-muted-foreground"><MapPin className="h-2.5 w-2.5 shrink-0" />{sub}</span>}{r.group ? <span className="text-primary"> · group {r.group}</span> : null}</span>
                 </li>
               );
             })}
           </ul>
-          {wide && !showAll && found.rows.reduce((n, r) => n + r.entries.length, 0) > 6 && <button type="button" onClick={() => setShowAll(true)} className="mt-2 text-[11px] font-bold text-primary hover:underline">Show all {found.rows.reduce((n, r) => n + r.entries.length, 0)} sessions</button>}
-          {!wide && found.rows.reduce((n, r) => n + r.entries.length, 0) > 3 && <p className="mt-1 text-[10px] text-muted-foreground">+{found.rows.reduce((n, r) => n + r.entries.length, 0) - 3} more — open the full timetable.</p>}
+          {wide && !showAll && found.rows.reduce((n, r) => n + r.entries.length, 0) > 6 && <button type="button" onClick={() => setShowAll(true)} className="mt-2 text-[13px] font-bold text-primary hover:underline">Show all {found.rows.reduce((n, r) => n + r.entries.length, 0)} sessions</button>}
+          {!wide && found.rows.reduce((n, r) => n + r.entries.length, 0) > 3 && <p className="mt-1 text-xs text-muted-foreground">+{found.rows.reduce((n, r) => n + r.entries.length, 0) - 3} more — open the full timetable.</p>}
         </div>
       )}
-      <Link to={`/timetable/year-${year}`} className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline"><CalendarDays className="h-3 w-3" /> Full Year {year} timetable</Link>
+      <Link to={`/timetable/year-${year}`} className="mt-2 inline-flex items-center gap-1 text-[13px] font-bold text-primary hover:underline"><CalendarDays className="h-3 w-3" /> Full Year {year} timetable</Link>
     </div>
   );
 }
 
-function Card({ title, icon: Icon, children }: { title: string; icon: typeof BookOpen; children: React.ReactNode }) {
+function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="rounded-xl border border-border bg-card p-3">
-      <h3 className="mb-2 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><Icon className="h-3.5 w-3.5 text-primary" /> {title}</h3>
+    <section className="border-t border-border pt-4">
+      <h3 className="mb-2 text-sm font-bold text-foreground">{title}</h3>
       {children}
     </section>
   );
@@ -118,7 +118,7 @@ function ShelfRow({ item, onOpen }: { item: ShelfItem; onOpen: () => void }) {
     <li className="group flex items-center gap-2">
       <button type="button" onClick={onOpen} className="flex min-w-0 flex-1 items-center gap-2 text-left">
         <FileThumb id={item.id} kind={item.kind} className="h-9 w-7" />
-        <span className="min-w-0 flex-1"><span className="block truncate text-xs font-semibold text-foreground group-hover:text-primary">{cleanName(item.name)}</span>{item.where && <span className="block truncate text-[10px] text-muted-foreground">{item.where}</span>}</span>
+        <span className="min-w-0 flex-1"><span className="block truncate text-[13px] font-semibold text-foreground group-hover:text-primary">{cleanName(item.name)}</span>{item.where && <span className="block truncate text-xs text-muted-foreground">{item.where}</span>}</span>
       </button>
       <a href={downloadUrl(item.id)} onClick={(e) => { e.preventDefault(); startDownload(item.id, item.name); }} aria-label={`Download ${cleanName(item.name)}`} className="shrink-0 rounded-md p-1 text-muted-foreground hover:bg-primary/10 hover:text-primary"><Download className="h-3.5 w-3.5" /></a>
     </li>
@@ -154,56 +154,55 @@ export default function StudyPanel({ year: preferredYear }: { year?: number | nu
   ];
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-5">
       <AnnouncementCard />
-      <section className="rounded-xl border border-primary/25 bg-gradient-to-br from-primary/10 to-card p-3">
-        <div className="flex items-center justify-between gap-2">
-          <p className="min-w-0 truncate text-sm font-bold text-foreground">{name ? `Hi ${name} 👋` : "Your study desk"}</p>
-          <select value={year} onChange={(e) => setYear(Number(e.target.value))} aria-label="My year" className="rounded-md border border-border bg-background px-1.5 py-0.5 text-[11px] font-bold text-foreground">
-            {[1, 2, 3, 4, 5, 6].map((y) => <option key={y} value={y}>Year {y}</option>)}
+      <section className="rounded-xl bg-[hsl(var(--ink))] p-5 text-white">
+        <div className="flex items-center justify-between gap-3">
+          <p className="min-w-0 truncate font-serif text-lg font-bold">{name ? `Hello, ${name}` : "Your study desk"}</p>
+          <select value={year} onChange={(e) => setYear(Number(e.target.value))} aria-label="My year" className="h-8 shrink-0 rounded-md bg-white/10 px-2 text-[13px] font-semibold text-white">
+            {[1, 2, 3, 4, 5, 6].map((y) => <option key={y} value={y} className="text-slate-900">Year {y}</option>)}
           </select>
         </div>
-        {catIn >= 0 ? (
-          <p className="mt-2 flex items-baseline gap-1.5"><span className="font-serif text-3xl font-bold leading-none text-primary">{catIn}</span><span className="text-[11px] font-semibold text-muted-foreground">day{catIn === 1 ? "" : "s"} to {nextDate?.label}</span></p>
-        ) : (
-          <p className="mt-2 text-[11px] font-semibold text-muted-foreground">No upcoming dates set</p>
-        )}
+        {catIn >= 0 && nextDate && <p className="mt-4 flex items-end gap-2.5"><span className="font-serif text-5xl font-bold leading-[0.85] tabular-nums text-[hsl(var(--highlight))]">{catIn}</span><span className="text-sm leading-tight text-white/80">day{catIn === 1 ? "" : "s"} to<br />{nextDate.label}</span></p>}
         {catIn >= 0 && nextDate && (() => {
           const cat = /cat|exam/i.test(nextDate.label);
           const msg = catIn === 0 ? `${nextDate.label} are today. You have prepared for this. Good luck.` : catIn <= 3 && cat ? `${nextDate.label} are almost here. Sleep well and revise only your weak topics.` : catIn <= 14 && cat ? `${nextDate.label} are close. A little each day beats a night before: try Smart revision.` : catIn <= 30 && cat ? `Plan your revision for ${nextDate.label} now: pick a few topics each day.` : "";
-          return msg ? <p className="mt-1.5 rounded-lg bg-primary/10 px-2 py-1 text-[11px] font-semibold leading-snug text-foreground">{msg}</p> : null;
+          return msg ? <p className="mt-2 text-[13px] leading-snug text-white/75">{msg}</p> : null;
         })()}
-        <Link to="/revise" className="mt-2 inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-1 text-[11px] font-bold text-amber-700">🔥 {streak}-day streak{streak >= 3 ? " · keep it going" : ""} · Smart revision →</Link>
-        <Link to="/my-week" className="mt-2 ml-1 inline-flex items-center gap-1 rounded-full bg-primary/10 px-2.5 py-1 text-[11px] font-bold text-primary">My week · test me →</Link>
-        {!user && <Link to="/login" className="mt-2 inline-block text-[11px] font-bold text-primary hover:underline">Sign in to keep your progress →</Link>}
+        <div className="mt-4 grid grid-cols-2 gap-2">
+          <Link to="/revise" className="rounded-lg bg-[hsl(var(--highlight))] px-3 py-2.5 text-center text-sm font-bold text-slate-900 hover:brightness-105">Revise now</Link>
+          <Link to="/my-week" className="rounded-lg bg-white/10 px-3 py-2.5 text-center text-sm font-bold hover:bg-white/20">My week</Link>
+        </div>
+        {streak > 0 && <p className="mt-3 flex items-center gap-1.5 text-[13px] text-white/75"><Flame className="h-4 w-4 text-[hsl(var(--highlight))]" aria-hidden />{streak}-day streak</p>}
+        {!user && <Link to="/login" className="mt-3 inline-block text-[13px] font-bold underline underline-offset-4">Sign in to keep your progress</Link>}
       </section>
 
-      <Card title={`Year ${year} classes`} icon={CalendarDays}><TodayClasses year={year} /></Card>
+      <Card title={`Year ${year} classes`}><TodayClasses year={year} /></Card>
 
-      <Card title="Shortcuts" icon={Star}>
-        <div className="grid grid-cols-2 gap-1.5">
+      <Card title="Shortcuts">
+        <div className="grid grid-cols-2 gap-x-4">
           {links.map((l) => (
-            <Link key={l.label} to={l.to} className="flex items-center gap-1.5 rounded-lg border border-border bg-background px-2 py-1.5 text-[11px] font-bold text-foreground transition-colors hover:border-primary/50 hover:text-primary"><l.icon className="h-3.5 w-3.5 shrink-0 text-primary" /> <span className="truncate">{l.label}</span></Link>
+            <Link key={l.label} to={l.to} className="flex items-center gap-2 py-1.5 text-sm font-semibold text-foreground hover:text-primary"><l.icon className="h-4 w-4 shrink-0 text-primary" /> <span className="truncate">{l.label}</span></Link>
           ))}
         </div>
       </Card>
 
       {lastOutline && (
-        <Card title="Your outline" icon={ClipboardList}>
-          <Link to={`/course-outlines/${lastOutline.id}`} className="block truncate rounded-md px-1.5 py-1 text-xs font-bold text-foreground hover:bg-muted hover:text-primary">Continue {lastOutline.title} (Year {lastOutline.year}) →</Link>
+        <Card title="Your outline">
+          <Link to={`/course-outlines/${lastOutline.id}`} className="block truncate rounded-md px-1.5 py-1 text-[13px] font-bold text-foreground hover:bg-muted hover:text-primary">Continue {lastOutline.title} (Year {lastOutline.year}) →</Link>
         </Card>
       )}
 
       {recentArticles.length > 0 && (
-        <Card title="Continue reading" icon={BookOpen}>
+        <Card title="Continue reading">
           <ul className="space-y-1">
-            {recentArticles.map((a) => <li key={a.id}><Link to={buildBlogPath(a)} className="block truncate rounded-md px-1.5 py-1 text-xs font-medium text-foreground hover:bg-muted hover:text-primary">{a.title}</Link></li>)}
+            {recentArticles.map((a) => <li key={a.id}><Link to={buildBlogPath(a)} className="block truncate rounded-md px-1.5 py-1 text-[13px] font-medium text-foreground hover:bg-muted hover:text-primary">{a.title}</Link></li>)}
           </ul>
         </Card>
       )}
 
       {saved.length > 0 && (
-        <Card title={`Saved files (${saved.length})`} icon={Star}>
+        <Card title={`Saved files (${saved.length})`}>
           <ul className="space-y-2">{saved.slice(0, 4).map((i, k) => <ShelfRow key={i.id} item={i} onOpen={() => setViewer({ items: saved, index: k })} />)}</ul>
         </Card>
       )}

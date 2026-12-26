@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { isPublicMcqSet, hasEssayContent } from "@/lib/content-policy";
+import { isPublicMcqSet } from "@/lib/content-policy";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath, buildMcqPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 import { buildStoryPath } from "@/lib/seo";
@@ -10,6 +10,7 @@ import { looksLikeScan } from "@/lib/blogImage";
 import { cn } from "@/lib/utils";
 import { getUnitsForYear } from "@/lib/academic";
 import { withTimeout } from "@/lib/withTimeout";
+import { siteRows } from "@/lib/site-data";
 import { kindFrom, type ResourceKind } from "@/lib/resource-kind";
 import { sameExamUnit } from "@/lib/examMeta";
 import { useCurrentUnit } from "@/hooks/useCurrentUnit";
@@ -57,7 +58,8 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
       safeRows("mcq_sets", "id,title,slug,category,unit_id,content_type,exam_type,exam_year,unit,semester_number,source_type,owner_id,publication_destinations,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("flashcard_sets", "id,title,slug,category,unit_id,source_type,owner_id,created_at,updated_at,featured_image,og_image_url,meta_description"),
       safeRows("full_papers", "id,title,slug,category,academic_year,exam_type,exam_year,unit,exam_date,created_at,updated_at,meta_description", "created_at"),
-      safeRows("essays", "id,title,slug,category,article_id,created_at,updated_at,og_image_url,meta_description,short_answer_questions,long_answer_questions"),
+      // only how many questions each has: the questions themselves are a megabyte
+      siteRows<any>("essays", "id,title,slug,category,article_id,created_at,updated_at,og_image_url,meta_description,short_answer_questions__len,long_answer_questions__len", "created_at", 160).then((r) => r ?? []),
       safeRows("stories", "id,title,slug,category,created_at,cover_image_url,featured_image,og_image_url,meta_description", "created_at"),
       withTimeout(
         Promise.resolve((supabase as any).from("ai_cases").select("id,title,rotation,created_at,status").eq("status", "published").order("created_at", { ascending: false }).limit(80))
@@ -92,7 +94,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     for (const r of papers as any[]) rows.push({ key: "p:" + r.id, title: r.title, to: "/papers/" + (r.slug || r.id), kind: kindFrom(r.title, r.exam_type || r.category), year: yearNumber(r.category, Number(r.academic_year) || null), unit: getCategoryDisplayName(r.unit || r.category || "Examinations"), at: timestamp(r.created_at, r.updated_at), image: null, description: r.meta_description, semester: semesterFromDate(r.exam_date) });
     const articleById = new Map((articles as any[]).map((article) => [String(article.id), article]));
     for (const r of essays as any[]) {
-      if (!hasEssayContent(r)) continue;
+      if (!(Number(r.short_answer_questions__len) + Number(r.long_answer_questions__len) > 0)) continue;
       const sourceArticle = r.article_id ? articleById.get(String(r.article_id)) : undefined;
       const linked = sourceArticle?.unit_id ? unitById.get(String(sourceArticle.unit_id)) : undefined;
       const category = sourceArticle?.category || r.category;
@@ -113,7 +115,7 @@ export function loadPublishedResources(force = false): Promise<ResourceRow[]> {
     }
     return [...unique.values()].sort((a, b) => b.at - a.at);
   })().catch(() => []);
-  memo = { promise, expires: Date.now() + 30_000 };
+  memo = { promise, expires: Date.now() + 5 * 60_000 };
   return promise;
 }
 const ago = (at: number) => {

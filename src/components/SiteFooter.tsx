@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
 import { useScopedYear } from "@/hooks/useMyYear";
@@ -39,9 +39,19 @@ export default function SiteFooter() {
   const { year: myYearFooter } = useScopedYear();
   const track = useTrack(); const dental = track !== "medicine";
   const location = useLocation();
-  // the list of notes is loaded after the page has painted, so the footer never slows the first view
+  // the list of notes is loaded only when the reader gets near the foot of the page, so the footer never slows the first view
   const [recent, setRecent] = useState<{ slug: string; year: number; title: string; to: string; at: number }[]>([]);
+  const foot = useRef<HTMLElement>(null);
+  const [near, setNear] = useState(false);
   useEffect(() => {
+    if (near || !foot.current) return;
+    if (typeof IntersectionObserver === "undefined") { setNear(true); return; }
+    const seen = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) setNear(true); }, { rootMargin: "500px" });
+    seen.observe(foot.current);
+    return () => seen.disconnect();
+  }, [near, location.pathname]);
+  useEffect(() => {
+    if (!near) return;
     let on = true;
     void loadPublishedResources().then((rows) => {
       if (!on) return;
@@ -52,14 +62,14 @@ export default function SiteFooter() {
       setRecent([...unique.values()].slice(0, 12));
     }).catch(() => { if (on) setRecent([]); });
     return () => { on = false; };
-  }, [location.pathname]);
+  }, [near]);
   if (/^\/exams\/[^/]+\/start/.test(location.pathname)) return null;
 
   const icon = "flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-background text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary";
   const head = "text-[11px] font-bold uppercase tracking-[0.16em] text-foreground";
   const link = "block py-1 text-[15px] text-muted-foreground transition-colors hover:text-primary";
   return (
-    <footer className="mt-16 border-t border-border bg-muted/30 pb-24 sm:pb-8">
+    <footer ref={foot} className="mt-16 border-t border-border bg-muted/30 pb-24 sm:pb-8">
       <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-8 px-5 py-9 lg:grid-cols-[1.3fr_1fr_1.4fr_1fr] lg:gap-10 lg:py-12">
         <div className="col-span-2 lg:col-span-1">
           <Link to="/" aria-label="Ompath Study" className="inline-flex items-center gap-2.5">

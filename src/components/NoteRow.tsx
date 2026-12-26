@@ -9,7 +9,7 @@ import { buildBlogPath, getCategoryTrail } from "@/lib/store";
  * contents instead of a colour chart.
  */
 /** Strip markdown/HTML entity noise from list titles (e.g. "CAT 1&amp;2"). */
-function cleanTitle(t: string): string {
+export function cleanTitle(t: string): string {
   return (t || "")
     .replace(/&amp;/g, "&")
     .replace(/&nbsp;/g, " ")
