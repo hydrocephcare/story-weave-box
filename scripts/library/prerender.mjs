@@ -64,11 +64,12 @@ try {
   const MKU_ONLY = /^\/books(\/|$)/;
   const write = (urlPath, html, lastmod, inSitemap = true) => {
     if (MKU_ONLY.test(urlPath)) return;
-    if (/^\/topic\/[a-z0-9-]+$/.test(urlPath)) {
-      // A file (topic/x.html) is served at the plain address /topic/x; a folder would redirect it to /topic/x/,
+    if (/^\/[A-Za-z0-9_\/-]+$/.test(urlPath) && !urlPath.endsWith("/") && !urlPath.includes("//")) {
+      // A file (x.html) is served at the plain address /x; a folder would redirect it to /x/,
       // which disagrees with the canonical address and the sitemap.
-      fs.mkdirSync(path.join(dist, "topic"), { recursive: true });
-      fs.writeFileSync(path.join(dist, urlPath.replace(/^\//, "") + ".html"), html);
+      const file = path.join(dist, urlPath.replace(/^\//, "") + ".html");
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, html);
       if (inSitemap) written.push({ urlPath, lastmod });
       return;
     }
