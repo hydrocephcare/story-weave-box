@@ -776,11 +776,17 @@ async function fetchEssayBySlugOrId(param: string) {
   // title imported for more than one unit/year). Resolve all of them in a
   // stable order and combine their questions instead of silently choosing
   // an arbitrary duplicate record.
-  const candidates = await sbFetch(
+  const wanted = decoded.toLowerCase();
+  // Direct lookup first (exact slug, then slug plus a hash suffix) so records beyond the scan cap below still resolve.
+  const safeWanted = wanted.replace(/[^a-z0-9-]/g, "");
+  const direct = safeWanted
+    ? await sbFetch("essays", `select=id,title,slug&published=eq.true&deleted_at=is.null&or=(slug.eq.${safeWanted},slug.like.${safeWanted}-*)&limit=50`)
+    : null;
+  const scanned = await sbFetch(
     "essays",
     "select=id,title,slug&published=eq.true&deleted_at=is.null&order=created_at.asc&limit=1500"
   );
-  const wanted = decoded.toLowerCase();
+  const candidates = [...(direct || []), ...(scanned || [])].filter((row: Record<string, string>, i: number, all: Record<string, string>[]) => all.findIndex((r) => r.id === row.id) === i);
   const matches = (candidates || []).filter((row: Record<string, string>) =>
     cleanPublicSlug(row.slug, row.title, "essay") === wanted ||
     slugify(row.title || "") === wanted ||
