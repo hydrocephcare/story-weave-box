@@ -1,5 +1,6 @@
 import { topicTitle } from "../src/lib/topicMeta.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
+import { ANKI_FAQ } from "../src/lib/ankiFaq.js";
 
 /** Which subject picture (public/unit-img) goes on a share card, by the words of the unit or the page. */
 const SUBJECT_PICS: [RegExp, string][] = [
@@ -31,7 +32,7 @@ function goodShareImage(title: unknown, ...urls: unknown[]): string {
   return "";
 }
 const GEO_KEYWORDS = "Kenya, Africa, global medical students, MBChB, clinical medicine, nursing, University of Nairobi, Kenyatta University, Moi University, Kabarak University, Aga Khan University";
-const STATIC_PAGE_META: Record<string, { title: string; description: string; links: string[]; image?: string }> = {
+const STATIC_PAGE_META: Record<string, { title: string; description: string; links: string[]; image?: string; body?: string; schema?: Record<string, unknown>[] }> = {
   "/": {
     title: "OmpathStudy | Free Medical Notes, MCQs & Exams",
     description: "Free medical notes, MCQs, flashcards and timed exams for medical, clinical medicine, nursing and health students worldwide.",
@@ -104,6 +105,43 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
     links: ["/", "/blog", "/mcqs", "/flashcards", "/exams"],
   },
 };
+
+const ankiFaqHtml = `<h2>Questions students ask</h2>${ANKI_FAQ.map((item) => `<h3>${item.q}</h3><p>${item.a}</p>`).join("")}`;
+const ankiFaqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: ANKI_FAQ.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })) };
+
+// Pages whose text lives in React components. Without an entry here crawlers were given the site-wide title.
+Object.assign(STATIC_PAGE_META, {
+  "/anki-card-maker": {
+    title: "Anki Card Maker: turn lectures into Anki flashcards",
+    description: "A free Windows app that turns your PDFs, slides and notes into Anki flashcards in minutes. Built by a medical student for medical students.",
+    links: ["/anki-for-medical-students", "/anki-card-maker/blog", "/flashcards", "/mcqs", "/blog"],
+    body: `<h2>Turn your lectures into Anki cards</h2><p>Anki Card Maker reads your PDFs, slides and notes and builds proper study cards in your own Anki. It runs on Windows 10 or 11 and needs the free Anki app.</p><ul><li>Reads PDFs, PowerPoints and Word documents, or whole folders of lectures.</li><li>Makes concept cards with structured questions, plus cloze cards for the key facts.</li><li>Puts the cards in the deck you choose, with tags and the source slide.</li><li>Uses your own free AI key from Groq, Gemini and others, so there is no subscription.</li></ul><h2>Set up in four steps</h2><ol><li>Install Anki and add the AnkiConnect add-on (code 2055492159).</li><li>Download and run the installer.</li><li>Add a free AI key.</li><li>Drop in a lecture and press Generate.</li></ol><p>Always check the cards. AI can make mistakes, especially with drug doses and clinical details.</p>${ankiFaqHtml}`,
+    schema: [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Anki Card Maker", applicationCategory: "EducationalApplication", operatingSystem: "Windows 10, Windows 11", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, url: "https://www.ompathstudy.com/anki-card-maker" }, ankiFaqSchema],
+  },
+  "/anki-for-medical-students": {
+    title: "Anki for medical students: how to make flashcards from lectures fast",
+    description: "What Anki is, why spaced repetition works for medicine, how to write good cards, and a free tool that turns PDFs and slides into Anki cards automatically.",
+    links: ["/anki-card-maker", "/anki-card-maker/blog", "/flashcards", "/mcqs", "/blog"],
+    body: `<h2>What Anki is, in one minute</h2><p>Anki is a free flashcard app. You see the question, try to recall the answer from memory, then check. Anki shows the card again soon if it was hard, and much later if it was easy. That schedule is called spaced repetition.</p><h2>How to write a good card</h2><ul><li>One idea per card.</li><li>Ask a real question.</li><li>Use cloze cards for facts you must know cold, such as cut-offs and drug names.</li><li>Tag by unit and lecture.</li></ul><h2>Turn PDFs and slides into Anki cards automatically</h2><p>Anki Card Maker is a free Windows app built by a Year 4 medical student. Give it a PDF, PowerPoint or Word file and it builds the cards straight into your own Anki.</p>${ankiFaqHtml}`,
+    schema: [ankiFaqSchema],
+  },
+  "/anki-card-maker/blog": {
+    title: "I got tired of making Anki cards by hand, so I built a tool that does it",
+    description: "Why a Year 4 medical student built Anki Card Maker, a free Windows app that turns lectures into Anki flashcards, and how to use it safely.",
+    links: ["/anki-card-maker", "/anki-for-medical-students", "/flashcards", "/blog"],
+    body: `<p>If you study medicine, you know the problem. You sit through a lecture, you get a 90-slide PowerPoint, and you promise yourself you will make flashcards tonight. Then it is midnight. You have made six cards.</p><h2>What it does</h2><p>You give it your lecture file: a PDF, a PowerPoint or a Word document. It reads the content and builds cards straight into your own Anki.</p><h2>Be careful with AI cards</h2><p>AI makes mistakes. Treat the cards as a first draft, check anything with a number in it, and fix or delete a card the moment it looks wrong.</p>`,
+  },
+  "/exam-revision": {
+    title: "Exam revision by CAT: past papers, MCQs and essays in one place",
+    description: "Revise for your next CAT or end-of-semester exam: every real past paper and practice set for a unit, laid out as CAT 1, CAT 2, CAT 3 and the end exam. Free for medical students.",
+    links: ["/papers", "/mcqs", "/essays", "/exams", "/contribute"],
+  },
+  "/contribute": {
+    title: "Add a past paper: share exam papers, unlock premium free",
+    description: "Upload past papers or CATs as PDF, Word or photos. We file them for everyone, and three accepted papers unlock premium for two weeks. No payment needed.",
+    links: ["/papers", "/exam-revision", "/mcqs", "/exams"],
+  },
+});
 
 // share-your-story pages made for one year or one group, so the link preview in WhatsApp says who it is for
 for (const y of [1, 2, 3, 4, 5, 6]) {
@@ -1187,6 +1225,9 @@ export default async function handler(req: Request): Promise<Response> {
       type = "website";
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
       bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
+      const own = STATIC_PAGE_META[pathKey];
+      if (own?.body && !isStoriesHost) bodyExtra = `<section>${own.body}</section>${bodyExtra}`;
+      if (own?.schema && !isStoriesHost) schemaJson = JSON.stringify([...own.schema, JSON.parse(schemaJson)]);
       if (pathKey === "/papers") bodyExtra += await buildLiveIndexLinks("papers");
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams", "papers"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {

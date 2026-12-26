@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, Brain, Download, FileText, FolderOpen, KeyRound, Layers, RefreshCw, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { updateMetaTags } from "@/lib/seo";
-import { ANKI_FAQ } from "./AnkiForMedicalStudents";
+import { ANKI_FAQ } from "@/lib/ankiFaq";
 
 const REPO = "https://github.com/hydrocephcare/anki-card-maker";
 const INSTALLER_URL = `${REPO}/releases/download/v1.0.0/AnkiCardMaker-Setup.exe`;
