@@ -86,11 +86,11 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
         const secret = process.env.OLI_CRON_SECRET || "";
         if (!secret || bearer(req.headers.authorization) !== secret) return res.status(401).json({ error: "Unauthorized." });
         const win = weeklyWindow(now());
-        const users = await q("SELECT c.user_id FROM public.oli_consents c WHERE c.revoked_at IS NULL AND NOT EXISTS (SELECT 1 FROM public.oli_weekly_digests d WHERE d.user_id=c.user_id AND d.window_key=$1) LIMIT 500", [win.key]);
+        const users = await q("SELECT c.user_id FROM public.oli_consents c WHERE c.revoked_at IS NULL AND NOT EXISTS (SELECT 1 FROM public.oli_weekly_digests d WHERE d.user_id=c.user_id AND d.window_key=$1 AND COALESCE((d.digest->>'totalReviews')::int,0) > 0) LIMIT 500", [win.key]);
         let made = 0;
         for (const u of users) {
           const digest = buildDigest(await profileForUser(q, u.user_id, now), win);
-          const ins = await q("INSERT INTO public.oli_weekly_digests (user_id,window_key,digest) VALUES ($1,$2,$3::jsonb) ON CONFLICT DO NOTHING RETURNING user_id", [u.user_id, win.key, JSON.stringify(digest)]);
+          const ins = await q("INSERT INTO public.oli_weekly_digests (user_id,window_key,digest) VALUES ($1,$2,$3::jsonb) ON CONFLICT (user_id,window_key) DO UPDATE SET digest=EXCLUDED.digest, created_at=now() WHERE COALESCE((public.oli_weekly_digests.digest->>'totalReviews')::int,0)=0 RETURNING user_id", [u.user_id, win.key, JSON.stringify(digest)]);
           made += ins.length;
           if (ins.length && digest.focus.length) await notifyDigest(q, u.user_id, digest);
         }
@@ -158,12 +158,8 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
       const profileFor = (uid) => profileForUser(q, uid, now);
       if (action === "profile") return res.status(200).json({ success: true, profile: await profileFor(user.id) });
       if (action === "digest") {
-        const win = weeklyWindow(now());
-        const profile = await profileFor(user.id);
-        const digest = buildDigest(profile, win);
-        await q("INSERT INTO public.oli_weekly_digests (user_id,window_key,digest) VALUES ($1,$2,$3::jsonb) ON CONFLICT (user_id,window_key) DO NOTHING", [user.id, win.key, JSON.stringify(digest)]);
-        const row = (await q("SELECT digest FROM public.oli_weekly_digests WHERE user_id=$1 AND window_key=$2", [user.id, win.key]))[0];
-        return res.status(200).json({ success: true, digest: row?.digest ?? digest });
+        // Live view for the student: never persisted here (the weekly run stores the official digest), so an early visit cannot freeze an empty one.
+        return res.status(200).json({ success: true, digest: buildDigest(await profileFor(user.id), weeklyWindow(now())) });
       }
       if (action === "export") {
         const events = await q("SELECT deck_name,card_id,reviewed_at,ease,interval_days,duration_ms FROM public.oli_review_events WHERE user_id=$1 ORDER BY reviewed_at", [user.id]);
