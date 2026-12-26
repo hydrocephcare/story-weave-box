@@ -782,11 +782,16 @@ async function fetchEssayBySlugOrId(param: string) {
   const direct = safeWanted
     ? await sbFetch("essays", `select=id,title,slug&published=eq.true&deleted_at=is.null&or=(slug.eq.${safeWanted},slug.like.${safeWanted}-*)&limit=50`)
     : null;
+  // Records saved without a slug are addressed by their title: search the title word by word ("and" may stand for "&").
+  const titleWords = safeWanted.split("-").filter((w) => w && w !== "and");
+  const byTitle = !(direct && direct.length) && titleWords.length
+    ? await sbFetch("essays", `select=id,title,slug&published=eq.true&deleted_at=is.null&title=ilike.${encodeURIComponent("*" + titleWords.join("*") + "*")}&limit=50`)
+    : null;
   const scanned = await sbFetch(
     "essays",
     "select=id,title,slug&published=eq.true&deleted_at=is.null&order=created_at.asc&limit=1500"
   );
-  const candidates = [...(direct || []), ...(scanned || [])].filter((row: Record<string, string>, i: number, all: Record<string, string>[]) => all.findIndex((r) => r.id === row.id) === i);
+  const candidates = [...(direct || []), ...(byTitle || []), ...(scanned || [])].filter((row: Record<string, string>, i: number, all: Record<string, string>[]) => all.findIndex((r) => r.id === row.id) === i);
   const matches = (candidates || []).filter((row: Record<string, string>) =>
     cleanPublicSlug(row.slug, row.title, "essay") === wanted ||
     slugify(row.title || "") === wanted ||
