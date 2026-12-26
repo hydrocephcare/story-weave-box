@@ -528,6 +528,18 @@ async function fetchArticleBySlug(slug: string) {
     if (byId && byId.length > 0 && isPublicScheduled(byId[0])) return byId[0];
   }
 
+  // 4. The public address has the hash suffix removed (the sitemap lists it). Ask for rows that start with it directly,
+  // because the list below is capped at 1000 and the library now holds more published articles than that.
+  if (/^[a-z0-9-]{3,120}$/.test(decoded)) {
+    const prefixed = await sbFetch(
+      "articles",
+      `select=${cols}&slug=like.${encodeURIComponent(decoded + "-*")}&published=eq.true&deleted_at=is.null&limit=25`
+    );
+    const hit = (prefixed || []).filter(isPublicScheduled).find((row: Record<string, string>) =>
+      cleanPublicSlug(row.slug, row.title, "article") === cleanPublicSlug(decoded, "", "article"));
+    if (hit) return hit;
+  }
+
   const candidates = await sbFetch(
     "articles",
     `select=id,title,slug&published=eq.true&deleted_at=is.null&limit=1000`
