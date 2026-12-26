@@ -113,6 +113,7 @@ export function createOliHandler({ getSql = defaultSql, verifyUser = (h) => veri
         if (!used.length) return res.status(410).json({ error: "This link request was already used." });
         const token = randomToken("oli");
         const label = String(body.label || "Windows companion").slice(0, 60);
+        await q("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id=$1 AND label=$2 AND revoked_at IS NULL", [used[0].user_id, label]);
         const dev = (await q("INSERT INTO public.oli_devices (user_id,label,token_hash) VALUES ($1,$2,$3) RETURNING id", [used[0].user_id, label, await sha256Hex(token)]))[0];
         await audit(used[0].user_id, "device_linked", dev.id);
         return res.status(200).json({ success: true, status: "approved", deviceId: dev.id, deviceToken: token });
