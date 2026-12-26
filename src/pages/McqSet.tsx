@@ -16,6 +16,7 @@ import { getSetting } from "@/lib/store";
 import { useAccess } from "@/lib/access";
 import { Paywall } from "@/components/Paywall";
 import { supabase } from "@/integrations/supabase/client";
+import UnitWrittenQuestions from "@/components/UnitWrittenQuestions";
 
 const LETTERS = "ABCDEF";
 const mixOrder = <T,>(a: T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -579,6 +580,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
               </div>
             </section>
           )}
+          <UnitWrittenQuestions category={set.category} />
         </div>
       </div>
     </div>

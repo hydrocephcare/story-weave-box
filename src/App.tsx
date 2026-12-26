@@ -73,7 +73,6 @@ const McqHub = lazy(() => import("./pages/McqHub"));
 const AdminEditor = lazy(() => import("./pages/AdminEditor"));
 const Stories = lazy(() => import("./pages/Stories"));
 const StoryRead = lazy(() => import("./pages/StoryRead"));
-const Essays = lazy(() => import("./pages/Essays"));
 const EssayStudy = lazy(() => import("./pages/EssayStudy"));
 const Login = lazy(() => import("./pages/Login"));
 const AuthCallback = lazy(() => import("./pages/AuthCallback"));
@@ -404,7 +403,7 @@ const AnimatedRoutes = () => {
             <Route path="/finalists" element={<StoriesRedirect />} />
             <Route path="/share-your-story/:who" element={<StoriesRedirect />} />
             <Route path="/submit-story" element={<Navigate to="/stories?write=1" replace />} />
-            <Route path="/essays" element={<RailLayout><Essays /></RailLayout>} />
+            <Route path="/essays" element={<Navigate to="/mcqs" replace />} />
             <Route path="/essays/:slug" element={<EssayStudy />} />
             <Route path="/login" element={<Login />} />
             <Route path="/auth/callback" element={<AuthCallback />} />
