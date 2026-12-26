@@ -70,7 +70,7 @@ export default async function handler(req,res) {
       if(done+kept+failed>=count||Date.now()>deadline||strikes>=3) break;
       const had=state.get(a.id);
       const claim=had
-        ? await sql.query("UPDATE public.blog_polish SET status='working',updated_at=now() WHERE article_id=$1 AND status=$2 AND updated_at=$3 RETURNING article_id",[a.id,had.status,had.updated_at])
+        ? await sql.query("UPDATE public.blog_polish SET status='working',updated_at=now() WHERE article_id=$1 AND status=$2 AND date_trunc('milliseconds',updated_at)=$3::timestamptz RETURNING article_id",[a.id,had.status,had.updated_at])
         : await sql.query("INSERT INTO public.blog_polish(article_id,status) VALUES($1,'working') ON CONFLICT(article_id) DO NOTHING RETURNING article_id",[a.id]);
       if(!claim.length) continue;
       attempted++;
