@@ -203,7 +203,26 @@ async function tidyAction(sql, body, request, again = false) {
     if (!updated.length) await sql`INSERT INTO public.essays (title,slug,category,short_answer_questions,long_answer_questions,published,updated_at) VALUES (${`${label} · written questions`},${essaySlug},${category},${JSON.stringify(shortQ)}::jsonb,${JSON.stringify(longQ)}::jsonb,true,now()) ON CONFLICT DO NOTHING`.catch(() => []);
   }
   await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify(out)}::jsonb, mcq_set_id = ${setId}, mcq_path = ${path}, unit = ${unit}, university = ${university}, year = ${year}, kind = ${tidy.mcqs.length ? "mcq" : paper.kind}, question_count = ${tidy.mcqs.length + tidy.written.length} WHERE slug = ${slug}`;
+  await sweepPages(sql).catch(() => undefined);
   return json({ status: rebuild ? "retidied" : "tidied", path, tidy: out });
+}
+
+const PAGE_BUDGET_BYTES = 30 * 1024 * 1024;
+
+/** Keeps storage small without anyone deleting anything: once a paper is converted to text and questions, only the
+ * pictures its figure questions need are kept, and the oldest pictures go first if the budget is ever passed. */
+async function sweepPages(sql) {
+  const papers = await sql`SELECT p.slug, p.content, p.tidy, p.page_count FROM public.contributed_papers p
+    WHERE p.tidy IS NOT NULL AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = p.slug) ORDER BY p.created_at LIMIT 6`;
+  for (const p of papers) {
+    const figures = estimateFigures(p.content, p.tidy?.mcqs, p.page_count);
+    const keep = [...new Set(figures.flatMap((f) => [f.page, f.page + 1]))].slice(0, 6);
+    await sql`DELETE FROM public.contributed_pages WHERE slug = ${p.slug} AND NOT (n = ANY(${keep}::int[]))`;
+  }
+  const size = await sql`SELECT pg_total_relation_size('public.contributed_pages')::bigint AS bytes`;
+  if (Number(size[0]?.bytes) > PAGE_BUDGET_BYTES) {
+    await sql`DELETE FROM public.contributed_pages WHERE slug IN (SELECT slug FROM public.contributed_papers WHERE status = 'published' AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = contributed_papers.slug) ORDER BY created_at LIMIT 3)`;
+  }
 }
 
 /** Stores one small watermarked page image. Only the browser that added the paper holds the token. */
