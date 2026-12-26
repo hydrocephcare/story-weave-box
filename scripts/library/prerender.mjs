@@ -49,7 +49,13 @@ try {
     ].join("\n    ");
     if (noindex) html = setTag(html, /<meta name="robots"[^>]*>/, `<meta name="robots" content="noindex,follow" />`);
     html = html.replace("</head>", `    ${extra}\n  </head>`);
-    html = html.replace(/<div id="root">[\s\S]*?(?=<script type="module")/, `<div id="root">${body}</div>\n    `);
+    // The module script now sits in <head>, before the root, so the older "up to the script" match finds nothing and
+    // the page body never got written. Fall back to replacing the empty root (with its loader) directly.
+    const afterScript = /<div id="root">[\s\S]*?(?=<script type="module")/;
+    const emptyRoot = /<div id="root">\s*(?:<div class="boot-loader"[^>]*><\/div>)?\s*<\/div>/;
+    html = afterScript.test(html)
+      ? html.replace(afterScript, `<div id="root">${body}</div>\n    `)
+      : html.replace(emptyRoot, () => `<div id="root">${body}</div>`);
     return html;
   }
 
