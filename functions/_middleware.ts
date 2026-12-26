@@ -13,7 +13,7 @@ import aiHandler from "../api/ai.js";
 import { handleDataApiCache } from "./_lib/dataApiCache.ts";
 
 type StoriesEnv = { DATABASE_URL?: string };
-type PagesContext = { request: Request; env: StoriesEnv; next: () => Promise<Response> };
+type PagesContext = { request: Request; env: StoriesEnv; next: (input?: Request) => Promise<Response> };
 type StoryRow = { id:string; title:string; slug:string|null; content:string; category:string; created_at:string; cover_image_url?:string|null; meta_title?:string|null; meta_description?:string|null; tags?:string[]|null; reading_time_minutes?:number|null };
 const ORIGIN = "https://stories.ompathstudy.com";
 const escapeHtml = (value:unknown) => String(value ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
@@ -55,6 +55,16 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   if (path === "/api/ai-chat") return aiChat(context as any);
   if (path === "/api/ai-history") return aiHistory(context as any);
   if (path === "/api/mcp") return publishingMcp(context as any);
+
+  // Browsers that visited before 25 Dec 2026 hold a permanent redirect from /papers to /papers/. The asset server now sends
+  // /papers/ back to /papers, which loops for them, so a visitor asking for the slashed address is given the page itself.
+  // Crawlers still get the redirect, and the page names the plain address as its canonical.
+  if (!bot && host !== "stories.ompathstudy.com" && (request.method === "GET" || request.method === "HEAD")
+    && path !== "/" && url.pathname.endsWith("/") && isPrerenderedStaticPath(path)) {
+    const plain = new URL(request.url);
+    plain.pathname = path;
+    return context.next(new Request(plain, request));
+  }
 
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
   // inside Cloudflare Pages Functions, with no external deployment rewrites.
