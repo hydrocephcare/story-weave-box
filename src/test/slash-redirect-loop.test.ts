@@ -1,11 +1,11 @@
-// @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { onRequest } from "../../functions/_middleware";
 
 const run = async (url: string, ua: string) => {
   const asked: string[] = [];
   const next = async (input?: Request) => { asked.push(input?.url ?? url); return new Response("page", { status: 200 }); };
-  const request = new Request(url, { headers: { "user-agent": ua } });
+  // a plain object: the test DOM and Node disagree about AbortSignal when one Request is built from another
+  const request = { url, method: "GET", headers: new Headers({ "user-agent": ua }) };
   await onRequest({ request, env: {}, next } as never);
   return asked;
 };
