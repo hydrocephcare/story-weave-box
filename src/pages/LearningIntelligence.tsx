@@ -24,8 +24,9 @@ export default function LearningIntelligence() {
   const [msg, setMsg] = useState("");
   useEffect(() => {
     const fromUrl = params.get("link");
-    if (fromUrl && /^[A-Za-z0-9]{16,64}$/.test(fromUrl)) { sessionStorage.setItem("oli-link", fromUrl); setLinkId(fromUrl); }
-    else setLinkId(sessionStorage.getItem("oli-link"));
+    if (fromUrl && /^[A-Za-z0-9]{16,64}$/.test(fromUrl)) { sessionStorage.setItem("oli-link", `${fromUrl}|${Date.now()}`); setLinkId(fromUrl); return; }
+    const [saved, at] = (sessionStorage.getItem("oli-link") || "").split("|");
+    if (saved && Date.now() - Number(at) < 10 * 60 * 1000) setLinkId(saved); else { sessionStorage.removeItem("oli-link"); setLinkId(null); }
   }, [params]);
   useEffect(() => { updateMetaTags({ title: "Learning Intelligence", description: "Link Anki to see which topics need work." }); }, []);
 
@@ -59,7 +60,8 @@ export default function LearningIntelligence() {
     <section className="rounded-xl border-2 border-teal-600 bg-card p-5">
       <h2 className="font-semibold">Connect Anki Card Maker on your PC?</h2>
       <p className="mt-1 text-sm text-muted-foreground">It will send your Anki review ratings and timings (never card text) so this page can show which topics need work. You can unlink it or erase the data any time.</p>
-      <button disabled={busy || !user} className="mt-3 rounded-lg bg-teal-600 px-4 py-2 text-sm font-medium text-white disabled:opacity-50" onClick={approve}>Allow and connect</button>
+      <div className="mt-3 flex items-center gap-4"><button disabled={busy || !user} className="rounded-lg bg-teal-600 px-4 py-2 text-sm font-medium text-white disabled:opacity-50" onClick={approve}>Allow and connect</button>
+        <button className="text-sm underline" onClick={() => { sessionStorage.removeItem("oli-link"); setLinkId(null); }}>Not now</button></div>
     </section>
   ) : linked ? <p className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-800">Connected. You can go back to Card Maker: it finishes linking by itself.</p> : null;
 
@@ -85,9 +87,9 @@ export default function LearningIntelligence() {
         <>
           <section className="rounded-xl border bg-card p-5">
             <h2 className="font-semibold">Link a computer</h2>
-            <p className="mt-1 text-sm text-muted-foreground">On the PC with Anki open, run <code>python oli_companion.py pair CODE</code>, then <code>select</code> your deck and <code>sync</code>.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Open Anki Card Maker (1.0.5 or newer) on the PC with Anki open, go to Learning and press <b>Connect to OmpathStudy</b>. It links in one click and then syncs by itself. A pairing code is only needed for manual setups.</p>
             {code ? <p className="mt-3 font-mono text-2xl tracking-widest">{code}<span className="ml-3 text-xs text-muted-foreground">valid 10 minutes, one use</span></p>
-              : <button disabled={busy} className="mt-3 rounded-lg border px-4 py-2 text-sm" onClick={() => run(async () => setCode((await call({ action: "pair-start" })).code))}>Get a pairing code</button>}
+              : <button disabled={busy} className="mt-3 rounded-lg border px-4 py-2 text-sm" onClick={() => run(async () => setCode((await call({ action: "pair-start" })).code))}>Get a pairing code (manual setups)</button>}
             <ul className="mt-4 divide-y text-sm">
               {devices.map((d) => (
                 <li key={d.id} className="flex items-center justify-between py-2">

@@ -158,18 +158,20 @@ describe("Learning Intelligence foundation", () => {
     expect(p.topics.map((t: any) => t.status)).toEqual(["steady", "not_enough_data"]);
   });
 
-  it("weekly digest is idempotent per window and grounded in the profile", async () => {
+  it("digest is a live view: an early empty visit never freezes this week's digest", async () => {
     const { h } = setup();
     const d = await pair(h, "Bearer A");
+    expect((await call(h, { action: "digest" }, "Bearer A")).json.digest.message).toBe("No reviews synced yet.");
     await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${d.deviceToken}`);
     const a = (await call(h, { action: "digest" }, "Bearer A")).json.digest;
-    const b = (await call(h, { action: "digest" }, "Bearer A")).json.digest;
-    expect(b).toEqual(a);
     expect(a.focus[0].topic).toBe("Surgery");
     const p = groundedPrompt(a);
     expect(p.system).toMatch(/Do NOT state any medical facts/);
     expect(p.provenance.window).toBe(a.window);
-    expect(buildDigest({ topics: [], totalReviews: 0, note: "" }, { key: "k" }).message).toBe("No reviews synced yet.");
+  });
+  it("archived decks are left out of the profile", () => {
+    const p = buildProfile([{ deck_name: "Year 4::Archive::Old::X", reviews: 40, again: 20 }, { deck_name: "Year 4::Surgery", reviews: 12, again: 1 }]);
+    expect(p.topics.map((t: any) => t.topic)).toEqual(["Surgery"]);
   });
   it("export returns only own data and delete-data needs confirmation and erases events", async () => {
     const { h, s } = setup();

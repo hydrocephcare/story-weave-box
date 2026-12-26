@@ -67,7 +67,7 @@ export function weeklyWindow(now = new Date()) {
 // for understanding, so every verdict carries its evidence and a "not enough data" state.
 export const MIN_REVIEWS = 10;
 export function buildProfile(rows, now = new Date()) {
-  const topics = rows.map((r) => {
+  const topics = rows.filter((r) => !String(r.deck_name).split("::").some((part) => part.trim().toLowerCase() === "archive")).map((r) => {
     const reviews = Number(r.reviews) || 0, again = Number(r.again) || 0;
     const parts = String(r.deck_name).split("::");
     const rate = reviews ? again / reviews : 0;
