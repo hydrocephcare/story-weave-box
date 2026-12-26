@@ -39,7 +39,7 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
-    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS tidy_tries integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_unlocks (ip_hash text NOT NULL, code text NOT NULL, created_at timestamptz NOT NULL DEFAULT now())`;
     await sql`CREATE INDEX IF NOT EXISTS contributed_papers_listing ON public.contributed_papers (status, year, unit)`;
@@ -172,7 +172,13 @@ async function tidyAction(sql, body, request, again = false) {
   const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "contribute";
   const tidy = await tidyPaper({ content: paper.content, unit, exam: paper.title, university }, ip);
   tidy.mcqs = cleanMcqs(tidy.mcqs);
-  if (tidy.mcqs.length < 3 && tidy.written.length < 3) return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
+  if (tidy.mcqs.length < 3 && tidy.written.length < 3) {
+    // a first try can fail because the AI was busy; after a second try the paper is shown as plain text instead of staying on "Preparing"
+    const tries = Number(paper.tidy_tries || 0) + 1;
+    if (tries >= 2) { await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify({ v: TIDY_VERSION, mcqs: [], written: [], repaired: 0, essayPath: null, empty: true })}::jsonb WHERE slug = ${slug}`; return json({ status: "empty", tidy: { mcqs: [], written: [] } }); }
+    await sql`UPDATE public.contributed_papers SET tidy_started_at = NULL, tidy_tries = ${tries} WHERE slug = ${slug}`;
+    return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
+  }
   const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
   const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
   const category = year ? `Year ${year}: ${unit}` : unit;

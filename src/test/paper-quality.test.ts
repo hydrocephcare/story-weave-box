@@ -34,3 +34,15 @@ describe("paper quality", () => {
     expect(figurePages("no figures here at all", 10)).toEqual([]);
   });
 });
+
+describe("course outlines are refused", () => {
+  it("rejects a curriculum document but accepts an exam paper", async () => {
+    // @ts-expect-error plain JS module
+    const { assessContribution } = await import("../../api/_lib/paperIngest.js");
+    const filler = " Students will attend lectures and clinical rotations each week.".repeat(12);
+    const outline = `Department of Paediatrics Course Outline. Learning outcomes: 1. describe growth. 2. take a history. 3. examine a child. 4. manage fever. Course coordinator and mode of delivery below.${filler}`;
+    expect(assessContribution({ text: outline, fileName: "outline.pdf" }).ok).toBe(false);
+    const paper = "Time allowed: 2 hours. Answer all questions.\n" + Array.from({ length: 8 }, (_, i) => `${i + 1}. Which of the following is true about measles?\nA. a\nB. b\nC. c\nD. d\n`).join("") + filler;
+    expect(assessContribution({ text: paper, fileName: "paeds.pdf" }).ok).toBe(true);
+  });
+});
