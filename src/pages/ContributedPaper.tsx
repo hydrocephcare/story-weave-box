@@ -70,7 +70,7 @@ export default function ContributedPaper() {
 
   const t = paper?.tidy;
   const uploadedAs = (() => { try { return localStorage.getItem("ompath_upload_name_" + slug) || ""; } catch { return ""; } })();
-  const pages = paper?.page_count || 0;
+  const pages = 0; // full-page scans are no longer kept; only figure pictures are
   const view = tab || (pages ? "original" : "practice");
   return (
     <main className="mx-auto w-full max-w-3xl px-4 pb-24 pt-8 sm:px-6">

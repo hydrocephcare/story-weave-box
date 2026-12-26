@@ -1,3 +1,4 @@
+import { cleanMcqs } from "../../api/_lib/paperQuality.js";
 import { neon } from "@neondatabase/serverless";
 import { tidyPaper } from "../../api/_lib/paperTidy.js";
 import { guessUnit, assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
@@ -38,7 +39,7 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
-    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS tidy_tries integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_unlocks (ip_hash text NOT NULL, code text NOT NULL, created_at timestamptz NOT NULL DEFAULT now())`;
     await sql`CREATE INDEX IF NOT EXISTS contributed_papers_listing ON public.contributed_papers (status, year, unit)`;
@@ -77,7 +78,10 @@ export async function onRequest({ request }) {
       if (!r) return json({ figures: [] }, 200, cache);
       const essayPath = typeof r.tidy?.essayPath === "string" && r.tidy.essayPath.startsWith("/essays/") ? r.tidy.essayPath : null;
       const written = Array.isArray(r.tidy?.written) ? r.tidy.written.length : 0;
-      return json({ slug: r.slug, pages: r.page_count || 0, essayPath, written, figures: r.page_count ? estimateFigures(r.content, r.tidy?.mcqs, r.page_count) : [] }, 200, cache);
+      const have = new Set((await sql`SELECT n FROM public.contributed_pages WHERE slug = ${r.slug}`).map((x) => Number(x.n)));
+      // a figure is only offered where its page picture was kept
+      const figures = r.page_count ? estimateFigures(r.content, r.tidy?.mcqs, r.page_count).filter((f) => have.has(f.page)) : [];
+      return json({ slug: r.slug, pages: r.page_count || 0, have: [...have].sort((a, b) => a - b), essayPath, written, figures }, 200, cache);
     } catch { return json({ figures: [] }, 200); }
   }
 
@@ -170,7 +174,14 @@ async function tidyAction(sql, body, request, again = false) {
   const year = (/\bmku\b|mount kenya/i.test(university || "") && MKU_UNIT_YEAR[unit]) || paper.year || Number(body?.year) || null;
   const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for") || "contribute";
   const tidy = await tidyPaper({ content: paper.content, unit, exam: paper.title, university }, ip);
-  if (tidy.mcqs.length < 3 && tidy.written.length < 3) return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
+  tidy.mcqs = cleanMcqs(tidy.mcqs);
+  if (tidy.mcqs.length < 3 && tidy.written.length < 3) {
+    // a first try can fail because the AI was busy; after a second try the paper is shown as plain text instead of staying on "Preparing"
+    const tries = Number(paper.tidy_tries || 0) + 1;
+    if (tries >= 2) { await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify({ v: TIDY_VERSION, mcqs: [], written: [], repaired: 0, essayPath: null, empty: true })}::jsonb WHERE slug = ${slug}`; return json({ status: "empty", tidy: { mcqs: [], written: [] } }); }
+    await sql`UPDATE public.contributed_papers SET tidy_started_at = NULL, tidy_tries = ${tries} WHERE slug = ${slug}`;
+    return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
+  }
   const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
   const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");
   const category = year ? `Year ${year}: ${unit}` : unit;
@@ -201,7 +212,26 @@ async function tidyAction(sql, body, request, again = false) {
     if (!updated.length) await sql`INSERT INTO public.essays (title,slug,category,short_answer_questions,long_answer_questions,published,updated_at) VALUES (${`${label} · written questions`},${essaySlug},${category},${JSON.stringify(shortQ)}::jsonb,${JSON.stringify(longQ)}::jsonb,true,now()) ON CONFLICT DO NOTHING`.catch(() => []);
   }
   await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify(out)}::jsonb, mcq_set_id = ${setId}, mcq_path = ${path}, unit = ${unit}, university = ${university}, year = ${year}, kind = ${tidy.mcqs.length ? "mcq" : paper.kind}, question_count = ${tidy.mcqs.length + tidy.written.length} WHERE slug = ${slug}`;
+  await sweepPages(sql).catch(() => undefined);
   return json({ status: rebuild ? "retidied" : "tidied", path, tidy: out });
+}
+
+const PAGE_BUDGET_BYTES = 30 * 1024 * 1024;
+
+/** Keeps storage small without anyone deleting anything: once a paper is converted to text and questions, only the
+ * pictures its figure questions need are kept, and the oldest pictures go first if the budget is ever passed. */
+async function sweepPages(sql) {
+  const papers = await sql`SELECT p.slug, p.content, p.tidy, p.page_count FROM public.contributed_papers p
+    WHERE p.tidy IS NOT NULL AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = p.slug) ORDER BY p.created_at LIMIT 6`;
+  for (const p of papers) {
+    const figures = estimateFigures(p.content, p.tidy?.mcqs, p.page_count);
+    const keep = [...new Set(figures.flatMap((f) => [f.page, f.page + 1]))].slice(0, 6);
+    await sql`DELETE FROM public.contributed_pages WHERE slug = ${p.slug} AND NOT (n = ANY(${keep}::int[]))`;
+  }
+  const size = await sql`SELECT pg_total_relation_size('public.contributed_pages')::bigint AS bytes`;
+  if (Number(size[0]?.bytes) > PAGE_BUDGET_BYTES) {
+    await sql`DELETE FROM public.contributed_pages WHERE slug IN (SELECT slug FROM public.contributed_papers WHERE status = 'published' AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = contributed_papers.slug) ORDER BY created_at LIMIT 3)`;
+  }
 }
 
 /** Stores one small watermarked page image. Only the browser that added the paper holds the token. */
@@ -209,11 +239,12 @@ async function pageAction(sql, body) {
   const slug = String(body?.slug || "").slice(0, 120);
   const n = Math.floor(Number(body?.n));
   const image = String(body?.image || "").replace(/^data:image\/webp;base64,/, "");
-  if (!(n >= 1 && n <= 30) || image.length < 200 || image.length > 260_000 || !/^[A-Za-z0-9+/=]+$/.test(image)) return json({ error: "Bad page." }, 400);
+  const total = Math.min(200, Math.max(n || 1, Math.floor(Number(body?.total)) || n || 1));
+  if (!(n >= 1 && n <= 200) || image.length < 200 || image.length > 260_000 || !/^[A-Za-z0-9+/=]+$/.test(image)) return json({ error: "Bad page." }, 400);
   const rows = await sql`SELECT page_token FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
   if (!rows[0] || !rows[0].page_token || rows[0].page_token !== body?.token) return json({ error: "Not allowed." }, 403);
   await sql`INSERT INTO public.contributed_pages (slug,n,image_b64) VALUES (${slug},${n},${image}) ON CONFLICT (slug,n) DO UPDATE SET image_b64 = EXCLUDED.image_b64`;
-  await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${n}) WHERE slug = ${slug}`;
+  await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${total}) WHERE slug = ${slug}`;
   return json({ ok: true });
 }
 

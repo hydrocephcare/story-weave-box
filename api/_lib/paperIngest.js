@@ -146,6 +146,9 @@ export function assessContribution({ text, fileName = "" }) {
   const questions = countQuestions(clean);
   const looksLikePaper = questions >= 4 || /\b(?:answer all|attempt all|time allowed|instructions to candidates|marks?\)|multiple choice|single best answer|section [a-c])\b/i.test(clean.slice(0, 3000)) && questions >= 2;
   if (!looksLikePaper) return { ok: false, reason: "This does not look like a question paper. We accept past papers, CATs, exam papers and revision questions." };
+  const head = clean.slice(0, 3500);
+  const outlineHits = (head.match(/\b(course (?:curriculum|outline|description|content|objectives?)|learning outcomes?|lecture schedule|teaching (?:methods?|schedule)|mode of delivery|recommended (?:reading|textbooks?)|course coordinator)\b/gi) || []).length;
+  if (outlineHits >= 2 && !/\b(answer all|attempt all|time allowed|multiple choice|single best answer|instructions to candidates)\b/i.test(head)) return { ok: false, reason: "This looks like a course outline, not an exam paper. We accept past papers, CATs, exam papers and revision questions." };
   const unit = guessUnit(clean, fileName);
   const assessment = guessAssessment(clean, fileName);
   const examYear = guessExamYear(clean, fileName);

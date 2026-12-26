@@ -530,7 +530,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                 <article key={i} id={`q${i + 1}`} className="scroll-mt-24 border-t border-border py-6 first:border-t-0 first:pt-0">
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Question {i + 1}</p>
                   <h2 className="mt-1.5 font-serif text-lg font-bold leading-snug sm:text-xl">{q.question}</h2>
-                  {paperFigures?.byQuestion.get(normQuestion(q.question)) && <QuestionFigure slug={paperFigures.slug} pages={paperFigures.pages} page={paperFigures.byQuestion.get(normQuestion(q.question)) as number} />}
+                  {paperFigures?.byQuestion.get(normQuestion(q.question)) && <QuestionFigure slug={paperFigures.slug} pages={paperFigures.pages} have={paperFigures.have} page={paperFigures.byQuestion.get(normQuestion(q.question)) as number} />}
                   <div className="mt-3 space-y-1" role="group" aria-label={`Options for question ${i + 1}`}>
                     {q.options.map((opt, oi) => {
                       const right = oi === q.correct_answer, was = tries.includes(oi);
