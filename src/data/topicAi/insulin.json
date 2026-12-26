@@ -411,5 +411,402 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A focused clinical assessment can often reveal the underlying cause of insulin deficiency or resistance before laboratory results are available. In low-resource settings, a systematic approach ensures no red flags are missed.",
+    "b": [
+     "Ask about the onset and pattern of symptoms: polyuria, polydipsia, weight loss, or recurrent infections. Determine if symptoms developed acutely (possible Type 1) or gradually (possible Type 2).",
+     "Screen for risk factors: family history of diabetes, ethnicity (South Asian, African, or Afro-Caribbean descent increase risk), obesity (BMI >30), physical inactivity, and history of gestational diabetes or large baby (>4kg).",
+     "enquire about acute complications: ask about breathlessness or fruity breath (ketones), nausea/vomiting, or loss of consciousness. Ask about recent infections or new medications (e.g., steroids).",
+     "Examination step-by-step: (1) Look for general signs of dehydration (dry mucous membranes, reduced skin turgor). (2) Check for Kussmaul breathing (deep, rapid respirations suggesting DKA). (3) Inspect the skin for acanthosis nigricans (velvety dark patches in axilla/neck suggesting insulin resistance/PCOS). (4) Examine feet for neuropathy (loss of sensation, ulcers) or peripher",
+     "Bedside glucose testing: Use a glucometer if available. A random blood glucose >11.1 mmol/L with symptoms confirms diabetes. If glucose is between 7.8–11.0 mmol/L, repeat testing is required. Note: glucometers may be less accurate in severe dehydration or extreme temperatures.",
+     "What a bedside test cannot tell you: A finger-prick glucose tells you the current blood sugar level but cannot distinguish between Type 1 and Type 2 diabetes, assess insulin resistance severity, or detect ketones. Urine dipsticks for ketones are essential if DKA is suspected."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Laboratory investigations confirm the diagnosis, classify the type, and assess for complications. In settings where advanced tests are unavailable, clinical judgment and basic thresholds guide management.",
+    "b": [
+     "When advanced tests are unavailable: Use FPG and random glucose where possible. If HbA1c is unavailable, rely on symptom-driven random glucose >11.1 mmol/L or OGTT if glucose solution is accessible. In pregnancy, suspect Type 1 if ketones are present despite treatment; use urine ketones frequently.",
+     "Interpretation thresholds must be documented clearly: e.g., 'FPG ≥7.0 mmol/L on two occasions' or 'Random >11.1 mmol/L with symptoms'. Do not mix units (mmol/L vs mg/dL) without conversion."
+    ],
+    "t": [
+     {
+      "a": "Fasting Plasma Glucose (FPG)",
+      "b": "Question: Is fasting glucose raised? Result: ≥7.0 mmol/L (126 mg/dL) on two separate occasions confirms diabetes. 5.6–6.9 mmol/L is impaired fasting glycaemia (pre-diabetes)."
+     },
+     {
+      "a": "Random Plasma Glucose",
+      "b": "Question: Is glucose raised with symptoms? Result: ≥11.1 mmol/L (200 mg/dL) with classic symptoms (polyuria, polydipsia) suggests diabetes. Without symptoms, repeat with FPG or OGTT."
+     },
+     {
+      "a": "HbA1c (Glycated Haemoglobin)",
+      "b": "Question: What is the average glucose control over 2–3 months? Result: ≥48 mmol/mol (6.5%) diagnoses diabetes. 42–47 mmol/mol (6.0–6.4%) is at high risk. Note: HbA1c may be falsely normal in pregnancy, severe anaemia, or haemoglobin variants."
+     },
+     {
+      "a": "Oral Glucose Tolerance Test (OGTT)",
+      "b": "Question: Does glucose return to normal slowly? Result: 2-hour value ≥11.1 mmol/L confirms diabetes. 7.8–11.0 mmol/L is impaired glucose tolerance (pre-diabetes). Useful for detecting early Type 2 or gestational diabetes."
+     },
+     {
+      "a": "Urine Ketone Sticks (Acetest/N-Methyl-2-pyridone)",
+      "b": "Question: Are ketones present? Result: Positive in DKA; negative or trace in HHS. Important: dehydration can falsely elevate urine glucose, masking ketosis."
+     },
+     {
+      "a": "C-Peptide",
+      "b": "Question: Is insulin production preserved? Result: Low C-peptide suggests Type 1 (beta-cell destruction). Normal or high suggests Type 2 or insulin resistance."
+     },
+     {
+      "a": "Liver Function Tests & Electrolytes",
+      "b": "Question: Are there complications of HHS (hyperosmolar state)? Result: Na+, K+, Creatinine, Bicarbonate. HHS typically has very high osmolarity (>320 mOsm/L) and moderate hyperglycaemia, but few ketones."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "The diagnosis of diabetes is based on specific laboratory criteria, while staging assesses the risk of future complications and the need for immediate intervention.",
+    "b": [
+     "Diagnostic criteria (must be confirmed on a separate day unless classic symptoms are present): FPG ≥7.0 mmol/L, Random glucose ≥11.1 mmol/L with symptoms, or 2-hr OGTT ≥11.1 mmol/L. HbA1c ≥48 mmol/mol (6.5%) is also acceptable if validated locally.",
+     "Staging by complications (not just glucose levels): Stage 1: Normoglycaemia with risk factors (obesity, family history). Stage 2: Prediabetes (IFG or IGT). Stage 3: Diabetes without end-organ damage. Stage 4: Diabetes with chronic complications (retinopathy, nephropathy, neuropathy, cardiovascular disease).",
+     "Severity assessment in acute presentation: DKA is defined by hyperglycaemia (>11.1 mmol/L), blood pH <7.3, bicarbonate <18 mmol/L, and ketonaemia >3 mmol/L. HHS is defined by severe hyperglycaemia (>33.3 mmol/L), osmolarity >320 mOsm/L, and minimal ketonaemia. Both require urgent insulin and fluid resuscitation.",
+     "Special groups: Gestational diabetes is diagnosed if any one of the following is met: FPG ≥5.1 mmol/L, 1-hr OGTT ≥10.0 mmol/L, or 2-hr OGTT ≥8.5 mmol/L. Type 1 diabetes often presents acutely in children/young adults with weight loss and ketosis; Type 2 insidiously in overweight adults >40 years."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions mimic diabetes or cause secondary hyperglycaemia. A structured differential prevents misdiagnosis and unnecessary insulin therapy.",
+    "t": [
+     {
+      "a": "Condition",
+      "b": "How to separate it"
+     },
+     {
+      "a": "Steroid-induced hyperglycaemia",
+      "b": "Review medication history. If possible, taper steroids. Monitor glucose closely; may resolve after steroid cessation."
+     },
+     {
+      "a": "Cushing's syndrome",
+      "b": "Measure late-night salivary cortisol or 24h urinary free cortisol. Dexamethasone suppression test if indicated."
+     },
+     {
+      "a": "Acromegaly",
+      "b": "IGF-1 level; MRI pituitary gland. Glucose tolerance test may show impaired results."
+     },
+     {
+      "a": "Diabetes insipidus",
+      "b": "Water deprivation test + urine/serum osmolarity. Key distinction: in DI, urine remains dilute despite dehydration; in diabetes mellitus, urine becomes concentrated and glucose appears."
+     },
+     {
+      "a": "Pancreatogenic diabetes (Type 3c)",
+      "b": "Abdominal imaging (US/CT MRI) to identify pancreatic atrophy or calcifications. Fecal fat stain if steatorrhoea suspected."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Insulin therapy is initiated to correct hyperglycaemia and prevent acute complications. Treatment must be individualised based on the type of diabetes, patient factors, and resource availability.",
+    "b": [
+     "First things first: Assess the patient urgently. If blood glucose is very high (>14 mmol/L) with symptoms of DKA or HHS, stabilise ABCs and treat the acute emergency first. If the patient is asymptomatic with moderate hyperglycaemia, oral agents may be started first if resources allow.",
+     "Definitive treatment: Initiate insulin if HbA1c is significantly elevated, if oral agents are contraindicated, or if the patient has Type 1 diabetes. Start with a basal-bolus regimen (long-acting insulin once daily plus short-acting insulin before meals) or a simpler once-daily basal insulin if resources are limited.",
+     "Monitoring: Check blood glucose frequently (every 2-4 hours initially) until stable. Monitor HbA1c every 3-6 months to assess long-term control. In resource-limited settings, teach patients to monitor urine ketones if blood glucose exceeds 15 mmol/L or if they feel unwell.",
+     "When to escalate or refer: Escalate immediately if signs of DKA (nausea, vomiting, abdominal pain, rapid breathing) or HHS (severe dehydration, altered consciousness) develop. Refer to a higher facility if insulin requirements are very high, if there are recurrent severe hypoglycaemia episodes, or if complications like foot ulcers or retinopathy are present."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Insulin lowers blood glucose by facilitating cellular uptake and inhibiting hepatic glucose production. Its effects are balanced by the risk of hypoglycaemia and metabolic shifts.",
+    "b": [
+     "Glucose-lowering effect: Insulin promotes glucose entry into muscle and adipose tissue via GLUT4 translocation and suppresses gluconeogenesis and glycogenolysis in the liver, lowering blood glucose levels.",
+     "Potassium shift: Insulin drives potassium into cells, lowering serum K+. Monitor K+ closely when starting insulin, especially if K+ was low to start with, to prevent cardiac arrhythmias.",
+     "Protein anabolic effect: Insulin promotes amino acid uptake and protein synthesis. In insulin deficiency (e.g., Type 1 diabetes), muscle wasting occurs; insulin therapy reverses this catabolic state.",
+     "Adverse effects and actions: Hypoglycaemia is the most common adverse effect; treat with fast-acting carbohydrate. Weight gain is common due to improved anabolism and reduced glucosuria. Lipodystrophy (lumps or pits at injection sites) can be avoided by rotating injection sites.",
+     "Interactions: Certain drugs (e.g., thiazide diuretics, steroids, some antipsychotics) increase blood glucose and may require insulin dose adjustment. Alcohol can mask hypoglycaemia symptoms and increase the risk of delayed hypoglycaemia."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Both acute and chronic complications arise from inadequate insulin action or mismanagement of therapy. Early recognition and escalation are vital to prevent morbidity.",
+    "b": [
+     "Acute complications: Diabetic Ketoacidosis (DKA) presents with hyperglycaemia, ketonaemia, and acidosis; requires immediate insulin infusion and fluid resuscitation. Hyperosmolar Hyperglycaemic State (HHS) features extreme hyperglycaemia and dehydration with minimal ketosis; requires aggressive fluid replacement and insulin.",
+     "Chronic complications: Persistent hyperglycaemia leads to microvascular damage (retinopathy, nephropathy, neuropathy) and macrovascular disease (cardiovascular stroke, peripheral artery disease). Good glycaemic control delays onset.",
+     "Hypoglycaemia: Recurrent episodes can lead to loss of warning symptoms (hypoglycaemia unawareness). If a patient has two or more severe hypoglycaemia episodes in a month, review the insulin regimen and consider dose reduction or switching to a different agent.",
+     "When to escalate: Escalate care if the patient develops recurrent severe hypoglycaemia, if blood glucose remains >15 mmol/L despite insulin, or if there are signs of end-organ damage (e.g., proteinuria, visual disturbances)."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient comorbidities, lifestyle, and physiological states significantly alter insulin requirements and safety profiles. Awareness of these factors is essential for safe prescribing.",
+    "b": [
+     "HIV/TB: Some antiretroviral drugs (especially protease inhibitors) and TB medications (rifampicin) can alter glucose metabolism and insulin sensitivity. Monitor glucose more frequently if the patient is on these treatments.",
+     "Malnutrition: In severely malnourished patients, insulin sensitivity is reduced, and the risk of hypoglycaemia is high. Start with very low doses or use oral agents first; insulin should be introduced cautiously with frequent monitoring.",
+     "Pregnancy: Insulin requirements change throughout pregnancy (often increasing in the second and third trimesters). Only human insulin or insulin analogues are recommended; oral agents are generally avoided unless benefits outweigh risks. Target glucose levels are tighter to protect the fetus.",
+     "Kidney/Liver failure: Insulin is cleared by the kidneys and liver. In renal failure, insulin half-life is prolonged, increasing hypoglycaemia risk; use lower doses. In liver failure, gluconeogenesis is impaired, requiring careful insulin dosing and monitoring.",
+     "Age extremes: The elderly have reduced renal function and may have cognitive impairment, increasing hypoglycaemia risk; simplify regimens and use longer-acting agents. Children require age-appropriate dosing and close supervision to support growth and development."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Specific populations require tailored approaches to insulin therapy to balance efficacy, safety, and lifestyle compatibility.",
+    "b": [
+     "Children: Insulin therapy in children focuses on supporting growth while achieving target HbA1c. Use a combination of basal and rapid-acting insulin. Educate caregivers on adjusting doses for activity and illness. Monitor for hypoglycaemia at school and during play.",
+     "Pregnancy: Insulin is the preferred agent for glycaemic control in pregnancy due to its safety profile and lack of transplacental passage. Achieve tight glucose targets (fasting <5.3 mmol/L, 1-hour post-meal <7.8 mmol/L) to reduce risks of macrosomia and neonatal complications.",
+     "Elderly: Start with low doses of basal insulin. Avoid complex regimens; once-daily long-acting insulin is often preferred. Screen for hypoglycaemia regularly, as symptoms may be atypical (e.g., confusion, falls) rather than typical autonomic signs.",
+     "People with HIV: Screen for diabetes at diagnosis and annually thereafter, as ART and HIV itself increase risk. If insulin is required, choose regimens with low interaction potential with current ART. Monitor for lipodystrophy, which can be confused with injection site issues.",
+     "Low-resource settings: Use fixed-dose combination insulin (e.g., 30/70 mix) to simplify injection technique. Ensure reliable glucose monitoring strips are available; if not, educate on urine ketone testing. Prioritise education on foot care and recognition of DKA/HHS symptoms."
+    ]
+   }
+  ],
+  "facts": [
+   "Insulin is a 51-amino acid peptide hormone with two chains linked by disulfide bonds.",
+   "Primary role is lowering blood glucose after carbohydrate intake.",
+   "Promotes glucose uptake in skeletal muscle and adipose tissue via GLUT4 translocation.",
+   "Inhibits hepatic gluconeogenesis and glycogenolysis.",
+   "Facilitates glycogen synthesis and lipid storage in liver and muscle.",
+   "Counter-regulatory hormones (glucagon, epinephrine, cortisol) raise glucose when insulin is low.",
+   "Insulin binds to a tyrosine kinase receptor that auto-phosphorylates upon ligand binding.",
+   "IRS-1, PI3K, and Akt/PKB are key intracellular signaling molecules in insulin action.",
+   "Akt phosphorylates AS160, relieving inhibition on GLUT4 vesicle translocation to the cell surface.",
+   "Insulin receptor substrate (IRS) proteins dock onto phosphorylated tyrosine residues on the receptor."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the standard initial regimen."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is the principal hormone responsible for lowering blood glucose, and what is its primary target tissue?",
+    "a": "Insulin is the principal hormone lowering blood glucose; its primary targets are skeletal muscle and adipose tissue, where it promotes glucose uptake via GLUT4 translocation.",
+    "hot": true
+   },
+   {
+    "q": "Describe the structure of the insulin molecule and how its chains are linked.",
+    "a": "Insulin is a peptide hormone of 51 amino acids with two chains (A and B) linked by disulfide bonds; the A-chain has two disulfide bonds and the A- and B-chains are linked by one interchain disulfide bond.",
+    "hot": true
+   },
+   {
+    "q": "A malnourished patient with suspected diabetes is started on insulin. What immediate complication must be avoided and why?",
+    "a": "Hypoglycaemia must be avoided; in a malnourished patient, insulin can cause severe hypoglycaemia because glycogen stores are depleted, so glucose must be given concurrently.",
+    "hot": true
+   },
+   {
+    "q": "How does insulin promote glucose storage in skeletal muscle?",
+    "a": "Insulin binds its receptor, activating the IRS-1-PI3K-Akt pathway, which translocates GLUT4 vesicles to the cell surface, allowing bidirectional glucose entry down its concentration gradient for glycogen synthesis.",
+    "hot": true
+   },
+   {
+    "q": "Why is insulin essential for glucose entry into adipocytes?",
+    "a": "Adipocytes require insulin-mediated GLUT4 translocation to take up glucose; without insulin, glucose uptake is minimal and lipolysis proceeds unchecked.",
+    "hot": true
+   },
+   {
+    "q": "What metabolic shift occurs in the liver during insulin deficiency (e.g., Type 1 diabetes)?",
+    "a": "Insulin deficiency leads to unopposed hepatic gluconeogenesis and glycogenolysis, plus increased lipolysis and ketogenesis, resulting in hyperglycaemia and acidosis.",
+    "hot": true
+   },
+   {
+    "q": "How does insulin affect potassium balance and what clinical scenario is dangerous?",
+    "a": "Insulin facilitates potassium entry into cells; excess insulin administration or insulin deficiency can cause hypokalemia or hyperkalemia respectively, making ECG monitoring essential in resource-limited settings.",
+    "hot": true
+   },
+   {
+    "q": "Describe the role of insulin in protein metabolism.",
+    "a": "Insulin is an anabolic hormone that promotes amino acid uptake and protein synthesis in muscle; insulin deficiency leads to muscle wasting and negative nitrogen balance.",
+    "hot": true
+   },
+   {
+    "q": "What immediate action should be taken if insulin is accidentally given without glucose to a patient in a resource-limited setting?",
+    "a": "Administer oral or intravenous glucose immediately and monitor blood glucose every 15–30 minutes; do not wait for symptoms.",
+    "hot": true
+   },
+   {
+    "q": "Explain the ‘pulsatile’ secretion of insulin from pancreatic beta-cells and why it matters.",
+    "a": "Beta-cells secrete insulin in pulses in response to glucose; pulsatile secretion is more effective at lowering glucose and preserving beta-cell function than continuous infusion.",
+    "hot": true
+   },
+   {
+    "q": "A patient with Type 2 diabetes presents with polyuria and polydipsia. What is the first-line investigation and threshold for diagnosis?",
+    "a": "Random blood glucose ≥11.1 mmol/L or fasting ≥7.0 mmol/L; confirm with HbA1c ≥48 mmol/mol (6.5%) or an oral glucose tolerance test 2-hour value ≥11.1 mmol/L.",
+    "hot": true
+   },
+   {
+    "q": "Why must glucose be monitored when starting insulin in low-resource hospitals?",
+    "a": "To detect and prevent hypoglycaemia, which is the most common and dangerous acute complication of insulin therapy, especially when meals are irregular or carbohydrate intake is unknown.",
+    "hot": true
+   },
+   {
+    "q": "How does the insulin receptor signal inside the cell to translocate GLUT4?",
+    "a": "Insulin binding induces receptor auto-phosphorylation; IRS-1 docks onto phosphotyrosines, activating PI3K which generates PIP3 to recruit Akt; Akt phosphorylates AS160, relieving inhibition on GLUT4 vesicle translocation to the membrane.",
+    "hot": true
+   },
+   {
+    "q": "What are the key second messengers and adaptor proteins in insulin signal transduction?",
+    "a": "Key molecules include IRS (insulin receptor substrate) proteins, PI3K (phosphoinositide 3-kinase), PIP3 (phosphatidylinositol trisphosphate), and Akt/PKB kinase; these form a phosphorylation cascade that mediates metabolic effects.",
+    "hot": true
+   },
+   {
+    "q": "A 35-year-old woman with PCOS has insulin resistance. Which lifestyle intervention has the strongest evidence for improving menstrual regularity and insulin sensitivity?",
+    "a": "Weight loss through diet and exercise; even a 5–10% reduction in body weight significantly improves ovulation and insulin sensitivity in PCOS.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 35-year-old woman with PCOS and BMI 32 kg/m² presents with oligomenorrhoea. Which lifestyle intervention has the strongest evidence for improving both menstrual regularity and insulin sensitivity?",
+    "o": [
+     "A. High-intensity interval training alone",
+     "B. Moderate calorie restriction with aerobic exercise",
+     "C. Low-carbohydrate diet without exercise",
+     "D. Increased dietary protein supplementation"
+    ],
+    "a": 1,
+    "e": "Moderate calorie restriction combined with aerobic exercise is the most evidence-based intervention for improving menstrual regularity and insulin sensitivity in PCOS."
+   },
+   {
+    "q": "A patient with ischaemic heart disease, heart failure, insulin-treated diabetes, and a serum creatinine of 190 µmol/L is booked for open colectomy. What is his Revised Cardiac Risk Index (RCRI) score?",
+    "o": [
+     "A. 0",
+     "B. 1",
+     "C. 2",
+     "D. 3"
+    ],
+    "a": 2,
+    "e": "The patient has three RCRI risk factors: ischaemic heart disease, heart failure, and insulin-treated diabetes mellitus. Renal insufficiency (creatinine >177 µmol/L) is not part of the original RCRI."
+   },
+   {
+    "q": "A researcher measures the rate of glucose uptake in adipocytes treated with insulin. Which molecular event immediately follows insulin binding to its receptor to facilitate this uptake?",
+    "o": [
+     "A. Activation of adenylate cyclase",
+     "B. Auto-phosphorylation of the insulin receptor tyrosine kinase",
+     "C. Recruitment of GLUT4 vesicles to the plasma membrane",
+     "D. Activation of protein kinase C"
+    ],
+    "a": 1,
+    "e": "Insulin binding induces auto-phosphorylation of the receptor's intracellular tyrosine kinase domain, initiating the downstream signaling cascade."
+   },
+   {
+    "q": "A patient consumes a carbohydrate-rich meal. Insulin levels rise, leading to the dephosphorylation of key regulatory enzymes. What is the effect of this dephosphorylation on glycogen synthase and glycogen phosphorylase?",
+    "o": [
+     "A. Activation of glycogen synthase and activation of glycogen phosphorylase",
+     "B. Inhibition of glycogen synthase and inhibition of glycogen phosphorylase",
+     "C. Activation of glycogen synthase and inhibition of glycogen phosphorylase",
+     "D. Inhibition of glycogen synthase and activation of glycogen phosphorylase"
+    ],
+    "a": 2,
+    "e": "Insulin promotes glycogen synthesis by activating glycogen synthase and inhibiting glycogen phosphorylase via dephosphorylation."
+   },
+   {
+    "q": "A 10-year-old child presents with polyuria, polydipsia, and significant weight loss. Lab tests confirm hyperglycemia. Parents report a recent viral illness. Which type of diabetes is most likely, and what autoimmune marker would confirm the diagnosis?",
+    "o": [
+     "A. Type 2 diabetes; HbA1c",
+     "B. Type 1 diabetes; anti-glutamic acid decarboxylase (anti-GAD) antibodies",
+     "C. Maturity-onset diabetes of the young; GAD65 antibodies",
+     "D. Steroid-induced diabetes; fasting glucose"
+    ],
+    "a": 1,
+    "e": "The acute presentation with weight loss and recent viral illness is classic for new-onset Type 1 diabetes; anti-GAD antibodies are a key autoimmune marker."
+   },
+   {
+    "q": "In Hyperosmolar Hyperglycemic State (HHS), why is there typically an absence of significant ketosis compared to Diabetic Ketoacidosis (DKA)?",
+    "o": [
+     "A. Complete insulin deficiency",
+     "B. Sufficient residual insulin to inhibit lipolysis and ketogenesis",
+     "C. High glucagon levels only",
+     "D. Rapid fluid resuscitation"
+    ],
+    "a": 1,
+    "e": "HHS is characterized by sufficient residual insulin action to suppress lipolysis and ketogenesis, unlike DKA where insulin is severely deficient."
+   },
+   {
+    "q": "A 45-year-old man presents with increased shoe size, coarsened facial features, and excessive sweating. Insulin resistance is high, and growth hormone levels do not suppress appropriately with a glucose load. What is the most likely diagnosis?",
+    "o": [
+     "A. Type 2 diabetes mellitus",
+     "B. Acromegaly",
+     "C. Cushing's syndrome",
+     "D. Hypothyroidism"
+    ],
+    "a": 1,
+    "e": "The clinical features of enlarged extremities and coarsened features, combined with non-suppressible growth hormone, indicate acromegaly, often associated with insulin resistance."
+   },
+   {
+    "q": "A patient with insulin autoimmune syndrome (IAS) has an HPLC chromatogram performed. What characteristic finding is diagnostic for this condition?",
+    "o": [
+     "A. Absence of insulin peaks",
+     "B. Presence of a broad insulin peak at the origin",
+     "C. A single discrete insulin peak with delayed elution",
+     "D. Elevated C-peptide levels"
+    ],
+    "a": 2,
+    "e": "In IAS, insulin is bound to autoantibodies, causing a broad peak at the origin and a delayed discrete peak on HPLC due to the antibody-insulin complex."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 25-year-old woman presents with a 3-month history of polyuria, polydipsia, and 5 kg weight loss. She is a non-smoker. Examination is unremarkable. Random blood glucose is 14.2 mmol/L. HbA1c is 8.2%.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and what is the immediate next step in management?",
+      "a": "The diagnosis is Type 1 diabetes mellitus. The immediate next step is to start insulin therapy, typically with a basal-bolus regimen, and to educate the patient on sick-day rules."
+     },
+     {
+      "q": "Which autoantibody would be most useful to confirm the autoimmune etiology?",
+      "a": "Anti-glutamic acid decarboxylase (anti-GAD) antibodies would support the diagnosis of autoimmune Type 1 diabetes."
+     },
+     {
+      "q": "What complication is this patient at immediate risk of if insulin is withheld?",
+      "a": "The patient is at immediate risk of diabetic ketoacidosis (DKA) if insulin is withheld."
+     }
+    ]
+   },
+   {
+    "v": "A 45-year-old man with a 2-year history of type 2 diabetes mellitus presents with a 1-week history of worsening swelling of the feet and ankles. He reports recent weight gain and no chest pain. His blood pressure is 150/95 mmHg. Random blood glucose is 16. mmol/L. Urine dipstick shows 3+ protein.",
+    "qs": [
+     {
+      "q": "What is the most likely renal diagnosis and the most appropriate initial investigation?",
+      "a": "The most likely diagnosis is diabetic nephropathy. The most appropriate initial investigation is a urine albumin-to-creatinine ratio (ACR) to assess albuminuria."
+     },
+     {
+      "q": "Which blood pressure target is recommended for this patient with diabetes and proteinuria?",
+      "a": "A blood pressure target of less than 130/80 mmHg is recommended for diabetic patients with proteinuria."
+     },
+     {
+      "q": "What class of antihypertensive medication is particularly beneficial in this setting and why?",
+      "a": "ACE inhibitors or ARBs are particularly beneficial as they reduce intraglomerular pressure and slow the progression of diabetic nephropathy."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Giving insulin without checking glucose in a malnourished or fasting patient can cause severe hypoglycaemia.",
+   "Assuming that all patients with insulin resistance have Type 2 diabetes; other causes like Cushing's or acromegaly must be excluded.",
+   "Ignoring the risk of hypoglycaemia when starting insulin in resource-limited settings without frequent glucose monitoring.",
+   "Confusing the HPLC pattern in insulin autoimmune syndrome with factitious hypoglycaemia; the broad origin peak is key.",
+   "Prescribing a high-carbohydrate diet for a patient with PCOS and insulin resistance without addressing caloric intake.",
+   "Using sulfonylureas as first-line in patients with severe renal impairment (creatinine >177 µmol/L) due to accumulation risk.",
+   "Failing to recognise that insulin promotes potassium entry into cells; insulin can cause hypokalaemia, especially with K+-lowering agents.",
+   "Overlooking the need to adjust insulin doses during acute illness; stress hormones increase insulin requirements."
+  ],
+  "exam": [
+   "What is the principal hormone responsible for lowering blood glucose, and what is its primary target tissue? — Insulin is the principal hormone lowering blood glucose; its primary targets are skeletal muscle and adipose tissue, where it promotes glucose uptake via GLUT4 translocation.",
+   "Describe the structure of the insulin molecule and how its chains are linked. — Insulin is a peptide hormone of 51 amino acids with two chains (A and B) linked by disulfide bonds; the A-chain has two disulfide bonds and the A- and B-chains are linked by one interchain disulfide bond.",
+   "A malnourished patient with suspected diabetes is started on insulin. What immediate complication must be avoided and why? — Hypoglycaemia must be avoided; in a malnourished patient, insulin can cause severe hypoglycaemia because glycogen stores are depleted, so glucose must be given concurrently.",
+   "How does insulin promote glucose storage in skeletal muscle? — Insulin binds its receptor, activating the IRS-1-PI3K-Akt pathway, which translocates GLUT4 vesicles to the cell surface, allowing bidirectional glucose entry down its concentration gradient for glycogen synthesis.",
+   "Why is insulin essential for glucose entry into adipocytes? — Adipocytes require insulin-mediated GLUT4 translocation to take up glucose; without insulin, glucose uptake is minimal and lipolysis proceeds unchecked.",
+   "What metabolic shift occurs in the liver during insulin deficiency (e.g., Type 1 diabetes)? — Insulin deficiency leads to unopposed hepatic gluconeogenesis and glycogenolysis, plus increased lipolysis and ketogenesis, resulting in hyperglycaemia and acidosis.",
+   "How does insulin affect potassium balance and what clinical scenario is dangerous? — Insulin facilitates potassium entry into cells; excess insulin administration or insulin deficiency can cause hypokalemia or hyperkalemia respectively, making ECG monitoring essential in resource-limited settings.",
+   "Describe the role of insulin in protein metabolism. — Insulin is an anabolic hormone that promotes amino acid uptake and protein synthesis in muscle; insulin deficiency leads to muscle wasting and negative nitrogen balance.",
+   "What immediate action should be taken if insulin is accidentally given without glucose to a patient in a resource-limited setting? — Administer oral or intravenous glucose immediately and monitor blood glucose every 15–30 minutes; do not wait for symptoms.",
+   "Explain the ‘pulsatile’ secretion of insulin from pancreatic beta-cells and why it matters. — Beta-cells secrete insulin in pulses in response to glucose; pulsatile secretion is more effective at lowering glucose and preserving beta-cell function than continuous infusion.",
+   "A patient with Type 2 diabetes presents with polyuria and polydipsia. What is the first-line investigation and threshold for diagnosis? — Random blood glucose ≥11.1 mmol/L or fasting ≥7.0 mmol/L; confirm with HbA1c ≥48 mmol/mol (6.5%) or an oral glucose tolerance test 2-hour value ≥11.1 mmol/L.",
+   "Why must glucose be monitored when starting insulin in low-resource hospitals? — To detect and prevent hypoglycaemia, which is the most common and dangerous acute complication of insulin therapy, especially when meals are irregular or carbohydrate intake is unknown.",
+   "How does the insulin receptor signal inside the cell to translocate GLUT4? — Insulin binding induces receptor auto-phosphorylation; IRS-1 docks onto phosphotyrosines, activating PI3K which generates PIP3 to recruit Akt; Akt phosphorylates AS160, relieving inhibition on GLUT4 vesicle translocation to the membrane.",
+   "What are the key second messengers and adaptor proteins in insulin signal transduction? — Key molecules include IRS (insulin receptor substrate) proteins, PI3K (phosphoinositide 3-kinase), PIP3 (phosphatidylinositol trisphosphate), and Akt/PKB kinase; these form a phosphorylation cascade that mediates metabolic effects."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-26",
+  "checked": "2026-12-26"
+ }
 }

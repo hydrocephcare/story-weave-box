@@ -306,5 +306,434 @@
   "reviewedAt": "2026-12-02",
   "fixRounds": 1
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused clinical assessment differentiates malaria from other causes of fever and identifies life-threatening complications early. In low-resource settings, a systematic approach is essential when microscopy is delayed.",
+    "b": [
+     "Onset and travel: Ask about residence or travel to malaria-endemic areas (e.g., coastal Kenya, Lake Victoria basin) and the timing of the last night‑time exposure, as Anopheles mosquitoes bite between 10 pm and 4 am.",
+     "Fever pattern: Uncomplicated malaria often presents with cyclic fevers, chills, and sweating, though fever may be continuous or irregular, especially in young children, pregnant women, or those with partial immunity.",
+     "Associated symptoms: Headache, myalgia, anorexia, and nausea are common. Ask about vomiting, diarrhea, or cough to exclude co‑infections.",
+     "Pregnancy and comorbidities: Document gestational age, HIV status, and nutritional status, as these increase the risk of severe disease.",
+     "Examination – General: Look for pallor (anaemia), jaundice (hemolysis), and dehydration. Measure temperature and observe for rigors.",
+     "Examination – Neurological: Assess level of consciousness (e.g., ability to follow commands), look for neck stiffness (meningeal signs), and check for focal neurological deficits.",
+     "Examination – Abdominal: Palpate the spleen; splenomegaly is common in endemic areas but a markedly enlarged tender spleen may suggest complications.",
+     "Examination – Respiratory: Assess breathing pattern; deep, rapid, acidotic breathing (Kussmaul respirations) suggests severe malaria with metabolic acidosis."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Laboratory confirmation is required to guide treatment and assess severity. In East African hospitals, microscopy remains the gold standard where available; RDTs are a useful alternative.",
+    "t": [
+     {
+      "a": "Thick blood film (screening)",
+      "b": "Presence of asexual Plasmodium parasites per 200 high-power fields. A result of \"no parasites seen\" rules out malaria if the film is adequate and the patient has not recently taken antimalarials."
+     },
+     {
+      "a": "Thin blood film (species ID)",
+      "b": "Identifies Plasmodium species based on parasite morphology (ring, trophozoite, schizont forms and pigment). Distinguishes P. falciparum from P. vivax, P. ovale, P. malariae."
+     },
+     {
+      "a": "Rapid Diagnostic Test (RDT) – HRP‑2 antigen",
+      "b": "Detects histidine‑rich protein‑2 specific to P. falciparum. A positive result confirms falciparum malaria in the appropriate epidemiological context."
+     },
+     {
+      "a": "Rapid Diagnostic Test (RDT) – pLDH antigen",
+      "b": "Detects parasite lactate dehydrogenase; species‑non‑specific and cleared more rapidly than HRP‑2. Useful for monitoring treatment response in some settings."
+     },
+     {
+      "a": "Full blood count (FBC)",
+      "b": "Assesses anaemia (Hb < 5 g/dL in children, < 7 g/dL in adults suggests severe malaria), thrombocytopenia, and leucocytosis or leucopenia."
+     },
+     {
+      "a": "Blood glucose",
+      "b": "Rules out hypoglycaemia (capillary glucose < 2.2 mmol/L), a common and life‑threatening complication of severe malaria, especially in children and after quinine use."
+     },
+     {
+      "a": "Renal function / Urinalysis",
+      "b": "Detects proteinuria, haemoglobinuria (dark urine, dipstick positive for blood but no RBCs on microscopy – \"blackwater fever\"), and rising creatinine indicating renal failure."
+     },
+     {
+      "a": "Arterial blood gas (ABG) or bedside gas",
+      "b": "Identifies metabolic acidosis (low pH, low HCO₃⁻, low PaCO₂ < 30 mmHg) and respiratory compensation. Also detects severe hypoxaemia."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "The WHO classification stratifies malaria into uncomplicated and severe categories. Any one severe feature mandates immediate parenteral treatment and intensive care.",
+    "b": [
+     "Uncomplicated malaria: A patient with a positive malaria test (microscopy or RDT) but no signs of severity. May present with fever, chills, headache, myalgia, and mild splenomegaly.",
+     "Severe malaria (any one of the following qualifies):",
+     "- Cerebral malaria: Glasgow Coma Scale ≤ 11 or documented seizures without an alternative cause.",
+     "- Severe anaemia: Hb < 5 g/dL (children) or < 7 g/dL (adults).",
+     "- Respiratory distress: Deep acidotic breathing (Kussmaul) with PaCO₂ < 30 mmHg or SpO₂ < 90 %.",
+     "- Renal failure: Creatinine > 265 µmol/L or urine output < 0.5 mL/kg/h for 6 h.",
+     "- Hypoglycaemia: Capillary glucose < 2.2 mmol/L (especially if < 2.2 mmol/L with parasitaemia).",
+     "- Hemoglobinuria (blackwater fever): Dark urine, dipstick positive for blood, no RBCs on microscopy.",
+     "- Hyperlactataemia / severe metabolic acidosis: Blood lactate > 5 mmol/L or pH < 7.25.",
+     "Staging: Severe malaria is a medical emergency. Treat with parenteral artesunate (or quinine if artesunate unavailable) and address organ dysfunction supportively."
+    ]
+   },
+   {
+    "h": "Look‑alike Conditions",
+    "p": "Many febrile illnesses in malaria‑endemic areas mimic uncomplicated or severe malaria. A thorough differential diagnosis prevents mismanagement.",
+    "t": [
+     {
+      "a": "Typhoid fever",
+      "b": "Subacute onset fever, relative bradycardia, abdominal pain, constipation or diarrhoea. Blood cultures positive for Salmonella Typhi. Malaria RDT may be falsely positive due to cross‑reactivity, but Widal test or culture confirms."
+     },
+     {
+      "a": "Viral haemorrhagic fevers (e.g., Dengue, Crimean‑Congo)",
+      "b": "High fever, headache, myalgia, rash (Dengue), or bleeding signs. Tourniquet test positive in Dengue. Malaria may cause mild thrombocytopenia but not typical haemorrhage."
+     },
+     {
+      "a": "Bacterial sepsis / Meningitis",
+      "b": "Rapid onset fever, rigors, altered consciousness, neck stiffness. Blood cultures grow organisms. Cerebral malaria presents with coma but typically without neck stiffness and with retinal whitening (Purpura retinalis)."
+     },
+     {
+      "a": "Kala‑azar (Visceral leishmaniasis)",
+      "b": "Prolonged fever, weight loss, hepatosplenomegaly, pancytopenia. Endemic in some East African foci. Malaria RDT negative; serology or bone marrow aspirate confirms."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A structured approach ensures no critical step is missed in a time-sensitive illness. In low-resource settings, the algorithm prioritises rapid parasite clearance and organ support while arranging referral if resources are insufficient.",
+    "b": [
+     "First: Assess airway, breathing, and circulation; treat hypoglycaemia (capillary glucose < 2.2 mmol/L) with 10% dextrose and correct severe anaemia with blood transfusion if Hb falls below 5 g/dL (children) or 7 g/dL (adults).",
+     "Definitive treatment: Initiate parenteral artesunate as first-line for severe malaria; if unavailable, use IV quinine with cardiac monitoring (watch for hypotension and hypoglycaemia).",
+     "Monitoring: Check parasite density every 12–24 hours; monitor vital signs, urine output, blood glucose, and arterial blood gas if respiratory distress is present. Repeat thick blood film if clinical status does not improve within 48 hours.",
+     "Escalate or refer: Transfer to a higher-level facility if the patient develops coma, seizures, persistent vomiting, renal failure (oliguria < 0.5 mL/kg/h), or if parenteral treatment is not tolerated. Ensure IV access and continuous monitoring during transfer."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antimalarials target the parasite at different life-cycle stages; understanding their action and toxicity guides safe use, especially when combined with other drugs or in organ impairment.",
+    "b": [
+     "Artesunate: Acts rapidly to destroy intra-erythrocytic schizonts; preferred for severe malaria. Adverse effects include mild nausea and dizziness. Monitor for delayed haemolysis after treatment in G6PD-deficient patients.",
+     "Quinine: Interferes with parasite digestion of haem; second-line when artesunate is unavailable. Adverse effects include tinnitus, visual disturbances, hypoglycaemia, and cinchonism. Requires cardiac monitoring (QT prolongation).",
+     "Artemisinin derivatives: Fast-acting but short half-life; always used in combination with a partner drug (ACT) to prevent resistance. Not recommended as monotherapy for severe disease.",
+     "Supportive drugs: Antipyretics (e.g., paracetamol) for fever; avoid aspirin due to bleeding risk. Anticonvulsants (e.g., diazepam) for seizures. Monitor electrolytes and correct acidosis cautiously."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Severe malaria results from parasite-induced endothelial damage and organ dysfunction. Early recognition of complications allows timely intervention and reduces mortality.",
+    "b": [
+     "Cerebral malaria: Presenting as impaired consciousness (GCS ≤ 11) or seizures; risk of raised intracranial pressure. Manage with seizure control and head elevation; avoid intramuscular injections due to risk of abscess.",
+     "Severe anaemia: Hb < 5 g/dL (children) or < 7 g/dL (adults) due to parasite-induced RBC destruction and splenic sequestration. May require urgent transfusion if symptomatic or Hb is very low.",
+     "Respiratory distress and acidosis: Deep, rapid breathing (Kussmaul respirations) secondary to metabolic acidosis from lactic acid accumulation. Treat the underlying malaria; bicarbonate is rarely needed unless pH is severely low.",
+     "Renal failure: Oliguria (< 0.5 mL/kg/h) or creatinine > 265 µmol/L; may progress to acute kidney injury. Support with fluid balance; dialysis is rarely available in low-resource settings and should be arranged early if indicated.",
+     "Hypoglycaemia: Capillary glucose < 2.2 mmol/L; common in severe malaria and quinine use. Treat immediately with dextrose; avoid quinine overdose in malnourished children."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter disease severity, diagnostic accuracy, and treatment safety. A thorough history prevents mismanagement in complex cases.",
+    "b": [
+     "HIV co-infection: Increases risk of severe malaria and recrudescence; ART should be continued. May present with atypical features and higher parasite densities.",
+     "Pregnancy: Second and third trimester carry highest risk; malaria may present as fever and anaemia without classic chills. Artemisinin-based therapies are preferred, but drug safety in first trimester requires careful benefit-risk assessment.",
+     "Malnutrition and anaemia: Decreased physiological reserve; hypoglycaemia and severe anaemia occur more readily. Drug metabolism may be altered, increasing toxicity risk.",
+     "Renal or liver failure: Alters drug clearance; quinine accumulates in renal failure increasing toxicity. Artemether-lumefantrine may need dose adjustment in severe hepatic impairment.",
+     "Alcohol and herbal remedies: May interfere with treatment adherence or hepatotoxicity. Some traditional remedies can cause haemolysis in G6PD-deficient patients."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the unique physiology and risk profile of each group. Low-resource settings require pragmatic adaptations of ideal protocols.",
+    "b": [
+     "Children: Poor feeding, lethargy, and respiratory distress may precede fever. Dosing of antimalarials is weight-based; monitor closely for hypoglycaemia and seizures. Cerebral malaria is a common cause of coma in endemic areas.",
+     "Pregnancy: Intermittent preventive treatment (IPTp) with sulfadoxine-pyrimethamine is recommended in stable HIV-negative pregnancies. Severe malaria in pregnancy carries high maternal and fetal mortality; rapid referral is essential.",
+     "Elderly: Atypical presentation; may present with confusion or falls rather than fever. Reduced renal function increases drug toxicity risk; lower threshold for investigating complications.",
+     "People with HIV: Higher parasite loads and faster progression to severe disease. Co-trimoxazole prophylaxis is indicated; ART should be initiated regardless of CD4 count.",
+     "Low-resource settings: Where microscopy is unavailable, rely on RDT (HRP-2) combined with clinical assessment. Treat empirically if RDT positive and clinical suspicion is high; assume P. falciparum if species cannot be determined."
+    ]
+   }
+  ],
+  "facts": [
+   "Gold-standard diagnosis: thick blood film for screening, thin film for species identification and parasite density.",
+   "RDT detects HRP-2 antigen; remains positive for weeks after successful treatment, so cannot confirm recrudescence.",
+   "Severe malaria threshold in children: Hb < 5 g/dL; in adults: Hb < 7 g/dL.",
+   "Cerebral malaria definition: GCS ≤ 11 or presence of seizures, with no other cause identified.",
+   "Respiratory distress in severe malaria: deep acidotic breathing (Kussmaul) with PaCO₂ < 30 mmHg.",
+   "Hypoglycaemia definition: capillary glucose < 2.2 mmol/L (or < 2.5 mmol/L in pregnancy).",
+   "First-line severe treatment: parenteral artesunate; second-line if unavailable: IV quinine with cardiac monitoring.",
+   "Pregnant women: second and third trimesters are highest risk for severe disease and adverse outcomes.",
+   "WHO severe malaria staging: any one of the defined organ-specific criteria qualifies as severe disease.",
+   "RDT HRP-2 persistence: positive result does not exclude new infection; microscopy required for treatment response."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for tuberculosis, not malaria, but a standard medical mnemonic."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 7-year-old from rural Kenya presents with fever, deep acidotic breathing and Hb 4.8 g/dL. What is the most likely severe malaria feature and immediate management?",
+    "a": "The child has severe anaemia (Hb < 5 g/dL in children). Immediate management is exchange transfusion or packed red cell transfusion to raise Hb, alongside parenteral artesunate for parasite clearance.",
+    "hot": true
+   },
+   {
+    "q": "A pregnant woman in her second trimester has a positive malaria RDT but a negative thick smear. What does this mean and how would you manage her?",
+    "a": "A positive RDT with negative smear indicates low parasite density; she likely has uncomplicated malaria. Treat with artemisinin-based combination therapy (ACT) as per national guidelines, and repeat microscopy in 48 hours.",
+    "hot": true
+   },
+   {
+    "q": "Explain why a patient with a parasite density of 3% is classified as severe malaria in a child but not necessarily in an adult.",
+    "a": "WHO criteria classify any parasite density > 5% in children as severe malaria; in adults, severe anaemia or organ dysfunction is required regardless of density, though very high density increases risk.",
+    "hot": true
+   },
+   {
+    "q": "A patient on quinine therapy develops tinnitus and visual disturbances. What does this indicate and what action should be taken?",
+    "a": "These are ototoxic and cinetotoxic side effects of quinine. The drug should be stopped or the dose reduced, and cardiac monitoring (QT interval) must be ensured; switch to artesunate if available.",
+    "hot": true
+   },
+   {
+    "q": "How does metabolic acidosis develop in severe malaria and what bedside sign suggests it?",
+    "a": "Lactic acidosis from impaired tissue perfusion and hyperparasitaemia; bedside sign is deep, rapid, acidotic breathing (Kussmaul respirations) with possible central neuroirritability.",
+    "hot": true
+   },
+   {
+    "q": "Differentiate cerebral malaria from bacterial meningitis in a comatose child in a malaria-endemic area.",
+    "a": "Cerebral malaria: GCS ≤ 11, seizures, no focal signs, thick smear positive for falciparum; bacterial meningitis: neck stiffness, positive Kernig/Brudzinski, CSF pleocytosis. Lumbar puncture may be unsafe with severe thrombocytopenia.",
+    "hot": true
+   },
+   {
+    "q": "Why can HRP-2 based RDT remain positive after successful treatment, and how does this affect follow-up?",
+    "a": "HRP-2 antigen persists in circulation for weeks after parasites are killed; a positive RDT does not indicate treatment failure. Follow-up relies on clinical improvement and repeat microscopy if recurrence is suspected.",
+    "hot": true
+   },
+   {
+    "q": "A 9-year-old child recently returned from a malaria-endemic region presents with progressive loss of consciousness, pallor and high fever. What is true regarding treatment?",
+    "a": "This child likely has severe malaria (cerebral malaria with severe anaemia). Immediate parenteral artesunate is the treatment of choice; simple ACT is insufficient for severe disease.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which of the following is a common indication of severe malaria in children?",
+    "a": "Severe anaemia (Hb < 5 g/dL) is a common indication of severe malaria in children, often presenting with pallor and fatigue alongside fever.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "The following treatment regimens are currently recommended by the MOH for treatment of simple malaria in pregnancy:",
+    "a": "Artemisinin-based combination therapy (ACT) is recommended, with preference for quinine in the first trimester if ACT is unavailable; avoid doxycycline and primaquine unless G6PD testing is available.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which of the following is a common indicative feature of severe malaria in children?",
+    "a": "Impaired consciousness (GCS ≤ 11) or seizures are indicative features of severe cerebral malaria in children, distinguishing it from uncomplicated illness.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A newly introduced Anopheles species in Africa is noted for its tolerance to heat and arid conditions, originating from Asia, and acting as a malaria supervector. Which species is this?",
+    "a": "Anopheles stephensi, originally from South Asia, has spread to Africa and is highly adaptable to urban and arid environments, increasing malaria transmission risk.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A researcher studies the life cycle of Plasmodium falciparum. Which stage is responsible for the periodicity of fever in malaria?",
+    "a": "The erythrocytic schizont rupture stage releases merozoites and parasite antigens into the blood, causing the cyclic fever paroxysms every 48–72 hours depending on species.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A patient with malaria is treated with artemisinin. What is the mechanism of action of this drug?",
+    "a": "Artemisinin generates free radicals via iron-dependent activation, causing rapid destruction of Plasmodium falciparum trophozoites, particularly those with high parasite density.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "An entomological survey of a malaria-endemic village shows that the local vector feeds exclusively on human blood inside residential houses and rests on indoor walls afterward. How is this behavior classified?",
+    "a": "This is endophagic (feeds indoors) and endophilic (rests indoors) behavior, classifying the vector as a primary indoor-resting, indoor-feeding species suitable for indoor residual spraying control.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Outline the diagnostic methods for malaria and explain the specific utility of thin versus thick blood films.",
+    "a": "Thick film concentrates RBCs for sensitive screening and parasite density calculation; thin film preserves morphology for species identification based on ring, trophozoite, schizont morphology and pigment.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Discuss the life cycle, pathogenesis, and complications of severe malaria caused by Plasmodium falciparum.",
+    "a": "P. falciparum infects RBCs, undergoes asexual schizogony, and infected cells sequester in microvasculature causing cytoadherence, leading to organ dysfunction (cerebral, renal, hepatic). Complications include cerebral malaria, severe anaemia, respiratory distress, hypoglycaemia, and hemoglobinuria.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Discuss the epidemiology and global burden of malaria, including key statistics from 2016 and trends from 2000 to 2015.",
+    "a": "Malaria remains a major tropical disease; 2016 estimated 216 million cases and 475,000 deaths. Since 2000, global incidence and mortality have declined due to scale-up of interventions (ITNs, ACT, IRS), but progress has stalled in some regions.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Outline the clinical features and risk factors associated with malaria, highlighting key differences in presentation.",
+    "a": "Uncomplicated malaria presents with cyclic fever, chills, headache, myalgia, and mild splenomegaly. Severe malaria features impaired consciousness, deep breathing, severe anaemia, renal failure, hypoglycaemia. Risk factors include young age, pregnancy, HIV co-infection, malnutrition, and lack of prior immunity in travelers.",
+    "hot": true,
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 7-year-old from rural Kenya presents with fever, deep acidotic breathing, and Hb 4.8 g/dL. Which WHO severe malaria criterion does this meet?",
+    "o": [
+     "Cerebral malaria",
+     "Respiratory distress",
+     "Severe anaemia",
+     "Hypoglycaemia"
+    ],
+    "a": 1,
+    "e": "Deep acidotic breathing indicates respiratory distress meeting WHO severe criteria."
+   },
+   {
+    "q": "A pregnant woman in her second trimester has a positive RDT but a negative thick smear. What is the most likely explanation?",
+    "o": [
+     "RDT detects HRP-2 antigen persisting after parasite clearance",
+     "Smear is insensitive in pregnancy",
+     "RDT cross-reacts with HIV",
+     "Thick smear is not required in pregnancy"
+    ],
+    "a": 0,
+    "e": "HRP-2 antigen can remain detectable in blood for weeks after effective treatment."
+   },
+   {
+    "q": "A patient on quinine therapy develops tinnitus and visual disturbances. What does this indicate?",
+    "o": [
+     "Renal failure",
+     "Hypoglycaemia",
+     "Cerebral malaria",
+     "Quinine toxicity"
+    ],
+    "a": 3,
+    "e": "Tinnitus and visual disturbances are classic early signs of quinine toxicity."
+   },
+   {
+    "q": "A child with a parasite density of 5% is classified as having severe malaria. Why?",
+    "o": [
+     "High density causes cytoadherence and organ dysfunction",
+     "Parasite density > 5% automatically defines severe malaria in children",
+     "It indicates co-infection with HIV",
+     "It reflects treatment failure"
+    ],
+    "a": 0,
+    "e": "Parasite density > 5% in children is a WHO criterion for severe malaria."
+   },
+   {
+    "q": "How does metabolic acidosis develop in severe malaria and what bedside sign suggests it?",
+    "o": [
+     "Diabetic ketoacidosis; fruity breath",
+     "Renal tubular acidosis; pedal oedema",
+     "Lactic acidosis from anaerobic metabolism; Kussmaul breathing",
+     "Respiratory alkalosis; hyperventilation"
+    ],
+    "a": 2,
+    "e": "Lactic acidosis from parasite burden and sequestration; Kussmaul (deep acidotic) breathing is the bedside sign."
+   },
+   {
+    "q": "Differentiate cerebral malaria from bacterial meningitis in a comatose child in a malaria-endemic area.",
+    "o": [
+     "Meningitis always has rash, cerebral malaria never does",
+     "Cerebral malaria is bacterial, meningitis is parasitic",
+     "Both cause coma; cerebral malaria has convulsions and GCS ≤11, meningitis has neck stiffness and photophobia",
+     "Lumbar puncture is mandatory before antimalarials"
+    ],
+    "a": 2,
+    "e": "Cerebral malaria typically presents with seizures and GCS ≤11; bacterial meningitis often has neck stiffness and photophobia."
+   },
+   {
+    "q": "Why can HRP-2 based RDT remain positive after successful treatment, and how does this affect follow-up?",
+    "o": [
+     "RDT becomes negative immediately after artemisinin",
+     "HRP-2 antigen persists for weeks; may falsely suggest treatment failure",
+     "It indicates parasite resistance",
+     "It requires immediate re-treatment"
+    ],
+    "a": 1,
+    "e": "HRP-2 antigen can persist for 2–4 weeks after parasite clearance, so a positive RDT does not always mean treatment failure."
+   },
+   {
+    "q": "A researcher studies the life cycle of P. falciparum. Which stage is responsible for the periodicity of fever?",
+    "o": [
+     "Liver schizont rupture",
+     "Sporozoite injection by mosquito",
+     "Gametocyte uptake by mosquito",
+     "Merozoite rupture of RBCs"
+    ],
+    "a": 3,
+    "e": "Periodic fever corresponds to synchronous rupture of infected RBCs releasing merozoites and toxins."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 9-year-old boy from a rural Kenyan village presents with progressive loss of consciousness, pallor, and high fever of 5 days duration. On examination, he is febrile, pale, has deep acidotic breathing, and a spleen 4 cm below the costal margin. No neck stiffness. Rapid diagnostic test is positive.",
+    "qs": [
+     {
+      "q": "What WHO severe malaria criterion(s) does this child meet?",
+      "a": "The child meets criteria for severe malaria due to severe anaemia (Hb likely <5 g/dL), respiratory distress (deep acidotic breathing), and parasite density likely high. Any one of these qualifies as severe."
+     },
+     {
+      "q": "What is the immediate management step?",
+      "a": "Start parenteral artesunate immediately, as the child has severe malaria. If artesunate unavailable, IV quinine with cardiac monitoring."
+     },
+     {
+      "q": "What additional investigation is most important before starting treatment?",
+      "a": "Confirm malaria with thick blood film for parasite density and species identification, but do not delay treatment if clinical suspicion is high."
+     }
+    ]
+   },
+   {
+    "v": "A 28-year-old woman in her second trimester of pregnancy attends antenatal care in coastal Kenya. She reports a 3-day history of fever, body aches, and poor appetite. She sleeps under an ITN. Rapid diagnostic test is positive.",
+    "qs": [
+     {
+      "q": "What specific risk does this pregnancy pose, and how should management differ from a non-pregnant adult?",
+      "a": "Pregnant women, especially in the second and third trimesters, are at higher risk for severe malaria and anaemia. Treatment should be with oral artemisinin-based combination therapy (ACT) safe in pregnancy, such as artemether-lumefantrine, rather than quinine as first line where possible."
+     },
+     {
+      "q": "What preventive measure should be discussed for future pregnancies?",
+      "a": "Intermittent preventive treatment in pregnancy (IPTp) with sulfadoxine-pyrimethamine and consistent use of insecticide-treated nets."
+     },
+     {
+      "q": "If her thick smear is negative but RDT positive, what does this likely indicate?",
+      "a": "Persistent HRP-2 antigen from a past infection; clinical correlation and repeat testing in 48 hours if symptoms persist."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming a negative RDT reliably rules out malaria in a febrile patient from an endemic area.",
+   "Delaying parenteral artesunate in severe malaria to first perform a thin blood film.",
+   "Using quinine as first-line treatment for severe malaria without cardiac monitoring.",
+   "Interpreting a positive RDT weeks after treatment as definitive treatment failure.",
+   "Ignoring parasite density > 5% in children, missing the severe malaria criterion.",
+   "Failing to check blood glucose in a comatose malaria patient, missing hypoglycaemia.",
+   "Treating all malaria in pregnancy with quinine, missing ACT options safe in pregnancy.",
+   "Confusing cerebral malaria (GCS ≤11, seizures) with simple febrile convulsion."
+  ],
+  "exam": [
+   "A 7-year-old from rural Kenya presents with fever, deep acidotic breathing and Hb 4.8 g/dL. What is the most likely severe malaria feature and immediate management? — The child has severe anaemia (Hb < 5 g/dL in children). Immediate management is exchange transfusion or packed red cell transfusion to raise Hb, alongside parenteral artesunate for parasite clearance.",
+   "A pregnant woman in her second trimester has a positive malaria RDT but a negative thick smear. What does this mean and how would you manage her? — A positive RDT with negative smear indicates low parasite density; she likely has uncomplicated malaria. Treat with artemisinin-based combination therapy (ACT) as per national guidelines, and repeat microscopy in 48 hours.",
+   "Explain why a patient with a parasite density of 3% is classified as severe malaria in a child but not necessarily in an adult. — WHO criteria classify any parasite density > 5% in children as severe malaria; in adults, severe anaemia or organ dysfunction is required regardless of density, though very high density increases risk.",
+   "A patient on quinine therapy develops tinnitus and visual disturbances. What does this indicate and what action should be taken? — These are ototoxic and cinetotoxic side effects of quinine. The drug should be stopped or the dose reduced, and cardiac monitoring (QT interval) must be ensured; switch to artesunate if available.",
+   "How does metabolic acidosis develop in severe malaria and what bedside sign suggests it? — Lactic acidosis from impaired tissue perfusion and hyperparasitaemia; bedside sign is deep, rapid, acidotic breathing (Kussmaul respirations) with possible central neuroirritability.",
+   "Differentiate cerebral malaria from bacterial meningitis in a comatose child in a malaria-endemic area. — Cerebral malaria: GCS ≤ 11, seizures, no focal signs, thick smear positive for falciparum; bacterial meningitis: neck stiffness, positive Kernig/Brudzinski, CSF pleocytosis. Lumbar puncture may be unsafe with severe thrombocytopenia.",
+   "Why can HRP-2 based RDT remain positive after successful treatment, and how does this affect follow-up? — HRP-2 antigen persists in circulation for weeks after parasites are killed; a positive RDT does not indicate treatment failure. Follow-up relies on clinical improvement and repeat microscopy if recurrence is suspected.",
+   "A 9-year-old child recently returned from a malaria-endemic region presents with progressive loss of consciousness, pallor and high fever. What is true regarding treatment? — This child likely has severe malaria (cerebral malaria with severe anaemia). Immediate parenteral artesunate is the treatment of choice; simple ACT is insufficient for severe disease.",
+   "Which of the following is a common indication of severe malaria in children? — Severe anaemia (Hb < 5 g/dL) is a common indication of severe malaria in children, often presenting with pallor and fatigue alongside fever.",
+   "The following treatment regimens are currently recommended by the MOH for treatment of simple malaria in pregnancy: — Artemisinin-based combination therapy (ACT) is recommended, with preference for quinine in the first trimester if ACT is unavailable; avoid doxycycline and primaquine unless G6PD testing is available.",
+   "Which of the following is a common indicative feature of severe malaria in children? — Impaired consciousness (GCS ≤ 11) or seizures are indicative features of severe cerebral malaria in children, distinguishing it from uncomplicated illness.",
+   "A newly introduced Anopheles species in Africa is noted for its tolerance to heat and arid conditions, originating from Asia, and acting as a malaria supervector. Which species is this? — Anopheles stephensi, originally from South Asia, has spread to Africa and is highly adaptable to urban and arid environments, increasing malaria transmission risk.",
+   "A researcher studies the life cycle of Plasmodium falciparum. Which stage is responsible for the periodicity of fever in malaria? — The erythrocytic schizont rupture stage releases merozoites and parasite antigens into the blood, causing the cyclic fever paroxysms every 48–72 hours depending on species.",
+   "A patient with malaria is treated with artemisinin. What is the mechanism of action of this drug? — Artemisinin generates free radicals via iron-dependent activation, causing rapid destruction of Plasmodium falciparum trophozoites, particularly those with high parasite density."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-26",
+  "checked": "2026-12-26"
+ }
 }
