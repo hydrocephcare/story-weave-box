@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Check, RotateCcw, X } from "lucide-react";
 import { ALL_PDRUGS, DRUG_GROUPS } from "@/pharm";
 import { drugMcq, type PharmMcq } from "@/lib/pharmDrill";
+import PageBand from "@/components/PageBand";
 import { updateMetaTags } from "@/lib/seo";
 import { recordReview } from "@/lib/deckStats";
 
@@ -59,16 +60,15 @@ export default function PharmQuiz() {
   const groups = useMemo(() => DRUG_GROUPS.filter((g) => ALL_PDRUGS.some((d) => d.group === g)), []);
 
   return (
-    <div className="mx-auto max-w-xl px-4 pb-24 pt-8 sm:px-6 sm:pt-12">
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">Pharmacology</p>
-      <h1 className="mt-1 font-serif text-3xl font-bold sm:text-4xl">Drug quiz</h1>
-      <div className="mt-4 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Drug group">
-        {["", ...groups].map((g) => <button key={g || "all"} type="button" role="tab" aria-selected={group === g} onClick={() => start(g)} className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-bold ${group === g ? "bg-primary text-primary-foreground" : "bg-muted text-muted-foreground hover:text-foreground"}`}>{g || "All drugs"}</button>)}
-      </div>
+    <main>
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Pharmacology", to: "/pharmacology" }, { label: "Drug quiz" }]} title="Drug quiz" lead="Ten questions at a time. The ones you miss come back until you get them." />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+      <div className="mx-auto max-w-2xl">
+      <select value={group} onChange={(e) => start(e.target.value)} aria-label="Drug group" className="h-11 w-full rounded-lg border border-input bg-background px-3 text-[15px]">{["", ...groups].map((g) => <option key={g} value={g}>{g || "All drugs"}</option>)}</select>
 
       {done || !q ? (
         <div className="py-12 text-center">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Round complete</p>
+          <p className="font-semibold text-muted-foreground">Round complete</p>
           <p className="mt-2 font-serif text-6xl font-bold tabular-nums">{first}<span className="text-3xl text-muted-foreground"> / {total}</span></p>
           <p className="mt-2 text-[15px] text-muted-foreground">right the first time{missed.length ? `. ${missed.length} came back and you got them in the end.` : "."}</p>
           {missed.length > 0 && (
@@ -107,6 +107,8 @@ export default function PharmQuiz() {
           )}
         </div>
       )}
-    </div>
+      </div>
+      </div>
+    </main>
   );
 }

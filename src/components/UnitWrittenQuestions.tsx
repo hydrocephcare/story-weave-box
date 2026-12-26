@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { FileText } from "lucide-react";
 import { siteRows } from "@/lib/site-data";
 import { buildEssayPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 
@@ -36,27 +35,27 @@ export default function UnitWrittenQuestions({ category, setId }: { category: st
   }, [category]);
   if (!rows.length && !own) return null;
   return (
-    <section className="mt-8 rounded-2xl border bg-card p-5" aria-label="Written questions for this unit">
-      <h2 className="flex items-center gap-2 text-lg font-bold"><FileText className="h-5 w-5 text-primary" /> Written questions for this unit</h2>
-      <p className="mt-1 text-sm text-muted-foreground">Essay and short-answer practice on the same topics as the MCQs above.</p>
+    <section className="mt-12" aria-label="Written questions for this unit">
+      <h2 className="font-serif text-2xl font-bold">Written questions for this unit</h2>
+      <p className="mt-1 text-muted-foreground">Essay and short-answer practice on the same topics as the MCQs above.</p>
       {own && (
-        <Link to={own.path} className="mt-3 flex items-center justify-between gap-3 rounded-xl border-2 border-primary/40 bg-primary/5 px-4 py-3 text-sm font-semibold hover:bg-primary/10">
-          <span>Written questions from this same paper</span><span className="shrink-0 text-xs text-primary">{own.count ? `${own.count} questions →` : "Open →"}</span>
+        <Link to={own.path} className="mt-3 flex items-center justify-between gap-3 border-l-4 border-primary bg-primary/5 px-4 py-3 text-[15px] font-semibold hover:bg-primary/10">
+          <span>Written questions from this same paper</span><span className="shrink-0 text-xs text-primary">{own.count ? `${own.count} questions` : "Open"}</span>
         </Link>
       )}
-      <ul className="mt-3 divide-y">
+      <ul className="mt-2">
         {(all ? rows : rows.slice(0, 8)).map((r) => {
           const n = (r.short_answer_questions__len || 0) + (r.long_answer_questions__len || 0);
           return (
             <li key={r.id}>
-              <Link to={buildEssayPath({ id: r.id, title: r.title, slug: r.slug })} className="flex items-center justify-between gap-3 py-3 text-sm font-medium hover:text-primary">
-                <span>{r.title}</span>{n > 0 && <span className="shrink-0 text-xs text-muted-foreground">{n} questions</span>}
+              <Link to={buildEssayPath({ id: r.id, title: r.title, slug: r.slug })} className="flex items-center justify-between gap-3 border-b border-border py-3.5 text-[15px] font-semibold hover:text-primary">
+                <span>{r.title}</span>{n > 0 && <span className="shrink-0 text-[13px] font-normal text-muted-foreground">{n} questions</span>}
               </Link>
             </li>
           );
         })}
       </ul>
-      {!all && rows.length > 8 && <button type="button" onClick={() => setAll(true)} className="mt-2 text-sm font-medium text-primary hover:underline">Show all {rows.length}</button>}
+      {!all && rows.length > 8 && <button type="button" onClick={() => setAll(true)} className="mt-4 font-semibold text-primary hover:underline">Show all {rows.length}</button>}
     </section>
   );
 }

@@ -1,4 +1,4 @@
-import type { ReactNode, RefObject } from "react";
+import { useEffect, useRef, type ReactNode, type RefObject } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight, Search, X } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -13,6 +13,12 @@ export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab
   tabs?: Tab[]; tab?: number | null; onTab?: (v: number | null) => void; tabsLabel?: string;
   aside?: ReactNode; photo?: string;
 }) {
+  // on a phone the tabs run off the edge: bring the chosen one into view
+  const strip = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const box = strip.current, on = box?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (box && on && box.scrollWidth > box.clientWidth) box.scrollLeft = on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2;
+  }, [tab, tabs?.length]);
   return (
     <header className="relative overflow-hidden bg-[hsl(var(--ink))] text-white">
       {photo && <>
@@ -40,7 +46,7 @@ export default function PageBand({ crumbs, title, lead, search, tabs, tab, onTab
           </label>
         )}
         {tabs && onTab
-          ? <div className="-mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} role="group" aria-label={tabsLabel}>
+          ? <div ref={strip} className="relative -mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} role="group" aria-label={tabsLabel}>
               {tabs.map((t) => <button key={t.label} type="button" aria-pressed={tab === t.value} onClick={() => onTab(t.value)} className={cn("shrink-0 border-b-[3px] px-3.5 pb-2.5 pt-2 text-sm font-semibold transition-colors sm:px-4", tab === t.value ? "border-[hsl(var(--highlight))] text-white" : "border-transparent text-white/70 hover:text-white")}>{t.label}{t.count !== undefined && <span className="ml-1.5 font-normal opacity-70">{t.count}</span>}</button>)}
             </div>
           : <div className="h-6 sm:h-8" />}

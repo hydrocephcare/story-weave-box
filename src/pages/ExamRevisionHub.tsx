@@ -91,7 +91,7 @@ export default function ExamRevisionHub() {
       out.push({
         id: r.id, title: shortTitle(r.title, r.category), href: r.kind === "bank" ? `/mcqs/${(r.slug || "").trim() || r.id}` : setPath(r),
         slot: cutOf(r.title, r.category, r.kind), unit: canonicalUnit(examUnit(r.category)), year: y, sem: semesterOf(r.title, r.category),
-        real: r.kind === "past_paper" && !isWeekly(r.title, r.category), questions: r.question_count, examYear: r.exam_year || "", university: r.university,
+        real: r.kind === "past_paper" && !isWeekly(r.title, r.category), questions: r.question_count, examYear: /^(?:19|20)\d\d/.test(String(r.exam_year)) ? String(r.exam_year) : "", university: r.university,
       });
     }
     for (const p of papers) {

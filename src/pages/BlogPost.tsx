@@ -762,7 +762,7 @@ function structuredExamHtmlToText(html: string): string {
 
 type ArticleContentProps = { content: string; articleId: string; category: string; title?: string; contentKind?: string };
 /** Short-answer papers in the standard layout get question cards; everything else goes through the line-by-line renderer below. */
-const ArticleContent = memo(function ArticleContent(props: ArticleContentProps) {
+export const ArticleContent = memo(function ArticleContent(props: ArticleContentProps) {
   const hasStructuredHtml = /<\/(?:h[1-6]|p|ul|ol|table|figure|section|div)>/i.test(props.content);
   const plainContent = hasStructuredHtml ? stripRichText(props.content) : props.content;
   const inferredLayout = inferArticleLayout(props.title || "", props.contentKind || "", plainContent);
@@ -930,7 +930,8 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
     }
     if (codeBuf) { codeBuf.push(line); continue; }
 
-    if (/^(?:#{1,6}\s*)?\*{0,2}\s*(✅\s*)?(?:Answer|Model answer|Correct answer|Explanation|Rationale)\s*[:：]?\s*/i.test(t)) {
+    // "Answer all questions" is an instruction, not an answer: read as one it swallowed the first question of the paper
+    if (/^(?:#{1,6}\s*)?\*{0,2}\s*(✅\s*)?(?:Answer|Model answer|Correct answer|Explanation|Rationale)\s*[:：]?\s*/i.test(t) && !/^\W*answer\s+(?:all|any|the|both|each|every|only|one|two|three|four|five|a\s+total|questions?)\b/i.test(t)) {
       flushList(); flushFlow(); underSubheading = false;
       const buf: string[] = [t.replace(/^#{1,6}\s*/, "").replace(/^\*+/, "").replace(/\*+$/g, "")];
       let j = i + 1;
@@ -1307,6 +1308,13 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       flushList(); underSubheading = false;
       const sectionTitle = cleanDisplayText(t).replace(/^\*+|\*+$/g, "").trim();
       els.push(<h3 key={`plain-heading-${i}`} id={slugify(sectionTitle)} className="mt-9 mb-3 scroll-mt-20 font-serif text-xl font-bold leading-snug text-foreground">{sectionTitle}</h3>);
+      continue;
+    }
+
+    // the start of a sentence that its list finishes ("The difficulties may be:") stays a sentence
+    if (/\b(?:be|is|are|includ(?:e|es|ing)|to|by|of|the|with|for|as|from|on|in|if|may|can|should|have|has|was|were|following):\**$/i.test(t) && t.length <= 160) {
+      flushList(); underSubheading = false;
+      els.push(<p key={`lead-in-${i}`} className="mb-3 max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={t.replace(/^\*\*(.*?)\*\*$/, "$1")} /></p>);
       continue;
     }
 
@@ -2220,7 +2228,7 @@ export default function BlogPost() {
 
             {!slideDeck && <OutlineLine title={article.title || ""} year={yearOfCategory(article.category)} className="mb-4" />}
             {article.slug && <PageSummary id={`a:${article.slug}`} className="mb-6 max-sm:hidden [&_p:first-child]:text-sm [&_p:first-child]:normal-case [&_p:first-child]:tracking-normal" />}
-            {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} />}
+            {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&>div>div]:shrink-0 max-sm:[&>div>div]:flex-nowrap max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} />}
 
             <HtmlEmbed data={(article as any).html_embed} position="top" />
             <VimeoEmbed url={(article as any).html_embed?.vimeo_url} />
