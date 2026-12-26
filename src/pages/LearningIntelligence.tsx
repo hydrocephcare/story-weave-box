@@ -17,7 +17,7 @@ export default function LearningIntelligence() {
   const [topics, setTopics] = useState<Topic[]>([]);
   const [digest, setDigest] = useState<string>("");
   const [code, setCode] = useState<string | null>(null);
-  const [params] = useSearchParams();
+  const [params, setParams] = useSearchParams();
   const [linkId, setLinkId] = useState<string | null>(null);
   const [linked, setLinked] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -52,16 +52,19 @@ export default function LearningIntelligence() {
 
   const run = async (fn: () => Promise<void>) => { setBusy(true); setMsg(""); try { await fn(); } catch (e) { setMsg(e instanceof Error ? e.message : "Failed."); } finally { setBusy(false); } };
 
-  const approve = () => run(async () => {
-    await call({ action: "link-approve", requestId: linkId });
-    sessionStorage.removeItem("oli-link"); setLinkId(null); setLinked(true); await refresh();
-  });
+  const dropLink = () => { sessionStorage.removeItem("oli-link"); setLinkId(null); if (params.get("link")) { const next = new URLSearchParams(params); next.delete("link"); setParams(next, { replace: true }); } };
+  const approve = async () => {
+    setBusy(true); setMsg("");
+    try { await call({ action: "link-approve", requestId: linkId }); dropLink(); setLinked(true); await refresh(); }
+    catch (e) { dropLink(); setMsg((e instanceof Error ? e.message : "That link expired.") + " Nothing is wrong with your account."); }
+    finally { setBusy(false); }
+  };
   const linkCard = linkId && !linked ? (
     <section className="rounded-xl border-2 border-teal-600 bg-card p-5">
       <h2 className="font-semibold">Connect Anki Card Maker on your PC?</h2>
       <p className="mt-1 text-sm text-muted-foreground">It will send your Anki review ratings and timings (never card text) so this page can show which topics need work. You can unlink it or erase the data any time.</p>
       <div className="mt-3 flex items-center gap-4"><button disabled={busy || !user} className="rounded-lg bg-teal-600 px-4 py-2 text-sm font-medium text-white disabled:opacity-50" onClick={approve}>Allow and connect</button>
-        <button className="text-sm underline" onClick={() => { sessionStorage.removeItem("oli-link"); setLinkId(null); }}>Not now</button></div>
+        <button className="text-sm underline" onClick={dropLink}>Not now</button></div>
     </section>
   ) : linked ? <p className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-800">Connected. You can go back to Card Maker: it finishes linking by itself.</p> : null;
 
@@ -100,6 +103,11 @@ export default function LearningIntelligence() {
             </ul>
           </section>
 
+          {(() => {
+            const last = devices.filter((d) => !d.revoked_at && d.last_seen_at).map((d) => new Date(d.last_seen_at as string).getTime()).sort((a, b) => b - a)[0];
+            const days = last ? Math.floor((Date.now() - last) / 864e5) : null;
+            return days !== null && days >= 3 ? <p className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">Your last sync was {days} days ago. Open Anki and Anki Card Maker on your PC and your newest reviews are added. Nothing is lost while you are away: Anki keeps your full history.</p> : null;
+          })()}
           {digest && <section className="rounded-xl border bg-card p-5"><h2 className="font-semibold">This week</h2><p className="mt-1 text-sm">{digest}</p></section>}
           <section className="rounded-xl border bg-card p-5">
             <h2 className="font-semibold">Your topics</h2>
@@ -114,7 +122,8 @@ export default function LearningIntelligence() {
                 ))}
               </ul>
             )}
-            <p className="mt-3 text-xs text-muted-foreground">Based on your Anki ratings only. A guide, not a grade.</p>
+            <p className="mt-3 text-xs text-muted-foreground">Topics update every time you sync. A short summary is made every Thursday at midnight and you get a notification when something needs revisiting. Syncing happens when Anki and Anki Card Maker are both open (on start, then every 30 minutes); if either is closed it simply catches up next time.</p>
+            <p className="mt-2 text-xs text-muted-foreground">Based on your Anki ratings only. A guide, not a grade.</p>
           </section>
           <div className="flex flex-wrap gap-4 text-sm">
             <button className="underline" onClick={() => run(async () => { const j = await call({ action: "export" }); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(j.export, null, 2)], { type: "application/json" })); a.download = "my-learning-data.json"; a.click(); })}>Download my data</button>

@@ -31,10 +31,11 @@ function fakeDb() {
     }
     if (text.startsWith("UPDATE public.oli_ingest_batches") || text.includes("SET last_seen_at")) return [];
     if (text.startsWith("UPDATE public.oli_pairing_codes")) { const c = s.codes.get(p[0]); if (!c || c.used || c.expires <= p[1]) return []; c.used = true; return [{ user_id: c.user }]; }
-    if (text.startsWith("INSERT INTO public.oli_devices")) { const d = { id: `dev-${++n}`, user_id: p[0], token_hash: p[2] }; s.devices.push(d); return [{ id: d.id }]; }
+    if (text.startsWith("INSERT INTO public.oli_devices")) { const d: any = { id: `dev-${++n}`, user_id: p[0], label: p[1], token_hash: p[2] }; s.devices.push(d); return [{ id: d.id }]; }
     if (text.startsWith("INSERT INTO public.oli_pairing_codes")) { s.codes.set(p[0], { user: p[1], expires: p[2] }); return []; }
     if (text.startsWith("INSERT INTO public.oli_consents")) { s.consents.set(p[0], { revoked: false }); return []; }
     if (text.startsWith("UPDATE public.oli_consents")) { const c = s.consents.get(p[0]); if (c) c.revoked = true; return []; }
+    if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id=$1 AND label")) { s.devices.forEach((d: any) => d.user_id === p[0] && d.label === p[1] && !d.revoked_at && (d.revoked_at = 1)); return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE user_id")) { s.devices.forEach((d) => d.user_id === p[0] && (d.revoked_at = 1)); return []; }
     if (text.startsWith("UPDATE public.oli_devices SET revoked_at=now() WHERE id")) { const d = s.devices.find((x) => x.id === p[0] && x.user_id === p[1] && !x.revoked_at); if (!d) return []; d.revoked_at = 1; return [{ id: d.id }]; }
     if (text.includes("FROM public.oli_ingest_batches WHERE device_id")) return [{ n: (s as any).hourBatches ?? 0 }];
@@ -232,5 +233,20 @@ describe("Learning Intelligence foundation", () => {
     expect((s as any).notes[0][3]).toContain("Surgery");
     expect((s as any).camps[0][3]).toBe(A);
     delete process.env.OLI_CRON_SECRET;
+  });
+
+  it("linking the same computer again replaces its old device instead of piling up duplicates", async () => {
+    const { h, s } = setup();
+    await call(h, { action: "consent" }, "Bearer A");
+    const link = async () => {
+      const st = (await call(h, { action: "link-start" })).json;
+      await call(h, { action: "link-approve", requestId: st.requestId }, "Bearer A");
+      return (await call(h, { action: "link-poll", requestId: st.requestId, pollSecret: st.pollSecret, label: "MY-PC" })).json;
+    };
+    const first = await link();
+    const second = await link();
+    expect(s.devices.filter((d: any) => !d.revoked_at)).toHaveLength(1);
+    expect((await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${first.deviceToken}`)).status).toBe(401);
+    expect((await call(h, { action: "ingest", batchId: "batch-0002", events: [ev(2)] }, `Bearer ${second.deviceToken}`)).status).toBe(200);
   });
 });
