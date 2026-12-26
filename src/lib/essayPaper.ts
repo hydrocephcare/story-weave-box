@@ -29,6 +29,8 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
         answer: answerLines.join("\n").trim(),
       };
     }).filter((item): item is SaqItem => Boolean(item && item.answer));
+    // Every question has to fit this layout. In a mixed paper the ones that did not used to disappear from the page altogether.
+    if (items.length !== paperHeadings.length) return null;
     if (items.length >= 1) return { intro: lines.slice(0, paperHeadings[0].index).join("\n").trim(), items };
   }
 
@@ -45,6 +47,13 @@ export function parseSaq(content: string): { intro: string; items: SaqItem[] } |
   const answered = items.filter((item) => answerLabel.test(item.answer.trim().split("\n")[0] || "")).length;
   if (items.length < 3 || answered < 3) return null;
   for (const item of items) {
+    // the choices of a multiple-choice question sit between the question and its answer: they belong to the question, never behind the button
+    const body = item.answer.trim().split("\n"), at = body.findIndex((line) => answerLabel.test(line));
+    const before = at < 0 ? body : body.slice(0, at);
+    if (before.filter((line) => /^\s*\(?[A-Ea-e][.)]\s*\S/.test(line)).length >= 2) {
+      item.stem = [item.stem, ...before.map((line) => line.trim()).filter(Boolean)].join("\n\n");
+      item.answer = at < 0 ? "" : body.slice(at).join("\n");
+    }
     item.answer = item.answer.trim().replace(answerLabel, "").trim();
   }
   return { intro: intro.join("\n").trim(), items };

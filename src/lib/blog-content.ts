@@ -186,7 +186,7 @@ const OPTION_MARKER_STRICT = String.raw`(?:\([A-E]\)|[A-Ea-e][\.)])`;
 export function spaceOptionMarkers(text: string): string {
   let spaced = (text || "").replace(
     /([^\s])((?:\([A-E]\)|[A-E][.)])\s+)/g,
-    (m, before: string, marker: string) => (/[A-Za-z0-9)\].,;:'"]/.test(before) ? `${before} ${marker}` : m),
+    (m, before: string, marker: string, at: number, whole: string) => (/^[A-E]\)/.test(marker) && whole.lastIndexOf("(", at) > whole.lastIndexOf(")", at) ? m /* "(LoD)" closes a bracket, it is not choice D */ : /[A-Za-z0-9)\].,;:'"]/.test(before) ? `${before} ${marker}` : m),
   );
 
   // Some legacy imports use one lowercase run with no delimiter at all:
@@ -418,8 +418,9 @@ function isOcrNoiseLine(s: string): boolean {
   if (/^(?:answer|ans)\s*[:.\-–]/i.test(t)) return false;
   if (/\d/.test(t) && t.length <= 24) return false;
   // Lines that are mostly OCR garbage: very few real letters among symbols.
-  const letters = t.replace(/[^A-Za-z]/g, "").length;
-  if (t.length >= 6 && letters / t.length < 0.35) return true;
+  // Numbers count as content: judged on letters alone, doses, lab values and worked sums ("pH = 6.1 + log₁₀[…]") used to vanish from the page.
+  const dense = t.replace(/\s+/g, ""), real = dense.replace(/[^\p{L}\p{N}=±×÷≥≤<>→↑↓%°]/gu, "").length;
+  if (dense.length >= 6 && real / dense.length < 0.35) return true;
   return false;
 }
 
@@ -434,7 +435,7 @@ export function dropEmptySections(lines: string[]): string[] {
       const depth = t.match(/^#+/)![0].length;
       while (j < lines.length) {
         const sub = lines[j].trim().match(/^(#{1,6})\s/);
-        if (sub) { hasBody = sub[1].length > depth; break; } // a heading with its own sub-headings is not empty
+        if (sub) { hasBody = sub[1].length >= depth; break; } // a heading followed by another of its rank or below still names a part of the note
         const b = lines[j].trim();
         if (b && !isOcrNoiseLine(b)) { hasBody = true; break; }
         j++;

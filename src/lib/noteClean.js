@@ -28,19 +28,22 @@ const isTable = (l) => /^\s*\|/.test(l);
 export function calmCaps(text, known) {
   const letters = text.replace(/[^A-Za-z]/g, "");
   if (/^DEFN?\.?$/.test(text.trim())) return "Definition";
+  if (/\bDEFN\b/.test(text)) text = text.replace(/\bDEFN\b/g, "DEFINITION");
   if (letters.length < 5) return text;
   // small words in brackets do not make a shouted title calm: "SIRS(systemic inflammatory response)" is left alone, "MITRAL STENOSIS cont" is not a case here
   if (letters !== letters.toUpperCase() && !(letters.length >= 10 && (letters.match(/[a-z]/g) ?? []).length <= 1)) return text;
   let first = true;
-  return text.replace(/\d*[A-Za-z][A-Za-z0-9'’]*/g, (w) => {
+  return text.replace(/\d*[A-Za-z][A-Za-z0-9'’]*/g, (w, at) => {
     const seen = known?.get(w.toUpperCase());
     const keep = ACRONYMS.has(w) || (w.length > 1 && w.length <= 5 && !/[AEIOUY]/.test(w)) || /[A-Z]\d/.test(w) || w !== w.toUpperCase();
     // plural short forms keep a small s: "LFTS" is LFTs; "5TH" is 5th
     const out = seen ?? (/^\d+(?:ST|ND|RD|TH)$/.test(w) ? w.toLowerCase() : keep ? (w.length > 2 && w.endsWith("S") && ACRONYMS.has(w.slice(0, -1)) ? `${w.slice(0, -1)}s` : w) : w.toLowerCase());
+    const lone = /^[A-Z]$/.test(w) && (w !== "A" || /(?:section|part|paper|type|group|vitamin|hepatitis|factor)\s$/i.test(text.slice(0, at)));
+    if (lone) { first = false; return w; }
     const shown = first && out === out.toLowerCase() ? out[0].toUpperCase() + out.slice(1) : out;
     first = false;
     return shown;
-  });
+  }).replace(/\bmount kenya\b/gi, "Mount Kenya").replace(/\bkenya\b/g, "Kenya");
 }
 
 /** Short forms (HAART) and names (Crohn) the note writes in the middle of ordinary sentences: a calmed title keeps them as they are. */
@@ -92,6 +95,12 @@ function plainFormula(tex) {
 const AR = "\\u0600-\\u06ff\\u0750-\\u077f\\ufb50-\\ufdff\\ufe70-\\ufefc";
 
 function cleanCharacters(raw) {
+  // a formula copied together with its own code: "Temp=Tm−5°C\text{Temp} = Tm - 5°C…"
+  if (/\\(?:text|frac)\{/.test(raw)) raw = raw.replace(/^[^$\n]*\\(?:text|frac)\{[^$\n]*$/gm, (l) => {
+    const frac = l.match(/^(.*?)\b(\w+)=[^\\]*?\2 = (\\frac\{.*)$/);
+    if (frac) return `${frac[1]}${frac[2]} = ${plainFormula(frac[3].replace(/\{\{/g, "{").replace(/\}\}/g, "}").replace(/\\,/g, " "))}`;
+    return l.replace(/^([^\\]*=[^\\]*)\\text\{.*$/, "$1");
+  });
   let t = String(raw ?? "").replace(/\r\n?/g, "\n");
   // one PDF font wrote every letter 29 places too low and the space as code 3: "'RVHV\x03DUH" is "Doses are"
   // eslint-disable-next-line no-control-regex
@@ -481,6 +490,7 @@ export function cleanNoteTitle(title) {
   for (let i = 0; i < 4; i++) c = c.replace(tail, "$<name>");
   c = c.replace(/([A-Za-z]{2,})\s*&\s*(?=[A-Za-z]{2})/g, "$1 & ").trim();
   if (c.replace(/[^A-Za-z]/g, "").length < 2) c = t;
+  c = c.replace(/\s+[—–-]\s+notes$/i, "");
   if (c === c.toUpperCase()) c = calmCaps(c);
   for (const [wrong, right] of MISSPELT) c = c.replace(wrong, right);
   return c && c[0].toUpperCase() + c.slice(1);
@@ -490,9 +500,64 @@ export function cleanNoteTitle(title) {
  * @param {string} content
  * @param {{ title?: string, kind?: string }} [about]
  */
+/** A table that was saved on one line ("Zones | Zone | Site | |---|---| | 1 | Portal |") gets its rows back. */
+function unrollTable(l) {
+  if (!/\|\s*:?-{3,}/.test(l) || !/[A-Za-z]/.test(l)) return l;
+  const from = l.indexOf("|"), to = l.lastIndexOf("|");
+  const cells = l.slice(from + 1, to).replace(/\\\|/g, "\u0001").split("|").map((c) => c.trim());
+  const rule = cells.findIndex((c) => /^:?-{3,}:?$/.test(c));
+  let n = 0;
+  while (/^:?-{3,}:?$/.test(cells[rule + n] ?? "")) n++;
+  if (n < 2 || rule !== n + 1) return l;
+  const rows = [];
+  for (let i = 0; i < cells.length; i += n + 1) {
+    if (i && cells[i - 1] !== "") return l; // the rows do not line up: leave it as it was
+    rows.push(`| ${cells.slice(i, i + n).join(" | ")} |`);
+  }
+  const tail = l.slice(to + 1).trim();
+  return `${from > 0 && l.slice(0, from).trim() ? `${l.slice(0, from).trim()}\n\n` : ""}${rows.join("\n").replace(/\u0001/g, "\\|")}${tail ? `\n\n${tail}` : ""}`;
+}
+
+/** Give a note real headings when it only has bold labels or very small ones, and break walls of text at the end of a sentence. */
+function layOut(lines) {
+  const heads = lines.filter(isHeading);
+  if (heads.length && !heads.some((l) => /^#{1,3}\s/.test(l))) {
+    const up = Math.min(...heads.map((l) => l.indexOf(" "))) - 2;
+    lines = lines.map((l) => (isHeading(l) ? l.slice(up) : l));
+  } else if (!heads.length) {
+    const label = (l, i) => /^\*\*(?:\d{1,2}[.)]\s*)?[^*:]{3,80}\*\*$/.test(l.trim()) && isBlank(lines[i + 1] ?? "");
+    if (lines.filter(label).length > 1) lines = lines.map((l, i) => (label(l, i) ? `## ${l.trim().slice(2, -2)}` : l));
+  }
+  // a whole list run together on one line: "- Mallory bodies = … - Councilman bodies = …"
+  lines = lines.flatMap((l) => {
+    if (l.length < 400 || isFixed(l) || isHeading(l)) return [l];
+    const items = l.trim().split(/\s+-\s+(?=(?:\*\*|["“])?[A-Z][^\n]{8,})/);
+    if (items.length < 4) return [l];
+    return items.map((x, i) => (i || /^- /.test(x) ? `- ${x.replace(/^- /, "")}` : x));
+  });
+  return lines.flatMap((l) => {
+    if (/^- /.test(l) && l.length > 1200) l = l.slice(2);
+    if (l.length < 900 || !(plainRun(l) || l.length > 1200) || isFixed(l) || isHeading(l)) return [l];
+    const parts = [""];
+    for (const piece of l.split(/([a-z0-9)%][.!?]\s+)(?=[A-Z])/)) {
+      parts[parts.length - 1] += piece;
+      if (/[.!?]\s+$/.test(piece) && parts[parts.length - 1].length > 380) parts.push("");
+    }
+    return parts.filter((x) => x.trim()).flatMap((x) => [x.trim(), ""]);
+  });
+}
+
 export function cleanNote(content, about = {}) {
   const src = String(content ?? "");
-  if (!src.trim() || /<\/(?:p|h[1-6]|table|section|figure)>/i.test(src)) return src;
+  if (!src.trim()) return src;
+  // a web-page figure inside a written note becomes an ordinary picture with its caption
+  const tag = (s) => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  if (/<figure/i.test(src) && !/<\/(?:p|h[1-6]|table|section)>/i.test(src)) return cleanNote(src.replace(/<figure[^>]*>([\s\S]*?)<\/figure>/gi, (_, inner) => {
+    const url = inner.match(/<img[^>]*?\ssrc=["'](https?:[^"'\s]+)/i)?.[1];
+    const caption = tag(inner.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1] ?? inner.match(/\salt=["']([^"']*)/i)?.[1] ?? "").replace(/[\[\]]/g, "");
+    return url ? `\n\n![${caption}](${url})\n\n` : `\n${tag(inner)}\n`;
+  }).replace(/<\/?figure[^>]*>/gi, "\n"), about);
+  if (/<\/(?:p|h[1-6]|table|section)>/i.test(src)) return src;
   const { kind = "" } = about, title = cleanNoteTitle(about.title);
   const paper = isQuestionPage(src, kind), raw = isRawSlides(src);
   let t = cleanCharacters(src.replace(/<\/?div[^>]*>/gi, "\n").replace(/<br\s*\/?>/gi, (_, at) => (/^\s*\|/.test(src.slice(src.lastIndexOf("\n", at) + 1, at)) ? "; " : "\n")));
@@ -503,11 +568,14 @@ export function cleanNote(content, about = {}) {
     const cut = t.search(/^#{1,3}\s*Detailed Notes\s*(?:$|#)/im);
     if (cut > 0 && /^\s*-\s+#{1,4}\s/m.test(t.slice(0, cut))) t = t.slice(cut).replace(/^#{1,3}\s*Detailed Notes\s*/i, "");
   }
-  t = splitHeadings(t);
+  t = splitHeadings(t.split("\n").map(unrollTable).join("\n"));
   if (/[\uf000-\uf0ff]/.test(t)) t = t.replace(/[\uf000-\uf0ff]/g, (c, at) => (/(?:^|\n)\s*$/.test(t.slice(Math.max(0, at - 12), at)) ? c : SYMBOL_FONT[c] ?? " "));
 
   let lines = t.split("\n").map((l) => l.replace(/[ \t]+$/, "")).filter((l) => /^#{1,4}\s*slide\s+\d+/i.test(l) || !isJunkLine(l, paper));
   const known = knownWords(t);
+  // the cover of an exam names the school, not the subject
+  let seenLines = 0;
+  lines = lines.filter((l) => isBlank(l) || seenLines++ > 14 || !/^(?:mount kenya university|(?:the )?(?:school|faculty|college|department) of [a-z ,&]{4,60}|bachelor of medicine(?: and| &) bachelor of surgery(?: \(?mbchb\)?)?|medical school|mku)[.,]?$/i.test(bare(l)));
   if (paper) return finish(lines.map((l) => (raw ? bullets(l) : l)), known, true);
 
   if (raw) {
@@ -536,7 +604,7 @@ export function cleanNote(content, about = {}) {
   if (raw && title) lines = lines.map((l) => (plainRun(l) && l.length < 90 && sameWords(l, title) ? "" : l));
   const top = lines.findIndex((l) => !isBlank(l));
   if (top >= 0 && /^#{1,2}\s/.test(lines[top]) && title && sameWords(lines[top].replace(/^#+\s*/, ""), title)) lines[top] = "";
-  return finish(lines, known, false);
+  return finish(layOut(lines), known, false);
 }
 
 function finish(lines, known, paper) {
@@ -557,7 +625,10 @@ function finish(lines, known, paper) {
     if (!paper) s = s.replace(PICTOGRAPH, "").replace(/^(\s*)[★☆]+\s*/, "$1").replace(/^(\s*)\*\*([^*]+)\*\*(:?)\s*$/, (_, at, body, colon) => `${at}**${calmCaps(body, known)}**${colon}`);
     return s;
   });
+  while (shown.length && /^\s*(?:-{3,}|\*{3,})?\s*$/.test(shown[0])) shown.shift();
   return shown.join("\n")
+    .replace(/^#{1,6}[ \t]*$/gm, "")
+    .replace(/([a-zA-Z)])((?:Location|Site|Function|Purpose|Product|Definition): )/g, (m, a, b) => (a === "\n" ? m : `${a}\n\n${b}`))
     .replace(/(\*\*[^*\n]+?\*\*:|\*\*[^*\n]+?:\*\*)(?=[A-Za-z0-9(])/g, "$1 ")
     .replace(/[ \t]+([,;])(?=\s)/g, "$1")
     .replace(/\([ \t]+(?=\S)/g, "(").replace(/([^\s|])[ \t]+\)/g, "$1)")
@@ -585,7 +656,7 @@ export function leadSentence(cleaned, max = 230) {
     if (skip || isBlank(l) || isFixed(l) || /^\s*>|^\s*\*\*[^*]+\*\*:?\s*$/.test(l)) continue;
     const item = isItem(l), t = l.replace(/^\s*(?:[-*+]|\d{1,2}[.)])\s+/, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*+/g, "").replace(/\s+/g, " ").trim();
     if (t.length < 50 || !/^[A-Z“"]/.test(t) || /[?:]$/.test(t) || isOption(t) || /^(?:by the end|at the end|describe|define|discuss|explain|list|outline|to (?:know|understand|describe)|answer|explanation|note|instructions|question|part \d|continuing|full guide|source|reference)\b/i.test(t) || numbersOf(t) > 6) continue;
-    let out = t;
+    let out = t.replace(/^(?:definition|introduction|overview|summary)\s*:\s*(?=[A-Z])/i, "");
     if (t.length > max) { const cut = t.slice(0, max), end = cut.lastIndexOf(". "); out = end > 50 ? cut.slice(0, end + 1) : `${cut.replace(/[\s,;:(–-]+\S*$/, "")}…`; }
     if (!/[.!…)”"]$/.test(out)) out += ".";
     if (!item) return out;
@@ -612,4 +683,29 @@ export function noteFaults(content, about = {}) {
   const scan = (prose.match(/\b[a-z]+[A-Z][a-z]+[A-Z]\w*|\b[b-df-hj-np-tv-xz]{5,}\b|[A-Za-z][|¢€¥«»][A-Za-z]|[~^]{2,}/g) ?? []).length;
   if (scan > 8 && scan / Math.max(1, words(prose)) > 0.006) faults.push("badly read scan");
   return faults;
+}
+
+const DUMP_MARK = /^\W*(?:source\s+)?collection\s*:|collection\s*:\s*4TH YEAR ALL NOTES/im;
+const MOODLE = /\bnot yet answered\b|\bflag question\b|\bmarked out of \d|\battempt \d+ of \d+\b|\bquiz navigation\b/i;
+const AI_REPLY = /\bplease (?:provide|paste|share|send)\s+(?:me\s+)?(?:with\s+)?(?:the|your|any)\s+(?:\w+\s+){0,3}(?:content|text|notes?|article|material)\b|\bas an ai\b|\bi(?:'|’)m (?:sorry|unable)\b[^.]{0,60}\b(?:help|assist|provide|cannot|can(?:'|’)t|unable|read|see)\b|\bi (?:cannot|can(?:'|’)t) (?:help|assist|provide|see|read|access)\b|^\W*(?:sure|certainly|of course)[,!.]\s+(?:here|i)\b|\bhere (?:is|are) (?:the|your) (?:cleaned|polished|revised|reformatted|rewritten)\b/im;
+const NOTICE = /\bnotice to\b|\b(?:exam(?:ination)?s?|class|teaching|lecture|ward|clinical)\s+(?:time\s?table|schedule|rota)\b|\btime\s?table\b|\bexecutive order\b|\bstudents?(?:['’]s?)? handbook\b|\b(?:application|admission|registration) (?:form|letter)\b|\bfee structure\b/i;
+
+/**
+ * Why a text must not be published at all, as short reasons; an empty list means it may go on to the layout check (noteFaults).
+ * This is the one gate for every way in: uploads, Drive files, generated posts, repairs and the admin tools.
+ */
+export function refuseNote(content, about = {}) {
+  const src = String(content ?? ""), title = String(about.title ?? ""), reasons = [];
+  const text = (/<\/(?:p|h[1-6]|table|li)>/i.test(src) ? src.replace(/<[^>]+>/g, " ") : cleanNote(src, about))
+    .replace(/!\[[^\]]*\]\([^)]*\)|https?:\/\/\S+/g, " ");
+  const real = (text.match(/[A-Za-z][A-Za-z'’-]+/g) ?? []).length;
+  if (DUMP_MARK.test(src) || (src.match(/^#{1,4}\s*slide\s+\d+\s*$/gim) ?? []).length >= 3) reasons.push("raw file dump");
+  if (MOODLE.test(src)) reasons.push("copied from an online quiz page");
+  if (AI_REPLY.test(title) || AI_REPLY.test(src.slice(0, 600))) reasons.push("a reply from an AI, not a note");
+  if (NOTICE.test(title) || NOTICE.test(src.trim().split("\n")[0].slice(0, 90))) reasons.push("a notice or timetable");
+  const lines = text.split("\n").map((l) => l.replace(/[*#>|]/g, " ").trim()).filter(Boolean);
+  const letters = lines.filter((l) => /^(?:-\s*)?(?:(?:Q(?:uestion)?\s*)?\d{1,3}\s*[.):-]*\s*(?:answer\s*[:.-]?\s*)?\(?[A-Ea-e]\)?\s*[.,;]?\s*)+$/i.test(l) || /^(?:answer\s*[:.-]\s*)?\(?[A-E]\)?[.,;]?$/i.test(l)).length;
+  if (letters >= 5 && letters > lines.length * 0.4) reasons.push("a list of answer letters");
+  if (real < 350) reasons.push("under 350 real words");
+  return reasons;
 }

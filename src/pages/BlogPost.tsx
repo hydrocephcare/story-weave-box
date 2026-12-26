@@ -1228,7 +1228,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       if (i < 3 && isDuplicateArticleHeading(heading, title)) continue;
       if (/\b(section\s+a|multiple\s+choice|mcqs?)\b/i.test(heading)) examMode = "mcq";
       if (/\b(section\s+b|section\s+c|essay|short\s+answer|long\s+answer|answer\s+any)\b/i.test(heading)) examMode = "essay";
-      if (heading.toLowerCase().includes("practice")) { inPractice = true; continue; }
+      if (/^(?:self[- ]?test|practi[cs]e(?:\s+(?:questions?|mcqs?|saqs?|quiz|exam|test))?|(?:mcq|exam|clinical)?\s*practi[cs]e questions?)\b[^a-z]*$/i.test(heading)) { inPractice = true; continue; }
       flushPractice(); inPractice = false;
       keyCard = /^(key\s+points?|at\s+a\s+glance|summary|learning\s+objectives?|high[- ]yield)\b/i.test(heading);
       _sec++;
