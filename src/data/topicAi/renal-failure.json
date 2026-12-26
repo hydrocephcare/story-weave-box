@@ -419,5 +419,457 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Take a focused renal‑failure history and perform a systematic exam to identify volume status, uremic signs and possible obstructive causes.",
+    "b": [
+     "Onset and tempo of oliguria or anuria (hours vs days).",
+     "Recent exposure to nephrotoxins (aminoglycosides, NSAIDs, herbal remedies, contrast).",
+     "Volume losses: vomiting, diarrhoea, fever, sweating, diuretics, haemorrhage.",
+     "Cardiac symptoms (dyspnoea, orthopnoea) suggesting fluid overload.",
+     "Neurological changes (confusion, asterixis) indicating uremia.",
+     "Past kidney disease, hypertension, diabetes, HIV or sickle‑cell disease.",
+     "Urinary symptoms: dysuria, flank pain, haematuria, change in stream."
+    ],
+    "t": [
+     {
+      "a": "General inspection",
+      "b": "Look for pallor, jaundice, peripheral oedema, facial puffiness; positive signs suggest fluid overload or anaemia, but cannot quantify GFR."
+     },
+     {
+      "a": "Blood pressure and pulse",
+      "b": "Hypertension or hypotension indicates volume status; low BP points to pre‑renal, high BP may reflect chronic disease."
+     },
+     {
+      "a": "Jugular venous pressure (JVP)",
+      "b": "Elevated JVP (>3 cm above sternal angle) signals volume overload; normal JVP does not exclude early renal failure."
+     },
+     {
+      "a": "Peripheral oedema grading",
+      "b": "Pitting oedema grade 2+ or more supports fluid retention; absent oedema does not rule out intravascular depletion."
+     },
+     {
+      "a": "Auscultation of lungs",
+      "b": "Crackles at bases indicate pulmonary congestion; silent lungs may still coexist with early fluid overload."
+     },
+     {
+      "a": "Abdominal exam – flank tenderness",
+      "b": "Costovertebral angle tenderness suggests pyelonephritis or obstructive uropathy; absence does not exclude intrinsic injury."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Use readily available tests; interpret each in the context of renal physiology and local resource limits.",
+    "b": [
+     "Serum creatinine: rise ≥0.3 mg/dL or 1.5‑fold within 48 h defines AKI; >4 mg/dL or >3‑fold baseline indicates stage 3.",
+     "Estimated GFR (eGFR) using CKD‑EPI or MDRD: <60 mL/min/1.73 m² for ≥3 months defines CKD.",
+     "Urine output chart: <0.5 mL/kg/h for 6 h = oliguria; >3 mL/kg/h = polyuria.",
+     "Serum electrolytes: K⁺ >6.0 mmol/L urgent; Na⁺ <130 mmol/L suggests dilutional hyponatraemia.",
+     "Arterial blood gas: metabolic acidosis with HCO₃⁻ <22 mmol/L; calculate anion gap.",
+     "Urinalysis dipstick: protein + , blood +, leukocyte esterase; granular casts point to ATN.",
+     "Renal ultrasound: assess size, hydronephrosis, obstruction; normal size in AKI, small kidneys in chronic disease."
+    ],
+    "t": [
+     {
+      "a": "Serum creatinine trend",
+      "b": "Answers whether kidney function is deteriorating; rising values confirm AKI, stable high values suggest CKD. If lab unavailable, use bedside creatinine dipstick (semi‑quantitative)."
+     },
+     {
+      "a": "Fractional excretion of sodium (FENa)",
+      "b": "Distinguishes pre‑renal (<1 %) from intrinsic ATN (>2 %); if urine sodium unavailable, use urine/plasma urea ratio."
+     },
+     {
+      "a": "Urine microscopy",
+      "b": "Identifies casts: muddy brown granular casts → ATN; hyaline casts → pre‑renal; RBC casts → glomerulonephritis. If microscope lacking, rely on dipstick protein and clinical picture."
+     },
+     {
+      "a": "Renal ultrasound",
+      "b": "Detects obstruction (hydronephrosis) and chronic scarring; if ultrasound not accessible, assess bladder volume clinically and consider plain X‑ray for stones."
+     },
+     {
+      "a": "Serum bicarbonate",
+      "b": "Evaluates metabolic acidosis; low value (<22 mmol/L) prompts assessment of anion gap. If not measured, use venous blood gas as surrogate."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Apply internationally recognised criteria, adapted for low‑resource settings.",
+    "b": [
+     "AKI diagnosed by KDIGO: increase in serum creatinine ≥0.3 mg/dL within 48 h or ≥1.5‑fold from baseline within 7 days, or urine output <0.5 mL/kg/h for 6 h.",
+     "Stage 1 AKI: creatinine 1.5‑1.9 × baseline or rise 0.3‑0.5 mg/dL; urine output 0.5‑0.9 mL/kg/h for 6‑12 h.",
+     "Stage 2 AKI: creatinine 2.0‑2.9 × baseline; urine output <0.5 mL/kg/h for ≥12 h.",
+     "Stage 3 AKI: creatinine ≥3.0 × baseline or ≥4.0 mg/dL, or initiation of dialysis; urine output <0.3 mL/kg/h for ≥24 h or anuria ≥12 h.",
+     "CKD staging (KDIGO G categories): G1 ≥90, G2 60‑89, G3a 45‑59, G3b 30‑44, G4 15‑29, G5 <15 mL/min/1.73 m².",
+     "Urgency: any stage 3 AKI or K⁺ >6.0 mmol/L, severe acidosis (pH <7.1), or pulmonary edema requires immediate intervention.",
+     "Chronic dialysis indication: eGFR <15 mL/min/1.73 m² with refractory symptoms, hyperkalaemia, or volume overload despite maximal therapy."
+    ]
+   },
+   {
+    "h": "Look‑alike conditions",
+    "p": "Renal failure can mimic other disorders; a focused table helps separate them.",
+    "t": [
+     {
+      "a": "Heart failure with pulmonary oedema",
+      "b": "Both cause dyspnoea and crackles; differentiate by elevated JVP, peripheral oedema, and echocardiogram showing reduced ejection fraction. Renal failure shows high creatinine, low urine output."
+     },
+     {
+      "a": "Liver cirrhosis with ascites",
+      "b": "Both produce fluid shift; ascites is shifting dullness, while renal failure shows oliguria and high BUN/creatinine ratio >20:1."
+     },
+     {
+      "a": "Severe hyponatraemia from SIADH",
+      "b": "Hyponatraemia occurs in renal failure but urine osmolality is low in true volume depletion; SIADH shows inappropriately concentrated urine with normal renal function."
+     },
+     {
+      "a": "Rhabdomyolysis‑induced AKI vs primary muscular disease",
+      "b": "Rhabdomyolysis gives dark urine, high CK, and muddy brown casts; primary myopathy lacks renal impairment and creatinine rise."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A practical ladder for acute and chronic renal failure that can be followed in low‑resource hospitals. The first actions stabilise the patient, later steps address the underlying cause and prevent further injury.",
+    "b": [
+     "1️⃣ Assess airway, breathing, circulation; give oxygen if SpO₂ < 92 % and start IV crystalloid (normal saline or Ringer's lactate) to correct hypovolaemia.",
+     "2️⃣ Stop all nephrotoxic agents (aminoglycosides, NSAIDs, certain herbal preparations, contrast) and adjust doses of renally cleared drugs.",
+     "3️⃣ Identify and treat the precipitating cause: give antimalarials for severe malaria, antibiotics for sepsis, relieve obstruction with catheter or surgery.",
+     "4️⃣ Manage electrolyte emergencies: give calcium gluconate for K⁺ > 6.0 mmol/L, insulin‑glucose or β‑agonists to shift potassium, give sodium bicarbonate if severe metabolic acidosis (pH < 7.1).",
+     "5️⃣ Initiate fluid balance monitoring; record hourly urine output, aim for >0.5 mL/kg/h in oliguric patients, restrict fluids if pulmonary oedema develops.",
+     "6️⃣ Consider renal replacement therapy (RRT) when any of the following appear: refractory hyperkalaemia, volume overload unresponsive to diuretics, severe acidosis, uremic encephalopathy, pericarditis, or rising creatinine >3 × baseline.",
+     "7️⃣ Provide supportive care: treat anaemia with iron or erythropoietin when indicated, give vitamin D analogues for secondary hyperparathyroidism, counsel on low‑potassium, low‑phosphate diet.",
+     "8️⃣ Arrange timely referral to a centre with dialysis capability if RRT is indicated or if the patient deteriorates despite optimal conservative measures."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Key medicines used in renal failure have predictable adverse effects and interactions; recognising them avoids iatrogenic harm.",
+    "b": [
+     "ACE inhibitors/ARBs reduce intraglomerular pressure; they can precipitate acute kidney injury in volume‑depleted patients – hold if creatinine rises >30 % or K⁺ > 5.5 mmol/L.",
+     "Sodium bicarbonate corrects acidosis but may increase sodium load – watch for worsening hypertension or fluid overload.",
+     "Calcium‑based phosphate binders raise serum calcium; avoid if corrected calcium > 2.6 mmol/L to prevent vascular calcification.",
+     "Erythropoietin stimulates red‑cell production; excessive dosing raises blood pressure – check BP before each dose.",
+     "Iron sucrose can cause hypotension; give slowly and monitor vitals.",
+     "Allopurinol for hyperuricaemia may cause severe cutaneous adverse reactions – discontinue if rash develops.",
+     "Avoid non‑selective β‑blockers in severe hyperkalaemia as they impair cellular potassium uptake."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Renal failure can rapidly evolve into life‑threatening states; early recognition of complications triggers escalation to higher‑level care.",
+    "b": [
+     "Hyperkalaemia ≥ 6.0 mmol/L or ECG changes (peaked T waves, widened QRS) → urgent calcium gluconate, insulin‑glucose, consider dialysis.",
+     "Pulmonary oedema with respiratory distress or SpO₂ < 90 % despite oxygen → start non‑invasive ventilation, give loop diuretic, prepare for dialysis.",
+     "Uremic pericarditis (pericardial friction rub, chest pain) → start dialysis urgently.",
+     "Severe metabolic acidosis (pH < 7.1) not responding to bicarbonate → initiate RRT.",
+     "Bleeding diathesis with prolonged bleeding time despite normal platelets (uremic platelet dysfunction) → give desmopressin (DDAVP) before invasive procedures.",
+     "Progressive rise in creatinine >0.5 mg/dL per 24 h despite optimal therapy → reassess cause, consider nephrology referral.",
+     "Volume overload unresponsive to diuretics (weight gain > 2 kg, JVP > 10 cm H₂O) → arrange urgent dialysis."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities and local practices modify presentation, laboratory interpretation and therapeutic choices in renal failure.",
+    "b": [
+     "HIV infection – may cause HIV‑associated nephropathy; antiretrovirals (e.g., tenofovir) are nephrotoxic – monitor creatinine closely.",
+     "Tuberculosis – anti‑TB drugs (rifampicin, isoniazid) can worsen renal function; adjust doses and watch for drug‑induced interstitial nephritis.",
+     "Malnutrition – low albumin reduces drug binding, increases free drug levels; supplement protein cautiously to avoid nitrogen load.",
+     "Pregnancy – GFR rises physiologically; creatinine thresholds are lower; avoid ACE inhibitors/ARBs, use labetalol for hypertension.",
+     "Diabetes – hyperglycaemia accelerates glomerular damage; use insulin rather than sulfonylureas; monitor for ketoacidosis.",
+     "Traditional herbal remedies – many contain aristolochic acid or heavy metals; inquire specifically and discontinue.",
+     "Alcohol excess – can cause volume depletion and rhabdomyolysis; advise abstinence and monitor CK levels.",
+     "Concurrent liver failure – reduces albumin synthesis, alters drug metabolism; dose‑adjust hepatically cleared drugs and watch for hepatorenal syndrome."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be adapted for children, pregnant women, the elderly and patients in low‑resource settings.",
+    "b": [
+     "Children – use weight‑based fluid targets (1–2 mL/kg/h); avoid nephrotoxic contrast unless essential; consider peritoneal dialysis if haemodialysis unavailable.",
+     "Pregnancy – prioritize maternal survival; use low‑dose furosemide for pulmonary oedema, avoid ACE inhibitors, give calcium‑free phosphate binders, monitor fetal growth.",
+     "Elderly – reduced muscle mass lowers creatinine; use cystatin‑C or eGFR equations adjusted for age; start diuretics at low dose to prevent hypotension.",
+     "HIV‑positive – screen for proteinuria; choose renal‑sparing antiretrovirals; vaccinate against hepatitis B.",
+     "Low‑resource hospitals – rely on bedside urine output, simple dipstick for protein and blood, use manual peritoneal dialysis kits, prioritize reversible causes before RRT.",
+     "Patients with limited access to labs – use clinical signs (edema, breathlessness) and point‑of‑care creatinine meters to guide therapy.",
+     "Rural settings – educate community health workers on early recognition of oliguria and dehydration; stock oral rehydration salts and basic diuretics."
+    ]
+   }
+  ],
+  "facts": [
+   "AKI: rise in serum creatinine ≥0.3 mg/dL (26.5 µmol/L) or ≥1.5‑fold from baseline within 48 h.",
+   "Stage 3 AKI: creatinine ≥3.0‑fold baseline, or ≥4.0 mg/dL (≥353 µmol/L), or need for dialysis.",
+   "Oliguric AKI: urine output <0.5 mL/kg/h for ≥6 h (≈400 mL/day in adults).",
+   "CKD G5: eGFR <15 mL/min/1.73 m² (or dialysis‑dependent).",
+   "Hyperkalaemia >6.0 mmol/L warrants urgent therapy (calcium, insulin‑glucose, β‑agonist).",
+   "Fractional excretion of sodium (FeNa) <1 % suggests pre‑renal cause; >2 % suggests intrinsic ATN.",
+   "Urine sodium <20 mmol/L with high specific gravity points to pre‑renal azotemia.",
+   "Uremic pericarditis risk rises when BUN >100 mg/dL (≈35 mmol/L).",
+   "Metabolic acidosis in CKD: HCO₃⁻ <22 mmol/L, usually normal anion‑gap early, high anion‑gap later.",
+   "Dialysis indication in AKI: refractory hyperkalaemia, severe acidosis (pH < 7.1), volume overload unresponsive to diuretics, uremic encephalopathy."
+  ],
+  "mnemonics": [
+   {
+    "n": "FENa",
+    "t": "Fractional Excretion of Sodium – <1 % pre‑renal, 1‑2 % indeterminate, >2 % intrinsic ATN; helps differentiate causes."
+   },
+   {
+    "n": "MUDPILES",
+    "t": "Metabolic acidosis causes – Methanol, Uremia, DKA, Propylene glycol, Infection/Iron, Lactic acidosis, Ethylene glycol, Salicylates."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define acute kidney injury (AKI) using the KDIGO creatinine criteria.",
+    "a": "AKI is diagnosed when serum creatinine rises by ≥0.3 mg/dL (≥26.5 µmol/L) within 48 h, or by ≥1.5‑fold from baseline within 7 days, or urine output <0.5 mL/kg/h for ≥6 h.",
+    "hot": true
+   },
+   {
+    "q": "What urine findings differentiate pre‑renal azotemia from acute tubular necrosis (ATN)?",
+    "a": "Pre‑renal: low urine Na⁺ (<20 mmol/L), high specific gravity, FeNa <1 %. ATN: urine Na⁺ >40 mmol/L, low specific gravity, FeNa >2 %, granular casts.",
+    "hot": true
+   },
+   {
+    "q": "Which drug class should be avoided in advanced CKD and why?",
+    "a": "Non‑steroidal anti‑inflammatory drugs (NSAIDs) because they inhibit prostaglandin‑mediated afferent vasodilation, worsening renal perfusion and precipitating AKI.",
+    "hot": true
+   },
+   {
+    "q": "What is the most common neurological disorder in chronic renal failure?",
+    "a": "Uremic encephalopathy, presenting with altered mental status, asterixis, and seizures, due to accumulation of neurotoxic metabolites."
+   },
+   {
+    "q": "How does hyperkalaemia appear on an ECG and what is the immediate management?",
+    "a": "Tall peaked T‑waves, widened QRS, and eventually sine‑wave pattern; treat urgently with IV calcium gluconate, insulin‑glucose, β‑agonist, and consider dialysis.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is contrast media avoided in patients with renal failure?",
+    "a": "Iodinated contrast can cause contrast‑induced nephropathy by direct tubular toxicity and renal vasoconstriction, worsening GFR especially in already impaired kidneys."
+   },
+   {
+    "q": "What are the key features of uraemic frost on the skin?",
+    "a": "Fine, white, powdery deposits on the skin, especially over the face and limbs, caused by crystallisation of urea in sweat; indicates severe uremia."
+   },
+   {
+    "q": "A child with renal failure has serum potassium 7.6 mmol/L. Which ECG change is expected?",
+    "a": "Tall, narrow, peaked T‑waves are the earliest and most characteristic change.",
+    "past": true
+   },
+   {
+    "q": "A 65‑year‑old man with CKD has ABG: pH 7.35, PaCO₂ 45 mmHg, HCO₃⁻ 18 mmol/L. What explains the low bicarbonate?",
+    "a": "Primary metabolic acidosis from impaired renal acid excretion; the normal PaCO₂ shows no respiratory compensation yet.",
+    "past": true
+   },
+   {
+    "q": "A full‑term newborn with poor urine output, rising creatinine, enlarged bladder, no anomalies – likely cause?",
+    "a": "Posterior urethral valves causing obstructive uropathy; presents with bladder distension and oliguria in male neonates.",
+    "past": true
+   },
+   {
+    "q": "In CKD with metabolic acidosis, which tubular segment fails to excrete acid and reabsorb bicarbonate?",
+    "a": "The distal nephron (α‑intercalated cells of the collecting duct) is responsible for acid secretion; dysfunction leads to impaired acid excretion.",
+    "past": true
+   },
+   {
+    "q": "A CKD patient with GI bleeding has prolonged bleeding time despite normal platelet count. Which drug corrects this?",
+    "a": "Desmopressin (DDAVP) releases von Willebrand factor and improves platelet adhesion, shortening bleeding time.",
+    "past": true
+   },
+   {
+    "q": "Which mediator causes tubular damage after an ABO‑incompatible transfusion leading to AKI?",
+    "a": "Hemoglobin released from intravascular hemolysis (free hemoglobin) precipitates in renal tubules, causing oxidative injury.",
+    "past": true
+   },
+   {
+    "q": "What drives the osteolysis in multiple myeloma‑related renal failure?",
+    "a": "Excessive production of osteoclast‑activating factor (RANK‑L) and cytokines (IL‑1, IL‑6) by malignant plasma cells stimulates bone resorption.",
+    "past": true
+   },
+   {
+    "q": "Which hepatic process converts excess amino groups from protein catabolism into less toxic compounds for renal excretion?",
+    "a": "Urea cycle in the liver converts ammonia to urea, which is then excreted by the kidneys.",
+    "past": true
+   },
+   {
+    "q": "Outline the three main categories into which acute renal failure is divided.",
+    "a": "Pre‑renal (decreased perfusion), intrinsic renal (parenchymal damage such as ATN, glomerulonephritis), and post‑renal (obstructive).",
+    "past": true
+   },
+   {
+    "q": "What are the primary emergency measures for a patient with severe AKI?",
+    "a": "Stabilise airway, breathing, circulation; correct hyperkalaemia, severe acidosis, and volume overload; avoid nephrotoxins; initiate renal replacement therapy if indicated.",
+    "past": true
+   },
+   {
+    "q": "Discuss the indications for renal replacement therapy in acute renal failure.",
+    "a": "Refractory hyperkalaemia, severe metabolic acidosis (pH < 7.1), fluid overload unresponsive to diuretics, uremic complications (pericarditis, encephalopathy), and certain drug toxicities.",
+    "past": true
+   },
+   {
+    "q": "Define chronic renal failure, chronic renal insufficiency, and end‑stage renal disease based on GFR.",
+    "a": "CRF: eGFR < 60 mL/min/1.73 m² for ≥3 months; CRI often used interchangeably for eGFR 30‑59 mL/min/1.73 m²; ESRD: eGFR < 15 mL/min/1.73 m² or dialysis‑dependent.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 55‑year‑old man with known CKD stage 4 presents with muscle weakness, nausea and a serum potassium of 6.8 mmol/L. Which ECG change is most likely?",
+    "o": [
+     "Widened QRS complex",
+     "Prolonged PR interval",
+     "Peaked T waves",
+     "Sinus bradycardia"
+    ],
+    "a": 2,
+    "e": "Hyperkalaemia first produces tall, narrow (peaked) T waves before progressing to other changes."
+   },
+   {
+    "q": "A 70‑year‑old woman with CKD has an ABG: pH 7.35, PaCO₂ 45 mmHg, HCO₃⁻ 18 mmol/L. What explains the low bicarbonate?",
+    "o": [
+     "Respiratory acidosis",
+     "Metabolic acidosis with high anion gap",
+     "Metabolic acidosis with normal anion gap",
+     "Mixed respiratory alkalosis and metabolic acidosis"
+    ],
+    "a": 1,
+    "e": "CKD causes retention of organic acids, giving a high‑anion‑gap metabolic acidosis and low bicarbonate."
+   },
+   {
+    "q": "A newborn has oliguria, rising creatinine and a palpable bladder. No urethral valves are seen on ultrasound. What is the most likely cause?",
+    "o": [
+     "Posterior urethral valves",
+     "Prune‑belly syndrome",
+     "Obstructive megacystis due to functional obstruction",
+     "Neurogenic bladder"
+    ],
+    "a": 2,
+    "e": "Functional obstruction (e.g., dysmotility) can cause bladder distension without an anatomic valve."
+   },
+   {
+    "q": "In CKD the distal tubule fails to excrete acid. Which segment is primarily responsible for this defect?",
+    "o": [
+     "Collecting duct intercalated cells",
+     "Thick ascending limb",
+     "Distal convoluted tubule",
+     "Proximal tubule"
+    ],
+    "a": 0,
+    "e": "Alpha‑intercalated cells of the collecting duct secrete H⁺; failure causes impaired acid excretion."
+   },
+   {
+    "q": "A patient with CKD bleeds from a gastric ulcer. Platelet count is normal but bleeding time is prolonged. Which drug corrects this defect?",
+    "o": [
+     "Desmopressin (DDAVP)",
+     "Tranexamic acid",
+     "Vitamin K",
+     "Erythropoietin"
+    ],
+    "a": 0,
+    "e": "DDAVP releases von Willebrand factor and factor VIII, improving platelet adhesion in uremic bleeding."
+   },
+   {
+    "q": "During a massive transfusion a patient develops acute renal failure. Which mediator is chiefly responsible for the tubular injury?",
+    "o": [
+     "Heme‑oxygenase",
+     "Cytokine storm",
+     "Complement C5a",
+     "Free hemoglobin"
+    ],
+    "a": 3,
+    "e": "Free hemoglobin from lysed red cells precipitates in tubules, causing oxidative injury."
+   },
+   {
+    "q": "Multiple myeloma causes renal osteolysis. What is the main driver of bone resorption in this disease?",
+    "o": [
+     "IL‑6",
+     "TNF‑α",
+     "PTH‑related peptide",
+     "RANK‑L overexpression"
+    ],
+    "a": 3,
+    "e": "Myeloma cells stimulate RANK‑L, activating osteoclasts and leading to lytic lesions."
+   },
+   {
+    "q": "In renal failure, amino groups are detoxified in the liver before excretion. Which hepatic pathway performs this conversion?",
+    "o": [
+     "Gluconeogenesis",
+     "Urea cycle",
+     "Beta‑oxidation",
+     "Ketogenesis"
+    ],
+    "a": 1,
+    "e": "The urea cycle converts ammonia to urea, a less toxic compound for urinary excretion."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 62‑year‑old farmer presents with progressive fatigue, ankle swelling and shortness of breath on exertion. He has hypertension, a history of NSAID use for chronic knee pain, and a serum creatinine of 3.2 mg/dL (baseline 1.0 mg/dL 6 months ago). Urine dipstick shows 2+ protein, no blood. Blood pressure 165/95 mmHg, JVP elevated, bilateral basal crackles.",
+    "qs": [
+     {
+      "q": "What is the most likely primary renal diagnosis?",
+      "a": "NSAID‑induced chronic interstitial nephritis leading to CKD."
+     },
+     {
+      "q": "Which immediate management step addresses the most dangerous electrolyte abnormality?",
+      "a": "Check serum potassium and treat hyperkalaemia if >5.5 mmol/L; give calcium gluconate if ECG changes are present."
+     },
+     {
+      "q": "When should renal replacement therapy be considered in this patient?",
+      "a": "If refractory hyperkalaemia, volume overload unresponsive to diuretics, uremic symptoms, or progressive rise in creatinine despite optimal therapy."
+     }
+    ]
+   },
+   {
+    "v": "A 4‑month‑old infant is brought to the clinic with poor weight gain, decreased urine output and a distended abdomen. Laboratory tests show serum creatinine 1.1 mg/dL (normal <0.5 mg/dL for age) and BUN 45 mg/dL. Ultrasound reveals bilateral hydronephrosis and a markedly enlarged bladder. No posterior urethral valves are visualised.",
+    "qs": [
+     {
+      "q": "What is the most likely cause of the renal failure?",
+      "a": "Functional lower urinary tract obstruction, likely neurogenic bladder."
+     },
+     {
+      "q": "Which investigation would best confirm the diagnosis?",
+      "a": "Voiding cystourethrogram to assess bladder dynamics and rule out reflux."
+     },
+     {
+      "q": "What is the first therapeutic measure?",
+      "a": "Insertion of a urinary catheter to decompress the bladder and relieve obstruction."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing pre‑renal azotemia with intrinsic AKI solely on BUN/creatinine ratio; urine sodium and fractional excretion are needed.",
+   "Assuming all hyperkalaemia in CKD requires dialysis; many cases are managed medically with calcium, insulin/glucose, and potassium binders.",
+   "Neglecting to assess volume status; giving diuretics to a hypovolaemic patient worsens renal perfusion.",
+   "Prescribing ACE inhibitors without checking potassium; they can precipitate dangerous hyperkalaemia in advanced CKD.",
+   "Over‑relying on serum creatinine alone; it may be normal in early CKD when muscle mass is low.",
+   "Failing to recognize that uremic platelet dysfunction improves with dialysis, not with vitamin K.",
+   "Using contrast studies without prophylaxis in at‑risk patients; omission of hydration or N‑acetylcysteine increases AKI risk.",
+   "Missing the need for bicarbonate therapy in severe metabolic acidosis (pH < 7.2) in CKD patients."
+  ],
+  "exam": [
+   "Define acute kidney injury (AKI) using the KDIGO creatinine criteria. — AKI is diagnosed when serum creatinine rises by ≥0.3 mg/dL (≥26.5 µmol/L) within 48 h, or by ≥1.5‑fold from baseline within 7 days, or urine output <0.5 mL/kg/h for ≥6 h.",
+   "What urine findings differentiate pre‑renal azotemia from acute tubular necrosis (ATN)? — Pre‑renal: low urine Na⁺ (<20 mmol/L), high specific gravity, FeNa <1 %. ATN: urine Na⁺ >40 mmol/L, low specific gravity, FeNa >2 %, granular casts.",
+   "Which drug class should be avoided in advanced CKD and why? — Non‑steroidal anti‑inflammatory drugs (NSAIDs) because they inhibit prostaglandin‑mediated afferent vasodilation, worsening renal perfusion and precipitating AKI.",
+   "What is the most common neurological disorder in chronic renal failure? — Uremic encephalopathy, presenting with altered mental status, asterixis, and seizures, due to accumulation of neurotoxic metabolites.",
+   "How does hyperkalaemia appear on an ECG and what is the immediate management? — Tall peaked T‑waves, widened QRS, and eventually sine‑wave pattern; treat urgently with IV calcium gluconate, insulin‑glucose, β‑agonist, and consider dialysis.",
+   "Why is contrast media avoided in patients with renal failure? — Iodinated contrast can cause contrast‑induced nephropathy by direct tubular toxicity and renal vasoconstriction, worsening GFR especially in already impaired kidneys.",
+   "What are the key features of uraemic frost on the skin? — Fine, white, powdery deposits on the skin, especially over the face and limbs, caused by crystallisation of urea in sweat; indicates severe uremia.",
+   "A child with renal failure has serum potassium 7.6 mmol/L. Which ECG change is expected? — Tall, narrow, peaked T‑waves are the earliest and most characteristic change.",
+   "A 65‑year‑old man with CKD has ABG: pH 7.35, PaCO₂ 45 mmHg, HCO₃⁻ 18 mmol/L. What explains the low bicarbonate? — Primary metabolic acidosis from impaired renal acid excretion; the normal PaCO₂ shows no respiratory compensation yet.",
+   "A full‑term newborn with poor urine output, rising creatinine, enlarged bladder, no anomalies – likely cause? — Posterior urethral valves causing obstructive uropathy; presents with bladder distension and oliguria in male neonates.",
+   "In CKD with metabolic acidosis, which tubular segment fails to excrete acid and reabsorb bicarbonate? — The distal nephron (α‑intercalated cells of the collecting duct) is responsible for acid secretion; dysfunction leads to impaired acid excretion.",
+   "A CKD patient with GI bleeding has prolonged bleeding time despite normal platelet count. Which drug corrects this? — Desmopressin (DDAVP) releases von Willebrand factor and improves platelet adhesion, shortening bleeding time.",
+   "Which mediator causes tubular damage after an ABO‑incompatible transfusion leading to AKI? — Hemoglobin released from intravascular hemolysis (free hemoglobin) precipitates in renal tubules, causing oxidative injury.",
+   "What drives the osteolysis in multiple myeloma‑related renal failure? — Excessive production of osteoclast‑activating factor (RANK‑L) and cytokines (IL‑1, IL‑6) by malignant plasma cells stimulates bone resorption."
+  ],
+  "model": "openai/gpt-oss-120b",
+  "generatedAt": "2026-12-26",
+  "checked": "2026-12-26"
+ }
 }

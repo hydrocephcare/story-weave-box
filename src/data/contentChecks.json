@@ -1315,16 +1315,29 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "d0b23f1ec27f",
-   "validated": true,
-   "high": 0,
-   "medium": 0,
-   "issues": [],
+   "hash": "a0901af7fadb",
+   "validated": false,
+   "high": 1,
+   "medium": 1,
+   "issues": [
+    {
+     "severity": "high",
+     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
+     "problem": "Intravenous lactulose does not exist and is not used for hepatic encephalopathy; lactulose is administered orally or rectally.",
+     "fix": "Oral or rectal (enema) lactulose should be used instead of intravenous lactulose."
+    },
+    {
+     "severity": "medium",
+     "where": "| **Uremic encephalopathy** | Advanced renal failure, high BUN, no liver disease | Improves with dialysis; no asterixis |",
+     "problem": "Uremic encephalopathy can indeed present with asterixis, contrary to the claim that there is no asterixis.",
+     "fix": "Uremic encephalopathy can feature asterixis, differentiating it primarily by laboratory findings of renal failure rather than the absolute absence of a flapping tremor."
+    }
+   ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 50,
-   "lastAttempt": "2026-12-26T09:13:30.149Z"
+   "repairStatus": "held",
+   "repairAttempts": 51,
+   "lastAttempt": "2026-12-26T14:58:03.539Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1662,21 +1675,27 @@
   "neuropathy": {
    "hash": "20d05da1c367",
    "validated": false,
-   "high": 1,
+   "high": 2,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
-     "fix": "Change the answer and explanation to reflect autonomic instability or autonomic dysfunction rather than autonomic dysreflexia."
+     "problem": "Autonomic lability in GBS is called autonomic instability, not autonomic dysreflexia, which is specific to spinal cord injury above T6.",
+     "fix": "Change the answer to autonomic instability."
+    },
+    {
+     "severity": "high",
+     "where": "Question 3",
+     "problem": "The text cuts off mid-question, making it an incomplete and invalid test item.",
+     "fix": "Complete the stem and options for Question 3 or remove it."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 51,
-   "lastAttempt": "2026-12-26T09:12:38.109Z"
+   "repairAttempts": 52,
+   "lastAttempt": "2026-12-26T14:57:04.581Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1717,7 +1736,7 @@
   "headache": {
    "hash": "22407a99b2c3",
    "validated": false,
-   "high": 2,
+   "high": 1,
    "medium": 0,
    "issues": [
     {
@@ -1725,19 +1744,13 @@
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
      "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid (CSF) opening pressure.",
      "fix": "Cryptococcal meningitis characteristically presents with a high CSF opening pressure."
-    },
-    {
-     "severity": "high",
-     "where": "SNOOP",
-     "problem": "The SNOOP mnemonic for headache red flags is misstated; 'Onset < 50 y or > 70 y' is incorrect since age > 50 is a red flag.",
-     "fix": "Correct the SNOOP age red flag to onset of new headache in a patient over 50 years old."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 48,
-   "lastAttempt": "2026-12-26T09:11:40.326Z"
+   "repairAttempts": 49,
+   "lastAttempt": "2026-12-26T14:56:05.202Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1854,47 +1867,48 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "3afa4f88debf",
-   "validated": true,
-   "high": 0,
-   "medium": 0,
-   "issues": [],
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-26",
-   "repairStatus": "auto-repaired",
-   "repairAttempts": 49,
-   "lastAttempt": "2026-12-26T09:10:42.294Z"
-  },
-  "geriatrics": {
-   "hash": "6448b046795e",
+   "hash": "bfa4ca8839d4",
    "validated": false,
-   "high": 2,
-   "medium": 1,
+   "high": 1,
+   "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30–59 (stage 2), <30 (stage 3)",
-     "problem": "The KDIGO CKD staging thresholds for eGFR stages 2, 3a, 3b, 4, and 5 are described incorrectly.",
-     "fix": "Renal staging follows KDIGO: stage 1 (≥90), stage 2 (60–89), stage 3a (45–59), stage 3b (30–44), stage 4 (15–29), and stage 5 (<15 mL/min/1.73 m²)."
-    },
-    {
-     "severity": "medium",
-     "where": "Hypertension (SBP ≥ 150 mmHg): ACE-inhibitor or ARB",
-     "problem": "The blood pressure threshold and target for initiating pharmacological treatment in older adults are inaccurate according to current guidelines.",
-     "fix": "Hypertension in older adults is generally treated when SBP ≥ 140 mmHg (or ≥ 160 mmHg in the very old/frail depending on guidelines) with a target usually < 140/90 mmHg."
-    },
-    {
-     "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Nitrofurantoin is contraindicated or ineffective for treating upper tract or systemic infections like pyelonephritis/urosepsis presenting with fever and confusion because it does not achieve adequate renal parenchyma tissue levels.",
-     "fix": "Use a systemically active empiric antibiotic such as ceftriaxone or co-amoxiclav instead of nitrofurantoin for febrile UTI."
+     "where": "How will you modify his ART during TB treatment?",
+     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically reduces protease inhibitor levels; instead, efavirenz is continued or the regimen is switched to dolutegravir with a dose adjustment.",
+     "fix": "Continue efavirenz or switch to a dolutegravir-based regimen with a doubled dose of dolutegravir to overcome rifampicin induction, avoiding protease inhibitors with rifampicin."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 47,
-   "lastAttempt": "2026-12-26T09:09:52.923Z"
+   "repairAttempts": 50,
+   "lastAttempt": "2026-12-26T14:55:03.915Z"
+  },
+  "geriatrics": {
+   "hash": "6448b046795e",
+   "validated": false,
+   "high": 2,
+   "medium": 0,
+   "issues": [
+    {
+     "severity": "high",
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
+     "problem": "The staging and thresholds for chronic kidney disease (KDIGO) are incorrect.",
+     "fix": "Stage 1 is >=90, Stage 2 is 60-89, Stage 3a is 45-59, Stage 3b is 30-44, and Stage 4 is 15-29 mL/min/1.73m²."
+    },
+    {
+     "severity": "high",
+     "where": "Clinical case, Question 2 answer",
+     "problem": "Nitrofurantoin is contraindicated or ineffective for pyelonephritis/upper UTI or systemic infection with fever due to poor tissue penetration and inadequate blood levels in acute febrile UTI.",
+     "fix": "Use systemic antibiotics with good tissue penetration like amoxicillin-clavulanate or ciprofloxacin (if appropriate per local guidelines) instead of nitrofurantoin for acute febrile UTI."
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26",
+   "repairStatus": "held",
+   "repairAttempts": 48,
+   "lastAttempt": "2026-12-26T14:54:01.404Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
