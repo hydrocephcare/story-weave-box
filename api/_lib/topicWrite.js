@@ -214,9 +214,10 @@ export default async function handler(req, res) {
       const row = rows[0];
       if (row?.status === "published" && safeTopicPage(row.content)) return res.status(200).json({ status: "published", page: row.content, saved: true, slug, name: row.name || slug });
       if (row?.status === "generating") return res.status(202).json({ status: "generating", slug });
-      if (row?.status === "rejected") return res.status(404).json({ status: "rejected" });
-      if (row?.status === "failed") return res.status(503).json({ status: "failed" });
-      return res.status(404).json({ status: "missing" });
+      // answered with 200: the body carries the status, and the browser console stays free of red errors
+      if (row?.status === "rejected") return res.status(200).json({ status: "rejected" });
+      if (row?.status === "failed") return res.status(200).json({ status: "failed" });
+      return res.status(200).json({ status: "missing" });
     } catch (error) {
       console.error("[topic-write] status lookup failed:", String(error?.message || error).slice(0, 160));
       return res.status(503).json({ status: "busy" });
