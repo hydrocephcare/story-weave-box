@@ -4,6 +4,13 @@ import { FileText } from "lucide-react";
 import { siteRows } from "@/lib/site-data";
 import { buildEssayPath, getCategoryDisplayName, getYearFromCategory } from "@/lib/store";
 
+// "Paediatrics" and "Paediatrics and Child Health" are the same unit; compare on a canonical name.
+export const canonUnit = (name: string) => {
+  const n = String(name || "").toLowerCase();
+  const rules: [RegExp, string][] = [[/paed|pediatr/, "paediatrics"], [/obstet|gynae|gynec|o&g|obgyn/, "obgyn"], [/internal med|\bimed\b|general medicine/, "medicine"], [/surg/, "surgery"], [/psychiatr|behavio/, "psychiatry"], [/community|public health|epidemiolog/, "community"], [/patholog/, "pathology"], [/pharmacolog/, "pharmacology"]];
+  return rules.find(([re]) => re.test(n))?.[1] ?? n.replace(/[^a-z0-9]+/g, " ").trim();
+};
+
 type Row = { id: string; slug: string | null; title: string; category: string | null; short_answer_questions__len?: number; long_answer_questions__len?: number };
 
 /** Written (essay / short-answer) questions for the same unit and year as an MCQ set, shown right after the MCQs. */
@@ -16,7 +23,7 @@ export default function UnitWrittenQuestions({ category }: { category: string })
       .then((all) => {
         if (!live || !all) return;
         const unit = getCategoryDisplayName(category), year = getYearFromCategory(category);
-        setRows(all.filter((r) => r.category && getCategoryDisplayName(r.category) === unit && getYearFromCategory(r.category) === year));
+        setRows(all.filter((r) => r.category && canonUnit(getCategoryDisplayName(r.category)) === canonUnit(unit) && getYearFromCategory(r.category) === year));
       });
     return () => { live = false; };
   }, [category]);
