@@ -13,6 +13,8 @@ function fakeDb() {
   const query = async (text: string, p: any[]) => {
     if (text.startsWith("DELETE FROM public.oli_review_events")) { for (const [k, e] of s.events) if ((e as any).user === p[0]) s.events.delete(k); return []; }
     if (text.startsWith("DELETE")) return [];
+    if (text.startsWith("INSERT INTO public.notification_campaigns")) { ((s as any).camps ??= []).push(p); return [{ id: "camp-" + (s as any).camps.length }]; }
+    if (text.startsWith("INSERT INTO public.user_notifications")) { ((s as any).notes ??= []).push(p); return []; }
     if (text.includes("count(*)::int AS n FROM public.oli_link_requests")) return [{ n: 0 }];
     if (text.startsWith("INSERT INTO public.oli_link_requests")) { ((s as any).lr ??= new Map()).set(p[0], { secret: p[1], expires: p[2] }); return []; }
     if (text.includes("FROM public.oli_link_requests WHERE id")) { const r = (s as any).lr?.get(p[0]); return r && r.secret === p[1] ? [{ id: p[0], user_id: r.user, approved_at: r.approved, used_at: r.used, expires_at: r.expires }] : []; }
@@ -214,5 +216,19 @@ describe("Learning Intelligence foundation", () => {
     expect(s.devices[0].token_hash).toBe(await sha256Hex(got.deviceToken));
     expect((await call(h, { action: "link-poll", requestId: st.requestId, pollSecret: st.pollSecret })).status).toBe(410);
     expect((await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${got.deviceToken}`)).status).toBe(200);
+  });
+
+  it("weekly-run sends one in-app notification per new digest, never twice, and none when there is nothing to revisit", async () => {
+    const { h, s } = setup();
+    process.env.OLI_CRON_SECRET = "cron-secret-test";
+    const d = await pair(h, "Bearer A");
+    await call(h, { action: "ingest", batchId: "batch-0001", events: [ev(1)] }, `Bearer ${d.deviceToken}`);
+    await call(h, { action: "weekly-run" }, "Bearer cron-secret-test");
+    await call(h, { action: "weekly-run" }, "Bearer cron-secret-test");
+    expect((s as any).notes).toHaveLength(1);
+    expect((s as any).notes[0][1]).toBe(A);
+    expect((s as any).notes[0][3]).toContain("Surgery");
+    expect((s as any).camps[0][3]).toBe(A);
+    delete process.env.OLI_CRON_SECRET;
   });
 });

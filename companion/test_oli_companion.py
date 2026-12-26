@@ -26,9 +26,25 @@ class T(unittest.TestCase):
         self.assertNotIn("Year 4", st2.get("cursors", {}))
     def test_requires_link_and_deck(self):
         with self.assertRaises(RuntimeError): c.sync({}, None, None)
-        with self.assertRaises(RuntimeError): c.sync({"deviceToken": "t"}, None, None)
+        r = c.sync({"deviceToken": "t"}, lambda *a: {"accepted": 1, "duplicates": 0}, lambda a, **k: ["Default", "A"] if a == "deckNames" else ROWS)
+        self.assertEqual(r["accepted"], 1)  # no deck chosen -> all decks except Default
     def test_state_roundtrip(self):
         p = os.path.join(tempfile.mkdtemp(), "s", "oli.json")
         c.save_state({"a": 1}, p); self.assertEqual(c.load_state(p), {"a": 1}); self.assertEqual(c.load_state(p + "x"), {})
+
+class L(unittest.TestCase):
+    def test_link_with_browser_polls_until_approved(self):
+        calls, opened = [], []
+        def post(url, payload, headers=None):
+            calls.append(payload["action"])
+            if payload["action"] == "link-start": return {"requestId": "rid", "pollSecret": "sec"}
+            return {"status": "pending"} if calls.count("link-poll") < 3 else {"status": "approved", "deviceToken": "tok", "deviceId": "d1"}
+        r = c.link_with_browser(post, opened.append, lambda s: None, "https://x.test")
+        self.assertEqual(r, {"deviceToken": "tok", "deviceId": "d1"})
+        self.assertEqual(opened, ["https://x.test/learning?link=rid"])
+        with self.assertRaises(RuntimeError):
+            c.link_with_browser(lambda *a, **k: {"requestId": "r", "pollSecret": "s", "status": "pending"}, lambda u: None, lambda s: None, "https://x.test", attempts=2)
+    def test_user_agent_is_not_default_python(self):
+        import inspect; self.assertIn("AnkiCardMaker/", inspect.getsource(c._post))
 
 unittest.main() if __name__ == "__main__" else None
