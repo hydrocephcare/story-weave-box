@@ -331,7 +331,7 @@ const AnimatedRoutes = () => {
             <Route path="/papers/archive" element={<SignedInRoute><PastPapers /></SignedInRoute>} />
             <Route path="/papers/:slug" element={<FullPaperPage />} />
             <Route path="/full-papers/:slug" element={<FullPaperPage />} />
-            <Route path="/papers" element={<RailLayout><PapersLibrary /></RailLayout>} />
+            <Route path="/papers" element={<PapersLibrary />} />
             <Route path="/brand" element={<Brand />} />
             <Route path="/new-notes" element={<RailLayout><NewNotes /></RailLayout>} />
             <Route path="/recent" element={<RailLayout><RecentlyAdded /></RailLayout>} />
