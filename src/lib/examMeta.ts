@@ -108,3 +108,13 @@ export function preferredMcqCatalogRow(current: CatalogRow | undefined, candidat
 export function isTimedExamKind(kind: string | null | undefined): boolean {
   return kind === "exam";
 }
+
+/** One display name per unit, so "Paediatrics" and "Paediatrics and Child Health" are not shown as two units. */
+export function canonicalUnit(name: string): string {
+  const n = String(name || "").toLowerCase();
+  if (/paed|pediatr/.test(n)) return "Paediatrics and Child Health";
+  if (/obstet|gynae|gynec/.test(n)) return "Obstetrics and Gynaecology";
+  if (/internal med|general medicine/.test(n)) return "Internal Medicine";
+  if (/^surgery$|general surgery/.test(n)) return "Surgery";
+  return String(name || "");
+}
