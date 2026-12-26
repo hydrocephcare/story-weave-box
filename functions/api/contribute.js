@@ -1,6 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { tidyPaper } from "../../api/_lib/paperTidy.js";
 import { guessUnit, assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
+import { estimateFigures } from "../../api/_lib/paperFigures.js";
 
 // Contributed past papers. The browser reads the text out of the PDF or Word file and sends only that text, so the
 // original file never reaches the server and nothing has to be deleted afterwards.
@@ -64,6 +65,17 @@ export async function onRequest({ request }) {
       const bytes = Uint8Array.from(atob(rows[0].image_b64), (c) => c.charCodeAt(0));
       return new Response(bytes, { headers: { "Content-Type": "image/webp", "Cache-Control": "public, max-age=31536000, immutable" } });
     } catch { return new Response("Unavailable", { status: 503 }); }
+  }
+
+  if (request.method === "GET" && url.searchParams.get("forSet")) {
+    try {
+      const id = String(url.searchParams.get("forSet"));
+      if (!/^[0-9a-f-]{36}$/i.test(id)) return json({ figures: [] }, 200);
+      const rows = await sql`SELECT slug,page_count,content,tidy FROM public.contributed_papers WHERE mcq_set_id = ${id} AND status = 'published' LIMIT 1`;
+      const r = rows[0];
+      if (!r || !r.page_count) return json({ figures: [] }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
+      return json({ slug: r.slug, pages: r.page_count, figures: estimateFigures(r.content, r.tidy?.mcqs, r.page_count) }, 200, { "Cache-Control": "public, max-age=300, s-maxage=3600" });
+    } catch { return json({ figures: [] }, 200); }
   }
 
   if (request.method === "GET") {

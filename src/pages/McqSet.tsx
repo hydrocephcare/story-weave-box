@@ -17,6 +17,7 @@ import { useAccess } from "@/lib/access";
 import { Paywall } from "@/components/Paywall";
 import { supabase } from "@/integrations/supabase/client";
 import UnitWrittenQuestions from "@/components/UnitWrittenQuestions";
+import QuestionFigure, { normQuestion, usePaperFigures } from "@/components/QuestionFigure";
 
 const LETTERS = "ABCDEF";
 const mixOrder = <T,>(a: T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -353,6 +354,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   }, [lockedCount, qs.length, mcqPaywallEnabled, access.hasPass, access.isAdmin]);
 
   const unit = examUnit(set.category), year = examYear(set.category, set.title), title = shortTitle(set.title, set.category);
+  const paperFigures = usePaperFigures(set.id);
   const reveal = (i: number) => { if (!sessionStartedAt) setSessionStartedAt(Date.now()); setShown((s) => new Set(s).add(i)); };
   const allShown = shown.size === qs.length;
 
@@ -528,6 +530,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                 <article key={i} id={`q${i + 1}`} className="scroll-mt-24 border-t border-border py-6 first:border-t-0 first:pt-0">
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Question {i + 1}</p>
                   <h2 className="mt-1.5 font-serif text-lg font-bold leading-snug sm:text-xl">{q.question}</h2>
+                  {paperFigures?.byQuestion.get(normQuestion(q.question)) && <QuestionFigure slug={paperFigures.slug} pages={paperFigures.pages} page={paperFigures.byQuestion.get(normQuestion(q.question)) as number} />}
                   <div className="mt-3 space-y-1" role="group" aria-label={`Options for question ${i + 1}`}>
                     {q.options.map((opt, oi) => {
                       const right = oi === q.correct_answer, was = tries.includes(oi);
