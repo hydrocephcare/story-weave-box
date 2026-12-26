@@ -446,20 +446,30 @@ ${context}`;
           return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 new pages per rolling day has been reached." });
         }
       }
+      let legacyClaimed = false;
       if (existing?.status === "published" && !isComprehensiveTopicPage(existing.content)) {
         // The same queue must repair legacy thin pages, not count them as successful publications.
         const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
           WHERE slug = ${slug} AND status = 'published' AND updated_at = ${existing.updated_at}
           RETURNING slug`;
         if (!claimed.length) return res.status(202).json({ ok: false, reason: "already_generating" });
+        legacyClaimed = true;
       }
       const env = aiEnv;
-      const generated = await generateReviewedTopicPage({ name, category, context }, { env });
+      let generated;
+      try {
+        generated = await generateReviewedTopicPage({ name, category, context }, { env });
+      } catch (error) {
+        // a failed or timed-out attempt must not leave the page stuck on "generating"
+        if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined);
+        throw error;
+      }
       const generatedPage = generated?.page;
-      if (!generatedPage) return res.status(422).json({ ok: false, reason: "no_page" });
-      if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
+      if (!generatedPage) { if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined); return res.status(422).json({ ok: false, reason: "no_page" }); }
+      if (generatedPage.medical !== true) { if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined); } if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
       const page = { ...generatedPage, subject: pickSubject(generatedPage.subject, `${name} ${category}`) };
       if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
+        if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined);
         return res.status(422).json({ ok: false, reason: "review_or_structure" });
       }
       const rows = await getDb()`SELECT public.publish_topic_page_system(

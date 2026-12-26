@@ -233,7 +233,8 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
       const left = deadline - Date.now();
       if (left <= 0) return null;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), left);
+      // each model gets its own slice, so a slow first model cannot use up the time the second one needs
+      const timer = setTimeout(() => controller.abort(), Math.min(left, Math.max(8000, Math.ceil(timeoutMs / models.length))));
       try {
         // These are "thinking" models: left alone they can spend the whole token budget
         // reasoning and return no page at all, so thinking is switched off for drafting.
@@ -784,7 +785,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       console.warn("[topic-part]", name, part, "attempt", attempt + 1, problem.slice(0, 160));
       note = "Your last reply was too thin: " + problem + ".";
       // With no time left for a rewrite, keep what was written; the page checks decide whether it is enough.
-      if (attempt === 3 || budget - (Date.now() - startedAt) < 16000) return { json, model };
+      if (attempt >= 1 || budget - (Date.now() - startedAt) < 16000) return { json, model };
     }
   };
   const askKept = async (part, maxTokens) => {
