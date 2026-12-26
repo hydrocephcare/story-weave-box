@@ -1318,26 +1318,20 @@
    "hash": "a0901af7fadb",
    "validated": false,
    "high": 1,
-   "medium": 1,
+   "medium": 0,
    "issues": [
     {
      "severity": "high",
-     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "Intravenous lactulose does not exist and is not used for hepatic encephalopathy; lactulose is administered orally or rectally.",
-     "fix": "Oral or rectal (enema) lactulose should be used instead of intravenous lactulose."
-    },
-    {
-     "severity": "medium",
-     "where": "| **Uremic encephalopathy** | Advanced renal failure, high BUN, no liver disease | Improves with dialysis; no asterixis |",
-     "problem": "Uremic encephalopathy can indeed present with asterixis, contrary to the claim that there is no asterixis.",
-     "fix": "Uremic encephalopathy can feature asterixis, differentiating it primarily by laboratory findings of renal failure rather than the absolute absence of a flapping tremor."
+     "where": "Question 1 answer explanation: 'A. Start norepinephrine infusion... vasopressor support should precede or accompany other measures.'",
+     "problem": "First-line management for hypotension in acute resuscitation is IV crystalloid boluses, not immediate initiation of norepinephrine.",
+     "fix": "First-line treatment for hypotension with MAP < 65 mmHg is IV crystalloid resuscitation, reserving vasopressors like norepinephrine for fluid-refractory shock."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 51,
-   "lastAttempt": "2026-12-26T14:58:03.539Z"
+   "repairAttempts": 52,
+   "lastAttempt": "2026-12-26T17:00:21.167Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1675,27 +1669,21 @@
   "neuropathy": {
    "hash": "20d05da1c367",
    "validated": false,
-   "high": 2,
+   "high": 1,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is called autonomic instability, not autonomic dysreflexia, which is specific to spinal cord injury above T6.",
-     "fix": "Change the answer to autonomic instability."
-    },
-    {
-     "severity": "high",
-     "where": "Question 3",
-     "problem": "The text cuts off mid-question, making it an incomplete and invalid test item.",
-     "fix": "Complete the stem and options for Question 3 or remove it."
+     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
+     "fix": "Change the answer for Question 2 to Autonomic instability or dysfunction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 52,
-   "lastAttempt": "2026-12-26T14:57:04.581Z"
+   "repairAttempts": 53,
+   "lastAttempt": "2026-12-26T17:00:08.573Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1742,15 +1730,15 @@
     {
      "severity": "high",
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid (CSF) opening pressure.",
-     "fix": "Cryptococcal meningitis characteristically presents with a high CSF opening pressure."
+     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid (CSF) opening pressure due to impaired CSF reabsorption.",
+     "fix": "CSF India‑ink positive, high opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 49,
-   "lastAttempt": "2026-12-26T14:56:05.202Z"
+   "repairAttempts": 50,
+   "lastAttempt": "2026-12-26T16:59:11.743Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1875,40 +1863,34 @@
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically reduces protease inhibitor levels; instead, efavirenz is continued or the regimen is switched to dolutegravir with a dose adjustment.",
-     "fix": "Continue efavirenz or switch to a dolutegravir-based regimen with a doubled dose of dolutegravir to overcome rifampicin induction, avoiding protease inhibitors with rifampicin."
+     "problem": "Switching efavirenz to a protease inhibitor is clinically incorrect because rifampicin drastically reduces PI levels, whereas efavirenz is actually continued or switched to dolutegravir with a dose adjustment.",
+     "fix": "Switch efavirenz-based ART to a dolutegravir-based regimen with twice-daily dolutegravir dosing, or maintain efavirenz, to avoid rifampicin-induced reduction of protease inhibitor levels."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 50,
-   "lastAttempt": "2026-12-26T14:55:03.915Z"
+   "repairAttempts": 51,
+   "lastAttempt": "2026-12-26T16:58:14.108Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
    "validated": false,
-   "high": 2,
+   "high": 1,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
-     "problem": "The staging and thresholds for chronic kidney disease (KDIGO) are incorrect.",
-     "fix": "Stage 1 is >=90, Stage 2 is 60-89, Stage 3a is 45-59, Stage 3b is 30-44, and Stage 4 is 15-29 mL/min/1.73m²."
-    },
-    {
-     "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Nitrofurantoin is contraindicated or ineffective for pyelonephritis/upper UTI or systemic infection with fever due to poor tissue penetration and inadequate blood levels in acute febrile UTI.",
-     "fix": "Use systemic antibiotics with good tissue penetration like amoxicillin-clavulanate or ciprofloxacin (if appropriate per local guidelines) instead of nitrofurantoin for acute febrile UTI."
+     "problem": "The KDIGO chronic kidney disease staging thresholds and categories are described incorrectly.",
+     "fix": "Renal staging follows KDIGO: stage 1 (≥90), stage 2 (60–89), stage 3a (45–59), stage 3b (30–44), stage 4 (15–29), and stage 5 (<15 mL/min/1.73 m²)."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26",
    "repairStatus": "held",
-   "repairAttempts": 48,
-   "lastAttempt": "2026-12-26T14:54:01.404Z"
+   "repairAttempts": 49,
+   "lastAttempt": "2026-12-26T16:57:14.045Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
