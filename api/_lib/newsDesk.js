@@ -70,9 +70,10 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.text.slice(0, 3200)}`).join("
 export function cleanReport(raw) {
   const tidy = (v) => String(v ?? "").replace(/\s*\u2014\s*/g, ", ").replace(/\r/g, "").trim();
   return {
-    title: tidy(raw?.title).replace(/\s+/g, " ").replace(/\.$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
+    title: tidy(raw?.title).replace(/^[-*•–]\s+/, "").replace(/\s+/g, " ").replace(/\.$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
     section: SECTIONS[raw?.section] ? raw.section : "", key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).replace(/^[-*•–]\s+/, "").slice(0, 220)).filter(Boolean).slice(0, 5),
-    body: tidy(raw?.body).replace(/^# .+\n+/, "").slice(0, 16000),
+    // a bullet standing alone is an ordinary paragraph that was given a dash
+    body: tidy(raw?.body).replace(/^# .+\n+/, "").replace(/(^|\n\n)[-*•] +([^\n]+)(?=\n\n(?![-*•] )|$)/g, (all, before, line, at, whole) => (/(?:^|\n)[-*•] [^\n]*$/.test(whole.slice(0, at)) ? all : before + line)).slice(0, 16000),
   };
 }
 
