@@ -1,0 +1,13 @@
+import { neon } from "@neondatabase/serverless";
+import { NEWS_CATEGORY, newsSitemap } from "./_lib/newsPages.js";
+
+export const onRequestGet = async ({ env }) => {
+  const xml = (body, status, cache) => new Response(body, { status, headers: { "content-type": "application/xml; charset=utf-8", "cache-control": cache } });
+  try {
+    const rows = await neon(env.DATABASE_URL)`SELECT title, slug, created_at, tags FROM public.stories WHERE category = ${NEWS_CATEGORY} AND published = true AND deleted_at IS NULL AND created_at > now() - interval '2 days' ORDER BY created_at DESC LIMIT 200`;
+    return xml(newsSitemap(rows), 200, "public, max-age=300, s-maxage=600");
+  } catch (error) {
+    console.error("[news-sitemap]", error instanceof Error ? error.message : String(error));
+    return xml('<?xml version="1.0" encoding="UTF-8"?><error>News sitemap temporarily unavailable</error>', 503, "no-store");
+  }
+};

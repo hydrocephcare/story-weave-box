@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, Navigate, useParams, useSearchParams } from "react-router-dom";
-import { BadgeCheck, BookOpen, CheckCheck, ChevronDown, Download, Eye, FileText, FolderOpen, Flag, Lock, Printer, RotateCcw, Search, Target } from "lucide-react";
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { CheckCheck, ChevronDown, Download, Eye, FileText, FolderOpen, Flag, Printer, Target } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { useMyYear } from "@/hooks/useMyYear";
 import { useOutlineProgress } from "@/hooks/useOutlineProgress";
@@ -17,7 +17,10 @@ import { Skeleton } from "@/components/ui/skeleton";
 import ConnectedLearning from "@/components/ConnectedLearning";
 import { ROTATIONS } from "@/clinical/types";
 import { Link2 } from "lucide-react";
-import ContentCredit from "@/components/ContentCredit";
+import PageBand from "@/components/PageBand";
+import PictureRow from "@/components/PictureRow";
+import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { photosOnce } from "@/components/UnitTile";
 import { useIsMku, neutral } from "@/lib/university";
 
 // Turn an outline title into a library search: first clause, no roman numerals/brackets, first three real words.
@@ -40,24 +43,6 @@ function findNotes(title: string, names: string[]): { q: string; n: number } | n
 
 const pct = (done: number, total: number) => (total ? Math.round((done / total) * 100) : 0);
 const countItems = (o: CourseOutline) => o.sections.reduce((n, s) => n + s.items.length, 0);
-
-function Bar({ value, className = "" }: { value: number; className?: string }) {
-  return (
-    <div className={`h-2 overflow-hidden rounded-full bg-muted ${className}`} role="progressbar" aria-valuenow={value} aria-valuemin={0} aria-valuemax={100}>
-      <div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${value}%` }} />
-    </div>
-  );
-}
-
-function YearTabs({ year }: { year: number }) {
-  return (
-    <nav aria-label="Choose a year" className="mt-5 flex flex-wrap gap-2">
-      {OUTLINE_YEARS.map((y) => (
-        <Link key={y} to={`/course-outlines/year-${y}`} aria-current={y === year ? "page" : undefined} className={`rounded-full border px-4 py-1.5 text-sm font-bold transition-colors ${y === year ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card text-foreground hover:border-primary/50"}`}>Year {y}</Link>
-      ))}
-    </nav>
-  );
-}
 
 /** /course-outlines (year overview) and /course-outlines/<unit> (one tracker). */
 export default function CourseOutlinesRoute() {
@@ -96,62 +81,36 @@ function OutlineIndex({ year }: { year: number }) {
 
   const curated = (list ?? []).filter((o) => !o.auto);
   const autos = (list ?? []).filter((o) => o.auto);
-  const Card = ({ o }: { o: CourseOutline }) => {
-    const total = countItems(o);
-    const d = o.sections.reduce((n, s) => n + s.items.filter((i) => done.has(i.id)).length, 0);
-    return (
-      <Link to={`/course-outlines/${o.id}`} className="group block rounded-2xl border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-[var(--shadow-elevated)]">
-        <p className="font-serif text-lg font-bold leading-snug text-foreground">{o.department}</p>
-        <p className="mt-0.5 text-xs text-muted-foreground">{total} {o.auto ? "files to tick off" : "topics"} · {o.sections.length} {o.sections.length === 1 ? "section" : "sections"}</p>
-        <div className="mt-3 flex items-center gap-2"><Bar value={user ? pct(d, total) : 0} className="flex-1" /><span className="text-[11px] font-bold text-primary">{user ? `${pct(d, total)}%` : ""}</span></div>
-      </Link>
-    );
+  const nav = useNavigate();
+  const photos = photosOnce((list ?? []).map((o) => o.department));
+  const tile = (o: CourseOutline) => {
+    const total = countItems(o), d = o.sections.reduce((n, s) => n + s.items.filter((i) => done.has(i.id)).length, 0);
+    return <li key={o.id}><UnitPhotoTile name={o.department} photo={photos.get(o.department)} to={`/course-outlines/${o.id}`} detail={user && d ? `${pct(d, total)}% covered` : `${total} ${o.auto ? "files" : "topics"}`} /></li>;
   };
+  const tiles = "mt-4 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4";
 
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-4xl px-5 py-10 sm:py-14">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Year {year} · MBChB</p>
-          <h1 className="mt-2 font-serif text-2xl font-bold leading-tight text-foreground sm:text-4xl">Course outlines &amp; study checklists</h1>
-          <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs font-bold text-primary"><BadgeCheck className="h-3.5 w-3.5" /> {registry.credit}</p>
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">Every unit, topic by topic, with the matching notes one tap away. Tick topics as you cover them and flag the hard ones for Smart revision.</p>
-          <ContentCredit />
-          <YearTabs year={year} />
-        </div>
-      </section>
-      <div className="mx-auto max-w-4xl space-y-8 px-5 py-8">
-        {!list && <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">{[1, 2, 3, 4].map((i) => <Skeleton key={i} className="h-24 rounded-2xl" />)}</div>}
-        {curated.length > 0 && (
-          <section>
-            <h2 className="font-serif text-xl font-bold text-foreground">Department course outlines</h2>
-            <p className="mb-3 text-xs text-muted-foreground">Week-by-week scope from the departments.</p>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">{curated.map((o) => <Card key={o.id} o={o} />)}</div>
-          </section>
-        )}
-        {autos.length > 0 && (
-          <section>
-            <h2 className="font-serif text-xl font-bold text-foreground">{curated.length ? "More units — lecture checklists" : "Unit checklists"}</h2>
-            <p className="mb-3 text-xs text-muted-foreground">Built from the lecture slides in the library: open a file, read it here, tick it off.</p>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">{autos.map((o) => <Card key={o.id} o={o} />)}</div>
-          </section>
-        )}
+    <div>
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: `Year ${year}`, to: `/year/${year}` }, { label: "Course outlines" }]}
+        title="Course outlines and checklists"
+        lead="Every unit, topic by topic, with the matching notes one tap away. Tick topics as you cover them and flag the hard ones."
+        tabs={OUTLINE_YEARS.map((y) => ({ value: y, label: `Year ${y}` }))} tab={year} onTab={(y) => nav(`/course-outlines/year-${y}`)}
+      />
+      <div className="mx-auto max-w-6xl space-y-12 px-5 py-8 sm:py-10">
+        {!list && <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">{Array.from({ length: 8 }, (_, i) => <Skeleton key={i} className="aspect-[4/3] rounded-xl" />)}</div>}
+        {curated.length > 0 && <section><h2 className="font-serif text-2xl font-bold">From the departments</h2><p className="mt-1 text-muted-foreground">What each department teaches, week by week.</p><ul className={tiles}>{curated.map(tile)}</ul></section>}
+        {autos.length > 0 && <section><h2 className="font-serif text-2xl font-bold">{curated.length ? "Lecture checklists" : "Unit checklists"}</h2><p className="mt-1 text-muted-foreground">Made from the lecture slides in the library: open a file, read it, tick it off.</p><ul className={tiles}>{autos.map(tile)}</ul></section>}
         {year === 4 && (
           <section>
-            <h2 className="font-serif text-xl font-bold text-foreground">Practise it on the wards</h2>
-            <p className="mb-3 text-xs text-muted-foreground">Every Year 4 clinical rotation has realistic cases in the clinical reasoning simulator.</p>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {ROTATIONS.map((r) => (
-                <Link key={r.id} to={`/clinical?rot=${r.id}`} className="group block min-w-0 rounded-2xl border border-primary/30 bg-primary/5 p-4 transition-all hover:-translate-y-0.5 hover:border-primary/60">
-                  <p className="font-serif text-lg font-bold text-foreground">{r.emoji} {r.label}</p>
-                  <p className="mt-0.5 text-xs text-muted-foreground">{r.blurb}</p>
-                  <p className="mt-2 text-[11px] font-bold text-primary">Open cases →</p>
-                </Link>
-              ))}
-            </div>
+            <h2 className="font-serif text-2xl font-bold">Practise on the wards</h2>
+            <ul className="mt-1 grid gap-x-10 md:grid-cols-2">
+              {ROTATIONS.map((r) => <li key={r.id}><PictureRow to={`/clinical?rot=${r.id}`} title={`${r.label} cases`} detail={r.blurb} /></li>)}
+            </ul>
           </section>
         )}
-        {list && list.length === 0 && <p className="rounded-xl border border-border bg-card p-5 text-sm text-muted-foreground">Nothing for Year {year} yet. <Link to="/course-outlines/year-4" className="font-semibold text-primary hover:underline">See Year 4</Link></p>}
+        {list && list.length === 0 && <p className="py-8 text-center text-muted-foreground">No outlines for Year {year} yet. <Link to="/course-outlines/year-4" className="font-semibold text-primary hover:underline">See Year 4</Link></p>}
+        <p className="text-sm text-muted-foreground">{registry.credit}.</p>
       </div>
     </div>
   );
@@ -168,7 +127,7 @@ function OutlineLoader({ id }: { id: string }) {
     return () => { on = false; };
   }, [id, curated]);
   if (outline === null) return <Navigate to="/course-outlines" replace />;
-  if (!outline) return <div className="mx-auto max-w-4xl space-y-4 px-5 py-14"><Skeleton className="h-10 w-2/3" /><Skeleton className="h-40 w-full rounded-2xl" /><Skeleton className="h-20 w-full rounded-2xl" /></div>;
+  if (!outline) return <div className="mx-auto max-w-6xl space-y-4 px-5 py-14"><Skeleton className="h-10 w-2/3" /><Skeleton className="h-40 w-full rounded-2xl" /><Skeleton className="h-20 w-full rounded-2xl" /></div>;
   return <CourseOutlineView key={outline.id} outline={outline} />;
 }
 
@@ -185,6 +144,7 @@ function CourseOutlineView({ outline }: { outline: CourseOutline }) {
   const [viewing, setViewing] = useState<number | null>(null);
   const [fileViewing, setFileViewing] = useState<number | null>(null);
   const [names, setNames] = useState<string[]>([]);
+  const nav = useNavigate();
   const [siblings, setSiblings] = useState<CourseOutline[]>([]);
   const signedIn = Boolean(user);
 
@@ -228,115 +188,73 @@ function CourseOutlineView({ outline }: { outline: CourseOutline }) {
   const toggleOpen = (id: string) => setOpen((cur) => { const n = new Set(cur); if (n.has(id)) n.delete(id); else n.add(id); return n; });
   const hardCount = all.filter((i) => flagged.has(i.id)).length;
 
+  const link = "inline-flex items-center gap-1.5 font-semibold text-primary hover:underline";
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-4xl px-5 py-10 sm:py-14">
-          <div className="flex flex-wrap items-start justify-between gap-4">
-            <div className="min-w-0 flex-1">
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><Link to={`/course-outlines/year-${outline.year}`} className="hover:underline">Year {outline.year}</Link> · MBChB</p>
-              <h1 className="mt-2 font-serif text-2xl font-bold leading-tight text-foreground sm:text-4xl">{outline.department} {outline.auto ? "study checklist" : "course outline"} &amp; progress tracker</h1>
-            </div>
-            <div className="flex gap-2 print:hidden">
-              <button type="button" onClick={() => window.print()} className="inline-flex h-10 items-center gap-1.5 rounded-full border border-border bg-background px-3 text-xs font-bold hover:border-primary/50"><Printer className="h-4 w-4" /> Print</button>
-              <ShareButton url={`${SITE_URL}${metaPath}`} title={shareTitle} text={shareText} />
-            </div>
+    <div>
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "Course outlines", to: `/course-outlines/year-${outline.year}` }, { label: outline.department }]}
+        title={`${outline.department} ${outline.auto ? "checklist" : "course outline"}`}
+        lead={neutral(outline.summary, mkuView)}
+        aside={
+          <div className="w-full sm:w-72 print:hidden">
+            {signedIn
+              ? <><p className="flex justify-between text-sm"><span className="font-semibold">{doneCount} of {all.length} covered</span><span className="text-white/75">{hardCount ? `${hardCount} hard` : `${pct(doneCount, all.length)}%`}</span></p><div className="mt-2 h-2 overflow-hidden rounded-full bg-white/20"><div className="h-full rounded-full bg-[hsl(var(--highlight))]" style={{ width: `${pct(doneCount, all.length)}%` }} /></div></>
+              : !loading && <p className="text-sm text-white/80"><Link to="/login" className="font-bold text-white underline underline-offset-4">Sign in</Link> to tick topics off and keep your progress.</p>}
           </div>
-          <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-xs font-bold text-primary"><BadgeCheck className="h-3.5 w-3.5" /> {registry.credit}</p>
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            {outline.auto ? "Every file in this unit as a checklist." : "Every week and topic from your department outline."} Tick each one when you have covered it, flag the hard ones, and use the unticked list to plan revision.
-          </p>
-          <nav className="mt-5 flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible print:hidden" aria-label="Units in this year" style={{ scrollbarWidth: "none" }}>
-            <Link to={`/course-outlines/year-${outline.year}`} className="shrink-0 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-bold text-foreground hover:border-primary/50">All Year {outline.year}</Link>
-            {siblings.map((o) => {
-              const active = o.id === outline.id;
-              const total = countItems(o);
-              const d = o.sections.reduce((n, s) => n + s.items.filter((i) => done.has(i.id)).length, 0);
-              return (
-                <Link key={o.id} to={`/course-outlines/${o.id}`} aria-current={active ? "page" : undefined} className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors ${active ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card text-foreground hover:border-primary/50"}`}>
-                  {o.department} <span className={`ml-1 ${active ? "opacity-80" : "text-muted-foreground"}`}>{signedIn ? `${pct(d, total)}%` : total}</span>
-                </Link>
-              );
-            })}
-          </nav>
-        </div>
-      </section>
+        }
+      />
 
-      <div className="mx-auto max-w-4xl space-y-5 px-5 py-8">
-        {!signedIn && !loading && (
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary/5 p-4 print:hidden">
-            <p className="flex items-center gap-2 text-sm text-foreground"><Lock className="h-4 w-4 text-primary" /> Sign in to tick topics off — your progress is saved for your account.</p>
-            <Link to="/login" className="rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground hover:bg-primary/90">Sign in</Link>
+      <div className="mx-auto max-w-6xl space-y-7 px-5 py-7 sm:py-9">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-[15px] print:hidden">
+          {siblings.length > 1 && <select value={outline.id} onChange={(e) => nav(`/course-outlines/${e.target.value}`)} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72">{siblings.map((o) => <option key={o.id} value={o.id}>{o.department}</option>)}</select>}
+          <Link to={libraryHref} className={link}><FolderOpen className="h-4 w-4" aria-hidden /> Notes and files for this {outline.librarySlugs ? "unit" : "year"}</Link>
+          {(outline.documents ?? []).map((d, i) => <button key={d.fileId} type="button" onClick={() => setViewing(i)} className={link}><FileText className="h-4 w-4" aria-hidden /> {d.label}</button>)}
+          <button type="button" onClick={() => window.print()} className={link}><Printer className="h-4 w-4" aria-hidden /> Print</button>
+          <ShareButton url={`${SITE_URL}${metaPath}`} title={shareTitle} text={shareText} />
+        </div>
+
+        {(outline.team || outline.assessment || (outline.info?.length ?? 0) > 0) && (
+          <div className="border-y border-border py-4 text-[15px]">
+            {outline.team && <p><b>Teachers:</b> {outline.team}</p>}
+            {outline.assessment && <p className="mt-1"><b>Assessment:</b> {outline.assessment}</p>}
+            {outline.info && outline.info.length > 0 && (
+              <details id="course-outline" key={`info-${outline.id}-${typeof window !== "undefined" ? window.location.hash : ""}`} open={typeof window !== "undefined" && window.location.hash === "#course-outline"} className="mt-2 scroll-mt-24">
+                <summary className="cursor-pointer font-semibold text-primary">Read the official outline: outcomes, topics, assessment and books</summary>
+                <div className="mt-4 grid gap-x-10 gap-y-6 md:grid-cols-2">
+                  {outline.info.map((block) => <section key={block.heading}><h3 className="font-bold">{neutral(block.heading, mkuView)}</h3><ul className="mt-1 list-disc space-y-1 pl-5 text-muted-foreground marker:text-primary">{block.lines.map((l) => <li key={l}>{neutral(l, mkuView)}</li>)}</ul></section>)}
+                </div>
+              </details>
+            )}
           </div>
         )}
-
-        <article className="rounded-2xl border border-border bg-card p-5 sm:p-6">
-          <h2 className="font-serif text-xl font-bold text-foreground">{outline.title}</h2>
-          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{neutral(outline.summary, mkuView)}</p>
-          {outline.team && <p className="mt-2 text-xs leading-relaxed text-muted-foreground"><span className="font-bold text-foreground">Teaching team:</span> {outline.team}</p>}
-          {outline.assessment && <p className="mt-1 text-xs leading-relaxed text-muted-foreground"><span className="font-bold text-foreground">Assessment:</span> {outline.assessment}</p>}
-          {outline.info && outline.info.length > 0 && (
-            <details id="course-outline" key={`info-${outline.id}-${typeof window !== "undefined" ? window.location.hash : ""}`} open={typeof window !== "undefined" && window.location.hash === "#course-outline"} className="group mt-3 scroll-mt-24 rounded-xl border border-border bg-background p-3">
-              <summary className="cursor-pointer list-none text-sm font-bold text-foreground">Course information and official outline text <span className="text-xs font-semibold text-muted-foreground">· units, outcomes, topics, assessment, books</span></summary>
-              <div className="mt-3 space-y-4">
-                {outline.info.map((block) => (
-                  <section key={block.heading}>
-                    <h3 className="text-[11px] font-bold uppercase tracking-wider text-primary">{neutral(block.heading, mkuView)}</h3>
-                    <ul className="mt-1 list-disc space-y-1 pl-5 text-xs leading-relaxed text-muted-foreground">{block.lines.map((l) => <li key={l}>{neutral(l, mkuView)}</li>)}</ul>
-                  </section>
-                ))}
-              </div>
-            </details>
-          )}
-
-          <div className="mt-4">
-            <div className="mb-1.5 flex items-center justify-between text-xs font-bold">
-              <span className="text-foreground">{signedIn ? `${doneCount} of ${all.length} ${outline.auto ? "files" : "topics"} done` : `${all.length} ${outline.auto ? "files" : "topics"}`}{hardCount > 0 ? ` · ${hardCount} flagged hard` : ""}</span>
-              <span className="text-primary">{signedIn ? `${pct(doneCount, all.length)}%` : ""}</span>
-            </div>
-            <Bar value={signedIn ? pct(doneCount, all.length) : 0} />
-          </div>
-
-          <div className="mt-4 flex flex-wrap gap-2 print:hidden">
-            <Link to={libraryHref} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary">
-              <FolderOpen className="h-3.5 w-3.5" /> All notes &amp; files for this {outline.librarySlugs ? "unit" : "year"}
-            </Link>
-            {(outline.documents ?? []).map((d, i) => (
-              <button key={d.fileId} onClick={() => setViewing(i)} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-bold text-foreground hover:border-primary/50 hover:text-primary">
-                <FileText className="h-3.5 w-3.5" /> {d.label}
-              </button>
-            ))}
-          </div>
-        </article>
 
         {signedIn && next && (
           <button
             type="button"
             onClick={() => { setOpen((cur) => new Set(cur).add(next.section.id)); window.setTimeout(() => document.getElementById(next.id)?.scrollIntoView({ behavior: "smooth", block: "center" }), 60); }}
-            className="flex w-full items-start gap-3 rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 text-left transition-colors hover:bg-primary/10 print:hidden"
+            className="flex w-full items-center gap-4 rounded-xl bg-primary/10 px-5 py-4 text-left transition-colors hover:bg-primary/15 print:hidden"
           >
-            <Target className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+            <Target className="h-6 w-6 shrink-0 text-primary" />
             <span className="min-w-0">
-              <span className="block text-[11px] font-bold uppercase tracking-wider text-primary">Next up</span>
-              <span className="block break-words text-sm font-bold text-foreground">{next.title}</span>
-              <span className="block text-xs text-muted-foreground">{next.section.title}{next.week ? ` · ${next.week}` : ""}</span>
+              <span className="block font-bold text-foreground">Next: {next.title}</span>
+              <span className="block text-sm text-muted-foreground">{next.section.title}{next.week ? ` · ${next.week}` : ""}</span>
             </span>
           </button>
         )}
 
         <div className="flex flex-wrap items-center justify-between gap-2 print:hidden">
-          <h2 className="font-serif text-lg font-bold text-foreground">{outline.auto ? "Files to cover" : "Weekly scope"}</h2>
+          <h2 className="font-serif text-2xl font-bold">{outline.auto ? "Files to cover" : "Topics"}</h2>
           <div className="flex flex-wrap gap-4">
-            <label className="flex cursor-pointer items-center gap-2 text-xs font-semibold text-muted-foreground">
+            <label className="flex cursor-pointer items-center gap-2 text-sm">
               <input type="checkbox" checked={flaggedOnly} onChange={(e) => setFlaggedOnly(e.target.checked)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Only flagged
             </label>
-            <label className="flex cursor-pointer items-center gap-2 text-xs font-semibold text-muted-foreground">
+            <label className="flex cursor-pointer items-center gap-2 text-sm">
               <input type="checkbox" checked={remainingOnly} onChange={(e) => setRemainingOnly(e.target.checked)} className="h-4 w-4 accent-[hsl(var(--primary))]" disabled={!signedIn} /> Only what is left
             </label>
           </div>
         </div>
 
-        <div className="space-y-3">
+        <div className="!mt-3 border-t border-border">
           {outline.sections.map((section) => (
             <SectionCard
               key={section.id}
@@ -357,9 +275,8 @@ function CourseOutlineView({ outline }: { outline: CourseOutline }) {
           ))}
         </div>
 
-        <p className="flex items-start gap-2 pb-6 text-xs leading-relaxed text-muted-foreground">
-          <BookOpen className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-          {outline.auto ? "Built from the lecture slides in the library." : "Based on the department course outline."} Ticks are saved for your account in this browser — if you switch devices or clear browser data, they will not follow you yet.
+        <p className="text-sm text-muted-foreground">
+          {outline.auto ? "Built from the lecture slides in the library." : "Based on the department course outline."} Ticks are kept in this browser, so they do not follow you to another phone or computer yet.
         </p>
       </div>
 
@@ -395,30 +312,24 @@ function SectionCard({ outline, section, done, flagged, signedIn, names, open, r
   if ((remainingOnly || flaggedOnly) && items.length === 0) return null;
 
   return (
-    <section className={`overflow-hidden rounded-2xl border bg-card ${complete ? "border-primary/40" : "border-border"}`}>
-      <button type="button" onClick={onOpen} aria-expanded={open} className="flex w-full items-center gap-3 px-4 py-3.5 text-left hover:bg-muted/40">
-        <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold ${complete ? "bg-primary text-primary-foreground" : "bg-primary/10 text-primary"}`}>
-          {complete ? <CheckCheck className="h-4 w-4" /> : signedIn ? `${pct(doneN, ids.length)}` : ids.length}
-        </span>
+    <section className="border-b border-border">
+      <button type="button" onClick={onOpen} aria-expanded={open} className="group flex w-full items-center gap-4 py-4 text-left">
         <span className="min-w-0 flex-1">
-          <span className="block break-words text-sm font-bold text-foreground">{section.title}</span>
-          <span className="block text-[11px] text-muted-foreground">{signedIn ? `${doneN} of ${ids.length} done` : `${ids.length} ${outline.auto ? "files" : "topics"}`}</span>
+          <span className="block break-words font-serif text-lg font-bold leading-snug group-hover:text-primary">{section.title}</span>
+          <span className="block text-sm text-muted-foreground">{signedIn ? `${doneN} of ${ids.length} covered` : `${ids.length} ${outline.auto ? "files" : "topics"}`}</span>
         </span>
-        <ChevronDown className={`h-4 w-4 shrink-0 text-muted-foreground transition-transform ${open ? "rotate-180" : ""}`} />
+        {complete && <CheckCheck className="h-5 w-5 shrink-0 text-primary" aria-label="All covered" />}
+        <ChevronDown className={`h-5 w-5 shrink-0 text-muted-foreground transition-transform ${open ? "rotate-180" : ""}`} aria-hidden />
       </button>
-      {!outline.auto && <Link to={`/revision-pack?q=${encodeURIComponent(section.title.split("·").pop()!.trim())}&unit=${encodeURIComponent(`Year ${outline.year}: ${outline.department}`)}`} className="mx-4 mb-3 inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline print:hidden"><BookOpen className="h-3 w-3" /> Study all of {section.title.split("·").pop()!.trim()}</Link>}
-      {signedIn && <Bar value={pct(doneN, ids.length)} className="mx-4 mb-3 h-1.5" />}
 
       {open && (
-        <div className="border-t border-border">
-          {section.note && <p className="bg-muted/30 px-4 py-2.5 text-xs leading-relaxed text-muted-foreground">{section.note}</p>}
-          {signedIn && (
-            <div className="flex gap-2 px-4 pt-3 print:hidden">
-              <button onClick={() => onMany(ids, true)} className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1 text-[11px] font-bold hover:border-primary/50 hover:text-primary"><CheckCheck className="h-3 w-3" /> Mark all done</button>
-              <button onClick={() => onMany(ids, false)} className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1 text-[11px] font-bold hover:border-primary/50 hover:text-primary"><RotateCcw className="h-3 w-3" /> Clear</button>
-            </div>
-          )}
-          <ul className="divide-y divide-border">
+        <div className="pb-5">
+          {section.note && <p className="pb-3 text-[15px] leading-relaxed text-muted-foreground">{section.note}</p>}
+          <div className="flex flex-wrap gap-x-5 gap-y-2 pb-2 text-sm font-semibold text-primary print:hidden">
+            {!outline.auto && <Link to={`/revision-pack?q=${encodeURIComponent(section.title.split("·").pop()!.trim())}&unit=${encodeURIComponent(`Year ${outline.year}: ${outline.department}`)}`} className="hover:underline">Study this whole section</Link>}
+            {signedIn && <><button type="button" onClick={() => onMany(ids, true)} className="hover:underline">Tick all</button><button type="button" onClick={() => onMany(ids, false)} className="hover:underline">Clear ticks</button></>}
+          </div>
+          <ul className="divide-y divide-border border-t border-border">
             {items.map((item) => {
               const isDone = done.has(item.id);
               const isFlagged = flagged.has(item.id);
@@ -426,7 +337,7 @@ function SectionCard({ outline, section, done, flagged, signedIn, names, open, r
               return (
                 <li key={item.id} id={item.id} className="[content-visibility:auto] [contain-intrinsic-size:auto_64px]">
                   <div className="flex items-start gap-2 pr-2">
-                    <label className={`flex min-w-0 flex-1 items-start gap-3 px-4 py-3 ${signedIn ? "cursor-pointer hover:bg-primary/5" : "cursor-not-allowed opacity-80"}`}>
+                    <label className={`flex min-w-0 flex-1 items-start gap-3 py-3 ${signedIn ? "cursor-pointer" : ""}`}>
                       <input
                         type="checkbox"
                         checked={isDone}
@@ -437,15 +348,15 @@ function SectionCard({ outline, section, done, flagged, signedIn, names, open, r
                       />
                       <span className="min-w-0 flex-1">
                         <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                          {item.week && <span className="rounded bg-primary/10 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary">{item.week}</span>}
-                          <span className={`break-words text-sm font-semibold ${isDone ? "text-muted-foreground line-through decoration-primary/50" : "text-foreground"}`}>{item.title}</span>
+                          {item.week && <span className="text-sm text-muted-foreground">{item.week}</span>}
+                          <span className={`break-words text-[15px] font-semibold ${isDone ? "text-muted-foreground line-through decoration-primary/50" : "text-foreground"}`}>{item.title}</span>
                         </span>
-                        {item.detail && <span className="mt-0.5 block text-xs leading-relaxed text-muted-foreground">{item.detail}</span>}
-                        {item.noteSlug && <Link to={`/notes/${item.noteSlug}`} onClick={(e) => e.stopPropagation()} className="mt-1 inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline"><BookOpen className="h-3 w-3" /> Read Pead Series · {item.week ?? "notes"} notes</Link>}
-                        {!outline.auto && <Link to={`/revision-pack?q=${encodeURIComponent(item.title)}&unit=${encodeURIComponent(`Year ${outline.year}: ${outline.department}`)}`} onClick={(e) => e.stopPropagation()} className="mt-1 mr-3 inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline"><BookOpen className="h-3 w-3" /> Open this topic: overview, notes, slides, questions</Link>}
-                        {item.lecturer && mku && <span className="mt-0.5 block text-[11px] font-semibold text-muted-foreground">{item.lecturer}</span>}
+                        {item.detail && <span className="mt-0.5 block text-sm leading-relaxed text-muted-foreground">{item.detail}</span>}
+                        {item.noteSlug && <Link to={`/notes/${item.noteSlug}`} onClick={(e) => e.stopPropagation()} className="mr-4 mt-1 inline-block text-sm font-semibold text-primary hover:underline">Read the notes</Link>}
+                        {!outline.auto && <Link to={`/revision-pack?q=${encodeURIComponent(item.title)}&unit=${encodeURIComponent(`Year ${outline.year}: ${outline.department}`)}`} onClick={(e) => e.stopPropagation()} className="mr-4 mt-1 inline-block text-sm font-semibold text-primary hover:underline">Study this topic</Link>}
+                        {item.lecturer && mku && <span className="mt-0.5 block text-sm text-muted-foreground">{item.lecturer}</span>}
                         {hit && (
-                          <Link to={`/library/year-${outline.year}?q=${encodeURIComponent(hit.q)}`} onClick={(e) => e.stopPropagation()} className="mt-1 inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline"><Search className="h-3 w-3" /> Find notes ({hit.n})</Link>
+                          <Link to={`/library/year-${outline.year}?q=${encodeURIComponent(hit.q)}`} onClick={(e) => e.stopPropagation()} className="mt-1 inline-block text-sm font-semibold text-primary hover:underline">{hit.n} file{hit.n === 1 ? "" : "s"} in the library</Link>
                         )}
                       </span>
                     </label>
@@ -467,7 +378,7 @@ function SectionCard({ outline, section, done, flagged, signedIn, names, open, r
                       ><Flag className={`h-4 w-4 ${isFlagged ? "fill-current" : ""}`} /></button>
                     </div>
                   </div>
-                  {conn.has(item.id) && <div className="px-4 pb-3 print:hidden"><ConnectedLearning target={{ id: `topic:${item.id}`, title: item.title, where: `${outline.department} ${section.title}`, year: outline.year }} /></div>}
+                  {conn.has(item.id) && <div className="pb-3 print:hidden"><ConnectedLearning target={{ id: `topic:${item.id}`, title: item.title, where: `${outline.department} ${section.title}`, year: outline.year }} /></div>}
                 </li>
               );
             })}

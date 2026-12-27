@@ -9,6 +9,8 @@ import FlashcardDeck, { type DeckCard } from "@/components/FlashcardDeck";
 import { KeywordLinkProvider } from "@/lib/keyword-link";
 import { cardKey, isDue, loadStates } from "@/lib/deckSrs";
 import { loadMyDecks } from "@/lib/myDecks";
+import PageBand from "@/components/PageBand";
+import { CARD_PAGES } from "@/lib/cardPages";
 import { updateMetaTags } from "@/lib/seo";
 
 const NEW_PER_DAY = 10, MAX_DUE = 40;
@@ -48,11 +50,16 @@ export default function FlashcardsToday() {
   if (cards === null) return <div className="flex justify-center py-24"><Loader2 className="h-6 w-6 animate-spin text-muted-foreground" aria-label="Loading" /></div>;
   if (cards.length === 0) {
     return (
-      <div className="mx-auto max-w-md px-5 py-20 text-center">
-        <h1 className="font-serif text-3xl font-bold">Nothing due today</h1>
-        <p className="mt-3 text-[15px] text-muted-foreground">Flashcards appear here when you have studied a deck and the cards come due, and a few new ones are added from every note you finish reading.</p>
-        <Link to="/flashcards" className="mt-6 inline-block rounded-full bg-primary px-6 py-3 text-sm font-bold text-primary-foreground">Choose a deck</Link>
-        <FriendZoneTeaser className="mt-8 text-left" blurb="Nothing to review? Play a game on a topic instead: Word Catch, quizzes, or a race against a friend." />
+      <div>
+        <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }, { label: "Today's cards" }]} title="Today's cards" lead="Cards come back just before you would forget them, with a few new ones from the notes you read." links={CARD_PAGES} here="/flashcards/today" />
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-6 sm:py-8 lg:grid-cols-2">
+          <div>
+            <h2 className="font-serif text-2xl font-bold">{starred ? "No starred cards" : "Nothing due today"}</h2>
+            <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">Study a deck and its cards return here on the right day. Finish reading a note and its cards join too.</p>
+            <Link to="/flashcards" className="mt-5 inline-block rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Choose a deck</Link>
+          </div>
+          <FriendZoneTeaser blurb="Nothing to review? Play a game on a topic instead: Word Catch, quizzes, or a race against a friend." />
+        </div>
       </div>
     );
   }

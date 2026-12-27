@@ -39,7 +39,7 @@ export default function McqCard({ q: given, onDone, label }: Props) {
   const locked = done;
   return (
     <div className="rounded-2xl border border-border bg-card p-4 sm:p-5">
-      {label && <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-primary">{label}</p>}
+      {label && <p className="mb-1 text-[10px] font-bold text-primary">{label}</p>}
       <p className="text-sm font-bold leading-relaxed text-foreground sm:text-base">{q.q}</p>
       {q.multi && <p className="mt-0.5 text-[11px] font-semibold text-muted-foreground">Select all that apply.</p>}
 

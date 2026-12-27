@@ -38,17 +38,17 @@ export default function FocusTimer() {
   const pct = 100 - (left / (mode.minutes * 60)) * 100;
 
   return (
-    <div className="rounded-2xl border border-border bg-card p-4">
+    <div className="mt-3">
       <div className="flex flex-wrap gap-1.5" role="group" aria-label="Timer mode">
-        {MODES.map((m) => <button key={m.id} type="button" onClick={() => pick(m)} aria-pressed={mode.id === m.id} className={`rounded-full border px-3 py-1 text-xs font-bold ${mode.id === m.id ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/50"}`}>{m.label}</button>)}
+        {MODES.map((m) => <button key={m.id} type="button" onClick={() => pick(m)} aria-pressed={mode.id === m.id} className={`rounded-lg px-3 py-1.5 text-[13px] font-semibold ${mode.id === m.id ? "bg-primary/10 text-primary" : "text-muted-foreground hover:text-foreground"}`}>{m.label}</button>)}
       </div>
-      <p className="mt-4 text-center font-serif text-6xl font-bold tabular-nums text-foreground" aria-live="off">{mm}:{ss}</p>
-      <div className="mx-auto mt-3 h-1.5 max-w-xs overflow-hidden rounded-full bg-muted"><div className="h-full bg-primary transition-all" style={{ width: `${pct}%` }} /></div>
-      <div className="mt-4 flex justify-center gap-2">
-        <button type="button" onClick={() => setRunning((r) => !r)} className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2 text-sm font-bold text-primary-foreground">{running ? <><Pause className="h-4 w-4" /> Pause</> : <><Play className="h-4 w-4" /> {left === 0 ? "Again" : "Start"}</>}</button>
-        <button type="button" onClick={() => pick(mode)} aria-label="Reset timer" className="inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-2 text-sm font-bold hover:border-primary/50"><RotateCcw className="h-4 w-4" /></button>
+      <p className="mt-4 font-serif text-6xl font-bold tabular-nums text-foreground" aria-live="off">{mm}:{ss}</p>
+      <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full bg-primary transition-all" style={{ width: `${pct}%` }} /></div>
+      <div className="mt-4 flex gap-2">
+        <button type="button" onClick={() => setRunning((r) => !r)} className="inline-flex items-center gap-1.5 rounded-xl bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">{running ? <><Pause className="h-4 w-4" /> Pause</> : <><Play className="h-4 w-4" /> {left === 0 ? "Again" : "Start"}</>}</button>
+        <button type="button" onClick={() => pick(mode)} aria-label="Reset timer" className="inline-flex items-center gap-1.5 rounded-xl border border-border px-4 py-2.5 text-sm font-bold hover:border-primary/50"><RotateCcw className="h-4 w-4" /></button>
       </div>
-      {left === 0 && <p className="mt-3 text-center text-xs font-bold text-primary">{mode.id === "focus" ? `${mode.minutes} minutes logged — take a break.` : "Break over — back to it."}</p>}
+      {left === 0 && <p className="mt-3 text-[13px] font-semibold text-primary">{mode.id === "focus" ? `${mode.minutes} minutes logged. Take a break.` : "Break over. Back to it."}</p>}
     </div>
   );
 }

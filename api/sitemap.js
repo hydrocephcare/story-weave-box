@@ -47,7 +47,7 @@ const REDIRECTED = ["/blog/amebiasis-pathogenic-free-living-amebae-guide","/blog
 async function extraSitemap(req, res, mode, env = {}) {
   const SITE = "https://www.ompathstudy.com";
   if (mode === "stories") {
-    const STORY_SITE = "https://stories.ompathstudy.com";
+    const STORY_SITE = "https://www.ompathstudy.com";
     const databaseUrl = env.DATABASE_URL || process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
     if (!databaseUrl) {
       res.setHeader("Content-Type", "application/xml; charset=utf-8");
@@ -96,9 +96,12 @@ async function extraSitemap(req, res, mode, env = {}) {
         const rows = await db`SELECT slug, updated_at FROM public.topic_pages
           WHERE status = 'published' AND ai_review_status = 'passed'
           ORDER BY updated_at DESC LIMIT 5000`;
+        // topics that already have a built page are listed in library-sitemap.xml: one address, one sitemap
+        const built = await fetch(`https://${req.headers.host || "www.ompathstudy.com"}/library-sitemap.xml`, { signal: AbortSignal.timeout(8000) })
+          .then((r) => (r.ok ? r.text() : "")).catch(() => "");
         databaseReady = true;
         for (const row of rows) {
-          if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug) && !isJunkTopic(row.slug.replace(/-/g, " "))) entries.push(row);
+          if (typeof row.slug === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(row.slug) && !isJunkTopic(row.slug.replace(/-/g, " ")) && !built.includes(`/topic/${row.slug}</loc>`)) entries.push(row);
         }
       }
     } catch (error) {
@@ -147,7 +150,7 @@ export default async function handler(req, res, env = {}) {
       return body.replace(new RegExp(`\\s*<url>\\s*<loc>${escaped}<\\/loc>[\\s\\S]*?<\\/url>`, "g"), "");
     }, rawXml);
 
-    // Story publishing now lives on stories.ompathstudy.com. Do not list the old OmpathStudy URLs here.
+    // Stories and health news are listed in stories-sitemap.xml.
     // Research pages are served by their dedicated research-sitemap.xml only.
     // Do not repeat them in all.xml, which robots.txt also discovers independently.
 

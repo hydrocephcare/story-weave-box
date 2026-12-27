@@ -1,10 +1,11 @@
 name: Polish and verify published articles
 on:
   schedule:
-    # Three incremental article-review runs in East Africa Time: 09:00, 14:00 and 19:00.
+    # Three article-review runs in East Africa Time: 09:00, 16:30 and 23:30. They keep clear of
+    # the topic runs (05:00, 13:00, 18:00), because both draw on the same AI allowance.
     - cron: "0 6 * * *"
-    - cron: "0 11 * * *"
-    - cron: "0 16 * * *"
+    - cron: "30 13 * * *"
+    - cron: "30 20 * * *"
   workflow_run:
     workflows: ["Daily topic pages and AI overviews"]
     types: [completed]
@@ -49,5 +50,5 @@ jobs:
         if: always()
         env:
           JOB_STATUS: ${{ job.status }}
-          SUMMARY_JSON: '{"polish":"${{ steps.polish.outcome }}"}'
+          SUMMARY_JSON: '{"polish":"${{ steps.polish.outputs.state || steps.polish.outcome }}"}'
         run: node scripts/workflows/report-run.mjs completed

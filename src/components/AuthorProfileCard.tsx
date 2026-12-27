@@ -63,10 +63,10 @@ export default function AuthorProfileCard({ name, university, year }: Props) {
   };
 
   return (
-    <section className="mt-4 overflow-hidden rounded-2xl border border-border bg-gradient-to-br from-primary/[0.06] via-card to-amber-500/[0.05] p-5">
-      <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Author profile</p>
-      <p className="mt-1 text-sm text-muted-foreground">Your portfolio. It appears at the end of every story you publish.</p>
-      <div className="mt-4 flex items-start gap-4">
+    <section className="grid gap-x-12 gap-y-4 border-b border-border py-8 md:grid-cols-[260px_minmax(0,1fr)]">
+      <div><h2 className="font-serif text-2xl font-bold">Author profile</h2><p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">Shown at the end of every story you publish.</p></div>
+      <div className="min-w-0 max-w-xl">
+      <div className="flex items-start gap-4">
         <button type="button" onClick={() => input.current?.click()} disabled={photoBusy} className="group relative h-20 w-20 shrink-0 overflow-hidden rounded-full bg-gradient-to-br from-primary to-emerald-500 shadow-md ring-4 ring-background" aria-label="Change photo">
           {photo ? <img src={photo} alt="Your photo" className="h-full w-full object-cover" /> : <span className="flex h-full w-full items-center justify-center font-serif text-3xl font-bold text-primary-foreground">{initial}</span>}
           <span className="absolute inset-0 flex items-center justify-center bg-black/40 text-white opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">{photoBusy ? <Loader2 className="h-5 w-5 animate-spin" /> : <Camera className="h-5 w-5" />}</span>
@@ -129,6 +129,7 @@ export default function AuthorProfileCard({ name, university, year }: Props) {
           {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : saved ? <Check className="h-4 w-4" /> : null} {saved ? "Saved" : "Save author profile"}
         </button>
       </div>
+    </div>
     </section>
   );
 }

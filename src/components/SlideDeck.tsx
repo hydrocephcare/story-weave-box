@@ -184,9 +184,9 @@ function AnswerRows({ rows, labelled }: { rows: SlideAnswerRow[]; labelled: bool
         <table className="w-full border-collapse text-left text-sm">
           <thead>
             <tr className="bg-muted/60">
-              <th scope="col" className="w-12 px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">#</th>
-              <th scope="col" className="px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{side.leftLabel}</th>
-              <th scope="col" className="px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{side.rightLabel}</th>
+              <th scope="col" className="w-12 px-3 py-2 text-[11px] font-bold text-muted-foreground">#</th>
+              <th scope="col" className="px-3 py-2 text-[11px] font-bold text-muted-foreground">{side.leftLabel}</th>
+              <th scope="col" className="px-3 py-2 text-[11px] font-bold text-muted-foreground">{side.rightLabel}</th>
             </tr>
           </thead>
           <tbody>
@@ -209,8 +209,8 @@ function AnswerRows({ rows, labelled }: { rows: SlideAnswerRow[]; labelled: bool
         <table className="w-full border-collapse text-left text-sm">
           <thead>
             <tr className="bg-muted/60">
-              <th scope="col" className="w-20 px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Label</th>
-              <th scope="col" className="px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Structure</th>
+              <th scope="col" className="w-20 px-3 py-2 text-[11px] font-bold text-muted-foreground">Label</th>
+              <th scope="col" className="px-3 py-2 text-[11px] font-bold text-muted-foreground">Structure</th>
             </tr>
           </thead>
           <tbody>
@@ -393,7 +393,7 @@ function SlideCard({
               <AnswerRows rows={slide.rows} labelled={slide.labelled} />
               {corrections.length > 0 && (
                 <div className="mt-3 rounded-lg border border-primary/30 bg-primary/5 p-3">
-                  <p className="mb-1.5 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-primary">
+                  <p className="mb-1.5 inline-flex items-center gap-1.5 text-[11px] font-bold text-primary">
                     <BadgeCheck className="h-3.5 w-3.5" /> Verified reader corrections
                   </p>
                   <ul className="space-y-1 text-[13px] leading-relaxed text-foreground">
@@ -473,11 +473,11 @@ export function SlideDeckView({
     <div className="not-prose">
       {intro.length > 0 && null}
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-y border-border py-3">
-        <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="inline-flex items-center gap-2 text-sm text-muted-foreground">
           <Images className="h-3.5 w-3.5 text-primary" />
-          {site.showCounts ? `${deck.slides.length} plates · ` : ""}tap Reveal for the answer key
+          {site.showCounts ? `${deck.slides.length} plates, tap` : "Tap"} Reveal for the answer key
         </p>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {!locked && access.settings.downloadEnabled && (
             <>
               {onPreview && (
@@ -498,7 +498,7 @@ export function SlideDeckView({
               />
             </>
           )}
-          <div className="inline-flex overflow-hidden rounded-full border border-border">
+          <div className="hidden overflow-hidden rounded-full border border-border sm:inline-flex">
             <button
               type="button"
               onClick={() => setCols(1)}
@@ -543,7 +543,7 @@ export function SlideDeckView({
           <div className="absolute inset-0 bg-background/70 backdrop-blur-sm" onClick={() => setNavOpen(false)} />
           <nav className="relative h-full w-64 max-w-[80vw] overflow-y-auto border-r border-border bg-card p-4 shadow-2xl">
             <div className="mb-3 flex items-center justify-between">
-              <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Plates</p>
+              <p className="text-xs font-bold text-muted-foreground">Plates</p>
               <button type="button" onClick={() => setNavOpen(false)} aria-label="Close plate index" className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border text-muted-foreground">
                 <X className="h-4 w-4" />
               </button>
@@ -660,7 +660,7 @@ export function SlidePreviewModal({
         </button>
         <div className="clear-both px-5 py-8 font-serif sm:px-10 sm:py-12">
           <div className="mb-8 border-b-2 border-neutral-900 pb-5 text-center">
-            {university && <p className="text-sm font-bold uppercase tracking-[0.2em] text-neutral-800">{university}</p>}
+            {university && <p className="text-sm font-bold text-neutral-800">{university}</p>}
             <h1 className="mt-3 text-2xl font-bold leading-tight sm:text-3xl">{title}</h1>
             <p className="mt-3 text-[11px] italic text-neutral-500">Spot paper preview — questions only.</p>
           </div>

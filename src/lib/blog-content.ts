@@ -2,6 +2,7 @@ import { getCategoryDisplayName, type Article } from "@/lib/store";
 import { readableSummary, stripRichText } from "@/lib/seo";
 import { slugify } from "@/lib/deep-link";
 import { joinTableRows } from "@/lib/tableRows";
+import { isGenericLead, isQuestionPage, leadSentence } from "@/lib/noteClean";
 
 /**
  * Pure text/data helpers extracted from BlogPost.tsx: OCR/markdown cleanup,
@@ -43,11 +44,19 @@ export function shortenTitle(raw: string, max = 60): string {
   return `${t}${part}`;
 }
 
+/** The line under a note's title: its stored description when that says something, otherwise the first real sentence of the note. */
+export function articleLead(article: { meta_description?: string | null; content?: string | null; content_kind?: string | null }, max = 230): string {
+  const own = (article.meta_description || "").trim();
+  if (own.length >= 50 && !isGenericLead(own)) return decodeEntities(readableSummary(own, article.content, max));
+  if (isQuestionPage(article.content || "", article.content_kind || "")) return decodeEntities(readableSummary("", article.content, max));
+  return leadSentence(article.content || "", max) || decodeEntities(readableSummary("", article.content, max));
+}
+
 export function cleanMetaDescription(article: Article): string {
   const title = decodeEntities(stripRichText(article.title || "")).replace(/\s+/g, " ").trim();
   const cat = article.category ? article.category.replace(/^Year\s*\d+:\s*/i, "").trim() : "";
   // the stored description if it is clean prose, otherwise the first real sentences of the note (never "### SECTION A", page numbers or table rows)
-  let desc = decodeEntities(readableSummary(article.meta_description, article.content, 170)).replace(/\s*[-–—]{2,}\s*/g, " — ").trim();
+  let desc = articleLead(article, 170).replace(/\s*[-–—]{2,}\s*/g, " — ").trim();
   if (title && desc.toLowerCase().startsWith(title.toLowerCase())) {
     desc = desc.slice(title.length).replace(/^\s*[|:;,.–—-]+\s*/, "").trim();
   }
@@ -177,7 +186,7 @@ const OPTION_MARKER_STRICT = String.raw`(?:\([A-E]\)|[A-Ea-e][\.)])`;
 export function spaceOptionMarkers(text: string): string {
   let spaced = (text || "").replace(
     /([^\s])((?:\([A-E]\)|[A-E][.)])\s+)/g,
-    (m, before: string, marker: string) => (/[A-Za-z0-9)\].,;:'"]/.test(before) ? `${before} ${marker}` : m),
+    (m, before: string, marker: string, at: number, whole: string) => (/^[A-E]\)/.test(marker) && whole.lastIndexOf("(", at) > whole.lastIndexOf(")", at) ? m /* "(LoD)" closes a bracket, it is not choice D */ : /[A-Za-z0-9)\].,;:'"]/.test(before) ? `${before} ${marker}` : m),
   );
 
   // Some legacy imports use one lowercase run with no delimiter at all:
@@ -409,8 +418,9 @@ function isOcrNoiseLine(s: string): boolean {
   if (/^(?:answer|ans)\s*[:.\-–]/i.test(t)) return false;
   if (/\d/.test(t) && t.length <= 24) return false;
   // Lines that are mostly OCR garbage: very few real letters among symbols.
-  const letters = t.replace(/[^A-Za-z]/g, "").length;
-  if (t.length >= 6 && letters / t.length < 0.35) return true;
+  // Numbers count as content: judged on letters alone, doses, lab values and worked sums ("pH = 6.1 + log₁₀[…]") used to vanish from the page.
+  const dense = t.replace(/\s+/g, ""), real = dense.replace(/[^\p{L}\p{N}=±×÷≥≤<>→↑↓%°]/gu, "").length;
+  if (dense.length >= 6 && real / dense.length < 0.35) return true;
   return false;
 }
 
@@ -422,7 +432,10 @@ export function dropEmptySections(lines: string[]): string[] {
     if (/^#{1,6}\s/.test(t)) {
       let j = i + 1;
       let hasBody = false;
-      while (j < lines.length && !/^#{1,6}\s/.test(lines[j].trim())) {
+      const depth = t.match(/^#+/)![0].length;
+      while (j < lines.length) {
+        const sub = lines[j].trim().match(/^(#{1,6})\s/);
+        if (sub) { hasBody = sub[1].length >= depth || sub[1].length > 2; break; } // a heading followed by another of its rank or below still names a part of the note
         const b = lines[j].trim();
         if (b && !isOcrNoiseLine(b)) { hasBody = true; break; }
         j++;
@@ -729,7 +742,7 @@ export function preprocessContent(raw: string): string {
       // split "RBCs" / "NSAIDs" / "ATPase" into "RB Cs" / "NSAI Ds" / "AT Pase", and turned "2:1" into "2: 1".)
       .replace(/(\S)\*{4}(?=\S)/g, "$1** **")                                   // "**Label****Next**" -> two bold pieces
       .replace(/\*{4}/g, "**")
-      .replace(/([^\s*([“"':;,—–/-])\*\*(?=[A-Za-z0-9])/g, "$1** ")              // a closing ** glued to the next word: "**Label**Text"
+      .replace(/([^\s*([“"':;,—–/-])\*\*(?=[A-Za-z0-9])/g, (m, c, at, all) => (all.slice(at - 2, at) === "**" && /^[A-Z]$/.test(c) && /[a-z]/.test(all[at + 3] ?? "") ? m : `${c}** `))              // a closing ** glued to the next word: "**Label**Text"
       .replace(/([A-Za-z)\]][:;!?])(?=[A-Z][a-z])/g, "$1 ")                      // "Definition:Collection"
       .replace(/([a-z)])\.(?=[A-Z][a-z])/g, "$1. ")                              // "done.Next sentence"
       .replace(/([a-z]{3,})(?=[A-Z][a-z]{2,})/g, "$1 ")                          // "CollectionPatient"
@@ -775,13 +788,14 @@ export function preprocessContent(raw: string): string {
     if (/^-\s*$/.test(t)) continue;
     if (/^[-*_]{3,}$/.test(t)) { out.push(""); continue; }
     if (/^\d+$/.test(t)) continue;
-    if (/^-?\s*.+\s\d+\.$/.test(t) && !/^(?:Question|Q)\s*\d+/i.test(t) && !t.includes("→") && !t.startsWith("|")) continue;
+    if (/^-?\s*(?:page|slide|pg\.?)\s\d+\.$/i.test(t)) continue; // (this used to drop every line that ended in a number, such as "The normal pH is 7.")
 
     if (/^#{1,6}\s*/.test(t)) {
       const hashes = t.match(/^#{1,6}/)?.[0] || "##";
       const rawHeading = t.replace(/^#{1,6}\s*/, "");
       const { heading, extras } = splitMalformedHeading(rawHeading);
-      if (heading && META_HEADING.test(heading)) continue;
+      // "Key points" stays: without its name the first list of a note hangs in the air
+      if (heading && META_HEADING.test(heading) && !/^key points$/i.test(heading)) continue;
       if (heading) out.push(`${hashes.length === 1 ? "##" : hashes} ${heading}`);
       extras.forEach((extra) => out.push(extra));
       continue;
@@ -903,7 +917,7 @@ export function preprocessContent(raw: string): string {
       }
     }
 
-    out.push(t);
+    out.push(/^ {2,}[-*] /.test(rawLine) && t.startsWith("- ") ? `    ${t}` : t); // a point under a point keeps its place
   }
 
   return dropEmptySections(out).join("\n");

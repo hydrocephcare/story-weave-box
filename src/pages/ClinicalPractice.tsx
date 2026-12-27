@@ -1,6 +1,7 @@
+import ClinicalBand from "@/components/clinical/ClinicalBand";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowRight, Gauge, Layers, Workflow } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ALL_CASES } from "@/clinical";
 import { REASON_DRILLS } from "@/clinical/reasoning";
 import { recordDrill, useClinicalProgress } from "@/clinical/progress";
@@ -41,7 +42,7 @@ function ConsultantMode() {
       <div className="flex items-center justify-between text-xs font-bold text-muted-foreground"><span>Question {Math.min(i + 1, deck.length)} of {deck.length}</span><span>{score.length ? `Average ${avg}%` : ""}</span></div>
       {!fin ? (
         <div className="space-y-3" key={`${round}-${i}`}>
-          <div className="rounded-2xl border border-border bg-card p-4 text-sm leading-relaxed"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">The patient</p><p className="mt-1 text-foreground">{cur.c.vignette}</p></div>
+          <div className="rounded-2xl border border-border bg-card p-4 text-sm leading-relaxed"><p className="text-[10px] font-bold text-primary">The patient</p><p className="mt-1 text-foreground">{cur.c.vignette}</p></div>
           <McqCard q={cur.q} label="The consultant asks" onDone={(r, h) => { setScore((s) => [...s, r.earned]); setAnswered(true); recordDrill(cur.q.id, r.allRight && h < 2); logStudy(1); }} />
           {answered && <button type="button" onClick={() => { setAnswered(false); if (i + 1 >= deck.length) setFin(true); else setI(i + 1); }} className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-bold text-primary-foreground">{i + 1 >= deck.length ? "Finish" : "Next question"} <ArrowRight className="h-4 w-4" /></button>}
         </div>
@@ -72,7 +73,7 @@ function ReasonMode() {
 
   return (
     <div key={`${d.id}-${n}`} className="space-y-4">
-      <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-4"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Clinical finding</p><h2 className="font-serif text-xl font-bold text-foreground">{d.finding}</h2><p className="mt-1 text-sm text-muted-foreground">{d.context}</p></div>
+      <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-4"><p className="text-[10px] font-bold text-primary">Clinical finding</p><h2 className="font-serif text-xl font-bold text-foreground">{d.finding}</h2><p className="mt-1 text-sm text-muted-foreground">{d.context}</p></div>
       <ol className="flex gap-1.5 text-[11px] font-bold">{[...steps.map((s) => s.label), "Separate them"].map((l, i) => <li key={l} className={`rounded-full px-3 py-1 ${i === step ? "bg-primary text-primary-foreground" : i < step ? "bg-primary/15 text-primary" : "bg-muted text-muted-foreground"}`}>{i + 1}. {l}</li>)}</ol>
       {steps.slice(0, step + 1).map((s, i) => <McqCard key={s.q.id} q={s.q} label={s.label} onDone={() => { if (i === step) setTimeout(() => undefined, 0); recordDrill(s.q.id, true); logStudy(1); }} />)}
       {step < 3 && <button type="button" onClick={() => setStep((x) => x + 1)} className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-bold text-primary-foreground">{step < 2 ? "Next step" : "How do I separate them?"} <ArrowRight className="h-4 w-4" /></button>}
@@ -81,9 +82,9 @@ function ReasonMode() {
           <div className="rounded-2xl border border-border bg-card p-4 text-sm leading-relaxed">
             <h3 className="font-serif text-lg font-bold text-foreground">What separates them</h3>
             <div className="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-3">
-              <div><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Ask</p><ul className="mt-1 list-disc space-y-1 pl-4 text-xs">{d.ask.map((x) => <li key={x}>{x}</li>)}</ul></div>
-              <div><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Examine</p><ul className="mt-1 list-disc space-y-1 pl-4 text-xs">{d.exam.map((x) => <li key={x}>{x}</li>)}</ul></div>
-              <div><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Investigate</p><ul className="mt-1 list-disc space-y-1 pl-4 text-xs">{d.ix.map((x) => <li key={x}>{x}</li>)}</ul></div>
+              <div><p className="text-[10px] font-bold text-primary">Ask</p><ul className="mt-1 list-disc space-y-1 pl-4 text-xs">{d.ask.map((x) => <li key={x}>{x}</li>)}</ul></div>
+              <div><p className="text-[10px] font-bold text-primary">Examine</p><ul className="mt-1 list-disc space-y-1 pl-4 text-xs">{d.exam.map((x) => <li key={x}>{x}</li>)}</ul></div>
+              <div><p className="text-[10px] font-bold text-primary">Investigate</p><ul className="mt-1 list-disc space-y-1 pl-4 text-xs">{d.ix.map((x) => <li key={x}>{x}</li>)}</ul></div>
             </div>
             <p className="mt-3 rounded-lg bg-rose-500/10 px-3 py-2 text-xs"><b className="text-rose-700">What would kill this patient first?</b> {d.danger}</p>
           </div>
@@ -122,9 +123,9 @@ function CardsMode() {
     <div className="space-y-3">
       <p className="text-xs font-bold text-muted-foreground">Card {i + 1} of {deck.length}</p>
       <button type="button" onClick={() => setFlip(true)} disabled={flip} className="block w-full rounded-2xl border-2 border-primary/30 bg-card p-6 text-left sm:p-8">
-        <p className="text-[10px] font-bold uppercase tracking-wider text-primary">If you see THIS…</p>
+        <p className="text-[10px] font-bold text-primary">If you see THIS…</p>
         <p className="mt-2 font-serif text-xl font-bold leading-snug text-foreground sm:text-2xl">{cur.front}</p>
-        {flip ? <div className="mt-5 rounded-xl bg-primary/10 p-4"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">…think about</p><p className="mt-1 text-sm leading-relaxed text-foreground sm:text-base">{cur.back}</p><p className="mt-3 text-[11px] text-muted-foreground">From: {cur.from} · <Link to={`/search?q=${encodeURIComponent(cur.revise)}`} className="font-bold text-primary hover:underline">revise “{cur.revise}”</Link></p></div> : <p className="mt-5 text-xs font-semibold text-muted-foreground">Say your answer out loud first — then tap to reveal.</p>}
+        {flip ? <div className="mt-5 rounded-xl bg-primary/10 p-4"><p className="text-[10px] font-bold text-primary">…think about</p><p className="mt-1 text-sm leading-relaxed text-foreground sm:text-base">{cur.back}</p><p className="mt-3 text-[11px] text-muted-foreground">From: {cur.from} · <Link to={`/search?q=${encodeURIComponent(cur.revise)}`} className="font-bold text-primary hover:underline">revise “{cur.revise}”</Link></p></div> : <p className="mt-5 text-xs font-semibold text-muted-foreground">Say your answer out loud first — then tap to reveal.</p>}
       </button>
       {flip && (
         <div className="flex gap-2">
@@ -141,15 +142,10 @@ export default function ClinicalPractice() {
   const reason = pathname.endsWith("/reason");
   const cards = pathname.endsWith("/cards");
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-3xl px-4 py-7 sm:px-5 sm:py-10">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><Link to="/clinical" className="hover:underline">Clinical simulator</Link> › {cards ? "Recall cards" : reason ? "Reverse reasoning" : "Consultant interrogation"}</p>
-          <h1 className="mt-1 flex items-center gap-2 font-serif text-2xl font-bold text-foreground sm:text-3xl">{cards ? <Layers className="h-6 w-6 text-primary" /> : reason ? <Workflow className="h-6 w-6 text-primary" /> : <Gauge className="h-6 w-6 text-primary" />} {cards ? "If you see THIS → think THESE" : reason ? "From finding to diagnosis — backwards" : "Rapid-fire with the consultant"}</h1>
-          <p className="mt-2 text-sm text-muted-foreground">{cards ? "Pattern recognition cards from every case. Say the answer first, then reveal it." : reason ? "Start from a clinical finding and work out the mechanism, the system, the diseases, and the question, examination and test that separates them." : "Questions from every case, mixed together. Use hints, think out loud — what you get wrong comes back sooner."}</p>
-        </div>
-      </section>
-      <div className="mx-auto max-w-3xl space-y-4 px-4 py-6 sm:px-5">{cards ? <CardsMode /> : reason ? <ReasonMode /> : <ConsultantMode />}</div>
+    <div>
+      <ClinicalBand here={pathname.replace(/\/$/, "")} title={cards ? "Recall cards" : reason ? "From finding to diagnosis" : "Rapid-fire with the consultant"}
+        lead={cards ? "See the clue, say what it means, then turn the card." : reason ? "Start from one clinical finding and work out the mechanism, the diseases and the test that separates them." : "Questions from every case, mixed together. What you get wrong comes back sooner."} />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8"><div className="max-w-3xl space-y-4">{cards ? <CardsMode /> : reason ? <ReasonMode /> : <ConsultantMode />}</div></div>
     </div>
   );
 }

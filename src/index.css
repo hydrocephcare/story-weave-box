@@ -199,7 +199,7 @@
   /* Use :where() so specificity stays 0 — utility classes inside cards win,
      and anything inside .not-prose (related cards, asides) is fully excluded. */
   .article-reader :where(p):not(:where(.not-prose, .not-prose *)) {
-    @apply text-[1.0625rem] text-foreground/85 sm:text-[1.3125rem];
+    @apply text-[1.0625rem] text-foreground/85 sm:text-[1.1875rem];
     line-height: 1.75;
     max-width: 52rem;
     margin: 1rem 0;
@@ -222,7 +222,7 @@
     max-width: 52rem;
   }
   .article-reader :where(li):not(:where(.not-prose, .not-prose *)) {
-    @apply text-[1.0625rem] text-foreground/85 sm:text-[1.3125rem];
+    @apply text-[1.0625rem] text-foreground/85 sm:text-[1.1875rem];
     margin: 0.55rem 0;
     line-height: 1.7;
   }
@@ -323,7 +323,7 @@
   border: 0;
   border-bottom: 1px dotted hsl(var(--primary) / 0.55);
   border-radius: 0.2rem;
-  padding: 0.02rem 0.16rem;
+  padding: 0;
   color: hsl(var(--foreground));
   font-weight: inherit;
   text-decoration: none;
@@ -517,7 +517,8 @@ body.no-copy img {
   line-height: 1.55;
 }
 .note-body .note-table-fit table { min-width: 100%; }
-.note-body .note-table-wide table { min-width: 44rem; width: max-content; }
+.note-body .note-table-wide table { min-width: 44rem; width: 100%; }
+.note-body .note-table-wide td { min-width: 9.5rem; }
 .note-body .note-table th {
   position: sticky;
   top: 0;
@@ -653,8 +654,8 @@ html.a11y-calm *, html.a11y-calm *::before, html.a11y-calm *::after { animation:
 a.topic-link { text-decoration: none; border-bottom: 1.5px solid hsl(var(--primary) / 0.45); color: inherit; }
 a.topic-link:hover { background: hsl(var(--primary) / 0.1); border-bottom-color: hsl(var(--primary)); }
 /* a topic mentioned inside a note: a highlighter stripe that opens the topic's own page */
-a.topic-link { text-decoration: none; color: inherit; border-bottom: 0; background: linear-gradient(transparent 58%, hsl(var(--primary) / 0.22) 58%); border-radius: 2px; padding: 0 0.12em; transition: background 0.15s; }
-a.topic-link:hover, a.topic-link:focus-visible { background: linear-gradient(transparent 0%, hsl(var(--primary) / 0.22) 0%); }
+a.topic-link { text-decoration: none; color: inherit; border-bottom: 1.5px solid hsl(var(--primary) / 0.5); transition: background 0.15s; }
+a.topic-link:hover, a.topic-link:focus-visible { background: hsl(var(--primary) / 0.12); }
 
 .note-body .note-figure { margin: 1.4rem 0; overflow: hidden; border: 1px solid hsl(var(--border)); border-radius: 1rem; background: #fff; }
 .note-body .note-figure img { display: block; width: 100%; max-height: 26rem; object-fit: contain; background: #fff; }
@@ -773,14 +774,16 @@ body[data-scroll-locked] [data-floating-helper] { display: none !important; }
 /* ── Study-note reading comfort: larger, clearer typography ────────────────
    Applies to static Year 1–6 notes and note previews, without enlarging
    compact navigation, metadata, or past-paper question layouts. */
-.note-body:not(.paper-body) {
-  font-size: 1.125rem;
-  line-height: 1.82;
-}
+.note-body:not(.paper-body),
 .note-body:not(.paper-body) p,
-.note-body:not(.paper-body) li {
-  font-size: 1.125rem;
-  line-height: 1.82;
+.note-body:not(.paper-body) li,
+.article-reader p,
+.article-reader li,
+.topic-article .topic-prose,
+.topic-article .topic-prose p,
+.topic-article .topic-prose li {
+  font-size: 1.25rem;
+  line-height: 1.75;
 }
 .note-body:not(.paper-body) h1 { font-size: 2.25rem; }
 .note-body:not(.paper-body) h2 {
@@ -792,16 +795,38 @@ body[data-scroll-locked] [data-floating-helper] { display: none !important; }
   line-height: 1.35;
 }
 .note-body:not(.paper-body) h4 { font-size: 1.2rem; }
-.note-body:not(.paper-body) .note-table table { font-size: 1rem; line-height: 1.65; }
+.note-body:not(.paper-body) .note-table table { font-size: 1.125rem; line-height: 1.6; }
 .note-body:not(.paper-body) .note-table th,
 .note-body:not(.paper-body) .note-table td { padding: 0.85rem 1rem; }
 
 @media (max-width: 640px) {
-  .note-body:not(.paper-body) { font-size: 1.0625rem; line-height: 1.8; }
+  .note-body:not(.paper-body),
   .note-body:not(.paper-body) p,
-  .note-body:not(.paper-body) li { font-size: 1.0625rem; line-height: 1.8; }
+  .note-body:not(.paper-body) li,
+  .article-reader p,
+  .article-reader li,
+  .topic-article .topic-prose,
+  .topic-article .topic-prose p,
+  .topic-article .topic-prose li { font-size: 1.15rem; line-height: 1.7; }
   .note-body:not(.paper-body) h1 { font-size: 1.9rem; }
   .note-body:not(.paper-body) h2 { font-size: 1.6rem; }
   .note-body:not(.paper-body) h3 { font-size: 1.25rem; }
-  .note-body:not(.paper-body) .note-table table { font-size: 0.96rem; }
+  .note-body:not(.paper-body) .note-table table { font-size: 1.03rem; }
 }
+
+/* Health news articles on the stories site */
+.news-body { font-size: 1.15rem; line-height: 1.72; color: hsl(var(--foreground) / 0.92); }
+@media (min-width: 640px) { .news-body { font-size: 1.22rem; } }
+.news-body p + p, .news-body p + ul, .news-body p + ol, .news-body ul + p, .news-body ol + p { margin-top: 1.05rem; }
+.news-body h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.7rem; font-weight: 700; line-height: 1.25; margin: 2.5rem 0 0.8rem; scroll-margin-top: 6rem; color: hsl(var(--foreground)); }
+.news-body h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.35rem; font-weight: 700; margin: 1.8rem 0 0.6rem; }
+.news-body ul { list-style: disc; padding-left: 1.4rem; }
+.news-body ol { list-style: decimal; padding-left: 1.6rem; }
+.news-body li + li { margin-top: 0.5rem; }
+.news-body li::marker { color: hsl(var(--primary)); font-weight: 700; }
+.news-table { overflow-x: auto; margin: 1.4rem 0; }
+.news-table table { width: 100%; border-collapse: collapse; font-size: 1.0625rem; line-height: 1.5; }
+.news-table th { text-align: left; font-weight: 700; padding: 0.7rem 0.9rem; border-bottom: 2px solid hsl(var(--foreground)); vertical-align: bottom; }
+.news-table td { padding: 0.7rem 0.9rem; border-bottom: 1px solid hsl(var(--border)); vertical-align: top; }
+.news-table td:first-child { font-weight: 600; }
+.news-table th:first-child, .news-table td:first-child { padding-left: 0; }

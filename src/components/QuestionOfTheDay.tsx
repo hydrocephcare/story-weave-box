@@ -71,7 +71,7 @@ export default function QuestionOfTheDay({ className = "" }: { className?: strin
   const { q } = pick;
   return (
     <section className={className} aria-label="Question of the day">
-      <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Question of the day</p>
+      <p className="text-[11px] font-bold text-primary">Question of the day</p>
       <p className="mt-2 text-[17px] font-semibold leading-snug">{q.question}</p>
       <ul className="mt-3 space-y-1.5">
         {q.options.map((o, k) => {

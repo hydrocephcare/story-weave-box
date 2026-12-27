@@ -1,7 +1,7 @@
+import PageBand from "@/components/PageBand";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, Brain, Download, FileText, FolderOpen, KeyRound, Layers, RefreshCw, ShieldCheck } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowRight, BookOpen, Brain, Download, FileText, FolderOpen, KeyRound, Layers, RefreshCw } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 import { ANKI_FAQ } from "@/lib/ankiFaq";
 
@@ -41,91 +41,50 @@ export default function AnkiCardMaker() {
   }, []);
 
   return (
-    <div className="mx-auto max-w-5xl px-5 py-12 sm:py-16">
-      <section className="text-center">
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Free tool for medical students</p>
-        <h1 className="mt-3 font-serif text-4xl font-bold leading-tight text-foreground sm:text-5xl">
-          Turn your lectures into Anki cards
-        </h1>
-        <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-          Anki Card Maker reads your PDFs, slides and notes and builds proper study cards in your own Anki. It was built by a
-          medical student who was tired of making cards by hand.
-        </p>
-        <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-          <Button asChild size="lg">
-            <a href={INSTALLER_URL} rel="noopener">
-              <Download className="mr-2 h-5 w-5" /> Download for Windows
-            </a>
-          </Button>
-          <Button asChild size="lg" variant="outline">
-            <a href={REPO} target="_blank" rel="noopener noreferrer">
-              View source on GitHub
-            </a>
-          </Button>
-        </div>
-        <p className="mt-3 text-sm text-muted-foreground">
-          Windows 10 or 11. Needs the free Anki app. The installer is about 12 MB, and the app downloads when you run it.
-        </p>
-      </section>
-
-      <section className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {FEATURES.map(({ icon: Icon, title, text }) => (
-          <div key={title} className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <Icon className="h-5 w-5" />
-            </div>
-            <h2 className="mt-3 text-base font-bold text-foreground">{title}</h2>
-            <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{text}</p>
-          </div>
-        ))}
-      </section>
-
-      <section className="mt-14">
-        <h2 className="text-center font-serif text-3xl font-bold text-foreground">Set up in four steps</h2>
-        <ol className="mx-auto mt-6 max-w-2xl space-y-3">
-          {STEPS.map((s, i) => (
-            <li key={s.title} className="flex gap-4 rounded-2xl border border-border bg-card p-4">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
-                {i + 1}
-              </span>
-              <div>
-                <p className="font-bold text-foreground">{s.title}</p>
-                <p className="text-sm leading-relaxed text-muted-foreground">{s.text}</p>
-              </div>
-            </li>
+    <main className="pb-16">
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }, { label: "Anki Card Maker" }]}
+        title="Turn your lectures into Anki cards"
+        lead="Anki Card Maker reads your PDFs, slides and notes and builds proper study cards in your own Anki. It was built by a medical student who was tired of making cards by hand."
+        aside={<div className="flex flex-wrap gap-2">
+          <a href={INSTALLER_URL} rel="noopener" className="inline-flex items-center gap-2 rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 text-sm font-bold text-[hsl(var(--ink))] hover:opacity-90"><Download className="h-4 w-4" aria-hidden /> Download for Windows</a>
+          <a href={REPO} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/30 px-4 py-2.5 text-sm font-semibold hover:border-white hover:bg-white/10">Source code</a>
+        </div>}
+        links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-card-maker"
+      />
+      <div className="mx-auto max-w-6xl space-y-12 px-5 py-6 sm:py-8">
+      <section>
+        <p className="text-sm text-muted-foreground">Windows 10 or 11. Needs the free Anki app. The installer is about 12 MB, and the app downloads when you run it.</p>
+        <ul className="mt-5 grid border-t border-border sm:grid-cols-2 sm:gap-x-10 lg:grid-cols-3">
+          {FEATURES.map(({ icon: Icon, title, text }) => (
+            <li key={title} className="flex gap-3 border-b border-border py-4"><Icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden /><span><span className="block font-semibold">{title}</span><span className="mt-0.5 block text-sm leading-relaxed text-muted-foreground">{text}</span></span></li>
           ))}
-        </ol>
+        </ul>
       </section>
 
-      <section className="mx-auto mt-14 max-w-2xl rounded-2xl border border-border bg-muted/40 p-6">
-        <div className="flex items-start gap-3">
-          <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-          <div className="text-sm leading-relaxed text-muted-foreground">
-            <p className="font-bold text-foreground">Good to know</p>
-            <ul className="mt-2 list-disc space-y-1 pl-5">
-              <li>Your lecture text is sent to the AI provider whose key you choose, so it is processed under their terms.</li>
-              <li>Always check the cards. AI can make mistakes, especially with drug doses and clinical details.</li>
-              <li>The app is free and its source code is public on GitHub. It is made for study use and is not medical advice.</li>
-              <li>Windows may show a warning for a new, unsigned app. Choose More info, then Run anyway, if you downloaded it from this page.</li>
-            </ul>
-          </div>
+      <div className="grid gap-x-14 gap-y-12 lg:grid-cols-2">
+        <section>
+          <h2 className="font-serif text-2xl font-bold">Set up in four steps</h2>
+          <ol className="mt-3 border-t border-border">
+            {STEPS.map((s, i) => <li key={s.title} className="flex gap-3 border-b border-border py-3.5"><span className="w-5 shrink-0 font-serif text-xl font-bold leading-6 text-primary">{i + 1}</span><span><span className="block font-semibold">{s.title}</span><span className="block text-sm leading-relaxed text-muted-foreground">{s.text}</span></span></li>)}
+          </ol>
+        </section>
+        <section>
+          <h2 className="font-serif text-2xl font-bold">Good to know</h2>
+          <ul className="mt-3 border-t border-border">
+            {["Your lecture text is sent to the AI provider whose key you choose, so it is processed under their terms.", "Always check the cards. AI can make mistakes, especially with drug doses and clinical details.", "The app is free and its source code is public on GitHub. It is made for study use and is not medical advice.", "Windows may show a warning for a new, unsigned app. Choose More info, then Run anyway, if you downloaded it from this page."].map((x) => <li key={x} className="border-b border-border py-3.5 leading-relaxed">{x}</li>)}
+          </ul>
+        </section>
+      </div>
+
+      <section>
+        <h2 className="font-serif text-2xl font-bold">Questions students ask</h2>
+        <div className="mt-3 border-t border-border">
+          {ANKI_FAQ.map((f) => <details key={f.q} className="border-b border-border py-3.5"><summary className="cursor-pointer font-semibold">{f.q}</summary><p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">{f.a}</p></details>)}
         </div>
       </section>
 
-      <section className="mx-auto mt-14 max-w-2xl">
-        <h2 className="text-center font-serif text-3xl font-bold text-foreground">Questions students ask</h2>
-        <div className="mt-6 space-y-3">
-          {ANKI_FAQ.map((f) => (
-            <details key={f.q} className="rounded-2xl border border-border bg-card p-4">
-              <summary className="cursor-pointer font-bold text-foreground">{f.q}</summary>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
-            </details>
-          ))}
-        </div>
-        <p className="mt-4 text-center text-sm text-muted-foreground">New to Anki? Read <Link to="/anki-for-medical-students" className="font-semibold text-primary hover:underline">Anki for medical students</Link>.</p>
-      </section>
-
-      <section className="mt-14 text-center">
+      <section>
         <h2 className="font-serif text-2xl font-bold text-foreground">Prefer a zip?</h2>
         <p className="mt-2 text-muted-foreground">
           <a className="font-semibold text-primary underline-offset-4 hover:underline" href={ZIP_URL} rel="noopener">
@@ -140,6 +99,7 @@ export default function AnkiCardMaker() {
           </Link>
         </p>
       </section>
-    </div>
+      </div>
+    </main>
   );
 }

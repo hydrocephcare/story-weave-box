@@ -47,7 +47,7 @@ export default function NoteRow({ article, index }: { article: Article; index?: 
           {cleanTitle(article.title)}
         </h3>
         <div className="mt-1 flex flex-wrap items-center gap-x-2 text-[11.5px] text-muted-foreground">
-          <span className="rounded-full bg-primary/10 px-1.5 py-px text-[10px] font-bold uppercase tracking-wide text-primary">
+          <span className="rounded-full bg-primary/10 px-1.5 py-px text-[10px] font-bold text-primary">
             {kind}
           </span>
           <span className="truncate">{trail.slice(0, -1).join(" · ")}</span>

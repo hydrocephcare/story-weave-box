@@ -137,7 +137,7 @@ export default function PublishingSettingsPanel({ value, onChange, content }: Pr
 
   return (
     <div className="space-y-2">
-      <h3 className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground px-1">Publishing Settings</h3>
+      <h3 className="text-[10px] font-bold text-muted-foreground px-1">Publishing Settings</h3>
 
       <Panel icon={<Eye className="h-3.5 w-3.5" />} title="Visibility & Schedule" defaultOpen>
         <label className="text-[10px] font-medium text-muted-foreground block">Scheduled publish (optional)</label>

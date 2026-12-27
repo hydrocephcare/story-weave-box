@@ -3,6 +3,10 @@ import { useReadLog } from "@/lib/readLog";
 import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
 import ImedLinks from "@/components/ImedLinks";
 import NoteNavCards from "@/components/NoteNavCards";
+import ArticleRail, { railGrid } from "@/components/ArticleRail";
+import Contents from "@/components/Contents";
+import RelatedReading, { type Related } from "@/components/RelatedReading";
+import TopicPractice, { topicEssays, topicMcqs, useTopicOf } from "@/components/TopicPractice";
 import NoteComments from "@/components/NoteComments";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
 import { savePlace, scheduleReview } from "@/lib/noteProgress";
@@ -13,6 +17,7 @@ import { openAI } from "@/lib/aiEvents";
 import { topicForNote } from "@/data/imed";
 import { doneTopics, toggleTopic } from "@/lib/imedProgress";
 import { useAuth } from "@/hooks/useAuth";
+import PageBand from "@/components/PageBand";
 import StudyTools from "@/components/StudyTools";
 import SideAds from "@/components/SideAds";
 import PageSummary from "@/components/PageSummary";
@@ -159,9 +164,15 @@ function StaticNoteView() {
   const isStrokeSeizureSeries = note?.slug === "stroke-seizures-epilepsy" || note?.slug === "seizures-epilepsy-status-epilepticus";
   const seriesPrevious = note?.slug === "seizures-epilepsy-status-epilepticus" ? findStaticNote("stroke-seizures-epilepsy") : null;
   const seriesNext = note?.slug === "stroke-seizures-epilepsy" ? findStaticNote("seizures-epilepsy-status-epilepticus") : null;
+  const pageTopic = useTopicOf(note?.paper ? null : note?.title);
   const railOn = !note?.paper && Boolean(parsed && parsed.headings.length > 2);
   const siblings = useMemo(() => (note ? STATIC_NOTES.filter((n) => n.unit === note.unit && n.group === note.group && n.slug !== note.slug) : []), [note]);
   if (!note) return <Navigate to="/notes" replace />;
+  const reading: Related[] = [
+    ...(pageTopic?.src ?? []).filter((x) => x.m && x.u !== `/notes/${note.slug}`).slice(0, 4).map((x) => ({ to: x.u, title: x.t, detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
+    ...siblings.map((n) => ({ to: `/notes/${n.slug}`, title: n.title, detail: `Year ${n.year} · ${n.group ?? n.unit}`, kind: "article" as const })),
+  ];
+  const toc = (parsed?.headings ?? []).filter((h) => !examMode || isExamTitle(h.text)).map((h) => ({ id: h.id, t: h.text.replace(/^\d+\.\s*/, "") }));
 
   /** Remember this exact spot, so the "Back to this note" button and the browser Back button both return here. */
   const leave = (to: string) => {
@@ -205,8 +216,8 @@ function StaticNoteView() {
       </nav>
       <header className="relative isolate -mx-4 mt-3 overflow-hidden px-4 pb-5 pt-4 sm:mx-0 sm:rounded-3xl sm:px-6">
         
-        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Year {note.year} · {note.unit}</p>
-        {note.series && <div className="mt-2 flex flex-wrap items-center gap-2"><span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-primary">{note.series}</span>{note.week && <span className="inline-flex rounded-full border border-border bg-card px-3 py-1 text-[11px] font-bold text-foreground">{note.week}</span>}{(note.slug === "paediatrics-history-taking-and-examination" || note.slug === "paediatrics-growth-and-development") && <Link to={note.slug === "paediatrics-history-taking-and-examination" ? "/course-outlines/paediatrics#pd-t1-01" : "/course-outlines/paediatrics#pd-t1-02"} className="text-xs font-bold text-primary hover:underline">View course outline ↗</Link>}</div>}
+        <p className="text-[11px] font-bold text-primary">Year {note.year} · {note.unit}</p>
+        {note.series && <div className="mt-2 flex flex-wrap items-center gap-2"><span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-[11px] font-extrabold text-primary">{note.series}</span>{note.week && <span className="inline-flex rounded-full border border-border bg-card px-3 py-1 text-[11px] font-bold text-foreground">{note.week}</span>}{(note.slug === "paediatrics-history-taking-and-examination" || note.slug === "paediatrics-growth-and-development") && <Link to={note.slug === "paediatrics-history-taking-and-examination" ? "/course-outlines/paediatrics#pd-t1-01" : "/course-outlines/paediatrics#pd-t1-02"} className="text-xs font-bold text-primary hover:underline">View course outline ↗</Link>}</div>}
         <h1 className={`mt-1 font-serif font-bold leading-tight text-foreground ${isPaperLayout ? "text-3xl sm:text-4xl" : "text-4xl sm:text-5xl"}`}>{note.title}</h1>
         {!isPaperLayout && <p className="mt-2 text-sm font-semibold text-muted-foreground">{note.group ?? note.unit}{text ? ` · ${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read` : ""}{parsed && parsed.headings.length ? ` · ${parsed.headings.length} sections` : ""}</p>}
         <p className="mt-2 text-sm text-muted-foreground">Updated {new Date(note.updated).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}</p>
@@ -215,53 +226,24 @@ function StaticNoteView() {
       </header>
         </>
       ) : (
-        <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
-          
-          <div className="mx-auto max-w-6xl px-5 pb-10 pt-8 sm:pb-14 sm:pt-12">
-            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-xs font-semibold text-muted-foreground print:hidden">
-              <Link to="/" className="hover:text-primary">Home</Link> ›
-              <Link to={`/year/${note.year}`} className="hover:text-primary">Year {note.year}</Link> ›
-              <Link to={`/notes?year=${note.year}&unit=${encodeURIComponent(note.unit)}`} className="text-foreground hover:text-primary">{note.unit}</Link>
-            </nav>
-            <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Year {note.year} · {note.unit}{note.group ? ` · ${note.group}` : ""}</p>
-            <h1 className="mt-2 max-w-4xl font-serif text-4xl font-bold leading-[1.08] text-foreground sm:text-6xl">{note.title}</h1>
-            <p className="mt-3 text-sm font-semibold text-muted-foreground">{text ? `${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read` : "Loading"}{parsed && parsed.headings.length ? ` · ${parsed.headings.length} sections` : ""} · Updated {new Date(note.updated).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}</p>
-            <p className="mt-5 max-w-3xl text-xl leading-[1.65] text-foreground/85 sm:text-[1.35rem]">{note.description}</p>
-            {(contentMarks as { notes: Record<string, string> }).notes[note.slug] && <p data-testid="checked-badge" title={`Cross-checked by a second AI on ${new Date((contentMarks as { notes: Record<string, string> }).notes[note.slug]).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}. Not a doctor’s review.`} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-300"><BadgeCheck className="h-4 w-4" aria-hidden /> Cross-checked</p>}
-            {text && text.length > 400 && <StudyTools className="mt-6 max-w-3xl" title={note.title} path={`/notes/${note.slug}`} text={text} category={`Year ${note.year}: ${note.unit}`} />}
-            <button type="button" onClick={() => window.print()} className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-border bg-background/70 px-3.5 py-1.5 text-xs font-bold text-muted-foreground hover:border-primary/50 hover:text-primary print:hidden"><Printer className="h-3.5 w-3.5" aria-hidden /> Print or save as PDF</button>
-          </div>
-        </header>
+        <>
+          <PageBand
+            crumbs={[{ label: "Home", to: "/" }, { label: `Year ${note.year}`, to: `/year/${note.year}` }, { label: note.unit, to: `/notes?year=${note.year}&unit=${encodeURIComponent(note.unit)}` }]}
+            title={note.title} lead={note.description}
+            aside={<p className="text-sm text-white/65">{text ? `${Math.max(1, Math.round(text.split(/\s+/).length / 210))} min read. ` : ""}Updated {new Date(note.updated).toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric" })}{(contentMarks as { notes: Record<string, string> }).notes[note.slug] ? <span data-testid="checked-badge" title="Cross-checked by a second AI. Not a doctor’s review.">. Cross-checked</span> : null}</p>}
+          />
+          {text && text.length > 400 && <div className="mx-auto max-w-6xl px-5 pt-6 print:hidden"><StudyTools title={note.title} path={`/notes/${note.slug}`} text={text} category={`Year ${note.year}: ${note.unit}`} /></div>}
+        </>
       )}
 
-      <div className={isPaperLayout ? "" : "mx-auto max-w-6xl px-5 pt-10"}>
+      <div className={isPaperLayout ? "" : "mx-auto max-w-6xl px-5 pt-6"}>
 
-      <div className={railOn ? "lg:grid lg:grid-cols-[15rem_minmax(0,52rem)] lg:gap-8" : ""}>
-        {railOn && parsed && (
-          <aside className="hidden lg:block print:hidden" aria-label="On this page">
-            <nav className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto border-l border-border text-[15px]">
-              <p className="pl-4 text-xs font-bold uppercase tracking-wider text-muted-foreground">On this page</p>
-              <ul className="mt-3 space-y-0.5">
-                {parsed.headings.filter((h) => !examMode || isExamTitle(h.text)).map((h, i) => {
-                  const here = spy.active === h.id;
-                  const passed = parsed.headings.findIndex((x) => x.id === spy.active) > i;
-                  return (
-                    <li key={h.id}>
-                      <a href={`#${h.id}`} aria-current={here ? "location" : undefined} className={`-ml-px flex items-start gap-2 border-l-2 py-1.5 pl-4 pr-2 font-medium leading-snug transition-colors hover:border-primary hover:text-foreground ${here ? "border-primary font-bold text-primary" : passed ? "border-transparent text-foreground/60" : "border-transparent text-muted-foreground"}`}>
-                        <span className="flex-1">{h.text.replace(/^\d+\.\s*/, "")}</span>
-                        {passed && <Check className="mt-1 h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden />}
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </nav>
-          </aside>
-        )}
+      <div className={railOn ? railGrid : ""}>
+        {railOn && <ArticleRail items={toc} next={reading} here={note.title} />}
         <div className="w-full min-w-0">
         {railOn && parsed && (
           <div className="note-toolbar -mx-1 mb-5 overflow-hidden rounded-xl border border-border bg-background/95 shadow-sm backdrop-blur print:hidden">
-            <div className="no-scrollbar flex flex-nowrap items-center gap-1 overflow-x-auto whitespace-nowrap px-2 py-1.5 text-xs font-bold">
+            <div className="no-scrollbar flex flex-nowrap items-center gap-1 overflow-x-auto whitespace-nowrap px-2 py-1.5 text-sm font-bold">
               <button type="button" onClick={toggleFinished} aria-pressed={finished} className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition-colors ${finished ? "bg-emerald-600 text-white" : "hover:bg-muted"}`}><Check className="h-3.5 w-3.5" aria-hidden /> {finished ? "Finished" : "Finish"}</button>
               <button type="button" onClick={() => { toggleSaved(railUser?.id, note.slug); setSavedTick((n) => n + 1); }} aria-pressed={saved} className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition-colors ${saved ? "bg-primary/10 text-primary" : "hover:bg-muted"}`}><Bookmark className={`h-3.5 w-3.5 ${saved ? "fill-current" : ""}`} aria-hidden /> {saved ? "Saved" : "Save"}</button>
               <button type="button" onClick={() => openAI(`Quiz me on ${note.title}`)} className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 hover:bg-muted"><Sparkles className="h-3.5 w-3.5" aria-hidden /> Ask AI</button>
@@ -275,6 +257,7 @@ function StaticNoteView() {
             <div className="h-0.5 bg-muted" role="progressbar" aria-valuenow={spy.progress} aria-valuemin={0} aria-valuemax={100} aria-label="How far down this note you are"><div className="h-full bg-primary transition-[width] duration-200" style={{ width: `${finished ? 100 : spy.progress}%` }} /></div>
           </div>
         )}
+      {railOn && parsed && <Contents items={toc} className="mb-6" />}
       {quick && <QuickSummaryDialog summary={quick} />}
 
       {!isPaperLayout && <PageSummary id={`n:${note.slug}`} className="mt-5" />}
@@ -284,7 +267,7 @@ function StaticNoteView() {
 
       {note.paper && (
         <aside aria-label="Past paper" className="mt-4 rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm print:hidden">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Past paper · {note.paper.satLabel} · {note.paper.trimester ? TRIMESTER_LABEL[note.paper.trimester] : "Undated"}</p>
+          <p className="text-[11px] font-bold text-primary">Past paper · {note.paper.satLabel} · {note.paper.trimester ? TRIMESTER_LABEL[note.paper.trimester] : "Undated"}</p>
           {!note.paper.complete && note.paper.missing && <p className="mt-1.5 text-xs font-semibold text-amber-700 dark:text-amber-300">Not the whole paper: {note.paper.missing}</p>}
           <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-bold">
             <Link to={`/papers${note.paper.trimester ? `?trim=${note.paper.trimester}` : ""}`} className="text-primary hover:underline">All past papers{note.paper.trimester ? ` for trimester ${note.paper.trimester}` : ""}</Link>
@@ -308,14 +291,6 @@ function StaticNoteView() {
       {!parsed && !error && <p className="mt-6 text-sm text-muted-foreground">Loading the note…</p>}
       {parsed && linked && (
         <>
-          {parsed.headings.length > 2 && (
-            <nav aria-label="In this note" className="mt-6 py-2 print:hidden lg:hidden">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">In this note</p>
-              <ol className="no-scrollbar mt-2 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2">
-                {parsed.headings.map((h) => <li key={h.id}><a href={`#${h.id}`} className="text-foreground hover:text-primary">{h.text}</a></li>)}
-              </ol>
-            </nav>
-          )}
 
           {!isPaperLayout && <PharmacologyConnections ids={linked.ids} conditionIds={note.condition ? [note.condition] : []} leave={leave} className="mt-4" />}
 
@@ -330,6 +305,8 @@ function StaticNoteView() {
           {!isPaperLayout && <ImedLinks slug={note.slug} />}
           {!isPaperLayout && <NoteNavCards slug={note.slug} />}
           {!isPaperLayout && <MyNotesBox title={note.title} />}
+          {!isPaperLayout && <TopicPractice className="mt-14" name={pageTopic?.n ?? note.title} mcqs={topicMcqs(pageTopic)} essays={topicEssays(pageTopic)} />}
+          <RelatedReading className="mt-14" here={note.title} items={reading} />
           {!isPaperLayout && <NoteComments slug={note.slug} title={note.title} />}
 
           <div className="print:hidden"><ContentCredit /></div>
@@ -338,7 +315,7 @@ function StaticNoteView() {
 
           {isStrokeSeizureSeries && (
             <nav aria-label="Continue the stroke and seizures series" className="mt-10 rounded-2xl border border-primary/25 bg-primary/5 p-5 print:hidden">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Continue this neurology series</p>
+              <p className="text-[11px] font-bold text-primary">Continue this neurology series</p>
               <p className="mt-1 font-serif text-lg font-bold text-foreground">{seriesNext ? "Part 1 complete? Continue to Part 2" : "You are reading Part 2 of 2"}</p>
               <p className="mt-1 text-sm text-muted-foreground">{seriesNext ? "Next: Seizures, Epilepsy and Status Epilepticus — classification, assessment and emergency management." : "This is the final part. You can return to the stroke notes at any time."}</p>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -348,13 +325,6 @@ function StaticNoteView() {
             </nav>
           )}
 
-          {siblings.length > 0 && (
-            <nav aria-label="More notes" className="mt-10 rounded-xl border border-border bg-card p-4 print:hidden">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">More in {note.group ?? note.unit}</p>
-              <ul className="mt-2 grid gap-1.5 sm:grid-cols-2">{siblings.map((n) => <li key={n.slug}><Link to={`/notes/${n.slug}`} className="block rounded-lg px-2 py-1.5 text-sm font-semibold text-foreground hover:bg-muted hover:text-primary">{n.title}</Link></li>)}</ul>
-              <Link to="/notes" className="mt-2 inline-block text-xs font-bold text-primary hover:underline">All study notes →</Link>
-            </nav>
-          )}
         </>
       )}
         </div>

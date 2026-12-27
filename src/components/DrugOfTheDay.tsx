@@ -14,7 +14,7 @@ export default function DrugOfTheDay({ className = "" }: { className?: string })
   const short = (t: string, n: number) => (t.length > n ? `${t.slice(0, n).replace(/[\s,;:]+\S*$/, "")}…` : t);
   return (
     <section className={className} aria-label="Drug of the day">
-      <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><Pill className="h-3.5 w-3.5" aria-hidden /> Drug of the day</p>
+      <p className="flex items-center gap-1.5 text-[11px] font-bold text-primary"><Pill className="h-3.5 w-3.5" aria-hidden /> Drug of the day</p>
       <h2 className="mt-1 font-serif text-2xl font-bold">{d.name}</h2>
       <p className="text-sm font-semibold text-muted-foreground">{d.cls}</p>
       <p className="mt-2 text-[15px] leading-relaxed text-foreground/85"><b>Used for:</b> {short(d.why, 150)}</p>

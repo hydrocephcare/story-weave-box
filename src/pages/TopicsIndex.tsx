@@ -1,10 +1,13 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Search, Shuffle, X } from "lucide-react";
+import { Shuffle } from "lucide-react";
 import { recentTopics, slugFromName, topicPath, useTopicIndex, type TopicIndexItem } from "@/lib/topics";
 import { cn } from "@/lib/utils";
 
+import PageBand from "@/components/PageBand";
+import PictureThumb from "@/components/PictureThumb";
+import { usePictures } from "@/lib/pictures";
 import DidYouMean from "@/components/DidYouMean";
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const POPULAR = ["Hypertension", "Diabetes mellitus", "Pneumonia", "Heart failure", "Tuberculosis", "Malaria", "Asthma", "Anaemia"];
@@ -42,7 +45,7 @@ export default function TopicsIndex() {
 
   const needle = q.trim().toLowerCase();
   const list = useMemo(() => {
-    const base = (items ?? []).filter((t) => (!subject || t.c === subject) && (!needle || t.n.toLowerCase().includes(needle) || t.a.some((a) => a.toLowerCase() === needle)));
+    const base = (items ?? []).filter((t) => (needle || (t.w ?? 999) >= 60) && (!subject || t.c === subject) && (!needle || t.n.toLowerCase().includes(needle) || t.a.some((a) => a.toLowerCase() === needle)));
     return needle
       ? base.sort((a, b) => Number(b.n.toLowerCase().startsWith(needle)) - Number(a.n.toLowerCase().startsWith(needle)) || b.d - a.d)
       : base.sort((a, b) => a.n.localeCompare(b.n));
@@ -87,6 +90,10 @@ export default function TopicsIndex() {
       .map((x) => x.topic);
   }, [items, needle]);
 
+  const pictures = usePictures("topic");
+  const [picked, setLetter] = useState("A");
+  const letter = have.has(picked) ? picked : groups[0]?.[0] ?? "A";
+
   return (
     <main className="pb-20">
       <Helmet>
@@ -95,61 +102,50 @@ export default function TopicsIndex() {
         <link rel="canonical" href="https://www.ompathstudy.com/topics" />
       </Helmet>
 
-      <header className="relative isolate overflow-hidden">
-        
-        <div className="mx-auto max-w-5xl px-5 pb-10 pt-10 sm:pt-14">
-          <h1 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-6xl">Medical topics A to Z</h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-foreground/75 sm:text-xl">Look up a disease, a bone, a hormone or a process. Every page explains it first, then shows the notes, pictures and practice questions we have on it.</p>
+      <PageBand
+        title="Medical topics A to Z"
+        lead="Look up a disease, a bone, a hormone or a process. Every page explains it first, then shows the notes, pictures and questions we have on it."
+        search={{ value: q, onChange: (v) => set("q", v), placeholder: "Search a topic, for example nephrotic syndrome" }}
+      />
 
-          <label className="relative mt-8 block max-w-2xl">
-            <span className="sr-only">Search topics</span>
-            <Search className="pointer-events-none absolute left-5 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
-            <input value={q} onChange={(e) => set("q", e.target.value)} placeholder="Search a topic, e.g. nephrotic syndrome" className="h-14 w-full rounded-full border border-border bg-background pl-13 pr-12 text-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-primary/40" style={{ paddingLeft: "3.25rem" }} />
-            {q && <button type="button" onClick={() => set("q", "")} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full p-1.5 text-muted-foreground hover:bg-muted"><X className="h-4 w-4" /></button>}
-          </label>
-
-          {needle.length >= 3 && suggestions.length > 0 && (
-            <div className="mt-2 max-w-2xl overflow-hidden rounded-2xl border border-border bg-background shadow-lg" role="listbox" aria-label="Suggested topics">
-              <p className="px-4 pb-1 pt-3 text-xs font-semibold uppercase tracking-wide text-muted-foreground">Suggested topics</p>
-              {suggestions.map((t) => (
-                <Link key={t.s} role="option" aria-selected="false" to={topicPath(t.s)} onClick={() => set("q", t.n)} className="flex items-center justify-between gap-3 px-4 py-3 text-left hover:bg-muted/70 focus:bg-muted/70 focus:outline-none">
-                  <span className="min-w-0">
-                    <span className="block font-semibold text-foreground">{t.n}</span>
-                    {t.a.length > 0 && <span className="block truncate text-xs text-muted-foreground">{t.a.slice(0, 3).join(", ")}</span>}
-                  </span>
-                  <span className="shrink-0 text-xs text-muted-foreground">{t.c}</span>
-                </Link>
-              ))}
-            </div>
-          )}
-
-          {!q && popular.length > 0 && (
-            <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-sm">
-              <span className="font-semibold text-muted-foreground">Popular:</span>
-              {popular.map((t) => <Link key={t.s} to={topicPath(t.s)} className="rounded-full border border-border bg-background px-3.5 py-1.5 font-semibold hover:border-primary/60 hover:text-primary">{t.n}</Link>)}
-              <button type="button" onClick={surprise} className="ml-1 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-semibold text-primary hover:bg-primary/10"><Shuffle className="h-3.5 w-3.5" aria-hidden /> Surprise me</button>
-            </p>
-          )}
-        </div>
-      </header>
-
-      <div className="mx-auto max-w-5xl px-5">
-        {!q && recent.length > 0 && (
-          <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-2 text-sm"><span className="font-semibold text-muted-foreground">You looked at:</span>{recent.slice(0, 6).map((r) => <Link key={r.s} to={topicPath(r.s)} className="font-semibold text-primary hover:underline">{r.n}</Link>)}</p>
+      <div className="mx-auto max-w-6xl px-5">
+        {needle.length >= 3 && suggestions.length > 0 && !list.length && (
+          <ul className="mt-6 border-t border-border" aria-label="Suggested topics">
+            {suggestions.map((t) => <li key={t.s} className="border-b border-border"><Link to={topicPath(t.s)} className="flex items-baseline justify-between gap-3 py-3 font-semibold hover:text-primary">{t.n}<span className="shrink-0 text-xs font-normal text-muted-foreground">{t.c}</span></Link></li>)}
+          </ul>
         )}
 
-        <div className="mt-8 flex gap-2 overflow-x-auto pb-1" role="group" aria-label="Subject">
+        {!needle && !subject && popular.length > 0 && (
+          <section className="pt-8" aria-label="Most read topics">
+            <div className="flex items-baseline justify-between gap-4">
+              <h2 className="font-serif text-2xl font-bold">Most read</h2>
+              <button type="button" onClick={surprise} className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"><Shuffle className="h-4 w-4" aria-hidden /> Surprise me</button>
+            </div>
+            <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
+              {popular.map((t) => (
+                <li key={t.s}><Link to={topicPath(t.s)} className="group block">
+                  <PictureThumb picture={pictures?.(t.s) ?? null} title={`${t.n} ${t.c}`} size={500} className="aspect-[4/3] w-full rounded-xl" />
+                  <span className="mt-2 block font-semibold leading-snug group-hover:text-primary">{t.n}</span>
+                  <span className="block text-xs text-muted-foreground">{t.c}</span>
+                </Link></li>
+              ))}
+            </ul>
+            {recent.length > 0 && <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm"><span className="text-muted-foreground">You looked at</span>{recent.slice(0, 6).map((r) => <Link key={r.s} to={topicPath(r.s)} className="font-semibold text-primary hover:underline">{r.n}</Link>)}</p>}
+          </section>
+        )}
+
+        <div className="mt-10 flex gap-5 overflow-x-auto border-b-2 border-foreground/80 [scrollbar-width:none]" role="group" aria-label="Subject">
           {[["", "All subjects"] as const, ...subjects.map(([s]) => [s, s] as const)].map(([val, label]) => (
             <button key={val || "all"} type="button" aria-pressed={subject === val} onClick={() => set("subject", subject === val ? "" : val)}
-              className={cn("shrink-0 rounded-full px-4 py-2 text-sm font-semibold transition", subject === val ? "bg-foreground text-background" : "bg-muted text-foreground/75 hover:bg-muted/70 hover:text-foreground")}>{label}</button>
+              className={cn("-mb-px shrink-0 border-b-[3px] pb-2.5 text-sm font-semibold", subject === val ? "border-primary text-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>{label}</button>
           ))}
         </div>
 
         {!needle && (
-          <nav aria-label="Jump to letter" className="mt-6 flex flex-wrap gap-1 border-y border-border py-3">
+          <nav aria-label="Letter" className="sticky top-14 z-10 flex gap-0.5 overflow-x-auto bg-background py-3 [scrollbar-width:none] lg:justify-between">
             {LETTERS.map((l) => have.has(l)
-              ? <a key={l} href={`#letter-${l}`} className="flex h-9 w-9 items-center justify-center rounded-lg text-base font-bold text-primary hover:bg-primary/10">{l}</a>
-              : <span key={l} className="flex h-9 w-9 items-center justify-center text-base font-semibold text-muted-foreground/40" aria-hidden>{l}</span>)}
+              ? <button key={l} type="button" aria-pressed={letter === l} onClick={() => { setLetter(l); document.getElementById("letters")?.scrollIntoView({ block: "start" }); }} className={cn("flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-base font-bold", letter === l ? "bg-[hsl(var(--ink))] text-white" : "text-primary hover:bg-primary/10")}>{l}</button>
+              : <span key={l} className="flex h-9 w-9 shrink-0 items-center justify-center text-base text-muted-foreground/40" aria-hidden>{l}</span>)}
           </nav>
         )}
 
@@ -178,21 +174,24 @@ export default function TopicsIndex() {
           </ul>
         )}
 
-        {!needle && groups.map(([letter, ts]) => (
-          <section key={letter} id={`letter-${letter}`} className="mt-12 scroll-mt-24">
-            <h2 className="flex items-center gap-4 font-serif text-4xl font-bold text-primary"><span>{letter}</span><span className="h-px flex-1 bg-border" aria-hidden /></h2>
-            <ul className="mt-4 columns-1 gap-x-10 sm:columns-2 lg:columns-3">
-              {ts.map((t) => (
-                <li key={t.s} className="break-inside-avoid">
-                  <Link to={topicPath(t.s)} className="group block py-1.5 text-[17px] leading-snug text-foreground/90 hover:text-primary">
-                    <span className="font-medium underline-offset-4 group-hover:underline">{t.n}</span>
-                    {!subject && <span className="ml-2 text-xs text-muted-foreground">{t.c}</span>}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
+        {/* every letter stays in the page for search engines; only the chosen one is open, so the page is short */}
+        <div id="letters" className="scroll-mt-28">
+          {!needle && groups.map(([l, ts]) => (
+            <section key={l} hidden={l !== letter} className="pt-3">
+              <h2 className="font-serif text-3xl font-bold">{l} <span className="font-sans text-sm font-normal text-muted-foreground">{ts.length} topics</span></h2>
+              <ul className="mt-3 columns-1 gap-x-12 border-t border-border sm:columns-2 lg:columns-3">
+                {ts.map((t) => (
+                  <li key={t.s} className="break-inside-avoid border-b border-border">
+                    <Link to={topicPath(t.s)} className="group block py-2.5 leading-snug">
+                      <span className="block font-semibold group-hover:text-primary">{t.n}</span>
+                      {!subject && <span className="block text-xs text-muted-foreground">{t.c}</span>}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
       </div>
     </main>
   );

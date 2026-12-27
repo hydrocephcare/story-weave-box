@@ -87,6 +87,7 @@ export interface UnitResource {
 }
 
 const cache = new Map<string, { at: number; value: unknown }>();
+const pending = new Map<string, Promise<unknown>>();
 // A failed load must not be remembered: callers get an empty list this time and
 // the next call asks the database again.
 class LoadFailed extends Error {}
@@ -95,9 +96,12 @@ const TTL = 5 * 60 * 1000;
 async function cached<T>(key: string, fn: () => Promise<T>): Promise<T> {
   const hit = cache.get(key);
   if (hit && Date.now() - hit.at < TTL) return hit.value as T;
-  const value = await fn();
-  cache.set(key, { at: Date.now(), value });
-  return value;
+  // callers that ask at the same moment share one request
+  const going = pending.get(key);
+  if (going) return going as Promise<T>;
+  const load = fn().then((value) => { cache.set(key, { at: Date.now(), value }); return value; }).finally(() => pending.delete(key));
+  pending.set(key, load);
+  return load;
 }
 
 const emptyIfFailed = <T>(load: Promise<T[]>): Promise<T[]> =>
@@ -108,6 +112,7 @@ const emptyIfFailed = <T>(load: Promise<T[]>): Promise<T[]> =>
 
 export function clearAcademicCache() {
   cache.clear();
+  pending.clear();
   allUnits = null;
 }
 
@@ -167,7 +172,8 @@ function getAllUnits(): Promise<Unit[]> {
       .order("display_order")
       .order("name");
     if (error) throw new LoadFailed();
-    return (data as Unit[]) || [];
+    // "Reference" is a shelf for loose files, not something a student is taught
+    return ((data as Unit[]) || []).filter((u) => !/^reference$/i.test(u.name.trim()));
   })();
   const entry = { at: Date.now(), load };
   allUnits = entry;

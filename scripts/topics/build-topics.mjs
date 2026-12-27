@@ -7,7 +7,9 @@
 //   2. It counts where each topic is mentioned across notes, MCQ sets and essays, and keeps the ones the site really covers.
 //   3. For each topic it collects: the notes about it, the sentences that define it, images, practice questions with answers, related topics.
 //   4. It writes public/topics/<slug>.json (one per topic), public/topics/index.json and public/topics/aliases.json.
+import { tidyTopics } from "./tidy-topics.mjs";
 import { cleanExplanation, soundQuestion, stemKey } from "../../src/lib/mcqQuality.js";
+import { isJunkTopic, topicWords } from "../../src/lib/topicMeta.js";
 import fs from "fs";
 import path from "path";
 import { loadCorpus, loadPublishedTopicPages } from "./corpus.mjs";
@@ -274,7 +276,7 @@ docs.forEach((d, idx) => {
       if (!q.question || !q.model_answer) continue;
       const found = new Set();
       gramsOf(tokens(q.question), (g) => { const t = topicByKey.get(g); if (t) found.add(t.slug); });
-      for (const slug of found) { const list = essays.get(slug); if (list.length < 10) list.push({ q: q.question.slice(0, 300), m: String(q.model_answer).slice(0, 700), marks: q.marks || null, d: idx }); }
+      for (const slug of found) { const list = essays.get(slug); if (list.length < 10) list.push({ q: q.question.slice(0, 300), m: String(q.model_answer).slice(0, 12000), marks: q.marks || null, d: idx }); }
     }
   }
 });
@@ -321,17 +323,18 @@ const index = [];
 const aliasMap = {};
 const SCORE_NOTE = (e) => (e.inTitle ? 100 : 0) + e.n;
 topics.forEach((t, i) => {
+  if (isJunkTopic(t.name)) return; // "PAT 14 with ans", "Types of": file names and cut-off phrases are not topics
   const dlist = [...t.m.entries()].map(([idx, e]) => ({ idx, e, d: docs[idx] })).sort((a, b) => SCORE_NOTE(b.e) - SCORE_NOTE(a.e) || KIND_RANK[a.d.kind] - KIND_RANK[b.d.kind]);
   const relevant = (x) => x.e.inTitle || x.e.n >= 3;
   const sources = dlist.filter((x) => (x.d.kind === "note" || x.d.kind === "article") && relevant(x)).slice(0, 10).map((x) => ({ t: x.d.title.replace(/\s+—\s+Past Paper.*$/i, ""), u: x.d.url, k: x.d.kind, y: x.d.year, n: x.d.unit, m: x.e.inTitle ? 1 : 0 }));
   const sets = dlist.filter((x) => (x.d.kind === "mcq" || x.d.kind === "essay") && (x.e.inTitle || x.e.n >= 2)).slice(0, 6).map((x) => ({ t: x.d.title, u: x.d.url, k: x.d.kind, y: x.d.year, n: x.d.unit }));
   const snip = snippets.get(t.slug).sort((a, b) => b.def - a.def || a.rank - b.rank).filter((s, ix, arr) => arr.findIndex((o) => o.t === s.t) === ix).slice(0, 8).map((s) => ({ t: s.t, u: docs[s.d].url, s: docs[s.d].title.slice(0, 80) }));
-  const qs = questions.get(t.slug).sort((a, b) => b.h - a.h).slice(0, 8).map((q) => ({ q: q.q, o: q.o, a: q.a, e: q.e, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
-  const es = essays.get(t.slug).slice(0, 4).map((q) => ({ q: q.q, m: q.m, k: q.marks, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
+  const qs = questions.get(t.slug).sort((a, b) => b.h - a.h).slice(0, 24).map((q) => ({ q: q.q, o: q.o, a: q.a, e: q.e, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
+  const es = essays.get(t.slug).slice(0, 10).map((q) => ({ q: q.q, m: q.m, k: q.marks, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
   const imgs = images.get(t.slug).slice(0, 8).map((im) => ({ u: im.u, a: im.a, p: docs[im.d].url, s: docs[im.d].title.slice(0, 80) }));
   const years = [...new Set(dlist.map((x) => x.d.year).filter(Boolean))].sort();
   const domain = seedDomain.get(t.k) || voteDomain(dlist.slice(0, 40).map((x) => ({ text: `${x.d.unit}`, w: 1 + (x.e.inTitle ? 2 : 0) })), t.k);
-  const rel = related(i).map((r) => ({ s: r.slug, n: r.name }));
+  const rel = related(i).filter((r) => !isJunkTopic(r.name)).map((r) => ({ s: r.slug, n: r.name }));
   const cond = conditions.find((c) => key(c.name.replace(/\([^)]*\)/g, "")) === t.k || key(c.name).startsWith(t.k + " ") || t.k.startsWith(key(c.name) + " "));
   const aiFile = path.join(aiDir, `${t.slug}.json`);
   const fromDb = publishedPages.get(t.slug);
@@ -349,30 +352,37 @@ topics.forEach((t, i) => {
     ai: ai ? { ...ai, reviewed: Boolean(ai.reviewed) } : null,
   };
   fs.writeFileSync(path.join(OUT, `${t.slug}.json`), JSON.stringify(body));
-  index.push({ s: t.slug, n: t.name, c: domain, y: years, d: t.nd, q: qs.length + es.length, i: imgs.length, a: acr, ai: readyAi(ai) ? 1 : 0 });
+  index.push({ s: t.slug, n: t.name, c: domain, y: years, d: t.nd, q: qs.length + es.length, i: imgs.length, a: acr, ai: readyAi(ai) ? 1 : 0, w: topicWords(body) });
   for (const a of acr) aliasMap[a.toLowerCase()] = t.slug;
   aliasMap[slugify(t.name)] = t.slug;
 });
 // pages written on the site for names that have no notes behind them yet: they still get a static page, a sitemap entry and an A-Z entry
 const have = new Set(topics.map((t) => t.slug));
 for (const [slug, r] of publishedPages) {
-  if (have.has(slug) || !r.content) continue;
+  if (have.has(slug) || !r.content || isJunkTopic(r.name)) continue;
   const ai = { ...publicRevision(r.content), reviewed: Boolean(r.reviewed) };
   const aka = Array.isArray(ai.aka) ? ai.aka.slice(0, 4) : [];
   const body = { s: slug, n: r.name, c: r.category && r.category.length > 2 ? r.category : "Medicine", y: [], a: aka, docs: 0, lead: null, sec: [], src: [], sets: [], snip: [], imgs: [], qs: [], es: [], rel: [], rx: null, ai };
   fs.writeFileSync(path.join(OUT, `${slug}.json`), JSON.stringify(body));
-  index.push({ s: slug, n: r.name, c: body.c, y: [], d: 0, q: 0, i: 0, a: aka, ai: readyAi(ai) ? 1 : 0 });
+  index.push({ s: slug, n: r.name, c: body.c, y: [], d: 0, q: 0, i: 0, a: aka, ai: readyAi(ai) ? 1 : 0, w: topicWords(body) });
   aliasMap[slugify(r.name)] = slug;
   for (const a of aka) aliasMap[String(a).toLowerCase()] = slug;
 }
 const now = new Set(index.map((t) => t.s));
+// A page carried over from an earlier build must not keep links to notes that have since been taken down.
+const liveUrls = new Set(docs.map((d) => d.url));
+const stillLive = (list) => (Array.isArray(list) ? list.filter((x) => !x?.u || !/^\/(blog|mcqs|essays|notes)\//.test(x.u) || liveUrls.has(x.u)) : list);
 let carried = 0;
 for (const old of previous.index) {
-  if (now.has(old.s) || !previous.files.has(`${old.s}.json`)) continue;
+  if (now.has(old.s) || !previous.files.has(`${old.s}.json`) || isJunkTopic(old.n)) continue;
   const oldBody = JSON.parse(previous.files.get(`${old.s}.json`));
   if (oldBody.ai) oldBody.ai = publicRevision(oldBody.ai);
+  for (const part of ["src", "sets", "snip", "sec", "qs", "es"]) oldBody[part] = stillLive(oldBody[part]);
+  if (oldBody.lead?.u && !stillLive([oldBody.lead]).length) oldBody.lead = null;
+  if (Array.isArray(oldBody.imgs)) oldBody.imgs = oldBody.imgs.filter((x) => !x?.p || !/^\/(blog|mcqs|essays|notes)\//.test(x.p) || liveUrls.has(x.p));
+  if (Array.isArray(oldBody.rel)) oldBody.rel = oldBody.rel.filter((x) => !isJunkTopic(x.n));
   fs.writeFileSync(path.join(OUT, `${old.s}.json`), JSON.stringify(oldBody));
-  index.push(old); aliasMap[slugify(old.n)] ??= old.s; for (const a of old.a || []) aliasMap[String(a).toLowerCase()] ??= old.s; carried++;
+  index.push({ ...old, w: topicWords(oldBody) }); aliasMap[slugify(old.n)] ??= old.s; for (const a of old.a || []) aliasMap[String(a).toLowerCase()] ??= old.s; carried++;
 }
 if (carried) console.log(`carried over ${carried} existing topic pages the library no longer backs, so no address disappears`);
 // Common misspelling: "rheumatoid heart disease" is not the disease entity; route it to the existing rheumatic heart disease page.
@@ -380,4 +390,5 @@ aliasMap["rheumatoid-heart-disease"] = "rheumatic-heart-disease";
 index.sort((a, b) => b.d - a.d);
 fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify(index));
 fs.writeFileSync(path.join(OUT, "aliases.json"), JSON.stringify(aliasMap));
+console.log("tidied:", tidyTopics(OUT));
 console.log(`wrote ${topics.length} topic pages to ${OUT}/ (${(fs.readdirSync(OUT).reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0) / 1e6).toFixed(1)} MB)`);

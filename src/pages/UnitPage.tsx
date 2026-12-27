@@ -1,9 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import {
-  BookOpen, Check, ClipboardList, FileText, GraduationCap, Info, ListChecks, Loader2, Target, Trophy,
-} from "lucide-react";
+import { Check } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import PictureRow, { MoreButton, rowGrid } from "@/components/PictureRow";
+import { photoFor } from "@/components/UnitTile";
+import { usePictures } from "@/lib/pictures";
+import { shortTitle } from "@/lib/examMeta";
 import {
   classifyContentType, getSemestersForYear, getTopicsForUnit, getUnitBySlug, getUnitResources, resourcePath,
   type SyllabusTopic, type Unit, type UnitResource,
@@ -11,39 +14,25 @@ import {
 import { getTopicProgress, setTopicProgress, type TopicProgress } from "@/lib/study";
 import { useAuth } from "@/hooks/useAuth";
 import { SITE_URL } from "@/lib/seo";
-import { useTopicThumbnailInfo } from "@/lib/topicThumbnail";
-import { Button } from "@/components/ui/button";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Skeleton } from "@/components/ui/skeleton";
 import { toast } from "@/hooks/use-toast";
 import { getCourseOutlineForUnit } from "@/data/courseOutlines";
 import Year4CurriculumNotes from "@/components/Year4CurriculumNotes";
 import ContinueReading from "@/components/ContinueReading";
 
-const TABS = ["Overview", "Syllabus", "Notes", "Questions", "CATs", "Past Papers", "Flashcards", "Exams"] as const;
+const H2 = "font-serif text-2xl font-bold";
+const newest = (list: UnitResource[]) => [...list].sort((a, b) => +new Date(b.updated_at || b.created_at) - +new Date(a.updated_at || a.created_at));
 
-function ResourceRow({ r }: { r: UnitResource }) {
-  const type = classifyContentType(r);
-  const Icon = r.kind === "mcq" ? ListChecks : r.kind === "flashcard" ? GraduationCap : r.kind === "paper" ? ClipboardList : FileText;
-  return (
-    <Link to={resourcePath(r)} className="group flex items-center gap-3 rounded-xl border border-border bg-card p-2.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
-      <span className="flex h-[48px] w-[48px] shrink-0 items-center justify-center rounded-lg border border-border bg-muted/40 text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>
-      <span className="min-w-0 flex-1">
-        <span className="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{r.title}</span>
-        <span className="mt-1 block text-[11px] text-muted-foreground">
-          {type}{r.exam_year ? " · " + r.exam_year : ""} · published {new Date(r.created_at).toLocaleDateString()}
-        </span>
-      </span>
-      <span className="shrink-0 text-xs font-bold text-primary">Open →</span>
-    </Link>
-  );
-}
-function EmptyState({ label }: { label: string }) {
-  return (
-    <p className="rounded-lg border border-dashed border-border px-4 py-6 text-center text-sm text-muted-foreground">
-      {label}
-    </p>
-  );
+/** A list of the unit's material, newest first, each with its own picture. */
+function Rows({ list, first = 24 }: { list: UnitResource[]; first?: number }) {
+  const [n, setN] = useState(first);
+  const article = usePictures("article"), mcq = usePictures("mcq"), flashcard = usePictures("flashcard"), essay = usePictures("essay");
+  const picture = (r: UnitResource) => (r.kind === "mcq" ? mcq : r.kind === "flashcard" ? flashcard : r.kind === "paper" ? essay?.(r.id) ? essay : mcq : article)?.(r.id) ?? null;
+  return <>
+    <ul className={`mt-1 ${rowGrid}`}>
+      {newest(list).slice(0, n).map((r) => <li key={`${r.kind}-${r.id}`} className="min-w-0"><PictureRow to={resourcePath(r)} title={shortTitle(r.title, "")} picture={picture(r)} detail={[classifyContentType(r), /^(?:19|20)\d\d/.test(String(r.exam_year)) ? r.exam_year : "", new Date(r.updated_at || r.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })].filter(Boolean).join(" · ")} /></li>)}
+    </ul>
+    {first > 6 && <MoreButton left={list.length - n} onClick={() => setN((v) => v + 40)} />}
+  </>;
 }
 
 export default function UnitPage() {
@@ -53,7 +42,6 @@ export default function UnitPage() {
   const [tab, setTab] = useState<string>("Overview");
   const [unit, setUnit] = useState<Unit | null>(null);
   const [semesterLabel, setSemesterLabel] = useState<string | null>(null);
-  const unitPhoto = useTopicThumbnailInfo(unit?.name || "", unit?.legacy_category || "", Boolean(unit), unit?.name || undefined);
   const [topics, setTopics] = useState<SyllabusTopic[]>([]);
   const [resources, setResources] = useState<UnitResource[]>([]);
   const [topicProgress, setTopicProgressState] = useState<TopicProgress[]>([]);
@@ -98,15 +86,7 @@ export default function UnitPage() {
   }, [resources]);
 
   const notes = [...(byType["Notes"] || []), ...(byType["Revision Guide"] || []), ...(byType["Course Outline"] || [])];
-  const featured = notes[0];
   const curriculumOutline = year === 4 && unit ? getCourseOutlineForUnit(year, unit) : null;
-  const recent = useMemo(
-    () => [...resources].sort((a, b) =>
-      new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime(),
-    ).slice(0, 8),
-    [resources],
-  );
-
   const completedTopics = topicProgress.filter((t) => t.status === "completed").map((t) => t.topic_id);
   const progressPercent = topics.length
     ? Math.round((topics.filter((t) => completedTopics.includes(t.id)).length / topics.length) * 100)
@@ -129,58 +109,36 @@ export default function UnitPage() {
     }
   };
 
-  if (loading) {
-    return (
-      <div className="mx-auto max-w-5xl space-y-4 px-5 py-10">
-        <Skeleton className="h-28 w-full rounded-2xl" />
-        <Skeleton className="h-10 w-full rounded-xl" />
-        <Skeleton className="h-64 w-full rounded-2xl" />
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="mx-auto max-w-3xl px-5 py-16 text-center">
-        <h1 className="font-serif text-2xl font-bold text-foreground">Something went wrong</h1>
-        <p className="mt-2 text-sm text-muted-foreground">{error}</p>
-      </div>
-    );
-  }
-
-  if (!unit) {
-    return (
-      <div className="mx-auto max-w-3xl px-5 py-16 text-center">
-        <Helmet><meta name="robots" content="noindex, follow" /></Helmet>
-        <h1 className="font-serif text-2xl font-bold text-foreground">Unit not found</h1>
-        <p className="mt-2 text-sm text-muted-foreground">This unit is not published yet.</p>
-        <Link to={`/year/${year || 1}`} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
-          Back to Year {year || 1}
-        </Link>
-      </div>
-    );
-  }
+  const crumbs = [{ label: "Home", to: "/" }, { label: `Year ${year || 1}`, to: `/year/${year || 1}` }];
+  if (loading) return <main><PageBand crumbs={crumbs} title="Loading the unit" /><div className={`mx-auto max-w-6xl px-5 py-8 ${rowGrid}`} aria-busy="true">{Array.from({ length: 8 }, (_, i) => <div key={i} className="flex items-center gap-3.5 border-b border-border py-3"><span className="h-14 w-14 animate-pulse rounded-lg bg-muted" /><span className="h-4 flex-1 animate-pulse rounded bg-muted" /></div>)}</div></main>;
+  if (error || !unit) return (
+    <main>
+      {!error && <Helmet><meta name="robots" content="noindex, follow" /></Helmet>}
+      <PageBand crumbs={crumbs} title={error ? "The unit did not load" : "Unit not found"} lead={error ? "Check your connection, then try again." : "This unit is not published yet."} />
+      <p className="mx-auto max-w-6xl px-5 py-8">{error ? <button type="button" onClick={() => window.location.reload()} className="font-bold text-primary underline">Try again</button> : <Link to={`/year/${year || 1}`} className="font-bold text-primary hover:underline">See every Year {year || 1} unit</Link>}</p>
+    </main>
+  );
 
   const canonical = `${SITE_URL}/year/${year}/unit/${unit.slug}`;
-  const title = `${unit.name} — Year ${year} Notes, Past Papers & MCQs | OmpathStudy`;
+  const title = `${unit.name}: Year ${year} Notes, Past Papers & MCQs | OmpathStudy`;
   const description =
     (unit.description || `Year ${year} ${unit.name} notes, CATs, end-semester exams, past papers, MCQ papers, SAQs, LAQs and flashcards.`).slice(0, 155);
 
-  const counts = [
-    { label: "Notes", value: notes.length, icon: BookOpen },
-    { label: "MCQ banks", value: (byType["MCQ Bank"] || []).length, icon: ListChecks },
-    { label: "MCQ papers", value: (byType["MCQ Paper"] || []).length, icon: ListChecks },
-    { label: "CATs", value: (byType["CAT"] || []).length, icon: ClipboardList },
-    { label: "Past papers", value: (byType["Past Paper"] || []).length, icon: FileText },
-    { label: "Timed exams", value: (byType["Timed Exam"] || []).length, icon: Trophy },
-    { label: "End-semester exams", value: (byType["End-semester Exam"] || []).length, icon: Trophy },
-    { label: "Flashcards", value: (byType["Flashcards"] || []).length, icon: GraduationCap },
-    { label: "SAQ practice", value: (byType["SAQ Practice"] || []).length, icon: FileText },
-    { label: "LAQ practice", value: (byType["LAQ Practice"] || []).length, icon: FileText },
-  ];
+  const of = (...types: string[]) => types.flatMap((t) => byType[t] || []);
+  const groups: { id: string; label: string; list: UnitResource[] }[] = [
+    { id: "Notes", label: "Notes", list: notes },
+    { id: "Questions", label: "MCQs", list: of("MCQ Bank", "MCQ Paper") },
+    { id: "Papers", label: "Past papers and CATs", list: of("Past Paper", "CAT", "End-semester Exam") },
+    { id: "Written", label: "Written questions", list: of("SAQ Practice", "LAQ Practice") },
+    { id: "Exams", label: "Timed exams", list: of("Timed Exam") },
+    { id: "Flashcards", label: "Flashcards", list: of("Flashcards") },
+  ].filter((g) => g.list.length > 0 || (g.id === "Notes" && curriculumOutline));
+  const tabs = [{ id: "Overview", label: "Overview", count: undefined as number | undefined }, ...groups.map((g) => ({ id: g.id, label: g.label, count: g.list.length || undefined })), ...(topics.length ? [{ id: "Syllabus", label: "Syllabus", count: topics.length as number | undefined }] : [])];
+  const current = groups.find((g) => g.id === tab);
+  const show = (id: string) => { setTab(id); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
   return (
-    <div className="mx-auto max-w-5xl px-5 py-8 sm:py-10">
+    <main>
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
@@ -214,210 +172,51 @@ export default function UnitPage() {
         </script>
       </Helmet>
 
-      <nav aria-label="Breadcrumb" className="mb-3 text-xs text-muted-foreground">
-        <Link to="/" className="hover:text-primary">Home</Link> ›{" "}
-        <Link to={`/year/${year}`} className="hover:text-primary">Year {year}</Link> ›{" "}
-        <span className="text-foreground">{unit.name}</span>
-      </nav>
-
-      <header className="overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-sm sm:p-7">
-        <div className={unitPhoto ? "grid gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(220px,34%)] sm:items-center" : ""}>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-              Year {year}{semesterLabel ? " · " + semesterLabel : ""}{unit.course_code ? " · " + unit.course_code : ""}
-            </p>
-            <h1 className="mt-1 font-serif text-3xl font-bold tracking-tight text-foreground">{unit.name}</h1>
-            {unit.description && <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">{unit.description}</p>}
-          </div>
-          {unitPhoto && <figure className="overflow-hidden rounded-xl border border-border">
-            <img src={unitPhoto.url} alt={unit.name} loading="eager" decoding="async" className="aspect-[16/9] w-full object-cover" />
-            <figcaption className="flex items-center justify-between gap-2 px-2.5 py-1.5 text-[10px] text-muted-foreground">
-              <span className="truncate">Photo: {unitPhoto.credit}</span>
-              <a href={unitPhoto.pageUrl} target="_blank" rel="noreferrer" className="shrink-0 font-semibold text-primary hover:underline">Source</a>
-            </figcaption>
-          </figure>}
-        </div>
-
-        <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4 lg:grid-cols-7">
-          {counts.map((c) => (
-            <div key={c.label} className="border-l-[3px] border-primary/40 pl-3">
-              <dt className="flex items-center gap-1.5 text-[11px] font-medium text-muted-foreground">
-                <c.icon className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
-                {c.label}
-              </dt>
-              <dd className="mt-1 text-lg font-bold text-foreground">{c.value}</dd>
-            </div>
-          ))}
-        </dl>
-
-        {topics.length > 0 && (
-          <div className="mt-5">
-            <div className="mb-1.5 flex items-center justify-between text-xs text-muted-foreground">
-              <span>Your syllabus progress</span>
-              <span>{progressPercent}%</span>
-            </div>
-            <div className="h-2 w-full overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={progressPercent} aria-valuemin={0} aria-valuemax={100}>
-              <div className="h-full rounded-full bg-primary transition-all" style={{ width: `${progressPercent}%` }} />
-            </div>
-          </div>
-        )}
-      </header>
-
-      <Tabs value={tab} onValueChange={setTab} className="mt-6">
-        <TabsList className="flex h-auto w-full flex-wrap justify-start gap-1">
-          {TABS.map((t) => (
-            <TabsTrigger key={t} value={t} className="min-h-[40px] text-xs sm:text-sm">{t}</TabsTrigger>
-          ))}
-        </TabsList>
-
-        <TabsContent value="Overview" className="mt-4 space-y-5">
-          <ContinueReading noteIds={new Set(notes.map((r) => r.id))} unread={notes.map((r) => ({ id: r.id, title: r.title, to: resourcePath(r) }))} />
-          {featured && (
-            <section className="rounded-2xl border border-primary/30 bg-primary/5 p-5">
-              <p className="text-xs font-semibold uppercase tracking-wide text-primary">Start here</p>
-              <h2 className="mt-1 font-serif text-lg font-bold text-foreground">{featured.title}</h2>
-              <Button asChild size="sm" className="mt-3">
-                <Link to={resourcePath(featured)}>Open comprehensive note</Link>
-              </Button>
-            </section>
-          )}
-
-          {unit.learning_objectives && (
-            <section className="rounded-2xl border border-border bg-card p-5">
-              <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-foreground">
-                <Target className="h-4 w-4 text-primary" /> Learning objectives
-              </h2>
-              <p className="mt-2 whitespace-pre-line text-sm text-muted-foreground">{unit.learning_objectives}</p>
-            </section>
-          )}
-
-          {unit.exam_information && (
-            <section className="rounded-2xl border border-border bg-card p-5">
-              <h2 className="flex items-center gap-2 font-serif text-lg font-bold text-foreground">
-                <Info className="h-4 w-4 text-primary" /> Examination information
-              </h2>
-              <p className="mt-2 whitespace-pre-line text-sm text-muted-foreground">{unit.exam_information}</p>
-            </section>
-          )}
-
-          {([
-            ["Question banks", byType["MCQ Bank"] || [], "Questions"],
-            ["MCQ papers", byType["MCQ Paper"] || [], "Questions"],
-            ["Flashcards", byType["Flashcards"] || [], "Flashcards"],
-            ["SAQ practice", byType["SAQ Practice"] || [], "Questions"],
-            ["LAQ practice", byType["LAQ Practice"] || [], "Questions"],
-            ["End-semester exams", byType["End-semester Exam"] || [], "Exams"],
-            ["Timed exams", byType["Timed Exam"] || [], "Exams"],
-            ["Past papers", byType["Past Paper"] || [], "Past Papers"],
-            ["CATs", byType["CAT"] || [], "CATs"],
-          ] as [string, UnitResource[], string][]).filter(([, list]) => list.length > 0).map(([label, list, target]) => (
-            <section key={label} aria-label={label}>
-              <div className="flex items-baseline justify-between gap-3">
-                <h2 className="font-serif text-lg font-bold text-foreground">{label} <span className="text-sm font-semibold text-muted-foreground">· {list.length}</span></h2>
-                <button type="button" onClick={() => { setTab(target); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-xs font-bold text-primary hover:underline">See all {list.length} →</button>
-              </div>
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                {[...list].sort((a, b) =>
-                  new Date(b.updated_at || b.created_at).getTime() - new Date(a.updated_at || a.created_at).getTime()
-                ).slice(0, 6).map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />)}
-              </div>
-            </section>
-          ))}
-
-          <section className="rounded-2xl border border-border bg-card p-5">
-            <h2 className="font-serif text-lg font-bold text-foreground">Recommended study order</h2>
-            <ol className="mt-3 space-y-2 text-sm text-muted-foreground">
-              {[notes[0], (byType["Flashcards"] || [])[0], (byType["MCQ Bank"] || [])[0], (byType["CAT"] || [])[0], (byType["Past Paper"] || [])[0]]
-                .filter(Boolean)
-                .map((r, i) => (
-                  <li key={(r as UnitResource).id} className="flex items-start gap-2">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[11px] font-bold text-primary">
-                      {i + 1}
-                    </span>
-                    <Link to={resourcePath(r as UnitResource)} className="hover:text-primary">
-                      {classifyContentType(r as UnitResource)}: {(r as UnitResource).title}
-                    </Link>
-                  </li>
-                ))}
-              {resources.length === 0 && <li>Resources are being prepared for this unit.</li>}
-            </ol>
-          </section>
-
-          <section className="rounded-2xl border border-border bg-card p-5">
-            <h2 className="font-serif text-lg font-bold text-foreground">Recently added</h2>
-            <div className="mt-3 space-y-2">
-              {recent.length ? recent.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : <EmptyState label="Resources being prepared." />}
-            </div>
-          </section>
-        </TabsContent>
-
-        <TabsContent value="Syllabus" className="mt-4">
-          {topics.length === 0 ? (
-            <EmptyState label="The syllabus checklist for this unit is being prepared." />
-          ) : (
-            <ul className="space-y-2">
+      <PageBand
+        crumbs={[...crumbs, { label: unit.name }]} title={unit.name} photo={photoFor(unit.name) || undefined}
+        lead={unit.description || [`Year ${year}`, semesterLabel, unit.course_code].filter(Boolean).join(", ")}
+        tabsLabel="Sections" tabs={tabs.map((t, i) => ({ value: i, label: t.label, count: t.count }))} tab={Math.max(0, tabs.findIndex((t) => t.id === tab))} onTab={(i) => setTab(tabs[i ?? 0].id)}
+      />
+      <div className="mx-auto max-w-6xl space-y-12 px-5 py-6 sm:py-8">
+        {tab === "Syllabus" ? (
+          <section>
+            <h2 className={H2}>Syllabus <span className="font-sans text-base font-normal text-muted-foreground">{progressPercent}% studied</span></h2>
+            {!user && <p className="mt-1 text-muted-foreground"><Link to={`/login?redirect=${encodeURIComponent(`/year/${year}/unit/${unit.slug}`)}`} className="font-semibold text-primary hover:underline">Sign in</Link> to tick off what you have studied.</p>}
+            <ul className={`mt-2 ${rowGrid}`}>
               {topics.map((t) => {
                 const done = completedTopics.includes(t.id);
                 return (
-                  <li key={t.id} className="rounded-xl border border-border bg-card p-4">
-                    <div className="flex items-start justify-between gap-3">
-                      <div className="min-w-0">
-                        <p className="text-sm font-semibold text-foreground">{t.title}</p>
-                        <p className="mt-0.5 text-[11px] uppercase tracking-wide text-muted-foreground">{t.importance}</p>
-                        {t.description && <p className="mt-1.5 text-sm text-muted-foreground">{t.description}</p>}
-                      </div>
-                      <Button
-                        size="sm"
-                        variant={done ? "default" : "outline"}
-                        onClick={() => toggleTopic(t)}
-                        disabled={!user}
-                        aria-pressed={done}
-                        className="min-h-[40px] shrink-0"
-                      >
-                        <Check className="mr-1.5 h-4 w-4" /> {done ? "Studied" : "Mark studied"}
-                      </Button>
-                    </div>
-                    {!user && <p className="mt-2 text-[11px] text-muted-foreground">Sign in to save topic progress.</p>}
+                  <li key={t.id} className="flex items-start gap-3 border-b border-border py-3.5">
+                    {user && <button type="button" onClick={() => toggleTopic(t)} aria-pressed={done} aria-label={`${t.title}: ${done ? "studied" : "mark as studied"}`} className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md border ${done ? "border-primary bg-primary text-primary-foreground" : "border-input hover:border-primary"}`}>{done && <Check className="h-4 w-4" aria-hidden />}</button>}
+                    <span className="min-w-0"><span className="block text-[15px] font-semibold leading-snug">{t.title}</span>{t.description && <span className="mt-0.5 block text-[13px] text-muted-foreground">{t.description}</span>}</span>
                   </li>
                 );
               })}
             </ul>
-          )}
-        </TabsContent>
-
-        {curriculumOutline && (
-          <TabsContent value="Notes" className="mt-4 space-y-6">
-            <Year4CurriculumNotes outline={curriculumOutline} articles={notes} />
-            <section className="rounded-2xl border border-border bg-card p-5">
-              <h2 className="font-serif text-lg font-bold text-foreground">Uploaded notes & revision files</h2>
-              <p className="mt-1 text-xs text-muted-foreground">Existing lecturer notes, revision guides and course documents remain available here.</p>
-              <div className="mt-3 space-y-2">
-                {notes.length ? notes.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : <EmptyState label={`Uploaded notes for ${unit.name} are being prepared.`} />}
-              </div>
-            </section>
-          </TabsContent>
+          </section>
+        ) : current ? (
+          <>
+            {current.id === "Notes" && curriculumOutline && <Year4CurriculumNotes outline={curriculumOutline} articles={notes} />}
+            {current.list.length > 0 && <section><h2 className={H2}>{current.id === "Notes" && curriculumOutline ? "All notes" : current.label} <span className="font-sans text-base font-normal text-muted-foreground">{current.list.length}</span></h2><Rows key={current.id} list={current.list} /></section>}
+          </>
+        ) : (
+          <>
+            <ContinueReading noteIds={new Set(notes.map((r) => r.id))} />
+            {groups.filter((g) => g.list.length).map((g) => (
+              <section key={g.id} aria-label={g.label}>
+                <div className="flex items-baseline justify-between gap-3">
+                  <h2 className={H2}>{g.label}</h2>
+                  {g.list.length > 6 && <button type="button" onClick={() => show(g.id)} className="shrink-0 text-[15px] font-semibold text-primary hover:underline">All {g.list.length}</button>}
+                </div>
+                <Rows list={g.list} first={6} />
+              </section>
+            ))}
+            {!resources.length && <p className="py-6 text-center text-muted-foreground">Nothing has been added to this unit yet. <Link to="/contribute" className="font-semibold text-primary hover:underline">Add a past paper</Link> to start it.</p>}
+            {unit.learning_objectives && <section className="max-w-3xl"><h2 className={H2}>Learning objectives</h2><p className="mt-2 whitespace-pre-line text-muted-foreground">{unit.learning_objectives}</p></section>}
+            {unit.exam_information && <section className="max-w-3xl"><h2 className={H2}>About the exam</h2><p className="mt-2 whitespace-pre-line text-muted-foreground">{unit.exam_information}</p></section>}
+          </>
         )}
-
-        {([
-          ...(!curriculumOutline ? [["Notes", notes] as [string, UnitResource[]]] : []),
-          ["Questions", [...(byType["MCQ Bank"] || []), ...(byType["MCQ Paper"] || []), ...(byType["SAQ Practice"] || []), ...(byType["LAQ Practice"] || [])]],
-          ["CATs", byType["CAT"] || []],
-          ["Past Papers", byType["Past Paper"] || []],
-          ["Flashcards", byType["Flashcards"] || []],
-          ["Exams", [...(byType["Timed Exam"] || []), ...(byType["End-semester Exam"] || [])]],
-        ] as [string, UnitResource[]][]).map(([tab, list]) => (
-          <TabsContent key={tab} value={tab} className="mt-4 space-y-2">
-            {list.length ? list.map((r) => <ResourceRow key={`${r.kind}-${r.id}`} r={r} />) : (
-              <EmptyState label={`${tab} for ${unit.name} are being prepared.`} />
-            )}
-            {tab === "Exams" && (
-              <Link to={`/exams?year=Year ${year}`} className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
-                <Trophy className="h-4 w-4" /> Browse timed exams for Year {year}
-              </Link>
-            )}
-          </TabsContent>
-        ))}
-      </Tabs>
-    </div>
+      </div>
+    </main>
   );
 }

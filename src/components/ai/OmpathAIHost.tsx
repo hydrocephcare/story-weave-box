@@ -108,7 +108,7 @@ function AiAnswerVisuals({ question }: { question: string }) {
   if (!pictures.length) return null;
   return (
     <section className="mt-4 border-t border-border/70 pt-3" aria-label={`Clinical images related to ${topic}`}>
-      <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground">Visual learning · {topic}</p>
+      <p className="mb-2 text-[10px] font-bold text-muted-foreground">Visual learning · {topic}</p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
         {pictures.map((image) => (
           <figure key={image.full} className="min-w-0 overflow-hidden rounded-xl border border-border bg-background">
@@ -444,7 +444,7 @@ export default function OmpathAIHost() {
 
   const Group = ({ title, rows, all }: { title: string; rows: SiteHit[]; all: SiteHit[] }) => rows.length ? (
     <div>
-      <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wide text-muted-foreground">{title} ({rows.length})</p>
+      <p className="mb-1.5 text-[11px] font-bold text-muted-foreground">{title} ({rows.length})</p>
       <div className="grid gap-1.5">{rows.slice(0, 6).map((h) => <SourceRow key={h.key} h={h} onOpen={(x) => openHit(x, all)} canMark={features.can("review")} onLocked={() => openSubscribePrompt("Subscribe to bookmark notes and use your Review.")} />)}</div>
     </div>
   ) : null;
@@ -542,7 +542,7 @@ export default function OmpathAIHost() {
                       <span className="min-w-0 flex-1"><span className="block text-sm font-bold">Today's 5 questions: {daily.topic}</span><span className="block text-xs text-muted-foreground">{daily.why}{daily.streak > 0 ? ` · ${daily.streak}-day streak` : ""}</span></span>
                     </button>
                   )}
-                  <p className="mt-4 text-[11px] font-bold uppercase tracking-wide text-primary">{suggestions.caption}</p>
+                  <p className="mt-4 text-[11px] font-bold text-primary">{suggestions.caption}</p>
                   <div className="mt-2 flex flex-wrap gap-2">{suggestions.chips.map((s) => <button key={s} type="button" onClick={() => void ask(s)} className="rounded-full border border-border px-3 py-1.5 text-left text-sm hover:border-primary hover:text-primary">{s}</button>)}</div>
                 </section>
               )}
@@ -592,7 +592,7 @@ export default function OmpathAIHost() {
                           <Group title="Past papers" rows={papers} all={t.hits} />
                           <Group title="MCQs & flashcards" rows={mcqs} all={t.hits} />
                           <Group title="Library files" rows={filesH} all={t.hits} />
-                          {more.length > 0 && <div><p className="mb-1.5 text-[11px] font-bold uppercase tracking-wide text-muted-foreground">Also on the site</p><div className="flex flex-wrap gap-1.5">{more.map((h) => <button key={h.key} type="button" onClick={() => goFull(h)} className="rounded-full border border-border px-3 py-1 text-xs hover:border-primary hover:text-primary">{h.title.slice(0, 48)}</button>)}</div></div>}
+                          {more.length > 0 && <div><p className="mb-1.5 text-[11px] font-bold text-muted-foreground">Also on the site</p><div className="flex flex-wrap gap-1.5">{more.map((h) => <button key={h.key} type="button" onClick={() => goFull(h)} className="rounded-full border border-border px-3 py-1 text-xs hover:border-primary hover:text-primary">{h.title.slice(0, 48)}</button>)}</div></div>}
                           <button type="button" onClick={() => { const topic = parseQuery(t.q).topic || t.q; setOpen(false); try { sessionStorage.setItem(RESUME_KEY, "1"); } catch { /* ignore */ } setResume(true); navigate(`/search?q=${encodeURIComponent(topic)}`); }} className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline"><BookOpen className="h-3.5 w-3.5" /> See every result <ExternalLink className="h-3 w-3" /></button>
                         </div>
                       )}

@@ -40,7 +40,7 @@ function LocalCatch({ qs, onAgain }: { qs: ZoneQuestion[]; onAgain: () => void }
     <div key={i} className="animate-in fade-in duration-300">
       <div className="flex items-center justify-between text-xs font-bold text-muted-foreground"><span>{i + 1} of {qs.length}</span><span className="text-primary">{score} right</span></div>
       <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-[width]" style={{ width: `${(i / qs.length) * 100}%` }} /></div>
-      <p className="mt-3 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{catchIt ? "Tap the word that matches" : "Pick the one that matches"}</p>
+      <p className="mt-3 text-[11px] font-bold text-muted-foreground">{catchIt ? "Tap the word that matches" : "Pick the one that matches"}</p>
       <p className="mt-1 rounded-xl bg-muted/50 px-4 py-3 text-[16px] leading-snug">{desc(q.q)}</p>
       {catchIt
         ? <CatchField options={q.options} picked={picked} correct={picked !== null ? q.correct : null} locked={picked !== null} onPick={pick} seed={q.q} />
@@ -67,7 +67,7 @@ function RevealDeck({ qs, onAgain }: { qs: ZoneQuestion[]; onAgain: () => void }
       <div className="flex items-center justify-between text-xs font-bold text-muted-foreground"><span>{queue.length} left</span><span className="text-primary">{known} known</span></div>
       <button type="button" onClick={() => setShown(true)} aria-live="polite" className={cn("mt-2 flex min-h-[170px] w-full flex-col items-center justify-center rounded-2xl border-2 p-5 text-center transition-colors", shown ? "border-emerald-500/60 bg-emerald-500/5" : "border-dashed border-primary/50 bg-primary/5")}>
         {!shown
-          ? <><span className="text-[16px] leading-snug">{desc(cur.q)}</span><span className="mt-3 text-xs font-bold uppercase tracking-wider text-primary">Tap to reveal</span></>
+          ? <><span className="text-[16px] leading-snug">{desc(cur.q)}</span><span className="mt-3 text-xs font-bold text-primary">Tap to reveal</span></>
           : <><span className="font-serif text-2xl font-bold">{cur.options[cur.correct]}</span>{cur.explanation && <span className="mt-2 text-sm text-muted-foreground">{cur.explanation.replace(/^[^:]+:\s*/, "")}</span>}</>}
       </button>
       {shown && <div className="mt-3 grid grid-cols-2 gap-2"><button type="button" onClick={() => rate(false)} className="flex items-center justify-center gap-2 rounded-xl border border-rose-500/50 px-4 py-3 text-sm font-bold text-rose-700 dark:text-rose-400"><X className="h-4 w-4" aria-hidden /> Again</button><button type="button" onClick={() => rate(true)} className="flex items-center justify-center gap-2 rounded-xl border border-emerald-500/50 px-4 py-3 text-sm font-bold text-emerald-700 dark:text-emerald-400"><Check className="h-4 w-4" aria-hidden /> I knew it</button></div>}

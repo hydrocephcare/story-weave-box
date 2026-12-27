@@ -222,8 +222,8 @@ serve(async (req) => {
                 content: markdown,
                 original_notes: markdown.slice(0, 500),
                 category,
-                published: true,
-                is_raw: false,
+                published: false, // goes live only through the site's publishing gate,
+                is_raw: true,
               });
               if (error) throw error;
               results.articles++;
@@ -255,8 +255,8 @@ serve(async (req) => {
               content: markdown,
               original_notes: markdown.slice(0, 500),
               category,
-              published: true,
-              is_raw: false,
+              published: false, // goes live only through the site's publishing gate,
+              is_raw: true,
             });
             if (error) throw error;
             results.articles++;

@@ -4,7 +4,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, Check, ChevronDown, RotateCcw, Target, Timer } from "lucide-react";
 import { cleanTitle } from "@/components/NoteRow";
 import PageBand from "@/components/PageBand";
-import { iconFor, photoFor } from "@/components/UnitTile";
+import { iconFor } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
 import LoadMoreButton from "@/components/LoadMoreButton";
 import { cn } from "@/lib/utils";
@@ -109,7 +109,6 @@ export default function McqHub() {
         crumbs={year || unit ? [{ label: "MCQs", to: "/mcqs" }, ...(year ? [{ label: `Year ${year}`, to: unit ? `/mcqs?year=${encodeURIComponent(`Year ${year}`)}` : undefined }] : []), ...(unit ? [{ label: unitLabel(unit) }] : [])] : undefined}
         title={unit ? `${unitLabel(unit)} MCQs` : year ? `Year ${year} MCQs` : "MCQ banks"}
         lead={loading || loadError ? "Answer a question and the explanation opens under it." : `${questionTotal.toLocaleString()} questions in ${inUnit.length.toLocaleString()} sets. The explanation opens as soon as you answer.`}
-        photo={unit ? photoFor(unitLabel(unit)) || undefined : undefined}
         search={{ value: q, onChange: setQ, placeholder: unit ? `Search ${unitLabel(unit)} sets` : "Search a topic, for example cardiology" }}
         tabs={myYear ? undefined : [{ value: null, label: "All years" }, ...YEARS.map((y) => ({ value: y, label: `Year ${y}`, count: rows === null ? "…" : loadError ? "—" : yearCount(y) }))]}
         tab={year}
@@ -183,11 +182,11 @@ export default function McqHub() {
               <h2 id="mcq-units" className="font-serif text-2xl font-bold tracking-tight">Choose a unit</h2>
               <ul className="mt-2 grid gap-x-12 md:grid-cols-2">
                 {folders.map(([name, f]) => {
-                  const photo = photoFor(name), Icon = iconFor(name), pct = Math.round((f.done / f.sets) * 100);
+                  const Icon = iconFor(name), pct = Math.round((f.done / f.sets) * 100);
                   return (
                     <li key={name} className="border-b border-border/70">
                       <button type="button" onClick={() => { go({ unit: name }); window.scrollTo({ top: 0 }); }} className="group flex w-full items-center gap-4 py-3.5 text-left">
-                        {photo ? <img src={photo} alt="" loading="lazy" className="h-16 w-24 shrink-0 rounded-lg object-cover" /> : <span className="flex h-16 w-24 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--ink-soft))] text-white/60"><Icon className="h-6 w-6" aria-hidden /></span>}
+                        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon className="h-6 w-6" aria-hidden /></span>
                         <span className="min-w-0 flex-1">
                           <span className="block text-base font-bold leading-snug group-hover:text-primary">{name}</span>
                           <span className="mt-0.5 block text-[13px] text-muted-foreground">{f.questions.toLocaleString()} questions in {f.sets} {f.sets === 1 ? "set" : "sets"}</span>

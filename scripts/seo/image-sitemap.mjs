@@ -70,7 +70,7 @@ async function rows(table, cols) {
 }
 for (const a of await rows("articles", "slug,title,featured_image,og_image_url")) { add(`${ORIGIN}/blog/${pub(a.slug)}`, a.featured_image, a.title); add(`${ORIGIN}/blog/${pub(a.slug)}`, a.og_image_url, a.title); }
 for (const m of await rows("mcq_sets", "slug,title,featured_image,og_image_url")) { add(`${ORIGIN}/mcqs/${pub(m.slug)}`, m.featured_image, m.title); add(`${ORIGIN}/mcqs/${pub(m.slug)}`, m.og_image_url, m.title); }
-// Stories moved to stories.ompathstudy.com: the old /stories/ addresses redirect, so they are not listed here.
+// Stories and news list their pictures in stories-sitemap.xml.
 
 // 2. Topic pages: figures taken from the notes, shown on the topic page
 for (const f of fs.readdirSync("public/topics").filter((x) => x.endsWith(".json") && x !== "index.json" && x !== "aliases.json")) {

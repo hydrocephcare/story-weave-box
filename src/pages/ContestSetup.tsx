@@ -108,7 +108,7 @@ export default function ContestSetup() {
       </Link>
 
       <header className="mt-6 overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-primary/10 via-card to-card p-6 sm:p-8">
-        <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-primary"><Trophy className="h-4 w-4" /> Contest setup</p>
+        <p className="flex items-center gap-2 text-xs font-bold text-primary"><Trophy className="h-4 w-4" /> Contest setup</p>
         <h1 className="mt-3 font-serif text-3xl font-bold sm:text-4xl">Build a contest between universities</h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           Create the competition, list the competing universities, paste questions from a past paper or exam, then open the lobby. Every step below is saved immediately.

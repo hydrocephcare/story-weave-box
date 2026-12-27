@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Download, Smartphone, CheckCircle2, AlertTriangle, RefreshCw } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Download } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { updateMetaTags } from "@/lib/seo";
 
 const APK_URL = "https://github.com/2023mkumbchb-source/ompathstudy-mobile/releases/latest/download/OmpathStudy.apk";
@@ -8,12 +8,10 @@ const RELEASES_API = "https://api.github.com/repos/2023mkumbchb-source/ompathstu
 
 export default function AppDownload() {
   const [started, setStarted] = useState(false);
-  const [isAndroid, setIsAndroid] = useState(false);
-  const [version, setVersion] = useState("Checking latest version…");
+  const [version, setVersion] = useState("");
   const [releaseDate, setReleaseDate] = useState("");
 
   useEffect(() => {
-    setIsAndroid(/Android/i.test(navigator.userAgent));
     updateMetaTags({
       title: "Download OmpathStudy Android App",
       description: "Download the latest OmpathStudy Android application directly from the official release.",
@@ -39,7 +37,7 @@ export default function AppDownload() {
           );
         }
       } catch {
-        setVersion("Latest release available");
+        setVersion("Latest release");
       }
     };
 
@@ -58,60 +56,27 @@ export default function AppDownload() {
   };
 
   return (
-    <section className="mx-auto flex min-h-[70vh] max-w-3xl items-center px-5 py-14">
-      <div className="w-full rounded-3xl border border-border bg-card p-7 text-center shadow-sm sm:p-10">
-        <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-          <Smartphone className="h-10 w-10" />
-        </div>
-        <p className="mt-6 text-xs font-bold uppercase tracking-[0.18em] text-primary">OmpathStudy Android App</p>
-        <h1 className="mt-2 font-serif text-3xl font-bold text-foreground sm:text-4xl">Download the latest app</h1>
-
-        <div className="mx-auto mt-5 flex max-w-xl flex-wrap items-center justify-center gap-2">
-          <span className="rounded-full border border-primary/25 bg-primary/10 px-4 py-2 text-sm font-bold text-primary">
-            Latest version: {version}
-          </span>
-          {releaseDate && (
-            <span className="rounded-full border border-border bg-muted px-4 py-2 text-sm text-muted-foreground">
-              Released {releaseDate}
-            </span>
-          )}
-        </div>
-
-        <p className="mx-auto mt-4 max-w-xl text-muted-foreground leading-relaxed">
-          This download always points to the latest Android APK published by OmpathStudy. When a new version is released, this same website button automatically downloads the new version.
-        </p>
-
-        <div className="mt-7 flex flex-col items-center gap-3">
-          <Button size="lg" onClick={downloadApk} className="gap-2 px-7">
-            <Download className="h-5 w-5" />
-            Download OmpathStudy APK
-          </Button>
-          {started && (
-            <p className="flex items-center gap-2 text-sm text-primary">
-              <CheckCircle2 className="h-4 w-4" /> Download started. Open the downloaded APK to install it.
-            </p>
-          )}
-        </div>
-
-        {isAndroid && (
-          <div className="mx-auto mt-7 max-w-xl rounded-xl border border-amber-500/30 bg-amber-500/5 p-4 text-left text-sm text-muted-foreground">
-            <div className="flex gap-3">
-              <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" />
-              <div>
-                <p className="font-semibold text-foreground">After the download</p>
-                <p className="mt-1 leading-relaxed">
-                  Tap the downloaded OmpathStudy.apk file and Android will open its normal installation screen. If Android asks for permission to install apps from this browser, allow it for this installation and continue.
-                </p>
-              </div>
-            </div>
-          </div>
-        )}
-
-        <div className="mx-auto mt-7 flex max-w-xl items-center justify-center gap-2 text-xs text-muted-foreground">
-          <RefreshCw className="h-3.5 w-3.5" />
-          <span>Version information is read directly from the latest official GitHub release.</span>
-        </div>
+    <main className="pb-16">
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Get the app" }]} title="Ompath Study on your phone" lead="The Android app opens your notes, questions and cards without a browser. It is free."
+        links={[{ to: "/about-us", label: "About" }, { to: "/contact", label: "Contact" }, { to: "/partners", label: "Partners" }, { to: "/privacy", label: "Privacy and terms" }, { to: "/download-app", label: "Get the app" }]} here="/download-app" />
+      <div className="mx-auto grid max-w-6xl gap-x-14 gap-y-10 px-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
+        <section>
+          <h2 className="font-serif text-2xl font-bold">Android app</h2>
+          <dl className="mt-3 border-t border-border">
+            {[["Version", version], ["Released", releaseDate], ["Works on", "Android phones and tablets"]].filter(([, v]) => v).map(([k, v]) => <div key={k} className="flex justify-between gap-4 border-b border-border py-2.5"><dt className="text-muted-foreground">{k}</dt><dd className="text-right font-semibold">{v}</dd></div>)}
+          </dl>
+          <button type="button" onClick={downloadApk} className="mt-5 inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 font-bold text-primary-foreground hover:opacity-90"><Download className="h-5 w-5" aria-hidden /> Download the app</button>
+          {started && <p role="status" className="mt-3 text-sm text-primary">Download started. Open the file when it finishes.</p>}
+        </section>
+        <section>
+          <h2 className="font-serif text-2xl font-bold">How to install it</h2>
+          <ol className="mt-3 border-t border-border">
+            {["Tap Download the app and wait for OmpathStudy.apk to finish.", "Open the file from your notifications or Downloads.", "If Android asks, allow your browser to install apps, then tap Install.", "Sign in with the same account, and your progress follows you."].map((x, i) => <li key={x} className="flex gap-3 border-b border-border py-3"><span className="w-5 shrink-0 font-serif text-lg font-bold leading-6 text-primary">{i + 1}</span><span>{x}</span></li>)}
+          </ol>
+          <h2 className="mt-8 font-serif text-2xl font-bold">On an iPhone or a computer</h2>
+          <p className="mt-2 text-muted-foreground">Open this site in Safari or Chrome, then choose Add to Home Screen or Install from the share or browser menu. It opens like an app.</p>
+        </section>
       </div>
-    </section>
+    </main>
   );
 }

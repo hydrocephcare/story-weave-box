@@ -44,7 +44,7 @@ const rank = (title: string, q: string, terms: string[]) => {
 // ---------- site pages ----------
 interface PageDef { title: string; href: string; words: string }
 const PAGES: PageDef[] = [
-  { title: "My dashboard", href: "/dashboard", words: "dashboard progress goal streak overview home" },
+  { title: "My dashboard", href: "/dashboard", words: "dashboard progress goal streak overview home my revision saved notes" },
   { title: "Study map — every system, every discipline", href: "/study-map", words: "study map connected learning anatomy histology embryology physiology pathology pharmacology system cardiovascular respiratory" },
   { title: "Clinical reasoning simulator — ward-round cases", href: "/clinical", words: "clinical simulator ward round cases history examination differential diagnosis consultant emergency psychiatry medicine surgery paediatrics obstetrics" },
   { title: "Consultant interrogation", href: "/clinical/consultant", words: "consultant rapid fire questions hints clinical" },
@@ -68,14 +68,13 @@ const PAGES: PageDef[] = [
   { title: "Reverse clinical reasoning", href: "/clinical/reason", words: "finding mechanism system diseases differentials backwards" },
   { title: "Smart revision", href: "/revise", words: "revision revise spaced review timer pomodoro focus streak flagged" },
   { title: "Revision planner", href: "/revision-planner", words: "planner plan schedule exam" },
-  { title: "My revision", href: "/my-revision", words: "my revision saved progress" },
   { title: "Exams", href: "/exams", words: "exams timed mcq practice test" },
   { title: "Mega contest", href: "/contests", words: "contest competition leaderboard quiz" },
   { title: "Flashcards", href: "/flashcards", words: "flashcards cards memorise recall" },
   { title: "Essays", href: "/essays", words: "essays saq laq long answer" },
   { title: "Study notes (all years)", href: "/blog", words: "notes blog articles study" },
   { title: "Download the app", href: "/download-app", words: "app apk android download install" },
-  { title: "About", href: "/about", words: "about contact" },
+  { title: "About", href: "/about-us", words: "about contact" },
   ...[1, 2, 3, 4, 5, 6].map((y) => ({ title: `Year ${y} — all study resources`, href: `/year/${y}`, words: `year ${y} home hub` })),
   ...[1, 2, 3, 4, 5, 6].map((y) => ({ title: `Year ${y} timetable`, href: `/timetable/year-${y}`, words: `timetable schedule classes lectures venue lecturer year ${y}` })),
   ...[1, 2, 3, 4].map((y) => ({ title: `Year ${y} course outlines & checklists`, href: `/course-outlines/year-${y}`, words: `course outline syllabus checklist tracker progress year ${y}` })),

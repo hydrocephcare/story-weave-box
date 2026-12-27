@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { ArrowUp } from "lucide-react";
+import { useOutOfTheWay } from "@/hooks/useOutOfTheWay";
 
 /**
  * Site-wide scroll progress bar + back-to-top button.
@@ -59,6 +60,7 @@ export function ScrollProgressBar() {
 export function BackToTopButton() {
   const hidden = useHiddenPages();
   const { pathname } = useLocation();
+  const away = useOutOfTheWay();
   const isMcqBank = pathname.startsWith("/mcqs/");
   const [visible, setVisible] = useState(false);
 
@@ -97,7 +99,7 @@ export function BackToTopButton() {
       aria-label="Back to top"
       title="Back to top"
       className={`group fixed ${isMcqBank ? "bottom-[calc(env(safe-area-inset-bottom)+7rem)]" : "bottom-5"} right-5 z-50 flex h-10 w-10 items-center justify-center rounded-full border border-primary/20 bg-primary text-primary-foreground shadow-lg shadow-primary/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
-        visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
+        visible && !away ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
       }`}
     >
       <ArrowUp className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5" />

@@ -3,6 +3,7 @@ import { assessTopicPage } from "./topicQuality.js";
 // Groq drafts the page; Gemini independently checks clinical accuracy and completeness before publication.
 // AI review does not claim human clinician review: the human-reviewed flag remains false until a person marks it reviewed.
 import { placeNewQuestions, seededRandom } from "./mcqPositions.js";
+import { planSections, sectionBrief, subjectKind } from "./topicPlan.js";
 
 export const DEEP_DISEASE = ["Definition and epidemiology", "Causes and risk factors, most likely first", "How it develops (pathophysiology)", "How it presents", "Bedside: history and how to examine", "Differential diagnosis", "Investigations and how to read them", "Severity and staging", "Complicating and confounding factors", "Management, step by step", "Complications and red flags", "Special groups", "Prognosis, follow-up and prevention", "Where results can mislead"];
 
@@ -29,6 +30,8 @@ export const DEEP_KINDS = {
   general: ["Definition and scope", "Core concepts", "Mechanisms and processes", "Types and classification", "Clinical or practical applications", "Measurement and interpretation", "Examples and case applications", "Limitations and common errors", "Related concepts", "Exam approach"],
 };
 export function kindOf(category = "", name = "") {
+  const named = subjectKind(name);
+  if (named) return named;
   const c = `${category} ${name}`.toLowerCase();
   if (/anatom|embryolog|histolog/.test(c)) return "anatomy";
   if (/autoimmune|lupus|erythematosus|vasculitis|nephritis|glomerulonephritis|arrhythmia|fibrillation|cardiomyopathy|arthritis|arthropathy|thrombosis|embolism|aneurysm|infarct|failure|ulcer|fracture|cancer|infection/.test(c)) return "disease";
@@ -41,6 +44,13 @@ export function kindOf(category = "", name = "") {
   if (/medicine|psychiatr|paediatr|obstet|gynae|surger|disease|disorder|syndrome|clinical|autoimmune|lupus|erythematosus|vasculitis|nephritis|glomerulonephritis|arrhythmia|fibrillation|cardiomyopathy|arthritis|arthropathy|itis\b|osis\b|(?:a?emia)\b|opathy\b|algia\b|oma\b|cancer|infection|infarct|failure|ulcer|fracture|thrombosis|embolism|aneurysm|neoplasm|carcinoma|tumou?r/.test(c)) return "disease";
   return "general";
 }
+
+/** The sections this topic must have: chosen from what it is (see topicPlan.js), or the standard list for its kind. */
+export const headingsFor = (category, name) => planSections(kindOf(category, name), name, category) ?? DEEP_KINDS[kindOf(category, name)] ?? DEEP_KINDS.general;
+
+/** Sections written per request: a long plan is still two requests, so a fuller page does not cost more calls. */
+// Small blocks: the first one is on the reader's screen in seconds while the later ones are written.
+const chunkSize = () => 4;
 
 // a drug dose (500 mg, 5 mL, 2 units) is dropped, but a lab value or threshold (26.5 µmol/L, 0.3 mg/dL, 20,000 IU/mL, 6.5 mmol/L) is kept
 const DOSE = /\b\d+(\.\d+)?\s?(?:mg|mcg|µg|ug|g|ml|mL|iu|IU|units?|mmol|mEq)(?![A-Za-z\/])|\bmg\/kg\b|\b\d+(\.\d+)?\s?mg\/(?!d)/;
@@ -81,9 +91,9 @@ export function buildPrompt({ name, category, context = "", choices, fixes = [],
   const kind = kindOf(category, name);
   const ch = cleanChoices(choices);
   const deep = ch.depth === "full";
-  const allHeadings = deep ? DEEP_KINDS[kind] : KINDS[kind];
+  const allHeadings = deep ? headingsFor(category, name) : KINDS[kind];
   const fullMinimum = deep ? Math.max(9, allHeadings.length - 1) : Math.max(3, allHeadings.length - 1);
-  const SECTION_CHUNK = 5;
+  const SECTION_CHUNK = chunkSize(allHeadings.length);
   const sectionPart = /^S(\d+)$/.exec(part ?? "");
   const chunk = sectionPart ? Number(sectionPart[1]) : -1;
   const headings = sectionPart ? allHeadings.slice(chunk * SECTION_CHUNK, (chunk + 1) * SECTION_CHUNK) : allHeadings;
@@ -95,14 +105,14 @@ export function buildPrompt({ name, category, context = "", choices, fixes = [],
     const fx = fixes.length ? `\nFix these problems from the previous draft:\n- ${fixes.map((x) => clip(x, 300)).join("\n- ")}\n` : "";
     if (sectionPart) {
       const keys = chunk === 0
-        ? `{"medical": true, "clinicalScope": "one sentence naming the entity and population", "title": "textbook title, 2-8 words", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences under 60 words, starting in plain language then the precise meaning", "aka": ["other names"], "sections": [...]}`
+        ? `{"medical": true, "clinicalScope": "one sentence naming the entity and population", "title": "textbook title, 2-8 words", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences under 60 words, starting in plain language then the precise meaning", "aka": ["other names"], "glance": [{"a": "label", "b": "fact under 16 words"}, {"a": "...", "b": "..."}, {"a": "...", "b": "..."}, {"a": "...", "b": "..."}], "sections": [...]}`
         : `{"sections": [...]}`;
       const notMedical = chunk === 0 ? ` If the query is clearly not about medicine or health even after typo correction, reply {"medical": false}.` : "";
-      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}.\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets of 12-25 words each"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs 5-6 substantive bullets of 15-25 words, about 90 words per section in total.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
+      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}. ${sectionBrief(headings)}\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets of 12-25 words each"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs 5-6 substantive bullets of 15-25 words, about 90 words per section in total.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
     }
     if (part === "T") return `${head}\n\nWrite the closing material.${kind === "disease" ? "" : " This topic is not a disease, so whenToSeekHelp must be an empty list []."} Shape: {"whenToSeekHelp": [${kind === "disease" ? '"warning signs needing urgent medical care"' : ""}], "faq": [{"q": "question", "a": "short answer"}, {"q": "...", "a": "..."}, {"q": "...", "a": "..."}], "exam": ["question — key points of a good answer"], "related": ["4-8 related topic names"]}\n"exam" needs ${deep ? "10-12" : "8"} strategic examiner questions (what to do next, what distinguishes it, why a drug is avoided), each written as the question, then the EM DASH character " — ", then the key points of a good answer. Every exam item MUST contain " — ". "faq" needs exactly 3 items.${ctx}${fx}`;
     if (part === "Q1" || part === "Q1b") return `${head}\n\nWrite exactly 6 single-best-answer MCQs${part === "Q1" ? " on mechanisms, diagnosis, investigations and interpretation" : " on management, drug choice, complications, special groups and clinical application"}. Shape: {"mcqs": [{"q": "clinical vignette question", "o": ["A","B","C","D","E"], "a": 0, "e": "why the answer is right and why key distractors are wrong"}]}. Each has exactly five options and a zero-based answer index (a number 0-4). Vary the answer position; no duplicate stems.${ctx}${fx}`;
-    return `${head}\n\nWrite 4 short-answer questions and 2 essays with model answers. Shape: {"saqs": [{"q": "question", "marks": 5, "answer": "structured model answer of 60-120 words"}], "essays": [{"q": "question", "marks": 20, "answer": "structured model answer of 200-300 words"}]}. Questions test mechanisms, diagnosis, management and application.${ctx}${fx}`;
+    return `${head}\n\nWrite 4 short-answer questions and 2 essays with model answers. Shape: {"saqs": [{"q": "question", "marks": 5, "answer": "structured model answer of 60-120 words"}], "essays": [{"q": "question", "marks": 20, "answer": "structured model answer of 350-450 words, one short paragraph per part, each starting with its heading in bold and the marks it earns"}]}. An essay must cover the whole topic: causes, mechanism, features, investigations, management and complications, or the matching areas for a topic that is not a disease. Questions test mechanisms, diagnosis, management and application.${ctx}${fx}`;
   }
   const focus = ch.angles.length ? ` The reader asked for special attention to: ${ch.angles.map((a) => ANGLE_TEXT[a]).join("; ")}.` : "";
   const setting = ch.setting === "tropical" ? "East African and other low-resource hospitals (common local conditions first, and tests that may not be available)" : "general international practice";
@@ -113,9 +123,9 @@ PRE-GENERATION CLINICAL ENTITY DISAMBIGUATION (mandatory, before drafting): Firs
 Interpret misspellings, phonetic spellings, incomplete phrases and mixed-up medical terms generously. If any part of "${name}" clearly identifies a medical topic (for example "jaundice"), do not reject the request just because another word is misspelled or nonsensical. Infer the most likely intended medical topic from the name and context, use its correct textbook title in "title", and explain the correction briefly in the summary when useful. If several meanings are plausible, choose the closest relevant medical topic and state the distinction. Reply {"medical": false} only when the query remains clearly unrelated to medicine or health after reasonable typo correction (such as a person, brand, joke, film or sport).
 
 Otherwise reply with ONLY one JSON object:
-{"medical": true, "clinicalScope": "one precise sentence naming the clinical entity and population/setting covered", "title": "the clean title a textbook would give this page: 2 to 8 words, correctly spelled, no typing mistakes and no phrases like 'difference btw' or 'what is'; for a comparison write 'A versus B'", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences, under 60 words", "aka": ["other names/abbreviations"], "sections": [{"h": "heading", "p": "short paragraph", "b": ["short bullet"], "t": [{"a": "test or item", "b": "the question it answers and what the result means"}]}], "whenToSeekHelp": ["warning signs needing urgent medical care (diseases only, else [])"], "faq": [{"q": "question", "a": "short answer"}], "exam": ["${deep ? "10-12" : "6-8"} strategic examiner questions, each followed by ' — ' and the key points of a good answer"], "mcqs": [{"q":"clinical single-best-answer question","o":["A","B","C","D","E"],"a":0,"e":"explanation of the correct answer and key distractors"}], "saqs": [{"q":"short-answer question","marks":5,"answer":"structured model answer"}], "essays": [{"q":"long-answer essay question","marks":20,"answer":"structured model answer"}], "related": ["4-8 related topic names"]}
+{"medical": true, "clinicalScope": "one precise sentence naming the clinical entity and population/setting covered", "title": "the clean title a textbook would give this page: 2 to 8 words, correctly spelled, no typing mistakes and no phrases like 'difference btw' or 'what is'; for a comparison write 'A versus B'", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences, under 60 words", "aka": ["other names/abbreviations"], "glance": [{"a": "label", "b": "fact under 16 words"}] (exactly 4), "sections": [{"h": "heading", "p": "short paragraph", "b": ["short bullet"], "t": [{"a": "test or item", "b": "the question it answers and what the result means"}]}], "whenToSeekHelp": ["warning signs needing urgent medical care (diseases only, else [])"], "faq": [{"q": "question", "a": "short answer"}], "exam": ["${deep ? "10-12" : "6-8"} strategic examiner questions, each followed by ' — ' and the key points of a good answer"], "mcqs": [{"q":"clinical single-best-answer question","o":["A","B","C","D","E"],"a":0,"e":"explanation of the correct answer and key distractors"}], "saqs": [{"q":"short-answer question","marks":5,"answer":"structured model answer"}], "essays": [{"q":"long-answer essay question","marks":20,"answer":"structured model answer"}], "related": ["4-8 related topic names"]}
 
-Section headings, in order (skip one only if it truly does not apply): ${headings.map((h) => `"${h}"`).join(", ")}.
+Section headings, in order (skip one only if it truly does not apply): ${headings.map((h) => `"${h}"`).join(", ")}. ${sectionBrief(headings)}
 MINIMUM DEPTH AND PRESENTATION: provide at least ${minimumSections} substantive sections. Do not collapse the page into 3-4 broad headings. Every section MUST have a clear heading and either (a) a brief lead paragraph of no more than two sentences followed by at least 3 concise, specific bullet points, or (b) a comparison/investigation table with at least 2 meaningful rows. Do not write prose-only sections or long continuous paragraphs. Use numbered steps for sequences and management pathways; use bullets for causes, features, indications, contraindications, complications and examination points. Keep bullets clinically useful rather than fragments. Include the specific causes, clinical presentation, investigations, management decisions, complications and follow-up applicable to the chosen entity.
 Reasoning to build in (for diseases): do not stop at the label. Give the diagnostic criteria; stage the severity with the recognised system; categorise where the problem is; list causes by category, most likely first, including infections and conditions common in the tropics and low-resource settings (for example HIV, TB, malaria, hepatitis B, rheumatic heart disease, sickle cell, schistosomiasis, herbal remedies) where relevant; then what could kill the patient soon.
 "Investigations" uses the "t" table: every row is Test -> the question it answers -> what a result means. Never list a test without its reason. Mention what to do when a test is unavailable.
@@ -146,7 +156,7 @@ export function sanitizePage(raw, options = {}) {
   if (sections.length < 3) throw new Error("too few sections");
   const full = Boolean(options.name || options.category) && cleanChoices(options.choices).depth === "full";
   if (full) {
-    const expected = DEEP_KINDS[kindOf(options.category ?? "", options.name ?? "")] ?? DEEP_KINDS.general;
+    const expected = headingsFor(options.category ?? "", options.name ?? "");
     const minimum = Math.max(9, expected.length - 1);
     if (sections.length < minimum) throw new Error(`thin topic page: ${sections.length} sections; ${minimum} required`);
     const poorlyFormatted = sections.filter((section) =>
@@ -178,7 +188,7 @@ export function sanitizePage(raw, options = {}) {
   const saqs = written(raw.saqs), essays = written(raw.essays);
   if (full && (mcqs.length < 8 || saqs.length < 3 || essays.length < 1)) throw new Error("complete topic page requires at least 8 MCQs, 3 SAQs and 1 essay with model answers");
   const title = clip(raw.title, 80).replace(/[<>]/g, "");
-  return { medical: true, clinicalScope: clip(raw.clinicalScope, 240) || summary.split(/[.!?]/)[0].trim(), ...(/^[A-Za-z][A-Za-z0-9 '’()\-,./&:]{3,79}$/.test(title) ? { title } : {}), subject: clip(raw.subject, 40), summary, aka: list(raw.aka, 6, 60), sections, whenToSeekHelp: list(raw.whenToSeekHelp, 7, 240), faq, exam: list(raw.exam, 12, 480), mcqs, saqs, essays, related: list(raw.related, 8, 60) };
+  return { medical: true, clinicalScope: clip(raw.clinicalScope, 240) || summary.split(/[.!?]/)[0].trim(), ...(/^[A-Za-z][A-Za-z0-9 '’()\-,./&:]{3,79}$/.test(title) ? { title } : {}), subject: clip(raw.subject, 40), summary, aka: list(raw.aka, 6, 60), glance: (Array.isArray(raw.glance) ? raw.glance : []).map((g) => ({ a: okText(g?.a, 28), b: okText(g?.b, 130) })).filter((g) => g.a.length > 2 && g.b.length > 5).slice(0, 4), sections, whenToSeekHelp: list(raw.whenToSeekHelp, 7, 240), faq, exam: list(raw.exam, 12, 480), mcqs, saqs, essays, related: list(raw.related, 8, 60) };
 }
 
 /**
@@ -219,6 +229,16 @@ const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens 
  * reviews what it writes. Returns null when no NVIDIA
  * key is configured or none could answer.
  */
+// A model that keeps running out of time is rested for a short while. Without this every
+// request waited out its whole allowance on NVIDIA, and the caller gave up first.
+const nvidiaTimeouts = new Map();
+const NVIDIA_REST_MS = 120_000;
+const nvidiaResting = (model) => (nvidiaTimeouts.get(model)?.until || 0) > Date.now();
+function noteNvidiaTimeout(model) {
+  const misses = (nvidiaTimeouts.get(model)?.misses || 0) + 1;
+  nvidiaTimeouts.set(model, { misses, until: misses >= 2 ? Date.now() + NVIDIA_REST_MS : 0 });
+}
+
 export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = providerKeys(env, "NVIDIA");
   const models = String(env.NVIDIA_MODELS ?? "nvidia/nemotron-3.5-lightning-30b-a3b,qwen/qwen4-35b-a3b").split(",").map((m) => m.trim()).filter(Boolean);
@@ -229,7 +249,7 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("nvidia", key)) continue;
     for (const model of models) {
-      if (modelIsCooling("nvidia", key, model)) continue;
+      if (modelIsCooling("nvidia", key, model) || nvidiaResting(model)) continue;
       const left = deadline - Date.now();
       if (left <= 0) return null;
       const controller = new AbortController();
@@ -255,9 +275,11 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
         }
         const reply = String((await response.json())?.choices?.[0]?.message?.content ?? "").trim();
         const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
+        nvidiaTimeouts.delete(model);
         if (text) return { text, model: "nvidia/" + model };
       } catch (error) {
         console.warn("NVIDIA attempt failed", model, String(error).slice(0, 100));
+        if (controller.signal.aborted) noteNvidiaTimeout(model);
       } finally {
         clearTimeout(timer);
       }
@@ -715,12 +737,12 @@ export async function askGeminiModel(prompt, options = {}) {
 }
 
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
-export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs, partCache }) {
+export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs, partCache, onPart }) {
   const deep = cleanChoices(choices).depth === "full";
   // One request cannot hold a whole page inside the gateway's time limit, so several small requests run side by side.
   const kind = kindOf(category, name);
-  const headingCount = (deep ? DEEP_KINDS[kind] : KINDS[kind]).length;
-  const chunks = Math.ceil(headingCount / 5);
+  const headingCount = (deep ? headingsFor(category, name) : KINDS[kind]).length;
+  const chunks = Math.ceil(headingCount / chunkSize(headingCount));
   const startedAt = Date.now();
   const budget = timeoutMs ?? 60000;
   const cacheKey = (part) => `${slugOf(name)}|${deep ? "full" : "short"}|${part}`;
@@ -730,6 +752,12 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     if (part[0] === "S") {
       const list = Array.isArray(json.sections) ? json.sections : [];
       if (!list.length) return "no sections; top-level keys were " + Object.keys(json).join(",");
+      // Every area planned for this topic must come back. One that is left out is asked for by name.
+      const size = chunkSize(headingCount), at = Number(part.slice(1)) * size;
+      const planned = (deep ? headingsFor(category, name) : KINDS[kind]).slice(at, at + size);
+      const plainHeading = (h) => String(h ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const absent = planned.filter((h) => { const first = plainHeading(h).split(" ").slice(0, 2).join(" "); return !list.some((x) => plainHeading(x?.h).startsWith(first)); });
+      if (absent.length && list.length < planned.length) return `these planned sections are missing: ${absent.join("; ")}. Write all ${planned.length} sections, using the exact headings given`;
       const thin = list.filter((x) => {
         const structured = words([...(x?.b ?? []), ...(x?.t ?? []).flatMap((r) => [r?.a, r?.b])].join(" "));
         return ((Array.isArray(x?.b) ? x.b.length : 0) < 3 && (Array.isArray(x?.t) ? x.t.length : 0) < 2) || (structured < 34 && words(x?.p) < 40);
@@ -744,6 +772,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && String(q.e ?? "").length >= 20).length < 4) return "need 6 complete MCQs with five options each";
     } else if (part === "Q2") {
       if ((json.saqs ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 3 || (json.essays ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 1) return "need 4 SAQs and 2 essays with full model answers";
+      if (Math.max(...json.essays.map((q) => words(q?.answer))) < 180) return "the essay answers are too short for 20 marks; write 350 to 450 words each, with a bold heading and the marks for every part";
     }
     return "";
   };
@@ -795,23 +824,35 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     return value;
   };
   const jobs = [
-    ...Array.from({ length: chunks }, (_, n) => () => askKept(`S${n}`, 3000)),
+    ...Array.from({ length: chunks }, (_, n) => () => askKept(`S${n}`, 2600)),
     () => askKept("T", 2400), () => askKept("Q1", 2200), () => askKept("Q1b", 2200), () => askKept("Q2", 3200),
   ];
   // Providers refuse too many simultaneous requests, so only a few run at once.
   const width = Math.max(1, Math.min(jobs.length, Number(env?.TOPIC_DRAFT_CONCURRENCY) || 6));
   const settled = new Array(jobs.length);
-  let next = 0;
+  let next = 0, told = 0;
+  // Reports the finished blocks in reading order, so a page can be read from the top while the rest is being written.
+  const report = () => {
+    if (!onPart || settled[0]?.json?.medical === false) return;
+    let ready = 0;
+    while (ready < chunks && settled[ready]) ready++;
+    if (ready <= told) return;
+    told = ready;
+    const first = settled[0].json, planned = (deep ? headingsFor(category, name) : KINDS[kind]);
+    const sections = settled.slice(0, ready).flatMap((r) => cleanSections(r.json.sections, name));
+    if (!sections.length) return;
+    try { onPart({ medical: true, title: clip(noAngle(first.title) || name, 90), summary: clip(noAngle(first.summary), 420), kind, sections, coming: planned.slice(ready * chunkSize(headingCount)) }); } catch { /* showing progress must never stop the writing */ }
+  };
   await Promise.all(Array.from({ length: width }, async () => {
     while (next < jobs.length) {
       const n = next++;
       await new Promise((r) => setTimeout(r, 350 * (n % width)));
       // A provider that refuses a burst usually accepts the same request a moment later.
-      try { settled[n] = await jobs[n](); } catch (error) {
+      try { settled[n] = await jobs[n](); report(); } catch (error) {
         if (!/429|all .* attempts failed/i.test(String(error?.message))) throw error;
         for (let again = 0; again < 3 && !settled[n]; again++) {
           await new Promise((r) => setTimeout(r, 3000));
-          try { settled[n] = await jobs[n](); } catch (e2) { if (again === 2) throw e2; }
+          try { settled[n] = await jobs[n](); report(); } catch (e2) { if (again === 2) throw e2; }
         }
       }
     }
@@ -869,7 +910,7 @@ export async function generateReviewedTopicPage(input, { env, fetchImpl = fetch,
       throw new Error("Topic page did not meet the minimum comprehensive-note standard after the correction round.");
     }
     const reviewKind = kindOf(input.category ?? "", input.name ?? "");
-    const reviewHeadings = cleanChoices(input.choices).depth === "full" ? DEEP_KINDS[reviewKind] : KINDS[reviewKind];
+    const reviewHeadings = cleanChoices(input.choices).depth === "full" ? headingsFor(input.category ?? "", input.name ?? "") : KINDS[reviewKind];
     const reviewMinimumSections = cleanChoices(input.choices).depth === "full" ? Math.max(9, reviewHeadings.length - 1) : Math.max(3, reviewHeadings.length - 1);
     const reviewRequirements = ({
       disease: "aetiology and risk factors, pathophysiology, clinical features, differential diagnosis, investigations and interpretation, management rationale, complications and follow-up",

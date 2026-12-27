@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { maintenanceRequest } from "./maintenance-client.mjs";
+import { stage } from "../workflows/outcome.mjs";
 
 const DIR = "src/data/topicAi";
 const COUNT = Number(process.argv.find((a) => /^\d+$/.test(a)) || 40);
@@ -20,7 +21,8 @@ const todo = fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).map((f) => f
   .sort((a, b) => (weight.get(b) ?? 0) - (weight.get(a) ?? 0)).slice(0, COUNT);
 console.log(`${todo.length} topic(s) get deep notes today.`);
 
-let written = 0, misses = 0, failed = 0;
+const outcome = stage("Deep notes for static topics");
+let misses = 0;
 for (const slug of todo) {
   const file = path.join(DIR, `${slug}.json`);
   const page = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -32,12 +34,11 @@ for (const slug of todo) {
     const deep = result.deep;
     // the notes were cross-checked (and repaired once if needed) inside generateCheckedDeep; a serious error left over throws and nothing is saved
     fs.writeFileSync(file, JSON.stringify({ ...page, deep: deep }, null, 1) + "\n");
-    written++; misses = 0;
+    outcome.done(); misses = 0;
     console.log(`deep notes: ${slug}`);
   } catch (e) {
-    failed++; console.log(`failed ${slug}: ${e.message}`);
+    console.log(`${outcome.miss(e)} ${slug}: ${e.message}`);
     if (++misses >= 3) { console.log("Three failures in a row: the AI keys are probably out of credits. Stopping until tomorrow."); break; }
   }
 }
-console.log(`${written} deep note set(s) written.`);
-if (failed) process.exitCode = 1;
+outcome.finish();

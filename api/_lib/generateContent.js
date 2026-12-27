@@ -136,7 +136,7 @@ async function generateReviewedArticle(messages,customTitle,env,blueprint) {
     const repairPrompt=[
       "You are the independent medical education editor and proofreader. Review the initial draft and correct or improve it where necessary.",
       "Preserve accurate material, the author's intended scope, useful tables and every Markdown image. Do not invent doses, thresholds, references, statistics or guideline recommendations.",
-      "Apply this subject blueprint: "+formatArticleBlueprint(blueprint),
+      "Apply this subject blueprint: "+formatArticleBlueprint(blueprint,{layout:true}),
       "Correct these verified clinical and coverage findings:",
       ...issues.map((x,i)=>(i+1)+". ["+x.severity+"] "+x.where+": "+x.problem+" Correct/add: "+x.fix),
       "Return the complete corrected article in Markdown, not a summary or change list. Keep the title on the first line. Include Summary, Key Points, Detailed Notes and genuine Practice Questions appropriate to the topic scope. Format every question with a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections.",
@@ -194,7 +194,7 @@ export default async function handler(req,res) {
       const systemPrompt=[
         "You are a senior medical educator writing accurate, comprehensive study material for medical students in Kenya and comparable settings.",
         rolePrompt,
-        "Use this subject-aware blueprint and adapt it to the exact topic: "+formatArticleBlueprint(blueprint),
+        "Use this subject-aware blueprint and adapt it to the exact topic: "+formatArticleBlueprint(blueprint,{layout:true}),
         "Use British spelling. Put a clear title on the first line. Then include ## Summary, ## Key Points, ## Detailed Notes with numbered subsections, and ## Practice Questions.",
         "Meet the blueprint minimums. Include "+blueprint.questionRange+" genuine topic-specific exam questions with correct answers and explanations. Format each as a heading such as ### Question 1, followed by **Answer:** and **Explanation:** sections. Never generate generic placeholder questions.",
         "Aim for "+wordRange+" meaningful words, expanding only when the topic requires it. Explain mechanisms and clinical reasoning, define specialist terms, preserve supplied tables and images, and do not pad.",
@@ -253,6 +253,8 @@ export default async function handler(req,res) {
     return res.status(400).json({error:"Unsupported content generation type: "+type});
   } catch(error) {
     console.error("[generate-content] failed",String(error).slice(0,240));
-    return res.status(502).json({error:"Ompath AI could not complete this content task. Please retry."});
+    // never 502: Cloudflare replaces it with its own page, which hides the reason
+    const busy=[408,425,429,502,503,504].includes(Number(error?.status))||/quota|timed? ?out|timeout|aborted|unavailable|\b429\b/i.test(String(error?.message||error));
+    return res.status(busy?503:500).json({error:busy?"Ompath AI is busy just now. Please try again in a few minutes.":"Ompath AI could not complete this content task. Please retry.",code:busy?"AI_BUSY":"TASK_FAILED"});
   }
 }

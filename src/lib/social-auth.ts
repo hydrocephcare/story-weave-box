@@ -5,7 +5,6 @@ import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "@/lib/supabase-config";
 export function canonicalOrigin(): string {
   if (typeof window === "undefined") return "https://www.ompathstudy.com";
   const host = window.location.hostname;
-  if (host === "stories.ompathstudy.com") return "https://stories.ompathstudy.com";
   if (host.endsWith("ompathstudy.com")) return "https://www.ompathstudy.com";
   return window.location.origin;
 }
@@ -33,4 +32,13 @@ export async function signInWithGoogle(): Promise<{ redirected?: boolean; error?
   } catch (e) {
     return { error: e instanceof Error ? e.message : "Google sign-in failed" };
   }
+}
+
+/** Saves a new password using the one-time token from the reset email. */
+export async function setPasswordFromLink(newPassword: string, token: string): Promise<void> {
+  type Resetter = { resetPassword(input: { newPassword: string; token: string }): Promise<{ error?: { message?: string } | null }> };
+  const auth = supabase.auth as unknown as { getBetterAuthInstance(): Resetter };
+  const { error } = await auth.getBetterAuthInstance().resetPassword({ newPassword, token });
+  if (!error) return;
+  throw new Error(/token/i.test(error.message || "") ? "This link has expired or was already used. Ask for a new one." : error.message || "Please try again.");
 }

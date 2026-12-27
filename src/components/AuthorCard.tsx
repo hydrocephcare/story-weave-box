@@ -39,7 +39,7 @@ export default function AuthorCard({ storyId, content, tags }: { storyId?: strin
 
   return (
     <aside id="about-author" aria-label="About the author" className="not-prose mx-auto mt-12 max-w-[44rem] scroll-mt-20 overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-primary/[0.07] via-card to-amber-500/[0.06] p-5 shadow-sm sm:p-7">
-      <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-primary">About the author</p>
+      <p className="text-[11px] font-extrabold text-primary">About the author</p>
       <div className="mt-4 flex items-start gap-4">
         <div className="relative shrink-0">
           {photo
@@ -81,7 +81,7 @@ export default function AuthorCard({ storyId, content, tags }: { storyId?: strin
 
       {others.length > 0 && (
         <div className="mt-5 border-t border-border pt-4">
-          <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">More from {author.name.split(" ")[0]}</p>
+          <p className="text-xs font-bold text-muted-foreground">More from {author.name.split(" ")[0]}</p>
           <ul className="mt-2 space-y-1.5">{others.map((o) => <li key={o.id}><Link to={buildStoryPath(o)} className="text-sm font-semibold text-primary hover:underline">{o.title}</Link></li>)}</ul>
         </div>
       )}

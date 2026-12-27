@@ -14,6 +14,8 @@ import FinalistBadge from "@/components/FinalistBadge";
 import { authorFromTags, photoFromTags, uniFromTags } from "@/lib/storyAuthor";
 import { readSaved } from "@/lib/storyExtras";
 import { Bookmark } from "lucide-react";
+import { NEWS_CATEGORY } from "@/lib/news";
+import SectionTabs from "@/components/news/SectionTabs";
 
 interface Story {
   id: string;
@@ -47,7 +49,7 @@ function Meta({ story }: { story: Story }) {
 
 function Cover({ story, className }: { story: Story; className: string }) {
   return story.cover_image_url && !isGeneratedThumb(story.cover_image_url)
-    ? <img src={story.cover_image_url} alt="" loading="lazy" className={`${className} object-cover object-center`} />
+    ? <img src={story.cover_image_url} alt="" loading="lazy" className={`${className} bg-muted object-cover object-center`} />
     : <StoryCoverArt title={story.title} className={className} />
 }
 
@@ -82,7 +84,7 @@ function FeaturedCard({ story }: { story: Story }) {
       <Link to={buildStoryPath(story)} className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-primary/40 hover:shadow-lg sm:flex-row">
         <div className="relative shrink-0 overflow-hidden sm:w-80">
           <Cover story={story} className="aspect-[16/9] w-full transition-transform duration-700 group-hover:scale-105 sm:aspect-auto sm:h-full" />
-          <span className="absolute left-3 top-3 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-primary-foreground shadow">Latest</span>
+          <span className="absolute left-3 top-3 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-bold text-primary-foreground shadow">Latest</span>
         </div>
         <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
           <div>
@@ -108,7 +110,7 @@ function StoryCard({ story, index }: { story: Story; index: number }) {
           <h3 className="mb-0 mt-2.5 line-clamp-2 font-serif text-base font-bold leading-snug transition-colors group-hover:text-primary">{story.title}</h3>
           <AuthorLine story={story} />
           <p className="line-clamp-3 flex-1 text-xs leading-relaxed text-muted-foreground">{story.meta_description}</p>
-          <p className="mt-3 flex items-center gap-1 text-[11px] text-muted-foreground"><Clock className="h-3 w-3" /> {story.reading_time_minutes ? `${story.reading_time_minutes} min read` : "Community story"}</p>
+          {story.reading_time_minutes ? <p className="mt-3 flex items-center gap-1 text-xs text-muted-foreground"><Clock className="h-3 w-3" aria-hidden /> {story.reading_time_minutes} min read</p> : null}
         </div>
       </Link>
     </motion.div>
@@ -140,7 +142,7 @@ export default function Stories() {
   const load = useCallback(() => {
     supabase.from("stories")
       .select("id,title,slug,category,created_at,cover_image_url,meta_description,reading_time_minutes,tags")
-      .eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(300)
+      .neq("category", NEWS_CATEGORY).eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(300)
       .then(({ data }) => { setStories((data ?? []) as unknown as Story[]); setLoading(false); });
   }, []);
   useEffect(load, [load]);
@@ -189,13 +191,10 @@ export default function Stories() {
   const [first, ...rest] = filtered;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pb-24 pt-6 sm:px-6 sm:pt-10">
-      {/* Heading: short, so the stories are close to the top */}
+    <div className="mx-auto max-w-6xl px-5 pb-16 pt-7 sm:pt-9">
+      <SectionTabs title="Student stories" here="stories" />
       <section className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h1 className="font-serif text-3xl font-bold sm:text-4xl">Stories</h1>
-          <p className="mt-1 max-w-xl text-sm text-muted-foreground">Real experiences, ideas and perspectives from people everywhere. Read, then share yours. Your name can stay private.</p>
-        </div>
+        <p className="max-w-2xl text-lg text-foreground/75">Real experiences from medical school and beyond. Read, then share yours. Your name can stay private.</p>
         <button type="button" onClick={openWriter} className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-sm transition-transform active:scale-95"><PenLine className="h-4 w-4" /> Share your story</button>
       </section>
 
@@ -230,7 +229,7 @@ export default function Stories() {
             {categories.map((c) => <button key={c} type="button" onClick={() => setCategory(c)} aria-pressed={category === c} className={`rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors ${category === c ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50"}`}>{c}</button>)}
           </div>
           <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Year">
-            <span className="mr-1 text-xs font-bold uppercase tracking-wide text-muted-foreground">Year</span>
+            <span className="mr-1 text-xs font-bold text-muted-foreground">Year</span>
             {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((y) => <button key={y} type="button" onClick={() => setYear(y)} aria-pressed={year === y} className={`h-9 min-w-[2.75rem] rounded-full border px-3 text-xs font-bold transition-colors ${year === y ? "border-foreground bg-foreground text-background" : "border-border hover:border-foreground/40"}`}>{y === 0 ? "All" : y === 7 ? <span className="inline-flex items-center gap-1"><FinalistBadge className="h-4 w-4" />Finalist</span> : y === 8 ? "Other" : `Y${y}`}</button>)}
           </div>
         <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -264,9 +263,9 @@ export default function Stories() {
           </div>
         ) : (
           <div className="space-y-6">
-            {browsing && <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{filtered.length} stor{filtered.length === 1 ? "y" : "ies"}</p>}
+            {browsing && <p className="text-xs font-semibold text-muted-foreground">{filtered.length} stor{filtered.length === 1 ? "y" : "ies"}</p>}
             {!browsing && first && <FeaturedCard story={first} />}
-            {!browsing && rest.length > 0 && <div className="flex items-center gap-3"><p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">More stories</p><div className="h-px flex-1 bg-border" /></div>}
+            {!browsing && rest.length > 0 && <div className="flex items-center gap-3"><h2 className="font-serif text-2xl font-bold">More stories</h2></div>}
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {(browsing ? filtered : rest).map((s, i) => <StoryCard key={s.id} story={s} index={i} />)}
             </div>

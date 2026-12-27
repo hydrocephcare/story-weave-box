@@ -31,7 +31,7 @@ export default function AdSlot({ className = "" }: { className?: string }) {
   if (!allowed) return null;
   return (
     <aside className={`my-10 print:hidden ${className}`} aria-label="Advertisement">
-      <p className="mb-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">Advertisement</p>
+      <p className="mb-1 text-[10px] font-semibold text-muted-foreground">Advertisement</p>
       <ins ref={ref} className="adsbygoogle block" style={{ display: "block", minHeight: 100 }} data-ad-client={ads.client} data-ad-slot={ads.slot} data-ad-format="auto" data-full-width-responsive="true" />
       <button type="button" onClick={() => openSubscribePrompt("Subscribe to use Ompath Study without ads.")} className="mt-1.5 text-xs font-semibold text-primary hover:underline">Go ad-free with Pro</button>
     </aside>

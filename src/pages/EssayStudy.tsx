@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Loader2, FileText, BookOpen, CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Loader2, ChevronLeft, ChevronRight } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { supabase } from "@/integrations/supabase/client";
 import { siteRows } from "@/lib/site-data";
 import { getArticleById, getCategoryDisplayName, buildBlogPath } from "@/lib/store";
@@ -13,25 +13,23 @@ interface Essay {
   slug: string;
   title: string;
   category: string;
-  short_answer_questions: { question: string; answer: string; marks?: number | null }[];
-  long_answer_questions: { question: string; answer: string; marks?: number | null }[];
+  short_answer_questions: { question: string; answer: string; model_answer?: string; marks?: number | null }[];
+  long_answer_questions: { question: string; answer: string; model_answer?: string; marks?: number | null }[];
   article_id: string | null;
 }
 
 type WrittenQuestion = { question: string; answer: string; marks?: number | null };
 
 function WrittenPracticeSection({
-  section,
+  id,
   title,
   questions,
   storageKey,
-  accent = "primary",
 }: {
-  section: "B" | "C";
+  id: string;
   title: string;
   questions: WrittenQuestion[];
   storageKey: string;
-  accent?: "primary" | "accent";
 }) {
   const [current, setCurrent] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -65,85 +63,41 @@ function WrittenPracticeSection({
   if (!questions.length) return null;
   const question = questions[current];
   const isAttempted = attempted.includes(current);
-  const progress = Math.round((attempted.length / questions.length) * 100);
   const goTo = (index: number) => {
     setCurrent(Math.max(0, Math.min(index, questions.length - 1)));
     setRevealed(false);
   };
 
+  const last = current === questions.length - 1;
   return (
-    <section className="mb-9" aria-labelledby={`written-section-${section}`}>
-      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h2 id={`written-section-${section}`} className="flex items-center gap-2 font-serif text-lg font-bold text-foreground">
-            <FileText className={`h-5 w-5 ${accent === "accent" ? "text-accent" : "text-primary"}`} />
-            Section {section} · {title} ({questions.length})
-          </h2>
-          <p className="mt-1 text-xs text-muted-foreground">Attempt each question first, then reveal the model answer and mark your progress</p>
-        </div>
-        <span className="text-xs font-semibold tabular-nums text-muted-foreground">{attempted.length}/{questions.length} attempted</span>
-      </div>
-
-      <div className="mb-4 h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label={`Section ${section} progress`} aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={attempted.length}>
-        <div className="h-full rounded-full bg-primary transition-[width] duration-300" style={{ width: `${progress}%` }} />
-      </div>
-
-      <div className="rounded-2xl border border-border bg-card p-4 shadow-sm sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary">Question {current + 1} of {questions.length}</span>
-          {Number.isFinite(Number(question.marks)) && Number(question.marks) > 0 && (
-            <span className="text-xs font-semibold text-muted-foreground">{question.marks} marks</span>
+    <section className="mb-12 grid gap-x-12 gap-y-6 last:mb-0 lg:grid-cols-[minmax(0,1fr)_16rem]" aria-labelledby={`written-${id}`}>
+      <div className="min-w-0">
+        <h2 id={`written-${id}`} className="font-serif text-2xl font-bold">{title}</h2>
+        <div className="mt-4 border-t border-border pt-5">
+          <p className="text-sm font-semibold text-primary">Question {current + 1} of {questions.length}{Number(question.marks) > 0 ? `, ${question.marks} marks` : ""}</p>
+          <div className="mt-2 text-lg font-semibold leading-relaxed"><PaperBody text={question.question} onClick={() => {}} /></div>
+          {revealed && (
+            <div className="mt-5 border-l-4 border-primary bg-primary/5 py-4 pl-5 pr-4">
+              <p className="mb-2 font-bold text-primary">Model answer</p>
+              {question.answer?.trim() ? <PaperBody text={question.answer} onClick={() => {}} /> : <p className="text-muted-foreground">No model answer has been written for this question yet.</p>}
+            </div>
           )}
-        </div>
-
-        <div className="mt-4 text-base font-semibold leading-relaxed text-foreground">
-          <PaperBody text={question.question} onClick={() => {}} />
-        </div>
-
-        {revealed && (
-          <div className="mt-5 border-t border-border pt-4">
-            <p className="mb-2 text-xs font-bold uppercase tracking-wider text-primary">Model answer</p>
-            {question.answer?.trim()
-              ? <PaperBody text={question.answer} onClick={() => {}} />
-              : <p className="text-sm text-muted-foreground">No model answer has been supplied for this question yet.</p>}
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <button type="button" onClick={() => { setRevealed((v) => !v); if (!revealed && !isAttempted) setAttempted((p) => [...p, current]); }} className="rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">{revealed ? "Hide the answer" : "Show the answer"}</button>
+            {questions.length > 1 && <>
+              <button type="button" disabled={current === 0} onClick={() => goTo(current - 1)} className="inline-flex items-center gap-1 rounded-xl border border-border px-4 py-2.5 font-semibold hover:border-primary disabled:opacity-40"><ChevronLeft className="h-4 w-4" aria-hidden /> Back</button>
+              <button type="button" disabled={last} onClick={() => goTo(current + 1)} className="inline-flex items-center gap-1 rounded-xl border border-border px-4 py-2.5 font-semibold hover:border-primary disabled:opacity-40">Next <ChevronRight className="h-4 w-4" aria-hidden /></button>
+            </>}
           </div>
-        )}
-
-        <div className="mt-5 flex flex-wrap gap-2">
-          <Button variant="outline" onClick={() => setRevealed((value) => !value)}>
-            {revealed ? "Hide model answer" : "Reveal model answer"}
-          </Button>
-          <Button variant={isAttempted ? "secondary" : "outline"} onClick={() => setAttempted((previous) => isAttempted ? previous.filter((item) => item !== current) : [...previous, current])}>
-            {isAttempted ? "Undo attempt" : "Mark attempted"}
-          </Button>
         </div>
       </div>
-
-      <div className="mt-3 flex items-center justify-between gap-3">
-        <Button variant="outline" size="sm" disabled={current === 0} onClick={() => goTo(current - 1)}>
-          <ChevronLeft className="mr-1 h-4 w-4" /> Previous
-        </Button>
-        <span className="text-xs text-muted-foreground">Progress is saved on this device</span>
-        <Button variant="outline" size="sm" disabled={current === questions.length - 1} onClick={() => goTo(current + 1)}>
-          Next <ChevronRight className="ml-1 h-4 w-4" />
-        </Button>
-      </div>
-
-      <div className="mt-4 flex flex-wrap gap-2" aria-label={`Jump to a Section ${section} question`}>
-        {questions.map((_, index) => (
-          <button
-            key={index}
-            type="button"
-            onClick={() => goTo(index)}
-            aria-label={`Go to question ${index + 1}`}
-            aria-current={current === index ? "step" : undefined}
-            className={`flex h-8 min-w-8 items-center justify-center gap-1 rounded-lg border px-2 text-xs font-semibold transition-colors ${current === index ? "border-primary bg-primary text-primary-foreground" : attempted.includes(index) ? "border-primary/30 bg-primary/5 text-primary" : "border-border bg-background text-muted-foreground hover:border-primary/40"}`}
-          >
-            {index + 1}
-            {attempted.includes(index) && <CheckCircle2 className="h-3 w-3" />}
-          </button>
-        ))}
-      </div>
+      <aside aria-label={`${title} progress`}>
+        <div className="flex items-baseline justify-between"><p className="font-semibold">Progress</p><p className="text-sm tabular-nums text-muted-foreground">{attempted.length} of {questions.length}</p></div>
+        <div className="mt-3 flex flex-wrap gap-1.5 border-t border-border pt-3">
+          {questions.map((_, i) => <button key={i} type="button" onClick={() => goTo(i)} aria-label={`Question ${i + 1}${attempted.includes(i) ? ", answered" : ""}`} aria-current={current === i ? "step" : undefined} className={`h-9 w-9 rounded-lg text-sm font-semibold tabular-nums ${current === i ? "bg-primary text-primary-foreground" : attempted.includes(i) ? "bg-primary/15 text-primary" : "text-muted-foreground hover:bg-muted"}`}>{i + 1}</button>)}
+        </div>
+        {attempted.length > 0 && <button type="button" onClick={() => { setAttempted([]); goTo(0); }} className="mt-3 text-sm font-semibold text-muted-foreground hover:text-primary">Start over</button>}
+      </aside>
     </section>
   );
 }
@@ -184,9 +138,9 @@ export default function EssayStudy() {
       const cand = await siteRows<any>("essays", "id,slug,title", "created_at", 3000);
       if (cand) {
         const hit = cand.filter((row) => cleanPublicSlug(row.slug, row.title) === wantedSlug || slugify(row.title || "") === wantedSlug || String(row.slug || "").toLowerCase() === wantedSlug || wantedSlug.includes(String(row.id)));
-        if (!hit.length) return [];
+        // the saved list can be older than a new essay, so an empty match goes on to ask the database itself
         const full = await Promise.all(hit.map((row) => siteRows<any>("essays", "id,slug,title,category,short_answer_questions,long_answer_questions,article_id", "created_at", 1, { id: row.id })));
-        if (full.every((r) => r !== null)) return full.flatMap((r) => r as Essay[]);
+        if (hit.length && full.every((r) => r !== null)) return full.flatMap((r) => r as Essay[]);
       }
       const uuid = slug.match(/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/i)?.[0];
       if (uuid) {
@@ -228,6 +182,8 @@ export default function EssayStudy() {
         for (const item of Array.isArray(row[field]) ? row[field] : []) {
           const question = String(item?.question || "").replace(/\s+/g, " ").trim();
           if (!question) continue;
+          // older sets keep the answer under "model_answer"
+          if (item && !item.answer && item.model_answer) item.answer = item.model_answer;
           const answer = String(item?.answer || "").replace(/\s+/g, " ").trim();
           const key = `${question.toLowerCase()}|${answer.toLowerCase()}`;
           if (seen.has(key)) continue;
@@ -302,51 +258,32 @@ export default function EssayStudy() {
 
   if (!essay) {
     return (
-      <div className="mx-auto max-w-3xl px-6 py-20 text-center">
-        <h1 className="mb-4 font-serif text-3xl font-bold text-foreground">{loadFailed ? "This page could not load" : "Essay not found"}</h1>
-        {loadFailed && <p className="mb-4 text-muted-foreground">The connection dropped. Your essay is still there.</p>}
-        <div className="flex justify-center gap-3">
-          {loadFailed && <Button onClick={() => setRetryKey((k) => k + 1)}>Try again</Button>}
-          <Button asChild variant="outline"><Link to="/mcqs"><ArrowLeft className="mr-2 h-4 w-4" /> Back to MCQs</Link></Button>
+      <main className="pb-16">
+        <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Written questions" }]} title={loadFailed ? "This page did not load" : "We could not find those questions"} lead={loadFailed ? "The connection dropped. The questions are still there." : "They may have been removed, or the address may be wrong."} />
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-5 py-6 sm:py-8">
+          {loadFailed && <button type="button" onClick={() => setRetryKey((k) => k + 1)} className="rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Try again</button>}
+          <Link to="/papers" className="font-semibold text-primary underline-offset-4 hover:underline">Past papers</Link>
+          <Link to="/mcqs" className="font-semibold text-primary underline-offset-4 hover:underline">MCQ banks</Link>
         </div>
-      </div>
+      </main>
     );
   }
 
+  const shorts = essay.short_answer_questions, longs = essay.long_answer_questions;
+  const title = essay.title.replace(/\s*(?:·|:|—|–|-)\s*(?:practice questions\s*(?:—|–|-)\s*)?(?:written|essay) questions$/i, "");
+  const unit = essay.category && essay.category !== "Uncategorized" ? getCategoryDisplayName(essay.category) : "";
+  const count = [shorts.length && `${shorts.length} short-answer question${shorts.length === 1 ? "" : "s"}`, longs.length && `${longs.length} essay${longs.length === 1 ? "" : "s"}`].filter(Boolean).join(" and ");
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-20 pt-8 sm:px-6 sm:py-12">
-      <Button asChild variant="ghost" size="sm" className="-ml-1 mb-4 gap-2 text-muted-foreground">
-        <Link to="/mcqs"><ArrowLeft className="h-4 w-4" /> Back to MCQs</Link>
-      </Button>
-
-      <div className="mb-6">
-        <h1 className="mb-2 font-serif text-2xl font-bold text-foreground sm:text-3xl">{essay.title}</h1>
-        {essay.category !== "Uncategorized" && (
-          <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
-            {getCategoryDisplayName(essay.category)}
-          </span>
-        )}
-        {essay.article_id && (
-          <Link to={linkedArticlePath || `/blog/${essay.article_id}`} className="ml-2 inline-flex items-center gap-1 text-xs text-primary hover:underline">
-            <BookOpen className="h-3 w-3" /> View Article
-          </Link>
-        )}
+    <main className="pb-16">
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "MCQs", to: "/mcqs" }, { label: unit || "Written questions" }]}
+        title={title} lead={`${count}. Write your answer first, then compare it with the model answer.`}
+        aside={linkedArticlePath ? <Link to={linkedArticlePath} className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Read the notes</Link> : undefined}
+      />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+        <WrittenPracticeSection id="short" title="Short answers" questions={shorts} storageKey={`ompath-essay-practice:${essay.id}:section-b`} />
+        <WrittenPracticeSection id="long" title="Essays" questions={longs} storageKey={`ompath-essay-practice:${essay.id}:section-c`} />
       </div>
-
-      <WrittenPracticeSection
-        section="B"
-        title="Short Answer Questions"
-        questions={essay.short_answer_questions}
-        storageKey={`ompath-essay-practice:${essay.id}:section-b`}
-      />
-
-      <WrittenPracticeSection
-        section="C"
-        title="Long Answer Questions"
-        questions={essay.long_answer_questions}
-        storageKey={`ompath-essay-practice:${essay.id}:section-c`}
-        accent="accent"
-      />
-    </div>
+    </main>
   );
 }

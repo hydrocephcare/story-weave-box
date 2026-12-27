@@ -13,8 +13,11 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-const StoriesStandaloneApp = lazy(() => import("./StoriesStandaloneApp"));
-import StoriesRedirect from "@/components/StoriesRedirect";
+const Stories = lazy(() => import("./pages/Stories"));
+const StoryRead = lazy(() => import("./pages/StoryRead"));
+const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
+const News = lazy(() => import("./pages/News"));
+const NewsRead = lazy(() => import("./pages/NewsRead"));
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/hooks/useAuth";
@@ -35,20 +38,17 @@ import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
 import AccessibilityTools from "@/components/AccessibilityTools";
 import TopicPeekHost from "@/components/TopicPeek";
-import PageHelpers from "@/components/PageHelpers";
 import PageQualityMonitor from "@/components/PageQualityMonitor";
 import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRoute";
 import AdminShell from "@/components/admin/AdminShell";
 import MaintenanceGate from "@/components/MaintenanceGate";
 
-const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
 /** A short exam link, /exams/<slug>, opens the exam. */
 const ExamLinkRedirect = () => { const { id } = useParams(); return <Navigate to={`/exams/${id}/start`} replace />; };
 const Index = lazy(() => import("./pages/Index"));
 const Brand = lazy(() => import("./pages/Brand"));
 const NewNotes = lazy(() => import("./pages/NewNotes"));
 const RecentlyAdded = lazy(() => import("./pages/RecentlyAdded"));
-const Timetable2026 = lazy(() => import("./pages/Timetable2026"));
 const FlashcardsToday = lazy(() => import("./pages/FlashcardsToday"));
 const AdminCopilot = lazy(() => import("@/components/AdminCopilot"));
 
@@ -67,12 +67,9 @@ const FlashcardStudy = lazy(() => import("./pages/FlashcardStudy"));
 const GeneratedFlashcardStudy = lazy(() => import("./pages/GeneratedFlashcardStudy"));
 const Exams = lazy(() => import("./pages/Exams"));
 const ExamStart = lazy(() => import("./pages/ExamStart"));
-const ExamChallenge = lazy(() => import("./pages/ExamChallenge"));
 const McqSet = lazy(() => import("./pages/McqSet"));
 const McqHub = lazy(() => import("./pages/McqHub"));
 const AdminEditor = lazy(() => import("./pages/AdminEditor"));
-const Stories = lazy(() => import("./pages/Stories"));
-const StoryRead = lazy(() => import("./pages/StoryRead"));
 const EssayStudy = lazy(() => import("./pages/EssayStudy"));
 const Login = lazy(() => import("./pages/Login"));
 const AuthCallback = lazy(() => import("./pages/AuthCallback"));
@@ -92,7 +89,6 @@ const AdminTools = lazy(() => import("./pages/AdminTools"));
 const AdminContentHealth = lazy(() => import("./pages/AdminContentHealth"));
 const AdminPolish = lazy(() => import("./pages/AdminPolish"));
 const Imed = lazy(() => import("./pages/Imed"));
-const SemesterOneExamHub = lazy(() => import("./pages/SemesterOneExamHub"));
 const MyWeek = lazy(() => import("./pages/MyWeek"));
 const AdminDuplicates = lazy(() => import("./pages/AdminDuplicates"));
 const AdminThinTopics = lazy(() => import("./pages/AdminThinTopics"));
@@ -109,7 +105,6 @@ const AdminPaperFixes = lazy(() => import("./pages/AdminPaperFixes"));
 const AdminActivity = lazy(() => import("./pages/AdminActivity"));
 const YearTimetable = lazy(() => import("./pages/YearTimetable"));
 const UnitPage = lazy(() => import("./pages/UnitPage"));
-const MyRevision = lazy(() => import("./pages/MyRevision"));
 const MyPerformance = lazy(() => import("./pages/MyPerformance"));
 const MyMistakes = lazy(() => import("./pages/MyMistakes"));
 const SmartPractice = lazy(() => import("./pages/SmartPractice"));
@@ -119,7 +114,6 @@ const GamesLanding = lazy(() => import("./pages/GamesLanding"));
 const ZoneRoom = lazy(() => import("./pages/ZoneRoom"));
 const RevisionPlanner = lazy(() => import("./pages/RevisionPlanner"));
 const RevisionPack = lazy(() => import("./pages/RevisionPack"));
-const RevisionIndex = lazy(() => import("./pages/RevisionIndex"));
 const SmartRevision = lazy(() => import("./pages/SmartRevision"));
 const Dashboard = lazy(() => import("./pages/Dashboard"));
 const StudyMap = lazy(() => import("./pages/StudyMap"));
@@ -138,7 +132,6 @@ const DentalUnit = lazy(() => import("./pages/dental/DentalHub").then((m) => ({ 
 const MustKnows = lazy(() => import("./pages/MustKnows"));
 const DailyDose = lazy(() => import("./pages/DailyDose"));
 const WeekReview = lazy(() => import("./pages/WeekReview"));
-const TopicRevise = lazy(() => import("./pages/TopicRevise"));
 import DailyReminder from "./components/DailyReminder";
 import ClinicalGate from "./components/ClinicalGate";
 const Books = lazy(() => import("./pages/Books"));
@@ -152,7 +145,6 @@ const StudySystemAdmin = lazy(() => import("./pages/StudySystemAdmin"));
 const AdminRevisionMappings = lazy(() => import("./pages/AdminRevisionMappings"));
 const AdminRevisionResourceMappings = lazy(() => import("./pages/AdminRevisionResourceMappings"));
 const CategoryManager = lazy(() => import("./pages/CategoryManager"));
-const About = lazy(() => import("./pages/About"));
 const Partners = lazy(() => import("./pages/Partners"));
 const AboutUs = lazy(() => import("./pages/InfoPages").then((m) => ({ default: m.AboutUs })));
 const Contact = lazy(() => import("./pages/InfoPages").then((m) => ({ default: m.Contact })));
@@ -259,7 +251,7 @@ const AnimatedRoutes = () => {
         <Suspense fallback={<RouteLoader />}>
           <Routes location={location}>
             <Route path="/" element={<Index />} />
-            <Route path="/timetable-2026" element={<StudentRoute what="The timetable"><Timetable2026 /></StudentRoute>} />
+            <Route path="/timetable-2026" element={<Navigate to="/timetable" replace />} />
             <Route path="/library/:year/*" element={<RailLayout><Library /></RailLayout>} />
             <Route path="/year-1-library" element={<LegacyLibraryRedirect slug="year-1" />} />
             <Route path="/year-2-library" element={<LegacyLibraryRedirect slug="year-2" />} />
@@ -271,7 +263,7 @@ const AnimatedRoutes = () => {
             <Route path="/course-outlines/:dept" element={<RailLayout><CourseOutlines /></RailLayout>} />
             <Route path="/year/:yearNumber" element={<RailLayout><YearHub /></RailLayout>} />
             <Route path="/year/:yearNumber/unit/:unitSlug" element={<UnitPage />} />
-            <Route path="/my-revision" element={<SignedInRoute><MyRevision /></SignedInRoute>} />
+            <Route path="/my-revision" element={<Navigate to="/dashboard" replace />} />
             <Route path="/performance" element={<SignedInRoute><MyPerformance /></SignedInRoute>} />
             <Route path="/mistakes" element={<SignedInRoute><MyMistakes /></SignedInRoute>} />
             <Route path="/smart-practice" element={<SignedInRoute><SmartPractice /></SignedInRoute>} />
@@ -282,14 +274,14 @@ const AnimatedRoutes = () => {
             <Route path="/challenge/:id" element={<SignedInRoute><Challenge /></SignedInRoute>} />
             <Route path="/revision-pack" element={<RevisionPack />} />
             <Route path="/revision-planner" element={<SignedInRoute><RevisionPlanner /></SignedInRoute>} />
-            <Route path="/supplementary-revision" element={<Navigate to="/revision-index" replace />} />
-            <Route path="/revision-index" element={<SignedInRoute><RevisionIndex /></SignedInRoute>} />
+            <Route path="/supplementary-revision" element={<Navigate to="/revision-planner" replace />} />
+            <Route path="/revision-index" element={<Navigate to="/revision-planner" replace />} />
             <Route path="/imed" element={<RailLayout><Imed /></RailLayout>} />
-            <Route path="/year-4/semester-one-exam-hub" element={<RailLayout><SemesterOneExamHub /></RailLayout>} />
-            <Route path="/my-week" element={<SignedInRoute><RailLayout><MyWeek /></RailLayout></SignedInRoute>} />
-            <Route path="/revise" element={<SignedInRoute><RailLayout><SmartRevision /></RailLayout></SignedInRoute>} />
+            <Route path="/year-4/semester-one-exam-hub" element={<Navigate to="/exam-revision" replace />} />
+            <Route path="/my-week" element={<SignedInRoute><MyWeek /></SignedInRoute>} />
+            <Route path="/revise" element={<SignedInRoute><SmartRevision /></SignedInRoute>} />
             <Route path="/dashboard" element={<SignedInRoute><Dashboard /></SignedInRoute>} />
-            <Route path="/study-map" element={<SignedInRoute><RailLayout><StudyMap /></RailLayout></SignedInRoute>} />
+            <Route path="/study-map" element={<SignedInRoute><StudyMap /></SignedInRoute>} />
             <Route element={<SignedInRoute><ClinicalGate /></SignedInRoute>}>
             <Route path="/clinical" element={<ClinicalHub />} />
             <Route path="/clinical/case/:id" element={<ClinicalCase />} />
@@ -327,7 +319,6 @@ const AnimatedRoutes = () => {
             <Route path="/must-knows/:unit" element={<SignedInRoute><MustKnows /></SignedInRoute>} />
             <Route path="/daily" element={<SignedInRoute><DailyDose /></SignedInRoute>} />
             <Route path="/daily/week" element={<SignedInRoute><WeekReview /></SignedInRoute>} />
-            <Route path="/revision-pack" element={<SignedInRoute><TopicRevise /></SignedInRoute>} />
             <Route path="/papers/archive" element={<SignedInRoute><PastPapers /></SignedInRoute>} />
             <Route path="/papers/:slug" element={<FullPaperPage />} />
             <Route path="/full-papers/:slug" element={<FullPaperPage />} />
@@ -341,7 +332,7 @@ const AnimatedRoutes = () => {
             <Route path="/books" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
             <Route path="/books/:shelf" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
             <Route path="/books/:shelf/:subject" element={<StudentRoute what="Books"><Books /></StudentRoute>} />
-            <Route path="/study-map/:system" element={<SignedInRoute><RailLayout><StudyMap /></RailLayout></SignedInRoute>} />
+            <Route path="/study-map/:system" element={<SignedInRoute><StudyMap /></SignedInRoute>} />
             <Route path="/search" element={<SignedInRoute><RailLayout><GlobalSearch /></RailLayout></SignedInRoute>} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
@@ -353,7 +344,7 @@ const AnimatedRoutes = () => {
             <Route path="/mcqs/:id/question/:questionNumber" element={<SignedInRoute><McqSet /></SignedInRoute>} />
             <Route path="/mcqs/:id" element={<SignedInRoute><McqSet /></SignedInRoute>} />
             <Route path="/exams" element={<SignedInRoute><RailLayout><Exams /></RailLayout></SignedInRoute>} />
-            <Route path="/exam-challenge" element={<SignedInRoute><RailLayout><ExamChallenge /></RailLayout></SignedInRoute>} />
+            <Route path="/exam-challenge" element={<Navigate to="/friend-zone" replace />} />
             <Route path="/exams/:id" element={<SignedInRoute><ExamLinkRedirect /></SignedInRoute>} />
             <Route path="/exams/:id/start" element={<SignedInRoute><ExamStart /></SignedInRoute>} />
             <Route path="/contests" element={<RailLayout><Contests /></RailLayout>} />
@@ -397,11 +388,13 @@ const AnimatedRoutes = () => {
             <Route path="/admin/contests/operations" element={<AdminPage><ContestOperations /></AdminPage>} />
             <Route path="/admin/contests/rehearsal" element={<AdminPage><ContestRehearsal /></AdminPage>} />
             <Route path="/admin/contests/appeals" element={<AdminPage><ContestAppealsAdmin /></AdminPage>} />
-            <Route path="/stories" element={<StoriesRedirect />} />
-            <Route path="/stories/:id" element={<StoriesRedirect />} />
-            <Route path="/share-your-story" element={<StoriesRedirect />} />
-            <Route path="/finalists" element={<StoriesRedirect />} />
-            <Route path="/share-your-story/:who" element={<StoriesRedirect />} />
+            <Route path="/news" element={<News />} />
+            <Route path="/news/:slug" element={<NewsRead />} />
+            <Route path="/stories" element={<Stories />} />
+            <Route path="/stories/:id" element={<StoryRead />} />
+            <Route path="/share-your-story" element={<ShareYourStory />} />
+            <Route path="/finalists" element={<ShareYourStory audience="finalist" />} />
+            <Route path="/share-your-story/:who" element={<ShareYourStory />} />
             <Route path="/submit-story" element={<Navigate to="/stories?write=1" replace />} />
             <Route path="/essays" element={<Navigate to="/mcqs" replace />} />
             <Route path="/essays/:slug" element={<EssayStudy />} />
@@ -415,7 +408,7 @@ const AnimatedRoutes = () => {
             <Route path="/source-library" element={<AdminRoute><SourceLibrary /></AdminRoute>} />
             <Route path="/source-library/:slug" element={<AdminRoute><SourceLibrary /></AdminRoute>} />
             <Route path="/research/*" element={<ResearchHub />} />
-            <Route path="/about" element={<About />} />
+            <Route path="/about" element={<Navigate to="/about-us" replace />} />
             <Route path="/partners" element={<Partners />} />
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/contact" element={<Contact />} />
@@ -446,7 +439,6 @@ const AIPage = lazy(() => import("@/pages/OmpathAIPage"));
 const AdminPage = ({ children }: { children: React.ReactNode }) => <AdminRoute><AdminShell>{children}</AdminShell></AdminRoute>;
 
 const App = () => {
-  if (typeof window !== "undefined" && window.location.hostname === "stories.ompathstudy.com") return <Suspense fallback={<RouteLoader />}><StoriesStandaloneApp /></Suspense>;
   return (
   <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
     <QueryClientProvider client={queryClient}>
@@ -465,7 +457,6 @@ const App = () => {
             <LearnerProfileGate />
             <AccessibilityTools />
             <TopicPeekHost />
-            <PageHelpers />
             <PageQualityMonitor />
             <AnnouncementBar />
             <ContestStrip />

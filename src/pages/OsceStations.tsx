@@ -1,6 +1,6 @@
+import ClinicalBand from "@/components/clinical/ClinicalBand";
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
 import STATIONS from "@/data/osceStations.json";
 
 type Station = { n: number; title: string; tag: string; case: string; fig: string; qs: { q: string; a: string[] }[]; note?: string };
@@ -17,21 +17,16 @@ export default function OsceStations() {
         <meta name="description" content="Seven Internal Medicine OSCE photograph and imaging stations for MBChB finals: Winterbottom's sign, pleural effusion, caput medusae, clubbing, nephritic urine, pitting oedema and ring-enhancing lesion, each with model answers." />
         <link rel="canonical" href="https://www.ompathstudy.com/clinical/osce-stations" />
       </Helmet>
-      <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
-        <div className="mx-auto max-w-3xl px-5 pb-10 pt-8 sm:px-6">
-          <nav className="text-xs font-semibold text-muted-foreground"><Link to="/clinical/osce" className="hover:text-primary">OSCE</Link> / Internal Medicine stations</nav>
-          <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Year 4 MBChB · Finals revision</p>
-          <h1 className="mt-2 font-serif text-4xl font-bold leading-[1.08] sm:text-6xl">Internal Medicine OSCE stations</h1>
-          <p className="mt-3 text-lg leading-relaxed text-foreground/85">Seven past photograph and imaging stations, {(STATIONS as Station[]).reduce((n, s) => n + s.qs.length, 0)} questions in all. Read the case, study the picture, answer in your head, then reveal each model answer.</p>
-          <ol className="mt-5 flex flex-wrap gap-2 text-sm">{(STATIONS as Station[]).map((s) => <li key={s.n}><a href={`#station-${s.n}`} className="inline-flex items-center gap-1.5 rounded-full border border-border bg-background/80 px-3.5 py-1.5 font-semibold hover:text-primary"><span className="font-bold text-primary">{s.n}</span>{s.title}</a></li>)}</ol>
-          <p className="mt-4 text-sm font-bold"><button type="button" onClick={() => setOpen(new Set((STATIONS as Station[]).flatMap((s) => s.qs.map((_, i) => `${s.n}-${i}`))))} className="text-primary hover:underline">Show all answers</button><button type="button" onClick={() => setOpen(new Set())} className="ml-4 text-muted-foreground hover:underline">Hide all</button></p>
-        </div>
-      </header>
-      <main className="mx-auto max-w-3xl px-5 pb-24 sm:px-6">
+      <ClinicalBand here="/clinical/osce-stations" title="Internal Medicine OSCE stations" lead={`Seven photograph and imaging stations, ${(STATIONS as Station[]).reduce((n, s) => n + s.qs.length, 0)} questions in all. Read the case, study the picture, then open each model answer.`} />
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-5 pt-6 text-sm">
+        {(STATIONS as Station[]).map((s) => <a key={s.n} href={`#station-${s.n}`} className="rounded-full border border-border px-3.5 py-1.5 font-semibold hover:border-primary hover:text-primary">{s.n}. {s.title}</a>)}
+        <span className="flex gap-4 font-bold sm:ml-auto"><button type="button" onClick={() => setOpen(new Set((STATIONS as Station[]).flatMap((s) => s.qs.map((_, i) => `${s.n}-${i}`))))} className="text-primary hover:underline">Show all answers</button><button type="button" onClick={() => setOpen(new Set())} className="text-muted-foreground hover:underline">Hide all</button></span>
+      </div>
+      <main className="mx-auto max-w-6xl px-5 pb-16 [&>section]:max-w-3xl">
       {(STATIONS as Station[]).map((s) => (
-        <section key={s.n} id={`station-${s.n}`} className="mt-14 scroll-mt-20 border-t border-border pt-8">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Station {s.n}</p>
-          <h2 className="font-serif text-3xl font-bold">{s.title}</h2>
+        <section key={s.n} id={`station-${s.n}`} className="mt-10 scroll-mt-20 border-t border-border pt-8">
+          <p className="text-sm font-semibold text-primary">Station {s.n}</p>
+          <h2 className="font-serif text-2xl font-bold">{s.title}</h2>
           <p className="text-sm font-semibold text-muted-foreground">{s.tag}</p>
           <p className="mt-4 rounded-r-lg border-l-4 border-primary bg-muted/60 p-4 text-[16.5px] italic leading-relaxed text-foreground">{s.case}</p>
           <figure className="mt-4 text-center"><img src={`/osce/station-${s.n}.jpg`} alt={s.fig} loading="lazy" className="mx-auto max-h-[28rem] w-auto max-w-full rounded-xl border border-border shadow-sm" /><figcaption className="mt-1 text-xs text-muted-foreground">Fig {s.n}. {s.fig}</figcaption></figure>

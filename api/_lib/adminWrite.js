@@ -2,6 +2,7 @@
 // the browser shows it to the admin and saves it with the admin's own login after they press Publish.
 import { isAdmin } from "./adminAgent.js";
 import { askJson } from "./llm.js";
+import { LAYOUT_RULES } from "../../src/lib/noteClean.js";
 import { formatArticleBlueprint, getArticleBlueprint } from "./articleBlueprint.js";
 import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarden.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
@@ -16,6 +17,7 @@ Rules:
 ${continued ? "- This text is ONE PIECE in the middle or end of a longer note that is being joined afterwards. Start straight with its first section; do NOT add a \"## Quick revision\", do NOT repeat a title, and do not re-introduce the topic.\n" : ""}
 - Preserve all correct source facts. Correct clear factual errors; if a claim cannot be confidently resolved, retain it with a clearly labelled "Check:" note rather than guessing. Do not invent drug doses, statistics, thresholds, guideline claims or citations.
 ${enrich ? ENRICH : ""}
+${LAYOUT_RULES}
 - Fix spelling and grammar. Expand an abbreviation on first use. Make it clear and exam-friendly.
 - Structure with markdown: "## " headings (never a single "#"), short paragraphs, bullet lists, a table only when the text has comparable data, and a final "## Quick revision" with 5 to 8 bullets taken from the text.
 - Choose the best category from this list, exactly as written, or "" if none fits: ${cats.slice(0, 90).join(" | ")}
@@ -52,7 +54,7 @@ const ARTICLE = (cats, titleHint, categoryHint, topicText) => {
   const wordRange = blueprint.scope === "focused" ? "350 to 700" : blueprint.scope === "standard" ? "600 to 1,100" : "900 to 1,600";
   return `You write a comprehensive, accurate medical study article for OmpathStudy from the TOPIC the admin names. Groq writes the initial draft; Gemini independently refines and clinically verifies it before the admin can save it. The scheduled article workflow repeats checks on published articles.
 First identify the exact discipline and topic. Use the following subject-aware blueprint as the minimum coverage plan, adapting it to the actual topic and combining overlapping areas naturally. Do not force irrelevant headings or add filler.
-${formatArticleBlueprint(blueprint)}
+${formatArticleBlueprint(blueprint, { layout: true })}
 Do not force disease headings onto anatomy, physiology, pharmacology, pathology, microbiology, biochemistry or public-health topics.
 For a disease or clinical condition, cover the relevant essentials: definition, epidemiology, aetiology and risk factors, classification, normal physiology where relevant, pathophysiology, clinical features, history and examination, differential diagnosis, investigations with interpretation, diagnostic criteria, severity/staging, management and its rationale, pharmacology and contraindications, complications, prognosis, follow-up and prevention. Include special populations and context relevant to clinical practice in Kenya when useful.
 For other topics, cover their discipline-specific foundations, mechanisms, clinical or practical relevance, interpretation, applications, limitations and exam-relevant distinctions. Define terms and explain mechanisms rather than listing facts.
@@ -89,11 +91,11 @@ ${text}`;
   // Groq drafts articles, notes and question banks; Gemini handles requested revisions and independent article review.
   const prefer = mode === "revise" ? "gemini" : "groq";
   const got = await askJson(msgs, { prefer, temperature: 0.1, maxTokens: mode === "full_paper" ? 18000 : mode === "mcq_import" ? 7000 : 6500, timeoutMs: mode === "full_paper" ? 90000 : 55000, authToken: token, env: aiEnv });
-  if (got.error) return res.status(502).json({ error: got.error });
+  if (got.error) return res.status(500).json({ error: got.error });
   const raw = got.text;
   const out = parse(raw);
   if (out && typeof out.content === "string") out.content = out.content.replace(/\r\n/g, "\n").replace(/^(\s*)[*•]\s+(?=[^\s*])/gm, "$1- ");
-  if (!out) return res.status(502).json({ error: "The writer gave an unreadable answer. Try again." });
+  if (!out) return res.status(500).json({ error: "The writer gave an unreadable answer. Try again." });
 
   if (mode === "full_paper") {
     const cleanWritten = (items) => (Array.isArray(items) ? items : []).slice(0, 100).map((q) => ({
@@ -105,7 +107,7 @@ ${text}`;
       correct_answer: Number(q?.correct_answer), explanation: String(q?.explanation ?? "").trim(),
     })).filter((q) => q.question.length > 5 && q.options.length >= 2 && q.options.length <= 6 && q.options.every(Boolean) && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer < q.options.length);
     const essays = cleanWritten(out.essay_questions), saqs = cleanWritten(out.short_answer_questions), laqs = cleanWritten(out.long_answer_questions);
-    if (!mcqs.length && !essays.length && !saqs.length && !laqs.length) return res.status(502).json({ error: "I could not reliably identify examination questions. Your source text has not been changed." });
+    if (!mcqs.length && !essays.length && !saqs.length && !laqs.length) return res.status(500).json({ error: "I could not reliably identify examination questions. Your source text has not been changed." });
     const date = String(out.exam_date ?? "").match(/^\d{4}-\d{2}-\d{2}$/) ? String(out.exam_date) : "";
     const year = Number(out.academic_year);
     return res.status(200).json({
@@ -125,7 +127,7 @@ ${text}`;
       question: String(q?.question ?? "").trim(), options: (Array.isArray(q?.options) ? q.options : []).map((o) => String(o).trim()),
       correct_answer: Number(q?.correct_answer), explanation: String(q?.explanation ?? "").trim(),
     })).filter((q) => q.question.length > 5 && q.options.length >= 2 && q.options.length <= 6 && q.options.every(Boolean) && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer < q.options.length);
-    if (!qs.length) return res.status(502).json({ error: "I could not find multiple-choice questions in that text." });
+    if (!qs.length) return res.status(500).json({ error: "I could not find multiple-choice questions in that text." });
     return res.status(200).json({ questions: qs.slice(0, 120), dropped: Math.max(0, (out.questions?.length || 0) - qs.length) });
   }
   if (mode === "mcq") {
@@ -133,7 +135,7 @@ ${text}`;
       question: String(q?.question ?? "").trim(), options: (Array.isArray(q?.options) ? q.options : []).map((o) => String(o).trim()),
       correct_answer: Number(q?.correct_answer), explanation: String(q?.explanation ?? "").trim(),
     })).filter((q) => q.question.length > 10 && q.options.length === 4 && new Set(q.options.map((o) => o.toLowerCase())).size === 4 && q.options.every(Boolean) && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer <= 3);
-    if (!qs.length) return res.status(502).json({ error: "The writer could not make usable questions from that text." });
+    if (!qs.length) return res.status(500).json({ error: "The writer could not make usable questions from that text." });
     // an answer that gives itself away (the longest option, "always" in a wrong option) is rewritten before the admin sees it
     try {
       const weakIdx = qs.map((q, i) => (weakness(q).filter((w) => w !== "recall").length ? i : -1)).filter((i) => i >= 0).slice(0, 10);
@@ -143,7 +145,7 @@ ${text}`;
   }
   if (mode === "cards") {
     const cards = (Array.isArray(out.cards) ? out.cards : []).map((c) => ({ question: String(c?.question ?? "").trim(), answer: String(c?.answer ?? "").trim() })).filter((c) => c.question.length > 6 && c.answer.length > 2 && c.answer.length < 800);
-    if (!cards.length) return res.status(502).json({ error: "The writer could not make usable flashcards from that text." });
+    if (!cards.length) return res.status(500).json({ error: "The writer could not make usable flashcards from that text." });
     return res.status(200).json({ cards: cards.slice(0, count) });
   }
   // pictures that came with the paste (links from ChatGPT or another site) expire or are not ours to show: only the site's own picture hosts stay.
@@ -152,7 +154,7 @@ ${text}`;
   let content = String(out.content ?? "").replace(/^!\[[^\]]*\]\((https?:\/\/[^)\s]+)\)[ \t]*$/gm, (m, url) => (OWN.test(url) ? m : "")).replace(/\n{3,}/g, "\n\n").trim();
   // a search description ends at a word, not in the middle of one
   const clip = (t, n) => { const s = String(t ?? "").trim(); if (s.length <= n) return s; const cut = s.slice(0, n); const at = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf(" ")); return (at > n * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,;:]+$/, "") + (at > n * 0.6 && cut.lastIndexOf(". ") === at ? "." : ""); };
-  if (content.length < 80) return res.status(502).json({ error: "The writer returned too little. Try again." });
+  if (content.length < 80) return res.status(500).json({ error: "The writer returned too little. Try again." });
   if (mode === "revise") return res.status(200).json({ content, meta_description: clip(out.meta_description, 160) });
   const category = cats.includes(String(out.category)) ? String(out.category) : "";
   const title = String(out.title ?? "").trim().slice(0, 100);

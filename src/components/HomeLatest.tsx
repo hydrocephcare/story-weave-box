@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { loadPublishedResources, type ResourceRow } from "@/components/RecentlyPublished";
-import { iconFor, photoFor } from "@/components/UnitTile";
+import { iconFor } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
 import { cn } from "@/lib/utils";
 
@@ -19,7 +19,7 @@ const ago = (at: number) => {
 };
 
 /** What was added most recently for the year on show, filtered by the kind of material. */
-export default function HomeLatest({ year }: { year: number }) {
+export default function HomeLatest({ year, className = "mx-auto max-w-6xl px-5 pt-12 sm:pt-16" }: { year: number; className?: string }) {
   const [rows, setRows] = useState<ResourceRow[] | null>(null);
   const [tab, setTab] = useState("all");
   useEffect(() => { let on = true; void loadPublishedResources().then((r) => { if (on) setRows(r); }); return () => { on = false; }; }, []);
@@ -37,7 +37,7 @@ export default function HomeLatest({ year }: { year: number }) {
 
   if (rows && !inYear.length) return null;
   return (
-    <section className="mx-auto max-w-6xl px-5 pt-12 sm:pt-16" aria-labelledby="home-latest">
+    <section className={className} aria-labelledby="home-latest">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h2 id="home-latest" className="font-serif text-2xl font-bold tracking-tight sm:text-3xl">New in Year {year}</h2>
         <Link to={`/recent?year=${year}`} className="inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">Everything new <ArrowRight className="h-4 w-4" aria-hidden /></Link>
@@ -48,13 +48,13 @@ export default function HomeLatest({ year }: { year: number }) {
       {!rows ? (
         <div className="mt-4 grid gap-x-10 gap-y-3 lg:grid-cols-2">{Array.from({ length: 8 }, (_, i) => <div key={i} className="h-16 animate-pulse rounded-lg bg-muted" />)}</div>
       ) : (
-        <ul className="grid gap-x-10 lg:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-x-10 lg:grid-cols-2">
           {shown.map((r) => {
-            const unit = unitLabel(r.unit), photo = photoFor(unit), Icon = iconFor(unit);
+            const unit = unitLabel(r.unit), Icon = iconFor(unit);
             return (
-              <li key={r.key} className="border-b border-border/70">
+              <li key={r.key} className="min-w-0 border-b border-border/70">
                 <Link to={r.to} className="group flex items-center gap-4 py-3.5">
-                  {photo ? <img src={photo} alt="" loading="lazy" className="h-12 w-[4.5rem] shrink-0 rounded-md object-cover" /> : <span className="flex h-12 w-[4.5rem] shrink-0 items-center justify-center rounded-md bg-muted text-muted-foreground"><Icon className="h-5 w-5" aria-hidden /></span>}
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon className="h-5 w-5" aria-hidden /></span>
                   <span className="min-w-0 flex-1">
                     <span className="line-clamp-2 text-[15px] font-semibold leading-snug group-hover:text-primary">{r.title}</span>
                     <span className="mt-0.5 block truncate text-[13px] text-muted-foreground">{r.kind} · {unit} · {ago(r.at)}</span>

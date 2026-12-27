@@ -264,7 +264,7 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
             <div className="flex min-h-0 flex-1 lg:divide-x lg:divide-border">
             <div className={tab === "preview" ? "min-h-0 min-w-0 flex-1 overflow-y-auto bg-muted/30 px-4 py-5 lg:order-2 lg:basis-1/2" : "hidden min-h-0 min-w-0 overflow-y-auto bg-muted/30 px-4 py-5 lg:order-2 lg:block lg:flex-1 lg:basis-1/2"}>
               <article className="mx-auto max-w-2xl rounded-2xl border border-border bg-background p-5 shadow-sm sm:p-8">
-                <p className="mb-3 text-[11px] font-bold uppercase tracking-widest text-primary">Preview: this is how it will look</p>
+                <p className="mb-3 text-[11px] font-bold text-primary">Preview: this is how it will look</p>
                 <img src={cover || storyThumb(category)} alt="" className="mb-5 w-full rounded-xl border border-border" />
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[11px] font-semibold text-primary">{category}</span>
@@ -305,11 +305,11 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
                 </summary>
                 <div className="mt-4 space-y-5">
                 <div>
-                  <p className="mb-1.5 text-xs font-bold uppercase tracking-wide text-muted-foreground">What is it about?</p>
+                  <p className="mb-1.5 text-xs font-bold text-muted-foreground">What is it about?</p>
                   <div className="flex flex-wrap gap-1.5">{[...new Set([category, ...yearGuide(year).categories])].map((c) => <button key={c} type="button" onClick={() => setCategory(c)} aria-pressed={category === c} className={`rounded-full border px-3 py-1.5 text-sm font-semibold transition-colors ${category === c ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/50"}`}>{c}</button>)}</div>
                 </div>
                 <div>
-                <p className="mb-1 text-xs font-bold uppercase tracking-wide text-muted-foreground">Cover picture <span className="font-medium normal-case tracking-normal">(optional, shown on the story and when shared)</span></p>
+                <p className="mb-1 text-xs font-bold text-muted-foreground">Cover picture <span className="font-medium normal-case tracking-normal">(optional, shown on the story and when shared)</span></p>
                 {cover ? (
                   <div className="relative mb-4 overflow-hidden rounded-xl border border-border">
                     <img src={cover} alt="Your cover" className="max-h-64 w-full object-cover" />
@@ -325,7 +325,7 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
                 </div>
               <div className="grid gap-3 sm:grid-cols-[1fr,auto] sm:items-end">
                 <div>
-                  <label htmlFor="story-name" className="mb-1 block text-xs font-bold uppercase tracking-wide text-muted-foreground">Name shown</label>
+                  <label htmlFor="story-name" className="mb-1 block text-xs font-bold text-muted-foreground">Name shown</label>
                   <input id="story-name" value={name} onChange={(e) => setName(e.target.value)} maxLength={60} disabled={anonymous} placeholder="Your name" className="w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary disabled:opacity-50" />
                 </div>
                 <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-border px-3 py-2.5 text-sm font-semibold"><input type="checkbox" checked={anonymous} onChange={(e) => setAnonymous(e.target.checked)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Post anonymously</label>
@@ -335,11 +335,11 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
                   <div className="h-14 w-14 shrink-0 overflow-hidden rounded-full bg-gradient-to-br from-primary to-emerald-500 ring-2 ring-border">{photo ? <img src={photo} alt="Your photo" className="h-full w-full object-cover" /> : <span className="flex h-full w-full items-center justify-center font-serif text-xl font-bold text-primary-foreground">{(name.trim()[0] || "?").toUpperCase()}</span>}</div>
                   <div className="text-sm"><label className="cursor-pointer font-bold text-primary hover:underline">{photoBusy ? "Uploading…" : photo ? "Change photo" : "Add your photo"}<input type="file" accept="image/*" className="hidden" disabled={photoBusy} onChange={(e) => { const f = e.target.files?.[0]; if (f) { setPhotoBusy(true); void uploadStoryImage(f).then(setPhoto).catch((er) => toast({ title: "Photo not added", description: (er as Error).message, variant: "destructive" })).finally(() => setPhotoBusy(false)); } e.target.value = ""; }} /></label>{photo && <button type="button" onClick={() => setPhoto("")} className="ml-3 text-muted-foreground hover:text-destructive">Remove</button>}<p className="text-xs text-muted-foreground">Optional. Shown with your note at the end of the story. Save it once in your account to reuse it.</p></div>
                 </div>
-                <label htmlFor="story-uni" className="mb-1 block text-xs font-bold uppercase tracking-wide text-muted-foreground">School or organisation <span className="font-medium normal-case tracking-normal">(optional)</span></label>
+                <label htmlFor="story-uni" className="mb-1 block text-xs font-bold text-muted-foreground">School or organisation <span className="font-medium normal-case tracking-normal">(optional)</span></label>
                 <input id="story-uni" list="story-unis" value={uni} onChange={(e) => setUni(e.target.value.slice(0, 60))} placeholder="e.g. Mount Kenya University, Thika Level 5 Hospital, or your organisation" className="mb-4 w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary" />
                 <datalist id="story-unis">{UNIVERSITIES.map((u) => <option key={u} value={u} />)}</datalist>
                 <div className="mb-1 flex items-center justify-between gap-2">
-                  <label htmlFor="story-about" className="block text-xs font-bold uppercase tracking-wide text-muted-foreground">About you <span className="font-medium normal-case tracking-normal">(optional, shown at the end of your story)</span></label>
+                  <label htmlFor="story-about" className="block text-xs font-bold text-muted-foreground">About you <span className="font-medium normal-case tracking-normal">(optional, shown at the end of your story)</span></label>
                   <button type="button" onClick={() => void writeAbout()} disabled={aiBusy !== ""} className="inline-flex items-center gap-1 text-xs font-bold text-primary disabled:opacity-50">{aiBusy === "about" ? <Loader2 className="h-3 w-3 animate-spin" /> : <Sparkles className="h-3 w-3" />} Help me write it</button>
                 </div>
                 <textarea id="story-about" value={about} onChange={(e) => setAbout(e.target.value.slice(0, ABOUT_MAX))} rows={3} placeholder="Tell readers a little about yourself: your background, interests, what you do, or what you would tell someone in a similar situation." className="w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm leading-relaxed outline-none focus:border-primary" />

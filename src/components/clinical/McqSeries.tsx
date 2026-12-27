@@ -30,8 +30,8 @@ export default function McqSeries({ qs, labels, onEach, onFinish, finishLabel = 
 
 export function ResultCard({ title, pct, children }: { title: string; pct: number; children?: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-primary/30 bg-card p-5 text-center">
-      <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{title}</p>
+    <div className="rounded-xl bg-muted/60 p-6 text-center">
+      <p className="font-semibold text-muted-foreground">{title}</p>
       <p className={`mt-1 font-serif text-5xl font-bold ${pct >= 75 ? "text-emerald-600" : pct >= 50 ? "text-amber-600" : "text-rose-600"}`}>{pct}%</p>
       {children}
     </div>

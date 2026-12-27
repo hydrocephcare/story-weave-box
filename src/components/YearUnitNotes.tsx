@@ -55,7 +55,7 @@ function UnitCard({ block, from }: { block: UnitBlock; from: string }) {
   return (
     <details className="group mt-2 rounded-xl border border-border bg-background first:mt-0">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3">
-        <span className="text-[11px] font-bold uppercase tracking-wide text-primary">{block.unit}</span>
+        <span className="text-[11px] font-bold text-primary">{block.unit}</span>
         <span className="flex items-center gap-2 text-xs text-muted-foreground">{block.total}<ChevronDown className="h-3.5 w-3.5 transition-transform group-open:rotate-180" /></span>
       </summary>
       <div className="px-4 pb-3">
@@ -99,7 +99,7 @@ export default function YearUnitNotes({ year, articles }: { year: 2 | 3; article
       <h2 className="mb-3 flex items-center gap-2 font-serif text-lg font-bold text-foreground"><BookOpen className="h-4 w-4 text-primary" /> Study notes for Year {year}</h2>
       {sections.filter((s) => s.units.length).map((s) => (
         <div key={s.heading || "all"} className="mt-4 first:mt-0">
-          {s.heading && <p className="mb-2 text-xs font-bold uppercase tracking-widest text-muted-foreground">{s.heading}</p>}
+          {s.heading && <p className="mb-2 text-xs font-bold text-muted-foreground">{s.heading}</p>}
           {s.units.map((u) => <UnitCard key={u.unit} block={u} from={from} />)}
         </div>
       ))}

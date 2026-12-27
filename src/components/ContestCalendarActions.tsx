@@ -16,8 +16,8 @@ export default function ContestCalendarActions({ title, startsAt, endsAt, detail
     const link = document.createElement("a"); link.href = url; link.download = "ompath-study-contest.ics"; link.click(); URL.revokeObjectURL(url);
   }
 
-  return <div className={`grid gap-2 sm:grid-cols-2 ${className}`}>
-    <a href={google.toString()} target="_blank" rel="noreferrer" className="flex min-h-11 items-center justify-center gap-2 rounded-lg bg-teal-300 px-4 text-sm font-bold text-[#071315]"><CalendarPlus className="h-4 w-4" /> Add to Google Calendar</a>
-    <button type="button" onClick={downloadCalendar} className="flex min-h-11 items-center justify-center gap-2 rounded-lg border border-teal-200/30 px-4 text-sm font-bold text-teal-200"><Download className="h-4 w-4" /> Other calendar</button>
+  return <div className={`flex flex-wrap gap-2.5 ${className}`}>
+    <a href={google.toString()} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2.5 text-sm font-bold hover:border-primary hover:text-primary"><CalendarPlus className="h-4 w-4" aria-hidden /> Add to Google Calendar</a>
+    <button type="button" onClick={downloadCalendar} className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2.5 text-sm font-bold hover:border-primary hover:text-primary"><Download className="h-4 w-4" aria-hidden /> Other calendar</button>
   </div>;
 }

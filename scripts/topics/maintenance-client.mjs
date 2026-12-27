@@ -20,6 +20,7 @@ export async function maintenanceRequest(task, fields = {}) {
   const timeout = task === "generate-publish" ? 110000
     : task === "deep-topic" || task === "deep-static" ? 260000
     : task === "year-unit-note" || task === "check-note" || task === "zone-write" ? 105000
+    : task === "news-draft" || task === "news-check" ? 90000
     : task === "note-mcqs" || task === "note-flashcards" ? 108000
     : 58000;
   const retryable = new Set([408, 425, 500, 502, 503, 504]);
@@ -40,7 +41,7 @@ export async function maintenanceRequest(task, fields = {}) {
       try { result = JSON.parse(raw); } catch { /* not JSON: the platform answered, not our handler */ }
       if (response.ok) return result;
       const detail = result.detail ? `: ${String(result.detail).slice(0, 180)}` : (raw ? ` [${raw.replace(/\s+/g, " ").slice(0, 160)}]` : "");
-      lastError = new Error((result.error || `Topic maintenance API returned HTTP ${response.status}`) + detail);
+      lastError = new Error((result.code === "AI_BUSY" ? "AI_BUSY " : "") + (result.error ? `${result.error} (HTTP ${response.status})` : result.reason ? `${result.reason} (HTTP ${response.status})` : `Topic maintenance API returned HTTP ${response.status}`) + detail);
       if (!retryable.has(response.status) || attempt === maxAttempts - 1) throw lastError;
       console.warn(`[topic-maintenance] ${task} returned HTTP ${response.status}; retry ${attempt + 1}/${maxAttempts - 1}${detail}`);
     } catch (error) {

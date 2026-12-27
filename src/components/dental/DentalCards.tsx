@@ -31,7 +31,7 @@ export default function DentalCards({ open, onOpenChange, cards, ratings, rate }
         {!card ? <p className="px-6 py-10 text-center text-muted-foreground">Cards appear as the answers for this paper are written. Check back soon.</p> : (
           <div className="flex min-h-0 flex-1 flex-col px-5 pb-6">
             <div role="button" tabIndex={0} onClick={() => setFlipped((f) => !f)} aria-label={flipped ? "Show the question" : "Show the answer"} className="min-h-0 flex-1 cursor-pointer overflow-y-auto border-y border-border py-6 text-left">
-              {!flipped ? <><p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Question · tap to flip</p><p className="mt-3 font-serif text-2xl font-bold leading-snug">{card.front}</p></> : <div onClick={(e) => e.stopPropagation()} className="cursor-auto"><DentalAnswer text={card.back} label="Answer · tap the card to flip back" /></div>}
+              {!flipped ? <><p className="text-[11px] font-bold text-primary">Question · tap to flip</p><p className="mt-3 font-serif text-2xl font-bold leading-snug">{card.front}</p></> : <div onClick={(e) => e.stopPropagation()} className="cursor-auto"><DentalAnswer text={card.back} label="Answer · tap the card to flip back" /></div>}
             </div>
             <div className="mt-4 flex items-center justify-between gap-3 text-sm font-bold">
               <button type="button" onClick={() => go(-1)} disabled={i === 0} className="inline-flex items-center gap-1 text-muted-foreground disabled:opacity-30"><ChevronLeft className="h-4 w-4" />Back</button>

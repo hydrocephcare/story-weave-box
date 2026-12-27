@@ -111,7 +111,7 @@ export function SlideCorrectionsAdmin() {
                 <div className="flex flex-wrap items-center gap-2 border-b border-border px-4 py-2.5">
                   <span className="inline-flex h-7 min-w-7 items-center justify-center rounded-lg bg-primary px-1.5 text-xs font-bold text-primary-foreground">{r.slide_number}</span>
                   <span className="text-sm font-semibold text-foreground">{c?.title || "Article"}</span>
-                  <span className="text-[11px] uppercase tracking-wider text-muted-foreground">{r.status}</span>
+                  <span className="text-[11px] text-muted-foreground">{r.status}</span>
                   <span className="ml-auto text-[11px] text-muted-foreground">
                     {r.submitter_name ? `${r.submitter_name} · ` : ""}{new Date(r.created_at).toLocaleString()}
                   </span>
@@ -131,7 +131,7 @@ export function SlideCorrectionsAdmin() {
 
                   <div className="space-y-3">
                     <div>
-                      <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Current answer key</p>
+                      <p className="mb-1 text-[11px] font-bold text-muted-foreground">Current answer key</p>
                       {c?.slide?.rows?.length ? (
                         <ul className="space-y-1 rounded-lg border border-border p-3 text-[13px] leading-relaxed text-foreground">
                           {c.slide.rows.map((row, i) => (
@@ -147,7 +147,7 @@ export function SlideCorrectionsAdmin() {
                       )}
                     </div>
                     <div>
-                      <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-primary">Reader suggests</p>
+                      <p className="mb-1 text-[11px] font-bold text-primary">Reader suggests</p>
                       <p className="whitespace-pre-wrap rounded-lg border border-primary/30 bg-primary/5 p-3 text-[13px] leading-relaxed text-foreground">{r.suggestion}</p>
                     </div>
                     <div className="flex flex-wrap items-center gap-2">

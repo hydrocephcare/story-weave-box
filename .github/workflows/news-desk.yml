@@ -1,0 +1,39 @@
+name: Health news desk
+on:
+  schedule:
+    # Every two hours, up to four reports a run and 24 a day. The goal is at least 12 a day; behind it, smaller stories are taken as well.
+    - cron: "20 */2 * * *"
+    # One study or career guide every morning, until the list in guides.json is used up.
+    - cron: "50 5 * * *"
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to do
+        type: choice
+        options: [news, guide, look]
+        default: news
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: news-desk
+  cancel-in-progress: false
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read the sources, write and check
+        run: |
+          case "${{ github.event.schedule == '50 5 * * *' && 'guide' || inputs.what || 'news' }}" in
+            guide) node scripts/news/desk.mjs --guide ;;
+            look) node scripts/news/desk.mjs --look ;;
+            *) node scripts/news/desk.mjs ;;
+          esac
+      - name: Tell search engines about new reports
+        if: success()
+        run: node scripts/indexnow.mjs --news

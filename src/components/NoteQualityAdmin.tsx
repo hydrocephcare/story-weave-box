@@ -27,7 +27,7 @@ function Issues({ issues }: { issues: NoteIssue[] }) {
   return (
     <ul className="space-y-1.5">
       {issues.map((i) => { const L = LEVEL[i.level]; const Icon = L.icon; return (
-        <li key={i.code + i.message} className="flex items-start gap-2 text-sm"><Icon className={`mt-0.5 h-4 w-4 shrink-0 ${L.cls}`} /><span><span className={`mr-1.5 text-[11px] font-bold uppercase tracking-wide ${L.cls}`}>{L.label}</span>{i.message}{i.fixable && <span className="ml-1.5 rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-bold text-primary">auto-fix</span>}</span></li>
+        <li key={i.code + i.message} className="flex items-start gap-2 text-sm"><Icon className={`mt-0.5 h-4 w-4 shrink-0 ${L.cls}`} /><span><span className={`mr-1.5 text-[11px] font-bold ${L.cls}`}>{L.label}</span>{i.message}{i.fixable && <span className="ml-1.5 rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-bold text-primary">auto-fix</span>}</span></li>
       ); })}
     </ul>
   );
@@ -118,7 +118,7 @@ export default function NoteQualityAdmin() {
             <p className="text-xs text-muted-foreground">{draftReport.words} words · about {draftReport.readMinutes} min · {draftReport.sections} sections · {draftReport.mcqs} MCQs · {draftReport.essays} essay / short-answer · {draftReport.recall} recall</p>
             <Issues issues={draftReport.issues} />
             <OutlineLine category={category} title={title} />
-            {title && <div><p className="mb-1 text-[11px] font-bold uppercase tracking-wide text-muted-foreground">Share picture</p><img src={cardPath(title, category)} alt="Share card" className="w-full max-w-sm rounded-lg border border-border" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} /></div>}
+            {title && <div><p className="mb-1 text-[11px] font-bold text-muted-foreground">Share picture</p><img src={cardPath(title, category)} alt="Share card" className="w-full max-w-sm rounded-lg border border-border" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} /></div>}
             <div className="flex flex-wrap gap-2">
               <Button size="sm" variant="outline" disabled={draftTidy === draft} onClick={() => setDraft(draftTidy)}><Wand2 className="mr-1.5 h-4 w-4" /> Tidy the layout</Button>
               <Button size="sm" variant="outline" onClick={() => void copy(draftTidy, "Tidy note")}><ClipboardCopy className="mr-1.5 h-4 w-4" /> Copy tidy version</Button>

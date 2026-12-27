@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
-import { ArrowLeft, Clock, Loader2, Shield, Trophy, GraduationCap, BookOpen, Check } from "lucide-react";
+import { Clock, Loader2, Shield, Trophy, BookOpen, Check } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import { siteRpc } from "@/lib/site-data";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { supabase } from "@/integrations/supabase/client";
@@ -208,13 +210,15 @@ export default function ExamStart() {
     }
   };
 
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [tries, setTries] = useState(0);
   // Load exam
   useEffect(() => {
     const run = async () => {
       if (!rawParam) { navigate("/exams"); return; }
       // Resolve by id first, then by slug
       let resolvedId = directId;
-      let data: Pick<Tables<"mcq_sets">, "id" | "title" | "category" | "questions"> | null = null;
+      let data: Pick<Tables<"mcq_sets">, "id" | "slug" | "title" | "category" | "questions"> | null = null;
       if (isSampleParam) { setExam(sampleExam()); setExamId("sample-exam"); setLoading(false); return; }
       if (resolvedId) {
         const r = await supabase
@@ -223,6 +227,7 @@ export default function ExamStart() {
           .eq("id", resolvedId)
           .eq("published", true)
           .maybeSingle();
+        if (r.error) throw r.error;
         data = r.data;
       } else {
         const r = await supabase
@@ -231,6 +236,7 @@ export default function ExamStart() {
           .eq("slug", rawParam)
           .eq("published", true)
           .maybeSingle();
+        if (r.error) throw r.error;
         data = r.data;
         resolvedId = data?.id || null;
         // Public links use the clean slug (no id suffix), but the stored slug is "<clean slug>-<id prefix>"
@@ -243,6 +249,7 @@ export default function ExamStart() {
             .is("deleted_at", null)
             .order("created_at", { ascending: false })
             .limit(5);
+          if (alt.error) throw alt.error;
           const hit = (alt.data || []).find((row) => /^[0-9a-f]{6,12}$/i.test(String(row.slug).slice(rawParam.length + 1)));
           if (hit) { data = hit; resolvedId = hit.id; }
         }
@@ -258,7 +265,7 @@ export default function ExamStart() {
           if (match) {
             const full = await supabase
               .from("mcq_sets")
-              .select("id, title, category, questions")
+              .select("id, title, category, questions, slug")
               .eq("id", match.id)
               .maybeSingle();
             data = full.data;
@@ -269,7 +276,8 @@ export default function ExamStart() {
       if (!resolvedId || !data || !isPublicMcqSet(data)) { navigate("/exams", { replace: true }); return; }
       // A question set is not a timed exam merely because its title contains "exam".
       // The publication destination in the shared catalogue is the source of truth.
-      const { data: catalogue } = await (supabase as any).rpc("exam_catalog", undefined, { get: true });
+      const catalogue = await siteRpc<any>("exam_catalog") || (await (supabase as any).rpc("exam_catalog", undefined, { get: true })).data;
+      if (!catalogue) throw new Error("The exam list did not load.");
       const hasTimedListing = (catalogue || []).some((row: any) => row.id === resolvedId && isTimedExamKind(row.kind));
       if (!hasTimedListing) {
         navigate(`/mcqs/${data.slug || resolvedId}`, { replace: true });
@@ -281,8 +289,10 @@ export default function ExamStart() {
       setExam({ ...(data as unknown as ExamSet), questions });
       setLoading(false);
     };
-    run();
-  }, [rawParam, directId, isSampleParam, navigate]);
+    // a dropped connection is not a missing exam: say so and offer another try
+    setLoadFailed(false); setLoading(true);
+    run().catch(() => { setLoadFailed(true); setLoading(false); });
+  }, [rawParam, directId, isSampleParam, navigate, tries]);
 
   // Load approved custom institutions from DB
   useEffect(() => {
@@ -389,6 +399,12 @@ export default function ExamStart() {
     );
   }
 
+  if (loadFailed) return (
+    <main className="pb-16">
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Exams", to: "/exams" }]} title="This exam did not load" lead="The connection dropped. The exam is still there." />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8"><button type="button" onClick={() => setTries((n) => n + 1)} className="rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Try again</button></div>
+    </main>
+  );
   if (!exam) return null;
 
   const ogUrl =
@@ -471,43 +487,30 @@ export default function ExamStart() {
         <meta name="twitter:description" content={description} />
       </Helmet>
 
-      <section className="relative overflow-hidden bg-[#0b2545] text-white">
-        <div aria-hidden className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-primary/30 blur-3xl" />
-        <div className="relative mx-auto max-w-5xl px-4 pb-10 pt-6 sm:pb-14">
-          <Link to="/exams" className="inline-flex items-center gap-1.5 text-sm font-semibold text-white/70 hover:text-white"><ArrowLeft className="h-4 w-4" aria-hidden /> Exam Center</Link>
-          <div className="mt-6 flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider">
-            <span className="rounded-full bg-emerald-400/20 px-2.5 py-1 text-emerald-200">{weekly ? `Weekly exam${dateTxt ? ` · ${dateTxt}` : ""}` : "Timed exam"}</span>
-            <span className="rounded-full bg-white/10 px-2.5 py-1 text-white/80">{unitName}</span>
-          </div>
-          <h1 className="mt-3 max-w-3xl font-serif text-3xl font-bold leading-tight sm:text-5xl">{shortTitle(exam.title, exam.category)}</h1>
-          <div className="mt-6 flex flex-wrap gap-3">
-            {[[exam.questions.length, "questions"], [totalMinutes, "minutes"], [4, "options each"]].map(([n, l]) => (
-              <div key={String(l)} className="rounded-2xl border border-white/15 bg-white/10 px-5 py-3 backdrop-blur"><p className="text-2xl font-bold tabular-nums">{n}</p><p className="text-[11px] font-semibold uppercase tracking-wider text-white/65">{l}</p></div>
-            ))}
-            {previous && <div className="rounded-2xl border border-white/15 bg-white/10 px-5 py-3 backdrop-blur"><p className="text-2xl font-bold tabular-nums">{previous}%</p><p className="text-[11px] font-semibold uppercase tracking-wider text-white/65">your last score</p></div>}
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "Exams", to: "/exams" }, { label: unitName }]}
+        title={shortTitle(exam.title, exam.category)}
+        lead={`${weekly ? `Weekly exam${dateTxt ? `, ${dateTxt}` : ""}` : "Timed exam"}. ${exam.questions.length} questions in ${totalMinutes} minutes.${previous !== null ? ` Your last score was ${previous}%.` : ""}`}
+      />
+      <div className="mx-auto grid max-w-6xl gap-x-14 gap-y-8 px-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
+        <div className="order-2 min-w-0 lg:order-1">
+          <h2 className="font-serif text-2xl font-bold">Before you begin</h2>
+          <ul className="mt-3 border-t border-border">
+            {rules.map(([Icon, text]) => <li key={text} className="flex items-start gap-3 border-b border-border py-3.5 leading-relaxed"><Icon className="mt-1 h-4 w-4 shrink-0 text-primary" aria-hidden /><span>{text}</span></li>)}
+          </ul>
+          <p className="mt-3 text-sm text-muted-foreground">Charge your device and find a quiet spot. Copying and right-click are switched off during the exam.</p>
+          <div className="mt-6 space-y-5">
+            {exam.id !== "sample-exam" && <StudyControls resourceType="exam" resourceId={exam.id} title={exam.title} />}
+            {exam.id !== "sample-exam" && <HelpfulVote resourceType="exam" resourceId={exam.id} />}
           </div>
         </div>
-      </section>
 
-      <div className="mx-auto grid max-w-5xl gap-6 px-4 py-8 lg:grid-cols-[1fr_380px]">
-        <div className="space-y-5">
-          <div className="rounded-3xl border border-border bg-card p-6">
-            <h2 className="flex items-center gap-2 font-serif text-xl font-bold"><Shield className="h-5 w-5 text-primary" aria-hidden /> Before you begin</h2>
-            <ul className="mt-4 space-y-3">
-              {rules.map(([Icon, text]) => <li key={text} className="flex items-start gap-3 text-[15px] leading-snug text-muted-foreground"><span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary"><Icon className="h-4 w-4" aria-hidden /></span><span className="pt-1">{text}</span></li>)}
-            </ul>
-            <p className="mt-4 rounded-xl bg-muted/60 px-4 py-3 text-sm text-muted-foreground">Charge your device and find a quiet spot. Copying and right-click are switched off during the exam.</p>
-          </div>
-          {exam.id !== "sample-exam" && <StudyControls resourceType="exam" resourceId={exam.id} title={exam.title} />}
-          {exam.id !== "sample-exam" && <HelpfulVote resourceType="exam" resourceId={exam.id} />}
-        </div>
-
-        <aside className="lg:sticky lg:top-20 lg:self-start">
-          <div className="rounded-3xl border border-border bg-card p-6 shadow-sm">
-            <h2 className="flex items-center gap-2 font-serif text-xl font-bold"><GraduationCap className="h-5 w-5 text-primary" aria-hidden /> Your details</h2>
+        <aside className="order-1 lg:sticky lg:top-20 lg:order-2 lg:self-start">
+          <div>
+            <h2 className="font-serif text-2xl font-bold">Your details</h2>
             <p className="mt-1 text-sm text-muted-foreground">{user && ready ? "Taken from your sign-up profile." : wasRestored ? "Saved from your last exam. Change anything that is out of date." : "Shown with your result. Saved on this device for next time."}</p>
             {user && ready && !editing ? (
-              <div className="mt-5 rounded-2xl border border-border bg-muted/40 p-4">
+              <div className="mt-3 border-y border-border py-3.5">
                 <p className="text-sm font-bold">{studentInfo.name}</p>
                 <p className="mt-0.5 text-sm text-muted-foreground">{studentInfo.university}</p>
                 <p className="text-sm text-muted-foreground">{studentInfo.course}</p>
@@ -558,7 +561,7 @@ export default function ExamStart() {
               </div>
             </div>
             )}
-            <button type="button" onClick={handleStartExam} disabled={!ready} className="mt-6 flex h-12 w-full items-center justify-center gap-2 rounded-full bg-primary text-base font-bold text-primary-foreground shadow-lg shadow-primary/25 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-45 disabled:shadow-none">
+            <button type="button" onClick={handleStartExam} disabled={!ready} className="mt-6 flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-primary text-base font-bold text-primary-foreground hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-45">
               <BookOpen className="h-5 w-5" aria-hidden /> {resuming ? "Resume exam" : "Start exam"}
             </button>
             <p className="mt-3 text-center text-xs text-muted-foreground">{ready ? `${exam.questions.length} questions · ${totalMinutes} minutes` : "Fill in the three fields to begin."}</p>

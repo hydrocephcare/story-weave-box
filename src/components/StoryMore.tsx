@@ -13,7 +13,7 @@ export default function StoryMore({ id, category }: { id: string; category?: str
   useEffect(() => {
     let live = true;
     (async () => {
-      const base = () => supabase.from("stories").select("id,title,slug,category,cover_image_url,reading_time_minutes").eq("published", true).is("deleted_at", null).neq("id", id);
+      const base = () => supabase.from("stories").select("id,title,slug,category,cover_image_url,reading_time_minutes").neq("category", "Health news").eq("published", true).is("deleted_at", null).neq("id", id);
       let list: Row[] = [];
       if (category && category !== "Uncategorized") { const r = await base().eq("category", category).order("created_at", { ascending: false }).limit(3); list = (r.data ?? []) as Row[]; }
       if (list.length < 3) { const r = await base().order("created_at", { ascending: false }).limit(6); const more = ((r.data ?? []) as Row[]).filter((x) => !list.some((y) => y.id === x.id)); list = [...list, ...more].slice(0, 3); }
@@ -24,7 +24,7 @@ export default function StoryMore({ id, category }: { id: string; category?: str
   if (!rows.length) return null;
   return (
     <section className="not-prose mt-12" aria-label="Keep reading">
-      <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-primary">Keep reading</p>
+      <p className="text-[11px] font-extrabold text-primary">Keep reading</p>
       <div className="mt-3 grid gap-3 sm:grid-cols-3">
         {rows.map((r) => (
           <Link key={r.id} to={buildStoryPath(r)} className="group overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-primary/40 hover:shadow-md">

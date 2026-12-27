@@ -1,7 +1,6 @@
-import { FormEvent, useCallback, useEffect, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
-import { CalendarDays, Check, Loader2, LockKeyhole, X } from "lucide-react";
+import { FormEvent, useCallback, useEffect, useState, type ReactNode } from "react";
+import { Check, Loader2 } from "lucide-react";
+import StudySpace, { Figures, Nothing } from "@/components/StudySpace";
 import { useAuth } from "@/hooks/useAuth";
 import { getAcademicYears, getUnitsForYear, type Unit } from "@/lib/academic";
 import { supabase } from "@/integrations/supabase/client";
@@ -213,157 +212,70 @@ export default function RevisionPlanner() {
     }
   };
 
-  if (!user) {
-    return (
-      <main className="mx-auto max-w-2xl px-5 py-16 text-center">
-        <LockKeyhole className="mx-auto h-8 w-8 text-primary" />
-        <h1 className="mt-3 font-serif text-3xl font-bold">Revision Planner</h1>
-        <p className="mt-2 text-muted-foreground">Sign in to create and save a personal examination plan.</p>
-        <Link to="/login" className="mt-5 inline-block rounded-lg bg-primary px-5 py-2.5 font-bold text-primary-foreground">
-          Sign in
-        </Link>
-      </main>
-    );
-  }
+  const doneCount = items.filter((i) => i.status === "completed").length;
+  const today = localDateStr(new Date());
+  const nice = (d: string, long = false) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: long ? "long" : "short" });
+  const byDay = [...items.reduce((m, i) => m.set(i.scheduled_date, [...(m.get(i.scheduled_date) ?? []), i]), new Map<string, PlanItem[]>())];
+  const daysLeft = activePlan?.exam_date ? Math.round((+new Date(`${activePlan.exam_date}T12:00:00`) - +new Date(`${today}T12:00:00`)) / 86400000) : null;
 
-  return (
-    <main className="mx-auto max-w-6xl px-5 py-8 sm:py-12">
-      <Helmet>
-        <title>Revision Planner | OmpathStudy</title>
-        <meta name="robots" content="noindex" />
-      </Helmet>
+  const shell = (body: ReactNode) => <StudySpace here="/revision-planner" title={activePlan ? activePlan.title : "Exam plan"} lead={activePlan ? undefined : "Choose your units and exam date, and get a day-by-day plan of reading and questions."}>{body}</StudySpace>;
+  if (!user) return shell(<Nothing title="Sign in to make a plan" to="/login?redirect=/revision-planner" action="Sign in">Your plan is saved to your account, so you can tick it off on any device.</Nothing>);
+  if (planLoading) return shell(<div className="space-y-3"><Skeleton className="h-16 w-full" /><Skeleton className="h-16 w-full" /><Skeleton className="h-16 w-full" /></div>);
 
-      <nav aria-label="Breadcrumb" className="mb-4 text-xs text-muted-foreground">
-        <Link to="/" className="hover:text-primary">Home</Link> ›{" "}
-        <Link to="/my-revision" className="hover:text-primary">My Revision</Link> ›{" "}
-        <span className="text-foreground">Revision Planner</span>
-      </nav>
+  if (activePlan) return shell(<>
+    <Figures items={[
+      { value: daysLeft === null ? "None" : Math.max(0, daysLeft), label: daysLeft === null ? "exam date" : `days to ${nice(activePlan.exam_date!)}` },
+      { value: `${doneCount}/${items.length}`, label: "sessions done" },
+      { value: activePlan.daily_minutes ?? 0, label: "minutes a day" },
+    ]} />
+    <div className="mt-8 flex flex-wrap items-baseline justify-between gap-3">
+      <h2 className="font-serif text-2xl font-bold">Your schedule</h2>
+      <button type="button" onClick={endPlan} disabled={ending} className="text-sm font-semibold text-muted-foreground hover:text-destructive hover:underline">{ending ? "Ending" : "End this plan"}</button>
+    </div>
+    {activePlan.rest_days.length > 0 && <p className="mt-1 text-[15px] text-muted-foreground">Rest on {activePlan.rest_days.map((d) => DAY_LABELS[d]).join(", ")}.</p>}
+    {items.length ? <div className="mt-1">{byDay.map(([day, list]) => (
+      <div key={day} className="grid gap-x-6 border-b border-border py-3 sm:grid-cols-[130px_minmax(0,1fr)]">
+        <p className={`pt-1 text-[15px] font-semibold ${day === today ? "text-primary" : day < today ? "text-muted-foreground" : ""}`}>{day === today ? "Today" : nice(day)}</p>
+        <div>{list.map((i) => {
+          const isDone = i.status === "completed";
+          return <button key={i.id} type="button" onClick={() => toggle(i)} aria-pressed={isDone} className="group flex w-full items-start gap-3 py-1.5 text-left">
+            <span className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border ${isDone ? "border-primary bg-primary text-primary-foreground" : "border-muted-foreground/50 group-hover:border-primary"}`} aria-hidden>{isDone && <Check className="h-3.5 w-3.5" />}</span>
+            <span className="min-w-0"><span className={`block text-[15px] font-semibold leading-snug ${isDone ? "text-muted-foreground line-through" : ""}`}>{i.resource_title}</span><span className="text-[13px] text-muted-foreground">{i.activity}, {i.estimated_minutes} min</span></span>
+          </button>;
+        })}</div>
+      </div>
+    ))}</div> : <p className="mt-2 text-[15px] text-muted-foreground">This plan has no sessions. End it and build a new one with more days before the exam.</p>}
+  </>);
 
-      {planLoading ? (
-        <div className="grid gap-8 lg:grid-cols-[360px_1fr]">
-          <Skeleton className="h-96 w-full rounded-2xl" />
-          <div className="space-y-2">
-            <Skeleton className="h-16 w-full rounded-xl" />
-            <Skeleton className="h-16 w-full rounded-xl" />
-            <Skeleton className="h-16 w-full rounded-xl" />
-          </div>
-        </div>
-      ) : activePlan ? (
-        <div className="grid gap-8 lg:grid-cols-[360px_1fr]">
-          <div className="h-fit rounded-2xl border border-border bg-card p-5">
-            <CalendarDays className="h-6 w-6 text-primary" aria-hidden="true" />
-            <h1 className="mt-3 font-serif text-2xl font-bold">{activePlan.title}</h1>
-            <dl className="mt-4 space-y-2 text-sm text-muted-foreground">
-              {activePlan.exam_date && (
-                <div className="flex justify-between gap-2">
-                  <dt>Exam date</dt>
-                  <dd className="font-medium text-foreground">{activePlan.exam_date}</dd>
-                </div>
-              )}
-              {activePlan.daily_minutes != null && (
-                <div className="flex justify-between gap-2">
-                  <dt>Daily target</dt>
-                  <dd className="font-medium text-foreground">{activePlan.daily_minutes} min</dd>
-                </div>
-              )}
-              <div className="flex justify-between gap-2">
-                <dt>Rest days</dt>
-                <dd className="font-medium text-foreground">
-                  {activePlan.rest_days.length ? activePlan.rest_days.map((d) => DAY_LABELS[d]).join(", ") : "None"}
-                </dd>
-              </div>
-              <div className="flex justify-between gap-2">
-                <dt>Progress</dt>
-                <dd className="font-medium text-foreground">
-                  {items.filter((i) => i.status === "completed").length} / {items.length} done
-                </dd>
-              </div>
-            </dl>
-            <Button
-              variant="outline"
-              onClick={endPlan}
-              disabled={ending}
-              className="mt-5 w-full min-h-[44px] gap-2"
-            >
-              {ending ? <Loader2 className="h-4 w-4 animate-spin" /> : <X className="h-4 w-4" />}
-              End this plan
-            </Button>
-            <p className="mt-2 text-[11px] text-muted-foreground">
-              Ending this plan keeps its history but lets you build a fresh one.
-            </p>
-          </div>
-
-          <section>
-            <h2 className="font-serif text-2xl font-bold">Your schedule</h2>
-            <p className="mt-1 text-sm text-muted-foreground">A balanced sequence of reading and question practice.</p>
-
-            <div className="mt-5 space-y-2">
-              {items.length ? (
-                items.map((i) => (
-                  <button
-                    key={i.id}
-                    type="button"
-                    onClick={() => toggle(i)}
-                    aria-pressed={i.status === "completed"}
-                    className={`flex w-full items-center gap-3 rounded-xl border p-4 text-left transition-colors ${
-                      i.status === "completed" ? "border-primary/20 bg-primary/5" : "border-border bg-card hover:border-primary/30"
-                    }`}
-                  >
-                    <span
-                      className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border ${
-                        i.status === "completed" ? "bg-primary text-primary-foreground" : "border-border"
-                      }`}
-                      aria-hidden="true"
-                    >
-                      {i.status === "completed" && <Check className="h-4 w-4" />}
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <strong className="block truncate text-sm">{i.resource_title}</strong>
-                      <span className="text-xs text-muted-foreground">
-                        {i.scheduled_date} · {i.activity} · {i.estimated_minutes} min
-                      </span>
-                    </span>
-                  </button>
-                ))
-              ) : (
-                <p className="rounded-xl border border-dashed border-border p-10 text-center text-muted-foreground">
-                  This plan has no scheduled sessions yet.
-                </p>
-              )}
-            </div>
-          </section>
-        </div>
-      ) : (
-        <div className="grid gap-8 lg:grid-cols-[360px_1fr]">
-          <form onSubmit={generate} className="h-fit rounded-2xl border border-border bg-card p-5">
-            <CalendarDays className="h-6 w-6 text-primary" aria-hidden="true" />
-            <h1 className="mt-3 font-serif text-2xl font-bold">Build your plan</h1>
-
-            <label htmlFor="rp-year" className="mt-5 block text-xs font-bold">Academic year</label>
+  return shell(
+    <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+          <form onSubmit={generate} className="max-w-xl">
+            <h2 className="font-serif text-2xl font-bold">Build your plan</h2>
+            <label htmlFor="rp-year" className="mt-5 block text-sm font-semibold">Academic year</label>
             <select
               id="rp-year"
               value={year}
               onChange={(e) => { setYear(+e.target.value); setSelected([]); }}
-              className="mt-1 w-full min-h-[44px] rounded-lg border border-border bg-background p-2.5"
+              className="mt-1 w-full min-h-[44px] rounded-xl border border-border bg-background p-2.5"
             >
               {[1, 2, 3, 4, 5, 6].map((y) => <option key={y} value={y}>Year {y}</option>)}
             </select>
 
             <fieldset className="mt-4">
-              <legend className="block text-xs font-bold">Units</legend>
-              <div className="mt-2 max-h-56 space-y-1 overflow-auto">
+              <legend className="block text-sm font-semibold">Units</legend>
+              <div className="mt-2 grid gap-x-4 sm:grid-cols-2">
                 {units.length === 0 && (
-                  <p className="rounded-lg border border-dashed border-border p-3 text-xs text-muted-foreground">
+                  <p className="text-sm text-muted-foreground">
                     No units published for Year {year} yet.
                   </p>
                 )}
                 {units.map((u) => (
-                  <label key={u.id} className="flex items-center gap-2 rounded-lg p-2 text-sm hover:bg-muted">
+                  <label key={u.id} className="flex cursor-pointer items-center gap-2.5 border-b border-border py-2.5 text-[15px] hover:text-primary">
                     <input
                       type="checkbox"
                       checked={selected.includes(u.id)}
                       onChange={() => setSelected((v) => (v.includes(u.id) ? v.filter((x) => x !== u.id) : [...v, u.id]))}
-                      className="h-4 w-4"
+                      className="h-4 w-4 accent-[hsl(var(--primary))]"
                     />
                     {u.name}
                   </label>
@@ -371,17 +283,17 @@ export default function RevisionPlanner() {
               </div>
             </fieldset>
 
-            <label htmlFor="rp-date" className="mt-4 block text-xs font-bold">Exam date</label>
+            <label htmlFor="rp-date" className="mt-4 block text-sm font-semibold">Exam date</label>
             <input
               id="rp-date"
               type="date"
               min={localDateStr(new Date(Date.now() + 86400000))}
               value={date}
               onChange={(e) => setDate(e.target.value)}
-              className="mt-1 w-full min-h-[44px] rounded-lg border border-border bg-background p-2.5"
+              className="mt-1 w-full min-h-[44px] rounded-xl border border-border bg-background p-2.5"
             />
 
-            <label htmlFor="rp-minutes" className="mt-4 block text-xs font-bold">Minutes per day</label>
+            <label htmlFor="rp-minutes" className="mt-4 block text-sm font-semibold">Minutes per day</label>
             <input
               id="rp-minutes"
               type="number"
@@ -389,12 +301,12 @@ export default function RevisionPlanner() {
               max="480"
               value={minutes}
               onChange={(e) => setMinutes(+e.target.value)}
-              className="mt-1 w-full min-h-[44px] rounded-lg border border-border bg-background p-2.5"
+              className="mt-1 w-full min-h-[44px] rounded-xl border border-border bg-background p-2.5"
             />
 
             <fieldset className="mt-4">
-              <legend className="block text-xs font-bold">Rest days</legend>
-              <p className="mt-1 text-[11px] text-muted-foreground">No sessions are scheduled on these days.</p>
+              <legend className="block text-sm font-semibold">Rest days</legend>
+              <p className="mt-1 text-[13px] text-muted-foreground">No sessions are scheduled on these days.</p>
               <div className="mt-2 flex flex-wrap gap-1.5">
                 {DAY_LABELS.map((label, day) => {
                   const active = restDays.includes(day);
@@ -415,20 +327,15 @@ export default function RevisionPlanner() {
               </div>
             </fieldset>
 
-            <Button disabled={loading || !date || !selected.length} className="mt-5 w-full min-h-[44px]">
-              {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Generate plan"}
+            <Button disabled={loading || !date || !selected.length} className="mt-6 h-12 rounded-xl px-6 text-base font-bold">
+              {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Make my plan"}
             </Button>
           </form>
-
-          <section>
-            <h2 className="font-serif text-2xl font-bold">Your schedule</h2>
-            <p className="mt-1 text-sm text-muted-foreground">A balanced sequence of reading and question practice.</p>
-            <p className="mt-5 rounded-xl border border-dashed border-border p-10 text-center text-muted-foreground">
-              Choose units and an exam date to generate your schedule.
-            </p>
-          </section>
-        </div>
-      )}
-    </main>
+      <aside className="space-y-5 text-[15px] leading-relaxed max-lg:border-t max-lg:border-border max-lg:pt-8">
+        <h2 className="font-serif text-2xl font-bold">How it works</h2>
+        <p className="text-muted-foreground">Your units are spread over the days you have, with reading first and questions after. Rest days stay free, and nothing is planned after the exam.</p>
+        <p className="text-muted-foreground">Tick each session as you finish it. You can end a plan and build another at any time.</p>
+      </aside>
+    </div>
   );
 }

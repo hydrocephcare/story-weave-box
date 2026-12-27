@@ -281,7 +281,7 @@ export function Paywall({
         </p>
 
         <div className="mx-auto mt-4 max-w-sm rounded-xl border border-border bg-card p-4 text-left">
-          <p className="mb-1.5 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wide text-muted-foreground">
+          <p className="mb-1.5 inline-flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
             <Pencil className="h-3 w-3" /> Your pass code — you can change it
           </p>
           <div className="flex gap-2">
@@ -330,7 +330,7 @@ export function Paywall({
         <div className="grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_360px]">
           <section className="min-w-0 p-5 sm:p-8">
             <div className="border-b border-border pb-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">OmpathStudy / Secure checkout</p>
+              <p className="text-xs font-semibold text-muted-foreground">OmpathStudy / Secure checkout</p>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">{headline || `Unlock the ${label}`}</h2>
               <p className="mt-2 max-w-xl text-sm leading-6 text-muted-foreground">{blurb || "Get full access to questions, answers, explanations and study resources with one subscription."}</p>
             </div>
@@ -373,7 +373,7 @@ export function Paywall({
             <p className="mt-5 text-xs leading-5 text-muted-foreground">Payments are processed securely by our payment provider. Your premium access is activated only after successful payment verification. Your subscription covers premium content and features across OmpathStudy for the selected period. <Link to="/account" className="font-medium text-primary underline underline-offset-4">Manage your subscription</Link>.</p>
             </div>}
           </section>
-          {mode === "buy" && <aside className="border-t border-border bg-muted/25 p-5 sm:p-8 xl:sticky xl:top-0 xl:self-start xl:border-l xl:border-t-0"><p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">Order summary</p><div className="mt-5 border-b border-border pb-5"><p className="text-sm font-semibold text-foreground">{plan.label||duration(plan.days)} subscription</p><p className="mt-1 text-xs leading-5 text-muted-foreground">Access across OmpathStudy for {duration(plan.days).toLowerCase()}.</p></div><div className="flex items-center justify-between gap-3 py-5"><span className="text-sm text-muted-foreground">Total due</span><span className="text-xl font-semibold tabular-nums text-foreground">{formatPlanAmount(plan)}</span></div><div className="rounded-lg border border-border bg-background p-4"><p className="text-sm font-semibold text-foreground">Included with your plan</p><ul className="mt-3 space-y-2 text-xs leading-5 text-muted-foreground">
+          {mode === "buy" && <aside className="border-t border-border bg-muted/25 p-5 sm:p-8 xl:sticky xl:top-0 xl:self-start xl:border-l xl:border-t-0"><p className="text-xs font-semibold text-muted-foreground">Order summary</p><div className="mt-5 border-b border-border pb-5"><p className="text-sm font-semibold text-foreground">{plan.label||duration(plan.days)} subscription</p><p className="mt-1 text-xs leading-5 text-muted-foreground">Access across OmpathStudy for {duration(plan.days).toLowerCase()}.</p></div><div className="flex items-center justify-between gap-3 py-5"><span className="text-sm text-muted-foreground">Total due</span><span className="text-xl font-semibold tabular-nums text-foreground">{formatPlanAmount(plan)}</span></div><div className="rounded-lg border border-border bg-background p-4"><p className="text-sm font-semibold text-foreground">Included with your plan</p><ul className="mt-3 space-y-2 text-xs leading-5 text-muted-foreground">
                 <li>Full access to premium content and learning features across OmpathStudy.</li>
                 <li>MCQ banks, answer keys, worked explanations and revision questions.</li>
                 <li>Medical notes, topic guides, clinical cases and structured learning resources.</li>

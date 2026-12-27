@@ -10,7 +10,7 @@ describe("exam titles", () => {
   });
   it("shortens long past-paper titles", () => {
     expect(shortTitle("Medical Virology CAT 2024/2025 — MKU MBMM 3333 MCQs with Answers")).toBe("Medical Virology CAT 2024/2025");
-    expect(shortTitle("A".repeat(10) + " " + "word ".repeat(30)).length).toBeLessThanOrEqual(47);
+    expect(shortTitle("A long paper title " + "word ".repeat(30))).not.toContain("…"); // titles are shown whole
   });
   it("reads unit and year from the category", () => {
     expect(examUnit("Weekly Exam: Year 2: GIT Physiology")).toBe("GIT Physiology");

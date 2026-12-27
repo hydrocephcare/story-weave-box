@@ -43,7 +43,7 @@ export default function DentalSearch() {
           {hits.map((p) => (
             <li key={p.slug}><button type="button" onClick={() => { setOpen(false); navigate(paperPath(p.slug)); }} className={row}><FileText className="h-5 w-5 shrink-0 text-primary" aria-hidden /><span className="min-w-0 flex-1"><span className="block truncate text-sm font-semibold">{p.unitTitle} · {p.sitting}</span><span className="block truncate text-xs text-muted-foreground">{p.unitCode} · {p.date}</span></span></button></li>
           ))}
-          {qHits.length > 0 && <li className="px-4 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Questions</li>}
+          {qHits.length > 0 && <li className="px-4 pb-1 pt-3 text-[11px] font-bold text-muted-foreground">Questions</li>}
           {qHits.map((r, i) => { const p = PAPER_INDEX.find((x) => x.slug === r[0]); return (
             <li key={`${r[0]}-${r[1]}-${i}`}><button type="button" onClick={() => { setOpen(false); navigate(`${paperPath(r[0])}#${r[1]}`); }} className={row}><MessageSquareText className="h-5 w-5 shrink-0 text-primary" aria-hidden /><span className="min-w-0 flex-1"><span className="line-clamp-2 text-sm font-semibold">{r[2]}</span><span className="block truncate text-xs text-muted-foreground">{p ? `${p.unitTitle} · ${p.date}` : r[0]} · {r[1].replace(/^s\d+-q|^q/, "Q")}</span></span></button></li>
           ); })}

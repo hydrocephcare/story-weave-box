@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { BookOpen, ChevronRight, Stethoscope } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { resourcePath, type UnitResource } from "@/lib/academic";
 import type { CourseOutline, OutlineItem } from "@/data/courseOutlines";
 import { IMED_DISEASE_THEORY } from "@/data/imedDiseaseTheory";
@@ -97,17 +97,17 @@ function findArticle(item:OutlineItem, articles:UnitResource[]):UnitResource|nul
 
 function List({title,items}:{title:string;items:string[]}){
   if(!items.length)return null;
-  return <div><h5 className="text-xs font-bold uppercase tracking-wide text-foreground">{title}</h5>
-    <ul className="mt-1.5 space-y-1 text-sm text-muted-foreground">{items.map((x,i)=><li key={i} className="flex gap-2"><span className="text-primary">•</span><span>{x}</span></li>)}</ul></div>;
+  return <div><h5 className="text-[15px] font-semibold text-foreground">{title}</h5>
+    <ul className="mt-1 space-y-1 text-[15px]">{items.map((x,i)=><li key={i} className="ml-5 list-disc">{x}</li>)}</ul></div>;
 }
 
 function TheoryBody({theory}:{theory:DiseaseTheory}){
   const imed="causes" in theory;
-  return <div className="mt-4 grid gap-4 border-t border-border pt-4 sm:grid-cols-2">
-    <div className="sm:col-span-2"><h5 className="text-xs font-bold uppercase tracking-wide text-primary">Definition</h5><p className="mt-1 text-sm leading-relaxed text-muted-foreground">{theory.definition}</p></div>
+  return <div className="mt-3 grid gap-5 sm:grid-cols-2">
+    <div className="sm:col-span-2"><h5 className="text-[15px] font-semibold text-primary">Definition</h5><p className="mt-1 text-[15px] leading-relaxed">{theory.definition}</p></div>
     {imed ? <>
       <List title="Causes / risk factors" items={theory.causes}/>
-      <div><h5 className="text-xs font-bold uppercase tracking-wide text-foreground">Pathophysiology</h5><p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{theory.mechanism}</p></div>
+      <div><h5 className="text-[15px] font-semibold text-foreground">Pathophysiology</h5><p className="mt-1.5 text-[15px] leading-relaxed">{theory.mechanism}</p></div>
       <List title="Clinical features" items={theory.presentation}/>
     </> : <>
       <List title="Core theory / mechanism" items={theory.core}/>
@@ -116,13 +116,13 @@ function TheoryBody({theory}:{theory:DiseaseTheory}){
     <List title="Investigations" items={theory.investigations}/>
     <List title="Management principles" items={theory.management}/>
     <List title="Complications" items={theory.complications}/>
-    <div className="sm:col-span-2 rounded-lg bg-primary/5 p-3"><p className="text-xs font-bold uppercase tracking-wide text-primary">Ward-round / viva pearl</p><p className="mt-1 text-sm text-foreground">{theory.viva}</p></div>
+    <div className="sm:col-span-2"><p className="text-[15px] font-semibold text-primary">For the ward round and viva</p><p className="mt-1 text-sm text-foreground">{theory.viva}</p></div>
   </div>;
 }
 
 function FoundationBody({note}:{note:Foundation}){
-  return <div className="mt-4 grid gap-4 border-t border-border pt-4 sm:grid-cols-2">
-    <div className="sm:col-span-2"><h5 className="text-xs font-bold uppercase tracking-wide text-primary">Start here</h5><p className="mt-1 text-sm leading-relaxed text-muted-foreground">{note.definition}</p><p className="mt-2 rounded-lg bg-primary/5 p-3 text-sm text-foreground"><strong>Why this matters:</strong> {note.why}</p></div>
+  return <div className="mt-3 grid gap-5 sm:grid-cols-2">
+    <div className="sm:col-span-2"><h5 className="text-[15px] font-semibold text-primary">Start here</h5><p className="mt-1 text-[15px] leading-relaxed">{note.definition}</p><p className="mt-2 text-[15px]"><strong>Why this matters:</strong> {note.why}</p></div>
     <List title="Foundations / physiology" items={note.foundations}/>
     <List title="History & clinical clues" items={note.clinical}/>
     <List title="Examination / bedside connection" items={note.examination}/>
@@ -133,42 +133,26 @@ function FoundationBody({note}:{note:Foundation}){
 }
 
 export default function Year4CurriculumNotes({outline,articles=[]}:{outline:CourseOutline;articles?:UnitResource[]}){
-  const total=outline.sections.reduce((n,s)=>n+s.items.length,0);
-  const connected=outline.sections.reduce((n,s)=>n+s.items.filter(i=>findFoundation(i,outline)||findTheory(outline,i)||findArticle(i,articles)).length,0);
-  return <div className="space-y-4">
-    <section className="rounded-2xl border border-primary/30 bg-primary/5 p-5">
-      <p className="text-xs font-bold uppercase tracking-wide text-primary">Course-outline learning path</p>
-      <h2 className="mt-1 font-serif text-xl font-bold text-foreground">{outline.title}</h2>
-      <p className="mt-2 text-sm text-muted-foreground">{outline.summary}</p>
-      <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-semibold">
-        <span className="rounded-full bg-background px-2.5 py-1">{outline.sections.length} sections</span>
-        <span className="rounded-full bg-background px-2.5 py-1">{total} outline topics</span>
-        <span className="rounded-full bg-background px-2.5 py-1">{connected} topics with connected revision notes</span>
-      </div>
-      <p className="mt-3 text-xs text-muted-foreground">Study in order. Open a topic to connect the course outline to theory, clinical features, investigations, management, complications and viva reasoning.</p>
-    </section>
-
-    {outline.sections.map((section,si)=><section key={section.id} className="overflow-hidden rounded-2xl border border-border bg-card">
-      <div className="border-b border-border px-5 py-4">
-        <p className="text-[10px] font-bold uppercase tracking-widest text-primary">Section {si+1}</p>
-        <h3 className="mt-0.5 font-serif text-lg font-bold text-foreground">{section.title}</h3>
-        {section.note&&<p className="mt-1 text-xs text-muted-foreground">{section.note}</p>}
-      </div>
-      <div className="divide-y divide-border">
-        {section.items.map((item,ii)=>{const foundation=findFoundation(item,outline); const theory=findTheory(outline,item); const full=findArticle(item,articles); const hasNote=!!foundation||!!theory||!!full; return <details key={item.id} className="group px-4 py-1 sm:px-5">
-          <summary className="flex cursor-pointer list-none items-center gap-3 py-3">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[11px] font-bold text-primary">{ii+1}</span>
-            <span className="min-w-0 flex-1"><span className="block text-sm font-semibold text-foreground">{item.title}</span>
-              <span className="mt-0.5 block text-[11px] text-muted-foreground">{item.week||"Course topic"}{full?" · Full note":hasNote?" · Connected note":" · Outline topic — full note being built"}</span></span>
-            {hasNote?<Stethoscope className="h-4 w-4 shrink-0 text-primary"/>:<BookOpen className="h-4 w-4 shrink-0 text-muted-foreground"/>}
-            <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-90"/>
-          </summary>
-          <div className="pb-4 pl-10">
-            {item.detail&&<p className="text-sm leading-relaxed text-muted-foreground">{item.detail}</p>}
-            {full&&<Link to={resourcePath(full)} className="mt-2 inline-flex items-center gap-1.5 rounded-lg bg-primary px-3 py-2 text-sm font-semibold text-primary-foreground hover:opacity-90"><BookOpen className="h-4 w-4"/>Open the full note: {full.title.split(":")[0]}</Link>}
-            {foundation?<FoundationBody note={foundation}/>:theory?<TheoryBody theory={theory}/>:full?null:<p className="rounded-lg border border-dashed border-border p-3 text-xs text-muted-foreground">This topic is in the official course sequence. Its full interconnected note has not been written yet; keeping it visible prevents gaps in the curriculum.</p>}
-          </div>
-        </details>})}
+  return <div className="space-y-12">
+    {outline.sections.map((section)=><section key={section.id}>
+      <h2 className="font-serif text-2xl font-bold">{section.title}</h2>
+      {section.note&&<p className="mt-1 text-muted-foreground">{section.note}</p>}
+      <div className="mt-1">
+        {section.items.map((item)=>{
+          const foundation=findFoundation(item,outline), theory=findTheory(outline,item), full=findArticle(item,articles);
+          if(!foundation&&!theory&&!full&&!item.detail) return <p key={item.id} className="border-b border-border py-3 text-[15px] text-muted-foreground">{item.title}</p>;
+          return <details key={item.id} className="group border-b border-border">
+            <summary className="flex cursor-pointer list-none items-center gap-3 py-3 [&::-webkit-details-marker]:hidden">
+              <span className="min-w-0 flex-1 text-[15px] font-semibold leading-snug group-hover:text-primary">{item.title}{full&&<span className="ml-2 text-[13px] font-normal text-muted-foreground">Full note</span>}</span>
+              <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-90" aria-hidden/>
+            </summary>
+            <div className="max-w-4xl pb-6">
+              {item.detail&&<p className="text-[15px] leading-relaxed text-muted-foreground">{item.detail}</p>}
+              {full&&<Link to={resourcePath(full)} className="mt-2 inline-block font-semibold text-primary hover:underline">Read the full note: {full.title.split(":")[0]}</Link>}
+              {foundation?<FoundationBody note={foundation}/>:theory?<TheoryBody theory={theory}/>:null}
+            </div>
+          </details>;
+        })}
       </div>
     </section>)}
   </div>;

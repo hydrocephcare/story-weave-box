@@ -150,7 +150,7 @@ export default function NotificationsBell() {
       </button>
       {open && (
         <div role="dialog" aria-label="Notifications" className="fixed inset-x-3 top-14 z-50 max-h-[70vh] overflow-y-auto rounded-xl border border-border bg-card p-2 shadow-xl sm:absolute sm:inset-x-auto sm:right-0 sm:top-full sm:mt-2 sm:w-96">
-          <div className="flex items-center justify-between px-2 pb-1 pt-1"><p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">What is new</p>{all.some((n) => n.kind !== "request") && <button type="button" onClick={clearAll} className="text-[11px] font-bold text-primary hover:underline">Clear all</button>}</div>
+          <div className="flex items-center justify-between px-2 pb-1 pt-1"><p className="text-[11px] font-bold text-muted-foreground">What is new</p>{all.some((n) => n.kind !== "request") && <button type="button" onClick={clearAll} className="text-[11px] font-bold text-primary hover:underline">Clear all</button>}</div>
           {!user && <p className="px-2 py-2 text-sm text-muted-foreground"><Link to="/login" onClick={() => setOpen(false)} className="font-bold text-primary hover:underline">Log in</Link> to see new notes and exams for your year.</p>}
           {user && !myYear && <p className="px-2 pb-1 text-[11px] text-muted-foreground">Add your year in your account to see only what is new for you.</p>}
           {all.length === 0 ? <p className="px-2 py-4 text-sm text-muted-foreground">{user ? "You are all caught up." : ""}</p> : (

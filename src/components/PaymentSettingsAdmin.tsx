@@ -197,7 +197,7 @@ export default function PaymentSettingsAdmin() {
       <div className="rounded-xl border border-border bg-card p-5">
         <div className="grid gap-4 sm:grid-cols-2">
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Site price (KES)</span>
+            <span className="text-xs font-bold text-muted-foreground">Site price (KES)</span>
             <input value={price} onChange={(e) => setPrice(e.target.value)} inputMode="numeric" className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary" />
             <span className="mt-1 block text-[11px] text-muted-foreground">
               {isFree ? "0 = everything free. Readers see a “this page is free to view” banner." : "Locked pages show the paywall after the free portion."}
@@ -205,7 +205,7 @@ export default function PaymentSettingsAdmin() {
           </label>
 
           <label className="block">
-            <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Reveal price (KES)</span>
+            <span className="text-xs font-bold text-muted-foreground">Reveal price (KES)</span>
             <input value={revealPrice} onChange={(e) => setRevealPrice(e.target.value)} inputMode="numeric" min="0" className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary" />
             <span className="mt-1 block text-[11px] text-muted-foreground">
               {revealIsFree ? "0 = Reveal is FREE for everyone." : `KSh ${Math.max(0, Number(revealPrice) || 0)} = Reveal requires an active paid subscription. Admin access does not bypass Reveal.`}
@@ -213,7 +213,7 @@ export default function PaymentSettingsAdmin() {
           </label>
 
           <label className="block sm:col-span-2">
-            <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Free portion of a page</span>
+            <span className="text-xs font-bold text-muted-foreground">Free portion of a page</span>
             <input type="range" min="0.05" max="0.9" step="0.05" value={ratio} onChange={(e) => setRatio(e.target.value)} className="mt-3 w-full accent-primary" />
             <span className="mt-1 block text-[11px] text-muted-foreground">
               {Math.round((Number(ratio) || 0.25) * 100)}% visible · <strong>{hiddenPct}% hidden</strong> (e.g. 20 questions → {Math.max(1, Math.floor(20 * (Number(ratio) || 0.25)))} free)
@@ -247,16 +247,16 @@ export default function PaymentSettingsAdmin() {
         </div>
       </div>
 
-        <p className="mb-3 text-xs font-bold uppercase tracking-wide text-muted-foreground">Site visibility</p>
+        <p className="mb-3 text-xs font-bold text-muted-foreground">Site visibility</p>
         <label className="mb-3 block">
-          <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Guests on image-answer papers</span>
+          <span className="text-xs font-bold text-muted-foreground">Guests on image-answer papers</span>
           <select value={guestSlideView} onChange={(e) => setGuestSlideView(e.target.value as "all" | "half")} className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary">
             <option value="all">Can browse every plate (answers still locked)</option>
             <option value="half">Can browse half the paper only</option>
           </select>
         </label>
         <label className="mb-3 block">
-          <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Names to hide from content</span>
+          <span className="text-xs font-bold text-muted-foreground">Names to hide from content</span>
           <input value={redacted} onChange={(e) => setRedacted(e.target.value)} placeholder="Beda, Otieno" className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground outline-none focus:border-primary" />
           <span className="mt-1 block text-[11px] text-muted-foreground">Comma-separated. Lecturer names are scrubbed when pages render — the stored source is untouched.</span>
         </label>
@@ -265,7 +265,7 @@ export default function PaymentSettingsAdmin() {
       </div>
 
       <div className="rounded-xl border border-border bg-card p-5">
-        <div className="mb-3 flex items-center justify-between"><p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Subscription passes</p><button type="button" onClick={addPlan} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-xs font-semibold text-foreground hover:border-primary/50 hover:text-primary"><Plus className="h-3 w-3" /> Add pass</button></div>
+        <div className="mb-3 flex items-center justify-between"><p className="text-xs font-bold text-muted-foreground">Subscription passes</p><button type="button" onClick={addPlan} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-xs font-semibold text-foreground hover:border-primary/50 hover:text-primary"><Plus className="h-3 w-3" /> Add pass</button></div>
         <div className="space-y-3">
           {plans.map((p, i) => (
             <div key={p.id} className="grid gap-2 sm:grid-cols-[1.4fr_0.7fr_0.7fr_0.7fr_auto] sm:items-center">
@@ -283,7 +283,7 @@ export default function PaymentSettingsAdmin() {
       <button type="button" onClick={save} disabled={saving} className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground disabled:opacity-60">{saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />} Save settings</button>
 
       <div className="rounded-xl border border-border bg-card p-5">
-        <div className="mb-3 flex items-center justify-between"><p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-muted-foreground"><ShieldCheck className="h-3.5 w-3.5 text-primary" /> Issued passes</p><button type="button" onClick={loadPasses} className="rounded-full border border-border px-3 py-1 text-xs font-semibold text-foreground">Load recent</button></div>
+        <div className="mb-3 flex items-center justify-between"><p className="inline-flex items-center gap-2 text-xs font-bold text-muted-foreground"><ShieldCheck className="h-3.5 w-3.5 text-primary" /> Issued passes</p><button type="button" onClick={loadPasses} className="rounded-full border border-border px-3 py-1 text-xs font-semibold text-foreground">Load recent</button></div>
         {passes.length === 0 ? <p className="text-xs text-muted-foreground">No passes loaded.</p> : <ul className="divide-y divide-border text-sm">{passes.map((p) => <li key={p.code} className="flex items-center justify-between py-2"><span className="font-mono font-bold text-foreground">{p.code}</span><span className="text-xs text-muted-foreground">{p.plan} · {p.currency || "KES"} {p.amount} · until {new Date(p.expires_at).toLocaleDateString()}</span></li>)}</ul>}
         <p className="mt-2 inline-flex items-center gap-1.5 text-[11px] text-muted-foreground"><Trash2 className="h-3 w-3" /> Passes expire automatically — no manual cleanup needed.</p>
       </div>

@@ -1,3 +1,4 @@
+import PageBand from "@/components/PageBand";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Download } from "lucide-react";
@@ -25,10 +26,10 @@ export default function AnkiForMedicalStudents() {
   }, []);
 
   return (
-    <article className="mx-auto max-w-2xl px-5 py-12 sm:py-16">
-      <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Study guide</p>
-      <h1 className="mt-2 font-serif text-3xl font-bold leading-tight text-foreground sm:text-4xl">Anki for medical students: make flashcards from your lectures, fast</h1>
-      <p className={P}>Reading your notes again feels productive, but it is one of the weakest ways to learn. Anki fixes that. This guide explains what Anki is, how to write cards that work, and how to stop losing your evenings to card making.</p>
+    <div className="pb-16">
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }, { label: "Anki guide" }]} title="Anki for medical students: make flashcards from your lectures, fast"
+        lead="Reading your notes again feels productive, but it is one of the weakest ways to learn. Anki fixes that. This guide explains what Anki is, how to write cards that work, and how to stop losing your evenings to card making." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-for-medical-students" />
+    <article className="mx-auto max-w-6xl px-5 py-6 sm:py-8 [&>*]:max-w-3xl [&>h2:first-child]:mt-0">
 
       <h2 className={H2}>What Anki is, in one minute</h2>
       <p className={P}>Anki is a free flashcard app. You see the question, try to recall the answer from memory, then check. You tell Anki how easy it was, and it decides when to show the card again: soon if it was hard, much later if it was easy. That schedule is called <strong>spaced repetition</strong>, and trying to remember before you look is called <strong>active recall</strong>. Together they are the two best-supported study methods there are.</p>
@@ -75,5 +76,6 @@ export default function AnkiForMedicalStudents() {
       </div>
       <p className="mt-6 text-xs text-muted-foreground">For study use only. AI-made cards can contain mistakes; check them against your lecture notes and textbooks. Not medical advice.</p>
     </article>
+    </div>
   );
 }

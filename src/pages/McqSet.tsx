@@ -5,6 +5,8 @@ import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import OmpathMark from "@/components/ai/OmpathMark";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
+import PageBand from "@/components/PageBand";
+import { useOutOfTheWay } from "@/hooks/useOutOfTheWay";
 import { Helmet } from "react-helmet-async";
 import { trackAnswer } from "@/lib/answer-tracker";
 import { trackEngagement } from "@/lib/analytics";
@@ -356,11 +358,12 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   const unit = examUnit(set.category), year = examYear(set.category, set.title), title = shortTitle(set.title, set.category);
   const paperFigures = usePaperFigures(set.id);
   const reveal = (i: number) => { if (!sessionStartedAt) setSessionStartedAt(Date.now()); setShown((s) => new Set(s).add(i)); };
+  const away = useOutOfTheWay();
   const allShown = shown.size === qs.length;
 
   const progress = (
     <div>
-          <div className="flex items-baseline justify-between"><p className="text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">Progress</p><p className="text-sm font-bold tabular-nums">{answered}/{qs.length}</p></div>
+          <div className="flex items-baseline justify-between"><p className="text-[15px] font-semibold">Progress</p><p className="text-sm tabular-nums text-muted-foreground">{answered} of {qs.length}</p></div>
           <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${(answered / qs.length) * 100}%` }} /></div>
           <p className="mt-2 text-sm text-muted-foreground">{tried ? <><strong className={pct >= 60 ? "text-emerald-600 dark:text-emerald-300" : "text-amber-600 dark:text-amber-300"}>{pct}%</strong> right first time</> : "Not started"}</p>
           <div className="mt-3 grid grid-cols-8 gap-1 lg:grid-cols-5">
@@ -379,21 +382,13 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   const tone = !tried ? "bg-muted text-foreground" : pct >= 70 ? "bg-emerald-500 text-white" : pct >= 40 ? "bg-amber-500 text-white" : "bg-rose-500 text-white";
 
   const timerPanel = (
-  <section className="mb-5 rounded-2xl border border-border bg-card shadow-sm" aria-label="Practice timer">
-    <button type="button" aria-expanded={timerExpanded} onClick={() => setTimerExpanded((v) => !v)} className="flex min-h-12 w-full items-center justify-between gap-3 px-4 py-3 text-left">
-      <span className="flex items-center gap-2 text-sm font-semibold"><Clock className="h-4 w-4 text-primary" /> Timer</span>
-      <span className="flex items-center gap-3"><span className="font-mono text-base font-bold tabular-nums">{timerStatus === "idle" ? "Not set" : formatClock(remainingSeconds ?? 0)}</span><ChevronRight className={`h-4 w-4 text-muted-foreground transition-transform ${timerExpanded ? "rotate-90" : ""}`} /></span>
+  <section className="border-y border-border" aria-label="Practice timer">
+    <button type="button" aria-expanded={timerExpanded} onClick={() => setTimerExpanded((v) => !v)} className="flex min-h-12 w-full items-center justify-between gap-3 py-2.5 text-left">
+      <span className="flex items-center gap-2 text-[15px] font-semibold"><Clock className="h-4 w-4 text-primary" aria-hidden /> Timer</span>
+      <span className="flex items-center gap-2 text-sm text-muted-foreground"><span className={`tabular-nums ${timerStatus === "finished" ? "font-bold text-destructive" : timerStatus === "idle" ? "" : "font-bold text-foreground"}`}>{timerStatus === "idle" ? "Off" : timerStatus === "finished" ? "Time is up" : formatClock(remainingSeconds ?? 0)}</span><ChevronRight className={`h-4 w-4 transition-transform ${timerExpanded ? "rotate-90" : ""}`} aria-hidden /></span>
     </button>
-    {timerExpanded && <div className="border-t border-border px-4 pb-4 pt-3">
-  
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <span className="grid h-10 w-10 place-items-center rounded-xl bg-primary/10 text-primary"><Clock className="h-5 w-5" /></span>
-          <div><p className="text-sm font-bold">Practice timer</p><p className="text-xs text-muted-foreground">Optional · track your answering speed</p></div>
-        </div>
-        <div className="text-right"><p className={`font-mono text-2xl font-bold tabular-nums ${timerStatus === "finished" ? "text-destructive" : "text-foreground"}`}>{timerStatus === "idle" ? formatClock(timerMinutes * 60) : formatClock(remainingSeconds ?? 0)}</p><p className="text-[11px] text-muted-foreground">{timerStatus === "running" ? "Time remaining" : timerStatus === "paused" ? "Paused" : timerStatus === "finished" ? "Time is up" : "Set your time limit"}</p></div>
-      </div>
-      <div className="mt-4 flex flex-wrap items-end gap-2">
+    {timerExpanded && <div className="pb-4">
+      <div className="flex flex-wrap items-end gap-2">
         <label className="min-w-0 flex-1 text-xs font-semibold text-muted-foreground">Minutes
           <input type="number" min={1} max={240} step={1} disabled={timerStatus !== "idle"} value={timerMinutes} onChange={(e) => setTimerMinutes(Math.max(1, Math.min(240, Number(e.target.value) || 1)))} className="mt-1 h-11 w-full rounded-xl border border-input bg-background px-3 text-sm font-semibold text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" />
         </label>
@@ -403,7 +398,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
         {(timerStatus === "paused" || timerStatus === "finished") && <button type="button" onClick={() => { setTimerStatus("idle"); setRemainingSeconds(null); setTimerEndsAt(null); setSessionStartedAt(null); savedRecordForSession.current = false; }} className="inline-flex h-11 items-center gap-2 rounded-xl border border-border px-3 text-sm font-semibold"><RotateCcw className="h-4 w-4" /> Reset timer</button>}
       </div>
       {timerStatus !== "idle" && <p className="mt-3 text-xs text-muted-foreground">{tried} answered · {elapsedSeconds ? (elapsedSeconds / 60).toFixed(1) : "0.0"} min elapsed · {elapsedSeconds > 0 ? (tried / (elapsedSeconds / 60)).toFixed(1) : "0.0"} questions/min</p>}
-      {timerStatus === "finished" && <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3"><p className="text-sm font-bold">Time is up — your practice result</p><div className="mt-2 grid grid-cols-3 gap-2 text-center"><div><p className="text-xl font-bold tabular-nums">{correct}/{tried || 0}</p><p className="text-[10px] uppercase text-muted-foreground">Correct</p></div><div><p className="text-xl font-bold tabular-nums">{tried}/{qs.length}</p><p className="text-[10px] uppercase text-muted-foreground">Attempted</p></div><div><p className="text-xl font-bold tabular-nums">{tried && elapsedSeconds ? (tried / (elapsedSeconds / 60)).toFixed(1) : "0.0"}</p><p className="text-[10px] uppercase text-muted-foreground">Questions/min</p></div></div><p className="mt-2 text-xs text-muted-foreground">Your answers are saved on this device. {accountHistorySynced ? "Completed results are also saved to your OmpathStudy account and will appear on your other devices." : "Sign in to sync completed results across your devices."} Start over to begin another attempt.</p></div>}
+      {timerStatus === "finished" && <div className="mt-3 rounded-xl border border-primary/20 bg-primary/5 p-3"><p className="text-sm font-bold">Time is up. Your result</p><div className="mt-2 grid grid-cols-3 gap-2 text-center"><div><p className="text-xl font-bold tabular-nums">{correct}/{tried || 0}</p><p className="text-[13px] text-muted-foreground">Correct</p></div><div><p className="text-xl font-bold tabular-nums">{tried}/{qs.length}</p><p className="text-[13px] text-muted-foreground">Attempted</p></div><div><p className="text-xl font-bold tabular-nums">{tried && elapsedSeconds ? (tried / (elapsedSeconds / 60)).toFixed(1) : "0.0"}</p><p className="text-[13px] text-muted-foreground">Questions/min</p></div></div><p className="mt-2 text-xs text-muted-foreground">Your answers are saved on this device. {accountHistorySynced ? "Completed results are also saved to your OmpathStudy account and will appear on your other devices." : "Sign in to sync completed results across your devices."} Start over to begin another attempt.</p></div>}
       {history.length > 0 && <details className="mt-3 border-t border-border pt-3"><summary className="cursor-pointer text-xs font-bold text-muted-foreground">Previous attempts ({history.length})</summary><div className="mt-2 space-y-2">{history.slice(0,5).map((record) => <div key={record.id} className="flex items-center justify-between gap-3 rounded-lg bg-muted/50 px-3 py-2 text-xs"><span className="min-w-0 truncate">{new Date(record.completedAt).toLocaleString()}</span><span className="shrink-0 font-bold tabular-nums">{record.score}/{record.total} · {record.durationSeconds ? formatClock(record.durationSeconds) : "Untimed"}</span></div>)}</div></details>}
   
     </div>}
@@ -411,10 +406,15 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
   );
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pb-24 pt-6 sm:pt-8">
-      {/* phone: progress lives in a tab on the left edge; tap it to slide the panel out (no block above the questions) */}
-      <button type="button" onClick={() => setPanelOpen(true)} aria-label={`Progress: ${answered} of ${qs.length} answered. Tap for details.`} className={`fixed left-0 top-1/2 z-40 -translate-y-1/2 rounded-r-xl px-1.5 py-3 text-[11px] font-extrabold tabular-nums shadow-md lg:hidden ${tone}`} style={{ writingMode: "vertical-rl" }}>
-        {answered}/{qs.length}{tried ? ` · ${pct}%` : ""}
+    <main>
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "MCQs", to: "/mcqs" }, ...(year ? [{ label: `Year ${year}`, to: `/mcqs?year=Year ${year}` }] : []), { label: unit, to: `/mcqs?${year ? `year=Year ${year}&` : ""}unit=${encodeURIComponent(unit)}` }]}
+        title={title.replace(/\s*[·:,-]\s*\d+ MCQs$/i, "")} lead={`${qs.length} question${qs.length === 1 ? "" : "s"}. Pick an answer; if it is wrong you can try again before you see why.`}
+      />
+      <div className="mx-auto max-w-6xl px-5 pb-24 pt-6 sm:pt-8">
+      {/* phone: how far you are, out of the way while you scroll down; tap it for every question */}
+      <button type="button" onClick={() => setPanelOpen(true)} aria-label={`Progress: ${answered} of ${qs.length} answered. Tap for details.`} className={`fixed bottom-4 left-4 z-40 rounded-full px-4 py-2.5 text-sm font-bold tabular-nums shadow-lg transition-all duration-200 lg:hidden ${tone} ${away || showUnlockBar || !answered ? "pointer-events-none translate-y-16 opacity-0" : ""}`}>
+        {answered} of {qs.length}{tried ? `, ${pct}%` : ""}
       </button>
       {showUnlockBar && lockedCount > 0 && !access.hasPass && !access.isAdmin && (
         <div className="pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 px-3 sm:px-5">
@@ -446,22 +446,14 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
           <div className="mt-4">{progress}</div>
         </SheetContent>
       </Sheet>
-      <nav className="flex flex-wrap items-center gap-1 text-sm font-semibold text-muted-foreground" aria-label="Breadcrumb">
-        <Link to="/mcqs" className="hover:text-foreground">MCQ Library</Link>
-        {year && <><ChevronRight className="h-3.5 w-3.5" aria-hidden /><Link to={`/mcqs?year=Year ${year}`} className="hover:text-foreground">Year {year}</Link></>}
-        <ChevronRight className="h-3.5 w-3.5" aria-hidden /><Link to={`/mcqs?${year ? `year=Year ${year}&` : ""}unit=${encodeURIComponent(unit)}`} className="hover:text-foreground">{unit}</Link>
-      </nav>
-      <h1 className="mt-3 font-serif text-3xl font-bold leading-tight sm:text-4xl">{title}</h1>
-      <p className="mt-2 text-[15px] text-muted-foreground">{qs.length} questions · pick an answer; retry wrong choices · optional practice timer</p>
-
-      <div className="mt-6 grid gap-8 lg:grid-cols-[200px_1fr]">
-        <aside className="hidden lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain lg:pb-4 lg:self-start">
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_240px]">
+        <aside className="hidden lg:order-2 lg:sticky lg:top-20 lg:block lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain lg:pb-4 lg:self-start">
           {progress}
           <div className="mt-6">{timerPanel}</div>
         </aside>
 
         <div className="min-w-0">
-          <div className="mb-5 lg:hidden">{timerPanel}</div>
+          <div className="lg:hidden">{timerPanel}</div>
 
           {missed.length > 0 && (
             <div className="mb-4 flex gap-4 text-sm font-bold" role="group" aria-label="Show">
@@ -487,7 +479,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                       <span className="mx-auto grid h-10 w-10 place-items-center rounded-full bg-primary/10 text-primary">
                         <Lock className="h-5 w-5" />
                       </span>
-                      <p className="mt-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Free preview complete</p>
+                      <p className="mt-3 text-sm font-semibold text-muted-foreground">Free preview finished</p>
                       <h2 className="mt-1 font-serif text-2xl font-bold leading-tight text-foreground">Unlock all questions</h2>
                       <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
                         Continue practising with all remaining questions, answer keys and explanations.
@@ -502,7 +494,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                       <div aria-hidden="true" className="pointer-events-none select-none space-y-0 blur-[2px] opacity-85">
                         {visibleLockedQuestions.map(({ index, question }) => (
                           <article key={index} id={`q${index + 1}`} className="border-b border-border/50 px-4 py-6 last:border-b-0 sm:px-6">
-                            <p className="text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">Question {index + 1} · Member preview</p>
+                            <p className="text-sm font-semibold text-muted-foreground">Question {index + 1}</p>
                             <p className="mt-2 font-serif text-lg font-bold leading-snug text-foreground">{question.question}</p>
                             <div className="mt-3 space-y-1">
                               {question.options.slice(0, 4).map((option, optionIndex) => (
@@ -527,9 +519,9 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
               }
 
               return (
-                <article key={i} id={`q${i + 1}`} className="scroll-mt-24 border-t border-border py-6 first:border-t-0 first:pt-0">
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Question {i + 1}</p>
-                  <h2 className="mt-1.5 font-serif text-lg font-bold leading-snug sm:text-xl">{q.question}</h2>
+                <article key={i} id={`q${i + 1}`} className="scroll-mt-24 border-b border-border py-8">
+                  <p className="text-sm font-semibold text-primary">Question {i + 1}</p>
+                  <h2 className="mt-1 text-lg font-semibold leading-snug sm:text-xl">{q.question}</h2>
                   {paperFigures?.byQuestion.get(normQuestion(q.question)) && <QuestionFigure slug={paperFigures.slug} pages={paperFigures.pages} have={paperFigures.have} page={paperFigures.byQuestion.get(normQuestion(q.question)) as number} />}
                   <div className="mt-3 space-y-1" role="group" aria-label={`Options for question ${i + 1}`}>
                     {q.options.map((opt, oi) => {
@@ -550,7 +542,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
                       <button type="button" onClick={() => reveal(i)} className="font-bold text-muted-foreground hover:text-foreground">Show answer</button>
                     </div>
                   ) : (
-                    <div className="mt-4 rounded-xl border border-primary/20 bg-primary/[0.04] p-4">
+                    <div className="mt-4 border-l-4 border-primary/40 pl-4">
                       <div className="flex flex-wrap items-center gap-2"><span className={`inline-flex items-center rounded-full px-2.5 py-1 text-xs font-bold ${first.get(i) === q.correct_answer ? "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300" : "bg-primary/10 text-primary"}`}>{first.get(i) === q.correct_answer ? "Correct first time" : solved.has(i) ? "Correct" : "Answer revealed"}</span><span className="text-sm font-bold">Answer {LETTERS[q.correct_answer]}: {q.options[q.correct_answer]}</span></div>
                       {q.explanation && <p className="mt-3 text-[15px] leading-relaxed text-foreground/85">{q.explanation}</p>}
                       <button type="button" onClick={() => openAI(`Explain this question like I am a medical student and tell me what the examiner wants:\n${q.question}\nOptions: ${q.options.map((o, k) => `${LETTERS[k]}. ${o}`).join(" | ")}\nAnswer: ${LETTERS[q.correct_answer]}`)} className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline"><OmpathMark className="h-4 w-4" /> Explain this with Ompath AI</button>
@@ -564,8 +556,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
 
           {set.original_notes?.trim() && (
             <section id="short-answer-questions" className="mt-10 border-t-2 border-primary/20 pt-8">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Section B</p>
-              <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">Short-answer questions (SAQs)</h2>
+              <h2 className="mt-1 font-serif text-2xl font-bold text-foreground">Short-answer questions</h2>
               <div className="mt-4 grid gap-4">
                 {renderSaqNotes(set.original_notes)}
               </div>
@@ -574,7 +565,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
 
           {attemptFinished && (
             <section className="border-t border-border pt-8 text-center">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Bank complete</p>
+              <p className="font-semibold text-muted-foreground">Finished</p>
               <p className="mt-1 font-serif text-3xl font-bold tabular-nums">{correct} / {qs.length} <span className="text-lg text-muted-foreground">({Math.round((correct / qs.length) * 100)}% first time)</span></p>
               <div className="mt-4 flex flex-wrap justify-center gap-2">
                 {missed.length > 0 && <button type="button" onClick={() => { setOnly("missed"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">Review the {missed.length} I missed</button>}
@@ -586,7 +577,8 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
           <UnitWrittenQuestions category={set.category} setId={set.id} />
         </div>
       </div>
-    </div>
+      </div>
+    </main>
   );
 }
 

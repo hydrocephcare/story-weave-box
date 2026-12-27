@@ -1,0 +1,125 @@
+// What search engines are told about every fixed page, which addresses exist at all, and how the
+// titles of notes and question sets are written. Used by the crawler renderer (api/og-meta.ts).
+
+const HUBS = ["/", "/blog", "/mcqs", "/papers", "/topics", "/clinical", "/pharmacology", "/games"];
+const CLINICAL = ["/clinical", "/clinical/osce-2019", "/clinical/osce-stations", "/clinical/quiz", "/clinical/findings", "/clinical/stations", "/clinical/counsel", "/clinical/drugs", "/clinical/why", "/clinical/traps", "/clinical/tools"];
+const page = (title, description, links = HUBS) => ({ title, description, links });
+
+export const PAGE_META = {
+  "/notes": page("Medical Study Notes by Year and Unit | Ompath Study", "Medical notes arranged by year and unit, from first-year anatomy to final-year clerkships. Free to read, with practice questions beside each topic."),
+  "/topics": page("Medical Topics A to Z: Notes and Questions | Ompath Study", "Find any disease, structure or process from A to Z. Each topic page brings together notes, pictures, practice questions and related topics."),
+  "/new-notes": page("New Medical Notes Added This Month | Ompath Study", "The newest medical notes on Ompath Study, by year and unit, so you can see what was added since your last visit."),
+  "/recent": page("Recently Added Notes, MCQs and Papers | Ompath Study", "The latest medical notes, question sets, flashcards and past papers added to Ompath Study, newest first."),
+  "/pharmacology": page("Pharmacology: Drug Cards and Quizzes | Ompath Study", "Learn drugs by class: how each one works, uses, doses, side effects and cautions, with condition guides, cancer drugs and quick quizzes."),
+  "/clinical": page("Clinical Cases and OSCE Practice Online | Ompath Study", "Work through ward-round cases, OSCE stations, ECG and imaging, counselling and drug reasoning, with feedback on every decision.", CLINICAL),
+  "/clinical/osce-2019": page("OSCE Station Bank with Answers | Ompath Study", "Medical OSCE stations with the case, the figures, the examiner's questions and model answers, ready to practise alone or in a group.", CLINICAL),
+  "/clinical/osce-stations": page("OSCE Stations with Model Answers | Ompath Study", "Practise OSCE stations for clinical exams: read the case, answer the examiner's questions, then compare with the model answers.", CLINICAL),
+  "/clinical/osce": page("Timed OSCE Circuit for Medical Students | Ompath Study", "Six timed OSCE stations back to back, with marking points at the end of each one. Good practice for clinical exams.", CLINICAL),
+  "/clinical/quiz": page("Clinical Reasoning Quiz with Explanations | Ompath Study", "Rapid clinical questions with the reasoning behind each answer, drawn from ward cases across medicine, surgery, obstetrics and paediatrics.", CLINICAL),
+  "/clinical/findings": page("Normal or Abnormal? Examination Findings | Ompath Study", "Decide whether an examination finding is normal and report it the way a doctor would. Short practice for bedside and OSCE exams.", CLINICAL),
+  "/clinical/stations": page("ECG, X-ray and Imaging Stations | Ompath Study", "Describe, interpret and diagnose from ECGs, X-rays and scans, station by station, with a worked answer for each picture.", CLINICAL),
+  "/clinical/counsel": page("Counselling Stations: Bad News and Consent | Ompath Study", "Practise breaking bad news, HIV counselling, consent and suicide risk assessment, with the points an examiner listens for.", CLINICAL),
+  "/clinical/drugs": page("Drug Reasoning: Why This Drug? | Ompath Study", "Choose a drug for a real patient, explain why, and say what could go wrong. Clinical pharmacology practice for the wards.", CLINICAL),
+  "/clinical/why": page("Why Ladders: From Sign to Physiology | Ompath Study", "Start from a clinical sign and keep asking why until you reach the physiology. A simple way to understand disease in depth.", CLINICAL),
+  "/clinical/traps": page("Ward Round Traps and How to Avoid Them | Ompath Study", "The questions and assumptions that catch medical students on ward rounds, each with the correct reasoning.", CLINICAL),
+  "/clinical/tools": page("Ward Tools: Calculators and Normal Values | Ompath Study", "Clinical calculators, scores and normal values for students on the wards, together on one page.", CLINICAL),
+  "/clinical/consultant": page("Consultant Questions: Rapid Ward Practice | Ompath Study", "Rapid questions of the kind consultants ask on ward rounds, taken from clinical cases, with short model answers.", CLINICAL),
+  "/clinical/cards": page("Recall Cards: Signs and Their Causes | Ompath Study", "See a clinical sign and name its causes. Quick recall cards for medical students preparing for clinical exams.", CLINICAL),
+  "/clinical/reason": page("Reverse Reasoning: Finding to Diagnosis | Ompath Study", "Work backwards from a clinical finding to the disease that explains it, and learn to defend your diagnosis.", CLINICAL),
+  "/books": page("Medical Textbooks by Subject and Year | Ompath Study", "A guide to medical textbooks by subject and year: which to read for an overview, which to study in depth and which to test yourself with."),
+  "/games": page("Medical Quiz Games, New Every Day | Ompath Study", "Daily medical quiz games: image spot, true or false, case showdowns and more. Play alone or challenge a friend."),
+  "/revision-pack": page("Make a Medical Revision Pack | Ompath Study", "Pick a unit and build a revision pack of notes, questions and past papers you can read on screen or print."),
+  "/exam-revision": page("CAT and Exam Revision by Unit | Ompath Study", "Past papers, MCQs and essay questions sorted by CAT, semester and unit, so you can revise for the exam that is coming next.", ["/papers", "/mcqs", "/exams", "/blog", "/revision-pack"]),
+  "/imed": page("Internal Medicine Notes and Questions | Ompath Study", "Internal medicine for the junior clerkship: notes by system, practice questions, ECG and clinical cases.", ["/year/4", "/clinical", "/pharmacology", "/topics"]),
+  "/course-outlines": page("MBChB Course Outlines by Department | Ompath Study", "Course outlines by department and year, with the topics each unit covers and links to notes and questions on them."),
+  "/about-us": page("About Ompath Study: Who We Are | Ompath Study", "Ompath Study is a free revision library built for medical and health students, with notes, questions, past papers and study tools.", ["/", "/contact", "/partners", "/contribute"]),
+  "/contact": page("Contact Ompath Study", "Send a question, report a mistake in a note or ask for a topic. We read every message.", ["/", "/about-us", "/partners"]),
+  "/privacy": page("Privacy Policy | Ompath Study", "What Ompath Study stores about you, why, and how to have it removed, written in plain words.", ["/", "/about-us", "/contact"]),
+  "/partners": page("Partner with Ompath Study", "Universities, student societies, publishers, hospitals and sponsors can work with Ompath Study to support medical students.", ["/", "/about-us", "/contact"]),
+  "/contribute": page("Share a Past Paper, Unlock Premium | Ompath Study", "Upload a past paper or CAT, help other medical students revise and unlock premium access free.", ["/papers", "/exam-revision", "/"]),
+  "/news": page("Health News for Kenya and the World | OmpathStudy", "The latest health and medical education news from Kenya, Africa and the world, explained in plain language for medical students, with sources.", ["/stories", "/topics", "/blog", "/"]),
+  "/download-app": page("Download the Ompath Study Android App", "Get medical notes, MCQs, flashcards and past papers on your Android phone, with offline reading.", ["/", "/games", "/blog"]),
+  "/learning-intelligence": page("Turn Anki Reviews into a Study Plan | Ompath Study", "Connect Anki and see which topics you are forgetting, what to review today and which notes to read next.", ["/anki-card-maker", "/anki-for-medical-students", "/flashcards"]),
+  "/anki-for-medical-students": page("Anki for Medical Students: How to Start | Ompath Study", "How to use Anki in medical school: setting up, making good cards from lectures and keeping reviews under control.", ["/anki-card-maker", "/learning-intelligence", "/flashcards"]),
+  "/anki-card-maker": page("Anki Card Maker: Lectures to Flashcards | Ompath Study", "Turn lecture PDFs and slides into Anki flashcards on your own computer. Free to download, and your files stay with you.", ["/anki-for-medical-students", "/anki-card-maker/blog", "/learning-intelligence"]),
+  "/anki-card-maker/blog": page("Anki Card Maker Guides and Updates | Ompath Study", "Guides, tips and release notes for Anki Card Maker, the free tool that makes flashcards from your lectures.", ["/anki-card-maker", "/anki-for-medical-students"]),
+};
+
+/** The student's own pages: real addresses, but with nothing in them for a search engine. */
+export const PRIVATE_PATHS = [
+  "/admin", "/login", "/account", "/auth", "/my-revision", "/dashboard", "/performance", "/mistakes", "/smart-practice", "/my-week", "/revise",
+  "/revision-planner", "/revision-index", "/supplementary-revision", "/study-map", "/saved", "/review", "/my-uploads", "/learning", "/daily", "/must-knows",
+  "/source-library", "/unedited-uploads", "/submit-story", "/search", "/zone", "/challenge", "/exam-challenge", "/generated-flashcards", "/papers/archive",
+  "/flashcards/today", "/pharmacology/quiz", "/clinical/mistakes", "/clinical/case", "/brand",
+];
+export const isPrivatePath = (path) => PRIVATE_PATHS.some((p) => path === p || path.startsWith(p + "/"));
+
+const LEAF = "[^/]+";
+const KNOWN = [
+  "", "ai", "flashcards", "mcqs", "exams", "essays", "blog", "papers", "contests", "stories", "news", "friend-zone", "finalists", "share-your-story", "about", "timetable", "timetable-2026", "library", "dental", "research",
+  "year-4/semester-one-exam-hub", "exam-challenge", "year-[1-4]-library", "library/.+", "dental/.+", "research/.+", `timetable/${LEAF}`, `course-outlines/${LEAF}`, "year/[1-6]", `year/[1-6]/unit/${LEAF}`,
+  `(?:blog|mcqs|flashcards|essays|papers|full-papers|topic|notes|contributed|stories|news|share-your-story|books|exams|contests)/${LEAF}`,
+  `mcqs/${LEAF}/question/\\d+`, `exams/${LEAF}/start`, `books/${LEAF}/${LEAF}`, `contests/${LEAF}/.+`, `pharmacology/drug/${LEAF}`,
+  `clinical/(?:stations|why|drugs|counsel)/${LEAF}`,
+].map((p) => new RegExp(`^/${p}$`));
+
+/** False for an address no page answers, so it can return a real 404 instead of an indexable copy of the home page. */
+export function isKnownPath(raw) {
+  const path = String(raw || "/").split("?")[0].replace(/\/+$/, "") || "/";
+  return Object.hasOwn(PAGE_META, path) || isPrivatePath(path) || KNOWN.some((re) => re.test(path));
+}
+
+// ---------------------------------------------------------------- titles
+const MAX_TITLE = 62;
+const SMALL = new Set(["and", "or", "of", "the", "in", "on", "to", "for", "with", "a", "an", "by", "vs", "at", "from"]);
+const cutAtWord = (s, max) => {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max + 1).replace(/\s+\S*$/, "");
+  const tidy = cut.replace(/\s*\([^)]*$/, "").replace(/[\s,:;&–—|(-]+$/, "").replace(/\s+(?:and|or|of|the|in|on|to|for|with|a|an|by)$/i, "");
+  // a lone word left hanging after a dash or colon says nothing: "Exam Review — Revision"
+  return tidy.replace(/\s*[:–—]\s*(?:[\w&]+)$/, "") || tidy;
+};
+
+/** A name fit for a search result: no site name, no "Notes" tail, no shouting, no loose punctuation. */
+export function plainTitle(raw) {
+  let t = String(raw ?? "").replace(/<[^>]+>|[*_#`]/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim()
+    // "3.Hepatic Amoebiasis" and "18. Chest wall" carry the lecture number of the file they came from
+    .replace(/^\d{1,2}\s*[.)]\s*(?=[A-Za-z])/, "");
+  for (let i = 0; i < 3; i++) t = t
+    .replace(/\s*[|–—-]\s*Ompath\s*Study(?:\s*Kenya)?\s*\|?$/i, "")
+    .replace(/\s*[|–—:-]\s*(?:study\s+)?notes?\s*$/i, "")
+    .replace(/\s*(?:[|–—:-]\s*)?(?:MCQ bank|MCQs?|flashcards?|essay questions|SAQs? and LAQs?)\s*$/i, "")
+    .replace(/[\s.,:;|–—-]+$/, "");
+  const letters = t.replace(/[^A-Za-z]/g, "");
+  if (letters.length > 12 && letters === letters.toUpperCase())
+    t = t.toLowerCase().split(" ").map((w, i) => (i && SMALL.has(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(" ");
+  return t;
+}
+
+const yearUnit = (category) => {
+  const m = String(category ?? "").match(/Year\s*([1-6])\s*:?\s*(.*)$/i);
+  return m ? { year: `Year ${m[1]}`, unit: m[2].trim() } : { year: "", unit: "" };
+};
+
+/** Picks the fullest title that still fits in a search result. kind: "note", "mcqs", "flashcards" or "essays". */
+export function searchTitle(raw, category, kind = "note") {
+  let what = { note: "", mcqs: " MCQs with Answers", flashcards: " Flashcards", essays: " Essay Questions" }[kind] ?? "";
+  let short = { note: "", mcqs: " MCQs", flashcards: " Flashcards", essays: " Essays" }[kind] ?? "";
+  let base = plainTitle(raw) || "Medical Revision";
+  // "Part 2" and "Set 3" tell two pages apart, so they survive when a long name is shortened
+  const part = base.match(/\b(?:part|set|paper|section)\s+(?:\d+|[A-D]|I{1,3})\b(?=\W*$)/i)?.[0] ?? "";
+  if (short && new RegExp(`${short.trim().split(" ")[0].replace(/s$/, "")}s?\\b`, "i").test(base)) { what = ""; short = ""; }
+  const { year, unit } = yearUnit(category);
+  const has = (s) => s && base.toLowerCase().includes(s.toLowerCase());
+  const place = [has(year) ? "" : year, has(unit) ? "" : unit].filter(Boolean).join(" ");
+  const tail = kind === "note" && !/\b(notes?|paper|exam|cat|mcqs?|questions?)\b/i.test(base) ? " Notes" : "";
+  const options = [
+    place && `${base}${what} | ${place}${tail}`,
+    place && `${base}${short} | ${place}`,
+    year && !has(year) && `${base}${short} | ${year}${tail}`,
+    `${base}${what} | Ompath Study`,
+    `${base}${short} | Ompath Study`,
+    `${base}${short}`,
+  ].filter(Boolean);
+  return options.find((t) => t.length <= MAX_TITLE) ?? cutAtWord(part ? base.replace(part, "") : base, MAX_TITLE - short.length - (part ? part.length + 2 : 0)) + (part ? `, ${part}` : "") + short;
+}

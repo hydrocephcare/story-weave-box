@@ -5,7 +5,7 @@ import { Helmet } from "react-helmet-async";
 import { ArrowRight, ChevronDown, CloudUpload, FileText } from "lucide-react";
 import PageBand from "@/components/PageBand";
 import StickyRail from "@/components/StickyRail";
-import { iconFor, photoFor } from "@/components/UnitTile";
+import { iconFor } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
 import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
@@ -275,7 +275,6 @@ export default function PapersLibrary() {
       crumbs={activeUnit ? [{ label: "Past papers", to: year ? `/papers?year=${year}` : "/papers" }, { label: activeUnit }] : undefined}
       title={activeUnit ? `${activeUnit} papers` : year ? `Year ${year} past papers` : "Past papers and CATs"}
       lead="Real CATs and exams, with the MCQs and written questions of each paper together."
-      photo={activeUnit ? photoFor(activeUnit) || undefined : undefined}
       aside={activeUnit ? undefined : <Link to="/contribute" className="inline-flex h-11 items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105"><CloudUpload className="h-4 w-4" aria-hidden /> Add a paper</Link>}
       search={{ value: query, onChange: setQuery, placeholder: "Search a unit, year or paper, for example surgery 2023" }}
       tabs={[{ value: null, label: "All years" }, ...[1, 2, 3, 4, 5, 6].map((y) => ({ value: y, label: `Year ${y}` }))]}
@@ -308,10 +307,10 @@ export default function PapersLibrary() {
           {filtered.length > visible && <button type="button" onClick={() => setVisible((n) => n + 40)} className="mt-6 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-border text-sm font-bold hover:bg-muted">Show more {noun} <span className="font-normal text-muted-foreground">{filtered.length - visible} left</span></button>}
         </>
         : units.map(([name, n]) => {
-          const photo = photoFor(name), Icon = iconFor(name), list = filtered.filter((p) => p.unit === name);
+          const Icon = iconFor(name), list = filtered.filter((p) => p.unit === name);
           return <section key={name} className="pt-8" aria-label={name}>
             <div className="flex items-center gap-4 border-b border-border pb-3">
-              {photo ? <img src={photo} alt="" loading="lazy" className="h-14 w-20 shrink-0 rounded-lg object-cover" /> : <span className="flex h-14 w-20 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--ink-soft))] text-white/60"><Icon className="h-6 w-6" aria-hidden /></span>}
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon className="h-6 w-6" aria-hidden /></span>
               <div className="min-w-0 flex-1"><h2 className="font-serif text-xl font-bold leading-tight">{name}</h2><p className="text-[13px] text-muted-foreground">{n} {n === 1 ? noun.slice(0, -1) : noun}</p></div>
               {n > 4 && <button type="button" onClick={() => openUnit(name)} className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-primary hover:underline">See all {n} <ArrowRight className="h-4 w-4" aria-hidden /></button>}
             </div>

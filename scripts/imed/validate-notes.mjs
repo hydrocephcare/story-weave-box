@@ -1,4 +1,5 @@
 // Automatically check, correct and re-check flagged study notes. Unresolved notes remain queued for the next run.
+import { stage } from "../workflows/outcome.mjs";
 import fs from "node:fs";
 import crypto from "node:crypto";
 import { execSync } from "node:child_process";
@@ -27,6 +28,7 @@ const todo = list.filter((n) => !only || n.slug === only).map((n) => {
   .slice(0, COUNT);
 console.log(todo.length + " note(s) queued for automatic checking and correction.");
 
+const outcome = stage("Note cross-check");
 let misses = 0, done = 0, repaired = 0, held = 0;
 for (const item of todo) {
   const n = item.n, prior = item.prior;
@@ -40,7 +42,7 @@ for (const item of todo) {
     let attempts = Number(prior.repairAttempts || 0);
     if (repairStatus !== "clean") attempts++;
     if (repairStatus === "auto-repaired" && typeof correctedBody === "string") {
-      newText = parts.frontmatter + correctedBody + "\\n";
+      newText = parts.frontmatter + correctedBody + "\n";
       fs.writeFileSync(n.file, newText);
       repaired++;
     } else if (repairStatus === "held" || repairStatus === "held-too-long") held++;
@@ -49,14 +51,14 @@ for (const item of todo) {
       lastAttempt: new Date().toISOString(),
     };
     fs.writeFileSync(OUT, JSON.stringify(db, null, 1) + "\n");
-    done++; misses = 0;
+    done++; outcome.done(); misses = 0;
     console.log((final.validated ? (repairStatus === "auto-repaired" ? "AUTO-REPAIRED" : "checked clean") : "HELD FOR AUTOMATIC RETRY") + " " + n.slug + " (high " + final.high + ", medium " + final.medium + ")");
   } catch (e) {
-    console.error("failed " + n.slug + ": " + String(e && e.message ? e.message : e).slice(0, 240));
+    console.error(outcome.miss(e) + " " + n.slug + ": " + String(e && e.message ? e.message : e).slice(0, 240));
     misses++;
     if (misses >= 3) { console.error("Three provider failures in a row; stopping so the next scheduled run can retry."); break; }
   }
 }
 console.log(done + " note(s) processed; " + repaired + " automatically repaired; " + held + " held for another automatic pass.");
 execSync("node scripts/imed/sync-check-marks.mjs", { stdio: "inherit" });
-if (misses >= 3) process.exitCode = 1;
+outcome.finish();

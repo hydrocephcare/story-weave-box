@@ -53,7 +53,8 @@ async function authenticateWorkflow(req:Request) {
   const workflows=[
     {audience:"ompathstudy-topic-maintenance",refs:new Set([
       "hydrocephcare/story-weave-box/.github/workflows/topics-daily.yml@refs/heads/main",
-      "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main"
+      "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
+      "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main"
     ]),events:["push","schedule","workflow_dispatch"]},
     {audience:"ompathstudy-blog-polish",refs:new Set([
       "hydrocephcare/story-weave-box/.github/workflows/blogs-polish.yml@refs/heads/main",
@@ -93,7 +94,29 @@ async function entitlement(token:string,feature:string) {
   return data?.allowed?{ok:true,quota:data}:{ok:false,status:402,reason:"limit",quota:data};
 }
 
-Deno.serve(async(req:Request)=>{
+type OnPart=(partial:unknown)=>void;
+// A topic is sent back line by line while it is being written, when the site asks for that; every other call gets one JSON answer as before.
+Deno.serve((req:Request)=>{
+  if(req.method!=="POST"||req.headers.get("x-ompath-stream")!=="1")return handle(req);
+  const encoder=new TextEncoder();
+  return new Response(new ReadableStream({
+    async start(controller){
+      const send=(line:unknown)=>{try{controller.enqueue(encoder.encode(JSON.stringify(line)+"\n"));}catch{/* the reader left */}};
+      const beat=setInterval(()=>send({beat:1}),8000);
+      try {
+        const response=await handle(req,(partial)=>send({partial}));
+        send({status:response.status,final:await response.json().catch(()=>({}))});
+      } catch(e) {
+        console.error("Topic stream failed",String(e).slice(0,200));
+        send({status:503,final:{status:"busy"}});
+      } finally {
+        clearInterval(beat);
+        try{controller.close();}catch{/* already closed */}
+      }
+    }
+  }),{headers:{"Content-Type":"application/x-ndjson","Cache-Control":"no-store"}});
+});
+async function handle(req:Request,onPart?:OnPart):Promise<Response>{
   const origin=req.headers.get("origin")||"";
   if(req.method==="OPTIONS")return new Response(null,{status:204,headers:headers(origin)});
   if(req.method!=="POST")return reply({error:"POST only"},405,origin);
@@ -259,7 +282,7 @@ Deno.serve(async(req:Request)=>{
     activeTopicWrites.set(slug,now);
     try {
       const generated=await generateReviewedTopicPage(
-        {name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch,partCache:topicPartCache},
+        {name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch,partCache:topicPartCache,onPart},
         {env,fetchImpl:fetch,timeoutMs:55000,maxFixRounds:0}
       );
       const page=generated.page;
@@ -382,7 +405,7 @@ Deno.serve(async(req:Request)=>{
       const quota=await entitlement(token,"topic_page_generation");
       if(!quota.ok)return reply({status:quota.reason,upgrade_required:quota.status===402,quota:quota.quota},quota.status,origin);
       try {
-        const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch},{env,fetchImpl:fetch,timeoutMs:75000});
+        const generated=await generateReviewedTopicPage({name,category,context,choices:body.choices&&typeof body.choices==="object"?body.choices:undefined,env,fetchImpl:fetch,onPart},{env,fetchImpl:fetch,timeoutMs:75000});
         const page=generated.page;
         if(!page?.medical)return reply({status:"rejected"},422,origin);
         if(page.aiReview?.status!=="passed"||!page.aiReview?.model)return reply({status:"failed",reason:"review"},502,origin);
@@ -478,4 +501,4 @@ Deno.serve(async(req:Request)=>{
     console.error("Ompath AI provider failure",String(e).slice(0,250));
     return reply({error:"ai_temporarily_unavailable",message:"All configured AI providers are temporarily unavailable. Please retry shortly."},503,origin);
   }
-});
+}

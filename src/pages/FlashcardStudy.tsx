@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Loader2, Layers } from "lucide-react";
+import { Loader2 } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { getFlashcardSetBySlugOrId, getCategoryDisplayName, buildFlashcardPath, type FlashcardSet } from "@/lib/store";
 import { Button } from "@/components/ui/button";
 import FlashcardDeck from "@/components/FlashcardDeck";
@@ -26,9 +27,12 @@ export default function FlashcardStudy() {
   useHashFlash();
   const [loading, setLoading] = useState(true);
   const [set, setSet] = useState<FlashcardSet | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [tries, setTries] = useState(0);
 
   useEffect(() => {
     if (!param) return;
+    setFailed(false); setLoading(true);
     getFlashcardSetBySlugOrId(param)
       .then((s) => {
         setSet(s);
@@ -48,12 +52,13 @@ export default function FlashcardStudy() {
           });
         }
       })
+      .catch(() => setFailed(true))
       .finally(() => setLoading(false));
     // Deliberately keyed on `param` alone: `location.pathname` is read only to
     // decide whether a canonical-URL redirect is needed, and including it (or
     // `navigate`) here would re-run this fetch on every redirect it triggers.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [param]);
+  }, [param, tries]);
 
   if (loading) {
     return (
@@ -65,14 +70,13 @@ export default function FlashcardStudy() {
 
   if (!set) {
     return (
-      <div className="mx-auto max-w-3xl px-6 py-20 text-center">
-        <h1 className="mb-4 font-serif text-3xl font-bold text-foreground">Set not found</h1>
-        <Button asChild variant="outline">
-          <Link to="/flashcards">
-            <ArrowLeft className="mr-2 h-4 w-4" /> Back to Flashcards
-          </Link>
-        </Button>
-      </div>
+      <main className="pb-16">
+        <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }]} title={failed ? "This deck did not load" : "We could not find that deck"} lead={failed ? "The connection dropped. The cards are still there." : "It may have been removed, or the address may be wrong."} />
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-5 py-6 sm:py-8">
+          {failed && <button type="button" onClick={() => setTries((n) => n + 1)} className="rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Try again</button>}
+          <Link to="/flashcards" className="font-semibold text-primary underline-offset-4 hover:underline">All decks</Link>
+        </div>
+      </main>
     );
   }
 
@@ -125,29 +129,13 @@ function FlashcardStudyInner({ set }: { set: FlashcardSet }) {
         </DialogContent>
       </Dialog>
       <section className="mt-10 border-t border-border pt-6">
-        <p className="text-sm text-muted-foreground">{set.cards.length} cards{unitName && unitName !== "Uncategorized" ? ` · ${unitName}` : ""} · updated {date}</p>
+        <p className="text-sm text-muted-foreground">{unitName && unitName !== "Uncategorized" ? `${unitName}. ` : ""}Updated {date}.</p>
         {sharedAiDeck && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">✓ {aiMeta.reviewer_model || "Gemini"} AI cross-checked · not clinician-reviewed · shared and free to study</p>}
         {sharedAiDeck && aiMeta.source_path && <Link to={aiMeta.source_path} className="mt-2 inline-flex text-sm font-semibold text-primary hover:underline">Open source study page</Link>}
         <div className="mt-4"><StudyControls resourceType="flashcard" resourceId={set.id} title={shortTitle} /></div>
         <ShareButtons url={shareUrl} title={shortTitle} description={`Flashcards: ${shortTitle}`} variant="full" className="mt-5" />
         <div className="mt-6"><HelpfulVote resourceType="flashcard" resourceId={set.id} /></div>
       </section>
-    </div>
-  );
-}
-
-function ReviewedBadge({ reviewer, date, onDark, count }: { reviewer: string; date: string; onDark?: boolean; count: number }) {
-  const text = onDark ? "text-white/90" : "text-foreground";
-  const sub = onDark ? "text-white/70" : "text-muted-foreground";
-  return (
-    <div className={`mt-4 flex items-start gap-2.5 text-sm ${text}`}>
-      <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white">
-        <svg viewBox="0 0 20 20" className="h-3 w-3" fill="currentColor"><path d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0L3.3 9.7a1 1 0 011.4-1.4l3.8 3.8 6.8-6.8a1 1 0 011.4 0z"/></svg>
-      </span>
-      <div className="leading-tight">
-        <p className="font-semibold">Last updated {date}</p>
-        <p className={`text-xs ${sub}`}>{count} cards</p>
-      </div>
     </div>
   );
 }

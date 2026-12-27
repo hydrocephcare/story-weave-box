@@ -52,7 +52,7 @@ export default function PolishConnect() {
 
   return (
     <section className="mt-8 max-w-2xl rounded-2xl border border-border p-5" aria-label="Blog polishing connection">
-      <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-primary"><KeyRound className="h-4 w-4" aria-hidden /> Blog polishing connection</div>
+      <div className="flex items-center gap-2 text-xs font-bold text-primary"><KeyRound className="h-4 w-4" aria-hidden /> Blog polishing connection</div>
       {loading ? (
         <p className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" /> Checking Neon and AI providers…</p>
       ) : (

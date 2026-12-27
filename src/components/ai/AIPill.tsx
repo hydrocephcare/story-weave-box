@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { ChevronLeft, X } from "lucide-react";
 import OmpathMark from "@/components/ai/OmpathMark";
+import { useOutOfTheWay } from "@/hooks/useOutOfTheWay";
 import { AI_STATE_EVENT, openAI } from "@/lib/aiEvents";
 
 // A see-through bubble for Ompath AI that floats over every page.
@@ -11,12 +12,16 @@ import { AI_STATE_EVENT, openAI } from "@/lib/aiEvents";
 const KEY = "ompath_ai_pill";
 const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
 
+// on a phone it starts as the thin edge tab, which sits in the page margin and never covers an answer
+const phone = () => typeof window !== "undefined" && window.innerWidth < 640;
+
 function load(): { docked: boolean; y: number } {
-  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "{}"); return { docked: Boolean(v.docked), y: typeof v.y === "number" ? Math.max(128, v.y) : 132 }; } catch { return { docked: false, y: 96 }; }
+  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "{}"); return { docked: typeof v.docked === "boolean" ? v.docked : phone(), y: typeof v.y === "number" ? Math.max(128, v.y) : 132 }; } catch { return { docked: phone(), y: 132 }; }
 }
 
 export default function AIPill() {
   const { pathname } = useLocation();
+  const away = useOutOfTheWay();
   const [state, setState] = useState(load);
   const [awake, setAwake] = useState(false);
   const [panelOpen, setPanelOpen] = useState(false);
@@ -69,7 +74,7 @@ export default function AIPill() {
   }
 
   return (
-    <div style={{ bottom: state.y, touchAction: "none" }} className={`fixed right-3 z-40 print:hidden ${dragging ? "" : "transition-[opacity,transform] duration-200"}`}>
+    <div style={{ bottom: state.y, touchAction: "none" }} className={`fixed right-3 z-40 print:hidden ${dragging ? "" : "transition-[opacity,transform] duration-200"} ${away && !awake && !dragging ? "pointer-events-none translate-x-20 opacity-0" : ""}`}>
       <div className={`flex items-center overflow-hidden rounded-full border shadow-lg backdrop-blur-md ${awake ? "border-indigo-400/50 bg-[#0b2545] text-white opacity-100 shadow-indigo-500/30" : "border-white/40 bg-background/30 text-foreground opacity-60 hover:opacity-95"}`}>
         <button type="button" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { window.clearTimeout(drag.current.timer); drag.current.id = -1; setDragging(false); }}
           aria-label={awake ? "Open Ompath AI" : "Ompath AI"} className="flex h-12 select-none items-center gap-2 pl-1.5 pr-1.5 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">

@@ -28,7 +28,7 @@ export default function NoteTopics({ text, title = "", className }: { text: stri
   if (found.length < 2) return null;
   return (
     <section aria-label="Topics in this note" className={cn("rounded-2xl border border-border bg-card p-4 print:hidden", className)}>
-      <h2 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><Compass className="h-3.5 w-3.5 text-primary" aria-hidden /> Topics in this note</h2>
+      <h2 className="flex items-center gap-2 text-[11px] font-bold text-muted-foreground"><Compass className="h-3.5 w-3.5 text-primary" aria-hidden /> Topics in this note</h2>
       <ul className="mt-3 grid gap-2 sm:grid-cols-2">
         {found.map((t) => {
           const st = DOMAIN_STYLE[t.c] ?? DOMAIN_STYLE.Medicine;

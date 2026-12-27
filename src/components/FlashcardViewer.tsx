@@ -180,7 +180,7 @@ export default function FlashcardViewer({ cards, title, setId }: Props) {
       >
         <div className="rounded-2xl border border-border bg-card p-6 sm:p-10" style={{ boxShadow: "var(--shadow-elevated)" }}>
           <div className="mb-4 flex items-center justify-center">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-primary">Question</span>
+            <span className="text-[11px] font-semibold text-primary">Question</span>
           </div>
           <div className="text-center font-serif text-lg sm:text-2xl font-semibold text-foreground leading-snug">
             {renderInline(cards[cardIndex]?.question || "", "q", linkCtx)}
@@ -189,7 +189,7 @@ export default function FlashcardViewer({ cards, title, setId }: Props) {
           {showAnswer && (
             <div className="mt-6 border-t border-border pt-6">
               <div className="mb-3 flex items-center justify-center">
-                <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-primary">Answer</span>
+                <span className="text-[11px] font-semibold text-primary">Answer</span>
               </div>
               <div className="text-left text-[15px] sm:text-base text-foreground/90 leading-relaxed">
                 {renderFlashcardMarkdown(cards[cardIndex]?.answer || "", linkCtx)}

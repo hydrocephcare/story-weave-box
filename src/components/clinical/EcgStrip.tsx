@@ -54,7 +54,7 @@ export default function EcgStrip({ kind, label }: { kind: EcgKind; label?: strin
         <rect width={W} height={H} fill="url(#ecg-big)" />
         <path d={d} fill="none" stroke="#111827" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round" />
       </svg>
-      {label && <figcaption className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-rose-700">{label}</figcaption>}
+      {label && <figcaption className="px-3 py-1.5 text-[10px] font-bold text-rose-700">{label}</figcaption>}
     </figure>
   );
 }

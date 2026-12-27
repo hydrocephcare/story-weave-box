@@ -1,6 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Circle, Network } from "lucide-react";
+import { CheckCircle2, Circle } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import UnitPhotoTile from "@/components/UnitPhotoTile";
+import { photosOnce } from "@/components/UnitTile";
+import { readPicture } from "@/lib/pictures";
 import { bySystem, loadGraph, systemCounts } from "@/lib/connections";
 import { SYSTEMS, systemById, type SystemId } from "@/lib/concepts";
 import { NodeRow } from "@/components/ConnectedLearning";
@@ -17,13 +21,24 @@ function useGraph() {
   return g;
 }
 
-function YearFilter({ year, setYear }: { year: number | null; setYear: (y: number | null) => void }) {
-  return (
-    <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filter by year">
-      {[null, 1, 2, 3, 4, 5, 6].map((y) => <button key={y ?? "all"} type="button" onClick={() => setYear(y)} aria-pressed={year === y} className={`rounded-full border px-3.5 py-1.5 text-xs font-bold ${year === y ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:border-primary/50"}`}>{y ? `Year ${y}` : "All years"}</button>)}
-    </div>
-  );
-}
+const YEARS = [null, 1, 2, 3, 4, 5, 6].map((y) => ({ value: y, label: y ? `Year ${y}` : "All years" }));
+
+/** One illustration for each system, all by Scientific Animations on Wikimedia Commons. Kept out of the picture register (scripts/pictures/reserved.json) so that no other page shows them. */
+const ORGAN: Record<string, string> = {
+  "cardiovascular": "3/32/3D_still_showing_the_pericardium_layer.jpg",
+  "respiratory": "f/ff/Respiratory_Tract.jpg",
+  "gastrointestinal": "6/61/Sleeve_Gastrectomy_Surgery.jpg",
+  "renal": "4/4d/3D_Medical_Animation_depicting_Kidney_Layers.jpg",
+  "nervous": "b/b0/ADHD.jpg",
+  "endocrine": "d/df/Hypothyroidism.jpg",
+  "reproductive": "5/5b/Polycystic_Ovaries.jpg",
+  "musculoskeletal": "4/4c/Bones_of_skeletal_system.jpg",
+  "head-neck": "8/89/SAG_Parotid-Gland_191024_03.jpg",
+  "blood-immunity": "c/c2/3D_Medical_Animation_Thrombophilia.jpg",
+  "skin": "7/75/Integumentary_system.jpg",
+  "cell-general": "f/fa/Cytokine_release.jpg",
+  "infection": "6/63/Staphylococcus_Bacteria.jpg",
+};
 
 /** /study-map and /study-map/<system> — every system seen through anatomy, embryology, histology, physiology, pathology, drugs … in one place. */
 export default function StudyMap() {
@@ -36,7 +51,7 @@ export default function StudyMap() {
   const def = system ? SYSTEMS.find((s) => s.id === system) : undefined;
   useEffect(() => {
     updateMetaTags({
-      title: def ? `${def.label} — anatomy, histology, physiology, pathology & drugs together | Ompath Study` : "Study map — every system, every discipline, connected | Ompath Study",
+      title: def ? `${def.label}: anatomy, histology, physiology, pathology and drugs | OmpathStudy` : "Study by body system | OmpathStudy",
       description: def ? `${def.blurb}: notes, library files, outline topics and question banks for ${def.label.toLowerCase()} across anatomy, embryology, histology, physiology, biochemistry, pathology and pharmacology.` : "Choose a body system and see its anatomy, embryology, histology, physiology, pathology and pharmacology side by side.",
     });
     window.scrollTo({ top: 0 });
@@ -45,30 +60,24 @@ export default function StudyMap() {
   if (system && !def) return <Navigate to="/study-map" replace />;
 
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
-          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><Network className="h-4 w-4" /> <Link to="/study-map" className="hover:underline">Study map</Link>{def ? ` · ${def.label}` : ""}</p>
-          <h1 className="mt-2 font-serif text-2xl font-bold leading-tight text-foreground sm:text-4xl">{def ? `${def.emoji} ${def.label}, from every angle` : year && year >= 4 ? `Year ${year}: learn it by department` : "Learn it all together"}</h1>
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">{def ? `${def.blurb}. Work down the path: structure, development, microscopic anatomy, function, chemistry, disease and drugs.` : "Anatomy without histology and embryology is half a picture. Pick a body system to see all of its notes, slides, topics and question banks side by side."}</p>
-          <YearFilter year={year} setYear={setYear} />
-        </div>
-      </section>
-      <div className="mx-auto max-w-5xl px-5 py-8">
-        {g === undefined && <div className="grid gap-3 sm:grid-cols-2">{[1, 2, 3, 4].map((i) => <Skeleton key={i} className="h-28 rounded-2xl" />)}</div>}
-        {g === null && <p className="rounded-xl border border-border bg-card p-5 text-sm text-muted-foreground">The study map could not be built. Check your connection and refresh.</p>}
-        {!def && year !== null && year >= 4 && <ClinicalHub year={year} />}
+    <main className="min-h-dvh">
+      <PageBand crumbs={[{ label: "Home", to: "/" }, ...(def ? [{ label: "Body systems", to: "/study-map" }, { label: def.label }] : [{ label: "Body systems" }])]}
+        title={def ? def.label : "Study by body system"}
+        lead={def ? `${def.blurb}. Start with structure and development, then function, disease and drugs.` : "Pick a system to see its anatomy, physiology, pathology, drugs and questions in one place."}
+        tabs={YEARS} tab={year} onTab={setYear} />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+        {g === undefined && <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">{[1, 2, 3, 4, 5, 6, 7, 8].map((i) => <Skeleton key={i} className="aspect-[4/3] rounded-xl" />)}</div>}
+        {g === null && <p className="text-[15px] text-muted-foreground">The systems could not be loaded. Check your connection and refresh the page.</p>}
         {g && !def && <SystemGrid g={g} year={year} />}
+        {!def && year !== null && year >= 4 && <Departments year={year} />}
         {g && def && <SystemHub g={g} system={def.id} year={year} />}
       </div>
-    </div>
+    </main>
   );
 }
 
-const DEPT_EMOJI: Record<string, string> = { "Internal Medicine": "🩺", Paediatrics: "🧒", Surgery: "🔪", "General Surgery": "🔪", "Obstetrics and Gynaecology": "🤰", "Obstetrics & Gynaecology": "🤰", Radiology: "🩻", ENT: "👂", Psychiatry: "🧠", Orthopaedics: "🦴", Ophthalmology: "👁️", Dermatology: "🧴", "Community Health": "🌍", "Family Medicine": "🏠", Anaesthesia: "💉", "Emergency Medicine": "🚑" };
-
 /** From Year 4 the work is on the wards: the same map, but by department first (medicine, paediatrics, surgery ...) with what the site has for that year. */
-function ClinicalHub({ year }: { year: number }) {
+function Departments({ year }: { year: number }) {
   const [rows, setRows] = useState<{ unit: string; n: number }[] | null>(null);
   useEffect(() => {
     let on = true;
@@ -80,45 +89,27 @@ function ClinicalHub({ year }: { year: number }) {
     return () => { on = false; };
   }, [year]);
   const y = encodeURIComponent("Year " + year);
+  const photos = photosOnce((rows ?? []).map((r) => r.unit));
+  if (rows !== null && !rows.length) return null;
   return (
-    <section className="mb-8" aria-label={"Year " + year + " departments"}>
-      <h2 className="font-serif text-xl font-bold">Your departments</h2>
-      <p className="mt-0.5 text-sm text-muted-foreground">Notes, outlines and past papers by department. Below, the same material by body system.</p>
-      {rows === null ? <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{[1, 2, 3].map((i) => <Skeleton key={i} className="h-24 rounded-2xl" />)}</div> : rows.length === 0 ? (
-        <p className="mt-3 rounded-xl border border-border bg-card p-4 text-sm text-muted-foreground">Nothing is filed under Year {year} yet. <Link to="/blog" className="font-bold text-primary hover:underline">Browse all notes</Link>.</p>
-      ) : (
-        <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {rows.map(({ unit, n }) => (
-            <Link key={unit} to={"/blog?year=" + y + "&unit=" + encodeURIComponent(unit)} className="group flex items-center gap-3 rounded-2xl border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
-              <span className="text-3xl" aria-hidden="true">{DEPT_EMOJI[unit] ?? "📘"}</span>
-              <span className="min-w-0 flex-1"><span className="block font-serif text-lg font-bold leading-tight">{unit}</span><span className="text-xs text-muted-foreground">{n} note{n === 1 ? "" : "s"} and papers</span></span>
-              <ArrowRight className="h-4 w-4 shrink-0 text-primary transition-transform group-hover:translate-x-0.5" />
-            </Link>
-          ))}
-        </div>
-      )}
-      <div className="mt-3 flex flex-wrap gap-2 text-xs font-bold">
-        {[["MCQs", "/mcqs?year=" + y], ["Flashcards", "/flashcards?year=" + y], ["Timed exams", "/exams?year=" + y], ["Past papers", "/papers"], ["Timetable", "/timetable/year-" + year]].map(([label, to]) => <Link key={label} to={to} className="rounded-full border border-border bg-card px-3.5 py-1.5 hover:border-primary hover:text-primary">{label}</Link>)}
+    <section className="mt-12" aria-label={"Year " + year + " departments"}>
+      <h2 className="font-serif text-2xl font-bold">Year {year} departments</h2>
+      <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+        {rows === null ? [1, 2, 3, 4].map((i) => <Skeleton key={i} className="aspect-[4/3] rounded-xl" />)
+          : rows.map(({ unit, n }) => <UnitPhotoTile key={unit} name={unit} photo={photos.get(unit)} detail={`${n} note${n === 1 ? "" : "s"}`} to={"/blog?year=" + y + "&unit=" + encodeURIComponent(unit)} />)}
       </div>
-      <h2 className="mt-10 font-serif text-xl font-bold">By body system</h2>
     </section>
   );
 }
 
 function SystemGrid({ g, year }: { g: Graph; year: number | null }) {
   const counts = useMemo(() => systemCounts(g, year), [g, year]);
-  return (
-    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {counts.map(({ system, total, disciplines }) => (
-        <Link key={system.id} to={`/study-map/${system.id}`} className="group flex min-w-0 flex-col rounded-2xl border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-[var(--shadow-elevated)]">
-          <span className="text-3xl" aria-hidden="true">{system.emoji}</span>
-          <span className="mt-2 font-serif text-lg font-bold text-foreground">{system.label}</span>
-          <span className="mt-0.5 text-xs text-muted-foreground">{system.blurb}</span>
-          <span className="mt-3 flex items-center justify-between text-[11px] font-bold text-primary"><span>{total} items · {disciplines} disciplines</span><ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
-        </Link>
-      ))}
+  return (<>
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+      {counts.map(({ system, total }) => { const o = ORGAN[system.id]; return <UnitPhotoTile key={system.id} name={system.label} photo={o ? readPicture(`C:${o}`)?.url(500) : undefined} detail={`${total.toLocaleString()} item${total === 1 ? "" : "s"}`} to={`/study-map/${system.id}`} />; })}
     </div>
-  );
+    <p className="mt-3 text-xs text-muted-foreground">Illustrations by <a href="https://www.scientificanimations.com" target="_blank" rel="noreferrer" className="underline">Scientific Animations</a>, CC BY-SA 4.0.</p>
+  </>  );
 }
 
 function SystemHub({ g, system, year }: { g: Graph; system: SystemId; year: number | null }) {
@@ -131,31 +122,36 @@ function SystemHub({ g, system, year }: { g: Graph; system: SystemId; year: numb
   const done = groups.filter((x) => covered.has(x.discipline.id)).length;
   const def = systemById(system);
 
-  if (!groups.length) return <p className="rounded-xl border border-border bg-card p-5 text-sm text-muted-foreground">Nothing for {def.label.toLowerCase()} {year ? `in Year ${year} ` : ""}yet. Try “All years”.</p>;
+  if (!groups.length) return <p className="text-[15px] text-muted-foreground">Nothing on {def.label.toLowerCase()} {year ? `in Year ${year} ` : ""}yet. Choose All years to see the rest.</p>;
   return (
-    <div className="space-y-5">
-      <div className="rounded-2xl border border-border bg-card p-4">
-        <div className="flex items-center justify-between text-xs font-bold"><span className="text-foreground">Your path through {def.label.toLowerCase()}</span><span className="text-primary">{done}/{groups.length} covered</span></div>
-        <div className="mt-2 h-2 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${(done / groups.length) * 100}%` }} /></div>
-        <ol className="mt-3 flex flex-wrap gap-1.5">{groups.map((x, i) => <li key={x.discipline.id}><a href={`#lens-${x.discipline.id}`} className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-bold ${covered.has(x.discipline.id) ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/50"}`}>{i + 1}. {x.discipline.label}</a></li>)}</ol>
-      </div>
+    <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[230px_minmax(0,1fr)]">
+      <nav aria-label="Subjects" className="lg:sticky lg:top-24 lg:self-start">
+        <p className="text-sm text-muted-foreground">{done} of {groups.length} covered</p>
+        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${(done / groups.length) * 100}%` }} /></div>
+        <ol className="-mx-5 mt-3 flex gap-1 overflow-x-auto px-5 lg:mx-0 lg:block lg:px-0" style={{ scrollbarWidth: "none" }}>
+          {groups.map((x) => <li key={x.discipline.id} className="shrink-0"><a href={`#lens-${x.discipline.id}`} className="flex items-center justify-between gap-2 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold text-muted-foreground hover:bg-muted hover:text-foreground lg:-mx-3 lg:whitespace-normal">{x.discipline.label}{covered.has(x.discipline.id) && <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" aria-label="covered" />}</a></li>)}
+        </ol>
+      </nav>
 
-      {groups.map(({ discipline, items }) => {
-        const shown = more.has(discipline.id) ? items : items.slice(0, 8);
-        return (
-          <section key={discipline.id} id={`lens-${discipline.id}`} className="scroll-mt-24 rounded-2xl border border-border bg-card p-4 sm:p-5">
-            <div className="flex items-start justify-between gap-3">
-              <div className="min-w-0">
-                <h2 className="font-serif text-xl font-bold text-foreground">{discipline.label} <span className="text-sm font-semibold text-muted-foreground">{items.length}</span></h2>
-                <p className="text-xs text-muted-foreground">{discipline.question}</p>
+      <div className="min-w-0 space-y-10">
+        {groups.map(({ discipline, items }) => {
+          const shown = more.has(discipline.id) ? items : items.slice(0, 8);
+          const on = covered.has(discipline.id);
+          return (
+            <section key={discipline.id} id={`lens-${discipline.id}`} className="scroll-mt-24">
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <h2 className="font-serif text-2xl font-bold">{discipline.label} <span className="font-sans text-base font-normal text-muted-foreground">{items.length}</span></h2>
+                  <p className="text-[15px] text-muted-foreground">{discipline.question}</p>
+                </div>
+                <button type="button" onClick={() => toggle(discipline.id)} aria-pressed={on} className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-2 text-[13px] font-semibold ${on ? "border-primary bg-primary/10 text-primary" : "border-border hover:border-primary/50"}`}>{on ? <CheckCircle2 className="h-4 w-4" /> : <Circle className="h-4 w-4" />} {on ? "Covered" : "Mark covered"}</button>
               </div>
-              <button type="button" onClick={() => toggle(discipline.id)} aria-pressed={covered.has(discipline.id)} className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold ${covered.has(discipline.id) ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/50"}`}>{covered.has(discipline.id) ? <CheckCircle2 className="h-3.5 w-3.5" /> : <Circle className="h-3.5 w-3.5" />} Covered</button>
-            </div>
-            <div className="mt-3 grid grid-cols-1 gap-x-4 sm:grid-cols-2">{shown.map((n) => <NodeRow key={n.id} n={n} />)}</div>
-            {items.length > 8 && <button type="button" onClick={() => setMore((m) => { const n = new Set(m); if (n.has(discipline.id)) n.delete(discipline.id); else n.add(discipline.id); return n; })} className="mt-2 text-xs font-bold text-primary hover:underline">{more.has(discipline.id) ? "Show fewer" : `Show all ${items.length}`}</button>}
-          </section>
-        );
-      })}
+              <div className="mt-2 grid gap-x-10 sm:grid-cols-2">{shown.map((n) => <NodeRow key={n.id} n={n} big />)}</div>
+              {items.length > 8 && <button type="button" onClick={() => setMore((m) => { const n = new Set(m); if (n.has(discipline.id)) n.delete(discipline.id); else n.add(discipline.id); return n; })} className="mt-3 text-sm font-semibold text-primary hover:underline">{more.has(discipline.id) ? "Show fewer" : `Show all ${items.length}`}</button>}
+            </section>
+          );
+        })}
+      </div>
     </div>
   );
 }

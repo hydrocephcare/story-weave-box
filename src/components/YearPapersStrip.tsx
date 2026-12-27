@@ -21,7 +21,7 @@ export default function YearPapersStrip({ year }: { year: number }) {
     <section className="mt-6 rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Year ${year} past papers`}>
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Past papers</p>
+          <p className="text-[11px] font-bold text-primary">Past papers</p>
           <h2 className="font-serif text-xl font-bold text-foreground">Year {year} past papers and CATs</h2>
           <p className="mt-0.5 text-xs text-muted-foreground">{total ? `${total} on the site, grouped by unit, each with answers.` : "Questions with answers, grouped by unit."}</p>
         </div>

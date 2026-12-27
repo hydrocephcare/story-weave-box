@@ -1,5 +1,6 @@
 import { loadPublishedTopicPages } from "./corpus.mjs";
 import { maintenanceRequest } from "./maintenance-client.mjs";
+import { stage } from "../workflows/outcome.mjs";
 
 
 const COUNT = Math.max(1, Math.min(40, Number(process.env.TOPIC_DEEP_DB_COUNT || process.argv[2] || 40)));
@@ -13,7 +14,8 @@ const rows = await loadPublishedTopicPages();
 const queue = rows.filter((row) => !ready(row.content?.deep)).slice(0, COUNT);
 console.log("Published topics: " + rows.length + "; generating deep exam notes for " + queue.length + ".");
 
-let next = 0, savedCount = 0, failed = 0;
+const outcome = stage("Deep notes for live topics");
+let next = 0;
 async function worker() {
   while (true) {
     const i = next++; if (i >= queue.length) return;
@@ -21,12 +23,12 @@ async function worker() {
     try {
       const result = await maintenanceRequest("deep-topic", { slug: row.slug });
       if (result.status !== "deep_saved" && result.status !== "existing") throw new Error(result.reason || result.status || "deep-note generation did not complete");
-      savedCount++; console.log("deep notes saved and independently checked: " + row.name);
+      outcome.done(); console.log("deep notes saved and independently checked: " + row.name);
     } catch (error) {
-      failed++; console.error("left in queue for retry: " + row.name + ": " + String(error?.message || error).slice(0, 180));
+      console.error(outcome.miss(error) + ": " + row.name + ": " + String(error?.message || error).slice(0, 180));
     }
   }
 }
 await Promise.all(Array.from({ length: Math.min(PARALLEL, queue.length) }, worker));
-console.log("Neon deep-note queue: " + savedCount + " saved; " + failed + " held; " + (rows.length - savedCount) + " still pending.");
-if (failed) process.exitCode = 1;
+console.log("Neon deep-note queue: " + outcome.counts.done + " saved; " + (rows.length - outcome.counts.done) + " still pending.");
+outcome.finish();

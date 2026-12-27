@@ -63,12 +63,26 @@ export function weeklyDate(title: string): string | null {
   return `${Number(m[2])} ${MONTHS[LONG_MONTHS.indexOf(m[1].toLowerCase())]} ${m[3]}`;
 }
 
-const cut = (s: string, max: number) => (s.length <= max ? s : s.slice(0, max).replace(/\s+\S*$/, "").replace(/[\s,;:(—–-]+$/, "") + "…");
+const SHORT_NAMES: [RegExp, string][] = [
+  [/\b(?:pa?eds?|peds)(?=\d|\b)/gi, "Paediatrics "], [/\bha?emat\b/gi, "Haematology"], [/\beoy\b/gi, "end of year"], [/\bobs(?:tetrics)?\s*(?:&|and|\/)?\s*gyna?e?(?:col(?:ogy)?)?\b/gi, "Obstetrics and Gynaecology"], [/\bobs\b/gi, "Obstetrics"], [/\bgyna?e?\b/gi, "Gynaecology"],
+  [/\b(?:imed|int\.? med)\b/gi, "Internal Medicine"], [/\bpsych\b/gi, "Psychiatry"], [/\bpharm(?:ac)?\b/gi, "Pharmacology"], [/\bpatho\b/gi, "Pathology"], [/\bbiochem\b/gi, "Biochemistry"],
+];
+/** File names that students gave their uploads ("paed cat21 (1)", "obs past paper") read as proper titles. A title that is already written properly is not touched. */
+export function tidyTitle(raw: string): string {
+  let t = String(raw || "").replace(/([a-z])&(?=[a-z])/gi, "$1 & ").replace(/\s+/g, " ").trim();
+  const copied = /\s\(\d\)$/.test(t), rough = copied || /^[a-z]/.test(t) || (/^[^a-z]+$/.test(t) && (/[A-Z]{5,}/.test(t) || /\b(?:AND|OF|THE|IN)\b/.test(t))) || /\b(?:pa?eds?|peds|obs|gyna?e?|imed|ha?emat|eoy)\d*\b/i.test(t);
+  if (!rough) return t;
+  t = t.replace(/\s*\(\d\)$/, "").replace(/\by(?:ear)?\s?[1-6]\b/gi, " ").replace(/\bp$/i, "");
+  if (/^[^a-z]+$/.test(t)) t = t.toLowerCase().replace(/\b(?:mku|uon|cat|mcqs?|saqs?|osce|piids|end sem|hiv|aids|git|gi|ecg|eeg|tb|dic|cns|cvs|copd|ckd|aki|dka|uti|sle|gerd|pud|ibd|ibs|dvt|pe|vte|mi|acs|bph|pcos|pid|aub|iugr|prom|pph|aph|icu|ent|lfts|abg|cbc|dna|rna|csf|ct|mri|ii|iii|iv)\b/g, (x) => x.toUpperCase().replace("MCQS", "MCQs").replace("SAQS", "SAQs").replace("LFTS", "LFTs"));
+  for (const [re, full] of SHORT_NAMES) t = t.replace(re, full);
+  t = t.replace(/\bcat\s*(\d{2})\b/gi, "CAT 20$1").replace(/\bcat\b/gi, "CAT").replace(/\bwc\b/gi, "ward CAT").replace(/\bend sem(?:ester)?\b/gi, "end of semester").replace(/\bend year\b/gi, "end of year").replace(/\s+/g, " ").trim();
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
 
-/** A short display title. Weekly exams become their unit; long past-paper titles lose the course code and "with Answers". */
+/** A display title without the clutter, never cut off. Weekly exams become their unit; long past-paper titles lose the course code and "with Answers". */
 export function shortTitle(title: string, category = ""): string {
-  const t = String(title || "").trim();
-  if (isSpotExam(t, category)) return cut(examUnit(category) + " Spotters", 46);
+  const t = tidyTitle(title);
+  if (isSpotExam(t, category)) return examUnit(category) + " Spotters";
   if (isWeekly(t, category)) {
     const m = /^Weekly\s+(.+?)\s+Exam\b/i.exec(t);
     const unit = (m?.[1] || examUnit(category)).replace(/^Year\s*\d\s*:\s*/i, "").trim();
@@ -82,7 +96,7 @@ export function shortTitle(title: string, category = ""): string {
     .replace(/\s+[—–-]\s+MCQ Bank$/i, " MCQs")
     .replace(/\s+/g, " ")
     .trim();
-  return cut(s || t, 46);
+  return s || t || String(title || "");
 }
 
 /** One quiet line under the title: "Pathology · Year 3 · 30 questions". */

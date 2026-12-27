@@ -17,7 +17,7 @@ export default function StoryCoverArt({ title, label = "Student story", classNam
     <div className={cn("relative isolate flex flex-col justify-between overflow-hidden p-4 text-white", className)} style={{ background: `linear-gradient(135deg, ${a}, ${b})` }} aria-hidden>
       <span className="absolute -right-8 -top-8 h-32 w-32 rounded-full opacity-25" style={{ background: c }} />
       <span className="absolute -bottom-10 left-6 h-24 w-24 rounded-full opacity-15" style={{ background: c }} />
-      <span className="relative text-[10px] font-extrabold uppercase tracking-[0.18em]" style={{ color: c }}>{label}</span>
+      <span className="relative text-[10px] font-extrabold" style={{ color: c }}>{label}</span>
       <span className="relative line-clamp-3 font-serif text-xl font-bold leading-tight sm:text-2xl">{title}</span>
     </div>
   );

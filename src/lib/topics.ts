@@ -3,11 +3,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
-import { writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
+import { type PartialPage, writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 
-export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number }
+export interface TopicIndexItem { s: string; n: string; c: string; y: number[]; d: number; q: number; i: number; a: string[]; ai: number; /** words the page itself teaches */ w?: number }
 export interface TopicSource { t: string; u: string; k: "note" | "article"; y: number | null; n: string; m: number }
 export interface TopicSet { t: string; u: string; k: "mcq" | "essay"; y: number | null; n: string }
 export interface TopicSnippet { t: string; u: string; s: string }
@@ -22,6 +22,8 @@ export interface AiPage {
   clinicalScope?: string;
   aiReview?: { status: string; model?: string; provider?: string; reviewedAt?: string; issues?: { severity: string; where?: string; problem?: string; fix?: string }[] };
   aka?: string[];
+  /** The four facts to leave with, shown under the title. */
+  glance?: { a: string; b: string }[];
   sections: { h: string; p?: string; b?: string[]; t?: { a: string; b: string }[] }[];
   exam?: string[];
   mcqs?: { q: string; o: string[]; a: number; e: string }[];
@@ -37,6 +39,8 @@ export interface AiPage {
   reviewed?: boolean;
   /** Open-licence Commons images attached by the publishing pipeline, with creator and licence metadata. */
   visuals?: TopicVisual[];
+  /** Our own article, still waiting for its second check. */
+  unchecked?: boolean;
   /** The deep exam notes: written once, on request, from what the revision page lacks. */
   deep?: DeepNotes;
 }
@@ -129,9 +133,9 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
             null as any,
           ).catch(() => null);
           if (!live || live.error || !Array.isArray(live.data)) return;
-          const have = new Set(built.map((t) => t.s));
+          const have = new Set(built.map((t) => t.s)), kept = await loadTopicAliases();
           const fresh = (live.data as { slug: string; name: string; category: string | null }[])
-            .filter((r) => r.slug && r.name && !have.has(r.slug))
+            .filter((r) => r.slug && r.name && !have.has(r.slug) && (kept[r.slug] ?? r.slug) === r.slug)
             .map((r): TopicIndexItem => ({
               s: r.slug, n: r.name,
               c: r.category && DOMAIN_STYLE[r.category] ? r.category : "Medicine",
@@ -349,6 +353,15 @@ export async function ensureTopicPage(rawName: string): Promise<void> {
   } catch { /* background work must never show an error */ }
 }
 
+const PLAIN_HEADINGS: Record<string, string> = { overview: "Definition and overview", "how it works": "Normal process", regulation: "How the body controls it", "what goes wrong": "Pathogenesis: how it develops", "exam pearls": "Exam approach", "key concepts": "Key ideas" };
+/** Our own written article that has the full shape of a page but has not had its second check. Shown with a note that says so, until the checked one replaces it. */
+export function draftPage(...pages: (AiPage | null | undefined)[]): AiPage | null {
+  const good = pages.filter((p): p is AiPage => Boolean(p && p.medical !== false && p.summary?.length >= 40 && (p.sections ?? []).filter((s) => (s.p?.length ?? 0) > 60 || (s.b?.length ?? 0) > 1 || (s.t?.length ?? 0) > 1).length >= 4));
+  const best = good.sort((a, b) => JSON.stringify(b.sections).length - JSON.stringify(a.sections).length)[0];
+  if (!best) return null;
+  return { ...best, unchecked: best.aiReview?.status !== "passed", sections: best.sections.map((s) => ({ ...s, h: PLAIN_HEADINGS[s.h.trim().toLowerCase()] ?? s.h })) };
+}
+
 /** For the quick-read panel: the full write-up for a topic, from storage or written now. Null when it cannot be had. */
 export async function pageForPeek(
   slug: string,
@@ -415,12 +428,14 @@ export function useTopicPage(slug: string) {
   const [redirectTo, setRedirectTo] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
   const [asking, setAsking] = useState(false);
+  // While a page is being written: the headings still to come. Null when nothing unfinished is on the screen.
+  const [coming, setComing] = useState<string[] | null>(null);
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
 
   useEffect(() => {
     let on = true;
-    setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null);
+    setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null); setComing(null);
     void (async () => {
       let localAlias: string | null = null;
       try { localAlias = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug] ?? null; } catch { /* ignore */ }
@@ -448,6 +463,9 @@ export function useTopicPage(slug: string) {
       const have = isComprehensiveTopicPage(stored) ? stored : isComprehensiveTopicPage(t?.ai) ? t.ai : null;
       if (have) { setPage(have); setPhase("ready"); return; }
 
+      const draft = draftPage(stored, t?.ai);
+      if (draft) setPage(draft);
+
       // No suitable published page exists: show the quick answer and existing resources while generating.
       const name = t?.n ?? deslug(slug);
       const category = t?.c ?? "";
@@ -457,12 +475,26 @@ export function useTopicPage(slug: string) {
       setPhase("writing");
       setAsking(true);
       try {
-      let transientRetries = 0;
+      // The finished blocks are read from the server while the rest is written, so nobody waits for the whole page.
+      const show = (p?: PartialPage) => {
+        if (!p || (draft && p.sections.length < draft.sections.length)) return;
+        setPage(p); setComing(p.coming ?? []);
+      };
+      let waiting = true;
+      const watch = async () => {
+        await new Promise((r) => setTimeout(r, 5000));
+        while (waiting && on) {
+          const s = await topicWriteStatus(slug);
+          if (waiting && on && s.status === "generating") show(s.partial);
+          await new Promise((r) => setTimeout(r, 2500));
+        }
+      };
       for (let i = 0; i < 1 && on; i++) {
-        const res = await askServer(slug, name, category, context);
+        void watch();
+        const res = await askServer(slug, name, category, context).finally(() => { waiting = false; });
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
-        if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
+        if (res.status === "published") { setComing(null); setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
         if (res.status === "generating" || res.status === "busy") {
           // Poll the Neon-backed publication status; never POST another generation request
           // while the first writer may still be running.
@@ -471,7 +503,9 @@ export function useTopicPage(slug: string) {
             await new Promise((r) => setTimeout(r, 3000));
             if (!on) return;
             const status = await topicWriteStatus(slug);
+            if (status.status === "generating") show(status.partial);
             if (status.status === "published") {
+              setComing(null);
               setPage(status.page);
               setPhase("ready");
               setFresh(Boolean(t));
@@ -487,6 +521,7 @@ export function useTopicPage(slug: string) {
           if (!on) return;
           const recovered = await loadStoredPage(slug);
           if (recovered) {
+            setComing(null);
             setPage(recovered);
             setPhase("ready");
             setFresh(Boolean(t));
@@ -508,7 +543,7 @@ export function useTopicPage(slug: string) {
 
   const retry = useCallback(() => { clearRejected(slug); clearAiWriteCooldown(); setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
-  return { topic, page, phase, fresh, redirectTo, retry, writing, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
+  return { topic, page, phase, fresh, redirectTo, retry, writing, coming, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
 }
 
 /**

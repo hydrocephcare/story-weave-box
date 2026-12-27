@@ -1,10 +1,10 @@
 // POST /api/ai-polish { id }: runs a Gemini editorial/clinical repair for a trusted scheduled job or an authenticated Pro user.
 // Gemini refines the article, an independent content check validates it, and only verified corrections are saved to Neon.
 // Bounded prior versions are kept in a private Neon schema. Supabase is not an article store.
-import { verifyBlogContent } from "./blogPolishVerify.js";
+import { reviewStep } from "./blogPolishVerify.js";
 import { getPolishSql } from "./neonPolishStore.js";
 import { verifyNeonToken, isNeonAdmin } from "./neonAdmin.js";
-import { isTrustedBlogWorkflow } from "./blogPolishAuth.js";
+import { isTrustedBlogWorkflow, looksLikeWorkflowToken } from "./blogPolishAuth.js";
 import { supabaseAiEnv } from "./supabaseAiEnv.js";
 import { plain } from "./blogPolishCore.js";
 
@@ -46,6 +46,10 @@ export default async function handler(req, res) {
   // Interactive repairs require a valid Neon Auth session; the AI gateway enforces
   // the Pro entitlement before Gemini is invoked.
   const sql = getPolishSql();
+  if (!workflow && looksLikeWorkflowToken(req.headers.authorization)) {
+    // the scheduled job itself: "login_required" hid what had really happened
+    return res.status(401).json({ status: "identity_not_confirmed", reason: "The publishing workflow identity could not be confirmed." });
+  }
   if (!workflow) {
     const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
     const user = await verifyNeonToken(token);
@@ -83,7 +87,7 @@ export default async function handler(req, res) {
   }
 
   const existing = (await sql.query(
-    "SELECT status,updated_at,title,description,content,reason,ai_review_status,verdict,verification_count,review_history FROM public.blog_polish WHERE article_id=$1 LIMIT 1",
+    "SELECT status,updated_at,title,description,content,reason,ai_review_status,verdict,verification_count,review_history,last_changes FROM public.blog_polish WHERE article_id=$1 LIMIT 1",
     [id],
   ))[0];
 
@@ -91,7 +95,7 @@ export default async function handler(req, res) {
   let claimed;
   if (existing) {
     claimed = await sql.query(
-      "UPDATE public.blog_polish SET status='working',open_count=open_count+1,last_opened_at=now(),updated_at=now() WHERE article_id=$1 AND (status<>'working' OR updated_at<now()-interval '5 minutes') RETURNING article_id",
+      "UPDATE public.blog_polish SET status='working',open_count=open_count+1,last_opened_at=now(),updated_at=now() WHERE article_id=$1 AND (status<>'working' OR updated_at<now()-interval '2 minutes') RETURNING article_id",
       [id],
     );
   } else {
@@ -103,12 +107,21 @@ export default async function handler(req, res) {
   if (!claimed.length) return res.status(200).json({ status: "working", more: false });
 
   const env = supabaseAiEnv(req, { workflow, feature: workflow ? "" : "ai_page_fix" });
-  const candidate = String(article.content || "");
 
   try {
     // Groq writes the initial draft at publication. This review stage is Gemini-only:
     // it refines and independently checks the current saved article without generating a second draft.
-    const review = await verifyBlogContent(article, candidate, env, { allowRepair: true, timeoutMs: 45000 });
+    // One short step per request; what is done so far is kept, so a slow provider or a used-up quota never throws work away.
+    const step = await reviewStep(article, existing?.last_changes?.progress, env);
+    if (!step.review) {
+      await sql.query(
+        "UPDATE public.blog_polish SET status='partial',reason=$2,last_changes=COALESCE(last_changes,'{}'::jsonb)||jsonb_build_object('progress',$3::jsonb),updated_at=now() WHERE article_id=$1",
+        [id, step.reason || null, JSON.stringify(step.state)],
+      );
+      if (step.quota) return res.status(429).json({ status: "partial", reason: "quota_exhausted", more: false });
+      return res.status(200).json({ status: "partial", more: true, hiccup: Boolean(step.hiccup), stage: step.state.stage, reason: step.reason });
+    }
+    const review = step.review;
     const passed = review.status === "passed" && Boolean(review.content);
     const finalContent = passed ? review.content : String(article.content || "");
     const image = firstImage(finalContent) || article.featured_image || article.og_image_url || null;
@@ -133,7 +146,7 @@ export default async function handler(req, res) {
         `WITH current_article AS MATERIALIZED (
           SELECT id,title,content,meta_title,meta_description,featured_image,og_image_url,reading_time_minutes
           FROM public.articles
-          WHERE id=$6 AND content=$7 AND updated_at IS NOT DISTINCT FROM $8
+          WHERE id=$6 AND content=$7 AND date_trunc('milliseconds',updated_at) IS NOT DISTINCT FROM $8::timestamptz
           FOR UPDATE
         ),
         updated AS (
@@ -223,7 +236,7 @@ export default async function handler(req, res) {
         END,
         updated_at=now()
        WHERE article_id=$1 RETURNING verification_count`,
-      [id, metaTitle, metaDesc, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
+      [id, metaTitleValue, metaDesc, finalPassed ? null : (review.issues?.[0]?.problem || "Gemini review held; published text unchanged."),
         "gemini", finalPassed ? "passed" : "held", review.model || "Gemini",
         review.at || new Date().toISOString(), issuesJson, changesJson, historyJson],
     );
@@ -236,12 +249,14 @@ export default async function handler(req, res) {
     });
   } catch (error) {
     await sql.query(
-      "UPDATE public.blog_polish SET status='failed',reason=$2,updated_at=now() WHERE article_id=$1",
+      "UPDATE public.blog_polish SET status='failed',reason=$2,last_changes=COALESCE(last_changes,'{}'::jsonb)-'progress',updated_at=now() WHERE article_id=$1",
       [id, String(error?.message || "review failed").slice(0, 240)],
     );
     const quota = Number(error?.status) === 429 || /quota/i.test(String(error?.message || error));
     if (quota) return res.status(429).json({ status: "failed", reason: "quota_exhausted", more: false });
     console.error("[blog-polish] review failed:", String(error?.message || error).slice(0, 240));
-    return res.status(/429|503/.test(String(error?.message || error)) ? 429 : 502).json({ status: "failed", more: false, reason: String(error?.message || "review failed").replace(/\s+/g, " ").slice(0, 160) });
+    // never 502: Cloudflare swaps it for its own page and the reason is lost
+    const busy = [408, 425, 502, 503, 504].includes(Number(error?.status)) || /timed? ?out|timeout|aborted|unavailable|\b50[234]\b/i.test(String(error?.message || error));
+    return res.status(busy ? 503 : 500).json({ code: busy ? "AI_BUSY" : "TASK_FAILED", status: "failed", more: false, reason: String(error?.message || "review failed").replace(/\s+/g, " ").slice(0, 160) });
   }
 }

@@ -23,7 +23,7 @@ export default function YearFilesSection({ id, eyebrow, heading, intro, allHref,
       <div className="border-b border-border pb-4">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-primary">
+            <p className="flex items-center gap-2 text-xs font-bold text-primary">
               <Stethoscope className="h-4 w-4" /> {eyebrow}
             </p>
             <h2 id={id} className="mt-1 font-serif text-2xl font-bold text-foreground">{heading}</h2>

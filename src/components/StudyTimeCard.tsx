@@ -1,5 +1,4 @@
 import { useMemo } from "react";
-import { Clock } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { lastSevenDays } from "@/lib/studyTime";
 
@@ -11,9 +10,9 @@ export default function StudyTimeCard() {
   const max = Math.max(30, ...days.map((d) => d.mins));
   const hrs = total >= 60 ? `${Math.floor(total / 60)} h ${total % 60} min` : `${total} min`;
   return (
-    <section className="mt-6 rounded-xl border border-border bg-card p-4" aria-label="Time studied this week">
-      <h2 className="flex items-center gap-2 font-serif text-xl font-bold"><Clock className="h-5 w-5 text-primary" aria-hidden /> Time studied</h2>
-      <p className="mt-1 text-sm text-muted-foreground">{total ? `${hrs} in the last 7 days.` : "Nothing counted yet. Time counts while you read and scroll."} Only time you are really reading is counted, and it stays on this device.</p>
+    <section  aria-label="Time studied this week">
+      <h2 className="font-serif text-2xl font-bold">Time studied</h2>
+      <p className="mt-1 text-[15px] leading-relaxed text-muted-foreground">{total ? `${hrs} in the last 7 days.` : "Nothing counted yet. Time counts while you read and scroll."} Only time you are really reading is counted, and it stays on this device.</p>
       <div className="mt-4 flex h-28 items-end gap-2" role="img" aria-label={days.map((d) => `${d.label} ${d.mins} minutes`).join(", ")}>
         {days.map((d) => (
           <div key={d.day} className="flex flex-1 flex-col items-center justify-end gap-1">

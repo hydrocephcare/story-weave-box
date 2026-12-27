@@ -1,214 +1,660 @@
 {
  "medical": true,
- "title": "HIV and AIDS: Clinical Approach",
+ "clinicalScope": "HIV infection in adults, pregnancy and children: cause, life cycle, stages, diagnosis, treatment, drugs and prevention, with practice in Kenya and East Africa.",
+ "title": "HIV and AIDS",
  "subject": "Medicine",
- "summary": "HIV infection is a chronic viral illness that progressively destroys the immune system, leading to acquired immunodeficiency syndrome (AIDS). It is a major public health challenge, particularly in low-resource settings, due to its impact on morbidity and mortality. Early diagnosis and consistent antiretroviral therapy are crucial for patient survival and preventing transmission.",
+ "kind": "disease",
  "aka": [
-  "Human Immunodeficiency Virus",
-  "Acquired Immunodeficiency Syndrome"
+  "HIV",
+  "AIDS",
+  "Human immunodeficiency virus infection",
+  "Acquired immunodeficiency syndrome"
  ],
+ "summary": "HIV is a retrovirus that infects and destroys CD4 T cells. Untreated, immunity fails over about 8 to 10 years and opportunistic infections and cancers appear; that late stage is AIDS. There is no cure, but lifelong antiretroviral therapy suppresses the virus, restores immunity, gives a near-normal life expectancy and stops sexual transmission.",
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Human Immunodeficiency Virus (HIV) is a retrovirus that primarily targets CD4+ T-lymphocytes, leading to their destruction and a gradual decline in immune function. Acquired Immunodeficiency Syndrome (AIDS) is the advanced stage of HIV infection, characterized by severe immunosuppression and the presence of opportunistic infections or certain cancers. Diagnosis relies on detecting HIV antibodies or antigens.",
+   "h": "Definition and classification",
+   "p": "HIV infection means the virus is present, whatever the CD4 count and whether or not the person feels ill. AIDS is the advanced stage of the same infection, not a separate disease.",
+   "b": [
+    "AIDS is defined by a CD4 count below 200 cells/µL or by an AIDS-defining illness, whatever the count.",
+    "HIV-1 causes most infections worldwide. Group M is the pandemic group; subtype A predominates in Kenya and subtype C in Southern Africa.",
+    "HIV-2 is found mainly in West Africa. It is less infectious, progresses more slowly and is naturally resistant to the NNRTI class.",
+    "Advanced HIV disease (WHO) in anyone aged 5 or older means a CD4 count below 200 cells/µL or a WHO stage 3 or 4 illness. Children under 5 are generally managed as having advanced disease at diagnosis."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "About 41 million people were living with HIV in 2025. That year about 1.2 million people acquired it and about 570,000 died of AIDS-related illness (UNAIDS, 2026). Kenya has roughly 1.4 million people living with HIV, with the highest prevalence in the counties around Lake Victoria.",
    "t": [
     {
-     "a": "Rapid HIV antibody test (e.g., finger-prick test)",
-     "b": "Screens for the presence of HIV antibodies in blood. A positive result indicates likely HIV infection, requiring confirmatory testing. A negative result suggests no infection, but a window period exists where antibodies may not yet be detectable."
+     "a": "Sexual",
+     "b": "The commonest route worldwide. Receptive anal sex carries the highest risk per act. Risk rises with a high viral load, genital ulcers and other sexually transmitted infections."
     },
     {
-     "a": "ELISA (Enzyme-Linked Immunosorbent Assay)",
-     "b": "Confirms the presence of HIV antibodies. A positive result confirms HIV infection. If unavailable, a second rapid test from a different manufacturer can be used for confirmation."
+     "a": "Mother to child",
+     "b": "During pregnancy, labour or breastfeeding. Without any treatment 15 to 45% of babies are infected; with effective treatment it is below 5%."
     },
     {
-     "a": "Western Blot",
-     "b": "Confirmatory test for HIV antibodies, considered the gold standard. Detects specific HIV proteins. Often unavailable in low-resource settings, making serial rapid tests or ELISA the practical alternative."
+     "a": "Blood",
+     "b": "Unscreened transfusion, shared injecting equipment and needlestick injury (about 0.3% per injury from an untreated source)."
     },
     {
-     "a": "HIV viral load (PCR)",
-     "b": "Measures the amount of HIV RNA in the blood. Primarily used for monitoring treatment effectiveness and disease progression, not initial diagnosis. May be used for early infant diagnosis where maternal antibodies can confound antibody tests."
+     "a": "Not transmitted by",
+     "b": "Hugging, sharing food or toilets, mosquitoes, sweat or tears."
+    },
+    {
+     "a": "Groups at higher risk",
+     "b": "Adolescent girls and young women, sex workers, men who have sex with men, people who inject drugs, prisoners, and partners of people who are not virally suppressed."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "HIV infection is staged based on clinical manifestations and CD4+ T-lymphocyte count, reflecting the degree of immune damage. The WHO clinical staging system is widely used, especially in settings where CD4 counts may not be readily available.",
-   "b": [
-    "WHO Clinical Stage 1: Asymptomatic, persistent generalized lymphadenopathy. CD4 count typically >500 cells/µL.",
-    "WHO Clinical Stage 2: Mild symptoms like moderate unexplained weight loss (<10% of body weight), recurrent upper respiratory tract infections, herpes zoster, recurrent oral ulcerations. CD4 count typically 350-499 cells/µL.",
-    "WHO Clinical Stage 3: Advanced symptoms including unexplained severe weight loss (>10% of body weight), unexplained chronic diarrhea (>1 month), unexplained persistent fever (>1 month), oral candidiasis, pulmonary tuberculosis, severe bacterial infections. CD4 count typically 200-349 cells/µL.",
-    "WHO Clinical Stage 4 (AIDS): Severe opportunistic infections (e.g., Pneumocystis pneumonia, Kaposi's sarcoma, cryptococcal meningitis, extrapulmonary TB, HIV encephalopathy, wasting syndrome). CD4 count typically <200 cells/µL."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "HIV is transmitted through specific body fluids containing the virus. Understanding these routes is critical for prevention.",
-   "b": [
-    "Unprotected sexual intercourse (vaginal, anal, oral) with an infected person – most common route globally.",
-    "Sharing contaminated needles or syringes, particularly among injecting drug users.",
-    "Mother-to-child transmission (MTCT) during pregnancy, childbirth, or breastfeeding – significant in low-resource settings.",
-    "Transfusion of contaminated blood or blood products – rare in settings with robust screening, but a risk if screening is inadequate.",
-    "Accidental needle-stick injuries in healthcare workers – low risk but a recognized occupational hazard."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Clinical presentation varies widely depending on the stage of infection. Initial acute seroconversion syndrome can mimic a flu-like illness, followed by a long asymptomatic period before progressing to AIDS-defining illnesses.",
-   "b": [
-    "Acute seroconversion syndrome (2-4 weeks post-exposure): Fever, rash, lymphadenopathy, pharyngitis, myalgia, arthralgia, headache. Often mistaken for common viral infections.",
-    "Asymptomatic phase: Can last for many years, with no overt symptoms, but viral replication continues and CD4 count slowly declines.",
-    "Early symptomatic disease (WHO Stage 2/3): Persistent generalized lymphadenopathy, recurrent oral candidiasis, oral hairy leukoplakia, unexplained weight loss, chronic diarrhea, recurrent fevers, herpes zoster, pulmonary tuberculosis.",
-    "Advanced disease (AIDS, WHO Stage 4): Severe opportunistic infections (e.g., Pneumocystis jirovecii pneumonia, cryptococcal meningitis, toxoplasmosis, cytomegalovirus retinitis), Kaposi's sarcoma, HIV-associated nephropathy, HIV encephalopathy, wasting syndrome."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond initial diagnosis, investigations focus on staging the disease, identifying opportunistic infections, and monitoring treatment response.",
+   "h": "Cause: the organism and its structure",
+   "p": "HIV is an enveloped RNA virus of the family Retroviridae, genus Lentivirus. Each particle carries two copies of positive-sense single-stranded RNA and brings its own enzymes.",
    "t": [
     {
-     "a": "CD4+ T-lymphocyte count",
-     "b": "Measures the number of CD4 cells in the blood. Indicates the level of immune damage and guides initiation of prophylaxis for opportunistic infections. Lower counts signify more advanced disease."
+     "a": "gp120 (env)",
+     "b": "Surface glycoprotein that binds CD4 and then a co-receptor. It mutates quickly, which is why vaccines have failed."
     },
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "Checks for anemia, leukopenia, or thrombocytopenia, common in HIV. Anemia can be due to chronic disease, opportunistic infections, or drug side effects."
+     "a": "gp41 (env)",
+     "b": "Transmembrane glycoprotein that fuses the viral and cell membranes. Enfuvirtide blocks it."
     },
     {
-     "a": "Liver Function Tests (LFTs)",
-     "b": "Assesses liver health, important before starting ART and for monitoring drug toxicity. Elevated enzymes may indicate hepatitis or drug-induced liver injury."
+     "a": "p24 (gag)",
+     "b": "Capsid protein. The p24 antigen appears in blood before antibody and is detected by fourth-generation tests."
     },
     {
-     "a": "Renal Function Tests (RFTs)",
-     "b": "Evaluates kidney function, crucial as some ART drugs are renally cleared and HIV itself can cause nephropathy. Elevated creatinine indicates impaired kidney function."
+     "a": "Reverse transcriptase (pol)",
+     "b": "Copies RNA into DNA and makes frequent errors, so resistance develops quickly when drugs are missed."
     },
     {
-     "a": "Hepatitis B and C serology",
-     "b": "Screens for co-infection with hepatitis viruses, which are common in HIV patients and influence ART choice and management. Positive serology indicates co-infection."
+     "a": "Integrase (pol)",
+     "b": "Inserts viral DNA into the host chromosome."
     },
     {
-     "a": "Syphilis serology (RPR/VDRL and TPHA)",
-     "b": "Screens for co-infection with syphilis, a common sexually transmitted infection in HIV patients. Positive tests indicate active or past infection."
+     "a": "Protease (pol)",
+     "b": "Cuts the Gag-Pol polyprotein into working parts, making the particle mature and infectious."
     },
     {
-     "a": "Tuberculosis screening (e.g., sputum smear, X-ray, GeneXpert)",
-     "b": "Screens for active or latent TB, which is the leading cause of death in HIV patients. Positive results indicate TB infection requiring treatment."
-    },
-    {
-     "a": "Cryptococcal antigen test (CrAg)",
-     "b": "Screens for cryptococcal disease, especially in patients with CD4 <100 cells/µL. A positive result indicates cryptococcal infection, often meningitis."
-    },
-    {
-     "a": "Cerebrospinal Fluid (CSF) analysis",
-     "b": "Performed if neurological symptoms are present, to diagnose opportunistic CNS infections like cryptococcal meningitis, toxoplasmosis, or HIV encephalopathy. Abnormalities in cell count, protein, glucose, or specific pathogen detection guide diagnosis."
+     "a": "tat, rev, nef, vif, vpr, vpu",
+     "b": "Regulatory and accessory genes. Tat boosts transcription, Rev exports viral RNA, and Nef lowers CD4 and MHC class I on the cell surface."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain signs and symptoms in an HIV-positive patient warrant immediate attention due to the risk of severe opportunistic infections or other life-threatening conditions.",
-   "b": [
-    "New onset or worsening fever, especially if persistent or associated with chills – suggests infection.",
-    "Severe headache, neck stiffness, altered mental status, seizures – concern for CNS infections (e.g., cryptococcal meningitis, toxoplasmosis, TB meningitis).",
-    "Sudden onset shortness of breath, cough, chest pain – concern for pneumonia (e.g., Pneumocystis, bacterial, TB).",
-    "Rapid, unexplained weight loss or severe wasting – indicates advanced disease or malignancy.",
-    "New or rapidly enlarging skin lesions, especially purplish or nodular – concern for Kaposi's sarcoma.",
-    "Persistent, severe diarrhea with dehydration – suggests chronic enteropathy or opportunistic GI infection.",
-    "New onset visual disturbances or blindness – concern for CMV retinitis or other ocular infections.",
-    "Any signs of severe sepsis or shock – requires immediate resuscitation and broad-spectrum antibiotics."
+   "h": "Viral life cycle (replication), step by step",
+   "p": "Every class of antiretroviral drug blocks one of these steps, so learning the cycle also teaches the drugs.",
+   "t": [
+    {
+     "a": "1. Attachment",
+     "b": "gp120 binds CD4, then the co-receptor: CCR5 (mostly early disease) or CXCR4 (often later). Blocked by maraviroc (CCR5) and fostemsavir (gp120)."
+    },
+    {
+     "a": "2. Fusion and entry",
+     "b": "gp41 folds into a hairpin and pulls the membranes together; the capsid enters the cell. Blocked by enfuvirtide."
+    },
+    {
+     "a": "3. Reverse transcription",
+     "b": "Viral RNA is copied into double-stranded DNA. Blocked by NRTIs (tenofovir, lamivudine, abacavir, zidovudine) and NNRTIs (efavirenz, nevirapine)."
+    },
+    {
+     "a": "4. Nuclear entry and integration",
+     "b": "Viral DNA enters the nucleus and integrase joins it to host DNA as a provirus. Integration is blocked by dolutegravir, raltegravir, bictegravir and cabotegravir. Lenacapavir disrupts the capsid at several steps."
+    },
+    {
+     "a": "5. Latency or transcription",
+     "b": "The provirus may stay silent in resting memory CD4 cells, which is why treatment does not cure. When the cell is activated, host RNA polymerase II transcribes viral RNA."
+    },
+    {
+     "a": "6. Translation and assembly",
+     "b": "Gag and Gag-Pol polyproteins gather with viral RNA at the cell membrane."
+    },
+    {
+     "a": "7. Budding and maturation",
+     "b": "The new particle takes its envelope from the host cell, then protease cuts the polyproteins. Blocked by protease inhibitors (atazanavir, darunavir, lopinavir)."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of HIV involves lifelong antiretroviral therapy (ART) to suppress viral replication, prevent immune deterioration, and reduce transmission. It also includes prophylaxis and treatment of opportunistic infections, and management of co-morbidities.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The central event is the progressive loss and exhaustion of CD4 helper T cells, which coordinate both cell-mediated and antibody responses.",
    "b": [
-    "Antiretroviral Therapy (ART): Combination of three or more antiretroviral drugs from at least two different classes (e.g., NRTIs, NNRTIs, PIs, INSTIs). A common first-line regimen in low-resource settings might include Tenofovir (TDF), Lamivudine (3TC), and Dolutegravir (DTG) due to efficacy, tolerability, and once-daily dosing. ART aims to achieve viral suppression, allowing i",
-    "Opportunistic Infection Prophylaxis: Co-trimoxazole (trimethoprim-sulfamethoxazole) is given to patients with low CD4 counts (typically <200 cells/µL) to prevent Pneumocystis jirovecii pneumonia (PJP) and toxoplasmosis. Isoniazid preventive therapy (IPT) is given to prevent TB in eligible patients.",
-    "Treatment of Opportunistic Infections: Specific antimicrobials are used for diagnosed infections (e.g., fluconazole for cryptococcal meningitis, anti-TB drugs for tuberculosis, ganciclovir for CMV retinitis).",
-    "Nutritional Support: Addressing malnutrition is crucial, especially in advanced disease, to improve immune function and overall well-being.",
-    "Psychosocial Support: Counseling, adherence support, and mental health services are vital for long-term management and quality of life.",
-    "Management of Co-morbidities: Addressing conditions like malaria, anemia, STIs, and non-communicable diseases (e.g., hypertension, diabetes) is integral to comprehensive care."
+    "Entry: virus crosses the genital or rectal mucosa, is carried by dendritic cells to lymph nodes and spreads through the blood within days.",
+    "Early gut damage: most CD4 memory cells live in gut lymphoid tissue and are destroyed in the first weeks. The leaky gut lets bacterial products into the blood and drives chronic immune activation.",
+    "Set point: cytotoxic CD8 cells partly control the virus and the viral load settles. A higher set point means faster progression.",
+    "CD4 cells are lost by direct viral killing, by pyroptosis and apoptosis of nearby cells, by CD8 killing of infected cells and by reduced production.",
+    "B cells are activated but poorly directed, so immunoglobulins are raised yet responses to encapsulated bacteria and vaccines are weak.",
+    "Macrophages and microglia are infected, carry virus into the brain and act as a reservoir.",
+    "Persistent inflammation explains the excess of heart, kidney, liver and bone disease even in treated people."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential for monitoring treatment efficacy, managing side effects, and screening for complications. Prevention strategies are paramount to control the epidemic.",
-   "b": [
-    "Regular clinical assessments: Monitor for new symptoms, opportunistic infections, and drug side effects.",
-    "CD4 count monitoring: Initially every 3-6 months, then less frequently once stable on ART and immune reconstitution occurs. Helps guide prophylaxis.",
-    "Viral load monitoring: Every 6-12 months to assess ART effectiveness. Undetectable viral load indicates successful treatment.",
-    "Adherence counseling: Crucial for long-term ART success and preventing drug resistance.",
-    "Family planning and reproductive health: Counseling on safe conception and prevention of mother-to-child transmission (PMTCT).",
-    "Prevention strategies: Condom use, pre-exposure prophylaxis (PrEP) for high-risk individuals, post-exposure prophylaxis (PEP) after exposure, voluntary medical male circumcision (VMMC), and 'Treatment as Prevention' (TasP) where effective ART reduces transmission risk."
+   "h": "Pathology and organ changes",
+   "p": "Damage comes from the virus itself, from opportunistic infection and from chronic inflammation.",
+   "t": [
+    {
+     "a": "Lymph nodes",
+     "b": "Early: florid follicular hyperplasia. Late: follicles involute and the node is depleted of lymphocytes."
+    },
+    {
+     "a": "Brain",
+     "b": "Microglial nodules with multinucleated giant cells in HIV encephalitis; ring-enhancing necrotic lesions in toxoplasmosis."
+    },
+    {
+     "a": "Lung",
+     "b": "Foamy eosinophilic alveolar exudate with cysts on silver stain in Pneumocystis pneumonia; poorly formed granulomas in tuberculosis when CD4 is low."
+    },
+    {
+     "a": "Kidney",
+     "b": "HIV-associated nephropathy: collapsing focal segmental glomerulosclerosis with tubular microcysts, linked to APOL1 variants."
+    },
+    {
+     "a": "Skin and mucosa",
+     "b": "Kaposi sarcoma: spindle cells, slit-like vessels and haemosiderin, driven by human herpesvirus 8."
+    },
+    {
+     "a": "Blood",
+     "b": "Anaemia, neutropenia and thrombocytopenia from marrow infection, immune destruction, opportunistic disease or drugs."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "The non-specific nature of many HIV symptoms, especially in early stages or with opportunistic infections, can lead to misdiagnosis.",
-   "b": [
-    "Malaria: Acute seroconversion syndrome and early symptomatic HIV can present with fever, fatigue, and headache, mimicking malaria, especially in endemic areas.",
-    "Tuberculosis: TB is a common co-infection, but its symptoms (cough, fever, weight loss) can also be mistaken for other respiratory infections or advanced HIV itself.",
-    "Other viral infections (e.g., influenza, glandular fever): Acute seroconversion syndrome often presents with flu-like symptoms, making differentiation challenging without specific testing.",
-    "Other causes of chronic wasting or diarrhea: Conditions like chronic parasitic infections, malnutrition, or other malignancies can mimic advanced HIV/AIDS symptoms.",
-    "Other causes of lymphadenopathy: Generalized lymphadenopathy can be seen in various infections (e.g., TB, toxoplasmosis) or lymphomas, requiring careful differentiation from HIV-related lymphadenopathy."
+   "h": "Clinical features and stages",
+   "p": "The infection passes through acute illness, a long silent period and then symptomatic disease. The CD4 count predicts which illnesses to expect.",
+   "t": [
+    {
+     "a": "Acute HIV (2 to 4 weeks after exposure)",
+     "b": "Fever, sore throat, maculopapular rash, lymph nodes, mouth ulcers and myalgia, like glandular fever. The viral load is very high, and antibody tests may still be negative."
+    },
+    {
+     "a": "WHO stage 1",
+     "b": "No symptoms, or persistent generalised lymphadenopathy."
+    },
+    {
+     "a": "WHO stage 2",
+     "b": "Weight loss under 10%, recurrent respiratory infections, herpes zoster, angular cheilitis, recurrent mouth ulcers, papular pruritic eruption, seborrhoeic dermatitis, fungal nail infection."
+    },
+    {
+     "a": "WHO stage 3",
+     "b": "Weight loss over 10%, unexplained diarrhoea or fever for more than a month, oral candidiasis, oral hairy leukoplakia, pulmonary tuberculosis, severe bacterial infection, unexplained cytopenia."
+    },
+    {
+     "a": "WHO stage 4 (AIDS)",
+     "b": "Wasting syndrome, Pneumocystis pneumonia, oesophageal candidiasis, extrapulmonary tuberculosis, cryptococcal meningitis, cerebral toxoplasmosis, Kaposi sarcoma, CMV retinitis, lymphoma, invasive cervical cancer, HIV encephalopathy."
+    },
+    {
+     "a": "CD4 at any level",
+     "b": "Tuberculosis, bacterial pneumonia, herpes zoster. Tuberculosis becomes more extrapulmonary and atypical as CD4 falls."
+    },
+    {
+     "a": "CD4 below 200",
+     "b": "Pneumocystis pneumonia, oesophageal candidiasis."
+    },
+    {
+     "a": "CD4 below 100",
+     "b": "Cerebral toxoplasmosis, cryptococcal meningitis, chronic cryptosporidiosis."
+    },
+    {
+     "a": "CD4 below 50",
+     "b": "CMV retinitis, disseminated Mycobacterium avium complex, primary CNS lymphoma."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting HIV test results and clinical signs requires careful consideration of various factors that can lead to false positives, false negatives, or atypical presentations.",
+   "h": "History and examination",
+   "p": "Take the history in private, without judgement, and look for tuberculosis and advanced disease at every visit.",
    "b": [
-    "Window period: HIV antibody tests can be falsely negative in the initial weeks to months after infection (window period) before antibodies are detectable. A negative test during this period does not rule out recent infection.",
-    "Maternal antibodies in infants: HIV antibody tests in infants born to HIV-positive mothers can be falsely positive due to passive transfer of maternal antibodies, even if the infant is not infected. PCR testing is needed for infant diagnosis.",
-    "Advanced immunosuppression: In very advanced HIV, antibody production may be impaired, leading to false-negative antibody tests. Viral load testing may be necessary.",
-    "Drug interactions: Certain medications can affect liver or kidney function tests, potentially masking or mimicking ART-related toxicities.",
-    "Immune Reconstitution Inflammatory Syndrome (IRIS): After starting ART, a paradoxical worsening of an existing or previously subclinical opportunistic infection can occur as the immune system recovers. This can be mistaken for treatment failure or a new infection.",
-    "Atypical presentations of opportunistic infections: In severely immunocompromised patients, classic signs and symptoms of infections may be blunted or absent, making diagnosis challenging."
+    "Ask when and where the last negative and first positive tests were done, and about past antiretroviral drugs, including PrEP and drugs taken in pregnancy.",
+    "Screen for tuberculosis every time: cough, fever, night sweats, weight loss.",
+    "Ask about headache, visual change, difficulty swallowing, diarrhoea, breathlessness and mood.",
+    "Ask about partners, children who need testing, pregnancy or plans for it, alcohol, other medicines and herbal remedies.",
+    "Examine weight, mouth (thrush, Kaposi lesions, hairy leukoplakia), skin, lymph nodes, chest, liver and spleen, genitals, fundi and nervous system.",
+    "Danger signs in an adult: respiratory rate above 30, heart rate above 120, temperature above 39 °C, or unable to walk unaided. Admit or refer."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis needs a sequence of different tests; one reactive test is never enough. In Kenya follow the current national testing algorithm.",
+   "t": [
+    {
+     "a": "Rapid antibody tests in series",
+     "b": "Screens and confirms infection in adults and children over 18 months. WHO advises three consecutive reactive tests for a positive diagnosis. Retest before starting treatment."
+    },
+    {
+     "a": "Fourth-generation test (p24 and antibody)",
+     "b": "Shortens the window period to about 2 to 6 weeks. Antibody-only tests may take up to 12 weeks."
+    },
+    {
+     "a": "HIV DNA or RNA PCR",
+     "b": "The test for babies under 18 months, because the mother's IgG crosses the placenta. Usually done at about 6 weeks and repeated while breastfeeding continues."
+    },
+    {
+     "a": "Viral load",
+     "b": "The best measure of treatment response. Usually checked about 3 months after starting in Kenya (6 months in WHO guidance), then yearly if suppressed."
+    },
+    {
+     "a": "CD4 count",
+     "b": "Finds advanced disease and guides prophylaxis. It does not decide whether to start treatment: everyone starts."
+    },
+    {
+     "a": "TB tests",
+     "b": "Molecular sputum test such as Xpert, and urine LAM in people with advanced disease or serious illness."
+    },
+    {
+     "a": "Cryptococcal antigen (blood)",
+     "b": "Screen when CD4 is below 200. If positive, look for meningitis and do a lumbar puncture unless contraindicated."
+    },
+    {
+     "a": "Baseline safety tests",
+     "b": "Creatinine, hepatitis B surface antigen, haemoglobin, liver enzymes, glucose, syphilis test, pregnancy test and cervical screening."
+    },
+    {
+     "a": "Resistance testing",
+     "b": "For confirmed failure, especially on a dolutegravir or protease inhibitor regimen."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Think of HIV whenever one of these is severe, recurrent or unexplained, and offer a test.",
+   "t": [
+    {
+     "a": "Infectious mononucleosis, CMV, secondary syphilis",
+     "b": "Look like acute HIV. Heterophile antibody, serology and an HIV RNA or p24 test separate them."
+    },
+    {
+     "a": "Tuberculosis",
+     "b": "Causes fever, sweats and wasting alone, and often coexists. Test for both."
+    },
+    {
+     "a": "Diabetes, thyrotoxicosis, malignancy",
+     "b": "Other causes of marked weight loss. Glucose, thyroid function and imaging help."
+    },
+    {
+     "a": "Lymphoma or leukaemia",
+     "b": "Lymph nodes with cytopenia. Needs a film and biopsy."
+    },
+    {
+     "a": "Primary immunodeficiency",
+     "b": "Recurrent infection from early childhood with negative HIV tests."
+    },
+    {
+     "a": "Other immunosuppression",
+     "b": "Steroids, chemotherapy, severe malnutrition, idiopathic CD4 lymphopenia."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat all: every person with HIV starts lifelong antiretroviral therapy whatever the CD4 count or stage, on the same day when ready, unless an infection of the brain or its coverings must be treated first.",
+   "b": [
+    "Step 1. Confirm the diagnosis, counsel, and offer testing to partners and children.",
+    "Step 2. Look for danger signs and advanced disease. Screen for tuberculosis and cryptococcus before starting.",
+    "Step 3. Start the preferred adult first line: tenofovir disoproxil, lamivudine and dolutegravir (TLD) in one daily tablet.",
+    "Step 4. With tuberculosis, start TB treatment first and antiretrovirals within 2 weeks. In TB meningitis, delay antiretrovirals to about 4 to 8 weeks.",
+    "Step 5. With cryptococcal meningitis, treat the fungus first and delay antiretrovirals 4 to 6 weeks, because early treatment increases deaths.",
+    "Step 6. Give co-trimoxazole prophylaxis, according to national guidance, and tuberculosis preventive treatment once active disease is excluded.",
+    "Step 7. Support adherence and check the viral load. The goal is an undetectable result.",
+    "Step 8. If the viral load is 1,000 copies/mL or more (Kenya acts from 200), give enhanced adherence support, look for interactions and repeat it. Change regimen only when failure is confirmed.",
+    "Step 9. After failure of an older NNRTI regimen, switch to a dolutegravir regimen. After failure of dolutegravir, use a resistance test; a boosted protease inhibitor such as darunavir with ritonavir is the usual next step.",
+    "Step 10. Treat blood pressure, diabetes, depression and hepatitis B, vaccinate, and screen for cervical cancer."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Standard treatment combines two NRTIs with an integrase inhibitor. Combining drugs prevents resistance, because a virus is unlikely to carry resistance to all of them at once. Doses are left to the national guideline.",
+   "t": [
+    {
+     "a": "Dolutegravir (integrase inhibitor): action and kinetics",
+     "b": "Blocks strand transfer, so viral DNA cannot join host DNA. Taken by mouth with or without food; half-life about 14 hours; metabolised mainly by UGT1A1 with some CYP3A4; excreted mostly in faeces. High barrier to resistance."
+    },
+    {
+     "a": "Dolutegravir: cautions",
+     "b": "Insomnia, headache, weight gain, raised glucose. Creatinine rises slightly because tubular secretion is blocked, without true kidney damage. Antacids, iron and calcium reduce absorption. Raises metformin levels. Rifampicin lowers its level, so it is given twice daily during TB treatment."
+    },
+    {
+     "a": "Tenofovir disoproxil (NRTI): action and kinetics",
+     "b": "Nucleotide analogue that ends the DNA chain. A prodrug, activated inside cells, where the active form lasts for days. Not metabolised by CYP enzymes; removed by glomerular filtration and tubular secretion."
+    },
+    {
+     "a": "Tenofovir disoproxil: cautions",
+     "b": "Proximal tubular damage (Fanconi syndrome) and bone loss; monitor creatinine. Active against hepatitis B, so stopping it can cause a severe hepatitis flare."
+    },
+    {
+     "a": "Lamivudine and emtricitabine (NRTI)",
+     "b": "Cytidine analogues that end the DNA chain. Well absorbed, excreted unchanged by the kidney, very well tolerated. Also active against hepatitis B. The M184V mutation gives resistance."
+    },
+    {
+     "a": "Abacavir (NRTI)",
+     "b": "Guanosine analogue metabolised in the liver by alcohol dehydrogenase and glucuronidation, so useful in kidney disease and in children. Hypersensitivity linked to HLA-B*57:01: stop and never restart."
+    },
+    {
+     "a": "Zidovudine (NRTI)",
+     "b": "Thymidine analogue, glucuronidated in the liver, short plasma half-life. Causes macrocytosis, anaemia, neutropenia, myopathy and lipoatrophy. Check haemoglobin."
+    },
+    {
+     "a": "Efavirenz and nevirapine (NNRTI)",
+     "b": "Bind a pocket beside the active site; no intracellular activation needed. Metabolised by CYP2B6 and CYP3A4, which they also induce. Efavirenz has a long half-life (40 to 55 hours) and causes vivid dreams, dizziness and depression; nevirapine causes rash and hepatitis. One mutation can defeat them."
+    },
+    {
+     "a": "Atazanavir, darunavir, lopinavir (protease inhibitors)",
+     "b": "Stop maturation, so particles are not infectious. Metabolised by CYP3A4 and boosted with ritonavir, which blocks that enzyme. Diarrhoea, raised lipids and many interactions; atazanavir causes harmless jaundice and kidney stones. Avoid with rifampicin unless a specialist adjusts treatment."
+    },
+    {
+     "a": "Long-acting drugs",
+     "b": "Cabotegravir with rilpivirine by injection is an option for stable, suppressed adults. Cabotegravir (every 2 months) and lenacapavir (every 6 months) are used for prevention."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Most deaths are from tuberculosis, cryptococcal meningitis and severe bacterial infection in people who present late or stop treatment.",
+   "t": [
+    {
+     "a": "Tuberculosis",
+     "b": "The leading cause of death. Smear may be negative and the chest X-ray atypical."
+    },
+    {
+     "a": "Pneumocystis pneumonia",
+     "b": "Weeks of dry cough, breathlessness on exertion, hypoxia and a near-normal chest. High-dose co-trimoxazole, plus steroids when hypoxic."
+    },
+    {
+     "a": "Cryptococcal meningitis",
+     "b": "Headache for days to weeks with little neck stiffness. High opening pressure: repeated therapeutic lumbar punctures save lives. Amphotericin B based induction with flucytosine, then fluconazole."
+    },
+    {
+     "a": "Cerebral toxoplasmosis",
+     "b": "Focal signs or seizures with ring-enhancing lesions. Treat on suspicion and expect improvement within 2 weeks; if not, think of lymphoma or tuberculoma."
+    },
+    {
+     "a": "CMV retinitis",
+     "b": "Floaters and painless loss of vision. Haemorrhages with yellow-white patches on fundoscopy."
+    },
+    {
+     "a": "Immune reconstitution syndrome (IRIS)",
+     "b": "An infection worsens or appears in the weeks after starting treatment as immunity returns. Usually continue antiretrovirals, treat the infection and consider steroids; steroids may worsen Kaposi sarcoma."
+    },
+    {
+     "a": "Cancers",
+     "b": "Kaposi sarcoma, non-Hodgkin lymphoma and invasive cervical cancer define AIDS."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "The principle of treating everyone is the same, but testing, drug choice and prophylaxis differ.",
+   "t": [
+    {
+     "a": "Pregnancy",
+     "b": "Test at the first antenatal visit and retest later. Start tenofovir, lamivudine and dolutegravir at once, in any trimester. Early worry about neural tube defects with dolutegravir was not confirmed."
+    },
+    {
+     "a": "Labour and feeding",
+     "b": "Suppressed mothers can deliver vaginally. In Kenya advise exclusive breastfeeding for 6 months, then continued breastfeeding with other foods, while the mother stays on treatment."
+    },
+    {
+     "a": "Exposed baby",
+     "b": "Antiretroviral prophylaxis starts at birth and follows the national schedule. Co-trimoxazole starts at about 6 weeks. PCR testing at about 6 weeks, repeated, with a final antibody test at 18 months and after breastfeeding ends."
+    },
+    {
+     "a": "Children",
+     "b": "Failure to thrive, recurrent pneumonia, parotid swelling, chronic ear discharge, developmental delay. Without treatment about half die before 2 years. Usual first line: abacavir, lamivudine and dolutegravir by weight."
+    },
+    {
+     "a": "Hepatitis B co-infection",
+     "b": "Keep tenofovir with lamivudine or emtricitabine in the regimen."
+    },
+    {
+     "a": "Kidney disease",
+     "b": "Avoid tenofovir disoproxil when kidney function is markedly reduced; use abacavir or tenofovir alafenamide."
+    },
+    {
+     "a": "Older people",
+     "b": "More heart disease, diabetes, bone loss and drug interactions."
+    }
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "No single method is enough. Combination prevention joins treatment, medicines, behaviour and policy.",
+   "b": [
+    "Treatment as prevention: a person with an undetectable viral load does not pass HIV on through sex (U = U).",
+    "Condoms, used correctly and every time, also prevent other sexually transmitted infections and pregnancy.",
+    "PrEP for people at substantial risk: daily oral tenofovir with emtricitabine, a monthly dapivirine ring, cabotegravir every 2 months, or lenacapavir every 6 months. Kenya began rolling out lenacapavir in 2026. Exclude HIV first.",
+    "PEP within 72 hours of exposure, the sooner the better, for 28 days: tenofovir, lamivudine and dolutegravir.",
+    "After a needlestick: wash with soap and water, do not squeeze, report, test the source and start PEP.",
+    "Voluntary medical male circumcision lowers a man's risk of acquiring HIV from women by about 60%.",
+    "Prevention from mother to child: test every pregnancy, treat every mother, give the baby prophylaxis and test early.",
+    "Safe blood, sterile injections, harm reduction, treatment of sexually transmitted infections, and work against stigma and violence.",
+    "The 95-95-95 targets: 95% of people with HIV know it, 95% of those are treated and 95% of those are suppressed."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset severe headache with neck stiffness or confusion",
-  "Difficulty breathing or severe shortness of breath",
-  "New onset seizures or loss of consciousness",
-  "Rapidly worsening vision or sudden blindness",
-  "Persistent high fever unresponsive to usual medications",
-  "Severe, persistent diarrhea with signs of dehydration",
-  "New, rapidly growing skin lesions or lumps"
+  "Possible exposure to HIV in the last 72 hours: ask for PEP today",
+  "Severe or persistent headache, confusion, fits or a stiff neck",
+  "Breathlessness, or a cough lasting 2 weeks or more",
+  "Sudden change in vision",
+  "Fever, vomiting or weakness that stops you walking or taking medicines",
+  "A rash with fever, mouth sores or yellow eyes after starting a new medicine",
+  "Running out of antiretroviral medicines"
  ],
  "faq": [
   {
-   "q": "Can HIV be cured?",
-   "a": "Currently, there is no cure for HIV, but antiretroviral therapy (ART) can effectively suppress the virus to undetectable levels, allowing people with HIV to live long, healthy lives and preventing transmission."
-  },
-  {
    "q": "What is the difference between HIV and AIDS?",
-   "a": "HIV is the virus that causes the infection, while AIDS is the most advanced stage of HIV infection, characterized by severe immune system damage and the presence of opportunistic infections or certain cancers."
+   "a": "HIV is the virus and the infection it causes. AIDS is the late stage, when the CD4 count falls below 200 or an AIDS-defining illness appears. With treatment most people never reach it."
   },
   {
-   "q": "How often should an HIV-positive patient on ART have their viral load checked?",
-   "a": "Typically, viral load is checked every 6-12 months once a patient is stable on ART and has achieved viral suppression, to monitor treatment effectiveness and adherence."
+   "q": "Can HIV be cured?",
+   "a": "Not in routine care. The virus hides in resting memory CD4 cells and returns when treatment stops. A few people have been cured after stem cell transplants done for cancer, which is not a safe option for others."
+  },
+  {
+   "q": "How soon after exposure is a test reliable?",
+   "a": "A fourth-generation laboratory test detects most infections by 4 to 6 weeks. With antibody-only rapid tests, repeat at 12 weeks to be sure. PrEP and PEP can delay a positive result."
+  },
+  {
+   "q": "Can a woman with HIV have a healthy baby and breastfeed?",
+   "a": "Yes. With treatment started early and a suppressed viral load, the risk to the baby is very low. In Kenya breastfeeding is recommended while the mother stays on treatment and the baby is tested on schedule."
+  },
+  {
+   "q": "Why measure CD4 if everyone is treated anyway?",
+   "a": "It shows who has advanced disease and needs cryptococcal screening, TB testing and prophylaxis. The viral load, not the CD4 count, shows whether treatment is working."
   }
  ],
  "exam": [
-  "A 28-year-old female presents with chronic cough, weight loss, and night sweats. She was recently diagnosed with HIV. What is your immediate diagnostic priority, and why? — The immediate priority is to rule out active tuberculosis (TB), as it is the leading cause of death in HIV patients and highly transmissible. Investigations would include sputum smear microscopy, GeneXpert MTB/RIF, and chest X-ray.",
-  "You are reviewing a patient newly diagnosed with HIV who has a CD4 count of 80 cells/µL. What prophylactic medications would you initiate, and for what conditions? — With a CD4 count below 200 cells/µL, co-trimoxazole (trimethoprim-sulfamethoxazole) should be initiated to prevent Pneumocystis jirovecii pneumonia (PJP) and toxoplasmosis. Isoniazid preventive therapy (IPT) should also be considered after ruling out active TB.",
-  "A patient on antiretroviral therapy (ART) for 3 months develops a new onset fever, worsening cough, and enlarged lymph nodes, despite an improving CD4 count. What is a key differential diagnosis to consider in this scenario, and how would you investigate it? — This presentation, especially with an improving CD4 count after starting ART, is highly suggestive of Immune Reconstitution Inflammatory Syndrome (IRIS). It's a paradoxical worsening of an existing or subclinical infect",
-  "Describe the key components of a comprehensive prevention strategy for HIV in a low-resource setting. — Key components include promoting consistent and correct condom use, voluntary medical male circumcision (VMMC), prevention of mother-to-child transmission (PMTCT) programs, pre-exposure prophylaxis (PrEP) for high-risk individuals, post-exposure prophylaxis (PEP) after exposure, and 'Treatment as Prevention' (TasP) by ensuring widespread ART access.",
-  "A 34-year-old male with HIV presents with a painful, rounded 1 cm penile ulcer with heaped-up edges and tender suppurative inguinal lymphadenopathy. What is the most likely diagnosis, and what other sexually transmitted infections should you screen for? — The most likely diagnosis is chancroid, caused by Haemophilus ducreyi, given the description of the ulcer and lymphadenopathy. You should also screen for syphilis (RPR/VDRL and TPHA), herpes simplex virus (HSV), and gonorrhe",
-  "A patient with advanced HIV develops altered mental status and focal neurological deficits. What are the top three differential diagnoses you would consider, and how would you differentiate them clinically and with investigations? — Top differentials include Toxoplasmosis (multiple ring-enhancing lesions on CT/MRI, positive toxoplasma serology), Cryptococcal Meningitis (headache, neck stiffness, positive CSF cryptococcal antigen, India ink stain), and Progressive Multifocal L",
-  "What are the major challenges to achieving optimal adherence to ART in low-resource settings, and how can they be addressed? — Challenges include stigma, lack of consistent drug supply, long travel distances to clinics, poverty, food insecurity, complex regimens, and inadequate counseling. Addressing them involves community-based support groups, decentralized drug distribution, simplified once-daily regimens, nutritional support programs, and robust adherence counseling with "
+  "What defines AIDS? — A CD4 count below 200 cells/µL, or any AIDS-defining illness whatever the count.",
+  "Which receptor and co-receptors does HIV use? — CD4, with CCR5 (early, macrophage-tropic) or CXCR4 (later, T cell-tropic).",
+  "How is HIV diagnosed in a baby of 6 weeks? — DNA or RNA PCR, because maternal antibody persists up to 18 months.",
+  "What is the preferred first-line regimen in adults? — Tenofovir disoproxil, lamivudine and dolutegravir in one daily tablet.",
+  "When do you start antiretrovirals in cryptococcal meningitis? — 4 to 6 weeks after starting antifungal treatment.",
+  "How does rifampicin affect dolutegravir? — It induces UGT1A1 and CYP3A4 and lowers the level, so dolutegravir is given twice daily.",
+  "Which antiretroviral causes macrocytic anaemia? — Zidovudine, through marrow suppression.",
+  "Which illnesses are typical below a CD4 of 50? — CMV retinitis, disseminated Mycobacterium avium complex and primary CNS lymphoma.",
+  "What is IRIS? — Worsening or unmasking of an infection as immunity recovers in the weeks after starting treatment.",
+  "What is the time limit for PEP and how long is it taken? — Start within 72 hours and take it for 28 days."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-week-old breastfed baby of a mother with HIV is well. Which test should be used to look for infection in the baby?",
+   "o": [
+    "Rapid antibody test",
+    "CD4 count",
+    "HIV DNA or RNA PCR",
+    "Western blot",
+    "p24 antibody titre"
+   ],
+   "a": 2,
+   "e": "Maternal IgG crosses the placenta and can persist for up to 18 months, so antibody tests cannot separate exposure from infection. PCR detects the virus itself."
+  },
+  {
+   "q": "A 34-year-old man with a CD4 count of 60 has had a headache for two weeks. India ink staining of CSF shows encapsulated yeasts and the opening pressure is high. When should antiretroviral therapy start?",
+   "o": [
+    "The same day",
+    "Within 72 hours",
+    "At 2 weeks",
+    "4 to 6 weeks after antifungal treatment begins",
+    "Only after 6 months of fluconazole"
+   ],
+   "a": 3,
+   "e": "In cryptococcal meningitis early antiretroviral therapy increases deaths, mainly from raised pressure and immune reconstitution. It is delayed 4 to 6 weeks."
+  },
+  {
+   "q": "Which drug prevents viral DNA from being joined to the host chromosome?",
+   "o": [
+    "Dolutegravir",
+    "Lamivudine",
+    "Efavirenz",
+    "Darunavir",
+    "Maraviroc"
+   ],
+   "a": 0,
+   "e": "Dolutegravir is an integrase strand transfer inhibitor. Lamivudine and efavirenz block reverse transcriptase, darunavir blocks protease and maraviroc blocks CCR5."
+  },
+  {
+   "q": "A woman on tenofovir, lamivudine and dolutegravir starts rifampicin-based treatment for tuberculosis. What change is needed?",
+   "o": [
+    "Stop antiretrovirals until TB treatment ends",
+    "Change dolutegravir to atazanavir with ritonavir",
+    "Replace tenofovir with zidovudine",
+    "No change",
+    "Give dolutegravir twice daily"
+   ],
+   "a": 4,
+   "e": "Rifampicin induces UGT1A1 and CYP3A4 and lowers dolutegravir levels, which is overcome by twice-daily dosing. Boosted protease inhibitors should not be combined with rifampicin at standard doses."
+  },
+  {
+   "q": "A few weeks after starting treatment a patient's creatinine rises slightly and then stays stable, with normal urine. Which drug best explains this harmless change?",
+   "o": [
+    "Abacavir",
+    "Dolutegravir",
+    "Zidovudine",
+    "Nevirapine",
+    "Lamivudine"
+   ],
+   "a": 1,
+   "e": "Dolutegravir blocks tubular secretion of creatinine without lowering the true filtration rate. A progressive rise with protein or glucose in the urine would suggest tenofovir toxicity."
+  },
+  {
+   "q": "A nurse has a needlestick injury from a patient with untreated HIV. Within what time must post-exposure prophylaxis start?",
+   "o": [
+    "12 hours",
+    "24 hours",
+    "72 hours",
+    "7 days",
+    "28 days"
+   ],
+   "a": 2,
+   "e": "PEP should start as soon as possible and no later than 72 hours after exposure. It is then taken for 28 days."
+  },
+  {
+   "q": "Which finding makes WHO clinical stage 4 disease?",
+   "o": [
+    "Oesophageal candidiasis",
+    "Herpes zoster",
+    "Oral candidiasis",
+    "Pulmonary tuberculosis",
+    "Papular pruritic eruption"
+   ],
+   "a": 0,
+   "e": "Oesophageal candidiasis is stage 4. Oral candidiasis and pulmonary tuberculosis are stage 3; herpes zoster and papular pruritic eruption are stage 2."
+  },
+  {
+   "q": "Three weeks after starting antiretroviral therapy a man on tuberculosis treatment develops fever and enlarging neck nodes. His viral load has fallen sharply. What is the most likely explanation?",
+   "o": [
+    "Drug-resistant HIV",
+    "Failure to take his tablets",
+    "Drug fever from lamivudine",
+    "Immune reconstitution inflammatory syndrome",
+    "New infection with HIV-2"
+   ],
+   "a": 3,
+   "e": "A paradoxical reaction as immunity recovers, with a falling viral load, is typical of IRIS. Exclude drug-resistant tuberculosis, continue antiretrovirals and consider steroids."
+  },
+  {
+   "q": "Why does antiretroviral therapy not cure HIV infection?",
+   "o": [
+    "The drugs cannot be absorbed for long",
+    "The virus becomes resistant in everyone",
+    "The virus lives outside cells",
+    "CD4 cells cannot be replaced",
+    "Integrated provirus stays silent in resting memory CD4 cells"
+   ],
+   "a": 4,
+   "e": "The drugs act only on replicating virus. Latent provirus in long-lived memory cells is untouched and starts replicating again when treatment stops."
+  },
+  {
+   "q": "A patient with HIV and hepatitis B stops all treatment. Which event is most likely in the following weeks?",
+   "o": [
+    "Hypoglycaemia",
+    "A flare of hepatitis",
+    "Hypertensive crisis",
+    "Acute pancreatitis",
+    "Macrocytic anaemia"
+   ],
+   "a": 1,
+   "e": "Tenofovir and lamivudine also suppress hepatitis B. Stopping them suddenly can cause a severe hepatitis flare, so the pair is kept in every regimen."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Outline the life cycle of HIV and name one drug that acts at each step. (10 marks)",
+   "marks": 10,
+   "answer": "1. Attachment: gp120 binds CD4 and then CCR5 or CXCR4. Maraviroc blocks CCR5.\n2. Fusion: gp41 joins the membranes. Enfuvirtide blocks it.\n3. Reverse transcription: RNA to DNA. Tenofovir (NRTI) or efavirenz (NNRTI).\n4. Integration: viral DNA joins host DNA. Dolutegravir.\n5. Transcription and translation by host machinery, or latency. No drug in use acts here.\n6. Assembly and budding at the cell membrane.\n7. Maturation: protease cuts the polyproteins. Darunavir."
+  },
+  {
+   "q": "State five principles of preventing mother-to-child transmission of HIV. (5 marks)",
+   "marks": 5,
+   "answer": "1. Test every pregnant woman early and retest during pregnancy and breastfeeding.\n2. Start lifelong treatment at once and check the viral load.\n3. Safe delivery, avoiding unnecessary invasive procedures.\n4. Give the baby antiretroviral prophylaxis from birth and co-trimoxazole from about 6 weeks.\n5. Support exclusive breastfeeding for 6 months while the mother stays suppressed, with PCR testing of the baby and a final antibody test at 18 months."
+  },
+  {
+   "q": "List the package of care for a patient with advanced HIV disease. (5 marks)",
+   "marks": 5,
+   "answer": "1. Screen for tuberculosis with a molecular test and urine LAM, and treat if positive.\n2. Cryptococcal antigen screening, lumbar puncture if positive, and fluconazole pre-emptive therapy when meningitis is excluded.\n3. Co-trimoxazole prophylaxis.\n4. Tuberculosis preventive treatment when active disease is excluded.\n5. Rapid start of antiretrovirals, unless there is meningitis, with close adherence support and early follow-up."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical stages and management of HIV infection in an adult. (20 marks)",
+   "marks": 20,
+   "answer": "**Introduction.** HIV is a lentivirus of the family Retroviridae that destroys CD4 T cells. AIDS is its late stage.\n\n**Pathogenesis.** The virus crosses mucosa and is carried to lymph nodes. gp120 binds CD4 and CCR5 or CXCR4, RNA is copied to DNA and integrated. Gut CD4 cells are lost early; microbial products leak into blood and sustain immune activation. CD8 cells partly control the virus and a set point forms. CD4 cells fall through direct killing, pyroptosis, CD8 killing and poor renewal, while latent provirus persists in memory cells.\n\n**Clinical stages.** Acute illness at 2 to 4 weeks. WHO stage 1: none or lymphadenopathy. Stage 2: zoster, minor weight loss, skin disease. Stage 3: oral thrush, pulmonary TB, chronic diarrhoea. Stage 4: Pneumocystis pneumonia, cryptococcal meningitis, toxoplasmosis, Kaposi sarcoma, wasting.\n\n**Investigations.** Serial rapid tests, retest before treatment, CD4, viral load, TB test, cryptococcal antigen when CD4 is below 200, creatinine and hepatitis B.\n\n**Management.** Treat all. Exclude TB and cryptococcal disease, then start tenofovir, lamivudine and dolutegravir. Give co-trimoxazole and TB preventive treatment. Time treatment in co-infection: within 2 weeks in TB, 4 to 6 weeks in cryptococcal meningitis. Check the viral load; support adherence; switch only for confirmed failure.\n\n**Prevention.** U = U, condoms, PrEP, PEP, circumcision and prevention from mother to child.\n\n**Conclusion.** Early diagnosis and lifelong suppression give near-normal life expectancy and stop spread."
+  }
  ],
  "related": [
   "Tuberculosis",
-  "Opportunistic infections",
-  "Sexually transmitted infections",
-  "Antiretroviral therapy",
-  "Immune Reconstitution Inflammatory Syndrome",
-  "Pneumocystis jirovecii pneumonia",
   "Cryptococcal meningitis",
-  "Kaposi's sarcoma"
+  "Pneumocystis jirovecii pneumonia",
+  "Kaposi sarcoma",
+  "Cerebral toxoplasmosis",
+  "HIV antiretroviral therapy",
+  "HIV-associated nephropathy",
+  "HIV infection in children"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-17",
- "reviewed": false
+ "model": "claude-opus-5-6",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "model": "claude-opus-5-6",
+  "status": "passed",
+  "provider": "anthropic",
+  "fixRounds": 1,
+  "reviewedAt": "2026-12-27"
+ },
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "HIV-1, a lentivirus that destroys CD4 T cells"
+  },
+  {
+   "a": "Spread",
+   "b": "Sex, blood, and mother to child"
+  },
+  {
+   "a": "Key tests",
+   "b": "Serial rapid tests; PCR under 18 months; viral load"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Tenofovir, lamivudine and dolutegravir, started at once"
+  }
+ ]
 }

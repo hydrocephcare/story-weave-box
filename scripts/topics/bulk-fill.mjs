@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 import { maintenanceRequest } from "./maintenance-client.mjs";
+import { stage } from "../workflows/outcome.mjs";
 
 const DIR = "src/data/topicAi";
 const COUNT = Number(process.argv.find((a) => /^\d+$/.test(a)) || 150);
@@ -26,10 +27,15 @@ const todo = index.filter((t) => {
   const localPage = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
   if (localPage?.medical === false || staticPage?.ai?.medical === false) return false;
   return !isComprehensiveTopicPage(localPage) && !isComprehensiveTopicPage(staticPage?.ai);
-}).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).slice(0, COUNT);
+}).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
+// A topic that failed must not block the queue for good: each run starts at another place among the most wanted topics.
+const turn = Number(process.env.GITHUB_RUN_NUMBER || 0) % 4;
+todo.push(...todo.splice(0, turn * COUNT));
+todo.length = Math.min(todo.length, COUNT);
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
 
+const outcome = stage("New topic pages");
 let done = 0, skipped = 0, failed = 0, next = 0, stopQueue = false;
 async function worker() {
   while (next < todo.length) {
@@ -51,7 +57,9 @@ async function worker() {
           if (!page) lastError = "AI provider returned no reviewed page";
         } catch (e) {
           lastError = e instanceof Error ? e.message : String(e);
-          if (/\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {
+          // Someone else is writing this page. Asking again at once cannot help: go to the next topic.
+          if (/already_generating/.test(lastError)) break;
+          if (/AI_BUSY|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {
             stopQueue = true;
             next = todo.length;
             console.log("AI provider rate limit or Neon daily publishing cap reached; stopping the remaining queue.");
@@ -62,17 +70,18 @@ async function worker() {
         }
       }
       if (!page) {
+        const kind = outcome.miss(lastError);
         if (stopQueue) break;
-        failed++; console.log("failed", t.n, "-", lastError.slice(0, 300)); continue;
+        failed++; console.log(kind, t.n, "-", lastError.slice(0, 300)); continue;
       }
       if (!page.medical) { skipped++; console.log("not medical", t.n); continue; }
       if (!inGitHubActions) console.log("local generation only; Neon publication is reserved for the authenticated GitHub workflow");
       fs.writeFileSync(path.join(DIR, `${it.s}.json`), JSON.stringify({ ...page, reviewed: false }, null, 1) + "\n");
-      done++;
+      done++; outcome.done();
       if (done % 10 === 0) console.log(`done ${done}/${todo.length} (skipped ${skipped}, failed ${failed})`);
-    } catch (e) { failed++; console.log("error", it.s, e.message); }
+    } catch (e) { failed++; console.log("error", it.s, e.message); outcome.miss(e); }
   }
 }
 await Promise.all(Array.from({ length: PAR }, worker));
 console.log(`finished: ${done} written, ${skipped} not medical, ${failed} failed${stopQueue ? " (AI provider rate limit or daily Neon publish cap reached)" : ""}`);
-if (failed) process.exitCode = 1;
+outcome.finish();

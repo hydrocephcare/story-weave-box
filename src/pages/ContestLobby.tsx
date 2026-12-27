@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { ArrowLeft, CalendarClock, CheckCircle2, CircleDashed, Clock3, Loader2, LockKeyhole, ShieldCheck } from "lucide-react";
+import ContestFrame, { ContestLoading } from "@/components/ContestFrame";
 import { useAuth } from "@/hooks/useAuth";
 import { getContestBySlug, getMyContestRegistration, loadContestRounds, type ContestRecord, type ContestRegistration, type ContestRound } from "@/lib/contest-store";
 import { updateMetaTags } from "@/lib/seo";
@@ -29,11 +29,12 @@ export default function ContestLobby() {
       const [entry, roundRows] = await Promise.all([getMyContestRegistration(record.id, user.id), loadContestRounds(record.id)]);
       setRegistration(entry);
       setRounds(roundRows);
-    }).catch(() => setError("The contest lobby could not be loaded.")).finally(() => setLoading(false));
+    }).catch(() => setError("The lobby did not load.")).finally(() => setLoading(false));
   }, [authLoading, slug, user]);
 
   if (!authLoading && !user) return <Navigate to="/login" replace />;
-  if (authLoading || loading) return <div className="flex min-h-[70vh] items-center justify-center bg-[#071315]"><Loader2 className="h-6 w-6 animate-spin text-teal-300" /></div>;
+  if (authLoading || loading) return <ContestLoading slug={slug} part="lobby" title="Contest lobby" />;
+  if (error) return <ContestFrame slug={slug} part="lobby" title="Contest lobby"><p className="text-[15px]">{error} <button type="button" onClick={() => window.location.reload()} className="font-bold text-primary hover:underline">Try again</button></p></ContestFrame>;
   if (!contest) return <Navigate to="/contests" replace />;
 
   const verified = registration?.status === "verified";
@@ -42,39 +43,31 @@ export default function ContestLobby() {
     .filter((round) => ["scheduled", "lobby"].includes(round.status) && round.starts_at)
     .sort((a, b) => new Date(a.starts_at!).getTime() - new Date(b.starts_at!).getTime())[0];
 
-  return <div className="min-h-dvh bg-[#071315] px-3 py-5 text-white sm:px-5 sm:py-10">
-    <div className="mx-auto max-w-4xl">
-      <nav className="flex items-center justify-between gap-3"><Link to="/contests" className="inline-flex items-center gap-2 text-sm text-white/50 hover:text-white"><ArrowLeft className="h-4 w-4" /> Contests</Link>{registration && <Link to={`/contests/${slug}/progress`} className="inline-flex text-sm font-bold text-teal-300 hover:text-teal-200">My progress</Link>}</nav>
-      <header className="mt-5 rounded-2xl border border-white/10 bg-[radial-gradient(circle_at_80%_0%,rgba(45,212,191,0.13),transparent_35%),rgba(255,255,255,0.035)] p-5 sm:mt-7 sm:p-8">
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-300">Secure participant lobby</p>
-        <h1 className="mt-3 break-words font-serif text-2xl font-bold leading-tight sm:text-4xl">{contest.title}</h1>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/55">Admission, round timing and system readiness appear here. Monitoring does not begin in the lobby, and microphone access is not requested.</p>
-      </header>
-
-      {error && <p className="mt-5 rounded-xl border border-red-300/20 bg-red-300/10 p-4 text-sm text-red-200">{error}</p>}
-
-      <section className="mt-4 grid gap-4 sm:mt-6 md:grid-cols-[0.8fr,1.2fr] md:gap-5">
-        <article className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-6">
-          <h2 className="flex items-center gap-2 font-bold"><ShieldCheck className="h-5 w-5 text-teal-300" /> Admission status</h2>
-          {!registration ? <div className="mt-5"><LockKeyhole className="h-8 w-8 text-amber-300" /><p className="mt-3 font-bold">Not registered</p><p className="mt-2 text-sm text-white/50">Register first to begin institutional verification.</p><Link to={`/contests/${slug}/register`} className="mt-5 inline-flex rounded-lg bg-teal-300 px-4 py-2.5 text-sm font-bold text-[#071315]">Open registration</Link></div>
-            : verified ? <div className="mt-5"><CheckCircle2 className="h-8 w-8 text-teal-300" /><p className="mt-3 font-bold text-teal-200">Entry verified</p><p className="mt-2 text-sm text-white/50">You can enter when a moderator opens the live round.</p></div>
-            : <div className="mt-5"><CircleDashed className="h-8 w-8 text-amber-300" /><p className="mt-3 font-bold capitalize">{registration.status}</p><p className="mt-2 text-sm text-white/50">Your university entry must be verified before any contest questions can be accessed.</p></div>}
-        </article>
-
-        <article className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-6">
-          <h2 className="flex items-center gap-2 font-bold"><CalendarClock className="h-5 w-5 text-teal-300" /> Competition rounds</h2>
-          <div className="mt-5 space-y-3">
-            {rounds.length ? rounds.map((round) => <div key={round.id} className="grid grid-cols-[auto,1fr] gap-3 rounded-xl border border-white/10 bg-black/10 p-3 sm:flex sm:flex-wrap sm:items-center sm:gap-4 sm:p-4">
-              <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-bold text-white/50">{round.round_number}</span>
-              <div className="min-w-0 flex-1"><p className="font-bold">{round.title}</p><p className="mt-1 flex items-center gap-1.5 text-xs text-white/45"><Clock3 className="h-3.5 w-3.5" /> {formatDuration(round.duration_seconds)} · {round.question_count || "Questions pending"}</p>{round.auto_eliminate && <p className="mt-1 text-xs text-amber-200/70">Automatic threshold: {round.tab_switch_limit} hidden tabs or {round.focus_loss_limit} focus losses.</p>}</div>
-              <span className="col-span-2 w-fit rounded-full border border-white/10 px-3 py-1 text-xs font-bold capitalize text-white/55 sm:col-span-1">{round.status}</span>
-            </div>) : <p className="text-sm text-white/45">Rounds have not been published yet.</p>}
-          </div>
-          {!liveRound && scheduledRound?.starts_at && <ContestCountdown startsAt={scheduledRound.starts_at} className="mt-5 rounded-xl border border-teal-300/20 bg-teal-300/[0.07] p-4" />}
-          {!liveRound && !scheduledRound?.starts_at && <div className="mt-5 rounded-xl border border-amber-300/15 bg-amber-300/[0.07] p-4"><p className="text-sm font-bold text-amber-200">Schedule not announced</p><p className="mt-1 text-xs leading-relaxed text-white/45">The moderator has not assigned a start date and time yet.</p></div>}
-          {liveRound && verified && <div className="mt-5 rounded-xl border border-teal-300/20 bg-teal-300/10 p-4"><p className="font-bold text-teal-200">{liveRound.title} is live</p><p className="mt-1 text-xs text-white/50">Your timer begins when the secure attempt is created.</p><Link to={`/contests/${slug}/round/${liveRound.id}`} className="mt-4 inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-teal-300 px-4 py-2.5 text-sm font-bold text-[#071315] sm:w-auto">Enter live round</Link></div>}
-        </article>
-      </section>
-    </div>
-  </div>;
+  return (
+    <ContestFrame slug={slug} contest={contest.title} part="lobby" title="Contest lobby" lead="Your entry and the round times. Nothing is recorded here, and your microphone is never used.">
+      {liveRound && verified && <section className="mb-10 flex flex-wrap items-center justify-between gap-4 rounded-xl bg-[hsl(var(--ink))] p-5 text-white"><div><h2 className="font-serif text-2xl font-bold">{liveRound.title} is live</h2><p className="text-[15px] text-white/75">Your time starts when you open the round.</p></div><Link to={`/contests/${slug}/round/${liveRound.id}`} className="rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 font-bold text-[hsl(var(--ink))] hover:opacity-90">Enter the round</Link></section>}
+      <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <section aria-labelledby="rounds" className="min-w-0">
+          <h2 id="rounds" className="font-serif text-2xl font-bold">Rounds</h2>
+          {rounds.length ? <ol className="mt-3 border-t border-border">
+            {rounds.map((round) => <li key={round.id} className="flex gap-4 border-b border-border py-4">
+              <span className="w-5 shrink-0 font-serif text-xl font-bold text-primary">{round.round_number}</span>
+              <div className="min-w-0 flex-1"><p className="font-bold">{round.title}</p><p className="text-sm text-muted-foreground">{formatDuration(round.duration_seconds)} · {round.question_count ? `${round.question_count} questions` : "Questions to be announced"}</p>{round.auto_eliminate && <p className="mt-1 text-sm text-muted-foreground">You are out after leaving the tab {round.tab_switch_limit} times or the window {round.focus_loss_limit} times.</p>}</div>
+              <span className="shrink-0 text-sm font-bold capitalize text-muted-foreground">{round.status}</span>
+            </li>)}
+          </ol> : <p className="mt-2 text-[15px] text-muted-foreground">The rounds have not been announced yet.</p>}
+        </section>
+        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+          {!liveRound && scheduledRound?.starts_at && <ContestCountdown startsAt={scheduledRound.starts_at} className="rounded-xl bg-[hsl(var(--ink))] p-5" />}
+          <section>
+            <h2 className="font-serif text-2xl font-bold">Your entry</h2>
+            {!registration ? <><p className="mt-2 text-[15px] text-muted-foreground">You have not registered for this contest.</p><Link to={`/contests/${slug}/register`} className="mt-4 inline-block rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Register</Link></>
+              : verified ? <p className="mt-2 text-[15px]"><b>Confirmed.</b> You can go in when the moderator opens the round.</p>
+              : <p className="mt-2 text-[15px]"><b className="capitalize">{registration.status}.</b> Your university entry must be confirmed before you can see any questions.</p>}
+          </section>
+          {!liveRound && !scheduledRound?.starts_at && <p className="text-[15px] text-muted-foreground">The moderator has not set a start date yet.</p>}
+        </aside>
+      </div>
+    </ContestFrame>
+  );
 }

@@ -85,7 +85,7 @@ export function StoryComments({ storyId }: { storyId: string }) {
 
   return (
     <section className="not-prose mx-auto mt-10 max-w-[44rem]" aria-label="Comments">
-      <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-primary">Conversation {list.length > 0 && <span className="text-muted-foreground">· {list.length}</span>}</p>
+      <p className="text-[11px] font-extrabold text-primary">Conversation {list.length > 0 && <span className="text-muted-foreground">· {list.length}</span>}</p>
       {user ? (
         <div className="mt-3 rounded-2xl border border-border bg-card p-3">
           <textarea value={text} onChange={(e) => setText(e.target.value.slice(0, 800))} rows={3} placeholder="Say something kind, or ask the writer a question." className="w-full resize-none bg-transparent px-1 text-sm leading-relaxed outline-none" />

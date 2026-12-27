@@ -50,12 +50,12 @@ function WrittenQuestionSession({ items, onClick }: { items: (SaqItem & { sectio
   return (
     <section className="space-y-4" aria-label="Written question practice">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div><p className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted-foreground">Written practice · Section B/C</p><h3 className="mt-1 font-serif text-lg font-bold text-foreground">Question {index + 1} of {items.length}</h3></div>
+        <div><p className="text-[11px] font-bold text-muted-foreground">Written practice · Section B/C</p><h3 className="mt-1 font-serif text-lg font-bold text-foreground">Question {index + 1} of {items.length}</h3></div>
         <span className="rounded-full border border-border px-3 py-1 text-xs font-semibold text-muted-foreground">{attempted} attempted</span>
       </div>
       <div className="h-1.5 overflow-hidden rounded-full bg-muted"><div className="h-full rounded-full bg-primary transition-all duration-300" style={{ width: ((index + 1) / items.length * 100) + "%" }} /></div>
       <article className="rounded-2xl border border-border bg-card p-4 sm:p-6">
-        {item.sectionBefore && <p className="mb-3 border-b border-border pb-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">{item.sectionBefore.replace(/^#{1,2}\s+/, "")}</p>}
+        {item.sectionBefore && <p className="mb-3 border-b border-border pb-2 text-xs font-bold text-muted-foreground">{item.sectionBefore.replace(/^#{1,2}\s+/, "")}</p>}
         <div className="flex items-start gap-3">
           <span className="flex h-8 min-w-8 shrink-0 items-center justify-center rounded-full border border-border text-xs font-bold text-foreground">{item.n}</span>
           <div className="note-body min-w-0 flex-1 text-[15px] leading-7 text-foreground" onClick={onClick} dangerouslySetInnerHTML={{ __html: questionHtml }} />

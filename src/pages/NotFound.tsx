@@ -1,10 +1,13 @@
-import { Link, useLocation } from "react-router-dom";
-import { useEffect } from "react";
-import { ArrowLeft, Search } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import PageBand from "@/components/PageBand";
 import { Helmet } from "react-helmet-async";
 
+const GO = [["/blog", "Study notes", "Every unit, year by year"], ["/mcqs", "MCQ banks", "The explanation opens under each answer"], ["/papers", "Past papers and CATs", "Real papers with their answers"], ["/topics", "Topics A to Z", "One page for each disease, drug or structure"]];
+
 export default function NotFound() {
+  const [q, setQ] = useState("");
+  const navigate = useNavigate();
   const location = useLocation();
   const ogUrl =
     typeof window !== "undefined"
@@ -21,7 +24,7 @@ export default function NotFound() {
   }, [location.pathname]);
 
   return (
-    <div className="flex min-h-[70vh] items-center justify-center px-5">
+    <div>
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
@@ -35,25 +38,15 @@ export default function NotFound() {
         <meta name="twitter:description" content={description} />
         <meta name="robots" content="noindex, nofollow" />
       </Helmet>
-      <div className="text-center max-w-md">
-        <div className="mb-6 inline-flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-          <Search className="h-10 w-10" />
-        </div>
-        <h1 className="mb-2 font-serif text-4xl font-bold text-foreground">404</h1>
-        <p className="mb-6 text-muted-foreground leading-relaxed">
-          The page you're looking for doesn't exist or may have been moved.
-        </p>
-        <div className="flex flex-wrap items-center justify-center gap-3">
-          <Button asChild>
-            <Link to="/"><ArrowLeft className="mr-2 h-4 w-4" /> Home</Link>
-          </Button>
-          <Button asChild variant="outline">
-            <Link to="/blog">Browse Articles</Link>
-          </Button>
-          <Button asChild variant="outline">
-            <Link to="/stories">Read Stories</Link>
-          </Button>
-        </div>
+      <PageBand title="We could not find that page" lead="It may have been renamed, merged into a fuller page or taken down. Search for the subject instead." />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+        <form onSubmit={(e) => { e.preventDefault(); if (q.trim()) navigate(`/topics?q=${encodeURIComponent(q.trim())}`); }} className="flex max-w-2xl gap-2">
+          <input value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search a topic" placeholder="Search a topic, for example asthma" className="h-12 min-w-0 flex-1 rounded-xl border border-input bg-background px-4 text-[15px]" />
+          <button type="submit" className="rounded-xl bg-primary px-5 font-bold text-primary-foreground hover:opacity-90">Search</button>
+        </form>
+        <ul className="mt-8 grid gap-x-10 border-t border-border sm:grid-cols-2">
+          {GO.map(([to, name, text]) => <li key={to} className="border-b border-border"><Link to={to} className="group block py-3.5"><span className="block font-bold group-hover:text-primary group-hover:underline">{name}</span><span className="block text-sm text-muted-foreground">{text}</span></Link></li>)}
+        </ul>
       </div>
     </div>
   );

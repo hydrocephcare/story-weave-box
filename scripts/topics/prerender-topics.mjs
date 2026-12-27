@@ -1,6 +1,6 @@
 // Writes a plain HTML copy of every topic page at build time, so Google reads the full text and WhatsApp shows the right preview
 // (neither runs the app). Called from scripts/library/prerender.mjs; the app takes over in the browser.
-import { isJunkTopic, topicTitle } from "../../src/lib/topicMeta.js";
+import { topicIndexable, topicTitle } from "../../src/lib/topicMeta.js";
 
 export function prerenderTopics({ fs, path, root, esc, shell, crumbs, write, render }) {
   const dir = path.join(root, "public/topics");
@@ -10,17 +10,16 @@ export function prerenderTopics({ fs, path, root, esc, shell, crumbs, write, ren
   const li = (items) => `<ul>${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
   const link = (u, t) => `<a href="${esc(u)}">${esc(t)}</a>`;
   let n = 0;
+  const listed = new Set(); // the A to Z page sends readers and search engines only to topics with something to read
   for (const it of index) {
     const file = path.join(dir, `${it.s}.json`);
     if (!fs.existsSync(file)) continue;
     const t = JSON.parse(fs.readFileSync(file, "utf8"));
     const title = topicTitle(t.n, t.c);
-    // Keep crawler HTML and the live TopicPage on the same indexability rule:
-    // a Gemini-reviewed AI page OR real library-backed study material is enough.
-    // Do not require every topic to have the optional 9-section AI expansion first.
-    const reviewedAiPage = Boolean(t.ai?.medical === true && t.ai?.aiReview?.status === "passed");
-    const hasStudy = Boolean(t.sec?.length || t.src?.length || t.sets?.length || t.imgs?.length || t.qs?.length || t.es?.length);
-    const indexable = (reviewedAiPage || hasStudy) && !isJunkTopic(t.n);
+    // Same rule as the live TopicPage: a real subject with something to read on the page itself.
+    // A list of links alone was indexed before, and Google called those pages thin.
+    const indexable = topicIndexable(t.n, t);
+    if (indexable) listed.add(it.s);
     // the page's own definition when there is one; otherwise a clear line (a sentence lifted from an exam question makes a poor preview)
     const description = (t.ai?.summary || `${t.n}: a clear overview with causes, tests, management, pictures and practice questions. Free from Ompath Study.`).slice(0, 158);
     const path1 = `/topic/${t.s}`;
@@ -51,7 +50,7 @@ export function prerenderTopics({ fs, path, root, esc, shell, crumbs, write, ren
   }
   // the A to Z page
   const byDomain = new Map();
-  for (const it of index) { if (isJunkTopic(it.n)) continue; if (!byDomain.has(it.c)) byDomain.set(it.c, []); byDomain.get(it.c).push(it); }
+  for (const it of index) { if (!listed.has(it.s)) continue; if (!byDomain.has(it.c)) byDomain.set(it.c, []); byDomain.get(it.c).push(it); }
   const body = shell(
     crumbs([["Home", "/"], ["Topics", null]]) + `<h1>Every topic, one page</h1><p>One page for every subject in the library: notes, images and practice questions on diseases, anatomy, physiology, pathology, microbiology and pharmacology.</p>` +
     [...byDomain.entries()].map(([d, items]) => `<h2>${esc(d)}</h2>${li(items.slice().sort((a, b) => a.n.localeCompare(b.n)).map((i) => link(`/topic/${i.s}`, i.n)))}`).join(""),

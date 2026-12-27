@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Check, ChevronDown, Circle } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, Circle } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { IMED, isPublished, linksFor } from "@/data/imed";
 import { doneTopics, systemProgress, toggleTopic } from "@/lib/imedProgress";
 import { useAuth } from "@/hooks/useAuth";
@@ -25,100 +26,82 @@ export default function Imed() {
   const total = IMED.reduce((a, s) => a + s.topics.length, 0);
   const live = IMED.reduce((a, s) => a + s.topics.filter(isPublished).length, 0);
 
+  const PRACTICE = [["/clinical/osce-2019", "Internal Medicine OSCEs 2019", "36 stations with photographs, X-rays, ECGs and model answers"], ["/clinical/osce-stations", "Picture stations", "Seven clinical-sign and imaging stations with model answers"], ["/notes/imed-cns-examination-complete-notes", "Nervous system examination", "Higher mental functions to gait, how to present, and viva questions"], ["/notes/imed-bedside-cardiovascular-examination-and-murmurs", "Bedside examination", "Cardiovascular, respiratory and abdominal examination"]];
+  const filtering = Boolean(q.trim()) || onlyLeft;
+
   return (
-    <main className="mx-auto max-w-3xl px-5 py-10">
+    <main>
       <Helmet>
         <title>Year 4 Internal Medicine notes by system | Ompath Study</title>
         <meta name="description" content="Year 4 MBChB internal medicine, system by system: respiratory, cardiovascular, renal, infectious disease, gastroenterology, haematology, neurology, endocrine and rheumatology, with how every topic connects." />
         <link rel="canonical" href="https://www.ompathstudy.com/imed" />
       </Helmet>
-      <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Year 4 · Clinicals</p>
-      <h1 className="mt-1 font-serif text-4xl font-bold">Internal medicine</h1>
-      <p className="mt-2 text-[17px] text-muted-foreground">{live} of {total} topics are written so far; the rest are marked coming soon. Every note ends with the topics it connects to and why. A tick means you finished the topic: it appears by itself after you read a note for a couple of active minutes, or tap the circle.</p>
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: "Year 4", to: "/year/4" }, { label: "Internal medicine" }]}
+        title="Internal medicine"
+        lead={`${live} topics, system by system. A topic is ticked when you finish reading it, or when you tap its circle.`}
+        search={{ value: q, onChange: setQ, placeholder: "Find a topic, for example meningitis" }}
+        aside={<div className="w-full sm:w-72"><p className="flex justify-between text-sm"><span className="font-semibold">{done.size} finished</span><span className="text-white/75">{total} in all</span></p><div className="mt-2 h-2 overflow-hidden rounded-full bg-white/20"><div className="h-full rounded-full bg-[hsl(var(--highlight))]" style={{ width: `${total ? (done.size / total) * 100 : 0}%` }} /></div></div>}
+      />
+      <div className="mx-auto max-w-6xl px-5 py-7 sm:py-10">
+        <section aria-label="Your study plan" className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-border pb-6">
+          <label className="inline-flex flex-wrap items-center gap-3 font-semibold" htmlFor="imed-exam">My exam is on <input id="imed-exam" type="date" value={exam} onChange={(e) => { setExam(e.target.value); setExamDate(user?.id, e.target.value); }} className="h-10 rounded-lg border border-input bg-background px-3 text-sm font-normal" /></label>
+          <p className="min-w-0 flex-1 basis-72 text-[15px] text-muted-foreground">{rate ? <><b className="text-foreground">{countdown} days</b> left for {left.length} topics: read <b className="text-foreground">{rate} a day</b>. Today: {left.slice(0, rate).map((t, i) => <span key={t.id}>{i ? ", " : ""}{t.note ? <Link to={`/notes/${t.note}`} className="font-semibold text-primary hover:underline">{t.name}</Link> : t.name}</span>)}.</> : "Set the date and you get the topics to read each day."}</p>
+          <Link to="/notes/year-4-imed-revision-roadmap" className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">Exam roadmap <ArrowRight className="h-4 w-4" aria-hidden /></Link>
+        </section>
 
-      <Link to="/notes/year-4-imed-revision-roadmap" className="mt-5 inline-block font-bold text-primary hover:underline">Exam revision roadmap for Year 4 internal medicine →</Link>
-
-      <section className="mt-8" aria-label="Clinical practice">
-        <h2 className="font-serif text-2xl font-bold">Clinical practice</h2>
-        <p className="mt-1 text-sm text-muted-foreground">Past OSCE stations with pictures and model answers, and the bedside examination notes.</p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          {[["/clinical/osce-2019", "Internal Medicine OSCEs 2019", "36 stations with photographs, X-rays, ECGs and model answers."], ["/clinical/osce-stations", "Picture stations", "Seven clinical-sign and imaging stations with model answers."], ["/notes/imed-cns-examination-complete-notes", "CNS examination: complete notes", "Higher mental functions to gait, with how to present and common viva questions."], ["/notes/imed-bedside-cardiovascular-examination-and-murmurs", "Bedside examination notes", "Cardiovascular, respiratory and abdominal examination."]].map(([to, t, d]) => (
-            <Link key={to} to={to} className="rounded-2xl border border-border bg-card p-4 transition-colors hover:border-primary/50"><span className="font-serif text-lg font-bold">{t}</span><span className="mt-1 block text-sm text-muted-foreground">{d}</span></Link>
-          ))}
-        </div>
-      </section>
-
-      <DailyQuestion className="mt-6" />
-
-      <section className="mt-6 space-y-3" aria-label="Your study plan">
-        <div className="rounded-2xl border border-border bg-card p-4">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">Exam planner</p>
-          <div className="mt-2 flex flex-wrap items-center gap-3">
-            <label className="text-sm font-semibold" htmlFor="imed-exam">My exam is on</label>
-            <input id="imed-exam" type="date" value={exam} onChange={(e) => { setExam(e.target.value); setExamDate(user?.id, e.target.value); }} className="h-10 rounded-lg border border-border bg-background px-3 text-sm" />
-          </div>
-          {rate ? <p className="mt-2 text-[15px]"><b>{countdown} days</b> to go and <b>{left.length}</b> topics left: read <b>{rate} topic{rate === 1 ? "" : "s"} a day</b>. Today: {left.slice(0, rate).map((t, i) => <span key={t.id}>{i ? ", " : ""}{t.note ? <Link to={`/notes/${t.note}`} className="font-semibold text-primary hover:underline">{t.name}</Link> : t.name}</span>)}.</p> : <p className="mt-2 text-sm text-muted-foreground">Pick your exam date and the plan works out how many topics to read each day, and which ones come next.</p>}
-        </div>
-        {place.length > 0 && (
-          <div className="rounded-2xl border border-border bg-card p-4">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-primary">Continue reading</p>
-            <ul className="mt-2 space-y-1.5">{place.map((p) => <li key={p.slug}><Link to={`/notes/${p.slug}`} className="flex items-center justify-between gap-3 text-[15px] font-semibold hover:text-primary"><span className="min-w-0 truncate">{p.title}</span><span className="shrink-0 text-xs font-bold text-muted-foreground">{p.progress}%</span></Link></li>)}</ul>
+        {(place.length > 0 || due.length > 0) && (
+          <div className="mt-8 grid gap-x-10 gap-y-8 md:grid-cols-2">
+            {place.length > 0 && <section><h2 className="font-serif text-xl font-bold">Continue reading</h2><ul>{place.map((p) => <li key={p.slug}><Link to={`/notes/${p.slug}`} className="flex items-start justify-between gap-3 border-b border-border py-3 font-semibold hover:text-primary"><span className="min-w-0">{p.title}</span><span className="shrink-0 font-normal text-muted-foreground">{p.progress}%</span></Link></li>)}</ul></section>}
+            {due.length > 0 && <section><h2 className="font-serif text-xl font-bold">Read these again</h2><ul>{due.slice(0, 5).map((r) => <li key={r.slug} className="flex flex-wrap items-center justify-between gap-2 border-b border-border py-3"><Link to={`/notes/${r.slug}`} className="font-semibold hover:text-primary">{r.title}</Link><button type="button" onClick={() => { completeReview(user?.id, r.slug); setTick((x) => x + 1); }} className="text-sm font-semibold text-primary hover:underline">Done</button></li>)}</ul></section>}
           </div>
         )}
-        {due.length > 0 && (
-          <div className="rounded-2xl border border-amber-500/40 bg-amber-500/5 p-4">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-amber-700 dark:text-amber-300">Due for a second look</p>
-            <p className="text-sm text-muted-foreground">Notes you finished, coming back after 3, 7 and 21 days so they stay.</p>
-            <ul className="mt-2 space-y-2">{due.slice(0, 5).map((r) => <li key={r.slug} className="flex flex-wrap items-center justify-between gap-2"><Link to={`/notes/${r.slug}`} className="font-semibold hover:text-primary">{r.title}</Link><button type="button" onClick={() => { completeReview(user?.id, r.slug); setTick((x) => x + 1); }} className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-primary hover:text-primary">I have reviewed it</button></li>)}</ul>
-          </div>
-        )}
-        <div className="flex flex-wrap items-center gap-3">
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a topic, e.g. meningitis" aria-label="Find a topic" className="h-11 min-w-0 flex-1 rounded-lg border border-border bg-background px-3 text-sm" />
-          <label className="flex items-center gap-2 text-sm font-semibold"><input type="checkbox" checked={onlyLeft} onChange={(e) => setOnlyLeft(e.target.checked)} /> Only topics I have not finished</label>
-        </div>
-      </section>
 
-      <div className="mt-6 space-y-3">
-        {IMED.map((s) => {
-          const p = systemProgress(user?.id, s.topics);
-          const filtering = Boolean(q.trim()) || onlyLeft;
-          const shown = s.topics.filter((t) => (!q.trim() || t.name.toLowerCase().includes(q.trim().toLowerCase())) && (!onlyLeft || !done.has(t.id)));
-          if (filtering && shown.length === 0) return null;
-          const isOpen = filtering || open === s.id;
-          return (
-            <section key={s.id} className="rounded-2xl border border-border bg-card">
-              <button type="button" onClick={() => setOpen(isOpen ? null : s.id)} aria-expanded={isOpen} className="flex w-full items-center gap-3 px-4 py-4 text-left sm:px-5">
-                <span className="min-w-0 flex-1">
-                  <span className="block font-serif text-xl font-bold">{s.name}</span>
-                  <span className="block text-sm text-muted-foreground">{s.blurb}</span>
-                </span>
-                <span className="shrink-0 text-right text-sm font-bold text-primary">{p.done}/{p.total}<span className="block text-[11px] font-semibold text-muted-foreground">{s.topics.filter(isPublished).length} written</span></span>
-                <ChevronDown className={`h-5 w-5 shrink-0 text-muted-foreground transition-transform ${isOpen ? "rotate-180" : ""}`} aria-hidden />
-              </button>
-              {isOpen && (
-                <ul className="divide-y divide-border border-t border-border">
-                  {(filtering ? shown : s.topics).map((t) => {
-                    const ready = isPublished(t);
-                    const finished = done.has(t.id);
-                    const n = linksFor(t.id).length;
-                    return (
-                      <li key={t.id} className="flex items-center gap-3 px-4 py-3 sm:px-5">
-                        <button type="button" onClick={() => { toggleTopic(user?.id, t.id); setTick((x) => x + 1); }} aria-pressed={finished} aria-label={finished ? `Untick ${t.name}` : `Tick ${t.name} as finished`} className="shrink-0">
-                          {finished ? <Check className="h-6 w-6 rounded-full bg-emerald-600 p-1 text-white" aria-hidden /> : <Circle className="h-6 w-6 text-muted-foreground/60" aria-hidden />}
-                        </button>
-                        <span className="min-w-0 flex-1">
-                          {ready && t.note ? <Link to={`/notes/${t.note}`} className="font-semibold hover:text-primary hover:underline">{t.name}</Link> : <span className="font-semibold text-foreground/70">{t.name}</span>}
-                          {n > 0 && ready && <span className="block text-xs text-muted-foreground">Connects to {n} other topic{n === 1 ? "" : "s"}</span>}
-                        </span>
-                        {!ready && <span className="shrink-0 rounded-full bg-muted px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">Coming soon</span>}
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </section>
-          );
-        })}
+        <div className="mt-9 flex flex-wrap items-end justify-between gap-3">
+          <h2 className="font-serif text-2xl font-bold">Topics by system</h2>
+          <label className="inline-flex items-center gap-2 text-sm"><input type="checkbox" checked={onlyLeft} onChange={(e) => setOnlyLeft(e.target.checked)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Only what I have not finished</label>
+        </div>
+        <div className="mt-3 border-t border-border">
+          {IMED.map((s) => {
+            const p = systemProgress(user?.id, s.topics);
+            const shown = s.topics.filter((t) => (!q.trim() || t.name.toLowerCase().includes(q.trim().toLowerCase())) && (!onlyLeft || !done.has(t.id)));
+            if (filtering && shown.length === 0) return null;
+            const isOpen = filtering || open === s.id;
+            return (
+              <section key={s.id} className="border-b border-border">
+                <button type="button" onClick={() => setOpen(isOpen ? null : s.id)} aria-expanded={isOpen} className="group flex w-full items-center gap-4 py-4 text-left">
+                  <span className="min-w-0 flex-1"><span className="block font-serif text-xl font-bold group-hover:text-primary">{s.name}</span><span className="block text-[15px] text-muted-foreground">{s.blurb}</span></span>
+                  <span className="shrink-0 text-sm text-muted-foreground"><b className="text-foreground">{p.done}</b> of {p.total}</span>
+                  <ChevronDown className={`h-5 w-5 shrink-0 text-muted-foreground transition-transform ${isOpen ? "rotate-180" : ""}`} aria-hidden />
+                </button>
+                {isOpen && (
+                  <ul className="grid gap-x-10 pb-6 md:grid-cols-2">
+                    {(filtering ? shown : s.topics).map((t) => {
+                      const ready = isPublished(t), finished = done.has(t.id), n = linksFor(t.id).length;
+                      return (
+                        <li key={t.id} className="flex items-center gap-3 border-t border-border py-3">
+                          <button type="button" onClick={() => { toggleTopic(user?.id, t.id); setTick((x) => x + 1); }} aria-pressed={finished} aria-label={finished ? `Untick ${t.name}` : `Tick ${t.name} as finished`} className="shrink-0">
+                            {finished ? <Check className="h-6 w-6 rounded-full bg-primary p-1 text-primary-foreground" aria-hidden /> : <Circle className="h-6 w-6 text-muted-foreground/50 hover:text-primary" aria-hidden />}
+                          </button>
+                          <span className="min-w-0 flex-1">
+                            {ready && t.note ? <Link to={`/notes/${t.note}`} className="font-semibold hover:text-primary">{t.name}</Link> : <span className="font-semibold text-muted-foreground">{t.name}</span>}
+                            <span className="block text-[13px] text-muted-foreground">{!ready ? "Being written" : n > 0 ? `Linked to ${n} other topic${n === 1 ? "" : "s"}` : "Note ready"}</span>
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                )}
+              </section>
+            );
+          })}
+        </div>
+
+        <section className="mt-12">
+          <h2 className="font-serif text-2xl font-bold">At the bedside</h2>
+          <ul className="mt-1 grid gap-x-10 md:grid-cols-2">{PRACTICE.map(([to, t, d]) => <li key={to}><Link to={to} className="group flex h-full items-center gap-4 border-b border-border py-4"><span className="min-w-0 flex-1"><span className="block font-semibold group-hover:text-primary">{t}</span><span className="block text-sm text-muted-foreground">{d}</span></span><ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground/60 group-hover:text-primary" aria-hidden /></Link></li>)}</ul>
+        </section>
+        <DailyQuestion className="mt-10" />
       </div>
     </main>
   );
