@@ -5,7 +5,7 @@ import { saveForStudy } from "@/app/keepOffline";
 import { savedInfo, type SavedInfo } from "@/lib/savedYear";
 
 const when = (at: number) => { const d = Math.floor((Date.now() - at) / 86_400_000); return d < 1 ? "today" : d === 1 ? "yesterday" : `${d} days ago`; };
-const SIZE: Record<number, string> = { 1: "1 MB", 2: "2 MB", 3: "4 MB", 4: "5 MB", 5: "1 MB", 6: "1 MB" };
+const SIZE: Record<number, string> = { 1: "1 MB", 2: "2 MB", 3: "4 MB", 4: "6 MB", 5: "1 MB", 6: "1 MB" };
 
 /** Puts the student's year on the phone: every note, question set and card deck. */
 export default function SavedYearRow({ year }: { year: number }) {

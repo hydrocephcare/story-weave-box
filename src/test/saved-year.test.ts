@@ -33,7 +33,7 @@ describe("study without internet", () => {
     const ok = await (await ask("year=4&kind=articles&page=2")).json();
     expect(ok.more).toBe(true); expect(ok.rows).toHaveLength(40);
     expect(calls[0][0]).toMatch(/WHERE published AND deleted_at IS NULL/); expect(calls[0][0]).toMatch(/password_protected IS NOT TRUE/); expect(calls[0][0]).not.toContain("access_password");
-    expect(calls[0][1]).toEqual(["Year 4%"]);
+    expect(calls[0][1]).toEqual(["%Year 4%"]);
     vi.unstubAllGlobals();
   });
 });
