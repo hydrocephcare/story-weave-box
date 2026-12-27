@@ -1,5 +1,4 @@
 import { describe, expect, it, vi } from "vitest";
-// @ts-expect-error plain JS module without types
 import { sweepBatch, weakNote, weakSet } from "../../api/_lib/contentSweep.js";
 import { isJunkTopic } from "@/lib/topicMeta";
 

@@ -82,7 +82,9 @@ const cutAtWord = (s, max) => {
 
 /** A name fit for a search result: no site name, no "Notes" tail, no shouting, no loose punctuation. */
 export function plainTitle(raw) {
-  let t = String(raw ?? "").replace(/<[^>]+>|[*_#`]/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  let t = String(raw ?? "").replace(/<[^>]+>|[*_#`]/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim()
+    // "3.Hepatic Amoebiasis" and "18. Chest wall" carry the lecture number of the file they came from
+    .replace(/^\d{1,2}\s*[.)]\s*(?=[A-Za-z])/, "");
   for (let i = 0; i < 3; i++) t = t
     .replace(/\s*[|–—-]\s*Ompath\s*Study(?:\s*Kenya)?\s*\|?$/i, "")
     .replace(/\s*[|–—:-]\s*(?:study\s+)?notes?\s*$/i, "")

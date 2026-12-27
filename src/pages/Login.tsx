@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
 import { Helmet } from "react-helmet-async";
 import { useAuth } from "@/hooks/useAuth";
-import { canonicalOrigin, safePostLoginPath, signInWithGoogle } from "@/lib/social-auth";
+import { canonicalOrigin, safePostLoginPath, setPasswordFromLink, signInWithGoogle } from "@/lib/social-auth";
 import { supabase } from "@/integrations/supabase/client";
 
 export default function Login() {
@@ -16,21 +16,26 @@ export default function Login() {
   const [admission, setAdmission] = useState("");
   const [sent, setSent] = useState(false);
   const [mode, setMode] = useState<"signin" | "signup">("signin");
-  const [showEmailAuth, setShowEmailAuth] = useState(false);
+  const [showEmailAuth, setShowEmailAuth] = useState(() => new URLSearchParams(window.location.search).has("error"));
   const [busy, setBusy] = useState(false);
   const { user, isAdmin, signIn, signUp, loading: authLoading } = useAuth();
   const navigate = useNavigate();
   const location = useLocation();
   const { toast } = useToast();
 
+  // The link in the reset email comes back here with a one-time token, or with an error when it is too old.
+  const linkParams = new URLSearchParams(location.search);
+  const resetToken = linkParams.get("token") || "";
+  const linkExpired = !resetToken && /token/i.test(linkParams.get("error") || "");
+
   useEffect(() => {
-    if (!authLoading && user) {
+    if (!authLoading && user && !resetToken) {
       const asked = new URLSearchParams(location.search).get("redirect");
       const redirect = (asked && asked.startsWith("/") && !asked.startsWith("//") ? asked : null) || sessionStorage.getItem("post_login_redirect") || (isAdmin ? "/admin" : "/account");
       sessionStorage.removeItem("post_login_redirect");
       navigate(redirect);
     }
-  }, [user, isAdmin, authLoading, navigate, location.search]);
+  }, [user, isAdmin, authLoading, navigate, location.search, resetToken]);
 
   const ogUrl =
     typeof window !== "undefined"
@@ -80,6 +85,28 @@ export default function Login() {
     }
   };
 
+  const saveNewPassword = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (readerPassword !== confirmPassword) {
+      toast({ title: "Passwords do not match", description: "Type the same password twice.", variant: "destructive" });
+      return;
+    }
+    setBusy(true);
+    try {
+      await setPasswordFromLink(readerPassword, resetToken);
+      setReaderPassword("");
+      setConfirmPassword("");
+      setMode("signin");
+      setShowEmailAuth(true);
+      navigate("/login", { replace: true });
+      toast({ title: "Password changed", description: "Sign in with your new password." });
+    } catch (err) {
+      toast({ title: "Could not change the password", description: err instanceof Error ? err.message : "Ask for a new link and try again.", variant: "destructive" });
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const resetPassword = async () => {
     const cleanEmail = email.trim();
     if (!cleanEmail) {
@@ -120,20 +147,33 @@ export default function Login() {
       <div className="flex min-w-0 items-center justify-center px-5 py-10 sm:px-10">
         <div className="w-full min-w-0 max-w-sm">
           <h1 className="font-serif text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            {sent ? "Check your email" : mode === "signup" ? isStoriesSite ? "Create your writer account" : "Create your account" : "Sign in"}
+            {resetToken ? "Choose a new password" : sent ? "Check your email" : mode === "signup" ? isStoriesSite ? "Create your writer account" : "Create your account" : "Sign in"}
           </h1>
           <p className="mb-7 mt-2 text-[15px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
-            {sent
+            {resetToken
+              ? "Use at least 8 characters. You will sign in with it straight after."
+              : linkExpired
+              ? "That reset link has expired or was already used. Type your email below and choose Forgot password to get a new one."
+              : sent
               ? "We sent a link to confirm your email. Open it, then sign in here. If your admission number could not be matched, the admin will review your request."
               : new URLSearchParams(location.search).get("mku")
                 ? "Books, timetables and course files are for Mount Kenya University students. Sign in with your student account."
                 : isStoriesSite ? "Continue with Google to create or open your Stories account." : "Free with a Google account. New here? The same button creates your account."}
           </p>
-          {sent && (
+          {resetToken && (
+            <form onSubmit={saveNewPassword}>
+              <label htmlFor="new-password" className="mb-1 block text-sm font-medium text-foreground">New password</label>
+              <Input id="new-password" type="password" autoComplete="new-password" value={readerPassword} onChange={(e) => setReaderPassword(e.target.value)} className="mb-3" minLength={8} required />
+              <label htmlFor="new-password-again" className="mb-1 block text-sm font-medium text-foreground">Type it again</label>
+              <Input id="new-password-again" type="password" autoComplete="new-password" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} className="mb-4" minLength={8} required />
+              <Button type="submit" className="w-full" disabled={busy}>{busy ? <Loader2 className="h-4 w-4 animate-spin" /> : "Save new password"}</Button>
+            </form>
+          )}
+          {sent && !resetToken && (
             <Button type="button" className="w-full" onClick={() => { setSent(false); setMode("signin"); setReaderPassword(""); setConfirmPassword(""); }}>Go to sign in</Button>
           )}
 
-          {!sent && <>
+          {!sent && !resetToken && <>
           <Button type="button" onClick={google} disabled={busy} className="mb-4 h-auto min-h-12 w-full min-w-0 whitespace-normal px-3 py-3 text-center text-sm font-bold leading-snug sm:text-base">
             {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : (
               <span aria-hidden className="grid h-8 w-8 shrink-0 place-items-center rounded-md bg-white">

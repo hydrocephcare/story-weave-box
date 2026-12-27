@@ -34,3 +34,12 @@ export async function signInWithGoogle(): Promise<{ redirected?: boolean; error?
     return { error: e instanceof Error ? e.message : "Google sign-in failed" };
   }
 }
+
+/** Saves a new password using the one-time token from the reset email. */
+export async function setPasswordFromLink(newPassword: string, token: string): Promise<void> {
+  type Resetter = { resetPassword(input: { newPassword: string; token: string }): Promise<{ error?: { message?: string } | null }> };
+  const auth = supabase.auth as unknown as { getBetterAuthInstance(): Resetter };
+  const { error } = await auth.getBetterAuthInstance().resetPassword({ newPassword, token });
+  if (!error) return;
+  throw new Error(/token/i.test(error.message || "") ? "This link has expired or was already used. Ask for a new one." : error.message || "Please try again.");
+}

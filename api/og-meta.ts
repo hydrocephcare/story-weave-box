@@ -1,4 +1,4 @@
-import { topicTitle } from "../src/lib/topicMeta.js";
+import { topicIndexable, topicTitle } from "../src/lib/topicMeta.js";
 import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/pageMeta.js";
 import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
@@ -1180,6 +1180,7 @@ export default async function handler(req: Request): Promise<Response> {
     let type = "website";
     let schemaJson = "";
     let bodyExtra = "";
+    let thinPage = false;
 
     if (STATIC_PAGE_META[originalPath.split("?")[0]] || (isStoriesHost && ["/", "/stories"].includes(originalPath.split("?")[0]))) {
       const pathKey = originalPath.split("?")[0];
@@ -1280,7 +1281,8 @@ export default async function handler(req: Request): Promise<Response> {
       }
 
       let row: Record<string, any> | null = null;
-      if (!topicData) {
+      // A page written since the last build is only in the database, so a thin file is not the final word.
+      if (!topicData || !topicIndexable(String(topicData.n), topicData)) {
         const rows = await sbFetch(
           "topic_pages",
           `select=slug,name,category,content&slug=eq.${encodeURIComponent(topicSlug)}&status=eq.published&limit=1`
@@ -1291,7 +1293,8 @@ export default async function handler(req: Request): Promise<Response> {
       if (topicData || row) {
         const name = String(topicData?.n || row?.name || "Medical topic");
         const category = String(topicData?.c || row?.category || "Medicine");
-        const content = topicData?.ai || row?.content || {};
+        const content = row?.content || topicData?.ai || {};
+        thinPage = !topicIndexable(name, { ...(topicData ?? {}), ai: content });
         const summary = String(content.summary || topicData?.lead?.t || `Study notes and clinical revision on ${name}.`);
         title = topicTitle(name, category);
         description = toMetaDescription(summary, `Medical study notes, key concepts and practice questions on ${name}.`);
@@ -1677,9 +1680,10 @@ ${explanationLine}
       bodyExtra,
     });
 
-    return new Response(html, {
+    return new Response(thinPage ? html.replace("</title>", '</title><meta name="robots" content="noindex,follow" />') : html, {
       status: 200,
       headers: {
+        ...(thinPage ? { "x-robots-tag": "noindex, follow" } : {}),
         "content-type": "text/html; charset=utf-8",
         "cache-control": "public, max-age=300, s-maxage=900, stale-while-revalidate=86400",
       },

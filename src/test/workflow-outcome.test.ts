@@ -1,6 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
-// @ts-expect-error plain JS module without types
 import { classify } from "../../scripts/workflows/outcome.mjs";
 import { askNvidia } from "../../supabase/functions/_shared/topicAi.js";
 
