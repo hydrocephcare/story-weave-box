@@ -372,9 +372,12 @@ export async function askSpareWriters(prompt, { env = {}, fetchImpl = fetch, tim
     const id = writer.name.toLowerCase();
     const model = String(env[writer.name + "_MODEL"] || writer.model).trim();
     for (const key of providerKeys(env, writer.name)) {
-      if (keyIsCooling(id, key)) continue;
+      if (keyIsCooling(id, key) || heldForStudents(id, key, model, keyRole)) continue;
       const left = deadline - Date.now();
       if (left < 1000) return null;
+      const busy = id + ":" + key;
+      if (keyRole === "workflow" && writingNow.has(busy)) continue;
+      writingNow.add(busy);
       try {
         const response = await fetchImpl(writer.url, {
           method: "POST",
@@ -382,6 +385,7 @@ export async function askSpareWriters(prompt, { env = {}, fetchImpl = fetch, tim
           headers: { "content-type": "application/json", Authorization: "Bearer " + key },
           body: JSON.stringify({ model, temperature, max_tokens: maxTokens + 800, ...writer.extra, messages: [{ role: "user", content }] }),
         });
+        keepSomeLeft(id, key, model, response);
         if (!response.ok) {
           const detail = await response.text().catch(() => "");
           console.warn("Spare writer failed", id, model, response.status, detail.replace(/\s+/g, " ").slice(0, 160));
@@ -395,7 +399,7 @@ export async function askSpareWriters(prompt, { env = {}, fetchImpl = fetch, tim
         if (text && (plain || choice?.finish_reason !== "length")) { console.info("Spare writer wrote", id, model, text.length); return { text, model: id + "/" + model }; }
       } catch (error) {
         console.warn("Spare writer failed", id, model, String(error).slice(0, 100));
-      }
+      } finally { writingNow.delete(busy); }
     }
   }
   return null;
@@ -427,6 +431,28 @@ const keyIsCooling = (provider, key) => (providerKeyCooldowns.get(provider + ":"
 const coolProviderKey = (provider, key, durationMs) => providerKeyCooldowns.set(provider + ":" + key, Date.now() + durationMs);
 const modelIsCooling = (provider, key, model) => (providerModelCooldowns.get(provider + ":" + key + ":" + model) || 0) > Date.now();
 const coolProviderModel = (provider, key, model, durationMs) => providerModelCooldowns.set(provider + ":" + key + ":" + model, Date.now() + durationMs);
+/**
+ * Background jobs never run a key down to its limit. Providers say in every answer how much of a key's allowance is left:
+ * under a quarter, background jobs leave that key alone until it refills, so students always find some left.
+ */
+export const KEEP_SHARE = 0.25;
+export function restBeforeLimit(response) {
+  const get = (name) => response?.headers?.get?.(name);
+  let rest = 0;
+  for (const kind of ["requests", "tokens"]) {
+    const limit = Number(get("x-ratelimit-limit-" + kind)), left = get("x-ratelimit-remaining-" + kind);
+    if (!(limit > 0) || left == null || left === "" || Number(left) / limit >= KEEP_SHARE) continue;
+    const t = /^(?:(\d+)h)?(?:(\d+)m(?!s))?(?:([\d.]+)(m?s))?$/.exec(String(get("x-ratelimit-reset-" + kind) || "").trim());
+    const ms = t ? (Number(t[1] || 0) * 3600 + Number(t[2] || 0) * 60) * 1000 + Number(t[3] || 0) * (t[4] === "ms" ? 1 : 1000) : 0;
+    // a daily count of requests refills slowly, a count of tokens within a minute
+    rest = Math.max(rest, kind === "requests" ? Math.min(Math.max(ms, 10 * 60_000), 60 * 60_000) : Math.min(Math.max(ms, 5000), 60_000));
+  }
+  return rest;
+}
+const keepSomeLeft = (provider, key, model, response) => { const ms = restBeforeLimit(response); if (ms) coolProviderModel("bulk:" + provider, key, model, ms); };
+const heldForStudents = (provider, key, model, keyRole) => keyRole === "workflow" && modelIsCooling("bulk:" + provider, key, model);
+/** Keys of the free spare services that are writing right now: each does one background job at a time. */
+const writingNow = new Set();
 const deadKeys = new Set();
 const deadModels = new Set();
 export const parseProviderKeys = (...values) => [...new Set(values.flatMap((value) => {
@@ -594,7 +620,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
     const key = groqKeys[i];
     if (keyIsCooling("groq", key)) continue;
     for (const model of groqModels) {
-      if (deadModels.has(key + model) || modelIsCooling("groq", key, model)) continue;
+      if (deadModels.has(key + model) || modelIsCooling("groq", key, model) || heldForStudents("groq", key, model, keyRole)) continue;
       try {
         const text = await timed(async (signal) => {
           const r = await fetchImpl("https://api.groq.com/openai/v1/chat/completions", {
@@ -604,6 +630,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
               ...(plain ? {} : { response_format: { type: "json_object" } }),
               messages: [{ role: "user", content: prompt }] }),
           });
+          keepSomeLeft("groq", key, model, r);
           if (r.status === 429) { coolProviderModel("groq", key, model, retryAfterMs(r, await r.text().catch(() => ""))); throw new Error("groq 429"); }
           if (r.status === 401 || r.status === 403) { coolProviderKey("groq", key, 30 * 60_000); throw new Error("groq " + r.status); }
           if (r.status === 503) { coolProviderModel("groq", key, model, 15_000); throw new Error("groq 503"); }
@@ -757,6 +784,7 @@ async function askGroqOnly(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50
     if (keyIsCooling("groq", key)) continue;
     for (const model of models) {
       if (modelIsCooling("groq", key, model)) continue;
+      if (heldForStudents("groq", key, model, keyRole)) { lastError = Object.assign(new Error("Groq quota: the rest of this key is kept for students."), { status: 429 }); continue; }
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
@@ -773,6 +801,7 @@ async function askGroqOnly(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50
             messages: [{ role: "user", content: plain || /\bjson\b/i.test(prompt) ? prompt : prompt + "\n\nReturn the response as valid JSON." }],
           }),
         });
+        keepSomeLeft("groq", key, model, response);
         if (!response.ok) {
           const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
           lastError = Object.assign(new Error("Groq generation failed (" + response.status + ")" + (detail ? ": " + detail : ".")), { status: response.status });
