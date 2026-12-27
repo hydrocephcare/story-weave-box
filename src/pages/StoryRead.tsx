@@ -34,6 +34,7 @@ export default function StoryRead() {
   const [loading, setLoading] = useState(true);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [reloadKey, setReloadKey] = useState(0);
+  const [failed, setFailed] = useState(false);
   const [editing, setEditing] = useState(false);
   const [authorPhotoBusy, setAuthorPhotoBusy] = useState(false);
   const authorPhotoInput = useRef<HTMLInputElement>(null);
@@ -75,12 +76,28 @@ export default function StoryRead() {
       return;
     }
 
-    const q = supabase
+    const pick = () => supabase
       .from("stories")
       .select("id,title,content,category,published,created_at,cover_image_url,meta_title,meta_description,og_image_url,slug,tags");
-    (storyId ? q.eq("id", storyId) : q.eq("slug", String(id)))
-      .maybeSingle()
-      .then(({ data }) => {
+    const one = (q: ReturnType<typeof pick>) => storyId ? q.eq("id", storyId) : q.eq("slug", String(id));
+    let on = true;
+    // A published story comes from the copy shared by all visitors, so a slow database does not hide it. Drafts are asked for only after that.
+    const load = async () => {
+      for (let turn = 0; turn < 3; turn++) {
+        const open = await one(pick()).eq("published", true).is("deleted_at", null).limit(1).then((r) => r, (error) => ({ data: null, error }));
+        if (open.data?.length) return { data: open.data[0], failed: false };
+        if (!open.error) {
+          const own = await one(pick()).limit(1).then((r) => r, (error) => ({ data: null, error }));
+          return { data: own.data?.[0] ?? null, failed: false };
+        }
+        await new Promise((r) => setTimeout(r, 1500 * (turn + 1)));
+      }
+      return { data: null, failed: true };
+    };
+    setFailed(false);
+    void load().then(({ data, failed: broke }) => {
+        if (!on) return;
+        setFailed(broke);
         if (data?.category === NEWS_CATEGORY && data.slug) { navigate(`/news/${data.slug}`, { replace: true }); return; }
         setStory(data);
         setLoading(false);
@@ -97,6 +114,7 @@ export default function StoryRead() {
           updateMetaTags({ title: metaTitle, description: metaDesc, image, url, type: "article" });
         }
       });
+    return () => { on = false; };
   }, [id, location.pathname, navigate, reloadKey]);
 
   const storyUrl = story ? `${SITE_URL}${buildStoryPath(story)}` : "";
@@ -108,6 +126,16 @@ export default function StoryRead() {
           <Loader2 className="h-7 w-7 animate-spin text-primary" />
           <p className="text-sm text-muted-foreground">Loading story…</p>
         </div>
+      </div>
+    );
+  }
+
+  if (!story && failed) {
+    return (
+      <div className="mx-auto max-w-2xl px-5 py-24 text-center">
+        <p className="font-serif text-2xl font-bold">This story is taking too long to load</p>
+        <p className="mt-2 text-base text-muted-foreground">The story is safe. The connection was slow just now.</p>
+        <button type="button" onClick={() => { setLoading(true); setReloadKey((k) => k + 1); }} className="mt-6 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90">Try again</button>
       </div>
     );
   }

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
-import { writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
+import { type PartialPage, writeTopicPage, topicWriteStatus, looksLikeBot, clearAiWriteCooldown } from "@/lib/topicWriter";
 import { matchTopicIndex } from "@/lib/topicSearchMatch";
 import { isComprehensiveTopicPage } from "@/lib/topicQuality.js";
 
@@ -428,12 +428,14 @@ export function useTopicPage(slug: string) {
   const [redirectTo, setRedirectTo] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
   const [asking, setAsking] = useState(false);
+  // While a page is being written: the headings still to come. Null when nothing unfinished is on the screen.
+  const [coming, setComing] = useState<string[] | null>(null);
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
 
   useEffect(() => {
     let on = true;
-    setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null);
+    setTopic(null); setPage(null); setPhase("loading"); setFresh(false); setRedirectTo(null); setComing(null);
     void (async () => {
       let localAlias: string | null = null;
       try { localAlias = (JSON.parse(localStorage.getItem("ompath_topic_alias") ?? "{}") as Record<string, string>)[slug] ?? null; } catch { /* ignore */ }
@@ -473,12 +475,26 @@ export function useTopicPage(slug: string) {
       setPhase("writing");
       setAsking(true);
       try {
-      let transientRetries = 0;
+      // The finished blocks are read from the server while the rest is written, so nobody waits for the whole page.
+      const show = (p?: PartialPage) => {
+        if (!p || (draft && p.sections.length < draft.sections.length)) return;
+        setPage(p); setComing(p.coming ?? []);
+      };
+      let waiting = true;
+      const watch = async () => {
+        await new Promise((r) => setTimeout(r, 5000));
+        while (waiting && on) {
+          const s = await topicWriteStatus(slug);
+          if (waiting && on && s.status === "generating") show(s.partial);
+          await new Promise((r) => setTimeout(r, 2500));
+        }
+      };
       for (let i = 0; i < 1 && on; i++) {
-        const res = await askServer(slug, name, category, context);
+        void watch();
+        const res = await askServer(slug, name, category, context).finally(() => { waiting = false; });
         if (!on) return;
         if (res.status === "published" && res.redirect) { setRedirectTo(res.redirect); return; }
-        if (res.status === "published") { setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
+        if (res.status === "published") { setComing(null); setPage(res.page); setPhase("ready"); setFresh(Boolean(t)); return; }
         if (res.status === "generating" || res.status === "busy") {
           // Poll the Neon-backed publication status; never POST another generation request
           // while the first writer may still be running.
@@ -487,7 +503,9 @@ export function useTopicPage(slug: string) {
             await new Promise((r) => setTimeout(r, 3000));
             if (!on) return;
             const status = await topicWriteStatus(slug);
+            if (status.status === "generating") show(status.partial);
             if (status.status === "published") {
+              setComing(null);
               setPage(status.page);
               setPhase("ready");
               setFresh(Boolean(t));
@@ -503,6 +521,7 @@ export function useTopicPage(slug: string) {
           if (!on) return;
           const recovered = await loadStoredPage(slug);
           if (recovered) {
+            setComing(null);
             setPage(recovered);
             setPhase("ready");
             setFresh(Boolean(t));
@@ -524,7 +543,7 @@ export function useTopicPage(slug: string) {
 
   const retry = useCallback(() => { clearRejected(slug); clearAiWriteCooldown(); setAttempt((a) => a + 1); }, [slug]);
   const writing = asking;
-  return { topic, page, phase, fresh, redirectTo, retry, writing, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
+  return { topic, page, phase, fresh, redirectTo, retry, writing, coming, name: topic?.n ?? (page as { title?: string } | null)?.title ?? deslug(slug) };
 }
 
 /**

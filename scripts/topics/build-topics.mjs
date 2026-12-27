@@ -276,7 +276,7 @@ docs.forEach((d, idx) => {
       if (!q.question || !q.model_answer) continue;
       const found = new Set();
       gramsOf(tokens(q.question), (g) => { const t = topicByKey.get(g); if (t) found.add(t.slug); });
-      for (const slug of found) { const list = essays.get(slug); if (list.length < 10) list.push({ q: q.question.slice(0, 300), m: String(q.model_answer).slice(0, 700), marks: q.marks || null, d: idx }); }
+      for (const slug of found) { const list = essays.get(slug); if (list.length < 10) list.push({ q: q.question.slice(0, 300), m: String(q.model_answer).slice(0, 12000), marks: q.marks || null, d: idx }); }
     }
   }
 });

@@ -91,12 +91,28 @@ const More = ({ left, onClick, what }: { left: number; onClick: () => void; what
 /** A plain numbered run of questions, for pages that lay out their own headings. */
 export const McqList = ({ mcqs, topic }: { mcqs: PracticeMcq[]; topic: string }) => <ol>{mcqs.map((q, i) => <Mcq key={q.q} q={q} n={i + 1} topic={topic} />)}</ol>;
 
+const count = (s: string) => s.split(/\s+/).filter(Boolean).length;
+/** An essay has a full model answer. Anything shorter is a short-answer question, and marks its answer could not earn are not printed. */
+export function sortWritten(list: PracticeEssay[]) {
+  const seen = new Set<string>(), essays: PracticeEssay[] = [], shorts: PracticeEssay[] = [];
+  for (const e of list) {
+    const k = stem(e.q), n = count(e.a);
+    if (!k || n < 8 || seen.has(k)) continue;
+    seen.add(k);
+    // The marks are printed after the question, so they are not repeated inside it.
+    const item = { ...e, q: e.q.replace(/\s*[([]\s*\d+\s*(?:marks?|mks?)\s*[)\]]\s*$/i, "") };
+    if (n >= 150) essays.push(item); else shorts.push((e.marks ?? 0) * 6 > n ? { ...item, marks: null } : item);
+  }
+  return { essays: essays.sort((a, b) => count(b.a) - count(a.a)), shorts };
+}
+
 /** What follows an article: multiple-choice questions first, then essay questions with the answer one tap away. */
 export default function TopicPractice({ name, mcqs, essays, className = "" }: { name: string; mcqs: PracticeMcq[]; essays: PracticeEssay[]; className?: string }) {
   const [allMcqs, setAllMcqs] = useState(false), [allEssays, setAllEssays] = useState(false);
   const qs = useMemo(() => tidyMcqs(mcqs), [mcqs]);
-  const es = useMemo(() => { const seen = new Set<string>(); return essays.filter((e) => { const k = stem(e.q); if (!k || !e.a.trim() || seen.has(k)) return false; seen.add(k); return true; }); }, [essays]);
-  if (!qs.length && !es.length) return null;
+  const { essays: es, shorts } = useMemo(() => sortWritten(essays), [essays]);
+  const [allShorts, setAllShorts] = useState(false);
+  if (!qs.length && !es.length && !shorts.length) return null;
   const heading = "font-serif text-[1.75rem] font-bold leading-tight sm:text-[2.1rem]";
   return (
     <div className={cn("print:hidden", className)}>
@@ -116,12 +132,20 @@ export default function TopicPractice({ name, mcqs, essays, className = "" }: { 
           <More left={allEssays ? 0 : es.length - FIRST} onClick={() => setAllEssays(true)} what="essay questions" />
         </section>
       )}
+      {shorts.length > 0 && (
+        <section id="short-answers" aria-labelledby="shorts-h" className={cn("scroll-mt-28", (qs.length > 0 || es.length > 0) && "mt-14 sm:mt-16")}>
+          <h2 id="shorts-h" className={heading}>Short-answer questions</h2>
+          <p className="mt-2 text-[17px] text-muted-foreground">Answer each in a few lines, then check.</p>
+          <ol className="mt-3 border-t-2 border-foreground">{(allShorts ? shorts : shorts.slice(0, FIRST)).map((q, i) => <Essay key={q.q} q={q} n={i + 1} />)}</ol>
+          <More left={allShorts ? 0 : shorts.length - FIRST} onClick={() => setAllShorts(true)} what="questions" />
+        </section>
+      )}
     </div>
   );
 }
 
 export const topicMcqs = (t: Topic | null): PracticeMcq[] => t?.qs ?? [];
-export const topicEssays = (t: Topic | null): PracticeEssay[] => (t?.es ?? []).map((e) => ({ q: e.q, a: e.m + (e.m.length >= 699 ? "…" : ""), marks: e.k, u: e.u, s: e.s }));
+export const topicEssays = (t: Topic | null): PracticeEssay[] => (t?.es ?? []).map((e) => ({ q: e.q, a: e.m, marks: e.k, u: e.u, s: e.s }));
 
 /** The topic a title is about: the longest topic name written in it that has questions behind it. "HIV & AIDS: notes" finds "HIV and AIDS". */
 export function topicInTitle(title: string, index: TopicIndexItem[]): TopicIndexItem | null {

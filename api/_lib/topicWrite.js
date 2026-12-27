@@ -82,7 +82,39 @@ function safeTopicVisuals(visuals) {
 function bearer(req) {
   return String(req.headers["x-neon-authorization"] || req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
 }
-async function invokeGateway(token, payload, timeoutMs = 90000) {
+/** Reads the gateway's answer. When it comes line by line, each finished block of the page is handed on at once. */
+async function readGateway(response, onPart) {
+  if (!String(response.headers?.get?.("content-type") || "").includes("ndjson") || !response.body) {
+    return { status: response.status, data: await response.json().catch(() => ({})) };
+  }
+  const reader = response.body.getReader(), decoder = new TextDecoder();
+  let rest = "", last = null;
+  for (;;) {
+    const { done, value } = await reader.read();
+    rest += done ? decoder.decode() : decoder.decode(value, { stream: true });
+    const lines = rest.split("\n");
+    rest = done ? "" : lines.pop();
+    for (const line of lines) {
+      if (!line.trim()) continue;
+      let item;
+      try { item = JSON.parse(line); } catch { continue; }
+      if (item.final) last = { status: Number(item.status) || 502, data: item.final };
+      else if (item.partial && onPart) await onPart(item.partial);
+    }
+    if (done) break;
+  }
+  return last || { status: 503, data: { status: "busy", reason: "ai_gateway_interrupted" } };
+}
+/** Keeps the blocks written so far beside the page, for everyone who has it open. They are removed when the writing ends. */
+const savePartial = (slug) => async (partial) => {
+  const text = JSON.stringify(partial);
+  if (text.length > 60000 || /https?:|javascript:|data:text|<[a-z/!]/i.test(text)) return;
+  try {
+    await getDb()`UPDATE public.topic_pages SET content = COALESCE(content, '{}'::jsonb) || jsonb_build_object('partial', ${text}::jsonb), updated_at = now()
+      WHERE slug = ${slug} AND status = 'generating'`;
+  } catch (error) { console.warn("[topic-write] progress not saved:", String(error?.message || error).slice(0, 120)); }
+};
+async function invokeGateway(token, payload, timeoutMs = 90000, onPart) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
@@ -91,27 +123,26 @@ async function invokeGateway(token, payload, timeoutMs = 90000) {
         apikey: AI_PUBLISHABLE_KEY,
         authorization: `Bearer ${token}`,
         "x-neon-authorization": token,
+        ...(onPart ? { "x-ompath-stream": "1" } : {}),
       },
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(timeoutMs),
     });
-    const data = await response.json().catch(() => ({}));
-    return { status: response.status, data };
+    return await readGateway(response, onPart);
   } catch (error) {
     console.error("[topic-write] AI gateway unavailable:", String(error?.message || error).slice(0, 180));
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable" } };
   }
 }
-async function invokePublicGateway(payload, guestIp, timeoutMs = 90000) {
+async function invokePublicGateway(payload, guestIp, timeoutMs = 90000, onPart) {
   try {
     const response = await fetch(AI_URL, {
       method: "POST",
-      headers: { "Content-Type": "application/json", apikey: AI_PUBLISHABLE_KEY, "x-ompath-guest-ip": String(guestIp || "unknown").slice(0, 80) },
+      headers: { "Content-Type": "application/json", apikey: AI_PUBLISHABLE_KEY, "x-ompath-guest-ip": String(guestIp || "unknown").slice(0, 80), ...(onPart ? { "x-ompath-stream": "1" } : {}) },
       body: JSON.stringify({ task: "public_topic", ...payload }),
       signal: AbortSignal.timeout(timeoutMs),
     });
-    const data = await response.json().catch(() => ({}));
-    return { status: response.status, data };
+    return await readGateway(response, onPart);
   } catch (error) {
     console.error("[topic-write] Supabase public AI gateway unavailable:", String(error?.message || error).slice(0, 180));
     return { status: 503, data: { status: "busy", reason: "ai_gateway_unavailable", retryAfterMs: 15000 } };
@@ -185,19 +216,19 @@ async function generateGuestTopic({ slug, name, category, context, choices, ip, 
       category,
       context: [String(context || ""), row?.content ? "Prior incomplete page to improve (do not treat as verified): " + JSON.stringify(row.content).slice(0, 1800) : ""].filter(Boolean).join("\n").slice(0, 3000),
       choices,
-    }, ip, 85000);
+    }, ip, 110000, savePartial(slug));
     if (generated.status < 200 || generated.status >= 300) {
       throw new Error("Supabase public AI gateway returned HTTP " + generated.status + ": " + String(generated.data?.reason || generated.data?.error || "generation unavailable"));
     }
     if (generated.data?.status === "generating") return { status: 202, data: generated.data };
     if (generated.data?.status !== "generated" || !generated.data?.page?.medical) {
-      await getDb()`UPDATE public.topic_pages SET status = 'rejected', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = 'rejected', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return { status: 404, data: { status: "rejected" } };
     }
     return { status: 200, data: generated.data };
   } catch (error) {
     console.error("[topic-write] Guest topic generation failed:", String(error?.message || error).slice(0, 180));
-    try { await getDb()`UPDATE public.topic_pages SET status = ${row?.status === "published" ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`; } catch { /* retain the original provider error */ }
+    try { await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = ${row?.status === "published" ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`; } catch { /* retain the original provider error */ }
     return { status: 503, data: { status: "busy", retryAfterMs: 5000 } };
   }
 }
@@ -214,7 +245,7 @@ export default async function handler(req, res) {
       const rows = await getDb()`SELECT status, content, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
       const row = rows[0];
       if (row?.status === "published" && safeTopicPage(row.content)) return res.status(200).json({ status: "published", page: row.content, saved: true, slug, name: row.name || slug });
-      if (row?.status === "generating") return res.status(202).json({ status: "generating", slug });
+      if (row?.status === "generating") return res.status(202).json({ status: "generating", slug, ...(row.content?.partial ? { partial: row.content.partial } : {}) });
       // answered with 200: the body carries the status, and the browser console stays free of red errors
       if (row?.status === "rejected") return res.status(200).json({ status: "rejected" });
       if (row?.status === "failed") return res.status(200).json({ status: "failed" });
@@ -274,7 +305,7 @@ export default async function handler(req, res) {
       if (!claimed.length) return res.status(202).json({ status: "generating", slug, name });
       claimedIncompletePublished = true;
     }
-    if (!existing) {
+    if (existing?.status !== "published") {
       // Claim a fresh row before generating, exactly like the guest path does.
       // Without a claim the status endpoint answers "missing" while the writer
       // runs (or after it dies), and browsers poll a page that can never appear.
@@ -290,10 +321,10 @@ export default async function handler(req, res) {
     }
   }
   const result = token
-    ? await invokeGateway(token, payload, 90000)
+    ? await invokeGateway(token, payload, deepMode ? 90000 : 140000, deepMode ? undefined : savePartial(slug))
     : await generateGuestTopic({ slug, name, category, context: body.context, choices: payload.choices, ip, agent: String(req.headers["user-agent"] || "") });
   if (result.status < 200 || result.status >= 300) {
-    if (claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+    if (claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
     // Always carry a known application status so the browser can classify the
     // failure without starting a status poll that cannot succeed (a raw gateway
     // error body used to read as "busy" and trigger up to thirty doomed retries).
@@ -327,14 +358,14 @@ export default async function handler(req, res) {
 
     if (data.status === "published" && data.saved) return res.status(200).json(data);
     if (data.status !== "generated" || !data.page || data.page.medical !== true) {
-      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(500).json({ status: "failed", reason: "topic_validation" });
     }
     // Attach licensed visual references before persistence; lookup failures never block publication.
     const visuals = await findTopicVisuals(name);
     if (visuals.length) data.page.visuals = visuals;
     if (!safeTopicPage(data.page)) {
-      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(500).json({ status: "failed", reason: "topic_validation" });
     }
     // publish_topic_page only accepts a signed-in caller. A visitor's page has passed the same checks and the visitor limits
@@ -350,13 +381,13 @@ export default async function handler(req, res) {
           WHERE slug = ${slug} AND status = 'generating' RETURNING slug`).map(() => ({ result: { ok: true, existing: false } }));
     const saved = rows[0]?.result;
     if (!saved?.ok) {
-      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
+      if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(saved?.reason === "busy" ? 429 : 500).json({ status: "failed", reason: saved?.reason || "persistence" });
     }
     return res.status(200).json({ status: "published", page: data.page, saved: true, slug, name, quota: data.quota, existing: saved.existing === true });
   } catch (error) {
     console.error("[topic-write] Neon persistence failed:", String(error?.message || error).slice(0, 220));
-    if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
+    if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET content = content - 'partial', status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => {});
     return res.status(503).json({ status: "failed", reason: "persistence_unavailable" });
   }
 }

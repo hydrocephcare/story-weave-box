@@ -49,7 +49,8 @@ export function kindOf(category = "", name = "") {
 export const headingsFor = (category, name) => planSections(kindOf(category, name), name, category) ?? DEEP_KINDS[kindOf(category, name)] ?? DEEP_KINDS.general;
 
 /** Sections written per request: a long plan is still two requests, so a fuller page does not cost more calls. */
-const chunkSize = (n) => (n > 12 ? 8 : 5);
+// Small blocks: the first one is on the reader's screen in seconds while the later ones are written.
+const chunkSize = () => 4;
 
 // a drug dose (500 mg, 5 mL, 2 units) is dropped, but a lab value or threshold (26.5 µmol/L, 0.3 mg/dL, 20,000 IU/mL, 6.5 mmol/L) is kept
 const DOSE = /\b\d+(\.\d+)?\s?(?:mg|mcg|µg|ug|g|ml|mL|iu|IU|units?|mmol|mEq)(?![A-Za-z\/])|\bmg\/kg\b|\b\d+(\.\d+)?\s?mg\/(?!d)/;
@@ -111,7 +112,7 @@ export function buildPrompt({ name, category, context = "", choices, fixes = [],
     }
     if (part === "T") return `${head}\n\nWrite the closing material.${kind === "disease" ? "" : " This topic is not a disease, so whenToSeekHelp must be an empty list []."} Shape: {"whenToSeekHelp": [${kind === "disease" ? '"warning signs needing urgent medical care"' : ""}], "faq": [{"q": "question", "a": "short answer"}, {"q": "...", "a": "..."}, {"q": "...", "a": "..."}], "exam": ["question — key points of a good answer"], "related": ["4-8 related topic names"]}\n"exam" needs ${deep ? "10-12" : "8"} strategic examiner questions (what to do next, what distinguishes it, why a drug is avoided), each written as the question, then the EM DASH character " — ", then the key points of a good answer. Every exam item MUST contain " — ". "faq" needs exactly 3 items.${ctx}${fx}`;
     if (part === "Q1" || part === "Q1b") return `${head}\n\nWrite exactly 6 single-best-answer MCQs${part === "Q1" ? " on mechanisms, diagnosis, investigations and interpretation" : " on management, drug choice, complications, special groups and clinical application"}. Shape: {"mcqs": [{"q": "clinical vignette question", "o": ["A","B","C","D","E"], "a": 0, "e": "why the answer is right and why key distractors are wrong"}]}. Each has exactly five options and a zero-based answer index (a number 0-4). Vary the answer position; no duplicate stems.${ctx}${fx}`;
-    return `${head}\n\nWrite 4 short-answer questions and 2 essays with model answers. Shape: {"saqs": [{"q": "question", "marks": 5, "answer": "structured model answer of 60-120 words"}], "essays": [{"q": "question", "marks": 20, "answer": "structured model answer of 200-300 words"}]}. Questions test mechanisms, diagnosis, management and application.${ctx}${fx}`;
+    return `${head}\n\nWrite 4 short-answer questions and 2 essays with model answers. Shape: {"saqs": [{"q": "question", "marks": 5, "answer": "structured model answer of 60-120 words"}], "essays": [{"q": "question", "marks": 20, "answer": "structured model answer of 350-450 words, one short paragraph per part, each starting with its heading in bold and the marks it earns"}]}. An essay must cover the whole topic: causes, mechanism, features, investigations, management and complications, or the matching areas for a topic that is not a disease. Questions test mechanisms, diagnosis, management and application.${ctx}${fx}`;
   }
   const focus = ch.angles.length ? ` The reader asked for special attention to: ${ch.angles.map((a) => ANGLE_TEXT[a]).join("; ")}.` : "";
   const setting = ch.setting === "tropical" ? "East African and other low-resource hospitals (common local conditions first, and tests that may not be available)" : "general international practice";
@@ -736,7 +737,7 @@ export async function askGeminiModel(prompt, options = {}) {
 }
 
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
-export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs, partCache }) {
+export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs, partCache, onPart }) {
   const deep = cleanChoices(choices).depth === "full";
   // One request cannot hold a whole page inside the gateway's time limit, so several small requests run side by side.
   const kind = kindOf(category, name);
@@ -751,6 +752,12 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     if (part[0] === "S") {
       const list = Array.isArray(json.sections) ? json.sections : [];
       if (!list.length) return "no sections; top-level keys were " + Object.keys(json).join(",");
+      // Every area planned for this topic must come back. One that is left out is asked for by name.
+      const size = chunkSize(headingCount), at = Number(part.slice(1)) * size;
+      const planned = (deep ? headingsFor(category, name) : KINDS[kind]).slice(at, at + size);
+      const plainHeading = (h) => String(h ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const absent = planned.filter((h) => { const first = plainHeading(h).split(" ").slice(0, 2).join(" "); return !list.some((x) => plainHeading(x?.h).startsWith(first)); });
+      if (absent.length && list.length < planned.length) return `these planned sections are missing: ${absent.join("; ")}. Write all ${planned.length} sections, using the exact headings given`;
       const thin = list.filter((x) => {
         const structured = words([...(x?.b ?? []), ...(x?.t ?? []).flatMap((r) => [r?.a, r?.b])].join(" "));
         return ((Array.isArray(x?.b) ? x.b.length : 0) < 3 && (Array.isArray(x?.t) ? x.t.length : 0) < 2) || (structured < 34 && words(x?.p) < 40);
@@ -765,6 +772,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && String(q.e ?? "").length >= 20).length < 4) return "need 6 complete MCQs with five options each";
     } else if (part === "Q2") {
       if ((json.saqs ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 3 || (json.essays ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 1) return "need 4 SAQs and 2 essays with full model answers";
+      if (Math.max(...json.essays.map((q) => words(q?.answer))) < 180) return "the essay answers are too short for 20 marks; write 350 to 450 words each, with a bold heading and the marks for every part";
     }
     return "";
   };
@@ -816,23 +824,35 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     return value;
   };
   const jobs = [
-    ...Array.from({ length: chunks }, (_, n) => () => askKept(`S${n}`, headingCount > 12 ? 4400 : 3000)),
+    ...Array.from({ length: chunks }, (_, n) => () => askKept(`S${n}`, 2600)),
     () => askKept("T", 2400), () => askKept("Q1", 2200), () => askKept("Q1b", 2200), () => askKept("Q2", 3200),
   ];
   // Providers refuse too many simultaneous requests, so only a few run at once.
   const width = Math.max(1, Math.min(jobs.length, Number(env?.TOPIC_DRAFT_CONCURRENCY) || 6));
   const settled = new Array(jobs.length);
-  let next = 0;
+  let next = 0, told = 0;
+  // Reports the finished blocks in reading order, so a page can be read from the top while the rest is being written.
+  const report = () => {
+    if (!onPart || settled[0]?.json?.medical === false) return;
+    let ready = 0;
+    while (ready < chunks && settled[ready]) ready++;
+    if (ready <= told) return;
+    told = ready;
+    const first = settled[0].json, planned = (deep ? headingsFor(category, name) : KINDS[kind]);
+    const sections = settled.slice(0, ready).flatMap((r) => cleanSections(r.json.sections, name));
+    if (!sections.length) return;
+    try { onPart({ medical: true, title: clip(noAngle(first.title) || name, 90), summary: clip(noAngle(first.summary), 420), kind, sections, coming: planned.slice(ready * chunkSize(headingCount)) }); } catch { /* showing progress must never stop the writing */ }
+  };
   await Promise.all(Array.from({ length: width }, async () => {
     while (next < jobs.length) {
       const n = next++;
       await new Promise((r) => setTimeout(r, 350 * (n % width)));
       // A provider that refuses a burst usually accepts the same request a moment later.
-      try { settled[n] = await jobs[n](); } catch (error) {
+      try { settled[n] = await jobs[n](); report(); } catch (error) {
         if (!/429|all .* attempts failed/i.test(String(error?.message))) throw error;
         for (let again = 0; again < 3 && !settled[n]; again++) {
           await new Promise((r) => setTimeout(r, 3000));
-          try { settled[n] = await jobs[n](); } catch (e2) { if (again === 2) throw e2; }
+          try { settled[n] = await jobs[n](); report(); } catch (e2) { if (again === 2) throw e2; }
         }
       }
     }

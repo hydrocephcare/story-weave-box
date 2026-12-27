@@ -27,7 +27,11 @@ const todo = index.filter((t) => {
   const localPage = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
   if (localPage?.medical === false || staticPage?.ai?.medical === false) return false;
   return !isComprehensiveTopicPage(localPage) && !isComprehensiveTopicPage(staticPage?.ai);
-}).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).slice(0, COUNT);
+}).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
+// A topic that failed must not block the queue for good: each run starts at another place among the most wanted topics.
+const turn = Number(process.env.GITHUB_RUN_NUMBER || 0) % 4;
+todo.push(...todo.splice(0, turn * COUNT));
+todo.length = Math.min(todo.length, COUNT);
 console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a time`);
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
 
@@ -53,6 +57,8 @@ async function worker() {
           if (!page) lastError = "AI provider returned no reviewed page";
         } catch (e) {
           lastError = e instanceof Error ? e.message : String(e);
+          // Someone else is writing this page. Asking again at once cannot help: go to the next topic.
+          if (/already_generating/.test(lastError)) break;
           if (/AI_BUSY|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {
             stopQueue = true;
             next = todo.length;

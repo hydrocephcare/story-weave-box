@@ -16,7 +16,7 @@ import Contents from "@/components/Contents";
 import NoteComments from "@/components/NoteComments";
 import { cleanTitle } from "@/components/NoteRow";
 import RelatedReading, { type Related } from "@/components/RelatedReading";
-import TopicPractice, { McqList, tidyMcqs, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
+import TopicPractice, { McqList, sortWritten, tidyMcqs, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
 import OutlineLine from "@/components/OutlineLine";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -304,6 +304,27 @@ function HelpfulVote({ slug }: { slug: string }) {
   );
 }
 
+/** Under the finished parts of a page that is still being written: what comes next. */
+function Coming({ headings, busy, retry }: { headings: string[]; busy: boolean; retry: () => void }) {
+  if (!busy) return (
+    <div className="mt-12 border-t border-border pt-6">
+      <p className="text-lg font-semibold">{headings.length ? "The rest of this page could not be written just now." : "The final check could not be finished just now."}</p>
+      <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90"><RefreshCw className="h-4 w-4" aria-hidden /> Try again</button>
+    </div>
+  );
+  return (
+    <div className="mt-12 space-y-10" aria-label="Parts still being written">
+      {headings.slice(0, 4).map((h) => (
+        <div key={h}>
+          <h2 className="font-serif text-[1.6rem] font-bold leading-tight text-foreground/45 sm:text-[2rem]">{h}</h2>
+          <div aria-hidden className="mt-4 animate-pulse space-y-3"><div className="h-4 w-full rounded bg-foreground/10" /><div className="h-4 w-11/12 rounded bg-foreground/10" /><div className="h-4 w-4/5 rounded bg-foreground/10" /></div>
+        </div>
+      ))}
+      {!headings.length && <p className="text-base text-muted-foreground">Adding the questions and answers.</p>}
+    </div>
+  );
+}
+
 function Writing({ name }: { name: string }) {
   const media = useWebMedia(name);
   return (
@@ -362,7 +383,7 @@ function ExaminerQuestion({ n, text, q, a, hot, past }: { n: number; text?: stri
 export default function TopicPage() {
   const { slug = "" } = useParams();
   const [shared, setShared] = useState("");
-  const { topic, page, phase, fresh, redirectTo, retry, writing, name } = useTopicPage(slug);
+  const { topic, page, phase, fresh, redirectTo, retry, writing, coming, name } = useTopicPage(slug);
   useReadLog(topic?.n ?? name);
   const [zoom, setZoom] = useState<number | null>(null);
   const { isAdmin } = useAuth();
@@ -382,6 +403,7 @@ export default function TopicPage() {
     ...[...(page?.essays ?? []), ...(page?.saqs ?? [])].map((q) => ({ q: q.q, a: q.answer, marks: q.marks })),
     ...(page?.exam ?? []).map((t) => { const i = t.search(/\?\s[—–]\s/); return i > 0 ? { q: t.slice(0, i + 1), a: t.slice(i + 1).replace(/^\s*[—–]\s*/, "") } : { q: "", a: "" }; }),
   ], [topic, page]);
+  const sorted = useMemo(() => sortWritten(written), [written]);
   const pictures = useOwnPictures("topic", slug);
   const hero = pictures[0] ?? null;
   const subject = topic?.c ?? (page as { subject?: string } | null)?.subject ?? "";
@@ -500,7 +522,8 @@ export default function TopicPage() {
     ...aiSections.map((s) => ({ id: anchor(s.h), t: s.h })),
     ...(topic?.sec?.length ? [{ id: "notes-say", t: "In our notes" }] : []),
     ...(practice.length ? [{ id: "mcqs", t: "MCQs" }] : []),
-    ...(written.length ? [{ id: "essays", t: "Essay questions" }] : []),
+    ...(sorted.essays.length ? [{ id: "essays", t: "Essay questions" }] : []),
+    ...(sorted.shorts.length ? [{ id: "short-answers", t: "Short-answer questions" }] : []),
     ...(page?.faq?.length ? [{ id: "faq", t: "Common questions" }] : []),
     ...(reading.length ? [{ id: "related", t: "Related reading" }] : []),
   ];
@@ -573,7 +596,8 @@ export default function TopicPage() {
           {(summary || aiSections.length > 0) && <StudyTools className="mb-6" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((x) => [x.h, x.p, ...(x.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
           <Contents items={toc} className="mb-10" />
           <div className="topic-content-start space-y-4">
-            {writing && <Writing name={name} />}
+            {writing && !coming && <Writing name={name} />}
+            {coming && <p role="status" className="flex items-start gap-2.5 border-b border-border pb-4 text-base text-muted-foreground">{writing && <Loader2 className="mt-1 h-4 w-4 shrink-0 animate-spin text-primary" aria-hidden />}{writing ? "You can start reading. The next parts are being written below, and the whole page is medically checked at the end." : "This text has not passed its final medical check yet, so confirm important points in your textbook."}</p>}
             {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !topic?.sec?.length && (
               <div className="py-6">
                 <p className="font-serif text-2xl font-bold">This page is taking a moment</p>
@@ -618,6 +642,7 @@ export default function TopicPage() {
               </div>
             ))}
 
+            {coming && <Coming headings={coming} busy={writing} retry={retry} />}
             {topic?.rx && !aiSections.length && (
               <Section id="treatment" title="Treatment at a glance">
                 <Bullets items={topic.rx.first} />

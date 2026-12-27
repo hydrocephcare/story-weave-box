@@ -13,7 +13,11 @@ export type TopicChoices = {
 
 export type WriteResult =
   | { status: "published"; page: AiPage & { subject?: string }; saved: boolean; slug?: string; name?: string }
-  | { status: "rejected" | "failed" | "busy" | "generating" | "limit" | "bot" | "paused" };
+  | { status: "generating"; partial?: PartialPage }
+  | { status: "rejected" | "failed" | "busy" | "limit" | "bot" | "paused" };
+
+/** The blocks of a page that are already written, and the headings still to come. */
+export type PartialPage = AiPage & { coming?: string[] };
 
 const DAY_KEY = "ompath_topic_writes";
 const PER_VISITOR_PER_DAY = 40;
@@ -184,7 +188,7 @@ export async function topicWriteStatus(slug: string): Promise<WriteResult> {
       cache: "no-store",
     });
     const result = await response.json().catch(() => null) as {
-      status?: string; page?: AiPage & { subject?: string }; saved?: boolean; slug?: string; name?: string;
+      status?: string; page?: AiPage & { subject?: string }; saved?: boolean; slug?: string; name?: string; partial?: PartialPage;
     } | null;
     if (result?.status === "published" && result.page && result.saved) {
       statusMisses.delete(slug);
@@ -192,7 +196,7 @@ export async function topicWriteStatus(slug: string): Promise<WriteResult> {
     }
     if (result?.status === "generating" || response.status === 202) {
       statusMisses.delete(slug);
-      return { status: "generating" };
+      return result?.partial?.sections?.length ? { status: "generating", partial: result.partial } : { status: "generating" };
     }
     if (result?.status === "rejected") {
       statusMisses.delete(slug);

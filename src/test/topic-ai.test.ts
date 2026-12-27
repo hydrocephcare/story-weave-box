@@ -25,7 +25,7 @@ const fullPage = (title = "Oppositional defiant disorder", subject = "Psychiatry
     exam: Array.from({ length: 10 }, (_, i) => "Examiner question " + (i + 1) + " — explain the reasoning, investigation and management implications."),
     mcqs: Array.from({ length: 8 }, (_, i) => ({ q: "Clinical single-best-answer question " + (i + 1) + " about " + title, o: ["Option A", "Option B", "Option C", "Option D", "Option E"], a: i % 5, e: "This is the correct answer because it follows the established clinical mechanism and evidence." })),
     saqs: Array.from({ length: 3 }, (_, i) => ({ q: "Short-answer question " + (i + 1) + " about " + title, marks: 5, answer: "A structured model answer explaining the definition, relevant mechanism, clinical features and appropriate management in sufficient detail." })),
-    essays: [{ q: "Discuss " + title + " comprehensively.", marks: 20, answer: "A comprehensive model essay covering definition, epidemiology, causes, mechanisms, clinical presentation, investigations, management, complications and follow-up." }],
+    essays: [{ q: "Discuss " + title + " comprehensively.", marks: 20, answer: ("A comprehensive model essay covering definition, epidemiology, causes, mechanisms, clinical presentation, investigations, management, complications and follow-up." + " ").repeat(12).trim() }],
     related: ["Conduct disorder", "ADHD"],
   };
 };
@@ -98,20 +98,28 @@ describe("topic page writer", () => {
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
+      .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ choices: [{ message: { content: "Here you go: " + JSON.stringify(deepPage) } }] }) })
       .mockResolvedValueOnce({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: '{"verdict":"ok","issues":[]}' }] } }] }) });
     const page = await generateTopicPage({ name: "Oppositional defiant disorder", category: "Psychiatry", env: { GROQ_API_KEYS: "g", GEMINI_API_KEYS: "v" }, fetchImpl });
     expect(page.medical).toBe(true);
     expect(page.kind).toBe("disease");
-    expect(fetchImpl).toHaveBeenCalledTimes(7);
+    expect(fetchImpl).toHaveBeenCalledTimes(9);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
     const groqBody = JSON.parse(String(fetchImpl.mock.calls[0][1].body));
     expect(groqBody.messages[0].content.toLowerCase()).toContain("json");
     expect(groqBody.response_format).toEqual({ type: "json_object" });
-    expect(String(fetchImpl.mock.calls[6][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[8][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("holds a topic page when independent Gemini clinical review is unavailable", async () => {
     const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
       .mockResolvedValueOnce(new Response(JSON.stringify({
         choices: [{ message: { content: JSON.stringify(deepPage) } }],
       }), { status: 200 }))
@@ -138,14 +146,20 @@ describe("topic page writer", () => {
       fetchImpl,
     })).rejects.toThrow("Independent Gemini clinical review unavailable; page held back");
     // One Groq draft, then Gemini's configured model pool; never call Groq as reviewer.
-    expect(fetchImpl).toHaveBeenCalledTimes(8);
+    expect(fetchImpl).toHaveBeenCalledTimes(10);
     expect(String(fetchImpl.mock.calls[0][0])).toContain("api.groq.com");
-    expect(String(fetchImpl.mock.calls[6][0])).toContain("generativelanguage.googleapis.com");
-    expect(String(fetchImpl.mock.calls[7][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[8][0])).toContain("generativelanguage.googleapis.com");
+    expect(String(fetchImpl.mock.calls[9][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("holds a topic page when Gemini returns malformed clinical-review JSON", async () => {
     const fetchImpl = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(deepPage) } }],
+      }), { status: 200 }))
       .mockResolvedValueOnce(new Response(JSON.stringify({
         choices: [{ message: { content: JSON.stringify(deepPage) } }],
       }), { status: 200 }))
@@ -173,8 +187,8 @@ describe("topic page writer", () => {
       env: { GROQ_API_KEYS: "groq-draft-key", GEMINI_API_KEYS: "gemini-review-key" },
       fetchImpl,
     })).rejects.toThrow("Gemini clinical review returned an invalid structured response");
-    expect(fetchImpl).toHaveBeenCalledTimes(7);
-    expect(String(fetchImpl.mock.calls[6][0])).toContain("generativelanguage.googleapis.com");
+    expect(fetchImpl).toHaveBeenCalledTimes(9);
+    expect(String(fetchImpl.mock.calls[8][0])).toContain("generativelanguage.googleapis.com");
   });
 
   it("does not substitute Gemini for the required Groq draft", async () => {
@@ -234,10 +248,10 @@ describe("topic-ai flow", () => {
     expect(first.code).toBe(200);
     expect((first.body as any).page.sections).toHaveLength(13);
     expect(rows["oppositional-defiant-disorder"].status).toBe("published");
-    expect(modelCalls).toBe(7);
+    expect(modelCalls).toBe(9);
     const second = await call({ name: "Oppositional defiant disorder" });
     expect(second.code).toBe(200);
-    expect(modelCalls).toBe(7);
+    expect(modelCalls).toBe(9);
   });
 
   it("stops at the daily cap", async () => {
