@@ -1,113 +1,433 @@
 {
  "medical": true,
+ "clinicalScope": "Pulmonary surfactant in term and preterm neonates in East African hospitals.",
+ "title": "Pulmonary Surfactant Physiology",
  "subject": "Physiology",
- "summary": "Surfactant reduces alveolar surface tension, keeping lungs open and preventing collapse. It is produced by type II pneumocytes and is crucial for breathing, especially in preterm infants.",
+ "summary": "Surfactant is a soap-like liquid made by lung cells that stops tiny air sacs from sticking shut at the end of each breath. Technically, it is a phospholipid-rich film secreted by type II pneumocytes that lowers alveolar surface tension, prevents end-expiratory collapse, and keeps lungs compliant.",
  "aka": [
-  "Pulmonary surfactant"
+  "Pulmonary surfactant",
+  "Alveolar surfactant"
+ ],
+ "glance": [
+  {
+   "a": "Producer cell",
+   "b": "Type II pneumocytes in alveoli."
+  },
+  {
+   "a": "Main component",
+   "b": "Dipalmitoylphosphatidylcholine lowers surface tension."
+  },
+  {
+   "a": "Key function",
+   "b": "Prevents alveolar collapse at end expiration."
+  },
+  {
+   "a": "Clinical deficit",
+   "b": "Neonatal respiratory distress syndrome in preterm infants."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Surfactant is a phospholipid-protein complex secreted by type II alveolar cells. It coats the alveolar surface, lowering surface tension and allowing the lungs to expand with minimal effort.",
+   "h": "Overview and homeostasis",
+   "p": "Surfactant maintains alveolar stability by reducing surface tension at the air-liquid interface. Its balance between secretion, recycling, and degradation keeps lungs open and compliant.",
    "b": [
-    "Phosphatidylcholine (lecithin) 70–80%",
-    "Surfactant proteins A–D",
-    "Produced after 24 h of gestation"
+    "Type II pneumocytes secrete surfactant into the alveolar lining layer.",
+    "Surfactant lowers surface tension most at small alveolar radius during expiration.",
+    "This prevents alveolar collapse and reduces the work needed to inflate lungs.",
+    "Alveolar macrophages clear and recycle surfactant phospholipids.",
+    "Adequate surfactant keeps alveolar-capillary surfaces dry and open.",
+    "Surfactant deficiency raises surface tension, causing atelectasis and hypoxaemia."
    ]
   },
   {
-   "h": "How it works",
-   "p": "By reducing surface tension, surfactant prevents alveolar collapse (atelectasis) during exhalation and stabilises the lung volume throughout the breathing cycle.",
+   "h": "Normal physiology step by step",
+   "p": "Type II cells package surfactant into lamellar bodies and release it by exocytosis. Once spread, it forms a film that is reused or degraded.",
    "b": [
-    "Alveolar surface tension ↓",
-    "Compliance ↑",
-    "Work of breathing ↓"
+    "Type II pneumocytes synthesize phosphatidylcholine and surfactant proteins.",
+    "Lamellar bodies store surfactant until secretion signals arrive.",
+    "Exocytosis releases surfactant into the alveolar hypophase.",
+    "SP-B and SP-C spread the film rapidly over the air-liquid interface.",
+    "Surface tension falls as alveoli shrink during expiration.",
+    "Type II cells and macrophages reuptake and recycle surfactant material."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Surfactant synthesis is up‑regulated by glucocorticoids and by the maturation of type II cells. In preterm infants, surfactant production is insufficient until about 34–36 weeks.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Surfactant is mainly phospholipid with four specific proteins that control surface activity and host defence. The proteins determine how quickly the film spreads and respreads.",
    "b": [
-    "Corticosteroids ↑ surfactant gene expression",
-    "Type II cell proliferation"
+    "Dipalmitoylphosphatidylcholine is the dominant phospholipid and lowers surface tension.",
+    "SP-B is essential for forming a stable, rapidly spreading monolayer.",
+    "SP-C helps the film respread during each breath after compression.",
+    "SP-A and SP-D bind pathogens and enhance alveolar macrophage clearance.",
+    "Reduced surface tension stabilises alveoli of different sizes side by side.",
+    "Surfactant also limits alveolar fluid leak by lowering interfacial forces."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Deficiency or dysfunction leads to respiratory distress syndrome (RDS) in preterm infants and can cause acute respiratory failure in adults with ARDS.",
+   "h": "Regulation and feedback",
+   "p": "Stretch and hormonal signals control surfactant secretion, while volume changes regulate its surface activity. Maturation of type II cells determines neonatal surfactant quantity.",
    "b": [
-    "Prematurity",
-    "Genetic surfactant protein mutations",
-    "Inflammation, infection, trauma"
+    "Fetal cortisol before birth increases type II cell maturation and surfactant output.",
+    "Thyroxine and insulin also promote surfactant production in the fetus.",
+    "Alveolar stretch during breathing stimulates further surfactant secretion.",
+    "High lung volume reduces surface activity; low volume increases film compression.",
+    "Premature birth limits surfactant because type II cells are immature.",
+    "Surfactant deficiency causes stiff lungs, atelectasis, and neonatal respiratory distress."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Surfactant is a phospholipid-rich film made by alveolar type II pneumocytes that lowers surface tension at the air-liquid interface. It keeps alveoli open at end-expiration, stabilises lung volumes, and supports efficient oxygen diffusion across the thin alveolar-capillary membrane.",
+   "b": [
+    "Type II pneumocytes secrete surfactant into alveolar spaces to prevent end-expiratory alveolar collapse.",
+    "Reduced surfactant raises alveolar surface tension, causing atelectasis and stiff, poorly compliant lungs.",
+    "Atelectasis reduces the surface area available for oxygen diffusion, producing hypoxaemia.",
+    "Surfactant deficiency increases the work of breathing and can progress to respiratory failure.",
+    "Type II cells also act as progenitors for alveolar epithelial repair after injury.",
+    "Surfactant dysfunction links parenchymal lung disease to impaired gas exchange and cardiovascular strain."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal surfactant production depends on healthy type II pneumocytes and intact alveolar architecture. Injury, infection, toxic exposure, or prematurity can reduce production or inactivate existing surfactant.",
+   "b": [
+    "Prematurity limits type II cell maturation and surfactant synthesis, causing neonatal respiratory distress syndrome.",
+    "Pneumonia fills alveoli with exudate, washing out or inactivating surfactant and promoting collapse.",
+    "Toxic gases such as chlorine or ammonia denature surfactant and injure the alveolar epithelium.",
+    "Type II cell necrosis reduces surfactant replacement and impairs alveolar regeneration.",
+    "Inflammation releases cytokines that can further disrupt surfactant homeostasis.",
+    "Surfactant loss raises lung stiffness and lowers functional residual capacity."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "When surfactant is deficient or inactivated, alveolar surface tension rises and small alveoli collapse into larger ones. This creates uneven ventilation, intrapulmonary shunting, and progressive hypoxaemia.",
+   "b": [
+    "Loss of surfactant increases alveolar surface tension and promotes end-expiratory atelectasis.",
+    "Atelectatic units receive little or no ventilation but retain perfusion, causing intrapulmonary shunt.",
+    "Shunt lowers arterial oxygenation and produces refractory hypoxaemia despite supplemental oxygen.",
+    "Stiff lungs increase the work of breathing and may cause respiratory muscle fatigue.",
+    "Epithelial injury releases profibrotic mediators such as TGF-beta, risking later fibrosis.",
+    "Survivor cells may attempt regeneration, but severe type II cell loss limits repair."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Surfactant dysfunction presents as progressive breathlessness, low oxygen levels, and signs of increased respiratory effort. In newborns this appears shortly after birth as respiratory distress syndrome.",
+   "b": [
+    "Newborns show grunting, nasal flaring, chest indrawing, and cyanosis soon after birth.",
+    "Adults develop dyspnoea, tachypnoea, and hypoxaemia that responds poorly to oxygen alone.",
+    "Examination may reveal reduced air entry and coarse crackles over collapsed lung regions.",
+    "Chest imaging often shows diffuse or patchy alveolar opacities and volume loss.",
+    "Arterial blood gas analysis typically demonstrates hypoxaemia with an increased alveolar-arterial gradient.",
+    "Severe cases can progress to respiratory failure requiring ventilatory support."
    ],
    "t": [
     {
-     "a": "Lung ultrasound",
-     "b": "Detects B-lines indicating interstitial fluid; helps differentiate RDS from other causes of respiratory distress"
+     "a": "Chest radiograph",
+     "b": "Shows diffuse or patchy alveolar opacities and volume loss consistent with atelectasis."
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Confirms hypoxaemia and an increased alveolar-arterial oxygen gradient."
+    },
+    {
+     "a": "Oxygen saturation monitoring",
+     "b": "Tracks hypoxaemia and response to respiratory support in low-resource settings."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Surfactant is a phospholipid-rich film made by alveolar type II cells that lowers surface tension and stops alveoli collapsing. It keeps lungs compliant and supports oxygen exchange.",
+   "b": [
+    "Type II pneumocytes line alveoli and secrete surfactant into the alveolar space.",
+    "Surfactant reduces surface tension, preventing end-expiratory alveolar collapse.",
+    "Without surfactant, alveoli collapse, lung compliance falls and oxygenation worsens.",
+    "Surfactant deficiency is central to neonatal respiratory distress syndrome.",
+    "In adults, pneumonia, sepsis, aspiration and lung injury can inactivate or deplete surfactant.",
+    "Surfactant replacement is used mainly in neonates; adult use remains limited and context-specific."
+   ],
+   "t": [
+    {
+     "a": "Gastric aspirate or tracheal aspirate microscopy",
+     "b": "Looks for surfactant phospholipid material; mainly used in neonatal assessment rather than routine adult diagnosis."
     },
     {
      "a": "Lung compliance measurement",
-     "b": "Low compliance suggests surfactant deficiency; guides need for exogenous surfactant"
-    }
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Exogenous surfactant therapy is lifesaving for preterm infants with RDS. In adults, surfactant dysfunction contributes to ARDS severity and mortality.",
-   "b": [
-    "Surfactant replacement reduces mortality in preterm RDS"
-   ],
-   "t": [
-    {
-     "a": "Arterial blood gas",
-     "b": "PaO2/FiO2 ratio <200 indicates ARDS severity; surfactant therapy considered in severe cases"
+     "b": "Shows reduced compliance when surfactant is deficient or inactivated, indicating stiff lungs and alveolar collapse."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Ground‑glass opacities suggest surfactant dysfunction in ARDS"
+     "a": "Arterial blood gas",
+     "b": "Reveals hypoxaemia from ventilation-perfusion mismatch and shunt caused by surfactant loss and atelectasis."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows diffuse haziness or ground-glass opacities consistent with surfactant dysfunction and alveolar collapse."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that surfactant is a phospholipid-protein complex secreted by type II cells; its deficiency causes RDS in preterms and contributes to ARDS in adults. Daptomycin is inactivated by surfactant, so it is contraindicated for pneumonia.",
+   "h": "Clinical applications",
+   "p": "Surfactant replacement improves lung compliance and oxygenation in newborns with surfactant deficiency. In low-resource settings, early respiratory support and infection prevention reduce surfactant injury.",
    "b": [
-    "Surfactant ↓ → alveolar collapse"
+    "Give exogenous surfactant to neonates with respiratory distress syndrome and increasing oxygen need.",
+    "Use surfactant in meconium aspiration syndrome when surfactant inactivation worsens oxygenation.",
+    "Treat pneumonia promptly to protect surfactant from inflammatory proteins and oxidants.",
+    "Avoid oxygen toxicity where possible to limit surfactant damage in ventilated infants.",
+    "Encourage antenatal corticosteroids before preterm delivery to accelerate fetal surfactant production.",
+    "Provide CPAP or ventilation support alongside surfactant to maintain alveolar recruitment."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Surfactant is not a cure for all breathing problems and does not replace ventilation when needed. It is produced by type II pneumocytes, not type I cells.",
+   "b": [
+    "Surfactant does not treat airway obstruction from mucus or foreign bodies.",
+    "Type I pneumocytes exchange gases; type II cells produce surfactant.",
+    "Surfactant deficiency is not the only cause of neonatal respiratory distress.",
+    "Adult ARDS involves surfactant dysfunction but surfactant therapy is not routine.",
+    "Giving surfactant does not remove the need for respiratory support.",
+    "Surfactant is not an antibiotic and does not treat infection directly."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain surfactant production, action and clinical consequences of deficiency. Link pathophysiology to neonatal respiratory distress and adult lung injury.",
+   "b": [
+    "Define surfactant and name type II pneumocytes as its source.",
+    "Describe how surfactant lowers alveolar surface tension and prevents collapse.",
+    "Connect surfactant loss to reduced compliance, atelectasis and hypoxaemia.",
+    "List neonatal respiratory distress syndrome as the main surfactant-related condition.",
+    "Outline surfactant replacement and supportive respiratory care.",
+    "Distinguish adult ARDS surfactant dysfunction from routine surfactant therapy."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Respiratory distress in a newborn <34 weeks gestation",
-  "Severe hypoxaemia (PaO2/FiO2 <200) in adults with ARDS"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is surfactant therapy given to preterm infants?",
-   "a": "It replaces the insufficient endogenous surfactant, preventing alveolar collapse and improving oxygenation."
+   "q": "What is pulmonary surfactant?",
+   "a": "A phospholipid film made by type II pneumocytes that lowers alveolar surface tension and prevents alveolar collapse."
   },
   {
-   "q": "What causes surfactant deficiency in adults?",
-   "a": "Severe lung injury, infection, or inflammation (e.g., ARDS) damages type II cells or inactivates surfactant."
+   "q": "Which cells produce surfactant?",
+   "a": "Type II pneumocytes in the alveolar walls."
   },
   {
-   "q": "Can surfactant be used for pneumonia?",
-   "a": "No; surfactant inactivates daptomycin, and exogenous surfactant has no proven benefit in bacterial pneumonia."
+   "q": "What happens when surfactant is lost?",
+   "a": "Alveolar collapse occurs, lungs become stiff, oxygen diffusion falls, and hypoxaemia with breathlessness results."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of respiratory distress syndrome in a 28‑week preterm infant.",
-  "Describe how surfactant deficiency contributes to the clinical picture of ARDS.",
-  "Outline the indications and contraindications for exogenous surfactant therapy."
+  "Describe surfactant physiology — Type II pneumocytes secrete a phospholipid film that lowers surface tension, stabilises alveoli, prevents end-expiratory collapse, and reduces work of breathing.",
+  "What is the role of type I pneumocytes — Thin squamous cells form the gas-exchange barrier; type II cells produce surfactant and can act as progenitors.",
+  "How does pneumonia affect surfactant — Infection fills alveoli with exudate, surfactant is lost, atelectasis develops, oxygen diffusion is impaired, causing hypoxaemia and dyspnoea.",
+  "What is the effect of type I cell necrosis — It produces a cavity and loss of surrounding surfactant support, promoting collapse and hypoxia.",
+  "What is the effect of type II cell loss — Surfactant production falls, atelectasis worsens, lungs stiffen, and hypoxia may favour anaerobic organisms.",
+  "How do toxic gases injure the lung — Chlorine or ammonia denatures surfactant, causes alveolar collapse and acute respiratory distress, with exudate and possible fibrosis after repeated exposure.",
+  "Why do stiff lungs develop in surfactant deficiency — Loss of surfactant raises surface tension, alveoli collapse, and lung compliance falls.",
+  "What cytokines are released after type II cell injury — Profibrotic mediators such as TGF-beta are released, contributing to fibrosis.",
+  "Which tumours may arise from type II cells — Peripheral adenocarcinomas can arise from type II cells or bronchiolar stem cells.",
+  "What is the clinical consequence of surfactant loss in low-resource settings — Atelectasis and hypoxaemia worsen outcomes in pneumonia and other parenchymal lung disease.",
+  "When might surfactant replacement be considered — In parenchymal lung disease with surfactant loss and significant respiratory failure, according to local protocol.",
+  "How does surfactant deficiency affect oxygenation — Alveolar collapse reduces surface area for diffusion, leading to low arterial oxygen and breathlessness."
+ ],
+ "mcqs": [
+  {
+   "q": "A premature newborn has respiratory distress, grunting and chest indrawing shortly after birth. Which cell type produces pulmonary surfactant?",
+   "o": [
+    "Type I pneumocytes",
+    "Type II pneumocytes",
+    "Alveolar macrophages",
+    "Club cells",
+    "Fibroblasts"
+   ],
+   "a": 1,
+   "e": "Type II pneumocytes secrete surfactant phospholipid film. Type I cells mainly enable gas exchange; macrophages, club cells and fibroblasts do not produce surfactant."
+  },
+  {
+   "q": "A child with severe pneumonia develops hypoxaemia and reduced lung compliance. Which mechanism explains surfactant loss in this setting?",
+   "o": [
+    "Alveolar exudate inactivates surfactant",
+    "Surfactant overproduction causes collapse",
+    "Type I cells secrete excess surfactant",
+    "Surfactant increases alveolar surface tension",
+    "Pneumonia thickens the pleural membrane"
+   ],
+   "a": 0,
+   "e": "Infection fills alveoli with exudate, causing loss or inactivation of surfactant, atelectasis and impaired oxygen diffusion. Surfactant lowers, not raises, surface tension."
+  },
+  {
+   "q": "A patient inhales chlorine gas and develops acute respiratory distress. What is the early surfactant-related effect?",
+   "o": [
+    "Toxic gas denatures surfactant and causes alveolar collapse",
+    "Surfactant production increases and stabilises alveoli",
+    "Chlorine directly thickens type I cells only",
+    "Surfactant prevents all chemical pneumonitis",
+    "Alveolar collapse occurs only after fibrosis develops"
+   ],
+   "a": 0,
+   "e": "Toxic gases such as chlorine denature surfactant, leading to alveolar collapse and acute distress. Fibrosis may follow persistent or repeated exposure, but collapse is an early event."
+  },
+  {
+   "q": "Which histological change most directly reduces surfactant availability?",
+   "o": [
+    "Loss of type II pneumocytes",
+    "Hypertrophy of type I pneumocytes",
+    "Increased alveolar macrophage count",
+    "Thickening of the visceral pleura",
+    "Bronchial smooth muscle hyperplasia"
+   ],
+   "a": 0,
+   "e": "Type II pneumocytes produce surfactant; their loss reduces surfactant and promotes atelectasis. Type I cells are mainly for gas exchange and do not produce surfactant."
+  },
+  {
+   "q": "A term newborn with meconium aspiration has poor lung compliance and hypoxaemia. How does surfactant dysfunction contribute?",
+   "o": [
+    "Meconium inactivates surfactant, causing atelectasis and stiff lungs",
+    "Surfactant is overproduced and blocks airways",
+    "Meconium increases surfactant and improves compliance",
+    "Surfactant dysfunction only causes hypercapnia",
+    "Type I cell necrosis is the sole cause of compliance loss"
+   ],
+   "a": 0,
+   "e": "Meconium can inactivate surfactant, increasing surface tension, causing alveolar collapse, hypoxaemia and reduced compliance. Compliance loss is not solely due to type I cell necrosis."
+  },
+  {
+   "q": "Which clinical finding is most consistent with surfactant deficiency causing alveolar collapse?",
+   "o": [
+    "Grunting with chest indrawing and hypoxaemia",
+    "Isolated wheeze without respiratory distress",
+    "Painless limb swelling",
+    "Jaundice with dark urine",
+    "Focal seizure with limb jerking"
+   ],
+   "a": 0,
+   "e": "Surfactant loss causes atelectasis, stiff lungs, hypoxaemia and respiratory distress with grunting and indrawing. The other options are unrelated to alveolar surfactant deficiency."
+  },
+  {
+   "q": "A premature newborn has increasing respiratory distress, grunting and chest indrawing shortly after birth. Which condition is most directly caused by surfactant deficiency?",
+   "o": [
+    "Meconium aspiration syndrome",
+    "Transient tachypnoea of the newborn",
+    "Respiratory distress syndrome",
+    "Diaphragmatic hernia",
+    "Pneumonia"
+   ],
+   "a": 2,
+   "e": "Immature type II pneumocytes produce insufficient surfactant, causing alveolar collapse and stiff lungs. Meconium aspiration and pneumonia cause airway or parenchymal injury rather than primary surfactant deficiency; transient tachypnoea results from delayed lung fluid clearance; diaphragmatic hernia causes lung compression."
+  },
+  {
+   "q": "An adult with severe pneumonia develops hypoxaemia despite high-flow oxygen. Which mechanism explains how infection worsens oxygenation through surfactant loss?",
+   "o": [
+    "Alveolar exudate inactivates surfactant, causing atelectasis and shunt",
+    "Surfactant increases alveolar surface tension",
+    "Type I pneumocytes produce excess surfactant",
+    "Pneumonia thickens the alveolar-capillary membrane only",
+    "Surfactant directly destroys red blood cells"
+   ],
+   "a": 0,
+   "e": "Infection fills alveoli with exudate, inactivates surfactant and promotes collapse, creating intrapulmonary shunt. Surfactant lowers surface tension; type II cells produce it; the membrane is not the only abnormality; surfactant does not destroy red cells."
+  },
+  {
+   "q": "A patient with severe acute respiratory distress syndrome is being considered for exogenous surfactant. Which statement best reflects current adult critical care use?",
+   "o": [
+    "Routine surfactant is recommended for all adults with ARDS",
+    "Surfactant may be considered in selected severe parenchymal lung disease",
+    "Surfactant replaces antibiotics in viral pneumonia",
+    "Surfactant is contraindicated in every adult lung injury",
+    "Surfactant reliably prevents fibrosis after toxic gas inhalation"
+   ],
+   "a": 1,
+   "e": "Evidence does not support routine adult surfactant; selected severe parenchymal disease may be considered. Antibiotics treat bacterial infection; surfactant is not universally contraindicated; it does not reliably prevent fibrosis."
+  },
+  {
+   "q": "Which complication is most directly associated with alveolar collapse from surfactant loss?",
+   "o": [
+    "Pulmonary embolism",
+    "Atelectasis with hypoxaemia",
+    "Pleural effusion",
+    "Pneumothorax from bullae",
+    "Pulmonary hypertension only"
+   ],
+   "a": 1,
+   "e": "Surfactant loss raises alveolar surface tension and causes collapse, reducing oxygenation. Embolism and effusion are separate processes; bullae and isolated pulmonary hypertension are not the direct result."
+  },
+  {
+   "q": "A term newborn with respiratory distress syndrome needs respiratory support. Which special-group consideration is most important when planning surfactant therapy?",
+   "o": [
+    "Give surfactant only after seven days of life",
+    "Prematurity is the main risk factor because type II cells are immature",
+    "Surfactant is unnecessary if the baby breathes spontaneously",
+    "All term babies require prophylactic surfactant",
+    "Surfactant should be delayed until sepsis is excluded"
+   ],
+   "a": 1,
+   "e": "Immature type II pneumocytes in preterm infants produce too little surfactant. Term infants usually have adequate surfactant; spontaneous breathing does not remove indication; sepsis exclusion is not a prerequisite."
+  },
+  {
+   "q": "A patient inhales a high concentration of chlorine gas and develops acute respiratory distress. Which early pathophysiologic event contributes to alveolar collapse?",
+   "o": [
+    "Surfactant denaturation by toxic gas",
+    "Surfactant overproduction causing hyperinflation",
+    "Chlorine directly increases surfactant stability",
+    "Type I cells secrete excess surfactant",
+    "Surfactant prevents all chemical pneumonitis"
+   ],
+   "a": 0,
+   "e": "Toxic gases denature surfactant, raise surface tension and cause alveolar collapse and chemical pneumonitis. Surfactant is not overproduced or stabilized by chlorine; type I cells do not produce it; it does not prevent injury."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the lung cell that produces pulmonary surfactant and state its main component.",
+   "marks": 5,
+   "answer": "Type II pneumocytes produce pulmonary surfactant. Its main component is a phospholipid film, principally dipalmitoylphosphatidylcholine. Surfactant lowers alveolar surface tension, preventing end-expiratory alveolar collapse and reducing the work of breathing."
+  },
+  {
+   "q": "Explain how surfactant deficiency causes respiratory distress in a premature newborn.",
+   "marks": 5,
+   "answer": "Immature type II pneumocytes produce insufficient surfactant. Alveolar surface tension rises, causing end-expiratory alveolar collapse (atelectasis). Lung compliance falls, so the infant must generate greater inspiratory effort. This produces tachypnoea, grunting, chest indrawing and hypoxaemia."
+  },
+  {
+   "q": "Describe how pneumonia can lead to surfactant dysfunction and atelectasis.",
+   "marks": 5,
+   "answer": "Pulmonary infection fills alveoli with inflammatory exudate. The exudate inactivates or washes out surfactant and damages type II pneumocytes. Surface tension rises, alveoli collapse at end expiration, and gas exchange worsens, causing hypoxaemia and dyspnoea."
+  },
+  {
+   "q": "State how toxic gases such as chlorine or ammonia injure the lung through surfactant.",
+   "marks": 5,
+   "answer": "Toxic gases denature surfactant and directly injure alveolar epithelium. Loss of surfactant raises surface tension, causing alveolar collapse and acute respiratory distress. Inflammatory exudate follows; persistent or repeated exposure can progress to fibrosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe pulmonary surfactant under the headings: production and composition, mechanism of action, clinical consequences of deficiency or dysfunction, causes of deficiency or inactivation, and relevance in low-resource hospital care.",
+   "marks": 20,
+   "answer": "**Production and composition (4 marks)** Pulmonary surfactant is produced by alveolar type II pneumocytes. It is a phospholipid-rich film, mainly dipalmitoylphosphatidylcholine, with associated proteins. Type II cells also act as progenitors for the alveolar epithelium. Type I pneumocytes form the thin gas-exchange surface and do not produce surfactant. **Mechanism of action (4 marks)** Surfactant lines the alveolar air-liquid interface and lowers surface tension. This prevents alveolar collapse at end expiration, stabilises alveoli of different sizes, reduces the work of breathing and improves lung compliance. It also helps keep alveoli open for efficient oxygen diffusion across the alveolar-capillary membrane. **Clinical consequences of deficiency or dysfunction (4 marks)** Loss or inactivation of surfactant raises surface tension, causing end-expiratory alveolar collapse (atelectasis), stiff lungs and impaired gas exchange. The result is hypoxaemia, dyspnoea and increased respiratory effort. In newborns this presents as respiratory distress syndrome with grunting, indrawing and cyanosis. **Causes of deficiency or inactivation (4 marks)** Prematurity with immature type II cells causes surfactant deficiency. Pneumonia fills alveoli with exudate that inactivates surfactant and damages type II cells. Necrosis of type I and II cells creates cavities and further surfactant loss. Toxic gases such as chlorine or ammonia denature surfactant and injure epithelium, leading to collapse and possible fibrosis. **Relevance in low-resource hospital care (4 marks)** In East African and other low-resource hospitals, surfactant therapy may be considered when parenchymal lung disease is present, but availability is limited. Clinical priority is early recognition of respiratory distress, supportive oxygen where available, treatment of underlying infection, and avoidance of further lung injury. Where mechanical ventilation exists, surfactant may improve oxygenation and reduce ventilator requirements."
+  }
  ],
  "related": [
-  "Respiratory distress syndrome",
-  "Acute respiratory distress syndrome",
   "Type II pneumocyte",
-  "Corticosteroid therapy in preterm labour",
-  "Pulmonary surfactant proteins"
+  "Alveolar-capillary membrane",
+  "Atelectasis",
+  "Pneumonia",
+  "Chemical pneumonitis",
+  "Pulmonary fibrosis",
+  "Lung compliance",
+  "Respiratory distress syndrome"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

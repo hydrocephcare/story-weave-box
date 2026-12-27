@@ -1,212 +1,455 @@
 {
  "medical": true,
- "title": "Chronic Diarrhoea in Paediatrics",
- "subject": "Paediatrics",
- "summary": "Chronic diarrhoea (>4 weeks) in children is a diagnostic challenge in low‑resource settings. A systematic approach—history, exam, targeted tests—helps identify infectious, inflammatory, osmotic or malabsorptive causes and guide management.",
+ "clinicalScope": "Chronic diarrhoea in adults and children in East African and other low-resource hospitals",
+ "title": "Chronic Diarrhoea",
+ "subject": "Medicine",
+ "summary": "Chronic diarrhoea means passing loose stools more than three times a day for over four weeks. It may result from infection, inflammation, poor absorption, or osmotic effects and can cause dehydration and weight loss.",
  "aka": [
   "Chronic diarrhoea",
   "Persistent diarrhoea"
  ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Loose stools over four weeks"
+  },
+  {
+   "a": "Common causes",
+   "b": "Infection, malabsorption, inflammation"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool microscopy and culture"
+  },
+  {
+   "a": "First step",
+   "b": "Treat dehydration and find cause"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Chronic diarrhoea is loose stools >4 weeks, or >3 stools/day for >4 weeks. Diagnosis requires ruling out acute causes and confirming persistence.",
+   "h": "What it means",
+   "p": "Chronic diarrhoea is loose or watery stools at least three times daily for more than four weeks. It is a symptom, not a single disease, and may reflect infection, inflammation, malabsorption, or osmotic disturbance.",
    "b": [
-    "Duration >4 weeks",
-    "≥3 loose stools/day"
+    "Duration greater than four weeks distinguishes chronic from acute diarrhoea.",
+    "At least three loose stools per day is the standard frequency cut-off.",
+    "It may be watery, fatty, bloody, or mixed depending on the underlying cause.",
+    "Chronic diarrhoea can cause dehydration, weight loss, and electrolyte disturbance.",
+    "In low-resource settings, infectious and nutritional causes are especially common.",
+    "It differs from acute diarrhoea, which lasts less than two weeks."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Use the WHO malnutrition and dehydration scales; classify as mild, moderate or severe based on weight loss, dehydration signs and growth faltering.",
+   "h": "How it is produced (mechanism)",
+   "p": "Diarrhoea arises when intestinal secretion exceeds absorption or when motility moves contents too quickly for water and electrolytes to be reabsorbed. Different diseases use different mechanisms, often overlapping.",
    "b": [
-    "Mild: <10 % weight loss, no dehydration",
-    "Moderate: 10–20 % weight loss, mild dehydration",
-    "Severe: >20 % weight loss, moderate–severe dehydration"
+    "Osmotic diarrhoea occurs when unabsorbed solutes hold water in the bowel lumen.",
+    "Secretory diarrhoea results from increased chloride secretion or reduced sodium absorption.",
+    "Inflammatory diarrhoea comes from mucosal damage, ulceration, and exudation.",
+    "Malabsorptive diarrhoea follows impaired digestion or absorption of nutrients.",
+    "Rapid intestinal transit reduces time for water and electrolyte reabsorption.",
+    "Bile acid malabsorption irritates the colon and increases watery stool output."
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "In East Africa, infections dominate. Follow a hierarchy: infectious, inflammatory, malabsorptive, osmotic, medication‑related.",
+   "p": "In East African and low-resource hospitals, chronic infections and nutritional problems are the most frequent causes. Non-infectious causes become more likely when infection tests are negative.",
+   "b": [
+    "Persistent Giardia lamblia infection causes prolonged watery diarrhoea and malabsorption.",
+    "Cryptosporidium species cause severe chronic diarrhoea, especially in advanced HIV.",
+    "Entamoeba histolytica can produce chronic bloody or mucoid diarrhoea.",
+    "Strongyloides stercoralis may cause chronic diarrhoea and can hyperinfect in immunosuppression.",
+    "Celiac disease causes chronic diarrhoea with weight loss and nutrient deficiencies.",
+    "Chronic pancreatitis or pancreatic insufficiency leads to fatty, bulky stools."
+   ]
+  },
+  {
+   "h": "Causes that must not be missed",
+   "p": "Some causes are life-threatening or require urgent specific treatment, particularly in people with HIV or severe malnutrition. Missing them increases mortality.",
+   "b": [
+    "Advanced HIV with opportunistic infection such as Cryptosporidium or Microsporidia.",
+    "Intestinal tuberculosis causes chronic diarrhoea, abdominal pain, and weight loss.",
+    "Colorectal carcinoma may present with changed bowel habit and blood loss.",
+    "Inflammatory bowel disease can mimic infection and needs long-term treatment.",
+    "Severe acute malnutrition with chronic diarrhoea carries high mortality risk.",
+    "Chronic bloody diarrhoea may indicate amoebiasis, tuberculosis, or malignancy."
+   ]
+  },
+  {
+   "h": "History to take",
+   "p": "Chronic diarrhea means loose stools at least three times daily for more than four weeks. It may reflect infection, inflammation, malabsorption, or osmotic causes and requires a focused history to guide testing.",
+   "b": [
+    "Ask about stool frequency, volume, blood, mucus, and whether stools wake the patient at night.",
+    "Ask how long symptoms have lasted and whether weight loss, fever, or night sweats are present.",
+    "Ask about recent travel, untreated water, raw food, and contact with others with diarrhea.",
+    "Ask about milk intolerance, fatty stools that float or are hard to flush, and abdominal pain that eases after defecation.",
+    "Ask about antibiotics, antacids, laxatives, metformin, and other regular medicines.",
+    "Ask about HIV risk, prior tuberculosis, and immune status because these shape likely causes."
+   ]
+  },
+  {
+   "h": "Examination",
+   "p": "Examine for dehydration, malnutrition, and abdominal findings that point to a specific cause. Vital signs and abdominal palpation help assess severity.",
+   "b": [
+    "Check pulse, blood pressure, capillary refill, and skin turgor to assess dehydration.",
+    "Look for weight loss, muscle wasting, pallor, and signs of vitamin deficiency.",
+    "Palpate the abdomen for tenderness, masses, or organomegaly and note bowel sounds.",
+    "Check for perianal irritation, skin tags, or fistulas that suggest inflammatory bowel disease.",
+    "Assess hydration status using mucous membranes, jugular venous pressure, and urine output.",
+    "Look for edema and ascites that may suggest protein loss or liver disease."
+   ]
+  },
+  {
+   "h": "Red flags",
+   "p": "These features suggest serious disease and should prompt urgent assessment and targeted investigation.",
+   "b": [
+    "Blood or mucus in the stool with fever and abdominal pain.",
+    "Unintentional weight loss greater than ten percent of body weight.",
+    "Nocturnal diarrhea that repeatedly wakes the patient.",
+    "Age over fifty with new persistent change in bowel habit.",
+    "Signs of severe dehydration such as hypotension, oliguria, or shock.",
+    "Known or suspected immune suppression with persistent diarrhea."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests are chosen based on history and examination and help distinguish infection, inflammation, malabsorption, and osmotic causes. Results must be interpreted with the clinical context.",
+   "b": [
+    "Request stool microscopy, culture, and antigen testing in all unexplained chronic diarrhea.",
+    "Measure fecal calprotectin when inflammatory bowel disease is suspected.",
+    "Calculate stool osmotic gap from stool electrolytes to classify osmotic versus secretory diarrhea.",
+    "Check full blood count, electrolytes, creatinine, albumin, and HIV status in low-resource settings.",
+    "Consider coeliac serology and thyroid tests when malabsorption or weight loss is prominent."
+   ],
    "t": [
     {
-     "a": "Stool microscopy",
-     "b": "Detects ova, cysts, trophozoites; a positive result confirms parasitic infection."
+     "a": "Stool microscopy, culture, and antigen tests",
+     "b": "Answers whether infection is present. Parasite ova or cysts, bacterial pathogens, or positive antigen tests support an infectious cause."
     },
     {
-     "a": "Rapid malaria test",
-     "b": "Rule out malaria‑related diarrhoea; a positive result indicates need for antimalarial therapy."
+     "a": "Stool fecal calprotectin",
+     "b": "Answers whether intestinal inflammation is likely. Raised calprotectin suggests inflammatory bowel disease; low levels make it less likely."
     },
     {
-     "a": "HIV rapid test",
-     "b": "Identifies HIV enteropathy; a positive result changes management to ART and prophylaxis."
+     "a": "Stool osmotic gap",
+     "b": "Answers whether diarrhea is osmotic or secretory. A high osmotic gap suggests osmotic diarrhea; a low gap suggests secretory causes."
     },
     {
-     "a": "Stool culture",
-     "b": "Identifies bacterial pathogens (Shigella, Campylobacter); a positive result guides antibiotic choice."
+     "a": "Blood tests including full blood count, electrolytes, creatinine, albumin, and HIV testing",
+     "b": "Answers severity and underlying risk. Anemia, electrolyte disturbance, low albumin, or positive HIV test guide further management."
     },
     {
-     "a": "Fecal calprotectin",
-     "b": "Elevated in inflammatory bowel disease; a normal result argues against IBD."
-    },
-    {
-     "a": "Fecal fat test",
-     "b": "Positive in malabsorption; a negative result makes fatty diarrhoea unlikely."
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Hyponatraemia or hypokalaemia suggests secretory diarrhoea; normal values argue against it."
+     "a": "Coeliac serology and thyroid function tests",
+     "b": "Answers whether malabsorption or hyperthyroidism contributes. Positive serology or abnormal thyroid results support those diagnoses."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children may have weight loss, growth faltering, dehydration, abdominal pain, fever, blood/mucus, or nocturnal symptoms. Look for associated features like oral thrush or skin rash.",
+   "h": "Reaching the diagnosis",
+   "p": "Chronic diarrhea means loose stools at least three times daily for four weeks or more. It may result from infection, inflammation, malabsorption, or osmotic causes and needs targeted assessment in low-resource settings.",
    "b": [
-    "Weight loss >10 %",
-    "Dehydration signs (dry mucosa, sunken fontanelle)",
-    "Blood/mucus in stool",
-    "Night‑time diarrhoea"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Prioritise tests that are affordable and available. Use clinical clues to decide which to run.",
+    "Define chronic diarrhea as three or more loose stools daily for over four weeks.",
+    "Ask about blood, mucus, fever, travel, water source, antibiotics, and recent hospital admission.",
+    "Check weight change, appetite, abdominal pain, and night-time waking to separate organic from functional causes.",
+    "Examine for dehydration, pallor, abdominal tenderness, masses, and signs of malnutrition.",
+    "Test stool for ova, cysts, and parasites; send culture where available.",
+    "Check blood count, albumin, electrolytes, creatinine, and HIV status where indicated."
+   ],
    "t": [
     {
-     "a": "Stool microscopy",
-     "b": "Detects parasites; a positive result confirms parasitic cause."
+     "a": "Stool microscopy for ova and cysts",
+     "b": "Identifies Giardia, Cryptosporidium, or other parasites; positive result supports parasitic cause."
     },
     {
      "a": "Stool culture",
-     "b": "Identifies bacterial pathogens; a positive result guides antibiotics."
+     "b": "Detects bacterial pathogens such as Shigella or Salmonella; guides antibiotic choice."
     },
     {
-     "a": "Fecal calprotectin",
-     "b": "High levels suggest inflammatory bowel disease; normal levels argue against it."
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Hyponatraemia or hypokalaemia indicates secretory diarrhoea."
-    },
-    {
-     "a": "Serum albumin",
-     "b": "Low albumin suggests protein‑losing enteropathy."
-    },
-    {
-     "a": "Hemoglobin",
-     "b": "Anemia may indicate chronic blood loss or malabsorption."
-    },
-    {
-     "a": "Rapid malaria test",
-     "b": "Rule out malaria‑related diarrhoea."
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Identify HIV enteropathy."
+     "a": "Blood count and albumin",
+     "b": "Low hemoglobin or albumin suggests chronic inflammation, infection, or malabsorption."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed for signs of severe dehydration, shock, blood in stool, persistent fever, weight loss >20 %, or failure to thrive.",
-   "b": [
-    "Severe dehydration (tachycardia, hypotension)",
-    "Hemorrhagic diarrhoea",
-    "Persistent fever >3 days",
-    "Weight loss >20 %",
-    "Failure to thrive"
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the underlying cause first; then provide supportive care. Use drugs that are safe, affordable and locally available.",
+   "p": "Treat dehydration and malnutrition first, then target the identified cause. Avoid routine antibiotics unless a bacterial infection is confirmed or strongly suspected.",
+   "b": [
+    "Give oral rehydration solution for mild to moderate dehydration; use intravenous fluids for severe dehydration.",
+    "Treat confirmed Giardia or other parasites with appropriate anti-parasitic therapy.",
+    "Use zinc supplementation in children to reduce duration and severity of diarrheal episodes.",
+    "Provide nutritional rehabilitation with energy-dense, locally available foods.",
+    "Treat underlying HIV with antiretroviral therapy when chronic diarrhea is HIV-related.",
+    "Refer for specialist assessment if symptoms persist despite targeted therapy."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Oral rehydration solution replaces water and electrolytes; zinc supports intestinal repair. Anti-parasitic drugs target specific organisms identified on testing.",
+   "b": [
+    "Oral rehydration solution contains glucose and salts to promote intestinal water absorption.",
+    "Zinc is absorbed in the small intestine and supports mucosal regeneration and immune function.",
+    "Metronidazole acts by damaging parasite DNA after intracellular reduction.",
+    "Nitazoxanide interferes with parasite energy metabolism.",
+    "Monitor hydration status, electrolyte balance, and clinical response after treatment.",
+    "Avoid anti-motility agents when blood or fever is present because they may worsen infection."
+   ]
+  },
+  {
+   "h": "Children, pregnancy and older people",
+   "p": "Children dehydrate quickly and may develop malnutrition; older adults have reduced reserves. Pregnancy alters drug safety and fluid needs.",
+   "b": [
+    "Assess children for sunken eyes, reduced tears, lethargy, and poor skin turgor.",
+    "Continue breastfeeding and give zinc to children under five years.",
+    "Use oral rehydration solution in pregnancy; avoid drugs with uncertain fetal safety.",
+    "Check older adults for confusion, orthostatic hypotension, and kidney impairment.",
+    "Treat HIV-related diarrhea in children with age-appropriate antiretroviral regimens.",
+    "Admit any patient with severe dehydration, persistent vomiting, or failure to improve."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Chronic diarrhea means loose stools at least three times daily for more than four weeks. It may reflect infection, inflammation, malabsorption, or motility disorder and requires targeted history and examination.",
+   "b": [
+    "Ask duration, stool frequency, blood or mucus, weight loss, fever, night waking, travel, water source, and HIV risk.",
+    "Inspect for dehydration, pallor, oral ulcers, abdominal distension, visible peristalsis, and hernias.",
+    "Palpate for tenderness, masses, organomegaly, and ascites; check shifting dullness by fluid moving to the dependent flank.",
+    "Perform digital rectal examination when appropriate to check for blood, masses, or stool impaction.",
+    "Assess hydration status using skin turgor, mucous membranes, capillary refill, blood pressure, and urine output.",
+    "Classify severity by weight loss and dehydration: mild under ten percent, moderate ten to twenty percent, severe over twenty percent."
+   ],
    "t": [
     {
-     "a": "Oral rehydration solution",
-     "b": "Corrects dehydration and electrolyte loss; essential in all cases."
+     "a": "Stool microscopy, culture, and ova and parasites",
+     "b": "Identifies infectious causes such as Cryptosporidium, Giardia, or helminths in low-resource settings."
     },
     {
-     "a": "Antibiotics (e.g., ciprofloxacin for shigellosis)",
-     "b": "Chosen based on culture sensitivity; avoid if local resistance high."
+     "a": "Stool occult blood and fecal leukocytes",
+     "b": "Supports inflammatory or invasive diarrhea rather than osmotic or secretory causes."
     },
     {
-     "a": "Antiprotozoals (metronidazole for Giardia)",
-     "b": "Effective against protozoa; avoid in pregnancy."
-    },
-    {
-     "a": "Probiotics",
-     "b": "May reduce duration; use strains with proven efficacy."
-    },
-    {
-     "a": "Nutritional support (high‑protein, high‑calorie diet)",
-     "b": "Prevents malnutrition and supports recovery."
+     "a": "Serum electrolytes, creatinine, and HIV testing",
+     "b": "Detects electrolyte disturbance, renal impairment, and underlying immunosuppression driving chronic infection."
     }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Re‑evaluate after 2 weeks; monitor weight, hydration, stool frequency. Counsel on hygiene, safe water, nutrition and vaccination.",
-   "b": [
-    "Weight gain >5 % in 2 weeks",
-    "Stable stool frequency",
-    "No dehydration signs"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Acute diarrhoea, functional diarrhoea, malnutrition‑related loose stools, and post‑viral diarrhoea.",
-   "b": [
-    "Acute diarrhoea (<4 weeks)",
-    "Functional diarrhoea (no organic cause)",
-    "Malnutrition‑related loose stools (protein‑energy malnutrition)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal stool microscopy can miss parasites; low calprotectin may be seen in early IBD; serum albumin can be normal early in protein‑losing enteropathy.",
-   "b": [
-    "Microscopy may miss cysts",
-    "Calprotectin may be low in early IBD",
-    "Albumin normal early in protein loss"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration",
-  "Hemorrhagic diarrhoea",
-  "Persistent fever >3 days",
-  "Weight loss >20 %",
-  "Failure to thrive",
-  "Signs of shock"
+  "Blood or mucus in stool",
+  "Fever over 38 degrees Celsius",
+  "Severe abdominal pain",
+  "Signs of dehydration such as sunken eyes, dry mouth, or passing little urine",
+  "Weight loss over 5 kilograms",
+  "Inability to keep fluids down"
  ],
  "faq": [
   {
-   "q": "What is the first test to order in a child with chronic diarrhoea in a low‑resource setting?",
-   "a": "Stool microscopy for parasites and bacterial culture, as these are common and inexpensive."
+   "q": "What is chronic diarrhea?",
+   "a": "Passing loose stools three or more times per day for more than four weeks."
   },
   {
-   "q": "How do you differentiate osmotic from secretory diarrhoea?",
-   "a": "Calculate fecal osmotic gap; a gap >200 mOsm/kg suggests osmotic, <200 mOsm/kg suggests secretory."
+   "q": "What are common causes in East Africa?",
+   "a": "Parasites such as Cryptosporidium, bacterial infections, tuberculosis, HIV-related enteropathy, and malnutrition."
   },
   {
-   "q": "Why is oral rehydration solution preferred over IV fluids in most cases?",
-   "a": "It corrects electrolytes, is inexpensive, can be given orally, and reduces hospital stay."
+   "q": "When should tests be done?",
+   "a": "If there are warning signs, severe dehydration, blood in stool, fever, or symptoms last beyond four weeks without improvement."
   }
  ],
  "exam": [
-  "What is the most likely cause of chronic diarrhoea in a 5‑year‑old boy from a rural East African village with weight loss and night‑time diarrhoea? — Consider parasitic infections (Giardia, Cryptosporidium, Isospora) and malaria; order stool microscopy and malaria test.",
-  "A child presents with chronic diarrhoea and blood in stool. Which investigation would you order first and why? — Fecal calprotectin to rule out inflammatory bowel disease; if high, proceed to colonoscopy.",
-  "You suspect HIV enteropathy in a child with chronic diarrhoea. What is the next step in management? — Perform a rapid HIV test; if positive, start ART and consider prophylaxis.",
-  "A child has chronic diarrhoea but normal stool microscopy and cultures. What is the next diagnostic step? — Measure fecal fat to assess malabsorption; if positive, consider celiac disease or pancreatic insufficiency.",
-  "Why should you avoid giving antibiotics empirically in chronic diarrhoea? — It can worsen dysbiosis, cause resistance, and mask underlying causes.",
-  "A child with chronic diarrhoea is dehydrated. Which fluid should you give first? — Oral rehydration solution; if severe, start IV isotonic saline.",
-  "What is the key difference between osmotic and secretory diarrhoea on stool osmotic gap? — Osmotic gap >200 mOsm/kg indicates osmotic; <200 mOsm/kg indicates secretory.",
-  "When is surgical referral indicated in chronic diarrhoea? — Persistent bloody diarrhoea, failure to respond to medical therapy, or evidence of obstruction or perforation."
+  "Define chronic diarrhea — loose stools three or more times per day for more than four weeks",
+  "List common infectious causes in low-resource settings — Cryptosporidium, Giardia, bacterial enteritis, and tuberculosis",
+  "Distinguish osmotic from secretory diarrhea — osmotic stops with fasting, secretory continues",
+  "Explain why antibiotics are not given routinely — most causes are viral or parasitic and unnecessary antibiotics cause harm",
+  "Describe assessment of dehydration — check skin turgor, mucous membranes, pulse, blood pressure, and urine output",
+  "Name red flags requiring admission — blood in stool, high fever, severe dehydration, or weight loss over 5 kilograms",
+  "Outline stool testing in this setting — microscopy for ova and cysts, acid-fast stain for Cryptosporidium, and culture when available",
+  "Explain the role of HIV testing — chronic diarrhea is common in advanced HIV and changes management",
+  "Describe nutritional management — continue feeding, give oral rehydration solution, and monitor weight",
+  "State when referral is needed — no response to first-line therapy, severe malnutrition, or suspected tuberculosis"
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 34-year-old adult has passed loose stools four times daily for six weeks with no blood and no fever. Which duration criterion defines chronic diarrhea in this setting?",
+   "o": [
+    "More than 3 days",
+    "More than 1 week",
+    "More than 2 weeks",
+    "More than 4 weeks",
+    "More than 3 months"
+   ],
+   "a": 3,
+   "e": "Chronic diarrhea is defined as loose stools for more than 4 weeks; shorter durations are acute or persistent and point to different causes."
+  },
+  {
+   "q": "A child has chronic diarrhea and irritability with poor weight gain. Which vitamin deficiency may be worsened by rapid intestinal passage and chronic diarrhea?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Folate",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 2,
+   "e": "Chronic diarrhea increases folate loss through rapid intestinal passage; folate deficiency can cause irritability, diarrhea, and poor weight gain in children."
+  },
+  {
+   "q": "A patient with advanced HIV has chronic diarrhea for over one month, oral white plaques, and fever. Which organism class is suggested by this syndrome?",
+   "o": [
+    "Rotavirus and norovirus",
+    "Cryptosporidium, Microsporidia, or Isospora belli",
+    "Salmonella and Shigella",
+    "Vibrio cholerae",
+    "Enterotoxigenic E. coli"
+   ],
+   "a": 1,
+   "e": "In advanced HIV, chronic diarrhea over one month with oral candidiasis suggests opportunistic protozoa such as Cryptosporidium, Microsporidia, or Isospora belli."
+  },
+  {
+   "q": "A 10-year-old has watery diarrhea for five weeks, weight loss of 12 percent, and mild dehydration. How is this chronic diarrhea staged?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Very severe",
+    "Cannot be staged"
+   ],
+   "a": 1,
+   "e": "Ten to 20 percent weight loss with mild dehydration is moderate chronic diarrhea; under 10 percent is mild and over 20 percent with moderate to severe dehydration is severe."
+  },
+  {
+   "q": "A 6-year-old has chronic diarrhea for six weeks. Stool microscopy shows ova and parasites. Which next step best fits a systematic low-resource approach?",
+   "o": [
+    "Start empiric antibiotics immediately",
+    "Repeat targeted stool tests based on history and exam",
+    "Refer for colonoscopy only",
+    "Assume irritable bowel syndrome",
+    "Treat as inflammatory bowel disease"
+   ],
+   "a": 1,
+   "e": "A systematic approach uses history and examination to target investigations; IBD and IBS are not expected causes of acute diarrhea and are chronic-diarrhea considerations."
+  },
+  {
+   "q": "A 28-year-old has chronic watery diarrhea for eight weeks with no blood, no fever, and no weight loss. Which feature argues against an inflammatory cause?",
+   "o": [
+    "Duration over four weeks",
+    "Absence of blood and fever",
+    "Loose stools three times daily",
+    "Age under 40",
+    "Low-resource setting"
+   ],
+   "a": 1,
+   "e": "Absence of blood, fever, and weight loss makes inflammatory or infectious colitis less likely; chronic watery diarrhea without these features suggests non-inflammatory causes."
+  },
+  {
+   "q": "A 35‑year‑old man with chronic diarrhea for 5 weeks has no fever, no blood in stool, and normal abdominal exam. Stool microscopy shows no ova or parasites. Which investigation should be performed next in a low‑resource setting?",
+   "o": [
+    "Serum lactate",
+    "Stool fat test",
+    "Serum electrolytes",
+    "Stool occult blood",
+    "Stool culture for Salmonella"
+   ],
+   "a": 1,
+   "e": "A stool fat test detects malabsorption, common in chronic diarrhea. Serum lactate and electrolytes are not diagnostic. Occult blood is negative. Stool culture for Salmonella is for acute infection."
+  },
+  {
+   "q": "In a patient with chronic diarrhea and weight loss, a colonoscopy reveals mucosal erythema and ulceration in the terminal ileum. Which complication is most likely to develop if untreated?",
+   "o": [
+    "Intestinal obstruction",
+    "Short‑bowel syndrome",
+    "Celiac disease",
+    "Colon cancer",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Chronic ileitis can lead to strictures and obstruction. Short‑bowel syndrome is a consequence of extensive resection, not untreated ileitis. Celiac disease is unrelated. Colon cancer and intussusception are unlikely complications."
+  },
+  {
+   "q": "A 12‑year‑old child in a low‑income setting has chronic diarrhea (>4 weeks) and anemia. Which micronutrient deficiency is most likely contributing to both?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Folate",
+    "Iron",
+    "Vitamin D"
+   ],
+   "a": 2,
+   "e": "Folate deficiency causes anemia and is worsened by chronic diarrhea due to malabsorption. Vitamin A, B12, iron, and D deficiencies can cause anemia but are not specifically linked to chronic diarrhea."
+  },
+  {
+   "q": "A 45‑year‑old woman with chronic diarrhea for 8 weeks is found to have a low serum sodium of 128 mmol/L. Which of the following is the most appropriate initial management step?",
+   "o": [
+    "Administer 1 L of normal saline",
+    "Start oral rehydration solution",
+    "Give intravenous hypertonic saline",
+    "Prescribe oral sodium chloride tablets",
+    "Initiate diuretic therapy"
+   ],
+   "a": 1,
+   "e": "Oral rehydration solution corrects mild hyponatremia and dehydration in chronic diarrhea. Large volumes of normal saline risk fluid overload. Hypertonic saline is reserved for severe hyponatremia. Sodium tablets and diuretics are inappropriate initially."
+  },
+  {
+   "q": "A 30‑year‑old man with chronic diarrhea and weight loss is diagnosed with microsporidiosis. Which drug is the treatment of choice in a resource‑limited setting?",
+   "o": [
+    "Albendazole",
+    "Ivermectin",
+    "Fumagillin",
+    "Nitazoxanide",
+    "Metronidazole"
+   ],
+   "a": 3,
+   "e": "Nitazoxanide is effective against microsporidia and is available in many low‑resource settings. Albendazole and ivermectin treat helminths. Fumagillin is not widely available. Metronidazole is ineffective for microsporidia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define chronic diarrhoea in an adult and list four common causes in a low-resource East African setting.",
+   "marks": 5,
+   "answer": "Chronic diarrhoea is loose stools three or more times per day for four weeks or more. Common causes include persistent bacterial infection, intestinal parasites such as Giardia lamblia, tuberculosis, HIV enteropathy, malignancy, and malabsorption."
+  },
+  {
+   "q": "A 32-year-old man with HIV has watery diarrhoea for six weeks and weight loss. Name two likely pathogens and two key investigations.",
+   "marks": 5,
+   "answer": "Likely pathogens include Cryptosporidium species and Isospora belli. Key investigations include stool microscopy for ova, cysts and parasites and modified Ziehl-Neelsen staining for coccidia; CD4 count and HIV viral load guide severity."
+  },
+  {
+   "q": "Describe the clinical features of severe chronic diarrhoea.",
+   "marks": 5,
+   "answer": "Severe chronic diarrhoea is defined by weight loss of more than 20 percent with moderate to severe dehydration. Features include sunken eyes, dry mucosa, reduced skin turgor, hypotension, tachycardia, oliguria, confusion, and electrolyte disturbance."
+  },
+  {
+   "q": "Outline initial management of an adult with chronic diarrhoea and moderate dehydration.",
+   "marks": 5,
+   "answer": "Assess airway, breathing and circulation. Start oral rehydration solution if the patient can drink; use intravenous fluids if shock or severe dehydration. Continue feeding, check stool for parasites and blood, test HIV status, and treat identified cause."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss chronic diarrhoea in adults in a low-resource hospital, including causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Chronic diarrhoea means loose stools at least three times per day for four weeks or more. In East African low-resource hospitals, common causes are persistent bacterial infection, intestinal parasites such as Giardia lamblia and Cryptosporidium species, intestinal tuberculosis, HIV-related enteropathy, malignancy, and malabsorption. Non-infectious causes include coeliac disease and pancreatic insufficiency. **Mechanism (4 marks)** Diarrhoea results from increased intestinal secretion, reduced absorption, increased osmotic load, rapid transit, or inflammation. Infection damages the villi and brush border, reducing disaccharidase activity and causing osmotic diarrhoea. Inflammatory disease increases prostaglandins and cytokines, increasing secretion. Malabsorption leads to unabsorbed solutes retaining water in the lumen. **Features (4 marks)** Patients pass frequent loose or watery stools, sometimes with blood or mucus. Associated symptoms include abdominal pain, bloating, weight loss, anorexia, fever, and fatigue. Dehydration causes dry mucosa, reduced skin turgor, sunken eyes, tachycardia, hypotension, and oliguria. Chronic loss causes malnutrition and micronutrient deficiency. **Investigations (4 marks)** Examine stool for consistency, blood, mucus, ova, cysts and parasites. Use modified Ziehl-Neelsen staining where coccidia are suspected. Test stool for occult blood and culture where available. Check HIV status, CD4 count, full blood count, creatinine, electrolytes, and albumin. Consider abdominal ultrasound or endoscopy when the diagnosis remains unclear. **Management (4 marks)** Treat dehydration with oral rehydration solution; use intravenous fluids for shock or severe dehydration. Continue an age-appropriate diet. Treat identified infections with appropriate antimicrobial therapy. Start or optimise antiretroviral therapy in HIV. Give nutritional support and correct electrolyte and micronutrient deficits. Refer for specialist care when malignancy or inflammatory bowel disease is suspected. **Complications (4 marks)** Complications include dehydration, acute kidney injury, hypokalaemia, hyponatraemia, metabolic acidosis, severe malnutrition, vitamin and mineral deficiency, sepsis, and increased mortality, especially in children and people with advanced HIV."
+  }
+ ],
+ "related": [
+  "Acute diarrhea",
+  "HIV-associated enteropathy",
+  "Intestinal tuberculosis",
+  "Malnutrition",
+  "Oral rehydration therapy",
+  "Stool microscopy",
+  "Parasitic infections",
+  "Dehydration"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,199 +1,518 @@
 {
  "medical": true,
+ "clinicalScope": "Obstructive jaundice in adults presenting to East African and low-resource hospitals",
  "title": "Obstructive Jaundice",
  "subject": "Medicine",
- "summary": "Obstructive jaundice results from blockage of bile flow, causing conjugated hyperbilirubinemia, dark urine and pale stools. In low‑resource settings common causes include gallstones, cholangiocarcinoma and infections such as TB. Prompt recognition, relief of obstruction and supportive care are essential.",
+ "summary": "Yellowing of the skin and eyes happens when bile cannot drain into the gut. This means blocked bile flow, causing conjugated bilirubin in blood, dark urine and pale stools.",
  "aka": [
   "cholestatic jaundice",
-  "biliary obstruction"
+  "post-hepatic jaundice"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Blockage of bile flow from liver to intestine"
+  },
+  {
+   "a": "Key test",
+   "b": "Ultrasound showing dilated bile ducts"
+  },
+  {
+   "a": "Urine finding",
+   "b": "Bilirubin present, urobilinogen absent"
+  },
+  {
+   "a": "Treatment",
+   "b": "Relieve blockage with stent or surgery"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Obstructive jaundice is conjugated hyperbilirubinemia caused by interruption of bile excretion from the liver to the duodenum.",
+   "h": "Definition and classification",
+   "p": "Obstructive jaundice is yellowing caused by blockage of bile flow anywhere from the bile canaliculi to the ampulla of Vater. It produces conjugated hyperbilirubinaemia with bilirubin in urine and absent urobilinogen.",
    "b": [
-    "Serum bilirubin: direct (conjugated) > 20 µmol/L",
-    "Absent urobilinogen in urine",
-    "Positive indirect Van den Bergh reaction"
+    "Intrahepatic obstruction occurs inside the liver, such as from primary sclerosing cholangitis or drug injury",
+    "Extrahepatic obstruction occurs outside the liver, such as from stones, strictures or tumours",
+    "Benign causes include stones and post-inflammatory strictures",
+    "Malignant causes include pancreatic head and cholangiocarcinoma tumours",
+    "Painless progressive jaundice suggests malignancy, while painful jaundice suggests stones",
+    "Prolonged blockage causes fat-soluble vitamin deficiency, especially vitamin K"
    ],
    "t": [
     {
-     "a": "Serum bilirubin fractionation",
-     "b": "Is the hyperbilirubinemia conjugated? – Direct > indirect indicates obstruction"
+     "a": "Van den Bergh reaction",
+     "b": "Direct-positive reaction confirms conjugated hyperbilirubinaemia"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It affects adults with biliary tract disease and is common where gallstone disease, infections and delayed care occur. Exact figures for Kenya and East Africa are not certain and are omitted.",
+   "b": [
+    "Adults with gallstones, chronic infection or tumours are most at risk",
+    "Low-resource settings see more advanced disease because of delayed presentation",
+    "In East Africa, parasitic infection and chronic biliary inflammation contribute",
+    "Limited ultrasound access delays diagnosis of duct dilatation",
+    "Men and older adults have higher risk from tumours and strictures",
+    "Post-surgical strictures occur after biliary or abdominal operations"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Blockage may arise from stones, tumours, strictures, parasites or compression outside the biliary tree. Risk increases with age, prior biliary surgery and endemic infection.",
+   "b": [
+    "Common bile duct stones obstruct flow and cause painful jaundice with cholangitis",
+    "Pancreatic head cancer causes painless progressive jaundice with Courvoisier sign",
+    "Cholangiocarcinoma narrows intrahepatic or extrahepatic ducts",
+    "Benign strictures follow inflammation, injury or previous surgery",
+    "Parasitic infection such as liver flukes can obstruct ducts in endemic areas",
+    "External compression from lymph nodes or tumours can block the duct"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A blockage stops bile entering the duodenum, so conjugated bilirubin backs up into blood and appears in urine. Without bile in the gut, stercobilin is not formed, making stools pale.",
+   "b": [
+    "Bile duct obstruction raises pressure upstream and damages hepatocytes",
+    "Conjugated bilirubin enters blood, causing jaundice and dark urine",
+    "Bilirubin cannot reach the intestine, so urobilinogen is absent in urine",
+    "Bile salts deposit in skin, causing severe itching and scratch marks",
+    "Vitamin K is not absorbed, prolonging prothrombin time and bleeding risk",
+    "Prolonged obstruction leads to secondary biliary cirrhosis and liver failure"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Obstructive jaundice means bile cannot flow from the liver into the intestine. Bilirubin backs up into blood and spills into urine, while stool loses its normal brown colour.",
+   "b": [
+    "Gross: liver is enlarged, firm and green-yellow from bile staining; gallbladder may be enlarged and tense.",
+    "Microscopy: bile plugs in dilated canaliculi, bile lakes, portal tract oedema and cholestatic rosettes.",
+    "Organs affected: liver, extrahepatic bile ducts, gallbladder, pancreas head and duodenum.",
+    "Common causes: gallstone impaction, tumour, stricture and parasitic duct obstruction.",
+    "Prolonged blockage causes secondary biliary cirrhosis and fat-soluble vitamin deficiency."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient develops yellowing of the eyes and skin, dark urine and pale stools, often with itching. Pain may occur if a stone causes the blockage, while cancer classically causes painless jaundice.",
+   "b": [
+    "Jaundice: yellow sclera and skin from conjugated hyperbilirubinaemia.",
+    "Dark urine from water-soluble conjugated bilirubin; pale or clay-coloured stools from absent stercobilin.",
+    "Pruritus from bile salts deposited in the skin.",
+    "Right upper quadrant pain suggests stone; painless progressive jaundice suggests tumour.",
+    "Courvoisier sign: palpable, non-tender gallbladder with painless obstructive jaundice suggests distal malignant blockage.",
+    "Weight loss, anorexia and fever may indicate malignancy or cholangitis."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about onset, pain, urine colour, stool colour, itch, weight loss and prior biliary disease. Examine for jaundice, scratch marks, a palpable gallbladder and signs of chronic liver disease.",
+   "b": [
+    "Inspect sclera in natural light; jaundice is best seen there first.",
+    "Palpate right upper quadrant for a smooth, enlarged, non-tender gallbladder.",
+    "Look for excoriation from pruritus and cachexia from malignancy.",
+    "Check for splenomegaly, ascites and caput medusae if chronic liver disease is present.",
+    "Ask about fever and rigors, which suggest acute cholangitis and need urgent care.",
+    "Note drug history, previous surgery and travel to parasite-endemic areas."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm cholestasis, identify the cause and assess fitness for drainage or surgery.",
+   "t": [
+    {
+     "a": "Serum bilirubin",
+     "b": "Raised conjugated bilirubin confirms hepatocellular or obstructive jaundice; urine bilirubin is present."
     },
     {
-     "a": "Urine dipstick for urobilinogen",
-     "b": "Absent urobilinogen supports obstructive cause – normal in hemolysis"
+     "a": "Urine urobilinogen",
+     "b": "Absent in obstructive jaundice because no bilirubin reaches the intestine."
     },
     {
-     "a": "Abdominal ultrasound (first‑line)",
-     "b": "Detects dilated intra‑hepatic ducts, gallstones, mass lesions – if unavailable, rely on clinical Courvoisier sign and plain X‑ray"
+     "a": "ALP and GGT",
+     "b": "Disproportionately raised in obstruction; GGT confirms the enzyme is of hepatic origin."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging; shows dilated intrahepatic and extrahepatic ducts and the obstructing lesion."
+    },
+    {
+     "a": "MRCP or ERCP",
+     "b": "Defines the level and cause of blockage; ERCP also permits stenting or stone removal."
+    },
+    {
+     "a": "Coagulation profile",
+     "b": "Prolonged PT reflects vitamin K deficiency from fat malabsorption and guides pre-procedure correction."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Obstructive jaundice means bile cannot flow from liver to intestine, causing conjugated hyperbilirubinemia, dark urine and pale stools. Causes are split by whether the blockage is inside or outside the liver.",
+   "b": [
+    "Gallstones in the common bile duct cause pain, fever and jaundice (Charcot triad).",
+    "Pancreatic head cancer causes painless progressive jaundice with weight loss.",
+    "Cholangiocarcinoma causes progressive painless jaundice, often with raised CA 19-9.",
+    "Benign biliary stricture follows surgery, pancreatitis or long-standing inflammation.",
+    "Primary sclerosing cholangitis causes multifocal strictures, often with inflammatory bowel disease.",
+    "Parasitic infection such as Ascaris can obstruct the duct in low-resource settings."
+   ],
+   "t": [
+    {
+     "a": "Ultrasound",
+     "b": "Shows dilated intrahepatic ducts and helps distinguish extrahepatic obstruction from hepatocellular disease."
+    },
+    {
+     "a": "MRCP or ERCP",
+     "b": "Defines the level and cause of obstruction; ERCP also allows stenting or stone removal."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by bilirubin level, presence of cholangitis and renal function; staging guides urgency of drainage.",
+   "p": "Severity depends on the cause, duration, degree of bilirubin rise and presence of infection or liver failure. Staging guides urgency of biliary drainage and need for intensive care.",
    "b": [
-    "Mild: bilirubin < 150 µmol/L, no renal impairment",
-    "Moderate: bilirubin 150‑300 µmol/L or early cholangitis",
-    "Severe: bilirubin > 300 µmol/L, renal failure, or septic cholangitis"
+    "Uncomplicated: jaundice and itching without fever, shock or renal failure.",
+    "Moderate: deranged coagulation, malnutrition or early cholangitis with fever and right upper quadrant pain.",
+    "Severe: acute cholangitis with hypotension, altered consciousness or renal impairment.",
+    "End-stage: prolonged cholestasis causes fat-soluble vitamin deficiency, osteoporosis and secondary biliary cirrhosis.",
+    "Courvoisier sign: a palpable, non-tender gallbladder suggests malignant distal obstruction rather than stones."
    ],
    "t": [
     {
-     "a": "Serum creatinine",
-     "b": "Is renal function compromised? – Creatinine > 150 µmol/L signals need for aggressive hydration before drainage"
+     "a": "Bilirubin and INR",
+     "b": "High conjugated bilirubin confirms obstruction; raised INR shows vitamin K malabsorption and bleeding risk."
     },
     {
-     "a": "White‑cell count & CRP",
-     "b": "Is cholangitis present? – Elevated WCC/CRP with fever indicates urgent decompression"
+     "a": "White cell count and CRP",
+     "b": "Raised values support acute cholangitis and prompt urgent drainage and antibiotics."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African low‑resource hospitals the hierarchy of causes differs from high‑income settings.",
+   "h": "Management, step by step",
+   "p": "First assess and stabilise the patient, correct coagulation and nutrition, then relieve the obstruction. Definitive treatment depends on whether the cause is benign or malignant.",
    "b": [
-    "Gallstone disease (choledocholithiasis)",
-    "Pancreatic head carcinoma (cholangiocarcinoma common with CA 19‑9 rise)",
-    "Tuberculous lymphadenitis compressing the bile duct",
-    "Parasitic infection (Schistosoma mansoni peri‑portal fibrosis)",
-    "Biliary stricture from prior surgery or trauma"
+    "Check bilirubin, ALP, GGT, INR, creatinine and blood cultures if fever is present.",
+    "Give vitamin K to correct prolonged INR before any invasive procedure or surgery.",
+    "Start broad-spectrum antibiotics urgently if fever, hypotension or altered consciousness suggests cholangitis.",
+    "Relieve obstruction with ERCP stenting or surgical bypass such as choledochojejunostomy.",
+    "Treat the underlying cause: stone removal, cancer surgery or chemotherapy, or stricture dilatation.",
+    "Monitor liver tests, itching, nutrition and watch for recurrent cholangitis or stent blockage."
    ],
    "t": [
     {
-     "a": "Serum CA 19‑9",
-     "b": "Is a malignant process likely? – Markedly raised suggests pancreatic or cholangiocarcinoma"
+     "a": "ERCP stenting",
+     "b": "Preferred first-line drainage for most malignant and selected benign strictures; self-expanding metal stent often used."
     },
     {
-     "a": "HIV testing",
-     "b": "Is immunosuppression a factor? – Positive HIV raises suspicion for TB or opportunistic infections causing obstruction"
+     "a": "Surgical bypass",
+     "b": "Used when endoscopic drainage fails or as definitive treatment for resectable pancreatic or bile duct cancer."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The classic picture is painless, progressive jaundice with pruritus, dark urine and pale stools; a palpable, non‑tender gallbladder (Courvoisier sign) points to distal obstruction.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs treat complications and symptoms rather than the blockage itself. Antibiotics control cholangitis; vitamin K corrects coagulation; cholestyramine reduces itching.",
    "b": [
-    "Deepening yellow skin, especially sclerae",
-    "Intense itching, worsens at night",
-    "Weight loss, anorexia",
-    "Courvoisier sign: palpable gallbladder with jaundice"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Prioritise tests that confirm obstruction, identify cause and assess urgency.",
+    "Broad-spectrum antibiotics: inhibit bacterial cell wall or protein synthesis; given intravenously in severe infection.",
+    "Adverse effects include rash, diarrhoea, renal injury and Clostridioides difficile colitis.",
+    "Contraindicated in known severe allergy to that class; check interactions with warfarin and other regular medicines.",
+    "Monitor temperature, white cell count, creatinine and response to therapy over 48 to 72 hours.",
+    "Vitamin K: cofactor for gamma-carboxylation of clotting factors II, VII, IX and X.",
+    "Given orally or parenterally; INR should fall within 6 to 12 hours if deficiency is the cause.",
+    "Adverse effects are uncommon; rare hypersensitivity or anaphylaxis with intravenous use.",
+    "Avoid in warfarin-treated patients unless reversal is intended because it antagonises anticoagulation.",
+    "Monitor INR, bleeding signs and liver synthetic function after correction.",
+    "Cholestyramine: binds bile acids in the intestine and interrupts enterohepatic circulation.",
+    "Not absorbed systemically; acts locally in the gut and is excreted unchanged in faeces.",
+    "Adverse effects include constipation, bloating and reduced absorption of fat-soluble vitamins.",
+    "Do not use in complete biliary obstruction without specialist advice; may worsen vitamin deficiency.",
+    "Separate from other medicines by several hours because it binds many drugs in the gut.",
+    "Monitor stool frequency, vitamin levels and pruritus during treatment."
+   ],
    "t": [
     {
-     "a": "Abdominal ultrasound",
-     "b": "Is there ductal dilatation or a stone? – Dilated ducts confirm obstruction; stone seen → endoscopic removal"
+     "a": "Antibiotic choice",
+     "b": "Guided by local resistance patterns and severity; cover enteric organisms such as E. coli and Klebsiella."
     },
     {
-     "a": "CT abdomen (if available)",
-     "b": "What is the anatomic cause? – Mass, pancreatic tumour, lymphadenopathy"
-    },
-    {
-     "a": "ERCP (or percutaneous transhepatic cholangiography)",
-     "b": "Can the duct be visualised and drained? – Allows therapeutic stenting when endoscopic expertise exists"
-    },
-    {
-     "a": "Serum electrolytes & renal function",
-     "b": "Is the patient volume‑depleted? – Guides pre‑procedure hydration to avoid acute kidney injury"
-    },
-    {
-     "a": "Liver function panel (ALT, AST, ALP, GGT)",
-     "b": "Pattern of cholestasis? – ALP and GGT markedly raised in obstruction"
+     "a": "Vitamin K response",
+     "b": "Correction of INR supports malabsorption; failure to correct suggests severe liver synthetic failure."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from ongoing cholestasis, infection and renal injury.",
+   "h": "Complications and red flags",
+   "p": "Bile cannot reach the gut, so the skin and eyes turn yellow, urine darkens and stools pale. Blocked bile can become infected or damage the liver if not relieved.",
    "b": [
-    "Ascending cholangitis (fever, RUQ pain, jaundice – Charcot’s triad)",
-    "Acute kidney injury from hypovolaemia and endotoxin sensitisation",
-    "Coagulopathy due to vitamin K malabsorption",
-    "Severe pruritus leading to skin breakdown"
+    "Ascending cholangitis: fever, rigors, right upper quadrant pain and jaundice; needs urgent antibiotics and drainage.",
+    "Acute kidney injury from dehydration, sepsis or hepatorenal syndrome; check urine output and creatinine.",
+    "Fat-soluble vitamin deficiency causes prolonged bleeding from vitamin K lack and bone pain from vitamin D lack.",
+    "Sepsis with hypotension or altered consciousness is a surgical emergency; start broad-spectrum antibiotics early.",
+    "Biliary cirrhosis and portal hypertension develop after long-standing obstruction; look for ascites and varices.",
+    "Red flags: confusion, cold clammy skin, falling urine output, rising bilirubin despite drainage."
    ]
   },
   {
-   "h": "Management",
-   "p": "Relief of obstruction is the priority, followed by supportive measures and treatment of the underlying cause.",
+   "h": "Special groups",
+   "p": "Pregnancy, young children and people with other organ disease need adapted assessment and safer timing of drainage.",
    "b": [
-    "IV crystalloid (0.9 % saline) before any procedure to protect kidneys",
-    "Avoid NSAIDs and nephrotoxic antibiotics until drainage achieved",
-    "Endoscopic biliary stenting (self‑expanding metal stent preferred) or percutaneous drainage when ERCP unavailable",
-    "Surgical bypass (cholecysto‑jejunostomy or hepaticojejunostomy) for unresectable tumours or failed endoscopic therapy",
-    "Antibiotics (e.g., ceftriaxone) for cholangitis – avoid agents causing biliary sludge"
+    "Pregnancy: obstetric cholestasis causes itching and raised bile acids; fetal risk rises near term, so plan timely delivery.",
+    "Breastfeeding: most biliary drugs pass minimally; check infant jaundice and feeding before continuing maternal therapy.",
+    "Newborns and children: pale stools and dark urine suggest biliary atresia; refer early for surgical assessment.",
+    "Older people: cancer is more likely; they tolerate sepsis and anaesthesia poorly, so assess frailty first.",
+    "Kidney disease: contrast can worsen renal function; use ultrasound first and hydrate if contrast is essential.",
+    "Liver disease: underlying cirrhosis raises bleeding and decompensation risk; correct coagulation before invasive drainage.",
+    "HIV: consider cholangiopathy or lymphoma; check CD4 count and viral load before attributing jaundice to infection."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After drainage monitor bilirubin trend, renal function and treat the aetiology to prevent recurrence.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early treatment of gallstones and infections lowers the chance of obstructive jaundice. After drainage, watch for recurrence, infection and liver recovery.",
    "b": [
-    "Serial bilirubin and renal labs every 48 h until stable",
-    "Ultrasound at 4‑6 weeks to confirm ductal decompression",
-    "Vaccination against hepatitis B in chronic liver disease",
-    "Counselling on avoiding herbal biliary toxins"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that cause similar yellowing but have different pathophysiology.",
-   "b": [
-    "Hemolytic jaundice – indirect bilirubin rise, urine urobilinogen present",
-    "Gilbert syndrome – mild unconjugated hyperbilirubinemia, no dark urine or pale stools"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal despite serious obstruction.",
-   "b": [
-    "Normal ALT/AST early in obstruction – focus on ALP and GGT",
-    "Serum bilirubin may be modest in early disease; rely on imaging"
+    "Primary prevention: treat gallstone disease early and complete childhood hepatitis B vaccination where available.",
+    "Secondary prevention: ultrasound follow-up after stone clearance to detect recurrent duct dilation or stones.",
+    "Tertiary prevention: stent surveillance to prevent blockage, recurrent cholangitis and secondary biliary cirrhosis.",
+    "Vaccination: hepatitis B vaccine prevents viral cholestatic injury; no vaccine prevents gallstones or tumours.",
+    "Screening: high-risk groups with unexplained alkaline phosphatase rise need liver ultrasound and bilirubin trend.",
+    "Public health: clean water, safe food and early surgical access reduce advanced obstructive jaundice in low-resource settings.",
+    "Prognosis: benign obstruction treated early usually reverses; malignant obstruction depends on tumour stage and drainage success."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever with jaundice and right‑upper‑quadrant pain (possible cholangitis)",
-  "Rapid rise in bilirubin > 300 µmol/L",
-  "Oliguria or rising creatinine after hydration"
+  "Dark urine",
+  "Pale stools",
+  "Yellow skin or eyes",
+  "Severe itching",
+  "Right upper abdominal pain",
+  "Fever with chills",
+  "Confusion or drowsiness"
  ],
  "faq": [
   {
-   "q": "Why is urobilinogen absent in urine with obstructive jaundice?",
-   "a": "Bile cannot reach the intestine, so no conversion of bilirubin to urobilinogen, which is normally re‑absorbed and excreted in urine."
+   "q": "What is obstructive jaundice?",
+   "a": "A blockage of bile flow from the liver to the gut causing yellow skin, dark urine and pale stools."
   },
   {
-   "q": "What does a positive indirect Van den Bergh reaction indicate?",
-   "a": "It shows that conjugated bilirubin is present in the serum, typical of obstructive jaundice."
+   "q": "Why are stools pale?",
+   "a": "Bile cannot reach the intestine, so stool lacks bile pigment."
   },
   {
-   "q": "When is surgical bypass preferred over endoscopic stenting?",
-   "a": "When endoscopic facilities are unavailable, the obstruction is malignant and unlikely to be resectable, or previous stenting has failed."
+   "q": "Is urine urobilinogen present?",
+   "a": "No urobilinogen is found in urine in obstructive jaundice."
   }
  ],
  "exam": [
-  "What bedside findings would make you suspect a distal biliary obstruction rather than hepatic disease? — Courvoisier sign, pale stools, dark urine, conjugated hyperbilirubinemia.",
-  "A patient with obstructive jaundice develops fever, rigors and RUQ pain. What is your next step and why? — Diagnose ascending cholangitis; start IV antibiotics and arrange urgent biliary drainage.",
-  "How does the management of obstructive jaundice differ in a setting without ERCP? — Use percutaneous transhepatic drainage or surgical bypass; ensure aggressive IV hydration before any procedure.",
-  "Why must NSAIDs be avoided in a patient with obstructive jaundice awaiting drainage? — They can precipitate acute kidney injury in a hypovolaemic, endotoxin‑sensitised kidney.",
-  "Explain the rationale for measuring CA 19‑9 in a jaundiced patient. — Helps differentiate malignant obstruction (pancreatic head carcinoma) from benign causes; markedly raised suggests cancer.",
-  "What are the key components of pre‑procedure preparation for biliary stenting? — Adequate IV crystalloid to maintain urine output, correction of coagulopathy, avoidance of nephrotoxins, and prophylactic antibiotics if cholangitis risk.",
-  "Describe how you would differentiate obstructive from hemolytic jaundice using simple bedside tests. — Check urine for urobilinogen (absent in obstruction), assess stool colour (pale in obstruction), and look for scleral icterus with dark urine versus bilirubinuria in hemolysis.",
-  "A patient with known HIV presents with painless jaundice and a palpable gallbladder. List the top three differential diagnoses and the investigations to prioritize. — Gallstone disease (ultrasound), pancreatic head carcinoma (CT, CA 19‑9), TB lymphadenitis compressing the duct (CT, TB PCR)."
+  "What are the typical urine findings in obstructive jaundice? — Bilirubin present and no urobilinogen; Van den Bergh reaction is direct positive.",
+  "How do liver enzymes typically behave? — Alkaline phosphatase and gamma-glutamyl transferase rise disproportionately compared with transaminases.",
+  "What does Courvoisier sign indicate? — A palpable gallbladder with painless jaundice suggests malignant distal obstruction rather than stones.",
+  "Why avoid morphine in biliary colic? — It may cause spasm of the sphincter of Oddi and worsen obstruction.",
+  "What is the preferred stent for malignant biliary obstruction? — A self-expanding metal stent is preferred over plastic stents.",
+  "Which bypass operations relieve obstruction? — Cholecystojejunostomy, choledochojejunostomy or hepaticojejunostomy.",
+  "What vitamin deficiency occurs in prolonged cholestasis? — Fat-soluble vitamin deficiency, especially vitamins A, D, E and K.",
+  "How is coagulopathy managed before intervention? — Assess coagulation and correct vitamin K deficiency or liver-related coagulopathy.",
+  "What infection must be excluded and treated urgently? — Acute cholangitis with fever, pain and jaundice requires urgent antibiotics and drainage.",
+  "What tumour marker may be raised in pancreatic cancer? — CA 19-9 may be raised; AFP is usually normal.",
+  "What does a raised CA 19-9 with normal AFP suggest? — Supports pancreatic or biliary malignancy rather than hepatocellular carcinoma.",
+  "What complications need monitoring after stenting? — Cholangitis, stent blockage, bleeding, pancreatitis and recurrence of jaundice."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has jaundice, dark urine and pale stools. Which mechanism best explains the pale stools?",
+   "o": [
+    "Increased urobilinogen in stool",
+    "Decreased bilirubin reaching the intestine",
+    "Increased unconjugated bilirubin in blood",
+    "Increased haemoglobin breakdown",
+    "Decreased hepatic bilirubin uptake"
+   ],
+   "a": 1,
+   "e": "Bile cannot enter the gut, so stercobilin is reduced and stools are pale. Dark urine comes from conjugated bilirubin. Urobilinogen is absent in urine in obstruction."
+  },
+  {
+   "q": "Which pattern of liver tests is most typical of obstructive jaundice?",
+   "o": [
+    "Raised ALT and AST with normal ALP",
+    "Raised ALP and GGT with disproportionately high bilirubin",
+    "Raised unconjugated bilirubin with normal ALP",
+    "Low ALP with raised albumin",
+    "Raised ALP only with normal bilirubin"
+   ],
+   "a": 1,
+   "e": "Obstruction causes cholestatic pattern: ALP and GGT rise disproportionately, bilirubin is conjugated and urine bilirubin is present. Hepatitis causes transaminase-predominant pattern."
+  },
+  {
+   "q": "A patient with progressive painless jaundice has a palpable gallbladder. What does this finding suggest?",
+   "o": [
+    "Stone disease",
+    "Distal malignant obstruction",
+    "Hepatitis",
+    "Haemolysis",
+    "Gilbert syndrome"
+   ],
+   "a": 1,
+   "e": "A palpable gallbladder with painless jaundice suggests distal malignant obstruction (Courvoisier sign). Stones usually cause a fibrotic, non-distensible gallbladder."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm the level and cause of biliary obstruction?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Ultrasound of liver and biliary tree",
+    "Liver biopsy",
+    "Stool culture",
+    "24-hour urine collection"
+   ],
+   "a": 1,
+   "e": "Ultrasound identifies dilated ducts and the likely level and cause. ERCP or PTC may follow for tissue or stenting. Liver biopsy is not first-line for level."
+  },
+  {
+   "q": "Which complication is specifically associated with prolonged obstructive jaundice?",
+   "o": [
+    "Fat-soluble vitamin deficiency",
+    "Iron overload",
+    "Hyperkalaemia",
+    "Hypoglycaemia",
+    "Hyponatraemia"
+   ],
+   "a": 0,
+   "e": "Prolonged cholestasis reduces bile salts and absorption of vitamins A, D, E and K, causing deficiency and coagulopathy. The others are not specific."
+  },
+  {
+   "q": "A patient with obstructive jaundice develops fever, rigors and right upper quadrant pain. What is the priority concern?",
+   "o": [
+    "Acute cholangitis",
+    "Simple steatosis",
+    "Gilbert syndrome",
+    "Uncomplicated gallstones",
+    "Constipation"
+   ],
+   "a": 0,
+   "e": "Fever with obstruction suggests ascending cholangitis, a life-threatening infection requiring urgent antibiotics and biliary drainage. Pain alone is less specific."
+  },
+  {
+   "q": "A patient with obstructive jaundice has dark urine and pale stools. Which urinary finding supports this pattern?",
+   "o": [
+    "Urobilinogen present",
+    "Urobilinogen absent",
+    "Bilirubin absent",
+    "Urobilinogen increased",
+    "Bilirubin trace only"
+   ],
+   "a": 1,
+   "e": "Obstructive jaundice causes conjugated hyperbilirubinemia with bilirubin in urine and no urobilinogen because bilirubin cannot reach the intestine. Urobilinogen present or increased suggests hepatocellular or hemolytic causes; bilirubin absent does not fit obstruction."
+  },
+  {
+   "q": "A patient with obstructive jaundice and fever has a blood pressure of 80/50 mmHg and confusion. What is the immediate priority?",
+   "o": [
+    "Obtain MRCP",
+    "Start broad-spectrum intravenous antibiotics",
+    "Perform ERCP today",
+    "Give vitamin K only",
+    "Arrange elective surgical bypass"
+   ],
+   "a": 1,
+   "e": "Fever with hypotension and confusion indicates septic shock from acute cholangitis; immediate broad-spectrum intravenous antibiotics and resuscitation take precedence before definitive biliary drainage. ERCP or surgery follows stabilization; vitamin K alone does not treat sepsis."
+  },
+  {
+   "q": "Which vitamin deficiency is most likely after many months of obstructive jaundice?",
+   "o": [
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin B1",
+    "Iron"
+   ],
+   "a": 2,
+   "e": "Prolonged cholestasis impairs absorption of fat-soluble vitamins, especially vitamin D. Vitamin B12, vitamin C, vitamin B1 and iron are not primarily fat-soluble absorption problems in this setting."
+  },
+  {
+   "q": "A pregnant patient has obstructive jaundice from choledocholithiasis. Which management principle applies?",
+   "o": [
+    "Delay all treatment until after delivery",
+    "Use ERCP with fetal shielding when drainage is needed",
+    "Start oral contraceptive pills",
+    "Avoid antibiotics entirely",
+    "Perform cholecystectomy in the first trimester regardless of symptoms"
+   ],
+   "a": 1,
+   "e": "Obstructive jaundice in pregnancy requires timely biliary drainage when indicated, with ERCP and fetal shielding as appropriate. Treatment should not be automatically delayed; oral contraceptives are irrelevant; antibiotics are not avoided when infection is present; operation timing depends on condition and trimester."
+  },
+  {
+   "q": "A patient with a malignant distal biliary obstruction is unfit for surgery. Which drainage method is preferred?",
+   "o": [
+    "Percutaneous transhepatic drainage only",
+    "Self-expanding metal stent via ERCP",
+    "Plastic stent only because metal stents are forbidden",
+    "Surgical bypass despite fitness",
+    "No drainage because malignancy is incurable"
+   ],
+   "a": 1,
+   "e": "For inoperable malignant distal obstruction, endoscopic placement of a self-expanding metal stent is preferred for durable palliation. Percutaneous drainage is an alternative when endoscopy fails; surgery is avoided in unfit patients; drainage is still indicated to relieve jaundice and itching."
+  },
+  {
+   "q": "A patient with obstructive jaundice is planned for biliary intervention. Which preoperative assessment is most important?",
+   "o": [
+    "Only liver enzymes",
+    "Coagulation profile, renal function, nutrition and infection screen",
+    "Only blood group",
+    "Only ultrasound",
+    "Only tumor markers"
+   ],
+   "a": 1,
+   "e": "Before biliary drainage or bypass, assess coagulation because vitamin K malabsorption raises bleeding risk, plus renal function, nutrition and cholangitis to plan correction and management. Isolated tests are insufficient."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has jaundice, dark urine and pale stools. Name three clinical features that suggest obstruction rather than hepatocellular jaundice.",
+   "marks": 5,
+   "answer": "Pale stools due to absent stercobilin; dark urine from conjugated bilirubin; absent urinary urobilinogen. Additional features include pruritus from bile salts and a palpable gallbladder when the distal duct is blocked."
+  },
+  {
+   "q": "List four causes of obstructive jaundice seen in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "Gallstone impaction in the common bile duct; biliary stricture after surgery or inflammation; cholangiocarcinoma; pancreatic head carcinoma; parasitic infection such as Ascaris or liver fluke."
+  },
+  {
+   "q": "Name two imaging tests available in most district hospitals to find the level of obstruction.",
+   "marks": 5,
+   "answer": "Transabdominal ultrasound to show dilated intrahepatic and extrahepatic ducts; plain abdominal X-ray may show radio-opaque stones. CT or MRCP is used when available for better ductal detail."
+  },
+  {
+   "q": "State two complications of prolonged obstructive jaundice and explain why they occur.",
+   "marks": 5,
+   "answer": "Fat-soluble vitamin K deficiency causes prolonged prothrombin time and bleeding risk because bile is needed for vitamin absorption. Stagnant bile predisposes to ascending cholangitis, which can cause fever, sepsis and renal impairment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, pathophysiology, clinical features, investigations, initial management and complications of obstructive jaundice in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Obstructive jaundice results from blockage of bile flow anywhere from the bile canaliculi to the ampulla of Vater. Common causes include impacted common bile duct stones, benign or malignant biliary strictures, pancreatic head carcinoma, cholangiocarcinoma, and parasitic infection such as Ascaris or liver flukes. Post-surgical strictures and chronic inflammation may also narrow the duct. **Pathophysiology (4 marks)** Bile cannot reach the intestine, so conjugated bilirubin regurgitates into blood and is excreted in urine, causing dark urine. Absent bilirubin in the gut means pale stools. Bile salts deposit in skin and cause pruritus. Lack of bile salts reduces absorption of fat-soluble vitamins A, D, E and K, especially vitamin K, which impairs coagulation factor synthesis. **Clinical features (4 marks)** Patients present with progressive jaundice, dark urine and pale or clay-coloured stools. Pruritus may be severe. Pain occurs with stones or cholangitis, while painless progressive jaundice with a palpable gallbladder suggests distal malignancy. Weight loss, anorexia, fever and rigors suggest cholangitis or cancer. **Investigations (4 marks)** Urine dipstick shows bilirubin with no urobilinogen. Blood tests show raised conjugated bilirubin with disproportionate elevation of alkaline phosphatase and gamma-glutamyl transferase. Coagulation testing may show prolonged prothrombin time. Ultrasound is first-line to demonstrate dilated bile ducts and identify stones or masses. Liver function and renal function are checked before intervention. **Initial management (2 marks)** Assess airway, breathing, circulation, hydration, nutrition and signs of cholangitis. Correct coagulopathy with vitamin K when deficiency is present. Start broad-spectrum antibiotics if fever, rigors or sepsis suggest cholangitis. Involve surgery and gastroenterology early to plan drainage. **Definitive treatment and complications (2 marks)** Relief of obstruction is by endoscopic or percutaneous biliary stenting, with a self-expanding metal stent preferred when available, or surgical bypass such as cholecystojejunostomy or choledochojejunostomy. Complications include recurrent cholangitis, liver abscess, secondary biliary cirrhosis, progressive liver failure, bleeding from vitamin K deficiency, and malnutrition from fat malabsorption."
+  }
  ],
  "related": [
-  "Cholestasis",
-  "Acute cholangitis",
-  "Pancreatic head carcinoma",
-  "Choledocholithiasis",
-  "Biliary drainage procedures",
-  "Hepatocellular jaundice"
+  "Cholangitis",
+  "Gallstones",
+  "Pancreatic cancer",
+  "Cholangiocarcinoma",
+  "Primary sclerosing cholangitis",
+  "Biliary stricture",
+  "Courvoisier sign",
+  "Fat-soluble vitamin deficiency"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

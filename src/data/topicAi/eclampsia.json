@@ -1,142 +1,523 @@
 {
  "medical": true,
+ "clinicalScope": "Eclampsia in pregnant women in East African low-resource hospitals",
+ "title": "Eclampsia",
  "subject": "Obstetrics & gynaecology",
- "summary": "Eclampsia is new-onset generalized seizures in a woman with pre‑eclampsia, occurring before, during, or after delivery. It signals life‑threatening cerebral involvement and requires immediate stabilization and delivery.",
+ "summary": "Eclampsia is a seizure in a pregnant or postpartum woman with pre-eclampsia that cannot be explained by another cause. Pre-eclampsia means new high blood pressure after twenty weeks of pregnancy with protein in the urine or organ damage. The seizure is usually generalised tonic-clonic.",
  "aka": [
-  "Eclampsia"
+  "Eclamptic convulsion",
+  "Pregnancy seizure"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "New-onset seizure with pre-eclampsia, no other cause"
+  },
+  {
+   "a": "Key warning",
+   "b": "Visual disturbance, severe headache, hyperreflexia"
+  },
+  {
+   "a": "First-line drug",
+   "b": "Magnesium sulphate to stop and prevent seizures"
+  },
+  {
+   "a": "Definitive care",
+   "b": "Stabilise mother, then plan delivery"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Eclampsia is diagnosed when a pregnant or postpartum woman with pre‑eclampsia (BP ≥140/90 mmHg after 20 wks + proteinuria or other end‑organ signs) develops unexplained tonic‑clonic seizures.",
+   "h": "Definition and classification",
+   "p": "Eclampsia is a new-onset generalised seizure in a woman with pre-eclampsia, not explained by another cause. It can occur before, during, or after delivery, most often within forty-eight hours postpartum.",
    "b": [
-    "Seizure must not be explained by epilepsy, infection, or metabolic disturbance"
+    "Pre-eclampsia is new hypertension after twenty weeks with proteinuria or organ dysfunction.",
+    "Eclampsia is the convulsive complication of pre-eclampsia.",
+    "It may occur antepartum, intrapartum, or postpartum.",
+    "Postpartum eclampsia usually happens within forty-eight hours but can occur up to four weeks.",
+    "A seizure with normal blood pressure suggests another neurological cause.",
+    "Classify by timing relative to delivery and by severity of hypertension."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Eclampsia complicates pre-eclampsia and is more common where antenatal care and magnesium sulphate are limited. It contributes substantially to maternal mortality in East Africa.",
+   "b": [
+    "Women with pre-eclampsia are at risk; first pregnancies carry higher risk.",
+    "It is more common in adolescents and women over thirty-five years.",
+    "Low-resource settings have higher rates due to delayed detection.",
+    "Kenya and East Africa report eclampsia as a leading direct cause of maternal death.",
+    "Multiple pregnancy and chronic hypertension increase risk.",
+    "No person-to-person spread; it is not infectious."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Eclampsia arises from pre-eclampsia, whose origins lie in abnormal placental development and maternal vascular response. Risk factors identify women who need closer blood pressure and urine checks.",
+   "b": [
+    "Nulliparity increases risk of pre-eclampsia and eclampsia.",
+    "Multiple pregnancy raises placental mass and risk.",
+    "Chronic hypertension or kidney disease before pregnancy increases risk.",
+    "Pre-existing diabetes raises risk of hypertensive disorders.",
+    "Age under eighteen or over thirty-five years is a risk factor.",
+    "A previous eclamptic pregnancy increases recurrence risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Poor placental implantation causes reduced blood flow and release of factors that damage maternal blood vessels. This leads to high blood pressure, leaky vessels, brain irritation, and finally seizure.",
+   "b": [
+    "Shallow placental invasion reduces uteroplacental perfusion.",
+    "Placental ischaemia releases anti-angiogenic factors into maternal blood.",
+    "Maternal endothelial dysfunction causes generalised vasoconstriction.",
+    "Blood pressure rises and protein leaks into urine, seen as proteinuria.",
+    "Cerebral oedema and irritation lower the seizure threshold.",
+    "A generalised tonic-clonic seizure is the clinical event."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Eclampsia is a seizure in a pregnant or postpartum woman with pre-eclampsia, not caused by another brain disorder. Pre-eclampsia involves widespread endothelial injury, vasospasm and reduced blood flow to organs.",
+   "b": [
+    "Gross: brain swelling with small bleeding spots; liver shows subcapsular bleeding or infarction; kidneys are enlarged and pale.",
+    "Microscopic: glomerular endotheliosis with swollen endothelial cells and narrowed capillary loops; fibrin deposits in small vessels.",
+    "Organs affected: brain, liver, kidneys, placenta and blood-clotting system.",
+    "Placenta: poor spiral artery change causes reduced placental blood flow and placental ischaemia.",
+    "Coagulation: platelet consumption and clotting-factor use may cause low platelets and abnormal clotting.",
+    "Seizure mechanism: cerebral oedema, high blood pressure and blood-brain barrier disruption trigger neuronal discharge."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A woman with pre-eclampsia develops a new generalised seizure, usually tonic-clonic, before, during or after delivery. It may be the first sign of severe disease.",
+   "b": [
+    "Preceding warning: severe headache, visual blurring or flashes, upper abdominal pain and hyperreflexia.",
+    "Seizure: loss of consciousness, stiffening then jerking of limbs, possible tongue bite and incontinence.",
+    "Post-seizure: confusion, drowsiness or coma that may last minutes to hours.",
+    "Blood pressure: 140/90 or more on two occasions, or 160/110 or more once.",
+    "Other features: swelling of face or hands, reduced urine output, epigastric pain and low oxygen saturation."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about headaches, vision changes, abdominal pain, reduced fetal movements and previous pregnancies. Check airway, breathing, circulation and neurological state.",
+   "b": [
+    "History: onset of seizure, duration, witness description, antenatal blood pressure and proteinuria results.",
+    "Obstetric history: gestational age, parity, multiple pregnancy, previous pre-eclampsia or eclampsia.",
+    "General examination: pulse, respiratory rate, oxygen saturation, blood pressure in both arms and temperature.",
+    "Neurological examination: level of consciousness, pupil size and reaction, limb power and plantar responses.",
+    "Cardiovascular examination: heart sounds, jugular venous pressure and lung crackles suggesting fluid overload.",
+    "Abdominal examination: uterine tenderness, fetal heart rate, fetal lie and presence of oedema."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm pre-eclampsia, assess organ damage and guide safe delivery timing. Results must be interpreted with the clinical picture.",
+   "t": [
+    {
+     "a": "Blood pressure",
+     "b": "Answers: is hypertension severe? 160/110 or more is severe and needs urgent treatment."
+    },
+    {
+     "a": "Urine dipstick",
+     "b": "Answers: is protein present? Protein plus or more supports pre-eclampsia; quantify with 24-hour collection."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Answers: are platelets low? Platelets below 100 x 10^9 per litre indicate severe disease and bleeding risk."
+    },
+    {
+     "a": "Serum creatinine",
+     "b": "Answers: is kidney function impaired? Creatinine above the pregnancy reference range suggests renal involvement."
+    },
+    {
+     "a": "Liver enzymes",
+     "b": "Answers: is the liver injured? Raised AST or ALT with right upper quadrant pain suggests severe pre-eclampsia."
+    },
+    {
+     "a": "CTG or ultrasound",
+     "b": "Answers: is the fetus compromised? Absent end-diastolic flow or abnormal CTG may prompt earlier delivery."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Eclampsia means a new generalized seizure in a woman with pre-eclampsia, not explained by another cause. Pre-eclampsia is new hypertension after 20 weeks with proteinuria or organ dysfunction.",
+   "b": [
+    "Epilepsy: recurrent seizures without hypertension, proteinuria or pregnancy context.",
+    "Meningitis: fever, neck stiffness and altered consciousness, not hypertension.",
+    "Cerebral malaria: fever and coma in endemic areas, check blood smear.",
+    "Intracranial haemorrhage: sudden severe headache with focal neurology, image brain.",
+    "Hypoglycaemia: seizures with low glucose, corrected by glucose.",
+    "Drug or alcohol withdrawal: seizure history and substance exposure."
    ],
    "t": [
     {
-     "a": "Blood pressure measurement",
-     "b": "Is hypertension present? If ≥140/90 mmHg, supports pre‑eclampsia diagnosis"
+     "a": "Blood pressure and urine protein",
+     "b": "Confirms pre-eclampsia as the seizure context."
     },
     {
-     "a": "Urine protein dipstick",
-     "b": "Is proteinuria present? ≥1+ supports pre‑eclampsia"
+     "a": "Blood glucose",
+     "b": "Excludes hypoglycaemia as the seizure cause."
+    },
+    {
+     "a": "Malaria blood smear",
+     "b": "Excludes cerebral malaria in endemic settings."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Pre‑eclampsia severity guides urgency: severe features include BP ≥160/110 mmHg, platelets <100 000, creatinine >1.1 mg/dL, liver enzymes ≥2× ULN, pulmonary edema, or neurologic symptoms.",
+   "p": "Eclampsia is a severe complication of pre-eclampsia. Severity guides urgency of seizure control, blood pressure treatment and delivery timing.",
    "b": [
-    "Severe disease demands delivery within 24‑48 h and magnesium sulfate"
+    "Pre-eclampsia: hypertension after 20 weeks with proteinuria or organ dysfunction.",
+    "Severe pre-eclampsia: blood pressure 160/110 or more, or symptoms such as headache or visual disturbance.",
+    "Eclampsia: new generalized seizure in a woman with pre-eclampsia.",
+    "HELLP syndrome: haemolysis, elevated liver enzymes and low platelets with abdominal pain.",
+    "Severe features: persistent headache, visual disturbance, epigastric pain, oliguria or pulmonary oedema."
    ],
    "t": [
     {
-     "a": "Platelet count",
-     "b": "Is thrombocytopenia present? <100 000 indicates severe disease"
+     "a": "Blood pressure measurement",
+     "b": "Severe range is 160/110 or more; treat urgently."
     },
     {
-     "a": "Serum creatinine",
-     "b": "Is renal function impaired? >1.1 mg/dL signals severe disease"
+     "a": "Platelet count, liver enzymes, lactate dehydrogenase",
+     "b": "Identifies HELLP syndrome and guides care."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Eclampsia arises from abnormal placental perfusion leading to systemic endothelial dysfunction. Risk factors (most common first) include nulliparity, pre‑existing hypertension, diabetes, obesity, low socioeconomic status, and chronic kidney disease. In low‑resource settings add malaria, HIV, and use of herbal vasoconstrictors.",
+   "h": "First steps in an emergency",
+   "p": "Protect the woman and fetus, stop the seizure, support breathing and call senior help immediately. Do not leave her unattended.",
    "b": [
-    "Placental ischemia is the primary pathophysiologic trigger"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Typical presentation: sudden generalized tonic‑clonic seizure in a woman with hypertension, headache, visual disturbances, epigastric pain, or edema. Post‑ictal confusion is common.",
-   "b": [
-    "Look for preceding headache, visual changes, or right upper quadrant pain"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm severity, exclude mimics, and guide management. When a test is unavailable, rely on clinical signs and bedside tools.",
+    "Lay her on her left side to protect airway and improve venous return.",
+    "Clear the airway, give oxygen and suction secretions as needed.",
+    "Prevent injury; do not restrain limbs or place anything in the mouth.",
+    "Call for obstetric, anaesthetic and neonatal help immediately.",
+    "Check blood pressure, pulse, oxygen saturation and blood glucose.",
+    "Establish intravenous access and send urgent blood tests."
+   ],
    "t": [
     {
-     "a": "Serum magnesium",
-     "b": "Is magnesium level therapeutic? >2 mmol/L after loading indicates adequate prophylaxis"
+     "a": "Airway, breathing, circulation",
+     "b": "Identifies immediate life threats before specific treatment."
     },
     {
-     "a": "Liver function tests",
-     "b": "Are transaminases >2× ULN? Suggests severe disease"
-    },
-    {
-     "a": "Fetal heart rate monitoring",
-     "b": "Is fetal distress present? Non‑reassuring pattern mandates delivery"
+     "a": "Blood glucose",
+     "b": "Excludes hypoglycaemia as a reversible seizure cause."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Immediate threats: status epilepticus, pulmonary edema, intracerebral hemorrhage, HELLP syndrome, DIC, and placental abruption. Maternal mortality rises with delayed seizure control or uncontrolled hypertension.",
+   "h": "Management, step by step",
+   "p": "Give magnesium sulphate to stop and prevent seizures, treat severe hypertension, then plan delivery after stabilization. Delivery is the definitive treatment.",
    "b": [
-    "Any recurrent seizure after magnesium is a red flag"
+    "Administer magnesium sulphate according to local protocol for seizure control and prevention.",
+    "Treat blood pressure 160/110 or more with an approved antihypertensive.",
+    "Monitor respiratory rate, knee reflexes, urine output and oxygen saturation during magnesium therapy.",
+    "Keep calcium gluconate available as magnesium sulphate antidote.",
+    "Stabilize mother before transfer or delivery when possible.",
+    "Deliver after maternal stabilization; mode depends on gestation and cervical status."
+   ],
+   "t": [
+    {
+     "a": "Magnesium sulphate therapy",
+     "b": "Stops eclamptic seizures and prevents recurrence; monitor toxicity."
+    },
+    {
+     "a": "Blood pressure control",
+     "b": "Reduces risk of stroke and other complications."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Stabilize airway, breathing, circulation; give magnesium sulfate IV (loading then maintenance) to prevent further seizures; control BP with labetalol or hydralazine; give corticosteroids for fetal lung maturity if <34 wks; plan delivery—usually vaginal induction or cesarean if obstetric urgency.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Magnesium sulphate is the drug of choice to stop and prevent eclamptic seizures. It acts mainly at the neuromuscular junction and cerebral blood vessels rather than as a conventional anticonvulsant.",
    "b": [
-    "Magnesium stops seizures; antihypertensives prevent further cerebral injury"
+    "Magnesium sulphate blocks neuromuscular transmission and causes cerebral vasodilation, reducing seizure risk and possibly protecting the brain.",
+    "It is given intravenously; renal excretion is the main route of elimination, so kidney function determines how long effects last.",
+    "Important adverse effects include flushing, sweating, nausea, reduced deep tendon reflexes, respiratory depression and cardiac arrest.",
+    "Contraindications include myasthenia gravis, heart block and severe kidney failure unless dialysis is available.",
+    "Calcium salts reverse magnesium toxicity; monitor reflexes, respiratory rate, urine output and oxygen saturation.",
+    "It may interact with calcium channel blockers and other neuromuscular blockers, increasing muscle weakness and hypotension."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After delivery, monitor BP and magnesium levels for 24‑48 h; continue antihypertensives until normotensive for 6 weeks. Counsel on future pregnancy risk (≈20% recurrence) and advise low‑dose aspirin prophylaxis in subsequent pregnancies."
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic eclampsia include epilepsy, cerebral malaria, meningitis, severe hypoglycemia, and hypertensive encephalopathy without proteinuria.",
+   "h": "Complications and red flags",
+   "p": "Eclampsia can kill the mother or baby if seizures, bleeding or organ failure are not recognised early. Delivery is the definitive treatment after stabilisation.",
    "b": [
-    "Check glucose and malaria smear in endemic areas"
+    "Recurrent or prolonged seizures can cause hypoxic brain injury, aspiration pneumonia and maternal death.",
+    "Severe headache, visual loss, epigastric pain, reduced urine output, pulmonary oedema and abnormal reflexes are red flags.",
+    "Placental abruption can cause sudden abdominal pain, vaginal bleeding, fetal distress and shock.",
+    "Liver rupture or subcapsular haematoma causes severe right upper quadrant pain and shock.",
+    "Kidney failure, low platelets, haemolysis and raised liver enzymes indicate HELLP syndrome or severe pre-eclampsia.",
+    "Fetal hypoxia, preterm birth, stillbirth and neonatal death are major risks."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Proteinuria may be absent in severe pre‑eclampsia; normal platelet count does not exclude severe disease if other organ dysfunction exists. In malaria‑endemic zones, cerebral malaria can present with seizures and hypertension, misleading diagnosis.",
+   "h": "Mother, baby and child",
+   "p": "Eclampsia affects pregnant and postpartum women; the newborn is at risk from prematurity and oxygen deprivation. Older people and children are not typical patients.",
    "b": [
-    "Do not rely on a single lab value"
+    "Pregnancy: eclampsia occurs with pre-eclampsia, usually after 20 weeks or within days after delivery.",
+    "Breastfeeding is usually possible after stabilisation unless the mother is critically ill or on medicines unsafe for the infant.",
+    "Newborns may be preterm, small for gestational age, have low Apgar scores and need respiratory support.",
+    "Children are not affected directly; older people rarely develop eclampsia because it is a pregnancy disorder.",
+    "Kidney disease raises risk and complicates magnesium use; dose and monitoring depend on renal function.",
+    "Liver disease worsens outcomes in HELLP syndrome and increases bleeding and rupture risk.",
+    "HIV does not cause eclampsia but co-infection needs coordinated antenatal and seizure care."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing eclampsia means detecting and treating pre-eclampsia early and planning safe delivery. Most women recover, but future pregnancies carry higher risk.",
+   "b": [
+    "Primary prevention: identify risk factors such as first pregnancy, multiple pregnancy, chronic hypertension, kidney disease and diabetes.",
+    "Secondary prevention: regular blood pressure and urine protein checks at every antenatal visit; treat severe hypertension and give magnesium when indicated.",
+    "Tertiary prevention: stabilise seizures, control blood pressure, deliver at the right time and monitor mother and baby after delivery.",
+    "No vaccine prevents eclampsia; screening is by clinical assessment, blood pressure measurement and urine protein testing.",
+    "Public health measures include accessible antenatal care, emergency transport, blood pressure equipment and trained staff for magnesium use.",
+    "Follow-up includes blood pressure and symptom review after discharge, counselling about recurrence and planning care in future pregnancies."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "New seizure in pregnancy, persistent hypertension >160/110 mmHg, severe headache or visual loss, epigastric pain, decreased urine output, sudden shortness of breath"
+  "Severe headache",
+  "Visual blurring or flashing lights",
+  "Upper abdominal pain",
+  "Sudden swelling of face or hands",
+  "Any seizure",
+  "Reduced fetal movements",
+  "Vaginal bleeding"
  ],
  "faq": [
   {
-   "q": "Why does magnesium sulfate stop seizures?",
-   "a": "It stabilizes neuronal membranes and reduces NMDA‑mediated excitatory transmission."
+   "q": "What is eclampsia?",
+   "a": "New-onset generalized seizures in a woman with pre-eclampsia, not explained by another cause."
   },
   {
-   "q": "Can eclampsia occur postpartum?",
-   "a": "Yes, up to 48 h after delivery; vigilance continues after birth."
+   "q": "What are warning signs of pre-eclampsia?",
+   "a": "Severe headache, visual disturbance, upper abdominal pain, sudden swelling, and raised blood pressure."
   },
   {
-   "q": "Is delivery the definitive cure?",
-   "a": "Delivery removes the placenta, the source of endothelial injury, and resolves the disease."
+   "q": "What should be done if a seizure occurs?",
+   "a": "Protect the airway, prevent injury, call for help, give magnesium sulphate per protocol, control severe hypertension, and plan delivery after stabilisation."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for eclampsia and how they differ from pre‑eclampsia.",
-  "Describe the first‑line pharmacologic management and rationale for each drug.",
-  "List three red‑flag complications and the immediate actions required."
+  "What is eclampsia? — New-onset generalized seizure in a woman with pre-eclampsia, not explained by another cause.",
+  "What are warning signs of pre-eclampsia? — Severe headache, visual disturbance, upper abdominal pain, sudden swelling, and raised blood pressure.",
+  "What is the immediate management of an eclamptic seizure? — Protect airway, prevent injury, call for help, give magnesium sulphate per protocol, control severe hypertension, and plan delivery after stabilisation.",
+  "Why is magnesium sulphate used? — It prevents recurrent seizures in eclampsia.",
+  "When should delivery occur? — After maternal stabilisation and control of seizures and blood pressure.",
+  "What blood pressure level is abnormal in the second trimester? — 130/80 or more.",
+  "What weekly weight gain is abnormal? — More than 1 kg a week.",
+  "Why avoid fluid overload? — It can worsen pulmonary oedema in severe pre-eclampsia.",
+  "Which conditions should be screened early? — Anaemia, pre-eclampsia, gestational diabetes, malaria, syphilis, HIV, urinary infection, fetal growth restriction, malposition, and multiple pregnancy.",
+  "What social factors are relevant? — Education, alcohol, smoking, drug use, occupation, and income.",
+  "What is the role of antenatal steroids? — Given for fetal lung maturity before preterm delivery.",
+  "How is proteinuria assessed? — Check urine protein when blood pressure is raised."
+ ],
+ "mcqs": [
+  {
+   "q": "A woman at 32 weeks with severe pre-eclampsia develops a generalized tonic-clonic seizure lasting two minutes. What is the most likely diagnosis?",
+   "o": [
+    "Eclampsia",
+    "Epilepsy",
+    "Cerebral malaria",
+    "Stroke",
+    "Hypoglycaemia"
+   ],
+   "a": 0,
+   "e": "A new generalized seizure in a woman with pre-eclampsia, without another cause, defines eclampsia. Epilepsy requires prior seizures; cerebral malaria, stroke and hypoglycaemia are alternative causes that must be excluded but do not fit the pre-eclampsia context."
+  },
+  {
+   "q": "A pregnant woman with pre-eclampsia reports blurred vision and headache. What do these findings indicate?",
+   "o": [
+    "Warning signs of severe disease",
+    "Normal pregnancy discomfort",
+    "Signs of labour onset",
+    "Signs of anaemia",
+    "Signs of urinary infection"
+   ],
+   "a": 0,
+   "e": "Visual disturbance and persistent headache are warning features of severe pre-eclampsia and risk of eclampsia. They are not normal pregnancy symptoms, labour signs, anaemia or urinary infection features."
+  },
+  {
+   "q": "Which investigation is most useful to assess kidney involvement in pre-eclampsia?",
+   "o": [
+    "Serum creatinine",
+    "Blood glucose",
+    "Liver enzymes",
+    "Full blood count",
+    "Blood group"
+   ],
+   "a": 0,
+   "e": "Renal involvement is assessed with serum creatinine. Blood glucose screens diabetes, liver enzymes assess hepatic involvement, full blood count assesses platelets and anaemia, and blood group prepares for transfusion but does not assess kidneys."
+  },
+  {
+   "q": "A woman with eclampsia has just had a seizure. What is the first priority?",
+   "o": [
+    "Protect the airway and prevent injury",
+    "Give antihypertensive medication",
+    "Perform immediate caesarean section",
+    "Check urine protein",
+    "Insert a urinary catheter"
+   ],
+   "a": 0,
+   "e": "Airway protection and injury prevention come first during and immediately after a seizure. Antihypertensives, delivery planning, urine testing and catheterisation follow after stabilisation."
+  },
+  {
+   "q": "A patient with severe pre-eclampsia at 34 weeks is stable after magnesium sulphate and blood pressure control. When is delivery generally planned?",
+   "o": [
+    "Within 24 to 48 hours",
+    "Immediately",
+    "After 37 weeks",
+    "After one week",
+    "Only if labour starts"
+   ],
+   "a": 0,
+   "e": "After stabilisation of severe pre-eclampsia, delivery is generally planned within 24 to 48 weeks is not indicated; waiting until term or for spontaneous labour risks maternal and fetal deterioration."
+  },
+  {
+   "q": "Which finding supports a diagnosis of pre-eclampsia in a pregnant woman with hypertension?",
+   "o": [
+    "Proteinuria",
+    "Glycosuria",
+    "Haematuria",
+    "Pyuria",
+    "Ketonuria"
+   ],
+   "a": 0,
+   "e": "Hypertension with proteinuria supports pre-eclampsia. Glycosuria suggests diabetes, haematuria suggests urinary tract or renal disease, pyuria suggests infection, and ketonuria suggests poor intake or metabolic stress."
+  },
+  {
+   "q": "A woman at 34 weeks with severe pre-eclampsia has a generalized tonic-clonic seizure lasting two minutes. What is the first priority after protecting her airway and preventing injury?",
+   "o": [
+    "Give magnesium sulphate",
+    "Start antihypertensive therapy",
+    "Deliver immediately",
+    "Obtain a CT head",
+    "Check urine protein"
+   ],
+   "a": 0,
+   "e": "Magnesium sulphate is the drug of choice to stop and prevent further eclamptic seizures. Antihypertensives treat severe hypertension but do not stop seizures. Delivery is planned after stabilization, not during an active seizure. CT head and urine protein are not first priorities."
+  },
+  {
+   "q": "A patient with eclampsia remains unconscious 30 minutes after a seizure despite magnesium sulphate. Which complication is most likely?",
+   "o": [
+    "Aspiration pneumonia",
+    "Intracranial hemorrhage",
+    "Renal failure",
+    "Pulmonary edema",
+    "Hypoglycemia"
+   ],
+   "a": 1,
+   "e": "Prolonged unconsciousness after an eclamptic seizure suggests intracranial hemorrhage, a major cause of death. The other complications do not typically cause persistent coma in this setting."
+  },
+  {
+   "q": "Which finding in a pregnant woman with pre-eclampsia is a warning symptom that must be assessed?",
+   "o": [
+    "Visual disturbance",
+    "Mild ankle swelling",
+    "Occasional heartburn",
+    "Braxton Hicks contractions",
+    "Increased vaginal discharge"
+   ],
+   "a": 0,
+   "e": "Visual disturbance is a warning sign of severe pre-eclampsia and impending eclampsia. The other options are common normal pregnancy symptoms."
+  },
+  {
+   "q": "A primigravida at 36 weeks has severe pre-eclampsia with visual symptoms. After seizure prophylaxis and blood pressure control, when should delivery occur?",
+   "o": [
+    "Within 24 to 48 hours",
+    "Immediately during the seizure",
+    "After one week",
+    "Only at term",
+    "Never; continue expectant care"
+   ],
+   "a": 0,
+   "e": "Severe pre-eclampsia with symptoms is stabilized with magnesium sulphate and antihypertensives, then delivery is planned within 24 to 48 hours. Immediate delivery during a seizure is unsafe."
+  },
+  {
+   "q": "Which patient group has increased risk of pre-eclampsia and preterm labour?",
+   "o": [
+    "Low socio-economic status",
+    "High parity only",
+    "Teenage pregnancy only",
+    "Obesity only",
+    "Advanced maternal age only"
+   ],
+   "a": 0,
+   "e": "Low socio-economic status is linked to pre-eclampsia and preterm labour. The other listed factors alone are not the named social risk in the source."
+  },
+  {
+   "q": "A woman with eclampsia has severe hypertension. Which drug class should be used to control blood pressure after magnesium sulphate is started?",
+   "o": [
+    "Rapid-acting antihypertensive according to protocol",
+    "Oral diuretic",
+    "Immediate delivery without BP control",
+    "Sedative alone",
+    "No treatment unless seizures recur"
+   ],
+   "a": 0,
+   "e": "Severe hypertension in eclampsia is treated with a rapid-acting antihypertensive per local protocol after seizure prophylaxis. Delivery follows stabilization; sedatives and diuretics are not primary treatments."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define eclampsia and list three warning signs of pre-eclampsia that may precede it.",
+   "marks": 5,
+   "answer": "Eclampsia is new-onset generalized seizures in a woman with pre-eclampsia not explained by another cause. Warning signs include severe headache, visual disturbance, and epigastric or right upper quadrant pain."
+  },
+  {
+   "q": "State the immediate priorities in managing a woman fitting with eclampsia.",
+   "marks": 5,
+   "answer": "Protect the airway, prevent injury, call for help, give magnesium sulphate according to protocol, control severe hypertension, and plan delivery after stabilisation."
+  },
+  {
+   "q": "Name two investigations that should be checked urgently in suspected eclampsia.",
+   "marks": 5,
+   "answer": "Urine protein testing and blood pressure measurement should be checked urgently; additional tests include platelet count, liver enzymes, and creatinine."
+  },
+  {
+   "q": "Describe the timing of delivery in severe pre-eclampsia with symptoms after maternal stabilisation.",
+   "marks": 5,
+   "answer": "Deliver within 24 to 48 hours after blood pressure control, magnesium sulphate, and antenatal steroids for fetal lung maturity."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management and complications of eclampsia in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Eclampsia occurs in women with pre-eclampsia, a pregnancy-specific multisystem disorder linked to abnormal placental implantation and poor trophoblast invasion. Risk factors include first pregnancy, multiple pregnancy, chronic hypertension, diabetes, renal disease, advanced maternal age, obesity, and low socio-economic status. **Mechanism (4 marks)** Poor placental perfusion causes placental ischaemia and release of anti-angiogenic factors, leading to maternal endothelial dysfunction, widespread vasospasm, increased vascular permeability, and reduced organ perfusion. Cerebral oedema and haemorrhage may trigger seizures. **Features (4 marks)** Pre-eclampsia presents with hypertension and proteinuria, often with headache, visual disturbance, epigastric pain, hyperreflexia, or clonus. Eclampsia is new-onset generalised tonic-clonic seizures before, during, or after pregnancy, sometimes with loss of consciousness and focal neurological signs. **Investigations (4 marks)** Check blood pressure, urine protein, platelet count, creatinine, liver enzymes, and blood group. Assess fetal wellbeing with heart rate monitoring and ultrasound where available. Exclude other seizure causes such as epilepsy, meningitis, or hypoglycaemia. **Management (4 marks)** Protect the airway, prevent injury, call for help, give magnesium sulphate according to protocol, control severe hypertension, and plan delivery after stabilisation. Deliver within 24 to 48 hours for severe symptomatic pre-eclampsia after maternal stabilisation and antenatal steroids. **Complications (4 marks)** Maternal complications include pulmonary oedema, renal failure, liver rupture, intracranial haemorrhage, and death. Fetal complications include placental abruption, preterm birth, intrauterine growth restriction, and stillbirth."
+  },
+  {
+   "q": "Describe the causes, mechanism, features, investigations, management and complications of eclampsia for ward-round presentation.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Eclampsia arises from pre-eclampsia, associated with abnormal placental development, first pregnancy, multiple pregnancy, chronic hypertension, diabetes, renal disease, obesity, advanced maternal age, and low socio-economic status. **Mechanism (4 marks)** Placental ischaemia releases factors causing maternal endothelial injury, vasospasm, capillary leak, and reduced perfusion to brain, kidneys, liver, and placenta, which can precipitate generalised seizures. **Features (4 marks)** Hypertension with proteinuria, headache, visual disturbance, epigastric pain, hyperreflexia, clonus, followed by generalised tonic-clonic seizures with possible loss of consciousness. **Investigations (4 marks)** Measure blood pressure, test urine protein, check platelets, creatinine, liver enzymes, and blood group; monitor fetal heart rate and perform ultrasound when available. **Management (4 marks)** Protect airway, prevent injury, call for help, administer magnesium sulphate per protocol, treat severe hypertension, and deliver after stabilisation, usually within 24 to 48 hours for severe symptomatic disease. **Complications (4 marks)** Maternal risks include pulmonary oedema, acute kidney injury, hepatic rupture, stroke, and death; fetal risks include abruption, prematurity, growth restriction, and stillbirth."
+  }
  ],
  "related": [
-  "Pre‑eclampsia",
+  "Pre-eclampsia",
+  "Severe pre-eclampsia",
   "HELLP syndrome",
-  "Hypertensive disorders of pregnancy",
-  "Cerebral malaria",
+  "Magnesium sulphate therapy",
+  "Postpartum eclampsia",
+  "Pulmonary oedema",
   "Placental abruption",
-  "Maternal sepsis"
+  "Fetal growth restriction"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

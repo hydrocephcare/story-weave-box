@@ -1,163 +1,476 @@
 {
  "medical": true,
+ "clinicalScope": "Non-Hodgkin lymphoma in adults and children presenting to East African hospitals",
+ "title": "Non-Hodgkin Lymphoma",
  "subject": "Pathology",
- "summary": "Non-Hodgkin lymphoma (NHL) is a heterogeneous group of clonal lymphoid cancers, most often B‑cell origin, that spread non‑contiguously. Diagnosis relies on morphology, immunophenotype and genetics; treatment uses chemo‑immunotherapy.",
+ "summary": "Non-Hodgkin lymphoma is a cancer that starts in lymphocytes, the white blood cells that fight infection. It forms when these cells grow out of control and collect in lymph nodes or other tissues. Technically, it is a group of lymphoid neoplasms classified by cell lineage, immunophenotype, genetics and behaviour.",
  "aka": [
-  "Non-Hodgkin's lymphoma"
+  "non-Hodgkin's lymphoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "B cells, T cells or NK cells"
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless enlarged lymph nodes"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Excisional lymph node biopsy"
+  },
+  {
+   "a": "Treatment",
+   "b": "Chemotherapy, sometimes radiotherapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "NHL comprises clonal proliferations of lymphocytes that lack Reed‑Sternberg cells. Diagnosis requires tissue biopsy showing atypical lymphoid cells, immunophenotyping (CD20 for B‑cells), and often a defining genetic abnormality such as t(14;18) in follicular lymphoma.",
+   "h": "Definition and classification",
+   "p": "Non-Hodgkin lymphoma is a group of cancers of lymphocytes that are not Hodgkin lymphoma. It is classified by cell lineage, differentiation stage, morphology, immunophenotype, genetics and clinical behaviour.",
    "b": [
-    "Biopsy with histology and immunohistochemistry is mandatory",
-    "Genetic testing (FISH, PCR) confirms specific subtypes"
+    "B-cell neoplasms make up about 85 to 90 percent of cases",
+    "Diffuse large B-cell lymphoma is the commonest subtype",
+    "Follicular lymphoma is a common indolent B-cell lymphoma",
+    "Burkitt lymphoma is an aggressive B-cell lymphoma common in children",
+    "T-cell and NK-cell neoplasms make up about 10 to 15 percent",
+    "Precursor lymphoblastic lymphomas occur mainly in children and adolescents"
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "NHL occurs worldwide and affects adults more often than children, though some subtypes are common in childhood. Risk rises with immune suppression, certain infections and some chemical exposures.",
+   "b": [
+    "HIV infection strongly increases NHL risk in East Africa",
+    "Endemic Burkitt lymphoma is common in children in malaria-endemic parts of Kenya",
+    "Epstein-Barr virus is linked to endemic Burkitt lymphoma",
+    "HTLV-1 is linked to adult T-cell leukaemia or lymphoma",
+    "Immunosuppression after organ transplant raises risk",
+    "Some pesticide or herbicide exposure is an occupational risk in farming areas"
+   ]
+  },
+  {
+   "h": "Cell of origin, markers and cytogenetics",
+   "p": "The tumour arises from mature B cells, T cells, NK cells or their precursors. Markers and genetic changes define the subtype and guide diagnosis.",
+   "b": [
+    "DLBCL arises from mature B cells and usually expresses CD20",
+    "Follicular lymphoma often carries the t(14;18) translocation involving BCL2",
+    "Burkitt lymphoma carries MYC translocation, commonly t(8;14)",
+    "Mantle cell lymphoma carries t(11;14) involving CCND1",
+    "Peripheral T-cell lymphomas arise from mature T cells",
+    "Precursor lymphoblastic lymphoma arises from lymphoblasts and may express TdT"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A lymphocyte acquires genetic changes that let it survive and proliferate uncontrollably. These abnormal cells accumulate in lymph nodes or extranodal sites and cause disease.",
+   "b": [
+    "Chronic immune stimulation from HIV or infection promotes lymphoid proliferation",
+    "Genetic translocation places an oncogene under a strong promoter",
+    "The abnormal clone expands and forms painless lymph node enlargement",
+    "Nodes may press on nearby structures causing pain or organ dysfunction",
+    "Disease can spread to bone marrow, liver, spleen or gastrointestinal tract",
+    "Bone marrow involvement can cause anaemia, low platelets or low white cells"
+   ]
+  },
+  {
+   "h": "Pathology: blood film, marrow and node",
+   "p": "Non-Hodgkin lymphoma is a cancer of lymphocytes that can start in lymph nodes, bone marrow, blood or extranodal sites. It is classified by cell lineage, immunophenotype, genetics and behaviour.",
+   "b": [
+    "Enlarged node shows effaced architecture, diffuse sheets of malignant lymphocytes and increased mitotic figures.",
+    "Blood film may show circulating atypical lymphocytes or leukaemic cells depending on subtype.",
+    "Bone marrow may be infiltrated by lymphoma cells, causing cytopenias.",
+    "Common B-cell subtypes include diffuse large B-cell lymphoma and follicular lymphoma.",
+    "Common T-cell subtypes include peripheral T-cell lymphoma and anaplastic large cell lymphoma.",
+    "Organs affected include lymph nodes, spleen, liver, bone marrow and extranodal sites such as gut or skin."
+   ]
+  },
+  {
+   "h": "Clinical features: marrow failure and infiltration",
+   "p": "Patients often present with painless lymphadenopathy and systemic symptoms. Marrow infiltration can reduce normal blood cell production.",
+   "b": [
+    "Painless, rubbery, mobile lymphadenopathy in neck, axilla or groin.",
+    "B symptoms: unexplained fever, drenching night sweats and weight loss over six months.",
+    "Fatigue, pallor and breathlessness from anaemia due to marrow replacement.",
+    "Increased infections from neutropenia caused by marrow failure.",
+    "Easy bruising or bleeding from thrombocytopenia due to marrow infiltration.",
+    "Abdominal fullness or early satiety from splenomegaly or abdominal nodal disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis requires tissue confirmation, usually by excisional lymph node biopsy. Staging determines disease extent and guides treatment.",
+   "b": [
+    "Excisional biopsy is preferred over fine needle aspiration for architecture.",
+    "Immunophenotyping with CD markers identifies B-cell or T-cell origin.",
+    "Ann Arbor staging uses nodal regions, diaphragm and extranodal spread.",
+    "LDH is part of prognostic scoring in aggressive lymphoma.",
+    "HIV status influences prognosis and treatment choices."
    ],
    "t": [
     {
      "a": "Excisional lymph node biopsy",
-     "b": "Confirms lymphoma type and grade; morphology plus CD20 positivity indicates B‑cell NHL"
+     "b": "Confirms lymphoma; histology and immunophenotype distinguish NHL from Hodgkin lymphoma and define subtype."
     },
     {
-     "a": "Flow cytometry on fresh tissue",
-     "b": "Identifies cell surface markers; CD20+ CD5‑ suggests most B‑cell NHL, guiding therapy"
+     "a": "Bone marrow aspirate and trephine biopsy",
+     "b": "Detects marrow infiltration; helps stage disease and explain cytopenias."
     },
     {
-     "a": "FISH for t(14;18)",
-     "b": "Detects BCL2 translocation; positive result supports follicular lymphoma diagnosis"
+     "a": "Full blood count",
+     "b": "Shows anaemia, neutropenia or thrombocytopenia if marrow is involved."
+    },
+    {
+     "a": "LDH",
+     "b": "Raised LDH indicates high tumour burden and aggressive disease."
+    },
+    {
+     "a": "CT chest, abdomen and pelvis",
+     "b": "Identifies nodal and extranodal disease for staging."
+    },
+    {
+     "a": "HIV testing",
+     "b": "Important in East Africa; HIV increases risk of aggressive NHL."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The Ann Arbor system (modified for NHL) stages disease from I (single region) to IV (disseminated). The International Prognostic Index (IPI) adds age, LDH, performance status, stage and extranodal sites to predict outcome.",
+   "h": "Differential diagnosis",
+   "p": "Painless lymphadenopathy and B symptoms can also occur in infection and other malignancies. Histology is needed to distinguish them.",
    "b": [
-    "Stage I–II: limited disease, often curable",
-    "Stage III–IV: advanced, need systemic therapy",
-    "High IPI score predicts poorer survival"
+    "Reactive lymphadenopathy from tuberculosis or bacterial infection is common in East Africa.",
+    "Hodgkin lymphoma presents with similar nodes but has Reed-Sternberg cells.",
+    "Metastatic carcinoma causes hard, fixed nodes, often in older adults.",
+    "Acute leukaemia causes cytopenias and circulating blasts on blood film.",
+    "Castleman disease causes nodal enlargement but lacks malignant lymphoid infiltrate.",
+    "Sarcoidosis causes bilateral hilar lymphadenopathy with non-caseating granulomas."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most NHL cases are idiopathic, but risk factors include immunodeficiency (HIV, organ transplant), chronic infections (H. pylori, EBV, hepatitis C), and autoimmune diseases.",
+   "h": "Staging and risk groups",
+   "p": "Non-Hodgkin lymphoma is staged using the Ann Arbor system, which describes how far lymphoma has spread through lymph nodes and other organs. Stage guides whether treatment is localised or systemic.",
    "b": [
-    "HIV infection markedly increases aggressive B‑cell NHL",
-    "H. pylori gastritis can trigger gastric MALT lymphoma",
-    "Chronic hepatitis C linked to splenic marginal zone lymphoma"
+    "Stage I means disease in one lymph node region or one extralymphatic site.",
+    "Stage II means disease in two or more lymph node regions on the same side of the diaphragm.",
+    "Stage III means disease on both sides of the diaphragm.",
+    "Stage IV means widespread disease outside lymph nodes, such as bone marrow, liver or lung.",
+    "B symptoms are unexplained fever, drenching night sweats or weight loss of ten percent or more of body weight.",
+    "Risk groups combine stage, age, performance status, lactate dehydrogenase level and number of extranodal sites to predict outcome and choose treatment intensity."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often notice painless lymphadenopathy, sometimes with B symptoms (fever, night sweats, weight loss). Extranodal disease may cause organ‑specific symptoms, e.g., abdominal mass or testicular swelling in older men.",
+   "h": "Management by risk group",
+   "p": "Treatment depends on lymphoma subtype, stage and risk group. Low-resource settings may limit access to radiotherapy, stem-cell transplant and some supportive drugs.",
    "b": [
-    "Painless, progressive lymph node enlargement",
-    "Constitutional B symptoms in 30% of aggressive NHL",
-    "Extranodal sites: GI tract, CNS, testis"
+    "Limited-stage disease may be treated with combination chemotherapy, sometimes with involved-field radiotherapy if available.",
+    "Advanced-stage disease usually receives systemic combination chemotherapy in repeated cycles.",
+    "Bulky disease or high-risk features may require more intensive regimens and close monitoring.",
+    "Central nervous system prophylaxis is considered for subtypes with high risk of brain or spinal involvement.",
+    "Relapsed or refractory disease may be treated with salvage chemotherapy or stem-cell transplant where facilities exist.",
+    "Supportive care includes infection prevention, transfusion support and management of treatment side effects."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Beyond tissue diagnosis, staging uses imaging and laboratory studies to assess disease burden and organ function before therapy.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Commonly used agents include cyclophosphamide, doxorubicin, vincristine and prednisolone, often combined as CHOP. Rituximab is added for CD20-positive B-cell lymphomas.",
    "b": [
-    "CT or PET‑CT maps nodal and extranodal disease",
-    "Baseline labs evaluate marrow involvement and treatment safety"
+    "Cyclophosphamide is an alkylating agent that cross-links DNA and stops cancer cell division.",
+    "Doxorubicin intercalates DNA and inhibits topoisomerase II, causing cell death.",
+    "Vincristine binds tubulin and blocks microtubule formation, arresting cells in metaphase.",
+    "Prednisolone is a corticosteroid that induces lymphoma cell apoptosis and reduces inflammation.",
+    "Rituximab is a monoclonal antibody that binds CD20 on B cells and marks them for immune destruction.",
+    "Key toxicities include bone marrow suppression, infection, hair loss, nausea, heart damage with doxorubicin and nerve damage with vincristine.",
+    "Monitoring includes blood counts, liver and kidney function, heart function and signs of infection."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Lymphoma and its treatment can cause life-threatening problems that need urgent recognition and treatment.",
+   "b": [
+    "Tumour lysis syndrome occurs when rapid cell death releases potassium, phosphate and uric acid into the blood.",
+    "It can cause kidney injury, abnormal heart rhythm and seizures if not prevented and treated early.",
+    "Spinal cord compression from lymphoma may cause back pain, leg weakness, numbness or loss of bladder or bowel control.",
+    "Superior vena cava obstruction causes facial and arm swelling, breathlessness and prominent neck veins.",
+    "Infection risk is high from both disease and chemotherapy-induced neutropenia.",
+    "Anaemia and thrombocytopenia may cause fatigue, breathlessness, bleeding or bruising."
    ],
    "t": [
     {
-     "a": "PET‑CT",
-     "b": "Determines metabolic activity and stage; high uptake indicates active disease and guides radiotherapy fields"
+     "a": "Lactate dehydrogenase",
+     "b": "High levels suggest high tumour burden and worse prognosis."
     },
     {
      "a": "Bone marrow biopsy",
-     "b": "Detects marrow infiltration; positive result upstages to IV and influences prognosis"
+     "b": "Shows whether lymphoma has spread to the marrow and affects staging."
     },
     {
-     "a": "Serum LDH",
-     "b": "Elevated LDH reflects high tumor turnover; part of IPI scoring"
-    },
-    {
-     "a": "HIV test (if risk factors)",
-     "b": "Identifies immunodeficiency that alters treatment choice and prognosis"
+     "a": "CT scan of chest, abdomen and pelvis",
+     "b": "Identifies involved lymph nodes and extranodal disease."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapidly enlarging nodes, new organ dysfunction, or severe B symptoms suggest aggressive disease needing urgent therapy. Tumor lysis syndrome, infections, and treatment‑related cytopenias are common complications.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Non-Hodgkin lymphoma is a cancer of lymphocytes, the white blood cells that fight infection. It is diagnosed by biopsy and immunophenotyping, then staged to guide treatment and follow-up.",
    "b": [
-    "Sudden node growth → possible transformation to high‑grade lymphoma",
-    "Renal failure from tumor lysis",
-    "Severe neutropenia → opportunistic infection"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "First‑line therapy combines chemotherapy (e.g., CHOP) with anti‑CD20 monoclonal antibody rituximab for CD20‑positive B‑cell NHL. Radiotherapy is added for localized disease. Supportive care includes growth‑factor support and infection prophylaxis.",
-   "b": [
-    "Rituximab targets CD20, depletes B‑cells, improves survival",
-    "Avoid anthracycline in cardiac disease; consider bendamustine as alternative",
-    "Treat underlying infections (e.g., H. pylori eradication) before chemo"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "After remission, patients are monitored with periodic physical exam, imaging, and labs (CBC, LDH). Vaccination and safe sexual practices reduce infection‑related relapses in immunocompromised patients.",
-   "b": [
-    "Every 3–6 months for first 2 years, then annually",
-    "Address modifiable risk factors: HIV control, hepatitis treatment"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Hodgkin lymphoma (presence of Reed‑Sternberg cells, contiguous spread) and reactive lymphadenitis (benign hyperplasia).",
-   "b": [
-    "Hodgkin lymphoma shows CD15/CD30 positivity",
-    "Reactive nodes retain normal architecture, lack clonal markers"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low LDH does not exclude aggressive disease; small biopsy samples may miss high‑grade areas, leading to under‑staging.",
-   "b": [
-    "False‑negative FISH if tumor cells are sparse",
-    "PET‑CT may be falsely negative in low‑grade indolent lymphoma"
+    "There is no population screening programme for non-Hodgkin lymphoma in low-resource settings.",
+    "Assess treatment response at end of therapy and every three to six months for the first two years, then yearly.",
+    "Diffuse large B-cell lymphoma is often curable with combination chemotherapy; indolent follicular lymphoma usually relapses and is managed over years.",
+    "Burkitt lymphoma grows very fast and needs immediate treatment; children in East Africa often present with jaw or abdominal masses.",
+    "Poor prognostic features include advanced stage, poor performance status, raised lactate dehydrogenase and extranodal disease.",
+    "Follow-up examines lymph nodes, liver and spleen and checks blood counts, liver and kidney function; repeat biopsy if disease recurs."
+   ],
+   "t": [
+    {
+     "a": "CT scan of chest, abdomen and pelvis",
+     "b": "Shows nodal and extranodal disease; used for staging and response assessment."
+    },
+    {
+     "a": "Lactate dehydrogenase",
+     "b": "Raised levels indicate high tumour burden and worse prognosis."
+    },
+    {
+     "a": "Bone marrow biopsy",
+     "b": "Detects marrow involvement in advanced-stage lymphoma."
+    },
+    {
+     "a": "HIV testing",
+     "b": "HIV infection increases lymphoma risk and affects treatment planning."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden swelling of lymph nodes, high fever, unexplained weight loss, night sweats, or new organ pain"
+  "Rapidly enlarging painless lymph nodes",
+  "Unexplained fever over 38 degrees Celsius for more than one week",
+  "Drenching night sweats",
+  "Unintentional weight loss of more than 10 percent of body weight over six months",
+  "Persistent fatigue with pallor or easy bruising",
+  "Abdominal swelling or early fullness",
+  "New neurological symptoms such as headache, confusion or seizures"
  ],
  "faq": [
   {
-   "q": "Why is CD20 targeted in many NHLs?",
-   "a": "CD20 is expressed on most B‑cell lymphomas; rituximab binds it, causing cell death and improving outcomes."
+   "q": "What is non-Hodgkin lymphoma?",
+   "a": "A group of cancers of lymphocytes that usually present as painless enlarged lymph nodes and are classified by cell type, immunophenotype and genetics."
   },
   {
-   "q": "Can NHL be cured?",
-   "a": "Limited‑stage indolent NHL can achieve long‑term remission; aggressive NHL often requires curative intent chemo‑immunotherapy."
+   "q": "How is it diagnosed?",
+   "a": "By excisional lymph node biopsy with histopathology and immunophenotyping; fine needle aspiration alone is not enough."
   },
   {
-   "q": "Is NHL contagious?",
-   "a": "No, it arises from the patient’s own lymphocytes; infections can increase risk but the lymphoma itself is not transmissible."
+   "q": "Is it curable?",
+   "a": "Many subtypes, especially diffuse large B-cell lymphoma, can be cured with combination chemotherapy; some indolent types are controlled rather than cured."
   }
  ],
  "exam": [
-  "Describe the diagnostic steps to differentiate NHL from Hodgkin lymphoma.",
-  "Explain the components and clinical use of the International Prognostic Index in NHL.",
-  "List first‑line treatment for CD20‑positive diffuse large B‑cell lymphoma and rationale for each drug."
+  "What is the most common subtype of non-Hodgkin lymphoma? — Diffuse large B-cell lymphoma, accounting for about one third of cases.",
+  "Which specimen is required for definitive diagnosis? — Excisional lymph node biopsy with histopathology and immunophenotyping.",
+  "What B symptoms should be asked about? — Fever over 38 degrees Celsius, drenching night sweats and weight loss of more than 10 percent of body weight over six months.",
+  "Why is fine needle aspiration inadequate for diagnosis? — It does not preserve architecture needed for subtyping and immunophenotyping.",
+  "Which virus is associated with Burkitt lymphoma in endemic regions? — Epstein-Barr virus, especially in malaria-endemic areas.",
+  "Which virus is linked to adult T-cell leukaemia/lymphoma? — Human T-cell lymphotropic virus type 1.",
+  "What distinguishes Hodgkin lymphoma from non-Hodgkin lymphoma? — Presence of Reed-Sternberg cells in Hodgkin lymphoma and their absence in non-Hodgkin lymphoma.",
+  "Why is accurate subtype classification important? — It determines prognosis and choice of treatment.",
+  "What does Ann Arbor staging assess? — Lymph node regions involved, diaphragm involvement and extranodal disease.",
+  "When should urgent care be sought? — Rapid node growth, fever over 38 degrees Celsius, drenching night sweats, weight loss over 10 percent, breathlessness or neurological symptoms."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old man in an East African hospital has a rapidly growing jaw mass over three weeks. Biopsy shows a starry-sky appearance. Which lymphoma subtype is most likely?",
+   "o": [
+    "Diffuse large B-cell lymphoma",
+    "Follicular lymphoma",
+    "Burkitt lymphoma",
+    "Mantle cell lymphoma",
+    "Peripheral T-cell lymphoma"
+   ],
+   "a": 2,
+   "e": "Burkitt lymphoma classically presents as a rapidly growing jaw mass in children and young adults in equatorial Africa and shows a starry-sky histology. DLBCL is commoner overall but less tied to jaw presentation; follicular and mantle cell are indolent or nodal; peripheral T-cell lymphoma is rare."
+  },
+  {
+   "q": "A 45-year-old woman has painless cervical lymphadenopathy, night sweats and weight loss. Excision biopsy shows diffuse large B-cell lymphoma. Which investigation is essential for staging?",
+   "o": [
+    "Chest X-ray only",
+    "CT chest, abdomen and pelvis",
+    "Bone marrow biopsy alone",
+    "Ultrasound of the neck only",
+    "Lumbar puncture"
+   ],
+   "a": 1,
+   "e": "CT of the chest, abdomen and pelvis defines nodal and extranodal disease extent for NHL staging. Chest X-ray alone misses abdominal disease; bone marrow biopsy alone is insufficient; neck ultrasound only assesses local nodes; lumbar puncture is reserved for suspected CNS involvement."
+  },
+  {
+   "q": "Which immunophenotypic finding supports a B-cell non-Hodgkin lymphoma rather than a T-cell lymphoma?",
+   "o": [
+    "CD3 positive",
+    "CD20 positive",
+    "CD56 positive",
+    "CD30 positive only",
+    "TCR rearrangement"
+   ],
+   "a": 1,
+   "e": "CD20 is a B-cell marker and supports B-cell NHL. CD3 and TCR rearrangement indicate T-cell lineage; CD56 suggests NK-cell derivation; CD30 is not lineage-specific."
+  },
+  {
+   "q": "A biopsy from an enlarged axillary lymph node shows large transformed cells with a starry-sky pattern. Which associated virus is most relevant in endemic African Burkitt lymphoma?",
+   "o": [
+    "Hepatitis B virus",
+    "Epstein-Barr virus",
+    "Human papillomavirus",
+    "Cytomegalovirus",
+    "Human T-cell lymphotropic virus type 1"
+   ],
+   "a": 1,
+   "e": "Endemic African Burkitt lymphoma is strongly associated with Epstein-Barr virus. HTLV-1 is linked to adult T-cell leukaemia/lymphoma; hepatitis B, HPV and CMV are not established causes of Burkitt lymphoma."
+  },
+  {
+   "q": "A 60-year-old man has painless lymphadenopathy and splenomegaly. Peripheral blood shows many small mature lymphocytes. Which NHL subtype fits best?",
+   "o": [
+    "Diffuse large B-cell lymphoma",
+    "Burkitt lymphoma",
+    "Chronic lymphocytic leukaemia/small lymphocytic lymphoma",
+    "Follicular lymphoma",
+    "Anaplastic large cell lymphoma"
+   ],
+   "a": 2,
+   "e": "CLL/SLL presents with lymphadenopathy, splenomegaly and circulating small mature lymphocytes. DLBCL and Burkitt are aggressive with larger cells; follicular lymphoma is usually nodal without prominent blood involvement; ALCL is T-cell."
+  },
+  {
+   "q": "Which feature most strongly suggests high-grade non-Hodgkin lymphoma rather than indolent lymphoma?",
+   "o": [
+    "Painless lymph nodes present for two years",
+    "Rapidly enlarging nodes over weeks with B symptoms",
+    "Isolated cervical node for six months",
+    "Stable splenomegaly with fatigue",
+    "Generalised itch without node enlargement"
+   ],
+   "a": 1,
+   "e": "Rapid nodal enlargement over weeks with B symptoms indicates aggressive/high-grade NHL. Indolent lymphoma typically causes slowly progressive, painless nodes over months to years; isolated stable nodes or itch alone are less specific."
+  },
+  {
+   "q": "A 12-year-old child presents with a rapidly growing jaw mass and abdominal distension. Biopsy shows a starry-sky appearance. Which management is most appropriate?",
+   "o": [
+    "Watchful waiting",
+    "Radiotherapy alone",
+    "Intensive short-cycle combination chemotherapy",
+    "Single-agent steroid therapy",
+    "Splenectomy"
+   ],
+   "a": 2,
+   "e": "Burkitt lymphoma is highly aggressive and requires intensive short-cycle combination chemotherapy. Watchful waiting, radiotherapy alone, steroids alone, and splenectomy do not treat systemic disease adequately."
+  },
+  {
+   "q": "A 55-year-old with diffuse large B-cell lymphoma is planned for R-CHOP. Which drug in this regimen targets CD20 on B cells?",
+   "o": [
+    "Cyclophosphamide",
+    "Doxorubicin",
+    "Vincristine",
+    "Prednisolone",
+    "Rituximab"
+   ],
+   "a": 4,
+   "e": "Rituximab is the anti-CD20 monoclonal antibody in R-CHOP. Cyclophosphamide, doxorubicin, vincristine, and prednisolone do not target CD20."
+  },
+  {
+   "q": "A patient receiving chemotherapy for lymphoma develops fever and neutropenia. What is the immediate priority?",
+   "o": [
+    "Oral paracetamol and observation",
+    "Urgent broad-spectrum intravenous antibiotics",
+    "Blood transfusion",
+    "Platelet transfusion",
+    "Delayed antibiotics until culture results"
+   ],
+   "a": 1,
+   "e": "Febrile neutropenia is a medical emergency requiring prompt broad-spectrum intravenous antibiotics without waiting for cultures. Paracetamol, transfusion, and delay are inappropriate initial management."
+  },
+  {
+   "q": "Which complication is most specifically associated with tumour lysis syndrome after starting lymphoma chemotherapy?",
+   "o": [
+    "Hyperglycaemia",
+    "Hypercalcaemia",
+    "Hyperuricaemia",
+    "Hyponatraemia",
+    "Hypokalaemia"
+   ],
+   "a": 2,
+   "e": "Rapid tumour cell breakdown releases nucleic acids, causing hyperuricaemia and risk of acute kidney injury. Hyperglycaemia, hypercalcaemia, hyponatraemia, and hypokalaemia are not the hallmark metabolic disturbance."
+  },
+  {
+   "q": "A pregnant woman in the first trimester is diagnosed with aggressive non-Hodgkin lymphoma. What is a key consideration?",
+   "o": [
+    "Chemotherapy is always safe in pregnancy",
+    "Terminate pregnancy before any treatment",
+    "Delay treatment until after delivery regardless of stage",
+    "Individualise timing and regimen to balance maternal and fetal risk",
+    "Radiotherapy is the preferred treatment in all trimesters"
+   ],
+   "a": 3,
+   "e": "Management must individualise timing and regimen to balance maternal disease control against fetal risk. Chemotherapy is not always safe, automatic termination is not indicated, untreated aggressive disease is dangerous, and radiotherapy is not universally preferred."
+  },
+  {
+   "q": "A patient with HIV presents with a cervical lymph node mass and suspected lymphoma. Which factor is most important in management?",
+   "o": [
+    "Ignore HIV status",
+    "Start antiretroviral therapy and treat lymphoma with appropriate chemotherapy",
+    "Use radiotherapy only",
+    "Avoid all chemotherapy because of immunodeficiency",
+    "Refer for splenectomy"
+   ],
+   "a": 1,
+   "e": "Effective antiretroviral therapy plus appropriate lymphoma chemotherapy improves outcomes. Ignoring HIV, radiotherapy alone, avoiding chemotherapy, and splenectomy are not standard management."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 14-year-old boy in East Africa presents with a rapidly growing jaw mass and facial swelling. Name the most likely NHL subtype and its associated virus.",
+   "marks": 5,
+   "answer": "Burkitt lymphoma. Epstein-Barr virus. Endemic African Burkitt lymphoma commonly involves the jaw and facial bones and is strongly associated with EBV."
+  },
+  {
+   "q": "List four clinical features of non-Hodgkin lymphoma.",
+   "marks": 5,
+   "answer": "Painless enlarged lymph nodes. Unexplained fever. Drenching night sweats. Unintentional weight loss."
+  },
+  {
+   "q": "Name two investigations used to confirm and stage non-Hodgkin lymphoma.",
+   "marks": 5,
+   "answer": "Excisional lymph node biopsy with immunohistochemistry. Contrast-enhanced CT scan of chest, abdomen and pelvis."
+  },
+  {
+   "q": "A patient with diffuse large B-cell lymphoma is starting chemotherapy. Name one serious complication of rapid tumour cell breakdown.",
+   "marks": 5,
+   "answer": "Tumour lysis syndrome, causing high potassium, high phosphate, low calcium and acute kidney injury."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss non-Hodgkin lymphoma under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Non-Hodgkin lymphoma arises from mature B cells, T cells or NK cells. Risk factors include immunosuppression such as HIV, organ transplantation, inherited immune defects, autoimmune disease, infection with Epstein-Barr virus, HTLV-1, Helicobacter pylori in gastric MALT lymphoma and occupational exposure to pesticides or herbicides. Many cases have no identifiable cause. **Mechanism (4 marks)** A lymphoid cell acquires genetic changes that disrupt normal cell death and proliferation controls. The abnormal clone survives, proliferates and accumulates in lymph nodes, bone marrow, spleen, liver or extranodal sites such as the gut, skin or central nervous system. High-grade tumours grow rapidly; low-grade tumours grow slowly. **Clinical features (4 marks)** Painless, progressive enlargement of cervical, axillary or inguinal lymph nodes. B symptoms: unexplained fever, drenching night sweats and unintentional weight loss. Fatigue, itching and loss of appetite. Extranodal disease may cause abdominal swelling, breathing difficulty, cough, neurological symptoms or skin lesions. **Investigations (4 marks)** Full blood count, blood film, lactate dehydrogenase, liver and kidney function tests, HIV testing and hepatitis screening. Excisional lymph node biopsy with histology and immunophenotyping. Bone marrow biopsy. Contrast-enhanced CT of chest, abdomen and pelvis. PET-CT when available. Lumbar puncture and cerebrospinal fluid examination if central nervous system involvement is suspected. **Management (4 marks)** Treatment depends on subtype, grade and stage. Options include combination chemotherapy, immunotherapy such as rituximab for CD20-positive B-cell lymphomas, radiotherapy for localised disease, and stem-cell transplantation for selected relapsed or high-risk patients. Supportive care includes infection prevention, transfusion and management of tumour lysis syndrome. **Complications (4 marks)** Bone marrow suppression causing anaemia, bleeding and serious infection. Tumour lysis syndrome with electrolyte disturbance and kidney injury. Disease-related immunosuppression. Organ obstruction or compression from bulky masses. Central nervous system involvement. Treatment-related toxicity including infection, organ damage and secondary malignancy."
+  }
  ],
  "related": [
   "Hodgkin lymphoma",
-  "Diffuse large B‑cell lymphoma",
+  "Burkitt lymphoma",
+  "Diffuse large B-cell lymphoma",
   "Follicular lymphoma",
-  "MALT lymphoma",
-  "Rituximab",
-  "International Prognostic Index",
-  "Tumor lysis syndrome",
-  "HIV-associated lymphomas"
+  "Lymph node biopsy",
+  "Immunophenotyping",
+  "Ann Arbor staging",
+  "Bone marrow biopsy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

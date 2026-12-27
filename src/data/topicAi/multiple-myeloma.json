@@ -1,183 +1,481 @@
 {
  "medical": true,
+ "clinicalScope": "Multiple myeloma in adults presenting to East African hospitals.",
+ "title": "Multiple Myeloma",
  "subject": "Medicine",
- "summary": "Multiple myeloma is a malignant plasma‑cell disorder that produces excess monoclonal immunoglobulin or free light chains, causing bone destruction, anemia, renal injury and immune suppression.",
+ "summary": "Multiple myeloma is a cancer of plasma cells in the bone marrow. These abnormal cells make an abnormal protein called M-protein and can damage bones, kidneys and blood production.",
  "aka": [
-  "Plasma cell myeloma",
-  "Kahler disease"
+  "Kahler disease",
+  "Plasma cell myeloma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Clonal plasma cells in bone marrow."
+  },
+  {
+   "a": "Red flag",
+   "b": "Bone pain with anaemia, high calcium or kidney failure."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Bone marrow plasma cells 10 percent or more plus M-protein."
+  },
+  {
+   "a": "Treatment",
+   "b": "Induction chemotherapy followed by stem cell transplant if eligible."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Clonal proliferation of plasma cells in bone marrow that meets ≥10% plasma cells or a biopsy‑proven plasmacytoma plus evidence of organ damage (CRAB).",
+   "h": "Definition and classification",
+   "p": "Multiple myeloma is a malignant proliferation of clonal plasma cells in the bone marrow. It is classified by the immunoglobulin type secreted and by presence of CRAB features.",
    "b": [
-    "≥10% clonal plasma cells on marrow or biopsy‑proven plasmacytoma",
-    "Monoclonal protein in serum or urine (M‑protein)",
-    "CRAB: hyperCalcaemia, Renal failure, Anemia, Bone lesions"
+    "Clonal plasma cells make up 10 percent or more of bone marrow cells.",
+    "IgG is the most common paraprotein, followed by IgA and light-chain only disease.",
+    "Light-chain only disease excretes Bence Jones protein in urine.",
+    "Smouldering myeloma has no CRAB features and requires monitoring.",
+    "Active myeloma shows CRAB: hypercalcaemia, renal failure, anaemia, bone lesions.",
+    "Non-secretory myeloma makes little or no detectable M-protein."
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "Multiple myeloma mainly affects older adults and is more common in men and people of African origin. Exact Kenyan incidence figures are not certain.",
+   "b": [
+    "Median age at diagnosis is about 70 years.",
+    "Risk rises with male sex and African ancestry.",
+    "Family history of plasma cell disorders increases risk.",
+    "Obesity and ionising radiation are possible risk factors.",
+    "MGUS is a precursor condition that can progress to myeloma.",
+    "In East Africa, present with advanced bone disease and renal impairment."
+   ]
+  },
+  {
+   "h": "Cell of origin, markers and cytogenetics",
+   "p": "The tumour arises from a single clonal plasma cell in the bone marrow. Markers and cytogenetics help confirm clonality and guide prognosis.",
+   "b": [
+    "Cell of origin is a mature B-cell that has become a plasma cell.",
+    "Tumour cells express CD38, CD137 and usually CD56.",
+    "They are typically negative for CD20 and CD45.",
+    "IgH translocations on chromosome 14 involve cyclin D1, FGFR3 or cyclin D3.",
+    "MYC translocations occur late and indicate aggressive disease.",
+    "Serum free light chain ratio shows kappa or lambda clonality."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A genetic event in a plasma cell creates a clone that expands in the marrow. The clone secretes M-protein and cytokines that damage bone, blood and kidneys.",
+   "b": [
+    "Clonal plasma cells crowd out normal marrow, causing anaemia and infection risk.",
+    "M-protein deposits in kidneys can cause renal impairment.",
+    "Osteoclast activating factors cause lytic bone lesions and bone pain.",
+    "Bone destruction releases calcium, causing hypercalcaemia.",
+    "Hyperviscosity from high paraprotein can cause neurological symptoms.",
+    "Amyloid deposition from light chains can damage organs such as the heart."
+   ]
+  },
+  {
+   "h": "Pathology: blood film, marrow and node",
+   "p": "Multiple myeloma is a cancer of plasma cells, the white cells that make antibodies. Abnormal plasma cells crowd the marrow and make an abnormal protein called M-protein.",
+   "b": [
+    "Bone marrow shows sheets of clonal plasma cells, often with perinuclear hof and eccentric nuclei.",
+    "Blood film may show rouleaux formation and rarely plasma cells; anaemia is usually normocytic normochromic.",
+    "Lymph nodes are usually not enlarged because disease is mainly in marrow and bone.",
+    "Gross bone shows punched-out lytic lesions, classically in skull, spine, pelvis and ribs.",
+    "Microscopy shows plasma cell infiltrates replacing marrow and osteoclast activation causing bone destruction.",
+    "Organs affected include bone marrow, bone, kidneys and sometimes soft tissues."
+   ]
+  },
+  {
+   "h": "Clinical features: marrow failure and infiltration",
+   "p": "Patients often present with bone pain, tiredness from anaemia, infections, kidney problems or high calcium. The CRAB features help remember the main organ damage.",
+   "b": [
+    "Bone pain is common in back, ribs or skull and may be worse at night or with movement.",
+    "Anaemia causes fatigue, breathlessness and pallor from marrow replacement and reduced red cell production.",
+    "Recurrent bacterial infections occur because normal antibody production is suppressed.",
+    "Hypercalcaemia causes thirst, polyuria, nausea, constipation, confusion and abdominal pain.",
+    "Renal impairment may present with oedema, reduced urine output or foaminess from light chain cast nephropathy.",
+    "Spinal cord compression can cause back pain, leg weakness, numbness or urinary retention and is an emergency."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key tests confirm clonal plasma cells, measure M-protein and assess organ damage. Results guide diagnosis and staging.",
+   "b": [
+    "Serum M-protein plus marrow plasma cells 10 percent or more supports diagnosis.",
+    "CRAB features plus clonal plasma cells define symptomatic myeloma needing treatment.",
+    "Beta-2 microglobulin and albumin help stage disease and estimate prognosis.",
+    "Lytic lesions on imaging are a myeloma-defining event even without CRAB.",
+    "Kidney biopsy may show amyloid or light chain casts if renal cause is unclear."
    ],
    "t": [
     {
-     "a": "Serum protein electrophoresis with immunofixation",
-     "b": "Detects and types the M‑protein; a sharp spike confirms monoclonal gammopathy"
+     "a": "Full blood count",
+     "b": "Shows anaemia; low white cells or platelets suggest advanced marrow replacement."
     },
     {
-     "a": "Serum free light‑chain assay",
-     "b": "Quantifies κ/λ ratio; abnormal ratio supports diagnosis, especially when M‑protein is low"
+     "a": "Serum protein electrophoresis and immunofixation",
+     "b": "Detects M-protein; immunofixation identifies the immunoglobulin type and light chain."
     },
     {
-     "a": "Bone marrow aspirate/biopsy",
-     "b": "Counts plasma cells and assesses cytogenetics; ≥10% confirms disease"
+     "a": "Serum free light chain assay",
+     "b": "Measures kappa and lambda chains; abnormal ratio supports clonal plasma cell disease."
     },
     {
-     "a": "Skeletal survey or low‑dose whole‑body CT",
-     "b": "Shows lytic lesions or osteoporosis; needed for the ‘B’ of CRAB"
+     "a": "24-hour urine protein",
+     "b": "Detects Bence Jones protein, which are free light chains excreted in urine."
     },
     {
-     "a": "Serum calcium, creatinine, hemoglobin",
-     "b": "Identifies organ damage; hypercalcaemia, renal impairment, anemia are red flags"
+     "a": "Serum calcium and creatinine",
+     "b": "High calcium and raised creatinine indicate CRAB organ damage."
+    },
+    {
+     "a": "Bone marrow aspirate and trephine biopsy",
+     "b": "Clonal plasma cells 10 percent or more confirms myeloma; cytogenetics adds prognostic detail."
+    },
+    {
+     "a": "Skeletal survey or low-dose CT",
+     "b": "Shows lytic bone lesions; MRI is better for spinal cord compression or early marrow disease."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The International Staging System (ISS) uses serum β2‑microglobulin and albumin to stratify risk; cytogenetics add a revised ISS (R‑ISS).",
+   "h": "Differential diagnosis",
+   "p": "Other causes of bone pain, anaemia, kidney failure or high calcium must be excluded. The presence of M-protein and clonal plasma cells points to myeloma.",
    "b": [
-    "ISS II: intermediate values"
+    "MGUS has M-protein and marrow plasma cells below 10 percent with no CRAB features.",
+    "Smouldering myeloma has 10 percent or more marrow plasma cells or M-protein but no CRAB.",
+    "Metastatic cancer causes lytic bone lesions but usually has a known primary tumour.",
+    "Other amyloidosis causes organ deposits without clonal plasma cells or M-protein.",
+    "Chronic infection or inflammation can cause anaemia and raised globulins but no clonal M-protein."
+   ]
+  },
+  {
+   "h": "Staging and risk groups",
+   "p": "The International Staging System (ISS) uses beta‑2 microglobulin and albumin to stage multiple myeloma, guiding treatment intensity.",
+   "b": [
+    "Stage 2: intermediate values, moderate risk",
+    "High‑risk cytogenetics (t(4;14), t(14;16), del(17p)) override ISS, requiring intensified therapy",
+    "Standard risk: no high‑risk abnormalities, treat with conventional triplet regimens"
    ],
    "t": [
+    {
+     "a": "β2‑microglobulin",
+     "b": "Quantifies tumour burden; higher levels predict poorer survival"
+    },
     {
      "a": "Serum albumin",
-     "b": "Low albumin (<4 g/dL) worsens stage; reflects nutrition and disease activity"
+     "b": "Low albumin indicates poor nutritional status and worsens prognosis"
     },
     {
-     "a": "FISH for del(17p), t(4;14), t(14;16)",
-     "b": "Detects high‑risk cytogenetic lesions; guides therapy intensity"
+     "a": "Cytogenetics (FISH)",
+     "b": "Detects high‑risk translocations that mandate more aggressive treatment"
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most cases are sporadic; risk factors include age, male sex, African ancestry, and prior exposure to radiation or certain chemicals.",
+   "h": "Management by risk group",
+   "p": "Treatment is tailored to ISS stage and cytogenetic risk, balancing efficacy with toxicity in low‑resource settings.",
    "b": [
-    "Age > 60 years (median 70)",
-    "Male gender, African descent",
-    "Prior radiation or occupational benzene exposure"
+    "Standard risk: induction with bortezomib, lenalidomide, dex (VRd), followed by autologous transplant if fit",
+    "High‑risk: add carfilzomib or pomalidomide to VRd, consider early transplant",
+    "Maintenance: lenalidomide alone for 2–3 years improves progression‑free survival",
+    "Supportive care: bisphosphonates for bone disease, transfusion for anaemia, antibiotics for infections",
+    "Monitoring: regular CBC, renal function, calcium, and imaging every 3–6 months",
+    "Palliative care: pain control with opioids, radiotherapy for focal lesions"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often have persistent back or bone pain, fatigue, recurrent infections, and signs of anemia or renal dysfunction.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Key agents target proteasomes or immune modulation, with distinct pharmacokinetics and toxicity profiles requiring monitoring.",
    "b": [
-    "Dull back pain, worsened by movement",
-    "Unexplained anemia → fatigue, pallor",
-    "Renal insufficiency: polyuria, edema"
+    "Bortezomib: reversible proteasome inhibition, IV or subQ, half‑life 1–2 h, toxicities peripheral neuropathy, thrombocytopenia; prevent with dose adjustment, monitor CBC and neuropathy",
+    "Lenalidomide: IMiD, oral, half‑life 3–4 h, toxicities cytopenia, thrombosis; prevent with low‑molecular‑weight heparin, monitor CBC, platelets, and coagulation",
+    "Dex: glucocorticoid, oral, half‑life 3–4 h, toxicities hyperglycaemia, GI upset; prevent with glucose monitoring, monitor blood sugar",
+    "Carfilzomib: irreversible proteasome inhibition, IV, half‑life 1 h, toxicities cardiac; prevent with baseline ECG, monitor LVEF",
+    "Pomalidomide: IMiD, oral, half‑life 3–4 h, similar toxicity to lenalidomide; prevent with anticoagulation, monitor CBC and platelets"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Combine laboratory, imaging and marrow studies to confirm diagnosis, stage disease and assess organ damage.",
+   "h": "Complications and oncological emergencies",
+   "p": "Multiple myeloma can precipitate life‑threatening metabolic and structural complications that require prompt recognition.",
    "b": [
-    "Serum/urine electrophoresis, free light‑chain assay",
-    "Complete blood count, calcium, creatinine, albumin",
-    "Whole‑body low‑dose CT or MRI for bone lesions"
+    "Hypercalcaemia crisis: severe pain, confusion, renal failure; treat with IV fluids, bisphosphonates, calcitonin",
+    "Renal failure: due to light‑chain cast nephropathy; manage with hydration, dialysis if needed",
+    "Infections: neutropenia increases risk; use prophylactic antibiotics, monitor cultures",
+    "Bone pain and fractures: due to lytic lesions; treat with bisphosphonates, analgesia, radiotherapy",
+    "Spinal cord compression: acute weakness, pain; urgent imaging, steroids, decompression surgery",
+    "Hyperviscosity: visual disturbances, bleeding; treat with plasmapheresis",
+    "Amyloidosis: renal, cardiac involvement; manage with supportive care and targeted therapy"
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Multiple myeloma is a cancer of plasma cells in the bone marrow. It can damage bones, kidneys and blood production, so lifelong monitoring is needed after treatment.",
+   "b": [
+    "Screen close relatives only if they have symptoms; routine population screening is not recommended.",
+    "Check full blood count, calcium, creatinine and serum protein electrophoresis every three to six months in the first two years.",
+    "Repeat imaging if new bone pain occurs; lytic lesions may progress without symptoms.",
+    "Measure serum free light chains to track response and detect early relapse.",
+    "CRAB features at diagnosis predict worse prognosis; high beta-2 microglobulin also indicates advanced disease.",
+    "Patients in East Africa often present late because diagnostic tests are unavailable, reducing survival."
    ],
    "t": [
     {
-     "a": "Urine protein electrophoresis",
-     "b": "Detects Bence Jones protein; positive result supports light‑chain disease"
+     "a": "Serum protein electrophoresis",
+     "b": "Shows an M-protein spike; rising levels suggest relapse, falling levels suggest response."
     },
     {
-     "a": "MRI of spine",
-     "b": "Identifies occult vertebral lesions not seen on X‑ray"
+     "a": "Serum free light chain assay",
+     "b": "Detects kappa and lambda chains; an abnormal ratio indicates active clonal disease."
     },
     {
-     "a": "If FISH unavailable, conventional karyotype",
-     "b": "Provides some cytogenetic information; less sensitive but better than none"
+     "a": "Bone marrow aspirate",
+     "b": "Confirms clonal plasma cells; ten percent or more supports diagnosis when other criteria are met."
+    },
+    {
+     "a": "Skeletal survey or low-dose CT",
+     "b": "Identifies lytic bone lesions; new lesions indicate progression even without symptoms."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications drive urgency: hypercalcaemia, renal failure, pathological fractures, and infection.",
-   "b": [
-    "Serum calcium >11 mg/dL → cardiac arrhythmia risk",
-    "Creatinine rise >2 mg/dL → dialysis may be needed",
-    "Spinal compression fracture → neurologic deficit"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the clone with anti‑myeloma therapy, protect kidneys, control calcium and prevent infections.",
-   "b": [
-    "Proteasome inhibitors (e.g., bortezomib) – disrupt plasma‑cell protein handling",
-    "Immunomodulatory drugs (lenalidomide, pomalidomide) – enhance immune clearance",
-    "Steroids (dexamethasone) – rapid tumour reduction, anti‑inflammatory",
-    "Bisphosphonates or denosumab – inhibit osteoclast‑mediated bone loss",
-    "Autologous stem‑cell transplant for eligible patients"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring for disease progression, treatment toxicity and secondary malignancies.",
-   "b": [
-    "Every 2–3 months: CBC, calcium, creatinine, M‑protein level",
-    "Annual skeletal imaging if symptoms change",
-    "Vaccinate against influenza and pneumococcus to reduce infection risk"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that also cause bone pain, anemia and monoclonal proteins.",
-   "b": [
-    "Metastatic bone disease – usually multiple solid‑tumour sources, not plasma‑cell clone",
-    "Waldenström macroglobulinemia – IgM monoclonal protein, hyperviscosity rather than lytic lesions",
-    "AL amyloidosis – light‑chain deposition without overt bone disease"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal early in disease.",
-   "b": [
-    "Serum electrophoresis can miss low‑level light‑chain disease; add free‑light‑chain assay",
-    "Normal calcium does not exclude early bone loss; imaging is essential",
-    "Renal function may appear normal until late; monitor urine protein"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe bone pain with fever (possible fracture or infection)",
-  "Sudden rise in calcium >12 mg/dL",
-  "Rapid decline in urine output or creatinine >2 mg/dL"
+  "Bone pain that worsens or new back pain with leg weakness",
+  "Confusion, extreme thirst, or reduced urine output",
+  "Fever with cough or painful urination",
+  "Easy bruising or bleeding that does not stop",
+  "Numbness, tingling, or weakness in the legs"
  ],
  "faq": [
   {
-   "q": "Why is the free light‑chain ratio important?",
-   "a": "It detects light‑chain disease when the M‑spike is small and predicts renal risk."
+   "q": "What is multiple myeloma?",
+   "a": "A cancer of plasma cells in the bone marrow that makes abnormal protein and damages bones, kidneys, and blood."
   },
   {
-   "q": "Can multiple myeloma be cured?",
-   "a": "It is treatable and can achieve long remission, but most patients eventually relapse."
+   "q": "What does CRAB mean?",
+   "a": "Calcium raised, Renal failure, Anaemia, Bone lesions—the main organ damage caused by myeloma."
   },
   {
-   "q": "What causes the anemia in myeloma?",
-   "a": "Bone‑marrow infiltration reduces red‑cell production and chronic disease inflammation suppresses erythropoiesis."
+   "q": "Can it be cured?",
+   "a": "It is usually not curable, but treatment can control disease, relieve symptoms, and prolong life."
   }
  ],
  "exam": [
-  "List the CRAB criteria and explain how each reflects organ damage in multiple myeloma.",
-  "Describe the International Staging System and how β2‑microglobulin and albumin values influence prognosis.",
-  "Explain why proteasome inhibitors are a cornerstone of therapy and what major toxicities must be monitored."
+  "What are the CRAB features and what does each letter stand for? — Hypercalcaemia, renal impairment, anaemia, and bone lesions; they define myeloma-related organ damage.",
+  "Which investigation shows clonal plasma cells? — Bone marrow aspirate or trephine biopsy with plasma cells at 10 percent or more.",
+  "What is an M-protein and where is it found? — A monoclonal immunoglobulin in serum or urine, detected by serum protein electrophoresis and immunofixation.",
+  "Why are free light chains important? — They are secreted by some myeloma cells, appear as Bence Jones protein in urine, and can damage kidneys.",
+  "What skeletal survey finding is typical? — Multiple punched-out lytic bone lesions, often in skull, spine, ribs, and pelvis.",
+  "Why avoid non-steroidal anti-inflammatory drugs? — They can worsen kidney injury and increase bleeding risk in myeloma.",
+  "What is the immediate treatment for hypercalcaemia? — Intravenous fluids to restore volume, followed by bisphosphonate therapy.",
+  "When should urgent spinal imaging be requested? — New back pain, limb weakness, or urinary retention suggesting spinal cord compression.",
+  "What is the role of bisphosphonates? — They reduce bone pain, pathological fractures, and hypercalcaemia.",
+  "Which infection prevention measure is key? — Prompt assessment of fever and up-to-date vaccinations where available.",
+  "What defines smouldering myeloma? — M-protein or clonal plasma cells without CRAB features or end-organ damage.",
+  "How is renal impairment assessed? — Serum creatinine, urine output, urine protein, and light-chain measurement."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old man has bone pain, anaemia, renal impairment and hypercalcaemia. Serum protein electrophoresis shows an M-protein. Which finding best supports multiple myeloma over MGUS?",
+   "o": [
+    "Clonal plasma cells 5 percent in bone marrow",
+    "Clonal plasma cells 10 percent or more in bone marrow",
+    "M-protein 10 g/L",
+    "Haemoglobin 110 g/L",
+    "Calcium 2.4 mmol/L"
+   ],
+   "a": 1,
+   "e": "Multiple myeloma requires clonal plasma cells 10 percent or more in bone marrow with CRAB features; MGUS has fewer plasma cells and no end-organ damage. M-protein level alone and mild anaemia or calcium do not distinguish them."
+  },
+  {
+   "q": "A patient with multiple myeloma has recurrent infections. Which mechanism best explains this?",
+   "o": [
+    "Excess normal polyclonal immunoglobulins",
+    "Bone marrow suppression by plasma cells",
+    "Clonal immunoglobulin suppresses normal antibody production",
+    "Hypercalcaemia impairing neutrophil function",
+    "Renal loss of complement"
+   ],
+   "a": 2,
+   "e": "The malignant clone produces a single M-protein and crowds out normal plasma cells, reducing polyclonal immunoglobulins and causing immune paresis. The other options are not the main mechanism."
+  },
+  {
+   "q": "Which investigation is most useful for detecting free light chains only (kappa or lambda) myeloma?",
+   "o": [
+    "Serum protein electrophoresis alone",
+    "Serum free light chain assay",
+    "Urinary Bence Jones protein only",
+    "Plain skeletal survey",
+    "Serum calcium"
+   ],
+   "a": 1,
+   "e": "Serum free light chain assay detects kappa and lambda free light chains, including non-secretory or light-chain-only disease. SPEP may miss light-chain-only myeloma."
+  },
+  {
+   "q": "A patient has lytic skull lesions, anaemia and renal failure. Which combination defines CRAB features?",
+   "o": [
+    "Calcium elevation, renal failure, anaemia, bone lesions",
+    "Cough, rash, abdominal pain, bruising",
+    "Confusion, rash, arthritis, bleeding",
+    "Constipation, renal stones, abdominal pain, bone pain",
+    "Cyanosis, rash, anaemia, bone pain"
+   ],
+   "a": 0,
+   "e": "CRAB stands for Calcium elevation, Renal insufficiency, Anaemia, and Bone lesions. The distractors list unrelated symptoms or only parts of hypercalcaemia."
+  },
+  {
+   "q": "Which chromosomal change is characteristic of multiple myeloma?",
+   "o": [
+    "Translocation involving immunoglobulin heavy chain locus on chromosome 14",
+    "Trisomy 21",
+    "Deletion of chromosome 5",
+    "BCR-ABL fusion",
+    "BRAF mutation"
+   ],
+   "a": 0,
+   "e": "Myeloma commonly has translocations involving the IgH locus on chromosome 14 with cyclin D family partners. The other options are associated with different diseases."
+  },
+  {
+   "q": "A patient with multiple myeloma develops bone pain. What is the underlying mechanism of lytic lesions?",
+   "o": [
+    "Osteoblast overactivity",
+    "Increased osteoclast activity from malignant plasma cell factors",
+    "Vitamin D excess",
+    "Parathyroid hormone suppression",
+    "Bone marrow fibrosis only"
+   ],
+   "a": 1,
+   "e": "Malignant plasma cells release factors that increase osteoclast activation and bone resorption, causing punched-out lytic lesions. The other mechanisms do not fit myeloma bone disease."
+  },
+  {
+   "q": "A 68-year-old man has bone pain, anaemia, creatinine 260 micromol per litre, corrected calcium 2.90 millimol per litre, and 30 percent clonal plasma cells in marrow with an M-protein. Which feature defines multiple myeloma rather than MGUS?",
+   "o": [
+    "Bone pain",
+    "Anaemia",
+    "Clonal plasma cells 10 percent or more",
+    "Hypercalcaemia",
+    "Renal impairment"
+   ],
+   "a": 2,
+   "e": "Clonal plasma cells 10 percent or more with an M-protein and CRAB features defines multiple myeloma; MGUS has fewer than 10 percent clonal plasma cells and no CRAB features."
+  },
+  {
+   "q": "A patient with multiple myeloma and acute kidney injury from light-chain cast nephropathy should avoid which class of drugs?",
+   "o": [
+    "Bisphosphonates",
+    "Non-steroidal anti-inflammatory drugs",
+    "Antiemetics",
+    "Laxatives",
+    "Antacids"
+   ],
+   "a": 1,
+   "e": "Non-steroidal anti-inflammatory drugs reduce renal perfusion and can worsen kidney injury; bisphosphonates are used for bone disease with dose adjustment for renal impairment."
+  },
+  {
+   "q": "A 72-year-old woman with multiple myeloma has back pain and new leg weakness with urinary retention. What is the most urgent concern?",
+   "o": [
+    "Hypercalcaemia",
+    "Spinal cord compression",
+    "Anaemia",
+    "Renal failure",
+    "Infection"
+   ],
+   "a": 1,
+   "e": "New leg weakness with urinary retention suggests spinal cord compression from vertebral collapse or epidural disease, requiring urgent imaging and steroids; hypercalcaemia causes confusion and polyuria, not focal weakness."
+  },
+  {
+   "q": "A patient with multiple myeloma develops fever and productive cough. Which complication is most likely?",
+   "o": [
+    "Hyperviscosity",
+    "Pathological fracture",
+    "Infection",
+    "Amyloidosis",
+    "Renal stones"
+   ],
+   "a": 2,
+   "e": "Hypogammaglobulinaemia from suppressed normal plasma cells predisposes to bacterial pneumonia; fractures cause pain without fever, and renal stones are not typical."
+  },
+  {
+   "q": "A 40-year-old woman with multiple myeloma asks about pregnancy planning. Which statement is correct?",
+   "o": [
+    "Pregnancy is safe during chemotherapy",
+    "Avoid pregnancy while on treatment",
+    "Only thalidomide is unsafe",
+    "Lenalidomide is safe in pregnancy",
+    "Radiation is preferred over drugs"
+   ],
+   "a": 1,
+   "e": "Many antimyeloma drugs are teratogenic, so pregnancy should be avoided during treatment and specialist counselling sought; thalidomide and lenalidomide are not safe."
+  },
+  {
+   "q": "A patient with relapsed multiple myeloma has progressive bone pain despite first-line therapy. What is the next step?",
+   "o": [
+    "Observe",
+    "Repeat marrow assessment and consider second-line therapy",
+    "Start antibiotics",
+    "Transfuse blood",
+    "Begin dialysis"
+   ],
+   "a": 1,
+   "e": "Relapse is confirmed by clinical progression and marrow or M-protein reassessment, followed by second-line treatment; antibiotics, transfusion, or dialysis treat complications, not relapse."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 68-year-old man has back pain, fatigue and thirst. Which four CRAB features define symptomatic multiple myeloma?",
+   "marks": 5,
+   "answer": "1. Calcium raised (hypercalcaemia). 2. Renal impairment. 3. Anaemia. 4. Bone lesions (lytic lesions or osteoporosis)."
+  },
+  {
+   "q": "Name three investigations used to confirm multiple myeloma.",
+   "marks": 5,
+   "answer": "1. Serum protein electrophoresis with immunofixation. 2. Serum free light chain assay. 3. Bone marrow aspirate and trephine biopsy showing clonal plasma cells."
+  },
+  {
+   "q": "A patient with multiple myeloma develops confusion, nausea and polyuria. What is the likely metabolic complication and what immediate fluid should be given?",
+   "marks": 5,
+   "answer": "Hypercalcaemia. Give intravenous normal saline to restore volume, then increase urine output; avoid furosemide unless there is fluid overload."
+  },
+  {
+   "q": "List three common complications of multiple myeloma.",
+   "marks": 5,
+   "answer": "1. Pathological fracture. 2. Spinal cord compression. 3. Infection due to impaired antibody production."
+  },
+  {
+   "q": "A 60-year-old woman has bone pain, anaemia and renal failure. Serum protein electrophoresis shows an M band and urine shows Bence Jones protein. Bone marrow shows 25 percent clonal plasma cells. Diagnose the condition and state one defining feature.",
+   "marks": 5,
+   "answer": "Multiple myeloma. Defining feature: clonal plasma cells at 10 percent or more in bone marrow with an M protein and CRAB organ damage."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathogenesis, clinical features, investigations, management and complications of multiple myeloma.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Multiple myeloma is a malignancy of clonal plasma cells. It is more common with increasing age, in males and in people of African origin. The exact cause is unknown. Risk factors include older age, male sex, African ancestry and a history of monoclonal gammopathy of undetermined significance. **Pathogenesis (4 marks)** A single plasma cell becomes malignant and multiplies in the bone marrow. Chromosomal translocations involving the immunoglobulin heavy chain locus on chromosome 14 and partners such as cyclin D genes cause cell-cycle dysregulation. The clone produces a monoclonal immunoglobulin (M protein) and often excess free light chains, which may appear in urine as Bence Jones protein. Myeloma cells stimulate osteoclasts and suppress osteoblasts, causing lytic bone disease. They also crowd out normal marrow elements, causing anaemia, and light chains can damage the kidney. **Clinical features (4 marks)** Patients present with bone pain, especially in the back, ribs and pelvis. Anaemia causes fatigue and breathlessness. Hypercalcaemia causes thirst, polyuria, nausea, constipation and confusion. Renal impairment may cause reduced urine output and oedema. Recurrent infections occur because normal antibody production falls. Spinal involvement may cause cord compression with back pain, leg weakness or urinary retention. **Investigations (4 marks)** Full blood count shows anaemia. Blood urea and creatinine show renal impairment. Corrected calcium shows hypercalcaemia. Serum protein electrophoresis and immunofixation detect the M protein. Urine electrophoresis detects Bence Jones protein. Serum free light chain assay measures involved and uninvolved light chains. Skeletal survey or whole-body imaging shows lytic lesions. Bone marrow aspirate and trephine biopsy show clonal plasma cells at 10 percent or more. **Management (4 marks)** Immediate care includes intravenous fluids for hypercalcaemia and analgesia for bone pain. Definitive treatment uses combination chemotherapy, often a triplet regimen containing a proteasome inhibitor, an immunomodulatory agent and a steroid. Eligible patients may receive high-dose therapy followed by autologous stem-cell transplant. Bisphosphonates reduce skeletal events. Radiotherapy treats painful lesions or impending fracture. Urgent radiotherapy or surgery is used for spinal cord compression. Infection is treated promptly and vaccination is considered. **Complications (4 marks)** Bone disease causes pathological fractures and spinal cord compression. Renal failure may progress and require dialysis. Hypercalcaemia can cause altered consciousness and cardiac arrhythmia. Anaemia causes severe fatigue and cardiac strain. Hypogammaglobulinaemia leads to recurrent bacterial infections, especially pneumonia. Amyloid deposition can affect the heart and other organs. Treatment itself can cause myelosuppression and peripheral neuropathy."
+  }
  ],
  "related": [
-  "Waldenström macroglobulinemia",
+  "MGUS",
+  "Smouldering multiple myeloma",
   "AL amyloidosis",
-  "Skeletal metastases",
-  "Chronic lymphocytic leukemia",
-  "Renal tubular acidosis",
-  "Hyperparathyroidism"
+  "Hypercalcaemia",
+  "Spinal cord compression",
+  "Renal failure",
+  "Bone pain",
+  "Anaemia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

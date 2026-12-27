@@ -1,156 +1,463 @@
 {
  "medical": true,
+ "clinicalScope": "Analgesics used to relieve pain in adult patients in East African low-resource hospitals.",
+ "title": "Analgesics for clinical practice",
  "subject": "Pharmacology",
- "summary": "Analgesics relieve pain by targeting peripheral or central pathways. Choosing the right agent depends on pain severity, comorbidities, and available resources. In East African hospitals, common conditions and limited investigations shape safe prescribing.",
+ "summary": "Analgesics are medicines that relieve pain without causing loss of consciousness. They work by blocking pain signals at peripheral nerves, the spinal cord, or the brain. The choice depends on pain type, severity, patient conditions, and available medicines.",
  "aka": [
-  "Pain relievers",
-  "Analgesic agents"
+  "painkillers",
+  "pain-relieving medicines"
+ ],
+ "glance": [
+  {
+   "a": "Main groups",
+   "b": "Non-opioids, weak opioids, strong opioids, and adjuvant medicines."
+  },
+  {
+   "a": "Ladder use",
+   "b": "Match analgesic strength to pain severity using the WHO pain ladder."
+  },
+  {
+   "a": "Key caution",
+   "b": "Avoid paracetamol overdose because it can cause severe liver injury."
+  },
+  {
+   "a": "Opioid care",
+   "b": "Watch for respiratory depression, sedation, and constipation."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Analgesics are drugs that reduce or eliminate pain without affecting the underlying disease. Diagnosis of pain severity and type (nociceptive vs neuropathic) guides selection.",
+   "h": "Definition and classification",
+   "p": "Analgesics relieve pain without causing loss of consciousness. They are grouped by mechanism and strength into non-opioids, opioids, and adjuvant medicines.",
    "b": [
-    "Nociceptive pain: tissue injury, inflammatory, usually responds to NSAIDs or paracetamol.",
-    "Neuropathic pain: nerve injury, often requires adjuvant agents (e.g., amitriptyline)."
+    "Non-opioids include paracetamol and NSAIDs such as ibuprofen and aspirin.",
+    "Weak opioids include codeine and tramadol for moderate pain.",
+    "Strong opioids include morphine for severe pain, such as cancer pain.",
+    "Adjuvant medicines include amitriptyline for neuropathic pain.",
+    "Nociceptive pain comes from tissue injury and often responds to NSAIDs or paracetamol.",
+    "Neuropathic pain comes from nerve injury and often needs adjuvant agents."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Pain is graded on a 0‑10 numeric rating scale (NRS) or the WHO analgesic ladder (step 1‑3).",
+   "h": "Epidemiology",
+   "p": "Pain is common in surgical, trauma, cancer, and HIV patients in East African hospitals. Limited access to opioids affects treatment of severe pain.",
    "b": [
-    "Step 1 (mild): NRS ≤3 – paracetamol or weak NSAID.",
-    "Step 2 (moderate): NRS 4‑6 – weak opioid (codeine) + non‑opioid.",
-    "Step 3 (severe): NRS ≥7 – strong opioid (morphine) ± adjuvant."
+    "Most hospital inpatients experience some degree of pain during admission.",
+    "Postoperative pain is frequent after common surgical procedures.",
+    "Cancer pain is common where late-stage presentation is frequent.",
+    "HIV-related neuropathic pain occurs in people with advanced disease.",
+    "Trauma pain is common after road traffic injuries and falls.",
+    "Mild pain is more common than severe pain in general wards."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource hospitals, pain most often stems from infectious, traumatic, or obstetric conditions.",
+   "h": "Aetiology and risk factors",
+   "p": "Pain arises from tissue damage, nerve injury, inflammation, or disease progression. Patient factors affect analgesic choice and safety.",
    "b": [
-    "Acute infections: malaria, bacterial pneumonia, urinary tract infection.",
-    "Trauma: road‑traffic injuries, falls, fractures.",
-    "Obstetric pain: labour, postpartum uterine cramping.",
-    "Sickle‑cell vaso‑occlusive crisis.",
-    "Herbal or traditional remedies causing gastritis or renal colic."
+    "Surgical incision causes acute nociceptive pain requiring regular analgesia.",
+    "Bone fractures and soft-tissue injuries cause inflammatory pain.",
+    "Cancer invasion of bone or nerves causes severe persistent pain.",
+    "Diabetes can cause painful peripheral neuropathy.",
+    "Older age increases risk of NSAID-related kidney and stomach injury.",
+    "Liver disease increases risk of paracetamol toxicity."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients describe pain location, quality, intensity, and aggravating/relieving factors. Look for signs of systemic illness (fever, tachycardia) that may alter analgesic choice.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Tissue injury releases prostaglandins that sensitise pain nerves. Nerve injury causes abnormal pain signals in the spinal cord and brain.",
    "b": [
-    "Pleuritic chest pain – sharp, worsens with breathing.",
-    "Abdominal colic – intermittent, crampy, may radiate to back.",
-    "Bone pain – constant, deep, often with malignancy or sickle cell."
+    "Damaged cells release prostaglandins that lower the pain threshold.",
+    "Prostaglandins sensitise peripheral nociceptors to mechanical and heat stimuli.",
+    "Spinal cord wind-up increases pain signals after repeated stimulation.",
+    "Nerve injury causes ectopic firing and neuropathic pain.",
+    "Inflammatory cells release mediators that sustain pain and swelling.",
+    "Opioids bind central receptors to reduce pain perception."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Testing confirms the underlying cause and identifies contraindications to analgesics.",
+   "h": "Pathology and organ changes",
+   "p": "Analgesics change how pain signals are made or sensed. They do not repair tissue.",
+   "b": [
+    "Paracetamol acts mainly in the central nervous system to raise the pain threshold and lower fever.",
+    "NSAIDs block cyclo-oxygenase enzymes, reducing prostaglandin production at sites of tissue injury.",
+    "Weak opioids bind mu-opioid receptors in the brain and spinal cord to reduce pain transmission.",
+    "Strong opioids such as morphine bind mu-opioid receptors and can depress the brainstem respiratory centre.",
+    "Repeated high-dose paracetamol produces centrilobular liver necrosis from a toxic metabolite.",
+    "Long-term NSAID use can cause gastric mucosal erosion and reduce renal blood flow."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Analgesics reduce pain and fever but do not treat the underlying cause.",
+   "b": [
+    "Paracetamol relieves mild to moderate pain and lowers temperature without reducing inflammation.",
+    "NSAIDs relieve pain, fever and inflammation, especially in musculoskeletal or joint conditions.",
+    "Weak opioids are added when paracetamol or NSAIDs alone do not control moderate pain.",
+    "Strong opioids are used for severe pain, such as cancer pain or major trauma.",
+    "Opioid overdose causes pinpoint pupils, slow breathing, reduced consciousness and constipation.",
+    "NSAID toxicity may cause upper abdominal pain, black stools, ankle swelling or reduced urine output."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about pain site, severity, duration and what makes it better or worse.",
+   "b": [
+    "Record pain using a number rating scale from zero to ten, where zero is no pain and ten is worst possible pain.",
+    "Ask about regular paracetamol, NSAID or opioid use and any doses taken in the past twenty-four hours.",
+    "Check for allergy, asthma, kidney disease, liver disease, stomach ulcer or pregnancy before prescribing.",
+    "Examine the painful area for swelling, redness, warmth, deformity or reduced movement.",
+    "Assess respiratory rate, sedation level and pupil size in patients receiving opioids.",
+    "Look for jaundice, abdominal tenderness or signs of bleeding in suspected analgesic toxicity."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests identify organ injury caused by analgesics or conditions that make them unsafe.",
    "t": [
     {
+     "a": "Paracetamol blood concentration",
+     "b": "Answers whether overdose is likely to damage the liver; a high level at four hours after ingestion predicts risk."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Answers whether paracetamol has injured the liver; raised alanine transaminase and bilirubin indicate hepatocellular injury."
+    },
+    {
+     "a": "Renal function tests",
+     "b": "Answers whether NSAIDs have reduced kidney function; raised creatinine or urea suggests acute kidney injury."
+    },
+    {
      "a": "Full blood count",
-     "b": "Is there infection or anemia that may influence drug metabolism? – Elevated WBC suggests infection; severe anemia may increase opioid sensitivity."
+     "b": "Answers whether gastrointestinal bleeding has occurred; a low haemoglobin may indicate blood loss."
     },
     {
-     "a": "Renal function (creatinine, eGFR)",
-     "b": "Are NSAIDs safe? – Impaired renal function contraindicates NSAIDs; use paracetamol or opioids."
-    },
-    {
-     "a": "Liver enzymes (ALT/AST)",
-     "b": "Is paracetamol safe? – Elevated transaminases warn against high‑dose paracetamol."
-    },
-    {
-     "a": "Pregnancy test (if applicable)",
-     "b": "Which analgesics are safe? – Positive test avoids NSAIDs in third trimester; prefer paracetamol."
-    },
-    {
-     "a": "Point‑of‑care ultrasound (if available)",
-     "b": "Is pain due to intra‑abdominal fluid or effusion? – Detects ascites or pleural effusion guiding analgesic choice."
+     "a": "Stool examination for occult blood",
+     "b": "Answers whether there is hidden gastrointestinal blood loss from NSAID-induced mucosal damage."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled pain can lead to delirium, respiratory depression, or chronic pain syndromes.",
+   "h": "Differential diagnosis",
+   "p": "Analgesics treat pain from tissue injury or nerve damage. The choice depends on pain type, severity, organ function and available medicines.",
    "b": [
-    "Respiratory rate <10 /min after opioid start – risk of respiratory depression.",
-    "Unexplained jaundice with paracetamol – possible hepatic injury.",
-    "Severe GI bleed with NSAID use – suspect ulceration."
+    "Nociceptive pain: tissue injury, inflammatory, usually responds to paracetamol or NSAIDs.",
+    "Neuropathic pain: nerve injury, burning or shooting, often needs adjuvant agents such as amitriptyline.",
+    "Mixed pain: cancer or trauma pain with both tissue and nerve components.",
+    "Opioid-induced hyperalgesia: increasing pain despite rising opioid doses.",
+    "Medication-overuse headache: frequent analgesic use causing daily headache.",
+    "Visceral pain: poorly localised deep pain from hollow organ distriction."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then apply the WHO analgesic ladder, adjusting for comorbidities and drug availability.",
+   "h": "Severity and staging",
+   "p": "Pain severity guides the analgesic ladder and escalation. Use a consistent score at every review.",
    "b": [
-    "If a drug is unavailable, substitute with the next safest class (e.g., use tramadol if morphine unavailable, but watch for seizures)."
+    "Step 1 mild pain: numeric rating scale 1 to 3; paracetamol or weak NSAID.",
+    "Step 2 moderate pain: numeric rating scale 4 to 6; add weak opioid such as codeine.",
+    "Step 3 severe pain: numeric rating scale 7 to 10; strong opioid such as morphine.",
+    "Breakthrough pain: short intense flare despite regular analgesia; needs rescue dose.",
+    "Reassess after every dose change and document score, effect and side effects."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑assess pain score after each dose, watch for side‑effects, and educate patients on safe use.",
+   "h": "Management, step by step",
+   "p": "Start with non-opioids for mild pain and escalate only if needed. Treat the cause whenever possible.",
    "b": [
-    "Document pain score at 30 min and 2 h after opioid initiation.",
-    "Teach patients to avoid alcohol with paracetamol.",
-    "Encourage early mobilisation to reduce postoperative pain."
+    "Step 1: give paracetamol regularly for mild pain; avoid in severe liver disease.",
+    "Step 2: add codeine for moderate pain; use caution in respiratory disease.",
+    "Step 3: use morphine for severe pain; always prescribe a regular laxative.",
+    "Adjuvant: amitriptyline or gabapentin for neuropathic pain components.",
+    "Non-drug measures: positioning, ice, heat, splinting and treating infection or obstruction.",
+    "Monitor: pain score, sedation, respiration, bowel function and renal or liver tests."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguish analgesics from antipyretics and sedatives.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Paracetamol reduces prostaglandin synthesis centrally and is hepatotoxic in overdose. Morphine acts on mu-opioid receptors and causes respiratory depression.",
    "b": [
-    "Paracetamol is both analgesic and antipyretic; not a sedative.",
-    "Diazepam provides anxiolysis, not analgesia."
+    "Paracetamol mechanism: inhibits central cyclo-oxygenase, reducing prostaglandin-mediated pain and fever.",
+    "Paracetamol pharmacokinetics: absorbed orally, metabolised mainly by liver glucuronidation and sulfation, renally eliminated.",
+    "Paracetamol adverse effects: rare rash, hepatotoxicity in overdose from toxic metabolite.",
+    "Paracetamol contraindications: severe hepatic impairment; caution in chronic alcohol use.",
+    "Paracetamol interactions: enzyme inducers increase toxic metabolite; avoid other paracetamol products.",
+    "Paracetamol monitor: liver enzymes, INR and symptoms of liver injury after overdose.",
+    "Morphine mechanism: agonist at mu-opioid receptors in brain and spinal cord.",
+    "Morphine pharmacokinetics: oral or parenteral, hepatic glucuronidation to active metabolites, renal elimination.",
+    "Morphine adverse effects: respiratory depression, sedation, nausea, constipation, urinary retention.",
+    "Morphine contraindications: significant respiratory depression, paralytic ileus, raised intracranial pressure.",
+    "Morphine interactions: alcohol, benzodiazepines and other sedatives increase respiratory depression.",
+    "Morphine monitor: respiratory rate, sedation score, pain score, bowel movement and urine output."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory values may be normal despite risk.",
+   "h": "Complications and red flags",
+   "p": "Pain medicines can harm the stomach, kidneys, liver, or breathing if used wrongly. Seek urgent care for warning signs that suggest serious harm or uncontrolled pain.",
    "b": [
-    "Normal liver enzymes do not rule out early paracetamol toxicity.",
-    "Creatinine may be falsely low in malnourished patients, masking NSAID nephrotoxicity."
+    "Paracetamol overdose causes delayed liver injury; nausea and right upper abdominal pain may appear late.",
+    "NSAIDs can cause gastric ulceration, bleeding, and acute kidney injury, especially when dehydrated.",
+    "Opioids cause respiratory depression, drowsiness, constipation, and dependence with regular use.",
+    "Red flags: new severe chest pain, weakness, numbness, loss of bladder or bowel control, or pain with fever.",
+    "Signs of opioid overdose: pinpoint pupils, slow breathing, and unresponsiveness require immediate naloxone and airway support.",
+    "Chronic untreated pain causes sleep disturbance, reduced mobility, anxiety, and poor wound healing."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some patients need dose changes or safer choices because of age, pregnancy, breastfeeding, organ disease, or HIV. Always check interactions with antiretrovirals and tuberculosis medicines.",
+   "b": [
+    "Pregnancy: avoid NSAIDs after twenty weeks because of fetal ductus arteriosus closure and low amniotic fluid.",
+    "Breastfeeding: paracetamol is preferred; use opioids only if the baby can be monitored for sedation.",
+    "Newborns and children: weight-based dosing is essential; avoid codeine because of unpredictable morphine conversion.",
+    "Older people: start low and go slow; higher risk of falls, confusion, constipation, kidney injury, and bleeding.",
+    "Kidney disease: avoid or reduce NSAIDs; opioids may accumulate and cause prolonged sedation.",
+    "Liver disease: limit total paracetamol per day and avoid alcohol; check for existing liver injury before prescribing.",
+    "HIV: review antiretroviral interactions; painful neuropathy often needs adjuvant agents such as amitriptyline."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Safe prescribing, early review, and non-drug measures reduce harm and improve recovery. Most short-term pain resolves when the cause is treated and medicines are stepped down.",
+   "b": [
+    "Primary prevention: use the lowest effective dose for the shortest time and treat the underlying cause.",
+    "Secondary prevention: reassess pain score at each review and step down opioids as pain improves.",
+    "Tertiary prevention: regular bowel regimen with opioids, monitor kidney function with NSAIDs, and watch for dependence.",
+    "Vaccination: no vaccine prevents pain; immunise against infections that cause painful illness where available.",
+    "Screening: ask about pain at every admission and review; use a numeric rating scale from zero to ten.",
+    "Public health: ensure essential analgesics are stocked, prescribe according to guidelines, and educate patients on safe storage and use."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Respiratory depression (RR <10/min) after opioid",
-  "Severe abdominal pain with rigid abdomen after NSAID",
-  "Jaundice or dark urine after paracetamol"
+  "Sudden severe pain",
+  "Chest pain with shortness of breath",
+  "Pain with fever and neck stiffness",
+  "Abdominal pain with vomiting and distension",
+  "Pain with weakness or numbness in legs",
+  "Loss of bladder or bowel control",
+  "Pain after major trauma"
  ],
  "faq": [
   {
-   "q": "Can I give NSAIDs to a patient with malaria?",
-   "a": "Yes, if renal function is normal and no active GI bleed; they reduce fever and inflammatory pain."
+   "q": "What is the difference between nociceptive and neuropathic pain?",
+   "a": "Nociceptive pain comes from tissue injury and often responds to paracetamol or NSAIDs. Neuropathic pain comes from nerve injury and may need adjuvant medicines such as amitriptyline."
   },
   {
-   "q": "Why avoid codeine in sickle‑cell crisis?",
-   "a": "Codeine metabolism is variable; poor metabolizers may get inadequate pain relief, while ultra‑rapid metabolizers risk toxicity."
+   "q": "Why avoid NSAIDs in some patients?",
+   "a": "They can worsen kidney disease, cause stomach bleeding, and increase cardiovascular risk. Use caution in older adults and those with kidney impairment."
   },
   {
-   "q": "Is tramadol an opioid?",
-   "a": "It has weak opioid activity and serotonergic effects; use with caution in patients on antidepressants."
+   "q": "What should be started with regular opioids?",
+   "a": "Start a laxative to prevent constipation and monitor for drowsiness and slow breathing."
   }
  ],
  "exam": [
-  "A 28‑year‑old with sickle‑cell disease presents with a 7/10 vaso‑occlusive pain – what analgesic regimen follows the WHO ladder and why? — Start paracetamol + weak opioid (codeine) as step 2; if inadequate, progress to morphine, monitoring for respiratory depression.",
-  "A pregnant woman in her third trimester has severe renal colic – which analgesic is safest and why? — Paracetamol is safest; avoid NSAIDs due to risk of fetal renal impairment and premature closure of ductus arteriosus.",
-  "After a road‑traffic fracture, a patient develops sudden abdominal pain and a drop in haemoglobin – which analgesic should be stopped and what is the next step? — Stop NSAIDs to avoid worsening bleeding; obtain urgent imaging and consider surgical review.",
-  "A malaria patient on artesunate complains of headache and fever – which analgesic choice balances antipyretic effect and safety? — Paracetamol, because it reduces fever without affecting platelet function or causing renal injury.",
-  "You have no morphine available; a patient with severe cancer pain needs strong analgesia – what alternative can you use and what monitoring is required? — Use high‑dose tramadol or buprenorphine if available; monitor for serotonin syndrome and respiratory rate.",
-  "A patient on chronic ibuprofen develops new‑onset dyspepsia – what is the next step in pain management? — Switch to paracetamol or add a proton‑pump inhibitor if NSAID must continue; reassess for ulcer disease.",
-  "During labour, a woman requests pain relief but has a history of severe asthma – which analgesic is contraindicated and why? — Avoid NSAIDs as they can precipitate bronchospasm; use paracetamol or low‑dose opioid with monitoring.",
-  "A child with severe malaria is receiving paracetamol for fever; labs show ALT 120 U/L – how should you proceed? — Continue paracetamol at standard dose, but monitor liver function closely; avoid dose escalation."
+  "How do you assess pain severity? — Ask the patient to rate pain on a number rating scale from zero to ten, where zero is no pain and ten is worst possible pain.",
+  "What is step one of the analgesic ladder? — Mild pain rated three or less is treated with paracetamol or a weak NSAID.",
+  "What is step two? — Moderate pain rated four to six may need a weak opioid such as codeine with or without paracetamol.",
+  "What is step three? — Severe pain rated seven or more needs a strong opioid such as morphine.",
+  "Why is morphine avoided in severe asthma? — It can cause respiratory depression and worsen breathing difficulty.",
+  "What are common side effects of morphine? — Drowsiness, constipation, nausea, and respiratory depression.",
+  "Why give a laxative with morphine? — Opioids slow gut movement and cause constipation.",
+  "When is paracetamol dangerous? — Overdose can cause severe liver injury.",
+  "How do you treat neuropathic pain? — Use adjuvant agents such as amitriptyline rather than relying only on opioids.",
+  "What cautions apply to NSAIDs? — Avoid or use carefully in kidney disease, peptic ulcer disease, and heart failure."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has acute pleuritic chest pain and fever. Which analgesic is first-line for pain relief while avoiding anti-inflammatory effects?",
+   "o": [
+    "Paracetamol",
+    "Ibuprofen",
+    "Morphine",
+    "Amitriptyline",
+    "Aspirin"
+   ],
+   "a": 0,
+   "e": "Paracetamol is first-line for mild pleuritic pain and fever. NSAIDs add anti-inflammatory effects not requested here. Morphine is for severe pain. Amitriptyline is for neuropathic pain. Aspirin is not first-line simple analgesia."
+  },
+  {
+   "q": "A patient with severe pain after chest drain insertion is prescribed morphine. Which adverse effect is most directly life-threatening?",
+   "o": [
+    "Constipation",
+    "Drowsiness",
+    "Respiratory depression",
+    "Nausea",
+    "Itching"
+   ],
+   "a": 2,
+   "e": "Respiratory depression can be fatal with opioids. Constipation and drowsiness are common but less immediately dangerous. Nausea and itching are adverse effects but not directly life-threatening."
+  },
+  {
+   "q": "A patient on long-term morphine for cancer pain develops hard stools and infrequent bowel opening. What should be started routinely?",
+   "o": [
+    "Laxative",
+    "Antibiotic",
+    "Antacid",
+    "Antihypertensive",
+    "Antiemetic"
+   ],
+   "a": 0,
+   "e": "Opioids cause constipation, so a laxative should be given routinely. Antibiotics, antacids, antihypertensives and antiemetics do not treat opioid-induced constipation."
+  },
+  {
+   "q": "A patient takes paracetamol regularly and then ingests a large overdose. Which organ is most at risk of injury?",
+   "o": [
+    "Liver",
+    "Kidney",
+    "Lung",
+    "Heart",
+    "Brain"
+   ],
+   "a": 0,
+   "e": "Paracetamol overdose causes hepatotoxicity due to a toxic metabolite. The kidney, lung, heart and brain are not the primary target organs in standard paracetamol poisoning."
+  },
+  {
+   "q": "A patient reports burning foot pain with tingling after a peripheral nerve injury. Which analgesic class is least likely to help as monotherapy?",
+   "o": [
+    "Paracetamol",
+    "Amitriptyline",
+    "Gabapentin",
+    "Carbamazepine",
+    "Duloxetine"
+   ],
+   "a": 0,
+   "e": "Neuropathic pain from nerve injury responds poorly to paracetamol alone. Amitriptyline, gabapentin, carbamazepine and duloxetine are adjuvant agents used for neuropathic pain."
+  },
+  {
+   "q": "A patient has mild pain with a numeric rating score of 2. According to the analgesic ladder step 1, which drug is appropriate?",
+   "o": [
+    "Paracetamol",
+    "Morphine",
+    "Pethidine",
+    "Tramadol",
+    "Ketamine"
+   ],
+   "a": 0,
+   "e": "Step 1 mild pain (NRS 3 or less) is treated with paracetamol or a weak NSAID. Morphine, pethidine, tramadol and ketamine are for moderate to severe pain."
+  },
+  {
+   "q": "A patient has pleuritic chest pain and fever with no liver disease. Which analgesic is first-line?",
+   "o": [
+    "Paracetamol",
+    "Morphine",
+    "Amitriptyline",
+    "Aspirin",
+    "Codeine"
+   ],
+   "a": 0,
+   "e": "Paracetamol is first-line for pleuritic pain and fever. Morphine is reserved for severe pain and causes respiratory depression and constipation. Amitriptyline is for neuropathic pain. Aspirin and codeine are not first-line here."
+  },
+  {
+   "q": "A patient with cancer pain has severe pain and drowsiness after morphine. What should be given routinely with morphine?",
+   "o": [
+    "Laxative",
+    "Antibiotic",
+    "Antihypertensive",
+    "Antacid",
+    "Diuretic"
+   ],
+   "a": 0,
+   "e": "Morphine causes constipation, so a laxative should be given routinely. It does not treat infection, blood pressure, acid, or urine output."
+  },
+  {
+   "q": "A patient needs analgesia for mild nociceptive pain with a numeric rating score of 2. Which step of the analgesic ladder applies?",
+   "o": [
+    "Step 1",
+    "Step 2",
+    "Step 3",
+    "Step 4",
+    "Step 5"
+   ],
+   "a": 0,
+   "e": "Mild pain is NRS 3 or less and is managed at step 1 with paracetamol or a weak NSAID. Higher steps are for moderate or severe pain."
+  },
+  {
+   "q": "A patient has burning foot pain with numbness after diabetes. Which drug class is an adjuvant for this neuropathic pain?",
+   "o": [
+    "Amitriptyline",
+    "Paracetamol",
+    "Morphine",
+    "Ibuprofen",
+    "Aspirin"
+   ],
+   "a": 0,
+   "e": "Neuropathic pain from nerve injury often responds to adjuvants such as amitriptyline. Paracetamol and NSAIDs target nociceptive pain. Morphine is for severe pain."
+  },
+  {
+   "q": "A patient with severe pain after chest drain insertion is prescribed morphine. Which complication requires immediate action?",
+   "o": [
+    "Respiratory depression",
+    "Constipation",
+    "Drowsiness",
+    "Nausea",
+    "Itching"
+   ],
+   "a": 0,
+   "e": "Respiratory depression is life-threatening and needs immediate action. Constipation, drowsiness, nausea, and itching are common but less urgent."
+  },
+  {
+   "q": "A patient in a low-resource hospital has fever and chest discomfort from acute bronchitis. Which analgesic-antipyretic is appropriate?",
+   "o": [
+    "Paracetamol",
+    "Morphine",
+    "Amitriptyline",
+    "Tramadol",
+    "Pethidine"
+   ],
+   "a": 0,
+   "e": "Paracetamol treats fever and pain in acute bronchitis. Opioids are not first-line and carry respiratory risks. Amitriptyline is for neuropathic pain."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define nociceptive pain and neuropathic pain and give one example of each.",
+   "marks": 5,
+   "answer": "Nociceptive pain results from tissue injury and is usually inflammatory, such as postoperative wound pain. Neuropathic pain results from nerve injury, such as painful diabetic neuropathy."
+  },
+  {
+   "q": "List three common adverse effects of morphine and one essential co-prescription.",
+   "marks": 5,
+   "answer": "Drowsiness, respiratory depression and constipation. A laxative should be co-prescribed to prevent opioid-induced constipation."
+  },
+  {
+   "q": "State the WHO analgesic ladder step for mild pain and name two suitable drugs.",
+   "marks": 5,
+   "answer": "Step 1 is for mild pain, NRS 3 or less. Suitable drugs are paracetamol or a weak NSAID."
+  },
+  {
+   "q": "Explain why paracetamol overdose can cause liver injury.",
+   "marks": 5,
+   "answer": "Overdose depletes glutathione, allowing a toxic metabolite to accumulate and cause hepatocellular necrosis, particularly in zone 3 of the liver acinus."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the WHO analgesic ladder, drug selection, adverse effects and safe prescribing of analgesics in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Introduction and WHO ladder (5 marks)** The World Health Organization analgesic ladder matches drug choice to pain severity. Step 1 is for mild pain, NRS 3 or less, and uses paracetamol or a weak NSAID. Step 2 is for moderate pain, NRS 4 to 6, and adds a weak opioid such as codeine to a non-opioid. Step 3 is for severe pain, NRS 7 to 10, and uses a strong opioid such as morphine, with or without non-opioid analgesics. The ladder should be used according to pain intensity rather than diagnosis alone. **Drug classes and mechanisms (5 marks)** Paracetamol provides analgesia and antipyresis through central prostaglandin inhibition and is useful for mild pain and fever. NSAIDs reduce peripheral prostaglandin synthesis and treat inflammatory or nociceptive pain but can cause gastric irritation, renal impairment and bleeding. Weak opioids such as codeine act on central opioid receptors for moderate pain. Strong opioids such as morphine act on mu-opioid receptors for severe pain and are also used for cancer pain and breathlessness. Adjuvant agents such as amitriptyline are used for neuropathic pain. **Adverse effects and safety (5 marks)** Morphine commonly causes drowsiness, respiratory depression and constipation; a laxative should be prescribed routinely. NSAIDs should be used cautiously in patients with kidney disease, peptic ulcer disease or bleeding risk. Paracetamol is safe at recommended doses but overdose causes dose-related hepatocellular liver injury. Patients receiving opioids should be monitored for sedation and respiratory rate, especially where oxygen and monitoring are limited. **Prescribing in low-resource settings (5 marks)** Choice depends on pain severity, comorbidities, drug availability, cost and the ability to monitor adverse effects. Where investigations are limited, clinical assessment and careful titration are important. Patients and carers should be warned about sedation, constipation and overdose. Regular review, clear prescribing and availability of essential analgesics support safe and effective pain relief."
+  }
  ],
  "related": [
-  "Fever management",
-  "Opioid toxicity",
-  "NSAID‑induced renal injury",
   "WHO analgesic ladder",
-  "Pain assessment tools",
-  "Sickle‑cell vaso‑occlusive crisis"
+  "Nociceptive pain",
+  "Neuropathic pain",
+  "Paracetamol",
+  "NSAIDs",
+  "Opioids",
+  "Amitriptyline",
+  "Pain assessment"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-29",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,138 +1,426 @@
 {
  "medical": true,
- "title": "Bile Salts in Physiology and Clinical Practice",
+ "clinicalScope": "Bile salt physiology in adults and children in East African and low-resource hospitals.",
+ "title": "Bile Salts Physiology",
  "subject": "Physiology",
- "summary": "Bile salts are amphipathic molecules produced by the liver that emulsify dietary fats, enabling pancreatic lipase action. Their enterohepatic circulation is crucial for fat absorption and vitamin D, K, A, E uptake. Defects cause steatorrhea, malabsorption, and pruritus.",
+ "summary": "Bile salts are soap-like substances made by the liver from cholesterol. They break fat into tiny droplets so enzymes can digest it and the gut can absorb it. Most are reabsorbed in the ileum and reused by the liver in a cycle called enterohepatic circulation.",
  "aka": [
-  "Bile acids",
-  "Bile salts"
+  "bile acids",
+  "cholic acid salts",
+  "chenodeoxycholic acid salts"
+ ],
+ "glance": [
+  {
+   "a": "Made in",
+   "b": "Liver hepatocytes from cholesterol."
+  },
+  {
+   "a": "Stored in",
+   "b": "Gallbladder between meals."
+  },
+  {
+   "a": "Act in",
+   "b": "Small intestine to emulsify dietary fat."
+  },
+  {
+   "a": "Recycled in",
+   "b": "Terminal ileum back to the liver."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Bile salts are synthesized from cholesterol in hepatocytes, conjugated with glycine or taurine, and secreted into bile. They act as detergents, forming mixed micelles with dietary fats for absorption in the small intestine.",
+   "h": "Overview and homeostasis",
+   "p": "Bile salts keep fat digestion and absorption working between meals and after eating.",
    "b": [
-    "Produced in liver",
-    "Conjugated with glycine/taurine",
-    "Secreted into bile",
-    "Enterohepatic circulation"
+    "Hepatocytes convert cholesterol into primary bile salts and secrete them into bile.",
+    "Bile is stored and concentrated in the gallbladder until food enters the duodenum.",
+    "Bile salts emulsify fat into micelles so pancreatic lipase and fat absorption can occur.",
+    "About ninety-five percent of bile salts are reabsorbed in the terminal ileum.",
+    "Returned bile salts reach the liver through the portal vein for reuse.",
+    "Loss of bile salts causes fat malabsorption and pale, bulky, greasy stools."
    ]
   },
   {
-   "h": "How it works",
-   "p": "In the duodenum, bile salts emulsify triglycerides into micelles, exposing them to pancreatic lipase. Micelles deliver free fatty acids and monoglycerides to enterocytes, where they are re‑esterified and packed into chylomicrons.",
+   "h": "Normal physiology step by step",
+   "p": "Bile salts are made, stored, released, act on fat, and are recycled.",
    "b": [
-    "Emulsification of fats",
-    "Micelle formation",
-    "Pancreatic lipase access",
-    "Re‑esterification in enterocytes"
+    "Cholesterol becomes cholic acid or chenodeoxycholic acid in hepatocytes.",
+    "Bile salts are secreted into canaliculi and flow to the gallbladder for storage.",
+    "A fatty meal triggers cholecystokinin, which contracts the gallbladder and relaxes the sphincter of Oddi.",
+    "Bile salts enter the duodenum and break fat droplets into mixed micelles.",
+    "Micelles carry fatty acids and fat-soluble vitamins to the jejunal brush border.",
+    "Ileal active transport reabsorbs bile salts and returns them to the liver."
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Bile salts are amphipathic and move fat and themselves across cell membranes.",
+   "b": [
+    "Hydrophilic ends face water while hydrophobic ends face fat, forming micelles.",
+    "Micelles present lipids to pancreatic lipase at the intestinal surface.",
+    "The apical sodium-dependent bile acid transporter takes up bile salts in ileal enterocytes.",
+    "Intestinal bile acid binding protein moves bile salts across the enterocyte.",
+    "The organic solute transporter alpha-beta exports bile salts into portal blood.",
+    "Hepatocytes extract returning bile salts efficiently from portal circulation."
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "Hormones and returning bile salts control production, storage, and release.",
+   "b": [
+    "Cholecystokinin from the duodenum causes gallbladder contraction after meals.",
+    "Secretin increases bicarbonate-rich bile flow from ductal cells.",
+    "Returning bile salts activate the nuclear receptor FXR in ileal enterocytes.",
+    "Fibroblast growth factor 19 travels to the liver and suppresses bile salt synthesis.",
+    "FXR in hepatocytes also directly reduces cholesterol conversion to bile salts.",
+    "Low intestinal bile salt return increases hepatic synthesis to maintain the pool."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Bile salts are amphipathic molecules made by hepatocytes that emulsify dietary fats so pancreatic lipase can digest them. They are secreted into bile, stored in the gallbladder, released into the duodenum, and mostly reabsorbed in the terminal ileum for return to the liver.",
+   "b": [
+    "Liver synthesises primary bile salts from cholesterol and conjugates them with glycine or taurine before secretion into bile.",
+    "Gallbladder concentrates bile and releases it after meals under cholecystokinin stimulation.",
+    "Pancreatic lipase needs emulsified fat droplets made by bile salts to hydrolyse triglycerides efficiently.",
+    "Terminal ileum reabsorbs conjugated bile salts via active apical transport for enterohepatic circulation.",
+    "Kidneys excrete a small fraction of bile salts lost in the enterohepatic cycle.",
+    "Colon bacteria deconjugate some bile salts and convert primary to secondary bile salts."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal bile salt function depends on liver synthesis, biliary secretion, gallbladder emptying, intestinal mixing, and ileal reabsorption. Any defect in these steps reduces the bile salt pool and impairs fat absorption.",
+   "b": [
+    "Hepatocellular disease reduces synthesis and secretion of bile salts into canaliculi.",
+    "Extrahepatic or intrahepatic cholestasis blocks bile delivery to the duodenum.",
+    "Gallbladder disease or poor emptying limits postprandial bile salt release.",
+    "Terminal ileal resection or disease interrupts bile salt reabsorption and shortens the enterohepatic cycle.",
+    "Small intestinal bacterial overgrowth deconjugates bile salts and reduces their micelle-forming ability.",
+    "Pancreatic insufficiency limits lipase action even when bile salt emulsification is present."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "When bile salts are deficient or not delivered to the gut lumen, dietary fat remains unemulsified and pancreatic lipase cannot act efficiently. Unabsorbed fat passes in stool, and fat-soluble vitamin absorption falls.",
+   "b": [
+    "Reduced micelle formation leaves triglycerides and fat-soluble vitamins undigested and unabsorbed in the small intestine.",
+    "Steatorrhoea occurs as pale, bulky, greasy, offensive stools that are difficult to flush.",
+    "Bile salt deficiency reduces absorption of vitamins A, D, E and K, causing deficiency over time.",
+    "Chronic bile salt loss in the colon stimulates secretory diarrhoea from water and electrolyte secretion.",
+    "Impaired bile flow raises conjugated bilirubin and alkaline phosphatase in cholestatic patterns.",
+    "Recycling failure forces the liver to increase de novo bile salt synthesis from cholesterol."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients present with chronic diarrhoea, pale greasy stools, weight loss, and signs of fat-soluble vitamin deficiency. Severe or prolonged deficiency may cause bleeding, night blindness, or bone disease.",
+   "b": [
+    "Steatorrhoea: bulky, pale, greasy, foul-smelling stools that float and are hard to flush.",
+    "Weight loss and poor growth from caloric and fat malabsorption.",
+    "Vitamin K deficiency may cause easy bruising or bleeding from impaired coagulation factor synthesis.",
+    "Vitamin A deficiency causes night blindness and dry eyes.",
+    "Vitamin D deficiency causes bone pain, deformity, or fractures from poor calcium absorption.",
+    "Vitamin E deficiency may cause ataxia, peripheral neuropathy, or reduced reflexes."
    ],
    "t": [
     {
-     "a": "Serum bile acids",
-     "b": "Elevated in obstructive jaundice; low in bile salt deficiency"
+     "a": "Fecal fat quantification",
+     "b": "Confirms steatorrhoea; increased stool fat supports fat malabsorption from bile salt deficiency."
     },
     {
-     "a": "Fecal fat test",
-     "b": ">15 g/24h indicates malabsorption"
-    }
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Bile salt synthesis is regulated by farnesoid X receptor (FXR) activation in the ileum, which induces fibroblast growth factor 19 (FGF19) to suppress hepatic CYP7A1. This feedback limits bile acid overproduction.",
-   "b": [
-    "FXR activation",
-    "FGF19 release",
-    "CYP7A1 suppression"
-   ],
-   "t": [
+     "a": "Serum vitamin A, D, E and K levels",
+     "b": "Low levels identify specific fat-soluble vitamin deficiencies caused by poor absorption."
+    },
     {
-     "a": "Serum FGF19",
-     "b": "Low in cholestasis, high in post‑bile duct resection"
-    }
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Defects in bile salt synthesis, conjugation, or enterohepatic recycling lead to fat malabsorption, vitamin deficiencies, and pruritus. Common causes in low‑resource settings include cholestatic hepatitis B, schistosomiasis, and herbal hepatotoxins.",
-   "b": [
-    "Impaired synthesis (cholestasis)",
-    "Loss of bile salts (terminal ileum resection)",
-    "Infections (hepatitis B, schistosomiasis)"
-   ],
-   "t": [
+     "a": "Prothrombin time or INR",
+     "b": "Prolonged time suggests vitamin K deficiency and may correct with parenteral vitamin K."
+    },
     {
      "a": "Liver function tests",
-     "b": "↑ALP and GGT with normal transaminases"
+     "b": "Raised alkaline phosphatase and bilirubin suggest cholestasis rather than isolated ileal bile salt loss."
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Patients present with steatorrhea, weight loss, fat‑soluble vitamin deficiencies, and pruritus. In East Africa, malaria‑associated liver injury and schistosomiasis can precipitate cholestasis. Early recognition prevents long‑term morbidity.",
+   "h": "Investigations and interpretation",
+   "p": "Bile salts are amphipathic molecules made by the liver that emulsify dietary fat so pancreatic lipase can digest it. They are reabsorbed in the terminal ileum and recycled through enterohepatic circulation.",
    "b": [
-    "Steatorrhea",
-    "Pruritus",
-    "Vitamin D/K deficiency"
+    "Bile salts have hydrophilic and hydrophobic faces that break fat into micelles for lipase access.",
+    "Terminal ileum actively reabsorbs bile salts for return to the liver via portal blood.",
+    "Loss of bile salts causes fat malabsorption, pale bulky stools and fat-soluble vitamin deficiency.",
+    "Enterohepatic recycling conserves the bile salt pool and limits hepatic synthesis demand.",
+    "Ileal resection or disease reduces bile salt return and causes bile acid malabsorption diarrhoea.",
+    "Cholestasis lowers intestinal bile salt delivery, worsening fat digestion and absorption."
    ],
    "t": [
     {
-     "a": "Skin scrapings for pruritus",
-     "b": "Negative in bile salt pruritus"
+     "a": "Stool fat microscopy",
+     "b": "Answers whether fat is malabsorbed; many fat globules or fatty acids suggest bile salt or pancreatic enzyme deficiency."
+    },
+    {
+     "a": "Serum bile acids",
+     "b": "Answers whether bile acid synthesis or enterohepatic cycling is abnormal; elevated fasting levels suggest impaired hepatic extraction or ileal loss."
+    },
+    {
+     "a": "SeHCAT test",
+     "b": "Answers whether bile acid malabsorption is present; low retention at seven days confirms excessive bile acid loss to colon."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Answers whether cholestasis is present; raised alkaline phosphatase and bilirubin indicate reduced bile flow into intestine."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that bile salts are essential for fat digestion; their loss causes steatorrhea and vitamin deficiencies. In cholestasis, ALP and GGT rise before transaminases. Treat underlying cause and supplement fat‑soluble vitamins.",
+   "h": "Clinical applications",
+   "p": "Bile salt physiology explains fat digestion problems after ileal surgery and in cholestatic liver disease. It guides assessment of diarrhoea, steatorrhoea and fat-soluble vitamin status.",
    "b": [
-    "ALP/GGT rise first in cholestasis",
-    "Steatorrhea indicates malabsorption",
-    "Supplement vitamins A, D, E, K"
+    "Terminal ileal resection causes bile acid malabsorption and watery diarrhoea, especially after meals.",
+    "Bile salt deficiency leads to steatorrhoea with pale, greasy, floating stools that are hard to flush.",
+    "Fat-soluble vitamins A, D, E and K become deficient when bile salts cannot emulsify fat.",
+    "Cholestatic patients develop poor fat absorption and may need fat-soluble vitamin replacement.",
+    "Bile salt binders such as cholestyramine treat bile acid diarrhoea by binding bile salts in the gut.",
+    "In low-resource settings, assess diet, stool appearance and vitamin deficiency signs when fat malabsorption is suspected."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Students often confuse bile salts with digestive enzymes or assume all diarrhoea after ileal surgery is infection. Clarify their distinct roles.",
+   "b": [
+    "Bile salts emulsify fat but do not chemically digest it; pancreatic lipase performs fat digestion.",
+    "Not all post-ileal-resection diarrhoea is infective; bile acid malabsorption is a common non-infective cause.",
+    "Bile salts are recycled, not made fresh for every meal, so the liver synthesises only a small daily amount.",
+    "Bile salts are produced by hepatocytes, not stored in the gallbladder; the gallbladder stores and concentrates bile.",
+    "Bile salt deficiency does not cause all steatorrhoea; pancreatic insufficiency and small bowel mucosal disease also cause it.",
+    "Bile acids are not toxins to remove; they are essential for fat absorption and are normally conserved."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask about enterohepatic circulation, terminal ileum function and consequences of bile salt loss. Link structure to clinical findings.",
+   "b": [
+    "Define bile salts and state they are made in hepatocytes from cholesterol.",
+    "Describe enterohepatic circulation: liver to gut, ileal reabsorption, portal return.",
+    "Identify terminal ileum as the site of active bile salt and vitamin B12 absorption.",
+    "List consequences of bile salt deficiency: steatorrhoea, fat-soluble vitamin deficiency, bile acid diarrhoea.",
+    "Distinguish bile salt diarrhoea from infective diarrhoea by timing after meals and response to binders.",
+    "Connect cholestasis to reduced intestinal bile salts and impaired fat digestion."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe jaundice with dark urine and pale stools",
-  "Unexplained pruritus unresponsive to antihistamines",
-  "Persistent steatorrhea despite dietary changes"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does bile salt deficiency cause pruritus?",
-   "a": "Bile salts accumulate in skin, activating itch receptors; they also reduce bile acid clearance, increasing circulating pruritogens."
+   "q": "What are bile salts?",
+   "a": "Amphipathic molecules made by the liver that emulsify dietary fats so pancreatic lipase can digest them."
   },
   {
-   "q": "Can bile salts be replaced orally?",
-   "a": "Yes, oral bile acid supplements (e.g., ursodeoxycholic acid) are used in cholestatic liver disease to improve bile flow and reduce pruritus."
+   "q": "Where are bile salts absorbed?",
+   "a": "Mainly in the terminal ileum, then returned to the liver through the enterohepatic circulation."
   },
   {
-   "q": "What is the difference between bile salts and bile acids?",
-   "a": "Bile salts are conjugated bile acids; the term \"bile acids\" includes both conjugated and unconjugated forms."
+   "q": "What happens if bile salts are deficient?",
+   "a": "Fat emulsification fails, causing steatorrhea and poor absorption of fat-soluble vitamins."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman with chronic hepatitis B presents with dark urine and pale stools. What is the most likely laboratory abnormality? — ↑ALP and GGT before transaminases rise, indicating cholestasis.",
-  "A child with steatorrhea and failure to thrive has normal serum lipase. What is the most likely diagnosis? — Bile salt malabsorption due to terminal ileum dysfunction or cholestasis.",
-  "A patient with pruritus improves after ursodeoxycholic acid. What mechanism explains this? — UDCA reduces enterohepatic bile acid concentration and improves bile flow, lowering pruritogens.",
-  "A 45‑year‑old man with schistosomiasis develops jaundice. What is the first step in management? — Treat the underlying infection with praziquantel and support liver function.",
-  "A patient with chronic cholestasis requires vitamin supplementation. Which vitamins are most at risk? — Vitamins A, D, E, K (fat‑soluble).",
-  "A 60‑year‑old man has elevated GGT but normal ALP. What does this suggest? — Hepatocellular injury or alcohol use; cholestasis usually raises both.",
-  "A patient with steatorrhea has normal fecal fat but high fecal bile acids. What does this indicate? — Bile salt malabsorption, likely due to ileal disease."
+  "Describe how bile salts emulsify fat — They have hydrophilic and hydrophobic ends, break fat into micelles, and increase surface area for lipase.",
+  "Where are bile salts synthesized? — In hepatocytes from cholesterol, then secreted into bile.",
+  "Where are bile salts reabsorbed? — In the terminal ileum via apical transporters and returned to the liver.",
+  "What is enterohepatic circulation? — Repeated cycling of bile salts between liver, intestine, and back to liver.",
+  "What stool finding suggests bile salt deficiency? — Pale, bulky, greasy stools from fat malabsorption.",
+  "Which vitamin absorption depends on terminal ileum health? — Vitamin B12 bound to intrinsic factor is absorbed there.",
+  "Why does terminal ileal resection cause bile salt deficiency? — Loss of the reabsorption site interrupts enterohepatic recycling.",
+  "How does fat delay gastric emptying? — Fat slows emptying to allow time for emulsification and digestion.",
+  "What medium contains bile salts for Vibrio culture? — TCBS medium includes thiosulphate, citrate, bile salts, and sucrose.",
+  "What is the role of CCK in bile release? — Cholecystokinin stimulates gallbladder contraction and bile ejection.",
+  "What happens to bile in the gallbladder? — It is stored and concentrated before release into the duodenum.",
+  "Why are bile salts important in low-resource wards? — Deficiency worsens malnutrition after ileal surgery or chronic intestinal disease."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with steatorrhoea has had extensive terminal ileal resection. Which mechanism best explains the fat malabsorption?",
+   "o": [
+    "Reduced pancreatic lipase secretion",
+    "Loss of bile salt reabsorption causing bile salt pool depletion",
+    "Increased gastric acid destroying lipase",
+    "Reduced intrinsic factor production",
+    "Impaired hepatic bilirubin conjugation"
+   ],
+   "a": 1,
+   "e": "Terminal ileum reabsorbs bile salts; resection depletes the enterohepatic pool, reducing micelle formation and fat absorption. Pancreatic lipase, acid and intrinsic factor are not primarily lost."
+  },
+  {
+   "q": "A patient with cholestatic jaundice has pale stools and dark urine. Which investigation best assesses bile salt–dependent fat absorption?",
+   "o": [
+    "Serum alkaline phosphatase",
+    "72-hour faecal fat estimation",
+    "Serum bilirubin",
+    "Abdominal ultrasound",
+    "Liver biopsy"
+   ],
+   "a": 1,
+   "e": "Faecal fat quantifies steatorrhoea from reduced intestinal bile salts. Alkaline phosphatase, bilirubin, ultrasound and biopsy diagnose cholestasis but do not measure fat absorption."
+  },
+  {
+   "q": "Which part of the small intestine is the major site of bile salt reabsorption?",
+   "o": [
+    "Duodenum",
+    "Jejunum",
+    "Terminal ileum",
+    "Ascending colon",
+    "Transverse colon"
+   ],
+   "a": 2,
+   "e": "Bile salts are actively reabsorbed in the terminal ileum via the apical sodium-dependent bile acid transporter and recycled enterohepatically."
+  },
+  {
+   "q": "A patient with Crohn disease involving the terminal ileum develops vitamin B12 deficiency and steatorrhoea. Which shared absorptive defect explains both?",
+   "o": [
+    "Loss of intrinsic factor secretion",
+    "Loss of terminal ileal uptake of bile salts and B12-intrinsic factor complex",
+    "Pancreatic exocrine insufficiency",
+    "Gastric acid hypersecretion",
+    "Colonic bacterial overgrowth only"
+   ],
+   "a": 1,
+   "e": "The terminal ileum absorbs bile salts and the B12-intrinsic factor complex; ileal disease causes both deficiencies. Parietal cells and pancreas are not primarily involved."
+  },
+  {
+   "q": "Which medium contains bile salts and is used to culture Vibrio cholerae?",
+   "o": [
+    "Blood agar",
+    "MacConkey agar",
+    "Thiosulphate citrate bile salts sucrose agar",
+    "Chocolate agar",
+    "Sabouraud agar"
+   ],
+   "a": 2,
+   "e": "TCCS agar contains bile salts to suppress Gram-positive bacteria and supports Vibrio cholerae growth; other media lack this selective composition."
+  },
+  {
+   "q": "A patient with terminal ileal resection develops pale bulky stools and weight loss. Which mechanism best explains the fat malabsorption?",
+   "o": [
+    "Reduced pancreatic lipase secretion",
+    "Loss of bile salt reabsorption causing micelle failure",
+    "Gastric acid hypersecretion",
+    "Small intestinal bacterial overgrowth",
+    "Reduced intrinsic factor production"
+   ],
+   "a": 1,
+   "e": "Terminal ileum reabsorbs bile salts; loss reduces micelle formation and fat emulsification. Intrinsic factor loss causes B12 deficiency, not steatorrhea."
+  },
+  {
+   "q": "A patient with obstructive jaundice has pale stools and dark urine. Which substance fails to reach the intestine?",
+   "o": [
+    "Pancreatic amylase",
+    "Bile salts",
+    "Gastric intrinsic factor",
+    "Dietary vitamin B12",
+    "Brush border lactase"
+   ],
+   "a": 1,
+   "e": "Bile obstruction prevents bile salts entering the duodenum, impairing fat emulsification and causing pale stools."
+  },
+  {
+   "q": "Which medium contains bile salts and is used to culture Vibrio cholerae?",
+   "o": [
+    "Blood agar",
+    "MacConkey agar",
+    "Thiosulphate citrate bile salts sucrose agar",
+    "Chocolate agar",
+    "Sabouraud agar"
+   ],
+   "a": 2,
+   "e": "TCBS agar contains thiosulphate, citrate, bile salts and sucrose and selects for Vibrio species."
+  },
+  {
+   "q": "A child after surgical necrotising enterocolitis has poor growth and developmental delay. Which deficiency may contribute if terminal ileum was lost?",
+   "o": [
+    "Vitamin C and iron",
+    "Vitamin B12 and bile salts",
+    "Vitamin K and folate",
+    "Calcium and vitamin D only",
+    "Vitamin A alone"
+   ],
+   "a": 1,
+   "e": "Terminal ileal loss impairs bile salt recycling and vitamin B12 absorption, contributing to malnutrition and neurodevelopmental effects."
+  },
+  {
+   "q": "Which hormone stimulates gallbladder contraction to release bile salts after a fatty meal?",
+   "o": [
+    "Gastrin",
+    "Secretin",
+    "Cholecystokinin",
+    "Motilin",
+    "Insulin"
+   ],
+   "a": 2,
+   "e": "Cholecystokinin causes gallbladder contraction and pancreatic enzyme secretion in response to fat."
+  },
+  {
+   "q": "A patient with severe fat malabsorption develops easy bruising. Which vitamin deficiency is most likely?",
+   "o": [
+    "Vitamin B1",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin D"
+   ],
+   "a": 3,
+   "e": "Vitamin K is fat soluble and requires bile salts for absorption; deficiency impairs clotting factor synthesis and causes bruising."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the synthesis, storage and enterohepatic circulation of bile salts.",
+   "marks": 5,
+   "answer": "Hepatocytes synthesise primary bile salts from cholesterol and conjugate them with glycine or taurine. The gallbladder concentrates and stores bile. After a meal, cholecystokinin releases bile into the duodenum. Bile salts emulsify fats and are reabsorbed mainly in the terminal ileum, returning via the portal vein to the liver."
+  },
+  {
+   "q": "Explain how bile salt deficiency causes steatorrhoea and vitamin deficiencies.",
+   "marks": 5,
+   "answer": "Without bile salts, dietary fats are not emulsified, so pancreatic lipase cannot digest triglycerides efficiently. Undigested fat passes in the stool as pale, bulky, offensive stools. Fat-soluble vitamins A, D, E and K are poorly absorbed, causing deficiency signs such as night blindness, bone pain, bleeding tendency and neurological problems."
+  },
+  {
+   "q": "List four causes of bile salt deficiency relevant to low-resource hospitals.",
+   "marks": 5,
+   "answer": "Terminal ileal resection or disease, severe cholestatic liver disease, biliary obstruction, and prolonged malnutrition with reduced hepatic synthesis. Recurrent small-bowel infection can also damage ileal enterocytes and impair bile salt reabsorption."
+  },
+  {
+   "q": "A patient after terminal ileal resection develops diarrhoea and weight loss. Explain the mechanism and one complication.",
+   "marks": 5,
+   "answer": "Loss of terminal ileum prevents bile salt reabsorption. Bile salts reach the colon, stimulate water secretion and irritate the mucosa, causing bile salt diarrhoea. Reduced bile salts also impair fat absorption, leading to steatorrhoea, weight loss and fat-soluble vitamin deficiency."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss bile salts under the headings: synthesis and circulation, physiological actions, clinical consequences of deficiency, diagnosis, management and complications.",
+   "marks": 20,
+   "answer": "**Synthesis and circulation (4 marks)** Hepatocytes convert cholesterol into primary bile acids and conjugate them with glycine or taurine to form bile salts. Bile is secreted into canaliculi, stored and concentrated in the gallbladder, and released into the duodenum after meals. About 95 percent of bile salts are reabsorbed in the terminal ileum by active transport and return to the liver through the portal vein, completing enterohepatic circulation. **Physiological actions (4 marks)** Bile salts are amphipathic and emulsify dietary fats into micelles. This increases the surface area for pancreatic lipase and enables absorption of fatty acids, monoglycerides and fat-soluble vitamins A, D, E and K. They also aid cholesterol excretion and have antimicrobial effects in the gut. **Clinical consequences of deficiency (4 marks)** Deficiency causes fat malabsorption with pale, bulky, greasy stools and weight loss. Fat-soluble vitamin deficiency may produce night blindness, bone disease, bleeding tendency and neurological problems. Loss of terminal ileum also impairs vitamin B12 absorption, potentially causing megaloblastic anaemia and neuropathy. **Diagnosis (4 marks)** Clinical suspicion arises from steatorrhoea and weight loss. Stool microscopy shows excess fat. Serum fat-soluble vitamin levels and prothrombin time assess vitamin deficiencies. Liver function tests, ultrasound and magnetic resonance cholangiopancreatography identify biliary obstruction or cholestasis. Ileal disease is assessed by endoscopy, biopsy and imaging. **Management (2 marks)** Treat the underlying cause where possible. Use bile salt replacement or resins only when indicated and under specialist guidance. Replace fat-soluble vitamins and ensure adequate dietary energy. In short bowel syndrome, provide nutritional support and monitor growth and development. **Complications (2 marks)** Chronic deficiency leads to malnutrition, poor growth, osteomalacia, coagulopathy and neurological impairment. Recurrent diarrhoea causes dehydration and electrolyte disturbance. In children, especially after neonatal surgery, neurodevelopmental delay may occur."
+  }
  ],
  "related": [
-  "Cholestasis",
   "Enterohepatic circulation",
-  "Fat malabsorption",
-  "Vitamin D deficiency",
-  "Hepatitis B",
-  "Schistosomiasis",
-  "Ursodeoxycholic acid",
-  "Bile acid synthesis"
+  "Terminal ileum",
+  "Steatorrhea",
+  "Fat-soluble vitamins",
+  "Gallbladder",
+  "TCBS medium",
+  "Vitamin B12 absorption",
+  "Pancreatic lipase"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-29",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

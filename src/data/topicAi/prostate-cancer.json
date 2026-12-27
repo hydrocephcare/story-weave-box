@@ -1,219 +1,522 @@
 {
  "medical": true,
+ "clinicalScope": "Prostate adenocarcinoma in adult men, including low-resource East African settings",
+ "title": "Prostate Cancer",
  "subject": "Medicine",
- "summary": "Prostate cancer is a common malignancy in men, often presenting with urinary symptoms or bone pain. Diagnosis relies on PSA, digital rectal exam, and biopsy with Gleason grading. Management balances curative intent and quality of life, using surgery, radiation, hormone therapy, or active surveillance.",
+ "summary": "Prostate cancer is a tumour that starts in the prostate gland below the bladder. It often causes no early symptoms but may later cause urinary difficulty or bone pain. Diagnosis is confirmed by prostate biopsy, and treatment depends on how far it has spread.",
  "aka": [
-  "Prostatic adenocarcinoma"
+  "Adenocarcinoma of the prostate",
+  "Carcinoma of the prostate"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Prostate glandular epithelial cells"
+  },
+  {
+   "a": "Red flag",
+   "b": "Bone pain or urinary obstruction in older men"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Prostate biopsy histology"
+  },
+  {
+   "a": "Treatment",
+   "b": "Surveillance, surgery, radiotherapy, or androgen deprivation therapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Prostate cancer is a malignant proliferation of glandular cells in the prostate, usually adenocarcinoma. Diagnosis requires a raised PSA, abnormal digital rectal exam (DRE), and confirmatory transrectal ultrasound‑guided biopsy with Gleason score.",
+   "h": "Definition and classification",
+   "p": "Prostate cancer is a malignant tumour arising from the glandular epithelium of the prostate. Most cases are acinar adenocarcinoma; rare variants include ductal and small cell carcinoma.",
    "b": [
-    "PSA >4 ng/mL or age‑adjusted threshold",
-    "DRE: hard, nodular, or irregular prostate"
+    "Adenocarcinoma is the commonest histological type and is graded by Gleason score.",
+    "Ductal adenocarcinoma is a less common variant with different growth pattern.",
+    "Small cell carcinoma is rare, aggressive, and often PSA may be low.",
+    "Localised disease is confined to the prostate gland.",
+    "Locally advanced disease invades nearby tissues or lymph nodes.",
+    "Metastatic disease most often spreads to bone and lymph nodes."
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "Prostate cancer mainly affects older men and is common worldwide. Risk rises with age, black African ancestry, and family history.",
+   "b": [
+    "Risk increases sharply after age 50 and is highest in men over 65.",
+    "Men of black African ancestry have higher incidence and often more aggressive disease.",
+    "A first-degree relative with prostate cancer roughly doubles personal risk.",
+    "Inherited BRCA1 or BRCA2 mutations increase risk, especially BRCA2.",
+    "High-fat diets and obesity may contribute but evidence is less certain.",
+    "In Kenya and East Africa, presentation is often late with advanced or metastatic disease."
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Prostate cancer usually develops from prostatic intraepithelial neoplasia, a pre-invasive change in glandular cells. It progresses through local invasion to lymph node and bone metastasis.",
+   "b": [
+    "The tumour arises from acinar glandular epithelial cells of the prostate.",
+    "Prostatic intraepithelial neoplasia is the recognised precursor lesion.",
+    "High-grade prostatic intraepithelial neoplasia may precede adenocarcinoma.",
+    "Atypical small acinar proliferation is a biopsy finding suspicious for cancer.",
+    "Acinar adenocarcinoma is the commonest named subtype.",
+    "Ductal adenocarcinoma and small cell carcinoma are less common subtypes."
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "Prostate cancer is driven by androgen receptor signalling and accumulated genetic alterations. Key changes include TMPRSS2-ERG fusion and mutations in PTEN, TP53, and BRCA2.",
+   "b": [
+    "Androgen receptor activation promotes prostate cell growth and survival.",
+    "TMPRSS2-ERG gene fusion is a common molecular alteration in prostate cancer.",
+    "PTEN loss removes a brake on cell growth and is linked to aggressive disease.",
+    "BRCA2 mutations impair DNA repair and increase cancer risk and aggressiveness.",
+    "TP53 mutations are more common in advanced and metastatic disease.",
+    "Androgen deprivation therapy works by blocking this hormone signalling pathway."
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Prostate cancer is a malignant tumour arising from glandular cells of the prostate, usually in the peripheral zone. It may feel hard on rectal examination and can spread locally or to distant organs.",
+   "b": [
+    "Gross: firm, white, irregular nodule in the peripheral zone of the prostate gland.",
+    "Microscopic: malignant glands with cribriform or fused patterns, graded by Gleason score.",
+    "Organs affected: prostate, seminal vesicles, bladder neck, rectum, bones, lymph nodes.",
+    "Adenocarcinoma accounts for most prostate cancers.",
+    "Small cell and other rare types are not covered here."
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Many men have no symptoms and are found by a raised PSA. Others develop urinary obstruction or pain from metastases.",
+   "b": [
+    "Local: weak stream, hesitancy, frequency, nocturia, incomplete emptying.",
+    "Spread: bone pain, especially back, hips or pelvis, from metastatic deposits.",
+    "General: weight loss, fatigue, anaemia in advanced disease.",
+    "Digital rectal exam may reveal a hard, irregular prostate nodule.",
+    "Acute urinary retention can occur if obstruction is severe."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Cancer grows beyond the prostate capsule into nearby structures and travels through lymphatics and blood.",
+   "b": [
+    "Direct spread: into seminal vesicles, bladder neck, rectum and pelvic wall.",
+    "Lymphatic spread: to pelvic lymph nodes, then para-aortic nodes.",
+    "Blood spread: mainly to axial skeleton, especially lumbar spine, pelvis and ribs.",
+    "Bone metastases are usually osteoblastic and painful.",
+    "Visceral metastases to liver or lungs occur late."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "PSA and rectal examination suggest cancer; biopsy confirms it and imaging shows spread.",
+   "b": [
+    "PSA measures prostate-specific antigen; higher levels raise suspicion but are not diagnostic.",
+    "Digital rectal exam feels for hard, irregular nodules or asymmetry.",
+    "Multiparametric MRI identifies suspicious lesions for targeted biopsy.",
+    "Transrectal ultrasound-guided biopsy gives histology and Gleason grade.",
+    "CT or bone scan is used for staging when PSA is high or Gleason score is 8 or more."
    ],
    "t": [
     {
      "a": "PSA",
-     "b": "Is PSA level elevated? A value >4 ng/mL suggests need for further workup; age‑specific cutoffs lower the threshold in older men."
+     "b": "Answers whether prostate cancer is likely; rising or high values increase suspicion but do not prove cancer."
     },
     {
      "a": "Digital rectal exam",
-     "b": "Does the prostate feel hard or nodular? A suspicious DRE warrants biopsy."
+     "b": "Answers whether the prostate feels abnormal; hard irregular nodule suggests cancer."
     },
     {
-     "a": "Transrectal ultrasound‑guided biopsy",
-     "b": "Provides tissue for histology and Gleason grading; confirms cancer and guides staging."
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staging follows the TNM system, incorporating Gleason score and PSA to estimate disease extent. Early disease (T1‑T2, Gleason ≤6) may be managed with active surveillance; advanced disease (T3‑T4, high Gleason) requires systemic therapy.",
-   "b": [
-    "T1: clinically inapparent",
-    "T2: organ confined",
-    "T3: extracapsular extension",
-    "T4: invasion of adjacent structures"
-   ],
-   "t": [
-    {
-     "a": "Gleason score",
-     "b": "What is the tumor grade? Scores 2‑6 are low grade, 7 intermediate, 8‑10 high grade."
+     "a": "Multiparametric MRI",
+     "b": "Answers where to biopsy; PI-RADS 4 or 5 lesions are suspicious."
     },
     {
-     "a": "PSA level",
-     "b": "What is the PSA? Higher PSA correlates with higher tumor burden."
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Age and African ancestry are strongest risk factors. Other contributors include family history, obesity, and diet. In low‑resource settings, chronic prostatitis and schistosomiasis may act as cofactors.",
-   "b": [
-    "Age >65",
-    "African descent",
-    "Family history"
-   ],
-   "t": [
-    {
-     "a": "Chronic prostatitis",
-     "b": "Can mimic or mask early cancer; treat infection first."
-    },
-    {
-     "a": "Schistosomiasis",
-     "b": "Chronic inflammation may promote carcinogenesis; screen in endemic areas."
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often report lower urinary tract symptoms, hematuria, or bone pain if metastases are present. Many cases are asymptomatic and detected on routine PSA screening.",
-   "b": [
-    "Weak stream, hesitancy, nocturia",
-    "Pain in lower back or pelvis",
-    "Bone pain, especially in the spine or pelvis"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond PSA and DRE, imaging and laboratory tests clarify extent and rule out mimics. Availability dictates choice; when MRI is unavailable, CT or bone scan can be used.",
-   "t": [
-    {
-     "a": "MRI pelvis",
-     "b": "Assesses local extension; best when available."
-    },
-    {
-     "a": "CT abdomen/pelvis",
-     "b": "Detects lymph node involvement if MRI not available."
+     "a": "Prostate biopsy",
+     "b": "Answers the diagnosis; histology confirms adenocarcinoma and Gleason score."
     },
     {
      "a": "Bone scan",
-     "b": "Identifies osteoblastic metastases; positive scan changes management."
-    },
-    {
-     "a": "Serum alkaline phosphatase",
-     "b": "Elevated levels suggest bone metastasis."
-    },
-    {
-     "a": "Urine analysis",
-     "b": "Rules out infection or hematuria from other causes."
+     "b": "Answers whether bone metastases are present; focal uptake indicates metastatic disease."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid PSA rise, severe urinary obstruction, or new bone pain warrants urgent evaluation. Complications include urinary retention, sepsis from infection, and skeletal‑related events.",
+   "h": "Differential diagnosis",
+   "p": "Benign prostatic hyperplasia causes urinary symptoms without cancer. Prostatitis causes pain and urinary symptoms. Bladder cancer causes haematuria. Bladder stones cause obstruction. Urethral stricture causes poor stream.",
    "b": [
-    "PSA doubling time <3 months",
-    "Acute urinary retention",
-    "New onset back pain"
+    "Benign prostatic hyperplasia: enlarged smooth prostate, no nodule, PSA usually normal.",
+    "Prostatitis: tender prostate, fever or dysuria, often younger men.",
+    "Bladder carcinoma: painless haematuria, may coexist with prostate cancer.",
+    "Bladder stones: intermittent stream, terminal haematuria, common in low-resource settings.",
+    "Urethral stricture: poor stream after infection or trauma, normal prostate.",
+    "Prostatic abscess: fever, painful prostate, urinary retention, rare."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment is tailored to stage, PSA, Gleason, and patient factors. Options include radical prostatectomy, radiation, hormone therapy, or active surveillance. Each modality is chosen for efficacy and tolerability.",
+   "h": "Grading and staging",
+   "p": "Gleason score grades cancer architecture from 6 to 10. TNM staging describes tumour size, nodes and metastases. Together they guide surveillance versus curative or palliative treatment.",
    "b": [
-    "Radical prostatectomy – curative for organ‑confined disease"
+    "Gleason 6: low-grade, slow growing, often suitable for active surveillance.",
+    "Gleason 7: intermediate grade, consider surgery or radiotherapy with hormones.",
+    "Gleason 8 to 10: high-grade, aggressive, needs systemic treatment.",
+    "T1: tumour not felt on rectal exam, found by biopsy or surgery.",
+    "T2: tumour confined within the prostate capsule.",
+    "T3 to T4: tumour extends outside prostate or invades nearby organs."
    ],
    "t": [
     {
-     "a": "Androgen deprivation therapy",
-     "b": "Used for advanced disease; reduces tumor growth by lowering testosterone."
+     "a": "PSA",
+     "b": "Prostate-specific antigen; higher levels raise suspicion but are not diagnostic."
     },
     {
-     "a": "Radiation therapy",
-     "b": "Effective for localized disease; chosen when surgery is contraindicated."
+     "a": "Digital rectal examination",
+     "b": "Hard irregular nodule suggests cancer; smooth enlargement suggests benign enlargement."
     },
     {
-     "a": "Active surveillance",
-     "b": "For low‑risk, low‑volume disease; avoids overtreatment."
+     "a": "Multiparametric MRI",
+     "b": "Shows suspicious lesions and helps target biopsy."
+    },
+    {
+     "a": "Transrectal ultrasound-guided biopsy",
+     "b": "Confirms cancer and gives Gleason grade."
+    },
+    {
+     "a": "Bone scan",
+     "b": "Detects skeletal metastases, common in prostate cancer."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After treatment, PSA monitoring detects recurrence. Prevention focuses on modifiable risk factors: healthy weight, diet, and regular screening in high‑risk groups.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Localised low-risk disease may be watched. Localised intermediate or high-risk disease is treated with surgery or radiotherapy plus hormone therapy. Metastatic disease is treated with lifelong hormone blockade, adding chemotherapy for fit patients.",
    "b": [
-    "PSA every 3–6 months for 2 years, then annually"
+    "Active surveillance: repeat PSA, rectal examination and biopsy for low-risk disease.",
+    "Radical prostatectomy: removes the prostate for organ-confined disease in fit men.",
+    "External beam radiotherapy: treats localised disease, often with brachytherapy boost.",
+    "Androgen deprivation therapy: lowers testosterone to slow cancer growth.",
+    "Lifelong ADT for metastatic disease; add docetaxel if fit and disease high volume.",
+    "Manage bone pain with radiotherapy and treat hypercalcaemia with fluids."
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Luteinising hormone-releasing hormone agonists stop testicular testosterone production. Anti-androgens block testosterone at tumour receptors. Docetaxel damages dividing cells by stabilising microtubules.",
+   "b": [
+    "GnRH agonists: initial testosterone surge can worsen symptoms before suppression.",
+    "Anti-androgens: prevent flare when started with an agonist.",
+    "Docetaxel: myelosuppression, fatigue, neuropathy, fluid retention and nail changes.",
+    "Prevent docetaxel toxicity with premedication and hydration.",
+    "Monitor blood counts, liver and kidney function, and testosterone during therapy."
    ],
    "t": [
     {
-     "a": "Lifestyle modification",
-     "b": "Weight loss and Mediterranean diet may lower recurrence risk."
+     "a": "GnRH agonist",
+     "b": "Mechanism: suppresses pituitary gonadotrophins, lowering testosterone."
     },
     {
-     "a": "Vaccination",
-     "b": "HPV vaccine has no proven effect on prostate cancer but protects against other cancers."
+     "a": "Anti-androgen",
+     "b": "Mechanism: blocks androgen receptor in prostate cancer cells."
+    },
+    {
+     "a": "Docetaxel",
+     "b": "Mechanism: microtubule stabiliser causing mitotic arrest in cancer cells."
     }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Benign prostatic hyperplasia, prostatitis, and bladder cancer can mimic prostate cancer symptoms.",
+   "h": "Complications and oncological emergencies",
+   "p": "Prostate cancer can spread to bone and press on the spinal cord, causing pain, weakness or paralysis. It may also block urine flow or raise blood calcium dangerously.",
    "b": [
-    "Benign prostatic hyperplasia – painless urinary symptoms"
-   ],
-   "t": [
-    {
-     "a": "Prostatitis",
-     "b": "Often presents with pain and fever; responds to antibiotics."
-    },
-    {
-     "a": "Bladder cancer",
-     "b": "Hematuria is common; cystoscopy differentiates."
-    }
+    "Bone metastases cause deep bone pain, pathologic fracture and spinal cord compression with leg weakness or urinary retention.",
+    "Spinal cord compression is an emergency: back pain with leg weakness, sensory loss or bladder dysfunction needs urgent imaging and steroids.",
+    "Urinary retention from prostate enlargement may require catheterisation and risks hydronephrosis or renal impairment.",
+    "Hypercalcaemia of malignancy causes nausea, thirst, polyuria, confusion and ECG changes such as shortened QT interval.",
+    "Treat hypercalcaemia with IV fluids and bisphosphonates; monitor calcium and renal function closely.",
+    "Androgen deprivation therapy can cause hot flushes, loss of libido, osteoporosis, anaemia and metabolic changes."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "PSA can be falsely elevated by prostatitis or recent catheterization; low PSA does not exclude high‑grade cancer.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Screening uses prostate-specific antigen testing and digital rectal examination to find cancer before symptoms appear. Follow-up tracks PSA trends to detect recurrence or progression after treatment.",
    "b": [
-    "Recent ejaculation or digital rectal exam can raise PSA"
+    "PSA is a protein made by prostate cells; higher levels may indicate cancer, benign enlargement, infection or recent instrumentation.",
+    "Digital rectal examination feels the prostate through the rectum for hardness, nodularity or asymmetry.",
+    "Confirm diagnosis with transrectal ultrasound-guided biopsy and report Gleason grade groups to estimate aggressiveness.",
+    "Stage using multiparametric MRI, CT of abdomen and pelvis, and bone scan when PSA is high or Gleason grade group is high.",
+    "Low-risk localised disease may be managed with active surveillance using regular PSA, examination and repeat biopsy.",
+    "Follow-up after curative treatment measures PSA at intervals; a rising PSA may signal recurrence before symptoms develop."
    ],
    "t": [
     {
-     "a": "PSA variability",
-     "b": "A single low PSA may miss aggressive disease; repeat testing is advised."
+     "a": "PSA",
+     "b": "Screening and monitoring; rising values suggest cancer, recurrence or progression."
+    },
+    {
+     "a": "Digital rectal examination",
+     "b": "Detects prostate nodularity or induration suggestive of cancer."
+    },
+    {
+     "a": "Transrectal ultrasound-guided biopsy",
+     "b": "Confirms cancer and provides Gleason grade group."
+    },
+    {
+     "a": "Multiparametric MRI",
+     "b": "Localises suspicious lesions and guides biopsy and staging."
+    },
+    {
+     "a": "Bone scan",
+     "b": "Detects skeletal metastases in high-risk or symptomatic disease."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid PSA rise",
-  "Acute urinary retention",
-  "New bone pain",
-  "Severe hematuria"
+  "Sudden severe back pain with leg weakness – possible spinal cord compression",
+  "New onset fever, chills, or rigors – suspect infection or sepsis",
+  "Acute urinary retention – risk of renal failure"
  ],
  "faq": [
   {
-   "q": "What is the most common symptom of prostate cancer?",
-   "a": "Often lower urinary tract symptoms like weak stream or hesitancy, but many cases are asymptomatic and found on PSA screening."
+   "q": "What is the first investigation for suspected prostate cancer?",
+   "a": "Digital rectal exam followed by serum PSA measurement"
   },
   {
-   "q": "Can diet prevent prostate cancer?",
-   "a": "A healthy diet low in red meat and high in fruits and vegetables may reduce risk, but no single food guarantees prevention."
+   "q": "When is active surveillance appropriate?",
+   "a": "Low‑risk disease: PSA <10 ng/mL and Gleason ≤6"
   },
   {
-   "q": "Is active surveillance safe?",
-   "a": "For low‑risk, low‑volume disease, active surveillance is safe and avoids overtreatment; regular PSA and biopsies monitor progression."
+   "q": "What systemic therapy is added to ADT in fit metastatic patients?",
+   "a": "Docetaxel chemotherapy"
   }
  ],
  "exam": [
-  "Explain the TNM staging system for prostate cancer and how Gleason score influences treatment choice.",
-  "Describe the role of PSA in screening, its limitations, and how to interpret a rising PSA after treatment.",
-  "Outline the management options for a 65‑year‑old man with T2a, Gleason 6, PSA 4.5 ng/mL and no comorbidities."
+  "What is the next step after a raised PSA in an asymptomatic man? — Perform digital rectal exam and arrange multiparametric MRI before biopsy",
+  "How do you differentiate BPH from prostate cancer on exam? — Cancer often yields a hard, irregular nodule; BPH yields a smooth, symmetrically enlarged gland",
+  "Which imaging modality best stages bone metastases? — Technetium‑99m bone scan or NaF PET for skeletal involvement",
+  "What is the role of androgen deprivation therapy in localized high‑risk disease? — Reduces tumor volume and improves outcomes when combined with radiotherapy",
+  "Why is bisphosphonate therapy indicated in metastatic bone disease? — Prevents skeletal‑related events by inhibiting osteoclast‑mediated bone resorption",
+  "When is radical prostatectomy contraindicated? — Metastatic disease, poor performance status, or life expectancy <10 years",
+  "What laboratory abnormality suggests hypercalcaemia of malignancy? — Serum calcium 15 mg/dL with suppressed PTH",
+  "Why avoid high‑dose steroids in a patient with active infection? — Steroids suppress immunity and can worsen infection",
+  "What symptom warrants urgent MRI of the spine? — New back pain with neurological deficit suggesting cord compression",
+  "How does abiraterone differ from enzalutamide? — Abiraterone blocks androgen synthesis; enzalutamide blocks androgen receptor signaling"
+ ],
+ "mcqs": [
+  {
+   "q": "A 70-year-old man has an elevated PSA and a hard nodule on digital rectal examination. Which investigation is most appropriate to confirm prostate cancer?",
+   "o": [
+    "Transrectal ultrasound-guided biopsy",
+    "Bone scan",
+    "CT abdomen",
+    "Cystoscopy",
+    "Urinary cytology"
+   ],
+   "a": 0,
+   "e": "Histology from biopsy confirms cancer; imaging shows spread but cannot diagnose histology."
+  },
+  {
+   "q": "A 68-year-old man has PSA 7 ng/mL, Gleason score 6, and no palpable abnormality. Which management fits low-risk localised prostate cancer?",
+   "o": [
+    "Active surveillance",
+    "Radical prostatectomy",
+    "External beam radiotherapy",
+    "Lifelong ADT",
+    "Docetaxel chemotherapy"
+   ],
+   "a": 0,
+   "e": "Low-risk disease is monitored with active surveillance; definitive treatment is reserved for higher-risk disease."
+  },
+  {
+   "q": "A man with metastatic prostate cancer on ADT develops new severe back pain with leg weakness. What is the most important complication to exclude?",
+   "o": [
+    "Spinal cord compression",
+    "Bone metastasis",
+    "Urinary retention",
+    "Hypercalcaemia",
+    "Anaemia"
+   ],
+   "a": 0,
+   "e": "Leg weakness with back pain suggests cord compression, an emergency; bone pain alone does not cause weakness."
+  },
+  {
+   "q": "A 72-year-old man with metastatic prostate cancer has nausea, polyuria, and calcium 15 mg/dL. What is the likely cause?",
+   "o": [
+    "Hypercalcaemia from bone metastases",
+    "Hypocalcaemia",
+    "Urinary tract infection",
+    "ADT-induced hyperglycaemia",
+    "Dehydration alone"
+   ],
+   "a": 0,
+   "e": "Bone metastases can release calcium; polyuria and nausea fit hypercalcaemia."
+  },
+  {
+   "q": "Which finding on digital rectal examination is most suggestive of prostate cancer?",
+   "o": [
+    "Hard irregular nodule",
+    "Soft symmetrical enlargement",
+    "Tender boggy prostate",
+    "Smooth firm enlargement",
+    "Normal texture"
+   ],
+   "a": 0,
+   "e": "A hard irregular nodule raises suspicion for carcinoma; BPH is typically smooth and symmetrical."
+  },
+  {
+   "q": "A man with prostate cancer has PSA 22 ng/mL and Gleason score 9. Which staging investigation is indicated?",
+   "o": [
+    "CT and bone scan",
+    "Chest X-ray only",
+    "Urinalysis",
+    "Renal ultrasound",
+    "No imaging"
+   ],
+   "a": 0,
+   "e": "High PSA and high Gleason score warrant staging for metastatic disease."
+  },
+  {
+   "q": "A 70-year-old man with metastatic prostate cancer has nausea, polyuria, constipation, shortened QT interval on ECG and serum calcium 15 mg/dL. He is mildly dehydrated. What is the most likely complication?",
+   "o": [
+    "Hypercalcaemia of malignancy",
+    "Syndrome of inappropriate antidiuretic hormone",
+    "Hypocalcaemia",
+    "Hyperkalaemia",
+    "Spinal cord compression"
+   ],
+   "a": 0,
+   "e": "Hypercalcaemia causes nausea, polyuria, constipation and shortened QT. Hypocalcaemia prolongs QT. Cord compression causes leg weakness, not these metabolic features."
+  },
+  {
+   "q": "A 72-year-old man on lifelong androgen deprivation therapy for metastatic prostate cancer develops worsening lumbar pain with new leg weakness and urinary retention. What is the most urgent concern?",
+   "o": [
+    "Bone metastasis",
+    "Spinal cord compression",
+    "Urinary tract infection",
+    "Benign prostatic hyperplasia",
+    "Osteoporotic fracture"
+   ],
+   "a": 1,
+   "e": "New leg weakness with back pain suggests cord compression, an emergency. Bone metastasis causes pain but not necessarily weakness. Retention alone does not explain neurological deficit."
+  },
+  {
+   "q": "A 68-year-old man has a PSA of 8 ng/mL, Gleason score 6 on biopsy and no evidence of metastatic disease. Which management is most appropriate?",
+   "o": [
+    "Radical prostatectomy",
+    "External beam radiotherapy",
+    "Active surveillance",
+    "Orchiectomy",
+    "Docetaxel chemotherapy"
+   ],
+   "a": 2,
+   "e": "Low-risk localised disease (PSA under 10, Gleason 6 or less) is managed with active surveillance. Surgery, radiotherapy and ADT are for intermediate or high-risk disease."
+  },
+  {
+   "q": "A 75-year-old man with metastatic prostate cancer is started on lifelong androgen deprivation therapy. Which adverse effect is most directly caused by ADT?",
+   "o": [
+    "Hyperglycaemia",
+    "Osteoporosis",
+    "Peripheral neuropathy",
+    "Nephrotoxicity",
+    "Pulmonary fibrosis"
+   ],
+   "a": 1,
+   "e": "ADT lowers testosterone and accelerates bone loss, causing osteoporosis. Docetaxel causes neuropathy and nephrotoxicity is not a typical ADT effect."
+  },
+  {
+   "q": "A 65-year-old man presents with difficulty starting urination, weak stream and nocturia. Digital rectal examination shows a smooth enlarged prostate and PSA is 4 ng/mL. What is the most likely diagnosis?",
+   "o": [
+    "Prostate cancer",
+    "Benign prostatic hyperplasia",
+    "Prostatitis",
+    "Urethral stricture",
+    "Bladder carcinoma"
+   ],
+   "a": 1,
+   "e": "A smooth enlarged prostate with obstructive urinary symptoms and low PSA is typical of benign prostatic hyperplasia. Prostate cancer often feels hard or nodular."
+  },
+  {
+   "q": "A 60-year-old man with locally advanced prostate cancer is planned for radiotherapy. Which treatment is commonly added to radiotherapy for high-risk disease?",
+   "o": [
+    "Docetaxel alone",
+    "Androgen deprivation therapy",
+    "Observation only",
+    "Orchiectomy only",
+    "External beam radiotherapy alone"
+   ],
+   "a": 1,
+   "e": "Androgen deprivation therapy is added to radiotherapy for intermediate or high-risk localised prostate cancer, typically for at least six months."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 70-year-old man has an elevated PSA and a hard nodule on digital rectal examination. List the next steps to confirm and stage prostate cancer in a low-resource hospital.",
+   "marks": 5,
+   "answer": "1. Repeat PSA and perform digital rectal examination to assess nodule size and fixation. 2. Arrange multiparametric MRI if available to localise suspicious lesions. 3. Perform transrectal ultrasound-guided prostate biopsy for histology and Gleason grading. 4. Obtain serum alkaline phosphatase and bone scan or plain radiographs of the pelvis and spine if PSA is high or Gleason score is 8 or more to look for bone metastases. 5. Consider CT abdomen and pelvis for nodal staging when indicated."
+  },
+  {
+   "q": "A man with metastatic prostate cancer develops nausea, constipation, polyuria and confusion. His corrected calcium is 3.8 mmol/L. Name the likely complication and list the initial management steps.",
+   "marks": 5,
+   "answer": "Hypercalcaemia of malignancy. 1. Assess airway, breathing, circulation and neurological status. 2. Check ECG for shortened QT interval and arrhythmias. 3. Confirm corrected calcium and renal function. 4. Start intravenous normal saline to restore circulating volume and increase calcium excretion. 5. Monitor urine output and repeat calcium after rehydration. 6. Involve senior care early for consideration of bisphosphonate therapy."
+  },
+  {
+   "q": "A 72-year-old man on lifelong androgen deprivation therapy for metastatic prostate cancer reports new back pain and leg weakness. State the most serious diagnosis to exclude and three key features of cord compression.",
+   "marks": 5,
+   "answer": "Malignant spinal cord compression. 1. Progressive lower back or radicular pain, often worse at night or on lying flat. 2. New leg weakness, difficulty walking or foot drop. 3. Sensory loss, numbness or altered bladder and bowel function. 4. This is an oncological emergency requiring urgent imaging and high-dose steroids while awaiting definitive treatment."
+  },
+  {
+   "q": "Define active surveillance for prostate cancer and state the criteria used to select suitable patients.",
+   "marks": 5,
+   "answer": "Active surveillance is close monitoring of low-risk localised prostate cancer with delayed curative treatment only if progression occurs. Suitable patients have PSA below 10 ng/mL, Gleason score 6 or less, clinical stage T1 to T2a, and a small volume of low-grade cancer on biopsy. Monitoring includes repeat PSA, digital rectal examination and repeat biopsy or MRI at defined intervals."
+  },
+  {
+   "q": "List four adverse effects of long-term androgen deprivation therapy in men with prostate cancer.",
+   "marks": 5,
+   "answer": "1. Hot flushes and sweating. 2. Loss of libido and erectile dysfunction. 3. Osteoporosis with increased fracture risk. 4. Anaemia, increased fat mass, reduced muscle mass and metabolic changes including insulin resistance."
+  },
+  {
+   "q": "A 68-year-old man has urinary retention and a palpable bladder. Prostate examination reveals a symmetrically enlarged smooth prostate. Differentiate benign prostatic hyperplasia from prostate cancer on digital rectal examination.",
+   "marks": 5,
+   "answer": "Benign prostatic hyperplasia feels symmetrically enlarged, smooth, firm and non-tender, usually without a discrete nodule. Prostate cancer typically feels hard, irregular or nodular, often with loss of the normal sulcus and possible fixation. A hard irregular nodule warrants PSA testing and biopsy regardless of urinary symptoms."
+  },
+  {
+   "q": "Name two skeletal complications of metastatic prostate cancer and one clinical feature of each.",
+   "marks": 5,
+   "answer": "1. Osteoblastic bone metastases: localised bone pain, often in the spine, pelvis or ribs, worse at night. 2. Pathological fracture: sudden pain and inability to bear weight after minor trauma. 3. Spinal cord compression: back pain, leg weakness, sensory loss or bladder dysfunction."
+  },
+  {
+   "q": "State two reasons why prostate cancer mortality may be higher in East African low-resource hospitals than in high-resource settings.",
+   "marks": 5,
+   "answer": "1. Late presentation with advanced or metastatic disease due to limited awareness and access to primary care. 2. Limited availability of PSA testing, multiparametric MRI, biopsy, radiotherapy and androgen deprivation therapy, delaying diagnosis and curative or life-prolonging treatment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss prostate cancer under the following headings: causes and risk factors, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Prostate cancer arises from epithelial cells of the prostate gland. Risk increases with age, especially after 50 years. A family history of prostate or breast cancer raises risk, as does Black African ancestry. Inherited variants such as BRCA2 are associated with more aggressive disease. Dietary and hormonal factors may contribute, but no single environmental cause is proven. **Pathogenesis (4 marks)** Androgens, particularly testosterone and dihydrotestosterone, stimulate prostatic epithelial growth through androgen receptors. Accumulating genetic alterations cause uncontrolled proliferation, loss of normal gland architecture and invasion through the prostatic capsule. Tumour cells can spread through lymphatics to pelvic nodes, through blood to bone—especially the spine, pelvis and ribs—or directly to the bladder neck and rectum. **Clinical features (4 marks)** Early disease is often asymptomatic and may be suspected only from an elevated PSA. Local growth can cause weak urinary stream, hesitancy, frequency, nocturia, urgency or haematuria. Digital rectal examination may reveal a hard, irregular nodule or an enlarged fixed prostate. Bone metastases cause persistent bone pain, often in the back or pelvis. Spinal cord compression presents with back pain, leg weakness, sensory loss or bladder and bowel dysfunction. **Investigations (4 marks)** Measure serum PSA and perform digital rectal examination. Multiparametric MRI, when available, identifies suspicious lesions and guides biopsy. Transrectal ultrasound-guided biopsy provides histology and Gleason grade. Staging depends on risk: CT of the abdomen and pelvis and bone scan or plain radiographs are used when PSA is high, Gleason score is 8 or more, or clinical features suggest advanced disease. Alkaline phosphatase and corrected calcium may be checked in metastatic disease. **Management (4 marks)** Low-risk localised disease, defined by PSA below 10 ng/mL, Gleason score 6 or less and low stage, may be managed with active surveillance using repeat PSA, examination and re-biopsy. Intermediate and high-risk localised disease is treated with radical prostatectomy or radiotherapy, often with androgen deprivation therapy for at least six months. Metastatic disease is treated with lifelong androgen deprivation therapy; fit patients may receive docetaxel, and novel hormonal agents may be added where available. Spinal cord compression is an emergency requiring urgent steroids, imaging and oncology review. **Complications (4 marks)** Urinary obstruction can cause retention, hydronephrosis and renal impairment. Bone metastases cause pain, pathological fractures and hypercalcaemia, which may produce nausea, confusion, polyuria and a shortened QT interval. Androgen deprivation therapy causes hot flushes, loss of libido, erectile dysfunction, osteoporosis, anaemia and metabolic changes. Treatment can cause incontinence and erectile dysfunction. Advanced disease may lead to spinal cord compression, anaemia, cachexia and death."
+  }
  ],
  "related": [
-  "Benign prostatic hyperplasia",
+  "Digital rectal examination",
+  "Prostate‑specific antigen testing",
+  "Multiparametric MRI of the prostate",
+  "Gleason grading system",
   "Androgen deprivation therapy",
-  "Radiation oncology",
-  "Active surveillance",
-  "Bone metastasis in prostate cancer"
+  "Bone scintigraphy",
+  "Spinal cord compression in metastatic disease",
+  "Management of hypercalcaemia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

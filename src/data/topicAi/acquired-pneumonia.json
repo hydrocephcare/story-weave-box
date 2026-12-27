@@ -1,0 +1,496 @@
+{
+ "medical": true,
+ "clinicalScope": "Acquired pneumonia in adults admitted to East African and low-resource hospitals.",
+ "title": "Acquired Pneumonia",
+ "subject": "Medicine",
+ "summary": "Pneumonia is an infection of the lung air sacs that makes breathing difficult and causes fever and cough. Medically, it is acute inflammation of the lung parenchyma with consolidation, classified as community-acquired or hospital-acquired based on where the infection began.",
+ "aka": [
+  "Community-acquired pneumonia",
+  "Hospital-acquired pneumonia",
+  "Chest infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae is the commonest cause worldwide."
+  },
+  {
+   "a": "Spread",
+   "b": "Inhaled droplets from coughing or sneezing, or aspiration of mouth secretions."
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray showing new consolidation plus raised white cell count."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amoxicillin for low-severity community-acquired pneumonia."
+  }
+ ],
+ "sections": [
+  {
+   "h": "Definition and classification",
+   "p": "Pneumonia is acute infection and inflammation of the lung parenchyma causing consolidation. It is classified by where the infection was acquired.",
+   "b": [
+    "Community-acquired pneumonia begins outside hospital or within 48 hours of admission.",
+    "Hospital-acquired pneumonia begins 48 hours or more after admission and was not incubating on entry.",
+    "Ventilator-associated pneumonia develops more than 48 hours after endotracheal intubation.",
+    "Healthcare-associated pneumonia occurs in patients with recent hospital contact or chronic dialysis.",
+    "Typical pneumonia causes lobar consolidation; atypical pneumonia causes patchy interstitial inflammation.",
+    "Severity is divided into low, moderate, high and very high risk using clinical scores."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Pneumonia spreads through respiratory droplets and is common in crowded, low-resource settings. In Kenya and East Africa it is a leading cause of adult hospital admission and death.",
+   "b": [
+    "Adults over 65 years, young children and people with chronic lung or heart disease are most at risk.",
+    "HIV infection, malnutrition, indoor smoke and overcrowding raise risk in East Africa.",
+    "Transmission occurs by inhaling droplets from an infected person's cough or sneeze.",
+    "Aspiration of oropharyngeal or gastric contents can cause pneumonia in unconscious or stroke patients.",
+    "Hospital-acquired pneumonia affects patients on wards, especially those with invasive devices.",
+    "Seasonal peaks often follow rainy or cold periods in parts of East Africa."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Bacteria cause most acquired pneumonia, with viruses and fungi important in particular groups. The organism often depends on immune status and setting.",
+   "b": [
+    "Streptococcus pneumoniae is the commonest cause of community-acquired pneumonia worldwide.",
+    "Haemophilus influenzae and Moraxella catarrhalis are common in chronic obstructive lung disease.",
+    "Staphylococcus aureus and Gram-negative bacilli are common causes of hospital-acquired pneumonia.",
+    "Pneumocystis jirovecii causes pneumonia in advanced HIV with low CD4 count.",
+    "Tuberculosis can present with pneumonia-like consolidation in East Africa.",
+    "Risk factors include smoking, alcohol misuse, diabetes, immunosuppression and impaired swallowing."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Organisms reach the alveoli, evade local defences, multiply and trigger an inflammatory response that fills air spaces with fluid and cells.",
+   "b": [
+    "Inhaled or aspirated microbes bypass the cough reflex and mucociliary clearance in the airways.",
+    "Alveolar macrophages release cytokines that attract neutrophils to the infected lung.",
+    "Neutrophils and protein fill the alveoli, producing consolidation seen on chest X-ray.",
+    "Consolidated lung reduces oxygen transfer, causing hypoxaemia and breathlessness.",
+    "Inflammation and infection trigger fever, raised white cell count and increased respiratory rate.",
+    "Severe infection can spread to the bloodstream, causing sepsis and organ failure."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Shows new lobar or patchy consolidation; supports pneumonia diagnosis."
+    },
+    {
+     "a": "Sputum Gram stain and culture",
+     "b": "Identifies the organism and guides antibiotic choice when available."
+    },
+    {
+     "a": "Blood culture",
+     "b": "Positive in severe or hospital-acquired pneumonia; indicates bacteraemia."
+    },
+    {
+     "a": "Pulse oximetry",
+     "b": "Measures oxygen saturation; low values indicate significant lung involvement."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acquired pneumonia is infection of the lung air spaces, usually community-acquired pneumonia. It fills alveoli with pus and fluid, impairing gas exchange.",
+   "b": [
+    "Lungs are the main organ affected; bronchioles and alveoli become inflamed and consolidated.",
+    "Grossly, affected lobes look firm, airless, and grey-red instead of spongy and pink.",
+    "Microscopically, alveoli contain neutrophils, fibrin, and bacteria within exudate.",
+    "Airway lining swells and produces mucus, narrowing small airways.",
+    "Pleura may show fibrinous inflammation or a small effusion.",
+    "Hypoxaemia results because blood passes through consolidated lung without picking up oxygen."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Illness often starts with fever and cough, then progresses to breathlessness and chest pain. Severity ranges from mild to life-threatening respiratory failure.",
+   "b": [
+    "Early stage: fever, chills, productive cough, and pleuritic chest pain over the infected area.",
+    "Later stage: shortness of breath, fast breathing, low oxygen, and possible confusion in older adults.",
+    "Typical pneumococcal pneumonia has abrupt high fever, rigors, and rust-coloured sputum.",
+    "Atypical pathogens cause gradual fever, dry cough, headache, and muscle aches.",
+    "Severe pneumonia shows cyanosis, labouring breathing, and low blood pressure or shock.",
+    "Recovery stage: fever settles, cough improves, and lung consolidation clears over weeks."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about cough, sputum, fever, breathlessness, smoking, HIV, and recent sick contacts. Examine for fever, fast breathing, and chest signs.",
+   "b": [
+    "Measure temperature, respiratory rate, pulse, blood pressure, and oxygen saturation on air.",
+    "Look for central cyanosis, use of accessory muscles, and reduced chest movement on one side.",
+    "Tap the chest: dullness over consolidation, hyperresonance if air trapping or effusion.",
+    "Listen for bronchial breathing over consolidated lung and crackles over inflamed areas.",
+    "Check for confusion, dehydration, and clubbing if chronic lung disease is suspected.",
+    "Assess ability to speak full sentences as a quick guide to respiratory distress."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm pneumonia, assess severity, and identify likely cause. Results guide admission and treatment decisions.",
+   "b": [
+    "Chest X-ray shows new consolidation or infiltrate; supports diagnosis but does not identify organism.",
+    "Pulse oximetry below 94 percent on air suggests significant hypoxaemia needing oxygen.",
+    "White cell count is often raised; normal count does not exclude pneumonia.",
+    "Sputum Gram stain and culture may identify bacteria but results take time and can be contaminated.",
+    "Blood cultures are positive in a minority and help when severe or sepsis is suspected.",
+    "HIV testing is important in high-prevalence settings because it changes likely pathogens and prognosis."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Answers whether lung consolidation is present; new focal opacity supports pneumonia."
+    },
+    {
+     "a": "Pulse oximetry",
+     "b": "Answers oxygenation status; below 94 percent on air indicates hypoxaemia."
+    },
+    {
+     "a": "White cell count",
+     "b": "Answers inflammatory response; often raised but not diagnostic by itself."
+    },
+    {
+     "a": "Sputum culture",
+     "b": "Answers likely causative organism; heavy squamous cells suggest poor sample quality."
+    },
+    {
+     "a": "Blood culture",
+     "b": "Answers bacteraemia; positive in few cases, useful in severe pneumonia."
+    },
+    {
+     "a": "HIV test",
+     "b": "Answers immune status; positive changes expected pathogens and prognosis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acquired pneumonia means infection of the lung air sacs, causing cough, fever and breathlessness. It must be separated from other causes of acute respiratory illness.",
+   "b": [
+    "Tuberculosis: chronic cough over two weeks, night sweats, weight loss, often apical infiltrates on chest X-ray.",
+    "Acute bronchitis: cough without focal chest signs or new lung shadowing on imaging.",
+    "Pulmonary embolism: sudden pleuritic chest pain, hypoxia, often normal chest X-ray, risk factors such as immobility.",
+    "Congestive cardiac failure: bilateral crackles, raised jugular venous pressure, peripheral oedema, responds to diuretics.",
+    "Lung cancer: subacute symptoms, weight loss, smoking history, mass or persistent opacity rather than consolidation.",
+    "Viral upper respiratory infection: rhinorrhoea, sore throat, no focal lung signs or new infiltrate."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Assess airway, breathing and circulation, then give oxygen to maintain target saturation and start empiric antibiotics based on severity and local guidelines.",
+   "b": [
+    "Check respiratory rate, oxygen saturation, blood pressure and mental status to grade severity.",
+    "Give oxygen if saturation is below target; avoid routine high-flow oxygen in patients at risk of carbon dioxide retention.",
+    "Obtain chest X-ray and sputum or blood cultures before antibiotics when possible without delaying treatment.",
+    "Start first-line antibiotic promptly; use broader cover for severe disease or risk factors for atypical or resistant organisms.",
+    "Review at 48 to 72 hours; escalate care if no clinical improvement or new organ failure.",
+    "Refer to intensive care for severe pneumonia with shock, confusion or respiratory failure requiring ventilatory support."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics kill or stop the growth of the bacteria causing pneumonia; choice depends on likely organism, severity and local resistance patterns.",
+   "b": [
+    "Amoxicillin: beta-lactam that blocks bacterial cell-wall synthesis; well absorbed orally, renally eliminated; rash and diarrhoea; contraindicated in penicillin allergy; monitor for hypersensitivity.",
+    "Doxycycline: tetracycline that inhibits bacterial protein synthesis; good oral and tissue absorption, partly hepatic and renal elimination; photosensitivity and oesophageal irritation; avoid in pregnancy and young children; monitor liver function.",
+    "Ceftriaxone: third-generation cephalosporin that disrupts cell-wall synthesis; given parenterally, biliary and renal elimination; rash and diarrhoea; caution in severe beta-lactam allergy; monitor renal function and clotting.",
+    "Azithromycin: macrolide that blocks bacterial protein synthesis; excellent tissue penetration, hepatic metabolism and biliary elimination; QT prolongation and gastrointestinal upset; caution with QT-prolonging drugs; monitor ECG if at risk.",
+    "Gentamicin: aminoglycoside that disrupts bacterial protein synthesis; poor oral absorption, given parenterally, renally eliminated; nephrotoxicity and ototoxicity; contraindicated or dose-adjusted in renal failure; monitor renal function and drug levels where available."
+   ],
+   "t": [
+    {
+     "a": "Amoxicillin vs doxycycline",
+     "b": "Amoxicillin is first-line for typical low-severity community-acquired pneumonia; doxycycline covers atypical organisms and is an alternative in penicillin allergy."
+    },
+    {
+     "a": "Ceftriaxone vs azithromycin",
+     "b": "Ceftriaxone gives broad gram-negative cover for severe disease; azithromycin adds atypical cover and is often combined in severe or atypical pneumonia."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Pneumonia can progress to organ failure and death, especially in older adults and those with chronic disease. Early recognition of deterioration guides escalation.",
+   "b": [
+    "Sepsis: fever or hypothermia, tachycardia, hypotension, confusion and reduced urine output; requires urgent fluids and antibiotics.",
+    "Respiratory failure: rising respiratory rate, falling oxygen saturation, exhaustion and altered consciousness; may need oxygen or ventilatory support.",
+    "Pleural effusion or empyema: persistent fever, pleuritic pain and dullness to percussion with reduced breath sounds; may need drainage.",
+    "Lung abscess: productive cough with foul sputum, fever and weight loss; cavity with air-fluid level on imaging.",
+    "Red flags: confusion, respiratory rate 30 or more, systolic blood pressure below 90 mmHg, oxygen saturation below 90 percent on air, or oxygen requirement increasing despite treatment."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pneumonia can be more dangerous in pregnancy, newborns, older adults, and people with HIV, kidney or liver disease. These groups may need earlier assessment and different treatment thresholds.",
+   "b": [
+    "Pregnancy: physiological reduced lung capacity and immune changes increase risk of severe pneumonia and preterm labour.",
+    "Breastfeeding: continue breastfeeding unless too unwell; maternal antibodies may protect the infant.",
+    "Newborns and children: fast breathing, chest indrawing, grunting or inability to feed suggest severe pneumonia.",
+    "Older people: fever may be absent; confusion, falls or functional decline can be the main presentation.",
+    "Kidney disease: fluid balance and drug clearance need careful monitoring during treatment.",
+    "Liver disease: impaired synthetic function increases risk of severe infection and complicates drug choice.",
+    "HIV: higher risk of typical and atypical pneumonia; lower CD4 count raises risk of opportunistic infections."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention reduces pneumonia through vaccination, reducing exposure, and early treatment of cases. Public health measures limit spread in households and hospitals.",
+   "b": [
+    "Primary prevention: vaccination, smoke-free homes, exclusive breastfeeding, good nutrition and reduced indoor air pollution.",
+    "Secondary prevention: early recognition of cough with fever and fast breathing, then prompt assessment and treatment.",
+    "Tertiary prevention: complete treatment, follow-up after severe pneumonia, and management of underlying lung disease.",
+    "Vaccination: pneumococcal and influenza vaccines reduce risk in children, older adults and high-risk groups.",
+    "Screening: no routine screening for pneumonia; assess contacts in outbreaks or high-risk settings.",
+    "Public health: reduce household smoke, improve ventilation, ensure clean water and hand hygiene, and isolate infectious patients."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Confirms consolidation and helps distinguish pneumonia from other causes of cough and fever."
+    },
+    {
+     "a": "Pulse oximetry",
+     "b": "Measures oxygen saturation; low readings indicate need for oxygen therapy and possible admission."
+    }
+   ]
+  }
+ ],
+ "whenToSeekHelp": [
+  "Difficulty breathing",
+  "Chest pain",
+  "Coughing up blood",
+  "Confusion",
+  "Blue lips or face",
+  "Fever that will not come down",
+  "Not able to drink or keep fluids down"
+ ],
+ "faq": [
+  {
+   "q": "What is acquired pneumonia?",
+   "a": "An infection of the lungs that develops outside a healthcare facility, causing fever, cough, and difficulty breathing."
+  },
+  {
+   "q": "What is the most common cause?",
+   "a": "Streptococcus pneumoniae is the commonest cause worldwide."
+  },
+  {
+   "q": "When should I seek urgent care?",
+   "a": "Seek urgent care for severe shortness of breath, chest pain, confusion, or blue lips."
+  }
+ ],
+ "exam": [
+  "How do you assess severity in community-acquired pneumonia? — Check respiratory rate, oxygen saturation, blood pressure, and mental status; use a validated score such as CURB-65 to guide admission and treatment intensity.",
+  "What distinguishes community-acquired pneumonia from hospital-acquired pneumonia? — Community-acquired pneumonia develops outside a hospital or within 48 hours of admission; hospital-acquired pneumonia develops 48 hours or more after admission and often involves different organisms.",
+  "Why is amoxicillin avoided in some patients? — It is avoided in patients with a known penicillin allergy due to risk of rash, anaphylaxis, or other hypersensitivity reactions.",
+  "What is the first-line antibiotic for low-severity community-acquired pneumonia? — Amoxicillin is first-line for low-severity community-acquired pneumonia in patients without penicillin allergy.",
+  "What indicates severe community-acquired pneumonia requiring intensive care? — Signs include respiratory failure, shock, confusion, or a very low PaO2/FiO2 ratio despite maximal oxygen therapy.",
+  "What are the key clinical features of pneumonia? — Fever, productive cough, pleuritic chest pain, tachypnoea, tachycardia, and crackles or bronchial breath sounds on examination.",
+  "How does oxygen therapy differ between mild and severe pneumonia? — Mild cases may need no oxygen or low-flow nasal cannula; severe cases may require high-flow oxygen, non-rebreather mask, or mechanical ventilation.",
+  "What complications can arise from pneumonia? — Complications include pleural effusion, empyema, lung abscess, sepsis, and respiratory failure.",
+  "How do you confirm the diagnosis clinically? — Combine history and examination with chest X-ray showing consolidation; sputum culture and blood tests may support the diagnosis.",
+  "What is the prognosis for uncomplicated community-acquired pneumonia? — Prognosis is favourable with early identification and appropriate treatment; severe cases have higher mortality.",
+  "Which patients are at higher risk of poor outcomes? — Older adults, infants, people with chronic lung or heart disease, immunosuppression, or severe sepsis at presentation."
+ ],
+ "mcqs": [
+  {
+   "q": "A 62-year-old man presents with fever, productive cough and crackles in the right lower lobe. Which organism is the commonest cause of community-acquired pneumonia worldwide?",
+   "o": [
+    "Staphylococcus aureus",
+    "Streptococcus pneumoniae",
+    "Klebsiella pneumoniae",
+    "Mycoplasma pneumoniae",
+    "Haemophilus influenzae"
+   ],
+   "a": 1,
+   "e": "Streptococcus pneumoniae is the commonest cause worldwide. The others are less frequent causes."
+  },
+  {
+   "q": "A patient has respiratory rate 32 breaths per minute, normal blood pressure and no confusion. How is severity best described using CURB-65 criteria?",
+   "o": [
+    "Low severity",
+    "Moderate severity",
+    "High severity",
+    "Critical severity",
+    "Cannot be determined"
+   ],
+   "a": 0,
+   "e": "CURB-65 scores confusion, urea, respiratory rate, blood pressure and age. With normal blood pressure, no confusion and age under 65, only respiratory rate scores one point, indicating low severity."
+  },
+  {
+   "q": "A 73-year-old woman with pneumonia has PaO2 80 mmHg on FiO2 1.0. What does this PaO2/FiO2 ratio indicate?",
+   "o": [
+    "Mild hypoxaemia",
+    "Moderate hypoxaemia",
+    "Severe hypoxaemia",
+    "Normal oxygenation",
+    "Hypercapnia"
+   ],
+   "a": 2,
+   "e": "A PaO2/FiO2 ratio of 80 indicates severe hypoxaemia. It does not assess carbon dioxide retention."
+  },
+  {
+   "q": "A patient with severe pneumonia has worsening work of breathing and hypoxaemia despite high-flow oxygen via a non-rebreather mask. What is the next key consideration?",
+   "o": [
+    "Oral antibiotics only",
+    "Observation in ward",
+    "Advanced airway or ventilatory support",
+    "Discharge home",
+    "Chest physiotherapy alone"
+   ],
+   "a": 2,
+   "e": "Failure to improve with maximal oxygen suggests respiratory failure requiring airway or ventilatory support. Antibiotics alone do not address inadequate oxygenation."
+  },
+  {
+   "q": "Which finding on chest examination is most consistent with lobar consolidation?",
+   "o": [
+    "Hyperresonance with reduced breath sounds",
+    "Dullness to percussion with bronchial breath sounds",
+    "Hyperresonance with wheeze",
+    "Dullness with absent tactile fremitus",
+    "Resonance with crackles"
+   ],
+   "a": 1,
+   "e": "Consolidation causes dull percussion, bronchial breath sounds and increased tactile fremitus. Hyperresonance suggests air trapping or pneumothorax."
+  },
+  {
+   "q": "A patient with pneumonia develops pleuritic chest pain and a friction rub. What does a pleural friction rub indicate?",
+   "o": [
+    "Fluid in the pleural space",
+    "Inflamed pleural surfaces rubbing together",
+    "Airway secretions moving during breathing",
+    "Air in the pleural space",
+    "Heart valve dysfunction"
+   ],
+   "a": 1,
+   "e": "A pleural friction rub is produced by inflamed visceral and parietal pleural surfaces moving against each other. It is not caused by fluid, air or cardiac valves."
+  },
+  {
+   "q": "A 45-year-old man has fever, productive cough and crackles in the right lower lobe. He is alert, blood pressure is normal and respiratory rate is 22 breaths per minute. Which is the most appropriate initial antibiotic?",
+   "o": [
+    "Amoxicillin",
+    "Ciprofloxacin",
+    "Vancomycin",
+    "Azithromycin alone",
+    "No antibiotic"
+   ],
+   "a": 0,
+   "e": "Amoxicillin is first-line for low-severity community-acquired pneumonia. Ciprofloxacin and vancomycin are not first-line. Azithromycin alone is not standard monotherapy. Antibiotics are indicated for bacterial pneumonia."
+  },
+  {
+   "q": "A patient with community-acquired pneumonia has respiratory rate 32 breaths per minute, normal blood pressure and no confusion. How should this patient be classified?",
+   "o": [
+    "Low severity",
+    "Moderate severity",
+    "High severity",
+    "Severe sepsis",
+    "Not pneumonia"
+   ],
+   "a": 1,
+   "e": "Tachypnoea of 30 or more breaths per minute indicates at least moderate severity despite normal blood pressure and alertness. Low severity requires absence of all severity criteria. High severity needs additional criteria such as hypotension or confusion."
+  },
+  {
+   "q": "A 73-year-old woman with severe hypoxaemia from pneumonia has PaO2/FiO2 ratio of 80 mmHg. What complication is most likely?",
+   "o": [
+    "Acute respiratory distress syndrome",
+    "Pleural effusion",
+    "Lung abscess",
+    "Pneumothorax",
+    "Pulmonary embolism"
+   ],
+   "a": 0,
+   "e": "A PaO2/FiO2 ratio of 200 or less with bilateral infiltrates supports acute respiratory distress syndrome. Pleural effusion causes dullness and reduced breath sounds. Lung abscess causes cavitation. Pneumothorax causes absent breath sounds. Pulmonary embolism causes sudden pleuritic pain."
+  },
+  {
+   "q": "A patient with severe pneumonia is hypoxaemic despite high-flow oxygen and has increasing work of breathing. What is the next priority?",
+   "o": [
+    "Escalate respiratory support",
+    "Give more intravenous fluids",
+    "Start broad-spectrum antibiotics only",
+    "Observe for one hour",
+    "Order a CT scan"
+   ],
+   "a": 0,
+   "e": "Persistent hypoxaemia and increased work of breathing require urgent escalation of respiratory support. Fluids are not the priority without shock. Antibiotics should already be given. Observation delays care. CT is not the immediate priority."
+  },
+  {
+   "q": "Which organism is the commonest cause of community-acquired pneumonia worldwide?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Mycoplasma pneumoniae",
+    "Legionella pneumophila"
+   ],
+   "a": 0,
+   "e": "Streptococcus pneumoniae is the commonest cause of community-acquired pneumonia worldwide. Staphylococcus aureus is less common and more severe after influenza. Klebsiella is associated with alcohol misuse. Mycoplasma and Legionella are less frequent typical causes."
+  },
+  {
+   "q": "A 65-year-old man with diabetes and community-acquired pneumonia has respiratory rate 34 breaths per minute, blood pressure 85/55 mmHg and new confusion. What severity category applies?",
+   "o": [
+    "Low severity",
+    "Moderate severity",
+    "Severe pneumonia",
+    "Mild pneumonia",
+    "Viral pneumonia"
+   ],
+   "a": 2,
+   "e": "Hypotension, confusion and respiratory rate of 30 or more indicate severe pneumonia. Diabetes increases risk but does not define severity. Low and mild severity require absence of these features. Viral pneumonia is an aetiology, not a severity category."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the most common bacterial cause of community-acquired pneumonia worldwide and list four typical clinical features.",
+   "marks": 5,
+   "answer": "Streptococcus pneumoniae. Fever with productive cough, pleuritic chest pain, shortness of breath, and crackles on auscultation."
+  },
+  {
+   "q": "A patient with community-acquired pneumonia has respiratory rate 32 breaths per minute, normal blood pressure and no confusion. How is severity classified and where should care be given?",
+   "marks": 5,
+   "answer": "Moderate severity: increased respiratory rate without hypotension or confusion. Manage on the ward with oral antibiotics, oxygen if needed, and close monitoring."
+  },
+  {
+   "q": "Describe two key differences between lobar and bronchopneumonia.",
+   "marks": 5,
+   "answer": "Lobar pneumonia consolidates a large part of one lobe; bronchopneumonia produces patchy consolidation in many lobules. Lobar pneumonia is often pneumococcal; bronchopneumonia often follows aspiration or viral infection."
+  },
+  {
+   "q": "List four complications of severe community-acquired pneumonia.",
+   "marks": 5,
+   "answer": "Pleural effusion or empyema, lung abscess, respiratory failure, and sepsis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss community-acquired pneumonia under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The commonest cause worldwide is Streptococcus pneumoniae. Other bacteria include Haemophilus influenzae, Mycoplasma pneumoniae and Legionella species. Viruses such as influenza and respiratory syncytial virus also cause pneumonia. Risk extremes of age, smoking, chronic lung disease, immunosuppression and recent viral illness. **Mechanism (4 marks)** Organisms are inhaled or aspirated into the alveoli. They multiply and trigger an inflammatory response, filling alveolar spaces with fluid, neutrophils and fibrin. This consolidation reduces gas exchange, causing hypoxaemia. Local spread may involve the pleura. **Features (4 marks)** Fever, productive cough, pleuritic chest pain, shortness of breath and crackles. Severe disease shows respiratory rate 30 or more, confusion, hypotension, cyanosis and oxygen saturation below 90 per cent on room air. **Investigations (4 marks)** Chest X-ray shows lobar or patchy consolidation. Pulse oximetry measures oxygen saturation. Full blood count, urea and electrolytes, blood cultures and sputum culture when available. Severity tools use respiratory rate, blood pressure, confusion, age and oxygenation. **Management (4 marks)** Give oxygen to maintain saturation 94 to 98 per cent. Use first-line antibiotics such as amoxicillin for low-severity disease; broader cover for severe or atypical infection. Treat fever, maintain hydration and monitor closely. Refer to intensive care for respiratory failure or shock. **Complications (4 marks)** Pleural effusion, empyema, lung abscess, respiratory failure, sepsis and death. Early recognition and treatment improve prognosis."
+  }
+ ],
+ "related": [
+  "Community-acquired pneumonia",
+  "Hospital-acquired pneumonia",
+  "Aspiration pneumonia",
+  "Pleural effusion",
+  "Empyema",
+  "Lung abscess",
+  "Sepsis",
+  "Acute respiratory distress syndrome"
+ ],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
+}

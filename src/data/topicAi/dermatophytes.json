@@ -1,121 +1,438 @@
 {
  "medical": true,
+ "clinicalScope": "Dermatophyte infection of keratinised skin, hair and nails in patients attending East African and other low-resource hospitals",
+ "title": "Dermatophytes and tinea infections",
  "subject": "Microbiology & immunology",
- "summary": "Dermatophytes are fungi that invade keratinised skin, hair and nails, causing tinea infections. They trigger a cellular immune response and can present with characteristic ring‑shaped lesions.",
+ "summary": "Dermatophytes are fungi that infect keratinised skin, hair and nails, causing ring-shaped scaly patches known as tinea. Technically they are keratinophilic moulds of Trichophyton, Microsporum or Epidermophyton that grow only on dead keratin and cannot invade living deep tissue.",
  "aka": [
-  "tinea",
-  "ringworm",
-  "cutaneous dermatophyte infection"
+  "Tinea",
+  "Ringworm"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Trichophyton, Microsporum and Epidermophyton species"
+  },
+  {
+   "a": "Spread",
+   "b": "Direct contact, fomites, animals or soil"
+  },
+  {
+   "a": "Key test",
+   "b": "KOH wet mount showing hyphae; culture confirms species"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Topical terbinafine or clotrimazole; oral terbinafine or griseofulvin for extensive disease"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Dermatophytes are filamentous fungi that digest keratin. They are classified into three genera—Trichophyton, Microsporum and Epidermophyton—each with distinct epidemiology.",
+   "h": "Classification and overview",
+   "p": "Dermatophytes are keratinophilic fungi that infect keratinised skin, hair and nails and cause tinea infections. They are classified by source as anthropophilic, zoophilic or geophilic.",
    "b": [
-    "Common in warm, humid climates",
-    "Spread by direct contact or fomites"
-   ]
-  },
-  {
-   "h": "Features of the organism",
-   "p": "They produce hyaline, septate hyphae and macroconidia whose shape helps species identification.",
-   "b": [
-    "Macroconidia: club‑shaped in Microsporum, spindle‑shaped in Trichophyton",
-    "Require keratin for growth; cannot invade deep tissue"
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "Spores are shed from infected skin, hair or nails and survive on surfaces for months, allowing spread in households, schools and communal showers.",
-   "b": [
-    "Human‑to‑human contact most common",
-    "Animal reservoirs (e.g., cats, dogs) for zoophilic species"
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "Dermatophytes cause tinea corporis, tinea cruris, tinea pedis, tinea unguium and tinea capitis, each defined by location and clinical pattern.",
-   "b": [
-    "Tinea capitis: scaly, alopecic patches, common in children",
-    "Tinea unguium: nail thickening, subungual debris",
-    "Inflammatory variants (e.g., erythema migrans‑like) may mimic bacterial infection"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Clinical appearance guides initial suspicion; laboratory confirmation uses microscopy and culture, but rapid point‑of‑care tests are useful when resources are limited.",
-   "b": [
-    "KOH preparation shows hyaline hyphae",
-    "Wood's lamp: bright fluorescence in Microsporum infections"
+    "Genera include Trichophyton, Microsporum and Epidermophyton species",
+    "Anthropophilic species spread person to person and usually cause mild chronic infection",
+    "Zoophilic species such as Microsporum canis come from animals and often cause acute inflammation",
+    "Geophilic species live in soil and less commonly infect humans",
+    "Tinea capitis means scalp ringworm and can cause hair loss",
+    "Infection is confined to keratinised tissue and does not invade deep tissue"
    ],
    "t": [
     {
-     "a": "KOH microscopy",
-     "b": "Does the sample contain fungal hyphae? Positive confirms dermatophyte infection."
-    },
-    {
-     "a": "Culture on Sabouraud agar",
-     "b": "What species is present? Species guides epidemiology and treatment duration."
-    },
-    {
-     "a": "Wood's lamp examination",
-     "b": "Is there fluorescence? Positive suggests Microsporum spp.; negative does not rule out infection."
+     "a": "Wood lamp examination",
+     "b": "Some Microsporum species show green fluorescence of infected hair"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "First‑line therapy is topical azoles for limited disease; oral agents are required for scalp, nail or extensive infection. Education reduces reinfection.",
+   "h": "Morphology and structure",
+   "p": "Dermatophytes are moulds with hyphae and asexual spores adapted to keratin. Macroconidia and microconidia help identify the genus in culture.",
    "b": [
-    "Topical terbinafine or azoles: inhibit ergosterol synthesis, good for tinea corporis/cruris/pedis",
-    "Oral terbinafine or itraconazole: preferred for tinea capitis and onychomycosis; avoid griseofulvin in hepatic disease",
-    "Keep skin dry, avoid sharing towels, treat pets if zoonotic source"
+    "Hyphae are septate and branching",
+    "Macroconidia are club-shaped in Microsporum and spindle-shaped in Trichophyton",
+    "Microconidia are small and may be numerous or sparse",
+    "Epidermophyton produces smooth club-shaped macroconidia but few microconidia",
+    "Colonies grow slowly on Sabouraud agar and may change colour on reverse",
+    "Dermatophytes require keratin for growth and cannot invade living deep tissue"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on pattern recognition, diagnostic steps, and rationale for drug choice.",
+   "h": "Virulence factors",
+   "p": "Dermatophytes colonise keratinised tissue and provoke inflammation mainly through host immune response. Keratinase enables them to use keratin as a nutrient source.",
    "b": [
-    "Ring‑shaped, scaly plaque with central clearing → tinea corporis",
-    "Hair loss with black dot patches in a child → tinea capitis, confirm with KOH",
-    "Nail dystrophy without trauma → consider tinea unguium; culture if available"
+    "Keratinase digests keratin in skin, hair and nails",
+    "Adherence to keratinised surfaces permits colonisation",
+    "Infection remains superficial because fungi cannot penetrate viable deep tissue",
+    "Host cellular immune response causes scaling, erythema and itch",
+    "Delayed hypersensitivity may produce an inflamed kerion on the scalp",
+    "Chronic scratching can cause epidermal hyperplasia and lichenification"
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs by contact with infected people, animals, soil or contaminated objects. Warm humid climates and crowded living increase risk.",
+   "b": [
+    "Direct person-to-person contact spreads anthropophilic species",
+    "Animal contact spreads zoophilic species such as cats and dogs",
+    "Contaminated combs, hats, clippers and floors act as fomites",
+    "Warm humid environments favour growth and transmission",
+    "Overcrowding and shared barbering increase tinea capitis risk",
+    "Diabetes, HIV and prolonged antibiotics increase susceptibility to superficial fungal infection"
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Dermatophytes are fungi that grow only in keratin of skin, hair and nails. They cannot invade living tissue, so inflammation comes from the host immune response to fungal antigens.",
+   "b": [
+    "Arthrospores shed from infected skin or hair contaminate fomites and infect a new host through minor skin breaks.",
+    "Fungal keratinases digest keratin, releasing fragments that alert Langerhans cells and trigger a delayed-type hypersensitivity response.",
+    "T cells release cytokines that recruit neutrophils and macrophages, producing erythema, scale and itch.",
+    "Chronic rubbing causes lichenification, while severe delayed hypersensitivity can cause an inflamed kerion with pus and temporary hair loss.",
+    "Host defence depends on intact skin and cellular immunity; diabetes, HIV and prolonged antibiotics increase risk.",
+    "Zoophilic species such as Microsporum canis often cause acute inflammatory lesions, while anthropophilic species tend to cause chronic mild infection."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Tinea presents as an itchy, scaly, slowly spreading ring with a raised active border and central clearing. Nail and scalp disease can cause thickening, discoloration or hair loss.",
+   "b": [
+    "Tinea corporis: annular scaly plaque with advancing border, common on trunk and limbs in warm humid climates.",
+    "Tinea cruris: itchy red-brown plaque in the groin, often spreading from the scrotum toward the buttocks.",
+    "Tinea pedis: scaling and maceration between toes, especially the fourth and fifth web spaces, sometimes with blisters.",
+    "Tinea capitis: grey patch with broken hairs, black dot alopecia, or a boggy pus-filled kerion with cervical lymphadenopathy.",
+    "Tinea unguium: distal subungual onychomycosis with yellow-white nail thickening, subungual debris and nail plate separation.",
+    "Inflammation may leave post-inflammatory hypo- or hyperpigmentation, which is more visible in dark skin."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is confirmed by microscopy and culture of skin scrapings, nail clippings or plucked hairs. Wood lamp examination helps only for certain Microsporum scalp infections.",
+   "b": [
+    "Potassium hydroxide 10 percent dissolves keratin and reveals hyphae and arthrospores under light microscopy within minutes.",
+    "Culture on Sabouraud dextrose agar identifies species and takes two to six weeks; colony colour and texture guide identification.",
+    "Wood lamp shows blue-green fluorescence in Microsporum canis scalp infection but not in Trichophyton infection.",
+    "Nail clippings should include distal subungual debris because the fungus lives in keratin, not the nail plate itself.",
+    "A negative culture does not exclude infection if prior antifungal treatment was used or sampling missed the active edge.",
+    "Bacterial culture is useful only when a kerion is secondarily infected; it does not diagnose dermatophyte infection."
+   ],
+   "t": [
+    {
+     "a": "KOH wet mount",
+     "b": "Shows branching septate hyphae and arthrospores; positive result supports dermatophyte infection."
+    },
+    {
+     "a": "Fungal culture",
+     "b": "Identifies Trichophyton, Microsporum or Epidermophyton species and guides prolonged therapy when needed."
+    },
+    {
+     "a": "Wood lamp",
+     "b": "Blue-green fluorescence suggests Microsporum canis; absence does not exclude dermatophyte infection."
+    }
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Topical terbinafine or clotrimazole clears most limited skin infections. Oral terbinafine or griseofulvin is required for scalp and nail disease because topical agents cannot reach the infected keratin.",
+   "b": [
+    "Terbinafine inhibits squalene epoxidase, causing toxic squalene accumulation and fungal cell membrane disruption.",
+    "Griseofulvin binds microtubules and disrupts fungal mitosis; it is active against dermatophytes but not Candida or moulds.",
+    "Topical clotrimazole inhibits ergosterol synthesis and is suitable for limited tinea corporis, cruris or pedis.",
+    "Oral terbinafine is first-line for tinea capitis and onychomycosis; treatment lasts weeks for scalp and months for nails.",
+    "Griseofulvin remains an option for tinea capitis, especially Microsporum species, and requires several weeks of therapy.",
+    "Liver enzymes should be checked before prolonged oral therapy in patients with liver disease or interacting medicines."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Dermatophytes are fungi that infect keratinised skin, hair and nails but do not invade deeper tissues. Resistance means treatment failure or recurrence after therapy.",
+   "b": [
+    "Griseofulvin resistance is uncommon but causes persistent tinea capitis or onychomycosis despite adequate courses.",
+    "Terbinafine resistance is rare; relapse usually reflects poor adherence or re-infection rather than true drug resistance.",
+    "Topical azole resistance may occur with irregular use, allowing chronic intertriginous infection to persist.",
+    "Re-infection from untreated fomites, shoes, combs or household contacts mimics true resistance.",
+    "Confirm resistance only after culture and susceptibility testing where available; otherwise treat as relapse or re-infection."
+   ],
+   "t": [
+    {
+     "a": "Fungal culture and microscopy",
+     "b": "Identifies species and guides therapy when first-line treatment fails."
+    }
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Dermatophytes spread by direct person-to-person contact, animal contact or contaminated fomites. Prevention targets transmission and re-infection.",
+   "b": [
+    "Primary: avoid sharing combs, towels, shoes and clothing; treat infected pets; keep skin dry.",
+    "Secondary: examine household contacts and school classmates of a child with tinea capitis; treat early.",
+    "Tertiary: complete full treatment courses to prevent chronic infection, scarring and permanent hair loss.",
+    "Vaccination: no vaccine exists for dermatophyte infection.",
+    "Screening: screen close contacts and high-risk groups such as schoolchildren and people with HIV or diabetes.",
+    "Public health: health education in schools, disinfection of shared clippers and barber tools, and exclusion of untreated scalp cases until therapy starts."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Most dermatophyte infections are superficial and self-limited, but chronic or untreated disease can cause local tissue damage.",
+   "b": [
+    "Chronic scratching causes lichenification with epidermal hyperplasia and thickened, itchy skin.",
+    "Secondary bacterial infection may produce impetigo, cellulitis or lymphangitis, especially in diabetes.",
+    "Tinea capitis can cause kerion, a painful boggy scalp swelling, leading to scarring alopecia.",
+    "Onychomycosis may cause nail dystrophy, pain and secondary bacterial paronychia.",
+    "Widespread or recurrent tinea is more frequent and severe in HIV and other immunocompromised states."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about itch, ring-shaped lesions, animal contact, shared items and immunosuppression. Examine skin, scalp and nails for scale, alopecia and nail changes.",
+   "b": [
+    "Inspect for annular lesions with active scaly border and central clearing; note distribution and hair loss.",
+    "Palpate scalp for boggy tender kerion or cervical lymphadenopathy suggesting tinea capitis.",
+    "Check nails for discolouration, subungual hyperkeratosis, onycholysis and dystrophy.",
+    "Differentiate from eczema, psoriasis, pityriasis versicolor and candidal intertrigo by morphology and site.",
+    "Use potassium hydroxide preparation to show hyphae; send culture for species identification if needed.",
+    "Start topical terbinafine or azole for limited skin disease; oral terbinafine or griseofulvin for scalp or nail infection."
+   ],
+   "t": [
+    {
+     "a": "Potassium hydroxide skin scraping",
+     "b": "Demonstrates branching hyphae supporting dermatophyte infection."
+    },
+    {
+     "a": "Fungal culture",
+     "b": "Identifies species such as Trichophyton or Microsporum and guides prolonged therapy."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly spreading cellulitis‑like erythema",
-  "Systemic symptoms (fever, chills) with extensive skin involvement",
-  "Immunocompromised patient with widespread dermatophyte infection"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do dermatophytes only affect skin, hair and nails?",
-   "a": "They produce keratinases that digest keratin, the main protein in these tissues, but lack enzymes to invade deeper layers."
+   "q": "What are dermatophytes?",
+   "a": "Fungi that invade keratinised skin, hair and nails and cause tinea infections."
   },
   {
-   "q": "Can a bacterial infection look like a dermatophyte infection?",
-   "a": "Yes, erythematous, scaly lesions can mimic cellulitis; KOH microscopy helps differentiate."
+   "q": "Which genera cause dermatophyte infection?",
+   "a": "Trichophyton, Microsporum and Epidermophyton species."
   },
   {
-   "q": "What if culture facilities are unavailable?",
-   "a": "A positive KOH exam plus typical clinical features is sufficient to start treatment."
+   "q": "What is tinea capitis?",
+   "a": "Dermatophyte infection of the scalp with hair loss, also called ringworm of the scalp."
   }
  ],
  "exam": [
-  "Describe the key clinical features that differentiate tinea corporis from eczema.",
-  "Explain how you would confirm a diagnosis of tinea capitis in a resource‑limited setting.",
-  "List the first‑line oral therapy for extensive dermatophyte infection and justify its use over griseofulvin."
+  "Describe dermatophytes — fungi that invade keratinised skin, hair and nails and cause tinea infections",
+  "Name the main genera — Trichophyton, Microsporum and Epidermophyton species",
+  "Explain transmission — direct contact or fomites, common in warm humid climates",
+  "Describe macroconidia — club-shaped in Microsporum and spindle-shaped in Trichophyton",
+  "Define tinea capitis — scalp dermatophyte infection with hair loss",
+  "Explain griseofulvin action — disrupts fungal mitotic spindle by interfering with microtubule function",
+  "State griseofulvin use — treats dermatophyte infection of skin, hair and nails",
+  "State topical treatment — clotrimazole and terbinafine treat superficial mycoses",
+  "Describe chronic infection association — zoophilic dermatophytes such as Microsporum canis",
+  "Describe chronic rubbing effect — epidermal hyperplasia and chronic inflammation"
+ ],
+ "mcqs": [
+  {
+   "q": "A child in a warm humid clinic has a round scaly scalp patch with broken hairs and hair loss. Which diagnosis fits best?",
+   "o": [
+    "Tinea capitis",
+    "Tinea corporis",
+    "Tinea cruris",
+    "Tinea unguium",
+    "Tinea pedis"
+   ],
+   "a": 0,
+   "e": "Tinea capitis is dermatophyte infection of the scalp causing scaling and hair loss. Tinea corporis affects trunk or limbs, cruris the groin, unguium the nails, and pedis the feet."
+  },
+  {
+   "q": "Which feature best supports dermatophyte infection rather than deep fungal disease?",
+   "o": [
+    "Infection limited to keratinised skin hair and nails",
+    "Positive blood culture",
+    "Granulomas in lung tissue",
+    "Hepatosplenomegaly",
+    "Positive urine antigen"
+   ],
+   "a": 0,
+   "e": "Dermatophytes require keratin and do not invade deep tissue. Blood cultures, lung granulomas, organ enlargement, and urine antigens suggest systemic or deep fungal infection."
+  },
+  {
+   "q": "A scraping from an annular lesion shows hyphae on potassium hydroxide mount. What does this finding indicate?",
+   "o": [
+    "Fungal elements consistent with dermatophyte infection",
+    "Bacterial infection",
+    "Viral infection",
+    "Parasitic infestation",
+    "Non-infectious eczema"
+   ],
+   "a": 0,
+   "e": "Hyphae on KOH mount indicate fungal elements. This does not identify bacteria, viruses, parasites, or eczema, and culture is needed for species confirmation."
+  },
+  {
+   "q": "Which organism group classically produces spindle-shaped macroconidia?",
+   "o": [
+    "Trichophyton",
+    "Microsporum",
+    "Epidermophyton",
+    "Candida",
+    "Aspergillus"
+   ],
+   "a": 0,
+   "e": "Trichophyton macroconidia are classically spindle-shaped. Microsporum macroconidia are club-shaped, while Candida and Aspergillus have different morphology."
+  },
+  {
+   "q": "A patient has chronic itchy groin rash worsened by sweating and sharing towels. Which transmission route is most relevant?",
+   "o": [
+    "Direct contact or fomites",
+    "Airborne droplets",
+    "Blood transfusion",
+    "Sexual contact only",
+    "Ingestion of contaminated food"
+   ],
+   "a": 0,
+   "e": "Dermatophytes spread by direct contact or fomites such as towels. They are not transmitted by airborne droplets, blood, sexual contact only, or food ingestion."
+  },
+  {
+   "q": "Which mechanism explains griseofulvin activity against dermatophytes?",
+   "o": [
+    "Disruption of fungal mitotic spindle by interfering with microtubule function",
+    "Inhibition of ergosterol synthesis",
+    "Blockade of fungal cell wall synthesis",
+    "Inhibition of DNA gyrase",
+    "Neutralisation of fungal toxin"
+   ],
+   "a": 0,
+   "e": "Griseofulvin disrupts fungal mitosis through microtubule interference. Ergosterol synthesis is inhibited by azoles, cell wall synthesis by echinocandins, DNA gyrase by some antibacterials."
+  },
+  {
+   "q": "A 9-year-old child has scalp scaling, hair loss and a ring-shaped lesion. Which organism group causes tinea capitis?",
+   "o": [
+    "Candida species",
+    "Dermatophytes such as Trichophyton and Microsporum",
+    "Staphylococcus aureus",
+    "Herpes simplex virus",
+    "Pityrosporum ovale"
+   ],
+   "a": 1,
+   "e": "Tinea capitis is a dermatophyte infection of keratinised scalp hair and skin. Candida causes intertriginous or mucosal disease, Staphylococcus causes bacterial pyoderma, herpes causes grouped vesicles, and Pityrosporum is linked to seborrheic dermatitis."
+  },
+  {
+   "q": "A patient with extensive tinea corporis and widespread tinea unguium needs systemic therapy. Which drug disrupts the fungal mitotic spindle?",
+   "o": [
+    "Griseofulvin",
+    "Amphotericin B",
+    "Fluconazole",
+    "Metronidazole",
+    "Acyclovir"
+   ],
+   "a": 0,
+   "e": "Griseofulvin interferes with microtubule function and treats dermatophyte infection of skin, hair and nails. Amphotericin B and fluconazole have broader antifungal uses, metronidazole treats anaerobic bacteria and parasites, and acyclovir treats viruses."
+  },
+  {
+   "q": "A diabetic patient has chronic intertriginous erythema and ulceration in skin folds. Which factor increases risk of chronic dermatophyte and Candida infection?",
+   "o": [
+    "Diabetes mellitus",
+    "Hypertension",
+    "Asthma",
+    "Migraine",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "Diabetes, HIV and prolonged antibiotics predispose to intertriginous erythema and chronic ulceration from Candida and dermatophytes. The other listed conditions are not established risk factors for these superficial fungal infections."
+  },
+  {
+   "q": "A child with tinea capitis develops a boggy, painful scalp swelling with pus discharge and hair loss. What is the likely complication?",
+   "o": [
+    "Kerion",
+    "Impetigo",
+    "Cellulitis",
+    "Herpes zoster",
+    "Scarring alopecia from traction"
+   ],
+   "a": 0,
+   "e": "A kerion is an inflammatory, boggy, pus-discharging scalp mass from tinea capitis that can cause hair loss. Impetigo is bacterial crusting, cellulitis is spreading skin infection, herpes zoster follows a dermatome, and traction alopecia results from hair pulling."
+  },
+  {
+   "q": "A pregnant woman has localised tinea corporis. Which management is preferred initially?",
+   "o": [
+    "Topical antifungal",
+    "Oral griseofulvin",
+    "Oral terbinafine",
+    "Wide excision",
+    "Observation only"
+   ],
+   "a": 0,
+   "e": "Localised superficial tinea corporis is treated first with topical agents such as clotrimazole or terbinafine. Systemic griseofulvin and terbinafine are reserved for extensive or hair and nail disease and require specialist assessment in pregnancy."
+  },
+  {
+   "q": "A farmer has chronic annular skin lesions after contact with an infected cat. Which dermatophyte source is associated with chronic infection?",
+   "o": [
+    "Zoophilic Microsporum canis",
+    "Anthropophilic Trichophyton rubrum",
+    "Environmental Candida albicans",
+    "Human lice",
+    "Bacterial fomites"
+   ],
+   "a": 0,
+   "e": "Chronic infections are associated with zoophilic dermatophytes such as Microsporum canis, often acquired from animals. Anthropophilic organisms spread between people, Candida is a yeast not a dermatophyte, and lice or fomites do not cause tinea."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the three dermatophyte genera and state which one most commonly causes tinea capitis in East Africa.",
+   "marks": 5,
+   "answer": "Trichophyton, Microsporum and Epidermophyton. Trichophyton species most commonly cause tinea capitis in East Africa."
+  },
+  {
+   "q": "Describe the typical clinical appearance of tinea corporis.",
+   "marks": 5,
+   "answer": "Annular erythematous plaque with an active scaly raised border and central clearing. It may be itchy and spreads outward from the centre."
+  },
+  {
+   "q": "How are dermatophytes transmitted between people?",
+   "marks": 5,
+   "answer": "Direct person-to-person contact, contact with infected animals, and contact with contaminated fomites such as combs, hats, clothing and bedding."
+  },
+  {
+   "q": "Why does griseofulvin treat dermatophyte infection of skin, hair and nails?",
+   "marks": 5,
+   "answer": "It binds to fungal microtubules, disrupts the mitotic spindle and inhibits fungal cell division. It concentrates in keratin and stops further spread while infected keratin grows out."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss dermatophyte infections under the headings: causes, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Dermatophytes are keratinophilic fungi of the genera Trichophyton, Microsporum and Epidermophyton. They infect keratinised skin, hair and nails but do not invade deep tissue. Transmission occurs by direct contact with infected people or animals and via contaminated fomites such as combs, hats, clothing and bedding. Warm, humid climates and crowded living conditions favour spread. **Pathogenesis (4 marks)** The organisms secrete keratinases and grow within the stratum corneum, hair shaft and nail plate. Infection triggers a delayed-type cellular immune response, producing inflammation, scaling and itching. The host response varies with the organism species and the site involved. **Clinical features (4 marks)** Tinea corporis presents as an annular scaly plaque with an active raised border and central clearing. Tinea capitis causes scalp scaling, hair loss and sometimes boggy inflamed nodules with pus discharge. Tinea pedis causes itchy scaling and fissuring between the toes. Onychomycosis produces thickened, discoloured, brittle nails. **Investigations (4 marks)** Examine skin scrapings, hair or nail clippings in potassium hydroxide solution to demonstrate hyphae. Culture on Sabouraud agar identifies the species. Wood lamp examination may show fluorescence in some Microsporum infections. Biopsy is rarely needed. **Management (4 marks)** Localised skin and scalp disease is treated with topical antifungal agents such as clotrimazole or terbinafine. Extensive skin disease, scalp infection and nail infection require oral therapy such as griseofulvin or terbinafine. Treat all affected household contacts and disinfect shared fomites. **Complications (4 marks)** Chronic rubbing and scratching cause lichenification with epidermal hyperplasia and persistent inflammation. Secondary bacterial infection may produce impetigo, cellulitis or lymphadenitis. Scalp infection can lead to scarring alopecia and permanent hair loss. Nail dystrophy may persist after treatment."
+  },
+  {
+   "q": "Compare tinea capitis and tinea corporis under the headings: causative organisms, clinical features, investigations and management.",
+   "marks": 20,
+   "answer": "**Causative organisms (5 marks)** Tinea capitis is most often caused by anthropophilic or zoophilic Trichophyton species in East Africa, with Microsporum canis also described. Tinea corporis is caused by Trichophyton, Microsporum and Epidermophyton species acquired from people, animals or fomites. Both infections remain confined to keratinised tissue. **Clinical features (5 marks)** Tinea capitis affects the scalp and hair shafts, producing scaling, black-dot or broken hairs, patchy hair loss and itch. Severe inflammatory disease forms a boggy, tender, pus-discharging mass called a kerion. Tinea corporis affects glabrous skin as an annular erythematous scaly plaque with an advancing raised border and central clearing. It may be solitary or multiple and is often itchy. **Investigations (5 marks)** For both conditions, examine skin scrapings or plucked hairs in potassium hydroxide solution to see hyphae and arthrospores. Culture on Sabouraud agar identifies the organism. Wood lamp examination may show green-blue fluorescence in some Microsporum canis scalp infections. Nail clippings are not relevant unless nail disease is present. **Management (5 marks)** Tinea capitis requires oral antifungal therapy such as griseofulvin or terbinafine because topical agents do not penetrate the hair follicle adequately. Tinea corporis usually responds to topical clotrimazole or terbinafine; extensive or refractory disease warrants oral treatment. Exclude and treat scalp carriage in household contacts, wash shared clothing and bedding, and avoid sharing combs, hats and towels."
+  }
  ],
  "related": [
-  "Candida infections",
-  "Pityriasis versicolor",
-  "Scabies",
-  "Erythrasma",
-  "Impetigo",
-  "Seborrheic dermatitis"
+  "Tinea capitis",
+  "Tinea corporis",
+  "Tinea cruris",
+  "Tinea pedis",
+  "Onychomycosis",
+  "Tinea versicolor",
+  "Candidiasis",
+  "Microsporum canis"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

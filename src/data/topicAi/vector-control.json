@@ -1,117 +1,430 @@
 {
  "medical": true,
+ "clinicalScope": "Vector control for arbovirus prevention in East African and low-resource hospitals.",
+ "title": "Vector Control for Arboviruses",
  "subject": "Microbiology & immunology",
- "summary": "Vector control reduces disease transmission by targeting the insects that carry pathogens. It combines environmental management, chemical tools, and biological insight to protect individuals and communities, especially in low‑resource settings.",
+ "summary": "Vector control stops diseases spread by insects such as mosquitoes. It uses environmental, chemical, and biological methods to reduce transmission of pathogens like dengue and Zika.",
  "aka": [
-  "Vector management"
+  "Integrated Vector Management"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Arboviruses carried by mosquitoes such as Aedes and Culex species."
+  },
+  {
+   "a": "Spread",
+   "b": "Through bites of infected female mosquitoes that breed in standing water."
+  },
+  {
+   "a": "Key test",
+   "b": "Entomological surveys measure mosquito density and breeding-site presence."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Source reduction plus larviciding and adulticiding where indicated."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Vector control is the set of public‑health actions that lower the number of disease‑carrying insects (mosquitoes, flies, sandflies, etc.) and interrupt their contact with humans.",
+   "h": "Classification and overview",
+   "p": "Vector control targets insects that transmit arboviruses to humans. It combines environmental management, chemical tools, and biological insight.",
    "b": [
-    "Key goal: prevent infection, not treat disease",
-    "Works best when integrated with surveillance and community participation"
+    "Primary method for reducing arbovirus infections such as dengue and Zika.",
+    "Integrated Vector Management combines biological, chemical, environmental, and mechanical strategies.",
+    "Aims to optimise resource use for sustainable control in low-resource settings.",
+    "Targets both immature aquatic stages and adult flying mosquitoes.",
+    "Community participation improves removal of household water containers and refuse.",
+    "Refractory mosquito strategies reduce the vector population's ability to transmit pathogens."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Mosquitoes and other vectors have aquatic larval stages, adult flight ranges, and mating behaviours that can be exploited for control.",
+   "h": "Morphology and structure",
+   "p": "Vectors are arthropods, mainly mosquitoes, with body parts adapted for blood feeding and flight. Aquatic larvae live in water before emerging as adults.",
    "b": [
-    "Larvae need standing water; adults need sugar and blood meals",
-    "Mating swarms occur at predictable times and sites"
+    "Adult mosquitoes have slender bodies, scaled wings, and long legs for resting on surfaces.",
+    "Female mouthparts form a proboscis used to pierce skin and take blood meals.",
+    "Aedes mosquitoes have black and white striped legs and bite mainly during daylight.",
+    "Culex mosquitoes are brownish and commonly bite during evening and night hours.",
+    "Eggs are laid on or near water surfaces depending on species and habitat.",
+    "Larvae are aquatic, worm-like, and breathe at the water surface through siphons."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Vectors acquire pathogens while feeding on an infected host, allow pathogen development, then transmit it during subsequent blood meals.",
+   "h": "Virulence factors",
+   "p": "Vector competence describes the ability of a mosquito to acquire, support, and transmit an arbovirus. Wolbachia infection can make mosquitoes refractory to transmission.",
    "b": [
-    "Extrinsic incubation period varies (e.g., 10‑14 days for malaria in Anopheles)",
-    "Environmental temperature strongly influences vector density and pathogen development"
+    "Wolbachia is an endosymbiotic bacterium that blocks arbovirus replication inside mosquitoes.",
+    "Refractory mosquitoes resist carrying or transmitting pathogens such as dengue or Zika.",
+    "Wolbachia-release programs replace wild populations with less competent vectors.",
+    "Vector mating behaviour is exploited to spread genetic or microbial control traits.",
+    "Insecticide resistance reduces the effectiveness of chemical adult control measures.",
+    "Breeding-site preference brings vectors into close contact with human dwellings."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Effective vector control reduces malaria, dengue, Zika, chikungunya, lymphatic filariasis, and other vector‑borne infections that cause high morbidity in tropical and low‑resource regions.",
+   "h": "Transmission and epidemiology",
+   "p": "Arboviruses spread when infected female mosquitoes bite humans and inject virus with saliva. Transmission risk rises with vector density and human exposure.",
    "b": [
-    "Malaria: >200 million cases/year, high mortality in children <5 y",
-    "Dengue: rapid urban spread, risk of severe hemorrhagic disease"
+    "Only female mosquitoes take blood meals needed for egg development.",
+    "Aedes aegypti breeds in artificial containers around homes in East African towns.",
+    "Culex species breed in polluted water, drains, and stagnant collections.",
+    "Removing aquatic plants such as Pistia helps control Mansonia mosquitoes.",
+    "Larviciding with temephos or fenthion targets aquatic immature stages.",
+    "Adult control uses space spraying or residual insecticides in outbreak settings."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis of vector‑borne disease follows standard clinical and laboratory criteria; vector control is evaluated by entomological indicators rather than patient tests.",
+   "h": "Pathogenesis and host response",
+   "p": "Vector control means reducing disease by targeting the insects that carry pathogens. It interrupts transmission between vector and human before infection occurs.",
    "b": [
-    "Entomological inoculation rate (EIR) measures bites per person per year",
-    "Larval density surveys assess breeding‑site reduction"
+    "Arboviruses are viruses spread by arthropod vectors such as mosquitoes and ticks.",
+    "Removing breeding sites stops larvae from becoming adult biting mosquitoes.",
+    "Larvicides kill aquatic immature stages before they can transmit infection.",
+    "Adulticides reduce the number of infectious female mosquitoes seeking blood meals.",
+    "Wolbachia-infected mosquitoes become refractory and cannot efficiently transmit dengue or Zika.",
+    "Integrated Vector Management combines environmental, chemical, biological and mechanical methods for sustainable control."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Effective vector control prevents arboviral illness rather than treating an individual patient. Failure of control can lead to outbreaks of dengue, chikungunya, Zika or yellow fever.",
+   "b": [
+    "Dengue causes fever, headache, retro-orbital pain, myalgia and sometimes rash.",
+    "Severe dengue may present with bleeding, plasma leakage and shock.",
+    "Chikungunya causes fever with severe joint pain and swelling.",
+    "Zika infection in pregnancy can cause congenital brain abnormalities.",
+    "Yellow fever causes fever, jaundice, bleeding and organ failure.",
+    "Outbreaks increase clinic attendance and strain low-resource hospital capacity."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Vector control programmes are monitored by vector density and pathogen detection, not by patient blood tests alone. Mosquito trapping and larval surveys measure whether control is working.",
+   "b": [
+    "Larval surveys count immature mosquitoes in water containers to identify breeding sites.",
+    "Adult mosquito traps estimate vector density and biting risk in the community.",
+    "PCR on mosquito pools detects dengue, chikungunya, Zika or yellow fever virus.",
+    "Serology in humans shows recent or past arbovirus infection but not vector control success.",
+    "A falling Breteau index indicates fewer water-holding containers with larvae per 100 houses.",
+    "Wolbachia surveillance confirms establishment of refractory mosquitoes in release areas."
    ],
    "t": [
     {
-     "a": "Larval dip count",
-     "b": "How many larvae are present in a typical breeding site? High counts indicate inadequate source reduction"
+     "a": "Larval survey",
+     "b": "Counts mosquito larvae in water containers; high counts mean breeding sites remain and control is failing."
     },
     {
-     "a": "Adult trap catch",
-     "b": "What is the adult mosquito density? Decline after intervention shows effectiveness"
+     "a": "Adult mosquito trap",
+     "b": "Measures vector density; sustained reduction means adult control is effective."
     },
     {
-     "a": "Insecticide resistance bioassay",
-     "b": "Is the local vector resistant to pyrethroids? Resistance requires switching to alternative chemicals or IGRs"
+     "a": "Mosquito pool PCR",
+     "b": "Detects arbovirus RNA in vectors; positive pools show ongoing transmission risk."
+    },
+    {
+     "a": "Breteau index",
+     "b": "Number of positive containers per 100 houses; falling values indicate successful source reduction."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Control focuses on three pillars: environmental management, chemical/biological tools, and personal protection.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Vector control is prevention and does not replace treatment of infected patients. There is no specific antiviral for most arboviruses; care is supportive.",
    "b": [
-    "Environmental management: eliminate standing water, remove aquatic plants (e.g., Pistia) that shelter larvae",
-    "Chemical control: larvicides (temephos, fenthion, insect growth regulators) and adulticides (DDT, pyrethroids) applied via indoor residual spraying (IRS)",
-    "Personal protection: insecticide‑treated bed nets (ITNs) and repellents"
+    "Temephos and fenthion are larvicides applied to water to kill mosquito larvae.",
+    "Pyrethroids and DDT are adulticides used in indoor residual spraying or space spraying.",
+    "Mosquito larvicidal oils form a film that suffocates larvae and pupae in water.",
+    "Removing Pistia aquatic plants reduces Mansonia mosquito breeding in lakes and ponds.",
+    "Wolbachia release programmes make mosquito populations refractory to arbovirus transmission.",
+    "Community participation in covering water containers is essential for sustainable source reduction."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points examiners love: mechanisms of each control method, advantages of IGRs, and how to choose interventions in resource‑limited settings.",
+   "h": "Resistance",
+   "p": "Resistance means a vector survives exposure to an insecticide that once killed it. This happens when repeated use selects insects with genes that let them detoxify or avoid the chemical, so control fails and disease can rise again.",
    "b": [
-    "IGRs are highly target‑specific, safe for humans, fish, and non‑target insects",
-    "ITNs and IRS together provide the greatest reduction in malaria transmission",
-    "When chemical options are limited, source reduction and community clean‑up are essential"
+    "Insecticide resistance develops when repeated chemical exposure selects surviving mosquitoes with resistance genes.",
+    "Target-site mutations change the insecticide binding site so the chemical no longer works.",
+    "Metabolic resistance uses enzymes to break down insecticide before it reaches its target.",
+    "Behavioural resistance lets mosquitoes avoid treated surfaces by resting or biting outdoors.",
+    "Cross-resistance means resistance to one insecticide class reduces effect of related chemicals.",
+    "Resistance monitoring uses bioassays that expose wild mosquitoes to a standard insecticide dose and record mortality."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Integrated Vector Management combines environmental, chemical and biological tools chosen from local data to reduce vector density sustainably. Community participation and inter-sectoral coordination improve coverage and durability.",
+   "b": [
+    "Primary prevention removes breeding sites, covers water containers, improves drainage and uses screens to stop vector-human contact.",
+    "Secondary prevention uses indoor residual spraying and long-lasting insecticidal nets to reduce transmission after vectors are present.",
+    "Tertiary prevention limits outbreaks through rapid case detection, targeted spraying and treatment of infected people to reduce onward spread.",
+    "Vaccination protects people against specific vector-borne diseases where a licensed vaccine exists, but does not replace vector control.",
+    "Screening surveys vector density, species composition and insecticide susceptibility to guide control decisions.",
+    "Public health measures include health education, waste management, larviciding of breeding sites and inter-sectoral vector surveillance."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Failure of vector control allows arbovirus and parasite transmission to continue, causing preventable illness and death. Resistance can force a switch to costlier or less available tools.",
+   "b": [
+    "Dengue can progress to plasma leakage, shock and severe bleeding when vector control fails to interrupt transmission.",
+    "Malaria resurgence causes severe anaemia, cerebral malaria and death, especially in young children and pregnant women.",
+    "Zika infection in pregnancy can cause congenital microcephaly and other fetal brain abnormalities.",
+    "Chikungunya may cause persistent joint pain and disability lasting months after acute illness.",
+    "Insecticide resistance increases control costs and may leave communities without effective protection during outbreaks.",
+    "Environmental contamination from indiscriminate spraying can harm non-target insects and reduce community trust."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about recent travel, fever pattern, mosquito exposure, bed-net use and local outbreaks. Examine for rash, bleeding signs, joint swelling and neurological findings.",
+   "b": [
+    "Define fever with recent travel or local outbreak as possible vector-borne disease until proven otherwise.",
+    "Distinguish dengue warning signs such as abdominal pain, persistent vomiting and lethargy from uncomplicated fever.",
+    "Check for petechiae, mucosal bleeding, hepatomegaly and shock in suspected severe dengue.",
+    "Test for malaria with rapid diagnostic test or microscopy in any febrile patient from an endemic area.",
+    "Report suspected arboviral outbreaks to the district health office and initiate vector-control response.",
+    "Explain to patients how removing standing water and using nets protects the whole community."
+   ],
+   "t": [
+    {
+     "a": "Rapid diagnostic test for malaria",
+     "b": "Detects malaria antigen; positive result supports malaria, negative does not fully exclude it in high-transmission settings."
+    },
+    {
+     "a": "Dengue NS1 antigen and IgM/IgG serology",
+     "b": "NS1 is positive early in dengue fever; IgM appears later and supports recent infection."
+    },
+    {
+     "a": "Insecticide susceptibility bioassay",
+     "b": "Exposes wild mosquitoes to standard insecticide dose; low mortality confirms resistance and guides product choice."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe malaria with altered consciousness, respiratory distress, or shock",
-  "Dengue with persistent vomiting, severe abdominal pain, or bleeding"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why combine ITNs with indoor residual spraying?",
-   "a": "ITNs protect people while sleeping; IRS kills mosquitoes that rest on walls, covering gaps in net use and reducing overall vector density."
+   "q": "What is vector control?",
+   "a": "Reducing disease transmission by targeting insects that carry pathogens, especially mosquitoes."
   },
   {
-   "q": "What makes insect growth regulators preferable to traditional larvicides?",
-   "a": "IGRs disrupt mosquito development without killing non‑target species, lowering environmental impact and resistance pressure."
+   "q": "What is Integrated Vector Management?",
+   "a": "A rational approach combining biological, chemical, environmental, and mechanical strategies for sustainable vector control."
   },
   {
-   "q": "How can vector control be sustained in low‑resource hospitals?",
-   "a": "Engage community volunteers for source reduction, use locally available larvicidal oils, and prioritize low‑cost ITNs and simple larval surveillance."
+   "q": "How does Wolbachia help control arboviruses?",
+   "a": "It makes mosquitoes refractory, meaning resistant to carrying or transmitting pathogens such as dengue or Zika."
   }
  ],
  "exam": [
-  "Explain how environmental management and insecticide‑treated nets complement each other in malaria control.",
-  "List three advantages of insect growth regulators over organophosphate larvicides.",
-  "Describe how you would assess the effectiveness of a vector‑control program when laboratory facilities are limited."
+  "What is the primary method for reducing arbovirus infections? — Vector control using insecticides and eradicating insect breeding sites.",
+  "Name two larvicidal measures. — Chemical control such as temephos or fenthion, and mosquito larvicidal oils.",
+  "How are Mansonia mosquitoes controlled? — Removal of aquatic plants such as Pistia.",
+  "Name adult mosquito control measures. — Use of DDT, pyrethroids, or other insecticides.",
+  "What is Integrated Vector Management? — A rational decision-making approach combining biological, chemical, environmental, and mechanical strategies to optimize resource use.",
+  "How does Wolbachia reduce arbovirus transmission? — It makes mosquitoes refractory to carrying or transmitting pathogens such as dengue or Zika.",
+  "Why is understanding vector mating behavior important? — It is exploited in several vector control strategies.",
+  "What environmental measure reduces mosquito breeding? — Eradication of mosquito breeding sites.",
+  "What is the role of insecticides in vector control? — They kill larvae or adult mosquitoes to reduce transmission.",
+  "Why combine multiple control strategies? — To optimize resource use for sustainable vector control."
+ ],
+ "mcqs": [
+  {
+   "q": "A 24-year-old with fever and rash in an East African district is suspected of dengue. Which measure is the primary method for reducing arbovirus transmission?",
+   "o": [
+    "Mass antibiotic prophylaxis",
+    "Vector control",
+    "Blood donor screening",
+    "Isolation of all febrile patients",
+    "Vitamin supplementation"
+   ],
+   "a": 1,
+   "e": "Vector control targets mosquitoes that transmit arboviruses. Antibiotics do not affect viruses, screening does not stop transmission, isolation is not primary for dengue, and vitamins do not prevent infection."
+  },
+  {
+   "q": "Which method reduces mosquito numbers by removing standing water where larvae develop?",
+   "o": [
+    "Adulticide space spraying",
+    "Source reduction",
+    "Bed net impregnation",
+    "Wolbachia release",
+    "Diagnostic testing"
+   ],
+   "a": 1,
+   "e": "Source reduction eliminates aquatic breeding sites. Adulticide kills flying mosquitoes, impregnated nets protect people, Wolbachia alters vector competence, and testing does not reduce vector density."
+  },
+  {
+   "q": "A community programme applies temephos to water containers. What is the target stage of the mosquito?",
+   "o": [
+    "Adult",
+    "Egg",
+    "Larva",
+    "Pupa",
+    "Human host"
+   ],
+   "a": 2,
+   "e": "Temephos is a larvicide acting on mosquito larvae in water. It is not primarily an adulticide, and it does not target eggs, pupae, or humans."
+  },
+  {
+   "q": "Which bacterium is released in mosquitoes to make them refractory to dengue and Zika transmission?",
+   "o": [
+    "Plasmodium",
+    "Wolbachia",
+    "Mycobacterium",
+    "Rickettsia",
+    "Leishmania"
+   ],
+   "a": 1,
+   "e": "Wolbachia is an endosymbiont that reduces mosquito ability to transmit dengue and Zika. The others are pathogens or parasites, not refractory symbionts used in vector release programmes."
+  },
+  {
+   "q": "Which approach combines environmental, chemical, biological and mechanical methods for sustainable vector control?",
+   "o": [
+    "Integrated Vector Management",
+    "Selective adulticiding",
+    "Vaccination only",
+    "Case isolation",
+    "Water chlorination alone"
+   ],
+   "a": 0,
+   "e": "Integrated Vector Management uses multiple complementary strategies rationally. Single-method approaches or clinical measures alone do not constitute IVM."
+  },
+  {
+   "q": "Which environmental measure specifically helps control Mansonia mosquitoes?",
+   "o": [
+    "Removing aquatic plants such as Pistia",
+    "Indoor residual spraying",
+    "Larviciding with temephos",
+    "Bed net distribution",
+    "Mass drug administration"
+   ],
+   "a": 0,
+   "e": "Mansonia larvae associate with aquatic plants like Pistia; removing these plants reduces breeding. Spraying, larviciding, nets and drugs do not specifically remove this habitat."
+  },
+  {
+   "q": "A 24-year-old with dengue fever in an East African district hospital has persistent vomiting, abdominal pain, and a rising haematocrit. Which vector-control measure most directly reduces community dengue risk?",
+   "o": [
+    "Mass drug administration to all residents",
+    "Indoor residual spraying of houses",
+    "Elimination of water-holding containers around homes",
+    "Prophylactic antibiotics for household contacts",
+    "Vitamin supplementation for children"
+   ],
+   "a": 2,
+   "e": "Aedes mosquitoes breed in small water collections; removing containers reduces larval sites. Indoor spraying targets indoor-resting vectors less relevant to Aedes. Drugs, antibiotics, and vitamins do not interrupt vector transmission."
+  },
+  {
+   "q": "Which statement best defines Integrated Vector Management?",
+   "o": [
+    "Reliance on a single insecticide for all vector species",
+    "Combination of biological, chemical, environmental, and mechanical methods chosen by local data",
+    "Use of bed nets only during outbreaks",
+    "Treatment of infected patients to kill circulating pathogens",
+    "Vaccination of the entire population annually"
+   ],
+   "a": 1,
+   "e": "IVM uses multiple complementary strategies tailored to local ecology and resources. Single-insecticide reliance promotes resistance. Bed nets alone, treatment, and vaccination are not vector control."
+  },
+  {
+   "q": "A community programme releases Aedes aegypti mosquitoes infected with Wolbachia. What is the intended effect?",
+   "o": [
+    "Kill adult mosquitoes on contact",
+    "Make mosquitoes unable to transmit dengue and related viruses",
+    "Provide immunity to people bitten by mosquitoes",
+    "Sterilise all female mosquitoes permanently",
+    "Repel mosquitoes from houses"
+   ],
+   "a": 1,
+   "e": "Wolbachia is an endosymbiont that reduces vector competence, so mosquitoes are less able to transmit dengue, Zika, and chikungunya. It is not a vaccine, repellent, adulticide, or permanent sterilant."
+  },
+  {
+   "q": "A pregnant woman in a malaria-endemic area asks how to reduce mosquito bites at home. Which intervention is most appropriate?",
+   "o": [
+    "Daily oral antimalarial chemoprophylaxis without testing",
+    "Sleeping under an insecticide-treated bed net every night",
+    "Applying agricultural DDT to bedroom walls weekly",
+    "Taking antibiotics after each mosquito bite",
+    "Avoiding all outdoor activity after sunrise"
+   ],
+   "a": 1,
+   "e": "Insecticide-treated nets protect pregnant women and reduce malaria exposure. Routine chemoprophylaxis is not standard without indication, DDT is not applied weekly by households, antibiotics do not prevent malaria, and avoiding outdoors is impractical."
+  },
+  {
+   "q": "Which larval control method targets Mansonia mosquitoes specifically?",
+   "o": [
+    "Spraying adult resting sites with pyrethroids",
+    "Removing aquatic plants such as Pistia from breeding water",
+    "Distributing bed nets to households",
+    "Giving ivermectin to the community",
+    "Vaccinating children against arboviruses"
+   ],
+   "a": 1,
+   "e": "Mansonia larvae attach to aquatic plants; removing Pistia reduces breeding. Adult spraying, bed nets, ivermectin, and vaccination do not target this larval niche."
+  },
+  {
+   "q": "A district reports increased dengue cases after rains. Which environmental action is the highest priority for vector control?",
+   "o": [
+    "Admit all febrile patients to hospital",
+    "Cover or discard water storage containers and clear tyres",
+    "Start mass antibiotic prophylaxis",
+    "Close schools for two weeks",
+    "Spray patients' rooms with disinfectant"
+   ],
+   "a": 2,
+   "e": "Rain-filled containers and tyres are Aedes breeding sites; eliminating them reduces larvae. Hospital admission, antibiotics, school closure, and room disinfection do not control vectors."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define Integrated Vector Management (IVM) and list four strategy categories it combines.",
+   "marks": 5,
+   "answer": "IVM is a rational decision-making approach that combines multiple control strategies to optimise resource use for sustainable vector control. Four categories are environmental management, chemical control, biological control, and mechanical control."
+  },
+  {
+   "q": "Name two larval control measures and two adult mosquito control measures used in vector control.",
+   "marks": 5,
+   "answer": "Larval control: chemical larvicides such as temephos or fenthion, and removal of aquatic plants such as Pistia. Adult control: indoor residual spraying with insecticides such as pyrethroids, and use of insecticide-treated materials."
+  },
+  {
+   "q": "Explain how Wolbachia reduces arbovirus transmission in mosquito-release programmes.",
+   "marks": 5,
+   "answer": "Wolbachia is an endosymbiotic bacterium that makes mosquitoes refractory, meaning resistant to carrying or transmitting pathogens such as dengue or Zika. Releasing Wolbachia-carrying mosquitoes spreads this resistance through the vector population."
+  },
+  {
+   "q": "Give two examples of source reduction for mosquito breeding sites in a low-resource hospital setting.",
+   "marks": 5,
+   "answer": "Remove stagnant water from containers, tyres and blocked drains around the hospital, and clear aquatic plants such as Pistia from nearby water collections to reduce Mansonia breeding."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the principles, methods, application and challenges of vector control for arbovirus prevention in East African low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Principles of vector control (4 marks)** Vector control reduces arbovirus transmission by targeting mosquitoes that carry pathogens such as dengue, Zika, chikungunya and yellow fever. The primary method is combining insecticide use with eradication of insect breeding sites. Integrated Vector Management is a rational decision-making approach that combines biological, chemical, environmental and mechanical strategies to optimise resource use for sustainable control. **Methods of control (6 marks)** Environmental management includes removing stagnant water, covering water storage containers, clearing blocked drains and removing aquatic plants such as Pistia to control Mansonia mosquitoes. Chemical control targets larvae with larvicides such as temephos or fenthion and mosquito larvicidal oils, and targets adults with indoor residual spraying using insecticides such as DDT or pyrethroids. Biological control uses approaches such as releasing mosquitoes carrying Wolbachia, an endosymbiotic bacterium that makes mosquitoes refractory to transmitting pathogens like dengue or Zika. Mechanical control includes screening windows, using bed nets and wearing protective clothing. **Application in low-resource hospitals (6 marks)** Hospitals should eliminate breeding sites within the compound, manage waste and water containers, protect patients with screened wards and bed nets, and involve the community in source reduction. Staff should recognise early arbovirus cases, isolate patients where feasible to reduce further mosquito exposure, and notify public health teams for area-wide spraying and larviciding during outbreaks. **Challenges and limitations (4 marks)** Challenges include insecticide resistance, limited funding and supplies, poor sanitation and water storage that create breeding sites, difficulty sustaining community participation, and the need for coordinated action across health, environment and local government sectors."
+  }
  ],
  "related": [
-  "Malaria epidemiology",
-  "Dengue fever",
+  "Arbovirus infections",
+  "Dengue",
+  "Malaria",
+  "Zika virus",
+  "Yellow fever",
   "Insecticide resistance",
-  "Public health surveillance",
-  "Community health education",
-  "Environmental health"
+  "Integrated Vector Management",
+  "Mosquito biology"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

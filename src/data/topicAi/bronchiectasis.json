@@ -1,162 +1,459 @@
 {
  "medical": true,
+ "clinicalScope": "Bronchiectasis in adults and children in East African low-resource hospitals.",
+ "title": "Bronchiectasis",
  "subject": "Medicine",
- "summary": "Bronchiectasis is permanent, abnormal dilation of bronchi caused by chronic infection or obstruction, leading to chronic productive cough, recurrent infections, and sometimes haemoptysis.",
+ "summary": "Bronchiectasis means the breathing tubes are permanently widened and damaged. It causes long-standing cough with lots of sputum, repeated chest infections and sometimes coughing up blood.",
  "aka": [
-  "Bronchial ectasia"
+  "Bronchial dilatation"
+ ],
+ "glance": [
+  {
+   "a": "Key test",
+   "b": "High-resolution CT scan of the chest."
+  },
+  {
+   "a": "Main symptom",
+   "b": "Chronic productive cough with purulent sputum."
+  },
+  {
+   "a": "First step",
+   "b": "Airway clearance and treat the underlying cause."
+  },
+  {
+   "a": "Exacerbation",
+   "b": "Culture-guided antibiotics for chest infection flare."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Bronchiectasis is irreversible bronchi dilation due to loss of smooth muscle and elastic tissue from chronic necrotizing infection or obstruction. Diagnosis requires high‑resolution CT showing bronchial wall thickening and a broncho‑arterial ratio >1.",
+   "h": "Definition and classification",
+   "p": "Bronchiectasis is permanent abnormal widening of the bronchi from chronic airway inflammation and destruction of bronchial wall muscle and elastic tissue. It is always secondary to persistent infection or obstruction, not a primary disease.",
    "b": [
-    "HRCT is the gold‑standard imaging test",
-    "Diagnostic criteria: broncho‑arterial ratio >1, lack of tapering, or visible bronchial wall within 1 cm of the pleura"
+    "Permanent dilatation of bronchi and bronchioles with chronic inflammation.",
+    "Classified as cylindrical, varicose or cystic based on airway shape.",
+    "Cylindrical bronchi have equal lumen and vessel diameter on imaging.",
+    "Varicose bronchi show irregular beaded narrowing and dilation.",
+    "Cystic bronchi form saccular or cluster-like dilated spaces.",
+    "Focal disease suggests obstruction; diffuse disease suggests systemic cause."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by symptom burden, exacerbation frequency, lung function, and radiologic extent (e.g., FACED or Bronchiectasis Severity Index).",
+   "h": "Epidemiology",
+   "p": "It affects people after severe or repeated lung infections, especially where childhood pneumonia and tuberculosis are common. Exact East African figures are uncertain.",
    "b": [
-    "FACED: FEV1, Age, Chronic colonisation, Extent, Dyspnoea",
-    "Higher scores predict mortality and guide intensity of follow‑up"
+    "More common after severe childhood pneumonia or measles.",
+    "Pulmonary tuberculosis is a major risk factor in East Africa.",
+    "Seen in both children and adults in low-resource hospitals.",
+    "Recurrent respiratory infection increases risk in crowded homes.",
+    "Limited access to vaccines and early treatment raises burden.",
+    "Kenya and East Africa report high post-TB bronchiectasis in clinics."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Bronchiectasis is always secondary. In most settings the leading cause is post‑infectious damage; in low‑resource areas additional causes are common.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes include prior severe infection, recurrent infection, immune problems, inherited ciliary or mucus disorders, airway obstruction and some connective tissue diseases.",
    "b": [
-    "Post‑infectious (post‑pneumonia, severe childhood infections)",
-    "Cystic fibrosis (especially in high‑income settings)",
-    "Primary ciliary dyskinesia/Kartagener syndrome",
-    "Chronic obstruction (tumour, foreign body, mucus plugging)",
-    "Immunodeficiency (IgG deficiency, HIV)",
-    "Tuberculosis or post‑TB scarring (important in low‑resource settings)",
-    "Non‑tuberculous mycobacteria, especially in COPD"
+    "Previous severe infection such as tuberculosis or pneumonia.",
+    "Recurrent chest infections damage bronchial walls over time.",
+    "Cystic fibrosis causes thick mucus and recurrent infection.",
+    "Primary ciliary dyskinesia impairs mucus clearance from airways.",
+    "Humoral immune deficiency leads to repeated pyogenic infections.",
+    "Allergic bronchopulmonary aspergillosis can damage bronchi.",
+    "Airway obstruction from tumour or foreign body causes post-obstructive dilation.",
+    "Connective tissue disease may be associated in some patients."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop a chronic productive cough with purulent sputum, recurrent chest infections, and may have haemoptysis or breathlessness on exertion.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An initial insult causes chronic infection and inflammation, which destroys airway wall support and impairs clearance, producing permanent dilation and symptoms.",
    "b": [
-    "Daily cough with sputum >3 months",
-    "Exacerbations requiring antibiotics",
-    "Occasional haemoptysis",
-    "Progressive dyspnoea, especially with basal disease"
+    "Infection or obstruction triggers neutrophilic airway inflammation.",
+    "Persistent infection releases proteases that destroy elastic tissue and muscle.",
+    "Loss of airway support causes permanent bronchial dilatation.",
+    "Impaired mucociliary clearance lets secretions pool in bronchi.",
+    "Pooled secretions become infected, causing purulent sputum.",
+    "Recurrent infection worsens inflammation and further damages the wall.",
+    "Chronic cough and crackles reflect infected secretions and airway collapse."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Targeted tests confirm the diagnosis, identify causative organisms, and assess severity.",
+   "h": "Pathology and organ changes",
+   "p": "Bronchiectasis is permanent abnormal widening of bronchi caused by chronic inflammation and destruction of bronchial wall support. The lungs are the organ affected.",
+   "b": [
+    "Gross: bronchi are dilated, thick-walled, and often filled with pus or mucus.",
+    "Microscopic: loss of bronchial smooth muscle and elastic tissue with chronic inflammatory infiltrate.",
+    "Airway obstruction from mucus plugs or external compression can initiate or worsen damage.",
+    "Recurrent infection perpetuates inflammation and further bronchial destruction.",
+    "Lower lobes are commonly affected, especially after severe pneumonia or tuberculosis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients usually have a long-standing wet cough with large amounts of sputum and repeated chest infections. Coughing up blood may occur.",
+   "b": [
+    "Chronic productive cough lasting weeks to months, often worse in the morning.",
+    "Copious purulent sputum that may increase during exacerbations.",
+    "Recurrent lower respiratory tract infections requiring repeated antibiotic courses.",
+    "Haemoptysis ranging from streaking to larger bleeding episodes.",
+    "Bilateral basal crackles on auscultation; clubbing may be present in advanced disease."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about infection duration, sputum volume and colour, prior tuberculosis, childhood chest illness, and smoking. Examine the chest and look for clubbing.",
+   "b": [
+    "Chronic daily productive cough is the central symptom.",
+    "Sputum is often copious, purulent, and changes colour during exacerbations.",
+    "Prior severe pneumonia, tuberculosis, measles, whooping cough, or foreign-body aspiration are key risks.",
+    "Ask about recurrent sinusitis, infertility, or family history suggesting cystic fibrosis or ciliary dyskinesia.",
+    "Examination may reveal coarse crackles, reduced breath sounds, wheeze, or finger clubbing."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "High-resolution CT confirms bronchial dilation; other tests assess severity, infection, and underlying cause.",
    "t": [
     {
-     "a": "High‑resolution CT chest",
-     "b": "Does the airway show irreversible dilation? Positive result confirms bronchiectasis; if unavailable, consider chest X‑ray plus clinical picture."
+     "a": "High-resolution CT chest",
+     "b": "Confirms bronchiectasis: permanently dilated bronchi, signet-ring sign, tram-tracking, and loss of normal bronchial tapering."
+    },
+    {
+     "a": "Sputum culture and sensitivity",
+     "b": "Identifies infecting organisms such as Pseudomonas aeruginosa and guides antibiotic choice during exacerbations."
     },
     {
      "a": "Spirometry",
-     "b": "What is the airflow limitation? Reduced FEV1/FVC indicates obstructive physiology; severity guides management."
+     "b": "Shows obstructive or mixed ventilatory defect; severity helps assess functional impact but does not diagnose bronchiectasis."
     },
     {
-     "a": "Sputum culture (bacterial, fungal, mycobacterial)",
-     "b": "Which pathogen is colonising? Identifies treatable organisms; negative cultures do not exclude infection."
+     "a": "Chest X-ray",
+     "b": "May show tram-line shadows or ring shadows but is insensitive; a normal film does not exclude disease."
+    },
+    {
+     "a": "Sweat test or genetic testing",
+     "b": "Considered in younger patients to exclude cystic fibrosis when no other cause is found."
     },
     {
      "a": "Immunoglobulin levels",
-     "b": "Is there an underlying immunodeficiency? Low IgG suggests need for replacement therapy."
-    },
-    {
-     "a": "ABPA serology (IgE, Aspergillus precipitins)",
-     "b": "Is allergic bronchopulmonary aspergillosis present? Positive results direct steroid therapy."
+     "b": "Low levels suggest humoral immune deficiency as an underlying cause of recurrent infection."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening and require urgent care.",
+   "h": "Differential diagnosis",
+   "p": "Bronchiectasis causes permanent bronchial dilatation with chronic productive cough and recurrent infection. Distinguish it from other chronic suppurative or obstructive lung diseases common in East Africa.",
    "b": [
-    "Massive haemoptysis",
-    "Severe respiratory failure or hypercapnia",
-    "Sepsis from uncontrolled infection",
-    "Pneumothorax in advanced disease"
+    "Chronic obstructive pulmonary disease: chronic cough and breathlessness, usually smoking-related, without fixed bronchial dilatation on CT.",
+    "Pulmonary tuberculosis: chronic cough, weight loss and haemoptysis; sputum AFB testing and chest imaging distinguish it.",
+    "Asthma: episodic wheeze and reversible airflow obstruction, not permanent bronchial wall destruction.",
+    "Lung cancer: new cough, haemoptysis or weight loss; imaging and histology are needed to exclude malignancy.",
+    "Bronchiectasis from cystic fibrosis: consider in children with recurrent infection, failure to thrive and salty skin.",
+    "Allergic bronchopulmonary aspergillosis: wheeze, brown mucus plugs and eosinophilia; distinct hypersensitivity reaction to Aspergillus."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, reduce bacterial load, and support airway clearance.",
+   "h": "Severity and staging",
+   "p": "Severity guides escalation and referral but no single universal staging system is mandatory. Use exacerbation frequency, lung function and quality of life.",
    "b": [
-    "Antibiotics: long‑term macrolide or inhaled antibiotics for chronic Pseudomonas; avoid quinolones if QT risk high",
-    "Airway clearance: chest physiotherapy, oscillatory devices, postural drainage",
-    "Bronchodilators for co‑existent asthma/COPD",
-    "Vaccinations: influenza, pneumococcal, COVID‑19",
-    "Immunoglobulin replacement if IgG deficiency",
-    "Surgery (resection) only for localized disease refractory to medical therapy"
+    "Mild: infrequent exacerbations, minimal sputum, preserved exercise tolerance and near-normal spirometry.",
+    "Moderate: regular exacerbations, daily purulent sputum, reduced exercise capacity and obstructive spirometry.",
+    "Severe: frequent or hospital-requiring exacerbations, massive haemoptysis, cor pulmonale or respiratory failure.",
+    "Bronchiectasis severity index combines age, BMI, exacerbations, dyspnoea and spirometry to predict outcomes.",
+    "Focal disease: limited to one lobe or segment, often post-obstructive or post-infective.",
+    "Diffuse disease: widespread bronchial dilatation, often from cystic fibrosis, immune deficiency or severe childhood infection."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular review prevents exacerbations and monitors progression.",
+   "h": "Management, step by step",
+   "p": "First confirm bronchiectasis with high-resolution CT and identify or treat the underlying cause. Then combine airway clearance, vaccination, prompt exacerbation treatment and specialist review.",
    "b": [
-    "Clinic review every 6–12 months with spirometry and sputum culture",
-    "Prompt treatment of exacerbations to avoid lung damage",
-    "Lifestyle: smoking cessation, nutrition optimisation"
+    "Teach airway-clearance techniques such as postural drainage, controlled breathing and effective coughing daily.",
+    "Give influenza and pneumococcal vaccination according to local programme to reduce exacerbations.",
+    "Treat bacterial exacerbations with culture-guided antibiotics when sputum culture is available.",
+    "Refer for specialist assessment if exacerbations recur, haemoptysis is significant or diagnosis is uncertain.",
+    "Consider bronchoscopy when an obstructing foreign body, mucus plug or tumour is suspected.",
+    "Treat underlying causes such as immune deficiency, allergic bronchopulmonary aspergillosis or chronic infection."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that share chronic cough and sputum production.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics treat exacerbations; mucolytics and bronchodilators may help selected patients. Choice depends on culture, local resistance and prior antibiotic exposure.",
    "b": [
-    "COPD (especially chronic bronchitis)",
-    "Asthma with mucus hypersecretion",
-    "Heart failure (cardiac asthma)",
-    "Tuberculosis"
+    "Amoxicillin: inhibits bacterial cell-wall synthesis; oral, partly renal elimination; rash and diarrhoea; avoid in penicillin allergy; monitor response and allergy.",
+    "Doxycycline: inhibits bacterial protein synthesis; oral, hepatic and biliary elimination; photosensitivity and oesophageal irritation; avoid in pregnancy and young children; monitor liver function.",
+    "Ciprofloxacin: inhibits bacterial DNA gyrase; oral and intravenous, renal elimination; tendon rupture, QT prolongation and dysglycaemia; avoid in children unless indicated; monitor tendons and ECG risk.",
+    "Nebulised hypertonic saline: draws water into airways by osmosis, improves mucus clearance; bronchospasm and cough; caution in unstable airflow obstruction; monitor symptom response.",
+    "Inhaled bronchodilators such as salbutamol relax airway smooth muscle; tachycardia and tremor; caution in cardiac disease; monitor heart rate and symptom benefit."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some investigations may appear normal despite disease.",
+   "h": "Complications and red flags",
+   "p": "Bronchiectasis is permanent widening of the bronchi from chronic inflammation and infection. It causes ongoing cough, sputum, repeated chest infections and sometimes bleeding from the airways.",
    "b": [
-    "Chest X‑ray can be normal early; HRCT is needed",
-    "Sputum cultures may be negative during stable periods",
-    "FEV1 may be preserved in early bronchiectasis"
+    "Massive haemoptysis is a medical emergency; bleeding may come from enlarged bronchial arteries.",
+    "Recurrent exacerbations worsen lung function and quality of life.",
+    "Chronic infection can lead to cor pulmonale from pulmonary hypertension.",
+    "Respiratory failure may occur in advanced disease.",
+    "Coughing blood or new breathlessness needs urgent assessment.",
+    "Severe infection can progress to sepsis."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some groups need tailored assessment because pregnancy, age, immune status or organ disease changes risk and treatment options.",
+   "b": [
+    "Pregnancy: infections increase maternal risk; choose antibiotics safe in pregnancy.",
+    "Breastfeeding: continue airway clearance; select antibiotics compatible with breastfeeding.",
+    "Newborns and children: consider cystic fibrosis, immunodeficiency or primary ciliary dyskinesia.",
+    "Older people: higher risk of exacerbations, respiratory failure and drug side effects.",
+    "Kidney disease: adjust antibiotic choice and dosing according to renal function.",
+    "Liver disease: assess drug safety and coagulation before procedures.",
+    "HIV: investigate immune deficiency and treat associated infections."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention aims to stop new damage, reduce exacerbations and preserve lung function. Follow-up tracks symptoms, sputum, lung function and complications.",
+   "b": [
+    "Primary prevention: treat childhood infections early and avoid smoke and biomass fuel exposure.",
+    "Secondary prevention: vaccinate against influenza, pneumococcus and pertussis where available.",
+    "Tertiary prevention: teach airway-clearance techniques and treat exacerbations promptly.",
+    "Screening: test for underlying causes such as cystic fibrosis, immunodeficiency or TB.",
+    "Public health: reduce indoor air pollution and improve access to childhood immunisation.",
+    "Follow-up: review sputum culture, symptoms and spirometry regularly; prognosis depends on cause and exacerbation frequency."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Massive or recurrent haemoptysis",
-  "Sudden worsening breathlessness with hypoxia",
-  "Fever, chills, and increasing sputum purulence suggesting sepsis"
+  "Coughing up a large amount of blood",
+  "New or worsening shortness of breath",
+  "High fever with worsening cough and sputum",
+  "Chest pain",
+  "Confusion or drowsiness",
+  "Bluish lips or nails"
  ],
  "faq": [
   {
-   "q": "Why does bronchiectasis cause a chronic cough?",
-   "a": "Damaged airways retain mucus, which triggers cough receptors and promotes bacterial growth, perpetuating inflammation."
+   "q": "What is bronchiectasis?",
+   "a": "Permanent abnormal widening of the bronchi from chronic inflammation and infection, causing long-term cough with sputum and repeated chest infections."
   },
   {
-   "q": "Can bronchiectasis be cured?",
-   "a": "The airway dilation is irreversible; treatment aims to control infection, improve clearance, and slow progression."
+   "q": "How is it diagnosed?",
+   "a": "High-resolution CT scan confirms widened bronchi; spirometry and sputum culture support the diagnosis and look for causes."
   },
   {
-   "q": "When is surgery considered?",
-   "a": "When disease is localized, refractory to medical therapy, and causing severe symptoms or complications."
+   "q": "Can it be cured?",
+   "a": "The airway damage is permanent, but treatment can reduce symptoms, prevent flare-ups and slow progression."
   }
  ],
  "exam": [
-  "Describe the radiologic criteria for diagnosing bronchiectasis on HRCT.",
-  "List the three most common causes of bronchiectasis in low‑resource settings and explain why they predominate.",
-  "Explain how the FACED score influences management decisions."
+  "What is bronchiectasis? — Permanent abnormal dilatation of bronchi due to chronic airway inflammation and infection, causing chronic productive cough and recurrent infections.",
+  "What are common causes? — Previous severe infection including tuberculosis, recurrent infections, cystic fibrosis, primary ciliary dyskinesia, immune deficiency, allergic bronchopulmonary aspergillosis, airway obstruction and connective tissue disease.",
+  "What are typical symptoms? — Chronic productive cough, copious purulent sputum, recurrent chest infections, haemoptysis, crackles and sometimes clubbing.",
+  "What is the key investigation? — High-resolution CT scan is the structural test of choice to confirm bronchial dilatation.",
+  "What does spirometry show? — It may show an obstructive pattern but is not diagnostic on its own.",
+  "How is an exacerbation treated? — Use culture-informed antibiotics guided by sputum results plus airway clearance and supportive care.",
+  "Why avoid routine antibiotics without culture? — Unselected use promotes resistance and may not target the actual organism.",
+  "When should a patient see a specialist? — For recurrent exacerbations, significant haemoptysis or uncertainty about the underlying cause.",
+  "What supportive measures help? — Airway-clearance techniques, vaccinations, smoking cessation and treatment of underlying causes.",
+  "What warning signs need urgent care? — Large haemoptysis, severe breathlessness, high fever with worsening infection, chest pain or confusion."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has a chronic productive cough with copious purulent sputum, recurrent chest infections and coarse crackles. Which investigation best confirms permanent bronchial dilatation?",
+   "o": [
+    "Chest X-ray",
+    "Spirometry",
+    "High-resolution CT scan",
+    "Sputum culture",
+    "Bronchoscopy"
+   ],
+   "a": 2,
+   "e": "High-resolution CT directly shows bronchial dilatation and is the key structural test. Chest X-ray may be normal, spirometry only shows airflow pattern, culture identifies organisms, and bronchoscopy is not the first-line diagnostic test."
+  },
+  {
+   "q": "Which finding is most characteristic of bronchiectasis?",
+   "o": [
+    "Dry nocturnal cough",
+    "Chronic productive cough with copious purulent sputum",
+    "Intermittent wheeze only",
+    "Pleuritic chest pain without sputum",
+    "Isolated haemoptysis without cough"
+   ],
+   "a": 1,
+   "e": "Chronic productive cough with copious purulent sputum is the characteristic syndrome. Dry cough, isolated wheeze, pleuritic pain alone or haemoptysis without cough are not defining features."
+  },
+  {
+   "q": "A patient with bronchiectasis has fever, increased purulent sputum and worsening breathlessness. What is the most appropriate next step?",
+   "o": [
+    "Observe without treatment",
+    "Send sputum for culture and start culture-informed antibiotics",
+    "Order a chest X-ray only",
+    "Start inhaled bronchodilators alone",
+    "Refer for urgent surgery"
+   ],
+   "a": 1,
+   "e": "An exacerbation should be managed with culture-informed antibiotics after sputum culture. Observation delays treatment, X-ray alone does not treat infection, bronchodilators are not primary therapy, and surgery is not first line."
+  },
+  {
+   "q": "Which condition is a recognised cause of bronchiectasis?",
+   "o": [
+    "Hypertension",
+    "Previous severe tuberculosis",
+    "Simple viral upper respiratory infection",
+    "Uncomplicated asthma",
+    "Gastro-oesophageal reflux without aspiration"
+   ],
+   "a": 1,
+   "e": "Previous severe tuberculosis can damage bronchial walls and cause bronchiectasis. Hypertension, uncomplicated asthma and simple viral upper respiratory infection are not established causes, and reflux without aspiration is not a recognised cause."
+  },
+  {
+   "q": "Which complication may require specialist assessment in bronchiectasis?",
+   "o": [
+    "Mild intermittent wheeze",
+    "Significant haemoptysis",
+    "Occasional sore throat",
+    "Stable weight",
+    "Mild exertional dyspnoea"
+   ],
+   "a": 1,
+   "e": "Significant haemoptysis warrants specialist assessment because it can be life-threatening. Mild wheeze, sore throat, stable weight and mild exertional dyspnoea do not by themselves require urgent specialist input."
+  },
+  {
+   "q": "Which feature supports a diagnosis of bronchiectasis on examination?",
+   "o": [
+    "Coarse crackles over the affected area",
+    "Precordial heave",
+    "Hepatomegaly",
+    "Peripheral oedema",
+    "Loud first heart sound"
+   ],
+   "a": 0,
+   "e": "Coarse crackles over the affected area support bronchiectasis. Precordial heave, hepatomegaly, peripheral oedema and a loud first heart sound point to cardiac or systemic disease, not bronchial dilatation."
+  },
+  {
+   "q": "A patient with bronchiectasis has chronic productive cough and copious purulent sputum. Which intervention is a core part of long-term management to reduce exacerbations?",
+   "o": [
+    "Airway-clearance techniques",
+    "Long-term systemic corticosteroids",
+    "Monthly intravenous antibiotics",
+    "Routine chest physiotherapy only during admission",
+    "Oxygen therapy for all patients"
+   ],
+   "a": 0,
+   "e": "Airway clearance helps mobilise secretions and reduces infection burden. Steroids are not routine, antibiotics are not given monthly without indication, physiotherapy is not only for admission, and oxygen is only for hypoxaemia."
+  },
+  {
+   "q": "A patient with bronchiectasis presents with increased cough, sputum volume and purulence, fever and breathlessness. What is the most appropriate initial management?",
+   "o": [
+    "Treat as an exacerbation with culture-informed antibiotics",
+    "Start lifelong antifungal therapy",
+    "Observe without treatment",
+    "Begin oral corticosteroids alone",
+    "Admit for immediate bronchoscopy"
+   ],
+   "a": 0,
+   "e": "This is an acute exacerbation; antibiotics guided by sputum culture are standard. Antifungals, steroids alone and bronchoscopy are not initial routine management, and observation risks deterioration."
+  },
+  {
+   "q": "Which finding is a recognised complication of bronchiectasis that may require specialist assessment?",
+   "o": [
+    "Significant haemoptysis",
+    "Isolated wheeze",
+    "Mild ankle swelling",
+    "Occasional sore throat",
+    "Transient hoarseness"
+   ],
+   "a": 0,
+   "e": "Massive or recurrent haemoptysis is a serious complication needing urgent specialist input. Wheeze, ankle swelling, sore throat and hoarseness are not characteristic complications."
+  },
+  {
+   "q": "A pregnant patient with bronchiectasis has an acute exacerbation. Which principle applies to management?",
+   "o": [
+    "Treat exacerbation promptly with appropriate antibiotics",
+    "Avoid all antibiotics because of pregnancy",
+    "Delay treatment until after delivery",
+    "Use only inhaled antibiotics",
+    "Stop airway clearance"
+   ],
+   "a": 0,
+   "e": "Exacerbations should be treated promptly in pregnancy with antibiotics chosen for safety and efficacy. Avoiding or delaying treatment harms mother and fetus; inhaled-only therapy and stopping clearance are inappropriate."
+  },
+  {
+   "q": "Which investigation is the key structural test to confirm bronchiectasis?",
+   "o": [
+    "High-resolution CT chest",
+    "Chest X-ray alone",
+    "Spirometry",
+    "Sputum culture",
+    "Bronchoscopy"
+   ],
+   "a": 0,
+   "e": "HRCT shows permanent bronchial dilatation and is the diagnostic standard. Chest X-ray may be normal, spirometry shows function not structure, culture guides infection, and bronchoscopy is not the key structural test."
+  },
+  {
+   "q": "A child with bronchiectasis has recurrent chest infections and chronic wet cough. Which underlying cause should be considered in this age group?",
+   "o": [
+    "Cystic fibrosis or primary ciliary dyskinesia",
+    "Smoking",
+    "Occupational asbestos exposure",
+    "Gastro-oesophageal reflux alone",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "Genetic causes such as cystic fibrosis and primary ciliary dyskinesia present in childhood. Smoking and asbestos are adult exposures, reflux alone is not a primary cause, and hypertension is unrelated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has a chronic productive cough with copious purulent sputum, recurrent chest infections and coarse crackles. What is the key investigation to confirm bronchiectasis?",
+   "marks": 5,
+   "answer": "High-resolution CT of the chest is the key investigation. It shows permanent abnormal bronchial dilatation, such as bronchi failing to taper toward the periphery or signet-ring appearance. Spirometry may show obstruction but does not confirm the structural diagnosis. Sputum culture guides antibiotic choice during exacerbations."
+  },
+  {
+   "q": "List four causes of bronchiectasis relevant to low-resource settings.",
+   "marks": 5,
+   "answer": "Previous severe infection such as tuberculosis, recurrent childhood pneumonia, immune deficiency, and airway obstruction from a foreign body or tumour. Other causes include cystic fibrosis, primary ciliary dyskinesia, allergic bronchopulmonary aspergillosis and connective tissue disease."
+  },
+  {
+   "q": "Name two airway-clearance measures used in stable bronchiectasis.",
+   "marks": 5,
+   "answer": "Chest physiotherapy and postural drainage with percussion help move secretions from the bronchi. Controlled breathing techniques and assisted coughing may also be taught. Regular airway clearance reduces sputum load and infection frequency."
+  },
+  {
+   "q": "A patient with bronchiectasis presents with increased purulent sputum, fever and worsening breathlessness. How should this exacerbation be managed initially?",
+   "marks": 5,
+   "answer": "Obtain sputum culture before antibiotics when possible, then start culture-informed antibiotic therapy. Increase airway-clearance frequency, ensure hydration and oxygen if needed, and assess for underlying causes or complications. Review response and escalate if haemoptysis or respiratory failure develops."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe bronchiectasis under the headings causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Bronchiectasis is permanent abnormal dilatation of bronchi caused by chronic airway inflammation and destruction of bronchial wall muscle and elastic tissue. It is always secondary to persistent infection or obstruction. Important causes include previous severe infection such as tuberculosis, recurrent pneumonia, immune deficiency, cystic fibrosis, primary ciliary dyskinesia, allergic bronchopulmonary aspergillosis, airway obstruction from foreign body or tumour, and some connective tissue diseases. **Pathophysiology (4 marks)** Persistent infection or obstruction causes chronic neutrophilic inflammation, airway wall injury and loss of structural support. The bronchi become permanently dilated and unable to clear mucus effectively. Stagnant secretions become infected, perpetuating inflammation, further wall destruction and progressive dilatation. **Clinical features (4 marks)** Patients have chronic productive cough with copious purulent sputum, recurrent chest infections and sometimes haemoptysis. Examination may reveal coarse crackles, wheeze or reduced breath sounds, and occasionally clubbing. Symptoms are often worse in the morning and after lying down. **Investigations (4 marks)** High-resolution CT of the chest is the key structural test and confirms bronchial dilatation. Spirometry may show obstructive or mixed ventilatory defect. Sputum culture identifies organisms and guides antibiotics. Additional tests such as immunoglobulin levels, sweat testing or bronchoscopy may be used to find an underlying cause. **Management (4 marks)** Airway-clearance techniques such as chest physiotherapy and postural drainage help remove secretions. Exacerbations are treated with culture-informed antibiotics. Vaccinations, smoking cessation, nutrition and treatment of underlying causes are important. Specialist review is needed for recurrent exacerbations or significant haemoptysis. **Complications (4 marks)** Complications include recurrent respiratory infections, progressive respiratory failure, cor pulmonale and massive haemoptysis. Severe haemoptysis is an emergency requiring urgent airway protection and specialist care. Chronic hypoxaemia may lead to pulmonary hypertension and right heart failure."
+  }
  ],
  "related": [
-  "Cystic fibrosis",
-  "Primary ciliary dyskinesia",
   "Chronic obstructive pulmonary disease",
-  "Asthma",
-  "Non‑tuberculous mycobacterial infection",
-  "ABPA",
-  "Pulmonary tuberculosis"
+  "Tuberculosis",
+  "Cystic fibrosis",
+  "Pneumonia",
+  "Haemoptysis",
+  "Primary ciliary dyskinesia",
+  "Allergic bronchopulmonary aspergillosis",
+  "Bronchial obstruction"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

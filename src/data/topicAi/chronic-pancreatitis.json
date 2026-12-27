@@ -1,158 +1,511 @@
 {
  "medical": true,
+ "clinicalScope": "Chronic pancreatitis in adults presenting to East African and low-resource hospitals",
+ "title": "Chronic Pancreatitis",
  "subject": "Medicine",
- "summary": "Chronic pancreatitis is a progressive inflammatory disease of the pancreas that leads to irreversible fibrosis, exocrine and endocrine insufficiency. It is most often caused by alcohol abuse but also by genetic, metabolic, infectious and iatrogenic factors.",
+ "summary": "Chronic pancreatitis means long-standing inflammation of the pancreas that causes permanent scarring and loss of digestive and blood-sugar control. Technically, it is persistent exocrine or endocrine pancreatic insufficiency together with imaging evidence of irreversible pancreatic damage such as calcifications, duct irregularity or atrophy.",
  "aka": [
-  "Chronic Pancreatic Inflammation"
+  "Chronic relapsing pancreatitis",
+  "Calcific pancreatitis"
+ ],
+ "glance": [
+  {
+   "a": "Core definition",
+   "b": "Persistent pancreatic insufficiency plus irreversible imaging changes"
+  },
+  {
+   "a": "Main causes",
+   "b": "Alcohol, smoking, recurrent acute pancreatitis, obstruction, genetic and autoimmune disease"
+  },
+  {
+   "a": "Key tests",
+   "b": "Faecal elastase, serum amylase or lipase, abdominal ultrasound, CT pancreas"
+  },
+  {
+   "a": "First-line care",
+   "b": "Stop alcohol and smoking, pain control, pancreatic enzyme replacement, treat diabetes"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Chronic pancreatitis is defined by persistent abdominal pain, pancreatic fibrosis on imaging, and evidence of exocrine or endocrine dysfunction. Diagnosis requires at least two of the following: characteristic pain, imaging evidence of fibrosis or ductal changes, and pancreatic function tests showing insufficiency.",
+   "h": "Definition and classification",
+   "p": "Chronic pancreatitis is irreversible pancreatic inflammation and fibrosis causing progressive loss of exocrine and endocrine function. It is classified by cause and by the presence of calcifications or ductal changes on imaging.",
    "b": [
-    "Pain >3 months, epigastric, radiating to back",
-    "CT/MRI shows calcifications, ductal dilatation",
-    "Low fecal elastase <200 µg/g"
+    "Diagnosis requires persistent exocrine or endocrine insufficiency plus imaging evidence of irreversible pancreatic damage.",
+    "Irreversible changes include pancreatic calcifications, ductal irregularity, strictures, dilatation or gland atrophy.",
+    "Damage is not potentially reversible, unlike acute pancreatitis where inflammation may settle.",
+    "Pathology shows necro-inflammation, fibrosis and loss of acinar and islet cells.",
+    "Classified as alcoholic, tropical, hereditary, autoimmune, obstructive or idiopathic chronic pancreatitis.",
+    "Tropical chronic pancreatitis is an important form in low-resource settings and often presents at a younger age."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Chronic pancreatitis occurs worldwide and is more common in men and in people with long-term alcohol use or smoking. In East Africa, tropical chronic pancreatitis is an important cause, especially in younger adults.",
+   "b": [
+    "Risk is highest in adults with prolonged alcohol intake and in current or former smokers.",
+    "Recurrent attacks of acute pancreatitis can progress to chronic pancreatitis.",
+    "Tropical chronic pancreatitis is described in parts of Africa and Asia, often with early-onset diabetes and stones.",
+    "In Kenya and East Africa, limited imaging means many cases are diagnosed late or labelled as idiopathic.",
+    "Exact local incidence figures are not reliably available and should not be quoted.",
+    "Obstructive causes such as pancreatic duct stones or tumours contribute to the burden in low-resource hospitals."
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The pancreas lies behind the stomach across the posterior abdominal wall, with its head nestled in the duodenal C-loop and its tail reaching toward the spleen. The splenic artery runs along its upper border and the superior mesenteric vessels pass behind the neck.",
+   "b": [
+    "The head lies within the C-loop of the duodenum and shares the ampulla of Vater with the common bile duct.",
+    "The uncinate process passes behind the superior mesenteric vessels and can be involved in surgery.",
+    "The body crosses the midline anterior to the superior mesenteric artery and vein.",
+    "The tail lies in the splenorenal ligament near the splenic hilum and left kidney.",
+    "The main pancreatic duct drains through the ampulla of Vater into the descending duodenum.",
+    "Accessory pancreatic duct may drain through the minor papilla when present."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Chronic pancreatitis results from repeated or persistent injury to the pancreas, most often from alcohol, smoking or recurrent inflammation. Obstruction, genetic disease and autoimmunity are also important causes.",
+   "b": [
+    "Long-term alcohol use is a leading cause in many settings and risk rises with duration and quantity.",
+    "Smoking is an independent risk factor and worsens progression even without alcohol.",
+    "Recurrent acute pancreatitis can cause cumulative scarring and permanent loss of function.",
+    "Pancreatic duct obstruction from stones, strictures or tumours can produce chronic pancreatitis.",
+    "Hereditary pancreatitis is linked to PRSS1, SPINK1 or CFTR gene variants in some families.",
+    "Autoimmune pancreatitis is immune-mediated and may respond to steroids but needs specialist confirmation."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Persistent injury to the pancreas causes ongoing inflammation and fibrosis. Irreversible loss of acinar and islet cells leads to exocrine and endocrine insufficiency.",
+   "b": [
+    "Cause such as alcohol or smoking injures pancreatic acinar cells.",
+    "Repeated injury triggers chronic inflammation and pancreatic stellate cell activation.",
+    "Fibrosis replaces normal glandular tissue and narrows the pancreatic duct.",
+    "Ductal obstruction raises ductal pressure and causes further acinar damage.",
+    "Loss of acinar cells reduces lipase and amylase output, causing steatorrhoea.",
+    "Loss of islet cells reduces insulin output, causing diabetes mellitus."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The pancreas shows irreversible inflammation, fibrosis and atrophy. Ducts become irregular and may contain calcifications.",
+   "b": [
+    "Gross: shrunken, firm pancreas with irregular surface and dilated or narrowed ducts.",
+    "Microscopic: acinar loss, interstitial fibrosis, inflammatory infiltrate and ductal distortion.",
+    "Calcifications may form within ducts or parenchyma.",
+    "Islets are reduced in number and size.",
+    "Surrounding fat may show saponification from leaked enzymes.",
+    "Other organs are not primarily affected."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with recurrent upper abdominal pain and features of pancreatic insufficiency. Pain often radiates to the back and may be relieved by leaning forward.",
+   "b": [
+    "Chronic or recurrent epigastric pain radiating to the back.",
+    "Pain may worsen after meals and improve when leaning forward.",
+    "Steatorrhoea: pale, bulky, offensive stools that are difficult to flush.",
+    "Weight loss despite adequate food intake.",
+    "Symptoms of diabetes such as thirst, polyuria and weight loss.",
+    "Jaundice may occur if the bile duct is compressed."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about alcohol use, smoking, previous acute pancreatitis and family history. Examine for signs of malnutrition, diabetes and chronic liver disease.",
+   "b": [
+    "History: quantity and duration of alcohol intake and smoking.",
+    "History: previous episodes of acute pancreatitis or gallstone disease.",
+    "History: onset, site, radiation and relieving factors of abdominal pain.",
+    "Examination: epigastric tenderness or a palpable mass in advanced disease.",
+    "Examination: signs of weight loss, muscle wasting and vitamin deficiency.",
+    "Examination: signs of diabetes and chronic liver disease if complications present."
    ],
    "t": [
     {
-     "a": "Fecal elastase",
-     "b": "Measures exocrine function; <200 µg/g indicates insufficiency"
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging; detects pancreatic calcifications, duct dilation and atrophy."
     },
     {
-     "a": "Serum amylase/lipase",
-     "b": "Normal or mildly elevated; persistently high suggests acute flare"
+     "a": "Contrast CT pancreas",
+     "b": "Best for calcifications, duct irregularity, atrophy and complications."
     },
     {
-     "a": "MRCP/CT",
-     "b": "Detects calcifications, ductal strictures, mass effect; confirms fibrosis"
+     "a": "Faecal elastase",
+     "b": "Low result confirms exocrine pancreatic insufficiency."
     },
     {
-     "a": "Endoscopic ultrasound",
-     "b": "Sensitive for early parenchymal changes and cysts"
+     "a": "HbA1c or fasting glucose",
+     "b": "Detects diabetes from endocrine pancreatic failure."
     }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Plain language: tests show whether the pancreas is scarred and whether it still makes digestive juices and insulin. Technical framing: diagnosis requires persistent exocrine or endocrine insufficiency plus imaging evidence of irreversible pancreatic damage.",
+   "b": [
+    "Plain X-ray may show pancreatic calcifications, suggesting long-standing disease.",
+    "Abdominal ultrasound looks for duct dilation, calcifications, atrophy, and stones.",
+    "Contrast CT shows calcifications, duct irregularity, atrophy, and excludes cancer.",
+    "MRCP or ERCP visualises duct strictures, dilation, stones, and side-branch changes.",
+    "Faecal elastase below 200 micrograms per gram indicates exocrine insufficiency.",
+    "Fasting glucose or HbA1c assesses endocrine insufficiency or diabetes."
+   ],
+   "t": [
+    {
+     "a": "Plain abdominal X-ray",
+     "b": "Answers: are there calcifications? Result: pancreatic calcifications support chronic pancreatitis."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Answers: is the duct dilated or gland atrophic? Result: duct dilation, calcifications, or atrophy support the diagnosis."
+    },
+    {
+     "a": "Contrast CT abdomen",
+     "b": "Answers: is there irreversible structural damage? Result: calcifications, duct irregularity, atrophy, or mass-like change."
+    },
+    {
+     "a": "MRCP or ERCP",
+     "b": "Answers: what is the duct anatomy? Result: strictures, dilation, stones, or parenchymal changes."
+    },
+    {
+     "a": "Faecal elastase",
+     "b": "Answers: is exocrine function reduced? Result: below 200 micrograms per gram indicates insufficiency."
+    },
+    {
+     "a": "Fasting glucose or HbA1c",
+     "b": "Answers: is endocrine function reduced? Result: raised values indicate diabetes from pancreatic damage."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Plain language: other causes of long tummy pain, weight loss, and greasy stools must be excluded. Technical framing: distinguish chronic pancreatitis from malignant and other benign causes of pancreatic or biliary disease.",
+   "b": [
+    "Pancreatic cancer causes painless jaundice, weight loss, and a mass on imaging.",
+    "Peptic ulcer disease causes epigastric pain but lacks pancreatic calcifications or steatorrhoea.",
+    "Chronic cholecystitis causes right upper quadrant pain after fatty meals.",
+    "Coeliac disease causes diarrhoea and weight loss but normal pancreatic imaging.",
+    "Irritable bowel syndrome causes pain and bloating without weight loss or malabsorption."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the M-ANNHEIM system, which grades pain, exocrine/endocrine insufficiency, imaging findings, and complications. Stages I–IV guide management intensity.",
+   "p": "Plain language: severity depends on pain, weight loss, diabetes, and need for enzyme replacement. Technical framing: no universal staging system; clinical course is graded by complications and organ failure.",
    "b": [
-    "Stage I: mild pain, no insufficiency",
-    "Stage II: moderate pain, early insufficiency",
-    "Stage III: severe pain, significant insufficiency",
-    "Stage IV: complications like pseudocyst, ductal obstruction"
+    "Mild disease has intermittent pain with preserved exocrine and endocrine function.",
+    "Moderate disease has frequent pain, early steatorrhoea, or impaired glucose tolerance.",
+    "Severe disease has constant pain, faecal elastase below 200 micrograms per gram, or diabetes.",
+    "Pancreatic calcifications and duct dilation indicate established irreversible damage.",
+    "Recurrent acute attacks increase risk of persistent pain and insufficiency."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Alcohol abuse is the leading cause worldwide. Other important causes include hereditary mutations (PRSS1, SPINK1, CFTR), autoimmune pancreatitis, metabolic disorders, and infections common in low‑resource settings.",
+   "h": "Management, step by step",
+   "p": "Plain language: stop alcohol and smoking, treat pain, replace missing enzymes, and control blood sugar. Technical framing: management targets symptom control, nutritional support, and complication prevention.",
    "b": [
-    "Pancreatic duct obstruction by stones or tumors"
+    "Advise complete alcohol cessation and smoking cessation to slow progression.",
+    "Use simple analgesia first; escalate according to pain severity and response.",
+    "Start pancreatic enzyme replacement with meals for steatorrhoea or low faecal elastase.",
+    "Treat diabetes with glucose monitoring and therapy as needed.",
+    "Refer for endoscopic or surgical intervention for dominant stones, strictures, or intractable pain."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report dull, persistent epigastric pain that may worsen after meals. Weight loss, steatorrhoea, and diabetes are common. Pain may be episodic and can be triggered by alcohol or fatty foods.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgery is considered when pain persists despite maximal medical treatment or when complications such as duct obstruction, pseudocyst, or suspicion of cancer develop. It aims to relieve pain, drain the duct, or remove diseased tissue while preserving as much pancreas as possible.",
    "b": [
-    "Abdominal distension from pseudocysts"
+    "Indications: intractable pain, dominant ductal stricture, large pseudocyst, biliary obstruction, or mass suspicious for cancer.",
+    "Options: pancreaticojejunostomy for ductal drainage, resection such as Frey or Whipple, or drainage of pseudocyst.",
+    "Main steps: open or minimally invasive access, identify pancreas and duct, drain or resect diseased segment, restore continuity.",
+    "Structures at risk: common bile duct, portal vein, superior mesenteric vessels, duodenum, and splenic vessels.",
+    "Care afterwards: monitor for bleeding, leak, infection, and diabetes; start enzyme replacement and nutritional support as needed.",
+    "Follow-up: assess pain control, weight, stool fat, glucose, and imaging for recurrence or new complications."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm fibrosis, assess function, and rule out mimics. In low‑resource settings, basic labs and ultrasound are useful when advanced imaging is unavailable.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs do not reverse fibrosis but replace lost pancreatic function and treat pain and diabetes. Pancreatic enzyme supplements contain lipase, amylase, and protease to restore fat and protein digestion.",
    "b": [
-    "HbA1c – endocrine assessment"
+    "Pancreatic enzymes: replace missing exocrine enzymes; act locally in the gut; not absorbed systemically.",
+    "Mechanism: lipase splits fat, amylase splits starch, protease splits protein; reduces steatorrhoea and improves nutrition.",
+    "Pharmacokinetics: act in the duodenum, work with food, minimal systemic absorption, no meaningful half-life.",
+    "Adverse effects: abdominal discomfort, diarrhoea, nausea, rare fibrosing colonopathy with high doses.",
+    "Contraindications: known hypersensitivity to pork-derived products; caution in acute pancreatitis.",
+    "Interactions: antacids may reduce enzyme activity unless enteric-coated; take with meals and snacks.",
+    "Monitoring: weight, stool frequency and consistency, fat-soluble vitamin levels, and glycaemic control.",
+    "Analgesics: stepwise pain control from paracetamol to opioids; avoid alcohol and smoking to slow progression.",
+    "Diabetes treatment: insulin or oral agents as needed; monitor glucose and adjust for reduced food intake.",
+    "Stewardship: use enzymes only for confirmed exocrine insufficiency; review need regularly."
    ],
    "t": [
     {
-     "a": "Fecal elastase",
-     "b": "Detects exocrine insufficiency; <200 µg/g indicates deficiency"
-    },
-    {
-     "a": "Serum amylase/lipase",
-     "b": "Normal or mildly elevated; persistently high suggests acute flare"
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Shows ductal dilatation, stones; limited in detecting fibrosis"
-    },
-    {
-     "a": "CT/MRI",
-     "b": "Best for fibrosis, calcifications, ductal strictures"
-    },
-    {
-     "a": "Serum IgG4",
-     "b": "Elevated in autoimmune pancreatitis; supports diagnosis"
+     "a": "Faecal elastase",
+     "b": "Confirms exocrine pancreatic insufficiency; low result supports enzyme replacement."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening. Red flags include sudden severe pain, jaundice, vomiting, or unexplained weight loss. Complications include pseudocysts, ductal obstruction, diabetes, and pancreatic cancer.",
+   "h": "Complications and red flags",
+   "p": "Chronic pancreatitis can progress to permanent organ failure and malignancy. Early recognition of complications allows timely referral and treatment.",
    "b": [
-    "Pancreatic cancer – consider in older patients with mass"
+    "Exocrine insufficiency: steatorrhoea, weight loss, and deficiencies of vitamins A, D, E, and K.",
+    "Endocrine insufficiency: secondary diabetes mellitus requiring glucose monitoring and treatment.",
+    "Recurrent acute pancreatitis: severe pain, vomiting, and raised inflammatory markers during attacks.",
+    "Pseudocyst: fluid collection causing pain, early satiety, or infection; may need drainage.",
+    "Biliary obstruction: jaundice, dark urine, pale stools, and dilated bile duct on imaging.",
+    "Red flag for cancer: new mass, rapid weight loss, worsening jaundice, or pain not responding to usual treatment.",
+    "Chronic pain: may require multidisciplinary pain management and psychological support.",
+    "Nutritional depletion: muscle wasting, anaemia, and osteoporosis from malabsorption and vitamin deficiency."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause, controlling pain, replacing enzymes, and monitoring for complications. Alcohol cessation is paramount. Pain is managed with NSAIDs, opiates, or nerve blocks. Enzyme replacement improves nutrition.",
+   "h": "Special groups",
+   "p": "Disease presentation and treatment may change in pregnancy, children, older adults, and people with organ disease or HIV. Individualise care and avoid harmful exposures.",
    "b": [
-    "Monitor for drug interactions with enzyme therapy"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Patients require regular follow‑up to assess pain, nutrition, glycaemic control, and imaging. Prevention focuses on alcohol avoidance, early detection of enzyme deficiency, and vaccination against hepatitis.",
-   "b": [
-    "Encourage low‑fat diet"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Chronic pancreatitis can mimic gallstone pancreatitis, peptic ulcer disease, and pancreatic cancer. Distinguishing features include chronic pain pattern, imaging findings, and enzyme levels.",
-   "b": [
-    "Pancreatic cancer – weight loss, mass on imaging"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low fecal elastase can be falsely normal in early disease; serum amylase/lipase may remain normal despite fibrosis. Imaging may miss early ductal changes; ultrasound is operator dependent.",
-   "b": [
-    "CT/MRI – may miss small cysts"
+    "Pregnancy: avoid alcohol and smoking; use enzymes if deficient; choose insulin for diabetes when safe.",
+    "Breastfeeding: pancreatic enzymes are not systemically absorbed and are generally compatible.",
+    "Newborns and children: consider cystic fibrosis or hereditary pancreatitis; test sweat chloride and genetic panels.",
+    "Older people: higher risk of diabetes, malnutrition, and drug side effects; review analgesics carefully.",
+    "Kidney disease: adjust metformin and some analgesics; monitor creatinine and electrolytes.",
+    "Liver disease: assess for portal hypertension and varices before abdominal surgery or procedures.",
+    "HIV: consider opportunistic infections and drug interactions with antiretrovirals; manage pain cautiously."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain, jaundice, vomiting, unexplained weight loss, new‑onset diabetes, or signs of infection"
+  "Severe or worsening abdominal pain",
+  "Persistent vomiting with inability to keep fluids down",
+  "Yellowing of eyes or skin",
+  "Pale, greasy, foul-smelling stools",
+  "Unexplained rapid weight loss",
+  "Signs of diabetes such as excessive thirst and frequent urination",
+  "Blood in vomit or black stools"
  ],
  "faq": [
   {
-   "q": "Can chronic pancreatitis be cured?",
-   "a": "There is no cure; treatment focuses on stopping alcohol, managing pain, replacing enzymes, and monitoring complications."
+   "q": "What is chronic pancreatitis?",
+   "a": "Long-standing inflammation of the pancreas causing scarring and lasting loss of digestive enzyme and insulin production."
   },
   {
-   "q": "Why do patients develop diabetes in chronic pancreatitis?",
-   "a": "Fibrosis destroys insulin‑producing islet cells, leading to insulin deficiency."
+   "q": "What are the main causes?",
+   "a": "Long-term alcohol use, smoking, repeated acute pancreatitis, genetic conditions, autoimmune disease, and blockage of the pancreatic duct."
   },
   {
-   "q": "What is the role of enzyme replacement?",
-   "a": "It restores digestion of fats and proteins, reducing steatorrhoea and improving weight gain."
+   "q": "How is it treated?",
+   "a": "Stop alcohol and smoking, take pancreatic enzyme supplements with meals, treat pain, manage diabetes, and treat complications."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for chronic pancreatitis and why two of the listed tests are essential.",
-  "Describe the M‑ANNHEIM staging system and how it influences management decisions.",
-  "Outline the first‑line management for a patient with alcohol‑related chronic pancreatitis presenting with steatorrhoea and mild pain."
+  "What distinguishes chronic pancreatitis from acute pancreatitis? — Chronic pancreatitis causes irreversible fibrosis and permanent loss of exocrine and endocrine function, while acute pancreatitis is potentially reversible inflammation without permanent structural damage.",
+  "What imaging findings support chronic pancreatitis? — Pancreatic calcifications, irregular or dilated pancreatic duct, and gland atrophy on ultrasound, CT, or MRCP.",
+  "Why is alcohol avoidance essential? — Continued alcohol use drives ongoing inflammation, fibrosis, pain, and progressive loss of pancreatic function.",
+  "Why are pancreatic enzyme supplements given? — To replace missing lipase, amylase, and proteases, improving fat digestion and reducing steatorrhoea.",
+  "How does exocrine insufficiency present? — Pale, bulky, greasy, foul-smelling stools that are difficult to flush, with weight loss and vitamin deficiencies.",
+  "How does endocrine insufficiency present? — Diabetes mellitus with thirst, frequent urination, weight loss, and high blood glucose.",
+  "What pain pattern is typical? — Recurrent or persistent epigastric pain radiating to the back, often related to meals or alcohol.",
+  "Why is smoking cessation advised? — Smoking accelerates pancreatic damage, increases pain, and raises the risk of pancreatic cancer.",
+  "What complication should be suspected with jaundice? — Obstruction of the bile duct from pancreatic fibrosis or mass, requiring urgent assessment.",
+  "What investigation is preferred to assess ductal anatomy? — Magnetic resonance cholangiopancreatography or endoscopic retrograde cholangiopancreatography to show duct irregularities and strictures.",
+  "When is surgery considered? — For severe refractory pain, ductal obstruction, pseudocyst, or suspicion of pancreatic cancer.",
+  "How is nutritional status assessed? — Weight, body mass index, stool fat, fat-soluble vitamin levels, and signs of muscle wasting."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52-year-old man has recurrent epigastric pain radiating to the back, bulky foul-smelling stools, and new diabetes. CT shows pancreatic calcifications and ductal dilatation. Which feature distinguishes chronic pancreatitis from acute pancreatitis?",
+   "o": [
+    "Reversible pancreatic injury",
+    "Irreversible fibrosis and loss of glandular tissue",
+    "Elevated serum amylase only",
+    "Painless jaundice",
+    "Transient exocrine insufficiency"
+   ],
+   "a": 1,
+   "e": "Chronic pancreatitis causes irreversible fibrosis and acinar loss; acute pancreatitis is potentially reversible. Calcifications and ductal dilatation support chronic disease."
+  },
+  {
+   "q": "A patient with chronic pancreatitis passes pale, greasy, floating stools. Which pancreatic function is primarily lost?",
+   "o": [
+    "Endocrine insulin secretion",
+    "Exocrine lipase secretion",
+    "Gastric acid secretion",
+    "Bile acid synthesis",
+    "Glucagon secretion"
+   ],
+   "a": 1,
+   "e": "Steatorrhoea results from exocrine pancreatic insufficiency, especially lipase deficiency causing fat malabsorption. Diabetes reflects endocrine loss."
+  },
+  {
+   "q": "Which investigation best demonstrates pancreatic calcifications and ductal irregularities in suspected chronic pancreatitis?",
+   "o": [
+    "Abdominal ultrasound",
+    "Contrast-enhanced CT",
+    "Serum lipase",
+    "Faecal elastase",
+    "Endoscopic ultrasound"
+   ],
+   "a": 1,
+   "e": "CT reliably shows calcifications, ductal irregularities and atrophy. Ultrasound may miss changes; faecal elastase assesses function, not structure."
+  },
+  {
+   "q": "A 45-year-old with chronic pancreatitis has fasting glucose 8.2 mmol/L and random glucose 14.1 mmol/L. Which mechanism explains this?",
+   "o": [
+    "Autoimmune beta-cell destruction",
+    "Loss of insulin-producing islet cells",
+    "Insulin resistance from obesity",
+    "Increased glucagon only",
+    "Hepatic glucose overproduction"
+   ],
+   "a": 1,
+   "e": "Endocrine insufficiency from islet cell loss causes diabetes. This is not primarily autoimmune type 1 diabetes or isolated insulin resistance."
+  },
+  {
+   "q": "Which finding on plain abdominal radiograph supports chronic pancreatitis?",
+   "o": [
+    "Renal calculi",
+    "Pancreatic parenchymal calcifications",
+    "Gallstones",
+    "Dilated bowel loops",
+    "Hepatomegaly"
+   ],
+   "a": 1,
+   "e": "Pancreatic calcifications are a classic imaging sign of chronic pancreatitis. Gallstones and renal stones are unrelated findings."
+  },
+  {
+   "q": "A patient with chronic pancreatitis has weight loss and diarrhoea. Faecal elastase is 45 micrograms/g. How should this result be interpreted?",
+   "o": [
+    "Normal exocrine function",
+    "Mild exocrine insufficiency",
+    "Moderate exocrine insufficiency",
+    "Severe exocrine insufficiency",
+    "Result invalid without enzyme replacement"
+   ],
+   "a": 3,
+   "e": "Faecal elastase below 100 micrograms/g indicates severe exocrine pancreatic insufficiency. Values 100-200 suggest moderate deficiency; above 200 is generally normal."
+  },
+  {
+   "q": "A patient with chronic pancreatitis has persistent epigastric pain despite stopping alcohol and smoking. Which is the most appropriate next step in management?",
+   "o": [
+    "Start pancreatic enzyme replacement",
+    "Start opioid analgesia",
+    "Refer for endoscopic or surgical drainage",
+    "Order a CT scan",
+    "Start insulin therapy"
+   ],
+   "a": 2,
+   "e": "Pain persisting after lifestyle modification warrants evaluation for ductal obstruction and possible endoscopic or surgical drainage. Enzymes treat steatorrhoea, opioids are not first-line, CT is not the next management step, and insulin is only for endocrine failure."
+  },
+  {
+   "q": "A patient with chronic pancreatitis passes bulky, greasy, offensive stools and has lost weight. Which pancreatic function is lost?",
+   "o": [
+    "Endocrine only",
+    "Exocrine only",
+    "Both endocrine and exocrine",
+    "Neither",
+    "Autonomic only"
+   ],
+   "a": 1,
+   "e": "Steatorrhoea results from loss of exocrine pancreatic enzymes, especially lipase. Weight loss may accompany malabsorption. Endocrine loss causes diabetes, not greasy stools."
+  },
+  {
+   "q": "A patient with chronic pancreatitis develops diabetes mellitus. What is the mechanism?",
+   "o": [
+    "Autoimmune beta-cell destruction",
+    "Insulin resistance from obesity",
+    "Loss of pancreatic islet cells",
+    "Increased hepatic glucose output",
+    "Drug-induced hyperglycaemia"
+   ],
+   "a": 2,
+   "e": "Chronic pancreatitis destroys islet cells, causing secondary diabetes. It is not primarily autoimmune, obesity-related, hepatic, or drug-induced unless a specific drug is implicated."
+  },
+  {
+   "q": "Which complication should be suspected in a patient with chronic pancreatitis who presents with jaundice and a dilated common bile duct?",
+   "o": [
+    "Acute kidney injury",
+    "Biliary obstruction",
+    "Splenic vein thrombosis",
+    "Pulmonary embolism",
+    "Gastric ulcer"
+   ],
+   "a": 1,
+   "e": "Fibrosis in the head of the pancreas can narrow the common bile duct, causing obstructive jaundice. The other options are not directly suggested by jaundice and duct dilation."
+  },
+  {
+   "q": "A patient with chronic pancreatitis and severe steatorrhoea is planned for enzyme therapy. Which nutrient should be restricted?",
+   "o": [
+    "Protein",
+    "Fat",
+    "Carbohydrate",
+    "Fibre",
+    "Alcohol"
+   ],
+   "a": 4,
+   "e": "Alcohol worsens pancreatic injury and pain and should be stopped. Enzyme replacement helps digest fat, but fat is not simply restricted; protein and carbohydrate are not the key target."
+  },
+  {
+   "q": "A patient with chronic pancreatitis has a painful inflammatory mass in the head of the pancreas with duodenal obstruction. Which operation is most appropriate?",
+   "o": [
+    "Whipple procedure",
+    "Distal pancreatectomy",
+    "Total pancreatectomy",
+    "Internal drainage pseudocyst",
+    "Cholecystectomy"
+   ],
+   "a": 0,
+   "e": "A Whipple procedure removes the pancreatic head mass and relieves duodenal or biliary obstruction. Distal pancreatectomy treats body or tail disease, total pancreatectomy causes diabetes, and cholecystectomy does not address the pancreatic head."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define chronic pancreatitis and list two diagnostic criteria.",
+   "marks": 5,
+   "answer": "Chronic pancreatitis is irreversible pancreatic inflammation and fibrosis causing progressive loss of exocrine and endocrine function. Diagnosis requires persistent pancreatic insufficiency (exocrine or endocrine) plus imaging evidence of irreversible changes such as calcifications, ductal irregularities, or atrophy."
+  },
+  {
+   "q": "Name three causes of chronic pancreatitis.",
+   "marks": 5,
+   "answer": "Alcohol use, smoking, genetic factors, recurrent acute pancreatitis, autoimmune disease, and obstructive causes."
+  },
+  {
+   "q": "Explain why steatorrhoea occurs in chronic pancreatitis.",
+   "marks": 5,
+   "answer": "Fibrosis destroys acinar cells and reduces pancreatic lipase secretion. Undigested fat remains in the stool, causing pale, bulky, offensive, greasy stools that are difficult to flush."
+  },
+  {
+   "q": "Describe two complications of chronic pancreatitis.",
+   "marks": 5,
+   "answer": "Pancreatic exocrine insufficiency causes malnutrition and weight loss. Endocrine failure causes diabetes mellitus. Other complications include chronic pain, pseudocyst formation, bile duct obstruction, and increased risk of pancreatic cancer."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss chronic pancreatitis under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Major causes include long-term alcohol use, smoking, genetic factors, recurrent acute pancreatitis, autoimmune disease, and obstructive causes such as pancreatic duct strictures or stones. In low-resource settings, idiopathic and post-inflammatory causes are common. **Mechanism (4 marks)** Repeated or persistent pancreatic injury triggers necro-inflammation, progressive fibrosis, and loss of glandular tissue. Ductal irregularities and calculi develop, leading to atrophy and irreversible destruction of acinar and islet cells. **Clinical features (4 marks)** Patients present with recurrent or persistent epigastric pain that may radiate to the back. Exocrine insufficiency causes steatorrhoea, weight loss, and malnutrition. Endocrine failure causes diabetes mellitus. Pain may be episodic or continuous and is often worsened by food or alcohol. **Investigations (4 marks)** Imaging shows calcifications, ductal irregularities, or atrophy. Faecal elastase testing assesses exocrine function. Blood glucose and HbA1c assess endocrine function. Liver function tests may show biliary obstruction. Serum amylase and lipase are often normal and are not reliable for diagnosis. **Management (4 marks)** Stop alcohol and smoking. Provide analgesia and nutritional support. Replace pancreatic enzymes for steatorrhoea. Manage diabetes with diet and medication when needed. Treat complications such as pseudocysts or duct obstruction with endoscopic or surgical referral where available. **Complications (4 marks)** Complications include chronic pain, pancreatic exocrine insufficiency, diabetes mellitus, pseudocyst formation, bile duct obstruction, duodenal obstruction, and increased risk of pancreatic cancer."
+  }
  ],
  "related": [
-  "Pancreatic exocrine insufficiency",
-  "Autoimmune pancreatitis",
+  "Acute pancreatitis",
   "Pancreatic cancer",
-  "Alcoholic liver disease",
-  "Diabetes mellitus type 2"
+  "Diabetes mellitus",
+  "Steatorrhoea",
+  "Malnutrition",
+  "Endoscopic retrograde cholangiopancreatography",
+  "Magnetic resonance cholangiopancreatography",
+  "Alcohol use disorder"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,161 +1,473 @@
 {
  "medical": true,
- "title": "Aminoglycosides: Clinical Use and Toxicity",
+ "clinicalScope": "Aminoglycoside antibiotics used to treat serious bacterial infections in adults and children in East African hospitals.",
+ "title": "Aminoglycosides Pharmacology",
  "subject": "Pharmacology",
- "summary": "Aminoglycosides are a class of bactericidal antibiotics primarily used for severe Gram-negative bacterial infections. They work by inhibiting bacterial protein synthesis. Clinicians must balance their potent efficacy against significant risks of nephrotoxicity and ototoxicity.",
+ "summary": "Aminoglycosides are antibiotics that kill many bacteria by stopping protein production. They bind to the 30S part of the bacterial ribosome and cause faulty protein formation. They are used for severe infections but can damage the kidneys and ears.",
  "aka": [
   "Gentamicin",
   "Amikacin",
-  "Streptomycin",
-  "Kanamycin"
+  "Streptomycin"
+ ],
+ "glance": [
+  {
+   "a": "Class",
+   "b": "Bactericidal antibiotics that bind the bacterial 30S ribosomal subunit."
+  },
+  {
+   "a": "Key action",
+   "b": "Concentration-dependent killing; inactive against anaerobes."
+  },
+  {
+   "a": "Main risks",
+   "b": "Nephrotoxicity and irreversible ototoxicity."
+  },
+  {
+   "a": "Monitoring",
+   "b": "Check drug levels and kidney function during treatment."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Aminoglycosides are a group of antibiotics that are effective against many aerobic Gram-negative bacteria, including Pseudomonas. They are often used for serious infections like sepsis, complicated urinary tract infections, and pneumonia, especially in hospital settings. Their use requires careful consideration due to a narrow therapeutic index and potential for severe adverse effects.",
+   "h": "Definition and classification",
+   "p": "Aminoglycosides are a class of bactericidal antibiotics that inhibit bacterial protein synthesis by binding to the 30S ribosomal subunit.",
    "b": [
-    "Bactericidal antibiotics: kill bacteria rather than just inhibiting growth.",
-    "Concentration-dependent killing: higher concentrations lead to faster and more complete killing.",
-    "Post-antibiotic effect: continued bacterial suppression even after drug levels fall below the minimum inhibitory concentration."
+    "Examples include gentamicin, amikacin, streptomycin, kanamycin and tobramycin.",
+    "They are concentration-dependent killers, meaning higher peak levels improve bacterial killing.",
+    "They require oxygen-dependent transport and are inactive against anaerobic bacteria.",
+    "They are often combined with beta-lactams for synergistic activity against severe infections.",
+    "They are not absorbed well from the gut and are usually given intravenously or intramuscularly."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Aminoglycosides are typically chosen for specific clinical scenarios where their broad-spectrum Gram-negative coverage is crucial, or when other less toxic agents are ineffective or contraindicated. They are inactive against anaerobes because oxygen is required for their uptake into bacterial cells.",
+   "h": "Epidemiology",
+   "p": "Aminoglycosides are widely used in low-resource settings for severe gram-negative infections where resistance to other drugs is common.",
    "b": [
-    "Severe Gram-negative infections: sepsis, complicated UTIs, hospital-acquired pneumonia, intra-abdominal infections.",
-    "Empiric therapy for suspected severe infections, often in combination with beta-lactams.",
-    "Tuberculosis (e.g., Streptomycin, Kanamycin) as second-line agents for resistant strains.",
-    "Neonatal sepsis: often used in combination with ampicillin."
+    "They are commonly prescribed for sepsis, pneumonia and complicated urinary tract infections in East African hospitals.",
+    "Use is high where culture and sensitivity testing are unavailable and empiric therapy is required.",
+    "Patients with advanced kidney disease are at greater risk of accumulation and toxicity.",
+    "Neonates and elderly patients require careful dose adjustment because of altered drug clearance.",
+    "Resistance patterns vary by region and local antibiogram data should guide empiric use."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The clinical presentation related to aminoglycosides primarily involves their adverse effects, which can manifest during or after treatment. Patients may develop signs of kidney damage or hearing and balance problems.",
+   "h": "Aetiology and risk factors",
+   "p": "Toxicity arises from drug exposure rather than infection, with risk increasing with dose, duration and impaired kidney function.",
    "b": [
-    "Nephrotoxicity: often reversible, presenting as rising serum creatinine and reduced urine output.",
-    "Ototoxicity: can be irreversible, affecting hearing (cochlear damage) or balance (vestibular damage).",
-    "Neuromuscular blockade: rare, but can cause muscle weakness or respiratory depression, especially with rapid IV infusion or in patients with myasthenia gravis."
+    "Pre-existing kidney disease reduces drug clearance and raises serum concentrations.",
+    "Concurrent use of other nephrotoxic drugs such as loop diuretics or vancomycin increases risk.",
+    "Advanced age and dehydration reduce renal perfusion and increase tubular injury.",
+    "High trough levels are associated with both nephrotoxicity and ototoxicity.",
+    "Genetic susceptibility may increase the risk of irreversible hearing loss in some patients."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Monitoring is crucial when using aminoglycosides to ensure efficacy and minimize toxicity. In low-resource settings where advanced monitoring may not be available, clinical vigilance and basic renal function tests are paramount.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The drug enters aerobic bacterial cells and binds ribosomes, causing misreading of messenger RNA and production of abnormal proteins.",
+   "b": [
+    "Binding to the 30S subunit blocks initiation complex formation and stops bacterial growth.",
+    "Misreading of the genetic code creates faulty proteins that disrupt the bacterial cell membrane.",
+    "Cell membrane damage leads to bacterial cell death and concentration-dependent killing.",
+    "In human kidney cells, drug accumulation in proximal tubular cells causes acute tubular necrosis.",
+    "In the inner ear, drug accumulation damages hair cells causing irreversible hearing loss or balance problems."
+   ],
    "t": [
     {
-     "a": "Serum Creatinine and Urea",
-     "b": "Answers: Is kidney function deteriorating? A rising trend indicates potential nephrotoxicity. What it means: An increase of 0.5 mg/dL or 50% from baseline suggests acute kidney injury. If unavailable, monitor urine output and clinical signs of fluid overload."
+     "a": "Serum drug level",
+     "b": "Measures peak and trough concentrations to guide dosing and avoid toxicity."
     },
     {
-     "a": "Urine Output",
-     "b": "Answers: Is the patient producing adequate urine? What it means: Decreased urine output (oliguria) can be an early sign of acute kidney injury. Normal is typically >0.5 mL/kg/hour."
-    },
-    {
-     "a": "Therapeutic Drug Monitoring (TDM) - Serum Aminoglycoside Levels (Peak and Trough)",
-     "b": "Answers: Are drug levels within the therapeutic range to ensure efficacy and avoid toxicity? What it means: Peak levels too low suggest underdosing; peak levels too high suggest toxicity risk. Trough levels too high indicate accumulation and increased toxicity risk. If TDM is unavailable, use once-daily dosing with car"
+     "a": "Serum creatinine",
+     "b": "Tracks kidney function; rising levels suggest aminoglycoside-induced kidney injury."
     },
     {
      "a": "Audiometry",
-     "b": "Answers: Is there evidence of hearing loss? What it means: Baseline and follow-up audiograms can detect cochlear damage (hearing loss). Often not available in low-resource settings; rely on patient reporting of hearing changes or tinnitus."
-    },
-    {
-     "a": "Vestibular Function Tests",
-     "b": "Answers: Is there evidence of balance impairment? What it means: Can detect vestibular damage (vertigo, dizziness). Rarely available; rely on patient reporting of dizziness or imbalance."
+     "b": "Detects hearing loss, especially high-frequency loss, before the patient notices symptoms."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognizing early signs of toxicity is vital to prevent irreversible damage. Clinicians must be alert to changes in renal function, hearing, and balance.",
+   "h": "Pathology and organ changes",
+   "p": "Aminoglycosides are antibiotics that kill bacteria by blocking protein production. They can injure the kidney tubules and the inner ear, causing acute tubular necrosis and hearing or balance problems.",
    "b": [
-    "Rapid rise in serum creatinine or significant decrease in urine output.",
-    "New onset tinnitus, hearing loss, or vertigo.",
-    "Muscle weakness or respiratory difficulty, especially in patients with pre-existing neuromuscular conditions.",
-    "Persistent fever or worsening infection despite appropriate therapy, suggesting inadequate drug levels or resistance."
+    "Gross kidney: swollen pale cortex with flattened tubular epithelium and tubular casts.",
+    "Microscopy: proximal tubular cell necrosis, brush border loss, tubular dilation and back-leak of filtrate.",
+    "Organ affected: kidney, especially proximal convoluted tubules of the cortex and outer medulla.",
+    "Inner ear: damage to cochlear hair cells causes irreversible sensorineural hearing loss.",
+    "Vestibular hair cell damage causes vertigo and balance disturbance, usually reversible.",
+    "Drug accumulates in renal cortex and endolymph, concentrating toxicity in these organs."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of aminoglycoside therapy involves careful patient selection, appropriate dosing strategies, and vigilant monitoring to maximize efficacy while minimizing adverse effects. In cases of toxicity, prompt intervention is necessary.",
+   "h": "Clinical features",
+   "p": "Toxicity usually appears after several days of treatment, especially with high doses or kidney impairment. Kidney injury reduces urine output and raises creatinine; ear injury causes hearing loss or vertigo.",
    "b": [
-    "Once-daily dosing: preferred for most patients due to concentration-dependent killing and post-antibiotic effect, allowing for a drug-free period to reduce toxicity.",
-    "Adjust dose for renal impairment: reduce dose or extend dosing interval based on creatinine clearance.",
-    "Hydration: ensure adequate hydration to protect kidneys.",
-    "Avoid concomitant nephrotoxins: NSAIDs, loop diuretics, amphotericin B, contrast agents.",
-    "Discontinue if toxicity occurs: stop the drug if significant nephrotoxicity or ototoxicity develops.",
-    "Supportive care: manage acute kidney injury (fluid balance, electrolyte correction) and provide symptomatic relief for ototoxicity (e.g., anti-emetics for vertigo)."
+    "Nephrotoxicity: rising serum creatinine, reduced urine output, sodium wasting and mild proteinuria.",
+    "Ototoxicity: high-frequency hearing loss first, then speech frequencies; tinnitus may precede deafness.",
+    "Vestibular toxicity: vertigo, nystagmus and unsteadiness without hearing loss.",
+    "Neuromuscular blockade: rare respiratory paralysis, worsened by anaesthetics or myasthenia gravis.",
+    "Hypersensitivity: rash, fever or eosinophilia may occur rarely.",
+    "Risk factors: pre-existing kidney disease, dehydration, older age, prolonged therapy and concurrent loop diuretics or cisplatin."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term follow-up is important for patients who have experienced aminoglycoside toxicity, particularly ototoxicity, which can be irreversible. Prevention focuses on careful prescribing and monitoring.",
+   "h": "History and examination",
+   "p": "Ask about hearing changes, tinnitus, dizziness, urine output and previous kidney disease. Examine hydration, urine volume, cranial nerves and cerebellar function.",
    "b": [
-    "Regular monitoring of renal function during and after treatment.",
-    "Counsel patients on symptoms of ototoxicity (tinnitus, hearing changes, dizziness) and to report them immediately.",
-    "Consider alternative antibiotics if a patient has pre-existing renal impairment or hearing loss.",
-    "Educate patients about the importance of completing the full course of treatment while being aware of potential side effects."
+    "History: duration and dose of aminoglycoside, other nephrotoxic drugs, prior hearing loss and renal disease.",
+    "Examine for dehydration: dry mucous membranes, poor skin turgor and low blood pressure.",
+    "Check hearing with whispered voice or tuning fork; document any new tinnitus or imbalance.",
+    "Test cranial nerve VIII and look for nystagmus or gait ataxia suggesting vestibular injury.",
+    "Measure urine output and inspect for oedema suggesting fluid overload or renal failure.",
+    "Review concurrent medicines such as loop diuretics, vancomycin or cisplatin that increase toxicity."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Aminoglycosides are sometimes confused with other antibiotic classes due to their broad-spectrum activity or similar-sounding names, but their mechanisms of action and toxicity profiles are distinct.",
+   "h": "Investigations and how to read them",
+   "p": "Serial kidney and hearing tests detect toxicity early. Drug levels guide safe dosing when facilities exist.",
    "b": [
-    "Glycopeptides (e.g., Vancomycin): also have nephrotoxicity and ototoxicity, but target Gram-positive bacteria and inhibit cell wall synthesis, not protein synthesis.",
-    "Macrolides (e.g., Azithromycin): inhibit protein synthesis but bind to the 50S ribosomal subunit and have a different spectrum of activity and toxicity profile (e.g., QT prolongation).",
-    "Fluoroquinolones (e.g., Ciprofloxacin): broad-spectrum, but inhibit DNA gyrase and topoisomerase, with different side effects (e.g., tendon rupture, CNS effects)."
+    "Check baseline creatinine before starting and every two to three days during therapy.",
+    "Measure drug levels where available, especially with prolonged courses or renal impairment.",
+    "Audiometry before and during treatment detects high-frequency hearing loss early.",
+    "Monitor urine output daily; oliguria requires urgent review and possible drug cessation.",
+    "Review concurrent nephrotoxic or ototoxic medicines at each assessment."
+   ],
+   "t": [
+    {
+     "a": "Serum creatinine",
+     "b": "Answers whether kidney function is worsening. Rising creatinine indicates acute tubular injury."
+    },
+    {
+     "a": "Urine output",
+     "b": "Answers whether oliguria is present. Falling output suggests tubular necrosis."
+    },
+    {
+     "a": "Audiometry",
+     "b": "Answers whether hearing loss is present. High-frequency threshold shift confirms cochlear toxicity."
+    },
+    {
+     "a": "Urinalysis",
+     "b": "Answers whether tubular injury is occurring. Proteinuria and casts support tubular damage."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting investigation results requires clinical context, especially in settings where resources are limited or patient factors can influence outcomes.",
+   "h": "Differential diagnosis",
+   "p": "Aminoglycosides treat serious aerobic Gram-negative infections. They do not cover anaerobes or most Gram-positive organisms alone.",
    "b": [
-    "Normal creatinine in early renal injury: creatinine may not rise significantly until a substantial portion of kidney function is lost.",
-    "Fluctuating drug levels: can be due to irregular dosing, variable absorption (if oral), or changes in renal clearance.",
-    "Subjective reporting of ototoxicity: patients may not notice or report hearing loss or vertigo until it is severe, especially in children or those with communication barriers.",
-    "Baseline renal impairment: a 'normal' creatinine for a patient with pre-existing chronic kidney disease may still represent significant risk for further injury."
+    "Sepsis from other bacteria needs broad-spectrum cover based on local sensitivity patterns.",
+    "Urinary sepsis may need agents with different urinary penetration or resistance profiles.",
+    "Intra-abdominal sepsis usually requires anaerobic cover, which aminoglycosides lack.",
+    "Hospital-acquired pneumonia may involve resistant organisms needing alternative classes.",
+    "Febrile neutropenia requires prompt broad-spectrum therapy guided by local protocols.",
+    "Meningitis needs drugs with reliable cerebrospinal fluid penetration."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Aminoglycoside toxicity is graded by organ effect rather than formal staging.",
+   "b": [
+    "Renal injury is suspected when serum creatinine rises or urine output falls.",
+    "Ototoxicity may present as irreversible hearing loss or balance disturbance.",
+    "Neuromuscular blockade can cause respiratory weakness, especially with anaesthetics.",
+    "Risk rises with prolonged treatment, pre-existing kidney disease, and older age.",
+    "Concurrent loop diuretics or other nephrotoxins increase toxicity risk.",
+    "Once-daily dosing may reduce nephrotoxicity while preserving efficacy."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Confirm likely susceptible infection before starting, then monitor closely.",
+   "b": [
+    "Obtain cultures and sensitivity testing whenever possible before the first dose.",
+    "Check baseline renal function and hearing before treatment begins.",
+    "Use once-daily dosing where local protocols and resources allow.",
+    "Review therapy at 48 to 72 hours using culture results and clinical response.",
+    "Stop or switch if significant renal impairment or ototoxicity develops.",
+    "Avoid routine use in pregnancy unless clearly indicated and monitored."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Aminoglycosides are bactericidal against aerobic Gram-negative bacteria.",
+   "b": [
+    "Gentamicin binds the 30S ribosomal subunit, blocks codon recognition and causes misreading of mRNA.",
+    "Poor oral absorption means serious infections require parenteral administration.",
+    "Drugs are not significantly metabolised and are eliminated mainly by glomerular filtration.",
+    "Half-life is prolonged in renal impairment, increasing toxicity risk.",
+    "Important adverse effects include dose-related nephrotoxicity and irreversible ototoxicity.",
+    "Contraindications include significant pre-existing hearing loss and severe renal impairment unless essential.",
+    "Interactions include increased toxicity with loop diuretics, vancomycin, cisplatin and neuromuscular blockers.",
+    "Monitor serum creatinine, urine output, hearing and balance throughout treatment."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Aminoglycosides can damage the kidneys and ears, sometimes permanently. Monitor closely and stop if warning signs appear.",
+   "b": [
+    "Nephrotoxicity causes acute tubular necrosis; watch for rising creatinine and falling urine output.",
+    "Ototoxicity causes irreversible hearing loss; test hearing and ask about tinnitus.",
+    "Vestibular toxicity causes vertigo and balance problems; ask about dizziness and unsteadiness.",
+    "Neuromuscular blockade can cause respiratory paralysis, especially with anaesthetics or myasthenia gravis.",
+    "Red flags: oliguria, rising creatinine, new deafness, tinnitus, vertigo, weakness or breathing difficulty."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Risk varies by age, pregnancy and organ function. Adjust choice and monitoring for each group.",
+   "b": [
+    "Pregnancy: avoid unless essential; ototoxicity can damage the fetal eighth cranial nerve.",
+    "Breastfeeding: use with caution; infant exposure may affect hearing and kidneys.",
+    "Newborns and children: immature kidneys increase toxicity; dose and monitor by renal function.",
+    "Older people: reduced renal clearance raises nephrotoxicity and ototoxicity risk.",
+    "Kidney disease: avoid or use with strict level monitoring and extended intervals.",
+    "Liver disease: no major dose change unless kidney function is also impaired."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevent toxicity by checking kidney function before and during treatment. Follow up hearing and renal recovery after stopping.",
+   "b": [
+    "Primary prevention: check creatinine and urine output before starting and during therapy.",
+    "Secondary prevention: measure drug levels and adjust intervals to avoid accumulation.",
+    "Tertiary prevention: stop the drug at first sign of ototoxicity or nephrotoxicity.",
+    "Vaccination: no vaccine prevents aminoglycoside toxicity.",
+    "Screening: baseline audiometry and renal tests where available; repeat if symptoms develop.",
+    "Public health: restrict use to serious infections and enforce stewardship to limit resistance."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden decrease in urine output or inability to pass urine.",
-  "New onset ringing in ears (tinnitus), difficulty hearing, or sudden hearing loss.",
-  "Severe dizziness, spinning sensation (vertigo), or difficulty with balance.",
-  "Unexplained muscle weakness or difficulty breathing."
+  "ringing in ears or hearing loss",
+  "unsteadiness or vertigo",
+  "reduced urine output",
+  "swelling of legs or face",
+  "severe diarrhoea with muscle weakness",
+  "breathing difficulty"
  ],
  "faq": [
   {
-   "q": "Why are aminoglycosides often given once daily?",
-   "a": "Once-daily dosing leverages their concentration-dependent killing and post-antibiotic effect, allowing for higher peak concentrations for efficacy and a drug-free period to reduce kidney and ear toxicity."
+   "q": "What are aminoglycosides used for?",
+   "a": "Serious Gram-negative infections such as sepsis, intra-abdominal infection, and some urinary tract infections; often combined with a beta-lactam for synergy."
   },
   {
-   "q": "Can aminoglycosides be used for anaerobic infections?",
-   "a": "No, aminoglycosides are inactive against anaerobic bacteria because they require oxygen for their transport into bacterial cells. They are typically combined with other antibiotics for mixed aerobic-anaerobic infections."
+   "q": "Why monitor kidney function and drug levels?",
+   "a": "Aminoglycosides accumulate in renal tubular cells and can cause acute tubular necrosis; monitoring reduces nephrotoxicity and ototoxicity."
   },
   {
-   "q": "What is the most serious side effect of aminoglycosides?",
-   "a": "The most serious side effects are nephrotoxicity (kidney damage) and ototoxicity (damage to the inner ear, causing hearing loss or balance problems). Ototoxicity can be irreversible."
+   "q": "Can aminoglycosides treat anaerobic infections?",
+   "a": "No. They require oxygen-dependent uptake and are inactive against anaerobes."
   }
  ],
  "exam": [
-  "A 60-year-old patient with sepsis is started on IV gentamicin. On day 3, their serum creatinine rises from 1.0 mg/dL to 1.8 mg/dL. What is your immediate clinical assessment and what steps would you take? — Assess for other causes of AKI (dehydration, other nephrotoxins), review gentamicin dose and frequency, check for therapeutic drug monitoring results if available, consider stopping or reducing gentamicin dose, ensure adequate hydration, and consider alternative antibiotic",
-  "You are on a ward round in a rural hospital where therapeutic drug monitoring for gentamicin is unavailable. How would you manage a patient on gentamicin for severe pneumonia to minimize toxicity? — Use once-daily dosing, ensure adequate hydration, monitor urine output and clinical signs of fluid overload, check baseline and daily serum creatinine (if available), counsel patient on symptoms of ototoxicity, and avoid other nephrotoxic drugs.",
-  "A patient receiving gentamicin develops new-onset tinnitus and mild dizziness. What is your differential diagnosis and how would you investigate this? — Differential includes aminoglycoside ototoxicity, other drug side effects, or unrelated causes. Investigate by stopping gentamicin, assessing for other ototoxic drugs, and if available, performing audiometry and vestibular function tests. Counsel the patient on potential irreversibility.",
-  "Why are beta-lactam antibiotics often co-administered with aminoglycosides for severe infections? — Beta-lactams achieve synergy by disrupting the bacterial cell wall, which facilitates the uptake of aminoglycosides into the bacterial cell, enhancing their bactericidal effect.",
-  "A neonate with suspected sepsis is started on ampicillin and gentamicin. What specific considerations are important for aminoglycoside use in neonates? — Neonates have immature renal function, requiring careful dose adjustment and close monitoring of serum levels (if available) and renal function. They are also more susceptible to ototoxicity.",
-  "Describe the mechanism of action of aminoglycosides and explain why they are ineffective against anaerobic bacteria. — Aminoglycosides irreversibly bind to the 30S ribosomal subunit, blocking codon recognition and causing misreading of mRNA, leading to defective proteins. They require an oxygen-dependent transport system to enter bacterial cells, making them ineffective against anaerobes."
+  "What is the mechanism of action of aminoglycosides? — They bind the 30S ribosomal subunit, block codon recognition, cause mRNA misreading, and produce bactericidal, concentration-dependent killing; they need oxygen for uptake and are inactive against anaerobes.",
+  "Which infections are aminoglycosides active against? — Aerobic Gram-negative bacilli including Pseudomonas, some Gram-positive organisms in combination, and mycobacteria for streptomycin; not anaerobes.",
+  "Why are aminoglycosides often combined with beta-lactams? — Beta-lactams damage the cell wall, increasing aminoglycoside entry, and the combination is synergistic against many Gram-negative organisms.",
+  "What are the major toxicities of aminoglycosides? — Dose-related nephrotoxicity causing acute tubular necrosis, usually reversible, and ototoxicity causing irreversible cochlear hearing loss and vestibular damage with vertigo or unsteadiness.",
+  "How is nephrotoxicity detected and minimised? — Check serum creatinine and urine output before and during therapy, avoid other nephrotoxins, maintain hydration, and use once-daily dosing with level monitoring where available.",
+  "How is ototoxicity detected? — Ask about tinnitus and hearing loss, test hearing when possible, and observe for vertigo or unsteadiness; cochlear damage is usually irreversible.",
+  "Why are aminoglycosides avoided or used with caution in renal impairment? — Reduced clearance increases serum and tissue concentrations, raising the risk of nephrotoxicity and ototoxicity; dose interval and dose must be adjusted.",
+  "What monitoring is recommended during therapy? — Serum creatinine before and during treatment, urine output, drug levels where available, and clinical assessment of hearing and balance.",
+  "Which patients are at highest risk of toxicity? — Older adults, patients with pre-existing renal impairment, dehydration, concurrent nephrotoxic drugs, prolonged therapy, and high cumulative doses.",
+  "What should be done if toxicity is suspected? — Stop or withhold the drug, measure renal function and drug levels, assess hearing and balance, and seek senior medical advice before restarting.",
+  "Can aminoglycosides be given orally for systemic infection? — No, oral absorption is negligible; they are given parenterally for systemic disease, with oral or nebulised use only in selected situations.",
+  "What is the role of once-daily dosing? — It exploits concentration-dependent killing and allows a drug-free interval that may reduce renal and ototoxicity while maintaining efficacy."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe sepsis receives gentamicin once daily. Which mechanism best explains its bactericidal activity?",
+   "o": [
+    "Inhibits cell wall synthesis",
+    "Binds the 30S ribosomal subunit and causes mRNA misreading",
+    "Blocks DNA gyrase",
+    "Inhibits folate synthesis",
+    "Disrupts the bacterial cell membrane"
+   ],
+   "a": 1,
+   "e": "Aminoglycosides bind the 30S subunit, causing codon misreading and defective protein synthesis. They do not inhibit cell wall synthesis, DNA gyrase, folate synthesis, or primarily disrupt the cell membrane."
+  },
+  {
+   "q": "Which feature best distinguishes aminoglycoside ototoxicity?",
+   "o": [
+    "Reversible hearing loss after stopping the drug",
+    "Irreversible cochlear hearing loss with possible vestibular toxicity",
+    "Only causes tinnitus that resolves",
+    "Causes conductive hearing loss",
+    "Improves with corticosteroids"
+   ],
+   "a": 1,
+   "e": "Aminoglycoside ototoxicity can cause irreversible cochlear hearing loss and vestibular damage such as vertigo or imbalance. It is not reliably reversible, is not purely conductive, and does not consistently improve with corticosteroids."
+  },
+  {
+   "q": "A patient on gentamicin develops rising serum creatinine and reduced urine output. Which renal lesion is most consistent?",
+   "o": [
+    "Acute tubular necrosis",
+    "Acute interstitial nephritis",
+    "Glomerulonephritis",
+    "Post-renal obstruction",
+    "Prerenal azotaemia from dehydration"
+   ],
+   "a": 0,
+   "e": "Aminoglycosides are a classic cause of intrinsic acute kidney injury through acute tubular necrosis. The other entities are not the characteristic lesion for this drug class."
+  },
+  {
+   "q": "Why are aminoglycosides ineffective against anaerobic bacteria?",
+   "o": [
+    "Anaerobes lack a 30S ribosomal subunit",
+    "Oxygen is required for drug uptake into bacterial cells",
+    "Anaerobes produce beta-lactamases that destroy aminoglycosides",
+    "The drugs bind anaerobic cell walls poorly",
+    "Anaerobes actively efflux aminoglycosides"
+   ],
+   "a": 1,
+   "e": "Aminoglycoside uptake into bacteria is oxygen-dependent, so they are inactive against anaerobes. Anaerobes possess 30S subunits, and resistance is not primarily due to beta-lactamases, poor cell-wall binding, or efflux."
+  },
+  {
+   "q": "Which infection is an appropriate indication for adding an aminoglycoside to a beta-lactam?",
+   "o": [
+    "Uncomplicated viral upper respiratory infection",
+    "Severe Pseudomonas aeruginosa sepsis",
+    "Anaerobic brain abscess",
+    "Ordinary community-acquired pneumonia without risk factors",
+    "Asymptomatic bacteriuria"
+   ],
+   "a": 1,
+   "e": "Aminoglycosides may be used with beta-lactams for serious Gram-negative infections such as Pseudomonas sepsis because of synergy. They add no value in viral illness, do not cover anaerobes, and are not routine for uncomplicated pneumonia or asymptomatic bacteriuria."
+  },
+  {
+   "q": "A patient receiving once-daily gentamicin develops vertigo and unsteadiness. Which toxicity is most likely?",
+   "o": [
+    "Cochlear ototoxicity",
+    "Vestibular ototoxicity",
+    "Nephrotoxicity",
+    "Neuromuscular blockade",
+    "Hepatotoxicity"
+   ],
+   "a": 1,
+   "e": "Vertigo and unsteadiness indicate vestibular toxicity. Cochlear toxicity presents as hearing loss, nephrotoxicity as renal dysfunction, and aminoglycosides do not primarily cause hepatotoxicity or isolated neuromuscular blockade in this context."
+  },
+  {
+   "q": "A patient with severe sepsis in a low-resource hospital is started on once-daily gentamicin. Which pharmacokinetic property best supports once-daily dosing?",
+   "o": [
+    "Time-dependent killing",
+    "Concentration-dependent killing with post-antibiotic effect",
+    "Renal excretion independent of dose",
+    "Effective against anaerobic bacteria",
+    "Synergy with beta-lactams only"
+   ],
+   "a": 1,
+   "e": "Aminoglycosides show concentration-dependent killing and a post-antibiotic effect, allowing once-daily dosing. They are inactive against anaerobes; beta-lactam synergy does not determine dosing interval."
+  },
+  {
+   "q": "Which patient is at highest risk of aminoglycoside nephrotoxicity?",
+   "o": [
+    "Young adult with normal creatinine",
+    "Elderly patient with dehydration and pre-existing renal impairment",
+    "Patient with isolated mild hepatic dysfunction",
+    "Pregnant patient in the second trimester",
+    "Patient with asthma"
+   ],
+   "a": 1,
+   "e": "Nephrotoxicity risk rises with renal impairment, dehydration, advanced age, and higher cumulative exposure. Hepatic dysfunction, pregnancy, and asthma are not primary risk factors."
+  },
+  {
+   "q": "A patient on gentamicin develops bilateral tinnitus and unsteady gait. Which toxicity is most likely?",
+   "o": [
+    "Cochlear ototoxicity",
+    "Vestibular ototoxicity",
+    "Acute interstitial nephritis",
+    "Ototoxicity reversible after stopping",
+    "Peripheral neuropathy"
+   ],
+   "a": 1,
+   "e": "Unsteady gait indicates vestibular damage; tinnitus can accompany ototoxicity. Cochlear toxicity mainly causes hearing loss. Aminoglycoside ototoxicity is often irreversible."
+  },
+  {
+   "q": "Aminoglycosides are ineffective in which clinical situation?",
+   "o": [
+    "Aerobic gram-negative sepsis",
+    "Synergy with penicillin for enterococcal endocarditis",
+    "Intra-abdominal abscess with anaerobes",
+    "Urinary tract infection caused by E. coli",
+    "Hospital-acquired pneumonia from Pseudomonas"
+   ],
+   "a": 2,
+   "e": "Aminoglycosides require oxygen-dependent uptake and are inactive against anaerobes. They cover many aerobic gram-negative bacilli and can synergise with beta-lactams."
+  },
+  {
+   "q": "Which finding best indicates aminoglycoside-induced acute tubular necrosis?",
+   "o": [
+    "Nephrotic-range proteinuria",
+    "Rising serum creatinine with granular casts and muddy brown casts",
+    "Eosinophiluria",
+    "Hypertension and haematuria",
+    "Nephrogenic diabetes insipidus"
+   ],
+   "a": 1,
+   "e": "ATN presents with acute kidney injury, rising creatinine, and granular or muddy brown casts. Eosinophiluria suggests interstitial nephritis; nephrotic syndrome and nephritic syndrome have other patterns."
+  },
+  {
+   "q": "A neonate born to a mother treated with gentamicin during pregnancy is at risk of which adverse effect?",
+   "o": [
+    "Congenital deafness",
+    "Foetal limb reduction defects",
+    "Neonatal hypoglycaemia",
+    "Persistent pulmonary hypertension",
+    "Kernicterus"
+   ],
+   "a": 0,
+   "e": "Aminoglycosides cross the placenta and can cause irreversible fetal cochlear damage and congenital deafness. The other listed defects are not characteristic."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "State the mechanism of action of aminoglycosides and explain why they are inactive against anaerobes.",
+   "marks": 5,
+   "answer": "Aminoglycosides bind the 30S ribosomal subunit, block codon recognition and cause mRNA misreading, producing defective proteins. This is bactericidal and concentration-dependent. Anaerobes lack oxygen-dependent active uptake across the cell membrane, so intracellular drug concentrations remain too low."
+  },
+  {
+   "q": "List three major toxicities of aminoglycosides and state which are reversible.",
+   "marks": 5,
+   "answer": "Nephrotoxicity causing acute tubular necrosis is usually reversible. Cochlear ototoxicity causing permanent hearing loss is irreversible. Vestibular ototoxicity causing vertigo may be irreversible. Neuromuscular blockade causing respiratory paralysis is rare and reversible."
+  },
+  {
+   "q": "Name two clinical situations where aminoglycosides are used synergistically with beta-lactams.",
+   "marks": 5,
+   "answer": "Severe enterococcal endocarditis treated with ampicillin plus gentamicin. Severe Pseudomonas aeruginosa sepsis treated with a beta-lactam plus an aminoglycoside."
+  },
+  {
+   "q": "Outline the rationale for once-daily dosing of aminoglycosides.",
+   "marks": 5,
+   "answer": "Killing is concentration-dependent, so a high peak maximises bacterial killing. Once-daily dosing allows a drug-free interval that limits accumulation in renal cortex and inner ear, reducing nephrotoxicity and ototoxicity while preserving efficacy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss aminoglycosides under the headings: spectrum and mechanism, clinical uses, toxicity and monitoring, and special precautions in low-resource settings.",
+   "marks": 20,
+   "answer": "**Spectrum and mechanism (5 marks)** Aminoglycosides such as gentamicin and amikacin bind the 30S ribosomal subunit, block codon recognition and cause mRNA misreading, leading to defective proteins and bacterial death. Activity is concentration-dependent and requires oxygen-dependent uptake, so they are inactive against anaerobes. They cover many aerobic Gram-negative bacilli and some Gram-positive organisms, but resistance is common. **Clinical uses (5 marks)** They are used for severe Gram-negative sepsis, complicated urinary tract infections, and certain intra-abdominal infections. Gentamicin is combined with beta-lactams for synergy in severe enterococcal endocarditis and Pseudomonas aeruginosa sepsis. Nebulised forms may be used for resistant Pseudomonas in selected settings. **Toxicity and monitoring (5 marks)** Nephrotoxicity from acute tubular necrosis is usually reversible. Cochlear ototoxicity causes irreversible hearing loss; vestibular ototoxicity causes vertigo and may be irreversible. Rare neuromuscular blockade can cause respiratory paralysis. Renal function and drug levels are monitored where available, with dose adjustment for renal impairment. **Special precautions in low-resource settings (5 marks)** Avoid use when renal function is impaired or when safer alternatives exist. Avoid combining with other nephrotoxic or ototoxic drugs. Watch for dehydration, sepsis and malnutrition, which increase toxicity risk. Use the shortest effective course and assess hearing before and after treatment where possible."
+  }
  ],
  "related": [
-  "Acute Kidney Injury",
-  "Sepsis Management",
-  "Antibiotic Resistance",
-  "Therapeutic Drug Monitoring",
+  "Gentamicin",
+  "Amikacin",
+  "Streptomycin",
+  "Acute tubular necrosis",
   "Ototoxicity",
-  "Gram-Negative Infections",
-  "Pseudomonas aeruginosa",
-  "Neonatal Sepsis"
+  "Nephrotoxicity",
+  "Gram-negative sepsis",
+  "Beta-lactam antibiotics"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-28",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

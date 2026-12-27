@@ -1,164 +1,506 @@
 {
  "medical": true,
+ "clinicalScope": "Osteomyelitis, infection of bone and marrow, in adults and children in East African low-resource hospitals.",
+ "title": "Osteomyelitis Study Page",
  "subject": "Medicine",
- "summary": "Osteomyelitis is infection of bone and marrow that can be acute or chronic. Prompt diagnosis, appropriate antibiotics and surgical debridement are essential to prevent permanent damage and systemic complications.",
+ "summary": "Osteomyelitis means infection of bone and bone marrow. It causes bone pain, fever, swelling and tenderness over the affected bone. It may be acute or chronic and can destroy bone if not treated promptly.",
  "aka": [
-  "Bone infection"
+  "bone infection",
+  "infection of bone and marrow"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Staphylococcus aureus is the commonest cause; Salmonella is common in sickle cell disease."
+  },
+  {
+   "a": "Spread",
+   "b": "Bloodstream spread, direct inoculation from trauma or surgery, or spread from nearby infection."
+  },
+  {
+   "a": "Key test",
+   "b": "Bone culture is definitive; MRI is the best imaging test."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Antibiotics guided by culture, with surgical debridement for abscess, sequestrum or chronic disease."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Infection of bone tissue, usually bacterial, confirmed by imaging and microbiology. Diagnosis requires clinical suspicion, elevated inflammatory markers, and evidence of bone involvement on MRI or bone scan.",
+   "h": "Definition and classification",
+   "p": "Osteomyelitis is infection of bone and bone marrow caused by bacteria or fungi. It is classified by duration and by how the infection reaches the bone.",
    "b": [
-    "Acute: symptoms <2 weeks, often hematogenous.",
-    "Chronic: >6 weeks, may have sinus tract."
+    "Acute osteomyelitis develops within two weeks of infection onset.",
+    "Chronic osteomyelitis persists beyond one month or recurs after treatment.",
+    "Haematogenous osteomyelitis spreads through the blood to bone, common in children.",
+    "Contiguous osteomyelitis spreads from nearby soft tissue infection or open fracture.",
+    "Secondary osteomyelitis follows surgery, joint replacement or penetrating trauma.",
+    "Chronic disease may form a sequestrum, a piece of dead bone separated from healthy bone."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Osteomyelitis occurs worldwide and is more common where trauma, diabetes and sickle cell disease are frequent. In Kenya and East Africa, delayed presentation and limited imaging increase complications.",
+   "b": [
+    "Children and adults with sickle cell disease are at high risk, especially for Salmonella osteomyelitis.",
+    "People with diabetes mellitus are at risk through foot ulcers and poor blood supply.",
+    "Open fractures, compound injuries and recent orthopaedic surgery allow direct inoculation.",
+    "Intravenous drug use and chronic skin infections can seed bacteria into bone.",
+    "Sickle cell vaso-occlusion causes bone infarction, creating a site for infection.",
+    "In East Africa, late presentation and limited culture facilities delay definitive treatment."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most osteomyelitis is bacterial, with Staphylococcus aureus the leading organism worldwide. Salmonella is important in sickle cell disease, and other organisms occur after specific exposures.",
+   "b": [
+    "Staphylococcus aureus causes most cases of acute and chronic osteomyelitis.",
+    "Salmonella species are a leading cause in people with sickle cell disease.",
+    "Group A Streptococcus may cause osteomyelitis after skin infection or trauma.",
+    "Pseudomonas aeruginosa is associated with puncture wounds through the foot.",
+    "Mycobacterium tuberculosis causes chronic spinal osteomyelitis, known as Pott disease.",
+    "Fungal osteomyelitis is rare and occurs mainly in people with advanced immunosuppression."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Bacteria reach bone through blood, direct inoculation or spread from adjacent tissue. Infection causes inflammation, pus formation, bone death and sometimes a sequestrum.",
+   "b": [
+    "Bacteria enter the bloodstream and lodge in bone metaphysis, causing local infection.",
+    "Infection raises local pressure, compresses blood vessels and causes bone infarction.",
+    "Dead bone forms a sequestrum that harbours bacteria and resists antibiotics.",
+    "Involucrum is new bone formed around the infected area during healing.",
+    "Pus and inflammation produce fever, bone pain, swelling and tenderness.",
+    "Blood tests show raised ESR and CRP, supporting ongoing bone infection."
    ],
    "t": [
+    {
+     "a": "Bone culture",
+     "b": "Identifies the organism and guides antibiotic choice."
+    },
+    {
+     "a": "ESR and CRP",
+     "b": "Raised levels indicate inflammation and help monitor treatment response."
+    },
     {
      "a": "MRI",
-     "b": "Does the bone show edema or abscess? Positive MRI confirms osteomyelitis and guides surgery."
+     "b": "Best test to detect early bone marrow oedema and abscess."
     },
     {
-     "a": "Blood culture",
-     "b": "Is a pathogen present in the bloodstream? Positive culture identifies organism for targeted therapy."
-    },
-    {
-     "a": "Bone biopsy",
-     "b": "What organism is in the infected bone? Provides definitive microbiology when blood cultures are negative."
+     "a": "Plain X-ray",
+     "b": "Changes appear late, after about ten to fourteen days of infection."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Use the Cierny‑Mader classification: anatomic type (I‑IV) and physiologic class (A‑C). This guides need for surgery versus medical therapy alone.",
+   "h": "Pathology and organ changes",
+   "p": "Osteomyelitis is infection of bone and bone marrow. Pus and inflammation destroy trabecular bone and can form dead bone called sequestrum.",
    "b": [
-    "Type I: medullary infection only.",
-    "Type II: superficial cortical involvement.",
-    "Type III: localized full‑thickness cortical disease.",
-    "Type IV: diffuse disease affecting the whole bone."
+    "Gross: swollen hyperaemic bone with pus pockets, necrotic sequestrum and new involucrum bone.",
+    "Microscope: neutrophils, fibrin, necrotic trabeculae and new bone formation.",
+    "Organs affected: bone and marrow; adjacent joint or soft tissue may be involved.",
+    "Blood clot in vessels causes bone infarction, helping bacteria persist.",
+    "Chronic disease forms sinus tracts that discharge pus to the skin."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most cases are bacterial, with Staphylococcus aureus leading. In low‑resource settings, consider Mycobacterium tuberculosis, Gram‑negative bacilli, and fungal agents.",
+   "h": "Clinical features and stages",
+   "p": "Acute osteomyelitis causes painful swollen bone with fever. Chronic disease may have intermittent pain and draining sinuses.",
    "b": [
-    "Hematogenous spread (children, S. aureus).",
-    "Contiguous spread from soft‑tissue infection or trauma.",
-    "Direct inoculation after surgery or penetrating injury.",
-    "Chronic TB osteomyelitis in endemic regions."
+    "Acute: fever, deep bone pain, warmth, swelling and tenderness over affected bone.",
+    "Subacute: less fever, persistent local pain and raised inflammatory markers.",
+    "Chronic: bone destruction, sequestrum, sinus tract and recurrent discharge.",
+    "Vertebral disease: back pain, spinal tenderness and possible nerve compression.",
+    "Children often present with limp or refusal to use the affected limb."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Pain is the hallmark, often deep and worsening at night. Swelling, warmth, and fever may be present. Chronic disease can produce a draining sinus tract.",
+   "h": "History and examination",
+   "p": "Ask about recent trauma, open fracture, surgery, skin infection or bloodstream infection. Examine the bone, joint and overlying skin carefully.",
    "b": [
-    "Acute: rapid onset pain, fever, leukocytosis.",
-    "Chronic: persistent pain, sinus, low‑grade fever, weight loss."
+    "History: preceding injury, puncture wound, surgery, boils, fever and sickle cell disease.",
+    "Examination: local tenderness, swelling, warmth and reduced movement of the part.",
+    "Check for sinus tracts, scars and regional lymph node enlargement.",
+    "Assess neurovascular status distal to the affected bone.",
+    "Look for joint effusion if infection is adjacent to a joint."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Combine laboratory, imaging and microbiology to confirm infection, stage disease and plan treatment.",
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm bone infection, identify the organism and show the extent of bone and joint involvement.",
    "b": [
-    "ESR/CRP: track inflammation.",
-    "Plain X‑ray: late changes (sequestrum, involucrum)."
+    "Blood culture may grow the organism in bloodstream seeding.",
+    "Bone biopsy culture gives the definitive organism and sensitivities.",
+    "ESR and CRP are raised; track response to treatment.",
+    "Plain X-ray changes appear late, often after 10 to 14 days.",
+    "MRI is the best imaging test to show early marrow and soft tissue infection."
    ],
    "t": [
     {
-     "a": "ESR/CRP",
-     "b": "Is there systemic inflammation? Elevated values support infection but are nonspecific."
+     "a": "Blood culture",
+     "b": "Answers whether bacteria are in blood; positive growth supports haematogenous osteomyelitis."
     },
     {
-     "a": "Plain radiograph",
-     "b": "Are there bone lysis or new bone formation? Positive after 2‑3 weeks; helps assess chronic changes."
+     "a": "Bone biopsy culture",
+     "b": "Answers which organism is present; positive culture guides antibiotic choice."
     },
     {
-     "a": "CT scan",
-     "b": "Is cortical destruction present? Useful when MRI unavailable."
+     "a": "ESR and CRP",
+     "b": "Answers whether inflammation is active; high values support infection and falling values show response."
+    },
+    {
+     "a": "Plain X-ray",
+     "b": "Answers whether bone destruction is present; late changes include lucency and sequestrum."
+    },
+    {
+     "a": "MRI",
+     "b": "Answers extent of marrow and soft tissue involvement; abnormal low T1 and high T2 signal supports osteomyelitis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unchecked infection can lead to sepsis, pathological fracture, growth‑plate arrest in children, and chronic draining sinuses that cause amyloidosis.",
+   "h": "Differential diagnosis",
+   "p": "Bone pain with fever can come from infection or other bone and joint problems. Distinguishing osteomyelitis from mimics guides imaging and treatment.",
    "b": [
-    "Rapidly expanding swelling.",
-    "Unexplained hypotension or tachycardia.",
-    "New neurologic deficit near spine."
+    "Septic arthritis causes joint swelling and effusion; osteomyelitis causes bone tenderness without joint fluid.",
+    "Sickle cell vaso-occlusive crisis causes severe bone pain but fever and raised inflammatory markers suggest infection.",
+    "Bone tumour causes progressive pain and swelling without fever; imaging shows a mass rather than bone destruction.",
+    "Cellulitis causes red, warm skin over a limb; deep bone tenderness points to osteomyelitis.",
+    "Fracture causes pain after trauma; fever and rising ESR suggest superimposed infection.",
+    "Gout causes acute joint pain with crystals in fluid; bone infection shows positive bone culture."
+   ],
+   "t": [
+    {
+     "a": "Joint aspiration",
+     "b": "Pus confirms septic arthritis; clear fluid argues against it."
+    },
+    {
+     "a": "Plain X-ray",
+     "b": "Late changes in osteomyelitis; early films may be normal."
+    },
+    {
+     "a": "MRI",
+     "b": "Early marrow oedema and abscess support osteomyelitis."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the pathogen, remove necrotic bone, and support healing. Antibiotics are given intravenously initially, then orally, guided by culture.",
+   "h": "Management, step by step",
+   "p": "Treat with antibiotics and surgery when needed. Early care prevents bone death and chronic infection.",
    "b": [
-    "Empiric IV anti‑staphylococcal (e.g., cefazolin) pending cultures.",
-    "Add MRSA coverage (vancomycin) if risk factors present.",
-    "For TB, start standard anti‑TB regimen.",
-    "Surgical debridement to excise sequestrum and allow drainage."
+    "Obtain deep tissue or bone culture before antibiotics when possible.",
+    "Start empiric antibiotics covering Staphylococcus aureus and common local pathogens.",
+    "Switch to narrow therapy once culture and sensitivity results are available.",
+    "Surgical debridement removes dead bone and pus in chronic or severe disease.",
+    "Immobilise and rest the affected limb to reduce pain and further injury.",
+    "Check ESR and CRP to track response to treatment."
+   ],
+   "t": [
+    {
+     "a": "Blood culture",
+     "b": "Positive result identifies the organism causing bloodstream spread."
+    },
+    {
+     "a": "Bone biopsy culture",
+     "b": "Gold standard; guides definitive antibiotic choice."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor inflammatory markers, wound healing and functional recovery. Vaccination, wound care and early treatment of skin infections reduce recurrence.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics kill the bacteria causing bone infection. Choice depends on culture results and local resistance patterns.",
    "b": [
-    "Repeat ESR/CRP at 2‑week intervals until normal.",
-    "Serial imaging if clinical response is poor.",
-    "Educate patients on foot hygiene in diabetics."
+    "Cloxacillin: beta-lactam that blocks cell wall synthesis in methicillin-sensitive Staphylococcus aureus; absorbed orally, renally eliminated; causes rash and diarrhoea; avoid in penicillin allergy; monitor renal function.",
+    "Cefazolin: first-generation cephalosporin that inhibits cell wall synthesis; given parenterally, renally eliminated; causes rash and diarrhoea; avoid in severe penicillin allergy; monitor renal function.",
+    "Vancomycin: glycopeptide that blocks cell wall synthesis in resistant Gram-positive bacteria; given intravenously, renally eliminated; causes red man syndrome, kidney injury and hearing loss; avoid if severe hypersensitivity; monitor trough levels and renal function.",
+    "Clindamycin: lincosamide that blocks bacterial protein synthesis; absorbed orally and given intravenously, liver metabolism; causes diarrhoea and Clostridioides difficile colitis; avoid in severe colitis; monitor for severe diarrhoea."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic bone infection must be considered.",
+   "h": "Complications and red flags",
+   "p": "Untreated infection can destroy bone and spread through the body. Urgent signs need immediate escalation.",
    "b": [
-    "Bone tumor (pain, swelling, elevated ESR).",
-    "Septic arthritis (joint pain, effusion).",
-    "Chronic osteitis from sickle‑cell vaso‑occlusion."
+    "Sequestrum is dead bone that separates from healthy bone and keeps infection alive.",
+    "Chronic draining sinus forms when pus escapes through skin repeatedly.",
+    "Sepsis presents with fever, fast heart rate, low blood pressure and confusion.",
+    "Pathological fracture occurs when infected bone breaks with little force.",
+    "Growth disturbance happens in children if infection damages the growth plate.",
+    "Amputation may be needed if limb-threatening infection does not respond."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal or abnormal, leading to delayed diagnosis.",
+   "h": "Special groups",
+   "p": "Osteomyelitis is infection of bone and marrow. Some groups need altered assessment or treatment because of pregnancy, age, organ disease or immune suppression.",
    "b": [
-    "Normal X‑ray early in acute disease.",
-    "Low CRP in immunocompromised patients.",
-    "Negative blood cultures in chronic TB osteomyelitis."
+    "Pregnancy: avoid drugs that harm the fetus; chorioamnionitis can spread to bone and needs urgent specialist care.",
+    "Breastfeeding: choose antibiotics compatible with infant feeding and monitor the baby for rash or diarrhoea.",
+    "Newborns and children: haematogenous osteomyelitis is common; Salmonella is a key cause in sickle-cell disease.",
+    "Older people: vertebral osteomyelitis may cause back pain without fever; imaging is often needed early.",
+    "Kidney disease: adjust antibiotic dose and interval by renal function; monitor drug levels where available.",
+    "Liver disease: choose drugs with minimal hepatic toxicity and review coagulation before surgery."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention aims to stop bone infection, limit spread and reduce disability after established disease. Vaccination and wound care are central in low-resource settings.",
+   "b": [
+    "Primary prevention: clean and cover skin breaks, treat infected wounds early, and control diabetes and sickle-cell disease.",
+    "Secondary prevention: rapid culture-guided antibiotics and surgical drainage prevent chronic osteomyelitis and bone death.",
+    "Tertiary prevention: physiotherapy, wound care and follow-up preserve limb function and prevent amputation.",
+    "Vaccination: routine immunisation reduces invasive bacterial disease that can seed bone.",
+    "Screening: examine high-risk feet regularly and investigate persistent bone pain or raised ESR and CRP.",
+    "Public health: safe water, sanitation and infection control reduce Salmonella and staphylococcal spread."
+   ],
+   "t": [
+    {
+     "a": "Blood culture",
+     "b": "Identifies the organism causing blood-borne bone infection; positive results guide antibiotic choice."
+    },
+    {
+     "a": "Bone biopsy culture",
+     "b": "Confirms the infecting organism and its antibiotic sensitivity in deep or chronic disease."
+    },
+    {
+     "a": "ESR and CRP",
+     "b": "Raised levels support active infection; falling levels suggest treatment response."
+    },
+    {
+     "a": "MRI",
+     "b": "Shows early marrow changes, abscess and sequestrum better than plain X-ray."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "High fever with chills and worsening pain",
-  "Rapid swelling or skin breakdown",
-  "Signs of sepsis (low blood pressure, fast heart rate)"
+  "High fever with chills",
+  "Rapidly spreading redness or warmth over bone",
+  "Severe bone pain with inability to bear weight",
+  "New confusion or low blood pressure",
+  "Pus draining from a wound or sinus",
+  "Rapidly worsening swelling around a bone"
  ],
  "faq": [
   {
-   "q": "Why is MRI preferred for early osteomyelitis?",
-   "a": "It shows bone marrow edema before X‑ray changes and helps locate abscesses."
+   "q": "What is osteomyelitis?",
+   "a": "Infection of bone and bone marrow, usually caused by bacteria, that can be acute or chronic."
   },
   {
-   "q": "When is oral antibiotic therapy appropriate?",
-   "a": "After 2‑4 weeks of IV therapy with clinical improvement and a susceptible organism."
+   "q": "How is it diagnosed?",
+   "a": "History and examination, blood tests such as ESR and CRP, imaging such as X-ray or MRI, and bone culture when possible."
   },
   {
-   "q": "Can osteomyelitis heal without surgery?",
-   "a": "Mild acute cases may respond to antibiotics alone, but necrotic bone usually requires debridement."
+   "q": "Can it be cured?",
+   "a": "Yes, with early appropriate antibiotics and surgical removal of dead bone when needed; delayed treatment can cause permanent damage."
   }
  ],
  "exam": [
-  "Describe the Cierny‑Mader classification and its clinical relevance.",
-  "List the first‑line empiric antibiotics for acute pyogenic osteomyelitis in a patient without MRSA risk.",
-  "Explain how a draining sinus tract indicates chronic osteomyelitis and its potential systemic complications."
+  "What is the most common cause of acute hematogenous osteomyelitis in children? — Staphylococcus aureus, with Salmonella important in sickle cell disease",
+  "How does osteomyelitis differ from septic arthritis? — Osteomyelitis infects bone and marrow; septic arthritis infects the joint space",
+  "Why is plain X-ray often normal early in osteomyelitis? — Bone changes such as lucency or periosteal reaction appear late, often after 10 to 14 days",
+  "Which imaging test is most sensitive for early osteomyelitis? — MRI shows marrow edema and abscess earlier than X-ray",
+  "What does a sequestrum mean? — A piece of dead bone separated from healthy bone, typical of chronic osteomyelitis",
+  "Why is Salmonella suspected in a child with sickle cell disease and bone infection? — Salmonella osteomyelitis occurs more often in sickle cell disease than in the general population",
+  "When should surgical debridement be considered? — For abscess, sequestrum, non-healing sinus, or failure to improve with antibiotics",
+  "Which laboratory tests support the diagnosis? — Raised ESR and CRP, leukocytosis, positive blood or bone culture",
+  "How is chronic osteomyelitis different from acute osteomyelitis? — Chronic disease persists beyond several weeks with dead bone, sinus tracts, and recurrent symptoms",
+  "What are the dangers of delayed treatment? — Bone destruction, joint sepsis, chronic sinus, limb deformity, and sepsis"
+ ],
+ "mcqs": [
+  {
+   "q": "A child with sickle cell disease has fever and increasing pain over the tibia with local swelling. Which organism is most classically associated with osteomyelitis in this setting?",
+   "o": [
+    "Staphylococcus aureus",
+    "Salmonella species",
+    "Escherichia coli",
+    "Group A Streptococcus",
+    "Pseudomonas aeruginosa"
+   ],
+   "a": 1,
+   "e": "Salmonella osteomyelitis is strongly associated with sickle cell disease; Staphylococcus aureus is the commonest cause overall but less specific here."
+  },
+  {
+   "q": "An adult has persistent bone pain, fever, raised ESR and CRP, and MRI shows a sequestrum surrounded by reactive bone. What is the best definition of this condition?",
+   "o": [
+    "Infection of bone and marrow",
+    "Degenerative joint disease",
+    "Bone infarct without infection",
+    "Autoimmune bone inflammation",
+    "Metastatic bone tumour"
+   ],
+   "a": 0,
+   "e": "Osteomyelitis is infection of bone and marrow; MRI sequestrum supports the diagnosis."
+  },
+  {
+   "q": "Which laboratory pattern best supports acute osteomyelitis?",
+   "o": [
+    "Raised ESR and CRP",
+    "Normal ESR and CRP",
+    "Isolated raised platelet count",
+    "Raised serum calcium only",
+    "Raised serum creatinine only"
+   ],
+   "a": 0,
+   "e": "ESR and CRP are commonly raised in osteomyelitis and help monitor response."
+  },
+  {
+   "q": "A deep bone culture grows Staphylococcus aureus sensitive to oxacillin, cefazolin, erythromycin and vancomycin. How should this isolate be classified?",
+   "o": [
+    "Methicillin-sensitive Staphylococcus aureus",
+    "Methicillin-resistant Staphylococcus aureus",
+    "Coagulase-negative staphylococcus",
+    "Vancomycin-resistant Staphylococcus aureus",
+    "Extended-spectrum beta-lactamase producer"
+   ],
+   "a": 0,
+   "e": "Oxacillin sensitivity indicates methicillin-sensitive Staphylococcus aureus; vancomycin sensitivity does not imply resistance."
+  },
+  {
+   "q": "Which patient factor increases the risk of severe osteomyelitis by impairing neutrophil function?",
+   "o": [
+    "Anaemia of chronic disease",
+    "Iron deficiency without anaemia",
+    "Mild hypertension",
+    "Seasonal allergic rhinitis",
+    "Simple obesity"
+   ],
+   "a": 0,
+   "e": "Anaemia of chronic disease or marrow suppression impairs neutrophil function and raises infection risk."
+  },
+  {
+   "q": "A patient with osteomyelitis develops severe back pain with fever. Which complication should be suspected?",
+   "o": [
+    "Vertebral osteomyelitis",
+    "Uncomplicated skin cellulitis",
+    "Acute otitis media",
+    "Simple muscle strain",
+    "Benign bone cyst"
+   ],
+   "a": 0,
+   "e": "Metastatic spread can cause vertebral osteomyelitis, presenting as localised back pain with fever."
+  },
+  {
+   "q": "A 12-year-old with sickle cell disease has fever, severe tibial pain, swelling and tenderness. ESR and CRP are high. Which organism is most likely causing osteomyelitis in this patient?",
+   "o": [
+    "Staphylococcus aureus",
+    "Salmonella species",
+    "Escherichia coli",
+    "Group B Streptococcus",
+    "Pseudomonas aeruginosa"
+   ],
+   "a": 1,
+   "e": "Salmonella is strongly associated with osteomyelitis in sickle cell disease. Staphylococcus aureus is common overall but less characteristic here. The others are not typical causes."
+  },
+  {
+   "q": "A child has acute hematogenous osteomyelitis of the femur. Blood culture grows methicillin-sensitive Staphylococcus aureus sensitive to oxacillin, cefazolin, erythromycin and vancomycin. Which drug class is preferred for definitive therapy?",
+   "o": [
+    "Anti-staphylococcal penicillin",
+    "Aminoglycoside",
+    "Macrolide",
+    "Glycopeptide",
+    "Carbapenem"
+   ],
+   "a": 0,
+   "e": "Oxacillin sensitivity indicates methicillin-sensitive Staphylococcus aureus, for which anti-staphylococcal penicillin is preferred. Vancomycin is reserved for methicillin-resistant strains or severe allergy. Macrolides and aminoglycosides are not first-line definitive therapy."
+  },
+  {
+   "q": "An adult with vertebral osteomyelitis develops new leg weakness and urinary retention. What is the most important next step?",
+   "o": [
+    "Obtain urgent spinal imaging and neurosurgical review",
+    "Start broad-spectrum antibiotics and observe",
+    "Order plain radiographs only",
+    "Prescribe analgesia and physiotherapy",
+    "Discharge with oral antibiotics"
+   ],
+   "a": 0,
+   "e": "Neurological deficit suggests epidural abscess or cord compression requiring urgent imaging and surgical evaluation. Antibiotics alone are insufficient. Observation or discharge risks permanent paralysis."
+  },
+  {
+   "q": "A patient with chronic osteomyelitis has a draining sinus, sequestrum on imaging and persistent fever despite antibiotics. Which management is essential?",
+   "o": [
+    "Surgical debridement with removal of necrotic bone",
+    "Longer oral antibiotics alone",
+    "Amputation",
+    "Hyperbaric oxygen alone",
+    "Observation"
+   ],
+   "a": 0,
+   "e": "Chronic osteomyelitis with sequestrum and sinus requires surgical removal of necrotic bone and infected tissue. Antibiotics alone cannot eradicate retained devitalized bone. Amputation is not routine first management."
+  },
+  {
+   "q": "A pregnant woman has fever, uterine tenderness and suspected chorioamnionitis with possible haematogenous spread. Which principle guides management?",
+   "o": [
+    "Treat mother and fetus promptly with appropriate antimicrobials",
+    "Delay treatment until after delivery",
+    "Use only topical therapy",
+    "Observe without antibiotics",
+    "Terminate pregnancy immediately"
+   ],
+   "a": 0,
+   "e": "Chorioamnionitis can cause maternal and fetal sepsis and may be associated with metastatic bone infection. Prompt systemic antimicrobial treatment is required; delaying or using only topical therapy is unsafe."
+  },
+  {
+   "q": "A patient with diabetes has a foot ulcer over the fifth metatarsal, exposed bone and purulent discharge. Which finding most supports osteomyelitis?",
+   "o": [
+    "Probe-to-bone test positive",
+    "Normal ESR",
+    "Afebrile status",
+    "Negative wound swab",
+    "Healing ulcer"
+   ],
+   "a": 0,
+   "e": "A positive probe-to-bone test in a diabetic foot ulcer strongly suggests underlying osteomyelitis. Normal ESR, absence of fever or a negative swab do not exclude it."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 12-year-old boy presents with fever and painful swelling over the right tibia for 5 days. What are the most likely clinical features of acute hematogenous osteomyelitis in a child?",
+   "marks": 5,
+   "answer": "Fever and malaise. Severe localized bone pain with refusal to bear weight or use the limb. Tenderness, warmth and swelling over the affected bone. Limited range of motion of the adjacent joint. Elevated ESR and CRP."
+  },
+  {
+   "q": "A patient with chronic osteomyelitis has a draining sinus over the tibia. Name three complications of chronic osteomyelitis.",
+   "marks": 5,
+   "answer": "Persistent draining sinus tract. Sequestrum formation with involucrum. Pathological fracture. Chronic pain and limb deformity. Secondary amyloidosis from long-standing infection."
+  },
+  {
+   "q": "A 35-year-old man with sickle cell disease has acute bone pain and fever. Which organism is classically associated with osteomyelitis in sickle cell disease?",
+   "marks": 5,
+   "answer": "Salmonella species are classically associated with osteomyelitis in sickle cell disease. Staphylococcus aureus remains the most common cause overall."
+  },
+  {
+   "q": "Describe the key differences between acute hematogenous osteomyelitis and chronic osteomyelitis.",
+   "marks": 5,
+   "answer": "Acute hematogenous osteomyelitis presents over days with fever, localized bone pain, tenderness and swelling, usually in children, and blood cultures may be positive. Chronic osteomyelitis persists for months with a draining sinus, sequestrum, involucrum, possible pathological fracture and persistently raised inflammatory markers."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss osteomyelitis under the following headings: causes and pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes and pathogenesis (5 marks)** Osteomyelitis is infection of bone and bone marrow. It may be acute or chronic. Common routes are hematogenous spread, direct inoculation after trauma or surgery, and spread from adjacent soft tissue infection. Staphylococcus aureus is the most common organism worldwide; Salmonella species are important in sickle cell disease. Bacteria reach the marrow, multiply, cause inflammation, increased intraosseous pressure, thrombosis of small vessels and bone necrosis. Necrotic bone becomes a sequestrum; new bone forms around it as an involucrum. Pus may track through cortex and form a draining sinus. **Clinical features (5 marks)** Acute disease presents with fever, malaise, severe localized bone pain, tenderness, warmth and swelling over the affected bone. The patient may refuse to move the limb or bear weight. Joint movement near the site is painful and limited. Chronic disease presents with persistent pain, a discharging sinus, palpable bone irregularity, possible pathological fracture and sometimes a painless ulcer over the involved bone. Systemic features may be mild or absent in chronic disease. **Investigations (5 marks)** Full blood count may show raised white cell count. ESR and CRP are typically elevated. Blood cultures may be positive in acute hematogenous disease. Plain X-rays are often normal in the first 10 to 14 days, then show bone destruction, periosteal reaction, sequestrum or involucrum. MRI is the most sensitive imaging test and shows marrow edema and abscess early. Bone biopsy with culture and sensitivity from the lesion or sinus is the definitive investigation and guides antibiotic choice. **Management (5 marks)** Start empiric antibiotics covering Staphylococcus aureus after cultures are taken, then tailor to culture and sensitivity. Give a prolonged course, often several weeks to months. Surgical management includes drainage of abscess, debridement of necrotic bone and removal of sequestrum. Stabilize pathological fractures if needed. Treat underlying conditions such as sickle cell disease, diabetes or peripheral vascular disease. Ensure good nutrition and wound care for draining sinuses. **Complications (5 marks)** Chronic osteomyelitis with persistent sinus and discharging pus. Sequestrum and involucrum formation. Pathological fracture. Limb length discrepancy or deformity in children. Septic arthritis from adjacent joint involvement. Sepsis and spread to surrounding soft tissues. Chronic pain and loss of limb function. Rarely, long-standing inflammation may contribute to secondary amyloidosis."
+  }
  ],
  "related": [
   "Septic arthritis",
-  "Diabetic foot infection",
-  "Pott's disease (spinal TB)",
-  "Bone tumor",
-  "Sickle‑cell bone infarction",
-  "AA amyloidosis"
+  "Sickle cell disease",
+  "Bone and joint infection",
+  "Deep wound infection",
+  "Blood culture interpretation",
+  "MRI of the spine",
+  "Surgical debridement",
+  "Sepsis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

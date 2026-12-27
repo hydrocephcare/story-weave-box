@@ -1,176 +1,499 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Congestive heart failure is the heart’s inability to supply adequate output, often due to systolic, diastolic, or high‑output dysfunction. It presents with pulmonary congestion and systemic venous stasis, and requires rapid assessment of cause and severity.",
+ "clinicalScope": "Congestive heart failure in adults admitted to East African and other low-resource hospitals",
+ "title": "Congestive Heart Failure",
+ "subject": "Medicine",
+ "summary": "Heart failure means the heart cannot pump enough blood for the body's needs, or can do so only with high filling pressures. Technically, cardiac output is insufficient for metabolic demands, causing congestion in the lungs and body.",
  "aka": [
-  "Heart failure"
+  "Heart failure",
+  "Cardiac failure"
+ ],
+ "glance": [
+  {
+   "a": "Core problem",
+   "b": "Pump failure with raised filling pressures and congestion"
+  },
+  {
+   "a": "Common causes",
+   "b": "Ischaemic heart disease, hypertension, cardiomyopathy"
+  },
+  {
+   "a": "Key bedside signs",
+   "b": "Raised JVP, basal crackles, peripheral oedema"
+  },
+  {
+   "a": "Useful test",
+   "b": "BNP or NT-proBNP supports diagnosis"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "CHF occurs when cardiac output falls below metabolic needs or when filling pressures rise, leading to pulmonary and systemic congestion. Diagnosis combines clinical signs, BNP/NT‑proBNP, and imaging.",
+   "h": "Definition and classification",
+   "p": "Heart failure is the inability of the heart to generate sufficient output to meet metabolic demands, or to do so only at elevated filling pressures. It is classified by which ventricle fails, by ejection fraction, and by whether output is high or normal.",
    "b": [
-    "Heart cannot meet metabolic demand or does so at high filling pressures"
-   ],
+    "Left heart failure causes pulmonary congestion and breathlessness.",
+    "Right heart failure causes systemic venous congestion and peripheral oedema.",
+    "Systolic failure means reduced ejection fraction from impaired contraction.",
+    "Diastolic failure means preserved ejection fraction with impaired filling.",
+    "High-output failure occurs when demand exceeds a normal maximum cardiac output.",
+    "Combined failure involves both ventricles and is common in advanced disease."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Heart failure affects adults worldwide and is common in medical admissions in Kenya and East Africa. It is not infectious; risk rises with hypertension, ischaemic heart disease, valvular disease and untreated infections.",
+   "b": [
+    "Common in older adults and in people with long-standing hypertension.",
+    "Frequent cause of admission in East African medical wards.",
+    "Rheumatic heart disease remains an important regional cause.",
+    "Peripartum cardiomyopathy affects women in late pregnancy or after delivery.",
+    "HIV-associated cardiomyopathy contributes in high-prevalence settings.",
+    "Cor pulmonale follows chronic lung disease and is common where biomass smoke exposure is high."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Major causes are ischaemic heart disease, hypertension, valvular disease and cardiomyopathies. In East Africa, rheumatic heart disease, pericardial disease and HIV-related myocardial disease are especially important.",
+   "b": [
+    "Ischaemic heart disease damages myocardium and reduces contraction.",
+    "Long-standing hypertension causes left ventricular hypertrophy and stiffness.",
+    "Valvular disease, especially rheumatic mitral disease, overloads chambers.",
+    "Dilated cardiomyopathy weakens the ventricle and enlarges the cavity.",
+    "Peripartum cardiomyopathy occurs near delivery or postpartum.",
+    "HIV infection can cause myocarditis or cardiomyopathy.",
+    "Chronic anaemia and thyrotoxicosis cause high-output failure.",
+    "Chronic lung disease raises pulmonary pressure and strains the right ventricle."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "An initial injury reduces pumping or stiffens the ventricle, so filling pressures rise and fluid backs up behind the failing chamber. Neurohormonal activation initially helps but eventually worsens remodelling and congestion.",
+   "b": [
+    "Reduced output lowers renal perfusion, activating the renin-angiotensin-aldosterone system.",
+    "Sodium and water retention increases blood volume and filling pressure.",
+    "Raised left atrial pressure causes pulmonary venous congestion and basal crackles.",
+    "Raised systemic venous pressure causes jugular venous distension and dependent oedema.",
+    "Pleural fluid forms as a transudate with protein below 30 grams per litre.",
+    "Ventricular dilatation and hypertrophy worsen efficiency over time."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Congestive heart failure means the heart cannot pump enough blood to meet the body’s needs, or can do so only with abnormally high filling pressures. It causes congestion in the lungs and systemic circulation, with organ enlargement and fluid accumulation.",
+   "b": [
+    "Gross: dilated or hypertrophied heart chambers, pale lungs, congested liver, peripheral oedema, ascites.",
+    "Microscopic: myocyte hypertrophy, interstitial fibrosis, myocyte loss, and replacement scar tissue.",
+    "Organs affected: heart, lungs, liver, kidneys, and lower limbs.",
+    "Left-sided failure raises pulmonary venous pressure causing pulmonary congestion and oedema.",
+    "Right-sided failure raises systemic venous pressure causing jugular venous distension, hepatomegaly, and dependent oedema.",
+    "Chronic congestion leads to cardiac cachexia and renal hypoperfusion."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients report breathlessness, fatigue, and swelling, often worse when lying flat or during exertion. Severe cases may wake at night gasping for air.",
+   "b": [
+    "Exertional dyspnoea that improves with rest and worsens as disease progresses.",
+    "Orthopnoea: breathlessness when lying flat, relieved by sitting upright.",
+    "Paroxysmal nocturnal dyspnoea: sudden night-time breathlessness waking the patient.",
+    "Bilateral lower-limb oedema that pits on pressure and worsens through the day.",
+    "Fatigue and reduced exercise tolerance from low cardiac output.",
+    "Severe pulmonary oedema causes frothy pink sputum and cyanosis."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about ischaemic heart disease, hypertension, diabetes, rheumatic fever, and alcohol use. Examine for signs of fluid overload and poor perfusion.",
+   "b": [
+    "Jugular venous pressure is raised, visible as neck vein filling above the clavicle with the patient at 45 degrees.",
+    "Apical impulse is displaced laterally and downward in ventricular dilation.",
+    "Third heart sound is an extra low-pitched sound in early diastole from rapid ventricular filling.",
+    "Bibasal fine crackles heard on lung auscultation indicate pulmonary interstitial oedema.",
+    "Hepatojugular reflux: pressure on the right upper abdomen raises jugular venous pressure.",
+    "Pitting oedema over the shins and sacrum indicates systemic venous congestion."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm heart failure, identify the cause, and assess severity. Results guide admission and treatment decisions.",
    "t": [
     {
-     "a": "BNP/NT‑proBNP",
-     "b": "Elevated BNP indicates ventricular stretch; >125 pg/mL suggests HF in adults, >400 pg/mL in children."
-    },
-    {
-     "a": "Echocardiography",
-     "b": "Shows ejection fraction, wall motion, valve function; EF <40% = systolic HF, EF 40‑50% with diastolic dysfunction."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows pulmonary vascular congestion, cardiomegaly; absence of infiltrates helps rule out pneumonia."
+     "a": "Chest X-ray",
+     "b": "Answers whether there is pulmonary congestion. Cardiomegaly, upper lobe vessel prominence, Kerley B lines, and alveolar shadowing support heart failure."
     },
     {
      "a": "ECG",
-     "b": "Detects arrhythmias, ischemia, LV hypertrophy; helps identify ischemic or valvular causes."
+     "b": "Answers whether ischaemia, arrhythmia, or prior infarction is present. May show left ventricular hypertrophy, atrial fibrillation, or Q waves."
+    },
+    {
+     "a": "BNP or NT-proBNP",
+     "b": "Answers whether breathlessness is likely cardiac. High levels support heart failure; very low levels make it unlikely."
+    },
+    {
+     "a": "Echocardiogram",
+     "b": "Answers the ejection fraction and valve function. Reduced ejection fraction indicates systolic failure; preserved ejection fraction suggests diastolic failure."
+    },
+    {
+     "a": "Serum creatinine and electrolytes",
+     "b": "Answers renal function and potassium status before and during treatment. Worsening renal function may limit therapy."
+    },
+    {
+     "a": "Troponin",
+     "b": "Answers whether acute myocardial injury is present. Elevated troponin suggests acute coronary syndrome as a trigger."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Congestive heart failure means the heart cannot pump enough blood to meet the body’s needs, or can do so only with high filling pressures. It causes fluid to back up into the lungs and body tissues.",
+   "b": [
+    "Pneumonia causes fever, cough and focal chest signs, unlike the bilateral crackles of heart failure.",
+    "COPD causes wheeze and prolonged expiration without raised jugular venous pressure.",
+    "Nephrotic syndrome causes generalised oedema but lacks orthopnoea and raised jugular venous pressure.",
+    "Constrictive pericarditis mimics right-sided failure but has pericardial knock and Kussmaul sign.",
+    "Liver cirrhosis causes ascites and oedema without pulmonary congestion or raised jugular venous pressure.",
+    "Pulmonary embolism causes acute breathlessness and hypoxia without chronic fluid overload."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "NYHA class I–IV and ACC/AHA stages A–D guide prognosis and treatment intensity. Staging reflects functional limitation and structural progression.",
+   "p": "Staging guides prognosis and treatment from risk factors to advanced refractory disease. Symptoms are graded by how much ordinary activity is limited.",
    "b": [
-    "NYHA I: no limitation",
-    "NYHA II: slight limitation",
-    "NYHA III: marked limitation",
-    "NYHA IV: symptoms at rest"
-   ],
-   "t": [
-    {
-     "a": "Ejection fraction",
-     "b": "EF <35% = severe systolic HF; 35‑50% = moderate."
-    },
-    {
-     "a": "NT‑proBNP",
-     "b": "Higher levels correlate with worse NYHA class."
-    }
+    "Stage A: high risk of heart failure but no structural heart disease or symptoms.",
+    "Stage B: structural heart disease present but no symptoms of heart failure.",
+    "Stage C: structural heart disease with prior or current symptoms of heart failure.",
+    "Stage D: refractory heart failure requiring specialised interventions despite treatment.",
+    "Class I: no limitation of ordinary physical activity.",
+    "Class IV: symptoms at rest and discomfort with any activity."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, rheumatic heart disease, HIV‑related cardiomyopathy, malaria, and anemia are common. In high‑income areas, ischemic heart disease dominates.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause, remove excess fluid, and reduce the heart’s workload. In low-resource settings, prioritise oxygen, diuretics and treatment of infections or anaemia.",
    "b": [
-    "Rheumatic heart disease",
-    "Ischemic heart disease",
-    "Hypertension",
-    "Anemia",
-    "Hyperthyroidism"
-   ],
-   "t": [
-    {
-     "a": "Echocardiography",
-     "b": "Identifies valve lesions (rheumatic) or coronary artery disease."
-    },
-    {
-     "a": "Hemoglobin",
-     "b": "Anemia >10 g/dL can cause high‑output HF."
-    },
-    {
-     "a": "TSH",
-     "b": "Elevated TSH suggests hypothyroidism; low TSH with high free T4 indicates hyperthyroidism."
-    }
+    "Sit the patient upright and give oxygen if oxygen saturation is low or breathing is severely laboured.",
+    "Identify and treat precipitants such as myocardial infarction, severe anaemia, infection or thyrotoxicosis.",
+    "Use a loop diuretic for fluid overload and monitor weight, urine output and electrolytes daily.",
+    "Start an ACE inhibitor in systolic heart failure unless contraindicated by hyperkalaemia, angioedema or pregnancy.",
+    "Add a beta blocker once stable, avoiding initiation during acute decompensation or shock.",
+    "Consider digoxin only for persistent symptoms or atrial fibrillation with rapid ventricular response."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients feel breathlessness, orthopnea, paroxysmal nocturnal dyspnea, edema, fatigue, and weight gain. Signs include crackles, jugular venous distension, and peripheral edema.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Loop diuretics reduce preload, ACE inhibitors block harmful neurohormonal activation, and beta blockers slow disease progression. Digoxin increases contractility and controls ventricular rate.",
    "b": [
-    "Dyspnea on exertion or at rest",
-    "Orthopnea",
-    "Paroxysmal nocturnal dyspnea",
-    "Peripheral edema"
-   ],
-   "t": [
-    {
-     "a": "JVP measurement",
-     "b": "Elevated JVP >8 cm H2O indicates right‑sided congestion."
-    },
-    {
-     "a": "Lung auscultation",
-     "b": "Fine crackles at lung bases suggest pulmonary edema."
-    }
+    "Furosemide blocks the sodium-potassium-chloride cotransporter in the thick ascending limb, causing rapid diuresis.",
+    "Furosemide is given orally or intravenously, metabolised in the liver and eliminated by the kidneys.",
+    "Important adverse effects include hypokalaemia, hyponatraemia, dehydration, ototoxicity and gout.",
+    "Contraindications include severe electrolyte disturbance, anuria and known hypersensitivity.",
+    "ACE inhibitors reduce angiotensin II and aldosterone, causing vasodilation and reduced sodium retention.",
+    "ACE inhibitors may cause cough, hyperkalaemia, hypotension, angioedema and fetal harm; avoid in pregnancy and bilateral renal artery stenosis.",
+    "Beta blockers reduce heart rate and myocardial oxygen demand, improving survival in systolic heart failure.",
+    "Beta blockers can cause bradycardia, fatigue, bronchospasm and worsening heart failure if started during decompensation.",
+    "Digoxin inhibits the sodium-potassium ATPase, increasing intracellular calcium and contractility while slowing AV conduction.",
+    "Digoxin is renally eliminated; toxicity causes nausea, visual disturbance, arrhythmias and is worsened by hypokalaemia."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use a stepwise approach: basic labs, ECG, chest X‑ray, echocardiography, and BNP. When resources are limited, clinical assessment and bedside ultrasound are key.",
+   "h": "Complications and red flags",
+   "p": "Congestive heart failure means the heart cannot pump enough blood to meet the body’s needs, or only does so at high filling pressures. Fluid backs up into the lungs and body, causing breathlessness and swelling.",
    "b": [
-    "CBC, electrolytes, renal function",
-    "Chest X‑ray",
-    "Echocardiography"
-   ],
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Detects anemia, infection, or leukocytosis."
-    },
-    {
-     "a": "Renal function",
-     "b": "Elevated creatinine indicates cardiorenal syndrome."
-    },
-    {
-     "a": "Bedside ultrasound",
-     "b": "Rapid assessment of ventricular size, wall motion, and pericardial effusion."
-    }
+    "Acute pulmonary oedema: severe breathlessness, pink frothy sputum, crackles, low oxygen saturation.",
+    "Cardiogenic shock: cold clammy skin, low urine output, confusion, hypotension despite filling.",
+    "Right-sided failure: raised jugular venous pressure, tender hepatomegaly, ascites, bilateral ankle oedema.",
+    "Pleural effusion: bilateral dullness to percussion, reduced breath sounds, transudative fluid.",
+    "Arrhythmias: atrial fibrillation or ventricular tachycardia causing palpitations, syncope or sudden death.",
+    "Red flags: chest pain, fainting, oxygen below 90%, new confusion, inability to lie flat."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Sudden worsening dyspnea, chest pain, syncope, or arrhythmias signal acute decompensation or ischemia. Complications include pulmonary edema, renal failure, and thromboembolism.",
+   "h": "Special groups",
+   "p": "Physiological changes alter how heart failure presents and is managed across ages and coexisting illness. Safe treatment must account for pregnancy, infection and organ dysfunction.",
    "b": [
-    "Acute pulmonary edema",
-    "Cardiac arrhythmias",
-    "Renal dysfunction",
-    "Thromboembolism"
+    "Pregnancy: peripartum cardiomyopathy presents with breathlessness and leg swelling near delivery or postpartum.",
+    "Breastfeeding: avoid medicines that pass into milk unless specialist advice confirms safety.",
+    "Newborns and children: congenital heart disease can cause poor feeding, sweating with feeds and failure to thrive.",
+    "Older people: often have diastolic failure with preserved ejection fraction and multiple comorbidities.",
+    "Kidney disease: fluid overload worsens breathlessness; monitor urine output and electrolytes closely.",
+    "Liver disease: right failure causes congestive hepatomegaly, ascites and raised bilirubin.",
+    "HIV: cardiomyopathy and pericardial disease may present as heart failure in endemic areas."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets the causes and complications of heart failure to reduce hospital admission and death. Regular review adjusts treatment and detects deterioration early.",
+   "b": [
+    "Primary prevention: control hypertension, diabetes, obesity, anaemia and treat ischemic heart disease early.",
+    "Secondary prevention: optimise treatment after admission to prevent recurrence and slow progression.",
+    "Tertiary prevention: rehabilitation, salt restriction, daily weights and early clinic review reduce readmission.",
+    "Vaccination: influenza and pneumococcal vaccines lower infection-triggered decompensation risk.",
+    "Screening: check blood pressure, blood glucose and echocardiogram in high-risk patients.",
+    "Public health: community education on medication adherence, low-salt diets and early symptom reporting.",
+    "Prognosis: worse with low ejection fraction, kidney disease, repeated admissions or persistent symptoms."
    ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Pulmonary edema appears as Kerley B lines and alveolar infiltrates."
+     "a": "BNP or NT-proBNP",
+     "b": "Supports diagnosis; high levels indicate heart failure, normal levels make it unlikely."
     },
     {
-     "a": "ECG",
-     "b": "ST‑segment changes suggest acute ischemia."
+     "a": "Echocardiogram",
+     "b": "Measures ejection fraction and valve function; guides classification and treatment."
+    },
+    {
+     "a": "Daily weight chart",
+     "b": "Sudden rise suggests fluid retention and impending decompensation."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe dyspnea, chest pain, syncope, or arrhythmia"
+  "Sudden severe shortness of breath at rest",
+  "Chest pain lasting more than a few minutes",
+  "Fainting or new confusion",
+  "Coughing up pink frothy sputum",
+  "Rapid weight gain over two to three days",
+  "New severe leg swelling with breathlessness"
  ],
  "faq": [
   {
-   "q": "Can anemia cause heart failure?",
-   "a": "Yes, severe anemia increases cardiac output, leading to high‑output heart failure."
+   "q": "What is congestive heart failure?",
+   "a": "The heart cannot pump enough blood to meet the body's needs, or it can only do so at abnormally high filling pressures."
   },
   {
-   "q": "Is diuretics always safe?",
-   "a": "They can worsen renal function and cause electrolyte imbalance; monitor kidney function and potassium."
+   "q": "What are common causes?",
+   "a": "Ischaemic heart disease, long-standing hypertension, cardiomyopathy, valvular heart disease, severe anaemia, and thyrotoxicosis."
   },
   {
-   "q": "What if echocardiography is unavailable?",
-   "a": "Use clinical exam, BNP, and bedside ultrasound to estimate ventricular function."
+   "q": "How is it diagnosed?",
+   "a": "Through symptoms, examination findings such as raised jugular venous pressure and lung crackles, chest imaging, natriuretic peptide testing, and echocardiography."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of systolic vs diastolic heart failure.",
-  "Describe the diagnostic workup for a patient with suspected CHF in a low‑resource setting.",
-  "Outline the first‑line pharmacologic therapy for chronic HF and justify each drug class."
+  "What is the definition of congestive heart failure? — The heart cannot generate enough output to meet metabolic demands, or can only do so at elevated filling pressures.",
+  "What distinguishes systolic from diastolic failure? — Systolic failure means reduced ejection fraction; diastolic failure means preserved ejection fraction with impaired filling.",
+  "Which conditions cause high-output failure? — Severe anaemia and thyrotoxicosis.",
+  "What examination findings support fluid overload? — Raised jugular venous pressure, bilateral basal crackles, peripheral pitting oedema, and an enlarged tender liver.",
+  "Why is an elevated jugular venous pressure important? — It indicates increased right-sided filling pressures and systemic venous congestion.",
+  "What does a transudative pleural effusion suggest in this setting? — It supports cardiac rather than infectious or malignant pleural disease.",
+  "What does natriuretic peptide testing add? — A high level supports heart failure; a normal level makes it less likely.",
+  "Why is echocardiography essential? — It assesses ejection fraction, valve function, chamber size, and pericardial disease.",
+  "When should urgent care be sought? — For acute severe breathlessness, chest pain, fainting, pink frothy sputum, or rapid weight gain.",
+  "Which drug classes are avoided unless clearly indicated? — Non-steroidal anti-inflammatory drugs and some calcium channel blockers can worsen fluid retention.",
+  "What is the role of salt and fluid restriction? — They reduce venous congestion and oedema in symptomatic patients.",
+  "How does constrictive pericarditis relate to heart failure? — It causes diastolic failure by restricting ventricular filling."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with congestive heart failure has reduced left ventricular ejection fraction. Which mechanism best explains systolic dysfunction?",
+   "o": [
+    "Impaired ventricular relaxation",
+    "Impaired ventricular contraction",
+    "Increased ventricular compliance",
+    "Reduced preload",
+    "Increased afterload only"
+   ],
+   "a": 1,
+   "e": "Systolic dysfunction means the ventricle contracts poorly and ejects less blood. Impaired relaxation is diastolic dysfunction. Compliance changes affect filling, not contraction. Preload and afterload influence output but are not the primary mechanism."
+  },
+  {
+   "q": "Which finding best supports left-sided congestive heart failure?",
+   "o": [
+    "Raised jugular venous pressure",
+    "Hepatomegaly",
+    "Bilateral basal crackles",
+    "Peripheral edema",
+    "Ascites"
+   ],
+   "a": 2,
+   "e": "Bilateral basal crackles indicate pulmonary congestion from left-sided failure. Raised JVP, hepatomegaly, edema and ascites suggest right-sided or systemic venous congestion."
+  },
+  {
+   "q": "A patient has orthopnoea, elevated jugular venous pressure and bilateral pleural effusions. Which investigation best supports congestive heart failure?",
+   "o": [
+    "Sputum culture",
+    "B-type natriuretic peptide",
+    "Sputum AFB smear",
+    "Chest ultrasound only",
+    "Sputum Gram stain"
+   ],
+   "a": 1,
+   "e": "BNP rises with ventricular stretch and supports heart failure. Sputum tests target infection. Ultrasound shows fluid but does not establish the cardiac cause."
+  },
+  {
+   "q": "Pleural fluid from a patient with congestive heart failure is most likely which type?",
+   "o": [
+    "Exudate with high protein",
+    "Transudate with protein below 30 g/L",
+    "Purulent fluid",
+    "Blood-stained exudate",
+    "High LDH exudate"
+   ],
+   "a": 1,
+   "e": "Heart failure causes transudative effusions due to increased hydrostatic pressure, typically with protein below 30 g/L and low LDH. Exudates suggest inflammation, infection or malignancy."
+  },
+  {
+   "q": "Which condition is a cause of high-output heart failure?",
+   "o": [
+    "Myocardial infarction",
+    "Severe anemia",
+    "Hypertrophic cardiomyopathy",
+    "Constrictive pericarditis",
+    "Dilated cardiomyopathy"
+   ],
+   "a": 1,
+   "e": "Severe anemia increases cardiac output demand and can cause high-output failure. The others primarily cause systolic or diastolic failure or impaired filling."
+  },
+  {
+   "q": "Which group has a higher likelihood of diastolic heart failure?",
+   "o": [
+    "Young men with myocarditis",
+    "Elderly patients with hypertension",
+    "Patients with severe anemia",
+    "Patients with hyperthyroidism",
+    "Patients with acute viral pericarditis"
+   ],
+   "a": 1,
+   "e": "Diastolic failure is more common in elderly patients, especially with hypertension, diabetes or hypertrophy. Anemia and hyperthyroidism cause high-output failure."
+  },
+  {
+   "q": "A patient with congestive heart failure and reduced ejection fraction has persistent breathlessness and ankle swelling despite diuretic therapy. Which drug class should be added to reduce mortality and hospitalisation?",
+   "o": [
+    "Calcium channel blocker",
+    "Beta blocker",
+    "Central alpha agonist",
+    "Nitrate alone",
+    "Digoxin"
+   ],
+   "a": 1,
+   "e": "Beta blockers reduce mortality in heart failure with reduced ejection fraction. Digoxin controls symptoms but does not reduce mortality. Nitrates alone and calcium channel blockers are not standard mortality-reducing therapy."
+  },
+  {
+   "q": "A patient with heart failure and reduced ejection fraction develops a slow heart rate, dizziness and fatigue after starting a beta blocker. What is the best next step?",
+   "o": [
+    "Stop the beta blocker permanently",
+    "Reduce the dose and reassess",
+    "Add a calcium channel blocker",
+    "Switch to digoxin only",
+    "Add ivabradine"
+   ],
+   "a": 1,
+   "e": "Beta blocker intolerance often improves with dose reduction and slow titration. Stopping permanently removes mortality benefit. Calcium channel blockers are not preferred in systolic failure."
+  },
+  {
+   "q": "A patient with acute decompensated heart failure has severe pulmonary oedema and a systolic blood pressure of 170 mmHg. Which intravenous vasodilator is appropriate if there is no contraindication?",
+   "o": [
+    "Furosemide only",
+    "Glyceryl trinitrate",
+    "Sodium nitroprusside",
+    "Dopamine",
+    "Dobutamine"
+   ],
+   "a": 1,
+   "e": "Intravenous glyceryl trinitrate reduces preload and afterload in acute heart failure with hypertension. Sodium nitroprusside is reserved for severe hypertension when other agents are unsuitable. Inotropes are for low output states."
+  },
+  {
+   "q": "A pregnant woman with known rheumatic heart disease presents with orthopnoea, raised jugular venous pressure and bilateral basal crackles. Which management principle applies?",
+   "o": [
+    "Avoid all diuretics",
+    "Use ACE inhibitors routinely",
+    "Manage with a multidisciplinary team and avoid teratogenic drugs",
+    "Start warfarin immediately",
+    "Deliver at 28 weeks regardless of status"
+   ],
+   "a": 2,
+   "e": "Heart failure in pregnancy requires specialist obstetric and cardiac input. ACE inhibitors and warfarin are generally avoided because of fetal risk. Delivery timing depends on maternal and fetal condition."
+  },
+  {
+   "q": "A patient with chronic kidney disease and heart failure has worsening breathlessness, oliguria and rising serum creatinine after diuretic intensification. What is the most likely complication?",
+   "o": [
+    "Cardiorenal syndrome",
+    "Pulmonary embolism",
+    "Myocardial infarction",
+    "Aortic dissection",
+    "Pericarditis"
+   ],
+   "a": 0,
+   "e": "Worsening renal function during heart failure treatment reflects cardiorenal syndrome. Pulmonary embolism and myocardial infarction present differently. Aortic dissection causes severe pain. Pericarditis causes positional pain and rub."
+  },
+  {
+   "q": "An elderly patient with diabetes, hypertension and preserved ejection fraction has exertional breathlessness and bilateral ankle oedema. Which initial management is most appropriate?",
+   "o": [
+    "Start an ACE inhibitor as sole therapy",
+    "Control blood pressure and manage fluid overload with diuretics",
+    "Start digoxin routinely",
+    "Avoid all treatment",
+    "Insert a pacemaker"
+   ],
+   "a": 1,
+   "e": "Heart failure with preserved ejection fraction is managed by treating hypertension, congestion and comorbidities. Diuretics relieve fluid overload. ACE inhibitors are not sole therapy. Digoxin and pacemakers are not routine."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define congestive heart failure and state the two main pathophysiological mechanisms.",
+   "marks": 5,
+   "answer": "Congestive heart failure is the inability of the heart to generate sufficient output to meet metabolic demands, or to do so only at elevated filling pressures. The two main mechanisms are systolic dysfunction, where contractility is reduced, and diastolic dysfunction, where filling is impaired because the ventricle is stiff."
+  },
+  {
+   "q": "List four common causes of systolic congestive heart failure.",
+   "marks": 5,
+   "answer": "Ischaemic heart disease, long-standing hypertension, dilated cardiomyopathy, and valvular heart disease."
+  },
+  {
+   "q": "Name four clinical features of congestive heart failure.",
+   "marks": 5,
+   "answer": "Breathlessness on exertion, orthopnoea, raised jugular venous pressure, bilateral basal crackles, peripheral oedema, and an enlarged tender liver."
+  },
+  {
+   "q": "Name two investigations that support the diagnosis of congestive heart failure.",
+   "marks": 5,
+   "answer": "Chest X-ray showing cardiomegaly and pulmonary congestion, and plasma natriuretic peptide such as BNP or NT-proBNP which is raised in heart failure."
+  },
+  {
+   "q": "Describe the initial management of a patient with acute decompensated congestive heart failure.",
+   "marks": 5,
+   "answer": "Sit the patient upright, give oxygen if hypoxaemic, and use diuretics to relieve congestion. Treat the underlying cause, monitor fluid balance, and avoid excessive fluid administration."
+  },
+  {
+   "q": "Outline the long-term management of chronic congestive heart failure with reduced ejection fraction.",
+   "marks": 5,
+   "answer": "Use guideline-directed medicines that reduce mortality and hospitalisation, restrict salt intake, encourage regular daily weights, treat hypertension and ischaemia, and follow up in a heart failure clinic."
+  },
+  {
+   "q": "List three important complications of congestive heart failure.",
+   "marks": 5,
+   "answer": "Pulmonary oedema, cardiogenic shock, atrial fibrillation, thromboembolism, progressive renal dysfunction, and sudden cardiac death."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of congestive heart failure.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Common causes include ischaemic heart disease, long-standing hypertension, dilated cardiomyopathy, valvular heart disease, diabetes, chronic anaemia and hyperthyroidism. In low-resource settings, rheumatic heart disease, pericardial disease and untreated hypertension are important contributors. Heart failure may result from systolic dysfunction, where ventricular contraction is weak, or diastolic dysfunction, where the ventricle is stiff and fills poorly. High-output failure can occur when metabolic demand exceeds cardiac capacity, as in severe anaemia or thyrotoxicosis. **Pathophysiology (4 marks)** Reduced cardiac output activates sympathetic nerves and the renin-angiotensin-aldosterone system. Sodium and water retention increases circulating volume and filling pressures. Ventricular dilatation and hypertrophy develop as compensatory mechanisms but eventually worsen wall stress and oxygen demand. Elevated left atrial pressure transmits backward into the pulmonary veins, causing interstitial and alveolar oedema. Right-sided failure raises systemic venous pressure, producing jugular venous distension, hepatomegaly and peripheral oedema. **Clinical features (4 marks)** Patients report exertional breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea, fatigue and reduced exercise tolerance. Examination may reveal raised jugular venous pressure, bilateral basal crackles, a third heart sound, peripheral pitting oedema, an enlarged tender liver and ascites. Severe cases show cool peripheries, hypotension and pulmonary oedema with pink frothy sputum. **Investigations (4 marks)** A chest X-ray may show cardiomegaly, pulmonary vascular congestion, interstitial oedema, Kerley B lines and pleural effusions. An ECG can show atrial fibrillation, left ventricular hypertrophy, ischaemic changes or prior infarction. Echocardiography assesses ejection fraction, valve function, wall motion and pericardial disease. Plasma BNP or NT-proBNP supports the diagnosis. Serum electrolytes, creatinine and liver function guide treatment and detect organ dysfunction. **Management (4 marks)** Acute decompensation is managed with upright positioning, oxygen if hypoxaemic, and diuretics to relieve congestion. Treat precipitating causes such as infection, arrhythmia or myocardial ischaemia. Chronic management includes salt restriction, daily weight monitoring, regular exercise as tolerated, and medicines that improve survival and reduce hospitalisation. Devices such as cardiac resynchronisation or implantable defibrillators are considered in selected patients. Advanced therapies including transplantation are available only in specialised centres. **Complications (4 marks)** Complications include acute pulmonary oedema, cardiogenic shock, atrial fibrillation and systemic embolism, progressive renal and hepatic dysfunction, recurrent hospitalisation, reduced quality of life and sudden cardiac death. Right-sided failure can cause severe ascites, malnutrition and impaired drug absorption."
+  }
  ],
  "related": [
-  "Cardiomyopathy",
-  "Ischemic heart disease",
+  "Ischaemic heart disease",
   "Hypertension",
-  "Anemia",
-  "Hyperthyroidism"
+  "Dilated cardiomyopathy",
+  "Valvular heart disease",
+  "Pleural effusion",
+  "Peripheral oedema",
+  "Natriuretic peptides",
+  "Echocardiography"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

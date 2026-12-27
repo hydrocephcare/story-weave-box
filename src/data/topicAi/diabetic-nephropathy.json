@@ -1,172 +1,507 @@
 {
  "medical": true,
- "title": "Diabetic Nephropathy",
- "subject": "Medicine",
- "summary": "Diabetic nephropathy is progressive kidney damage from long‑standing hyperglycaemia, first seen as microalbuminuria. Early detection and tight control of glucose, blood pressure and proteinuria are key to slowing progression.",
+ "clinicalScope": "Diabetic nephropathy in adults with long-standing diabetes mellitus in East African low-resource hospitals",
+ "title": "Diabetic Nephropathy Pathology",
+ "subject": "Pathology",
+ "summary": "Diabetic nephropathy means kidney damage from long-standing diabetes. It starts with tiny amounts of protein in the urine and can progress to kidney failure. Technically, it is glomerular and tubulointerstitial injury driven by chronic hyperglycaemia, with microalbuminuria as the earliest marker before creatinine rises.",
  "aka": [
+  "Kimmelstiel-Wilson syndrome",
+  "Diabetic glomerulosclerosis",
   "Diabetic kidney disease"
+ ],
+ "glance": [
+  {
+   "a": "Earliest sign",
+   "b": "Microalbuminuria before creatinine rises"
+  },
+  {
+   "a": "Key risk",
+   "b": "Long diabetes duration and poor glycaemic control"
+  },
+  {
+   "a": "Classic lesion",
+   "b": "Kimmelstiel-Wilson nodules in glomeruli"
+  },
+  {
+   "a": "Progression",
+   "b": "Microalbuminuria to macroalbuminuria to chronic kidney disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
+   "h": "Definition and classification",
+   "p": "Diabetic nephropathy is glomerular and tubulointerstitial kidney damage caused by diabetes mellitus. It is the leading cause of chronic kidney disease and end-stage renal disease in many settings.",
+   "b": [
+    "Defined by persistent albuminuria or reduced estimated glomerular filtration rate in a person with diabetes",
+    "Classified by albuminuria stages: microalbuminuria then macroalbuminuria",
+    "Pathology shows diffuse or nodular glomerulosclerosis with basement membrane thickening",
+    "Nodular lesions are called Kimmelstiel-Wilson nodules",
+    "Arteriolar hyalinosis and tubulointerstitial fibrosis occur late",
+    "Kidneys may be enlarged early from hyperfiltration, then normal or small"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It affects people with long-standing type 1 or type 2 diabetes, especially with poor glucose control. It is common worldwide and an increasing burden in Kenyan and East African hospitals.",
+   "b": [
+    "Occurs in up to 40 percent of both type 1 and type 2 diabetes",
+    "Risk rises with diabetes duration and hyperglycaemia",
+    "More frequent where hypertension and retinopathy coexist",
+    "Common among adults attending East African diabetic clinics",
+    "Leading cause of chronic kidney disease in many regions",
+    "Exact Kenyan incidence figures are not reliably available"
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "Insulin from pancreatic beta cells lowers blood glucose by promoting uptake and storage. Glucagon raises glucose when levels fall, creating a feedback loop that keeps glucose stable.",
+   "b": [
+    "Beta cells release insulin when blood glucose rises",
+    "Insulin acts on liver, muscle and fat to store glucose",
+    "Alpha cells release glucagon when glucose falls",
+    "Glucagon stimulates hepatic glucose production",
+    "Normal fasting glucose is about 3.9 to 5.5 mmol/L",
+    "Chronic hyperglycaemia disrupts this balance and injures the kidney"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Chronic hyperglycaemia is the main driver, with hypertension and genetic susceptibility adding risk. Smoking and dyslipidaemia may accelerate progression.",
+   "b": [
+    "Persistent hyperglycaemia causes non-enzymatic glycation of basement membrane proteins",
+    "Longer diabetes duration increases nephropathy risk",
+    "Poor glycaemic control is a major modifiable risk factor",
+    "Hypertension accelerates glomerular injury",
+    "Diabetic retinopathy often coexists and supports the diagnosis",
+    "Smoking and abnormal lipids may worsen outcomes"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Long-standing high blood glucose injures the kidney filter and its supporting tissue. This causes protein leakage, rising blood pressure, and progressive loss of kidney function.",
+   "b": [
+    "Persistent hyperglycaemia causes non-enzymatic glycation of glomerular basement membrane proteins.",
+    "Glomerular hyperfiltration and high intraglomerular pressure damage the filtration barrier.",
+    "Mesangial matrix expands and nodules form, reducing filtration surface area.",
+    "Albumin leaks into urine, first as microalbuminuria then as macroalbuminuria.",
+    "Hypertension develops and accelerates glomerulosclerosis and tubulointerstitial fibrosis.",
+    "Creatinine rises as nephrons are lost, leading to chronic kidney disease."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Diabetic nephropathy mainly affects the kidneys, with secondary effects on the cardiovascular system. Kidneys are enlarged early and may become small and scarred late.",
+   "b": [
+    "Gross: kidneys enlarged early from hyperfiltration; late kidneys small, contracted and scarred.",
+    "Microscopy: diffuse and nodular glomerulosclerosis with Kimmelstiel-Wilson nodules.",
+    "Glomerular basement membrane thickens and becomes periodically acid-Schiff positive.",
+    "Afferent and efferent arterioles show hyaline arteriolosclerosis.",
+    "Tubulointerstitial fibrosis and inflammation accompany glomerular loss.",
+    "Organs affected: kidneys primarily; hypertension and fluid overload affect heart and vessels."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Early disease is silent and detected by urine screening. Later, fluid retention, fatigue and signs of kidney failure appear.",
+   "b": [
+    "Microalbuminuria is the earliest sign, before serum creatinine rises.",
+    "Macroalbuminuria causes foamy urine and may lead to nephrotic syndrome.",
+    "Oedema of ankles and eyelids from sodium and water retention.",
+    "Hypertension develops and is often difficult to control.",
+    "Fatigue, nausea and poor appetite as uraemia progresses.",
+    "Nocturia may occur from loss of concentrating ability."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about diabetes duration, glycaemic control, hypertension and urinary symptoms. Examine for fluid overload, hypertension and complications of diabetes.",
+   "b": [
+    "Duration of diabetes and quality of blood glucose control are key risk factors.",
+    "Ask about foamy urine, ankle swelling, frothy urine and reduced urine output.",
+    "Check blood pressure in both arms and look for hypertension.",
+    "Examine for pitting oedema over the shins and sacrum.",
+    "Inspect for diabetic retinopathy, foot ulcers and peripheral neuropathy.",
+    "Listen for crackles at lung bases suggesting fluid overload."
+   ],
    "t": [
     {
-     "a": "Serum creatinine & eGFR",
-     "b": "Shows decline in filtration; an eGFR < 60 ml/min/1.73 m² is CKD stage 3."
+     "a": "Serum creatinine and estimated GFR",
+     "b": "Rising creatinine and falling eGFR stage chronic kidney disease."
     },
     {
-     "a": "Blood pressure",
-     "b": "Hypertension accelerates progression; a reading > 140/90 mmHg is a risk factor."
+     "a": "Blood pressure measurement",
+     "b": "Hypertension supports diagnosis and guides treatment urgency."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diabetic nephropathy is kidney damage from long-standing diabetes. It is detected by urine albumin and kidney function tests before symptoms appear.",
+   "b": [
+    "Screen all people with diabetes annually using urine albumin-creatinine ratio and serum creatinine.",
+    "eGFR below 60 mL/min per 1.73 m2 confirms chronic kidney disease.",
+    "Diabetic retinopathy strongly supports the diagnosis; its absence suggests another cause.",
+    "Blood pressure 140/90 mmHg or more requires treatment in diabetes."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick protein",
+     "b": "Answers gross proteinuria. Negative to trace is expected early; 1 plus or more suggests macroalbuminuria but is less sensitive than ACR."
+    },
+    {
+     "a": "Serum creatinine and estimated GFR",
+     "b": "Answers kidney filtration. Creatinine rises late; eGFR below 60 mL/min per 1.73 m2 indicates chronic kidney disease."
+    },
+    {
+     "a": "Blood pressure measurement",
+     "b": "Answers hypertension control. 140/90 mmHg or more is hypertension; 130/80 mmHg or more is the target in diabetic kidney disease."
     },
     {
      "a": "HbA1c",
-     "b": "Higher HbA1c (> 7.5 %) correlates with faster nephropathy progression."
+     "b": "Answers average glucose control. Below 7 percent reduces microvascular progression; above 9 percent indicates poor control."
+    },
+    {
+     "a": "Retinal examination",
+     "b": "Answers presence of diabetic retinopathy. Retinopathy supports diabetic nephropathy; absence makes other kidney disease more likely."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Other kidney diseases can coexist with diabetes and must not be missed. Distinguishing them guides treatment and prognosis.",
+   "b": [
+    "Diabetic nephropathy usually has retinopathy and long-standing diabetes with gradual proteinuria.",
+    "Hypertensive nephrosclerosis causes mild proteinuria without heavy nephrotic losses.",
+    "Glomerulonephritis often shows active sediment, red cell casts and rapid creatinine rise.",
+    "Obstructive uropathy shows hydronephrosis and may improve after relieving blockage.",
+    "Multiple myeloma causes bone pain, anaemia, high calcium and monoclonal protein.",
+    "Review NSAIDs, aminoglycosides, contrast and traditional herbs as reversible causes."
+   ],
+   "t": [
+    {
+     "a": "Diabetic nephropathy",
+     "b": "Long diabetes duration, microalbuminuria then macroalbuminuria, hypertension, often retinopathy, kidneys normal or enlarged."
+    },
+    {
+     "a": "Hypertensive nephrosclerosis",
+     "b": "Long hypertension, mild proteinuria, no retinopathy required, often vascular changes on imaging."
+    },
+    {
+     "a": "Glomerulonephritis",
+     "b": "Nephritic or nephrotic syndrome, active urine sediment with red cell casts, rapid creatinine rise, low complement sometimes."
+    },
+    {
+     "a": "Urinary tract obstruction",
+     "b": "Flank pain, hydronephrosis on ultrasound, post-void residual urine, creatinine may improve after relief."
+    },
+    {
+     "a": "Multiple myeloma kidney",
+     "b": "Older patient, bone pain, anaemia, high calcium, monoclonal protein in serum or urine."
+    },
+    {
+     "a": "Drug-induced kidney injury",
+     "b": "NSAIDs, aminoglycosides, contrast or herbal nephrotoxins before creatinine rise; improves after stopping."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "CKD stages are defined by eGFR and albuminuria. In diabetic nephropathy, progression follows a predictable pattern: microalbuminuria → macroalbuminuria → declining eGFR.",
-   "t": [
-    {
-     "a": "CKD stages",
-     "b": "Stage 1: eGFR ≥ 90 ml/min/1.73 m² with kidney damage; Stage 5: eGFR < 15 ml/min/1.73 m² or dialysis."
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The primary driver is chronic hyperglycaemia leading to non‑enzymatic glycation of glomerular basement membrane proteins. Secondary contributors include hypertension, dyslipidaemia, and genetic susceptibility.",
+   "p": "Staging uses urine albumin and estimated GFR together. Higher albumin and lower eGFR mean greater risk of progression.",
    "b": [
-    "Hyperglycaemia",
-    "Hypertension",
-    "Dyslipidaemia",
-    "Genetic factors"
+    "Stage by albumin category A1-A3 and GFR category G1-G5.",
+    "A2 with normal GFR is early diabetic nephropathy.",
+    "A3 indicates overt diabetic nephropathy with high cardiovascular risk.",
+    "G3b-G4 requires preparation for possible kidney replacement therapy.",
+    "G5 means eGFR below 15 or need for dialysis or transplant.",
+    "Combine A and G categories to estimate prognosis and referral urgency."
    ],
    "t": [
     {
-     "a": "Blood pressure control",
-     "b": "Reduces glomerular pressure; target < 130/80 mmHg in diabetics."
+     "a": "G1",
+     "b": "Normal or high kidney function: eGFR 90 or more."
     },
     {
-     "a": "Lipid profile",
-     "b": "High LDL and triglycerides worsen endothelial damage."
+     "a": "G2",
+     "b": "Mildly reduced: eGFR 60-89."
+    },
+    {
+     "a": "G3a",
+     "b": "Mild-to-moderate reduction: eGFR 45-59."
+    },
+    {
+     "a": "G3b",
+     "b": "Moderate-to-severe reduction: eGFR 30-44."
+    },
+    {
+     "a": "G4",
+     "b": "Severe reduction: eGFR 15-29."
+    },
+    {
+     "a": "G5",
+     "b": "Kidney failure: eGFR below 15 or dialysis."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients are often asymptomatic until advanced stages. Common clues: persistent proteinuria, rising creatinine, oedema, hypertension, and retinopathy.",
+   "h": "Management, step by step",
+   "p": "Control glucose and blood pressure, reduce albuminuria, and protect remaining kidney function. Refer early when kidney failure approaches.",
    "b": [
-    "Microalbuminuria on routine screening",
-    "Hypertension",
-    "Oedema",
-    "Retinopathy"
+    "Achieve HbA1c below 7 percent using diet, exercise and glucose-lowering therapy.",
+    "Treat blood pressure to below 130/80 mmHg using an ACE inhibitor or ARB.",
+    "Use an ACE inhibitor or ARB even with normal blood pressure if macroalbuminuria is present.",
+    "Stop ACE inhibitor or ARB if potassium rises sharply, creatinine increases by more than 30 percent, or angioedema occurs.",
+    "Add an SGLT2 inhibitor in type 2 diabetes with eGFR above 20 to reduce kidney and heart risk.",
+    "Avoid NSAIDs, aminoglycosides, contrast and unregulated herbal preparations.",
+    "Refer to nephrology when eGFR falls below 30, potassium is hard to control, or kidney failure develops.",
+    "Plan dialysis or transplant for eGFR below 15 or symptomatic kidney failure."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Baseline work‑up includes renal function, albuminuria, blood pressure, and metabolic control. In low‑resource settings, a dipstick for proteinuria and a creatinine estimate are useful.",
-   "t": [
-    {
-     "a": "Urine dipstick",
-     "b": "Detects ≥ 1+ protein; a positive result warrants quantitative ACR."
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Calculates eGFR; a rise > 0.3 mg/dL in 48 h suggests acute injury."
-    },
-    {
-     "a": "HbA1c",
-     "b": "Assesses long‑term glucose control; > 7.5 % predicts faster decline."
-    },
-    {
-     "a": "Blood pressure measurement",
-     "b": "Hypertension is both a cause and consequence; uncontrolled BP accelerates CKD."
-    }
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs slow progression by lowering blood pressure and intraglomerular pressure. They do not reverse established glomerular scarring.",
+   "b": [
+    "ACE inhibitors block angiotensin II formation, reducing efferent arteriolar tone and glomerular pressure; monitor serum creatinine and potassium; contraindicated in bilateral renal artery stenosis and pregnancy; avoid with potassium-sparing diuretics.",
+    "ARBs block angiotensin II type 1 receptors with similar renal effects; monitor creatinine and potassium; contraindicated in pregnancy; similar interaction with potassium-sparing drugs.",
+    "SGLT2 inhibitors block renal glucose reabsorption, lowering intraglomerular pressure; genital mycotic infections and euglycaemic ketoacidosis occur; avoid in severe renal impairment; monitor renal function and ketones when unwell.",
+    "Non-dihydropyridine calcium channel blockers reduce proteinuria less than ACE inhibitors or ARBs; constipation and bradycardia occur; avoid with beta-blockers in heart block; monitor heart rate and blood pressure.",
+    "Thiazide-like diuretics reduce volume and blood pressure; hypokalaemia, hyperglycaemia and gout occur; avoid in severe renal impairment; monitor electrolytes and renal function.",
+    "Loop diuretics act on the thick ascending limb for volume overload; ototoxicity and hypokalaemia occur; monitor weight, electrolytes and renal function."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Acute kidney injury, hyperkalaemia, volume overload, and progression to end‑stage renal disease (ESRD) are life‑threatening complications.",
+   "h": "Complications and red flags",
+   "p": "Progressive loss of kidney function can lead to kidney failure and cardiovascular death. Early detection allows treatment to slow decline.",
    "b": [
-    "Acute kidney injury",
-    "Hyperkalaemia",
-    "Volume overload"
+    "Declining estimated glomerular filtration rate below 60 mL/min/1.73 m2 indicates chronic kidney disease.",
+    "Hyperkalaemia may follow ACE inhibitor or ARB use and can cause fatal arrhythmia.",
+    "Acute kidney injury from dehydration, sepsis or contrast can rapidly worsen renal function.",
+    "Cardiovascular disease is the commonest cause of death in diabetic nephropathy.",
+    "Red flags: nausea, vomiting, breathlessness, reduced urine output, confusion or severe hypertension suggest advanced kidney failure."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying causes: tight glycaemic control, BP control with ACE inhibitors or ARBs, statins, and lifestyle changes. Avoid nephrotoxic drugs and monitor renal function closely.",
+   "h": "Special groups",
+   "p": "Drug safety and monitoring change with age, pregnancy and coexisting illness. Individualise therapy to avoid harm.",
    "b": [
-    "Tight glucose control (HbA1c < 7.5 %)",
-    "ACEi/ARB for proteinuria and BP",
-    "Statins for dyslipidaemia",
-    "Avoid NSAIDs and iodinated contrast"
-   ],
-   "t": [
-    {
-     "a": "ACE inhibitor",
-     "b": "Reduces intraglomerular pressure and proteinuria; preferred first‑line for proteinuric diabetics."
-    },
-    {
-     "a": "ARB",
-     "b": "Alternative if ACEi intolerant; similar benefits."
-    },
-    {
-     "a": "Statin",
-     "b": "Low‑density lipoprotein reduction slows progression."
-    }
+    "Pregnancy: stop ACE inhibitors and ARBs because they cause fetal renal damage; use methyldopa or labetalol for hypertension.",
+    "Breastfeeding: avoid ACE inhibitors and ARBs unless benefit outweighs risk; monitor infant for hypotension and renal effects.",
+    "Newborns and children: renal dosing is weight-based; avoid nephrotoxic drugs where possible.",
+    "Older people: start low and titrate slowly; higher risk of hyperkalaemia, hypotension and acute kidney injury.",
+    "Kidney disease: avoid metformin when estimated glomerular filtration rate is below 30 mL/min/1.73 m2; adjust renally cleared drugs.",
+    "Liver disease: reduce sedatives and opioids; avoid hepatotoxic drugs; monitor for encephalopathy and bleeding."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Annual review of albuminuria, eGFR, BP, and HbA1c. Early intervention with lifestyle and pharmacotherapy prevents progression.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Tight control of glucose and blood pressure delays onset and slows progression. Regular urine and blood tests detect deterioration early.",
    "b": [
-    "Annual ACR and eGFR",
-    "BP < 130/80 mmHg",
-    "HbA1c < 7.5 %"
+    "Primary prevention: optimal glycaemic control, blood pressure below 130/80 mmHg, smoking cessation, healthy weight and regular exercise.",
+    "Secondary prevention: annual urine albumin-to-creatinine ratio and serum creatinine with estimated glomerular filtration rate in all people with diabetes.",
+    "Tertiary prevention: ACE inhibitor or ARB plus SGLT2 inhibitor when indicated to reduce proteinuria and slow kidney decline.",
+    "Vaccination: influenza and pneumococcal vaccines reduce infection-related kidney injury in diabetes.",
+    "Public health: community screening for diabetes, hypertension education and affordable insulin and antihypertensives improve outcomes.",
+    "Prognosis: microalbuminuria may regress with treatment; macroalbuminuria often progresses to kidney failure and increased cardiovascular mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden rise in creatinine > 0.3 mg/dL in 48 h",
-  "Severe hyperkalaemia (> 5.5 mmol/L)",
-  "Uncontrolled hypertension > 180/110 mmHg",
-  "Signs of volume overload (pulmonary oedema, leg oedema)"
+  "Swelling of legs or face",
+  "Foamy urine",
+  "Blood pressure 180 or more systolic or 110 or more diastolic",
+  "Nausea, vomiting, or confusion",
+  "Reduced urine output",
+  "Shortness of breath",
+  "Chest pain"
  ],
  "faq": [
   {
-   "q": "Why is microalbuminuria the first sign?",
-   "a": "Early glomerular damage increases permeability to albumin before filtration rate falls."
+   "q": "What is diabetic nephropathy?",
+   "a": "Kidney damage from long-standing diabetes, starting with microalbuminuria and progressing to macroalbuminuria and chronic kidney disease."
   },
   {
-   "q": "Can diabetes be cured to stop nephropathy?",
-   "a": "No, but tight control of glucose and BP can halt or slow progression."
+   "q": "What is the earliest sign?",
+   "a": "Microalbuminuria, detected by urine albumin-to-creatinine ratio, before serum creatinine rises."
   },
   {
-   "q": "What if an ACE inhibitor causes cough?",
-   "a": "Switch to an ARB; both reduce proteinuria and protect kidneys."
+   "q": "How is it confirmed?",
+   "a": "Persistent albuminuria on two or three urine tests over three months in a person with diabetes, after excluding other causes."
+  },
+  {
+   "q": "Can it be reversed?",
+   "a": "Early microalbuminuria may regress with strict glucose and blood pressure control; advanced disease is not reversible."
   }
  ],
  "exam": [
-  "A patient with proteinuria and hypertension has no retinopathy. Which diagnosis is most likely? — Hypertensive nephrosclerosis, not diabetic nephropathy.",
-  "A diabetic patient develops sudden rise in creatinine and hyperkalaemia. What is the first action? — Stop nephrotoxic drugs, give IV calcium gluconate, and arrange dialysis if needed.",
-  "Why are ARBs preferred over diuretics for proteinuria? — ARBs reduce intraglomerular pressure; diuretics do not affect proteinuria and may worsen it.",
-  "A patient on an ACE inhibitor develops cough. What is the safest alternative? — Switch to an ARB, which has similar renal benefits without cough.",
-  "Why is HbA1c > 7.5 % associated with faster nephropathy? — Poor long‑term glucose control leads to more glycation and glomerular damage."
+  "What is the earliest laboratory sign of diabetic nephropathy? — Persistent microalbuminuria on urine albumin-to-creatinine ratio before serum creatinine rises.",
+  "How do you distinguish diabetic nephropathy from other causes of proteinuria in a diabetic? — Long diabetes duration, diabetic retinopathy, gradual creatinine rise, and absence of active urine sediment or systemic symptoms.",
+  "Why is a renal biopsy usually not performed? — Diagnosis is clinical based on long-standing diabetes, albuminuria, and retinopathy; biopsy is reserved for atypical features such as rapid decline or haematuria.",
+  "Which blood pressure target is recommended? — Below 130 over 80 mmHg in most guidelines, individualised to the patient.",
+  "Why avoid non-steroidal anti-inflammatory drugs? — They reduce renal perfusion and can worsen kidney function and raise blood pressure.",
+  "Why avoid metformin when estimated glomerular filtration rate falls below 30 millilitres per minute per 1.73 metres squared? — Risk of lactic acidosis increases as kidney clearance falls.",
+  "What does Kimmelstiel-Wilson nodule show? — Nodular glomerulosclerosis on kidney biopsy, characteristic of diabetic nephropathy.",
+  "What happens to kidney size in advanced disease? — Kidneys are usually normal in size after early enlargement from hyperfiltration.",
+  "What is the next step if urine albumin-to-creatinine ratio is 30 to 300 milligrams per gram? — Repeat testing over three months to confirm persistent microalbuminuria and optimise glucose and blood pressure control.",
+  "Which medication class reduces intraglomerular pressure and proteinuria? — Angiotensin-converting enzyme inhibitors or angiotensin receptor blockers, used with caution and monitoring of potassium and creatinine."
+ ],
+ "mcqs": [
+  {
+   "q": "Which mechanism best explains early glomerular hyperfiltration in diabetic nephropathy?",
+   "o": [
+    "Afferent arteriolar dilation from hyperglycaemia",
+    "Efferent arteriolar constriction",
+    "Tubular obstruction by glucose casts",
+    "Immune complex deposition",
+    "Renal artery stenosis"
+   ],
+   "a": 0,
+   "e": "Hyperglycaemia causes afferent arteriolar dilation and increased glomerular pressure, producing hyperfiltration; efferent constriction is not the primary early driver."
+  },
+  {
+   "q": "A patient with diabetes and microalbuminuria also has bilateral retinal haemorrhages and microaneurysms. How does retinopathy support the diagnosis?",
+   "o": [
+    "It confirms diabetic microvascular involvement",
+    "It indicates hypertensive nephrosclerosis",
+    "It proves IgA nephropathy",
+    "It suggests urinary tract infection",
+    "It is unrelated to kidney disease"
+   ],
+   "a": 0,
+   "e": "Diabetic retinopathy is a microvascular complication that supports diabetes-related kidney injury; it does not diagnose other renal diseases."
+  },
+  {
+   "q": "Which investigation is most appropriate to screen annually for diabetic nephropathy in a patient with normal serum creatinine?",
+   "o": [
+    "Urine albumin-creatinine ratio",
+    "24-hour urine creatinine clearance",
+    "Renal biopsy",
+    "Intravenous pyelogram",
+    "Serum cystatin C alone"
+   ],
+   "a": 0,
+   "e": "Urine albumin-creatinine ratio detects microalbuminuria earliest; biopsy and imaging are not first-line screening tests."
+  },
+  {
+   "q": "Which clinical feature most strongly supports diabetic nephropathy over other causes of chronic kidney disease?",
+   "o": [
+    "Long-standing diabetes with retinopathy and gradual albuminuria",
+    "Sudden flank pain and haematuria",
+    "Recent sore throat and oedema",
+    "Rapidly rising creatinine over days",
+    "Pure tubular dysfunction with glycosuria"
+   ],
+   "a": 0,
+   "e": "Gradual albuminuria with long-standing diabetes and retinopathy fits diabetic nephropathy; the others suggest acute, glomerular, or tubular disorders."
+  },
+  {
+   "q": "A 45-year-old with type 1 diabetes and microalbuminuria asks which finding appears earliest in diabetic nephropathy. Which is correct?",
+   "o": [
+    "Raised serum creatinine",
+    "Hypertension",
+    "Microalbuminuria",
+    "Macroalbuminuria",
+    "Small kidneys on ultrasound"
+   ],
+   "a": 2,
+   "e": "Microalbuminuria is the earliest sign, appearing before creatinine rises, hypertension develops, macroalbuminuria occurs, or kidneys become small. Kidneys are often enlarged early from hyperfiltration."
+  },
+  {
+   "q": "A patient with diabetic nephropathy develops serum potassium 6.2 mmol/L after starting an ACE inhibitor. What is the best next step?",
+   "o": [
+    "Stop the ACE inhibitor permanently",
+    "Repeat potassium and review renal function",
+    "Start a potassium-binding resin immediately",
+    "Add a potassium-sparing diuretic",
+    "Reduce insulin dose"
+   ],
+   "a": 1,
+   "e": "ACE inhibitors can cause hyperkalaemia and acute kidney injury; repeat electrolytes and creatinine and review the dose before deciding. Do not add potassium-sparing drugs. Permanent stopping or resins are not the first step without reassessment."
+  },
+  {
+   "q": "A pregnant woman with type 1 diabetes and diabetic nephropathy has hypertension. Which antihypertensive class should be avoided?",
+   "o": [
+    "ACE inhibitor",
+    "Labetalol",
+    "Nifedipine",
+    "Methyldopa",
+    "Atenolol"
+   ],
+   "a": 0,
+   "e": "ACE inhibitors are fetotoxic and must be avoided in pregnancy. Labetalol, nifedipine and methyldopa are accepted options. Atenolol is less preferred but not the key teratogenic class here."
+  },
+  {
+   "q": "A 60-year-old with diabetic nephropathy and eGFR 28 mL/min/1.73 m2 has persistent albuminuria. Which complication is most directly linked to progressive loss of kidney function?",
+   "o": [
+    "Hyperglycaemia",
+    "Retinopathy",
+    "Cardiovascular disease",
+    "Hyperthyroidism",
+    "Hypercalciuria"
+   ],
+   "a": 2,
+   "e": "Cardiovascular disease is the major complication and leading cause of death in diabetic nephropathy. Retinopathy coexists but is a microvascular complication, not caused by renal failure. Hyperthyroidism and hypercalciuria are not typical direct complications."
+  },
+  {
+   "q": "A 70-year-old with long-standing diabetes has proteinuria and rapidly rising creatinine over two weeks. Which feature most suggests a non-diabetic renal process rather than diabetic nephropathy?",
+   "o": [
+    "Long diabetes duration",
+    "Active urinary sediment",
+    "Microalbuminuria",
+    "Diabetic retinopathy",
+    "Large kidneys on ultrasound"
+   ],
+   "a": 1,
+   "e": "Diabetic nephropathy usually progresses slowly over years with bland urine sediment. Active sediment with red cells or casts suggests glomerulonephritis or another acute process. Retinopathy and long duration support diabetic nephropathy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the earliest laboratory marker of diabetic nephropathy and state when it appears relative to serum creatinine.",
+   "marks": 5,
+   "answer": "Microalbuminuria is the earliest marker. It appears before any rise in serum creatinine. Screening should begin at diagnosis of type 2 diabetes and five years after diagnosis of type 1 diabetes."
+  },
+  {
+   "q": "List four risk factors for developing diabetic nephropathy.",
+   "marks": 5,
+   "answer": "Longer duration of diabetes mellitus. Poor glycaemic control. Arterial hypertension. Presence of diabetic retinopathy."
+  },
+  {
+   "q": "Describe the typical gross kidney size in advanced diabetic nephropathy compared with early disease.",
+   "marks": 5,
+   "answer": "Early diabetic nephropathy causes enlarged kidneys from hyperfiltration. In advanced disease kidneys are usually normal in size. This contrasts with many other chronic kidney diseases where kidneys are small."
+  },
+  {
+   "q": "Name two extra-renal microvascular complications that commonly coexist with diabetic nephropathy.",
+   "marks": 5,
+   "answer": "Diabetic retinopathy. Diabetic neuropathy. Their presence supports the diagnosis of diabetic nephropathy in a patient with proteinuria and chronic kidney disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathogenesis, clinical features, investigations, management and complications of diabetic nephropathy.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Persistent hyperglycaemia causes non-enzymatic glycation of glomerular basement membrane proteins and structural glomerular changes. Glomerular hyperfiltration and hypertension increase intraglomerular pressure. Progressive mesangial expansion and nodular sclerosis, known as Kimmelstiel-Wilson nodules, reduce filtration surface area. Tubulointerstitial injury follows, leading to declining glomerular filtration rate. **Clinical features (5 marks)** Disease is silent until late. Later macroalbuminuria develops, followed by oedema, hypertension and features of chronic kidney disease such as fatigue, nausea and pruritus. Serum creatinine rises only after substantial glomerular damage. **Investigations (5 measures)** Urine albumin-creatinine ratio on a random sample confirms albuminuria. Persistent microalbuminuria requires two abnormal tests over three to six months. Serum creatinine and estimated glomerular filtration rate stage chronic kidney disease. Fundoscopy for diabetic retinopathy supports the diagnosis. Renal ultrasound excludes obstruction and assesses kidney size. **Management (5 marks)** Optimise glycaemic control and blood pressure. Use an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker in patients with albuminuria unless contraindicated. Restrict dietary salt and manage dyslipidaemia. Refer to nephrology when estimated glomerular filtration rate falls below 30 millilitres per minute per 1.73 metres squared or kidney disease progresses rapidly. **Complications (5 marks)** Progressive chronic kidney disease to end-stage renal disease requiring dialysis or transplantation. Cardiovascular disease is the commonest cause of death. Other complications include severe hypertension, anaemia, mineral bone disorder, hyperkalaemia and fluid overload."
+  }
  ],
  "related": [
-  "Hypertensive nephrosclerosis",
-  "IgA nephropathy",
-  "Acute tubular necrosis",
-  "Proteinuria",
-  "CKD stages",
-  "ACE inhibitors",
-  "ARB therapy"
+  "Chronic kidney disease",
+  "Hypertension",
+  "Diabetic retinopathy",
+  "Nephrotic syndrome",
+  "Acute kidney injury",
+  "Renin-angiotensin-aldosterone system",
+  "End-stage renal disease",
+  "Urinalysis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

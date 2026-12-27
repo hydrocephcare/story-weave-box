@@ -1,277 +1,478 @@
 {
  "medical": true,
- "title": "Pancreatic Cancer",
+ "clinicalScope": "Pancreatic ductal adenocarcinoma in adults presenting at East African hospitals",
+ "title": "Pancreatic Cancer Pathology",
  "subject": "Pathology",
- "summary": "Pancreatic cancer presents with vague abdominal pain, weight loss and jaundice. Diagnosis relies on imaging and tumour markers, while staging guides treatment. Early recognition is vital in low‑resource settings.",
+ "summary": "Pancreatic cancer is a tumour that starts in the pancreas, a gland behind the stomach that makes digestive juices and insulin. It most often begins in the cells lining the pancreatic ducts and can block the bile duct, causing jaundice. Technically it is pancreatic ductal adenocarcinoma, an aggressive cancer with poor survival.",
  "aka": [
-  "PDAC",
-  "Pancreatic ductal adenocarcinoma"
+  "Pancreatic ductal adenocarcinoma",
+  "Carcinoma of the pancreas"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Ductal epithelial cells of the pancreas"
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless progressive jaundice with a palpable gallbladder"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "CT scan with biopsy, often endoscopic ultrasound-guided fine needle aspiration"
+  },
+  {
+   "a": "Treatment",
+   "b": "Surgery if localised; chemotherapy and stenting for advanced disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pancreatic ductal adenocarcinoma is a malignant tumour arising from pancreatic ductal epithelium. It is the most common pancreatic cancer and carries the worst prognosis.",
+   "h": "Definition and classification",
+   "p": "Pancreatic cancer is a malignant tumour of the pancreas. Most cases are pancreatic ductal adenocarcinoma arising from duct-lining cells.",
    "b": [
-    "Most common type: ductal adenocarcinoma",
-    "Second most common GI cancer after colorectal"
-   ],
-   "t": [
-    {
-     "a": "CA 19‑9",
-     "b": "Is the tumour marker most often used; a level > 37 U/mL raises suspicion but is not specific."
-    },
-    {
-     "a": "Abdominal CT (contrast)",
-     "b": "First‑line imaging; shows tumour size, vascular invasion and metastatic spread."
-    },
-    {
-     "a": "Endoscopic ultrasound (EUS) with FNA",
-     "b": "Provides tissue diagnosis when CT is equivocal; useful for staging in centres with access."
-    },
-    {
-     "a": "Ultrasound of abdomen",
-     "b": "Initial bedside tool; detects biliary dilatation and mass if large."
-    },
-    {
-     "a": "Serum bilirubin",
-     "b": "Elevated bilirubin indicates biliary obstruction, common in head tumours."
-    }
+    "Pancreatic ductal adenocarcinoma is the commonest histological type, making up most pancreatic cancers.",
+    "Adenosquamous carcinoma is a rarer subtype with both glandular and squamous features.",
+    "Acinar cell carcinoma arises from enzyme-producing acinar cells and is uncommon.",
+    "Pancreatic neuroendocrine tumours arise from hormone-producing islet cells and behave differently.",
+    "Tumours in the pancreatic head often cause early jaundice by blocking the bile duct.",
+    "Body and tail tumours often present late with pain, weight loss or new diabetes."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The American Joint Committee on Cancer (AJCC) 8th edition TNM system is used. Stage I–IV reflects tumour size, nodal status and distant metastasis.",
+   "h": "Epidemiology and risk factors",
+   "p": "It mainly affects older adults and is more common in men than women. Smoking and long-standing diabetes increase risk.",
    "b": [
-    "T1–T4: tumour size/extent",
-    "N0–N3: regional lymph nodes",
-    "M0–M1: distant spread"
-   ],
-   "t": [
-    {
-     "a": "CT staging",
-     "b": "Answers whether tumour is resectable; absence of vascular invasion suggests early stage."
-    },
-    {
-     "a": "MRI of pancreas",
-     "b": "Better for vascular assessment when CT is inconclusive."
-    }
+    "Risk rises sharply after age 50, with most patients diagnosed in their 60s and 70s.",
+    "Cigarette smoking is a major modifiable risk factor and roughly doubles risk.",
+    "Long-standing type 2 diabetes and new-onset diabetes in older adults are associated risks.",
+    "Chronic pancreatitis and hereditary pancreatitis increase lifetime risk.",
+    "Family history and inherited cancer syndromes such as BRCA2 raise susceptibility.",
+    "In Kenya and East Africa, data are limited, but late presentation is common because imaging and surgery are scarce."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Risk factors cluster around chronic inflammation, genetics and environmental exposures. In East Africa, infections and herbal remedies may modify risk.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Cancer can develop from non-invasive changes in the pancreatic ducts. These lesions are graded by how abnormal the cells look.",
    "b": [
-    "Smoking",
-    "Obesity",
-    "Chronic pancreatitis (often due to alcohol or tropical infections)",
-    "Family history (BRCA2, Lynch)",
-    "Tropical infections (schistosomiasis, hepatitis B)"
-   ],
-   "t": [
-    {
-     "a": "Hepatitis B surface antigen",
-     "b": "Screen for chronic liver disease; co‑infection may increase pancreatic cancer risk."
-    },
-    {
-     "a": "HIV viral load",
-     "b": "High viral load indicates immune suppression, which may predispose to malignancy."
-    }
+    "Pancreatic intraepithelial neoplasia is a microscopic duct lesion graded low to high grade.",
+    "Intraductal papillary mucinous neoplasm is a mucin-producing duct tumour that may be benign or malignant.",
+    "Mucinous cystic neoplasm occurs mainly in women and has ovarian-type stroma in its wall.",
+    "Solid pseudopapillary neoplasm is a rare low-grade tumour with cystic and solid areas.",
+    "Key mutations include KRAS, TP53, CDKN2A and SMAD4 in ductal adenocarcinoma.",
+    "Markers such as CA 19-9 may be raised but are not diagnostic on their own."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms are nonspecific and often late. The classic triad is abdominal pain, weight loss and jaundice, but many patients present with only one feature.",
+   "h": "Molecular pathogenesis",
+   "p": "Multiple gene changes turn normal duct cells into invasive cancer. These changes affect growth control and DNA repair.",
    "b": [
-    "Epigastric pain radiating to back",
-    "Unexplained weight loss >5% in 3 months",
-    "Jaundice (especially painless)"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for palpable mass, ascites, or jaundice; assess for Trousseau sign (migratory thrombophlebitis)."
-    }
+    "KRAS mutation is an early event that keeps growth signals switched on.",
+    "CDKN2A loss removes a brake on the cell cycle, allowing uncontrolled division.",
+    "TP53 mutation damages DNA damage response and allows abnormal cells to survive.",
+    "SMAD4 loss disrupts transforming growth factor beta signalling and promotes invasion.",
+    "Inherited BRCA2 mutations impair DNA double-strand break repair and raise cancer risk.",
+    "Microsatellite instability is uncommon but may predict response to immunotherapy."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigation strategy balances availability and diagnostic yield.",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Pancreatic ductal adenocarcinoma is a malignant tumour arising from the glandular cells lining the pancreatic ducts. It most often begins in the head of the pancreas and can obstruct the bile duct and duodenum.",
+   "b": [
+    "Gross: firm, poorly defined, grey-white scirrhous mass, usually in the pancreatic head, often causing upstream bile duct dilatation.",
+    "Microscopic: malignant gland-forming cells invading desmoplastic stroma, with perineural invasion commonly seen.",
+    "Organs affected: pancreas, especially head; may involve duodenum, bile duct, stomach, spleen and adjacent vessels.",
+    "Head tumours obstruct the common bile duct causing jaundice; body or tail tumours often present late with pain and weight loss.",
+    "Desmoplasia is dense fibrous tissue produced by the tumour stroma that surrounds cancer glands.",
+    "Poorly differentiated tumours form irregular cell clusters rather than recognizable glands."
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Patients often present with painless progressive jaundice when the tumour is in the pancreatic head. Body or tail tumours more often cause pain, weight loss and new diabetes.",
+   "b": [
+    "Painless progressive jaundice: yellow skin and eyes that worsens over weeks, often with dark urine and pale stools.",
+    "Courvoisier sign: a palpable, non-tender, enlarged gallbladder caused by progressive bile duct obstruction.",
+    "Epigastric pain radiating to the back, worse after meals and sometimes relieved by leaning forward.",
+    "Anorexia and marked unintentional weight loss are common presenting complaints.",
+    "New-onset diabetes in an older adult may precede other symptoms by months.",
+    "Steatorrhoea: pale, bulky, offensive, difficult-to-flush stools from pancreatic exocrine insufficiency."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "The tumour invades locally through the pancreatic capsule and into neighbouring organs and vessels. Lymphatic and blood spread determine distant metastases and prognosis.",
+   "b": [
+    "Direct spread: into the duodenum, stomach, transverse colon, spleen and adjacent major vessels such as the superior mesenteric vein.",
+    "Lymphatic spread: to peripancreatic nodes, then coeliac and superior mesenteric nodes.",
+    "Blood spread: most commonly to the liver, producing multiple secondary deposits and worsening jaundice.",
+    "Usual metastatic sites: liver, peritoneum, lungs and distant lymph nodes.",
+    "Peritoneal seeding can cause malignant ascites.",
+    "Vessel invasion may cause splenic vein thrombosis and left-sided gastric varices."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Contrast CT is the first-line imaging test to assess resectability and distant spread. Tissue confirmation is usually obtained by endoscopic ultrasound-guided fine-needle aspiration.",
+   "b": [
+    "Contrast CT pancreas protocol: answers whether the tumour is resectable; a clear fat plane around major vessels suggests resectability.",
+    "CA 19-9 tumour marker: answers whether a raised level supports malignancy; very high levels suggest advanced or metastatic disease.",
+    "Endoscopic ultrasound with fine-needle aspiration: answers the histological diagnosis; malignant glandular cells confirm adenocarcinoma.",
+    "Liver function tests: answers the cause of jaundice; raised conjugated bilirubin and alkaline phosphatase indicate obstruction.",
+    "Abdominal ultrasound: answers whether bile ducts are dilated; dilated ducts with a normal gallbladder suggest obstruction below the cystic duct.",
+    "ERCP: answers the level of obstruction and can stent the bile duct; not used primarily for diagnosis."
+   ],
    "t": [
     {
-     "a": "Abdominal ultrasound",
-     "b": "Initial screening for biliary obstruction; limited for tumour detection."
+     "a": "Contrast CT pancreas protocol",
+     "b": "Assesses resectability and metastases; vessel encasement suggests unresectable disease."
     },
     {
-     "a": "CT abdomen with contrast",
-     "b": "Best first‑line imaging; assesses resectability."
+     "a": "CA 19-9",
+     "b": "Supports diagnosis and monitors response; very high levels suggest advanced disease."
     },
     {
-     "a": "EUS with FNA",
-     "b": "Obtains histology when CT is equivocal; useful for staging."
-    },
-    {
-     "a": "CA 19‑9",
-     "b": "Supports diagnosis but not definitive; high levels may reflect biliary obstruction."
-    },
-    {
-     "a": "CBC",
-     "b": "Detects anemia or thrombocytosis; thrombocytosis can be a paraneoplastic sign."
+     "a": "Endoscopic ultrasound-guided fine-needle aspiration",
+     "b": "Provides histological confirmation; malignant glands confirm pancreatic ductal adenocarcinoma."
     },
     {
      "a": "Liver function tests",
-     "b": "Elevated bilirubin and alkaline phosphatase suggest biliary obstruction."
+     "b": "Raised conjugated bilirubin and alkaline phosphatase indicate obstructive jaundice."
     },
     {
-     "a": "Serum amylase/lipase",
-     "b": "Usually normal; helps rule out acute pancreatitis."
+     "a": "Abdominal ultrasound",
+     "b": "Shows dilated intrahepatic and extrahepatic bile ducts."
+    },
+    {
+     "a": "ERCP",
+     "b": "Defines obstruction level and permits biliary stenting."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain findings mandate urgent referral or intervention.",
+   "h": "Differential diagnosis",
+   "p": "Painless progressive jaundice with weight loss suggests pancreatic head cancer, but benign and malignant causes must be separated before treatment. Confirm the level and cause of obstruction with imaging and histology.",
    "b": [
-    "Sudden severe abdominal pain",
-    "Rapid weight loss >10%",
-    "Unexplained jaundice",
-    "Bleeding from upper GI tract",
-    "Signs of superior mesenteric vein thrombosis"
+    "Chronic pancreatitis causes painful jaundice, calcifications and a long alcohol history, unlike painless cancer jaundice.",
+    "Choledocholithiasis gives intermittent painful jaundice with fever and stones seen on ultrasound or MRCP.",
+    "Ampullary or distal cholangiocarcinoma causes obstructive jaundice but arises from the bile duct or ampulla, not pancreatic duct cells.",
+    "Benign biliary stricture from prior surgery or sclerosing cholangitis can mimic malignant obstruction on imaging alone.",
+    "Acute cholangitis presents with fever, rigors and painful jaundice, requiring urgent drainage rather than cancer staging.",
+    "Autoimmune pancreatitis may form a pancreatic mass and raise IgG4, but often responds to steroids and lacks cancer histology."
    ],
    "t": [
     {
-     "a": "Upper GI endoscopy",
-     "b": "Rule out bleeding source if haematemesis or melena."
+     "a": "Ultrasound",
+     "b": "Shows dilated bile ducts and pancreatic mass; operator dependent and limited by bowel gas."
     },
     {
-     "a": "CT angiography",
-     "b": "Detects vascular thrombosis or tumour invasion."
+     "a": "Contrast CT pancreas",
+     "b": "Defines resectability, vascular invasion and metastases; key staging test."
+    },
+    {
+     "a": "CA 19-9",
+     "b": "Raised in many pancreatic cancers but not diagnostic; also high in cholangitis and biliary obstruction."
+    },
+    {
+     "a": "Endoscopic ultrasound with FNA",
+     "b": "Gives tissue diagnosis and local staging; needs specialist endoscopist."
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment is multidisciplinary; options depend on stage and patient fitness.",
+   "h": "Grading and staging",
+   "p": "Pancreatic ductal adenocarcinoma is graded by tumour differentiation and staged by the TNM system. Stage determines whether surgery can offer cure or only palliative treatment.",
    "b": [
-    "Resection (Whipple or distal pancreatectomy) for early stage",
-    "Chemotherapy (gemcitabine or FOLFIRINOX) for advanced disease",
-    "Radiotherapy in selected cases",
-    "Supportive care: pain control, nutritional support, pancreatic enzyme replacement"
+    "Grade 1 is well differentiated, grade 2 moderately, grade 3 poorly differentiated; higher grade means worse prognosis.",
+    "TNM describes tumour size and local spread (T), nodal involvement (N) and distant metastases (M).",
+    "Stage I is confined to the pancreas and may be resectable if no major vessels are involved.",
+    "Stage II involves nearby nodes or vessels; some remain borderline resectable after assessment.",
+    "Stage III has major vascular invasion or extensive nodal disease; usually not suitable for upfront surgery.",
+    "Stage IV has distant metastases, most often liver or peritoneum; treatment is palliative chemotherapy or supportive care."
    ],
    "t": [
     {
-     "a": "Gemcitabine",
-     "b": "First‑line chemotherapy; chosen for lower toxicity in frail patients."
-    },
-    {
-     "a": "Opioids",
-     "b": "Used for pain; monitor for constipation and respiratory depression."
-    },
-    {
-     "a": "Pancreatic enzyme supplements",
-     "b": "Treat exocrine insufficiency; improve weight gain."
+     "a": "Resectability assessment",
+     "b": "CT shows whether tumour touches superior mesenteric vein, portal vein or arteries; decides surgery versus chemotherapy first."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Surveillance is limited; prevention focuses on modifiable risks.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Early resectable disease is treated by surgery followed by adjuvant chemotherapy. Locally advanced disease may receive chemotherapy with or without radiotherapy; metastatic disease receives palliative chemotherapy or best supportive care.",
    "b": [
-    "Smoking cessation",
-    "Weight control",
-    "Managing chronic pancreatitis",
-    "Vaccination against hepatitis B"
+    "Pancreaticoduodenectomy removes the head of pancreas, duodenum, part of stomach and bile duct; only for tumours confined to the head without vessel invasion.",
+    "Distal pancreatectomy removes body or tail tumours with the spleen when appropriate; less common because these tumours often present late.",
+    "Adjuvant chemotherapy after resection lowers recurrence risk and improves survival; gemcitabine-based or combination regimens are used according to fitness.",
+    "Neoadjuvant chemotherapy shrinks borderline resectable tumours before attempted surgery; radiotherapy may be added in selected protocols.",
+    "Metastatic disease is treated with systemic chemotherapy to prolong survival and control symptoms; surgery is reserved for bypass of obstruction.",
+    "Biliary stenting relieves jaundice; duodenal stenting or bypass relieves gastric outlet obstruction; analgesia and nutritional support are essential."
    ],
    "t": [
     {
-     "a": "CEA",
-     "b": "Not useful for pancreatic cancer; used for other GI cancers."
+     "a": "Gemcitabine plus nab-paclitaxel",
+     "b": "Used for metastatic or adjuvant treatment; improves survival but causes cytopenias, fatigue and neuropathy."
     },
     {
-     "a": "CA 19‑9 monitoring",
-     "b": "Track treatment response; rising levels suggest recurrence."
+     "a": "FOLFIRINOX",
+     "b": "Combination chemotherapy for fit patients with metastatic disease; effective but more toxic than single-agent therapy."
     }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions mimic pancreatic cancer clinically and radiologically.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Gemcitabine and fluoropyrimidines interfere with DNA synthesis, while platinum agents crosslink DNA. Toxicity mainly affects bone marrow, gut and nerves, requiring blood counts and organ function monitoring.",
    "b": [
-    "Chronic pancreatitis",
-    "Gallbladder cancer",
-    "Biliary obstruction from gallstones",
-    "Peptic ulcer disease"
-   ],
-   "t": [
-    {
-     "a": "Endoscopic ultrasound",
-     "b": "Distinguishes solid tumour from inflammatory mass."
-    },
-    {
-     "a": "MRCP",
-     "b": "Shows ductal anatomy; helps differentiate tumours from strictures."
-    }
+    "Gemcitabine is a nucleoside analogue converted intracellularly to active triphosphate that inhibits DNA polymerase and causes chain termination.",
+    "It is renally cleared; monitor full blood count, liver and renal function; major toxicity is myelosuppression and flu-like symptoms.",
+    "5-fluorouracil inhibits thymidylate synthase, blocking DNA synthesis; given by infusion in combination regimens.",
+    "Toxicity includes mucositis, diarrhoea, hand-foot syndrome and myelosuppression; monitor blood counts and dihydropyrimidine dehydrogenase status where available.",
+    "Oxaliplatin forms DNA crosslinks causing cell death; cumulative dose-related peripheral neuropathy is the key toxicity.",
+    "Neuropathy is prevented by limiting cumulative dose and stopping early if numbness or tingling worsens; monitor renal function and blood counts."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false negatives or positives in low‑resource settings.",
+   "h": "Complications and oncological emergencies",
+   "p": "Pancreatic cancer can block the bile duct, bowel, or veins, causing jaundice, vomiting, or bleeding. It may also spread to distant organs and cause severe pain or metabolic problems.",
    "b": [
-    "CA 19‑9 can be elevated in cholestasis; normal in some tumours",
-    "Ultrasound may miss small tumours",
-    "EUS requires operator skill"
-   ],
-   "t": [
-    {
-     "a": "Serum bilirubin",
-     "b": "High levels may mask a normal CA 19‑9; consider repeat after biliary drainage."
-    },
-    {
-     "a": "CT scan quality",
-     "b": "Poor contrast timing can underestimate tumour size."
-    }
+    "Head tumour may compress the common bile duct, causing painless progressive jaundice with pale stools and dark urine.",
+    "Duodenal compression can cause gastric outlet obstruction with postprandial vomiting and inability to eat.",
+    "Tumour invasion of the splenic vein may cause left-sided portal hypertension and gastric variceal bleeding.",
+    "Loss of exocrine pancreatic function causes steatorrhoea, with bulky, greasy, offensive stools and weight loss.",
+    "Cancer-related hypercoagulability can cause deep vein thrombosis or pulmonary embolism, sometimes as the first sign.",
+    "Severe upper abdominal pain radiating to the back suggests coeliac plexus involvement and needs urgent analgesia review."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain",
-  "Rapid weight loss >10%",
-  "Unexplained jaundice",
-  "Bleeding from upper GI tract",
-  "Signs of superior mesenteric vein thrombosis"
+  "Painless progressive jaundice with pale stools and dark urine",
+  "Rapid unexplained weight loss with persistent upper abdominal pain radiating to the back",
+  "New vomiting and inability to keep food down suggesting gastric outlet obstruction",
+  "New-onset diabetes in an older adult with weight loss or jaundice",
+  "Black tarry stools or vomiting blood suggesting upper gastrointestinal bleeding"
  ],
  "faq": [
   {
-   "q": "Why is CA 19‑9 not a definitive test?",
-   "a": "It is sensitive but not specific; many benign conditions raise it, and some tumours do not express it."
+   "q": "What is the most common type of pancreatic cancer?",
+   "a": "Pancreatic ductal adenocarcinoma, usually arising in the head of the pancreas."
   },
   {
-   "q": "What is the most common site of metastasis?",
-   "a": "Liver, followed by peritoneum and lungs."
+   "q": "What does Courvoisier sign suggest?",
+   "a": "A palpable, non-tender gallbladder with painless jaundice suggests malignant biliary obstruction rather than stones."
   },
   {
-   "q": "Can pancreatic cancer be cured?",
-   "a": "Only if detected early and resected; most cases are advanced at presentation."
+   "q": "Why is surgery often not possible at presentation?",
+   "a": "Most patients present late with locally advanced or metastatic disease, making resection unsafe or not possible."
   }
  ],
  "exam": [
-  "A 58‑year‑old smoker presents with painless jaundice. What is the first investigation? — Abdominal ultrasound to assess biliary obstruction and look for a mass.",
-  "A patient with a pancreatic head tumour has a CA 19‑9 of 200 U/mL. What does this suggest? — Elevated marker supports malignancy but is not diagnostic; imaging is required.",
-  "During a CT scan, a tumour abuts the superior mesenteric artery. What is the likely management? — The tumour is likely unresectable; consider chemotherapy.",
-  "A patient develops sudden abdominal pain and vomiting after starting gemcitabine. What complication should you suspect? — Pancreatitis; monitor enzymes and stop drug if severe.",
-  "A 45‑year‑old woman with weight loss has a normal CA 19‑9 but a mass on CT. What is the next step? — Obtain tissue diagnosis via EUS‑FNA.",
-  "A patient with pancreatic cancer has a sudden drop in hemoglobin. What is the most likely source? — Upper GI bleeding from tumour ulceration; perform endoscopy."
+  "What is the most common histological type of pancreatic cancer and where does it usually arise? — Pancreatic ductal adenocarcinoma, most often in the head of the pancreas.",
+  "What are the classic presenting symptoms? — Painless progressive jaundice, anorexia, weight loss, and sometimes new-onset diabetes in an older adult.",
+  "What is Courvoisier sign and what does it indicate? — A palpable non-tender gallbladder with painless jaundice, suggesting malignant biliary obstruction.",
+  "Which imaging test is first-line to assess a suspected pancreatic mass? — Contrast-enhanced CT of the abdomen to define the mass, local spread, and distant metastases.",
+  "What test provides tissue diagnosis and staging detail? — Endoscopic ultrasound with fine-needle aspiration of the lesion.",
+  "What tumour marker is commonly used to support diagnosis and monitor response? — CA 19-9, though it is not specific enough for screening.",
+  "Why is endoscopic stent placement used? — To relieve biliary obstruction and jaundice when surgery is not possible.",
+  "What complication causes steatorrhoea and weight loss? — Pancreatic exocrine insufficiency from inadequate digestive enzyme production.",
+  "What vascular complication can lead to gastric varices? — Splenic vein thrombosis from local tumour invasion or inflammation.",
+  "Why is curative surgery avoided in locally advanced or metastatic disease? — It offers no survival benefit and carries high operative risk when complete removal is not possible.",
+  "What is the approximate five-year survival for pancreatic cancer? — Under 5 to 10 percent, among the lowest of common cancers."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old man has painless progressive jaundice, weight loss, and a palpable non-tender gallbladder. Which mechanism best explains the gallbladder finding?",
+   "o": [
+    "Distal common bile duct obstruction causing gradual gallbladder distension",
+    "Acute cholecystitis from gallstone impaction",
+    "Chronic gallbladder infection causing wall thickening",
+    "Portal hypertension causing gallbladder congestion",
+    "Autoimmune destruction of gallbladder epithelium"
+   ],
+   "a": 0,
+   "e": "A malignant obstruction distal to the cystic duct allows progressive, painless gallbladder distension (Courvoisier sign). Gallstone disease usually causes pain and a tender gallbladder; portal hypertension and autoimmune disease do not classically produce this pattern."
+  },
+  {
+   "q": "Which investigation is best for obtaining tissue and assessing local vascular invasion in suspected pancreatic head cancer?",
+   "o": [
+    "Endoscopic ultrasound with fine-needle aspiration",
+    "Abdominal ultrasound alone",
+    "Plain chest X-ray",
+    "Sputum cytology",
+    "Barium meal"
+   ],
+   "a": 0,
+   "e": "Endoscopic ultrasound provides high-resolution images of the pancreas and allows fine-needle aspiration for histology, while assessing vessel involvement. Abdominal ultrasound is less sensitive; chest X-ray, sputum cytology, and barium meal do not sample the pancreas."
+  },
+  {
+   "q": "A patient with pancreatic head cancer has pale, bulky, offensive stools. Which pathophysiological process explains this?",
+   "o": [
+    "Exocrine pancreatic insufficiency causing fat malabsorption",
+    "Increased intestinal motility from diabetes",
+    "Gastric acid hypersecretion",
+    "Colonic bacterial overgrowth",
+    "Iron deficiency anaemia"
+   ],
+   "a": 0,
+   "e": "Tumour obstruction or destruction of pancreatic tissue reduces lipase delivery to the duodenum, causing steatorrhoea. The other options do not directly explain bulky greasy stools from pancreatic cancer."
+  },
+  {
+   "q": "Which tumour marker is most commonly used to support diagnosis and monitor pancreatic ductal adenocarcinoma?",
+   "o": [
+    "CA 19-9",
+    "CEA",
+    "AFP",
+    "CA 125",
+    "PSA"
+   ],
+   "a": 0,
+   "e": "CA 19-9 is the standard marker associated with pancreatic ductal adenocarcinoma and may be used for monitoring. AFP relates to hepatocellular carcinoma and germ-cell tumours, CA 125 to ovarian disease, PSA to prostate cancer, and CEA is less specific."
+  },
+  {
+   "q": "Which feature most strongly suggests unresectable locally advanced pancreatic cancer?",
+   "o": [
+    "Encasement of the superior mesenteric artery",
+    "Dilated intrahepatic bile ducts",
+    "Weight loss of 5 kg",
+    "New-onset diabetes",
+    "Palpable gallbladder"
+   ],
+   "a": 0,
+   "e": "Arterial encasement, especially of the superior mesenteric artery, generally indicates unresectability. Bile duct dilation, weight loss, diabetes, and a palpable gallbladder may occur in resectable or unresectable disease and do not by themselves prove unresectability."
+  },
+  {
+   "q": "A 70-year-old woman with pancreatic head cancer develops vomiting and epigastric fullness after meals. What is the most likely complication?",
+   "o": [
+    "Duodenal obstruction by the tumour",
+    "Acute pancreatitis",
+    "Gastric variceal bleeding",
+    "Small-bowel perforation",
+    "Adhesive obstruction from prior surgery"
+   ],
+   "a": 0,
+   "e": "A pancreatic head tumour can compress or invade the duodenum, causing gastric outlet obstruction with postprandial vomiting. Variceal bleeding causes haematemesis or melena, perforation causes peritonitis, and pancreatitis is not the typical cause of this pattern."
+  },
+  {
+   "q": "A 68-year-old man has painless progressive jaundice, weight loss, and a palpable non-tender gallbladder. CT shows a 2.5 cm mass in the head of the pancreas without distant metastases. What is the most appropriate initial management?",
+   "o": [
+    "Endoscopic stenting alone",
+    "Pancreaticoduodenectomy",
+    "Chemotherapy alone",
+    "Radiotherapy alone",
+    "Palliative care only"
+   ],
+   "a": 1,
+   "e": "A resectable localised head-of-pancreas tumour in a fit patient is managed by pancreaticoduodenectomy. Stenting is for unresectable disease or palliation. Chemotherapy or radiotherapy alone is not curative for resectable disease."
+  },
+  {
+   "q": "A patient with unresectable pancreatic cancer has obstructive jaundice and is unfit for surgery. Which endoscopic procedure is most appropriate to relieve biliary obstruction?",
+   "o": [
+    "Endoscopic ultrasound",
+    "Endoscopic retrograde cholangiopancreatography with stenting",
+    "Percutaneous transhepatic cholangiography",
+    "Surgical bypass",
+    "Nasobiliary drainage"
+   ],
+   "a": 1,
+   "e": "ERCP with plastic or metal stent placement relieves malignant biliary obstruction in unresectable disease. EUS is diagnostic and for staging, not primary drainage."
+  },
+  {
+   "q": "Which complication is specifically suggested by new gastric varices with splenomegaly in a patient with pancreatic body or tail cancer?",
+   "o": [
+    "Duodenal obstruction",
+    "Splenic vein thrombosis",
+    "Biliary stricture",
+    "Pancreatic ascites",
+    "Opioid dependence"
+   ],
+   "a": 1,
+   "e": "Tumour in the body or tail can compress or invade the splenic vein, causing splenic vein thrombosis, left-sided portal hypertension and gastric varices."
+  },
+  {
+   "q": "An older patient with pancreatic cancer develops pale, bulky, offensive stools and weight loss. Which pancreatic function is impaired?",
+   "o": [
+    "Endocrine insulin secretion",
+    "Exocrine enzyme secretion",
+    "Bile production",
+    "Gastric acid secretion",
+    "Intestinal motility"
+   ],
+   "a": 1,
+   "e": "Pancreatic cancer can cause exocrine pancreatic insufficiency, reducing lipase and other enzymes, leading to steatorrhoea and malabsorption."
+  },
+  {
+   "q": "A patient with resectable pancreatic head cancer is being counselled about prognosis. Which statement is most accurate?",
+   "o": [
+    "Five-year survival is usually above 50%",
+    "Five-year survival is under 5 to 10%",
+    "Most patients are cured with surgery",
+    "Survival is better than colorectal cancer",
+    "Surgery guarantees long-term remission"
+   ],
+   "a": 1,
+   "e": "Pancreatic cancer has among the lowest five-year survival of common cancers, under 5 to 10%, even with surgery, because recurrence is frequent."
+  },
+  {
+   "q": "Which clinical finding supports malignant biliary obstruction due to pancreatic head cancer?",
+   "o": [
+    "Tender gallbladder with jaundice",
+    "Painful jaundice with fever",
+    "Painless jaundice with a palpable gallbladder",
+    "Jaundice with dark urine only",
+    "Jaundice with pruritus alone"
+   ],
+   "a": 2,
+   "e": "Painless progressive jaundice with a palpable non-tender gallbladder (Courvoisier sign) suggests malignant obstruction rather than stones."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 68-year-old man has painless progressive jaundice, weight loss and a palpable non-tender gallbladder. Name the likely diagnosis and the sign shown by the gallbladder finding.",
+   "marks": 5,
+   "answer": "Pancreatic ductal adenocarcinoma of the head of the pancreas. The palpable gallbladder is Courvoisier sign: a distended gallbladder caused by progressive obstruction of the common bile duct by a periampullary or pancreatic head tumour."
+  },
+  {
+   "q": "List four common clinical features of pancreatic head cancer.",
+   "marks": 5,
+   "answer": "Painless progressive jaundice; anorexia and weight loss; new-onset diabetes in an older adult; pale greasy stools from steatorrhoea due to pancreatic exocrine insufficiency."
+  },
+  {
+   "q": "Which investigation is best for local staging and tissue diagnosis of a suspected pancreatic mass?",
+   "marks": 5,
+   "answer": "Endoscopic ultrasound with fine-needle aspiration provides high-resolution images of the pancreas and allows tissue sampling for histological confirmation."
+  },
+  {
+   "q": "Name two complications of pancreatic cancer.",
+   "marks": 5,
+   "answer": "Biliary stricture causing obstructive jaundice; duodenal obstruction from tumour invasion or compression."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss pancreatic ductal adenocarcinoma under the headings: causes and risk factors, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Risk increases with older age, tobacco smoking, chronic pancreatitis, long-standing diabetes, obesity and a family history of pancreatic cancer. Hereditary syndromes such as BRCA2 mutations and familial pancreatic cancer also raise risk. Most cases are sporadic. **Pathogenesis (4 marks)** Most tumours arise from ductal epithelial cells after accumulated genetic damage, commonly involving KRAS activation and loss of tumour-suppressor genes such as CDKN2A, TP53 and SMAD4. Head tumours obstruct the intrapancreatic common bile duct early, while body and tail tumours often present late with pain or metastatic disease. **Clinical features (4 marks)** Painless progressive jaundice with dark urine and pale stools is typical of head tumours. A palpable non-tender gallbladder may occur. Patients report anorexia, weight loss, epigastric pain radiating to the back, and new-onset diabetes in older age. Steatorrhoea results from exocrine pancreatic insufficiency. **Investigations (4 marks)** Liver function tests show a cholestatic pattern. Contrast CT of the pancreas is the main staging test. Endoscopic ultrasound with fine-needle aspiration confirms histology and assesses local invasion. CA 19-9 may support diagnosis and monitor response but is not a screening test. **Management (2 marks)** Resectable disease is treated by pancreaticoduodenectomy followed by adjuvant chemotherapy. Locally advanced or metastatic disease receives palliative chemotherapy, biliary stenting for jaundice, stenting or bypass for duodenal obstruction, pain control and pancreatic enzyme replacement. **Complications (2 marks)** Obstructive jaundice, duodenal obstruction, splenic vein thrombosis with gastric varices, malignant ascites, and cancer-related pain and cachexia."
+  }
  ],
  "related": [
+  "Cholangiocarcinoma",
+  "Ampullary carcinoma",
   "Chronic pancreatitis",
+  "Acute pancreatitis",
   "Biliary obstruction",
-  "Superior mesenteric vein thrombosis",
-  "Pancreatic pseudocyst",
-  "Pancreatic enzyme replacement",
-  "Gemcitabine chemotherapy",
-  "Whipple procedure"
+  "Jaundice",
+  "CA 19-9",
+  "Endoscopic ultrasound"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-31",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

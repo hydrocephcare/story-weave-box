@@ -1,157 +1,431 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Ultrasound is a bedside, non‑invasive tool that helps diagnose abdominal pathology, guide management, and monitor treatment in resource‑limited hospitals. It is essential for evaluating pain, jaundice, ascites, and organ size.",
+ "clinicalScope": "Abdominal ultrasound for adult patients in East African and other low-resource hospitals.",
+ "title": "Abdominal Ultrasound",
+ "subject": "Medicine",
+ "summary": "Abdominal ultrasound uses sound waves to look inside the belly without radiation. It shows organ size, shape, fluid, and blood flow to help diagnose pain, jaundice, or swelling.",
  "aka": [
-  "Abdominal US",
-  "Bedside US"
+  "sonography",
+  "ultrasonography"
+ ],
+ "glance": [
+  {
+   "a": "Principle",
+   "b": "Sound waves echo from tissues to create images."
+  },
+  {
+   "a": "Key uses",
+   "b": "Assess liver, gallbladder, kidneys, and free fluid."
+  },
+  {
+   "a": "Preparation",
+   "b": "Fast for upper abdomen; full bladder for pelvis."
+  },
+  {
+   "a": "Safety",
+   "b": "No ionising radiation; safe in pregnancy."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Abdominal ultrasound uses high‑frequency sound waves to create real‑time images of abdominal organs. It is performed with a portable machine and a convex probe, often in the emergency or ward setting.",
+   "h": "What it measures and the principle behind it",
+   "p": "Ultrasound measures tissue interfaces by timing echoes from high-frequency sound waves. It produces real-time images of abdominal structures.",
    "b": [
-    "Portable machines are common; probe size 3.5–5 MHz"
+    "A transducer sends sound waves into the body and receives returning echoes.",
+    "Denser structures reflect more sound and appear brighter on the screen.",
+    "Fluid-filled structures allow sound through and appear black.",
+    "Doppler mode detects movement of blood within vessels.",
+    "No ionising radiation is used, making it repeatable and safe."
    ],
    "t": [
     {
-     "a": "Gallbladder view",
-     "b": "Normal: anechoic lumen, smooth walls; stones: echogenic foci with acoustic shadow"
+     "a": "Grey-scale ultrasound",
+     "b": "Shows organ size, shape, texture, and presence of fluid or masses."
     },
     {
-     "a": "Liver parenchyma",
-     "b": "Homogeneous: normal; nodular: cirrhosis or focal lesions"
-    },
-    {
-     "a": "Kidney size",
-     "b": "Small: chronic disease; normal: acute process"
-    },
-    {
-     "a": "Free fluid",
-     "b": "Positive: ascites, perforation, hemoperitoneum"
+     "a": "Colour Doppler",
+     "b": "Shows direction and speed of blood flow in arteries and veins."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Ultrasound findings are staged by organ involvement and complications. For example, gallstones with cholecystitis are stage I; gangrenous cholecystitis is stage III.",
+   "h": "When to ask for it",
+   "p": "Request ultrasound to evaluate right upper quadrant pain, jaundice, suspected ascites, or unclear abdominal masses. It helps distinguish surgical from medical causes.",
    "b": [
-    "Stage I: uncomplicated",
-    "Stage II: inflammation with complications",
-    "Stage III: necrosis or perforation"
+    "Suspected gallstones or cholecystitis in a patient with right upper quadrant pain.",
+    "Evaluation of jaundice to distinguish obstructive from medical liver disease.",
+    "Detection of free fluid in the abdomen after trauma or in cirrhosis.",
+    "Assessment of kidney size in suspected chronic kidney disease.",
+    "Guidance for paracentesis or biopsy when available.",
+    "Follow-up of known abdominal masses or organomegaly."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, the common causes detected by ultrasound are gallstones, hepatosplenic schistosomiasis, malaria‑related hepatomegaly, and HIV‑associated lymphadenopathy.",
+   "h": "Preparation and how it is done",
+   "p": "Preparation depends on the region scanned. The patient lies supine while gel is applied and the probe is moved over the abdomen.",
    "b": [
-    "Gallstones",
-    "Schistosomiasis",
-    "Malaria"
+    "Fast for six to eight hours before upper abdominal scans to reduce bowel gas.",
+    "Drink water before pelvic scans so a full bladder acts as an acoustic window.",
+    "Apply coupling gel between probe and skin to remove air gaps.",
+    "Move the probe slowly across the right upper quadrant, epigastrium, and flanks.",
+    "Ask the patient to hold breath briefly to improve liver and spleen visualisation.",
+    "Clean the probe between patients to prevent cross-infection."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often report right upper quadrant pain, jaundice, or abdominal distension. On exam, tenderness, Murphy’s sign, or shifting dullness may be present.",
+   "h": "Normal values and normal appearance",
+   "p": "Normal appearance varies by organ and patient size. The liver is homogeneous, the gallbladder is anechoic, and kidneys show a bright outer cortex and central sinus fat.",
    "b": [
-    "Right upper quadrant pain",
-    "Jaundice",
-    "Ascites"
+    "Liver parenchyma is uniform and brighter than the right kidney cortex.",
+    "Gallbladder wall is thin and the lumen contains no stones or sludge.",
+    "Both kidneys are roughly equal in size with clear corticomedullary differentiation.",
+    "The spleen is smaller than the liver and homogeneous in texture.",
+    "No free fluid is seen in the hepatorenal recess or pouch of Douglas.",
+    "The aorta is visible anterior to the spine without focal dilatation."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Ultrasound complements laboratory tests. When unavailable, clinical assessment and basic labs guide decisions.",
-   "t": [
-    {
-     "a": "LFTs",
-     "b": "Elevated ALP and GGT suggest biliary disease"
-    },
-    {
-     "a": "CBC",
-     "b": "Anemia: chronic disease; leukocytosis: infection"
-    },
-    {
-     "a": "CRP",
-     "b": "High CRP supports acute abdomen"
-    }
+   "h": "How to read it step by step",
+   "p": "Abdominal ultrasound uses sound waves to make pictures of organs and fluid inside the belly. It is safe, does not use radiation, and can be done at the bedside with a portable machine.",
+   "b": [
+    "Choose a low-frequency curved probe, usually 3.5 to 5 megahertz, for deep abdominal views.",
+    "Ask the patient to fast for six hours so the gallbladder is distended and bowel gas is less.",
+    "Scan the liver in longitudinal and transverse planes, noting size, edge, texture and focal lesions.",
+    "Measure the gallbladder wall and look for stones, sludge or fluid around it.",
+    "Check both kidneys for size, corticomedullary differentiation, hydronephrosis and stones.",
+    "Look for free fluid in Morison pouch, the splenorenal recess and the pouch of Douglas."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Signs of perforation, sepsis, or massive ascites require urgent surgical referral.",
+   "h": "Abnormal patterns and what they mean",
+   "p": "Certain ultrasound patterns point to specific abdominal problems and help decide the next step. Findings must always be matched to the patient's symptoms and examination.",
    "b": [
-    "Peritonitis",
-    "Severe sepsis",
-    "Large ascites"
+    "A nodular liver with splenomegaly, ascites and reversed portal vein flow supports cirrhosis with portal hypertension.",
+    "Gallbladder stones with wall thickening and a positive sonographic Murphy sign suggest acute cholecystitis.",
+    "A non-compressible, dilated appendix with surrounding fluid supports acute appendicitis.",
+    "Small, echogenic kidneys with loss of corticomedullary differentiation indicate chronic kidney disease.",
+    "Free fluid around the liver and spleen in a trauma patient suggests intraperitoneal bleeding.",
+    "Dilated bile ducts with a visible stone or mass indicate obstructive jaundice."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause: antibiotics for infection, analgesia, and surgery for obstruction or perforation. Supportive care includes fluids and monitoring.",
+   "h": "What can give a false result",
+   "p": "Image quality and interpretation depend on patient factors, operator skill and equipment. Poor views can miss disease or create a false impression of abnormality.",
    "b": [
-    "Antibiotics: broad‑spectrum",
-    "Analgesia: paracetamol",
-    "Surgery: cholecystectomy or appendectomy"
+    "Bowel gas blocks sound waves and can hide the pancreas, appendix or parts of the colon.",
+    "Obesity reduces penetration and may make organs look smaller or less detailed than they are.",
+    "A fasting gallbladder may contain sludge that looks like a stone without real shadowing.",
+    "A small amount of free fluid can be missed if only one view is obtained.",
+    "Operator inexperience can confuse vessels, ducts or normal folds with pathology.",
+    "Recent barium studies or food in the stomach and bowel degrade image quality."
+   ]
+  },
+  {
+   "h": "How good the test is",
+   "p": "Ultrasound is a useful first-line test but its accuracy varies by organ, condition and operator experience. It often needs confirmation with another scan or clinical assessment.",
+   "b": [
+    "It is highly sensitive for gallstones but less reliable for stones in the common bile duct.",
+    "It detects ascites reliably even when the fluid is too small to find on examination.",
+    "It can suggest cirrhosis from nodularity and splenomegaly but cannot stage fibrosis precisely.",
+    "Appendicitis accuracy depends on appendix visualization and operator skill.",
+    "It is safe in pregnancy and can be repeated without radiation exposure.",
+    "Normal ultrasound does not exclude serious abdominal disease if clinical suspicion remains high."
    ],
    "t": [
     {
-     "a": "Antibiotics",
-     "b": "It lacks gram‑negative coverage needed for intra‑abdominal sepsis"
+     "a": "Abdominal ultrasound",
+     "b": "Answers whether gallstones, ascites, organ enlargement or free fluid are present; abnormal findings support a diagnosis but must be correlated with history and examination."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat ultrasound if symptoms persist. Prevention focuses on diet, vaccination, and early treatment of infections.",
+   "h": "What to do with the result",
+   "p": "A normal scan does not exclude serious abdominal disease; correlate findings with symptoms, signs and laboratory tests. Abnormal findings should guide further testing, referral or treatment and be documented clearly in the case notes.",
    "b": [
-    "Vaccinate against hepatitis B",
-    "Avoid contaminated water",
-    "Early malaria treatment"
+    "Report organ size, echotexture, focal lesions, free fluid and biliary tree appearance in every scan.",
+    "Compare liver, spleen, kidney and gallbladder measurements with age-appropriate normal ranges.",
+    "Treat free intraperitoneal fluid as abnormal unless a clear benign cause is documented.",
+    "Refer patients with obstructive jaundice, ascites or suspected malignancy for timely specialist review.",
+    "Repeat ultrasound if clinical suspicion remains high despite a technically limited or normal study.",
+    "Document probe frequency, patient preparation and image quality to support later comparison."
+   ]
+  },
+  {
+   "h": "Risks and contraindications",
+   "p": "Abdominal ultrasound uses sound waves and has no ionising radiation, making it safe for adults, children and pregnancy. It is non-invasive, though pressure from the probe may cause mild discomfort over tender areas.",
+   "b": [
+    "No absolute contraindications exist for standard transabdominal ultrasound.",
+    "Open wounds, burns or severe abdominal tenderness may limit probe contact and image quality.",
+    "Obese patients or those with excessive bowel gas may have poor acoustic windows.",
+    "Endocavitary probes require cleaning between patients to prevent cross-infection.",
+    "Do not delay urgent surgery or resuscitation while awaiting ultrasound in unstable patients.",
+    "Results depend on operator skill; request a repeat scan by a more experienced sonographer when needed."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Introduce yourself, confirm the patient's identity and explain the procedure before obtaining consent. Position the patient supine, expose the abdomen and ask them to fast if gallbladder assessment is planned.",
+   "b": [
+    "Ask about right upper quadrant pain, jaundice, fever, urinary symptoms and previous abdominal surgery.",
+    "Inspect for scars, distension, visible masses and signs of chronic liver disease.",
+    "Palpate for liver edge, spleen, kidneys, masses and tenderness in all four quadrants.",
+    "Percuss for shifting dullness to detect ascites; fluid moves to the dependent flank, making it dull.",
+    "Order ultrasound for right upper quadrant pain, suspected gallstones, ascites, jaundice or renal symptoms.",
+    "Interpret gallbladder wall thickening, pericholecystic fluid or stones in the context of acute cholecystitis."
+   ],
+   "t": [
+    {
+     "a": "Focused assessment with sonography for trauma",
+     "b": "Detects free fluid in Morison's pouch, splenorenal recess and pelvis; positive fluid suggests haemoperitoneum."
+    },
+    {
+     "a": "Renal and bladder ultrasound",
+     "b": "Assesses kidney size, hydronephrosis, stones and post-void residual urine; small kidneys suggest chronic disease."
+    },
+    {
+     "a": "Hepatobiliary ultrasound",
+     "b": "Evaluates liver size, nodularity, bile duct dilation, gallstones and ascites; nodular liver with splenomegaly supports cirrhosis."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Peritonitis",
-  "Severe sepsis",
-  "Large ascites"
+  "Severe abdominal pain",
+  "Persistent vomiting",
+  "Blood in stool or black tarry stool",
+  "Jaundice with confusion",
+  "Rapidly increasing abdominal swelling",
+  "Fever with abdominal tenderness",
+  "Inability to pass urine"
  ],
  "faq": [
   {
-   "q": "When is an abdominal ultrasound indicated in a patient with jaundice?",
-   "a": "If jaundice is conjugated, lasts more than 14 days, or stools are pale, an ultrasound should be performed to assess biliary obstruction."
+   "q": "What is abdominal ultrasound used for?",
+   "a": "It checks the liver, gallbladder, pancreas, kidneys, spleen, and fluid in the abdomen using sound waves without radiation."
   },
   {
-   "q": "What does a bright, well‑defined 3 cm liver lesion in a healthy woman suggest?",
-   "a": "It may represent a benign cyst or focal nodular hyperplasia; further imaging or biopsy may be needed."
+   "q": "Is preparation needed before the scan?",
+   "a": "Fasting for several hours improves gallbladder and pancreas views; a full bladder may help pelvic assessment."
   },
   {
-   "q": "How do you interpret a smaller left kidney on ultrasound?",
-   "a": "A smaller kidney suggests chronic disease such as nephron loss; absence of cysts or masses points away from acute obstruction."
+   "q": "Is it safe in pregnancy?",
+   "a": "Yes, ultrasound does not use ionizing radiation and is considered safe in pregnancy."
   }
  ],
  "exam": [
-  "A 32‑year‑old woman presents with right upper quadrant pain and a positive Murphy’s sign. What is the next best step? — Perform an abdominal ultrasound to confirm gallstones and assess for cholecystitis.",
-  "A patient with HIV has a palpable abdominal mass. Ultrasound shows a heterogeneous liver. What is the most likely diagnosis? — Hepatosplenic schistosomiasis; treat with praziquantel.",
-  "A 45‑year‑old man has fever, abdominal pain, and a tender right lower quadrant. Ultrasound is normal. What is the next step? — Repeat ultrasound or consider CT if suspicion of appendicitis remains high.",
-  "A patient with ascites has a normal ultrasound but high serum creatinine. What complication should you consider? — Renal failure due to hepatorenal syndrome.",
-  "Why is metronidazole alone avoided in intra‑abdominal infections? — It lacks coverage for gram‑negative organisms common in the gut.",
-  "A pregnant woman has right upper quadrant pain. Ultrasound shows a normal gallbladder. What is the likely cause? — Hepatitis or fatty liver; consider viral serology.",
-  "A patient with chronic abdominal pain has a small left kidney on ultrasound. What is the most probable cause? — Chronic kidney disease; manage with ACE inhibitors and monitor renal function.",
-  "What is the significance of a nodular liver surface on ultrasound? — Indicates cirrhosis; assess for portal hypertension and plan for surveillance."
+  "A patient has right upper quadrant pain and fever — ask about gallstones, look for Murphy sign, and request ultrasound to assess the gallbladder and surrounding fluid",
+  "A patient has jaundice and pale stools — perform liver function tests and ultrasound to distinguish obstructive from hepatocellular causes and assess the bile ducts",
+  "A patient has increasing abdominal distension — use ultrasound to detect ascites, assess liver size and nodularity, and check spleen size",
+  "Ultrasound shows small kidneys — interpret as chronic kidney disease rather than acute injury and review renal function and history",
+  "Ultrasound shows a large nodular liver with splenomegaly — suspect cirrhosis with portal hypertension and look for ascites and variceal risk",
+  "A scan reveals free fluid in the pouch of Douglas with an empty uterus and adnexal mass — consider ectopic pregnancy and arrange urgent obstetric review",
+  "Appendicitis is suspected — ultrasound may show a non-compressible dilated appendix or surrounding inflammation, but a negative scan does not exclude it",
+  "A bright well-defined 3 cm liver lesion is found incidentally in a healthy woman — characterize it on ultrasound and correlate with history and liver tests before further steps",
+  "Ultrasound shows ascites — determine volume, assess liver and spleen, and plan paracentesis if infection or tense ascites is suspected",
+  "Portal vein flow is abnormal on Doppler — this supports portal hypertension and warrants evaluation for varices and complications",
+  "A child has prolonged jaundice over 14 days with pale stools — check conjugated bilirubin and perform ultrasound to assess for biliary atresia",
+  "Ultrasound is unavailable — rely on careful history, examination, basic laboratory tests, and clinical judgment while arranging referral if possible"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has right upper quadrant pain, fever and a positive Murphy sign. Abdominal ultrasound shows gallstones with a thickened gallbladder wall and pericholecystic fluid. What is the most likely diagnosis?",
+   "o": [
+    "Acute cholecystitis",
+    "Choledocholithiasis",
+    "Biliary colic",
+    "Acute pancreatitis",
+    "Hepatic abscess"
+   ],
+   "a": 0,
+   "e": "Murphy sign plus gallstones, gallbladder wall thickening and pericholecystic fluid indicate acute cholecystitis. Choledocholithiasis requires dilated bile ducts; biliary colic lacks wall thickening and fluid; pancreatitis and abscess need different findings."
+  },
+  {
+   "q": "A patient with known cirrhosis has abdominal distension. Ultrasound shows ascites, a nodular liver and splenomegaly. What does this combination confirm?",
+   "o": [
+    "Chronic liver disease with portal hypertension",
+    "Acute hepatitis",
+    "Simple steatosis",
+    "Renal failure",
+    "Peritoneal tuberculosis"
+   ],
+   "a": 0,
+   "e": "Nodular liver, splenomegaly and ascites support cirrhosis with portal hypertension. Acute hepatitis and steatosis do not typically produce this triad; renal failure and peritoneal tuberculosis require other evidence."
+  },
+  {
+   "q": "A healthy woman has an incidental bright, well-defined 3 cm liver lesion on ultrasound performed for another reason. What is the most likely diagnosis?",
+   "o": [
+    "Hepatic haemangioma",
+    "Hepatocellular carcinoma",
+    "Hepatic abscess",
+    "Metastasis",
+    "Focal nodular hyperplasia"
+   ],
+   "a": 0,
+   "e": "A bright, well-defined lesion in a healthy woman is most consistent with hepatic haemangioma. Malignancy and metastasis usually occur in at-risk patients; abscess causes symptoms; focal nodular hyperplasia has a different typical appearance."
+  },
+  {
+   "q": "A pregnant patient has lower abdominal pain, an empty uterus on transvaginal ultrasound, an adnexal mass and free fluid in the pouch of Douglas. What is the most likely diagnosis?",
+   "o": [
+    "Ruptured ectopic pregnancy",
+    "Miscarriage",
+    "Ovarian torsion",
+    "Appendicitis",
+    "Urinary tract infection"
+   ],
+   "a": 0,
+   "e": "Empty uterus with adnexal mass and pouch of Douglas free fluid indicates ruptured ectopic pregnancy. Miscarriage shows retained products; torsion lacks free fluid typically; appendicitis and infection have different ultrasound findings."
+  },
+  {
+   "q": "A child has conjugated jaundice lasting more than 14 days with pale stools. What investigation is recommended?",
+   "o": [
+    "Liver function tests and abdominal ultrasound",
+    "Upper gastrointestinal endoscopy",
+    "CT chest",
+    "MRI brain",
+    "Lumbar puncture"
+   ],
+   "a": 0,
+   "e": "Conjugated prolonged jaundice with pale stools suggests biliary atresia; liver function tests and abdominal ultrasound assess the biliary tree. The other tests do not evaluate this presentation."
+  },
+  {
+   "q": "Ultrasound shows small kidneys in a patient with ascites. What does small kidney size suggest?",
+   "o": [
+    "Chronic kidney disease",
+    "Acute kidney injury",
+    "Polycystic kidney disease",
+    "Urinary obstruction",
+    "Normal variant"
+   ],
+   "a": 0,
+   "e": "Small kidneys indicate chronic, irreversible kidney disease rather than acute injury. Polycystic kidneys are enlarged; obstruction and normal variants do not cause bilaterally small kidneys."
+  },
+  {
+   "q": "A patient with fever and right upper quadrant pain has gallstones on ultrasound and a thickened gallbladder wall with pericholecystic fluid. What is the most likely diagnosis?",
+   "o": [
+    "Biliary colic",
+    "Acute cholecystitis",
+    "Choledocholithiasis",
+    "Chronic pancreatitis",
+    "Hepatitis"
+   ],
+   "a": 1,
+   "e": "Thickened gallbladder wall and pericholecystic fluid support acute cholecystitis. Biliary colic has pain without these ultrasound signs. Choledocholithiasis shows dilated ducts. Pancreatitis and hepatitis do not typically cause this gallbladder pattern."
+  },
+  {
+   "q": "A patient with cirrhosis has abdominal distension and ultrasound shows free fluid around the liver and spleen. What is this finding called?",
+   "o": [
+    "Hydrothorax",
+    "Ascites",
+    "Pleural effusion",
+    "Peritonitis",
+    "Hydronephrosis"
+   ],
+   "a": 1,
+   "e": "Free intraperitoneal fluid is ascites. Hydrothorax and pleural effusion are in the chest. Peritonitis is inflammation, not fluid itself. Hydronephrosis is urine collection in the kidney."
+  },
+  {
+   "q": "A pregnant woman with right lower quadrant pain needs imaging to exclude appendicitis. Which modality avoids ionising radiation?",
+   "o": [
+    "CT abdomen",
+    "Abdominal ultrasound",
+    "Plain abdominal X-ray",
+    "IVP",
+    "MRI abdomen"
+   ],
+   "a": 1,
+   "e": "Ultrasound uses sound waves and has no ionising radiation, making it preferred in pregnancy when available. CT and X-ray expose the fetus to radiation. IVP uses contrast and radiation. MRI is less readily available in low-resource settings."
+  },
+  {
+   "q": "A patient with jaundice, pale stools and dark urine has a dilated common bile duct on ultrasound. What is the most likely cause?",
+   "o": [
+    "Gilbert syndrome",
+    "Hemolytic anaemia",
+    "Biliary obstruction",
+    "Acute hepatitis",
+    "Wilson disease"
+   ],
+   "a": 2,
+   "e": "Dilated bile duct with pale stools indicates biliary obstruction. Gilbert and hemolysis cause unconjugated jaundice without duct dilation. Hepatitis and Wilson disease do not typically produce a dilated duct."
+  },
+  {
+   "q": "A patient with suspected perforated peptic ulcer has free fluid under the diaphragm on ultrasound. What does this suggest?",
+   "o": [
+    "Normal finding",
+    "Free intraperitoneal air or fluid",
+    "Gallstones",
+    "Fatty liver",
+    "Renal cyst"
+   ],
+   "a": 1,
+   "e": "Free fluid or air under the diaphragm suggests perforation. Gallstones appear in the gallbladder. Fatty liver changes liver echotexture. Renal cysts are within the kidney."
+  },
+  {
+   "q": "A patient with chronic kidney disease has small, echogenic kidneys on ultrasound. What does this indicate?",
+   "o": [
+    "Acute kidney injury",
+    "Chronic kidney disease",
+    "Polycystic kidney disease",
+    "Renal stones",
+    "Hydronephrosis"
+   ],
+   "a": 1,
+   "e": "Small echogenic kidneys indicate chronic kidney disease with scarring. Acute injury often shows normal or enlarged kidneys. Polycystic kidneys are large with cysts. Stones and hydronephrosis have different appearances."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four abdominal indications for ultrasound in a low-resource hospital and one limitation of the technique.",
+   "marks": 5,
+   "answer": "1. Evaluate right upper quadrant pain for gallstones or cholecystitis. 2. Assess jaundice for biliary dilation or liver parenchymal disease. 3. Detect free intraperitoneal fluid in trauma or suspected perforation. 4. Measure liver and kidney size and look for ascites in suspected cirrhosis. Limitation: image quality depends on operator skill and patient body habitus, and bowel gas can obscure views."
+  },
+  {
+   "q": "Describe the ultrasound appearance of cirrhosis and two complications it can identify.",
+   "marks": 5,
+   "answer": "Cirrhosis shows a nodular liver surface, heterogeneous parenchyma, splenomegaly, ascites and dilated portal vein with abnormal Doppler flow. Complications identifiable include portal hypertension with splenomegaly and ascites, and focal hepatic lesions such as hepatocellular carcinoma."
+  },
+  {
+   "q": "A patient has right upper quadrant pain and a positive Murphy sign. What gallbladder findings support acute cholecystitis on ultrasound?",
+   "marks": 5,
+   "answer": "Gallstones, gallbladder wall thickening greater than 3 millimetres, pericholecystic fluid, and sonographic Murphy sign (tenderness when the probe presses over the gallbladder). A dilated common bile duct may suggest associated choledocholithiasis."
+  },
+  {
+   "q": "In a neonate with conjugated jaundice and pale stools, what is the key ultrasound target and what diagnosis is excluded?",
+   "marks": 5,
+   "answer": "Measure the common bile duct and look for a absent or abnormal gallbladder. The key diagnosis to exclude is biliary atresia. Ultrasound also assesses liver size and excludes other causes of obstructive jaundice such as choledochal cyst."
+  },
+  {
+   "q": "Describe how ultrasound guides paracentesis in a patient with tense ascites.",
+   "marks": 5,
+   "answer": "Use ultrasound to locate the largest pocket of free fluid, usually in the right or left lower quadrant away from bowel loops and inferior epigastric vessels. Mark the site, confirm real-time needle entry into the fluid, and avoid the liver, spleen and bowel."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of abdominal ultrasound in the assessment of a patient with suspected cirrhosis and portal hypertension in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Indications and technique (4 marks)** Abdominal ultrasound is indicated when cirrhosis is suspected from jaundice, ascites, splenomegaly, variceal bleeding or abnormal liver tests. A curvilinear probe of 3.5–5 megahertz is used through the right upper quadrant, epigastrium and left upper quadrant after fasting to reduce bowel gas. It is bedside, non-invasive, radiation-free and repeatable, making it suitable for low-resource settings. **Ultrasound features of cirrhosis (5 marks)** The liver may be small or normal-sized with a nodular surface and heterogeneous echotexture. The caudate lobe may appear relatively enlarged. The spleen is enlarged. Ascites appears as anechoic fluid around the liver and spleen and in the pouch of Douglas. The portal vein is dilated with slow, reversed or fluctuating flow on Doppler. Collaterals may be seen around the porta hepatis. **Complications detected (5 marks)** Ultrasound identifies ascites and estimates its volume. It detects splenomegaly from portal hypertension. Focal liver lesions raise concern for hepatocellular carcinoma and require further assessment. Dilated intrahepatic bile ducts suggest obstruction, while a normal duct supports parenchymal disease. Portal vein thrombosis can be diagnosed by absent flow. **Clinical application and limitations (4 marks)** Results guide decisions about paracentesis, endoscopic screening for varices, and referral. Ultrasound cannot reliably measure portal pressure or diagnose early fibrosis. Image quality is reduced by obesity, ascites and bowel gas, and accuracy depends on operator experience. Correlate findings with clinical examination and laboratory tests. **Safety and follow-up (2 marks)** No ionising radiation is used and the procedure is safe in pregnancy and children. Repeat ultrasound monitors ascites, lesion growth and response to treatment. Document liver size, nodularity, ascites, spleen size, portal vein diameter and flow in the case notes."
+  }
  ],
  "related": [
-  "Gallstones",
-  "Hepatitis",
-  "Appendicitis",
+  "Gallstone disease",
+  "Liver cirrhosis",
+  "Portal hypertension",
   "Ascites",
-  "Schistosomiasis",
-  "HIV‑associated abdominal disease",
-  "Cholecystitis",
-  "Renal disease"
+  "Appendicitis",
+  "Ectopic pregnancy",
+  "Chronic kidney disease",
+  "Biliary atresia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

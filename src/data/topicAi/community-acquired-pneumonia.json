@@ -1,185 +1,488 @@
 {
  "medical": true,
- "title": "Community-Acquired Pneumonia",
+ "clinicalScope": "Community-acquired pneumonia in adults presenting to East African and low-resource hospitals",
+ "title": "Community Acquired Pneumonia",
  "subject": "Medicine",
- "summary": "Community-acquired pneumonia (CAP) is an acute infection of the lung parenchyma acquired outside of a hospital or long-term care facility. It is a common cause of morbidity and mortality, particularly in low-resource settings. Early recognition and appropriate management are crucial for improving patient outcomes.",
+ "summary": "Community-acquired pneumonia is a lung infection caught outside hospital. It means new fever, cough or breathlessness with focal chest signs and a new chest X-ray shadow. It is common and serious where resources are limited.",
  "aka": [],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae is the commonest cause worldwide"
+  },
+  {
+   "a": "Spread",
+   "b": "Inhaled droplets from coughing or sneezing"
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray showing a new lung infiltrate"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amoxicillin for low-severity cases"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Community-acquired pneumonia is diagnosed based on clinical presentation and radiological evidence. It refers to an acute infection of the lung parenchyma in a patient who has not been hospitalized or resided in a long-term care facility for 14 days or more prior to symptom onset. Diagnosis requires new infiltrate on chest imaging combined with clinical signs of acute lower respiratory tract infection.",
+   "h": "Definition and classification",
+   "p": "CAP is an acute infection of the lung parenchyma acquired outside hospital or long-term care. It is classified by severity using CURB-65 to guide admission and treatment intensity.",
    "b": [
-    "Acute onset of fever, cough, and dyspnoea.",
-    "New focal chest signs on examination (e.g., crackles, bronchial breathing).",
-    "New infiltrate on chest X-ray or CT scan, not explained by other conditions."
+    "Acute fever, cough and dyspnoea with new focal chest signs such as crackles",
+    "New infiltrate on chest X-ray or CT not explained by another condition",
+    "CURB-65 scores confusion, urea, respiratory rate, blood pressure and age",
+    "Low severity: no CURB-65 criteria; treat as outpatient",
+    "Moderate severity: one or two CURB-65 criteria; consider admission",
+    "High severity: three or more criteria or need for intensive care"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Assessing severity helps guide management decisions, including the need for hospitalization and choice of antibiotics. In low-resource settings, clinical judgment and simpler scores are often relied upon due to limited access to advanced diagnostics. The CURB-65 score is a widely used tool.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "CAP spreads through respiratory droplets and is a leading cause of adult illness and death in East Africa. Kenya and neighbouring countries see high burden, especially in crowded or poorly ventilated settings.",
    "b": [
-    "CURB-65 score: Confusion, Urea >7 mmol/L, Respiratory rate >=30 breaths/min, Blood pressure (systolic <90 mmHg or diastolic <=60 mmHg), Age >=65 years.",
-    "Score of 0-1: Low severity, consider outpatient treatment.",
-    "Score of 2: Intermediate severity, consider hospital admission.",
-    "Score of 3-5: High severity, urgent hospital admission, consider ICU."
+    "Adults, older people and those with chronic lung or heart disease are most at risk",
+    "Spreads by inhaling droplets from coughing, sneezing or talking",
+    "Common in Kenya and East Africa, particularly in low-resource hospitals",
+    "HIV infection substantially increases risk and severity in this region",
+    "Smoking and indoor air pollution damage lung defences and raise risk",
+    "Malnutrition and overcrowding increase transmission and poor outcomes"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The causative pathogen for CAP is often not identified, especially in resource-limited settings. However, understanding the most common causes helps in empirical antibiotic selection. Streptococcus pneumoniae remains the most frequent bacterial cause worldwide.",
+   "h": "Aetiology and risk factors",
+   "p": "Streptococcus pneumoniae is the commonest cause of CAP worldwide. Other bacteria, viruses and atypical organisms can also cause it, especially in people with weak immunity.",
    "b": [
-    "Bacterial: Streptococcus pneumoniae (most common), Haemophilus influenzae, Staphylococcus aureus, Klebsiella pneumoniae (common in alcoholics, diabetics), Mycoplasma pneumoniae, Chlamydophila pneumoniae.",
-    "Atypical: Mycoplasma pneumoniae, Chlamydophila pneumoniae, Legionella pneumophila (less common in East Africa).",
-    "Viral: Influenza virus, Respiratory syncytial virus (RSV), Adenovirus, SARS-CoV-2.",
-    "Fungal: Cryptococcus, Pneumocystis jirovecii (PCP) in immunocompromised patients (e.g., HIV/AIDS).",
-    "Mycobacterial: Mycobacterium tuberculosis (especially in endemic areas, often co-exists with HIV)."
+    "Streptococcus pneumoniae is the leading bacterial cause worldwide",
+    "Haemophilus influenzae and Mycoplasma pneumoniae are important causes",
+    "Viruses such as influenza can cause or complicate CAP",
+    "HIV infection is a major risk factor in East Africa",
+    "Chronic obstructive pulmonary disease, diabetes and heart disease raise risk",
+    "Older age, smoking and alcohol misuse impair lung clearance"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "CAP typically presents with a constellation of respiratory and systemic symptoms. The presentation can vary based on the pathogen, patient's age, and immune status. In older adults or immunocompromised individuals, symptoms may be atypical or less pronounced.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Organisms are inhaled into the alveoli, where they multiply and trigger an inflammatory response. This fills air spaces with fluid and cells, causing consolidation and impaired gas exchange.",
    "b": [
-    "Cough: Productive (purulent sputum) or dry.",
-    "Fever or chills: Often sudden onset.",
-    "Dyspnoea: Shortness of breath, increased work of breathing.",
-    "Pleuritic chest pain: Sharp pain exacerbated by breathing or coughing.",
-    "Tachypnoea: Respiratory rate often 32 breaths/min or more.",
-    "Tachycardia: Increased heart rate.",
-    "Fatigue and malaise: General feeling of unwellness.",
-    "Confusion: Especially in older adults or severe cases.",
-    "On examination: Crackles, bronchial breathing, dullness to percussion, increased tactile fremitus over affected area."
+    "Inhaled droplets reach the alveoli and evade upper-airway defences",
+    "Bacteria multiply and release toxins that attract white blood cells",
+    "Alveolar fluid and cells fill air spaces, producing consolidation on X-ray",
+    "Inflammation causes fever, cough and breathlessness",
+    "Impaired oxygen transfer leads to hypoxaemia and cyanosis",
+    "Infection can spread to the bloodstream, causing sepsis"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, assess severity, identify the pathogen, and rule out complications. Availability of tests varies significantly in low-resource settings, necessitating reliance on clinical assessment.",
+   "h": "Pathology and organ changes",
+   "p": "Community-acquired pneumonia is an acute infection of lung tissue caught outside hospital. It fills alveoli with fluid and cells, reducing gas exchange in the affected lung.",
+   "b": [
+    "Gross: affected lobe is firm, airless and consolidated; may show fibrinous exudate on the pleural surface.",
+    "Microscopic: alveoli contain neutrophils, fibrin and oedema fluid; airspaces are replaced by inflammatory exudate.",
+    "Organs affected: lung parenchyma, especially lobes; severe cases can involve pleura and cause hypoxia affecting heart and brain.",
+    "Pathogen reaches alveoli by inhalation or aspiration; local immune response causes consolidation and impaired oxygen diffusion.",
+    "Pneumococcus is the commonest cause worldwide; other bacteria, viruses and atypical organisms also cause CAP.",
+    "Complications include pleural effusion, empyema, lung abscess and respiratory failure."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "CAP begins with acute fever, cough and breathlessness, often with pleuritic chest pain. Progression ranges from mild cough to severe hypoxaemia and respiratory failure.",
+   "b": [
+    "Early stage: fever, productive cough, dyspnoea, pleuritic pain and rigors over hours to days.",
+    "Established stage: new focal chest signs such as crackles or bronchial breathing over the consolidated area.",
+    "Severe stage: respiratory rate 30 or more, oxygen saturation below 90 percent, confusion, low blood pressure or cyanosis.",
+    "Atypical pathogens may cause gradual onset, dry cough, headache and muscle pain with few chest signs.",
+    "Elderly patients may present with confusion, falls or functional decline without fever.",
+    "Children may show fast breathing, chest indrawing, nasal flaring or inability to feed."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about fever, cough, sputum, breathlessness, chest pain, smoking, HIV, recent travel and sick contacts. Examine for fever, fast breathing, low oxygen and focal chest signs.",
+   "b": [
+    "Temperature: measure fever or hypothermia; both suggest severe infection.",
+    "Respiratory rate: count for one full minute; 30 or more indicates severity.",
+    "Oxygen saturation: use pulse oximetry; below 90 percent on air is significant.",
+    "Chest inspection: look for cyanosis, use of accessory muscles and unilateral reduced chest movement.",
+    "Palpation: check for reduced chest expansion and tactile fremitus over the affected lobe.",
+    "Percussion: dullness over consolidation; resonance over normal lung.",
+    "Auscultation: crackles and bronchial breathing over consolidation; reduced breath sounds with pleural effusion.",
+    "Look for confusion, dehydration and signs of underlying chronic lung or heart disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Chest X-ray confirms new lung infiltrate; blood tests and severity scores guide admission and treatment. Results must be interpreted with the clinical picture.",
+   "b": [
+    "CURB-65 uses confusion, urea above 7 mmol/L, respiratory rate 30 or more, low blood pressure and age 65 or more.",
+    "Each CURB-65 criterion scores one point; higher scores predict greater mortality and need for hospital care.",
+    "A new infiltrate on chest X-ray is required to diagnose CAP; clinical signs alone are insufficient.",
+    "Oxygen saturation below 90 percent on air supports severe disease and need for oxygen therapy.",
+    "Sputum culture may identify pneumococcus but is often negative; do not delay antibiotics awaiting results.",
+    "HIV testing is important in East Africa because HIV increases risk and changes likely pathogens."
+   ],
    "t": [
     {
-     "a": "Chest X-ray (CXR)",
-     "b": "Confirms diagnosis by showing new infiltrate (lobar, patchy, interstitial). Differentiates pneumonia from other causes of dyspnoea. Absence of CXR may mean diagnosis is purely clinical."
+     "a": "Chest X-ray",
+     "b": "Answers whether new lung infiltrate is present; consolidation, air bronchograms or effusion support CAP."
     },
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "Identifies leukocytosis (raised white blood cells) with neutrophilia, suggesting bacterial infection. May show anaemia or thrombocytopenia in severe cases or co-morbidities."
+     "a": "Pulse oximetry",
+     "b": "Answers oxygenation status; saturation below 90 percent on room air indicates significant hypoxaemia."
+    },
+    {
+     "a": "Blood urea",
+     "b": "Answers severity; urea above 7 mmol/L scores one point on CURB-65."
+    },
+    {
+     "a": "Respiratory rate",
+     "b": "Answers severity; 30 breaths per minute or more scores one point on CURB-65."
+    },
+    {
+     "a": "Blood pressure",
+     "b": "Answers severity; systolic below 90 mmHg or diastolic 60 mmHg or less scores one point on CURB-65."
+    },
+    {
+     "a": "Mental status",
+     "b": "Answers severity; new confusion scores one point on CURB-65."
     },
     {
      "a": "Sputum Gram stain and culture",
-     "b": "Identifies bacterial pathogen and its antibiotic sensitivities. Useful for guiding targeted therapy, especially in severe CAP or treatment failure. Often unavailable or yields contaminants."
+     "b": "Answers likely organism; gram-positive diplococci suggest pneumococcus, but results depend on sample quality."
     },
     {
-     "a": "Blood cultures",
-     "b": "Identifies bacteraemia in severe CAP. Positive in 5-15% of cases. Essential for guiding therapy in septic patients. Often unavailable or takes time."
-    },
-    {
-     "a": "HIV testing",
-     "b": "Identifies underlying immunosuppression, which influences pathogens (e.g., PCP, TB) and management. Crucial in endemic areas."
-    },
-    {
-     "a": "Arterial Blood Gas (ABG)",
-     "b": "Assesses oxygenation and ventilation status (hypoxemia, hypercapnia). Guides oxygen therapy and need for ventilatory support. Often unavailable."
-    },
-    {
-     "a": "Renal function tests (Urea and Creatinine)",
-     "b": "Assesses kidney function, important for drug dosing and as part of CURB-65 score. Elevated urea indicates severity."
+     "a": "Blood culture",
+     "b": "Answers bacteraemia; positive in severe CAP but often negative even when infection is present."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition of red flags and potential complications is vital for preventing adverse outcomes and guiding escalation of care. These indicate severe disease requiring urgent intervention.",
+   "h": "glance",
    "b": [
-    "Respiratory failure: Increasing work of breathing, hypoxemia despite maximal oxygen (e.g., via non-rebreather mask).",
-    "Septic shock: Hypotension (systolic BP <90 mmHg), altered mental status, oliguria, lactic acidosis.",
-    "Pleural effusion: Accumulation of fluid in the pleural space, potentially leading to empyema (pus in pleural space).",
-    "Lung abscess: Localized collection of pus within the lung parenchyma.",
-    "Acute Respiratory Distress Syndrome (ARDS): Severe inflammatory lung injury.",
-    "Multi-organ failure: Kidney injury, liver dysfunction, disseminated intravascular coagulation (DIC).",
-    "Pericarditis or myocarditis: Inflammation of the heart or its lining."
+    "Organism: Streptococcus pneumoniae is the commonest cause worldwide.",
+    "Spread: inhaled droplets or aspiration of upper-airway secretions.",
+    "Key test: chest X-ray showing new lung infiltrate.",
+    "First-line treatment: amoxicillin for low-severity CAP; severe cases need urgent oxygen and broader therapy."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of CAP involves empirical antibiotic therapy, supportive care, and close monitoring. Treatment decisions are guided by severity assessment and local antimicrobial resistance patterns.",
+   "h": "Differential diagnosis",
+   "p": "CAP is an acute lung infection acquired outside hospital. It must be separated from other causes of cough, fever and new chest infiltrate.",
    "b": [
-    "Empirical antibiotics: Start promptly after diagnosis. Amoxicillin is first-line for low-severity CAP. For moderate to severe CAP, a combination of a beta-lactam (e.g., ceftriaxone) and a macrolide (e.g., azithromycin) or a respiratory fluoroquinolone (e.g., levofloxacin) is often used.",
-    "Oxygen therapy: Maintain SpO2 90% or more (92% or more in chronic lung disease).",
-    "Fluid management: Intravenous fluids for dehydration or hypotension, but avoid overhydration.",
-    "Pain relief and antipyretics: Paracetamol or NSAIDs for fever and pleuritic pain.",
-    "Nutritional support: Ensure adequate caloric intake.",
-    "Monitoring: Vital signs (RR 32, HR, BP, SpO2), urine output, mental status.",
-    "Consider HIV testing and TB screening in endemic areas, and treat co-infections appropriately."
+    "Tuberculosis: chronic cough over weeks, night sweats, weight loss, upper lobe infiltrate or cavitation on chest X-ray.",
+    "Acute bronchitis: cough without fever or focal chest signs and no new infiltrate on chest X-ray.",
+    "Pulmonary embolism: sudden pleuritic chest pain and dyspnoea, often with normal chest X-ray and risk factors such as immobility.",
+    "Congestive cardiac failure: bilateral crackles, raised jugular venous pressure, peripheral oedema and batwing shadowing rather than focal consolidation.",
+    "Lung cancer: subacute cough, weight loss, smoking history and a mass or hilar enlargement rather than acute infection.",
+    "Pneumocystis pneumonia: subacute dyspnoea and dry cough in advanced HIV, often with diffuse infiltrates and low oxygen saturation."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up is important to ensure resolution of infection and address any underlying risk factors. Prevention strategies focus on vaccination and managing predisposing conditions.",
+   "h": "Management, step by step",
+   "p": "Assess severity, check oxygen saturation, obtain chest X-ray where available, and start empiric antibiotics promptly.",
    "b": [
-    "Clinical review: 4-6 weeks post-treatment to ensure resolution of symptoms and assess for complications.",
-    "Repeat CXR: Consider in patients over 50 years, smokers, or those with persistent symptoms to rule out underlying malignancy or other pathology.",
-    "Smoking cessation: Advise all smokers.",
-    "Vaccination: Influenza vaccine annually, pneumococcal vaccine (PCV13 and PPSV23) for at-risk groups (elderly, immunocompromised, chronic conditions).",
-    "Manage co-morbidities: Optimize control of chronic diseases like diabetes, asthma, COPD, and HIV."
+    "Measure respiratory rate, oxygen saturation, blood pressure and mental status to calculate CURB-65 and decide ward care or referral.",
+    "Give oxygen to maintain target saturation, usually 94 to 98 percent, or 88 to 92 percent if chronic obstructive pulmonary disease is present.",
+    "Obtain sputum Gram stain and culture before antibiotics when possible, but do not delay treatment.",
+    "Start first-line antibiotic according to local guideline and severity; amoxicillin is standard for low-severity CAP.",
+    "Review at 48 to 72 hours: check fever, respiratory rate, oxygen requirement and clinical response, then adjust or step down therapy.",
+    "Refer patients with severe CAP, confusion, hypotension, respiratory rate 30 or more, or oxygen requirement beyond ward capacity to higher-level care."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions can mimic CAP, making accurate differentiation crucial for appropriate management. A thorough history, examination, and investigations help distinguish these.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Amoxicillin is a penicillin used for low-severity CAP; macrolides such as azithromycin are alternatives in penicillin allergy or atypical coverage.",
    "b": [
-    "Acute bronchitis: Inflammation of bronchi, usually viral, without parenchymal infiltrate on CXR.",
-    "Pulmonary tuberculosis (TB): Chronic cough, fever, weight loss. CXR may show infiltrates, cavities. Requires specific anti-TB treatment.",
-    "Heart failure: Dyspnoea, cough, crackles, but often with orthopnoea, paroxysmal nocturnal dyspnoea, and cardiomegaly/pulmonary oedema on CXR.",
-    "Pulmonary embolism: Sudden onset dyspnoea, pleuritic chest pain, often with risk factors for VTE. CXR may be normal or show non-specific changes.",
-    "Asthma or COPD exacerbation: Wheezing, history of chronic airway disease, but usually without new focal infiltrates.",
-    "Malignancy: Lung cancer can present with cough, dyspnoea, weight loss, and CXR abnormalities. Consider in older patients, smokers, or non-resolving pneumonia."
+    "Amoxicillin mechanism: inhibits bacterial cell-wall synthesis by binding penicillin-binding proteins, causing cell lysis.",
+    "Amoxicillin pharmacokinetics: well absorbed orally, partly metabolised by the liver, eliminated mainly by the kidney.",
+    "Amoxicillin adverse effects: rash, diarrhoea, nausea and rare hypersensitivity reactions including anaphylaxis.",
+    "Amoxicillin contraindications: known penicillin or beta-lactam allergy.",
+    "Amoxicillin interactions: may reduce oral contraceptive reliability and increase methotrexate toxicity.",
+    "Monitor for rash, diarrhoea, worsening respiratory status and signs of allergic reaction."
+   ],
+   "t": [
+    {
+     "a": "Amoxicillin vs azithromycin",
+     "b": "Amoxicillin covers typical bacteria such as Streptococcus pneumoniae; azithromycin covers atypical organisms and is used when penicillin allergy exists."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting results requires clinical context, especially in challenging environments. Certain findings can be falsely reassuring or alarming.",
+   "h": "Complications and red flags",
+   "p": "CAP can progress to respiratory failure, sepsis or pleural infection, especially in older adults and those with comorbidities.",
    "b": [
-    "Normal CXR in early CAP: Infiltrates may not be visible for 24-48 hours after symptom onset, especially in dehydrated patients or immunocompromised individuals.",
-    "Leukopenia: A low white blood cell count can indicate severe infection or immunosuppression, rather than absence of infection.",
-    "Absence of fever: Elderly or immunocompromised patients may not mount a febrile response despite severe infection.",
-    "Negative sputum culture: May be due to prior antibiotic use, poor sample quality, or infection with atypical organisms not easily cultured.",
-    "Persistent CXR infiltrates: Can persist for weeks after clinical recovery, especially in older patients or those with severe disease. Does not necessarily mean treatment failure."
+    "Respiratory failure: increasing dyspnoea, hypoxaemia and rising respiratory rate despite oxygen therapy.",
+    "Sepsis: hypotension, confusion, oliguria, cool peripheries and rising respiratory rate requiring urgent escalation.",
+    "Pleural effusion or empyema: persistent fever, pleuritic pain and dullness to percussion with reduced breath sounds.",
+    "Lung abscess: high fever, productive cough and cavitation on chest imaging.",
+    "Red flags: respiratory rate 30 or more, systolic blood pressure below 90 mmHg, new confusion, oxygen saturation below 90 percent on air.",
+    "Refer immediately for intensive care or higher-level support when red flags or severe CURB-65 features are present."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Community-acquired pneumonia means a lung infection caught outside hospital. Some groups need different assessment or treatment because pregnancy, age, immune status or organ disease changes risk and drug safety.",
+   "b": [
+    "Pregnancy: physiological reduced lung reserve increases hypoxia risk; assess oxygen early and choose pregnancy-compatible antibiotics after specialist review.",
+    "Breastfeeding: continue unless the mother is too unwell; select antibiotics considered compatible with breastfeeding and monitor the infant for diarrhoea or rash.",
+    "Newborns and children: look for fast breathing, chest indrawing, grunting or inability to feed; hypoxaemia may occur without obvious fever.",
+    "Older people: fever may be absent; confusion, falls or functional decline can be the main presentation.",
+    "Kidney disease: adjust renally cleared antibiotics according to renal function and monitor urea and electrolytes during treatment.",
+    "Liver disease: avoid hepatotoxic drugs where possible and check liver tests before starting therapy if baseline disease is known.",
+    "HIV: CAP is more common and severe; assess CD4 status, consider Pneumocystis and tuberculosis in the differential, and start antiretroviral review."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention reduces the chance of getting pneumonia, limits spread to others, and prevents complications after illness. Vaccination, smoking cessation and early treatment are key in low-resource hospitals.",
+   "b": [
+    "Primary prevention: pneumococcal and influenza vaccination where available, exclusive breastfeeding, reducing indoor smoke exposure and good nutrition.",
+    "Secondary prevention: early recognition of fever with new cough and crackles, prompt chest X-ray and treatment to stop progression to severe disease.",
+    "Tertiary prevention: complete the antibiotic course, follow up after discharge, treat underlying HIV, diabetes or chronic lung disease to prevent recurrence.",
+    "Vaccination: give pneumococcal and influenza vaccines according to national schedules to children, older adults and high-risk groups.",
+    "Screening: no routine screening for CAP; screen close contacts only when tuberculosis or another notifiable infection is suspected.",
+    "Public health measures: isolate infectious patients, improve ward ventilation, hand hygiene, reduce household crowding and promote tobacco control."
+   ],
+   "t": [
+    {
+     "a": "CURB-65",
+     "b": "Confusion, urea 7 mmol/L or more, respiratory rate 30 breaths/min or more, systolic blood pressure below 90 mmHg or diastolic 60 mmHg or less, age 65 years or older; each feature scores one point and higher scores indicate greater mortality risk."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows a new lung infiltrate consistent with pneumonia and helps exclude other causes such as tuberculosis or heart failure."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Difficulty breathing",
+  "Chest pain",
+  "Coughing blood",
+  "Confusion",
+  "Blue lips or face",
+  "Fever not improving with treatment",
+  "Symptoms getting worse after initial improvement"
+ ],
  "faq": [
   {
-   "q": "What is the most common cause of CAP?",
-   "a": "Streptococcus pneumoniae is the most common bacterial cause of community-acquired pneumonia worldwide."
+   "q": "What is community-acquired pneumonia?",
+   "a": "An acute lung infection caught outside a hospital or long-term care facility."
   },
   {
-   "q": "When should I suspect severe CAP?",
-   "a": "Suspect severe CAP if the patient has a CURB-65 score of 3 or more, or exhibits signs like respiratory failure, septic shock, or multi-lobar involvement."
+   "q": "What are common symptoms?",
+   "a": "Fever, cough, shortness of breath, and chest pain."
   },
   {
-   "q": "Why is HIV testing important in CAP management in East Africa?",
-   "a": "HIV testing is crucial in East Africa because HIV infection is a major risk factor for CAP, influences the spectrum of causative pathogens (e.g., PCP, TB), and impacts treatment and prognosis."
+   "q": "How is it diagnosed?",
+   "a": "Symptoms, chest examination findings, and a new infiltrate on chest X-ray."
+  },
+  {
+   "q": "What is CURB-65?",
+   "a": "A severity score using confusion, urea, respiratory rate, blood pressure, and age."
+  },
+  {
+   "q": "When is hospital care needed?",
+   "a": "For severe symptoms, high CURB-65 score, or failure of outpatient treatment."
   }
  ],
  "exam": [
-  "A 68-year-old man with a history of COPD presents with sudden onset fever, productive cough, and dyspnoea. His RR is 32, BP 100/60 mmHg, and he is confused. What is his CURB-65 score and what does it imply for management? — Score is 3 (Confusion, RR >=30, Age >=65). This indicates high severity, requiring urgent hospital admission and consideration for ICU.",
-  "You are on a ward round in a rural hospital with limited diagnostics. A patient has clinical signs of CAP but no CXR is available. How would you proceed with diagnosis and initial management? — Rely on strong clinical suspicion (fever, cough, dyspnoea, focal chest signs). Assess severity clinically (e.g., using components of CURB-65). Start empirical broad-spectrum antibiotics and supportive care immediately, while arranging for CXR if possible or transferring if severe.",
-  "A patient with CAP is receiving amoxicillin but develops increasing hypoxemia and work of breathing despite maximal oxygen. What are your immediate next steps? — Re-evaluate for complications (e.g., pleural effusion, ARDS, septic shock), consider alternative diagnoses, escalate oxygen delivery, perform ABG if available, consider changing antibiotics to broader coverage (e.g., adding a macrolide or using a respiratory fluoroquinolone), and prepare for ventilatory support.",
-  "What are the key differences in managing CAP in an HIV-positive patient compared to an HIV-negative patient in a high-prevalence setting? — Consider opportunistic infections like Pneumocystis jirovecii pneumonia (PCP) or tuberculosis (TB). Broader antibiotic coverage may be needed, and specific anti-PCP (e.g., co-trimoxazole) or anti-TB therapy may be indicated. Antiretroviral therapy (ART) adherence and initiation are also critical.",
-  "A patient treated for CAP improves clinically but their repeat CXR at 2 weeks still shows an infiltrate. What is your interpretation and what further action, if any, is needed? — Persistent CXR infiltrates are common and can take weeks to resolve, especially in older patients or severe disease. If the patient is clinically well, no immediate action may be needed. However, consider a repeat CXR at 4-6 weeks, especially in smokers or those over 50, to rule out underlying malign",
-  "Why is it important to consider non-infectious causes when a patient presents with symptoms suggestive of CAP but does not respond to appropriate antibiotics? — Non-infectious conditions like pulmonary embolism, heart failure, or malignancy can mimic CAP. Persistent symptoms despite antibiotics suggest the initial diagnosis may be incorrect or there's an underlying complication. Re-evaluation with further imaging (if available) and specialist consultation is crucial."
+  "How do you define community-acquired pneumonia? — Acute lung infection acquired outside hospital or long-term care facility.",
+  "What are the typical clinical features? — Fever, cough, dyspnoea, crackles, bronchial breathing, new infiltrate on imaging.",
+  "Which organism is the commonest cause worldwide? — Pneumococcus.",
+  "How is severity assessed? — CURB-65 score: confusion, urea, respiratory rate, blood pressure, age 65 or more.",
+  "What does a respiratory rate of 30 or more indicate? — One criterion for increased severity in CURB-65.",
+  "What does systolic blood pressure below 90 mmHg indicate? — One criterion for increased severity in CURB-65.",
+  "What does confusion indicate? — One criterion for increased severity in CURB-65.",
+  "What does urea above 7 mmol/L indicate? — One criterion for increased severity in CURB-65.",
+  "What does age 65 or more indicate? — One criterion for increased severity in CURB-65.",
+  "Why is early recognition important? — Improves outcomes and reduces mortality, especially in low-resource settings.",
+  "When should urgent care be sought? — Difficulty breathing, chest pain, confusion, blue lips, or worsening symptoms.",
+  "What is the first-line antibiotic for low-severity CAP? — Amoxicillin, a penicillin, unless allergy."
+ ],
+ "mcqs": [
+  {
+   "q": "A 70-year-old woman with CAP has confusion, urea 9 mmol/L, respiratory rate 34 breaths/min, blood pressure 88/56 mmHg and age 70. How many CURB-65 criteria are met?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "1"
+   ],
+   "a": 2,
+   "e": "She meets confusion, urea above 7 mmol/L, respiratory rate 30 or more and blood pressure systolic below 90 or diastolic 60 or less; age is not a CURB-65 criterion. Four criteria are present."
+  },
+  {
+   "q": "Which organism is the commonest cause of CAP worldwide?",
+   "o": [
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Streptococcus pneumoniae",
+    "Mycoplasma pneumoniae",
+    "Haemophilus influenzae"
+   ],
+   "a": 2,
+   "e": "Streptococcus pneumoniae is the commonest cause of CAP worldwide. The others are important but less frequent causes."
+  },
+  {
+   "q": "A patient with severe CAP has PaO2 80 mmHg on FiO2 1.0. What does this ratio indicate?",
+   "o": [
+    "Mild hypoxaemia",
+    "Moderate hypoxaemia",
+    "Severe hypoxaemia",
+    "Normal oxygenation",
+    "Hypercapnia"
+   ],
+   "a": 2,
+   "e": "PaO2/FiO2 of 80 indicates severe hypoxaemia. It does not measure carbon dioxide."
+  },
+  {
+   "q": "A 45-year-old with low-severity CAP has no drug allergy. Which drug class is first-line oral therapy?",
+   "o": [
+    "Macrolide",
+    "Fluoroquinolone",
+    "Penicillin",
+    "Aminoglycoside",
+    "Tetracycline"
+   ],
+   "a": 2,
+   "e": "Amoxicillin, a penicillin, is first-line for low-severity CAP in patients without allergy. The other classes are alternatives or reserved for specific situations."
+  },
+  {
+   "q": "A patient with severe CAP has rising work of breathing and hypoxaemia despite high-flow oxygen. What is the next key supportive consideration?",
+   "o": [
+    "Broad-spectrum antibiotics only",
+    "Chest physiotherapy",
+    "Advanced airway or ventilatory support",
+    "Oral fluids only",
+    "Observation without intervention"
+   ],
+   "a": 2,
+   "e": "Persistent hypoxaemia and increased work of breathing despite maximal oxygen require escalation to airway or ventilatory support. Antibiotics treat infection but do not immediately correct ventilatory failure."
+  },
+  {
+   "q": "A 68-year-old man with CAP has confusion, urea 8 mmol/L, respiratory rate 32 breaths/min, blood pressure 88/55 mmHg, and age 68 years. What is his CURB-65 score?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "1"
+   ],
+   "a": 2,
+   "e": "All five criteria are present: confusion, urea above 7 mmol/L, respiratory rate 30 or more breaths/min, systolic blood pressure below 90 mmHg, and age 65 years or older. A score of 4 or 5 indicates severe pneumonia requiring intensive care assessment."
+  },
+  {
+   "q": "A 45-year-old woman with low-severity CAP and no comorbidities is being treated on a general ward. Which drug is first-line oral therapy?",
+   "o": [
+    "Amoxicillin",
+    "Ciprofloxacin",
+    "Clindamycin",
+    "Vancomycin",
+    "Azithromycin"
+   ],
+   "a": 0,
+   "e": "Amoxicillin is first-line for low-severity CAP because pneumococcus is the commonest cause. Fluoroquinolones are reserved for specific situations, clindamycin covers anaerobic or aspiration infection, vancomycin is for suspected MRSA, and macrolides are alternatives mainly in penicillin allergy."
+  },
+  {
+   "q": "A patient with severe CAP has increasing work of breathing and hypoxaemia despite maximal oxygen via a non-rebreather mask. What is the next key step?",
+   "o": [
+    "Continue current oxygen and observe",
+    "Start oral amoxicillin",
+    "Arrange urgent intensive care review for ventilatory support",
+    "Give a nebulised bronchodilator",
+    "Perform immediate bronchoscopy"
+   ],
+   "a": 2,
+   "e": "Failure of maximal supplemental oxygen indicates respiratory failure requiring urgent intensive care review and possible invasive or non-invasive ventilatory support. Observation delays treatment, antibiotics alone do not correct hypoxaemia, bronchodilators are not primary CAP treatment, and bronchoscopy is not the immediate next step."
+  },
+  {
+   "q": "A 73-year-old woman with CAP rapidly progresses to severe hypoxaemia with a PaO2/FiO2 ratio of 80 mmHg. What complication has developed?",
+   "o": [
+    "Lung abscess",
+    "Pleural effusion",
+    "Acute respiratory distress syndrome",
+    "Pneumothorax",
+    "Septic arthritis"
+   ],
+   "a": 2,
+   "e": "A PaO2/FiO2 ratio of 80 mmHg indicates severe acute respiratory distress syndrome, a recognised complication of severe pneumonia. Lung abscess and pleural effusion have different imaging and clinical features, pneumothorax causes sudden unilateral breathlessness, and septic arthritis is a joint infection."
+  },
+  {
+   "q": "A 30-year-old pregnant woman at 28 weeks gestation has low-severity CAP. Which factor most influences drug choice?",
+   "o": [
+    "Foetal safety of the antibiotic",
+    "Patient preference for route of administration",
+    "Local cost of medication",
+    "Previous tuberculosis exposure",
+    "Hospital length of stay"
+   ],
+   "a": 0,
+   "e": "In pregnancy, antibiotic selection must balance effective treatment of CAP with avoidance of drugs harmful to the foetus. Other factors do not determine the primary choice of antimicrobial in this setting."
+  },
+  {
+   "q": "A patient with CAP has dullness to percussion and reduced breath sounds over the right lower lung base. What is the most likely associated finding?",
+   "o": [
+    "Pleural effusion",
+    "Pneumothorax",
+    "Pulmonary embolism",
+    "Atelectasis without effusion",
+    "Bronchiectasis"
+   ],
+   "a": 0,
+   "e": "Dullness to percussion with reduced breath sounds suggests fluid in the pleural space, most consistent with a pleural effusion complicating CAP. Pneumothorax is hyperresonant, pulmonary embolism does not typically cause this localised percussion finding, and bronchiectasis is a chronic airway disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define community-acquired pneumonia and list the diagnostic criteria.",
+   "marks": 5,
+   "answer": "Community-acquired pneumonia is an acute infection of lung parenchyma acquired outside hospital or long-term care. Diagnosis requires acute fever, cough and dyspnoea, new focal chest signs such as crackles or bronchial breathing, and a new infiltrate on chest X-ray or CT not explained by other conditions."
+  },
+  {
+   "q": "State the CURB-65 criteria and interpret a score of 2.",
+   "marks": 5,
+   "answer": "CURB-65 assesses confusion, urea 7 mmol/L or more, respiratory rate 30 breaths per minute or more, systolic blood pressure below 90 mmHg or diastolic 60 mmHg or less, and age 65 years or more. A score of 2 indicates severe pneumonia and hospital admission is generally required."
+  },
+  {
+   "q": "Name the commonest cause of CAP worldwide and outline first-line management of low-severity CAP.",
+   "marks": 5,
+   "answer": "Pneumococcus is the commonest cause worldwide. Low-severity CAP is treated with oral amoxicillin, a penicillin, as first-line therapy. Avoid in penicillin allergy. Counsel about rash and diarrhoea."
+  },
+  {
+   "q": "A patient with severe CAP has rising work of breathing and hypoxaemia despite maximal oxygen via non-rebreather mask. What is the next escalation?",
+   "marks": 5,
+   "answer": "Escalate respiratory support urgently. Consider non-invasive ventilation or invasive mechanical ventilation in an intensive-care or high-dependency setting, with senior anaesthetic and critical-care input, while continuing antibiotics and treating complications."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of community-acquired pneumonia in an East African low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Pneumococcus is the commonest cause of community-acquired pneumonia worldwide. Other typical bacteria include Haemophilus influenzae and atypical organisms such as Mycoplasma pneumoniae. Viruses and tuberculosis are important in East Africa, especially in people with HIV. Risk extremes of age, smoking, indoor air pollution, malnutrition, HIV and chronic lung or heart disease. **Mechanism (4 marks)** Inhaled or aspirated organisms reach the alveoli and overcome local defences. Alveolar inflammation causes exudate, consolidation and impaired gas exchange, producing hypoxaemia. Severe infection may progress to respiratory failure, sepsis and multi-organ dysfunction. **Features (4 marks)** Acute fever, cough and dyspnoea with new focal chest signs such as crackles or bronchial breathing. Tachypnoea, tachycardia, fever, hypoxia and confusion may occur. Severe disease shows respiratory rate 30 breaths per minute or more, hypotension, confusion, cyanosis and rising work of breathing. **Investigations (4 marks)** Chest X-ray shows a new infiltrate not explained by other conditions. Pulse oximetry detects hypoxaemia. Check urea, creatinine, blood glucose and HIV status where available. Calculate CURB-65 using confusion, urea 7 mmol/L or more, respiratory rate 30 breaths per minute or more, systolic blood pressure below 90 mmHg or diastolic 60 mmHg or less, and age 65 years or more. Blood cultures and sputum may be obtained if available but should not delay antibiotics. **Management (4 marks)** Low-severity CAP: oral amoxicillin, a penicillin, as first-line treatment; avoid in penicillin allergy. Moderate or severe CAP: hospital admission, intravenous antibiotics according to local policy, oxygen to maintain appropriate saturation, fluids and monitoring. Severe hypoxaemia despite maximal oxygen via non-rebreather mask requires urgent escalation to non-invasive or invasive ventilation with critical-care support. Treat complications and comorbidities. **Complications (4 marks)** Pleural effusion and empyema, lung abscess, respiratory failure, sepsis and septic shock. Multi-organ failure may follow. Prognosis is favourable when uncomplicated CAP is identified and treated early; severe disease carries higher mortality, particularly in low-resource settings."
+  }
  ],
  "related": [
-  "Acute Bronchitis",
+  "Hospital-acquired pneumonia",
+  "Aspiration pneumonia",
   "Tuberculosis",
-  "HIV/AIDS",
-  "Pleural Effusion",
-  "Sepsis",
-  "Influenza",
-  "Acute Respiratory Distress Syndrome",
-  "Asthma Exacerbation"
+  "Bronchiectasis",
+  "Lung abscess",
+  "Pleural effusion",
+  "Empyema",
+  "Sepsis"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

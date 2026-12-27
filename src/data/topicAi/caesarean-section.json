@@ -1,165 +1,438 @@
 {
  "medical": true,
+ "clinicalScope": "Surgical delivery of a live fetus through abdominal and uterine incisions when vaginal birth is unsafe, in pregnant patients.",
  "title": "Caesarean Section",
  "subject": "Obstetrics & gynaecology",
- "summary": "Surgical delivery of a live fetus when vaginal birth is unsafe. Focus on decision‑making, low‑resource investigations, and managing common complications in East African settings.",
+ "summary": "A caesarean section is an operation to deliver a baby through cuts in the mother's abdomen and uterus. It is done when continuing labour or vaginal birth would endanger the mother or baby. It requires consent, anaesthesia, bladder emptying, and readiness for surgery and blood transfusion.",
  "aka": [
-  "C‑section"
+  "Caesarean delivery",
+  "C-section",
+  "Lower segment caesarean section"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Surgical delivery of a live fetus via abdominal and uterine incisions."
+  },
+  {
+   "a": "Main reason",
+   "b": "Vaginal birth would endanger the mother or baby."
+  },
+  {
+   "a": "Key check",
+   "b": "Confirm informed consent, anaesthesia, empty bladder, and blood availability."
+  },
+  {
+   "a": "Emergency timing",
+   "b": "Decision-to-incision within 30 minutes for fetal distress."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A caesarean section (CS) is a surgical incision through the abdominal wall and uterus to deliver a live fetus when vaginal delivery is contraindicated or fails.",
+   "h": "What it is and why it is done",
+   "p": "A caesarean section delivers a live fetus through an abdominal incision and a uterine incision. It is performed when vaginal delivery is not safely possible for the mother or baby.",
    "b": [
-    "Indicated for maternal or fetal compromise, obstructed labour, malpresentation, or failed induction.",
-    "Diagnosis is clinical: inability to progress, fetal distress, or maternal instability."
+    "It is major abdominal and pelvic surgery requiring sterile technique and skilled assistants.",
+    "It avoids vaginal birth when labour is obstructed or the fetus is in distress.",
+    "It can be planned before labour or done as an emergency during labour.",
+    "It prevents maternal death and perinatal death in selected high-risk situations.",
+    "It requires an operating theatre, anaesthesia, sutures, and blood transfusion capability.",
+    "It carries higher maternal morbidity than vaginal birth, so indications must be clear."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Urgency is staged by the clinical scenario, not a numeric system.",
+   "h": "Indications",
+   "p": "Indications are maternal or fetal conditions that make vaginal birth unsafe. They are identified by history, examination, fetal monitoring, and labour progress.",
    "b": [
-    "Elective CS – planned >24 h before labour.",
-    "Urgent CS – decision‑to‑incision ≤30 min (e.g., fetal distress).",
-    "Emergency CS – decision‑to‑incision ≤15 min (e.g., uterine rupture)."
+    "Obstructed labour with no cervical descent despite strong contractions.",
+    "Cephalopelvic disproportion where the fetal head cannot pass the pelvis.",
+    "Fetal distress shown by abnormal fetal heart rate on auscultation or monitoring.",
+    "Breech or transverse lie when vaginal delivery is unsafe.",
+    "Placenta praevia blocking the birth canal.",
+    "Severe pre-eclampsia or eclampsia needing rapid delivery after stabilisation.",
+    "Failed induction of labour with maternal or fetal compromise.",
+    "Previous caesarean section with scar rupture risk or failed trial of scar."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify why vaginal delivery cannot proceed.",
+   "h": "Contraindications and risks to weigh",
+   "p": "There are few absolute contraindications when the mother or fetus is dying. Relative contraindications balance surgical risk against the danger of continuing labour.",
    "b": [
-    "Obstructed labour (cephalopelvic disproportion, malpresentation).",
-    "Fetal distress (abnormal heart rate, meconium).",
-    "Severe maternal hypertension/preeclampsia.",
-    "Previous CS with classical uterine scar.",
-    "Infections (active genital herpes, HIV with high viral load)."
+    "Maternal death or moribund state where surgery cannot improve survival.",
+    "Fetal death with no maternal indication for urgent abdominal surgery.",
+    "Severe untreated coagulopathy increasing catastrophic bleeding risk.",
+    "Risks include haemorrhage, infection, thromboembolism, and anaesthetic complications.",
+    "Future pregnancies face placenta praevia, accreta, and uterine scar rupture.",
+    "Neonatal risks include breathing problems and accidental skin injury at incision.",
+    "Bladder or ureteric injury can occur, especially with adhesions or distorted anatomy.",
+    "Wound infection and endometritis are more common in low-resource settings."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present in labour with signs that vaginal delivery is unsafe.",
+   "h": "Anatomy you must know first",
+   "p": "The operation passes through abdominal wall layers into the peritoneal cavity and then the lower uterine segment. Knowing relations and blood supply prevents bladder and vessel injury.",
    "b": [
-    "Failed cervical dilatation despite adequate oxytocin.",
-    "Persistent abnormal fetal heart rate pattern.",
-    "Severe hypertension (>160/110 mmHg) with proteinuria.",
-    "Maternal exhaustion, hemorrhage, or uterine rupture pain."
+    "Layers from skin to uterus: skin, subcutaneous fat, fascia, rectus sheath, peritoneum.",
+    "The bladder lies anterior to the lower uterus and must be pushed down before the uterine incision.",
+    "Uterine arteries run along the lateral uterine wall at the level of the internal os.",
+    "The ureter runs under the uterine artery about two centimetres lateral to the cervix.",
+    "The rectus abdominis muscles are separated in the midline rather than cut.",
+    "The inferior epigastric vessels run along the rectus sheath and can bleed if injured."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that guide timing and preparation; adapt when resources are limited.",
+   "h": "Preparing the patient and consent",
+   "p": "A caesarean section is an operation to deliver a baby through a cut in the abdomen and uterus when vaginal birth is unsafe. The student must explain the plan, obtain consent, and prepare the woman for surgery.",
+   "b": [
+    "Explain why vaginal birth is unsafe and what the operation involves before asking for consent.",
+    "Obtain informed consent from the woman or her legal representative where local law requires.",
+    "Check the partograph and confirm the indication such as obstructed labour or fetal distress.",
+    "Insert an intravenous line and give fluids if the woman is dehydrated or bleeding.",
+    "Pass a urinary catheter to keep the bladder empty during the operation.",
+    "Check haemoglobin and group and save blood where available before starting."
+   ]
+  },
+  {
+   "h": "Equipment and anaesthesia",
+   "p": "The operating team needs sterile instruments, sutures, suction, and drugs to prevent infection and control bleeding. Anaesthesia may be spinal, epidural, or general depending on the setting and urgency.",
+   "b": [
+    "Have a functioning suction machine, sterile drapes, scalpel, forceps, and uterine sutures ready.",
+    "Check that blood transfusion equipment and an adult resuscitation set are available.",
+    "Use spinal anaesthesia when there is no contraindication and the team is trained.",
+    "Use general anaesthesia for extreme urgency or when spinal anaesthesia cannot be given.",
+    "Give prophylactic antibiotics before skin incision to reduce wound infection.",
+    "Keep a neonatal resuscitation table and trained person ready for the baby."
+   ]
+  },
+  {
+   "h": "Steps in order",
+   "p": "The operation follows a fixed sequence: anaesthesia, skin incision, opening the uterus, delivering the baby, controlling bleeding, and closing in layers. Each step must be done carefully to protect the mother and baby.",
+   "b": [
+    "Clean the abdomen, drape the woman, and confirm anaesthesia is working before starting.",
+    "Make a transverse abdominal incision usually above the pubic hairline.",
+    "Separate the muscle layers and enter the peritoneal cavity carefully.",
+    "Make a low transverse uterine incision and deliver the baby and placenta.",
+    "Clamp and cut the cord, then hand the baby to the neonatal team.",
+    "Close the uterus and abdomen in layers with sterile suture material."
+   ]
+  },
+  {
+   "h": "Care afterwards",
+   "p": "After surgery the woman needs observation for bleeding, infection, and pain, and the baby needs warmth and feeding support. Early mobilisation and wound care reduce complications.",
+   "b": [
+    "Monitor pulse, blood pressure, vaginal bleeding, and urine output every hour at first.",
+    "Check the wound for redness, swelling, or discharge each day.",
+    "Give pain relief and encourage early walking and deep breathing.",
+    "Support breastfeeding and keep the baby warm with skin-to-skin contact.",
+    "Advise hospital stay of about three days if mother and baby are well.",
+    "Teach danger signs such as heavy bleeding, fever, severe pain, or foul discharge."
+   ],
    "t": [
     {
-     "a": "Fetal heart rate monitoring",
-     "b": "Is the fetus tolerating labour? – Decelerations or loss of variability indicate distress, prompting CS."
+     "a": "Wound inspection",
+     "b": "Answers whether infection is present; redness, warmth, or pus suggests wound infection."
     },
     {
-     "a": "Blood pressure measurement",
-     "b": "Is severe hypertension present? – >160/110 mmHg with proteinuria mandates CS."
-    },
-    {
-     "a": "Full blood count (if available)",
-     "b": "Is anemia or infection present? – Hb < 8 g/dL may need transfusion before CS; leukocytosis suggests infection."
-    },
-    {
-     "a": "HIV viral load (if known)",
-     "b": "Is viral load high? – >1000 copies/mL may influence timing of antiretroviral prophylaxis."
-    },
-    {
-     "a": "Ultrasound (basic)",
-     "b": "Is there malpresentation or placenta previa? – Confirms indication for CS."
+     "a": "Pulse and blood pressure",
+     "b": "Answers whether the woman is stable; a rising pulse or falling pressure may mean bleeding."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognise life‑threatening events that require immediate action.",
+   "h": "Complications and what to do",
+   "p": "A caesarean section is surgery to deliver a baby through the abdomen and uterus when vaginal birth is unsafe. It carries risks for both mother and baby that must be anticipated and treated promptly.",
    "b": [
-    "Uterine rupture – sudden abdominal pain, loss of fetal heart tones.",
-    "Maternal sepsis – fever, tachycardia, foul lochia.",
-    "Anesthetic failure – airway obstruction, high spinal block."
+    "Haemorrhage: give fluids, check uterus, give uterotonics, prepare blood and theatre for re-exploration if bleeding continues.",
+    "Wound or uterine infection: clean wound, give broad-spectrum antibiotics, drain abscess if pus collects.",
+    "Thromboembolism: encourage early mobilisation, assess legs, give prophylaxis to high-risk women after delivery.",
+    "Anaesthetic complications: monitor airway, breathing and circulation; have intubation drugs and oxygen ready.",
+    "Injury to bladder or bowel: call senior help, repair if trained, otherwise transfer with catheter and IV fluids.",
+    "Neonatal respiratory distress: dry and warm baby, give oxygen if needed, support breathing and admit to special care."
    ]
   },
   {
-   "h": "Management",
-   "p": "Prepare, perform surgery, and provide peri‑operative care.",
+   "h": "Reading the result",
+   "p": "Interpret findings to decide whether caesarean section is needed and whether mother and baby are stable after surgery. Use consistent thresholds and repeat checks to spot deterioration early.",
    "b": [
-    "Obtain informed consent; explain risks and benefits.",
-    "Ensure empty bladder, IV access, and blood for transfusion.",
-    "Regional anaesthesia preferred; general only if contraindicated.",
-    "Uterine incision – low transverse is standard; classical only if needed.",
-    "Post‑operative antibiotics – single dose of a broad‑spectrum agent (e.g., ampicillin).",
-    "Uterotonics – oxytocin infusion to prevent atony; avoid methylergometrine in hypertension.",
-    "Analgesia – NSAIDs and paracetamol; avoid NSAIDs if renal disease."
+    "Cervix not dilating on partograph: plot against alert and action lines; cross action line means review for caesarean section.",
+    "Fetal heart rate persistently abnormal: abnormal tracing with meconium or maternal distress suggests urgent delivery.",
+    "Blood loss more than 500 millilitres after vaginal birth or more than 1000 millilitres after caesarean section: treat as postpartum haemorrhage.",
+    "Temperature 38 degrees Celsius or higher after surgery: suspect infection, take cultures and start antibiotics.",
+    "Uterus not firm and well contracted: massage uterus and give uterotonic to prevent atony and bleeding.",
+    "Baby Apgar score below 7 at five minutes: provide resuscitation and reassess at regular intervals."
+   ],
+   "t": [
+    {
+     "a": "Partograph",
+     "b": "Shows labour progress; crossing the action line indicates need for caesarean section or senior review."
+    },
+    {
+     "a": "Fetal heart rate monitoring",
+     "b": "Detects fetal distress; persistent abnormal rate supports urgent caesarean section."
+    },
+    {
+     "a": "Postoperative temperature",
+     "b": "38 degrees Celsius or higher suggests wound or uterine infection."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor mother and neonate; plan future pregnancies.",
+   "h": "Alternatives",
+   "p": "When caesarean section is not immediately available or not the safest first choice, other options may deliver the baby or buy time while preparing for surgery.",
    "b": [
-    "Assess uterine incision healing; counsel on waiting 18‑24 months before next pregnancy.",
-    "Screen for anemia, infection, and hypertension.",
-    "Educate on signs of wound infection and postpartum hemorrhage.",
-    "Vaccinate neonate per national schedule; give vitamin K."
+    "Vaginal delivery: appropriate if labour progresses normally and mother and baby are stable.",
+    "Assisted vaginal birth: vacuum or forceps in second stage when head is low and criteria are met.",
+    "Breech external cephalic version: turns baby head-down before labour in selected uncomplicated pregnancies.",
+    "Expectant management: continue monitoring if maternal and fetal conditions are stable and no emergency exists.",
+    "Transfer to higher-level facility: when theatre, blood or skilled staff are unavailable and transport is safe.",
+    "Trial of labour after previous caesarean: only in well-resourced settings with immediate theatre and blood available."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguish CS from other delivery methods.",
+   "h": "Exam approach",
+   "p": "Present a clear history, focused examination and a reasoned plan, stating urgency and need for consent, anaesthesia and blood. Examiners often ask about indications, decision-to-incision timing and postpartum haemorrhage.",
    "b": [
-    "Operative vaginal delivery (forceps/vacuum) – uses instruments through the vagina, not a surgical incision.",
-    "Breech vaginal delivery – may be attempted in selected cases, but still vaginal."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource settings.",
-   "b": [
-    "Normal fetal heart rate on a handheld Doppler may miss intermittent decelerations; continuous monitoring is safer.",
-    "Hemoglobin may appear normal if measured by capillary sample in dehydration."
+    "Ask about labour duration, rupture of membranes, bleeding, previous surgeries and fetal movements.",
+    "Examine abdomen for contractions, fetal lie, presentation, engagement and scar tenderness.",
+    "Check pulse, blood pressure, oxygen saturation and urine output before and after surgery.",
+    "Confirm consent, catheterised bladder, intravenous access, blood group and theatre team readiness.",
+    "State indication, urgency category and anticipated complications such as haemorrhage or infection.",
+    "Plan postoperative antibiotics, analgesia, early mobilisation and neonatal assessment."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of fetal heart tones",
-  "Maternal hypotension or shock",
-  "Severe abdominal pain suggesting uterine rupture",
-  "Failed anaesthetic block with airway compromise"
+  "Heavy vaginal bleeding",
+  "Fever or foul-smelling discharge",
+  "Severe abdominal pain",
+  "Wound redness, swelling or pus",
+  "Calf pain or swelling",
+  "Chest pain or shortness of breath",
+  "Reduced fetal movements before surgery"
  ],
  "faq": [
   {
-   "q": "Can a CS be performed under spinal anaesthesia in a patient with severe preeclampsia?",
-   "a": "Yes, spinal is preferred because it avoids airway manipulation; avoid high‑dose ergometrine."
+   "q": "What is a caesarean section?",
+   "a": "Surgical delivery of a baby through an incision in the abdomen and uterus when vaginal birth is unsafe."
   },
   {
-   "q": "What is the most common cause of emergency CS in low‑resource hospitals?",
-   "a": "Fetal distress identified by abnormal heart rate patterns."
+   "q": "When is it done urgently?",
+   "a": "When there is fetal distress, obstructed labour, or maternal instability and delivery cannot wait."
   },
   {
-   "q": "Why is a low transverse uterine incision preferred?",
-   "a": "It reduces blood loss, postoperative pain, and future rupture risk compared with a classical vertical incision."
+   "q": "What are common risks?",
+   "a": "Bleeding, infection, injury to bladder or bowel, blood clots, and problems in future pregnancies."
   }
  ],
  "exam": [
-  "A woman in active labour has a persistent fetal heart rate deceleration despite oxytocin – what is your next step? — Recognise fetal distress, prepare for urgent CS within 30 min.",
-  "Explain why methylergometrine is avoided in a hypertensive patient undergoing CS. — It can cause severe vasoconstriction and raise blood pressure, worsening hypertension.",
-  "You have no blood bank available; the patient is anaemic (Hb 7 g/dL) and requires CS. How do you manage? — Use cell‑salvage if possible, give tranexamic acid, and arrange rapid donor referral; consider delayed elective CS if stable.",
-  "Differentiate between a classical and low transverse uterine incision regarding future pregnancy risk. — Classical has higher rupture risk; low transverse is safer for subsequent deliveries.",
-  "A patient with active genital herpes presents in labour. What is the appropriate delivery plan? — Defer vaginal delivery; give antiviral therapy and schedule CS after lesions crust.",
-  "What are the key components of postoperative monitoring after CS in a low‑resource setting? — Vital signs, uterine tone, bleeding assessment, wound inspection, and neonatal vitals.",
-  "How would you counsel a woman after a CS about timing of her next pregnancy? — Advise waiting at least 18‑24 months to allow uterine healing and reduce rupture risk.",
-  "Explain why a single prophylactic dose of antibiotics is given before CS. — Reduces surgical site infection risk; broad‑spectrum coverage is adequate for most flora."
+  "What is the definition of caesarean section? — Surgical delivery of a live fetus through abdominal and uterine incisions when vaginal birth is not safely possible.",
+  "When is caesarean section indicated? — Maternal or fetal compromise, obstructed labour, malpresentation, or failed induction.",
+  "How do you classify caesarean section by timing? — Elective planned more than 24 hours before labour; urgent decision-to-incision 30 minutes or less.",
+  "What is the role of the partograph? — Plots labour progress and uses the action line to trigger timely caesarean section.",
+  "What must be confirmed before surgery? — Informed consent, anaesthesia, empty bladder, equipment, personnel, and blood availability.",
+  "What are common immediate complications? — Haemorrhage, infection, injury to bladder or bowel, and anaesthetic problems.",
+  "What are late complications? — Wound dehiscence, endometritis, adhesions, and scar-related problems in future pregnancies.",
+  "Why is uterine rupture a concern in future labour? — A previous caesarean scar can rupture during labour, especially with obstructed labour.",
+  "What should be checked after surgery? — Vital signs, vaginal bleeding, uterine tone, wound, urine output, and signs of infection.",
+  "When should a patient seek urgent care after discharge? — Heavy bleeding, fever, severe pain, wound pus, calf swelling, or breathing difficulty.",
+  "What distinguishes obstructed labour from normal labour? — Strong contractions with no cervical descent or progress despite adequate time.",
+  "Why is blood transfusion readiness essential? — Caesarean section can cause sudden major haemorrhage requiring immediate replacement."
+ ],
+ "mcqs": [
+  {
+   "q": "A woman in labour has cervical dilatation 5 cm for 6 hours with strong contractions and caput formation. Partograph shows she has crossed the action line. What is the next step?",
+   "o": [
+    "Continue expectant management",
+    "Artificial rupture of membranes",
+    "Oxytocin augmentation",
+    "Caesarean section",
+    "Vacuum delivery"
+   ],
+   "a": 3,
+   "e": "Crossing the action line with no progress indicates obstructed labour; caesarean section is required. Artificial rupture, oxytocin and vacuum are unsafe once obstruction is diagnosed."
+  },
+  {
+   "q": "At term, a fetus is in frank breech with extended legs and the cervix is fully dilated. What is the safest mode of delivery?",
+   "o": [
+    "Vaginal breech delivery",
+    "Forceps delivery",
+    "Caesarean section",
+    "Vacuum delivery",
+    "Internal podalic version"
+   ],
+   "a": 2,
+   "e": "Caesarean section is safest for breech at term when vaginal birth is unsafe. Vaginal breech delivery requires specific expertise and criteria; instrumental delivery and podalic version are not appropriate here."
+  },
+  {
+   "q": "Ruptured membranes with a palpable pulsating cord vaginally and fetal bradycardia. What is the immediate management?",
+   "o": [
+    "Wait for spontaneous delivery",
+    "Caesarean section",
+    "Oxytocin infusion",
+    "Vacuum extraction",
+    "Manual cervical dilatation"
+   ],
+   "a": 1,
+   "e": "Cord prolapse with fetal distress requires immediate caesarean section while presenting part is pushed off the cord. Oxytocin, vacuum and waiting worsen cord compression."
+  },
+  {
+   "q": "Severe pre-eclampsia with blood pressure controlled and fetal distress. What is the quickest safe delivery mode?",
+   "o": [
+    "Induction of labour",
+    "Vaginal delivery",
+    "Caesarean section",
+    "Forceps delivery",
+    "Expectant management"
+   ],
+   "a": 2,
+   "e": "After blood pressure control, caesarean section provides the quickest delivery when fetal distress is present. Induction is too slow and expectant management is unsafe."
+  },
+  {
+   "q": "A woman has had 12 hours of labour with no cervical change despite strong contractions and a large caput. What does this suggest?",
+   "o": [
+    "Normal labour",
+    "Cephalopelvic disproportion",
+    "Precipitate labour",
+    "Uterine rupture",
+    "Placental abruption"
+   ],
+   "a": 1,
+   "e": "No progress with strong contractions and caput suggests obstructed labour from cephalopelvic disproportion. Uterine rupture and abruption usually present with pain, bleeding or fetal distress."
+  },
+  {
+   "q": "Which finding supports obstructed labour on abdominal examination?",
+   "o": [
+    "Soft non-tender uterus",
+    "Bandl's ring",
+    "Foetal parts not palpable",
+    "Uterine contractions absent",
+    "Cervix fully dilated"
+   ],
+   "a": 1,
+   "e": "Bandl's ring, a visible retraction ring between upper and lower uterine segments, indicates obstructed labour. A soft uterus or absent contractions does not indicate obstruction."
+  },
+  {
+   "q": "A woman in labour has a partograph that reaches the action line with no cervical progress. What is the next step?",
+   "o": [
+    "Continue observation for two more hours",
+    "Perform artificial rupture of membranes",
+    "Deliver by caesarean section",
+    "Start oxytocin infusion",
+    "Perform vacuum delivery"
+   ],
+   "a": 2,
+   "e": "The action line indicates the need for delivery by caesarean section when progress has not occurred. Continuing observation delays care, oxytocin is unsafe with obstructed labour, and instrumental delivery is inappropriate without full dilatation and descent."
+  },
+  {
+   "q": "A term fetus has a prolonged deceleration with bradycardia after membrane rupture. What is the priority management?",
+   "o": [
+    "Administer oxygen and wait",
+    "Perform immediate caesarean section",
+    "Perform vaginal examination",
+    "Start oxytocin",
+    "Give tocolysis"
+   ],
+   "a": 1,
+   "e": "Sustained fetal bradycardia indicates acute fetal compromise and requires urgent caesarean section. Waiting, oxytocin, or tocolysis do not restore oxygen delivery promptly."
+  },
+  {
+   "q": "A patient needs emergency caesarean section but has severe pre-eclampsia with uncontrolled blood pressure. What should be done?",
+   "o": [
+    "Delay surgery until blood pressure normalises",
+    "Proceed immediately without treatment",
+    "Control blood pressure first, then perform caesarean section",
+    "Induce vaginal delivery",
+    "Give magnesium only and observe"
+   ],
+   "a": 2,
+   "e": "Maternal stabilisation with antihypertensive treatment reduces anaesthetic and surgical risk, after which caesarean delivery should not be delayed unnecessarily. Immediate surgery without control is unsafe."
+  },
+  {
+   "q": "A woman has had two previous caesarean sections and presents in labour. What is the key consideration before planning vaginal birth after caesarean?",
+   "o": [
+    "Always repeat caesarean section",
+    "Assess scar, indication for prior surgeries, and availability of emergency surgery",
+    "Allow labour without assessment",
+    "Perform elective induction at 34 weeks",
+    "Use oxytocin routinely"
+   ],
+   "a": 1,
+   "e": "Vaginal birth after caesarean requires individual assessment of uterine scar, previous indications, and readiness for emergency repeat caesarean. It is not automatic and should not be attempted without emergency backup."
+  },
+  {
+   "q": "A patient develops fever, uterine tenderness, and purulent lochia on day three after caesarean section. What is the likely diagnosis?",
+   "o": [
+    "Urinary tract infection",
+    "Wound haematoma",
+    "Endometritis",
+    "Deep vein thrombosis",
+    "Mastitis"
+   ],
+   "a": 2,
+   "e": "Fever with uterine tenderness and purulent lochia after caesarean section indicates endometritis. Urinary infection causes urinary symptoms, haematoma causes local swelling, and mastitis affects the breast."
+  },
+  {
+   "q": "A baby is delivered by caesarean section for complete placenta praevia with heavy bleeding. What is the main neonatal priority?",
+   "o": [
+    "Immediate breastfeeding",
+    "Assess airway, breathing, and circulation and manage prematurity or blood loss",
+    "Delay cord clamping routinely",
+    "Give oral glucose",
+    "Observe without intervention"
+   ],
+   "a": 1,
+   "e": "Placenta praevia bleeding can cause neonatal hypovolaemia, anaemia, and respiratory compromise, so immediate assessment of airway, breathing, and circulation is essential. Routine feeding or observation is inappropriate."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four absolute indications for caesarean section in a low-resource hospital.",
+   "marks": 5,
+   "answer": "1. Complete placenta praevia. 2. Transverse lie in labour. 3. Umbilical cord prolapse with a live fetus. 4. Obstructed labour with cephalopelvic disproportion."
+  },
+  {
+   "q": "A woman in labour reaches the action line on the partograph. What is the correct management?",
+   "marks": 5,
+   "answer": "Assess cervical dilatation, station, moulding and fetal heart. If progress is inadequate or obstruction is present, prepare for caesarean section. Give IV fluids, empty the bladder, obtain consent and arrange anaesthesia and blood."
+  },
+  {
+   "q": "Name three common early complications of caesarean section.",
+   "marks": 5,
+   "answer": "1. Wound infection. 2. Endometritis. 3. Haemorrhage requiring transfusion."
+  },
+  {
+   "q": "State three essential pre-operative checks before caesarean section.",
+   "marks": 5,
+   "answer": "1. Informed consent. 2. Empty bladder with catheterisation. 3. Availability of blood, anaesthesia, equipment and skilled staff."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss caesarean section: indications, decision-making, pre-operative preparation, intraoperative and postoperative care, and common complications in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Indications (4 marks)** Caesarean section is surgical delivery of a live fetus when vaginal birth is unsafe. Indications include obstructed labour, cephalopelvic disproportion, malpresentation such as transverse lie, complete placenta praevia, umbilical cord prolapse with a live fetus, fetal distress, failed induction, and severe maternal hypertension or instability when delivery is required urgently. **Decision-making and classification (4 marks)** Elective caesarean section is planned more than 24 hours before labour. Urgent caesarean section is for maternal or fetal compromise, with decision-to-incision ideally within 30 minutes. On the partograph, crossing the action line without adequate progress prompts assessment and preparation for caesarean section. Low-resource diagnosis relies on history, abdominal examination, fetal heart auscultation and available urine or haemoglobin testing. **Pre-operative preparation (4 marks)** Obtain informed consent, insert an indwelling catheter to empty the bladder, start IV fluids, check haemoglobin and group and save blood, give antibiotic prophylaxis where available, and ensure anaesthesia, instruments, suction, neonatal resuscitation equipment and skilled staff are ready. **Intraoperative and postoperative care (4 marks)** Provide appropriate anaesthesia, prepare the abdomen aseptically, deliver the fetus and placenta, control bleeding, close in layers and apply a sterile dressing. Postoperatively monitor vital signs, vaginal bleeding, urine output, pain and wound, encourage early mobilisation, maintain hydration and watch for fever or sepsis. **Common complications (4 marks)** Early complications include wound infection, endometritis, haemorrhage, anaesthetic complications and injury to bladder or bowel. Later risks include adhesions, incisional hernia and scar-related problems in future pregnancies such as placenta praevia or uterine rupture."
+  }
  ],
  "related": [
   "Obstructed labour",
-  "Preeclampsia",
-  "Fetal heart rate monitoring",
+  "Fetal distress",
+  "Breech presentation",
+  "Umbilical cord prolapse",
   "Postpartum haemorrhage",
-  "Operative vaginal delivery",
-  "Neonatal resuscitation"
+  "Uterine rupture",
+  "Endometritis",
+  "Thromboprophylaxis in obstetrics"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-02",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

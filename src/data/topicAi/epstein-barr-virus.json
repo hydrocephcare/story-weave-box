@@ -1,124 +1,437 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Epstein-Barr virus (EBV) is a ubiquitous herpesvirus that infects B cells, causing infectious mononucleosis and driving oncogenesis in diseases like Burkitt lymphoma. It establishes lifelong latency and reactivates under immune stress.",
+ "clinicalScope": "Epstein-Barr virus infection in children and adults in East African and other low-resource hospitals.",
+ "title": "Epstein-Barr Virus",
+ "subject": "Microbiology & immunology",
+ "summary": "Epstein-Barr virus is a common herpesvirus spread through saliva that infects B cells and stays in the body for life. It usually causes no symptoms or infectious mononucleosis, and in some settings it is linked to cancers such as Burkitt lymphoma.",
  "aka": [
+  "Epstein-Barr virus",
   "Human herpesvirus 4",
   "HHV-4"
  ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Epstein-Barr virus, a double-stranded DNA herpesvirus."
+  },
+  {
+   "a": "Spread",
+   "b": "Close contact with infected saliva; not normally airborne."
+  },
+  {
+   "a": "Key test",
+   "b": "Blood heterophile antibody test or EBV-specific serology."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive care; no specific antiviral is routinely recommended."
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "EBV is a double‑stranded DNA herpesvirus that infects >90% of people worldwide, usually in childhood. Primary infection may be silent or present as infectious mononucleosis; the virus then persists in memory B cells.",
+   "h": "Classification and overview",
+   "p": "Epstein-Barr virus is a human herpesvirus that infects B lymphocytes and epithelial cells and establishes lifelong latent infection.",
    "b": [
-    "Latent infection → periodic reactivation",
-    "Transmitted by saliva, rarely by blood or organ transplant"
+    "Belongs to the herpesvirus family, genus lymphocryptovirus, also called human herpesvirus 4.",
+    "Double-stranded DNA genome enclosed in an icosahedral capsid and lipid envelope.",
+    "Infects more than 90 percent of adults worldwide by adulthood.",
+    "Primary infection in childhood is often asymptomatic, while adolescent infection may cause infectious mononucleosis.",
+    "Associated with endemic Burkitt lymphoma, especially in regions with high malaria transmission.",
+    "Linked to nasopharyngeal carcinoma and some Hodgkin lymphomas in defined populations."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "EBV infects epithelial cells and CD21‑positive B lymphocytes. It expresses latency proteins (EBNA, LMP) that drive B‑cell proliferation and evade immune detection.",
+   "h": "Morphology and structure",
+   "p": "The virus has a large double-stranded DNA genome surrounded by a protein capsid and a lipid envelope derived from the host cell membrane.",
    "b": [
-    "Herpesvirus family, enveloped icosahedral capsid",
-    "Latency III (full) in naïve B cells, latency I in memory B cells"
+    "Envelope contains glycoproteins that bind complement receptor 2 on B cells and epithelial receptors.",
+    "Capsid is icosahedral and contains the linear double-stranded DNA genome.",
+    "Tegument proteins lie between capsid and envelope and help initiate early infection.",
+    "Virion diameter is approximately 150 to 200 nanometres.",
+    "Replicates in the nucleus of infected B cells and epithelial cells.",
+    "Establishes latency in memory B cells with limited viral gene expression."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Virus spreads through intimate saliva contact. After entry, it infects oropharyngeal epithelium, then B cells where it establishes latency. Reactivation can occur with immunosuppression.",
+   "h": "Virulence factors",
+   "p": "EBV uses envelope glycoproteins to enter cells and viral proteins to manipulate host immune signalling and prolong infected-cell survival.",
    "b": [
-    "Incubation 4–6 weeks for mononucleosis",
-    "No airborne spread; safe to use standard precautions"
+    "Glycoprotein gp350 binds complement receptor 2, also called CD21, on B cells.",
+    "Viral interleukin-10 mimics human interleukin-10 and suppresses immune responses.",
+    "EBNA proteins maintain the viral genome in dividing B cells and support immortalisation.",
+    "LMP1 mimics CD40 signalling and promotes B-cell activation and survival.",
+    "LMP2A mimics B-cell receptor signalling and helps infected B cells survive.",
+    "Viral microRNAs suppress apoptosis and hide infected cells from immune detection."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "EBV causes a spectrum from self‑limited infectious mononucleosis to malignancies (Burkitt lymphoma, nasopharyngeal carcinoma, Hodgkin lymphoma) and rare complications like splenic rupture.",
+   "h": "Transmission and epidemiology",
+   "p": "EBV spreads mainly through saliva during close personal contact and remains shed intermittently for life after infection.",
    "b": [
-    "Infectious mononucleosis: fever, sore throat, lymphadenopathy, atypical lymphocytes",
-    "Endemic Burkitt lymphoma: jaw or abdominal mass, c‑myc translocation t(8;14)",
-    "Nasopharyngeal carcinoma: nasal obstruction, epistaxis, cervical nodes"
+    "Transmitted by saliva through kissing, shared utensils, or close household contact.",
+    "Not normally spread by airborne droplets, blood transfusion, or casual contact.",
+    "Primary infection in early childhood is common in East Africa and often asymptomatic.",
+    "Infection in adolescents or adults more often causes infectious mononucleosis.",
+    "Lifelong latent infection occurs in nearly all immunocompetent people after primary infection.",
+    "Periodic asymptomatic shedding in saliva can transmit virus to susceptible contacts."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Combine clinical picture with serology, hematology, and, when needed, tissue pathology.",
+   "h": "Pathogenesis and host response",
+   "p": "EBV is a herpesvirus spread through saliva that infects B lymphocytes and epithelial cells. It enters cells using surface receptors, establishes lifelong latency in memory B cells, and is controlled by cytotoxic T cells and natural killer cells.",
    "b": [
-    "If serology unavailable, rely on clinical triad + CBC and consider PCR for EBV DNA"
+    "Saliva passes EBV to oropharyngeal epithelial cells and then to nearby B lymphocytes through CD21 receptors.",
+    "Infected B cells display viral proteins that alert cytotoxic T cells, causing the atypical lymphocytes seen in blood films.",
+    "Latent EBV persists in memory B cells without producing new virus, while immune surveillance keeps reactivation rare.",
+    "In malaria-endemic East Africa, chronic immune stimulation may raise the risk of EBV-driven endemic Burkitt lymphoma.",
+    "Oral hairy leukoplakia appears when EBV replicates unchecked in lateral tongue epithelium in immunosuppressed patients.",
+    "EBV can infect the central nervous system and cause encephalitis, meningitis, or cranial nerve palsies."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Primary infection in children is often asymptomatic, while adolescents and young adults may develop infectious mononucleosis. Typical illness includes fever, sore throat, lymphadenopathy, and fatigue lasting weeks.",
+   "b": [
+    "Fever, severe exudative pharyngitis, and tender cervical lymphadenopathy form the classic infectious mononucleosis triad.",
+    "Palatal petechiae may appear on the soft palate during the acute pharyngitic phase.",
+    "Generalised lymphadenopathy is common, with posterior cervical nodes often most prominent.",
+    "Splenomegaly can develop, and contact sports should be avoided while the spleen is enlarged because of rupture risk.",
+    "Hepatitis causes mild transaminase elevation and sometimes right upper quadrant discomfort or jaundice.",
+    "Rash may occur, especially if amoxicillin or ampicillin is given during acute infection."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis combines clinical features with blood tests and EBV serology. Atypical lymphocytes support the diagnosis, while antibody patterns distinguish recent from past infection.",
+   "b": [
+    "Full blood count shows lymphocytosis with atypical lymphocytes and sometimes mild thrombocytopenia or anaemia.",
+    "Heterophile antibody test is often positive in adolescents and adults but may be negative in young children.",
+    "EBV viral capsid antigen IgM indicates recent infection, while IgG alone suggests past infection and immunity.",
+    "EBV nuclear antigen appears late and persists for life, so its presence argues against acute primary infection.",
+    "Liver transaminases are usually mildly raised; marked elevation should prompt consideration of other causes.",
+    "Polymerase chain reaction measures EBV DNA and is useful in immunosuppressed patients or suspected post-transplant lymphoproliferative disease."
    ],
    "t": [
     {
-     "a": "Heterophile antibody test (Monospot)",
-     "b": "Confirms recent EBV infection; positive in 80% of adolescents, may be negative early or in children"
+     "a": "Heterophile antibody test",
+     "b": "Positive result supports infectious mononucleosis; negative does not exclude it, especially in children."
     },
     {
-     "a": "EBV-specific serology (VCA‑IgM, VCA‑IgG, EBNA IgG)",
-     "b": "Distinguishes acute (VCA‑IgM+, VCA‑IgG+, EBNA‑) from past infection (VCA‑IgG+, EBNA+)"
+     "a": "EBV viral capsid antigen IgM",
+     "b": "Positive result indicates recent primary infection; negative makes recent infection unlikely."
     },
     {
-     "a": "CBC with differential",
-     "b": "Lymphocytosis with >10% atypical lymphocytes supports mononucleosis; severe anemia or leukopenia may suggest lymphoma"
+     "a": "EBV nuclear antigen IgG",
+     "b": "Positive result indicates past infection; usually absent in the first weeks of acute illness."
     },
     {
-     "a": "Excisional lymph node biopsy",
-     "b": "Shows EBV‑positive Reed‑Sternberg cells (Hodgkin) or c‑myc translocation (Burkitt); definitive for malignancy"
+     "a": "EBV DNA polymerase chain reaction",
+     "b": "High load supports active replication in immunosuppressed patients; not needed for routine mononucleosis."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "No antiviral cures EBV; management is supportive for mononucleosis and oncologic therapy for malignancies.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Uncomplicated infectious mononucleosis is self-limiting and needs supportive care only. Antiviral drugs are not routinely recommended, and antibiotics do not treat the virus.",
    "b": [
-    "Supportive care: analgesics, hydration, avoid contact sports for 4 weeks to prevent splenic rupture",
-    "Corticosteroids only for airway obstruction or severe hemolysis",
-    "Burkitt lymphoma: combination chemotherapy (e.g., cyclophosphamide‑based) plus supportive growth factors",
-    "Nasopharyngeal carcinoma: radiotherapy ± chemotherapy"
+    "Advise rest, fluids, and simple analgesia such as paracetamol for fever and sore throat.",
+    "Avoid contact sport and heavy lifting for at least three to four weeks or while splenomegaly persists because of splenic rupture risk.",
+    "Corticosteroids are reserved for severe airway obstruction, significant thrombocytopenia, or haemolytic complications.",
+    "Ampicillin and amoxicillin often cause a non-allergic rash in EBV infection and should be avoided unless clearly indicated.",
+    "Acyclovir or valaciclovir may reduce viral shedding but do not alter the clinical course of uncomplicated disease.",
+    "Treat secondary bacterial sinusitis or tonsillitis only when there is clear evidence of bacterial infection."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams.",
+   "h": "Resistance",
+   "p": "Epstein-Barr virus is a human herpesvirus that persists for life after infection. It is not treated with antibiotics because antibiotics kill bacteria, not viruses.",
    "b": [
-    "Positive heterophile test + atypical lymphocytes = infectious mononucleosis",
-    "Endemic Burkitt lymphoma = EBV + chronic malaria; look for jaw mass and t(8;14)",
-    "EBV latency patterns dictate oncogenic potential"
+    "EBV has no meaningful resistance to antibiotics because antibiotics do not target viruses.",
+    "Acyclovir and ganciclovir reduce viral shedding but do not eradicate latent EBV.",
+    "No standard antiviral resistance testing is used for routine EBV care.",
+    "Immunosuppression can allow uncontrolled EBV-driven B-cell proliferation.",
+    "Lifelong latency means the virus can reactivate when immunity falls."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "EBV spreads through saliva and close contact, so no vaccine or routine screening exists for the general public. Prevention focuses on reducing transmission and protecting people with weak immunity.",
+   "b": [
+    "Primary prevention: avoid sharing cups, bottles, toothbrushes and saliva during acute illness.",
+    "No licensed EBV vaccine is available for routine use.",
+    "Secondary prevention: isolate saliva-contaminated items in hospitals during the acute phase.",
+    "Tertiary prevention: monitor immunosuppressed patients for EBV-related lymphoma.",
+    "Screening is not recommended for asymptomatic people in low-resource settings.",
+    "Public health: educate communities that EBV spreads by close personal contact, not airborne spread."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Most EBV infections settle without problems, but the virus can affect the spleen, liver, airways and nervous system. Serious complications are more likely in people with poor immunity.",
+   "b": [
+    "Splenic rupture may occur after minor trauma, so avoid contact sports for several weeks.",
+    "Airway obstruction can follow severe tonsillar enlargement.",
+    "Hepatitis and mild jaundice may develop during acute infection.",
+    "EBV is linked to endemic Burkitt lymphoma in malaria-endemic East Africa.",
+    "Post-transplant lymphoproliferative disorder can occur after immunosuppression.",
+    "Neurologic complications include meningitis, encephalitis and cranial nerve palsies."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about fever, sore throat, fatigue and swollen glands, then examine the throat, lymph nodes and spleen. Look for exudative tonsillitis, cervical lymphadenopathy and splenomegaly.",
+   "b": [
+    "History: fever, severe sore throat, fatigue, lymph node swelling and recent close contact.",
+    "Examination: exudative tonsillitis, tender cervical nodes and palpable spleen.",
+    "Avoid pressing hard on the spleen to reduce rupture risk.",
+    "Differential includes streptococcal pharyngitis, CMV and toxoplasmosis.",
+    "Monospot test may be negative in young children; EBV serology confirms diagnosis.",
+    "Supportive care only: rest, fluids and analgesia; avoid amoxicillin due to rash risk."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe throat swelling compromising airway",
-  "Sudden abdominal pain with signs of splenic rupture",
-  "Unexplained rapidly enlarging lymph node mass"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does EBV cause a sore throat?",
-   "a": "Infected epithelial cells and reactive lymphoid tissue become inflamed, producing pharyngitis."
+   "q": "How is Epstein-Barr Virus transmitted?",
+   "a": "Through intimate contact with infected saliva, such as kissing or sharing utensils. It is not normally airborne or blood-borne."
   },
   {
-   "q": "Can EBV be prevented?",
-   "a": "No vaccine exists; avoid sharing drinks or utensils with infected individuals during acute illness."
+   "q": "What is infectious mononucleosis?",
+   "a": "An acute EBV infection causing fever, sore throat, swollen lymph nodes, and fatigue."
   },
   {
-   "q": "Is EBV reactivation dangerous?",
-   "a": "Usually mild, but can trigger lymphoproliferative disease in immunocompromised patients."
+   "q": "Which cancers are linked to EBV?",
+   "a": "Endemic Burkitt lymphoma, nasopharyngeal carcinoma, and some Hodgkin lymphomas."
   }
  ],
  "exam": [
-  "Explain the serologic pattern that distinguishes acute EBV infection from past exposure.",
-  "Describe the pathogenesis linking chronic malaria, EBV, and endemic Burkitt lymphoma.",
-  "List three clinical features that help differentiate infectious mononucleosis from bacterial pharyngitis."
+  "How is EBV transmitted? — Intimate contact with infected saliva; not airborne or blood-borne normally.",
+  "What is the global prevalence of EBV? — Infects about 95 percent of the human population.",
+  "What clinical syndrome is typical of primary EBV infection? — Infectious mononucleosis with fever, pharyngitis, and lymphadenopathy.",
+  "Which lymphoma is strongly associated with EBV and chronic malaria in East Africa? — Endemic Burkitt lymphoma.",
+  "What are the features of oral hairy leukoplakia? — Corrugated white non-scrapable patches on the lateral tongue from EBV replication.",
+  "How does EBV establish lifelong infection? — It infects B cells and remains latent for life.",
+  "Why is EBV considered oncogenic? — It drives oncogenesis in B-cell malignancies such as Burkitt lymphoma.",
+  "Which hepatitis viruses are differential causes of viral hepatitis alongside EBV? — Hepatitis A, B, C, D, and E.",
+  "What is the link between EBV and B-cell acute lymphoblastic leukemia in some developing countries? — An epidemiologic association has been reported.",
+  "Can EBV affect the central nervous system? — Yes, it is associated with various CNS syndromes."
+ ],
+ "mcqs": [
+  {
+   "q": "A 12‑year‑old boy in rural Uganda presents with a rapidly enlarging jaw mass and fever. Biopsy shows translocation t(8;14). Which virus is most likely implicated?",
+   "o": [
+    "Human papillomavirus",
+    "Epstein‑Barr virus",
+    "Human immunodeficiency virus",
+    "Kaposi sarcoma‑associated herpesvirus",
+    "Herpes simplex virus"
+   ],
+   "a": 1,
+   "e": "Burkitt lymphoma in endemic areas is driven by Epstein‑Barr virus. The other viruses are not linked to this lymphoma."
+  },
+  {
+   "q": "A 25‑year‑old man in Nairobi has fever, sore throat, splenomegaly, and atypical lymphocytosis. His heterophile antibody test is negative. Which diagnostic test confirms Epstein‑Barr virus infection?",
+   "o": [
+    "IgM anti‑VCA ELISA",
+    "IgG anti‑EBNA ELISA",
+    "PCR for EBV DNA",
+    "Western blot for EBV proteins",
+    "Serum lactate dehydrogenase"
+   ],
+   "a": 0,
+   "e": "IgM anti‑VCA is the earliest serologic marker of acute EBV infection. IgG anti‑EBNA appears later; PCR is less specific; LDH is non‑specific."
+  },
+  {
+   "q": "Which of the following is a classic mucosal manifestation of Epstein‑Barr virus in HIV‑positive patients?",
+   "o": [
+    "Oral hairy leukoplakia",
+    "Kaposi sarcoma lesions",
+    "Candidiasis",
+    "Oral thrush",
+    "Angular cheilitis"
+   ],
+   "a": 0,
+   "e": "Oral hairy leukoplakia is a corrugated white patch on the lateral tongue caused by EBV replication in epithelial cells. The others are unrelated."
+  },
+  {
+   "q": "A patient with chronic malaria is at increased risk for which EBV‑associated malignancy?",
+   "o": [
+    "Diffuse large B‑cell lymphoma",
+    "Hodgkin lymphoma",
+    "Burkitt lymphoma",
+    "Multiple myeloma",
+    "Chronic lymphocytic leukemia"
+   ],
+   "a": 2,
+   "e": "Endemic Burkitt lymphoma is associated with both EBV infection and chronic malaria exposure. The other malignancies are not linked to malaria."
+  },
+  {
+   "q": "Which laboratory finding is most specific for acute infectious mononucleosis due to Epstein‑Barr virus?",
+   "o": [
+    "Elevated alanine aminotransferase",
+    "Positive heterophile antibody test",
+    "Low platelet count",
+    "High serum lactate dehydrogenase",
+    "Elevated serum creatinine"
+   ],
+   "a": 1,
+   "e": "The heterophile antibody test (Monospot) is highly specific for acute EBV infection. ALT, platelets, LDH, and creatinine are non‑specific."
+  },
+  {
+   "q": "A 30‑year‑old woman presents with a painless, rapidly enlarging cervical lymph node. Fine‑needle aspiration shows plasmacytoid lymphocytes and EBV‑encoded RNA positivity. What is the most likely diagnosis?",
+   "o": [
+    "Hodgkin lymphoma",
+    "Burkitt lymphoma",
+    "Non‑Hodgkin T‑cell lymphoma",
+    "Diffuse large B‑cell lymphoma",
+    "Follicular lymphoma"
+   ],
+   "a": 2,
+   "e": "Plasmacytoid lymphocytes with EBV‑encoded RNA are characteristic of T‑cell non‑Hodgkin lymphoma associated with EBV. The other entities lack this pattern."
+  },
+  {
+   "q": "A 14-year-old in an East African hospital has a rapidly growing jaw mass, fever, and weight loss. Biopsy shows a starry-sky pattern. Which virus is most strongly associated with this tumour?",
+   "o": [
+    "Epstein-Barr virus",
+    "Hepatitis B virus",
+    "Human papillomavirus",
+    "Cytomegalovirus",
+    "Human herpesvirus 8"
+   ],
+   "a": 0,
+   "e": "Endemic Burkitt lymphoma is strongly linked to EBV and chronic malaria; the other viruses are not the classic association for this tumour."
+  },
+  {
+   "q": "A 19-year-old has fever, severe sore throat, posterior cervical lymphadenopathy, and marked fatigue for one week. Which finding best supports infectious mononucleosis?",
+   "o": [
+    "Atypical lymphocytes on blood film",
+    "Neutrophil predominance",
+    "Positive Widal test",
+    "Blood smear showing malaria parasites",
+    "Positive tuberculin skin test"
+   ],
+   "a": 0,
+   "e": "Atypical lymphocytes are typical of EBV infectious mononucleosis; the other options point to different diagnoses."
+  },
+  {
+   "q": "A patient with infectious mononucleosis develops severe left upper quadrant pain and shoulder-tip pain after minor trauma. What is the most important complication to exclude?",
+   "o": [
+    "Splenic rupture",
+    "Hepatic failure",
+    "Myocarditis",
+    "Meningitis",
+    "Pancreatitis"
+   ],
+   "a": 0,
+   "e": "Splenic rupture can cause left upper quadrant pain and shoulder-tip pain from diaphragmatic irritation; the others do not fit this pattern."
+  },
+  {
+   "q": "A 30-year-old with HIV has white, corrugated patches on the lateral tongue that cannot be scraped off. Which virus causes this lesion?",
+   "o": [
+    "Epstein-Barr virus",
+    "Candida albicans",
+    "Human papillomavirus",
+    "Herpes simplex virus",
+    "Cytomegalovirus"
+   ],
+   "a": 0,
+   "e": "Oral hairy leukoplakia is caused by EBV replication in epithelial cells; Candida causes scrapable plaques."
+  },
+  {
+   "q": "A child with acute EBV infection develops jaundice and right upper quadrant tenderness. Which organ is most commonly involved?",
+   "o": [
+    "Liver",
+    "Kidney",
+    "Lung",
+    "Pancreas",
+    "Brain"
+   ],
+   "a": 0,
+   "e": "EBV commonly causes mild hepatitis with jaundice and right upper quadrant tenderness; the other organs are less typical."
+  },
+  {
+   "q": "An adolescent with infectious mononucleosis asks about returning to contact sports. Which precaution is most important?",
+   "o": [
+    "Avoid contact sports while splenomegaly is present",
+    "Resume immediately after fever settles",
+    "Take antibiotics before playing",
+    "Avoid only running, not contact",
+    "No restriction is needed"
+   ],
+   "a": 0,
+   "e": "Contact sports should be avoided while the spleen is enlarged because of rupture risk; antibiotics do not prevent this."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "How is Epstein-Barr virus transmitted between people?",
+   "marks": 5,
+   "answer": "Transmitted by intimate contact with infected saliva, such as kissing or sharing utensils. It is not normally airborne or blood-borne. The virus infects B lymphocytes and establishes lifelong latency."
+  },
+  {
+   "q": "Name three cancers associated with Epstein-Barr virus.",
+   "marks": 5,
+   "answer": "Endemic Burkitt lymphoma, nasopharyngeal carcinoma, and Hodgkin lymphoma. It is also associated with some B-cell acute lymphoblastic leukaemias and post-transplant lymphoproliferative disorders."
+  },
+  {
+   "q": "Describe the typical features of infectious mononucleosis.",
+   "marks": 5,
+   "answer": "Fever, severe sore throat with exudative tonsillitis, and tender cervical lymphadenopathy. Fatigue and malaise are common. Splenomegaly may occur; avoid contact sport due to rupture risk."
+  },
+  {
+   "q": "What does oral hairy leukoplakia look like and who gets it?",
+   "marks": 5,
+   "answer": "White, corrugated patches on the lateral tongue that cannot be scraped off. Caused by active EBV replication in epithelial cells. Common in people with advanced HIV or severe immunosuppression."
+  },
+  {
+   "q": "How is Epstein-Barr virus infection usually confirmed?",
+   "marks": 5,
+   "answer": "Heterophile antibody test such as Monospot is often positive in infectious mononucleosis. EBV-specific IgM and IgG serology or EBV DNA PCR can confirm infection, especially if Monospot is negative."
+  },
+  {
+   "q": "What is the main complication risk in infectious mononucleosis and what activity should be avoided?",
+   "marks": 5,
+   "answer": "Splenic rupture, which can be fatal. Avoid contact sports and heavy lifting for at least three to four weeks or until the spleen is no longer palpable."
+  },
+  {
+   "q": "Why is endemic Burkitt lymphoma common in parts of East Africa?",
+   "marks": 5,
+   "answer": "EBV infection plus chronic holoendemic malaria creates immune dysregulation. Malaria reduces control of EBV-infected B cells, promoting c-MYC translocation and tumour development, usually in the jaw or abdomen."
+  },
+  {
+   "q": "How should a patient with infectious mononucleosis be managed?",
+   "marks": 5,
+   "answer": "Supportive care with rest, fluids, and analgesia for fever and sore throat. Avoid amoxicillin or ampicillin because they often cause a non-allergic rash. Avoid contact sport while splenomegaly persists."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Epstein-Barr virus: structure and transmission, immune response and latency, clinical diseases, diagnosis, management, prevention and complications.",
+   "marks": 20,
+   "answer": "**Virology and transmission (4 marks)** Epstein-Barr virus is a human herpesvirus, a double-stranded DNA virus with an envelope. It spreads through intimate contact with infected saliva, such as kissing or sharing utensils. It is not normally airborne or blood-borne. It infects oropharyngeal epithelial cells and B lymphocytes. **Immune response and latency (4 marks)** Acute infection activates cytotoxic T cells that control infected B cells. The virus then establishes lifelong latency in memory B cells, with intermittent shedding in saliva. In immunocompetent people, immune surveillance keeps latency controlled. **Clinical features (4 marks)** Primary infection in children is often asymptomatic. In adolescents it causes infectious mononucleosis: fever, exudative pharyngitis, tender cervical lymphadenopathy, fatigue, and sometimes splenomegaly or a mild rash. EBV is linked to endemic Burkitt lymphoma, nasopharyngeal carcinoma, Hodgkin lymphoma, some B-cell acute lymphoblastic leukaemias, oral hairy leukoplakia in severe immunosuppression, and post-transplant lymphoproliferative disorder. **Investigations (4 marks)** Heterophile antibody testing such as Monospot is commonly used for infectious mononucleosis. EBV-specific viral capsid antigen IgM indicates recent infection, while IgG indicates past infection. EBV DNA PCR measures viral load and helps in immunocompromised patients or suspected lymphoma. Lymphocytosis with atypical lymphocytes is typical. **Management (2 marks)** Infectious mononucleosis is managed supportively with rest, fluids, and antipyretics or analgesics. Avoid amoxicillin or ampicillin because they frequently cause a non-allergic rash. Avoid contact sport and heavy lifting while the spleen is enlarged because of rupture risk. **Complications (2 marks)** Complications include splenic rupture, airway obstruction from severe tonsillar enlargement, haemolytic anaemia, thrombocytopenia, neurologic syndromes, and hepatitis. In immunosuppressed patients, EBV can drive aggressive lymphomas and uncontrolled lymphoproliferation."
+  }
  ],
  "related": [
-  "Cytomegalovirus infection",
-  "Human immunodeficiency virus (HIV)",
-  "Hodgkin lymphoma",
+  "Infectious mononucleosis",
+  "Burkitt lymphoma",
   "Nasopharyngeal carcinoma",
-  "Malaria",
-  "Herpes simplex virus"
+  "Hodgkin lymphoma",
+  "Oral hairy leukoplakia",
+  "Viral hepatitis",
+  "B-cell acute lymphoblastic leukemia",
+  "Herpesviridae"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

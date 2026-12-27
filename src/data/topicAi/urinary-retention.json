@@ -1,202 +1,450 @@
 {
  "medical": true,
- "title": "Urinary Retention",
+ "clinicalScope": "Urinary retention in adult patients in East African low-resource hospitals",
+ "title": "Bailey and Love Short Practice of Surgery",
  "subject": "Surgery",
- "summary": "Urinary retention is the sudden or chronic inability to empty the bladder, often due to obstruction, neurogenic causes or medication effects. Prompt recognition and treatment prevent renal damage and infection.",
+ "summary": "Urinary retention means a person cannot empty the bladder even though it is full. Acute retention is painful and sudden; chronic retention is often painless and can damage the kidneys.",
  "aka": [
-  "Acute urinary retention",
-  "Chronic urinary retention"
+  "inability to void",
+  "bladder retention"
+ ],
+ "glance": [
+  {
+   "a": "Key sign",
+   "b": "Palpable suprapubic bladder with inability to pass urine"
+  },
+  {
+   "a": "Common cause",
+   "b": "Benign prostatic hyperplasia in older men"
+  },
+  {
+   "a": "First test",
+   "b": "Post-void residual bladder scan or straight catheterisation"
+  },
+  {
+   "a": "Immediate treatment",
+   "b": "Urinary catheter drainage"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
+   "h": "Definition and classification",
+   "p": "Urinary retention is the inability to empty the bladder completely despite the desire to void. It is divided into acute and chronic forms based on onset, symptoms and bladder findings.",
    "b": [
-    "Palpable bladder in acute",
-    "Overflow incontinence in chronic"
+    "Acute retention: sudden painful inability to void with a palpable tender suprapubic bladder",
+    "Chronic retention: painless incomplete emptying with high post-void residual volume",
+    "Complete retention: no urine passed at all",
+    "Partial retention: some urine passed but large residual remains",
+    "Obstructive retention: outflow blockage such as prostate enlargement or stricture",
+    "Non-obstructive retention: detrusor underactivity or neurological failure"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Retention is common in older men and less common in younger adults and women. Risk rises with prostate enlargement, prior pelvic surgery and certain medicines.",
+   "b": [
+    "Most frequent in men over 50 years because of benign prostatic hyperplasia",
+    "Rare in young men unless stricture, stones or neurological disease occurs",
+    "Women may retain after childbirth, pelvic surgery or prolapse",
+    "Common after spinal or general anaesthesia in East African surgical wards",
+    "No certain figures available for Kenya or East Africa"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are mechanical blockage, weak bladder muscle, nerve problems, medicines or infection. Identifying the cause guides catheter choice and definitive treatment.",
+   "b": [
+    "Benign prostatic hyperplasia is the commonest cause in older men",
+    "Urethral stricture from trauma, infection or prior instrumentation",
+    "Anticholinergic medicines, opioids and some anaesthetics reduce bladder contraction",
+    "Constipation or faecal loading can compress the urethra",
+    "Blood clots or bladder stones can obstruct the outlet",
+    "Prostatitis causes pain and swelling that blocks urine flow"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Outlet obstruction or detrusor failure raises bladder pressure and residual urine. Persistent high pressure can back up to the kidneys and cause hydronephrosis.",
+   "b": [
+    "Prostate enlargement narrows the urethra, so the bladder must contract harder",
+    "Bladder wall thickens at first, then becomes overstretched and weak",
+    "Residual urine rises and the patient feels incomplete emptying",
+    "Overflow incontinence occurs when bladder pressure exceeds sphincter resistance",
+    "High pressure refluxes into ureters, causing bilateral hydronephrosis",
+    "Renal impairment follows if obstruction is not relieved"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Urinary retention means the bladder cannot empty completely. Acute retention is painful and sudden; chronic retention is painless and can damage the kidneys over time.",
+   "b": [
+    "Bladder wall becomes overstretched and detrusor muscle thins with chronic high pressure.",
+    "Gross: smooth, pale, distended bladder; chronic cases show trabeculated muscle bundles.",
+    "Microscopy: detrusor hypertrophy then atrophy; mucosal ulceration possible with stones or infection.",
+    "Organs affected: bladder, urethra, prostate in men; ureters and kidneys if back-pressure occurs.",
+    "Chronic high-pressure retention causes bilateral hydronephrosis and may impair renal function."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Acute retention causes lower abdominal pain and inability to pass urine despite urge. Chronic retention may be painless with overflow leakage.",
+   "b": [
+    "Acute: suprapubic pain, palpable tender bladder, urgency, sweating, restlessness.",
+    "Chronic: painless lower abdominal fullness, weak stream, frequency, nocturia, overflow incontinence.",
+    "Examine for a midline suprapubic dullness to percussion that rises above the symphysis pubis.",
+    "Look for causes: enlarged prostate, urethral stricture, blood clots, constipation, recent surgery.",
+    "Neurological causes may show limb weakness, saddle anaesthesia, or abnormal anal tone.",
+    "Overflow incontinence is constant dribbling from an overfull bladder."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about onset, pain, stream, drugs, surgery, childbirth, and neurological symptoms. Examine abdomen, genitalia, and perform a digital rectal exam in men.",
+   "b": [
+    "Record duration, pain, straining, stream strength, feeling of incomplete emptying, and dribbling.",
+    "Ask about anticholinergics, opioids, anaesthesia, spinal injury, diabetes, and recent delivery.",
+    "Palpate a smooth, tense, tender suprapubic bladder in acute retention.",
+    "In men, digital rectal exam assesses prostate size, symmetry, tenderness, and nodules.",
+    "Check perineal sensation, lower limb power, and anal sphincter tone if cauda equina is suspected.",
+    "Measure post-void residual volume by bladder scan or catheterisation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm retention, measure residual urine, and identify cause or kidney damage.",
+   "t": [
+    {
+     "a": "Bladder ultrasound or catheterisation",
+     "b": "Answers how much urine remains after voiding. 250 or more millilitres indicates significant retention."
+    },
+    {
+     "a": "Urinalysis",
+     "b": "Detects infection, blood, or glucose; guides infection work-up and diabetes screening."
+    },
+    {
+     "a": "Serum creatinine and electrolytes",
+     "b": "Shows whether back-pressure has impaired kidney function; rising creatinine suggests chronic obstruction."
+    },
+    {
+     "a": "PSA in men",
+     "b": "Raised levels may suggest prostate enlargement or cancer; interpret with digital rectal exam findings."
+    },
+    {
+     "a": "Renal ultrasound",
+     "b": "Shows hydronephrosis or stones; bilateral hydronephrosis indicates high-pressure chronic retention."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Urinary retention means inability to empty the bladder completely. Acute retention is painful with a palpable bladder; chronic retention is often painless with overflow and high residual volume.",
+   "b": [
+    "Benign prostatic hyperplasia: commonest cause in older men, bladder outlet obstruction from enlarged prostate.",
+    "Urethral stricture: narrowed urethra blocks flow, often after trauma or infection.",
+    "Blood clots or bladder stones: physically obstruct the urethra or bladder neck.",
+    "Constipation: impacted rectum compresses the bladder outlet.",
+    "Drugs: anticholinergics, opioids, and some antimuscarinic inhalers impair detrusor contraction.",
+    "Neurological causes: spinal cord injury, cauda equina syndrome, or peripheral neuropathy disrupt bladder control."
    ]
   },
   {
    "h": "Severity and staging",
+   "p": "Acute retention is sudden, painful, and an emergency. Chronic retention develops slowly, may be painless, and risks high bladder pressure damaging the kidneys.",
    "b": [
-    "Acute – emergency"
+    "Acute: sudden inability to void, lower abdominal pain, palpable tender bladder, requires urgent drainage.",
+    "Chronic: painless incomplete emptying, overflow incontinence, high post-void residual volume.",
+    "High-pressure chronic retention: raised bladder pressure causes bilateral hydronephrosis and possible renal impairment.",
+    "Complicated: associated with urinary tract infection, haematuria, or renal failure.",
+    "Uncomplicated: retention without infection, stones, or renal damage.",
+    "Post-void residual: 250 or more millilitres suggests significant retention."
    ],
    "t": [
     {
-     "a": "Ultrasound bladder",
-     "b": "Measures bladder volume and wall thickness; a thick wall suggests chronic high‑pressure retention."
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Elevated creatinine indicates renal impairment from back‑pressure."
-    },
-    {
-     "a": "Urine dipstick",
-     "b": "Detects infection or haematuria that may complicate retention."
+     "a": "Post-void residual volume by bladder scan or catheterisation",
+     "b": "250 or more millilitres supports clinically significant urinary retention."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings the top causes are: benign prostatic hyperplasia (BPH), urethral strictures, post‑operative bladder dysfunction, anticholinergic or opioid drugs, and infections such as prostatitis or urinary tract infection.",
+   "h": "Management, step by step",
+   "p": "Assess airway, breathing, circulation, then examine the abdomen and perform a digital rectal exam in men. Empty the bladder safely and treat the underlying cause.",
    "b": [
-    "Urethral stricture",
-    "Post‑operative",
-    "Anticholinergics/Opioids",
-    "Prostatitis/UTI"
+    "Palpate a midline suprapubic bladder and check for costovertebral angle tenderness suggesting renal involvement.",
+    "Perform urethral catheterisation using aseptic technique; in men expect possible resistance from the prostatic urethra.",
+    "If catheter passage fails, seek urology help; do not force the catheter or attempt blind blind passage.",
+    "Measure and record the volume drained; gross haematuria or clots require urology review.",
+    "Treat reversible causes such as constipation and review or stop anticholinergic or opioid medicines.",
+    "Investigate and manage prostate enlargement, stricture, or neurological disease as the definitive treatment."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug reliably treats acute retention; drainage is definitive. Medicines may help chronic retention related to prostate enlargement or reduce drug-induced causes.",
+   "b": [
+    "Alpha-blockers relax prostate and bladder neck smooth muscle to improve flow in benign prostatic hyperplasia.",
+    "5-alpha-reductase inhibitors shrink the prostate over months by blocking dihydrotestosterone formation.",
+    "Anticholinergics and opioids can cause retention and should be reviewed or stopped when possible.",
+    "Antibiotics are given only if urinary tract infection or prostatitis is present or suspected.",
+    "Monitor blood pressure for postural hypotension with alpha-blockers and sexual function with 5-alpha-reductase inhibitors.",
+    "Avoid alpha-blockers in severe hypotension and 5-alpha-reductase inhibitors in pregnancy or known hypersensitivity."
    ],
    "t": [
     {
-     "a": "Digital rectal exam",
-     "b": "Assesses prostate size and tenderness; enlarged, firm prostate suggests BPH or prostatitis."
-    },
-    {
-     "a": "History of drug use",
-     "b": "Identifies anticholinergic or opioid exposure."
-    },
-    {
-     "a": "Urine culture",
-     "b": "Detects infection that may cause obstruction or inflammation."
+     "a": "Alpha-blocker versus 5-alpha-reductase inhibitor",
+     "b": "Alpha-blockers act quickly on smooth muscle; 5-alpha-reductase inhibitors reduce prostate size slowly over months."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Acute retention presents with sudden, painful inability to void, a distended bladder, and possible nausea. Chronic retention may be painless, with a history of weak stream, hesitancy, or nocturia, and may develop overflow incontinence.",
+   "h": "Complications and red flags",
+   "p": "Urinary retention means urine stays in the bladder after trying to pass it. Acute retention is painful and can damage the bladder and kidneys; chronic retention may be painless but can silently cause kidney failure.",
    "b": [
-    "Painful, distended bladder – acute",
-    "Weak stream, hesitancy – chronic",
-    "Overflow incontinence – severe chronic"
+    "Acute retention causes severe suprapubic pain, a palpable tender bladder, and inability to pass urine despite urge.",
+    "Chronic retention can cause overflow incontinence, recurrent urinary tract infection, and high residual urine volume.",
+    "High-pressure chronic retention may lead to bilateral hydronephrosis and chronic kidney disease.",
+    "Bladder overdistension can cause bladder wall damage and permanent detrusor muscle failure.",
+    "Red flags: anuria, severe flank pain, fever with retention, or complete inability to pass urine for hours.",
+    "Seek urgent care if retention is painful, associated with sepsis signs, or with neurological deficit."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are guided by availability. Bedside ultrasound is essential; if unavailable, a bladder scan can be used. Basic labs include CBC, electrolytes, creatinine, and urine dipstick.",
+   "h": "Special groups",
+   "p": "Some groups need different assessment because retention may signal serious underlying disease or harm the fetus. Management must balance maternal and fetal safety in pregnancy.",
    "b": [
-    "Bedside ultrasound – bladder volume"
-   ],
-   "t": [
-    {
-     "a": "Urine dipstick",
-     "b": "Positive nitrites or leukocytes suggest infection."
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Hyponatraemia or hyperkalaemia may accompany severe retention."
-    }
+    "Pregnancy: retention may result from uterine compression, pelvic trauma, or infection; catheterise carefully and treat infection promptly.",
+    "Breastfeeding: avoid medicines that pass into milk and may sedate the infant or reduce bladder awareness.",
+    "Newborns and children: assess for congenital anomalies, posterior urethral valves, or spinal cord problems.",
+    "Older people: common causes include benign prostatic hyperplasia, constipation, immobility, and anticholinergic drugs.",
+    "Kidney disease: retention can worsen renal function; monitor urine output and creatinine closely.",
+    "Liver disease: coagulopathy increases bleeding risk during catheterisation; correct clotting if possible before invasive steps.",
+    "HIV: consider neuropathy, opportunistic infection, or medication effects as contributors to retention."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags are severe pain, fever, haematuria, or rising creatinine. Complications include acute kidney injury, bladder rupture, and recurrent urinary tract infections.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets modifiable causes and early detection. Follow-up checks residual volume and kidney function to prevent permanent damage.",
    "b": [
-    "Severe pain",
-    "Haematuria",
-    "Rising creatinine"
-   ],
-   "t": [
-    {
-     "a": "Serum creatinine",
-     "b": "A rise >0.3 mg/dL within 48 h indicates acute kidney injury."
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Detects hydronephrosis – a sign of high‑pressure retention."
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "First, relieve the bladder with catheterisation. Treat the underlying cause: for BPH use alpha‑blockers; for strictures consider dilatation; stop offending drugs. Monitor urine output, electrolytes, and renal function.",
-   "b": [
-    "Catheterisation – immediate relief"
-   ],
-   "t": [
-    {
-     "a": "Alpha‑blocker",
-     "b": "Relieves prostatic outlet obstruction; avoid in patients with severe hypotension."
-    },
-    {
-     "a": "Anticholinergic reversal",
-     "b": "Discontinue or switch to a non‑anticholinergic analgesic if opioids are used."
-    },
-    {
-     "a": "Antibiotics",
-     "b": "Treat prostatitis or UTI based on culture."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Re‑evaluate bladder function after 48–72 h. In chronic cases, schedule repeat ultrasound and consider long‑term therapy (alpha‑blocker or 5‑alpha‑reductase inhibitor). Educate patients on avoiding anticholinergic drugs and maintaining hydration.",
-   "b": [
-    "Repeat ultrasound in 48–72 h"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Urinary retention is often mistaken for overactive bladder or simple urinary frequency. Unlike overactive bladder, retention shows a high PVR and a palpable bladder.",
-   "b": [
-    "Overactive bladder – low PVR, urgency"
-   ],
-   "t": [
-    {
-     "a": "Post‑void residual",
-     "b": "High in retention, normal in overactive bladder."
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "In patients with severe dehydration, a normal creatinine may mask early renal impairment. A negative urine culture does not exclude prostatitis if the patient is on antibiotics.",
-   "b": [
-    "Dehydration – false‑normal creatinine"
-   ],
-   "t": [
-    {
-     "a": "Urine culture",
-     "b": "May be negative if antibiotics were given before sampling."
-    }
+    "Primary prevention: review and stop anticholinergic, opioid, and antimuscarinic drugs when possible; treat constipation early.",
+    "Secondary prevention: measure post-void residual bladder volume after surgery, childbirth, or in high-risk patients.",
+    "Tertiary prevention: long-term catheter care or clean intermittent catheterisation to prevent infection and bladder damage.",
+    "Vaccination: no vaccine prevents urinary retention itself.",
+    "Screening: ask about urinary symptoms in older men and patients starting anticholinergic therapy.",
+    "Public health: ensure clean water, sanitation, and access to safe catheterisation in low-resource settings.",
+    "Prognosis is good when the cause is treated early; delayed decompression risks permanent bladder and kidney damage."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain",
-  "Fever >38°C",
-  "Haematuria",
-  "Rapid rise in creatinine",
-  "Inability to catheterise"
+  "Cannot pass urine with lower abdominal pain",
+  "Palpable bladder above the pubic bone",
+  "Fever with urinary symptoms",
+  "Visible blood in urine",
+  "Complete inability to pass urine for several hours",
+  "Nausea or vomiting with a full bladder",
+  "New leg weakness or loss of sensation around the back passage"
  ],
  "faq": [
   {
-   "q": "What is the first step in acute urinary retention?",
-   "a": "Immediate catheterisation to relieve bladder pressure."
+   "q": "What is urinary retention?",
+   "a": "Inability to empty the bladder completely. Acute retention is painful and sudden; chronic retention is painless with overflow leakage."
   },
   {
-   "q": "Why is an alpha‑blocker used for BPH?",
-   "a": "It relaxes smooth muscle in the prostate and bladder neck, reducing obstruction."
+   "q": "What are common causes in East African hospitals?",
+   "a": "Benign prostatic hyperplasia, urethral stricture, constipation, blood clots, anticholinergic or opioid medicines, recent surgery, spinal or nerve problems, and prostatitis."
   },
   {
-   "q": "Can a urinary catheter cause infection?",
-   "a": "Yes, long‑term catheterisation increases the risk of catheter‑associated urinary tract infection."
+   "q": "How is it first managed?",
+   "a": "Insert a urinary catheter to drain the bladder, then find and treat the cause; review medicines that can worsen retention."
   }
  ],
  "exam": [
-  "What is the most urgent investigation in a patient with acute painful retention? — Bedside ultrasound to confirm bladder volume and rule out obstruction.",
-  "How would you differentiate acute retention from overactive bladder on history? — High post‑void residual and palpable bladder in retention; urgency without fullness in overactive bladder.",
-  "A patient on a long‑acting anticholinergic develops retention. What drug should you stop? — The anticholinergic; consider a non‑anticholinergic analgesic.",
-  "Why is a bladder scan preferred over a full ultrasound in a low‑resource setting? — It is portable, quick, and gives an accurate residual volume.",
-  "A patient with chronic retention has a creatinine of 1.8 mg/dL. What is the next step? — Assess for hydronephrosis on ultrasound and consider urgent catheterisation.",
-  "What complication is most feared if acute retention is left untreated? — Acute kidney injury from back‑pressure."
+  "A man has acute painful retention with a palpable bladder — what is the next step? — Insert a urinary catheter to drain the bladder, then assess the prostate and look for obstruction",
+  "How do you tell acute from chronic retention? — Acute is painful with a palpable tender bladder; chronic is painless with high residual volume and overflow incontinence",
+  "Why avoid anticholinergic medicines in retention? — They relax bladder smooth muscle and can worsen or precipitate retention",
+  "What does a high post-void residual suggest? — Chronic retention with incomplete emptying and risk of overflow incontinence",
+  "What upper urinary tract changes occur in high-pressure chronic retention? — Bilateral hydronephrosis and possible renal impairment",
+  "Which drugs commonly cause retention? — Anticholinergics, opioids, and some antimuscarinic inhalers such as ipratropium",
+  "What examination finding supports acute retention? — A tender, palpable suprapubic bladder",
+  "Why measure post-void residual? — To quantify incomplete bladder emptying and guide further management",
+  "What should be checked after catheterisation? — Urine colour, presence of clots or infection, and the underlying cause of retention",
+  "When is specialist urology input needed? — For stricture, recurrent retention, failed catheterisation, or suspected prostate cancer"
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old man with benign prostatic hyperplasia cannot pass urine after starting a new medicine for overactive bladder. The bladder is palpable and tender. Which mechanism best explains this?",
+   "o": [
+    "Increased detrusor contractility",
+    "Blockade of muscarinic receptors in the detrusor",
+    "Urethral sphincter relaxation",
+    "Increased bladder sensation",
+    "Increased urethral tone"
+   ],
+   "a": 1,
+   "e": "Antimuscarinic drugs reduce detrusor contraction, causing urinary retention. The other options would not cause retention from this drug class."
+  },
+  {
+   "q": "A 72-year-old man has acute painful urinary retention with a palpable suprapubic bladder. Which finding most supports benign prostatic hyperplasia as the cause?",
+   "o": [
+    "Painless perineal swelling",
+    "Enlarged smooth prostate on digital rectal examination",
+    "Tender scrotum",
+    "Flank mass",
+    "Suprapubic bruising"
+   ],
+   "a": 1,
+   "e": "BPH causes an enlarged prostate on rectal examination. Scrotal or flank findings suggest other diagnoses."
+  },
+  {
+   "q": "A patient with chronic painless urinary retention has overflow incontinence and bilateral hydronephrosis on ultrasound. What is the main mechanism of renal damage?",
+   "o": [
+    "Glomerular immune deposition",
+    "High bladder pressure transmitted to the kidneys",
+    "Direct ureteric obstruction by clots",
+    "Renal artery stenosis",
+    "Urinary tract infection"
+   ],
+   "a": 1,
+   "e": "Chronic high-pressure retention can transmit pressure back through the ureters, causing hydronephrosis and renal impairment. Infection or vascular causes are not the primary mechanism here."
+  },
+  {
+   "q": "A postoperative patient develops acute urinary retention. Which factor is most likely contributing?",
+   "o": [
+    "Excessive oral fluid intake",
+    "Opioid analgesia",
+    "Early ambulation",
+    "Urinary catheter in place",
+    "Diuretic therapy"
+   ],
+   "a": 1,
+   "e": "Opioids can impair bladder emptying and cause postoperative urinary retention. A catheter in place would drain the bladder rather than cause retention."
+  },
+  {
+   "q": "A patient with acute urinary retention has suprapubic tenderness and a palpable bladder. Which examination finding would most strongly suggest urinary infection as a contributing factor?",
+   "o": [
+    "Costovertebral angle tenderness",
+    "Joint swelling",
+    "Pupillary constriction",
+    "Peripheral oedema",
+    "Skin rash"
+   ],
+   "a": 0,
+   "e": "Costovertebral angle tenderness suggests urinary tract infection involving the kidney. The other findings are not typical of urinary infection."
+  },
+  {
+   "q": "A 68-year-old man with benign prostatic hyperplasia cannot pass urine after being prescribed an antimuscarinic for overactive bladder. He has severe suprapubic pain and a tender palpable bladder. What is the most appropriate immediate management?",
+   "o": [
+    "Oral alpha-blocker",
+    "Urethral catheterisation",
+    "Intravenous antibiotics",
+    "Observation with fluids",
+    "Suprapubic aspiration"
+   ],
+   "a": 1,
+   "e": "Acute urinary retention requires immediate bladder drainage, usually with urethral catheterisation. Alpha-blockers and antibiotics do not relieve acute retention, observation risks bladder damage, and suprapubic aspiration is reserved for failed urethral catheterisation."
+  },
+  {
+   "q": "A patient with chronic urinary retention has overflow incontinence and bilateral hydronephrosis. What is the main danger of untreated high-pressure chronic retention?",
+   "o": [
+    "Bladder stones",
+    "Progressive renal impairment",
+    "Urinary frequency",
+    "Urethral stricture",
+    "Prostatitis"
+   ],
+   "a": 1,
+   "e": "High-pressure chronic retention can cause bilateral hydronephrosis and progressive renal impairment. Bladder stones and stricture may occur but are not the principal danger of untreated high-pressure retention."
+  },
+  {
+   "q": "A woman develops urinary retention after vaginal delivery. She is comfortable and has no infection. What is the first step after failed timed voiding?",
+   "o": [
+    "Indwelling catheter for one week",
+    "Clean intermittent catheterisation",
+    "Oral antibiotics",
+    "Suprapubic catheter",
+    "Urethral dilatation"
+   ],
+   "a": 1,
+   "e": "Postpartum retention often resolves, and clean intermittent catheterisation is preferred to avoid prolonged indwelling catheterisation and infection. Antibiotics are not indicated without infection."
+  },
+  {
+   "q": "A man with acute urinary retention has fever, perineal pain and a tender enlarged prostate. What is the likely cause?",
+   "o": [
+    "Urethral stricture",
+    "Acute prostatitis",
+    "Bladder cancer",
+    "Urinary tract stones",
+    "Neurogenic bladder"
+   ],
+   "a": 1,
+   "e": "Fever, perineal pain and a tender enlarged prostate indicate acute prostatitis causing retention. Stricture, cancer, stones and neurogenic bladder do not typically present with this combination."
+  },
+  {
+   "q": "A patient with spinal cord injury has chronic retention and high residuals. Which complication is most important to monitor?",
+   "o": [
+    "Urinary frequency",
+    "Renal impairment from high bladder pressure",
+    "Bladder stones only",
+    "Urethral bleeding",
+    "Prostate enlargement"
+   ],
+   "a": 1,
+   "e": "Chronic high-pressure retention can damage the upper urinary tracts and cause renal impairment. Regular monitoring of residuals and renal status is essential; other options are less central."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 68-year-old man cannot pass urine after spinal anaesthesia for hernia repair. His lower abdomen is tender and distended. Name the type of urinary retention, two likely causes, and the immediate bedside management.",
+   "marks": 5,
+   "answer": "Acute urinary retention. Causes: postoperative and anticholinergic/anaesthetic effect. Management: exclude urethral injury, insert urethral catheter under aseptic technique, drain slowly, measure urine volume, then review cause."
+  },
+  {
+   "q": "A 72-year-old man with long-standing benign prostatic hyperplasia now has painless dribbling, nocturia, and a palpable bladder. Creatinine is raised. Name this type of retention and two complications of untreated high-pressure chronic retention.",
+   "marks": 5,
+   "answer": "Chronic urinary retention with overflow. Complications: bilateral hydronephrosis and chronic kidney disease; recurrent urinary tract infection may also occur."
+  },
+  {
+   "q": "List four drug classes that can cause urinary retention and one non-drug cause common after abdominal surgery.",
+   "marks": 5,
+   "answer": "Anticholinergics, opioids, long-acting muscarinic antagonists, tricyclic antidepressants. Non-drug cause: postoperative pain with bladder spasm or immobility."
+  },
+  {
+   "q": "Describe how to perform a digital rectal examination in a man with acute urinary retention and state two findings that suggest prostatic cause.",
+   "marks": 5,
+   "answer": "Lubricate gloved finger, insert gently into rectum, assess prostate size, symmetry, consistency and tenderness. Findings: enlarged firm smooth prostate suggests benign prostatic hyperplasia; tender boggy prostate suggests prostatitis."
+  },
+  {
+   "q": "Outline the initial work-up of a patient with suspected urinary retention in a low-resource hospital.",
+   "marks": 5,
+   "answer": "History and examination including bladder palpation and neurological assessment. Measure post-void residual by bladder scan or straight catheterisation. Test urine dipstick, renal function, and prostate-specific antigen if appropriate."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss urinary retention under the headings: definition and classification, causes, clinical features, investigations, initial management, and complications.",
+   "marks": 20,
+   "answer": "**Definition and classification (4 marks)** Urinary retention is the inability to empty the bladder completely. Acute retention is sudden, painful inability to void with a palpable tender bladder. Chronic retention is painless incomplete emptying with high post-void residual volume, often causing overflow incontinence. **Causes (4 marks)** Bladder outlet obstruction from benign prostatic hyperplasia is commonest in men. Other causes include urethral stricture, clots, constipation, prostate or urethral injury, and prostatitis. Drugs such as anticholinergics, opioids and long-acting muscarinic antagonists reduce detrusor contraction. Postsurgical, postpartum, spinal, pelvic and neurological disorders may also cause retention. **Clinical features (4 marks)** Acute retention presents with suprapubic pain, distension, inability to void, and a palpable tender bladder. Chronic retention may be painless with frequency, nocturia, weak stream, dribbling, overflow incontinence, and a palpable bladder. Severe high-pressure retention can cause loin pain and features of renal impairment. **Investigations (4 marks)** Palpate and percuss the suprapubic bladder. Measure post-void residual volume using bladder scan or straight catheterisation; 250 or more millilitres supports significant retention. Perform urine dipstick and culture, renal function tests, and prostate-specific antigen in men. Use ultrasound to look for hydronephrosis when available. **Initial management (4 marks)** For acute retention, drain the bladder promptly with aseptic urethral catheterisation after excluding urethral injury. Empty slowly to reduce bleeding risk and record urine volume. Treat infection, correct electrolyte disturbance, remove causative drugs, and relieve constipation. Refer for definitive treatment of obstruction such as surgery when indicated. **Complications (4 marks)** Complications include urinary tract infection, haematuria, bladder damage, and detrusor overdistension. High-pressure chronic retention may cause bilateral hydronephrosis, hydroureter, and chronic kidney disease. Recurrent catheterisation increases risk of urethral stricture and catheter-associated infection."
+  }
  ],
  "related": [
   "Benign prostatic hyperplasia",
   "Urethral stricture",
-  "Post‑operative bladder dysfunction",
-  "Anticholinergic drug effects",
+  "Acute prostatitis",
+  "Spinal cord injury",
+  "Cauda equina syndrome",
+  "Post-operative urinary retention",
+  "Neurogenic bladder",
   "Urinary tract infection"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

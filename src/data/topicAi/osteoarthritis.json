@@ -1,160 +1,494 @@
 {
  "medical": true,
+ "clinicalScope": "Osteoarthritis in adults presenting to East African low-resource hospitals",
+ "title": "Osteoarthritis clinical overview",
  "subject": "Medicine",
- "summary": "Osteoarthritis is a degenerative joint disease causing mechanical pain that improves with rest and joint crepitus. It results from cartilage loss and subchondral bone changes, most often in weight‑bearing joints.",
+ "summary": "Osteoarthritis is joint pain that gets worse with use and better with rest. It means cartilage has worn down, bone underneath has changed, and small bony spurs have formed, causing pain, stiffness and reduced movement.",
  "aka": [
-  "Degenerative joint disease"
+  "Degenerative joint disease",
+  "Osteoarthrosis"
+ ],
+ "glance": [
+  {
+   "a": "Main joints",
+   "b": "Knees, hips, hands and spine"
+  },
+  {
+   "a": "Pain type",
+   "b": "Mechanical pain worse with activity, better with rest"
+  },
+  {
+   "a": "Key sign",
+   "b": "Bony enlargement and crepitus on joint movement"
+  },
+  {
+   "a": "Confirming test",
+   "b": "Plain X-ray showing joint space narrowing and osteophytes"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A chronic, progressive loss of articular cartilage with secondary bone remodeling causing pain, stiffness and functional limitation.",
+   "h": "Definition and classification",
+   "p": "Osteoarthritis is a chronic degenerative joint disease with articular cartilage loss, subchondral bone remodelling, osteophyte formation and variable synovial inflammation. It causes mechanical pain, stiffness and functional limitation.",
    "b": [
-    "Diagnosis is clinical; radiographs show joint space narrowing, osteophytes, subchondral sclerosis, and cysts."
+    "Primary osteoarthritis has no preceding joint disease and commonly affects knees, hips and hands.",
+    "Secondary osteoarthritis follows joint injury, infection, inflammatory arthritis or congenital joint abnormality.",
+    "Pain is mechanical: worse with activity and weight-bearing, better with rest.",
+    "Morning stiffness is brief, usually under thirty minutes.",
+    "It is non-systemic: no fever, rash or major organ involvement.",
+    "Classification is by affected joint and by primary versus secondary cause."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Osteoarthritis becomes more common with age and is a leading cause of chronic joint pain and disability in adults. It is frequent in East African outpatient and orthopaedic clinics.",
+   "b": [
+    "Risk rises after age fifty and increases with each decade.",
+    "Women are affected more often than men, especially for hand and knee osteoarthritis.",
+    "Obesity increases load on knees and hips and raises risk.",
+    "Previous joint injury or surgery predisposes to secondary osteoarthritis.",
+    "Manual occupations and repetitive joint use increase risk in low-resource settings.",
+    "Published Kenyan and East African prevalence figures are not stated here because exact numbers are uncertain."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Osteoarthritis results from a combination of local joint factors and systemic susceptibility. It is not caused by infection or autoimmune attack.",
+   "b": [
+    "Advancing age reduces cartilage repair capacity.",
+    "Female sex increases risk, particularly after menopause.",
+    "Obesity increases mechanical load and may add metabolic stress to joints.",
+    "Previous meniscal or ligament injury can lead to post-traumatic osteoarthritis.",
+    "Joint malalignment or congenital dysplasia causes uneven cartilage loading.",
+    "Repetitive occupational kneeling, lifting or climbing stresses weight-bearing joints."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Cartilage matrix breakdown outpaces repair, exposing subchondral bone and changing joint mechanics. Pain arises from bone, synovium and surrounding soft tissues rather than cartilage itself.",
+   "b": [
+    "Cartilage loses proteoglycans and collagen, becoming thin and fissured.",
+    "Subchondral bone remodels and may develop cysts beneath the cartilage.",
+    "Osteophytes form at joint margins as the bone attempts to stabilise the joint.",
+    "Synovial inflammation can cause mild effusion and swelling.",
+    "Joint space narrows on X-ray as cartilage is lost.",
+    "Bony enlargement and crepitus occur from osteophytes and irregular joint surfaces."
    ],
    "t": [
     {
-     "a": "Plain radiograph (X‑ray) of the affected joint",
-     "b": "Does the joint show space loss, osteophytes, sclerosis? Positive findings confirm structural OA; a normal X‑ray does not exclude early disease."
+     "a": "Plain X-ray",
+     "b": "Shows joint space narrowing, osteophytes, subchondral sclerosis and cysts; supports diagnosis"
     },
     {
      "a": "Joint aspiration",
-     "b": "Is the effusion inflammatory or infected? Clear, non‑inflammatory fluid supports primary OA; purulent fluid mandates infection work‑up."
+     "b": "Excludes gout or infection; osteoarthritis fluid is non-inflammatory with few white cells"
+    },
+    {
+     "a": "Erythrocyte sedimentation rate or C-reactive protein",
+     "b": "Usually normal; marked elevation suggests inflammatory arthritis or infection rather than osteoarthritis"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Osteoarthritis is a chronic degenerative joint disease in which articular cartilage wears away, bone underneath remodels, and new bone spurs form, causing pain and stiffness. It mainly affects synovial joints, especially weight-bearing joints such as knees and hips, and the small joints of the hands.",
+   "b": [
+    "Gross: articular cartilage thins, frays and ulcerates; subchondral bone becomes dense and forms cysts; osteophytes grow at joint margins; synovium may thicken mildly.",
+    "Microscopic: cartilage matrix loss with fewer chondrocytes; subchondral bone sclerosis; fibrocartilage repair; mild synovial inflammation.",
+    "Organs affected: synovial joints, especially knees, hips, first metatarsophalangeal joints, distal and proximal interphalangeal joints and base of thumb.",
+    "Not a systemic inflammatory disease: no rheumatoid nodules, no vasculitis, no fever or weight loss from the joint process itself.",
+    "Low-resource relevance: advanced knee and hip OA are common causes of disability where joint replacement is unavailable."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Pain is mechanical, worse with joint use and relieved by rest. Stiffness after inactivity is brief, usually under thirty minutes, and there are no systemic features such as fever or rash.",
+   "b": [
+    "Joint pain that worsens with activity and improves with rest; often asymmetric and load-related.",
+    "Morning stiffness or stiffness after rest lasting less than thirty minutes.",
+    "Bony enlargement from osteophytes, especially Heberden nodes at distal interphalangeal joints and Bouchard nodes at proximal interphalangeal joints.",
+    "Crepitus on joint movement and reduced range of motion; joint may feel unstable or give way.",
+    "Knee or hip pain may limit walking and stair climbing; hand OA makes gripping and fine tasks difficult.",
+    "No warmth, redness or severe swelling unless a flare or superimposed crystal arthritis is present."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about pain pattern, duration, stiffness, functional loss and risk factors such as age, obesity, prior injury and family history. Examine the affected joints for tenderness, bony swelling, crepitus, alignment and range of movement.",
+   "b": [
+    "Inspect for bony swelling, joint deformity, muscle wasting and abnormal alignment such as varus or valgus knee.",
+    "Palpate for joint-line tenderness, bony osteophytes, effusion and warmth; note crepitus during passive movement.",
+    "Assess active and passive range of movement; record limitation and pain at end range.",
+    "Test strength of muscles around the joint and observe gait, stair climbing and ability to rise from a chair.",
+    "Check hands for Heberden and Bouchard nodes and base-of-thumb swelling; check knees and hips first as common weight-bearing sites.",
+    "Exclude red flags: night pain, pain at rest, fever, weight loss, rash or a single hot swollen joint suggest another diagnosis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is mainly clinical; investigations support the diagnosis and exclude other causes. Plain radiography is the key test in most low-resource settings.",
+   "b": [
+    "Use clinical criteria: age 45 or older, activity-related joint pain, and morning stiffness under thirty minutes support OA without routine imaging.",
+    "X-ray changes may be present without symptoms, so correlate imaging with pain and function.",
+    "MRI is not routinely needed; it may show early cartilage or bone changes but is rarely available and does not change initial management.",
+    "Ultrasound can detect effusion or synovitis but is operator-dependent and not required for diagnosis.",
+    "Do not rely on inflammatory markers to diagnose OA; they are typically normal and are used to exclude other arthropathies."
+   ],
+   "t": [
+    {
+     "a": "Plain X-ray of affected joint",
+     "b": "Answers whether structural OA is present. Joint space narrowing, subchondral sclerosis, subchondral cysts and osteophytes support OA; severity is described by joint space narrowing and osteophyte size."
+    },
+    {
+     "a": "Blood tests: ESR, CRP, full blood count",
+     "b": "Answers whether inflammation suggests another disease. Usually normal in OA; raised markers suggest rheumatoid arthritis, gout, infection or another inflammatory condition."
+    },
+    {
+     "a": "Joint aspiration if a single joint is acutely hot, swollen or painful",
+     "b": "Answers whether crystals or infection are present. Normal or non-inflammatory fluid supports OA; monosodium urate or calcium pyrophosphate crystals indicate crystal arthritis; organisms or high neutrophils suggest septic arthritis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Osteoarthritis causes mechanical joint pain that worsens with use and improves with rest, with little morning stiffness. Distinguish it from inflammatory and crystal arthritis before starting long-term treatment.",
+   "b": [
+    "Rheumatoid arthritis: small joint symmetric swelling, prolonged morning stiffness, positive rheumatoid factor or anti-CCP.",
+    "Gout: acute monoarticular joint pain, often first toe, crystals seen in joint fluid.",
+    "Septic arthritis: hot, very painful joint with fever and high white cell count; urgent aspiration needed.",
+    "Reactive arthritis: joint inflammation after infection, often with conjunctivitis or urethritis.",
+    "Traumatic injury: recent trauma with ligament or meniscus symptoms and normal inflammatory markers."
+   ],
+   "t": [
+    {
+     "a": "Joint fluid analysis",
+     "b": "Distinguishes inflammatory, crystal and septic arthritis from osteoarthritis."
+    },
+    {
+     "a": "Plain radiograph",
+     "b": "Shows osteophytes and joint space narrowing typical of osteoarthritis."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by symptoms and radiographic changes (Kellgren‑Lawrence 0‑4).",
+   "p": "Osteoarthritis severity is graded by symptoms, function and radiographic changes. It guides when to escalate from simple analgesia to surgery.",
    "b": [
-    "Stage 0–1: doubtful narrowing, minimal symptoms.",
-    "Stage 2: definite osteophytes, mild‑moderate pain.",
-    "Stage 3: multiple osteophytes, moderate joint space loss, functional limitation.",
-    "Stage 4: severe narrowing, bone‑on‑bone, marked disability."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Most cases are primary (age‑related) but secondary causes accelerate cartilage loss.",
-   "b": [
-    "Primary aging and biomechanical wear (most common).",
-    "Obesity – increased load on knees, hips, spine.",
-    "Joint malalignment (varus/valgus) or previous trauma.",
-    "Metabolic disorders (hemochromatosis, gout).",
-    "Infection‑related secondary OA (post‑septic arthritis, TB joint).",
-    "Chronic inflammatory diseases (rheumatoid arthritis, seronegative spondyloarthropathy)."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report joint pain that worsens with activity and improves with rest, morning stiffness <30 min, crepitus, and reduced range of motion.",
-   "b": [
-    "Knee: pain on climbing stairs, palpable grinding with patellar compression.",
-    "Hip: groin pain, limp, limited internal rotation.",
-    "Hand: Heberden’s (distal) and Bouchard’s (proximal) nodes."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Imaging and fluid analysis confirm structural disease and exclude mimics.",
+    "Mild: occasional pain with activity, preserved function, minimal radiographic change.",
+    "Moderate: regular pain, reduced walking distance, visible joint space narrowing and osteophytes.",
+    "Severe: constant pain, night pain, major functional loss, marked joint space narrowing.",
+    "Kellgren-Lawrence grade 0 to 4 classifies radiographic osteoarthritis severity.",
+    "Functional limitation matters more than radiographs when deciding referral for joint replacement."
+   ],
    "t": [
     {
-     "a": "Weight‑bearing X‑ray of the knee/hip",
-     "b": "Shows joint space narrowing and osteophytes; confirms OA severity."
-    },
-    {
-     "a": "MRI (optional)",
-     "b": "Detects early cartilage loss, meniscal tears, or subchondral edema; useful when surgery is considered."
-    },
-    {
-     "a": "Joint aspiration",
-     "b": "Rules out septic arthritis or crystal arthropathy; clear fluid supports OA."
+     "a": "Kellgren-Lawrence scale",
+     "b": "Grades radiographic osteoarthritis from 0 (none) to 4 (severe joint space loss and deformity)."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that suggest alternative serious pathology or severe disease.",
+   "h": "Management, step by step",
+   "p": "Start with non-drug measures and simple analgesia, then escalate based on pain and disability. Surgery is reserved for severe, refractory disease.",
    "b": [
-    "Rapidly progressive pain, swelling, fever – consider septic arthritis or inflammatory arthritis.",
-    "Night pain unrelieved by rest – possible malignancy or infection.",
-    "Severe deformity or loss of function – may need surgical referral."
+    "Explain that osteoarthritis is chronic and mechanical pain improves with rest and activity modification.",
+    "Advise weight reduction if overweight to reduce load on hip and knee joints.",
+    "Offer supervised exercise and physiotherapy to strengthen muscles around the joint.",
+    "Use paracetamol or a topical NSAID for knee or hand osteoarthritis as first-line analgesia.",
+    "Consider oral NSAID for short courses if pain persists, with gastrointestinal and renal risk review.",
+    "Refer for joint replacement assessment in severe disease with major functional limitation."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying risk factors, relieve pain, preserve function, and plan for eventual joint replacement if needed.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Paracetamol and NSAIDs are the main medicines used; opioids are generally avoided because of limited benefit and harm.",
    "b": [
-    "Weight reduction (5–10 % body weight) to lower joint load.",
-    "Physical therapy: quadriceps strengthening, range‑of‑motion exercises.",
-    "Topical NSAIDs for mild pain; oral NSAIDs if needed, avoiding in renal disease or peptic ulcer.",
-    "Acetaminophen for analgesia when NSAIDs contraindicated.",
-    "Intra‑articular corticosteroid injection for acute flare; limit to 3‑4 per year.",
-    "Viscosupplementation (hyaluronic acid) in selected knee OA when other measures fail.",
-    "Joint replacement when pain persists despite maximal conservative therapy."
+    "Paracetamol: reduces pain and fever by central prostaglandin inhibition; weak anti-inflammatory effect.",
+    "Paracetamol: absorbed orally, metabolised in the liver, eliminated renally; half-life about two hours.",
+    "Paracetamol adverse effects: rare rash or liver injury, especially with overdose or alcohol use.",
+    "Paracetamol contraindications: severe liver disease; caution with regular heavy alcohol intake.",
+    "Paracetamol interactions: enzyme-inducing medicines increase toxic metabolite formation; monitor liver tests if used long term.",
+    "NSAIDs: block cyclo-oxygenase, reducing prostaglandin-mediated pain and inflammation.",
+    "NSAIDs: absorbed orally or through skin, metabolised mainly in the liver, eliminated renally.",
+    "NSAIDs adverse effects: dyspepsia, ulcer bleeding, kidney injury, fluid retention and hypertension.",
+    "NSAIDs contraindications: active peptic ulcer, severe kidney or heart failure, third trimester pregnancy.",
+    "NSAIDs interactions: increase bleeding with anticoagulants and reduce effect of antihypertensives and diuretics.",
+    "Monitor NSAID users for renal function, blood pressure and signs of gastrointestinal bleeding."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular review of symptoms, function, and risk‑factor control.",
+   "h": "Complications and red flags",
+   "p": "Osteoarthritis causes chronic joint pain and reduced mobility that can limit work and daily activities. Seek urgent care for a hot, swollen, painful joint, fever, rapid worsening, or inability to bear weight.",
    "b": [
-    "Re‑assess pain and mobility every 6–12 months.",
-    "Encourage low‑impact aerobic activity (walking, swimming).",
-    "Educate on joint protection and proper footwear.",
-    "Monitor for progression to surgical thresholds."
+    "Severe cartilage loss leads to joint deformity, instability and loss of function.",
+    "Chronic pain may cause reduced activity, weight gain and muscle weakness.",
+    "Baker cyst may form behind the knee and rupture, causing calf pain and swelling.",
+    "Spinal osteoarthritis can compress nerves, causing limb pain, numbness or weakness.",
+    "Red flag: acute hot swollen joint with fever suggests septic arthritis, not simple osteoarthritis.",
+    "Red flag: night pain, unexplained weight loss or pain at rest needs assessment for other causes."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Special groups",
+   "p": "Management must balance pain relief with safety in pregnancy, breastfeeding, older adults and people with organ disease or HIV. Avoid medicines that harm the fetus, infant, kidneys or liver.",
    "b": [
-    "Rheumatoid arthritis – inflammatory, symmetrical, morning stiffness >1 h.",
-    "Septic arthritis – acute, febrile, purulent effusion.",
-    "Gout – intermittent monoarthritis with urate crystals.",
-    "Meniscal tear – joint line tenderness, mechanical locking."
+    "Pregnancy: use non-drug measures first; paracetamol is preferred if needed, avoid NSAIDs especially late pregnancy.",
+    "Breastfeeding: paracetamol is preferred; use NSAIDs only after specialist advice and for the shortest time.",
+    "Older people: higher risk of falls, kidney injury, stomach bleeding and confusion with medicines.",
+    "Kidney disease: avoid NSAIDs; use paracetamol and non-drug treatments, review all medicines.",
+    "Liver disease: use paracetamol cautiously and at lower total daily amounts; avoid alcohol.",
+    "HIV: check for immune reconstitution inflammatory arthritis and drug interactions before starting new medicines."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Osteoarthritis is progressive but symptoms can be controlled and disability delayed. Regular review adjusts treatment as joints change.",
    "b": [
-    "Early OA may have normal X‑ray; rely on clinical picture.",
-    "Joint fluid may be non‑inflammatory yet infection can still be present in immunocompromised patients."
+    "Primary prevention: maintain healthy weight and regular low-impact exercise to protect joints.",
+    "Secondary prevention: early physiotherapy, walking aids and insoles reduce pain and slow decline.",
+    "Tertiary prevention: joint replacement for severe disease restores function and relieves pain.",
+    "Vaccination: no vaccine prevents osteoarthritis; keep routine immunisations up to date.",
+    "Screening: no population screening; assess high-risk joints after injury or in obesity.",
+    "Follow-up: review every 6-12 months or sooner if pain worsens or function falls."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe joint swelling with fever",
-  "Rapid loss of function or inability to bear weight",
-  "Unexplained night pain waking the patient"
+  "Sudden severe joint pain with fever",
+  "Rapidly increasing joint swelling",
+  "Joint redness and warmth",
+  "Inability to bear weight on a limb",
+  "New numbness or weakness in a limb",
+  "Pain that wakes you at night and does not improve with rest",
+  "Unexplained weight loss with joint pain"
  ],
  "faq": [
   {
-   "q": "Why does pain improve with rest?",
-   "a": "Mechanical loading stresses damaged cartilage; stopping activity reduces stress and pain."
+   "q": "What causes osteoarthritis pain?",
+   "a": "Loss of articular cartilage and subchondral bone changes make joint movement painful, especially with weight bearing."
   },
   {
-   "q": "Can osteoarthritis affect young people?",
-   "a": "Yes, usually secondary to trauma, metabolic disease, or infection."
+   "q": "Does osteoarthritis cause morning stiffness?",
+   "a": "Morning stiffness may occur but usually lasts less than thirty minutes and eases with movement."
   },
   {
-   "q": "Is surgery curative?",
-   "a": "Joint replacement relieves pain and restores function but does not reverse disease elsewhere."
+   "q": "Can osteoarthritis be cured?",
+   "a": "No, but pain and function can be improved with weight management, exercise, walking aids, and simple analgesics."
   }
  ],
  "exam": [
-  "Describe the radiographic criteria used to stage knee osteoarthritis.",
-  "List three modifiable risk factors and explain how they influence disease progression.",
-  "Outline a stepwise management plan for a patient with moderate knee OA and contraindication to NSAIDs."
+  "How does osteoarthritis pain differ from inflammatory arthritis pain? — Osteoarthritis pain is mechanical, worsens with joint use, improves with rest, and morning stiffness is brief; inflammatory arthritis pain often improves with use and has prolonged morning stiffness.",
+  "Which joints are most commonly affected by osteoarthritis? — Hands, knees, hips, first metatarsophalangeal joints, and spine; distribution is often asymmetric.",
+  "What examination findings support osteoarthritis? — Joint line tenderness, bony enlargement, crepitus on movement, reduced range of movement, and varus or valgus deformity.",
+  "What does an osteoarthritis radiograph typically show? — Joint space narrowing, osteophytes, subchondral sclerosis, and sometimes subchondral cysts; no soft tissue swelling typical of inflammatory arthritis.",
+  "Why are inflammatory markers usually normal in osteoarthritis? — Osteoarthritis is primarily degenerative rather than systemic inflammatory, so erythrocyte sedimentation rate and C-reactive protein are typically normal.",
+  "When should joint aspiration be considered? — When the diagnosis is uncertain, especially to exclude septic arthritis or crystal arthropathy such as gout.",
+  "Why is long-term high-dose oral non-steroidal anti-inflammatory drug use avoided in older adults? — It increases risk of gastrointestinal bleeding, kidney injury, and cardiovascular events.",
+  "What non-drug measures help knee or hip osteoarthritis? — Weight reduction if overweight, quadriceps strengthening, low-impact exercise, walking aids, and appropriate footwear.",
+  "What distinguishes nodal hand osteoarthritis? — Heberden nodes at distal interphalangeal joints and Bouchard nodes at proximal interphalangeal joints, often with pain and bony enlargement.",
+  "Why is total joint replacement considered for severe osteoarthritis? — For persistent pain and major functional limitation despite optimal non-surgical management, especially in hip or knee disease.",
+  "How is a painful swollen hot joint managed initially? — Treat as possible septic arthritis until proven otherwise; seek urgent care, avoid delaying joint aspiration and antibiotics if indicated."
+ ],
+ "mcqs": [
+  {
+   "q": "A 62-year-old woman has knee pain that worsens with walking and improves with rest. Morning stiffness lasts 10 minutes. Examination shows bony enlargement and crepitus. Which mechanism best explains her pain?",
+   "o": [
+    "Autoantibody-mediated synovial inflammation",
+    "Urate crystal deposition in joint cartilage",
+    "Progressive articular cartilage loss with subchondral bone remodelling",
+    "Bacterial infection of the joint space",
+    "Systemic vasculitis affecting joint vessels"
+   ],
+   "a": 2,
+   "e": "Osteoarthritis causes mechanical pain from cartilage loss, subchondral bone remodelling and osteophytes. Rheumatoid arthritis is autoantibody driven, gout is crystal deposition, septic arthritis is infection, and vasculitis is vascular inflammation."
+  },
+  {
+   "q": "A 58-year-old man has hip pain worse with weight bearing and better with rest. Which feature most supports osteoarthritis rather than rheumatoid arthritis?",
+   "o": [
+    "Symmetrical small joint involvement",
+    "Prolonged morning stiffness over one hour",
+    "Asymmetric joint involvement with normal inflammatory markers",
+    "Rheumatoid nodules on the elbows",
+    "High fever with rash"
+   ],
+   "a": 2,
+   "e": "Osteoarthritis is typically asymmetric, non-inflammatory and lacks systemic features. Rheumatoid arthritis causes symmetric small joint synovitis with prolonged morning stiffness and may have nodules."
+  },
+  {
+   "q": "A 65-year-old woman has hand osteoarthritis with bony swelling at the distal interphalangeal joints. What are these swellings called?",
+   "o": [
+    "Bouchard nodes",
+    "Heberden nodes",
+    "Rheumatoid nodules",
+    "Gouty tophi",
+    "Ganglion cysts"
+   ],
+   "a": 1,
+   "e": "Heberden nodes are osteophytes at distal interphalangeal joints in osteoarthritis. Bouchard nodes affect proximal interphalangeal joints. Rheumatoid nodules and tophi are not osteoarthritis features."
+  },
+  {
+   "q": "A 70-year-old man has knee osteoarthritis. Plain radiograph is requested. Which radiographic finding is expected?",
+   "o": [
+    "Joint space narrowing and osteophytes",
+    "Periarticular osteoporosis and erosions",
+    "Chondrocalcinosis only",
+    "Soft tissue swelling without bony change",
+    "Bone scan showing hot spots only"
+   ],
+   "a": 0,
+   "e": "Osteoarthritis radiographs show joint space narrowing, subchondral sclerosis and osteophytes. Erosions and periarticular osteoporosis suggest inflammatory arthritis."
+  },
+  {
+   "q": "A 55-year-old woman has knee pain and effusion. Joint aspiration is performed. Which synovial fluid finding supports osteoarthritis?",
+   "o": [
+    "White cell count 50,000 per mm3 with neutrophils",
+    "Monosodium urate crystals",
+    "Non-inflammatory fluid with white cell count below 2,000 per mm3",
+    "Calcium pyrophosphate crystals only",
+    "Positive gram stain"
+   ],
+   "a": 2,
+   "e": "Osteoarthritis synovial fluid is usually non-inflammatory with white cell count below 2,000 per mm3. High counts suggest infection or inflammatory arthritis; crystals indicate crystal arthropathy."
+  },
+  {
+   "q": "A 68-year-old woman has hip osteoarthritis and obesity. Which factor most strongly contributes to disease progression in weight-bearing joints?",
+   "o": [
+    "Increased mechanical load on articular cartilage",
+    "Autoimmune synovial invasion",
+    "Urate crystal deposition",
+    "Viral infection of synovium",
+    "Antibiotic use"
+   ],
+   "a": 0,
+   "e": "Obesity increases mechanical load on weight-bearing joints, accelerating cartilage loss in osteoarthritis. The other options describe unrelated mechanisms."
+  },
+  {
+   "q": "A 62-year-old woman has knee pain that worsens with walking and improves with rest. She has bony enlargement and crepitus. Which is the most likely diagnosis?",
+   "o": [
+    "Rheumatoid arthritis",
+    "Osteoarthritis",
+    "Septic arthritis",
+    "Gout",
+    "Ankylosing spondylitis"
+   ],
+   "a": 1,
+   "e": "Osteoarthritis causes mechanical pain worse with use and better with rest, with bony enlargement and crepitus. Rheumatoid arthritis causes prolonged morning stiffness and symmetric small joint swelling. Septic arthritis is acutely hot and painful. Gout is episodic and intensely inflammatory. Ankylosing spondylitis mainly affects the spine and improves with activity."
+  },
+  {
+   "q": "A patient with hip osteoarthritis has not improved with paracetamol and weight loss. Which drug class is most appropriate next?",
+   "o": [
+    "Oral corticosteroid",
+    "Topical non-steroidal anti-inflammatory drug",
+    "Disease-modifying antirheumatic drug",
+    "Colchicine",
+    "Intravenous immunoglobulin"
+   ],
+   "a": 1,
+   "e": "Topical NSAIDs are recommended for osteoarthritis when simple analgesia and non-drug measures are insufficient. Oral corticosteroids, DMARDs, colchicine and IV immunoglobulin are not standard osteoarthritis treatments."
+  },
+  {
+   "q": "A 70-year-old with severe knee osteoarthritis has constant pain, night pain and marked functional limitation despite maximal non-surgical care. What is the definitive management?",
+   "o": [
+    "Joint arthroplasty",
+    "Joint fusion",
+    "Long-term opioid therapy",
+    "Repeated joint aspiration",
+    "Prolonged bed rest"
+   ],
+   "a": 0,
+   "e": "Total joint replacement is the definitive treatment for severe symptomatic osteoarthritis unresponsive to conservative management. Arthroplasty relieves pain and restores function. Fusion is not standard for knee or hip. Opioids, aspiration and bed rest are not definitive."
+  },
+  {
+   "q": "Which patient group has the highest risk of gastrointestinal bleeding when taking oral NSAIDs for osteoarthritis?",
+   "o": [
+    "Young adults",
+    "Older adults",
+    "Children",
+    "Pregnant patients",
+    "Athletes"
+   ],
+   "a": 1,
+   "e": "Older adults have increased risk of NSAID-related gastrointestinal bleeding and renal impairment. Age is a major risk factor. The other groups do not have the same baseline risk from age alone."
+  },
+  {
+   "q": "A patient with osteoarthritis and chronic kidney disease needs analgesia. Which should be avoided?",
+   "o": [
+    "Paracetamol",
+    "Topical capsaicin",
+    "Oral non-steroidal anti-inflammatory drug",
+    "Weak opioid",
+    "Physiotherapy"
+   ],
+   "a": 2,
+   "e": "Oral NSAIDs can worsen kidney function and should be avoided in chronic kidney disease. Paracetamol, topical capsaicin, weak opioids and physiotherapy are safer options when used appropriately."
+  },
+  {
+   "q": "Which feature best supports osteoarthritis rather than rheumatoid arthritis?",
+   "o": [
+    "Morning stiffness lasting more than one hour",
+    "Symmetric small joint swelling",
+    "Heberden nodes",
+    "Rheumatoid nodules",
+    "High erythrocyte sedimentation rate"
+   ],
+   "a": 2,
+   "e": "Heberden nodes are bony enlargements of distal interphalangeal joints and are typical of osteoarthritis. Prolonged morning stiffness, symmetric small joint swelling, rheumatoid nodules and high ESR suggest rheumatoid arthritis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 62-year-old woman has right knee pain that worsens with walking and improves with rest. She has morning stiffness lasting less than 30 minutes. Name the likely diagnosis and list four typical clinical features.",
+   "marks": 5,
+   "answer": "Likely diagnosis: osteoarthritis. Typical features: joint pain aggravated by activity and relieved by rest; morning stiffness under 30 minutes; bony joint enlargement; crepitus on movement; reduced range of motion; joint line tenderness."
+  },
+  {
+   "q": "A 58-year-old man with knee osteoarthritis is obese. Name two non-drug measures and two drug classes used for pain control.",
+   "marks": 5,
+   "answer": "Non-drug measures: weight reduction; regular low-impact exercise such as walking or swimming; use of a walking aid; physiotherapy. Drug classes: oral paracetamol; topical or oral non-steroidal anti-inflammatory drugs."
+  },
+  {
+   "q": "Describe the typical radiographic appearance of osteoarthritis.",
+   "marks": 5,
+   "answer": "Joint space narrowing due to cartilage loss; marginal osteophytes; subchondral sclerosis; subchondral cysts; asymmetric involvement of weight-bearing joints."
+  },
+  {
+   "q": "A patient with severe hip osteoarthritis has persistent pain and cannot walk despite maximal non-surgical treatment. Name the definitive treatment and two possible complications.",
+   "marks": 5,
+   "answer": "Definitive treatment: total hip replacement. Complications: joint infection; venous thromboembolism; dislocation; implant loosening; leg-length discrepancy."
+  },
+  {
+   "q": "A 70-year-old woman has painful nodal swelling of the distal interphalangeal joints. Name the sign and the likely condition.",
+   "marks": 5,
+   "answer": "Sign: Heberden nodes. Likely condition: osteoarthritis of the hands."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss osteoarthritis under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Osteoarthritis is common with advancing age and is more frequent in women. Major risk factors include obesity, previous joint injury, repetitive joint overload, congenital or acquired joint malalignment, and family history. It most often affects the knees, hips, hands, first metatarsophalangeal joints and spine. **Mechanism (4 marks)** Articular cartilage undergoes progressive loss through an imbalance between matrix breakdown and repair. Chondrocytes release enzymes that degrade collagen and proteoglycans. Subchondral bone remodels and becomes sclerotic, while marginal osteophytes form. Low-grade synovial inflammation may occur, but osteoarthritis is not a primary systemic inflammatory disease. **Clinical features (5 marks)** Patients report mechanical joint pain that worsens with use and improves with rest. Morning stiffness is usually brief, often under 30 minutes. Examination may show bony enlargement, joint line tenderness, crepitus on movement, reduced range of motion, varus or valgus deformity, and antalgic gait. There are usually no systemic features such as fever, rash or weight loss. **Investigations (4 marks)** Diagnosis is mainly clinical in a person over 45 with activity-related joint pain and minimal morning stiffness. Plain radiography shows joint space narrowing, osteophytes, subchondral sclerosis and cysts. Blood tests including full blood count, erythrocyte sedimentation rate, C-reactive protein, rheumatoid factor and anti-CCP are usually normal and help exclude inflammatory arthritis. Joint aspiration may exclude sepsis or crystal disease if the diagnosis is uncertain. **Management (4 marks)** First-line measures include patient education, weight reduction if overweight, regular low-impact exercise, quadriceps strengthening, and walking aids or insoles when needed. Paracetamol may be used for pain. Topical or oral non-steroidal anti-inflammatory drugs can be added with caution, especially in older patients or those with renal, cardiac or gastrointestinal risk. Intra-articular corticosteroid injection may help selected flares. Severe refractory disease may be referred for joint replacement. **Complications (4 marks)** Chronic pain and stiffness can cause reduced mobility, muscle weakness, dependence in daily activities, and reduced quality of life. Joint replacement carries risks including infection, venous thromboembolism, dislocation, implant loosening, fracture and persistent pain. Long-term analgesic use may cause gastrointestinal bleeding, renal impairment or cardiovascular events."
+  }
  ],
  "related": [
   "Rheumatoid arthritis",
   "Gout",
   "Septic arthritis",
-  "Meniscal injury",
-  "Joint replacement surgery",
-  "Obesity and musculoskeletal health"
+  "Crystal arthropathy",
+  "Obesity",
+  "Musculoskeletal examination",
+  "Joint aspiration",
+  "Total knee replacement"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

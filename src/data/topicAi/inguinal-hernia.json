@@ -1,153 +1,511 @@
 {
  "medical": true,
- "title": "Inguinal Hernia",
+ "clinicalScope": "Inguinal hernia in adults and children presenting to East African low-resource hospitals.",
+ "title": "Inguinal Hernia Surgery",
  "subject": "Surgery",
- "summary": "An inguinal hernia is a protrusion of intra‑abdominal contents through the inguinal canal. Diagnosis relies on focused history and physical exam; management is surgical repair, with urgency for incarceration or strangulation.",
+ "summary": "A groin swelling that appears when standing or coughing and may disappear when lying down is often an inguinal hernia. It means abdominal contents, usually bowel or omentum, have pushed through a weak spot in the inguinal canal. It can become trapped and lose its blood supply, which is a surgical emergency.",
  "aka": [
-  "groin hernia",
-  "indirect inguinal hernia",
-  "direct inguinal hernia"
+  "Indirect inguinal hernia",
+  "Direct inguinal hernia",
+  "Inguinoscrotal hernia"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Indirect or direct inguinal hernia"
+  },
+  {
+   "a": "Key sign",
+   "b": "Cough impulse over the swelling"
+  },
+  {
+   "a": "Confirm",
+   "b": "Clinical examination; ultrasound if uncertain"
+  },
+  {
+   "a": "Treatment",
+   "b": "Surgical repair; urgent if incarcerated or strangulated"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A defect in the abdominal wall allowing peritoneal sac or bowel to pass through the inguinal canal. Diagnosis is clinical: a reducible, often painless bulge that enlarges on coughing or standing.",
+   "h": "Definition and classification",
+   "p": "An inguinal hernia is protrusion of abdominal contents through the inguinal canal. It is classified by the site of the defect relative to the inferior epigastric vessels.",
    "b": [
-    "Distinguish from femoral hernia (below pubic tubercle, lateral).",
-    "Check for cough impulse and ability to reduce."
+    "Indirect hernia passes through the deep inguinal ring, lateral to the inferior epigastric vessels.",
+    "Direct hernia passes through Hesselbach's triangle, medial to the inferior epigastric vessels.",
+    "In children nearly all inguinal hernias are indirect and congenital from a patent processus vaginalis.",
+    "Reducible hernia can be pushed back into the abdomen.",
+    "Incarcerated hernia cannot be reduced.",
+    "Strangulated hernia has compromised blood supply and is a surgical emergency."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Stage is based on reducibility and vascular compromise:",
+   "h": "Epidemiology",
+   "p": "Inguinal hernias are common worldwide and are far more frequent in males than females. They occur in newborns, children and adults, with risk rising with age and physical strain.",
    "b": [
-    "Reducible – can be pushed back without pain.",
-    "Incarcerated – non‑reducible, risk of strangulation.",
-    "Strangulated – painful, signs of bowel ischemia, urgent surgery."
+    "About ninety-six percent of adult inguinal hernias occur in males.",
+    "Femoral hernias are proportionally more common in women, though inguinal hernia remains the commonest groin hernia in women.",
+    "In children, indirect inguinal hernias are congenital and more common in boys and preterm infants.",
+    "In Kenya and East Africa, late presentation with incarceration is common because of distance to hospital and cost.",
+    "Heavy manual labour, chronic cough and constipation increase presentation in working adults."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most hernias are due to increased intra‑abdominal pressure on a weak inguinal floor.",
+   "h": "Surgical anatomy",
+   "p": "The inguinal canal runs obliquely through the lower abdominal wall above the inguinal ligament. Its boundaries and contents explain the site of hernias and the landmarks used at operation.",
    "b": [
-    "Heavy manual labour, chronic cough (TB, COPD), constipation.",
-    "Congenital patent processus vaginalis – indirect hernia in children.",
-    "Weakness of transversus abdominis aponeurosis – direct hernia, rare in children.",
-    "Connective‑tissue disorders (e.g., Ehlers‑Danlos) or prior lower‑abdominal surgery."
+    "The deep inguinal ring is above the inguinal ligament, lateral to the inferior epigastric vessels.",
+    "The superficial inguinal ring is above and medial to the pubic tubercle.",
+    "The spermatic cord in males or round ligament in females passes through the canal.",
+    "The ilioinguinal nerve runs in the canal and supplies skin over the groin and upper scrotum or labia.",
+    "The inferior epigastric vessels form the lateral border of Hesselbach's triangle.",
+    "The conjoint tendon forms the posterior medial wall of the inguinal canal."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Typical presentation is a unilateral groin swelling that may extend into the scrotum.",
+   "h": "Aetiology and risk factors",
+   "p": "A hernia forms when abdominal pressure exceeds the strength of the abdominal wall at the inguinal canal. Congenital persistence of the processus vaginalis is the main cause in children.",
    "b": [
-    "Painless, smooth, bulging mass above the pubic tubercle.",
-    "Cough impulse positive, reducible.",
-    "Incarceration: sudden pain, irreducibility, nausea/vomiting.",
-    "Strangulation: severe pain, erythema, systemic signs."
+    "Patent processus vaginalis allows peritoneal sac to descend into the inguinal canal or scrotum.",
+    "Ageing weakens the transversalis fascia and conjoint tendon.",
+    "Chronic raised intra-abdominal pressure from heavy lifting, chronic cough or constipation predisposes adults.",
+    "Previous inguinal surgery or connective-tissue disorders increase risk of direct hernia.",
+    "Male anatomy with a wider inguinal canal explains the strong sex predominance.",
+    "Low birth weight and prematurity increase risk of congenital inguinal hernia in infants."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "In low‑resource settings, rely on exam; if imaging is unavailable, treat clinically based on signs of incarceration/strangulation.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An inguinal hernia is protrusion of abdominal contents through the inguinal canal. Weakness or a patent processus vaginalis lets contents pass through a defect, causing a groin swelling that appears on standing or straining.",
+   "b": [
+    "Increased intra-abdominal pressure from coughing, lifting, straining or constipation pushes contents toward a weak groin area.",
+    "Contents pass through the deep inguinal ring (indirect) or posterior wall (direct) into the inguinal canal.",
+    "The hernia sac may contain omentum, small bowel or bladder and descends toward the scrotum or labia.",
+    "Standing or coughing raises pressure, making the swelling appear; lying down lets it reduce.",
+    "If the neck tightens, contents become incarcerated and cannot be pushed back.",
+    "Strangulation cuts blood supply, causing bowel ischemia, peritonitis and sepsis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The hernia sac is peritoneum lined by its usual layers and contains abdominal contents. The inguinal canal and its floor are the affected structures.",
+   "b": [
+    "Indirect hernia sac passes through the deep inguinal ring lateral to inferior epigastric vessels.",
+    "Direct hernia sac bulges through Hesselbach triangle medial to inferior epigastric vessels.",
+    "Sac wall shows peritoneum, transversalis fascia and cremasteric muscle layers.",
+    "Contents may include omentum, small bowel, colon, bladder or ovary.",
+    "Chronic pressure thins and stretches the sac and surrounding tissues.",
+    "Strangulated bowel shows congestion, edema, hemorrhage, necrosis and perforation."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients notice a groin or scrotal swelling that appears on standing or coughing and may disappear lying down. Pain, vomiting or a tender irreducible lump suggests complications.",
+   "b": [
+    "Painless reducible swelling above and medial to the pubic tubercle, with a cough impulse.",
+    "Swelling increases on standing, coughing or straining and decreases when lying flat.",
+    "Indirect hernia may descend into the scrotum; direct hernia usually does not.",
+    "Heaviness, dragging discomfort or ache worsens through the day.",
+    "Incarceration gives a tender, irreducible swelling with possible obstruction signs.",
+    "Strangulation causes severe pain, redness, fever, vomiting, peritonitis and shock."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about onset, reducibility, pain, obstruction and strangulation. Inspect and palpate the groin with the patient standing and lying down.",
+   "b": [
+    "Inspect both groins standing; note swelling size, skin changes, pulsation and cough impulse.",
+    "Palpate above and medial to the pubic tubercle for inguinal hernia; below and lateral suggests femoral hernia.",
+    "Try to reduce the swelling gently; failure suggests incarceration or strangulation.",
+    "Invite the patient to cough while you feel the swelling to confirm a cough impulse.",
+    "Examine the scrotum separately and check whether the testis can be felt above the swelling.",
+    "Assess for tenderness, abdominal distension, peritonism, shock and signs of bowel obstruction."
+   ],
    "t": [
     {
-     "a": "Focused physical exam",
-     "b": "Confirms presence, type (direct vs indirect) and reducibility; answers 'is this a hernia and is it urgent?'"
+     "a": "Bedside ultrasound",
+     "b": "Confirms hernia contents and strangulation when examination is unclear."
     },
     {
-     "a": "Ultrasound (if exam equivocal or in children)",
-     "b": "Detects sac contents and differentiates from hydrocele; a positive result confirms hernia."
-    },
-    {
-     "a": "CT abdomen/pelvis (when obstruction suspected and ultrasound unavailable)",
-     "b": "Shows bowel loop position and signs of strangulation; guides urgent operative planning."
+     "a": "Plain abdominal X-ray",
+     "b": "Supports bowel obstruction if dilated loops or air-fluid levels are seen."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from loss of blood supply to the herniated bowel.",
+   "h": "Investigations and how to read them",
+   "p": "Most inguinal hernias are diagnosed by history and examination; tests are used when the diagnosis is uncertain or strangulation is suspected. Plain language: a doctor feels the groin while the patient coughs to confirm a hernia.",
    "b": [
-    "Severe, constant pain with tenderness – possible strangulation.",
-    "Vomiting, obstipation, fever – bowel obstruction or necrosis.",
-    "Skin changes over the sac – impending ulceration."
+    "Standing inspection and palpation: confirms a groin swelling above and medial to the pubic tubercle with a cough impulse and reducibility.",
+    "Ultrasound: answers whether an uncertain groin swelling is a hernia; a fluid-filled neck with bowel or omentum confirms it.",
+    "Urinalysis and pregnancy test: answers whether groin pain could be urinary infection or ectopic pregnancy; positive result points away from hernia.",
+    "Full blood count and urea and electrolytes: answers whether strangulation or sepsis is likely; raised white cell count or creatinine supports urgent surgery.",
+    "Abdominal X-ray: answers whether obstruction is present; dilated bowel loops or air-fluid levels suggest bowel compromise.",
+    "CT scan: answers anatomy in recurrent or unclear cases; shows hernia contents and excludes other abdominal pathology."
+   ],
+   "t": [
+    {
+     "a": "Clinical examination",
+     "b": "Answers whether a groin swelling is a hernia; cough impulse and reducibility support hernia."
+    },
+    {
+     "a": "Ultrasound",
+     "b": "Answers whether an uncertain swelling is a hernia; visible hernia sac with contents confirms it."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Answers whether infection or strangulation is present; raised white cell count supports sepsis."
+    },
+    {
+     "a": "Urea and electrolytes",
+     "b": "Answers whether kidney function is impaired from vomiting or sepsis; raised creatinine suggests severe illness."
+    },
+    {
+     "a": "Abdominal X-ray",
+     "b": "Answers whether bowel obstruction is present; dilated loops or air-fluid levels indicate obstruction."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, then repair the defect surgically.",
+   "h": "Differential diagnosis",
+   "p": "A groin swelling may be a hernia, enlarged lymph nodes, an aneurysm, or a collection of fluid. Plain language: not every groin lump is a hernia, so the doctor checks position, feel, and whether it appears on coughing.",
    "b": [
-    "Elective repair: open Lichtenstein mesh (preferred where mesh is available) or Bassini repair if mesh not affordable.",
-    "Emergency repair for incarceration/strangulation: open herniotomy with possible bowel resection.",
-    "Analgesia with paracetamol or NSAID (avoid NSAID if renal risk).",
-    "Antibiotic prophylaxis (cefazolin) for clean cases; broader coverage if bowel resection needed.",
-    "Avoid steroids pre‑operatively as they impair wound healing."
+    "Femoral hernia: below and lateral to the pubic tubercle, commoner in women, high risk of strangulation.",
+    "Enlarged lymph nodes: multiple, tender or firm nodes, no cough impulse, often with infection or malignancy elsewhere.",
+    "Saphenous varix: bluish compressible vein that fills on standing and empties when elevated, no cough impulse.",
+    "Hydrocele: scrotal swelling that transilluminates, you can get above it, testis felt separately behind it.",
+    "Spermatocele: painless cystic swelling above the testis, transilluminates, no connection to the inguinal canal.",
+    "Inguinal lymphadenopathy: nodes in the groin, often tender, no cough impulse, may follow leg or genital infection."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Post‑operative care focuses on wound monitoring and activity modification.",
+   "h": "Severity and staging",
+   "p": "Hernias are described as reducible, incarcerated, or strangulated; strangulation is a surgical emergency. Plain language: reducible means the lump goes back, incarcerated means it is stuck, strangulated means its blood supply is cut off.",
    "b": [
-    "Inspect incision daily for infection.",
-    "Advise gradual return to lifting; avoid heavy loads for 4‑6 weeks.",
-    "Treat chronic cough, constipation, or ascites to reduce recurrence.",
-    "Educate on early return if swelling recurs."
+    "Reducible: contents return to the abdomen with pressure or lying down; usually not an emergency.",
+    "Incarcerated: contents cannot be reduced; risk of obstruction and progression to strangulation.",
+    "Strangulated: blood supply to herniated tissue is cut off; severe pain, tenderness, vomiting, peritonism.",
+    "Obstructed: bowel is trapped without blood-flow loss; vomiting, abdominal distension, absent flatus and stool.",
+    "Richter hernia: only part of the bowel wall is trapped; may strangulate without obvious obstruction or a large lump.",
+    "Complicated: gangrene, perforation, peritonitis, sepsis; requires immediate operation and resuscitation."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Management, step by step",
+   "p": "All fit adults with inguinal hernia should be offered repair; children need surgery because of strangulation risk. Plain language: an operation pushes the contents back and strengthens the groin wall, often with a synthetic mesh.",
    "b": [
-    "Femoral hernia – located below the inguinal ligament, more common in women.",
-    "Hydrocele – fluid‑filled scrotal swelling that transilluminates, cough impulse negative.",
-    "Varicocele – bag‑of‑worms feel, enlarges on standing, does not reduce."
+    "Assess airway, breathing, circulation; start IV fluids and nil by mouth if strangulation or obstruction is suspected.",
+    "Give broad-spectrum IV antibiotics and analgesia for strangulated or obstructed hernia before surgery.",
+    "Reduce an incarcerated hernia gently only if viable; never force reduction if strangulation is suspected.",
+    "Elective repair: open mesh repair or laparoscopic repair for fit adults; choose based on local expertise and recurrence risk.",
+    "Children: high ligation of the sac without mesh; do not delay because of high incarceration and strangulation risk.",
+    "Strangulated hernia: emergency operation, assess bowel viability, resect non-viable bowel, repair defect, manage sepsis."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "An inguinal hernia is a bulge of bowel or omentum through the inguinal canal. Repair prevents incarceration and strangulation.",
    "b": [
-    "A reducible hernia may appear normal on ultrasound if the patient is supine; always examine standing.",
-    "Negative cough impulse does not exclude a small indirect hernia in children."
+    "Indications: painful, enlarging, incarcerated or strangulated hernia; elective repair for fit adults; children usually repaired electively soon after diagnosis.",
+    "Options: open mesh hernioplasty or open tissue repair such as Bassini when mesh is unavailable; laparoscopic repair where equipment and expertise exist.",
+    "Main steps: identify the hernia sac, reduce contents, ligate high at the deep ring for indirect hernias, reinforce the posterior wall with mesh or sutures, close layers.",
+    "Structures at risk: ilioinguinal and iliohypogastric nerves, genital branch of genitofemoral nerve, spermatic cord vessels and vas deferens, bladder.",
+    "Aftercare: early mobilisation, simple analgesia, wound care, avoid heavy lifting for several weeks, review for recurrence, wound infection or chronic groin pain."
+   ],
+   "t": [
+    {
+     "a": "Physical examination",
+     "b": "Confirms reducible, incarcerated or strangulated hernia and distinguishes inguinal from femoral hernia by position relative to the pubic tubercle."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support anaesthesia and pain control around hernia repair; they do not cure the hernia.",
+   "b": [
+    "Lidocaine: local anaesthetic blocking sodium channels; amide metabolised in the liver; causes metallic taste, tinnitus, seizures and cardiac toxicity at high levels; avoid in known amide allergy; monitor consciousness and cardiac rhythm.",
+    "Bupivacaine: longer-acting amide local anaesthetic; cardiotoxic if injected intravenously; use only with resuscitation facilities available; monitor for hypotension and arrhythmia.",
+    "Paracetamol: reduces prostaglandin synthesis centrally; absorbed orally and rectally, metabolised in the liver; rare rash or hepatotoxicity with excess; avoid severe liver disease; monitor liver function if used regularly.",
+    "Ibuprofen: non-selective COX inhibitor reducing prostaglandins; absorbed orally, metabolised in the liver, renally eliminated; causes dyspepsia, bleeding and renal impairment; avoid active peptic ulcer and severe kidney disease; monitor renal function and bleeding.",
+    "Spinal bupivacaine: blocks nerve conduction in the subarachnoid space; rapid onset, duration several hours; hypotension and urinary retention possible; avoid sepsis at puncture site and uncorrected coagulopathy; monitor blood pressure and bladder emptying."
+   ],
+   "t": [
+    {
+     "a": "Local versus general anaesthesia",
+     "b": "Local or spinal anaesthesia suits low-resource settings and high-risk patients; general anaesthesia needs airway support and fasting but allows laparoscopic repair."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Most repairs heal well, but strangulation and recurrence are the important dangers.",
+   "b": [
+    "Incarceration: hernia contents cannot be reduced and may cause pain, vomiting and obstruction.",
+    "Strangulation: blood supply to trapped bowel is cut off; the hernia becomes tender, red, irreducible and may cause peritonitis or gangrene.",
+    "Acute red flags: sudden severe groin pain, irreducible tender lump, vomiting, abdominal distension, fever, peritonism or shock.",
+    "Chronic risks: wound infection, seroma, haematoma, urinary retention, injury to cord structures, testicular atrophy, chronic groin pain and recurrence.",
+    "Mesh-related risks: infection, pain, erosion or recurrence may require removal or further surgery.",
+    "Follow-up: review wound at one to two weeks, then assess for recurrence, chronic pain and return to normal activity."
+   ],
+   "t": [
+    {
+     "a": "Reducible versus incarcerated versus strangulated",
+     "b": "Reducible contents return easily; incarcerated contents will not reduce; strangulated contents are tender, inflamed and threaten bowel viability."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, extremes of age and comorbidity change timing and technique of repair.",
+   "b": [
+    "Pregnancy: repair is usually deferred until after delivery unless strangulation occurs; avoid unnecessary surgery and radiation.",
+    "Breastfeeding: compatible with regional anaesthesia and paracetamol or ibuprofen; avoid sedating opioids near feeds if possible.",
+    "Newborns and children: indirect hernias are congenital from a patent processus vaginalis; repair is advised because incarceration risk is high.",
+    "Older people: higher comorbidity, anaesthetic risk and recurrence; assess cardiac and respiratory fitness before repair.",
+    "Kidney disease: avoid NSAIDs and adjust renally cleared drugs; monitor fluid balance and renal function.",
+    "Liver disease: avoid paracetamol excess and be cautious with sedatives because of encephalopathy and bleeding risk.",
+    "HIV: repair when medically fit; optimise nutrition and treat opportunistic infection; wound healing may be slower."
+   ],
+   "t": [
+    {
+     "a": "Adult versus paediatric hernia",
+     "b": "Adult hernias are usually acquired through a weak posterior wall; paediatric hernias are usually congenital patent processus vaginalis."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe groin pain with irreducible mass",
-  "Vomiting, fever, or signs of bowel obstruction",
-  "Skin discoloration or ulceration over the swelling"
+  "Groin swelling that cannot be pushed back",
+  "Severe groin pain",
+  "Nausea or vomiting",
+  "Fever",
+  "Red, dark, or tender skin over the swelling",
+  "Inability to pass stool or gas"
  ],
  "faq": [
   {
-   "q": "Why are indirect hernias more common in children?",
-   "a": "The processus vaginalis often remains patent, providing a pathway for abdominal contents."
+   "q": "What is an inguinal hernia?",
+   "a": "A protrusion of abdominal contents through the inguinal canal, usually appearing as a groin swelling."
   },
   {
-   "q": "Can a hernia be diagnosed without imaging?",
-   "a": "Yes, a careful exam with cough impulse and reducibility is usually sufficient."
+   "q": "How is it diagnosed?",
+   "a": "By history and examination, looking for a cough impulse and checking whether the swelling can be reduced."
   },
   {
-   "q": "When is mesh repair contraindicated?",
-   "a": "In contaminated fields, active infection, or when mesh is unavailable or unaffordable."
+   "q": "What is the treatment?",
+   "a": "Surgical repair; urgent operation is needed if the hernia is incarcerated or strangulated."
   }
  ],
  "exam": [
-  "A 45‑year‑old manual labourer presents with a painless right groin bulge that enlarges on coughing. What is your next step? — Perform a focused exam to assess reducibility and differentiate direct vs indirect hernia.",
-  "During ward round you find a patient with an irreducible left inguinal swelling and vomiting. What does this indicate and how should you act? — Suggests incarceration/possible strangulation; arrange urgent surgical review and prepare for emergency repair.",
-  "A child has a right scrotal swelling that transilluminates. How does this help you differentiate from an inguinal hernia? — Transillumination is positive in hydrocele, negative in hernia; thus the swelling is likely a hydrocele.",
-  "Why is mesh repair preferred for elective inguinal hernia repair in low‑resource settings when available? — Mesh reduces recurrence rates compared with tissue‑only repairs.",
-  "What are the key differences between direct and indirect inguinal hernias on examination? — Direct hernias are medial to the inferior epigastric vessels, bulge with Valsalva, and are usually acquired; indirect hernias follow the spermatic cord, are lateral to the vessels, and are congenital.",
-  "A patient with chronic cough due to untreated TB presents with a new groin bulge. How does this influence your management? — Treat the cough/TB to reduce intra‑abdominal pressure and plan hernia repair after infection control.",
-  "What postoperative advice reduces recurrence risk after inguinal hernia repair? — Avoid heavy lifting for 4‑6 weeks, treat constipation, and manage chronic cough.",
-  "In a setting without mesh, which tissue repair technique is acceptable and why? — Bassini repair uses suturing of the transversus abdominis aponeurosis to the inguinal ligament; it is feasible without prosthetic material."
+  "What distinguishes an indirect from a direct inguinal hernia? — Indirect passes through the deep inguinal ring and lateral to the inferior epigastric vessels; direct passes through the posterior wall of the inguinal canal medial to the inferior epigastric vessels.",
+  "How do you distinguish an inguinal hernia from a femoral hernia? — Inguinal hernia lies above and medial to the pubic tubercle; femoral hernia lies below and lateral to the pubic tubercle.",
+  "What does a positive cough impulse indicate? — The swelling increases in size when the patient coughs, suggesting a hernia rather than a solid mass.",
+  "Why are indirect inguinal hernias in children treated as congenital? — They result from a patent processus vaginalis; direct hernias are rare in children.",
+  "What is incarceration? — Herniated contents cannot be reduced back into the abdominal cavity.",
+  "What is strangulation? — The blood supply to the herniated contents is compromised, risking gangrene and bowel perforation.",
+  "Why is a femoral hernia considered high risk? — It has a narrow neck and a high rate of incarceration and strangulation.",
+  "What are warning features of strangulation? — Severe pain, irreducible swelling, tenderness, overlying skin redness, nausea, vomiting, fever, or peritonism.",
+  "Why is emergency surgery required for strangulation? — To relieve obstruction, restore blood supply, prevent bowel gangrene, perforation, and sepsis.",
+  "What examination step helps confirm reducibility? — Gently attempt to push the swelling back into the abdomen while the patient is lying flat.",
+  "What is the definitive treatment for an inguinal hernia? — Surgical repair of the hernia defect.",
+  "Why avoid delay in a painful irreducible groin swelling? — It may represent strangulation, which can progress to bowel necrosis and death."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man has a groin swelling above and medial to the pubic tubercle with a positive cough impulse that reduces easily. What is the most likely diagnosis?",
+   "o": [
+    "Inguinal hernia",
+    "Femoral hernia",
+    "Hydrocele",
+    "Lymph node enlargement",
+    "Varicocele"
+   ],
+   "a": 0,
+   "e": "Inguinal hernias lie above and medial to the pubic tubercle and usually have a cough impulse; femoral hernias lie below and lateral to the pubic tubercle; hydrocele is scrotal and transilluminates; lymph nodes and varicocele do not match this groin pattern."
+  },
+  {
+   "q": "A 3-year-old boy has a groin swelling that appears when he cries and disappears when he lies down. What is the embryological cause?",
+   "o": [
+    "Patent processus vaginalis",
+    "Weak posterior wall of inguinal canal",
+    "Femoral canal defect",
+    "Umbilical ring defect",
+    "Scrotal ligament laxity"
+   ],
+   "a": 0,
+   "e": "Childhood inguinal hernias are congenital from a patent processus vaginalis; direct hernias from posterior wall weakness are rare in children; the other options are not the usual cause."
+  },
+  {
+   "q": "A 60-year-old man has a tender irreducible groin swelling with vomiting and abdominal distension. What is the most important immediate concern?",
+   "o": [
+    "Strangulated hernia",
+    "Uncomplicated hernia",
+    "Hydrocele",
+    "Epididymo-orchitis",
+    "Lipoma"
+   ],
+   "a": 0,
+   "e": "Tenderness, irreducibility, vomiting and distension suggest strangulation with possible bowel compromise, requiring urgent surgery; uncomplicated hernias are reducible and painless, and the other diagnoses do not cause this picture."
+  },
+  {
+   "q": "A groin swelling is below and lateral to the pubic tubercle. What is the most likely diagnosis?",
+   "o": [
+    "Femoral hernia",
+    "Inguinal hernia",
+    "Hydrocele",
+    "Inguinal lymphadenopathy",
+    "Saphenous varix"
+   ],
+   "a": 0,
+   "e": "Femoral hernias emerge below and lateral to the pubic tubercle through the femoral canal; inguinal hernias are above and medial; hydrocele is scrotal and transilluminates."
+  },
+  {
+   "q": "Which finding best supports strangulation rather than simple incarceration?",
+   "o": [
+    "Tender irreducible mass with peritoneal signs",
+    "Reducible painless swelling",
+    "Swelling that transilluminates",
+    "Non-tender mass with cough impulse",
+    "Swelling that disappears when lying flat"
+   ],
+   "a": 0,
+   "e": "Strangulation implies compromised blood supply and may cause peritonitis, so tenderness, irreducibility and peritoneal signs are key; the other options suggest uncomplicated hernia, hydrocele or reducible hernia."
+  },
+  {
+   "q": "A patient has a groin swelling that cannot be reduced and is painful, but vital signs are normal. What is the best next step?",
+   "o": [
+    "Urgent surgical assessment",
+    "Observation only",
+    "Antibiotics alone",
+    "Truss application",
+    "Analgesia and discharge"
+   ],
+   "a": 0,
+   "e": "An irreducible painful hernia may be incarcerated or strangulating and needs urgent surgical review; observation, antibiotics alone, truss or discharge risk missing bowel compromise."
+  },
+  {
+   "q": "A 45-year-old man has a groin swelling above and medial to the pubic tubercle with a positive cough impulse that reduces easily. What is the most likely diagnosis?",
+   "o": [
+    "Inguinal hernia",
+    "Femoral hernia",
+    "Hydrocele",
+    "Varicocele",
+    "Lymph node enlargement"
+   ],
+   "a": 0,
+   "e": "Inguinal hernia lies above and medial to the pubic tubercle with a cough impulse. Femoral hernia is below and lateral to the pubic tubercle. Hydrocele is scrotal, transilluminates, and you can get above it. Varicocele is a scrotal venous swelling. Lymph nodes are not typically reducible with cough impulse."
+  },
+  {
+   "q": "A 3-year-old boy has a groin swelling that appears when crying and disappears when quiet. What is the best management?",
+   "o": [
+    "Observation until age 5",
+    "Truss application",
+    "Surgical repair",
+    "Antibiotic therapy",
+    "Analgesia only"
+   ],
+   "a": 2,
+   "e": "Inguinal hernias in children are congenital from a patent processus vaginalis and do not resolve spontaneously, so surgical repair is indicated. Observation risks incarceration. Trusses are not standard in children. Antibiotics and analgesia do not treat the defect."
+  },
+  {
+   "q": "A patient with an irreducible groin hernia has severe pain, vomiting, and a tender erythematous swelling. What is the most likely complication?",
+   "o": [
+    "Direct extension",
+    "Strangulation",
+    "Spontaneous resolution",
+    "Hydrocele formation",
+    "Lymphangitis"
+   ],
+   "a": 1,
+   "e": "Irreducibility with severe pain, vomiting, and tenderness suggests strangulation, where blood supply to herniated contents is compromised. Direct extension is not a standard complication. Hernias do not spontaneously resolve. Hydrocele and lymphangitis do not cause this acute picture."
+  },
+  {
+   "q": "A 60-year-old man with a reducible inguinal hernia is fit for surgery. What is the definitive management?",
+   "o": [
+    "Watchful waiting",
+    "Truss",
+    "Surgical repair",
+    "Antibiotics",
+    "Sclerotherapy"
+   ],
+   "a": 2,
+   "e": "Surgical repair is the definitive treatment for a fit patient with an inguinal hernia. Watchful waiting may be considered only in selected asymptomatic cases but is not definitive. Trusses are temporary and not definitive. Antibiotics and sclerotherapy do not repair the defect."
+  },
+  {
+   "q": "A pregnant woman presents with a painful groin hernia below and lateral to the pubic tubercle. Which hernia type is most likely?",
+   "o": [
+    "Indirect inguinal",
+    "Direct inguinal",
+    "Femoral",
+    "Umbilical",
+    "Epigastric"
+   ],
+   "a": 2,
+   "e": "Femoral hernias lie below and lateral to the pubic tubercle and are more common in women. Inguinal hernias lie above and medial to the pubic tubercle. Umbilical and epigastric hernias occur at different abdominal sites."
+  },
+  {
+   "q": "A man has a painless scrotal swelling that transilluminates brilliantly, has no cough impulse, and you can get above the swelling. What is the most likely diagnosis?",
+   "o": [
+    "Inguino-scrotal hernia",
+    "Hydrocele",
+    "Varicocele",
+    "Testicular torsion",
+    "Epididymo-orchitis"
+   ],
+   "a": 1,
+   "e": "A hydrocele is a painless fluctuant scrotal swelling that transilluminates, lacks a cough impulse, and you can get above it. An inguino-scrotal hernia has a cough impulse and you cannot get above it. Varicocele feels like a bag of worms. Torsion and epididymo-orchitis are painful."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define an inguinal hernia and state the two main anatomical types.",
+   "marks": 5,
+   "answer": "An inguinal hernia is protrusion of intra-abdominal contents through the inguinal canal. The two main types are indirect, through the deep inguinal ring lateral to the inferior epigastric vessels, and direct, through Hesselbach's triangle medial to the inferior epigastric vessels."
+  },
+  {
+   "q": "List four clinical features that suggest strangulated inguinal hernia.",
+   "marks": 5,
+   "answer": "Severe groin pain, irreducible hernia, overlying skin redness, fever, tachycardia, peritonism, vomiting, absent bowel sounds, and a tense tender mass."
+  },
+  {
+   "q": "How do you distinguish an inguinal hernia from a femoral hernia on examination?",
+   "marks": 5,
+   "answer": "An inguinal hernia lies above and medial to the pubic tubercle; a femoral hernia lies below and lateral to the pubic tubercel. Both may have a cough impulse and may be reducible."
+  },
+  {
+   "q": "A 6-year-old boy has a painless groin swelling that appears when crying and reduces when lying flat. What is the likely diagnosis and why is repair advised?",
+   "marks": 5,
+   "answer": "Likely congenital indirect inguinal hernia due to a patent processus vaginalis. Repair is advised because children have a high risk of incarceration and strangulation, and spontaneous closure is unlikely."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, management and complications of inguinal hernia.",
+   "marks": 20,
+   "answer": "**Causes and mechanism (5 marks)** An inguinal hernia occurs when intra-abdominal contents protrude through a weakness in the inguinal canal. Indirect hernias pass through the deep inguinal ring lateral to the inferior epigastric vessels and are usually congenital from a patent processus vaginalis. Direct hernias pass through Hesselbach's triangle medial to the inferior epigastric vessels and are usually acquired in adults from fascial weakness and raised intra-abdominal pressure. Risk factors include male sex, increasing age, chronic cough, constipation, heavy lifting, ascites, pregnancy and prior pelvic surgery. **Clinical features (5 marks)** Patients present with a groin or scrotal swelling that appears on standing or straining and reduces when lying down. A cough impulse may be felt. The hernia is usually painless until complications occur. Incarceration means the contents cannot be reduced. Strangulation causes severe pain, tenderness, overlying redness, fever, vomiting and signs of bowel obstruction or peritonism. **Investigations (4 marks)** Diagnosis is mainly clinical by history and examination. Confirm reducibility, cough impulse and site relative to the pubic tubercel. Ultrasound may be used when the diagnosis is uncertain. Plain abdominal X-ray may be requested if obstruction or perforation is suspected. **Management (4 marks)** Asymptomatic adult hernias may be observed, but surgical repair is the definitive treatment. Repair may be open mesh or tissue repair, or laparoscopic mesh repair. Emergency surgery is required for incarceration or strangulation, with resuscitation, intravenous fluids and broad-spectrum antibiotics as indicated. Paediatric hernias generally require early repair because of high incarceration risk. **Complications (2 marks)** Complications include incarceration, strangulation with bowel gangrene, bowel obstruction, perforation, peritonitis, sepsis, wound infection, seroma, haematoma, recurrence and chronic groin pain or testicular atrophy."
+  }
  ],
  "related": [
-  "Femoral Hernia",
+  "Femoral hernia",
+  "Umbilical hernia",
+  "Incisional hernia",
   "Hydrocele",
-  "Obstructed Bowel",
-  "Abdominal Wall Anatomy",
-  "Mesh Infection"
+  "Varicocele",
+  "Testicular torsion",
+  "Acute abdomen",
+  "Bowel obstruction"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

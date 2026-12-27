@@ -1,215 +1,502 @@
 {
  "medical": true,
+ "clinicalScope": "Systemic sclerosis in adults in East African and low-resource hospitals",
  "title": "Systemic Sclerosis",
  "subject": "Medicine",
- "summary": "Systemic sclerosis is a chronic, multisystem autoimmune connective tissue disease. It is characterized by progressive fibrosis of skin and internal organs, vasculopathy, and immune dysregulation. This condition can significantly impact various organ systems, leading to diverse clinical presentations.",
+ "summary": "Systemic sclerosis is an autoimmune disease in which the immune system attacks the body, causing skin and internal organs to thicken and scar. It also damages small blood vessels. This can lead to tight skin, Raynaud’s phenomenon, and problems in the lungs, kidneys, gut, or heart.",
  "aka": [
-  "Scleroderma"
+  "Scleroderma",
+  "Progressive systemic sclerosis",
+  "CREST syndrome (limited form)",
+  "Systemic sclerosis"
+ ],
+ "glance": [
+  {
+   "a": "Core problem",
+   "b": "Autoimmune fibrosis of skin and internal organs with small-vessel damage"
+  },
+  {
+   "a": "Key clue",
+   "b": "Raynaud’s phenomenon with puffy fingers and tight facial skin"
+  },
+  {
+   "a": "Key antibody",
+   "b": "Anti-Scl-70 links diffuse disease and lung fibrosis risk"
+  },
+  {
+   "a": "Danger sign",
+   "b": "Rapidly rising blood pressure with headache may signal renal crisis"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Systemic sclerosis (SSc) is a complex autoimmune disease leading to excessive collagen deposition and fibrosis in the skin and internal organs, alongside microvascular damage and immune system dysfunction. Diagnosis is primarily clinical, supported by serological markers and organ-specific investigations. The American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) classification criteria are commonly used.",
+   "h": "Definition and classification",
+   "p": "Systemic sclerosis is a chronic autoimmune connective-tissue disease causing fibrosis of skin and internal organs, small-vessel vasculopathy, and immune activation. It is classified by the extent of skin thickening.",
    "b": [
-    "Skin thickening of the fingers of both hands extending proximally to the metacarpophalangeal joints (sufficient criterion alone).",
-    "Skin thickening of the fingers (puffy fingers, sclerodactyly).",
-    "Digital tip lesions (digital ulcers, pitting scars).",
-    "Telangiectasias.",
-    "Abnormal nailfold capillaries (scleroderma pattern).",
-    "Pulmonary arterial hypertension and/or interstitial lung disease.",
-    "Raynaud's phenomenon.",
-    "Scleroderma-related autoantibodies (anti-centromere, anti-topoisomerase I [Scl-70], anti-RNA polymerase III)."
+    "Limited cutaneous disease affects hands, face, feet, and forearms above the elbows",
+    "Diffuse cutaneous disease involves trunk and proximal limbs with rapid skin progression",
+    "CREST is a limited subset: calcinosis, Raynaud’s, oesophageal dysmotility, sclerodactyly, telangiectasia",
+    "Overlap syndrome shows features of systemic sclerosis plus another connective-tissue disease",
+    "Localised scleroderma affects skin only without internal organ involvement",
+    "SSc is autoimmune, not infectious, and does not spread between people"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Systemic sclerosis is broadly classified into limited cutaneous SSc (lcSSc) and diffuse cutaneous SSc (dcSSc), which helps in predicting organ involvement and prognosis. The extent of skin involvement is a key differentiator, with dcSSc having more widespread and rapid progression.",
+   "h": "Epidemiology",
+   "p": "Systemic sclerosis is uncommon and occurs worldwide, more often in women than men. Reliable population figures for Kenya and East Africa are not established.",
    "b": [
-    "Limited cutaneous SSc (lcSSc): Skin thickening is restricted to areas distal to the elbows and knees, often involving the face and neck. Associated with CREST syndrome (Calcinosis, Raynaud's, Esophageal dysmotility, Sclerodactyly, Telangiectasias) and anti-centromere antibodies. Internal organ involvement tends to be later and less severe, but pulmonary hypertension can be a si",
-    "Diffuse cutaneous SSc (dcSSc): Skin thickening involves areas proximal to the elbows and knees, and often the trunk. Associated with anti-topoisomerase I (Scl-70) and anti-RNA polymerase III antibodies. Rapid progression and early involvement of internal organs (lungs, kidneys, heart, GI tract) are common, leading to a poorer prognosis."
+    "Most patients are women aged 30 to 50 years",
+    "Childhood onset is rare",
+    "Urban hospitals may see more referrals because of specialist services",
+    "No evidence that it spreads by contact, air, or blood",
+    "East African data are limited; do not quote prevalence without a local study",
+    "Patients often present late because of low awareness and distance to care"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The exact cause of systemic sclerosis is unknown, but it is believed to result from a complex interplay of genetic predisposition, environmental triggers, and immune dysregulation leading to fibroblast activation and excessive collagen production. Environmental factors are particularly relevant in low-resource settings.",
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause is unknown. Genetic susceptibility and environmental triggers may activate autoimmunity and fibrosis.",
    "b": [
-    "Genetic predisposition: Specific HLA haplotypes are associated with increased risk.",
-    "Environmental factors: Exposure to silica (e.g., in mining or construction) is a well-established risk factor, particularly for developing pulmonary fibrosis and polyarthritis. Certain organic solvents and epoxy resins have also been implicated.",
-    "Immune dysregulation: Activation of T and B lymphocytes, production of autoantibodies, and release of pro-fibrotic cytokines (e.g., TGF-beta) drive the disease process.",
-    "Vascular injury: Endothelial cell damage and dysfunction lead to microvascular changes, contributing to Raynaud's phenomenon and organ ischemia."
+    "Female sex is the strongest demographic risk factor",
+    "Silica exposure may act as an immune adjuvant and increase risk",
+    "Some solvents and vinyl chloride have been linked in occupational studies",
+    "Family history of autoimmune disease may modestly increase susceptibility",
+    "No single gene causes systemic sclerosis; multiple immune genes contribute",
+    "It is not caused by infection, diet, or witchcraft"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Systemic sclerosis presents with a wide array of symptoms due to its multisystemic nature. Early symptoms often involve the skin and vasculature, while internal organ involvement can develop insidiously.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Immune activation injures small blood vessels and activates fibroblasts, which deposit excess collagen in skin and organs. This sequence produces the clinical and laboratory features.",
    "b": [
-    "Skin: Sclerodactyly (tightening of finger skin), puffy fingers, skin thickening, pruritus, telangiectasias, digital ulcers, calcinosis.",
-    "Vascular: Raynaud's phenomenon (triphasic color changes in fingers/toes in response to cold or stress), digital pitting scars, critical limb ischemia.",
-    "Gastrointestinal: Esophageal dysmotility (dysphagia, reflux), gastroparesis, malabsorption, constipation/diarrhea, pseudo-obstruction.",
-    "Pulmonary: Interstitial lung disease (ILD) leading to dyspnea on exertion, dry cough. Pulmonary arterial hypertension (PAH) causing dyspnea, fatigue, chest pain, syncope.",
-    "Renal: Scleroderma renal crisis (SRC) presenting with new-onset hypertension, rapidly progressive renal failure, microangiopathic hemolytic anemia, thrombocytopenia.",
-    "Cardiac: Myocardial fibrosis, pericardial effusion, arrhythmias, heart failure.",
-    "Musculoskeletal: Arthralgia, arthritis, myalgia, muscle weakness, contractures."
+    "Endothelial injury causes vascular narrowing and Raynaud’s phenomenon with colour changes in fingers",
+    "Autoantibodies such as anti-Scl-70 or anti-centromere support the diagnosis",
+    "Fibroblast activation deposits collagen, causing tight skin and sclerodactyly",
+    "Lung fibrosis causes breathlessness, crackles, and restrictive changes on lung tests",
+    "Oesophageal fibrosis causes reflux and difficulty swallowing solid food",
+    "Renal vascular damage can cause malignant hypertension and acute kidney injury"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, classify the subtype, assess the extent of organ involvement, and monitor disease progression. Availability of advanced tests may vary in low-resource settings, necessitating reliance on clinical signs and basic investigations.",
+   "h": "Immunology and autoantibodies",
+   "p": "Systemic sclerosis is an autoimmune connective-tissue disease in which immune activation causes blood-vessel injury and progressive fibrosis of skin and internal organs. Fibrosis means excess scar tissue replacing normal tissue.",
+   "b": [
+    "Autoimmune activation damages small arteries and stimulates fibroblasts to make excess collagen.",
+    "Anti-nuclear antibody is positive in most patients and supports autoimmune connective-tissue disease.",
+    "Anti-centromere antibody is linked to limited cutaneous disease and pulmonary arterial hypertension.",
+    "Anti-Scl-70 or anti-topoisomerase I antibody is linked to diffuse cutaneous disease and interstitial lung disease.",
+    "Anti-RNA polymerase III antibody is linked to diffuse skin disease and scleroderma renal crisis."
+   ],
    "t": [
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "To check for anemia (e.g., from GI bleeding or chronic disease), thrombocytopenia (e.g., in SRC), or microangiopathic hemolytic anemia (schistocytes on film in SRC). — Anemia, low platelets, or presence of schistocytes can indicate complications."
+     "a": "Anti-nuclear antibody",
+     "b": "Positive in most systemic sclerosis; supports autoimmune connective-tissue disease."
     },
     {
-     "a": "Erythrocyte Sedimentation Rate (ESR) and C-reactive protein (CRP)",
-     "b": "To assess for inflammation, though often normal or mildly elevated in SSc. — Significantly elevated levels might suggest an overlap syndrome or infection."
+     "a": "Anti-centromere antibody",
+     "b": "Suggests limited cutaneous disease and higher pulmonary arterial hypertension risk."
     },
     {
-     "a": "Renal function tests (Urea, Creatinine, Electrolytes)",
-     "b": "To monitor kidney function, especially important for detecting scleroderma renal crisis. — Rapidly rising creatinine and new-onset hypertension are red flags for SRC."
+     "a": "Anti-Scl-70 antibody",
+     "b": "Suggests diffuse cutaneous disease and higher interstitial lung disease risk."
     },
     {
-     "a": "Urinalysis",
-     "b": "To check for proteinuria or hematuria, which can indicate renal involvement. — Proteinuria and microscopic hematuria can be early signs of kidney damage."
-    },
-    {
-     "a": "Liver function tests (LFTs)",
-     "b": "To assess for liver involvement, though less common. — Abnormal LFTs may suggest primary biliary cholangitis, an overlap condition."
-    },
-    {
-     "a": "Autoantibody panel (ANA, Anti-centromere, Anti-topoisomerase I [Scl-70], Anti-RNA polymerase III)",
-     "b": "To support diagnosis and classify SSc subtype, guiding prognosis and predicting organ involvement. — Positive ANA is common. Anti-centromere is associated with lcSSc/CREST. Anti-Scl-70 and Anti-RNA polymerase III are associated with dcSSc and more severe organ involvement (ILD, SRC respectively). If unavailable, clinic"
-    },
-    {
-     "a": "Chest X-ray (CXR)",
-     "b": "To screen for interstitial lung disease or pulmonary hypertension. — Reticular or nodular opacities suggest ILD. Cardiomegaly or prominent pulmonary arteries may suggest PAH. If CXR is abnormal, further imaging (CT chest) is indicated if available."
-    },
-    {
-     "a": "High-resolution Computed Tomography (HRCT) of the chest",
-     "b": "To characterize interstitial lung disease (ILD) and assess its severity. — Ground-glass opacities, reticulation, honeycombing, or traction bronchiectasis indicate ILD. Often unavailable in low-resource settings, so clinical assessment and CXR are crucial."
-    },
-    {
-     "a": "Echocardiogram",
-     "b": "To screen for pulmonary arterial hypertension, assess cardiac function, and detect pericardial effusion. — Elevated right ventricular systolic pressure suggests PAH. Reduced ejection fraction or pericardial fluid indicate cardiac involvement. If unavailable, clinical signs of right heart failure (JVP, peripheral edema)"
-    },
-    {
-     "a": "Barium swallow/Esophageal manometry",
-     "b": "To assess esophageal dysmotility. — Delayed transit or absent peristalsis confirms esophageal involvement. If unavailable, clinical history of dysphagia and reflux is key."
-    },
-    {
-     "a": "Nailfold capillaroscopy",
-     "b": "To visualize microvascular damage, helping differentiate primary from secondary Raynaud's and supporting SSc diagnosis. — Dilated capillaries, hemorrhages, avascular areas (scleroderma pattern) are characteristic. Often unavailable, so clinical examination of nailfolds is important."
+     "a": "Anti-RNA polymerase III antibody",
+     "b": "Suggests diffuse skin disease and scleroderma renal crisis risk."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Systemic sclerosis can lead to life-threatening complications that require urgent recognition and management. These often involve vital organs and can progress rapidly.",
+   "h": "Pathology and organ changes",
+   "p": "Affected skin and organs show thickened collagen, narrowed small arteries, and loss of normal structure. The disease can involve skin, lungs, heart, kidneys, gut and muscles.",
    "b": [
-    "Scleroderma Renal Crisis (SRC): New-onset severe hypertension, rapidly rising creatinine, microangiopathic hemolytic anemia, thrombocytopenia. Requires urgent treatment with ACE inhibitors.",
-    "Pulmonary Arterial Hypertension (PAH): Progressive dyspnea, fatigue, chest pain, syncope. Can lead to right heart failure and death.",
-    "Interstitial Lung Disease (ILD): Worsening dyspnea, persistent cough, hypoxemia. Can lead to respiratory failure.",
-    "Cardiac involvement: Arrhythmias, heart failure, pericardial effusion. Can cause sudden cardiac death.",
-    "Digital ulcers: Can lead to infection, gangrene, and autoamputation if not managed promptly.",
-    "Severe gastrointestinal involvement: Malnutrition, pseudo-obstruction, severe reflux esophagitis with stricture formation."
+    "Gross skin is tight, bound down and may show salt-and-pepper pigmentation.",
+    "Microscopy shows thickened collagen bundles, loss of adnexal structures and perivascular inflammation.",
+    "Small arteries show intimal proliferation, luminal narrowing and endothelial injury.",
+    "Lungs show interstitial fibrosis, often usual interstitial pneumonia or non-specific interstitial pneumonia.",
+    "Heart shows replacement fibrosis with arrhythmia and heart failure risk.",
+    "Kidneys show vascular changes that can cause malignant hypertension and renal failure."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of systemic sclerosis is largely supportive and organ-specific, as there is no cure. The goal is to slow disease progression, manage symptoms, and prevent complications. Treatment strategies must be tailored to the patient's specific manifestations and available resources.",
+   "h": "Clinical features",
+   "p": "Patients often first notice fingers that change colour with cold or stress, followed by tight skin and trouble swallowing. Internal organs may be involved early or late.",
    "b": [
-    "General measures: Regular exercise, smoking cessation (crucial for vascular health), skin care (moisturizers, emollients), protection from cold for Raynaud's.",
-    "Raynaud's phenomenon: Calcium channel blockers (e.g., nifedipine, amlodipine) are first-line to reduce vasospasm. Avoid beta-blockers due to vasoconstrictive effects. If severe, consider phosphodiesterase-5 inhibitors (e.g., sildenafil) or prostaglandins (e.g., iloprost) if available.",
-    "Skin fibrosis: Methotrexate or mycophenolate mofetil may be used for diffuse cutaneous SSc to slow skin progression. Corticosteroids are generally avoided due to risk of SRC, unless for specific indications like myositis or severe inflammation.",
-    "Gastrointestinal involvement: Proton pump inhibitors (e.g., omeprazole) for reflux. Prokinetics (e.g., metoclopramide) for gastroparesis. Small frequent meals, elevation of head of bed.",
-    "Interstitial Lung Disease (ILD): Immunosuppressants like mycophenolate mofetil or cyclophosphamide are used to slow progression. Nintedanib (tyrosine kinase inhibitor) is also approved for SSc-ILD, if available. Oxygen therapy for hypoxemia.",
-    "Pulmonary Arterial Hypertension (PAH): Specific therapies include endothelin receptor antagonists (e.g., bosentan), phosphodiesterase-5 inhibitors (e.g., sildenafil), and prostacyclin analogues (e.g., epoprostenol, iloprost). These are often expensive and may not be readily available.",
-    "Scleroderma Renal Crisis (SRC): Urgent and aggressive treatment with ACE inhibitors (e.g., captopril) is critical to preserve renal function and control hypertension. Dialysis may be required.",
-    "Digital ulcers: Vasodilators (e.g., calcium channel blockers, sildenafil), local wound care, antibiotics for infection. Surgical debridement or amputation in severe cases."
+    "Raynaud phenomenon: fingers turn white, then blue, then red with cold or emotional stress.",
+    "Skin tightening starts distally and may spread proximally in diffuse cutaneous disease.",
+    "Sclerodactyly is tight, shiny, thickened skin of the fingers.",
+    "Telangiectasia are small red skin spots, often on face and hands.",
+    "Calcinosis is chalky calcium deposits under the skin, especially over joints.",
+    "Dysphagia from oesophageal fibrosis causes reflux and food sticking."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential to monitor disease activity, detect new organ involvement, and manage complications. Prevention focuses on avoiding known triggers and early intervention.",
+   "h": "History and examination",
+   "p": "Ask about colour changes in fingers, skin tightness, swallowing difficulty, breathlessness and new hypertension. Examine skin extent, nailfold capillaries, blood pressure, heart and lungs.",
    "b": [
-    "Annual screening for organ involvement: Echocardiogram for PAH, pulmonary function tests and HRCT for ILD, renal function tests and urinalysis for SRC.",
-    "Patient education: Emphasize cold protection, skin care, smoking cessation, and adherence to medication.",
-    "Avoidance of triggers: Minimize exposure to silica and other environmental toxins.",
-    "Early detection: Prompt investigation of new symptoms, especially dyspnea, new hypertension, or rapidly worsening skin changes.",
-    "Vaccinations: Annual influenza and pneumococcal vaccines are important due to immunosuppression and increased risk of respiratory infections."
+    "Record whether skin thickening stops at elbows and knees or extends beyond them.",
+    "Inspect nailfold capillaries with a handheld lens for dilated or dropped-out loops.",
+    "Measure blood pressure in both arms to detect scleroderma renal crisis early.",
+    "Listen for basal lung crackles suggesting interstitial lung disease.",
+    "Check for pericardial rub, murmurs and signs of right-sided heart failure.",
+    "Test grip and hand function because tight skin limits movement."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Systemic sclerosis can be confused with other connective tissue diseases or conditions presenting with similar symptoms, particularly Raynaud's phenomenon or skin changes.",
+   "h": "Investigations and how to read them",
+   "p": "Systemic sclerosis is a chronic autoimmune disease causing skin and organ fibrosis with blood vessel injury. Tests show autoantibodies and organ involvement.",
    "b": [
-    "Primary Raynaud's phenomenon: No underlying disease, typically milder, no digital ulcers or abnormal nailfold capillaries. Differentiated by absence of other SSc features and normal autoantibodies.",
-    "Systemic Lupus Erythematosus (SLE): Can have Raynaud's and skin changes, but typically presents with malar rash, photosensitivity, arthritis, serositis, and specific autoantibodies (anti-dsDNA, anti-Sm).",
-    "Rheumatoid Arthritis (RA): Primarily affects joints, causing inflammatory arthritis. While RA can have secondary Raynaud's, the skin thickening and specific organ fibrosis of SSc are absent. Anti-CCP and rheumatoid factor are characteristic.",
-    "Mixed Connective Tissue Disease (MCTD): Features of SSc, SLE, and myositis. Characterized by high titers of anti-U1-RNP antibodies.",
-    "Eosinophilic fasciitis: Rapid onset of skin thickening, often after strenuous exercise, but typically spares the fingers and toes. Eosinophilia is common.",
-    "Nephrogenic systemic fibrosis: Occurs in patients with renal impairment exposed to gadolinium-based contrast agents. Presents with skin thickening but lacks other SSc features and autoantibodies."
+    "Antinuclear antibody: screens for autoimmune disease; positive in most systemic sclerosis but not specific alone.",
+    "Anti-centromere antibody: suggests limited cutaneous disease and higher pulmonary arterial hypertension risk.",
+    "Anti-Scl-70 antibody: suggests diffuse cutaneous disease and higher interstitial lung disease risk.",
+    "Nailfold capillaroscopy: shows enlarged and dropped-out capillaries; supports early systemic sclerosis.",
+    "Lung function tests: reduced diffusion capacity and restrictive pattern indicate interstitial lung disease.",
+    "Echocardiography: estimates right heart pressure; screens for pulmonary arterial hypertension."
+   ],
+   "t": [
+    {
+     "a": "Antinuclear antibody",
+     "b": "Answers: autoimmune disease likely. Result: positive in most systemic sclerosis, but also in other connective tissue diseases."
+    },
+    {
+     "a": "Anti-centromere antibody",
+     "b": "Answers: limited cutaneous subtype likely. Result: positive links to limited skin disease and pulmonary arterial hypertension."
+    },
+    {
+     "a": "Anti-Scl-70 antibody",
+     "b": "Answers: diffuse cutaneous subtype likely. Result: positive links to diffuse skin fibrosis and interstitial lung disease."
+    },
+    {
+     "a": "Nailfold capillaroscopy",
+     "b": "Answers: early microvascular damage. Result: enlarged loops and avascular areas support systemic sclerosis."
+    },
+    {
+     "a": "Lung function tests",
+     "b": "Answers: interstitial lung disease present. Result: low diffusion capacity and reduced lung volumes support fibrosis."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Answers: pulmonary arterial hypertension likely. Result: high estimated right ventricular pressure suggests pulmonary hypertension."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain clinical findings or laboratory results in systemic sclerosis can be misleading, requiring careful interpretation in the context of the overall clinical picture.",
+   "h": "Differential diagnosis",
+   "p": "Other diseases can cause thickened skin, Raynaud’s phenomenon, or organ fibrosis. Distinguishing them guides correct treatment.",
    "b": [
-    "Normal ESR/CRP: Inflammation markers can be normal even in active SSc, especially in fibrotic stages, so a normal result does not rule out disease activity.",
-    "Negative ANA: While most SSc patients are ANA positive, a small percentage can be ANA negative, particularly those with anti-RNA polymerase III antibodies. Clinical suspicion remains paramount.",
-    "Mildly abnormal pulmonary function tests: Early ILD or PAH may show only subtle changes, requiring more sensitive tests like HRCT or echocardiogram for definitive diagnosis.",
-    "Hypertension in SRC: While severe hypertension is characteristic, some patients with SRC can be normotensive, especially if they have pre-existing hypotension or are on vasodilators. A rapid decline in renal function is still a red flag.",
-    "Absence of specific autoantibodies: While specific antibodies are helpful, their absence does not exclude SSc if clinical criteria are met. Some patients may be seronegative for common SSc antibodies."
+    "Primary Raynaud’s phenomenon: digital colour changes without skin thickening or positive autoantibodies.",
+    "Limited cutaneous systemic sclerosis: skin thickening limited to hands, face, feet and forearms.",
+    "Diffuse cutaneous systemic sclerosis: skin thickening spreads to trunk and upper arms early.",
+    "Eosinophilic fasciitis: hard skin swelling of limbs without Raynaud’s or internal organ fibrosis.",
+    "Nephrogenic systemic fibrosis: skin thickening after gadolinium exposure in severe kidney disease.",
+    "Morphea: localised oval patches of hard skin without Raynaud’s or systemic organ involvement."
    ]
   },
   {
-   "h": "When to seek help",
-   "p": "Patients with systemic sclerosis should be educated on warning signs that necessitate urgent medical attention to prevent severe complications.",
+   "h": "Classification criteria and disease activity",
+   "p": "The ACR/EULAR criteria classify systemic sclerosis using skin and antibody features. Activity reflects ongoing inflammation and organ progression.",
    "b": [
-    "New-onset severe headache, blurred vision, or sudden worsening of blood pressure.",
-    "Rapidly worsening shortness of breath or chest pain.",
-    "Sudden swelling of the face, hands, or feet.",
-    "New or worsening digital ulcers, especially with signs of infection (redness, pus, fever).",
-    "Sudden onset of severe abdominal pain or distension.",
-    "Any new or unexplained weakness or numbness."
+    "ACR/EULAR score: nine or more points classifies systemic sclerosis; skin thickening of fingers counts highly.",
+    "Skin thickening of fingers extending proximal to metacarpophalangeal joints: strong criterion for diffuse disease.",
+    "Raynaud’s phenomenon: common early feature but not enough alone for classification.",
+    "Positive antinuclear antibody: supports autoimmune connective tissue disease classification.",
+    "Nailfold capillary abnormalities: support microvascular damage in systemic sclerosis.",
+    "Disease activity: assessed by new skin thickening, rising lung symptoms, or falling diffusion capacity."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "There is no cure; treatment targets symptoms, organ complications, and progression. Low-resource settings prioritise accessible screening and basic drugs.",
+   "b": [
+    "Assess skin thickness, lungs, heart, kidneys, and gastrointestinal symptoms at every visit.",
+    "Treat Raynaud’s with warmth, smoking cessation, and calcium channel blockers when symptoms are severe.",
+    "Use proton pump inhibitors for gastro-oesophageal reflux and oesophageal dysmotility.",
+    "Treat interstitial lung disease with immunosuppression such as cyclophosphamide or mycophenolate under specialist care.",
+    "Treat pulmonary arterial hypertension with specialist-directed pulmonary vasodilator therapy where available.",
+    "Monitor blood pressure and renal function regularly to detect scleroderma renal crisis early."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Systemic sclerosis has no disease-modifying cure; drugs target vascular spasm, inflammation, fibrosis and organ complications. Choice depends on affected organs and disease severity.",
+   "b": [
+    "Calcium-channel blockers block L-type calcium channels in vascular smooth muscle causing vasodilation; used for Raynaud phenomenon.",
+    "Absorbed orally, metabolised mainly in the liver, eliminated by kidneys; monitor blood pressure, ankle oedema, headache and flushing.",
+    "Avoid in severe hypotension and significant heart block; caution with beta-blockers and CYP3A4 inhibitors.",
+    "Cyclophosphamide alkylates DNA to suppress rapidly dividing immune cells; used for severe interstitial lung disease or scleroderma renal crisis.",
+    "Given intravenously or orally, metabolised in liver to active metabolites, renally eliminated; monitor blood counts, haematuria and bladder toxicity.",
+    "Avoid in pregnancy and breastfeeding; interactions with other myelosuppressants increase infection risk."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Organ fibrosis and vascular damage can become life-threatening, especially in the kidneys, lungs and heart. Early recognition guides urgent referral and treatment.",
+   "b": [
+    "Scleroderma renal crisis presents with new severe hypertension, rising creatinine and sometimes microangiopathic haemolysis; treat as an emergency.",
+    "Progressive dyspnoea and dry cough may signal interstitial lung disease or pulmonary arterial hypertension; check oxygen saturation and refer.",
+    "Digital ulcers from severe vasospasm can become infected or gangrenous; inspect hands at every visit.",
+    "Gastro-oesophageal reflux and oesophageal dysmotility cause heartburn, dysphagia and aspiration risk.",
+    "Cardiac involvement may cause arrhythmias, conduction defects or heart failure; assess with ECG and echocardiography.",
+    "Calcinosis and telangiectasia are markers of limited cutaneous disease but are not emergencies."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Disease behaviour and drug safety vary with age, pregnancy and organ function. Individualise therapy and avoid teratogenic or toxic drugs where possible.",
+   "b": [
+    "Pregnancy increases risk of renal crisis and pulmonary hypertension flare; avoid cyclophosphamide, mycophenolate and angiotensin-converting enzyme inhibitors where possible.",
+    "Breastfeeding safety data are limited for most immunosuppressants; choose drugs with the lowest infant exposure and monitor the child.",
+    "Children rarely develop systemic sclerosis; manage in a specialist centre with paediatric rheumatology support.",
+    "Older patients have more comorbidities and higher risk of drug toxicity, infection and renal impairment.",
+    "Adjust or avoid renally cleared drugs in kidney disease; monitor creatinine and electrolytes regularly.",
+    "Use lower doses and monitor liver tests in liver disease; avoid hepatotoxic drugs when possible."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "There is no known way to prevent systemic sclerosis; early detection of organ involvement improves outcomes. Regular review tracks skin, lung, kidney and heart status.",
+   "b": [
+    "Primary prevention is not available because the cause is unknown; avoid silica and other suspected triggers where exposure can be controlled.",
+    "Secondary prevention includes regular blood pressure, lung function and echocardiography screening to detect renal crisis, interstitial lung disease and pulmonary hypertension early.",
+    "Tertiary prevention focuses on preventing digital ulcers, aspiration, infection and organ failure through skin care, physiotherapy and prompt treatment.",
+    "Vaccinate against influenza and pneumococcus according to local guidelines; live vaccines are generally avoided during immunosuppression.",
+    "Prognosis is worse with diffuse skin involvement, interstitial lung disease, pulmonary hypertension or scleroderma renal crisis.",
+    "Long-term follow-up is lifelong and multidisciplinary, involving rheumatology, nephrology, pulmonology and cardiology as needed."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Sudden shortness of breath",
+  "New chest pain",
+  "Fainting or severe dizziness",
+  "Rapidly worsening skin tightness",
+  "Digital ulcers that do not heal",
+  "Kidney failure signs such as reduced urine output",
+  "Severe hypertension"
+ ],
  "faq": [
   {
-   "q": "What is the difference between limited and diffuse systemic sclerosis?",
-   "a": "Limited SSc involves skin thickening distal to elbows/knees, often with CREST features, and typically has a slower progression. Diffuse SSc involves skin proximal to elbows/knees and the trunk, with more rapid progression and earlier internal organ involvement."
+   "q": "What is systemic sclerosis?",
+   "a": "A chronic autoimmune disease causing skin and organ fibrosis, blood vessel damage, and immune system activation."
   },
   {
-   "q": "Why is Raynaud's phenomenon so common in systemic sclerosis?",
-   "a": "Raynaud's is common due to the underlying microvascular damage and dysfunction characteristic of SSc, leading to exaggerated vasoconstriction in response to cold or stress."
+   "q": "What are the two main skin patterns?",
+   "a": "Limited cutaneous disease affects hands, face, feet and forearms; diffuse cutaneous disease affects trunk and proximal limbs too."
   },
   {
-   "q": "What is the most dangerous complication of systemic sclerosis?",
-   "a": "Scleroderma renal crisis (SRC) and pulmonary arterial hypertension (PAH) are among the most dangerous complications, as they can rapidly lead to organ failure and are associated with high mortality if not promptly treated."
+   "q": "Is Raynaud’s phenomenon always present?",
+   "a": "It is very common and often the first symptom, but not every patient has noticeable episodes."
   }
  ],
  "exam": [
-  "A 35-year-old woman presents with new-onset severe hypertension (BP 190/110 mmHg), rapidly rising creatinine, and new digital ulcers. She has a known history of diffuse cutaneous systemic sclerosis. What is your immediate diagnostic suspicion and what is the most crucial first step in management? — Immediate suspicion is Scleroderma Renal Crisis (SRC). The most crucial first step is urgent initiation of an ACE inhibitor (e.g., captopril) to control blood pressure and preserve",
-  "You are on a ward round in a low-resource setting. A patient with suspected systemic sclerosis presents with progressive dyspnea and a dry cough. A chest X-ray shows bilateral basal reticular opacities. HRCT is unavailable. What is your likely diagnosis and how would you manage this patient given resource limitations? — Likely diagnosis is interstitial lung disease (ILD) secondary to SSc. Management would focus on supportive care (oxygen if hypoxic), and if available, conside",
-  "A patient with systemic sclerosis develops severe dysphagia and recurrent aspiration pneumonia. What is the underlying pathophysiology and how would you advise them on managing their symptoms? — The underlying pathophysiology is esophageal dysmotility due to fibrosis of the smooth muscle, leading to impaired peristalsis and reflux. Advice includes small, frequent meals, chewing food thoroughly, avoiding trigger foods, elevating the head of the bed, and using proton pump inhib",
-  "Why are corticosteroids generally avoided in patients with diffuse cutaneous systemic sclerosis, and in what specific situations might they be considered? — Corticosteroids are generally avoided in dcSSc due to the increased risk of precipitating scleroderma renal crisis. They might be considered for specific indications such as severe inflammatory myositis, inflammatory arthritis, or severe serositis, always with careful monitoring for blood pressure and renal function.",
-  "A patient with systemic sclerosis complains of painful, non-healing sores on their fingertips. What is the cause of these lesions and what are the key aspects of their management? — These are digital ulcers, caused by critical ischemia due to microvascular damage and vasospasm. Key aspects of management include aggressive vasodilators (e.g., calcium channel blockers, phosphodiesterase-5 inhibitors), local wound care, antibiotics for infection, and pain management. Protection ",
-  "You suspect systemic sclerosis in a patient presenting with Raynaud's phenomenon and puffy fingers. What specific autoantibodies would you request, and what information would their presence or absence provide? — You would request ANA, anti-centromere antibodies, anti-topoisomerase I (Scl-70), and anti-RNA polymerase III. ANA is a screening test. Anti-centromere suggests limited SSc/CREST. Anti-Scl-70 suggests diffuse SSc and risk of ILD. Anti-RNA polymerase III suggests diffu"
+  "What distinguishes systemic sclerosis from localised scleroderma? — Systemic sclerosis involves internal organs and Raynaud’s phenomenon; localised scleroderma affects only skin and underlying tissue without systemic involvement.",
+  "Which antibody is linked to diffuse cutaneous disease and interstitial lung disease? — Anti-topoisomerase I, also called anti-Scl-70.",
+  "Which antibody is linked to limited cutaneous disease and pulmonary arterial hypertension? — Anti-centromere antibody.",
+  "Why is nailfold capillaroscopy useful? — It shows dilated or dropped-out capillaries, supporting secondary Raynaud’s and connective tissue disease.",
+  "What lung pattern is most common in systemic sclerosis-associated interstitial lung disease? — Non-specific interstitial pneumonia pattern on high-resolution CT.",
+  "Why are ACE inhibitors important in scleroderma renal crisis? — They improve outcomes in hypertension with rising creatinine and microangiopathic haemolysis.",
+  "Why should non-selective beta-blockers be avoided in Raynaud’s phenomenon? — They can worsen digital vasospasm and ischaemia.",
+  "What does a rising pulmonary artery pressure on echocardiogram suggest? — Possible pulmonary arterial hypertension requiring right heart catheterisation for confirmation.",
+  "What skin feature suggests limited cutaneous systemic sclerosis? — Tight skin distal to elbows and knees, often with facial tightening and telangiectasia.",
+  "What does a positive anti-RNA polymerase III antibody suggest? — Higher risk of diffuse skin disease and scleroderma renal crisis.",
+  "What is the key difference between primary and secondary Raynaud’s? — Secondary Raynaud’s is associated with systemic sclerosis, shows abnormal nailfold capillaries, and may cause digital ulcers.",
+  "What should be checked at every clinic visit? — Blood pressure, skin score, lung symptoms, heartburn, and digital ulcer status."
+ ],
+ "mcqs": [
+  {
+   "q": "A 42-year-old woman has tight, shiny skin limited to her fingers and face, with Raynaud’s phenomenon for two years. Which pattern of systemic sclerosis does this describe?",
+   "o": [
+    "Diffuse cutaneous systemic sclerosis",
+    "Limited cutaneous systemic sclerosis",
+    "Systemic sclerosis sine scleroderma",
+    "Eosinophilic fasciitis",
+    "Nephrogenic systemic fibrosis"
+   ],
+   "a": 1,
+   "e": "Skin thickening confined to hands, feet and face with Raynaud’s fits limited cutaneous systemic sclerosis. Diffuse disease involves proximal limbs and trunk. Sine scleroderma has internal organ disease without skin thickening."
+  },
+  {
+   "q": "Which autoantibody is most strongly associated with diffuse cutaneous systemic sclerosis and interstitial lung disease?",
+   "o": [
+    "Anti-centromere",
+    "Anti-Scl-70 (topoisomerase I)",
+    "Anti-Ro",
+    "Anti-Jo-1",
+    "Anti-dsDNA"
+   ],
+   "a": 1,
+   "e": "Anti-Scl-70 is linked to diffuse skin disease and pulmonary fibrosis. Anti-centromere is typical of limited disease. Anti-Ro and anti-Jo-1 are associated with other connective tissue diseases."
+  },
+  {
+   "q": "A patient with systemic sclerosis has new breathlessness and a non-productive cough. High-resolution CT shows ground-glass opacities. Which lung pattern is most likely?",
+   "o": [
+    "Usual interstitial pneumonia",
+    "Nonspecific interstitial pneumonia",
+    "Bronchiectasis",
+    "Emphysema",
+    "Pulmonary alveolar proteinosis"
+   ],
+   "a": 1,
+   "e": "Systemic sclerosis–related interstitial lung disease most commonly shows nonspecific interstitial pneumonia on HRCT. Usual interstitial pneumonia is more typical of idiopathic pulmonary fibrosis."
+  },
+  {
+   "q": "Which clinical feature most strongly suggests secondary rather than primary Raynaud’s phenomenon?",
+   "o": [
+    "Symmetrical colour changes in both hands",
+    "Onset before age 20",
+    "Digital ulcers or abnormal nailfold capillaries",
+    "Symptoms triggered only by cold",
+    "Family history of Raynaud’s"
+   ],
+   "a": 2,
+   "e": "Digital ulcers and abnormal nailfold capillaries indicate secondary Raynaud’s, often from systemic sclerosis. Primary Raynaud’s is usually symmetric, starts young and lacks tissue damage."
+  },
+  {
+   "q": "A patient with limited cutaneous systemic sclerosis has telangiectasia, calcinosis and dysphagia. Which additional feature completes the CREST syndrome?",
+   "o": [
+    "Raynaud’s phenomenon",
+    "Sclerodactyly",
+    "Esophageal dysmotility",
+    "Pulmonary hypertension",
+    "Renal crisis"
+   ],
+   "a": 0,
+   "e": "CREST stands for calcinosis, Raynaud’s, esophageal dysmotility, sclerodactyly and telangiectasia. Since calcinosis, dysphagia and telangiectasia are already present, Raynaud’s completes the acronym."
+  },
+  {
+   "q": "Which finding is most characteristic of scleroderma renal crisis?",
+   "o": [
+    "Nephrotic-range proteinuria with hypoalbuminemia",
+    "New severe hypertension with rising creatinine",
+    "Isolated microscopic hematuria",
+    "Bilateral flank pain with fever",
+    "Hyperkalemia without acidosis"
+   ],
+   "a": 1,
+   "e": "Scleroderma renal crisis presents with malignant hypertension and acute kidney injury. Nephrotic syndrome and isolated hematuria are not typical."
+  },
+  {
+   "q": "A 42-year-old woman has tight facial skin, finger puffiness, Raynaud’s phenomenon and new dyspnoea. Which antibody is most associated with diffuse cutaneous systemic sclerosis and interstitial lung disease?",
+   "o": [
+    "Anti-centromere",
+    "Anti-Scl-70",
+    "Anti-double stranded DNA",
+    "Anti-cyclic citrullinated peptide",
+    "Anti-Jo-1"
+   ],
+   "a": 1,
+   "e": "Anti-Scl-70 (topoisomerase I) is associated with diffuse cutaneous systemic sclerosis and increased interstitial lung disease risk. Anti-centromere is more typical of limited cutaneous disease. Anti-double stranded DNA suggests systemic lupus erythematosus. Anti-cyclic citrullinated peptide suggests rheumatoid arthritis. Anti-Jo-1 suggests inflammatory myositis."
+  },
+  {
+   "q": "A patient with systemic sclerosis has severe Raynaud’s phenomenon with digital ulcers. Which drug class is first-line for vasodilation?",
+   "o": [
+    "Calcium channel blocker",
+    "Beta blocker",
+    "Angiotensin-converting enzyme inhibitor",
+    "Non-steroidal anti-inflammatory drug",
+    "Systemic corticosteroid"
+   ],
+   "a": 0,
+   "e": "Calcium channel blockers are first-line for Raynaud’s phenomenon in systemic sclerosis to reduce vasospasm and digital ulcer risk. Beta blockers can worsen vasospasm. ACE inhibitors are used for scleroderma renal crisis, not Raynaud’s. NSAIDs do not treat vasospasm. High-dose corticosteroids may precipitate renal crisis."
+  },
+  {
+   "q": "A patient with diffuse systemic sclerosis develops headache, blurred vision and blood pressure 210/130 mmHg with rising creatinine. What is the most likely complication?",
+   "o": [
+    "Scleroderma renal crisis",
+    "Pulmonary arterial hypertension",
+    "Interstitial lung disease",
+    "Myocardial fibrosis",
+    "Sicca syndrome"
+   ],
+   "a": 0,
+   "e": "Malignant hypertension with acute kidney injury in systemic sclerosis indicates scleroderma renal crisis, more common in diffuse disease and early disease. Pulmonary arterial hypertension causes dyspnoea, not acute hypertension and renal failure. Interstitial lung disease causes progressive breathlessness. Myocardial fibrosis causes arrhythmia or heart failure. Sicca syndrome causes dry eyes and mouth."
+  },
+  {
+   "q": "A pregnant woman with limited cutaneous systemic sclerosis asks about disease risk. Which statement is correct?",
+   "o": [
+    "Pregnancy is contraindicated in all systemic sclerosis",
+    "Maternal and fetal risk is highest with severe cardiac, renal or pulmonary disease",
+    "Systemic sclerosis improves predictably during pregnancy",
+    "All babies develop neonatal lupus",
+    "Termination is routinely advised"
+   ],
+   "a": 1,
+   "e": "Pregnancy can be considered when disease is stable, but maternal and fetal risk increases with significant cardiac, renal or pulmonary involvement. It is not universally contraindicated. Disease does not predictably improve. Neonatal lupus is associated with maternal anti-Ro/SSA antibodies, not systemic sclerosis itself. Termination is not routinely advised."
+  },
+  {
+   "q": "A patient with systemic sclerosis has dysphagia to solids and liquids. What is the mechanism?",
+   "o": [
+    "Oesophageal smooth muscle fibrosis and reduced lower oesophageal sphincter pressure",
+    "Oesophageal stricture from chronic candida",
+    "Upper oesophageal web",
+    "Gastric outlet obstruction",
+    "Achalasia from neuronal degeneration"
+   ],
+   "a": 0,
+   "e": "Systemic sclerosis causes oesophageal dysmotility from smooth muscle fibrosis and low lower oesophageal sphincter pressure, leading to reflux and dysphagia. Chronic candida stricture, webs, gastric outlet obstruction and primary achalasia are not the typical mechanism."
+  },
+  {
+   "q": "A patient with limited cutaneous systemic sclerosis has progressive dyspnoea and a resting oxygen saturation of 88% on air. Which complication should be suspected first?",
+   "o": [
+    "Pulmonary arterial hypertension",
+    "Interstitial lung disease",
+    "Left ventricular failure",
+    "Anaemia",
+    "Pleural effusion"
+   ],
+   "a": 1,
+   "e": "Progressive dyspnoea with hypoxaemia in systemic sclerosis suggests interstitial lung disease, a leading cause of death. Pulmonary arterial hypertension also causes dyspnoea but hypoxaemia at rest is less specific. The other options are not the first suspicion in this setting."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 42-year-old woman has tight, shiny skin of both hands extending proximal to the metacarpophalangeal joints, Raynaud’s phenomenon, and new dyspnoea. Name the disease and the likely autoantibody associated with diffuse cutaneous disease and interstitial lung disease risk.",
+   "marks": 5,
+   "answer": "Systemic sclerosis (diffuse cutaneous subtype). Anti-Scl-70 (anti-topoisomerase I) antibody is associated with diffuse cutaneous disease and increased risk of interstitial lung disease."
+  },
+  {
+   "q": "Describe the typical pattern of skin thickening in limited cutaneous systemic sclerosis and name two common visceral complications.",
+   "marks": 5,
+   "answer": "Skin thickening is limited to hands, face, feet and forearms, sparing the trunk and upper arms. Common complications include pulmonary arterial hypertension and oesophageal dysmotility causing reflux and dysphagia."
+  },
+  {
+   "q": "A patient with systemic sclerosis has tight facial skin and small white chalky deposits over finger pads that occasionally discharge white material. Name the skin sign and the likely underlying process.",
+   "marks": 5,
+   "answer": "Calcinosis cutis: dystrophic calcium deposits in the skin, often over finger pads, which may ulcerate and discharge chalky material."
+  },
+  {
+   "q": "List three non-pharmacological measures useful in managing Raynaud’s phenomenon in systemic sclerosis.",
+   "marks": 5,
+   "answer": "Keep hands and whole body warm; avoid cold exposure and sudden temperature changes; stop smoking; avoid vibratory tools and medications that cause vasoconstriction where possible."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss systemic sclerosis under the headings: causes and pathogenesis, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes and pathogenesis (4 marks)** Systemic sclerosis is a chronic multisystem autoimmune connective-tissue disease. The cause is not fully understood. Genetic susceptibility and environmental triggers such as silica exposure may contribute. The pathogenesis involves immune dysregulation, endothelial injury with intimal proliferation of small arteries, fibroblast activation, and progressive fibrosis of skin and internal organs. **Clinical features (6 marks)** Raynaud’s phenomenon is often the earliest feature, with digital colour changes from white to blue to red on warming. Skin thickening begins distally and may be limited to hands, face, feet and forearms (limited cutaneous) or extend proximal to elbows and knees and involve the trunk (diffuse cutaneous). Other features include sclerodactyly, telangiectasia, calcinosis, oesophageal dysmotility causing reflux and dysphagia, arthralgia, and digital ulcers. **Investigations (4 marks)** Antinuclear antibody is usually positive. Anti-Scl-70 (anti-topoisomerase I) is associated with diffuse cutaneous disease and interstitial lung disease. Anti-centromere antibody is associated with limited cutaneous disease and pulmonary arterial hypertension. Nailfold capillaroscopy shows dilated and dropped-out capillary loops. Lung function tests, high-resolution chest imaging and echocardiography assess interstitial lung disease and pulmonary arterial hypertension. **Management (4 marks)** There is no disease-modifying cure. Management is organ-based and supportive. Vasodilators such as calcium-channel blockers are used for Raynaud’s phenomenon. Proton-pump inhibitors treat gastro-oesophageal reflux. Immunosuppression is considered for progressive interstitial lung disease or certain other organ involvement. Pulmonary arterial hypertension requires specialist-directed therapy. Skin care, physiotherapy, smoking cessation and avoidance of cold are important. **Complications (2 marks)** Major complications include interstitial lung disease and pulmonary arterial hypertension, renal crisis with severe hypertension, cardiac fibrosis and arrhythmias, severe oesophageal reflux with aspiration risk, and digital gangrene from recurrent ischaemia."
+  }
  ],
  "related": [
-  "Raynaud's phenomenon",
+  "Raynaud’s phenomenon",
   "Interstitial lung disease",
   "Pulmonary arterial hypertension",
   "Scleroderma renal crisis",
-  "Systemic lupus erythematosus",
-  "Rheumatoid arthritis",
-  "Mixed connective tissue disease",
-  "Autoimmune diseases"
+  "Anti-Scl-70 antibody",
+  "Anti-centromere antibody",
+  "Calcinosis",
+  "Telangiectasia"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-16",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
