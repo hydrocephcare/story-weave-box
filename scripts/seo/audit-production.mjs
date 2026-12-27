@@ -98,7 +98,8 @@ for (const sitemapUrl of sitemapUrls) {
     const entries = await getSitemap(sitemapUrl, visitedSitemapFiles);
     // Image sitemaps are nested inside indexes as well as declared directly.
     // Validate them, but do not count their repeated page locs as page duplicates.
-    all.push(...entries.filter((entry) => !/image-sitemap/i.test(new URL(entry.source).pathname)));
+    // The news sitemap repeats the last two days of the stories sitemap on purpose, as Google News asks.
+    all.push(...entries.filter((entry) => !/image-sitemap|news-sitemap/i.test(new URL(entry.source).pathname)));
   }
   catch (e) { errors.push(fail(e.message)); }
 }
