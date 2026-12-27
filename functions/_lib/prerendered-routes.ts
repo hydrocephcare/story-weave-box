@@ -6,7 +6,13 @@ const PRERENDERED_ROOTS = [
   "/course-outlines",
   "/timetable",
   "/papers",
+  // the past paper sections (src/data/sections.json), all written out by scripts/dental/prerender-dental.mjs
   "/dental",
+  "/it",
+  "/business",
+  "/hospitality",
+  "/social",
+  "/science",
 ] as const;
 
 /**

@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import sections from "@/data/sections.json";
 import { isPrerenderedStaticPath } from "../../functions/_lib/prerendered-routes";
 
 describe("Cloudflare crawler prerender routing", () => {
@@ -15,6 +16,11 @@ describe("Cloudflare crawler prerender routing", () => {
     ]) {
       expect(isPrerenderedStaticPath(path), path).toBe(true);
     }
+  });
+
+  it("gives search engines the pages of every past paper section", () => {
+    for (const { slug } of sections) expect(isPrerenderedStaticPath(`/${slug}/units/any`), slug).toBe(true);
+    expect(isPrerenderedStaticPath("/items")).toBe(false);
   });
 
   it("does not bypass dynamic crawler rendering for database-backed routes", () => {
