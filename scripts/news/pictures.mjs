@@ -1,7 +1,7 @@
 // Finds up to three openly licensed pictures for a report that no other report uses.
 const API = "https://commons.wikimedia.org/w/api.php";
 const OPEN = /^(cc[- ]by|cc0|cc-zero|public domain|pd)/i;
-const UNFIT = /logo|icon|flag|map\b|stamp|coin|portrait|signature|screenshot|wikipedia|article_|chart|graph|genome|phylogen|poster|cover|book|wellcome|18\d\d|19[0-6]\d|military|navy|army|air force|soldier|protest|minister|president|corpse|autopsy|dead body/i;
+const UNFIT = /logo|icon|flag|map\b|stamp|coin|portrait|signature|screenshot|wikipedia|article_|chart|graph|genome|phylogen|poster|cover|book|wellcome|18\d\d|19[0-6]\d|military|navy|army|air force|soldier|protest|minister|president|corpse|autopsy|dead body|donkey|animal|veterinar|livestock|cattle|\bgoats?\b|\bdogs?\b|\bcats?\b|\bhorses?\b|wildlife|museum|\bruins?\b|abandoned|\btoys?\b|cartoon/i;
 const text = (v) => String(v || "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&quot;|&#0?39;/g, "'").replace(/\s+/g, " ").trim();
 const plainUrl = (u) => String(u).replace("https://thumb.wikimedia.org", "https://upload.wikimedia.org").split("?")[0];
 
@@ -22,14 +22,16 @@ export async function findPictures(queries, used, { fetchImpl = fetch, wait = 30
   const chosen = [];
   for (const q of queries) {
     if (chosen.length >= 3) break;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const url = `${API}?${new URLSearchParams({ action: "query", format: "json", generator: "search", gsrnamespace: "6", gsrsearch: q, gsrlimit: "25", prop: "imageinfo", iiprop: "url|extmetadata|size|mime", iiurlwidth: "1280", iiextmetadatafilter: "LicenseShortName|Artist|ImageDescription" })}`;
+    // The first results are used up after a few reports, so the search goes on to later ones instead of repeating a picture.
+    for (let attempt = 0, from = 0; attempt < 3; attempt++) {
+      const url = `${API}?${new URLSearchParams({ action: "query", format: "json", generator: "search", gsrnamespace: "6", gsrsearch: q, gsrlimit: "50", gsroffset: String(from), prop: "imageinfo", iiprop: "url|extmetadata|size|mime", iiurlwidth: "1280", iiextmetadatafilter: "LicenseShortName|Artist|ImageDescription" })}`;
       let data = null;
       try { const r = await fetchImpl(url, { headers: { "User-Agent": "OmpathStudyNews/1.0 (https://www.ompathstudy.com)" }, signal: AbortSignal.timeout(15000) }); data = r.ok ? await r.json() : null; } catch { /* try again */ }
       if (!data || data.error) { await new Promise((s) => setTimeout(s, wait * (attempt + 1))); continue; }
       const next = readPictures(data, used)[0];
-      if (next) { chosen.push(next); used.add(next.url); }
-      break;
+      if (next) { chosen.push(next); used.add(next.url); break; }
+      if (!data.continue?.gsroffset) break;
+      from = Number(data.continue.gsroffset);
     }
   }
   return chosen;

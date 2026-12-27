@@ -70,9 +70,10 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.text.slice(0, 3200)}`).join("
 export function cleanReport(raw) {
   const tidy = (v) => String(v ?? "").replace(/\s*\u2014\s*/g, ", ").replace(/\r/g, "").trim();
   return {
-    title: tidy(raw?.title).replace(/\s+/g, " ").replace(/\.$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
-    section: SECTIONS[raw?.section] ? raw.section : "", key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).slice(0, 220)).filter(Boolean).slice(0, 5),
-    body: tidy(raw?.body).replace(/^# .+\n+/, "").slice(0, 16000),
+    title: tidy(raw?.title).replace(/^[-*•–]\s+/, "").replace(/\s+/g, " ").replace(/\.$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
+    section: SECTIONS[raw?.section] ? raw.section : "", key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).replace(/^[-*•–]\s+/, "").slice(0, 220)).filter(Boolean).slice(0, 5),
+    // a bullet standing alone is an ordinary paragraph that was given a dash
+    body: tidy(raw?.body).replace(/^# .+\n+/, "").replace(/(^|\n\n)[-*•] +([^\n]+)(?=\n\n(?![-*•] )|$)/g, (all, before, line, at, whole) => (/(?:^|\n)[-*•] [^\n]*$/.test(whole.slice(0, at)) ? all : before + line)).slice(0, 16000),
   };
 }
 
@@ -166,6 +167,12 @@ export async function knownReports(db) {
   return rows.map((r) => { const n = readNewsTags(r.tags) || {}; return { slug: r.slug, title: r.title, time: Date.parse(r.created_at), event: n.event || "", pictures: (n.pictures || []).map((p) => p.url) }; });
 }
 
+/** The address of a report: its title, cut between words. */
+export const addressOf = (title) => {
+  const full = String(title).split(/\s+/).map((w) => headingId(w)).filter(Boolean).join("-");
+  return full.length <= 70 ? full : full.slice(0, 71).replace(/-[^-]*$/, "");
+};
+
 export async function saveReport(body, db) {
   const sources = cleanSources(body.sources), report = cleanReport(body.report);
   const problems = problemsWith(report, sources);
@@ -177,7 +184,7 @@ export async function saveReport(body, db) {
   const pictures = (Array.isArray(body.pictures) ? body.pictures : []).filter((p) => /^https:\/\/upload\.wikimedia\.org\//.test(p?.url || "") && !used.has(p.url)).slice(0, 3)
     .map((p) => ({ url: p.url, caption: clip(p.caption, 160), credit: clip(p.credit, 100), page: clip(p.page, 300) }));
   if (!pictures.length) return { status: 422, data: { error: "The report is held: it has no picture of its own yet." } };
-  const base = headingId(report.title);
+  const base = addressOf(report.title);
   const slug = known.some((k) => k.slug === base) ? `${base}-${new Date().toISOString().slice(0, 10)}` : base;
   const row = toStoryRow({ ...report, slug, event, sources, pictures, topics: (Array.isArray(body.topics) ? body.topics : []).map((t) => headingId(t)).filter(Boolean).slice(0, 5), auto: true });
   const saved = await db`INSERT INTO public.stories (title, slug, content, category, published, meta_title, meta_description, cover_image_url, og_image_url, reading_time_minutes, tags)

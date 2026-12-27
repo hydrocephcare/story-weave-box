@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import { eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
 import { SOURCES } from "../../scripts/news/sources.mjs";
-import { readPictures } from "../../scripts/news/pictures.mjs";
+import { findPictures, readPictures } from "../../scripts/news/pictures.mjs";
+import { addressOf } from "../../api/_lib/newsDesk.js";
 import { readNewsTags, readReport, toHtml, toStoryRow } from "../../api/_lib/newsHtml.js";
 import { closeSentences, fit, missingParts, numbersIn, problemsWith, repair, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
 import { cleanReport, draftReport, growReport, publishLaunch, rewordReport, saveReport } from "../../api/_lib/newsDesk.js";
@@ -199,4 +200,20 @@ describe("sentences too close to a source", () => {
     const r = await draftReport({ report: old, issues: ["x"], section: "kenya", sources: src }, {}, (async () => ({ text: JSON.stringify({ title: "", body: "Short." }) })) as never);
     expect((r.data as { report: { section: string; body: string; title: string } }).report).toMatchObject({ section: "kenya", title: old.title });
   });
+});
+
+it("cuts a report's address between words", () => {
+  expect(addressOf("Kenya launches USD 36 million Community Health Workforce Programme in Kwale")).toBe("kenya-launches-usd-36-million-community-health-workforce-programme-in");
+  expect(addressOf("Best medical schools in Kenya")).toBe("best-medical-schools-in-kenya");
+});
+
+it("never illustrates a health story with a donkey hospital, and looks further when the first pictures are used up", async () => {
+  const pic = (index: number, title: string) => ({ index, title, imageinfo: [{ url: `https://upload.wikimedia.org/${title}`, thumburl: `https://upload.wikimedia.org/${title}`, width: 1600, height: 1000, mime: "image/jpeg", extmetadata: { LicenseShortName: { value: "CC BY 2.0" } } }] });
+  const pages: Record<string, object> = {
+    "0": { continue: { gsroffset: 50 }, query: { pages: { a: pic(1, "File:Donkey Hospital Lamu.jpg"), b: pic(2, "File:Used.jpg") } } },
+    "50": { query: { pages: { c: pic(1, "File:Clinic Kisumu.jpg") } } },
+  };
+  const fetchImpl = async (url: string) => new Response(JSON.stringify(pages[new URL(url).searchParams.get("gsroffset") || "0"]));
+  const got = await findPictures(["hospital Kenya"], new Set(["https://upload.wikimedia.org/File:Used.jpg"]), { fetchImpl: fetchImpl as unknown as typeof fetch, wait: 0 });
+  expect(got.map((p: { url: string }) => p.url)).toEqual(["https://upload.wikimedia.org/File:Clinic Kisumu.jpg"]);
 });
