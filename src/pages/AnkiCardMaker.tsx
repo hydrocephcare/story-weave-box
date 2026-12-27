@@ -15,7 +15,7 @@ const FEATURES = [
   { icon: Layers, title: "Straight into Anki", text: "Cards are created in your own Anki, in the deck you choose, with tags and the source slide." },
   { icon: FolderOpen, title: "Whole folders", text: "Point it at a folder of lectures and let it work through them in one batch." },
   { icon: KeyRound, title: "Your own AI keys", text: "Use free keys from Groq, Gemini and others. No subscription to us, and your keys stay on your PC." },
-  { icon: RefreshCw, title: "Updates itself", text: "Open the Updates tab to check for a new version. It downloads, installs and restarts." },
+  { icon: RefreshCw, title: "In-app updates", text: "Check for and install available app updates from the Updates tab." },
 ];
 
 const STEPS = [
@@ -28,9 +28,9 @@ const STEPS = [
 export default function AnkiCardMaker() {
   useEffect(() => {
     updateMetaTags({
-      title: "Anki Card Maker: turn lectures into Anki flashcards",
+      title: "Anki Card Maker | Create flashcards from lecture materials",
       description:
-        "A free Windows app that turns your PDFs, slides and notes into Anki flashcards in minutes. Built by a medical student for medical students.",
+        "Create Anki flashcards from PDF, PowerPoint and Word lecture materials. Generate question-and-answer and cloze cards, then add them to your selected Anki deck.",
       url: "https://www.ompathstudy.com/anki-card-maker",
       keywords: ["Anki card maker", "make Anki cards from PDF", "Anki flashcard generator", "AI Anki cards free", "PDF to Anki", "PowerPoint to Anki", "Anki for medical students"],
       jsonLd: [
@@ -45,7 +45,7 @@ export default function AnkiCardMaker() {
       <PageBand
         crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }, { label: "Anki Card Maker" }]}
         title="Turn your lectures into Anki cards"
-        lead="Anki Card Maker reads your PDFs, slides and notes and builds proper study cards in your own Anki. It was built by a medical student who was tired of making cards by hand."
+        lead="Create Anki flashcards from your lecture materials with OmpathStudy. Anki Card Maker turns PDFs, PowerPoint presentations and Word documents into editable cards and adds them to the Anki deck you select."
         aside={<div className="flex flex-wrap gap-2">
           <a href={INSTALLER_URL} rel="noopener" className="inline-flex items-center gap-2 rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 text-sm font-bold text-[hsl(var(--ink))] hover:opacity-90"><Download className="h-4 w-4" aria-hidden /> Download for Windows</a>
           <a href={REPO} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/30 px-4 py-2.5 text-sm font-semibold hover:border-white hover:bg-white/10">Source code</a>
