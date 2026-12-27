@@ -1,5 +1,6 @@
 import { supabase } from "@/integrations/supabase/client";
 import { siteRpc } from "@/lib/site-data";
+import { orSaved } from "@/lib/savedYear";
 import { extractFirstImageFromContent, stripRichText, autoIndexUrls, SITE_URL } from "@/lib/seo";
 import { getYear3Semester } from "@/lib/year3Semesters";
 import { buildUnitResourceFilter, buildYearResourceFilter } from "@/lib/year-resource-filter";
@@ -920,8 +921,8 @@ export function getArticleBySlugOrId(slugOrId: string): Promise<Article | null> 
   if (articleDetailCache.has(key)) return Promise.resolve(articleDetailCache.get(key) ?? null);
   const pending = articleRequestCache.get(key);
   if (pending) return pending;
-  const request = fetchArticleBySlugOrId(key).then((article) => {
-    articleDetailCache.set(key, article);
+  const request = orSaved<Article>("articles", key, () => fetchArticleBySlugOrId(key), (row) => ({ ...row, content: isQueuedScanPlaceholder(row.content) && row.original_notes ? row.original_notes : row.content })).then((article) => {
+    if (article || navigator.onLine) articleDetailCache.set(key, article);
     if (article) {
       articleDetailCache.set(article.id.toLowerCase(), article);
       if (article.slug) articleDetailCache.set(article.slug.toLowerCase(), article);
@@ -1129,7 +1130,9 @@ async function mergeFlashcardVersions(seed: FlashcardSet): Promise<FlashcardSet>
   };
 }
 
-export async function getFlashcardSetBySlugOrId(param: string): Promise<FlashcardSet | null> {
+export const getFlashcardSetBySlugOrId = (param: string): Promise<FlashcardSet | null> => orSaved<FlashcardSet>("flashcard_sets", param, () => fetchFlashcardSet(param));
+
+async function fetchFlashcardSet(param: string): Promise<FlashcardSet | null> {
   const v = decodeURIComponent(String(param || "")).trim();
   if (!v) return null;
   const id = extractIdFromParam(v);

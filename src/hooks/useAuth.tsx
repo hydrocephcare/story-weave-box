@@ -1,6 +1,8 @@
 import { useState, useEffect, createContext, useContext, useCallback } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { rememberSignedIn } from "@/lib/signedInFlag";
+import { reachable } from "@/lib/savedYear";
+import { offlineUser, rememberUser } from "@/lib/offlineUser";
 import type { User, Session } from "@supabase/supabase-js";
 import { syncLocalProgress } from "@/lib/study";
 import { syncTrailToAccount } from "@/lib/readingTrail";
@@ -49,7 +51,17 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     let activeUserId: string | null = null;
     const applySession = async (nextSession: Session | null) => {
       if (!active) return;
+      // No internet is not a sign-out: the student keeps their pages, and the real check runs when the internet is back.
+      if (!nextSession && (navigator.onLine === false || (offlineUser() && !(await reachable())))) {
+        if (!active) return;
+        const known = offlineUser();
+        hadUser = Boolean(known);
+        setSession(null); setUser((current) => (current && known && current.id === known.id ? current : known));
+        setIsAdmin(false); setAdminLoading(false); setLoading(false);
+        return;
+      }
       const hadBefore = hadUser;
+      rememberUser(nextSession?.user ?? null);
       hadUser = Boolean(nextSession?.user);
       rememberSignedIn(hadUser);
       activeUserId = nextSession?.user.id ?? null;
@@ -108,11 +120,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       window.setTimeout(() => { void applySession(nextSession); }, 0);
     });
 
-    supabase.auth.getSession()
+    const check = () => supabase.auth.getSession()
       .then(({ data }) => applySession(data.session))
       .catch(() => applySession(null));
+    if (navigator.onLine === false && offlineUser()) void applySession(null); // do not wait for an answer that cannot come
+    void check();
+    const back = () => { void check(); };
+    window.addEventListener("online", back);
 
-    return () => { active = false; subscription.unsubscribe(); };
+    return () => { active = false; subscription.unsubscribe(); window.removeEventListener("online", back); };
   }, [checkAdmin]);
 
   const signIn = async (email: string, password: string) => {
@@ -127,6 +143,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   };
 
   const signOut = async () => {
+    rememberUser(null);
     await supabase.auth.signOut();
     setUser(null);
     setSession(null);

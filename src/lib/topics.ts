@@ -1,6 +1,7 @@
 // Topic pages: /topic/<slug> gathers everything the site teaches about one subject (a disease, a bone, a process) onto one page.
 // The files are built from the notes, MCQs and essays by scripts/topics/build-topics.mjs and served from /topics/.
 import { isGuest } from "@/lib/signedInFlag";
+import { keep, recall } from "@/lib/savedYear";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
@@ -281,6 +282,11 @@ const deslug = (slug: string) => decodeURIComponent(slug).replace(/-/g, " ").rep
 export const slugFromName = (name: string) => name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 export async function loadStoredPage(slug: string): Promise<AiPage | null> {
+  const page = await fetchStoredPage(slug);
+  if (page) { void keep(`topic:${slug}`, page); return page; }
+  return navigator.onLine === false ? recall<AiPage>(`topic:${slug}`) : null; // opened before, on this phone
+}
+async function fetchStoredPage(slug: string): Promise<AiPage | null> {
   // Guests always get the public page, so they need not wait for the sign-in check (5 seconds and more on a slow line).
   if (isGuest() && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) && typeof fetch === "function") {
     try {

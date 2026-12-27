@@ -1,4 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
+import { orSaved } from "@/lib/savedYear";
 import { sanitizeMcqQuestions } from "@/lib/mcq-normalization";
 import { isPublicMcqSet } from "@/lib/content-policy";
 import { seededRandom, shuffleQuestionOptions } from "../../supabase/functions/_shared/mcqPositions.js";
@@ -10,7 +11,14 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const COLS = "id, title, slug, category, questions, exam_year, source_type, original_notes, created_at, owner_id";
 
 /** Finds a published question set from a link: its id, its stored slug, or the clean public slug (the stored one minus the id suffix). */
-export async function resolveMcqSet(param: string, mergeVersions = true): Promise<McqSetRow | null> {
+export const resolveMcqSet = (param: string, mergeVersions = true): Promise<McqSetRow | null> =>
+  orSaved<McqSetRow>("mcq_sets", param, () => fetchMcqSet(param, mergeVersions), (row) => {
+    if (!isPublicMcqSet(row)) return null;
+    const questions = sanitizeMcqQuestions(row.questions) as McqQ[];
+    return questions.length ? { ...row, original_notes: null, questions: shuffleOptions(questions, row.id) } : null;
+  });
+
+async function fetchMcqSet(param: string, mergeVersions: boolean): Promise<McqSetRow | null> {
   const key = decodeURIComponent(param).trim();
   const q = () => (supabase as any).from("mcq_sets").select(COLS).eq("published", true).is("deleted_at", null);
   let row: any = null;

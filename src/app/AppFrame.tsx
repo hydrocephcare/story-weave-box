@@ -4,7 +4,8 @@ import { ArrowLeft, Search } from "lucide-react";
 import { useTheme } from "next-themes";
 import BellSoon from "@/components/BellSoon";
 import { openSearch } from "@/lib/searchEvents";
-import { keepOffline } from "@/app/keepOffline";
+import { keepOffline, saveYearQuietly } from "@/app/keepOffline";
+import { useMyYear } from "@/hooks/useMyYear";
 import { appOutdated, canPull, connectApp, fullScreen, onApp, tabOf, tellApp } from "@/lib/phoneApp";
 
 const ROOTS = ["/", "/blog", "/practice", "/papers", "/me"];
@@ -24,12 +25,15 @@ export default function AppFrame() {
   const { resolvedTheme } = useTheme();
   const [later, setLater] = useState(false);
   const root = ROOTS.includes(pathname);
+  const { year } = useMyYear();
+  const [online, setOnline] = useState(() => navigator.onLine !== false);
+  useEffect(() => { const t = window.setTimeout(() => void saveYearQuietly(year), 20000); return () => window.clearTimeout(t); }, [year]);
 
   useEffect(() => { connectApp(); const t = window.setTimeout(() => void keepOffline(), 5000); return () => window.clearTimeout(t); }, []);
   useEffect(() => { // a list opened without internet fills itself when the internet is back
     let missed = !navigator.onLine;
-    const off = () => { missed = true; };
-    const on = () => { if (missed && canPull(window.location.pathname)) window.location.reload(); missed = false; };
+    const off = () => { missed = true; setOnline(false); };
+    const on = () => { setOnline(true); if (missed && canPull(window.location.pathname)) window.location.reload(); missed = false; };
     window.addEventListener("offline", off); window.addEventListener("online", on);
     return () => { window.removeEventListener("offline", off); window.removeEventListener("online", on); };
   }, []);
@@ -61,6 +65,7 @@ export default function AppFrame() {
         <button type="button" onClick={() => openSearch()} aria-label="Search" className={button}><Search className="h-5 w-5" aria-hidden /></button>
         <BellSoon />
       </header>
+      {!online && <p role="status" className="bg-slate-800 px-4 py-1.5 text-center text-sm font-semibold text-white">No internet. Showing what is saved on your phone.</p>}
       {root && !later && appOutdated() && (
         <div role="status" className="flex items-center gap-3 bg-[hsl(var(--highlight))] px-4 py-2.5 text-[15px] font-semibold text-slate-900">
           <span className="min-w-0 flex-1">A newer app is ready.</span>
