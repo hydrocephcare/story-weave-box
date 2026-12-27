@@ -6,7 +6,7 @@ import { loadContestPlatform, sortContests, type ContestRecord } from "@/lib/con
 
 const seenKey = (c: ContestRecord) => `ompath_contest_strip_${c.slug}_${c.stage}`;
 
-/** Slim site-wide banner for a contest that is open for registration or running now. Hidden on contest pages and once dismissed. */
+/** Slim site-wide banner for a contest that is open for registration or running now. Shown on the home page and the question pages only, until dismissed. */
 function ContestStripInner() {
   const { pathname } = useLocation();
   const [contest, setContest] = useState<ContestRecord | null>(null);
@@ -19,7 +19,7 @@ function ContestStripInner() {
     }).catch(() => { /* no contests yet */ });
     return () => { alive = false; };
   }, []);
-  if (!contest || pathname.startsWith("/contests") || pathname.startsWith("/admin")) return null;
+  if (!contest || !/^\/(?:$|mcqs|exams|dashboard)/.test(pathname)) return null;
   try { if (localStorage.getItem(seenKey(contest)) === "1") return null; } catch { /* storage blocked */ }
   const live = contest.stage === "live";
   const to = `/contests/${contest.slug}/${live ? "lobby" : "register"}`;

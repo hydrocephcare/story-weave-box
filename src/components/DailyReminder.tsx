@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { CalendarCheck, X } from "lucide-react";
+import { useAuth } from "@/hooks/useAuth";
 import { useMyYear } from "@/hooks/useMyYear";
 
 const LOG = "ompath_daily_v1";
 const SEEN = "ompath_daily_reminder_v1";
 const keyOf = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
-/** A slim reminder under the menu until today's daily questions are done; on Sunday it points to the week review. Hidden on the daily pages themselves and for the day once dismissed. */
+/** A slim reminder under the menu until today's daily questions are done; on Sunday it points to the week review. Only signed-in students see it, and only on the MCQ page: it does not belong over news, stories or notes. */
 export default function DailyReminder() {
   const { pathname } = useLocation();
+  const { user } = useAuth();
   const { year } = useMyYear();
   const [show, setShow] = useState(false);
   const today = keyOf(new Date());
@@ -21,7 +23,7 @@ export default function DailyReminder() {
       setShow(!dismissed && (log[today] === undefined || sunday));
     } catch { setShow(false); }
   }, [today, sunday, pathname]);
-  if (!show || /^\/(daily|admin|login|auth|contests)/.test(pathname)) return null;
+  if (!show || !user || !/^\/mcqs\/?$/.test(pathname)) return null;
   const done = (() => { try { return (JSON.parse(localStorage.getItem(LOG) ?? "{}") as Record<string, number>)[today] !== undefined; } catch { return false; } })();
   const goTo = done && sunday ? "/daily/week" : "/daily";
   const text = done && sunday ? "It is Sunday: rewind the week and test yourself on everything you studied." : `Your five daily questions${year !== null && year < 2 ? "" : " and the drug of the day"} are waiting${year ? ` for Year ${year}` : ""}. Five minutes keeps your streak.`;
