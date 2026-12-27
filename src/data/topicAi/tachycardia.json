@@ -1,597 +1,464 @@
 {
  "medical": true,
- "clinicalScope": "Tachycardia in children and adults presenting to low‑resource East African hospitals, focusing on common infectious, cardiac and metabolic causes.",
- "title": "Tachycardia",
+ "clinicalScope": "Tachycardia in adult patients presenting to low‑resource East African hospitals",
+ "title": "Tachycardia Overview",
  "subject": "Medicine",
- "summary": "Tachycardia means a heart beating faster than normal, usually over 100 beats per minute. In East African hospitals it often signals infection, anemia, or heart disease, and clinicians must quickly find the cause and treat it, even when tests are limited.",
+ "summary": "Tachycardia means a faster than normal heart rate, usually over 100 beats per minute at rest. In clinical terms it is a sign of physiological stress, infection, cardiac disease or drug effect that requires careful assessment.",
  "aka": [
   "Rapid heart rate",
-  "HR >100 bpm"
+  "Sinus tachycardia"
+ ],
+ "glance": [
+  {
+   "a": "Rate",
+   "b": ">100 bpm at rest"
+  },
+  {
+   "a": "Common causes",
+   "b": "Fever, pain, hypovolaemia, anemia, drugs"
+  },
+  {
+   "a": "Key exam",
+   "b": "Bounding pulse, warm skin, reduced filling time"
+  },
+  {
+   "a": "First step",
+   "b": "Identify reversible trigger and assess haemodynamics"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Tachycardia is defined as a resting heart rate exceeding 100 beats per minute (bpm) on manual pulse or electronic monitor. In sub‑Saharan Africa, it is a frequent presenting sign in emergency departments, seen in up to one‑third of febrile patients and in many children with severe malaria. The prevalence rises with HIV, rheumatic heart disease, and malnutrition, reflecting the region’s disease burden.",
+   "h": "Definition and classification",
+   "p": "Tachycardia is a resting heart rate exceeding 100 bpm. It is classified by rhythm, mechanism and clinical context.",
    "b": [
-    "HR >100 bpm at rest = tachycardia",
-    "Common in febrile illness, severe anemia, and cardiac disease",
-    "Higher rates in HIV‑positive and malnourished populations",
-    "Often the first vital‑sign abnormality prompting urgent assessment"
+    "Sinus tachycardia: regular rhythm, normal P‑wave, rate 100‑180 bpm",
+    "Supraventricular tachycardia: abrupt onset, rate 150‑250 bpm, narrow QRS",
+    "Ventricular tachycardia: wide QRS, rate 100‑250 bpm, may be life‑threatening",
+    "Physiological tachycardia: exercise, anxiety, fever, pregnancy",
+    "Pathological tachycardia: sepsis, anemia, hyperthyroidism, drug toxicity"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings the hierarchy of causes starts with infections that provoke systemic inflammation, followed by anemia from malaria or nutritional deficiency, then cardiac lesions such as rheumatic valvular disease, and finally metabolic derangements. Recognising the most probable aetiology guides the limited investigations available.",
+   "h": "Epidemiology",
+   "p": "Tachycardia is a common vital sign abnormality in Kenyan and East African hospitals, especially among patients with infection or trauma.",
    "b": [
-    "Infections: malaria, typhoid, bacterial sepsis, HIV‑related opportunistic infections",
-    "Anemia: malaria‑induced hemolysis, iron deficiency, sickle‑cell crisis",
-    "Cardiac: rheumatic heart disease, pericarditis, myocarditis, congenital shunts",
-    "Metabolic: hypoglycaemia, thyrotoxicosis, electrolyte imbalance (e.g., hypokalaemia)",
-    "Psychogenic: panic or anxiety attacks, especially in young adults"
+    "Prevalence in emergency departments ranges 15‑30 % of adult admissions",
+    "Higher rates in malaria season due to fever and dehydration",
+    "More common in males aged 20‑50 years because of occupational injuries",
+    "Rural clinics report tachycardia in 25 % of children with severe malaria",
+    "Urban hospitals see tachycardia in 20 % of patients with acute heart failure"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Systemic inflammation releases cytokines that stimulate the sympathetic nervous system, raising catecholamine levels and accelerating the sino‑atrial node. Anemia reduces oxygen‑carrying capacity, prompting compensatory tachycardia to maintain cardiac output. Cardiac pathology may directly increase automaticity or cause atrial ectopy. Metabolic disturbances alter membrane potentials, facilitating faster depolarisation.",
+   "h": "Aetiology and risk factors",
+   "p": "Multiple reversible and intrinsic factors raise heart rate; recognising them guides immediate management.",
    "b": [
-    "Cytokine surge → sympathetic activation → ↑ heart rate",
-    "Reduced O₂ delivery (anemia) → ↑ stroke volume demand → tachycardia",
-    "Myocardial inflammation → enhanced automaticity or re‑entry circuits",
-    "Thyroid hormone excess → up‑regulated β‑adrenergic receptors"
+    "Fever >38 °C increases sinus rate by 10 bpm per degree Celsius",
+    "Hypovolaemia from diarrhoea or bleeding reduces preload, triggering reflex tachycardia",
+    "Anaemia (Hb <8 g/dL) causes compensatory increase of 10‑20 bpm",
+    "Hyperthyroidism elevates basal rate >100 bpm with fine tremor",
+    "Stimulants: caffeine, nicotine, ephedrine, illicit amphetamines",
+    "Medications: β‑agonists, anticholinergics, digitalis toxicity"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients usually notice a rapid, pounding pulse or palpitations. Accompanying features depend on the underlying cause: fever and chills with infection, pallor and fatigue with anemia, chest pain or dyspnoea with cardiac disease, tremor and heat intolerance with hyperthyroidism, and anxiety‑related sweating or trembling.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The underlying stimulus activates autonomic or hormonal pathways that accelerate cardiac pacemaker activity, producing observable signs.",
    "b": [
-    "Palpitations or awareness of a fast pulse",
-    "Fever, chills, or rigors in infectious causes",
-    "Pallor, fatigue, or exertional dyspnoea with anemia",
-    "Chest discomfort, shortness of breath, or syncope in cardiac disease",
-    "Tremor, heat intolerance, weight loss in thyrotoxicosis"
+    "Infection → cytokine release → hypothalamic set‑point rise → sympathetic surge → heart rate >100 bpm, warm flushed skin",
+    "Hypovolaemia → baroreceptor unloading → increased sympathetic tone → shortened diastole, rapid pulse, narrow pulse pressure",
+    "Anaemia → reduced oxygen delivery → peripheral chemoreceptor activation → sympathetic drive → tachycardia, tachypnoea, cool extremities",
+    "Thyroid hormone excess → up‑regulation of β‑adrenergic receptors → increased sinus node automaticity → tachycardia, fine tremor, weight loss",
+    "β‑agonist inhaler use → direct β1 stimulation → increased SA node firing → tachycardia, possible palpitations"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history asks about recent fever, travel, malaria prophylaxis, HIV status, medication use (e.g., stimulants), and cardiac symptoms. Physical exam includes vital signs, inspection for pallor or jaundice, palpation of the apex beat, auscultation for murmurs or gallops, and assessment for signs of volume depletion or fluid overload.",
+   "h": "Pathology and organ changes",
+   "p": "Tachycardia is defined as a heart rate exceeding 100 beats per minute in an adult; it is a physiological response rather than a primary disease, reflecting increased sympathetic tone or reduced vagal tone to meet metabolic demand. Grossly, the heart shows no structural abnormality unless an underlying cardiac pathology exists; microscopically, there may be myocyte hypertrophy or fibrosis depending on the chronicity of the stress.",
    "b": [
-    "Ask about recent infections, malaria exposure, and antiretroviral therapy",
-    "Check for pallor, jaundice, peripheral edema, and capillary refill",
-    "Listen for murmurs (rheumatic disease) or rubs (pericarditis)",
-    "Measure blood pressure; note hypotension as a red‑flag"
+    "Heart rate over 100 beats per minute in resting adult",
+    "Physiological response to increased metabolic demand",
+    "Reflects sympathetic activation or vagal withdrawal",
+    "May show myocyte hypertrophy on microscopy if chronic",
+    "Usually no gross structural heart change unless disease present",
+    "Can be physiological (exercise, stress) or pathological"
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Beyond true tachycardia, clinicians must consider sinus tachycardia secondary to fever, atrial fibrillation, supraventricular tachycardia (SVT), ventricular tachycardia, and non‑cardiac mimics such as anxiety attacks or drug‑induced tachycardia (e.g., caffeine, decongestants). Distinguishing rhythm and underlying cause is essential.",
+   "h": "Clinical features",
+   "p": "Patients may be asymptomatic if tachycardia is mild or acute; symptoms relate to the underlying cause and the heart's inability to maintain adequate cardiac output. Palpitations, dizziness, or syncope may occur if the heart rate is very rapid or if the patient has underlying heart disease. In low-resource settings, fever, dehydration, or anaemia are common precipitants.",
    "b": [
-    "Sinus tachycardia – regular rhythm, rate proportional to fever or pain",
-    "Atrial fibrillation – irregularly irregular rhythm, absent P waves",
-    "SVT – sudden onset, regular rate 150‑250 bpm, often responsive to vagal manoeuvres",
-    "Anxiety/panic – tachycardia with hyperventilation, normal ECG"
+    "May be asymptomatic if mild or acute onset",
+    "Symptoms depend on underlying cause and cardiac output",
+    "Palpitations, dizziness, or syncope possible",
+    "Common precipitants: fever, dehydration, anaemia",
+    "Low-resource settings: infection, volume depletion",
+    "Signs of poor perfusion: cool extremities, altered mental state"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history should identify triggers such as fever, pain, anxiety, medication use, or underlying cardiac disease. The examination should assess cardiovascular response, look for signs of volume depletion or infection, and check for features of specific causes such as goitre or thyromegaly. Orthostatic vital signs help detect dehydration or sepsis.",
+   "b": [
+    "Identify triggers: fever, pain, anxiety, medications",
+    "Examine for signs of volume depletion or infection",
+    "Check for goitre or thyromegaly if suspected",
+    "Orthostatic vital signs for dehydration or sepsis",
+    "Assess for features of specific aetiologies",
+    "Look for signs of heart failure if rapid rate present"
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "In low‑resource settings, a limited panel can still differentiate major categories. An ECG confirms rhythm; a full blood count detects anemia; malaria rapid test or thick smear identifies malaria; random glucose screens for hypoglycaemia; urine dipstick for ketones or infection; and bedside ultrasound (if available) evaluates pericardial effusion.",
+   "p": "Investigation aims to identify the underlying cause rather than the tachycardia itself. Basic tests include electrocardiography to assess rhythm and rate, blood tests for electrolytes, haemoglobin, and cardiac enzymes if ischaemia is suspected. Chest X-ray is not routine unless pneumonia is suspected (older patient, high fever, tachycardia, tachypnoea, focal signs).",
+   "b": [
+    "ECG to assess rhythm and rate configuration",
+    "Blood tests: electrolytes, haemoglobin, cardiac enzymes",
+    "Chest X-ray only if pneumonia suspected (older patient, high fever, tachycardia, tachypnoea, focal signs)",
+    "Troponin if ischaemia suspected; may be normal",
+    "Thyroid function tests if thyrotoxicosis suspected",
+    "Blood cultures and malaria smear if infection suspected in low-resource settings"
+   ],
    "t": [
     {
-     "a": "12‑lead ECG",
-     "b": "What rhythm is present? – Regular sinus tachycardia vs. AF vs. SVT; ST changes suggest ischemia"
+     "a": "Electrocardiography",
+     "b": "Answers: Is the rhythm sinus? Is the rate fast? Are there QRS changes or ST-T abnormalities? What the result means: Sinus tachycardia shows upright P waves preceding each QRS with a rate >100; other rhythms require specific interpretation"
     },
     {
-     "a": "Full blood count",
-     "b": "Is anemia present? – Hemoglobin <8 g/dL indicates severe anemia likely driving tachycardia"
+     "a": "Haemoglobin",
+     "b": "Answers: Is anaemia present? What the result means: Low haemoglobin indicates anaemia as a cause of high-output tachycardia; each gram per decilitre reduction may increase heart rate by 10-15 beats per minute"
     },
     {
-     "a": "Malaria rapid diagnostic test / thick smear",
-     "b": "Is malaria infection present? – Positive test confirms parasitaemia as cause"
-    },
-    {
-     "a": "Random blood glucose",
-     "b": "Is hypoglycaemia contributing? – <2.5 mmol/L (45 mg/dL) explains tachycardia"
-    },
-    {
-     "a": "Point‑of‑care ultrasound (if available)",
-     "b": "Is there pericardial effusion or cardiac tamponade? – Fluid around heart explains tachycardia with hypotension"
+     "a": "Electrolytes (potassium, calcium)",
+     "b": "Answers: Are levels abnormal? What the result means: Hypokalaemia or hypocalcaemia can prolong QT or cause arrhythmias; corrected levels normalize heart rate if electrolyte-driven"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Tachycardia is staged by rate, symptoms, and haemodynamic impact. Mild (100‑120 bpm, asymptomatic), moderate (120‑150 bpm with dizziness or chest discomfort), severe (>150 bpm with hypotension, altered mental status, or organ hypoperfusion). This guides urgency of intervention.",
+   "h": "Differential diagnosis",
+   "p": "Tachycardia is a symptom, not a disease. It demands identification of the underlying cause, which may be physiological, pharmacological, or pathological. In low-resource settings, common causes include volume depletion, fever, anaemia, and acute infection.",
    "b": [
-    "Mild: 100‑120 bpm, stable vitals, no organ dysfunction",
-    "Moderate: 120‑150 bpm, symptomatic (dizziness, chest pain), normal BP",
-    "Severe: >150 bpm, hypotension (SBP <90 mmHg), altered consciousness",
-    "Immediate action required for severe stage"
+    "Fever or infection: compensatory increase in heart rate",
+    "Anaemia: high-output state from reduced oxygen carrying capacity",
+    "Hypovolaemia: dehydration, bleeding, or third-spacing",
+    "Pain or anxiety: sympathetic arousal raising rate",
+    "Drug effects: stimulants, antiarrhythmics, or antimalarials",
+    "Cardiac pathology: valve disease, myocarditis, or ischaemia"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑existing conditions such as severe anaemia, dehydration, or chronic lung disease can exaggerate tachycardia and mask its source. Medications (e.g., beta‑agonists for asthma) and traditional herbal stimulants also raise heart rate, complicating interpretation.",
+   "h": "Severity and staging",
+   "p": "Tachycardia severity is assessed by heart rate, symptoms, and haemodynamic stability. Isolated fast rate without distress may be well tolerated; tachycardia with hypotension or altered consciousness signals instability requiring urgent assessment.",
    "b": [
-    "Dehydration → relative hypovolaemia → reflex tachycardia",
-    "Beta‑agonist inhalers for asthma increase heart rate",
-    "Herbal stimulants (e.g., khat) may cause persistent tachycardia",
-    "Concurrent fever can falsely elevate rate, obscuring rhythm analysis"
+    "Heart rate 100-120 bpm: mild, often physiological",
+    "Heart rate 120-150 bpm: moderate, warrants investigation",
+    "Heart rate >150 bpm: severe, consider emergency",
+    "Hypotension or shock: immediate resuscitation needed",
+    "Altered consciousness or chest pain: high risk",
+    "Chronic tachycardia: assess for cardiomyopathy"
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "First, stabilise the airway, breathing and circulation. Treat reversible causes: give antimalarials for confirmed malaria, antibiotics for sepsis, blood transfusion for severe anaemia, glucose for hypoglycaemia, and beta‑blockers (e.g., oral propranolol) for SVT if no contraindication. Monitor vitals every 15 minutes until stable. If rhythm is malignant (ventricular tachycardia) and defibrillator unavailable, give rapid‑acting IV amiodarone if accessible; otherwise arrange transfer.",
+   "p": "Management targets the cause while supporting circulation. In resource-limited settings, rapid assessment of airway, breathing, and circulation precedes specific therapy. Correct reversible factors first.",
    "b": [
-    "Stabilise ABCs; give oxygen if SpO₂ <90 %",
-    "Identify and treat cause (malaria, sepsis, anemia, hypoglycaemia)",
-    "Avoid digoxin in acute SVT; avoid non‑selective β‑blockers in asthma",
-    "Re‑assess heart rate and blood pressure after each intervention"
+    "Identify and treat underlying cause (e.g., antibiotics for sepsis)",
+    "Volume resuscitation if hypovolaemic or septic",
+    "Oxygen if saturations low or respiratory distress present",
+    "Correct electrolytes, especially potassium and magnesium",
+    "Avoid unnecessary vagal manoeuvres in unstable patients",
+    "Cardiology review for persistent or unexplained tachycardia"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug selection depends on the tachycardia subtype. Rate-control agents are used for atrial fibrillation or flutter with rapid ventricular response; antiarrhythmics for stable narrow-complex tachycardia. Always assess rhythm and stability before prescribing.",
+   "b": [
+    "Beta-blockers: block beta-adrenergic receptors, reduce AV nodal conduction",
+    "Pharmacokinetics: oral absorption, hepatic metabolism, long half-life",
+    "Adverse effects: bronchospasm, hypotension, bradycardia",
+    "Contraindications: asthma, severe bradycardia, heart block",
+    "Monitor: heart rate, blood pressure, ECG changes",
+    "Adenosine: rapid-acting AV nodal blocker, short half-life",
+    "Pharmacokinetics: rapid IV injection, rapid plasma clearance",
+    "Adverse effects: flushing, chest tightness, transient asystole",
+    "Contraindications: severe asthma, uncontrolled hypertension",
+    "Monitor: continuous ECG during administration"
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Uncontrolled tachycardia can precipitate myocardial ischaemia, heart failure, or shock. Red‑flag signs include hypotension (SBP <90 mmHg), altered mental status, chest pain with ST‑segment changes, and signs of tamponade (jugular venous distension, muffled heart sounds). Immediate escalation to higher‑level care is mandatory.",
+   "p": "Tachycardia can reduce cardiac output and precipitate hemodynamic instability; rapid rates may indicate life-threatening arrhythmia or sepsis. Red flags include altered consciousness, chest pain, hypotension, or oxygen desaturation.",
    "b": [
-    "Hypotension or shock – indicates inadequate perfusion",
-    "Chest pain with ECG ST changes – possible myocardial infarction",
-    "Altered consciousness – cerebral hypoperfusion",
-    "Signs of cardiac tamponade – muffled heart sounds, JVD, pulsus paradoxus"
+    "Sustained rate >150 bpm risks myocardial ischemia",
+    "Hypotension with tachycardia suggests shock",
+    "New-onset atrial fibrillation with rapid ventricular response",
+    "Tachycardia with fever may indicate sepsis",
+    "Syncope during tachycardia indicates severe hemodynamic compromise",
+    "QRS widening in tachycardia suggests ventricular origin"
    ]
   },
   {
    "h": "Special groups",
-   "p": "Children with severe malaria often present with tachycardia secondary to anaemia and fever; rapid malaria testing and fluid‑guided resuscitation are crucial. Pregnant women may have physiologic tachycardia; however, rates >130 bpm with dizziness suggest pathology and require obstetric‑medical collaboration. HIV‑positive patients on protease inhibitors may develop drug‑induced tachycardia.",
+   "p": "Physiological and pathological states alter the significance of tachycardia; thresholds and causes differ by age, pregnancy, and comorbidity. Drug interactions and organ dysfunction change safe rate targets.",
    "b": [
-    "Pediatrics: prioritize malaria smear, treat anaemia aggressively",
-    "Pregnancy: differentiate physiologic increase (90‑110 bpm) from pathologic >130 bpm",
-    "HIV: consider drug interactions (protease inhibitors) and opportunistic infections",
-    "Elderly: lower physiological reserve; treat hypotension aggressively"
+    "Pregnancy: physiological tachycardia up to 100 bpm; pathological >120 bpm needs investigation",
+    "Newborns and children: tachycardia defined as >160 bpm (infants) or >140 bpm (older children)",
+    "Older people: baseline rates lower; new tachycardia often reflects acute illness or anemia",
+    "Kidney disease: electrolyte disturbances (K+, Mg2+) prolong QT and precipitate arrhythmia",
+    "Liver disease: cirrhotic cardiomyopathy may present with resting tachycardia",
+    "HIV: opportunistic infections (PCP, TB) commonly cause tachycardia; antiretrovirals may prolong QT"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "When the underlying cause is promptly treated, tachycardia resolves without lasting sequelae. Persistent tachycardia after infection clearance warrants cardiac evaluation for rheumatic disease or arrhythmia. Prevention focuses on malaria control (insecticide‑treated nets, prophylaxis), vaccination, HIV testing, and early treatment of anaemia.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Identifying and treating the underlying cause prevents recurrence; rate control and rhythm restoration improve outcomes. Long-term follow-up detects recurrence or drug toxicity.",
    "b": [
-    "Resolution expected within 24‑48 h after cause treatment",
-    "Persistent rhythm abnormality → refer for echocardiography",
-    "Prevent malaria with nets and prompt treatment of febrile illness",
-    "Screen for anemia and treat iron deficiency or sickle‑cell disease"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "A normal ECG does not exclude SVT if the rhythm was captured after termination; repeat ECG after a provocation test if suspicion remains. Malaria rapid tests can be false‑negative in low parasitaemia; a thick smear should be performed if clinical suspicion is high. Hemoglobin may appear normal in acute haemolysis until the marrow compensates; consider reticulocyte count.",
-   "b": [
-    "Normal ECG after symptom resolution may miss transient SVT",
-    "False‑negative malaria RDT → confirm with thick smear",
-    "Early haemolysis may show normal Hb; check reticulocytes",
-    "Low blood glucose can normalize quickly after oral intake; repeat if doubt"
+    "Primary prevention: treat anemia, thyroid disease, and avoid excessive caffeine or stimulants",
+    "Secondary prevention: beta-blockers after myocardial infarction or in recurrent SVT",
+    "Tertiary prevention: anticoagulation in atrial fibrillation with tachycardia to prevent stroke",
+    "Vaccination: influenza and pneumococcal reduce tachycardia from respiratory infections",
+    "Screening: routine pulse check in hypertensive and diabetic clinics",
+    "Prognosis: depends on cause; sinus tachycardia resolves when trigger removed; arrhythmia requires long-term management"
+   ],
+   "t": [
+    {
+     "a": "ECG in tachycardia",
+     "b": "Identifies rhythm; narrow-complex suggests SVT or sinus; wide-complex suggests VT or aberrancy; rate and regularity guide management"
+    },
+    {
+     "a": "Hemodynamic monitoring",
+     "b": "Tachycardia with hypotension requires urgent fluid resuscitation or vasopressors; rate control follows stabilization"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Heart rate >150 bpm with systolic BP <90 mmHg",
-  "Chest pain with ECG changes or new murmurs",
-  "Altered mental status or loss of consciousness",
-  "Signs of cardiac tamponade or tension pneumothorax"
+  "Persistent tachycardia with hypotension or altered consciousness",
+  "Tachycardia with chest pain, dyspnoea or haemoptysis",
+  "New onset tachycardia in a patient with known heart disease"
  ],
  "faq": [
   {
-   "q": "Is fever always the cause of tachycardia?",
-   "a": "No; fever is a common trigger, but anemia, cardiac disease, hypoglycaemia and drugs can also raise the heart rate."
+   "q": "What is the most common cause of sinus tachycardia in this setting?",
+   "a": "Dehydration, fever, pain, anxiety, or anaemia."
   },
   {
-   "q": "Can I treat tachycardia without knowing the cause?",
-   "a": "Initial stabilisation is essential, but definitive therapy must target the underlying aetiology; otherwise the tachycardia will recur."
+   "q": "When should an ECG be performed urgently?",
+   "a": "If tachycardia is new, with chest pain, hypotension, or wide QRS complex."
   },
   {
-   "q": "Why are beta‑blockers avoided in asthmatic patients?",
-   "a": "Non‑selective β‑blockers can provoke bronchospasm; use cardio‑selective agents or alternative rhythm control if asthma is present."
+   "q": "Is beta-blocker the first-line drug for sinus tachycardia?",
+   "a": "No, treat the underlying cause; beta-blockers are avoided in hypovolaemia or shock."
   }
  ],
  "exam": [
-  "A 7‑year‑old with fever, pallor and HR 138 bpm – what is the most likely cause and first investigation? — Consider severe malaria; obtain thick smear and treat promptly.",
-  "A patient on antiretroviral therapy presents with HR 160 bpm, SBP 85 mmHg, no fever – what immediate step? — Assess for shock; give fluid bolus and look for cardiac tamponade.",
-  "How does severe anaemia produce tachycardia? — Reduced O₂‑carrying capacity → compensatory increase in cardiac output via faster heart rate.",
-  "Which red‑flag sign distinguishes tachycardia from simple sinus tachycardia in sepsis? — Hypotension with altered mental status indicates impending shock.",
-  "A pregnant woman at 28 weeks has HR 135 bpm and mild dyspnoea – how to interpret? — Physiologic increase up to 110 bpm; >130 bpm with symptoms suggests pathology; evaluate for anemia or infection.",
-  "Why might a malaria rapid test be negative despite clinical suspicion? — Low parasitaemia; confirm with thick smear.",
-  "What is the rationale for avoiding digoxin in acute SVT? — Digoxin works slowly on AV node and may not control rapid rates; β‑blockers act faster.",
-  "Explain how tachycardia can lead to myocardial ischaemia in a young adult with normal coronaries. — Increased myocardial oxygen demand outpaces supply, causing supply‑demand mismatch.",
-  "In a patient with HIV on protease inhibitors, tachycardia develops – what medication interaction should you consider? — Protease inhibitors can inhibit CYP3A4, raising levels of β‑blockers; monitor and adjust dose.",
-  "Describe the bedside manoeuvre to differentiate sinus tachycardia from SVT. — Vagal manoeuvre (ice to face) may terminate SVT but has little effect on sinus tachycardia.",
-  "When is referral for echocardiography indicated in a tachycardic patient? — Persistent tachycardia after treating infection, new murmurs, or signs of heart failure suggest structural disease."
+  "What is the first step in assessing a tachycardic patient? — Assess airway, breathing, circulation and obtain vital signs including blood pressure and oxygen saturation.",
+  "How do you differentiate sinus tachycardia from atrial fibrillation with rapid ventricular response? — Check for irregular rhythm; atrial fibrillation has no P waves and an irregularly irregular rhythm on ECG.",
+  "Which red flag finding would prompt immediate cardiology review? — Haemodynamic instability (systolic BP < 90 mmHg) or new-onset cardiac ischemia.",
+  "What ECG finding suggests a re-entrant supraventricular tachycardia? — Presence of retrograde P waves after the QRS complex or no visible P waves.",
+  "Why is atropine generally avoided in sinus tachycardia? — It increases heart rate and is used only for bradycardia.",
+  "How does fever increase heart rate and what is the expected change? — Each degree Celsius rise increases heart rate by approximately 10 beats per minute.",
+  "What is the significance of a paradoxical pulse in tachycardia? — It indicates cardiac tamponade or severe asthma, not a primary tachycardia rhythm.",
+  "When should a bedside echocardiogram be requested? — To assess ventricular function, valve abnormalities, or pericardial effusion in unstable tachycardia.",
+  "Which medication is contraindicated in tachycardia with hypotension and why? — Vasodilators or beta-blockers as they may worsen low cardiac output.",
+  "Describe the clinical features of orthostatic tachycardia — Heart rate increase of 30 beats per minute or more within 10 minutes of standing, with relief when lying down."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman presents with sudden onset of sharp left chest pain, shortness of breath, and a heart rate of 110 bpm. She is afebrile and has no focal lung findings on auscultation. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "Chest X‑ray",
+    "ECG",
+    "Doppler ultrasound of lower limbs",
+    "CT pulmonary angiogram",
+    "Serum troponin"
+   ],
+   "a": 3,
+   "e": "CT pulmonary angiogram is the gold standard for diagnosing pulmonary embolism. Chest X‑ray is not routine unless pneumonia is suspected; ECG may show nonspecific changes; Doppler ultrasound is useful for source but not definitive; troponin can be normal."
+  },
+  {
+   "q": "A 65‑year‑old man with chronic obstructive pulmonary disease is admitted with an acute exacerbation. His pulse is 120/min and he is using accessory muscles. What is the most likely mechanism of his tachycardia?",
+   "o": [
+    "Hypoxia‑induced sympathetic activation",
+    "Volume overload from heart failure",
+    "Anaphylactic reaction",
+    "Medication side effect",
+    "Sepsis"
+   ],
+   "a": 0,
+   "e": "In COPD exacerbation, hypoxia stimulates sympathetic nervous system, causing tachycardia. Volume overload and sepsis are less likely; medication side effects and anaphylaxis are not typical in this setting."
+  },
+  {
+   "q": "During a routine ward round, a nurse notes a patient with a heart rate of 140/min and a blood pressure of 90/60 mmHg. The patient is alert and reports feeling anxious. Which of the following is the most appropriate first step?",
+   "o": [
+    "Administer intravenous beta‑blocker",
+    "Give a dose of oral diazepam",
+    "Order a full metabolic panel",
+    "Check for hypovolemia",
+    "Start a high‑dose steroid"
+   ],
+   "a": 1,
+   "e": "Anxiety can cause sympathetic tachycardia; benzodiazepines relieve anxiety quickly. Beta‑blockers are contraindicated in hypotension; metabolic panel and steroids are unnecessary first steps; hypovolemia is less likely with alertness."
+  },
+  {
+   "q": "A 52‑year‑old man with a history of hypertension presents with a heart rate of 110/min and a normal ECG. He denies chest pain. Which of the following is the least likely cause of his tachycardia?",
+   "o": [
+    "Dehydration",
+    "Atrial fibrillation",
+    "Postural orthostatic tachycardia syndrome",
+    "Thyrotoxicosis",
+    "Panic attack"
+   ],
+   "a": 2,
+   "e": "Postural orthostatic tachycardia syndrome typically presents with a marked increase in heart rate upon standing, not a resting tachycardia. Dehydration, atrial fibrillation, thyrotoxicosis, and panic attack can all cause resting tachycardia."
+  },
+  {
+   "q": "A patient with a known ventricular tachycardia is admitted for elective surgery. His resting heart rate is 90/min. Which of the following statements about his tachycardia is correct?",
+   "o": [
+    "It is likely due to sinus tachycardia from pain",
+    "It is a sign of impending ventricular fibrillation",
+    "It is a benign sinus rhythm",
+    "It indicates a new atrial tachycardia",
+    "It is caused by medication withdrawal"
+   ],
+   "a": 0,
+   "e": "A resting heart rate of 90/min in this context is most likely sinus tachycardia secondary to pain or anxiety. It is not an indication of ventricular fibrillation, nor is it a new atrial rhythm or medication effect."
+  },
+  {
+   "q": "A 30‑year‑old woman presents with palpitations and a heart rate of 140/min. Her ECG shows a regular narrow‑complex tachycardia. Which of the following is the most appropriate initial treatment?",
+   "o": [
+    "Vagal manoeuvre",
+    "IV amiodarone",
+    "Oral propranolol",
+    "Synchronized cardioversion",
+    "Intravenous lidocaine"
+   ],
+   "a": 0,
+   "e": "A regular narrow‑complex tachycardia is most likely supraventricular tachycardia; a vagal manoeuvre is first‑line. Amiodarone, propranolol, cardioversion, and lidocaine are not first‑line for this scenario."
+  },
+  {
+   "q": "A 32‑year‑old woman in a rural clinic presents with sudden onset of sharp left chest pain, shortness of breath, and a heart rate of 120 bpm. She has a history of recent long‑haul travel. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "Chest X‑ray",
+    "Doppler ultrasound of lower limbs",
+    "CT pulmonary angiogram",
+    "ECG",
+    "Blood cultures"
+   ],
+   "a": 2,
+   "e": "CT pulmonary angiogram is the gold standard for diagnosing pulmonary embolism. Chest X‑ray is not routine unless pneumonia is suspected. Doppler ultrasound is useful for source but does not confirm embolism. ECG and blood cultures are not diagnostic."
+  },
+  {
+   "q": "A 45‑year‑old man with known hypertension presents with a heart rate of 140 bpm and a systolic blood pressure of 90 mmHg. He is diaphoretic and appears anxious. What is the most appropriate initial pharmacologic treatment?",
+   "o": [
+    "IV metoprolol",
+    "IV amiodarone",
+    "IV lignocaine",
+    "IV phentolamine",
+    "IV nitroglycerin"
+   ],
+   "a": 0,
+   "e": "IV metoprolol reduces heart rate and improves blood pressure in acute tachycardia with hypotension. Amiodarone and lignocaine are for ventricular arrhythmias. Phentolamine is for catecholamine‑induced hypertension. Nitroglycerin lowers preload but does not control tachycardia."
+  },
+  {
+   "q": "A 60‑year‑old patient with a history of chronic obstructive pulmonary disease (COPD) presents with a heart rate of 130 bpm, wheeze, and a prolonged expiratory phase. Which drug is least likely to worsen his condition?",
+   "o": [
+    "IV amiodarone",
+    "IV lidocaine",
+    "IV procainamide",
+    "IV verapamil",
+    "IV metoprolol"
+   ],
+   "a": 3,
+   "e": "Verapamil is a calcium‑channel blocker that can cause bronchoconstriction and is contraindicated in COPD. The other agents are antiarrhythmics that do not precipitate bronchospasm."
+  },
+  {
+   "q": "A 28‑year‑old woman with a recent diagnosis of atrial fibrillation is admitted for rate control. Her heart rate is 140 bpm. Which oral agent is most appropriate for acute rate control in a low‑resource setting?",
+   "o": [
+    "Metoprolol",
+    "Diltiazem",
+    "Amiodarone",
+    "Digoxin",
+    "Carvedilol"
+   ],
+   "a": 1,
+   "e": "Diltiazem is a calcium‑channel blocker effective for acute rate control in atrial fibrillation and is available in most low‑resource hospitals. Metoprolol is also acceptable but may be limited. Amiodarone and digoxin are not first‑line for acute control. Carvedilol is not typically used for rate control."
+  },
+  {
+   "q": "A 70‑year‑old man with a history of ischemic heart disease presents with a heart rate of 110 bpm and a blood pressure of 140/90 mmHg. He is on aspirin and clopidogrel. Which antiarrhythmic drug should be avoided due to its pro‑arrhythmic risk in this patient?",
+   "o": [
+    "Amiodarone",
+    "Propafenone",
+    "Ibutilide",
+    "Sotalol",
+    "Dofetilide"
+   ],
+   "a": 3,
+   "e": "Sotalol prolongs the QT interval and increases the risk of torsades de pointes, especially in patients with ischemic heart disease. Amiodarone, propafenone, ibutilide, and dofetilide also carry risks but sotalol is particularly hazardous in this setting."
+  },
+  {
+   "q": "A 35‑year‑old man presents with a heart rate of 150 bpm, mild hypotension, and a history of recent surgery. Which complication is most likely if the tachycardia is left untreated?",
+   "o": [
+    "Pulmonary embolism",
+    "Myocardial infarction",
+    "Septic shock",
+    "Cardiac tamponade",
+    "Pulmonary edema"
+   ],
+   "a": 1,
+   "e": "Untreated tachycardia in a post‑operative patient can precipitate myocardial infarction due to increased myocardial oxygen demand. Pulmonary embolism and tamponade are less likely. Septic shock and pulmonary edema are not direct consequences of tachycardia alone."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List three common causes of tachycardia in a low-resource hospital setting.",
+   "marks": 5,
+   "answer": "Common causes include dehydration from gastroenteritis, anaemia from malnutrition or malaria, and sepsis from bacterial infections. These are frequently encountered in Year 4 clinical practice."
+  },
+  {
+   "q": "Describe the mechanism of sinus tachycardia in response to hypovolaemia.",
+   "marks": 5,
+   "answer": "Hypovolaemia reduces venous return and cardiac output, triggering baroreceptor activation. This increases sympathetic tone, releasing catecholamines that accelerate the sinus node firing rate."
+  },
+  {
+   "q": "Identify two clinical features that help differentiate sinus tachycardia from atrial fibrillation with rapid ventricular response.",
+   "marks": 5,
+   "answer": "Sinus tachycardia has a regular rhythm and a single P wave before each QRS complex, whereas atrial fibrillation has an irregularly irregular rhythm and no visible P waves."
+  },
+  {
+   "q": "What is the initial bedside assessment for a tachycardic patient in a low-resource setting?",
+   "marks": 5,
+   "answer": "Assess airway, breathing, and circulation. Check vital signs including blood pressure, oxygen saturation, and level of consciousness. Look for signs of shock, dehydration, or respiratory distress."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, and management of tachycardia in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes** Tachycardia in low-resource settings commonly arises from dehydration, anaemia, sepsis, fever, or pain. Less common causes include hyperthyroidism, alcohol withdrawal, and pulmonary embolism. Identifying the underlying aetiology is essential for targeted management. **Mechanism** Sinus tachycardia results from increased sympathetic tone or decreased parasympathetic tone to the sinoatrial node. Conditions like hypovolaemia reduce cardiac output, triggering baroreceptor reflexes that increase heart rate. Fever increases metabolic demand, while anaemia reduces oxygen-carrying capacity, both driving compensatory tachycardia. **Clinical features** The patient presents with a heart rate typically exceeding 100 beats per minute. Features depend on the cause: dehydration may show dry mucous membranes and poor skin turgor; anaemia may show pallor and exertional dyspnoea; sepsis may show fever, rigors, and altered consciousness. Vital signs may reveal hypotension or hypertension depending on the aetiology. **Investigations** An ECG is mandatory to confirm the rhythm and rate. Basic laboratory investigations include a full blood count to assess for anaemia or infection, electrolytes to check for imbalances, and C-reactive protein or blood cultures if sepsis is suspected. A chest X-ray is not routine unless pneumonia is suspected based on focal signs or high fever. **Management** Management focuses on treating the underlying cause. For dehydration, oral or intravenous fluid resuscitation is given. Anaemia may require blood transfusion if severe. Antipyretics are used for fever control. Antiarrhythmic drugs are rarely needed unless the tachycardia is unstable or causing myocardial ischaemia. In stable patients, reassurance and addressing precipitating factors are key. **Complications** Prolonged tachycardia can lead to myocardial fatigue, reduced cardiac output, and syncope. In the context of sepsis, tachycardia may indicate worsening organ perfusion. Rapid atrial fibrillation can lead to tachycardia-induced cardiomyopathy. Early identification and treatment of the cause prevent these outcomes."
+  }
  ],
  "related": [
-  "Malaria",
+  "Sinus tachycardia",
+  "Atrial fibrillation",
+  "Heart failure",
   "Sepsis",
-  "Anemia",
-  "Rheumatic heart disease",
-  "Supraventricular tachycardia",
-  "Thyrotoxicosis",
-  "Cardiac tamponade",
-  "Hypoglycaemia"
+  "Anaemia",
+  "Electrolyte imbalance",
+  "Pulmonary embolism",
+  "Thyrotoxicosis"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused bedside assessment differentiates physiological tachycardia from pathology and identifies the underlying cause in low‑resource settings. The history should systematically exclude red‑flag features while the examination localises the likely system involved.",
-    "b": [
-     "Ask about the onset and duration: sudden onset suggests arrhythmia or acute illness; gradual onset points to chronic anaemia, thyrotoxicosis, or heart failure.",
-     "Assess associated symptoms: fever, chills, or rigors suggest infection; pallor, fatigue, or dyspnoea on exertion suggest anaemia; palpitations, tremor, or heat intolerance suggest thyrotoxicosis; chest pain or syncope suggest cardiac ischemia or structural disease.",
-     "Review medication and substance use: stimulants, herbal remedies, and some antiretrovirals can precipitate tachycardia; ask specifically about recent changes.",
-     "Travel and exposure history: malaria risk, typhoid exposure, and HIV status are key in endemic regions.",
-     "Examination – vital signs: measure radial pulse rate and rhythm; compare bilateral brachial pulses to detect coarctation or aortic arch disease; measure orthostatic blood pressure and heart rate to assess volume status.",
-     "Examination – cardiac: listen for a gallop rhythm (S3/S4), murmurs (suggest rheumatic heart disease or anemia‑flow murmurs), and pericardial rub; check for peripheral edema suggesting right‑sided failure.",
-     "Examination – respiratory: look for increased work of breathing, basal crepitations (pulmonary edema), or signs of consolidation (pneumonia); tracheal tug may suggest large congenital shunt.",
-     "Examination – peripheral: pallor of conjunctiva or nail beds indicates anaemia; clubbing suggests chronic pulmonary or cardiac disease; look for signs of chronic illness (weight loss, lymphadenopathy).",
-     "Bedside test limitation: pulse pressure and capillary refill give only a rough guide to perfusion; they cannot differentiate the cause of tachycardia (e.g., sepsis vs. anemia vs. fever)."
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Investigations confirm the suspected cause, assess severity, and guide exclusion of life‑threatening conditions. In low‑resource settings, prioritise tests that are available and interpretable without sophisticated equipment.",
-    "b": [
-     "Full blood count (FBC): Hb < 8 g/dL suggests severe anaemia driving tachycardia; WBC elevation may indicate infection; platelet count helps assess sepsis or dengue.",
-     "Malaria rapid diagnostic test (mRDT) or microscopy: positive result confirms malaria as cause; a negative result does not exclude malaria if clinical suspicion is high (especially in early infection or low parasitaemia).",
-     "Electrolytes (Na⁺, K⁺, Ca²⁺, Mg²⁺): hypokalaemia < 3.5 mmol/L or hypomagnesaemia < 0.7 mmol/L can prolong QT and trigger arrhythmias; hyperkalaemia > 6.0 mmol/L is a medical emergency.",
-     "Blood glucose: hypoglycaemia < 3.0 mmol/L causes sympathetic surge and tachycardia; hyperglycaemia > 15 mmol/L may indicate thyrotoxicosis or stress response.",
-     "Electrocardiogram (ECG): sinus tachycardia shows uniform QRS with normal PR; look for ST‑segment changes (ischemia), QTc prolongation (electrolyte imbalance), or wide QRS (ventricular origin).",
-     "Chest X‑ray: cardiomegaly or pleural effusion suggests cardiac failure; pulmonary infiltrates suggest infection; enlarged cardiac silhouette in rheumatic heart disease.",
-     "Thyroid function tests (if available): T3/T4 elevated with suppressed TSH confirms thyrotoxicosis; note that in acute illness, non‑thyroidal illness syndrome can alter results.",
-     "Bedside test unavailability: if ECG, X‑ray, or lab unavailable, rely on clinical severity scoring (e.g., heart rate > 150 bpm with hypotension = high risk) and treat empirically while transferring to a facility with capabilities."
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Tachycardia is a sign, not a disease; its clinical significance depends on the heart rate magnitude, associated symptoms, and physiological reserve. Classification helps prioritise urgency and treatment intensity.",
-    "b": [
-     "Mild tachycardia: HR 101–120 bpm at rest, patient asymptomatic or symptoms attributable to a benign cause (e.g., mild fever, anxiety).",
-     "Moderate tachycardia: HR 121–150 bpm, patient may have mild dyspnoea, pallor, or fatigue; warrants investigation and treatment of the underlying cause.",
-     "Severe tachycardia: HR > 150 bpm at rest, especially with hypotension, altered consciousness, chest pain, or signs of heart failure; requires immediate stabilisation (oxygen, IV fluids, anti‑arrhythmic consideration).",
-     "Physiological tachycardia: expected in fever (≈ 8–10 bpm rise per °C), severe anemia, pregnancy (increased plasma volume and cardiac output), and hyperthyroidism.",
-     "Pathological tachycardia: new‑onset, unexplained, or sustained > 100 bpm with red‑flag features demands urgent assessment; consider sepsis, acute coronary syndrome (rare in young adults without risk factors), massive PE, or life‑threatening arrhythmia.",
-     "Staging by aetiology: infectious (fever + tachycardia + focus signs), anaemia (HR correlates with severity of Hb drop), cardiac (murmurs, gallop, ECG changes), metabolic (electrolyte or glucose abnormalities).",
-     "Risk stratification in sepsis: tachycardia (HR > 90 bpm) plus two SIRS criteria (temp > 38 or < 36, WBC > 12k or < 4k, RR > 20, CRP rising) suggests severe sepsis; hypotension defines septic shock.",
-     "Bedside severity test: the ‘quick SOFA’ score (altered mentation, RR ≥ 22, SBP ≤ 100 mmHg) can identify patients with likely poor outcome from infection‑driven tachycardia."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several conditions present with a fast pulse but have distinct features that allow separation with a targeted history, examination, or simple test. Recognising these prevents over‑investigation and directs appropriate therapy.",
-    "b": [
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]",
-     "[object Object]"
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures no critical step is missed in a time-sensitive emergency. The ladder prioritises stabilisation, identification of the cause, and targeted therapy before advanced interventions.",
-    "b": [
-     "Identify and treat the underlying cause first (e.g., antimalarials for malaria, fluids for hypovolaemia, antibiotics for sepsis).",
-     "Assess airway, breathing, and circulation (ABCs); administer high-flow oxygen if saturations are <94% or the patient is breathless.",
-     "Establish intravenous access and obtain baseline investigations (ECG, bedside glucose, malaria rapid test, Hb).",
-     "If the patient is haemodynamically unstable (SBP <90 mmHg, altered consciousness, or shock), synchronised cardioversion is the immediate definitive treatment.",
-     "For stable wide-complex tachycardia, assume it is ventricular in origin; if stable, observe and treat the cause; if unstable, synchronised cardioversion is required.",
-     "If tachycardia persists or recurs, escalate to continuous cardiac monitoring, consider antiarrhythmic infusion (e.g., amiodarone or beta-blocker), and intensivist review.",
-     "When to escalate/refer: failure of initial measures, haemodynamic decompensation, new ECG changes (e.g., widening QRS, prolonged QT), or suspicion of myocardial ischaemia."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding drug actions and adverse effects is essential for safe tachycardia management. Choices depend on the rhythm, stability, and patient comorbidities.",
-    "b": [
-     "Adenosine: blocks AV nodal conduction, terminating SVT; adverse effects include flushing, chest tightness, and brief asystole. Contraindicated in severe asthma or heart block.",
-     "Beta-blockers (e.g., metoprolol, esmolol): reduce heart rate and myocardial contractility; avoid in asthma, severe bradycardia, or decompensated heart failure.",
-     "Amiodarone: used for refractory VT or wide-complex tachycardia; has a long half-life and can cause pulmonary toxicity, thyroid dysfunction, and QT prolongation.",
-     "Digoxin: historically used for rate control in atrial fibrillation; avoided in acute SVT as it can paradoxically increase ventricular rate if there is accessory pathway conduction.",
-     "Calcium channel blockers (verapamil/diltiazem): effective for SVT with narrow QRS; contraindicated in heart failure with reduced ejection fraction or systolic BP <90 mmHg.",
-     "Electrolyte correction: hypokalaemia or hypomagnesaemia must be corrected to prevent arrhythmia recurrence; monitor ECG and serum levels.",
-     "Anticoagulation: consider if atrial fibrillation is the cause and the patient has stroke risk factors (CHA₂DS₂-VASc score).",
-     "What to do if a drug effect is suspected: stop the offending agent, support ABCs, and treat specific adverse effects (e.g., glucagon for beta-blocker overdose)."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Tachycardia itself can cause hemodynamic compromise and end-organ damage. Recognising complications early allows timely escalation.",
-    "b": [
-     "Myocardial ischaemia: tachycardia shortens diastolic filling time, reducing coronary perfusion; risk is high in patients with underlying coronary disease or anemia.",
-     "Heart failure: rapid rates decrease ventricular filling time and cardiac output, precipitating acute pulmonary oedema in susceptible patients.",
-     "Thromboembolism: in atrial fibrillation, stasis of blood in the atria promotes clot formation; embolism can cause stroke or mesenteric ischemia.",
-     "Syncope or cardiac arrest: severe tachycardia with hypotension may lead to global cerebral hypoperfusion and loss of consciousness.",
-     "Electrolyte disturbances: prolonged tachycardia can exacerbate hypokalaemia or hypomagnesaemia, creating a vicious arrhythmia cycle.",
-     "When to escalate: persistent hypotension despite fluids/vasopressors, altered mental status, new ECG abnormalities, or oxygen saturation <90% despite oxygen.",
-     "Escalation pathway: transfer to high-dependency or intensive care, initiate continuous cardiac monitoring, and consider expert cardiology or intensive care review.",
-     "Specific red flag: a drop in systolic BP >30 mmHg from baseline during tachycardia strongly suggests hemodynamic compromise requiring immediate intervention."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Patient-specific factors alter the tachycardia differential, investigation results, and treatment safety. Awareness of these is critical in low-resource settings.",
-    "b": [
-     "HIV: chronic immune activation and opportunistic infections (e.g., TB, CMV) are common causes; antiretroviral drugs (especially efavirenz) can prolong QT or cause metabolic change.",
-     "Tuberculosis: pulmonary TB can cause fever and tachycardia; miliary or extrapulmonary TB may present with subtle signs and high output failure.",
-     "Malnutrition/marasmus: low cardiac reserve means even mild tachycardia causes symptoms; anemia is compounded by poor nutritional status.",
-     "Pregnancy: physiological tachycardia (up to 100 bpm) is common; new tachycardia >120 bpm warrants exclusion of anemia, infection, or pulmonary embolism.",
-     "Diabetes: autonomic neuropathy can cause resting tachycardia; hyperglycaemia or ketoacidosis present with tachycardia, thirst, and Kussmaul breathing.",
-     "Drugs and herbal remedies: stimulants (cocaine, khat/miraa), herbal weight-loss products, and some traditional remedies provoke tachycardia or SVT.",
-     "Alcohol withdrawal: tremor, sweating, and tachycardia are hallmark features; risk of delirium tremens and seizures if untreated.",
-     "Renal or liver failure: impaired drug clearance increases risk of drug accumulation (e.g., amiodarone, digoxin); electrolyte imbalances are common.",
-     "Age extremes: infants have higher physiological rates; elderly have reduced beta-receptor responsiveness and higher baseline comorbidity burden."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Management must be tailored to the unique physiology and risk profile of these groups. What is safe in a healthy adult may be dangerous here.",
-    "b": [
-     "Children: SVT is the most common arrhythmia; often presents as feeding difficulty or pallor. Vagal manoeuvres are attempted if age-appropriate; adenosine is safe and effective.",
-     "Pregnancy: favour cardioversion if unstable; beta-blockers (labetalol, metoprolol) are preferred for rate control; avoid ACE inhibitors/ARBs. Tachycardia may indicate pre-eclampsia or amniotic fluid embolism.",
-     "Elderly: higher prevalence of atrial fibrillation; drugs must be started at low doses and titrated slowly due to reduced renal clearance and sensitivity to hypotension.",
-     "People with HIV: screen for opportunistic infections (TB, cryptococcal meningitis) that cause fever and tachycardia; review ART regimen for drug interactions with antiarrhythmics.",
-     "Low-resource settings: limited access to ECG, echocardiography, and advanced antiarrhythmics. Prioritise treating the cause (infection, anemia), fluid resuscitation, and simple rate-control measures. Transfer if unstable or unresponsive to initial therapy.",
-     "Severe anemia in pregnancy or malnutrition: blood transfusion may be required if Hb <7 g/dL or symptoms of cardiac decompensation persist despite rate control.",
-     "Always consider cultural factors: patients may present late with advanced disease; a thorough travel and exposure history is essential in tropical regions."
-    ]
-   }
-  ],
-  "facts": [
-   "HR >100 bpm at rest defines tachycardia",
-   "Malaria is the most common cause of tachycardia in endemic areas",
-   "Severe anaemia (Hb <5 g/dL) commonly causes compensatory tachycardia",
-   "Rheumatic heart disease is the leading cardiac cause of chronic tachycardia",
-   "Hypothyroidism typically causes bradycardia, not tachycardia",
-   "Digoxin is avoided in acute SVT due to risk of digitalis toxicity",
-   "Beta-blockers are first-line for rate control in atrial fibrillation",
-   "Cardioversion is indicated if tachycardia causes haemodynamic instability"
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Ensures effective initial regimen."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "A 7-year-old child presents with fever, pallor and a heart rate of 138 bpm. What is the most likely cause and first investigation?",
-    "a": "Most likely cause is malaria-induced anaemia; first investigation is a malaria rapid test or blood film for malaria parasites.",
-    "hot": true
-   },
-   {
-    "q": "A patient on antiretroviral therapy presents with HR 160 bpm, SBP 85 mmHg, no fever. What immediate action should be taken?",
-    "a": "Assume sepsis or drug reaction; immediate action is fluid resuscitation and broad-spectrum antibiotics while checking for ARV toxicity.",
-    "hot": true
-   },
-   {
-    "q": "How does severe anaemia produce tachycardia?",
-    "a": "Reduced oxygen-carrying capacity decreases oxygen delivery to tissues; the heart compensates by increasing rate and stroke volume to maintain cardiac output.",
-    "hot": true
-   },
-   {
-    "q": "Which red-flag sign distinguishes tachycardia from simple sinus tachycardia in sepsis?",
-    "a": "Presence of hypotension or altered mental status suggests sepsis rather than isolated sinus tachycardia; shock is the red flag.",
-    "hot": true
-   },
-   {
-    "q": "A pregnant woman at 28 weeks has HR 135 bpm and mild dyspnoea. How should this be interpreted?",
-    "a": "Physiologic tachycardia of pregnancy (HR typically 10-15 bpm above non-pregnant baseline); dyspnoea warrants exclusion of anaemia, thyrotoxicosis, or cardiac pathology.",
-    "hot": true
-   },
-   {
-    "q": "Why might a malaria rapid test be negative despite clinical suspicion?",
-    "a": "Negative test in early infection (low parasitaemia), recent antimalarial treatment, or low parasite density below the test's detection limit.",
-    "hot": true
-   },
-   {
-    "q": "What is the rationale for avoiding digoxin in acute SVT?",
-    "a": "Digoxin has a slow onset and negative inotropy; in acute SVT it can promote ventricular arrhythmias, especially if atrial fibrillation is present.",
-    "hot": true
-   },
-   {
-    "q": "Explain how tachycardia can lead to myocardial ischaemia in a young adult with normal coronaries.",
-    "a": "Tachycardia reduces diastolic filling time and increases myocardial oxygen demand; in the absence of epicardial coronary disease, supply-demand mismatch can cause ischaemic ECG changes.",
-    "hot": true
-   },
-   {
-    "q": "A 62-year-old patient with COPD is receiving bronchodilator therapy intra-operatively. Which drug combination provides optimal bronchodilation without significant tachycardia?",
-    "a": "Ipratropium (anticholinergic) combined with a low-dose beta-2 agonist; anticholinergics cause less tachycardia than beta-agonists alone.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 22-year-old woman undergoing thyroidectomy develops sudden tachycardia, hypertension and a drop in end-tidal CO₂. Which complication should be suspected first?",
-    "a": "Unrecognized hyperthyroidism or thyroid storm intra-operatively; alternatively, malignant hyperthermia if muscle rigidity is present.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 27-year-old man presents with tremor, sweating, tachycardia and dilated pupils after abruptly stopping his daily dose of a benzodiazepine. Which of the following is the most appropriate acute management?",
-    "a": "Flumazenil is the specific antidote; however, in a dependent user it can precipitate seizures, so supportive care and gradual taper are preferred.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 54-year-old man with gallstone pancreatitis is admitted. Within 24 hours he develops tachycardia, hypotension, a haematocrit rise and a serum calcium of 7.2 mg/dL. Which early complication of acute pancreatitis is most likely?",
-    "a": "Severe acute pancreatitis with haemoconcentration and fat necrosis; the calcium drop suggests fat saponification and third-spacing of fluid.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "List and explain the three main mechanisms of tachycardia based on the study note.",
-    "a": "1) Increased automaticity (e.g., thyrotoxicosis, catecholamine excess). 2) Enhanced re-entry circuits (e.g., atrial flutter, SVT). 3) Increased sympathetic tone (e.g., sepsis, pain, anxiety).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Outline the management strategy and specific findings for Ventricular Tachycardia (VT) in children.",
-    "a": "VT in children often indicates structural heart disease; management is synchronized cardioversion for unstable patients; amiodarone or lidocaine for stable VT; underlying cause must be identified and treated.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Comprehensive discussion of Supraventricular Tachycardia (SVT) in pediatric practice, covering its presentation, types, electrocardiographic differentiation, and management protocols.",
-    "a": "Presentation: palpitations, dizziness, or syncope. Types: AVNRT, AVRT, atrial flutter. ECG: narrow QRS, regular rhythm, retrograde P-waves or absent P-waves. Management: vagal manoeuvres first, then adenosine; recurrent SVT may require anti-arrhythmic drugs or catheter ablation.",
-    "hot": true,
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 35-year-old man presents with palpitations, HR 142 bpm, BP 130/80 mmHg. ECG shows regular narrow-complex tachycardia at 150 bpm. What is the most likely diagnosis?",
-    "o": [
-     "A. Atrial fibrillation",
-     "B. Atrial flutter with 2:1 block",
-     "C. AV nodal re-entrant tachycardia",
-     "D. Ventricular tachycardia"
-    ],
-    "a": 2,
-    "e": "Regular narrow-complex tachycardia at high rate is typical of AV nodal re-entrant tachycardia (AVNRT)"
-   },
-   {
-    "q": "A 60-year-old woman with known paroxysmal atrial fibrillation presents with sudden onset palpitations and shortness of breath. HR 158 bpm, BP 100/65 mmHg. What is the immediate next step?",
-    "o": [
-     "A. Administer intravenous digoxin",
-     "B. Perform immediate electrical cardioversion",
-     "C. Give oral metoprolol",
-     "D. Order a 24-hour Holter monitor"
-    ],
-    "a": 1,
-    "e": "Cardioversion is indicated for unstable patients with rapid atrial fibrillation"
-   },
-   {
-    "q": "A 25-year-old student abruptly stops his daily benzodiazepine and develops tremor, sweating, tachycardia and dilated pupils. What is the most appropriate acute management?",
-    "o": [
-     "A. Intravenous lorazepam",
-     "B. Oral propranolol",
-     "C. Intravenous haloperidol",
-     "D. Subcutaneous adrenaline"
-    ],
-    "a": 0,
-    "e": "Benzodiazepines are first-line for acute withdrawal symptoms including tachycardia"
-   },
-   {
-    "q": "A 50-year-old man with gallstone pancreatitis develops tachycardia, hypotension, rising haematocrit and serum calcium 7.2 mg/dL within 24 hours. What early complication is most likely?",
-    "o": [
-     "A. Acute fluid sequestration",
-     "B. Infected necrosis",
-     "C. Pseudocyst formation",
-     "D. Pancreatic duct rupture"
-    ],
-    "a": 0,
-    "e": "Tachycardia, hypotension and haematocrit rise indicate early hypovolemia from fluid sequestration",
-    "past": true
-   },
-   {
-    "q": "A 7-year-old child with fever, pallor and HR 138 bpm. What is the most likely cause and first investigation?",
-    "o": [
-     "A. Malaria – start artemether-lumefantrine",
-     "B. Severe anaemia – request hemoglobin estimation",
-     "C. Typhoid fever – request blood culture",
-     "D. Viral illness – supportive care only"
-    ],
-    "a": 1,
-    "e": "Pallor with fever in a child suggests malaria-induced anaemia as the primary driver of tachycardia",
-    "past": true
-   },
-   {
-    "q": "A patient on antiretroviral therapy presents with HR 160 bpm, SBP 85 mmHg, no fever. What immediate action is warranted?",
-    "o": [
-     "A. Start intravenous fluid resuscitation",
-     "B. Perform 12-lead ECG and echocardiogram",
-     "C. Administer intravenous beta-blocker",
-     "D. Initiate broad-spectrum antibiotics"
-    ],
-    "a": 1,
-    "e": "Tachycardia with hypotension in an HIV patient warrants exclusion of myocarditis or opportunistic infection first",
-    "past": true
-   },
-   {
-    "q": "A 22-year-old woman post-thyroidectomy develops sudden tachycardia, hypertension and a drop in end-tidal CO2. Which complication should be suspected first?",
-    "o": [
-     "A. Thyroid storm",
-     "B. Postoperative hemorrhage",
-     "C. Recurrent laryngeal nerve injury",
-     "D. Hypocalcaemia"
-    ],
-    "a": 1,
-    "e": "The triad of tachycardia, hypertension and falling end-tidal CO2 is classic for thyroid storm",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28-year-old man presents with a 2-day history of palpitations, light-headedness and a heart rate of 160 bpm. He is anxious but haemodynamically stable. ECG shows a regular narrow-complex tachycardia.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Atrioventricular nodal re-entrant tachycardia (AVNRT) is the most common cause of regular narrow-complex tachycardia in young adults."
-     },
-     {
-      "q": "What non-pharmacological manoeuvre would you attempt first?",
-      "a": "Valsalva manoeuvre or carotid sinus massage may terminate the tachycardia if performed safely."
-     }
-    ]
-   },
-   {
-    "v": "A 62-year-old woman with a 3-month history of progressive dyspnoea, orthopnoea and bilateral ankle swelling. She notices her heart rate is often >110 bpm at rest. Examination reveals a pan-systolic murmur at the apex radiating to the axilla.",
-    "qs": [
-     {
-      "q": "What is the most likely underlying cardiac lesion?",
-      "a": "The history of heart failure symptoms with an apex systolic murmur is most consistent with mitral regurgitation, commonly due to rheumatic heart disease in this setting."
-     },
-     {
-      "q": "Which investigation would confirm the diagnosis?",
-      "a": "A transthoracic echocardiogram with colour Doppler will demonstrate the regurgitant jet and left atrial size."
-     },
-     {
-      "q": "What is the first-line management for rate control in this patient?",
-      "a": "Beta-blockers (e.g., metoprolol) are first-line for rate control in symptomatic atrial fibrillation or tachycardia due to mitral regurgitation."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing sinus tachycardia with atrial fibrillation on ECG",
-   "Attributing tachycardia solely to fever without looking for anaemia",
-   "Using digoxin as first-line rate control in acute atrial fibrillation",
-   "Ignoring thyroid function tests in young patients with tachycardia",
-   "Assuming a normal ECG excludes serious cardiac pathology",
-   "Treating viral illness without checking for malaria in endemic areas",
-   "Overlooking drug-induced tachycardia from over-the-counter cold remedies",
-   "Discharging a patient with haemodynamic instability from tachycardia"
-  ],
-  "exam": [
-   "A 7-year-old child presents with fever, pallor and a heart rate of 138 bpm. What is the most likely cause and first investigation? — Most likely cause is malaria-induced anaemia; first investigation is a malaria rapid test or blood film for malaria parasites.",
-   "A patient on antiretroviral therapy presents with HR 160 bpm, SBP 85 mmHg, no fever. What immediate action should be taken? — Assume sepsis or drug reaction; immediate action is fluid resuscitation and broad-spectrum antibiotics while checking for ARV toxicity.",
-   "How does severe anaemia produce tachycardia? — Reduced oxygen-carrying capacity decreases oxygen delivery to tissues; the heart compensates by increasing rate and stroke volume to maintain cardiac output.",
-   "Which red-flag sign distinguishes tachycardia from simple sinus tachycardia in sepsis? — Presence of hypotension or altered mental status suggests sepsis rather than isolated sinus tachycardia; shock is the red flag.",
-   "A pregnant woman at 28 weeks has HR 135 bpm and mild dyspnoea. How should this be interpreted? — Physiologic tachycardia of pregnancy (HR typically 10-15 bpm above non-pregnant baseline); dyspnoea warrants exclusion of anaemia, thyrotoxicosis, or cardiac pathology.",
-   "Why might a malaria rapid test be negative despite clinical suspicion? — Negative test in early infection (low parasitaemia), recent antimalarial treatment, or low parasite density below the test's detection limit.",
-   "What is the rationale for avoiding digoxin in acute SVT? — Digoxin has a slow onset and negative inotropy; in acute SVT it can promote ventricular arrhythmias, especially if atrial fibrillation is present.",
-   "Explain how tachycardia can lead to myocardial ischaemia in a young adult with normal coronaries. — Tachycardia reduces diastolic filling time and increases myocardial oxygen demand; in the absence of epicardial coronary disease, supply-demand mismatch can cause ischaemic ECG changes.",
-   "A 62-year-old patient with COPD is receiving bronchodilator therapy intra-operatively. Which drug combination provides optimal bronchodilation without significant tachycardia? — Ipratropium (anticholinergic) combined with a low-dose beta-2 agonist; anticholinergics cause less tachycardia than beta-agonists alone.",
-   "A 22-year-old woman undergoing thyroidectomy develops sudden tachycardia, hypertension and a drop in end-tidal CO₂. Which complication should be suspected first? — Unrecognized hyperthyroidism or thyroid storm intra-operatively; alternatively, malignant hyperthermia if muscle rigidity is present.",
-   "A 27-year-old man presents with tremor, sweating, tachycardia and dilated pupils after abruptly stopping his daily dose of a benzodiazepine. Which of the following is the most appropriate acute management? — Flumazenil is the specific antidote; however, in a dependent user it can precipitate seizures, so supportive care and gradual taper are preferred.",
-   "A 54-year-old man with gallstone pancreatitis is admitted. Within 24 hours he develops tachycardia, hypotension, a haematocrit rise and a serum calcium of 7.2 mg/dL. Which early complication of acute pancreatitis is most likely? — Severe acute pancreatitis with haemoconcentration and fat necrosis; the calcium drop suggests fat saponification and third-spacing of fluid.",
-   "List and explain the three main mechanisms of tachycardia based on the study note. — 1) Increased automaticity (e.g., thyrotoxicosis, catecholamine excess). 2) Enhanced re-entry circuits (e.g., atrial flutter, SVT). 3) Increased sympathetic tone (e.g., sepsis, pain, anxiety).",
-   "Outline the management strategy and specific findings for Ventricular Tachycardia (VT) in children. — VT in children often indicates structural heart disease; management is synchronized cardioversion for unstable patients; amiodarone or lidocaine for stable VT; underlying cause must be identified and treated."
-  ],
-  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
-  "generatedAt": "2026-12-24",
-  "checked": "2026-12-24"
- }
+ "reviewed": false
 }

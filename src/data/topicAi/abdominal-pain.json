@@ -1,717 +1,504 @@
 {
  "medical": true,
- "clinicalScope": "Acute abdominal pain in patients presenting to low‑resource East African hospitals, covering common infectious, obstetric, surgical and metabolic causes.",
- "title": "Acute Abdominal Pain",
+ "clinicalScope": "Acute abdominal pain in a patient presenting to a low-resource hospital setting",
+ "title": "Abdominal Pain",
  "subject": "Medicine",
- "summary": "Abdominal pain is a frequent reason for seeking care. In East Africa the most common serious causes include infections, obstetric emergencies, and organ‑specific disease. A systematic approach using history, examination and targeted tests helps identify life‑threatening conditions quickly.",
+ "summary": "Plain language: Abdominal pain is a common symptom with many causes, from mild indigestion to life-threatening emergencies. Technical: A structured approach to acute abdominal pain, focusing on identifying surgical emergencies, common infections, and appropriate investigation and management in limited-resource settings.",
  "aka": [
-  "Abdominal pain",
-  "Abdo pain",
-  "Acute abdomen"
+  "Acute abdomen",
+  "Stomach ache"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Common causes include bacteria, viruses, and parasites"
+  },
+  {
+   "a": "Spread",
+   "b": "Transmission via contaminated food, water, or person-to-person contact"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical examination and basic investigations (CBC, CRP, ultrasound)"
+  },
+  {
+   "a": "First-line",
+   "b": "Supportive care, rehydration, and targeted antibiotics where indicated"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Acute abdominal pain is a sudden onset of discomfort in the abdomen that may be localized or diffuse and can signal intra‑abdominal pathology requiring urgent evaluation. Diagnosis begins with a structured history (SOCRATES) and a focused physical exam, followed by selective investigations.",
+   "h": "What it means",
+   "p": "Abdominal pain is a symptom, not a diagnosis. It signals that something is wrong within the abdominal cavity or its lining. The sensation can range from a mild ache to severe, acute pain, and its characteristics help narrow the possible causes.",
    "b": [
-    "SOCRATES: Site, Onset, Character, Radiation, Timing, Exacerbating/relieving factors, Associated symptoms.",
-    "Identify peritoneal signs (guarding, rebound) that suggest surgical abdomen.",
-    "Use bedside ultrasound (FAST) when available to detect free fluid.",
-    "In low‑resource settings, prioritize clinical red‑flags over extensive labs."
+    "Pain location often hints at the underlying organ involved",
+    "Associated symptoms like vomiting or fever provide important clues",
+    "Onset speed helps distinguish acute from chronic processes",
+    "Severity does not always correlate with seriousness",
+    "Pain that moves or changes location is a key diagnostic feature",
+    "Guarding indicates peritoneal irritation or peritonitis"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by pain intensity, vital signs and presence of systemic features. Staging guides urgency of intervention and level of monitoring.",
+   "h": "How it is produced (mechanism)",
+   "p": "Abdominal pain arises from distension, inflammation, or stretching of abdominal organs, each activating specific pain pathways. Nociceptors in the visceral peritoneum and organ walls transmit signals via the spinal cord to the brain, where the sensation is interpreted based on embryonic origin.",
    "b": [
-    "Mild: Pain <4/10, normal vitals, no peritoneal signs.",
-    "Moderate: Pain 4‑7/10, mild fever or tachycardia, no guarding.",
-    "Severe: Pain ≥8/10, hypotension, tachypnea, guarding/rebound, altered mental status.",
-    "Critical: Shock, loss of consciousness, or signs of perforation/ischemia → immediate surgical review."
+    "Visceral pain is often dull, poorly localised, and midline",
+    "Somatic pain is sharp, well-localised, and near the body surface",
+    "Referred pain occurs when nerves from different origins converge in the spinal cord",
+    "Ischaemia triggers pain through metabolic waste and nerve sensitisation",
+    "Inflammation releases prostaglandins and other mediators sensitising nerves",
+    "Obstruction causes distension and increased intra-luminal pressure"
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "In the East African context the differential is grouped by anatomic region and systemic disease, with the most common etiologies listed first for each group.",
+   "p": "In low-resource settings, the most common causes of acute abdominal pain include gastroenteritis, urinary tract infections, and gynaecological conditions. Appendicitis remains a leading surgical emergency requiring prompt recognition and referral.",
    "b": [
-    "Upper abdomen: Peptic ulcer disease, acute pancreatitis, malaria‑related hepatic congestion.",
-    "Lower abdomen (male): Urinary tract infection, ureteric colic (renal stone), schistosomiasis‑related colitis.",
-    "Lower abdomen (female): Pelvic inflammatory disease, ectopic pregnancy, obstetric hemorrhage.",
-    "Systemic: Diabetic ketoacidosis, sickle‑cell vaso‑occlusive crisis, severe malaria, typhoid fever."
+    "Gastroenteritis typically presents with diarrhoea and vomiting",
+    "Urinary tract infection often causes suprapubic pain and dysuria",
+    "Appendicitis classically starts periumbilical then localises to the right lower quadrant",
+    "PID presents with lower abdominal pain and cervical motion tenderness",
+    "Constipation is a frequent cause, especially in children and the elderly",
+    "Pancreatitis often severe, with epigastric pain radiating to the back"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Typical patterns of pain help narrow the differential. Associated symptoms and physical signs are crucial for distinguishing surgical from medical causes.",
+   "h": "Causes that must not be missed",
+   "p": "Certain conditions carry high mortality if missed and require immediate action. These surgical emergencies and specific infections must be actively excluded during assessment, even if they are less common than benign causes.",
    "b": [
-    "Pancreatic pain: Epigastric, radiates to back, worsens after meals, relieved by leaning forward.",
-    "Ureteric colic: Sudden flank pain radiating to groin, colicky, may have hematuria.",
-    "PID: Lower abdominal pain with cervical motion tenderness, vaginal discharge, fever.",
-    "Ectopic pregnancy: Unilateral lower pain, vaginal bleeding, amenorrhoea, adnexal tenderness."
+    "Perforated peptic ulcer causes sudden severe pain and board-like rigidity",
+    "Mesenteric ischaemia often affects elderly with vascular risk factors",
+    "Ectopic pregnancy must be considered in women of reproductive age",
+    "Acute cholecystitis presents with right upper quadrant pain and fever",
+    "Ruptured aortic aneurysm presents with tearing back pain",
+    "Lead poisoning can cause severe colicky abdominal pain"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that answer a specific clinical question; when a test is unavailable, use the next best alternative.",
+   "h": "History to take",
+   "p": "For acute abdominal pain, determine onset, character, radiation, timing, and associated symptoms to narrow the differential. In low-resource settings, ask about recent infections, food intake, bowel changes, and obstetric history.",
+   "b": [
+    "Ask about pain migration to localise visceral vs parietal involvement",
+    "Query vomiting character and relation to food or fasting",
+    "Assess for urinary symptoms or dysuria suggesting urolithiasis",
+    "Inquire about menstrual history and pregnancy possibility in women",
+    "Elicit prior similar episodes or chronic gastrointestinal disease",
+    "Note any fever, weight loss, or night sweats suggesting chronic infection"
+   ]
+  },
+  {
+   "h": "Examination",
+   "p": "Systematic inspection, auscultation, percussion, and palpation localise the pathology and assess for peritonitis. Always examine the entire abdomen and look for signs of systemic illness.",
+   "b": [
+    "Inspect for distension, scars, or visible peristalsis",
+    "Auscultate for bowel sounds before palpating to avoid false guarding",
+    "Percuss for organomegaly or free air; shifting dullness indicates ascites",
+    "Palpate all quadrants systematically, noting tenderness, rigidity, or masses",
+    "Check for rebound tenderness (peritoneal irritation) and guarding",
+    "Examine for specific signs: costovertebral angle tenderness, suprapubic tenderness"
+   ]
+  },
+  {
+   "h": "Red flags",
+   "p": "Identify features requiring immediate surgical assessment or resuscitation. These signs distinguish simple colic from life-threatening emergencies.",
+   "b": [
+    "Unrelenting pain with board-like rigidity suggests perforated viscus",
+    "Hemodynamic instability (tachycardia, hypotension) with abdominal pain",
+    "Rectal bleeding or melena with abdominal pain indicates lower GI bleed",
+    "Inability to pass flatus or stool with distension suggests obstruction",
+    "Pregnancy with abdominal pain raises concern for ectopic gestation",
+    "Localized peritonitis signs (rigidity, guarding) in a febrile patient"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Targeted investigations based on history and examination; use bedside and imaging tools available in low-resource settings. Interpret results against clinical context, not isolated thresholds.",
+   "b": [
+    "Bedside: Assess urine dipstick for blood, protein, or leucocytes",
+    "Blood: Full blood count – neutrophilia suggests bacterial infection",
+    "CRP: Elevated in inflammatory conditions; trend matters more than single value",
+    "Lactate: Raised in visceral ischemia or severe sepsis; indicates tissue hypoxia",
+    "Abdominal ultrasound: First-line for right upper quadrant, biliary, and obstetric pain",
+    "X-ray upright chest: Detect free subphrenic air in suspected perforation"
+   ],
    "t": [
     {
-     "a": "Full blood count (FBC)",
-     "b": "Is there infection or anemia? → Leukocytosis supports infection; low Hb suggests hemorrhage."
+     "a": "Test or item",
+     "b": "What it answers and what the result means"
     },
     {
-     "a": "Serum electrolytes & renal function",
-     "b": "Are there metabolic derangements or renal impairment? → Elevated creatinine may point to obstructive uropathy."
+     "a": "WBC count",
+     "b": "Answers: Is there bacterial infection? Neutrophilia (>7.5 x10⁹/L) supports bacterial cause; normal argues against"
     },
     {
-     "a": "Serum lipase",
-     "b": "Is pancreatitis present? → ≥3× upper limit confirms diagnosis when clinical picture fits."
+     "a": "Serum lactate",
+     "b": "Answers: Is there ischemia? >2 mmol/L indicates possible visceral hypoperfusion; rising trend is critical"
     },
     {
-     "a": "Pregnancy test (urine hCG)",
-     "b": "Is the patient pregnant? → Positive test mandates evaluation for ectopic pregnancy or obstetric bleed."
+     "a": "Abdominal ultrasound",
+     "b": "Answers: What is the structural cause? Detects gallstones, free fluid, ovarian masses, or appendiceal diameter >6mm"
     },
     {
-     "a": "Focused abdominal ultrasound (FAST)",
-     "b": "Is there free intra‑abdominal fluid? → Fluid in Morrison’s pouch or pelvis indicates perforation or hemorrhage."
+     "a": "Urine pregnancy test",
+     "b": "Answers: Is pregnancy the cause? Positive excludes ectopic in stable patient; negative makes pregnancy unlikely"
     },
     {
-     "a": "Urinalysis with microscopy",
-     "b": "Is there hematuria or infection? → RBCs suggest stone; nitrites/leukocytes suggest UTI."
+     "a": "X-ray upright chest",
+     "b": "Answers: Is there perforation? Free air under diaphragm confirms visceral perforation requiring surgery"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early recognition of danger signs prevents morbidity and mortality.",
+   "h": "Reaching the diagnosis",
+   "p": "Abdominal pain in low-resource settings demands a structured approach to identify surgical emergencies from treatable medical conditions. A systematic history and focused examination direct appropriate investigations and prevent delays in care.",
    "b": [
-    "Peritoneal signs (guarding, rebound) → possible perforation or peritonitis.",
-    "Hypotension (SBP <90 mmHg) or tachycardia >120 bpm → shock.",
-    "Severe vomiting with inability to tolerate fluids → risk of dehydration and electrolyte loss.",
-    "Pregnancy with abdominal pain → rule out ectopic pregnancy or placental abruption."
+    "SOCRATES assessment: Site, Onset, Character, Radiation, Timing, Exacerbating/relieving factors, Associated symptoms",
+    "Migration of pain to the right lower quadrant suggests appendicitis; steady onset may indicate biliary or renal origin",
+    "Examination: Guarding, rebound tenderness, and rigidity indicate peritoneal irritation; McBurney's point tenderness localises appendicitis",
+    "Shifting dullness: fluid level descends to the dependent flank when the patient changes position, making that flank dull and the upper flank resonant",
+    "Investigations: Full blood count (WBC >10×10⁹/L or neutrophilia), CRP, and point-of-care ultrasound as first-line for appendicitis and intussusception",
+    "Urine pregnancy test in all women of childbearing age to exclude ectopic pregnancy and guide management"
    ]
   },
   {
    "h": "Management",
-   "p": "Management follows a hierarchy: stabilisation, targeted therapy for the most likely cause, and definitive treatment. In low‑resource settings, empiric regimens are often required.",
+   "p": "Management prioritises resuscitation, accurate diagnosis, and timely referral. In low-resource settings, conservative measures and appropriate transfer are key when surgical capacity is limited.",
    "b": [
-    "Stabilise airway, breathing, circulation; give IV crystalloid 20 ml/kg for hypotension.",
-    "Empiric antibiotics for suspected intra‑abdominal infection: ceftriaxone + metronidazole (covers gram‑negatives and anaerobes).",
-    "For suspected PID: ceftriaxone + doxycycline + metronidazole as per Ompath protocol.",
-    "If ectopic pregnancy is likely and haemodynamically unstable → urgent laparotomy; if stable and β‑hCG <5000 IU/L, consider methotrexate (avoid if liver disease).",
-    "Analgesia: paracetamol first line; avoid NSAIDs in renal failure or active bleeding."
+    "Nil by mouth and intravenous fluid resuscitation for suspected surgical abdomen to correct dehydration and maintain perfusion",
+    "Analgesia with opioids is safe and does not mask examination findings; provide adequate pain relief early",
+    "Air or contrast enema is the first-line treatment for intussusception in stable children; surgery if reduction fails or perforation suspected",
+    "Early surgical referral for suspected perforated appendix, peritonitis, or bowel obstruction; stabilise and transfer if operating theatre unavailable",
+    "Antibiotics for confirmed or suspected PID: ceftriaxone plus doxycycline plus metronidazole covering gonorrhoea, chlamydia and anaerobes",
+    "Observation and serial examinations for suspected gastroenteritis or early appendicitis where imaging is unavailable"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After acute management, arrange follow‑up to address underlying risk factors and prevent recurrence.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug selection targets the most likely pathogens and conditions while considering availability and resistance patterns in East African hospitals. Key drugs address bacterial infection, pain, and specific conditions like intussusception.",
    "b": [
-    "Re‑evaluate pain resolution within 24‑48 h; if worsening, reassess for missed surgical pathology.",
-    "Vaccinate against hepatitis B and provide malaria prophylaxis where appropriate.",
-    "Educate on safe sexual practices to reduce PID and sexually transmitted infections.",
-    "Screen for sickle‑cell disease in children with recurrent vaso‑occlusive abdominal crises."
+    "Ceftriaxone: third-generation cephalosporin; bactericidal by inhibiting cell wall synthesis; good Gram-negative and some Gram-positive coverage; 50% protein bound; eliminated renally with biliary excretion; half-life ~8 hours; monitor for allergic reactions and C. difficile",
+    "Doxycycline: bacteriostatic; inhibits bacterial protein synthesis by binding 30S ribosomal subunit; good penetration into tissues and pelvic organs; eliminated faecally; half-life ~18-22 hours; photosensitivity and esophagitis key adverse effects",
+    "Metronidazole: antiprotozoal and antibacterial; damages DNA of anaerobic bacteria and parasites; well absorbed orally/IV, distributed widely, eliminated renally; half-life ~8 hours; neurotoxicity with alcohol; contraindicated in first trimester",
+    "Paracetamol: analgesic and antipyretic; primarily metabolised in liver to non-toxic conjugates; small fraction via CYP2E1; eliminated renally; half-life ~2-3 hours; hepatotoxicity in overdose; safe in pregnancy at recommended doses",
+    "Oral rehydration solution: replaces fluids and electrolytes lost in gastroenteritis; glucose facilitates sodium and water absorption via SGLT1; no specific half-life; monitor urine output and signs of dehydration"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions mimic acute abdominal pain but have distinct features.",
+   "h": "Children, pregnancy and older people",
+   "p": "Special groups require tailored assessment and management to address altered physiology, diagnostic challenges, and increased risk of complications. Age and physiological state modify presentation and treatment choices.",
    "b": [
-    "Acute coronary syndrome – chest pain radiating to jaw/left arm, ECG changes; not primarily abdominal.",
-    "Musculoskeletal strain – pain worsens with movement, no peritoneal signs, normal labs.",
-    "Functional abdominal pain – chronic, no red flags, normal investigations.",
-    "Appendicitis vs. right ureteric colic – both cause right lower quadrant pain; colic is intermittent and radiates to groin, often with hematuria."
+    "Children: appendicitis may present with vomiting, anorexia, and non-specific pain; intussusception classically presents with intermittent colicky pain, currant-jelly stools, and a palpable sausage-shaped mass",
+    "Pregnancy: always exclude ectopic pregnancy with urine β-hCG; PID risk is higher with multiple partners or IUD; consider obstetric causes like miscarriage or ovarian torsion alongside abdominal pathology",
+    "Older people: atypical presentation is common; may present with confusion, falls, or minimal pain despite serious pathology like perforated viscus; maintain low threshold for investigation and surgical review"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may be falsely normal, especially early in disease.",
+   "h": "Exam approach",
+   "p": "A systematic approach ensures no critical diagnosis is missed. Focus on the timing, character, and distribution of pain, associated symptoms, and risk factors relevant to low-resource settings.",
    "b": [
-    "Serum lipase may be normal in early pancreatitis; rely on clinical picture and repeat if suspicion persists.",
-    "Ultrasound may miss small amounts of free fluid in obese patients; consider CT if available.",
-    "Pregnancy test can be falsely negative in very early gestation; repeat after 48 h if suspicion remains.",
-    "White‑cell count can be normal in immunocompromised patients with severe infection."
+    "Ask about migration of pain from periumbilical to right iliac fossa.",
+    "Character: constant dull ache or intermittent colicky pain?",
+    "Associated vomiting, diarrhoea, or urinary symptoms?",
+    "Examine for guarding, rebound tenderness, and McBurney's point.",
+    "Check for signs of peritoneal irritation or sepsis.",
+    "Assess for features of intussusception: currant-jelly stool, sausage-shaped mass."
+   ],
+   "t": [
+    {
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging; non-invasive, assesses appendix, bowel wall, and intussusception. Thickened appendix >6mm suggests appendicitis."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Leukocytosis with left shift supports bacterial infection; normal WBC makes acute surgical abdomen less likely."
+    }
+   ]
+  },
+  {
+   "h": "Key clinical entities",
+   "p": "In low-resource settings, common causes of acute abdominal pain include appendicitis, intussusception, and bowel obstruction. Recognition and timely referral are vital to reduce mortality.",
+   "b": [
+    "Appendicitis: migratory pain, nausea, anorexia; peak incidence 10-30 years.",
+    "Intussusception: infant with intermittent colicky pain, sausage-shaped mass, currant-jelly stool.",
+    "Bowel obstruction: distension, absent bowel sounds, history of herniorrhaphy or malignancy.",
+    "Gastroenteritis: diffuse crampy pain, diarrhoea, vomiting; exclude dehydration.",
+    "Peptic ulcer disease: epigastric burning, relieved by food or antacids; may perforate.",
+    "Gynecological causes: PID, ovarian torsion; consider in women of reproductive age."
+   ],
+   "t": [
+    {
+     "a": "Plain abdominal X-ray",
+     "b": "Shows dilated bowel loops (>3cm) or air-fluid levels in obstruction; may be normal in early appendicitis."
+    },
+    {
+     "a": "Urine pregnancy test",
+     "b": "Essential in women of childbearing age to rule out ectopic pregnancy or miscarriage."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Investigations support the clinical diagnosis; imaging and labs help differentiate surgical from medical causes. Thresholds guide urgency of referral.",
+   "b": [
+    "Ultrasound: first-line for right iliac fossa pain; non-ionising, operator-dependent.",
+    "CT scan: reserved for complicated cases or uncertain diagnosis; high sensitivity.",
+    "Lactate: elevated in bowel ischemia or perforation; indicates severe sepsis.",
+    "Blood culture: consider in febrile patients with systemic sepsis; send before antibiotics.",
+    "Stool microscopy: if dysentery suspected; look for invasive organisms.",
+    "Interpretation: abnormal findings must correlate with clinical picture; do not over-rely on isolated results."
+   ],
+   "t": [
+    {
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging; non-invasive, assesses appendix, bowel wall, and intussusception. Thickened appendix >6mm suggests appendicitis."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Leukocytosis with left shift supports bacterial infection; normal WBC makes acute surgical abdomen less likely."
+    }
+   ]
+  },
+  {
+   "h": "Management rationale",
+   "p": "Management depends on the underlying cause, severity, and availability of surgical services. Early recognition and appropriate escalation save lives in resource-limited settings.",
+   "b": [
+    "Appendicitis: early surgical referral; IV antibiotics (ceftriaxone + metronidazole) if perforation suspected.",
+    "Intussusception: air or contrast enema is both diagnostic and therapeutic if patient stable.",
+    "Bowel obstruction: nasogastric decompression, IV fluids, treat underlying cause; surgery if strangulation.",
+    "Gastroenteritis: oral rehydration if able to drink; IV fluids if signs of severe dehydration.",
+    "Pain control: paracetamol safe; avoid high-dose opioids masking symptoms before assessment.",
+    "Referral trigger: peritonitis, hemodynamic instability, failure of conservative management."
+   ],
+   "t": [
+    {
+     "a": "IV fluid resuscitation",
+     "b": "Start immediately in septic or dehydrated patients; 20 mL/kg crystalloid bolus, reassess."
+    },
+    {
+     "a": "Antibiotic therapy",
+     "b": "Empirical cover for gonorrhoea, chlamydia, and anaerobes in suspected PID; ceftriaxone, doxycycline, metronidazole."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe pain with rigidity or rebound tenderness",
-  "Hypotension or tachycardia indicating shock",
-  "Vomiting blood or passing black tarry stools",
-  "Pregnant woman with abdominal pain and vaginal bleeding"
+  "Severe or sudden abdominal pain with vomiting, fever, or signs of peritonitis; blood in stool or vomit; inability to tolerate oral intake; worsening pain after initial improvement; persistent high fever >38.5°C; signs of shock (tachycardia,"
  ],
  "faq": [
   {
-   "q": "Why is the SOCRATES mnemonic useful?",
-   "a": "It ensures a comprehensive pain history, helping to differentiate organ sources and urgency."
+   "q": "What is the first-line imaging for suspected appendicitis in children?",
+   "a": "Abdominal ultrasound, as it avoids radiation and is effective for detecting appendicitis and intussusception."
   },
   {
-   "q": "When should I give antibiotics before imaging?",
-   "a": "If sepsis is suspected (fever, tachycardia, leukocytosis) start empiric antibiotics immediately; imaging can follow."
+   "q": "Which symptom differentiates ureteric colic from other causes of flank pain?",
+   "a": "Radiation from the loin to the groin on the same side as the pain."
   },
   {
-   "q": "Can malaria cause abdominal pain?",
-   "a": "Yes, severe malaria can cause hepatic congestion and splenomegaly, presenting as upper abdominal discomfort."
+   "q": "What is the typical pain radiation pattern of pancreatitis?",
+   "a": "Pain radiates to the back and is relieved by leaning forward."
   }
  ],
  "exam": [
-  "A 22‑year‑old woman presents with lower abdominal pain, cervical motion tenderness and fever. What is the next best step? — Start empiric ceftriaxone, doxycycline and metronidazole for PID before awaiting cultures.",
-  "A patient with known sickle‑cell disease has acute abdominal pain, fever and a drop in haemoglobin. Which complication is most likely? — Vaso‑occlusive crisis causing splenic sequestration; manage with hydration and transfusion if needed.",
-  "You detect free fluid on FAST in a hypotensive male with generalized peritonitis. What is the priority? — Immediate surgical referral for exploratory laparotomy.",
-  "A pregnant woman at 8 weeks gestation has unilateral lower pain and light vaginal bleeding. Which investigation confirms the diagnosis? — Transvaginal ultrasound to locate an ectopic gestational sac.",
-  "Serum lipase is 2.5× normal in a patient with epigastric pain radiating to the back. How should you proceed? — Do not diagnose pancreatitis yet; repeat lipase after 6 h or obtain imaging if clinical suspicion remains high.",
-  "Which feature distinguishes ureteric colic from appendicitis? — Colicky pain radiating from flank to groin with possible hematuria.",
-  "A febrile child from a malaria‑endemic area has abdominal pain and jaundice. What is the most likely diagnosis? — Severe malaria with hepatic involvement; treat with parenteral artesunate.",
-  "Why are NSAIDs avoided in a patient with suspected perforated peptic ulcer? — They impair platelet function and gastric mucosal protection, increasing bleeding risk.",
-  "In a resource‑limited setting without CT, how can you differentiate between perforated viscus and severe gastroenteritis? — Look for peritoneal signs, free fluid on ultrasound, and systemic toxicity; the former requires surgery.",
-  "What red‑flag sign in abdominal pain mandates immediate resuscitation? — Hypotension with tachycardia indicating shock."
+  "What is the first step in evaluating a child with suspected appendicitis? — Obtain history using SOCRATES, perform abdominal exam, order full blood count, CRP, and abdominal ultrasound.",
+  "How do you differentiate intussusception from appendicitis in a child? — Look for intermittent, colicky pain, currant jelly stool, palpable sausage-shaped mass, and confirm with ultrasound.",
+  "What is the management of a stable child with intussusception? — Air or contrast enema under radiological guidance.",
+  "When is surgical referral indicated for suspected appendicitis? — Signs of perforation, peritonitis, or worsening pain despite antibiotics.",
+  "Why is metronidazole added to the treatment of PID? — It covers anaerobic organisms that may be present in the pelvic cavity.",
+  "What is the significance of cervical motion tenderness in a woman with lower abdominal pain? — It suggests pelvic inflammatory disease.",
+  "Which laboratory test is most useful to assess inflammation in acute abdomen? — C-reactive protein, as it rises within 6–8 hours of inflammation.",
+  "What is the hallmark of ureteric colic pain? — Sharp, colicky pain radiating from the loin to the groin on the same side.",
+  "Why is a plain abdominal X-ray not the first investigation for suspected appendicitis? — It has low sensitivity and does not detect early inflammation.",
+  "What is the key feature of pancreatitis pain that helps distinguish it from other abdominal pain? — Relief by leaning forward and radiation to the back."
  ],
  "mcqs": [
   {
-   "q": "A 30‑year‑old man presents with sudden right flank pain radiating to the groin, colicky in nature, and microscopic hematuria. Which is the most appropriate initial investigation?",
+   "q": "A 6‑year‑old boy has colicky abdominal pain that migrates to the right lower quadrant, followed by vomiting. On examination, there is a palpable sausage‑shaped mass. What is the most likely diagnosis?",
    "o": [
-    "Abdominal X‑ray",
-    "Serum amylase",
-    "Urinalysis",
-    "ECG",
-    "Chest X‑ray"
-   ],
-   "a": 2,
-   "e": "Urinalysis detects hematuria supporting ureteric colic; imaging (ultrasound or non‑contrast CT) follows if available."
-  },
-  {
-   "q": "Which of the following is NOT a red‑flag feature in acute abdominal pain?",
-   "o": [
-    "Guarding",
-    "Fever >38°C",
-    "Pain lasting >2 weeks",
-    "Hypotension",
-    "Tachycardia"
-   ],
-   "a": 2,
-   "e": "Chronic pain (>2 weeks) is not an acute red flag; the others indicate possible serious pathology."
-  },
-  {
-   "q": "In a patient with suspected acute pancreatitis, which combination of criteria confirms the diagnosis?",
-   "o": [
-    "Pain >5 days, lipase 2× normal, normal ultrasound",
-    "Typical pain, lipase ≥3× normal, imaging findings",
-    "Fever, leukocytosis, normal lipase",
-    "Abdominal distension, low BP, normal amylase",
-    "Elevated ALT only"
+    "Acute appendicitis",
+    "Intussusception",
+    "Meckel’s diverticulum",
+    "Malrotation with volvulus",
+    "Acute mesenteric ischemia"
    ],
    "a": 1,
-   "e": "Two of three: typical pain, lipase ≥3× ULN, or imaging consistent with pancreatitis."
+   "e": "A sausage‑shaped mass on abdominal examination is classic for intussusception. Appendicitis presents with localized tenderness but no palpable mass. Meckel’s diverticulum and malrotation do not produce a sausage mass, and mesenteric ischemia is unlikely in a child."
   },
   {
-   "q": "A pregnant woman at 10 weeks gestation presents with lower abdominal pain and vaginal bleeding. Which management is appropriate if β‑hCG is 3000 IU/L and she is haemodynamically stable?",
+   "q": "Which imaging modality is first‑line for suspected appendicitis in a child in a low‑resource setting?",
    "o": [
-    "Immediate laparotomy",
-    "Methotrexate therapy",
-    "Observation only",
-    "High‑dose steroids",
-    "IV antibiotics only"
+    "Plain abdominal X‑ray",
+    "Abdominal ultrasound",
+    "Contrast CT scan",
+    "MRI abdomen",
+    "Plain abdominal X‑ray with contrast"
    ],
    "a": 1,
-   "e": "Methotrexate is indicated for stable ectopic pregnancy with β‑hCG <5000 IU/L and no contraindications."
+   "e": "Abdominal ultrasound is the first‑line investigation for suspected appendicitis in children, especially in low‑resource settings, because it is safe, readily available, and cost‑effective. CT and MRI are not first‑line due to cost and radiation concerns."
   },
   {
-   "q": "Which antibiotic regimen best covers the typical pathogens in pelvic inflammatory disease in East Africa?",
+   "q": "A 32‑year‑old man has sudden, severe left flank pain radiating to the groin. Which of the following is the most likely diagnosis?",
    "o": [
-    "Ceftriaxone alone",
-    "Doxycycline alone",
+    "Acute pancreatitis",
+    "Ureteric colic",
+    "Acute cholecystitis",
+    "Acute appendicitis",
+    "Acute mesenteric ischemia"
+   ],
+   "a": 1,
+   "e": "Pain radiating from the loin to the groin on one side is characteristic of ureteric colic. Pancreatitis radiates to the back, cholecystitis is right upper quadrant, appendicitis is right lower quadrant, and mesenteric ischemia presents with diffuse pain."
+  },
+  {
+   "q": "A 5‑year‑old child presents with intermittent abdominal pain and bloody stools. On examination, there is a palpable mass in the right lower quadrant. Which investigation would confirm the diagnosis?",
+   "o": [
+    "Abdominal ultrasound",
+    "Plain abdominal X‑ray",
+    "Contrast enema",
+    "CT scan",
+    "MRI"
+   ],
+   "a": 2,
+   "e": "A contrast enema (air or barium) is the investigation of choice to confirm intussusception, which presents with a palpable mass and intermittent pain. Ultrasound can suggest but enema is diagnostic and therapeutic."
+  },
+  {
+   "q": "A 45‑year‑old woman has epigastric pain that improves when she leans forward. Which organ is most likely involved?",
+   "o": [
+    "Gallbladder",
+    "Pancreas",
+    "Stomach",
+    "Small intestine",
+    "Large intestine"
+   ],
+   "a": 1,
+   "e": "Pain that is relieved by leaning forward is typical of pancreatitis, where inflammation of the pancreas is alleviated by changing posture. Gallbladder pain is usually right upper quadrant, stomach pain is epigastric but not posture‑dependent, and small or large intestine pain does not improve by leaning forward."
+  },
+  {
+   "q": "A 28‑year‑old woman presents with lower abdominal pain, cervical motion tenderness, and fever. In a low‑resource setting, which antibiotic regimen is most appropriate for empiric treatment of pelvic inflammatory disease?",
+   "o": [
+    "Amoxicillin",
+    "Ceftriaxone plus doxycycline",
+    "Ciprofloxacin",
     "Metronidazole alone",
-    "Ceftriaxone + doxycycline + metronidazole",
-    "Ampicillin + gentamicin"
+    "Penicillin G"
+   ],
+   "a": 1,
+   "e": "Ceftriaxone plus doxycycline covers Neisseria gonorrhoeae and Chlamydia trachomatis, the common causes of PID. Metronidazole is added for anaerobes, but the combination of ceftriaxone and doxycycline is the standard empiric therapy. The other options lack coverage of the main pathogens."
+  },
+  {
+   "q": "A 5‑year‑old boy in a rural clinic has abdominal pain that started 12 hours ago, now with vomiting and a palpable sausage‑shaped mass in the right lower quadrant. Which investigation should be performed first?",
+   "o": [
+    "Plain abdominal X‑ray",
+    "Abdominal ultrasound",
+    "CT scan",
+    "MRI",
+    "Colonoscopy"
+   ],
+   "a": 1,
+   "e": "Abdominal ultrasound is the first‑line, non‑radiating, bedside test for intussusception, especially in children. X‑ray may show obstruction but is less specific. CT, MRI, and colonoscopy are not first‑line in low‑resource settings."
+  },
+  {
+   "q": "A 32‑year‑old man presents with sudden, severe epigastric pain radiating to the back, relieved by leaning forward. Which laboratory test is most useful to confirm pancreatitis?",
+   "o": [
+    "Serum amylase",
+    "Serum lipase",
+    "Serum bilirubin",
+    "Serum amylase and lipase",
+    "Serum calcium"
    ],
    "a": 3,
-   "e": "Combination covers N. gonorrhoeae, C. trachomatis and anaerobes, matching Ompath guidelines."
+   "e": "Both serum amylase and lipase are elevated in pancreatitis; lipase is more specific. The combination confirms the diagnosis. Bilirubin, calcium, or amylase alone are insufficient."
   },
   {
-   "q": "A patient with known sickle‑cell disease presents with acute abdominal pain, fever, and a rapid drop in haemoglobin. Which complication should be ruled out first?",
+   "q": "A 45‑year‑old woman with a history of diabetes presents with sudden left flank pain radiating to the groin. In a low‑resource setting, what is the most likely diagnosis and first step in management?",
    "o": [
-    "Appendicitis",
-    "Splenic sequestration",
-    "Peptic ulcer",
-    "Cholecystitis",
-    "Renal colic"
+    "Appendicitis; perform appendectomy",
+    "Ureteric colic; give analgesia and arrange ultrasound",
+    "Diverticulitis; start antibiotics",
+    "Mesenteric ischemia; immediate surgery",
+    "Renal colic; prescribe alpha‑blocker"
    ],
    "a": 1,
-   "e": "Splenic sequestration causes sudden anemia and abdominal pain; urgent ultrasound and transfusion may be needed."
+   "e": "The pain pattern suggests ureteric colic. Initial management is analgesia and ultrasound to confirm a stone. Appendicitis and diverticulitis have different pain locations. Mesenteric ischemia and alpha‑blocker use are not first steps."
   },
   {
-   "q": "Which sign on physical examination suggests free intra‑abdominal fluid in a supine patient?",
+   "q": "A 60‑year‑old man with chronic abdominal pain and weight loss is found to have a palpable mass in the epigastrium. In a low‑resource hospital, which imaging modality is most appropriate to evaluate for gastric cancer?",
    "o": [
-    "Murphy’s sign",
-    "McBurney’s point tenderness",
-    "Shifting dullness",
-    "Kernig’s sign",
-    "Rovsing’s sign"
+    "Abdominal ultrasound",
+    "Upper GI endoscopy",
+    "CT scan",
+    "MRI",
+    "Plain X‑ray"
+   ],
+   "a": 1,
+   "e": "Upper GI endoscopy allows direct visualization and biopsy of gastric lesions and is the gold standard for diagnosing gastric cancer. Ultrasound is limited for gastric masses; CT and MRI are not routinely available; X‑ray is non‑diagnostic."
+  },
+  {
+   "q": "A 22‑year‑old man presents with acute abdominal pain, fever, and guarding. Laboratory shows leukocytosis. In a low‑resource setting, what is the most appropriate next step?",
+   "o": [
+    "Start broad‑spectrum antibiotics and observe",
+    "Immediate exploratory laparotomy",
+    "Perform abdominal ultrasound",
+    "Order CT scan",
+    "Give analgesics only"
    ],
    "a": 2,
-   "e": "Shifting dullness indicates fluid moving with patient position, typical of ascites or hemoperitoneum."
-  },
-  {
-   "q": "In a low‑resource setting without CT, what is the most reliable bedside tool to assess for perforated viscus?",
-   "o": [
-    "Chest X‑ray",
-    "FAST ultrasound",
-    "Serum lipase",
-    "Urine dipstick",
-    "ECG"
-   ],
-   "a": 1,
-   "e": "FAST can detect free fluid suggesting perforation; it is portable and rapid."
+   "e": "Leukocytosis and guarding suggest peritonitis; an abdominal ultrasound can identify perforation or abscess and guide urgent surgery. Immediate surgery without imaging is risky; antibiotics alone delay needed intervention."
   }
  ],
  "saqs": [
   {
-   "q": "Outline a step‑by‑step approach to a patient presenting with acute lower abdominal pain in a rural East African clinic (5 marks).",
+   "q": "Describe the typical pain pattern and migration in a patient with suspected acute appendicitis.",
    "marks": 5,
-   "answer": "1. Assess airway, breathing, circulation; give IV fluids if hypotensive. 2. Take a SOCRATES history, include pregnancy test, urinary symptoms and sexual history. 3. Perform focused exam: look for guarding, rebound, cervical motion tenderness, flank tenderness, and assess vitals. 4. Order bedside FAST, urine dipstick, FBC, serum electrolytes, and pregnancy test; if ultrasound shows free fluid or ectopic pregnancy, refer urgently. 5. Initiate empiric therapy: ceftriaxone + metronidazole for suspected infection, analgesia, and arrange transfer if surgical abdomen suspected."
+   "answer": "Pain often starts as diffuse periumbilical discomfort, then localises to the right iliac fossa. Classic migration occurs as inflammation tracks along the parietal peritoneum, resulting in McBurney’s point tenderness."
   },
   {
-   "q": "Discuss how malaria can present as abdominal pain and the key investigations to differentiate it from other causes (5 marks).",
+   "q": "List three key features that differentiate ureteric colic from biliary colic.",
    "marks": 5,
-   "answer": "1. Severe malaria may cause hepatic congestion, splenomegaly and right upper quadrant pain. 2. History often includes fever, chills, recent travel to endemic area, and possible anaemia. 3. Physical exam may reveal hepatomegaly, splenomegaly, and jaundice. 4. Investigations: thick and thin blood smears or rapid diagnostic test for Plasmodium; CBC showing thrombocytopenia; LFTs may be mildly elevated. 5. Absence of peritoneal signs, normal ultrasound without free fluid, and positive malaria test point to malaria rather than surgical abdomen."
+   "answer": "Ureteric colic pain radiates from the loin to the groin on the ipsilateral side and is associated with urinary symptoms. Biliary colic typically localises to the right upper quadrant, may radiate to the shoulder, and is often triggered by a heavy meal."
   },
   {
-   "q": "Explain the rationale for avoiding NSAIDs in a patient with suspected perforated peptic ulcer (5 marks).",
+   "q": "Outline the essential components of the history taking for acute abdominal pain.",
    "marks": 5,
-   "answer": "1. NSAIDs inhibit cyclo‑oxygenase, reducing prostaglandin synthesis that protects gastric mucosa. 2. This impairs mucosal healing and increases risk of further ulceration and bleeding. 3. NSAIDs also impair platelet aggregation, worsening any existing hemorrhage. 4. In perforation, bleeding and peritonitis are already present; NSAIDs can exacerbate both. 5. Therefore analgesia should be with paracetamol or opioids, and NSAIDs are withheld until surgical repair."
+   "answer": "Key elements include the site, onset, character, radiation, timing, exacerbating and relieving factors, and associated symptoms such as vomiting, changes in bowel habit, or urinary symptoms."
+  },
+  {
+   "q": "Describe the clinical features of shifting dullness in ascites.",
+   "marks": 5,
+   "answer": "The fluid level falls to the dependent flank when the patient changes position, making that flank dull to percussion while the upper flank becomes resonant."
   }
  ],
  "essays": [
   {
-   "q": "Write a comprehensive essay on the assessment and management of acute abdominal pain in low‑resource settings, covering epidemiology, differential diagnosis, investigation strategies, initial treatment, and referral pathways (20 marks).",
+   "q": "Acute abdominal pain in adults: approach to diagnosis and management.",
    "marks": 20,
-   "answer": "1. Epidemiology – Acute abdominal pain accounts for 10‑15 % of emergency visits; in East Africa infectious, obstetric and surgical causes predominate. 2. Differential diagnosis – Categorised by region: upper (peptic ulcer, pancreatitis, malaria‑related hepatic congestion), lower male (UTI, ureteric colic, schistosomiasis), lower female (PID, ectopic pregnancy, obstetric hemorrhage), systemic (DKA, sickle‑cell crisis, severe malaria). 3. History – Use SOCRATES, ask about pregnancy, urinary symptoms, sexual history, recent travel, sickle‑cell status, malaria prophylaxis. 4. Examination – Vital signs, abdominal inspection, auscultation, palpation for tenderness, guarding, rebound, organomegaly; pelvic exam in females; assess for peritoneal signs. 5. Red‑flags – Hypotension, tachycardia, peritoneal signs, altered mental status, massive vaginal bleeding. 6. Investigations – Prioritise bedside FAST, urine dipstick, pregnancy test, FBC, electrolytes, serum lipase, malaria RDT; use ultrasound for obstetric assessment; if CT unavailable, rely on clinical judgement and repeat labs. 7. Initial treatment – Resuscitation with IV crystalloids, analgesia (paracetamol), empiric antibiotics (ceftriaxone + metronidazole) for suspected intra‑abdominal infection, anti‑malarial therapy if malaria confirmed, insulin and fluids for DKA, transfusion for severe anaemia. 8. Specific management – PID: ceftriaxone + doxycycline + metronidazole; ectopic pregnancy: methotrexate if stable, surgery if unstable; ureteric colic: analgesia, hydration, consider lithotripsy referral; pancreatitis: fluid resuscitation, bowel rest, analgesia. 9. Referral – Immediate surgical review for perforation, obstruction, ischemia; obstetric referral for ectopic pregnancy or obstetric hemorrhage; higher‑level centre for advanced imaging or intensive care. 10. Follow‑up – Review pain resolution, repeat labs, counsel on prevention (safe sex, malaria prophylaxis, vaccination, sickle‑cell screening). 11. Prevention – Health education, antenatal care, STI screening, malaria control, safe water, nutrition. This structured approach ensures timely identification of life‑threatening conditions while optimising resource use."
+   "answer": "History and SOCRATES assessment (3 marks): site, onset, character, radiation, timing, exacerbating/relieving factors, and associated symptoms localise the likely cause. Examination (4 marks): look for guarding, rigidity, and specific signs such as Murphy’s or Rovsing’s. Investigations (5 marks): bedside ultrasound as first-line for biliary and renal pathology; CT for unclear aetiology; plain X-ray for obstruction or perforation. Diagnosis (4 marks): differentiate surgical emergencies (perforated ulcer, ruptured AAA) from medical conditions (PID, gastroenteritis). Management (4 marks): nil by mouth, analgesia, antiemetics, and urgent surgical referral for peritonitis or vascular catastrophe; conservative treatment for uncomplicated colitis or early appendicitis. Complications (4 marks): perforation leading to generalised peritonitis, sepsis, and multi-organ failure if delayed."
+  },
+  {
+   "q": "Acute pancreatitis: aetiology, clinical features, and management.",
+   "marks": 20,
+   "answer": "Aetiology (4 marks): gallstones and alcohol account for the majority of cases; less common causes include hypertriglyceridaemia, hypercalcaemia, and drug-induced. Clinical features (4 marks): severe epigastric pain radiating through to the back, relieved by leaning forward; nausea, vomiting, and fever may be present. Signs (4 marks): Grey Turner’s and Cullen’s signs indicate retroperitoneal haemorrhage; tachycardia and hypotension suggest severe systemic involvement. Investigations (4 marks): serum amylase and lipase three times the upper limit of normal; abdominal ultrasound or CT to identify gallstones or necrosis. Management (4 marks): aggressive IV fluid resuscitation within the first 24 hours; analgesia; nil by mouth; endoscopic retrograde cholangiopancreaticotherapy for gallstone pancreatitis; ICU transfer for organ failure. Complications (4 marks): pancreatic necrosis, infected necrosis, pseudocyst formation, and systemic inflammatory response syndrome leading to multi-organ dysfunction."
   }
  ],
  "related": [
-  "Acute Appendicitis",
-  "Ectopic Pregnancy",
-  "Pelvic Inflammatory Disease",
-  "Acute Pancreatitis",
-  "Ureteric Colic",
-  "Severe Malaria",
-  "Diabetic Ketoacidosis",
-  "Sickle‑Cell Crisis"
+  "Appendicitis",
+  "Intussusception",
+  "Pelvic inflammatory disease",
+  "Ureteric colic",
+  "Pancreatitis",
+  "Meckel’s diverticulum",
+  "Malrotation with volvulus",
+  "Abdominal ultrasound"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-02",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-02",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Take a focused history using SOCRATES and ask targeted questions for abdominal pain; then perform a systematic exam looking for localisation, peritoneal signs and organ‑specific findings.",
-    "b": [
-     "Onset: sudden vs gradual, relation to meals, trauma or menstrual cycle.",
-     "Character: colicky, constant, burning, tearing; ask if pain improves leaning forward.",
-     "Radiation: to back (pancreas), groin (ureter), shoulder (diaphragmatic irritation).",
-     "Associated symptoms: vomiting, fever, urinary changes, vaginal discharge or bleeding.",
-     "Risk factors: recent travel, malaria, sickle‑cell disease, pregnancy, known stones or ulcers.",
-     "Examination step 1 – inspection: distension, scars, visible peristalsis, bruising.",
-     "Step 2 – auscultation: absent bowel sounds suggest ileus; high‑pitched sounds suggest obstruction.",
-     "Step 3 – palpation: light touch for tenderness, deep for guarding, rebound for peritoneal irritation; note localisation.",
-     "Step 4 – special tests: Murphy’s sign (gallbladder), Rovsing’s sign (appendicitis), psoas sign (retrocecal appendix), obturator sign (pelvic appendix).",
-     "What bedside tests cannot tell you: they cannot confirm perforation without imaging, nor differentiate pancreatitis from peptic ulcer without labs."
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer a single clinical question; interpret results with defined cut‑offs; have alternatives when a test is unavailable.",
-    "b": [
-     "Full blood count – looks for leukocytosis (>12 ×10⁹/L) indicating infection or neutropenia suggesting malaria; haemoglobin drop may signal sickle‑cell crisis or bleeding.",
-     "Serum electrolytes & renal function – assess dehydration, renal obstruction; creatinine >150 µmol/L may limit contrast use.",
-     "Serum lipase – value ≥3 × upper limit confirms acute pancreatitis; normal lipase makes pancreatitis unlikely.",
-     "Urinalysis – leukocyte esterase positive with nitrites suggests UTI; microscopic haematuria with crystals points to ureteric colic.",
-     "Pregnancy test – any positive in reproductive age mandates obstetric ultrasound before imaging.",
-     "FAST (focused assessment with sonography for trauma) – free fluid in Morison’s pouch or pelvis indicates intra‑abdominal bleed; negative does not rule out perforation.",
-     "Abdominal ultrasound – first line for hepatobiliary disease, obstetric assessment, and renal stones when CT unavailable.",
-     "Plain abdominal X‑ray – looks for air under diaphragm (perforation), dilated loops (obstruction)."
-    ],
-    "t": [
-     {
-      "a": "Serum lipase",
-      "b": "Confirms pancreatitis; ≥3 × upper limit is diagnostic, <3 × normal makes it unlikely."
-     },
-     {
-      "a": "FAST",
-      "b": "Detects free intraperitoneal fluid; positive = likely bleed or perforation, negative does not exclude hollow‑viscus injury."
-     },
-     {
-      "a": "Urinalysis",
-      "b": "Distinguishes urinary source; leukocytes with nitrites = infection, haematuria without nitrites = possible stone."
-     },
-     {
-      "a": "Abdominal X‑ray",
-      "b": "Shows free air (perforation) or air‑fluid levels (obstruction); absence does not exclude early perforation."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Use clinical criteria to categorise abdominal pain into diagnostic groups and severity stages that guide urgency of intervention.",
-    "b": [
-     "Mild: pain <4/10, normal vitals, no guarding or rebound, able to eat.",
-     "Moderate: pain 4‑7/10, mild fever (<38.5 °C) or tachycardia (90‑120 bpm), no peritoneal signs.",
-     "Severe: pain ≥8/10, hypotension (SBP <90 mmHg) or tachypnea (>22/min), guarding/rebound, altered mental status.",
-     "Critical (surgical abdomen): shock, loss of consciousness, rigid abdomen, absent bowel sounds, free air on imaging.",
-     "Diagnostic grouping – upper GI (peptic ulcer, pancreatitis), lower GI (appendicitis, colitis), genitourinary (UTI, stones, ectopic), systemic (DKA, malaria).",
-     "Red‑flag checklist – peritoneal signs, hemodynamic instability, vomiting blood, inability to pass stool or flatus >24 h."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several pathologies mimic each other; key discriminators help avoid misdiagnosis.",
-    "b": [
-     "Appendicitis vs ureteric colic – colicky flank pain radiating to groin, haematuria, and positive flank tenderness point to stone; migratory right iliac fossa pain with Rovsing’s sign favours appendicitis.",
-     "Ectopic pregnancy vs PID – positive pregnancy test, unilateral adnexal tenderness, and no cervical motion tenderness suggest ectopic; cervical motion tenderness and mucopurulent discharge suggest PID.",
-     "Acute pancreatitis vs perforated ulcer – epigastric pain radiating to back, lipase ≥3 × normal, and absent peritoneal rigidity suggest pancreatitis; sudden severe pain with rigid abdomen and free air on X‑ray suggest perforation.",
-     "Septic malaria vs typhoid fever – malaria often has jaundice, anemia, and positive rapid test; typhoid presents with stepwise fever, rose spots, and relative bradycardia."
-    ],
-    "t": [
-     {
-      "a": "Appendicitis vs ureteric colic",
-      "b": "Stone: haematuria, flank tenderness, pain radiates to groin; Appendicitis: migratory RLQ pain, rebound, Rovsing’s sign."
-     },
-     {
-      "a": "Ectopic pregnancy vs PID",
-      "b": "Ectopic: positive pregnancy test, unilateral adnexal mass, no cervical motion tenderness; PID: cervical motion tenderness, discharge, bilateral pain."
-     },
-     {
-      "a": "Pancreatitis vs perforated ulcer",
-      "b": "Pancreatitis: lipase ≥3 × ULN, pain improves leaning forward; Perforation: rigid abdomen, free air on X‑ray."
-     },
-     {
-      "a": "Malaria vs typhoid",
-      "b": "Malaria: positive rapid test, anemia, jaundice; Typhoid: stepwise fever, rose spots, relative bradycardia."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach ensures that life‑threatening causes are treated first, while still addressing the underlying disease.",
-    "b": [
-     "1️⃣ Initial assessment: ABCs, vital signs, pain score, bedside FAST if perforation or bleed suspected.",
-     "2️⃣ Stabilisation: IV crystalloid bolus for hypotension, oxygen if SpO₂ < 94 %, analgesia with opioid or paracetamol; avoid NSAIDs if perforation possible.",
-     "3️⃣ Targeted investigations: bedside urine dipstick, full blood count, malaria rapid test, serum lactate, and focused ultrasound; send urine for microscopy if ureteric colic suspected.",
-     "4️⃣ Empiric therapy while awaiting results: broad‑spectrum antibiotics (e.g., ceftriaxone + metronidazole) for suspected intra‑abdominal infection; antimalarial if malaria test positive; insulin drip for DKA.",
-     "5️⃣ Definitive treatment: surgical review for peritoneal signs, obstetric emergency, or obstructive uropathy; percutaneous drainage for abscess; endoscopic removal for gallstone pancreatitis when indicated.",
-     "6️⃣ Monitoring: repeat vitals every 15 min until stable, urine output, pain reassessment, and serial abdominal exams; track lactate and hemoglobin trends.",
-     "7️⃣ Escalation/Referral: call senior surgeon or obstetrician if worsening guarding, rising lactate, or hemodynamic collapse; arrange transfer to higher‑level centre if imaging or intensive care unavailable."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects helps you intervene early and avoid harmful interactions, especially in low‑resource settings where monitoring is limited.",
-    "b": [
-     "Ceftriaxone: may cause biliary sludge; if jaundice appears, switch to a non‑beta‑lactam.",
-     "Metronidazole: produces a metallic taste and can cause peripheral neuropathy with prolonged use; stop if neuropathy develops.",
-     "Opioids (e.g., morphine): risk of respiratory depression, especially in hypoxic patients; give naloxone if breathing slows.",
-     "IV fluids (normal saline): large volumes can cause hyperchloremic acidosis; monitor serum electrolytes and switch to balanced solution if acidosis emerges.",
-     "Insulin infusion: hypoglycaemia is the main danger; check capillary glucose every hour and give dextrose if <70 mg/dL.",
-     "Antimalarials (artesunate): hemolysis may occur in G6PD deficiency; test if hemolysis signs appear."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications often signal that the initial management is insufficient and require higher‑level care.",
-    "b": [
-     "Perforation → free air on ultrasound or X‑ray, sudden worsening pain, tachycardia; call surgery immediately.",
-     "Septic shock → lactate > 2 mmol/L, MAP < 65 mmHg despite fluids; start vasopressors and transfer to ICU.",
-     "Acute kidney injury → urine output < 0.5 mL/kg/h, rising creatinine; adjust fluid balance and avoid nephrotoxic drugs.",
-     "Massive hemorrhage (e.g., ruptured ectopic) → falling hemoglobin, hypotension, abdominal distension; massive transfusion protocol and urgent operative intervention.",
-     "Pancreatitis necrosis → persistent fever, rising CRP, CT evidence; consider percutaneous necrosectomy.",
-     "DVT/PE in immobilised patients → new chest pain or dyspnoea; start anticoagulation if no contraindication."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and local conditions can mask or modify typical presentations and affect drug choices.",
-    "b": [
-     "HIV infection: higher risk of opportunistic abdominal infections (e.g., CMV colitis); CD4 count guides prophylaxis and drug selection.",
-     "Tuberculosis: may present as chronic abdominal pain with ascites; consider GeneXpert on fluid and avoid steroids unless TB confirmed.",
-     "Malnutrition: reduces plasma protein binding, increasing free drug levels; monitor for toxicity of aminoglycosides and quinolones.",
-     "Pregnancy: avoid ionising imaging, limit NSAIDs after 20 weeks, use cefazolin or ampicillin for infection, and give safe analgesia.",
-     "Diabetes: hyperglycaemia worsens infection; insulin required, but watch for hypoglycaemia when oral intake is nil.",
-     "Herbal remedies (e.g., St. John’s wort): induce CYP enzymes, lowering efficacy of antibiotics; ask patients about traditional medicines.",
-     "Alcohol use: predisposes to pancreatitis and interferes with liver metabolism of drugs; avoid acetaminophen in chronic heavy drinkers.",
-     "Renal or hepatic failure: dose‑adjust or avoid nephrotoxic/ hepatotoxic agents; prefer renally cleared antibiotics like ertapenem if GFR < 30 mL/min."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring care to vulnerable populations improves outcomes while respecting resource constraints.",
-    "b": [
-     "Children: use weight‑based fluid resuscitation, avoid radiation; prefer ultrasound for appendicitis; give cefotaxime + metronidazole for intra‑abdominal infection.",
-     "Pregnant women: prioritize maternal stability, use ultrasound for diagnosis, give ceftriaxone + metronidazole for PID, avoid teratogenic drugs, monitor fetal heart rate.",
-     "Elderly: lower physiological reserve, higher baseline pain thresholds; start with lower opioid doses, watch for delirium, and consider early surgical review.",
-     "People with HIV: screen for opportunistic pathogens, use broader antimicrobial coverage, adjust doses for drug‑drug interactions with antiretrovirals.",
-     "Low‑resource settings: rely on clinical scoring (e.g., peritoneal signs, shock index) when imaging unavailable; use rapid malaria test, point‑of‑care lactate, and empiric broad‑spectrum antibiotics."
-    ]
-   }
-  ],
-  "facts": [
-   "Pain score ≥8/10 with guarding or rebound suggests surgical abdomen requiring immediate review.",
-   "SBP <90 mmHg or HR >120 bpm defines shock in abdominal emergencies.",
-   "Free fluid on FAST in a hypotensive patient has >90% positive predictive value for solid organ injury.",
-   "Ureteric colic pain character: colicky, starts in flank, radiates to groin/testis, comes in waves.",
-   "Ectopic pregnancy β-hCG discriminator: <1500 IU/L = serial US; ≥1500 IU/L = likely intrauterine or non-viable.",
-   "Pancreatitis lipase: >3× upper limit of normal is diagnostic; amylase is non-specific.",
-   "NSAIDs contraindicated in suspected perforated peptic ulcer due to risk of worsening bleeding/perforation.",
-   "Schistosomiasis colitis: insidious onset of bloody diarrhea, eosinophilia, and bladder symptoms.",
-   "Sickle-cell vaso-occlusive crisis: bone pain + abdominal pain + drop in Hb; avoid opioids if possible."
-  ],
-  "mnemonics": [
-   {
-    "n": "SOCRATES",
-    "t": "Site, Onset, Character, Radiation, Timing, Exacerbating/relieving factors, Associated symptoms. Used to structure history of any abdominal pain."
-   },
-   {
-    "n": "SIRS criteria",
-    "t": "Systemic inflammatory response syndrome: Temp >38 or <36, HR >90, RR >20, WBC >12k or <4k. Triggers sepsis workup in abdominal pain."
-   },
-   {
-    "n": "Rovsing's sign",
-    "t": "RLQ pain on palpation of LLQ. Suggests appendicitis even if pain is not yet in the right iliac fossa."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "A 22‑year‑old woman presents with lower abdominal pain, cervical motion tenderness and fever. What is the most likely diagnosis and initial management?",
-    "a": "Most likely pelvic inflammatory disease (PID). Initial management is empirical antibiotics: doxycycline plus metronidazole covering anaerobes, plus safe sex counselling and partner treatment.",
-    "hot": true
-   },
-   {
-    "q": "A patient with known sickle‑cell disease has acute abdominal pain, fever and a drop in haemoglobin. What is the priority investigation and diagnosis?",
-    "a": "Priority is bedside ultrasound to rule out splenic sequestration or hepatic crisis; most likely sickle‑cell vaso‑occlusive crisis with abdominal crisis. Manage with analgesia, hydration, and transfusion if Hb <7 g/dL.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "You detect free fluid on FAST in a hypotensive male with generalized peritonitis. What is the priority action?",
-    "a": "Assume solid organ injury with haemorrhage. Urgent laparotomy/exploration is required; do not delay for CT. Resuscitate en route.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A pregnant woman at 8 weeks gestation has unilateral lower pain and light vaginal bleeding. Which investigation is most important?",
-    "a": "Transvaginal ultrasound to locate gestation and rule out ectopic pregnancy. If β‑hCG <1500 IU/L and US is non‑diagnostic, serial β‑hCG every 48 hours.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 27‑year‑old presents with lower abdominal pain, urinary frequency, and flank pain radiating to the groin. Urinalysis shows leukocytes but no nitrites. Which diagnosis is most likely?",
-    "a": "Ureteric colic (renal stone) rather than UTI. No nitrites makes uncomplicated UTI less likely. Manage with analgesia and IV fluids; urology review if obstruction persists.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 31‑year‑old woman with a history of PID presents with lower abdominal pain and fever. Cervical motion tenderness is absent. Which of the following is the most appropriate next step?",
-    "a": "Repeat pelvic examination to confirm tenderness; if still absent, consider alternative causes (e.g., appendicitis, ovarian cyst) and request USS or CT pelvis.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 28‑year‑old presents with lower abdominal pain, vaginal bleeding, and a positive pregnancy test. Her β‑hCG is 1,200 IU/L and transvaginal ultrasound shows no intrauterine gestation. What is the most appropriate management?",
-    "a": "Diagnostic laparoscopy or serial β‑hCG monitoring every 48 hours. With β‑hCG <1500 IU/L and no IUP, expectant management or methotrexate if rising/falling trends are confirmed.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 30‑year‑old woman presents with lower abdominal pain, fever, and purulent vaginal discharge. She has a history of multiple sexual partners. Which laboratory test is essential before starting treatment?",
-    "a": "Nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis to guide targeted therapy and contact tracing.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 28‑year‑old woman with a 3 cm pedunculated subserosal fibroid presents with sudden, severe lower abdominal pain. What is the most likely diagnosis?",
-    "a": "Degeneration (red degeneration) of the fibroid, typically occurring in pregnancy; manage supportively with analgesia and bed rest.",
-    "past": true
-   },
-   {
-    "q": "A 27‑year‑old woman with a 3 cm intramural fibroid is pregnant at 20 weeks. She develops sudden, localized lower abdominal pain. What is the most likely cause?",
-    "a": "Fibroid torsion or acute placental abruption; ultrasound is essential to differentiate. Torsion presents with acute pain and fetal distress.",
-    "past": true
-   },
-   {
-    "q": "A 32‑year‑old woman with a positive urine pregnancy test reports lower abdominal pain and spotting. She is tachycardic and has a blood pressure of 90/55 mmHg. What is the priority action?",
-    "a": "Immediate exclusion of ectopic pregnancy with transvaginal ultrasound and β‑hCG; if unstable, prepare for emergency laparotomy.",
-    "past": true
-   },
-   {
-    "q": "Serum lipase is 2.5× normal in a patient with epigastric pain radiating to the back. How should you interpret this?",
-    "a": "Lipase >3× upper limit of normal is diagnostic for acute pancreatitis; 2.5× is suggestive but not definitive. Exclude other causes and repeat lipase if clinical suspicion remains.",
-    "past": true
-   },
-   {
-    "q": "Which feature distinguishes ureteric colic from appendicitis?",
-    "a": "Ureteric colic is colicky, starts in flank, radiates to groin, and may have hematuria. Appendicitis is constant, periumbilical to RLQ, with anorexia and guarding.",
-    "past": true
-   },
-   {
-    "q": "A febrile child from a malaria‑endemic area has abdominal pain and jaundice. What is the most likely diagnosis?",
-    "a": "Severe malaria with hepatic involvement (malarial hepatitis). Look for parasites on blood smear; treat with artemisinin-based combination therapy.",
-    "past": true
-   },
-   {
-    "q": "Why are NSAIDs avoided in a patient with suspected perforated peptic ulcer?",
-    "a": "NSAIDs inhibit platelet function and can worsen bleeding or mask the clinical picture; they are contraindicated until surgical assessment is complete.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 25-year-old woman presents with acute onset severe epigastric pain, nausea, and vomiting. She appears distressed. Vital signs: HR 110, BP 130/80. What is the most likely diagnosis?",
-    "o": [
-     "A. Acute cholecystitis",
-     "B. Peptic ulcer perforation",
-     "C. Acute pancreatitis",
-     "D. Mesenteric ischemia"
-    ],
-    "a": 2,
-    "e": "Elevated amylase/lipase and pain radiating to back are classic; cholecystitis typically has RUQ fever and Murphy's sign."
-   },
-   {
-    "q": "A 30-year-old man has sudden onset right flank pain radiating to the groin, nausea, and macroscopic hematuria. Urinalysis shows many WBCs and RBCs, no nitrites. What is the most likely diagnosis?",
-    "o": [
-     "A. Uncomplicated UTI",
-     "B. Ureteric colic",
-     "C. Acute pyelonephritis",
-     "D. Appendicitis"
-    ],
-    "a": 1,
-    "e": "Colicky flank-to-groin pain with hematuria and sterile pyuria (no nitrites) is typical of renal colic."
-   },
-   {
-    "q": "A 22-year-old sexually active woman has lower abdominal pain, purulent vaginal discharge, and cervical motion tenderness. Temperature 38.2°C. Which single organism is most commonly identified?",
-    "o": [
-     "A. Trichomonas vaginalis",
-     "B. Neisseria gonorrhoeae",
-     "C. Chlamydia trachomatis",
-     "D. Gardnerella vaginalis"
-    ],
-    "a": 2,
-    "e": "Chlamydia trachomatis is the most frequent cause of PID; gonorrhoeae often co-exists but Chlamydia alone is most common."
-   },
-   {
-    "q": "A pregnant woman at 10 weeks gestation has unilateral lower abdominal pain and vaginal bleeding. β‑hCG is 2,000 IU/L. Transvaginal ultrasound shows no intrauterine gestation. What is the most likely diagnosis?",
-    "o": [
-     "A. Threatened miscarriage",
-     "B. Ectopic pregnancy",
-     "C. Decidual cast",
-     "D. Corpus luteum cyst"
-    ],
-    "a": 1,
-    "e": "With β‑hCG >1500 and no IUP on USS, ectopic pregnancy is the top concern until proven otherwise."
-   },
-   {
-    "q": "A patient with known perforated peptic ulcer has board-like abdomen and free air under diaphragm on X-ray. Which analgesic should be avoided?",
-    "o": [
-     "A. Paracetamol",
-     "B. Morphine",
-     "C. Ibuprofen",
-     "D. Omeprazole"
-    ],
-    "a": 2,
-    "e": "Ibuprofen and other NSAIDs impair platelet aggregation and can exacerbate bleeding in perforation."
-   },
-   {
-    "q": "A 45-year-old man with epigastric pain that worsens after meals and radiates to the back. Lipase is 3× upper limit of normal. What is the next best step?",
-    "o": [
-     "A. Order abdominal CT",
-     "B. Start IV fluid resuscitation alone",
-     "C. Diagnose acute pancreatitis and initiate supportive care",
-     "D. Perform urgent ERCP"
-    ],
-    "a": 2,
-    "e": "Lipase >3× ULN diagnostic; proceed with IV fluids, analgesia, and NPO status, not immediate CT or ERCP."
-   },
-   {
-    "q": "A febrile 5-year-old from a malaria-endemic area presents with abdominal pain, vomiting, and jaundice. What is the most likely cause?",
-    "o": [
-     "A. Acute gastroenteritis",
-     "B. Severe malaria with hepatic involvement",
-     "C. Typhoid fever",
-     "D. Intussusception"
-    ],
-    "a": 1,
-    "e": "Jaundice + abdominal pain in malaria-endemic area highly suggests severe malaria with liver involvement; confirm with blood smear."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 26-year-old woman presents with 12 hours of lower abdominal pain, fever of 38.5°C, and purulent vaginal discharge. Examination shows cervical motion tenderness. No rebound tenderness. Urine dipstick shows leukocytes but no nitrites.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Empirical antibiotic treatment should be initiated immediately with doxycycline plus metronidazole, covering both aerobic and anaerobic organisms, and the sexual partner should be treated simultaneously."
-     },
-     {
-      "q": "Which investigation is essential before starting treatment?",
-      "a": "NAAT results do not delay treatment; empirical therapy should start immediately while results are pending."
-     },
-     {
-      "q": "What red‑flag feature would change management to urgent surgical review?",
-      "a": "These features warrant immediate surgical assessment and possible intervention."
-     }
-    ]
-   },
-   {
-    "v": "A 35-year-old man presents with sudden onset severe epigastric pain that radiates through to the back, nausea, and vomiting. He appears anxious. Vital signs: HR 112, BP 125/80. He has a blood alcohol history. Serum amylase is mildly elevated (1.5× ULN), but lipase is 4× ULN.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Management includes immediate IV fluid resuscitation (crystalloid), analgesia (avoid NSAIDs), and NPO status; monitor for complications such as fluid collections or organ failure."
-     },
-     {
-      "q": "Which feature argues against a diagnosis of perforated peptic ulcer?",
-      "a": "Perforation would present with acute board-like rigidity and free sub‑diaphragmatic air on imaging."
-     },
-     {
-      "q": "What is the initial fluid of choice for resuscitation?",
-      "a": "Avoid hydroxyethyl starch; balanced crystalloids are preferred in current guidelines."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Ignoring peritoneal signs and attributing them to 'just gas' when free perforation is present.",
-   "Relying solely on amylase lipase ratio; lipase is more specific for pancreatitis.",
-   "Delaying antibiotic treatment in PID while awaiting NAAT results when the patient is systemically unwell.",
-   "Using NSAIDs as first-line analgesia in suspected perforated ulcer, risking worsening hemorrhage.",
-   "Assuming all flank pain is renal colic; always exclude appendicitis and ectopic pregnancy.",
-   "Failing to ask about pregnancy in women of child‑bearing age with lower abdominal pain, missing ectopic pregnancy.",
-   "Over‑interpreting free fluid on FAST in a stable patient; free fluid without hypotension may be benign.",
-   "Treating ureteric colic with antibiotics; it is a mechanical obstruction, not infection."
-  ],
-  "exam": [
-   "A 22‑year‑old woman presents with lower abdominal pain, cervical motion tenderness and fever. What is the most likely diagnosis and initial management? — Most likely pelvic inflammatory disease (PID). Initial management is empirical antibiotics: doxycycline plus metronidazole covering anaerobes, plus safe sex counselling and partner treatment.",
-   "A patient with known sickle‑cell disease has acute abdominal pain, fever and a drop in haemoglobin. What is the priority investigation and diagnosis? — Priority is bedside ultrasound to rule out splenic sequestration or hepatic crisis; most likely sickle‑cell vaso‑occlusive crisis with abdominal crisis. Manage with analgesia, hydration, and transfusion if Hb <7 g/dL.",
-   "You detect free fluid on FAST in a hypotensive male with generalized peritonitis. What is the priority action? — Assume solid organ injury with haemorrhage. Urgent laparotomy/exploration is required; do not delay for CT. Resuscitate en route.",
-   "A pregnant woman at 8 weeks gestation has unilateral lower pain and light vaginal bleeding. Which investigation is most important? — Transvaginal ultrasound to locate gestation and rule out ectopic pregnancy. If β‑hCG <1500 IU/L and US is non‑diagnostic, serial β‑hCG every 48 hours.",
-   "A 27‑year‑old presents with lower abdominal pain, urinary frequency, and flank pain radiating to the groin. Urinalysis shows leukocytes but no nitrites. Which diagnosis is most likely? — Ureteric colic (renal stone) rather than UTI. No nitrites makes uncomplicated UTI less likely. Manage with analgesia and IV fluids; urology review if obstruction persists.",
-   "A 31‑year‑old woman with a history of PID presents with lower abdominal pain and fever. Cervical motion tenderness is absent. Which of the following is the most appropriate next step? — Repeat pelvic examination to confirm tenderness; if still absent, consider alternative causes (e.g., appendicitis, ovarian cyst) and request USS or CT pelvis.",
-   "A 28‑year‑old presents with lower abdominal pain, vaginal bleeding, and a positive pregnancy test. Her β‑hCG is 1,200 IU/L and transvaginal ultrasound shows no intrauterine gestation. What is the most appropriate management? — Diagnostic laparoscopy or serial β‑hCG monitoring every 48 hours. With β‑hCG <1500 IU/L and no IUP, expectant management or methotrexate if rising/falling trends are confirmed.",
-   "A 30‑year‑old woman presents with lower abdominal pain, fever, and purulent vaginal discharge. She has a history of multiple sexual partners. Which laboratory test is essential before starting treatment? — Nucleic acid amplification test (NAAT) for Neisseria gonorrhoeae and Chlamydia trachomatis to guide targeted therapy and contact tracing.",
-   "A 28‑year‑old woman with a 3 cm pedunculated subserosal fibroid presents with sudden, severe lower abdominal pain. What is the most likely diagnosis? — Degeneration (red degeneration) of the fibroid, typically occurring in pregnancy; manage supportively with analgesia and bed rest.",
-   "A 27‑year‑old woman with a 3 cm intramural fibroid is pregnant at 20 weeks. She develops sudden, localized lower abdominal pain. What is the most likely cause? — Fibroid torsion or acute placental abruption; ultrasound is essential to differentiate. Torsion presents with acute pain and fetal distress.",
-   "A 32‑year‑old woman with a positive urine pregnancy test reports lower abdominal pain and spotting. She is tachycardic and has a blood pressure of 90/55 mmHg. What is the priority action? — Immediate exclusion of ectopic pregnancy with transvaginal ultrasound and β‑hCG; if unstable, prepare for emergency laparotomy.",
-   "Serum lipase is 2.5× normal in a patient with epigastric pain radiating to the back. How should you interpret this? — Lipase >3× upper limit of normal is diagnostic for acute pancreatitis; 2.5× is suggestive but not definitive. Exclude other causes and repeat lipase if clinical suspicion remains.",
-   "Which feature distinguishes ureteric colic from appendicitis? — Ureteric colic is colicky, starts in flank, radiates to groin, and may have hematuria. Appendicitis is constant, periumbilical to RLQ, with anorexia and guarding.",
-   "A febrile child from a malaria‑endemic area has abdominal pain and jaundice. What is the most likely diagnosis? — Severe malaria with hepatic involvement (malarial hepatitis). Look for parasites on blood smear; treat with artemisinin-based combination therapy."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-12-20",
-  "checked": "2026-12-20"
- }
+ "reviewed": false
 }
