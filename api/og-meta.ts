@@ -1066,6 +1066,7 @@ function buildHtml(opts: {
     ${bodyExtra}
     <nav aria-label="Site links"><a href="/">Home</a> <a href="/blog">Study notes</a> <a href="/mcqs">MCQs</a> <a href="/flashcards">Flashcards</a> <a href="/exams">Exams</a> <a href="/stories">Stories</a></nav>
     <a href="${url}">View on OmpathStudy</a>
+    <p>Website by <a href="https://www.kenyaadverts.co.ke/">KenyaAdverts</a></p>
   </body>
 </html>`;
 }
